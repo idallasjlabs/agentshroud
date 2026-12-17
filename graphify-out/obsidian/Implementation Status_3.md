@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/README.md"
+source_file: "scripts/README.md"
 type: "document"
-community: "Features"
-location: "L118"
+community: "Community 1289"
+location: "L47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Features
+  - community/Community_1289
 ---
 
 # Implementation Status
 
 ## Connections
-- [[Gateway Layer]] - `contains` [EXTRACTED]
+- [[Utility Scripts]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Features
+#graphify/document #graphify/EXTRACTED #community/Community_1289

@@ -1,80 +1,71 @@
 ---
 type: community
-members: 67
+members: 58
 ---
 
 # Community 68
 
-**Members:** 67 nodes
+**Members:** 58 nodes
 
 ## Members
-- [[.__init__()_25]] - code - gateway/proxy/slack_socket_client.py
-- [[._connect_and_handle()]] - code - gateway/proxy/slack_socket_client.py
-- [[._get_wss_url()]] - code - gateway/proxy/slack_socket_client.py
-- [[.run()_1]] - code - gateway/proxy/slack_socket_client.py
-- [[.stop()_3]] - code - gateway/proxy/slack_socket_client.py
-- [[.test_capped_at_cap_for_large_attempts()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_events_api_envelope_dispatches_handle_event()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_first_attempt_uses_base()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_get_wss_url_raises_on_api_error()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_get_wss_url_returns_url_on_success()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_grows_exponentially_with_attempt()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_hello_message_not_dispatched()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_jitter_stays_within_half_to_full_ceiling()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_run_resets_backoff_after_successful_connect()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_stop_sets_running_false()]] - code - gateway/tests/test_slack_socket_client.py
-- [[A successful WSS connection resets the attempt counter to 0.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Attempt 0 waits at most the base interval (1s default).]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Backoff never exceeds the cap, even for huge attempt counts.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Call apps.connections.open to get a fresh WSS URL.]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Capped exponential backoff with jitter for reconnect attempts. Returns a wait…]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Jitter scales the wait between 50% and 100% of the ceiling.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Main reconnect loop. Runs until stop() is called.]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Maintains a persistent Socket Mode WebSocket connection to Slack. Call run() as…]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Open the WebSocket and process events until Slack requests disconnect.]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Signal the run loop to exit.]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Slack API Proxy — secures outbound bot → Slack traffic. Outbound Bot Slack API…]] - rationale - gateway/proxy/slack_proxy.py
-- [[Slack Socket Mode client — receives Slack events via outbound WebSocket. No…]] - rationale - gateway/proxy/slack_socket_client.py
-- [[SlackSocketClient]] - code - gateway/proxy/slack_socket_client.py
-- [[TestComputeBackoff]] - code - gateway/tests/test_slack_socket_client.py
-- [[TestSlackSocketClient]] - code - gateway/tests/test_slack_socket_client.py
-- [[Tests for SlackSocketClient — gateway-side Slack Socket Mode listener. Verifies…]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Unit tests for SlackSocketClient.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Unit tests for the reconnect backoff calculation.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[With jitter pinned to max, backoff doubles per attempt until the cap.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[__aenter__()]] - code - gateway/tests/test_slack_socket_client.py
-- [[__aenter__()_1]] - code - gateway/tests/test_slack_socket_client.py
-- [[__aenter__()_2]] - code - gateway/tests/test_slack_socket_client.py
-- [[__aenter__()_3]] - code - gateway/tests/test_slack_socket_client.py
-- [[__aexit__()]] - code - gateway/tests/test_slack_socket_client.py
-- [[__aexit__()_1]] - code - gateway/tests/test_slack_socket_client.py
-- [[__aexit__()_2]] - code - gateway/tests/test_slack_socket_client.py
-- [[__aexit__()_3]] - code - gateway/tests/test_slack_socket_client.py
-- [[__aiter__()]] - code - gateway/tests/test_slack_socket_client.py
-- [[__aiter__()_1]] - code - gateway/tests/test_slack_socket_client.py
-- [[__anext__()]] - code - gateway/tests/test_slack_socket_client.py
-- [[__anext__()_1]] - code - gateway/tests/test_slack_socket_client.py
-- [[__init__()_2]] - code - gateway/tests/test_slack_socket_client.py
-- [[__init__()_3]] - code - gateway/tests/test_slack_socket_client.py
-- [[_get_wss_url raises RuntimeError when apps.connections.open fails.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[_get_wss_url returns the WSS URL from apps.connections.open.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[_make_client()]] - code - gateway/tests/test_slack_socket_client.py
-- [[asyncio_13]] - code
-- [[compute_backoff()]] - code - gateway/proxy/slack_socket_client.py
-- [[events_api envelopes call proxy.handle_event with the payload.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[fake_backoff()]] - code - gateway/tests/test_slack_socket_client.py
-- [[fake_connect_and_handle()]] - code - gateway/tests/test_slack_socket_client.py
-- [[fake_get_wss_url()]] - code - gateway/tests/test_slack_socket_client.py
-- [[fake_sleep()]] - code - gateway/tests/test_slack_socket_client.py
-- [[hello messages are silently consumed without calling handle_event.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[post()]] - code - gateway/tests/test_slack_socket_client.py
-- [[post()_1]] - code - gateway/tests/test_slack_socket_client.py
-- [[send()]] - code - gateway/tests/test_slack_socket_client.py
-- [[send()_1]] - code - gateway/tests/test_slack_socket_client.py
-- [[slack_proxy.py]] - code - gateway/proxy/slack_proxy.py
-- [[slack_socket_client.py]] - code - gateway/proxy/slack_socket_client.py
-- [[stop() signals the run loop to exit.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[test_slack_socket_client.py]] - code - gateway/tests/test_slack_socket_client.py
+- [[.__init__()_184]] - code - gateway/tests/test_http_proxy.py
+- [[.close()_15]] - code - gateway/tests/test_http_proxy.py
+- [[.close()_16]] - code - gateway/tests/test_http_proxy.py
+- [[.drain()]] - code - gateway/tests/test_http_proxy.py
+- [[.drain()_1]] - code - gateway/tests/test_http_proxy.py
+- [[.get_extra_info()]] - code - gateway/tests/test_http_proxy.py
+- [[.write()]] - code - gateway/tests/test_http_proxy.py
+- [[.write()_1]] - code - gateway/tests/test_http_proxy.py
+- [[CONNECT to a private IP is blocked by SSRF protection.]] - rationale - gateway/tests/test_http_proxy.py
+- [[CONNECT tunnel must NOT allow api.telegram.org — forces traffic through reverse]] - rationale - gateway/tests/test_http_proxy.py
+- [[Create a StreamReader loaded with data and a mock StreamWriter.]] - rationale - gateway/tests/test_http_proxy.py
+- [[HTTPConnectProxy ships with a populated default allowlist.]] - rationale - gateway/tests/test_http_proxy.py
+- [[Minimal asyncio.StreamWriter mock that captures written bytes.]] - rationale - gateway/tests/test_http_proxy.py
+- [[None peer falls back to generic label without error.]] - rationale - gateway/tests/test_http_proxy.py
+- [[Second call for same IP uses cache; rDNS is only called once, fDNS never.]] - rationale - gateway/tests/test_http_proxy.py
+- [[Startup registry hit returns correct bot_id immediately.]] - rationale - gateway/tests/test_http_proxy.py
+- [[System bypass domains should be logged to the SOC decision history.]] - rationale - gateway/tests/test_http_proxy.py
+- [[System bypass domains should not error when egress_filter is None.]] - rationale - gateway/tests/test_http_proxy.py
+- [[Unknown IP resolved via reverse-DNS to a known bot hostname → correct bot_id cac]] - rationale - gateway/tests/test_http_proxy.py
+- [[Unknown IP whose rDNS doesn't match any bot, and fDNS fails → generic label, cac]] - rationale - gateway/tests/test_http_proxy.py
+- [[Unknown IP with no bot_hostnames registered → generic label, cached.]] - rationale - gateway/tests/test_http_proxy.py
+- [[_DummyTargetWriter]] - code - gateway/tests/test_http_proxy.py
+- [[_MockWriter]] - code - gateway/tests/test_http_proxy.py
+- [[_make_stream()]] - code - gateway/tests/test_http_proxy.py
+- [[api.telegram.org must NOT be a system bypass domain.      Direct CONNECT tunnels]] - rationale - gateway/tests/test_http_proxy.py
+- [[rDNS fails; forward DNS resolves bot hostname to source IP → correct bot_id cach]] - rationale - gateway/tests/test_http_proxy.py
+- [[rDNS fails; forward DNS resolves to a DIFFERENT IP → generic label, cached.]] - rationale - gateway/tests/test_http_proxy.py
+- [[rDNS failure + fDNS failure → generic label, cached, no exception.]] - rationale - gateway/tests/test_http_proxy.py
+- [[rDNS returns non-matching hostname; forward DNS matches → correct bot_id cached.]] - rationale - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_cached_after_first_lookup()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_forward_dns_hit()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_forward_dns_no_ip_match()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_known_ip()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_lazy_rdns_error()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_lazy_rdns_hit()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_lazy_rdns_miss()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_none_peer()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_rdns_miss_forward_dns_hit()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_unknown_no_hostnames()]] - code - gateway/tests/test_http_proxy.py
+- [[test_blocked_domain_is_tracked_in_recent()]] - code - gateway/tests/test_http_proxy.py
+- [[test_connect_blocked_domain_returns_403()]] - code - gateway/tests/test_http_proxy.py
+- [[test_connect_denied_by_egress_filter_returns_403()]] - code - gateway/tests/test_http_proxy.py
+- [[test_connect_system_bypass_domain_skips_policy_checks()]] - code - gateway/tests/test_http_proxy.py
+- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - code - gateway/tests/test_http_proxy.py
+- [[test_default_allowed_domains_non_empty()]] - code - gateway/tests/test_http_proxy.py
+- [[test_http_proxy.py]] - code - gateway/tests/test_http_proxy.py
+- [[test_initial_stats_are_zero()]] - code - gateway/tests/test_http_proxy.py
+- [[test_malformed_request_line_returns_400()]] - code - gateway/tests/test_http_proxy.py
+- [[test_non_connect_method_returns_405()]] - code - gateway/tests/test_http_proxy.py
+- [[test_proxy_created_with_custom_web_proxy()]] - code - gateway/tests/test_http_proxy.py
+- [[test_proxy_created_with_default_web_proxy()]] - code - gateway/tests/test_http_proxy.py
+- [[test_proxy_created_with_egress_filter()]] - code - gateway/tests/test_http_proxy.py
+- [[test_ssrf_attempt_returns_403()]] - code - gateway/tests/test_http_proxy.py
+- [[test_stats_structure()]] - code - gateway/tests/test_http_proxy.py
+- [[test_system_bypass_domain_logs_external_decision()]] - code - gateway/tests/test_http_proxy.py
+- [[test_system_bypass_without_egress_filter()]] - code - gateway/tests/test_http_proxy.py
+- [[test_telegram_api_blocked_in_connect_proxy()]] - code - gateway/tests/test_http_proxy.py
+- [[test_telegram_is_force_blocked_not_bypass()]] - code - gateway/tests/test_http_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -84,15 +75,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 28 edges to [[_COMMUNITY_Community 32]]
+- 10 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 714]]
+- 3 edges to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[slack_proxy.py]] - degree 7, connects to 5 communities
-- [[.test_events_api_envelope_dispatches_handle_event()]] - degree 11, connects to 1 community
-- [[.test_hello_message_not_dispatched()]] - degree 11, connects to 1 community
-- [[_make_client()]] - degree 9, connects to 1 community
-- [[slack_socket_client.py]] - degree 6, connects to 1 community
+- [[test_http_proxy.py]] - degree 35, connects to 4 communities
+- [[_MockWriter]] - degree 21, connects to 4 communities
+- [[_DummyTargetWriter]] - degree 8, connects to 4 communities
+- [[test_connect_blocked_domain_returns_403()]] - degree 6, connects to 3 communities
+- [[test_blocked_domain_is_tracked_in_recent()]] - degree 6, connects to 3 communities

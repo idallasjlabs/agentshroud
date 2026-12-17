@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1091
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[First Time Setup]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Prerequisites_2]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Related Notes_18]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 1 Create Secret Files]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 2 Configure agentshroud.yaml]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 3 Configure 1Password Items]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 4 Build Container Images]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 5 Start Containers]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 6 Verify Setup]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 7 Configure iOS Shortcuts (Optional)]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 8 Verify Security Posture]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Troubleshooting First Setup]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[.pg()_1]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_benign_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_direct_injection_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_empty_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_lower_threshold_than_direct_scan()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_role_override_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
+- [[Explicit ignore-instructions payload embedded in a tool result.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[TestToolResultScan]] - code - gateway/tests/test_prompt_guard.py
+- [[Tests for indirect prompt injection detection in tool results.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Tool result scan blocks at score ≥ 0.6 vs direct scan threshold of 0.8.]] - rationale - gateway/tests/test_prompt_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 802]]
+- 1 edge to [[_COMMUNITY_Community 390]]
 
 ## Top bridge nodes
-- [[First Time Setup]] - degree 12, connects to 1 community
+- [[TestToolResultScan]] - degree 11, connects to 4 communities
+- [[.pg()_1]] - degree 2, connects to 1 community

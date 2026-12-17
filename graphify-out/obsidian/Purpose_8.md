@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/forwarder.py.md"
+source_file: ".agents/skills/i-bs/README.md"
 type: "document"
-community: "forwarder.py"
-location: "L12"
+community: "Community 1412"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/forwarderpy
+  - community/Community_1412
 ---
 
 # Purpose
 
 ## Connections
-- [[forwarder.py_1]] - `contains` [EXTRACTED]
+- [[Branding Specialist (BS)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/forwarderpy
+#graphify/document #graphify/EXTRACTED #community/Community_1412

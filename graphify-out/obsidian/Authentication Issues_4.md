@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mcpm.md"
+source_file: ".github/agents/i-mcpm.agent.md"
 type: "document"
-community: "Community 1257"
-location: "L129"
+community: "Community 1043"
+location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1257
+  - community/Community_1043
 ---
 
 # Authentication Issues
 
 ## Connections
-- [[MCP Troubleshooting_4]] - `contains` [EXTRACTED]
+- [[MCP Troubleshooting_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1257
+#graphify/document #graphify/EXTRACTED #community/Community_1043

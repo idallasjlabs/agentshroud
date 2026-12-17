@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mcpm.md"
+source_file: ".agents/skills/daedalus/SKILL.md"
 type: "document"
-community: "Available MCP Servers"
-location: "L9"
+community: "Community 1009"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Community_1009
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)_5]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Community_1009

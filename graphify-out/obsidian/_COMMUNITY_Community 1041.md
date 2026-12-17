@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1041
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.ompagentsi-sec]] - document - .omp/agents/i-sec.md
-- [[Anti-Patterns to Flag_7]] - document - .omp/agents/i-sec.md
-- [[Core Principle_4]] - document - .omp/agents/i-sec.md
-- [[Layer 1 Application Security_4]] - document - .omp/agents/i-sec.md
-- [[Layer 2 Container Security_4]] - document - .omp/agents/i-sec.md
-- [[Layer 3 Network Security_4]] - document - .omp/agents/i-sec.md
-- [[Layer 4 Data Flow Security_4]] - document - .omp/agents/i-sec.md
-- [[Output Format_19]] - document - .omp/agents/i-sec.md
-- [[Review Layers_4]] - document - .omp/agents/i-sec.md
-- [[Role_45]] - document - .omp/agents/i-sec.md
-- [[SecureClaw-Specific Threat Model_4]] - document - .omp/agents/i-sec.md
-- [[Skill Security Review (SEC)_4]] - document - .omp/agents/i-sec.md
-- [[Verification Commands_4]] - document - .omp/agents/i-sec.md
+- [[1. GitHub MCP]] - document - .agents/agents/i-mcpm.md
+- [[2. Atlassian MCP (Jira + Confluence)]] - document - .agents/agents/i-mcpm.md
+- [[3. AWS API MCP]] - document - .agents/agents/i-mcpm.md
+- [[Authentication Issues]] - document - .agents/agents/i-mcpm.md
+- [[Available MCP Servers]] - document - .agents/agents/i-mcpm.md
+- [[Common Errors]] - document - .agents/agents/i-mcpm.md
+- [[MCP Troubleshooting]] - document - .agents/agents/i-mcpm.md
+- [[Role_19]] - document - .agents/agents/i-mcpm.md
+- [[Skill MCP Tools Usage (MCP-TOOLS)]] - document - .agents/agents/i-mcpm.md
+- [[i-mcpm]] - document - .agents/agents/i-mcpm.md
 
 ## Live Query (requires Dataview plugin)
 

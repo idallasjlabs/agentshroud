@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mm.md"
+source_file: ".opencode/agents/i-ti.md"
 type: "document"
-community: "Community 410"
-location: "L338"
+community: "Community 447"
+location: "L303"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_410
+  - community/Community_447
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_7]] - `contains` [EXTRACTED]
+- [[Skill Technical Illustrator (TI)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_410
+#graphify/document #graphify/EXTRACTED #community/Community_447

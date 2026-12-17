@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-odev.md"
 type: "document"
-community: "Community 880"
+community: "Community 411"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_880
+  - community/Community_411
 ---
 
 # i-odev.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill OpenClaw Dev Workflow (ODEV)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_880
+#graphify/document #graphify/EXTRACTED #community/Community_411

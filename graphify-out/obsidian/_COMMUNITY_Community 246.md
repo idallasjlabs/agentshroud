@@ -1,46 +1,44 @@
 ---
 type: community
-members: 33
+members: 31
 ---
 
 # Community 246
 
-**Members:** 33 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[.__call__()_15]] - code - gateway/tests/test_citation_verifier.py
-- [[.__init__()_230]] - code - gateway/tests/test_citation_verifier.py
-- [[._verifier()]] - code - gateway/tests/test_citation_verifier.py
-- [[._verifier()_1]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_allowlisted_live_source_kept()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_dropped_count_is_tamper_evident()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_generated_at_is_preserved()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_host_confusion_urls_rejected_and_never_fetched()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_mixed_valid_and_invalid_keeps_only_valid()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_multiple_valid_citations_all_kept()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_no_candidate_urls_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_off_allowlist_url_dropped_and_not_fetched()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_report_all_unverified_is_empty()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_report_keeps_verified_and_counts_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_self_asserted_verified_is_ignored()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_source_without_content_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_ssrf_unsafe_urls_rejected_before_fetch()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_unparseable_url_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_unreachable_source_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_verified_report_persists_with_intact_hashchain()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_wildcard_allowlist_match_kept()]] - code - gateway/tests/test_citation_verifier.py
-- [[An unverified competitor claim submitted for citation checking.]] - rationale - gateway/security/citation_verifier.py
-- [[CitationVerifier]] - code - gateway/security/citation_verifier.py
-- [[Deterministic fetcher maps url - (status, sha_or_None). Records calls.]] - rationale - gateway/tests/test_citation_verifier.py
-- [[DraftEntry]] - code - gateway/security/citation_verifier.py
-- [[TestVerifyEntry]] - code - gateway/tests/test_citation_verifier.py
-- [[TestVerifyReport]] - code - gateway/tests/test_citation_verifier.py
-- [[Tests for the citation verifier (SCRUM-75). The verifier ENFORCES that every…]] - rationale - gateway/tests/test_citation_verifier.py
-- [[Verifies competitor claims against re-fetched, allowlisted sources.]] - rationale - gateway/security/citation_verifier.py
-- [[_FakeFetcher_1]] - code - gateway/tests/test_citation_verifier.py
-- [[parametrize_35]] - code
-- [[test_citation_verifier.py]] - code - gateway/tests/test_citation_verifier.py
-- [[test_default_allowlist_uses_permanent_egress_domains()]] - code - gateway/tests/test_citation_verifier.py
+- [[Alert Prioritization Display_5]] - document - .opencode/agents/i-ux.md
+- [[Anti-Patterns to Flag_47]] - document - .opencode/agents/i-ux.md
+- [[CLI  TUI UX_5]] - document - .opencode/agents/i-ux.md
+- [[CLI UX Rules_5]] - document - .opencode/agents/i-ux.md
+- [[Confirmation Patterns_5]] - document - .opencode/agents/i-ux.md
+- [[Content Organization Patterns_5]] - document - .opencode/agents/i-ux.md
+- [[Contextual Actions_5]] - document - .opencode/agents/i-ux.md
+- [[Core Discipline Discover → Define → Design → Validate_5]] - document - .opencode/agents/i-ux.md
+- [[Dashboard UX_5]] - document - .opencode/agents/i-ux.md
+- [[Data Density Rules_5]] - document - .opencode/agents/i-ux.md
+- [[Dependencies_35]] - document - .opencode/agents/i-ux.md
+- [[Drill-Down Pattern_5]] - document - .opencode/agents/i-ux.md
+- [[Error Message Patterns_5]] - document - .opencode/agents/i-ux.md
+- [[Feedback Loops (response time standards)_5]] - document - .opencode/agents/i-ux.md
+- [[Field Design Rules_5]] - document - .opencode/agents/i-ux.md
+- [[Form UX_5]] - document - .opencode/agents/i-ux.md
+- [[Generic Task Flow Template_5]] - document - .opencode/agents/i-ux.md
+- [[Information Architecture_5]] - document - .opencode/agents/i-ux.md
+- [[Interaction Design Patterns_5]] - document - .opencode/agents/i-ux.md
+- [[Navigation Hierarchy Rules_5]] - document - .opencode/agents/i-ux.md
+- [[Nielsen's 10 Heuristics — GSDE&G Application_5]] - document - .opencode/agents/i-ux.md
+- [[Progressive Disclosure_5]] - document - .opencode/agents/i-ux.md
+- [[Progressive Form Pattern (for multi-step workflows)_5]] - document - .opencode/agents/i-ux.md
+- [[Role_215]] - document - .opencode/agents/i-ux.md
+- [[Rules_47]] - document - .opencode/agents/i-ux.md
+- [[Site Alarm Acknowledgment Flow_5]] - document - .opencode/agents/i-ux.md
+- [[Skill UX Expert (UX)_5]] - document - .opencode/agents/i-ux.md
+- [[Usability Audit Checklist_5]] - document - .opencode/agents/i-ux.md
+- [[User Flow Diagrams_5]] - document - .opencode/agents/i-ux.md
+- [[Wayfinding_5]] - document - .opencode/agents/i-ux.md
+- [[i-ux_3]] - document - .opencode/agents/i-ux.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,18 +46,3 @@ members: 33
 TABLE source_file, type FROM #community/Community_246
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 229]]
-- 6 edges to [[_COMMUNITY_Community 393]]
-- 5 edges to [[_COMMUNITY_Community 1489]]
-- 4 edges to [[_COMMUNITY_Community 269]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 360]]
-
-## Top bridge nodes
-- [[CitationVerifier]] - degree 21, connects to 5 communities
-- [[test_citation_verifier.py]] - degree 16, connects to 4 communities
-- [[DraftEntry]] - degree 26, connects to 3 communities
-- [[TestVerifyReport]] - degree 11, connects to 2 communities
-- [[_FakeFetcher_1]] - degree 10, connects to 1 community

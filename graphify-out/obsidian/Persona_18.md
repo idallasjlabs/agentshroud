@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/vulcan.md"
+source_file: ".cursor/agents/daedalus.md"
 type: "document"
-community: "Community 1292"
+community: "Community 1008"
 location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1292
+  - community/Community_1008
 ---
 
 # Persona
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_2]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1292
+#graphify/document #graphify/EXTRACTED #community/Community_1008

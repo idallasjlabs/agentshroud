@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "PIIConfig"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/Community_0
 ---
 
 # tool_result_sanitizer.py
@@ -15,13 +15,7 @@ tags:
 - [[PIIConfig]] - `imports` [EXTRACTED]
 - [[PIISanitizer]] - `imports` [EXTRACTED]
 - [[RedactionResult]] - `imports` [EXTRACTED]
-- [[Tool Result PII Sanitizer Wraps the existing PIISanitizer for tool-result-…]] - `rationale_for` [EXTRACTED]
 - [[ToolResultPIIConfig]] - `contains` [EXTRACTED]
 - [[ToolResultSanitizer]] - `contains` [EXTRACTED]
-- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer.py]] - `imports_from` [EXTRACTED]
-- [[test_tool_result_pii.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/Community_0

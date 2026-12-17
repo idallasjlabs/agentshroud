@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-athena/SKILL.md"
+source_file: "docker/config/hermes/skills/i-odev/SKILL.md"
 type: "document"
-community: "Community 1074"
+community: "Community 326"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1074
+  - community/Community_326
 ---
 
 # Role
 
 ## Connections
-- [[Athena — Knowledge Distiller_10]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1074
+#graphify/document #graphify/EXTRACTED #community/Community_326

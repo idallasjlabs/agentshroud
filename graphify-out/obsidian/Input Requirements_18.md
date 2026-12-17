@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/vulcan.md"
+source_file: ".agents/skills/socrates/SKILL.md"
 type: "document"
-community: "Vulcan — Subject Matter Auditor"
-location: "L23"
+community: "Community 624"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Vulcan__Subject_Matter_Auditor
+  - community/Community_624
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_2]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor
+#graphify/document #graphify/EXTRACTED #community/Community_624

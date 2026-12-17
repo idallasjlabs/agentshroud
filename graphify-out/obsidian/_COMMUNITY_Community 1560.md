@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1560
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Docker Permission Denied]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[High Temperature]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Out of Memory]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[SSH Connection Refused]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Slow Builds]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Troubleshooting_9]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[.test_compliance_levels()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_iec_sl_levels()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_weighted_subscore_empty_map()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_weighted_subscore_partial()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestComplianceMaths]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[Troubleshooting_9]] - degree 6, connects to 1 community
+- [[TestComplianceMaths]] - degree 5, connects to 1 community

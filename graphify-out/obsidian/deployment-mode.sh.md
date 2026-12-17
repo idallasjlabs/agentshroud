@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/deployment-mode.sh"
 type: "code"
-community: "Community 902"
+community: "Community 1204"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_902
+  - community/Community_1204
 ---
 
 # deployment-mode.sh
@@ -19,6 +19,5 @@ tags:
 - [[deployment_runs_edge()]] - `defines` [EXTRACTED]
 - [[deployment_runs_local_agents()]] - `defines` [EXTRACTED]
 - [[deployment_up_flags()]] - `defines` [EXTRACTED]
-- [[post-deploy-check.sh]] - `imports_from` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_902
+#graphify/code #graphify/EXTRACTED #community/Community_1204

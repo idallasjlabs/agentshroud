@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/mnemosyne.md"
+source_file: ".cursor/agents/apollo.md"
 type: "document"
-community: "Mnemosyne — Retention Engineer"
+community: "Community 803"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mnemosyne__Retention_Engineer
+  - community/Community_803
 ---
 
 # Role
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_2]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer
+#graphify/document #graphify/EXTRACTED #community/Community_803

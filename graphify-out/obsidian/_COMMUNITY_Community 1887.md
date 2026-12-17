@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1887
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_client_disconnect_returns_499()]] - code - gateway/tests/test_security_fixes.py
-- [[ClientDisconnect mid-body-read must not crash the gateway process.]] - rationale - gateway/tests/test_security_fixes.py
-- [[TestTelegramProxyClientDisconnect]] - code - gateway/tests/test_security_fixes.py
-- [[When body() raises ClientDisconnect the handler returns 499 without crashing.]] - rationale - gateway/tests/test_security_fixes.py
+- [[Skill Production Safety (PROD-SAFETY)_4]] - document - .omp/agents/i-prod-safety.md
+- [[i-prod-safety_2]] - document - .omp/agents/i-prod-safety.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,13 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1887
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 709]]
-- 1 edge to [[_COMMUNITY_Community 589]]
-
-## Top bridge nodes
-- [[.test_client_disconnect_returns_499()]] - degree 5, connects to 3 communities
-- [[TestTelegramProxyClientDisconnect]] - degree 3, connects to 1 community

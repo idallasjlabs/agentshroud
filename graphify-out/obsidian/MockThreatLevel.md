@@ -1,18 +1,21 @@
 ---
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "code"
-community: "TestWebProxySecurityIntegration"
+community: "Community 714"
 location: "L30"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - graphify/INFERRED
+  - community/Community_714
 ---
 
 # MockThreatLevel
 
 ## Connections
-- [[Enum_9]] - `inherits` [EXTRACTED]
+- [[Enum]] - `inherits` [EXTRACTED]
+- [[ProxyAction]] - `uses` [INFERRED]
+- [[WebProxy_1]] - `uses` [INFERRED]
+- [[WebProxyResult]] - `uses` [INFERRED]
 - [[test_web_proxy_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/INFERRED #community/Community_714

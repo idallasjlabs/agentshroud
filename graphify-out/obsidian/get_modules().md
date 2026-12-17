@@ -1,24 +1,21 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L1813"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # get_modules()
 
 ## Connections
-- [[Action]] - `uses` [INFERRED]
 - [[List security modules with availability, mode, and descriptions (CC-42, CC-43).]] - `rationale_for` [EXTRACTED]
-- [[Resource]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()_1]] - `calls` [EXTRACTED]
+- [[SCLCaller_1]] - `references` [EXTRACTED]
+- [[_app_state()]] - `calls` [EXTRACTED]
 - [[_module_stats_snapshot()]] - `calls` [EXTRACTED]
-- [[get_10]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: "docker/config/openclaw/skills/i-icloud/SKILL.md"
 type: "document"
-community: "Community 412"
-location: "L50"
+community: "Community 381"
+location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_412
+  - community/Community_381
 ---
 
 # Contact Operations
@@ -16,6 +16,6 @@ tags:
 - [[List Contacts_7]] - `contains` [EXTRACTED]
 - [[Search Contacts_7]] - `contains` [EXTRACTED]
 - [[Update Contact_7]] - `contains` [EXTRACTED]
-- [[iCloud Services_8]] - `contains` [EXTRACTED]
+- [[iCloud Services_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_412
+#graphify/document #graphify/EXTRACTED #community/Community_381

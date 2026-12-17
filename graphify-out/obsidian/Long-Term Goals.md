@@ -12,6 +12,6 @@ tags:
 # Long-Term Goals
 
 ## Connections
-- [[SOUL]] - `contains` [EXTRACTED]
+- [[SOUL_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1285

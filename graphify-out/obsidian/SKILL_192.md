@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-sre/SKILL.md"
 type: "document"
-community: "Community 58"
+community: "Community 1864"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_1864
 ---
 
 # SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill sre_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_58
+#graphify/document #graphify/EXTRACTED #community/Community_1864

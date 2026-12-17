@@ -1,64 +1,57 @@
 ---
 type: community
-members: 51
+members: 44
 ---
 
 # Community 105
 
-**Members:** 51 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[.__init__()_200]] - code - gateway/security/oauth_security.py
-- [[.check_state_reuse()]] - code - gateway/security/oauth_security.py
-- [[.create_consent_cookie()]] - code - gateway/security/oauth_security.py
-- [[.record_state_used()]] - code - gateway/security/oauth_security.py
-- [[.register_known_shared_ids()]] - code - gateway/security/oauth_security.py
-- [[.test_cookie_custom_max_age_expires_sooner()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_expired_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_tamper_detected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_within_max_age_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_wrong_client_fails()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_wrong_scope_fails()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_create_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_different_uri_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_empty_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_empty_state_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_exact_match_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_http_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_path_traversal_rejected()_1]] - code - gateway/tests/test_oauth_security.py
-- [[.test_pkce_plain_rejected_when_s256_required()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_pkce_required_missing_challenge()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_pkce_s256_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_pkce_verifier_validation()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_short_state_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_state_replay_detected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_static_shared_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_unique_client_id_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_valid_state_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_validate_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
-- [[.validate_consent_cookie()]] - code - gateway/security/oauth_security.py
-- [[.validate_redirect_uri()]] - code - gateway/security/oauth_security.py
-- [[.validate_request()]] - code - gateway/security/oauth_security.py
-- [[.verify_pkce()]] - code - gateway/security/oauth_security.py
-- [[ConfusedDeputyError]] - code - gateway/security/oauth_security.py
-- [[Exception_20]] - code
-- [[OAuth Security Module - Prevents confused deputy attacks on MCP OAuth proxy…]] - rationale - gateway/security/oauth_security.py
-- [[OAuthError]] - code - gateway/security/oauth_security.py
-- [[OAuthRequest]] - code - gateway/security/oauth_security.py
-- [[OAuthSecurityValidator]] - code - gateway/security/oauth_security.py
-- [[PKCEViolation]] - code - gateway/security/oauth_security.py
-- [[RedirectMismatch]] - code - gateway/security/oauth_security.py
-- [[TestClientValidation]] - code - gateway/tests/test_oauth_security.py
-- [[TestConsentCookieBinding]] - code - gateway/tests/test_oauth_security.py
-- [[TestPKCE]] - code - gateway/tests/test_oauth_security.py
-- [[TestRedirectURI]] - code - gateway/tests/test_oauth_security.py
-- [[TestStateValidation]] - code - gateway/tests/test_oauth_security.py
-- [[Tests for oauth_security module - MCP OAuth proxy security. TDD Written before…]] - rationale - gateway/tests/test_oauth_security.py
-- [[fixture_129]] - code
-- [[oauth_security.py_2]] - code - gateway/security/oauth_security.py
-- [[test_oauth_security.py]] - code - gateway/tests/test_oauth_security.py
-- [[test_security_audit.py]] - code - gateway/tests/test_security_audit.py
-- [[validator()]] - code - gateway/tests/test_oauth_security.py
+- [[Extract the system instruction as plain text (camelCase or snake_case key).]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Flatten a Gemini parts list to plain text (text parts only).]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Flatten an OpenAI message's content (string or content-block list) to     Gemini]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Return a reason string if this Gemini request cannot be failed over.      Return]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Translate a Gemini generateContent request body to OpenAI chat format.      Retu]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Translate a Gemini generateContent response to OpenAI chatcompletions     shape]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Translate an Ollama OpenAI-compat response to Gemini candidates format.      The]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Translate an OpenAI chatcompletions request body to Gemini's     generateConten]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[_openai_content_to_parts()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[_parts_to_text()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[_system_instruction_text()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[gemini_failover_unsupported_reason()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[gemini_openai_translator.py]] - code - gateway/proxy/gemini_openai_translator.py
+- [[gemini_to_openai_request()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[gemini_to_openai_response()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[openai_to_gemini_request()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[openai_to_gemini_response (existing failover direction) and     gemini_to_openai]] - rationale - gateway/tests/test_gemini_openai_translator.py
+- [[openai_to_gemini_response()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[test_gemini_basic_text_request()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_generation_config_top_p_and_stop_sequences()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_missing_role_defaults_to_user()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_missing_system_instruction_omits_system_message()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_multi_part_contents_joined()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_non_text_parts_skipped()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_openai_translator.py]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_role_mapping_model_to_assistant()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_system_instruction_snake_case_and_string()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_to_openai_response_empty_candidates_yields_empty_text()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_to_openai_response_envelope()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_to_openai_response_max_tokens_finish_reason()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_to_openai_roundtrip_with_openai_to_gemini_response()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_response_empty_choices_yields_empty_text()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_response_length_maps_to_max_tokens()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_response_to_gemini_candidates()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_to_gemini_assistant_role_becomes_model()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_to_gemini_basic_request()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_to_gemini_content_block_list_flattened()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_to_gemini_no_generation_config_keys_omits_block()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_to_gemini_no_system_message_omits_system_instruction()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_to_gemini_stop_sequences_normalized_to_list()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_unsupported_reason_function_call_parts()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_unsupported_reason_none_for_plain_text()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_unsupported_reason_streaming_path()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_unsupported_reason_tools_in_body()]] - code - gateway/tests/test_gemini_openai_translator.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,46 +61,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 485]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 147]]
-- 3 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 208]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 454]]
-- 2 edges to [[_COMMUNITY_Community 872]]
-- 2 edges to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 1175]]
-- 1 edge to [[_COMMUNITY_Community 1108]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 166]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 575]]
-- 1 edge to [[_COMMUNITY_Community 279]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 463]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 881]]
-- 1 edge to [[_COMMUNITY_Community 875]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 580]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[test_security_audit.py]] - degree 53, connects to 34 communities
-- [[OAuthSecurityValidator]] - degree 21, connects to 4 communities
-- [[oauth_security.py_2]] - degree 10, connects to 2 communities
-- [[ConfusedDeputyError]] - degree 6, connects to 1 community
-- [[PKCEViolation]] - degree 6, connects to 1 community
+- [[gemini_to_openai_request()]] - degree 15, connects to 2 communities
+- [[openai_to_gemini_request()]] - degree 12, connects to 2 communities
+- [[gemini_failover_unsupported_reason()]] - degree 10, connects to 2 communities
+- [[gemini_to_openai_response()]] - degree 10, connects to 2 communities
+- [[openai_to_gemini_response()]] - degree 9, connects to 2 communities

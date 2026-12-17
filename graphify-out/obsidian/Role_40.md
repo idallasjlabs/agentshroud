@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm.md"
+source_file: ".agents/skills/athena/SKILL.md"
 type: "document"
-community: "Available MCP Servers"
-location: "L9"
+community: "Community 940"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Community_940
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)_4]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Community_940

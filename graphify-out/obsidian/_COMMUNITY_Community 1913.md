@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1913
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.ompagentsi-data-ai-ot]] - document - .omp/agents/i-data-ai-ot.md
-- [[Playbook_25]] - document - .omp/agents/i-data-ai-ot.md
-- [[Testing types owned (priority order)_25]] - document - .omp/agents/i-data-ai-ot.md
-- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_3]] - document - .omp/agents/i-data-ai-ot.md
+- [[Skill gitops_5]] - document - .opencode/agents/i-gitops.md
+- [[i-gitops_3]] - document - .opencode/agents/i-gitops.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,26 +1,24 @@
 ---
-source_file: ""
+source_file: "cli/src/main.rs"
 type: "code"
-community: "main.rs"
+community: "Community 59"
+location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Community_59
 ---
 
 # Option
 
 ## Connections
-- [[dot-post()_1]] - `references` [EXTRACTED]
-- [[dot-post()_2]] - `references` [EXTRACTED]
-- [[dot-request()_2]] - `references` [EXTRACTED]
-- [[dot-request()_3]] - `references` [EXTRACTED]
-- [[dot-request()_4]] - `references` [EXTRACTED]
-- [[Commands_3]] - `references` [EXTRACTED]
+- [[.post()]] - `references` [EXTRACTED]
+- [[.post()_1]] - `references` [EXTRACTED]
+- [[.request()]] - `references` [EXTRACTED]
+- [[.request()_1]] - `references` [EXTRACTED]
 - [[FakeTransport]] - `references` [EXTRACTED]
-- [[GetResource]] - `references` [EXTRACTED]
 - [[map_http_error()]] - `references` [EXTRACTED]
 - [[resolve_token()]] - `references` [EXTRACTED]
 - [[run_cves()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/Community_59

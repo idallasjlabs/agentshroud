@@ -1,19 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "AgentTarget"
+community: "Community 20"
+location: "L1341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_20
 ---
 
 # Any
 
 ## Connections
-- [[dot-_build_forward_payload()]] - `references` [EXTRACTED]
-- [[dot-forward_to_agent()]] - `references` [EXTRACTED]
-- [[dot-forward_to_agent_stream()]] - `references` [EXTRACTED]
-- [[dot-health_check()_3]] - `references` [EXTRACTED]
+- [[._filter_streaming_event()]] - `references` [EXTRACTED]
+- [[.proxy_messages_streaming()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/Community_20

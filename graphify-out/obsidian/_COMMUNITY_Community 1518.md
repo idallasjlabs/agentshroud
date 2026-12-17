@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[AgentShroud Hermes — System Identity_2]] - document - docker/config/hermes/SOUL.md
-- [[Capabilities_2]] - document - docker/config/hermes/SOUL.md
-- [[Core Behaviors_2]] - document - docker/config/hermes/SOUL.md
-- [[Owner_2]] - document - docker/config/hermes/SOUL.md
-- [[Remote Hosts (SSH via gateway)_2]] - document - docker/config/hermes/SOUL.md
-- [[Trademark Notice_3]] - document - docker/config/hermes/SOUL.md
-- [[Your Role_2]] - document - docker/config/hermes/SOUL.md
+- [[AgentShroud Hermes — System Identity]] - document - docker/config/hermes/SOUL.md
+- [[Capabilities]] - document - docker/config/hermes/SOUL.md
+- [[Core Behaviors]] - document - docker/config/hermes/SOUL.md
+- [[Owner]] - document - docker/config/hermes/SOUL.md
+- [[Remote Hosts (SSH via gateway)]] - document - docker/config/hermes/SOUL.md
+- [[Trademark Notice]] - document - docker/config/hermes/SOUL.md
+- [[Your Role]] - document - docker/config/hermes/SOUL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,4 +27,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 647]]
 
 ## Top bridge nodes
-- [[AgentShroud Hermes — System Identity_2]] - degree 7, connects to 1 community
+- [[AgentShroud Hermes — System Identity]] - degree 7, connects to 1 community

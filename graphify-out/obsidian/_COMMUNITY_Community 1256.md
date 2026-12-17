@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1256
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.opencodeagentsi-data]] - document - .opencode/agents/i-data.md
-- [[1. Schema Validation_4]] - document - .opencode/agents/i-data.md
-- [[2. Partition Coverage_4]] - document - .opencode/agents/i-data.md
-- [[3. Data Quality Checks_4]] - document - .opencode/agents/i-data.md
-- [[4. Cross-Site Comparison_4]] - document - .opencode/agents/i-data.md
-- [[Critical Cost Control_4]] - document - .opencode/agents/i-data.md
-- [[Role_74]] - document - .opencode/agents/i-data.md
-- [[Skill Data Validation (DATA-VAL)_4]] - document - .opencode/agents/i-data.md
-- [[Test Data Validation Pattern_4]] - document - .opencode/agents/i-data.md
-- [[Validation Layers_4]] - document - .opencode/agents/i-data.md
+- [[A final delta with no terminal punctuation is flushed once the SSE     stream en]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A malformedunexpected-shape SSE chunk is skipped, not fatal — a good     senten]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Build OpenAI-shaped streaming SSE lines for a sequence of content deltas.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_call_llm_stream posts to v1chatcompletions with streamtrue and     yields e]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_openai_delta_lines()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_llm_stream_flushes_trailing_fragment()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_llm_stream_skips_malformed_chunks()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_llm_stream_yields_sentences()]] - code - gateway/tests/test_voice_gateway.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +23,13 @@ members: 10
 TABLE source_file, type FROM #community/Community_1256
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 167]]
+
+## Top bridge nodes
+- [[test_call_llm_stream_yields_sentences()]] - degree 4, connects to 2 communities
+- [[test_call_llm_stream_flushes_trailing_fragment()]] - degree 4, connects to 2 communities
+- [[test_call_llm_stream_skips_malformed_chunks()]] - degree 4, connects to 2 communities
+- [[_openai_delta_lines()]] - degree 5, connects to 1 community

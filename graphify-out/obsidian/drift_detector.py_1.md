@@ -1,18 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/drift_detector.py.md"
 type: "document"
-community: "drift_detector.py"
+community: "Community 607"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/drift_detectorpy
+  - community/Community_607
 ---
 
 # drift_detector.py.md
 
 ## Connections
-- [[Data Flow]] - `references` [EXTRACTED]
 - [[drift_detector.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/drift_detectorpy
+#graphify/document #graphify/EXTRACTED #community/Community_607

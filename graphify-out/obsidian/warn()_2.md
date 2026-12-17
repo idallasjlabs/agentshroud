@@ -1,18 +1,19 @@
 ---
-source_file: "docker/scripts/container-net-diag.sh"
+source_file: "scripts/check-vendor-compat.sh"
 type: "code"
-community: "container-net-diag.sh"
-location: "L74"
+community: "Community 113"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/container-net-diagsh
+  - community/Community_113
 ---
 
 # warn()
 
 ## Connections
-- [[container-net-diag.sh]] - `defines` [EXTRACTED]
-- [[container-net-diag.sh script]] - `calls` [EXTRACTED]
+- [[check-vendor-compat.sh]] - `defines` [EXTRACTED]
+- [[check_hermes()]] - `calls` [EXTRACTED]
+- [[check_openclaw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/container-net-diagsh
+#graphify/code #graphify/EXTRACTED #community/Community_113

@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_file_sandbox_message_gate.py"
 type: "code"
-community: "test_file_sandbox_message_gate.py"
+community: "Community 308"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandbox_message_gatepy
+  - community/Community_308
 ---
 
 # temp_workspace()
 
 ## Connections
-- [[fixture_71]] - `references` [EXTRACTED]
 - [[test_file_sandbox_message_gate.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy
+#graphify/code #graphify/EXTRACTED #community/Community_308

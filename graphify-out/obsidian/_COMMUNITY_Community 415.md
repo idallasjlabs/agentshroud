@@ -13,7 +13,7 @@ members: 27
 - [[Connection timeout_9]] - document - skills/custom/icloud/SKILL.md
 - [[Add Contact_8]] - document - skills/custom/icloud/SKILL.md
 - [[Calendar Operations_8]] - document - skills/custom/icloud/SKILL.md
-- [[Configuration_21]] - document - skills/custom/icloud/SKILL.md
+- [[Configuration_24]] - document - skills/custom/icloud/SKILL.md
 - [[Contact Operations_8]] - document - skills/custom/icloud/SKILL.md
 - [[Create Event_8]] - document - skills/custom/icloud/SKILL.md
 - [[Create Note_8]] - document - skills/custom/icloud/SKILL.md
@@ -24,16 +24,16 @@ members: 27
 - [[List Notes_8]] - document - skills/custom/icloud/SKILL.md
 - [[Mail Operations_8]] - document - skills/custom/icloud/SKILL.md
 - [[Notes Operations_8]] - document - skills/custom/icloud/SKILL.md
+- [[SKILL_203]] - document - skills/custom/icloud/SKILL.md
 - [[Search Contacts_8]] - document - skills/custom/icloud/SKILL.md
 - [[Search Mail_8]] - document - skills/custom/icloud/SKILL.md
 - [[Search Notes_8]] - document - skills/custom/icloud/SKILL.md
-- [[Security_27]] - document - skills/custom/icloud/SKILL.md
+- [[Security_28]] - document - skills/custom/icloud/SKILL.md
 - [[Send Email_8]] - document - skills/custom/icloud/SKILL.md
-- [[Setup_12]] - document - skills/custom/icloud/SKILL.md
-- [[Troubleshooting_53]] - document - skills/custom/icloud/SKILL.md
+- [[Setup_9]] - document - skills/custom/icloud/SKILL.md
+- [[Troubleshooting_56]] - document - skills/custom/icloud/SKILL.md
 - [[Update Contact_8]] - document - skills/custom/icloud/SKILL.md
 - [[Update Event_8]] - document - skills/custom/icloud/SKILL.md
-- [[customicloudSKILL]] - document - skills/custom/icloud/SKILL.md
 - [[iCloud Services_9]] - document - skills/custom/icloud/SKILL.md
 
 ## Live Query (requires Dataview plugin)

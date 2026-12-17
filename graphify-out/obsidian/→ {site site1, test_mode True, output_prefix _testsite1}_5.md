@@ -1,21 +1,21 @@
 ---
-source_file: ".github/agents/i-tw.agent.md"
+source_file: ".opencode/agents/i-tw.md"
 type: "document"
-community: "Community 438"
-location: "L182"
+community: "Community 365"
+location: "L178"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_438
+  - community/Community_365
 ---
 
 # → {"site": "site1", "test_mode": True, "output_prefix": "_test/site1/"}
 
 ## Connections
 - [[Changelog Entry_5]] - `contains` [EXTRACTED]
-- [[Dependencies_37]] - `contains` [EXTRACTED]
-- [[Validation Checklist_16]] - `contains` [EXTRACTED]
+- [[Dependencies_33]] - `contains` [EXTRACTED]
+- [[Validation Checklist_17]] - `contains` [EXTRACTED]
 - [[Writing Style Rules_5]] - `contains` [EXTRACTED]
-- [[i-tw.agent]] - `contains` [EXTRACTED]
+- [[i-tw_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_438
+#graphify/document #graphify/EXTRACTED #community/Community_365

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-pr/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-pca/SKILL.md"
 type: "document"
-community: "Community 1277"
-location: "L8"
+community: "Community 807"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1277
+  - community/Community_807
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_6]] - `contains` [EXTRACTED]
+- [[Skill Pre-Change Analysis (PCA)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1277
+#graphify/document #graphify/EXTRACTED #community/Community_807

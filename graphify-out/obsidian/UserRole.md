@@ -1,23 +1,20 @@
 ---
-source_file: "gateway/soc/models.py"
+source_file: "gateway/soc/contributors.py"
 type: "code"
-community: "soc/models.py"
-location: "L57"
+community: "Community 90"
+location: "L14"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/soc/modelspy
+  - graphify/INFERRED
+  - community/Community_90
 ---
 
 # UserRole
 
 ## Connections
-- [[Enum_28]] - `inherits` [EXTRACTED]
-- [[TestContributorRecord]] - `uses` [INFERRED]
-- [[_role_enum()]] - `uses` [INFERRED]
-- [[contributors.py]] - `imports` [EXTRACTED]
-- [[socmodels.py]] - `contains` [EXTRACTED]
-- [[str_15]] - `inherits` [EXTRACTED]
-- [[test_soc_models.py]] - `imports` [EXTRACTED]
+- [[ContributorRecord_1]] - `uses` [INFERRED]
+- [[Platform]] - `uses` [INFERRED]
+- [[UserRole_1]] - `uses` [INFERRED]
+- [[_role_enum()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/INFERRED #community/Community_90

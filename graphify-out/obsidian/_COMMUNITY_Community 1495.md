@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1495
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_get_all_loaded_values_method()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_returns_empty_when_dir_missing()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_returns_values_meeting_min_len()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_strips_trailing_newline()]] - code - gateway/tests/test_credential_injector.py
-- [[CredentialInjector.get_all_loaded_values returns all loaded credential values.]] - rationale - gateway/tests/test_credential_injector.py
-- [[TestLoadAllSecretFileValues]] - code - gateway/tests/test_credential_injector.py
-- [[load_all_secret_file_values reads all Docker secret files for scrubbing.]] - rationale - gateway/tests/test_credential_injector.py
+- [[additionalProperties_2]] - code - config/inbound-edge/schema.json
+- [[enum_3]] - code - config/inbound-edge/schema.json
+- [[maxProperties]] - code - config/inbound-edge/schema.json
+- [[tools]] - code - config/inbound-edge/schema.json
+- [[type_13]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1494]]
+- 1 edge to [[_COMMUNITY_Community 707]]
 
 ## Top bridge nodes
-- [[TestLoadAllSecretFileValues]] - degree 6, connects to 1 community
+- [[tools]] - degree 4, connects to 1 community

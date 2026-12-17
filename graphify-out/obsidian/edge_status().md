@@ -12,11 +12,9 @@ tags:
 # edge_status()
 
 ## Connections
-- [[SCLClient]] - `uses` [INFERRED]
 - [[Show edge state, per-vendor counters, kills and recent calls.]] - `rationale_for` [EXTRACTED]
 - [[_output()]] - `calls` [EXTRACTED]
-- [[climain.py]] - `contains` [EXTRACTED]
-- [[command_9]] - `references` [EXTRACTED]
-- [[pass_context]] - `references` [EXTRACTED]
+- [[get()]] - `calls` [EXTRACTED]
+- [[main.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/aws.md"
 type: "document"
-community: "Community 209"
+community: "Community 202"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_209
+  - community/Community_202
 ---
 
 # aws.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AWS Cloud Management & FinOps Agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_209
+#graphify/document #graphify/EXTRACTED #community/Community_202

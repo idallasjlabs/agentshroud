@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "code"
-community: "ToolResultSanitizerConfig"
+community: "Community 513"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultSanitizerConfig
+  - community/Community_513
 ---
 
 # tool_result_sanitizer_enhanced.py
@@ -14,8 +14,6 @@ tags:
 ## Connections
 - [[ToolResultSanitizer_1]] - `contains` [EXTRACTED]
 - [[ToolResultSanitizerConfig]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[sanitize_tool_result()]] - `contains` [EXTRACTED]
-- [[test_tool_result_sanitizer_enhanced.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizerConfig
+#graphify/code #graphify/EXTRACTED #community/Community_513

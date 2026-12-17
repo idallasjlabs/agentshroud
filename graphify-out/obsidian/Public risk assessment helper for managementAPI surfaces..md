@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "EgressApprovalQueue"
+community: "Community 14"
 location: "L274"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressApprovalQueue
+  - community/Community_14
 ---
 
 # Public risk assessment helper for management/API surfaces.
 
 ## Connections
-- [[dot-assess_risk()]] - `rationale_for` [EXTRACTED]
+- [[._assess_risk()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

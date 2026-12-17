@@ -1,7 +1,8 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "code"
 community: "Community 76"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED

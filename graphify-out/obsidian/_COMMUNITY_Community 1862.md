@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1862
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Current Status_9]] - document - docs/testing/README.md
-- [[Planned Documents_6]] - document - docs/testing/README.md
-- [[Testing Documentation]] - document - docs/testing/README.md
-- [[testingREADME]] - document - docs/testing/README.md
+- [[SKILL_185]] - document - docker/config/openclaw/skills/i-scrum/SKILL.md
+- [[Skill scrum_7]] - document - docker/config/openclaw/skills/i-scrum/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

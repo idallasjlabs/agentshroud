@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_report_store.py"
 type: "rationale"
-community: "TestReviewHardening"
+community: "Community 1234"
 location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestReviewHardening
+  - community/Community_1234
 ---
 
 # SCRUM-79 adversarial-review follow-ups (2026-07-13).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestReviewHardening]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestReviewHardening
+#graphify/rationale #graphify/EXTRACTED #community/Community_1234

@@ -1,22 +1,23 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "scanner_integration.py"
+community: "Community 1097"
 location: "L1501"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/Community_1097
 ---
 
 # _score_registry_security()
 
 ## Connections
-- [[Score domain 18 Registry Security (0-5). NIST 800-190 §3.2. 0=public registry,…]] - `rationale_for` [EXTRACTED]
+- [[Path_19]] - `calls` [EXTRACTED]
+- [[Score domain 18 Registry Security (0-5). NIST 800-190 §3.2.      0=public regis]] - `rationale_for` [EXTRACTED]
 - [[_app_state_has()]] - `calls` [EXTRACTED]
 - [[_is_containerized()]] - `calls` [EXTRACTED]
 - [[_read_compose_text()]] - `calls` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_1097

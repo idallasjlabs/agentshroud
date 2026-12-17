@@ -1,13 +1,13 @@
 ---
 source_file: "docs/diagrams/images/diagram-08-erd.svg"
 type: "concept"
-community: "SCHEMA_VERSION entity"
+community: "Community 2588"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SCHEMA_VERSION_entity
+  - community/Community_2588
 ---
 
 # SCHEMA_VERSION entity
 
-#graphify/concept #graphify/EXTRACTED #community/SCHEMA_VERSION_entity
+#graphify/concept #graphify/EXTRACTED #community/Community_2588

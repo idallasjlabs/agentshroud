@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-agile.md"
 type: "document"
-community: "Community 2287"
+community: "Community 1894"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2287
+  - community/Community_1894
 ---
 
 # i-agile.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill agile_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2287
+#graphify/document #graphify/EXTRACTED #community/Community_1894

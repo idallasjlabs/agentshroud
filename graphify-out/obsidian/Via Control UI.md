@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/IDENTITY.md"
+source_file: "docker/SYSTEM-INSTRUCTIONS-SECURITY.md"
 type: "document"
-community: "Identity Reference - AgentShroud System"
-location: "L57"
+community: "Community 426"
+location: "L324"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Identity_Reference_-_AgentShroud_System
+  - community/Community_426
 ---
 
-# Via Control UI:
+# Via Control UI
 
 ## Connections
-- [[💬 Communication Flow]] - `contains` [EXTRACTED]
+- [[💬 Example Conversations]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Identity_Reference_-_AgentShroud_System
+#graphify/document #graphify/EXTRACTED #community/Community_426

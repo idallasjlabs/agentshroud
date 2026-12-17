@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/sec-offense.md"
 type: "document"
-community: "AgentShroud Red Team Adversarial Tester"
+community: "Community 576"
 location: "L260"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Red_Team_Adversarial_Tester
+  - community/Community_576
 ---
 
 # Phase 6: Detection Validation
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Attack Phases]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester
+#graphify/document #graphify/EXTRACTED #community/Community_576

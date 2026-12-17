@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1487
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[DNS Resolution]] - document - docs/vault/06 - Containers & Services/networks.md
-- [[Docker Networks]] - document - docs/vault/06 - Containers & Services/networks.md
-- [[Network Architecture]] - document - docs/vault/06 - Containers & Services/networks.md
-- [[Related Notes_62]] - document - docs/vault/06 - Containers & Services/networks.md
-- [[agentshroud-internal]] - document - docs/vault/06 - Containers & Services/networks.md
-- [[agentshroud-isolated]] - document - docs/vault/06 - Containers & Services/networks.md
-- [[networks]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[8D Root Cause Analysis]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[Purpose_6]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[README_6]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[Related Skills_9]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[Usage_10]] - document - .agents/skills/eightd-root-cause-analysis/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +20,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_1487
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[networks]] - degree 2, connects to 1 community

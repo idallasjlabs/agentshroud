@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_launchd_install.sh"
+source_file: "scripts/tailscale-check.sh"
 type: "code"
-community: "test_launchd_install.sh"
-location: "L22"
+community: "Community 630"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_launchd_installsh
+  - community/Community_630
 ---
 
 # ok()
 
 ## Connections
-- [[test_launchd_install.sh]] - `defines` [EXTRACTED]
-- [[test_launchd_install.sh script]] - `calls` [EXTRACTED]
+- [[tailscale-check.sh]] - `defines` [EXTRACTED]
+- [[tailscale-check.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_launchd_installsh
+#graphify/code #graphify/EXTRACTED #community/Community_630

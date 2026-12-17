@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-mm.md"
+source_file: ".cursor/agents/i-bs.md"
 type: "document"
-community: "Skill: Mindmap Architect (MM)"
-location: "L30"
+community: "Community 546"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Mindmap_Architect_MM
+  - community/Community_546
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Mindmap Architect (MM)]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM
+#graphify/document #graphify/EXTRACTED #community/Community_546

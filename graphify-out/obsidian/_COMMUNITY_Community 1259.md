@@ -27,8 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 468]]
 - 1 edge to [[_COMMUNITY_Community 767]]
+- 1 edge to [[_COMMUNITY_Community 468]]
 
 ## Top bridge nodes
 - [[v0.9.0 — Sentinel (Blue Team Remediation + Data Isolation + SOC)]] - degree 10, connects to 1 community

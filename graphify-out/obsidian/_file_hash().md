@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "Community 8"
 location: "L2862"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_8
 ---
 
 # _file_hash()
 
 ## Connections
-- [[socrouter.py]] - `contains` [EXTRACTED]
-- [[test_file_hash_existing_and_missing()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_8

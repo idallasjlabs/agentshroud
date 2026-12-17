@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1916
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.ompagentsi-security-scanner]] - document - .omp/agents/i-security-scanner.md
-- [[Playbook_28]] - document - .omp/agents/i-security-scanner.md
-- [[Testing types owned (priority order)_28]] - document - .omp/agents/i-security-scanner.md
-- [[i-security-scanner — Security scanner (pre-commit)_3]] - document - .omp/agents/i-security-scanner.md
+- [[Skill kanban_5]] - document - .opencode/agents/i-kanban.md
+- [[i-kanban_3]] - document - .opencode/agents/i-kanban.md
 
 ## Live Query (requires Dataview plugin)
 

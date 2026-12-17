@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-mc.md"
+source_file: "docker/config/hermes/skills/i-mc/SKILL.md"
 type: "document"
-community: "Community 1121"
-location: "L96"
+community: "Community 1071"
+location: "L94"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1121
+  - community/Community_1071
 ---
 
 # Skill Index
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GSDE&G Development Master Checklist_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1121
+#graphify/document #graphify/EXTRACTED #community/Community_1071

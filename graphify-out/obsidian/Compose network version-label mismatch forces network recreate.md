@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-10-12.md"
 type: "concept"
-community: "check-vendor-compat.sh"
+community: "Community 113"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/check-vendor-compatsh
+  - community/Community_113
 ---
 
 # Compose network version-label mismatch forces network recreate
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[upgrade-2026-10-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/check-vendor-compatsh
+#graphify/concept #graphify/EXTRACTED #community/Community_113

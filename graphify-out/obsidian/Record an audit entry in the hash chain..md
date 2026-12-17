@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "rationale"
-community: "WebProxyResult"
+community: "Community 714"
 location: "L614"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/WebProxyResult
+  - community/Community_714
 ---
 
 # Record an audit entry in the hash chain.
 
 ## Connections
-- [[dot-_audit()_1]] - `rationale_for` [EXTRACTED]
+- [[._audit()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/WebProxyResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_714

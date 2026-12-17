@@ -1,21 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: ".github/agents/i-icloud.agent.md"
 type: "document"
-community: "1. AWS Athena MCP Server"
-location: "L503"
+community: "Community 317"
+location: "L130"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_AWS_Athena_MCP_Server
+  - community/Community_317
 ---
 
 # Configuration
 
 ## Connections
-- [[1. AWS Athena MCP Server]] - `contains` [EXTRACTED]
-- [[Claude Code (`.mcp.json`)]] - `contains` [EXTRACTED]
-- [[Codex CLI (`.codexconfig.toml`)]] - `contains` [EXTRACTED]
-- [[Gemini CLI (`.geminisettings.json`)]] - `contains` [EXTRACTED]
-- [[GitHub Copilot CLI (`.githubmcp.json` — repo-level, deployed by `llm-init`)]] - `contains` [EXTRACTED]
+- [[iCloud Services_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_AWS_Athena_MCP_Server
+#graphify/document #graphify/EXTRACTED #community/Community_317

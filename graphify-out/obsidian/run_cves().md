@@ -1,23 +1,23 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: ".new"
+community: "Community 454"
 location: "L604"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/new
+  - community/Community_454
 ---
 
 # run_cves()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [EXTRACTED]
-- [[GatewayClient_1]] - `references` [EXTRACTED]
+- [[.get()_1]] - `calls` [EXTRACTED]
+- [[GatewayClient]] - `references` [EXTRACTED]
 - [[Option]] - `references` [EXTRACTED]
 - [[Result]] - `references` [EXTRACTED]
 - [[String]] - `references` [EXTRACTED]
-- [[T_1]] - `references` [EXTRACTED]
+- [[T]] - `references` [EXTRACTED]
 - [[cves_counts_array_when_no_total()]] - `calls` [EXTRACTED]
 - [[cves_formats_summary()]] - `calls` [EXTRACTED]
 - [[cves_reads_nested_summary()]] - `calls` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[format_cves()]] - `calls` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/new
+#graphify/code #graphify/EXTRACTED #community/Community_454

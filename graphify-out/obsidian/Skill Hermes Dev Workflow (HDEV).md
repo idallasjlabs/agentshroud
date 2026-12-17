@@ -1,25 +1,25 @@
 ---
-source_file: ".agents/skills/i-hdev/SKILL.md"
+source_file: ".agents/agents/i-hdev.md"
 type: "document"
-community: "Mode A — Single task"
-location: "L6"
+community: "Community 393"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mode_A__Single_task
+  - community/Community_393
 ---
 
 # Skill: Hermes Dev Workflow (HDEV)
 
 ## Connections
-- [[dot-agentsskillsi-hdevSKILL]] - `contains` [EXTRACTED]
-- [[Guardrails_1]] - `contains` [EXTRACTED]
+- [[Guardrails_3]] - `contains` [EXTRACTED]
 - [[Invocation_1]] - `contains` [EXTRACTED]
 - [[Jira ticket — every development batch gets one]] - `contains` [EXTRACTED]
 - [[Mode A — Single task]] - `contains` [EXTRACTED]
 - [[Mode B — Comprehensive review sweep]] - `contains` [EXTRACTED]
 - [[Reviewers and fixer available to you]] - `contains` [EXTRACTED]
-- [[Role_21]] - `contains` [EXTRACTED]
+- [[Role_15]] - `contains` [EXTRACTED]
 - [[Tools you have for this workflow]] - `contains` [EXTRACTED]
+- [[i-hdev]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task
+#graphify/document #graphify/EXTRACTED #community/Community_393

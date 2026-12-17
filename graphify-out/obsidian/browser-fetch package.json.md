@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/i-browser/package.json"
 type: "code"
-community: "browse.py — SecureBrowser CLI (OpenClaw)"
+community: "Community 1767"
 tags:
   - graphify/code
   - graphify/AMBIGUOUS
-  - community/browsepy__SecureBrowser_CLI_OpenClaw
+  - community/Community_1767
 ---
 
 # browser-fetch package.json
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[browse.py — SecureBrowser CLI (OpenClaw)]] - `semantically_similar_to` [AMBIGUOUS]
 
-#graphify/code #graphify/AMBIGUOUS #community/browsepy__SecureBrowser_CLI_OpenClaw
+#graphify/code #graphify/AMBIGUOUS #community/Community_1767

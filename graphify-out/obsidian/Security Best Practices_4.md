@@ -1,20 +1,20 @@
 ---
-source_file: ".github/agents/i-mcpm-auth-reset.agent.md"
+source_file: ".omp/agents/i-mcpm-auth-reset.md"
 type: "document"
-community: "Community 281"
-location: "L205"
+community: "Community 214"
+location: "L201"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_281
+  - community/Community_214
 ---
 
 # Security Best Practices
 
 ## Connections
-- [[AWS Credentials_3]] - `contains` [EXTRACTED]
-- [[Atlassian OAuth_3]] - `contains` [EXTRACTED]
-- [[GitHub PAT_3]] - `contains` [EXTRACTED]
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_3]] - `contains` [EXTRACTED]
+- [[AWS Credentials_4]] - `contains` [EXTRACTED]
+- [[Atlassian OAuth_4]] - `contains` [EXTRACTED]
+- [[GitHub PAT_4]] - `contains` [EXTRACTED]
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_281
+#graphify/document #graphify/EXTRACTED #community/Community_214

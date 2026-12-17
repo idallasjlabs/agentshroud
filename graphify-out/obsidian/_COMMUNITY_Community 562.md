@@ -12,23 +12,23 @@ members: 21
 - [[48]] - code - browser-extension/manifest.json
 - [[action]] - code - browser-extension/manifest.json
 - [[background]] - code - browser-extension/manifest.json
-- [[browser-extensionmanifest.json]] - code - browser-extension/manifest.json
 - [[browser_specific_settings]] - code - browser-extension/manifest.json
 - [[default_popup]] - code - browser-extension/manifest.json
 - [[default_title]] - code - browser-extension/manifest.json
-- [[description_5]] - code - browser-extension/manifest.json
+- [[description_1]] - code - browser-extension/manifest.json
 - [[gecko]] - code - browser-extension/manifest.json
 - [[host_permissions]] - code - browser-extension/manifest.json
 - [[icons]] - code - browser-extension/manifest.json
 - [[id]] - code - browser-extension/manifest.json
+- [[manifest.json]] - code - browser-extension/manifest.json
 - [[manifest_version]] - code - browser-extension/manifest.json
-- [[name_5]] - code - browser-extension/manifest.json
+- [[name_1]] - code - browser-extension/manifest.json
 - [[open_in_tab]] - code - browser-extension/manifest.json
 - [[options_ui]] - code - browser-extension/manifest.json
 - [[page]] - code - browser-extension/manifest.json
 - [[permissions]] - code - browser-extension/manifest.json
 - [[service_worker]] - code - browser-extension/manifest.json
-- [[version_7]] - code - browser-extension/manifest.json
+- [[version_1]] - code - browser-extension/manifest.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,4 +41,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 605]]
 
 ## Top bridge nodes
-- [[browser-extensionmanifest.json]] - degree 12, connects to 1 community
+- [[manifest.json]] - degree 12, connects to 1 community

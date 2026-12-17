@@ -1,14 +1,15 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 1357
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
 - [[AGENTS]] - document - AGENTS.md
+- [[AGENTS_1]] - document - AGENTS.md
 - [[AGENTS.md — Codex CLI Guidance]] - document - AGENTS.md
 - [[Codex Configuration (.codexconfig.toml)]] - document - AGENTS.md
 - [[Codex Safe Refactor Role]] - concept - AGENTS.md
@@ -25,8 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 971]]
+- 2 edges to [[_COMMUNITY_Community 971]]
 - 1 edge to [[_COMMUNITY_Community 1537]]
 
 ## Top bridge nodes
 - [[AGENTS.md — Codex CLI Guidance]] - degree 9, connects to 2 communities
+- [[AGENTS]] - degree 3, connects to 1 community

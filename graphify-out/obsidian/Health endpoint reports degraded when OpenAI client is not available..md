@@ -1,17 +1,17 @@
 ---
 source_file: "chatbot/test_main.py"
 type: "rationale"
-community: "chatbot/main.py"
+community: "Community 63"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/Community_63
 ---
 
 # Health endpoint reports degraded when OpenAI client is not available.
 
 ## Connections
-- [[dot-test_health_degraded_without_client()]] - `rationale_for` [EXTRACTED]
+- [[.test_health_degraded_without_client()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_63

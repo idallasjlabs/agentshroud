@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-bs.agent.md"
+source_file: "docker/config/openclaw/skills/i-ux/SKILL.md"
 type: "document"
-community: "Community 671"
-location: "L303"
+community: "Community 240"
+location: "L279"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_671
+  - community/Community_240
 ---
 
 # Dependencies
 
 ## Connections
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_5]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_671
+#graphify/document #graphify/EXTRACTED #community/Community_240

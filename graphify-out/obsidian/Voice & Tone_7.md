@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
+source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 425"
-location: "L201"
+community: "Community 1121"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_425
+  - community/Community_1121
 ---
 
 # Voice & Tone
 
 ## Connections
-- [[Writing Style Rules_4]] - `contains` [EXTRACTED]
+- [[Brand Personality]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_425
+#graphify/document #graphify/EXTRACTED #community/Community_1121

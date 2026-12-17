@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mcpm-aws-profile.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 216"
-location: "L300"
+community: "Community 839"
+location: "L1198"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_216
+  - community/Community_839
 ---
 
 # Security
 
 ## Connections
-- [[Best Practices_10]] - `contains` [EXTRACTED]
+- [[0.1.0 - 2026-02-16]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_216
+#graphify/document #graphify/EXTRACTED #community/Community_839

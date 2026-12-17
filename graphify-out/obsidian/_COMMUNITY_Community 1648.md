@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1648
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Oracle — Feedback Analyst_8]] - document - .agents/skills/oracle/README.md
-- [[Purpose_111]] - document - .agents/skills/oracle/README.md
-- [[Related Skills_41]] - document - .agents/skills/oracle/README.md
-- [[Usage_51]] - document - .agents/skills/oracle/README.md
-- [[oracleREADME]] - document - .agents/skills/oracle/README.md
+- [[entries_1]] - code - docker/config/openclaw/manifest.json
+- [[generated_at_1]] - code - docker/config/openclaw/manifest.json
+- [[manifest.json_2]] - code - docker/config/openclaw/manifest.json
+- [[version_5]] - code - docker/config/openclaw/manifest.json
 
 ## Live Query (requires Dataview plugin)
 

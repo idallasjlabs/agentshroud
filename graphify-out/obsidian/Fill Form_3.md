@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/SKILL.md"
+source_file: ".github/agents/i-browser.agent.md"
 type: "document"
-community: "Community 309"
-location: "L62"
+community: "Community 263"
+location: "L67"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_263
 ---
 
 # Fill Form
 
 ## Connections
-- [[Usage_110]] - `contains` [EXTRACTED]
+- [[Usage_47]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_309
+#graphify/document #graphify/EXTRACTED #community/Community_263

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "Community 80"
-location: "L222"
+community: "Community 54"
+location: "L313"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_80
+  - community/Community_54
 ---
 
 # EdgeStore
@@ -22,6 +22,7 @@ tags:
 - [[HermesDelegate]] - `uses` [INFERRED]
 - [[HeuristicClassifier]] - `uses` [INFERRED]
 - [[LabSearch]] - `uses` [INFERRED]
+- [[ObsidianVault]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
 - [[PkeStatus]] - `uses` [INFERRED]
 - [[PromptGuard]] - `uses` [INFERRED]
@@ -30,4 +31,4 @@ tags:
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[store_canaries()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_80
+#graphify/code #graphify/INFERRED #community/Community_54

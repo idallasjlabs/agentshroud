@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_egress_callback_stale.py"
 type: "code"
-community: "test_egress_callback_stale.py"
+community: "Community 1154"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_egress_callback_stalepy
+  - community/Community_1154
 ---
 
 # test_answer_callback_real_error_still_logs_error()
 
 ## Connections
-- [[EgressTelegramNotifier]] - `uses` [INFERRED]
+- [[EgressTelegramNotifier]] - `calls` [EXTRACTED]
 - [[_real_err()]] - `calls` [EXTRACTED]
-- [[asyncio_9]] - `references` [EXTRACTED]
 - [[test_egress_callback_stale.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_egress_callback_stalepy
+#graphify/code #graphify/EXTRACTED #community/Community_1154

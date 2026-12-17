@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-sec.md"
+source_file: ".cursor/agents/i-sec.md"
 type: "document"
-community: "Skill: Security Review (SEC)"
-location: "L19"
+community: "Community 878"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Security_Review_SEC
+  - community/Community_878
 ---
 
 # Review Layers
@@ -18,4 +18,4 @@ tags:
 - [[Layer 4 Data Flow Security_2]] - `contains` [EXTRACTED]
 - [[Skill Security Review (SEC)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/Community_878

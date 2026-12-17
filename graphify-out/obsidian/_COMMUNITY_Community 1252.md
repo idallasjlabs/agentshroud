@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1252
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[1. GitHub MCP_3]] - document - .github/agents/i-mcpm.agent.md
-- [[2. Atlassian MCP (Jira + Confluence)_3]] - document - .github/agents/i-mcpm.agent.md
-- [[3. AWS API MCP_3]] - document - .github/agents/i-mcpm.agent.md
-- [[Authentication Issues_2]] - document - .github/agents/i-mcpm.agent.md
-- [[Available MCP Servers_3]] - document - .github/agents/i-mcpm.agent.md
-- [[Common Errors_2]] - document - .github/agents/i-mcpm.agent.md
-- [[MCP Troubleshooting_2]] - document - .github/agents/i-mcpm.agent.md
-- [[Role_71]] - document - .github/agents/i-mcpm.agent.md
-- [[Skill MCP Tools Usage (MCP-TOOLS)_3]] - document - .github/agents/i-mcpm.agent.md
-- [[i-mcpm.agent]] - document - .github/agents/i-mcpm.agent.md
+- [[._fake_get_updates_urlopen()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[._make_proxy_with_mock_buffer()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_json_body_still_calls_mark_delivered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_url_encoded_body_calls_mark_delivered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON getUpdates body must still call mark_delivered (existing behaviour preserve]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestReplayBufferOffsetParsing]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[URL-encoded getUpdates body must call mark_delivered with the correct int offset]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Verify URL-encoded and JSON getUpdates bodies both trigger mark_delivered correc]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +23,13 @@ members: 10
 TABLE source_file, type FROM #community/Community_1252
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+
+## Top bridge nodes
+- [[TestReplayBufferOffsetParsing]] - degree 10, connects to 2 communities
+- [[._make_proxy_with_mock_buffer()]] - degree 5, connects to 2 communities

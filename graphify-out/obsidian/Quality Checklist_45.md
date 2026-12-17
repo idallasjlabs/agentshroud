@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/mnemosyne.md"
+source_file: ".opencode/agents/apollo.md"
 type: "document"
-community: "Community 1430"
-location: "L102"
+community: "Community 828"
+location: "L138"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1430
+  - community/Community_828
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_5]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1430
+#graphify/document #graphify/EXTRACTED #community/Community_828

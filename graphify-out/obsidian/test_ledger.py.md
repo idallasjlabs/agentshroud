@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ledger.py"
 type: "code"
-community: "test_security_integration.py"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/Community_19
 ---
 
 # test_ledger.py
@@ -14,7 +14,6 @@ tags:
 ## Connections
 - [[DataLedger]] - `imports` [EXTRACTED]
 - [[LedgerConfig]] - `imports` [EXTRACTED]
-- [[Tests for data ledger]] - `rationale_for` [EXTRACTED]
 - [[test_delete_entry()]] - `contains` [EXTRACTED]
 - [[test_delete_nonexistent()]] - `contains` [EXTRACTED]
 - [[test_get_entry()]] - `contains` [EXTRACTED]
@@ -26,4 +25,4 @@ tags:
 - [[test_query_with_time_filters()]] - `contains` [EXTRACTED]
 - [[test_record_entry()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_19

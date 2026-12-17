@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1830
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.cursoragentsi-unit-tdd]] - document - .cursor/agents/i-unit-tdd.md
-- [[Playbook_15]] - document - .cursor/agents/i-unit-tdd.md
-- [[Testing types owned (priority order)_15]] - document - .cursor/agents/i-unit-tdd.md
-- [[i-unit-tdd — Unit-level TDD owner (implement)_1]] - document - .cursor/agents/i-unit-tdd.md
+- [[Skill agile_2]] - document - .cursor/agents/i-agile.md
+- [[i-agile_1]] - document - .cursor/agents/i-agile.md
 
 ## Live Query (requires Dataview plugin)
 

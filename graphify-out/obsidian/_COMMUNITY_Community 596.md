@@ -1,34 +1,31 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Community 596
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.opencodeagentsi-ps]] - document - .opencode/agents/i-ps.md
-- [[1. Change Documentation_7]] - document - .opencode/agents/i-ps.md
-- [[2. Testing Evidence_7]] - document - .opencode/agents/i-ps.md
-- [[3. Backups & Rollback_7]] - document - .opencode/agents/i-ps.md
-- [[4. Blast Radius_14]] - document - .opencode/agents/i-ps.md
-- [[5. Observability_7]] - document - .opencode/agents/i-ps.md
-- [[6. Security_7]] - document - .opencode/agents/i-ps.md
-- [[7. Communication_7]] - document - .opencode/agents/i-ps.md
-- [[8. Service Control Commands_7]] - document - .opencode/agents/i-ps.md
-- [[Emergency Stop (P1 Incidents Only)_7]] - document - .opencode/agents/i-ps.md
-- [[If Something Goes Wrong_7]] - document - .opencode/agents/i-ps.md
-- [[Immediate (0–15 min)_7]] - document - .opencode/agents/i-ps.md
-- [[Invoke Before_7]] - document - .opencode/agents/i-ps.md
-- [[Pause Before Testing (Copy-Paste Ready)_7]] - document - .opencode/agents/i-ps.md
-- [[Post-Deployment Verification_7]] - document - .opencode/agents/i-ps.md
-- [[Pre-Deployment Checklist_7]] - document - .opencode/agents/i-ps.md
-- [[Resume After Testing (MANDATORY)_7]] - document - .opencode/agents/i-ps.md
-- [[Role_242]] - document - .opencode/agents/i-ps.md
-- [[Short-Term (15 min – 24 hr)_7]] - document - .opencode/agents/i-ps.md
-- [[Sign-Off_7]] - document - .opencode/agents/i-ps.md
-- [[Skill Production Safety Checklist (PROD-SAFETY)_7]] - document - .opencode/agents/i-ps.md
+- [[Test replacement for asyncio.wait_for — awaits coroutine directly._1]] - rationale - gateway/tests/test_image_verifier.py
+- [[Test replacement for asyncio.wait_for — raises TimeoutError.      Closes the un-_1]] - rationale - gateway/tests/test_image_verifier.py
+- [[Verify an image signature using cosign keyless OIDC verification.      Args]] - rationale - gateway/security/image_verifier.py
+- [[Verify multiple image signatures concurrently.      Returns         Dict mappin]] - rationale - gateway/security/image_verifier.py
+- [[_instant_wait_for()_1]] - code - gateway/tests/test_image_verifier.py
+- [[_timeout_wait_for()_1]] - code - gateway/tests/test_image_verifier.py
+- [[image_verifier.py]] - code - gateway/security/image_verifier.py
+- [[test_cosign_fails_bad_signature()]] - code - gateway/tests/test_image_verifier.py
+- [[test_cosign_not_found()]] - code - gateway/tests/test_image_verifier.py
+- [[test_cosign_success()]] - code - gateway/tests/test_image_verifier.py
+- [[test_cosign_timeout()]] - code - gateway/tests/test_image_verifier.py
+- [[test_image_verifier.py]] - code - gateway/tests/test_image_verifier.py
+- [[test_verify_images_exception_handled()]] - code - gateway/tests/test_image_verifier.py
+- [[test_verify_images_mixed()]] - code - gateway/tests/test_image_verifier.py
+- [[verify_image()]] - code - gateway/security/image_verifier.py
+- [[verify_images()]] - code - gateway/security/image_verifier.py
+- [[verify_images exception from one task is caught, others continue.]] - rationale - gateway/tests/test_image_verifier.py
+- [[verify_images one succeeds, one fails → results keyed by ref.]] - rationale - gateway/tests/test_image_verifier.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,3 +33,12 @@ members: 21
 TABLE source_file, type FROM #community/Community_596
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+
+## Top bridge nodes
+- [[verify_images()]] - degree 7, connects to 1 community
+- [[test_cosign_success()]] - degree 3, connects to 1 community
+- [[test_cosign_fails_bad_signature()]] - degree 3, connects to 1 community

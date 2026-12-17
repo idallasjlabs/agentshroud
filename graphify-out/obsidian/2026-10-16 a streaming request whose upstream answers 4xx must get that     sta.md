@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "Community 53"
-location: "L797"
+community: "Community 44"
+location: "L891"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_44
 ---
 
 # 2026-10-16: a streaming request whose upstream answers 4xx must get that     sta
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestStreamingProxyStatusPropagation]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_53
+#graphify/rationale #graphify/EXTRACTED #community/Community_44

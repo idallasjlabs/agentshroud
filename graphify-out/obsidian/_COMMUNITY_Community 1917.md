@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1917
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.ompagentsi-system-nfr]] - document - .omp/agents/i-system-nfr.md
-- [[Playbook_29]] - document - .omp/agents/i-system-nfr.md
-- [[Testing types owned (priority order)_29]] - document - .omp/agents/i-system-nfr.md
-- [[i-system-nfr — System and non-functional tester (pre-release)_3]] - document - .omp/agents/i-system-nfr.md
+- [[Skill observability_5]] - document - .opencode/agents/i-observability.md
+- [[i-observability_3]] - document - .opencode/agents/i-observability.md
 
 ## Live Query (requires Dataview plugin)
 

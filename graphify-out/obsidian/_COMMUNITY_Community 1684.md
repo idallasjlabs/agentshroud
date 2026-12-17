@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1684
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Apollo — Audio Systems Producer_8]] - document - docker/config/openclaw/skills/i-apollo/README.md
-- [[Purpose_130]] - document - docker/config/openclaw/skills/i-apollo/README.md
-- [[Related Skills_60]] - document - docker/config/openclaw/skills/i-apollo/README.md
-- [[Usage_70]] - document - docker/config/openclaw/skills/i-apollo/README.md
-- [[openclawskillsi-apolloREADME]] - document - docker/config/openclaw/skills/i-apollo/README.md
+- [[.record_segment()]] - code - gateway/security/context_guard.py
+- [[.tag_segment()]] - code - gateway/security/context_guard.py
+- [[Create a provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
+- [[Tag a segment and append it to the session's provenance log.]] - rationale - gateway/security/context_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,11 @@ members: 5
 TABLE source_file, type FROM #community/Community_1684
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 802]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+
+## Top bridge nodes
+- [[.tag_segment()]] - degree 4, connects to 2 communities
+- [[.record_segment()]] - degree 4, connects to 2 communities

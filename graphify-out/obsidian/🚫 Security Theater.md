@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-23.md"
 type: "document"
-community: "1. Accomplishments This Phase"
+community: "Community 508"
 location: "L71"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_Accomplishments_This_Phase
+  - community/Community_508
 ---
 
 # 🚫 Security Theater
 
 ## Connections
-- [[2. Security Value Audit_3]] - `contains` [EXTRACTED]
+- [[2. Security Value Audit]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_Accomplishments_This_Phase
+#graphify/document #graphify/EXTRACTED #community/Community_508

@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
+source_file: ".omp/agents/i-tw.md"
 type: "document"
-community: "Community 425"
-location: "L180"
+community: "Community 364"
+location: "L182"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_425
+  - community/Community_364
 ---
 
 # Changelog Entry
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[→ {site site1, test_mode True, output_prefix _testsite1}_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_425
+#graphify/document #graphify/EXTRACTED #community/Community_364

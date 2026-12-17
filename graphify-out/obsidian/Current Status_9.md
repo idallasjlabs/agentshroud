@@ -1,17 +1,17 @@
 ---
-source_file: "docs/testing/README.md"
+source_file: "docs/setup/TAILSCALE_SETUP.md"
 type: "document"
-community: "Testing Documentation"
-location: "L14"
+community: "Community 1228"
+location: "L63"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Testing_Documentation
+  - community/Community_1228
 ---
 
 # Current Status
 
 ## Connections
-- [[Testing Documentation]] - `contains` [EXTRACTED]
+- [[Tailscale Access to OpenClaw Control UI]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Testing_Documentation
+#graphify/document #graphify/EXTRACTED #community/Community_1228

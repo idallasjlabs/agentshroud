@@ -12,8 +12,8 @@ tags:
 # _hosted_status()
 
 ## Connections
-- [[Any_1]] - `references` [EXTRACTED]
+- [[Any_73]] - `references` [EXTRACTED]
 - [[_hosted_edge_rows()]] - `calls` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

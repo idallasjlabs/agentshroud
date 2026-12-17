@@ -11,7 +11,7 @@ members: 4
 - [[1. Add Test Coverage]] - document - .github/COPILOT_CLI_SETUP.md
 - [[2. Run Validation Suite]] - document - .github/COPILOT_CLI_SETUP.md
 - [[3. Safe Refactor]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Common Workflows_1]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Common Workflows]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,4 +24,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 1427]]
 
 ## Top bridge nodes
-- [[Common Workflows_1]] - degree 4, connects to 1 community
+- [[Common Workflows]] - degree 4, connects to 1 community

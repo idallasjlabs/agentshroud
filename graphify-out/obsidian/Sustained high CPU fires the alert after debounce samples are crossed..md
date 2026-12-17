@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_resource_guard.py"
 type: "rationale"
-community: "TestResourceGuard"
+community: "Community 147"
 location: "L106"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestResourceGuard
+  - community/Community_147
 ---
 
 # Sustained high CPU fires the alert after debounce samples are crossed.
 
 ## Connections
-- [[dot-test_system_resource_monitoring_alerts_after_debounce()]] - `rationale_for` [EXTRACTED]
+- [[.test_system_resource_monitoring_alerts_after_debounce()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestResourceGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_147

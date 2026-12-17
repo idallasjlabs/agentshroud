@@ -8,7 +8,7 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[Prerequisites_14]] - document - docs/setup-telegram.md
+- [[Prerequisites_9]] - document - docs/setup-telegram.md
 - [[Step 1 Create a Bot]] - document - docs/setup-telegram.md
 - [[Step 2 Write the Token to Secrets]] - document - docs/setup-telegram.md
 - [[Step 3 Find Your Telegram User ID]] - document - docs/setup-telegram.md
@@ -18,7 +18,7 @@ members: 12
 - [[Step 7 Verify]] - document - docs/setup-telegram.md
 - [[Step 8 Configure Environment]] - document - docs/setup-slack.md
 - [[Telegram Channel Setup]] - document - docs/setup-telegram.md
-- [[Troubleshooting_58]] - document - docs/setup-telegram.md
+- [[Troubleshooting_45]] - document - docs/setup-telegram.md
 - [[setup-telegram]] - document - docs/setup-telegram.md
 
 ## Live Query (requires Dataview plugin)
@@ -29,8 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1726]]
 - 1 edge to [[_COMMUNITY_Community 927]]
+- 1 edge to [[_COMMUNITY_Community 1726]]
 
 ## Top bridge nodes
 - [[Telegram Channel Setup]] - degree 12, connects to 1 community

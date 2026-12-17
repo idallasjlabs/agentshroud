@@ -12,12 +12,12 @@ tags:
 # _hosted_edge_rows()
 
 ## Connections
-- [[Any_1]] - `references` [EXTRACTED]
+- [[Any_73]] - `references` [EXTRACTED]
 - [[_edge_snapshot()]] - `calls` [EXTRACTED]
 - [[_hosted_status()]] - `calls` [EXTRACTED]
 - [[_profile_catalog()]] - `calls` [EXTRACTED]
-- [[list_agents()]] - `calls` [EXTRACTED]
+- [[list_agents()_1]] - `calls` [EXTRACTED]
 - [[load_profiles()]] - `calls` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

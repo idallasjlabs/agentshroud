@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "Role"
+community: "Community 301"
 location: "L143"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Role
+  - community/Community_301
 ---
 
 # Test viewer role permissions.
 
 ## Connections
-- [[dot-test_permission_matrix_viewer()]] - `rationale_for` [EXTRACTED]
+- [[.test_permission_matrix_viewer()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Role
+#graphify/rationale #graphify/EXTRACTED #community/Community_301

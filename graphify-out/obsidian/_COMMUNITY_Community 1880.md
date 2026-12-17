@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 1880
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_clean_when_installed_without_report()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_not_run_without_binary_or_report()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_timestamp_falls_back_to_file_mtime()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestTrivySummary_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[Added_10]] - document - CHANGELOG.md
+- [[Changed_6]] - document - CHANGELOG.md
+- [[Fixed_14]] - document - CHANGELOG.md
+- [[Summary_17]] - document - CHANGELOG.md
+- [[Tests_3]] - document - CHANGELOG.md
+- [[Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 220]]
-- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 839]]
 
 ## Top bridge nodes
-- [[TestTrivySummary_1]] - degree 4, connects to 1 community
-- [[.test_timestamp_falls_back_to_file_mtime()]] - degree 2, connects to 1 community
+- [[Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]] - degree 6, connects to 1 community

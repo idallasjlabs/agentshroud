@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm-aws-profile.md"
+source_file: ".github/agents/i-tdd.agent.md"
 type: "document"
-community: "Community 215"
-location: "L9"
+community: "Community 875"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_875
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_6]] - `contains` [EXTRACTED]
+- [[Skill Test-Driven Development (TDD)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_215
+#graphify/document #graphify/EXTRACTED #community/Community_875

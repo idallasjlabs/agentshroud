@@ -1,29 +1,25 @@
 ---
-source_file: "gateway/tests/test_pipeline_unit.py"
+source_file: "gateway/tests/test_key_vault.py"
 type: "code"
-community: "SecurityPipeline"
-location: "L573"
+community: "Community 149"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/Community_149
 ---
 
 # TestKeyLeakDetection
 
 ## Connections
-- [[dot-_make_vault_pipeline()]] - `method` [EXTRACTED]
-- [[dot-_passthrough_pii()]] - `method` [EXTRACTED]
-- [[dot-test_clean_response_passes_unchanged()]] - `method` [EXTRACTED]
-- [[dot-test_detector_failure_fails_closed_for_non_owner()]] - `method` [EXTRACTED]
-- [[dot-test_generic_key_pattern_audited_but_not_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_key_leak_increments_sanitized_stat_and_audits()]] - `method` [EXTRACTED]
-- [[dot-test_stored_key_value_redacted_from_outbound()]] - `method` [EXTRACTED]
+- [[.test_detect_api_key_patterns()]] - `method` [EXTRACTED]
+- [[.test_detect_key_in_outbound()]] - `method` [EXTRACTED]
+- [[.test_leak_detection_logged()]] - `method` [EXTRACTED]
+- [[.test_no_leak_clean_message()]] - `method` [EXTRACTED]
+- [[KeyInjector]] - `uses` [INFERRED]
 - [[KeyLeakDetector]] - `uses` [INFERRED]
-- [[KeyLeakDetector wiring — stored credential values must never leave the gateway.]] - `rationale_for` [EXTRACTED]
 - [[KeyVault]] - `uses` [INFERRED]
 - [[KeyVaultConfig]] - `uses` [INFERRED]
-- [[SecurityPipeline]] - `uses` [INFERRED]
-- [[test_pipeline_unit.py]] - `contains` [EXTRACTED]
+- [[test_key_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/Community_149

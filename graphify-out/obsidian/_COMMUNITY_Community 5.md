@@ -1,255 +1,294 @@
 ---
 type: community
-members: 242
+members: 281
 ---
 
 # Community 5
 
-**Members:** 242 nodes
+**Members:** 281 nodes
 
 ## Members
-- [[.__init__()_30]] - code - gateway/security/rbac.py
-- [[.__init__()_31]] - code - gateway/soc/auth.py
-- [[.__init__()_108]] - code - gateway/proxy/telegram_proxy.py
-- [[.__init__()_177]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.__init__()_184]] - code - gateway/security/tool_acl.py
-- [[.__post_init__()_3]] - code - gateway/security/rbac_config.py
-- [[._build_permission_matrix()]] - code - gateway/security/rbac.py
-- [[._build_tool_permissions()]] - code - gateway/security/rbac.py
-- [[.audit_privilege_change()]] - code - gateway/security/rbac.py
-- [[.can_user_manage_user()]] - code - gateway/security/rbac.py
-- [[.check_permission()_1]] - code - gateway/security/rbac.py
-- [[.check_permission()_2]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.check_tool_permission()_1]] - code - gateway/security/rbac.py
-- [[.effective_admin()]] - code - gateway/security/tool_acl.py
-- [[.effective_collaborator_allowed()]] - code - gateway/security/tool_acl.py
-- [[.effective_private()]] - code - gateway/security/tool_acl.py
-- [[.enforcer()]] - code - gateway/tests/test_tool_acl.py
-- [[.get_role_hierarchy()]] - code - gateway/security/rbac.py
-- [[.get_user_permissions_summary()]] - code - gateway/security/rbac.py
-- [[.get_user_role()_1]] - code - gateway/security/rbac_config.py
-- [[.get_user_role()_2]] - code - gateway/security/rbac.py
-- [[.get_users_by_role()]] - code - gateway/security/rbac_config.py
-- [[.is_admin_or_higher()]] - code - gateway/security/rbac_config.py
-- [[.is_collaborator_or_higher()]] - code - gateway/security/rbac_config.py
-- [[.is_privilege_escalation()]] - code - gateway/security/rbac.py
-- [[.list_users_and_roles()]] - code - gateway/security/rbac.py
-- [[.set_user_role()]] - code - gateway/security/rbac_config.py
-- [[.set_user_role()_1]] - code - gateway/security/rbac.py
-- [[.setup_method()_10]] - code - gateway/tests/test_rbac.py
-- [[.teardown_method()_1]] - code - gateway/tests/test_rbac.py
-- [[.test_admin_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_admin_can_use_admin_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_admin_can_use_collaborator_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_admin_denied_tools_contains_private()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_bearer_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_collaborator_can_use_unknown_tool_when_not_denied()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_conversion_error_path()_4]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_cookie_raw_bearer_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_default_config_initialization()]] - code - gateway/tests/test_rbac.py
-- [[.test_empty_token_or_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_full_dict()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_get_caller_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_get_rbac_manager_builds_real_manager()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_get_users_by_role()]] - code - gateway/tests/test_rbac.py
-- [[.test_group_allowlist_grants_extra_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_invalid_action_resource_combinations()]] - code - gateway/tests/test_rbac.py
-- [[.test_invalid_user_id()]] - code - gateway/tests/test_rbac.py
-- [[.test_is_group_admin_with_teams_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_is_group_admin_without_teams_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_is_owner_delegates_to_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_list_users_and_roles()]] - code - gateway/tests/test_rbac.py
-- [[.test_match()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_minimal_dict_uses_fallbacks()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_mismatch()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_no_credentials_raises_401()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_owner_and_collaborators_can_be_overridden_from_env()]] - code - gateway/tests/test_rbac.py
-- [[.test_owner_can_use_admin_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_can_use_any_unknown_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_can_use_private_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_denied_tools_is_empty()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_per_minute_limit_exceeded_blocks()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_per_user_isolation()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_permission_check_with_context()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_matrix_admin()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_matrix_collaborator()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_matrix_owner()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_matrix_viewer()]] - code - gateway/tests/test_rbac.py
-- [[.test_private_and_admin_do_not_overlap()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_private_and_admin_do_not_overlap_with_collab_allowed()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_private_tool_still_blocked_even_when_deny_unknown_false()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_project_allowed_tools_grant_access()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_rbac_allows_authorized_access()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_blocks_unauthorized_access()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_handles_missing_user_id()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_initialization_in_middleware()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_manager_without_config()]] - code - gateway/tests/test_rbac.py
-- [[.test_require_allowed_does_not_raise()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_require_denied_raises_403_with_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_require_denied_without_reason_uses_forbidden()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_role_assignment()]] - code - gateway/tests/test_rbac.py
-- [[.test_role_hierarchy_checks()]] - code - gateway/tests/test_rbac.py
-- [[.test_role_hierarchy_levels()]] - code - gateway/tests/test_rbac.py
-- [[.test_session_cookie_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_set_user_role()]] - code - gateway/tests/test_rbac.py
-- [[.test_tool_tier_permissions()]] - code - gateway/tests/test_rbac.py
-- [[.test_under_threshold_passes()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_unlisted_tool_always_passes()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_user_management_hierarchy()]] - code - gateway/tests/test_rbac.py
-- [[.test_user_permissions_summary()]] - code - gateway/tests/test_rbac.py
-- [[.test_viewer_blocked_from_admin_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_viewer_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_wrong_bearer_raises_401()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_x_soc_token_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.wire_teams_config()]] - code - gateway/security/rbac_config.py
-- [[Any_14]] - code
-- [[Append a collaborator UID to the persistent store (idempotent, file-locked).]] - rationale - gateway/security/rbac_config.py
-- [[Build the permission matrix for all roles.]] - rationale - gateway/security/rbac.py
-- [[Build tool tier permissions for each role.]] - rationale - gateway/security/rbac.py
-- [[Calls within limits should pass.]] - rationale - gateway/tests/test_tool_acl.py
-- [[Check if a user can use tools of a specific tier.]] - rationale - gateway/security/rbac.py
-- [[Check if a user has permission to perform an action on a resource.]] - rationale - gateway/security/rbac.py
-- [[Check if one user can manage another user.]] - rationale - gateway/security/rbac.py
-- [[Check if user has admin privileges or higher.]] - rationale - gateway/security/rbac_config.py
-- [[Check if user has collaborator privileges or higher.]] - rationale - gateway/security/rbac_config.py
-- [[Close sqlite-holding sub-modules so Python 3.13's GC does not finalize them…]] - rationale - gateway/tests/test_rbac.py
-- [[Configuration for Role-Based Access Control.]] - rationale - gateway/security/rbac_config.py
-- [[Constant-time comparison against the gateway shared secret.]] - rationale - gateway/soc/auth.py
-- [[Coverage tests for gatewaysocwebsocket.py, event_adapter.py and auth.py.…]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[Ensure the persistence store's parent directory exists. Returns False on…]] - rationale - gateway/security/rbac_config.py
-- [[Enum_10]] - code
-- [[Env overrides should drive runtime ownercollaborator identity.]] - rationale - gateway/tests/test_rbac.py
-- [[Exceeding per-minute limit should return False.]] - rationale - gateway/tests/test_tool_acl.py
-- [[FastAPI dependency resolve Bearercookie token → user_id → role.]] - rationale - gateway/soc/auth.py
-- [[Get a summary of permissions for a user.]] - rationale - gateway/security/rbac.py
-- [[Get all users with a specific role.]] - rationale - gateway/security/rbac_config.py
-- [[Get role for a user ID.]] - rationale - gateway/security/rbac_config.py
-- [[Get role hierarchy levels (higher number = more privileges).]] - rationale - gateway/security/rbac.py
-- [[Get the role for a user.]] - rationale - gateway/security/rbac.py
-- [[Group Shared Memory Manager (v0.9.0 Tranche 1) Provides a high-level API for…]] - rationale - gateway/security/shared_memory.py
-- [[Group workspace manager — SCRUM-67 WS-A. Turns a Telegram GROUP into a shared…]] - rationale - gateway/security/group_workspace.py
-- [[Initialize RBAC manager with configuration.]] - rationale - gateway/security/rbac.py
-- [[Initialize user roles based on configuration.]] - rationale - gateway/security/rbac_config.py
-- [[List all users and their roles (admin+ only).]] - rationale - gateway/security/rbac.py
-- [[Log privilege changes; emit WARNING for escalations (unusual patterns).]] - rationale - gateway/security/rbac.py
-- [[Merge group membership and admin IDs from TeamsConfig into RBAC. Called from…]] - rationale - gateway/security/rbac_config.py
-- [[Minimal RBAC stand-in with controllable check_permission results.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[Pause a collaborator's bot access without removing their record (file-locked).…]] - rationale - gateway/security/rbac_config.py
-- [[Per-tool call rate limit configuration.]] - rationale - gateway/security/tool_acl.py
-- [[PermissionResult]] - code - gateway/security/rbac.py
-- [[Policy configuration for tool ACL enforcement. Loaded from agentshroud.yaml…]] - rationale - gateway/security/tool_acl.py
-- [[Public FastAPI dependency injected by SCL route handlers.]] - rationale - gateway/soc/auth.py
-- [[RBAC Configuration - Role-Based Access Control Configuration Defines user roles…]] - rationale - gateway/security/rbac_config.py
-- [[RBAC Manager - Role-Based Access Control Core Implements role-based access…]] - rationale - gateway/security/rbac.py
-- [[RBAC Tests - Role-Based Access Control Tests Tests for the AgentShroud RBAC…]] - rationale - gateway/tests/test_rbac.py
-- [[RBACConfig]] - code - gateway/security/rbac_config.py
-- [[RBACManager]] - code - gateway/security/rbac.py
-- [[Rate limits are tracked independently per user.]] - rationale - gateway/tests/test_tool_acl.py
-- [[Read dynamically approved collaborator IDs from disk.]] - rationale - gateway/security/rbac_config.py
-- [[Read persisted collaborator-removal exclusions from disk (Bug 1 fix). Applies…]] - rationale - gateway/security/rbac_config.py
-- [[Read persisted paused-collaborator IDs from disk. Owner-initiated manual pause…]] - rationale - gateway/security/rbac_config.py
-- [[Read the full collaborator persistence store (all keys) from disk.]] - rationale - gateway/security/rbac_config.py
-- [[Remove a collaborator from effective access (file-locked). Strips the UID from…]] - rationale - gateway/security/rbac_config.py
-- [[Remove all gateway-password env vars and clear token stores.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[Result of permission check.]] - rationale - gateway/security/rbac.py
-- [[Resume a paused collaborator's bot access (file-locked). Removes the UID from…]] - rationale - gateway/security/rbac_config.py
-- [[Return True if changing from_role → to_role represents an escalation.]] - rationale - gateway/security/rbac.py
-- [[Role]] - code - gateway/security/rbac_config.py
-- [[Role-Based Access Control Manager.]] - rationale - gateway/security/rbac.py
-- [[SCL authentication and authorization helpers. Supports three auth methods for…]] - rationale - gateway/soc/auth.py
-- [[Set a user's role (owner-only operation).]] - rationale - gateway/security/rbac.py
-- [[Set role for a user ID (owner-only operation).]] - rationale - gateway/security/rbac_config.py
-- [[Set up test environment._1]] - rationale - gateway/tests/test_rbac.py
-- [[TDD — Workstream A (v1.2.0) Per-member RBAC in group context. Tests that -…]] - rationale - gateway/tests/test_group_rbac.py
-- [[Test RBAC configuration.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC error handling and edge cases.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC handling when user ID is missing.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC integration with middleware.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC manager functionality.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC manager initialization without explicit config.]] - rationale - gateway/tests/test_rbac.py
-- [[Test admin role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test collaborator role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test default RBAC configuration initialization.]] - rationale - gateway/tests/test_rbac.py
-- [[Test dynamic role assignment.]] - rationale - gateway/tests/test_rbac.py
-- [[Test getting user permissions summary.]] - rationale - gateway/tests/test_rbac.py
-- [[Test getting users by role.]] - rationale - gateway/tests/test_rbac.py
-- [[Test handling of invalid actionresource combinations.]] - rationale - gateway/tests/test_rbac.py
-- [[Test handling of invalid user IDs.]] - rationale - gateway/tests/test_rbac.py
-- [[Test listing users and roles.]] - rationale - gateway/tests/test_rbac.py
-- [[Test owner role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test permission checks with additional context.]] - rationale - gateway/tests/test_rbac.py
-- [[Test role hierarchy helper methods.]] - rationale - gateway/tests/test_rbac.py
-- [[Test role hierarchy levels.]] - rationale - gateway/tests/test_rbac.py
-- [[Test setting user roles.]] - rationale - gateway/tests/test_rbac.py
-- [[Test that RBAC allows authorized access.]] - rationale - gateway/tests/test_rbac.py
-- [[Test that RBAC blocks unauthorized access attempts.]] - rationale - gateway/tests/test_rbac.py
-- [[Test that RBAC is properly initialized in middleware.]] - rationale - gateway/tests/test_rbac.py
-- [[Test tool tier access permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test user management hierarchy.]] - rationale - gateway/tests/test_rbac.py
-- [[Test viewer role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[TestAdminAccess]] - code - gateway/tests/test_tool_acl.py
-- [[TestClassificationSets]] - code - gateway/tests/test_tool_acl.py
-- [[TestDenyUnknownFalse]] - code - gateway/tests/test_tool_acl.py
-- [[TestFromDict]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestGroupToolAllowlist]] - code - gateway/tests/test_tool_acl.py
-- [[TestOwnerAccess]] - code - gateway/tests/test_tool_acl.py
-- [[TestRBACConfig]] - code - gateway/tests/test_rbac.py
-- [[TestRBACErrorHandling]] - code - gateway/tests/test_rbac.py
-- [[TestRBACIntegration]] - code - gateway/tests/test_rbac.py
-- [[TestRBACManager]] - code - gateway/tests/test_rbac.py
-- [[TestResolveCaller]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestSCLCaller]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestToolRateLimiting]] - code - gateway/tests/test_tool_acl.py
-- [[TestVerifyBearer]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestViewerAccess]] - code - gateway/tests/test_tool_acl.py
-- [[Tests for gatewaysecuritytool_acl.py — V9-T2 Tool-level access control.]] - rationale - gateway/tests/test_tool_acl.py
-- [[Tool security tiers for RBAC permissions.]] - rationale - gateway/security/rbac_config.py
-- [[Tool-Level Access Control (v0.9.0 Tranche 2) Enforces per-user, per-group tool…]] - rationale - gateway/security/tool_acl.py
-- [[ToolACLConfig]] - code - gateway/security/tool_acl.py
-- [[ToolRateLimit]] - code - gateway/security/tool_acl.py
-- [[ToolTier]] - code - gateway/security/rbac_config.py
-- [[Tools not in the rate-limit map should always pass.]] - rationale - gateway/tests/test_tool_acl.py
-- [[User roles in AgentShroud RBAC system. Hierarchy (highest to lowest) OWNER …]] - rationale - gateway/security/rbac_config.py
-- [[Write the full collaborator persistence store (all keys) to disk.]] - rationale - gateway/security/rbac_config.py
-- [[_FakeRBAC_2]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_ensure_collab_dir()]] - code - gateway/security/rbac_config.py
-- [[_get_rbac_manager()]] - code - gateway/soc/auth.py
-- [[_load_collab_store()]] - code - gateway/security/rbac_config.py
-- [[_make_rbac()_1]] - code - gateway/tests/test_tool_acl.py
-- [[_resolve_caller()]] - code - gateway/soc/auth.py
-- [[_verify_bearer()]] - code - gateway/soc/auth.py
-- [[_write_collab_store()]] - code - gateway/security/rbac_config.py
-- [[acl_config()]] - code - gateway/tests/test_group_rbac.py
-- [[asyncio_20]] - code
-- [[clean_auth_env()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[enforcer()_1]] - code - gateway/tests/test_group_rbac.py
-- [[enforcer()_3]] - code - gateway/tests/test_tool_acl.py
-- [[fixture_86]] - code
-- [[fixture_116]] - code
-- [[fixture_123]] - code
-- [[get_caller()]] - code - gateway/soc/auth.py
-- [[group_role_resolver()]] - code - gateway/tests/test_group_rbac.py
-- [[group_workspace.py]] - code - gateway/security/group_workspace.py
-- [[load_paused_collaborator_ids()]] - code - gateway/security/rbac_config.py
-- [[load_persisted_collaborators()]] - code - gateway/security/rbac_config.py
-- [[load_removed_collaborator_ids()]] - code - gateway/security/rbac_config.py
-- [[pause_collaborator()]] - code - gateway/security/rbac_config.py
-- [[persist_approved_collaborator()]] - code - gateway/security/rbac_config.py
-- [[rbac()_5]] - code - gateway/tests/test_group_rbac.py
-- [[rbac()_6]] - code - gateway/tests/test_tool_acl.py
-- [[rbac.py]] - code - gateway/security/rbac.py
-- [[rbac_config.py]] - code - gateway/security/rbac_config.py
-- [[revoke_approved_collaborator()]] - code - gateway/security/rbac_config.py
-- [[shared_memory.py]] - code - gateway/security/shared_memory.py
-- [[socauth.py]] - code - gateway/soc/auth.py
-- [[str_7]] - code
-- [[teams()_4]] - code - gateway/tests/test_group_rbac.py
-- [[test_group_rbac.py]] - code - gateway/tests/test_group_rbac.py
-- [[test_rbac.py]] - code - gateway/tests/test_rbac.py
-- [[test_soc_realtime_coverage.py]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[test_tool_acl.py]] - code - gateway/tests/test_tool_acl.py
-- [[tool_acl.py]] - code - gateway/security/tool_acl.py
-- [[unpause_collaborator()]] - code - gateway/security/rbac_config.py
+- [[NOTE Gateway-side Slack Socket Mode listener removed.]] - rationale - gateway/ingest_api/lifespan.py
+- [[NOTE api.telegram.org is intentionally NOT listed here.  The bot is]] - rationale - gateway/proxy/http_proxy.py
+- [[.__init__()_91]] - code - gateway/security/egress_filter.py
+- [[.__init__()_179]] - code - gateway/tests/test_egress_filter.py
+- [[._check_impl()]] - code - gateway/security/egress_filter.py
+- [[._is_ipv6()]] - code - gateway/security/egress_filter.py
+- [[._is_private_ip()_2]] - code - gateway/security/egress_filter.py
+- [[._matches_allowlist_domain()]] - code - gateway/security/egress_filter.py
+- [[._matches_any_pattern()]] - code - gateway/security/egress_config.py
+- [[._matches_ip_list()]] - code - gateway/security/egress_filter.py
+- [[._record()_2]] - code - gateway/security/egress_filter.py
+- [[.check()_5]] - code - gateway/security/egress_filter.py
+- [[.check_async()]] - code - gateway/security/egress_filter.py
+- [[.flush_notifications()]] - code - gateway/security/egress_filter.py
+- [[.get_effective_allowlist()]] - code - gateway/security/egress_config.py
+- [[.get_log()]] - code - gateway/security/egress_filter.py
+- [[.get_policy()]] - code - gateway/security/egress_filter.py
+- [[.get_stats()_16]] - code - gateway/security/egress_filter.py
+- [[.get_top_destinations()]] - code - gateway/security/egress_filter.py
+- [[.grant_timed_approval()]] - code - gateway/security/egress_filter.py
+- [[.is_denylisted()]] - code - gateway/security/egress_config.py
+- [[.log_event()_2]] - code - gateway/tests/test_egress_filter.py
+- [[.matches_domain()]] - code - gateway/security/egress_filter.py
+- [[.matches_ip()]] - code - gateway/security/egress_filter.py
+- [[.matches_port()]] - code - gateway/security/egress_filter.py
+- [[.set_agent_policy()]] - code - gateway/security/egress_filter.py
+- [[.set_approval_queue()]] - code - gateway/security/egress_filter.py
+- [[.set_event_bus()_2]] - code - gateway/security/egress_filter.py
+- [[.set_notifier()]] - code - gateway/security/egress_filter.py
+- [[.setup_method()_29]] - code - gateway/tests/test_security_hardening.py
+- [[.setup_method()_33]] - code - gateway/tests/test_security_hardening.py
+- [[.test_agent_specific_policy()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allow_is_not_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_cidr()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_domain()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_allowed_domain_passes()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_domain_still_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_ip()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_ip()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_allowed_specific_ip()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_attempt_fields()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_bare_hostname()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_config_roundtrip()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_connect_proxy_policy_allows_smtp_gmail_465()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_connect_proxy_policy_allows_smtp_mail_me_587()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_default_config()_1]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_default_policy_allows_imaps()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_default_policy_allows_smtp_submission()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_default_policy_allows_smtps()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_denied_domain()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_denied_domain_overrides_allow()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_denied_ip()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_denied_port()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_deny_all_false()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_deny_has_details()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_deny_is_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_denylist_monitor_mode()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_denylist_overrides_allowlist()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_denylist_wildcards()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_domains_in_default_allowlist()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_domains_not_denylisted()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_effective_allowlist_basic()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_effective_allowlist_with_denylist()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_egress_filter_allows_in_enforce_mode()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_egress_filter_blocks_mcp_exfil()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_egress_filter_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_egress_filter_loaded()]] - code - gateway/tests/test_security_audit.py
+- [[.test_egress_mode_override()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_emits_egress_event_to_event_bus()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_empty_ports_allows_all()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_enforce_mode_blocks_unknown_domains()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_from_environment_enforce()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_from_environment_monitor()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_full_url()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_host_port_format()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_invalid_mode_handling()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_ipv4_mapped_ipv6_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_localhost_hostname_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_log_filters_by_agent()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_records_attempts()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_size_limit()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_logging_differences_by_mode()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_matches_domain_exact()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_domain_wildcard()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_ip_cidr()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_ip_invalid()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_ip_single()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_port()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_port_empty_allows_all()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_monitor_mode_allows_unknown_domains()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_non_email_port_still_denied_for_unlisted_domain()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_per_agent_policy()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_port_filtering()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_port_not_allowed()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_private_ip_allowed_if_in_policy_allowlist()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_private_ip_blocked_ssrf()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_private_ip_blocking()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_stats()_2]] - code - gateway/tests/test_security_hardening.py
+- [[.test_stats_counts()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unknown_domain_allowed_when_approved()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unknown_domain_denied_when_denied()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unlisted_domain_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unlisted_domain_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_url_parsing()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_url_parsing()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_url_port_extraction()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_wildcard_allowlist_matching()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_wildcard_base_domain()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_wildcard_does_not_match_deep_subdomain()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_domain()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_wildcard_matches_base_domain()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_one_level()]] - code - gateway/tests/test_egress_filter.py
+- [[A domain with an active timed approval should be allowed.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Agent with low trust cannot perform elevated actions.]] - rationale - gateway/tests/test_security_integration.py
+- [[All four domains must be in EgressFilterConfig's default allowlist.]] - rationale - gateway/tests/test_egress_filter.py
+- [[An expired timed approval should be evicted and the domain denied.]] - rationale - gateway/tests/test_egress_filter.py
+- [[ApprovalResult]] - code - gateway/security/egress_approval.py
+- [[Async egress check with interactive approval for unknown domains.]] - rationale - gateway/security/egress_filter.py
+- [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[CIDR in policy allowlist should match.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Check if IP matches any IPCIDR in the list.]] - rationale - gateway/security/egress_filter.py
+- [[Check if IP matches any allowed IPCIDR.]] - rationale - gateway/security/egress_filter.py
+- [[Check if a domain matches the denylist.]] - rationale - gateway/security/egress_config.py
+- [[Check if an outbound connection is allowed.          Args             agent_id]] - rationale - gateway/security/egress_filter.py
+- [[Check if domain matches any allowed domain (supports wildcards).          Wildca]] - rationale - gateway/security/egress_filter.py
+- [[Check if domain matches any domain in the allowlist (supports wildcards).]] - rationale - gateway/security/egress_filter.py
+- [[Check if domain matches any pattern in the list (supports wildcards).]] - rationale - gateway/security/egress_config.py
+- [[Check if host is a private, loopback, link-local, or reserved IP.          Cover]] - rationale - gateway/security/egress_filter.py
+- [[Check if host looks like an IPv6 address.]] - rationale - gateway/security/egress_filter.py
+- [[Check if port is allowed.]] - rationale - gateway/security/egress_filter.py
+- [[Clean message flows through entire pipeline without issues.]] - rationale - gateway/tests/test_security_integration.py
+- [[Configuration for egress filtering enforcement.]] - rationale - gateway/security/egress_config.py
+- [[Create an EgressFilter with a simple config.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Egress filter should be available for MCP network calls.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Egress policy for an agent or global default.]] - rationale - gateway/security/egress_filter.py
+- [[EgressAction]] - code - gateway/security/egress_filter.py
+- [[EgressAttempt]] - code - gateway/security/egress_filter.py
+- [[EgressAttempt stores the right fields.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter_1]] - code - gateway/security/egress_filter.py
+- [[EgressFilter_2]] - code - gateway/tests/test_egress_filter.py
+- [[EgressFilter correctly parses URLs, hostport, and bare hostnames.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in enforce mode allows all four domains for openclaw.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in enforce mode should block unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in monitor mode should allow but log unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter must NOT notify when domain is allowed.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter must call notifier when blocking an unknown domain.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter records attempts and provides stats.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilterConfig]] - code - gateway/security/egress_config.py
+- [[EgressFilterConfig_1]] - code - gateway/security/egress_filter.py
+- [[EgressPolicy]] - code - gateway/security/egress_filter.py
+- [[EgressPolicy default allows port 465 (SMTPS).]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressPolicy default allows port 587 (SMTP submissionSTARTTLS).]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressPolicy default allows port 993 (IMAPS).]] - rationale - gateway/tests/test_egress_filter.py
+- [[Even if trust allows an action, egress filter blocks unauthorized destinations.]] - rationale - gateway/tests/test_security_integration.py
+- [[FakeAuditStore]] - code - gateway/tests/test_egress_filter.py
+- [[Filter outbound connections based on allowlists with enforcemonitor modes.]] - rationale - gateway/security/egress_filter.py
+- [[Get effective policy for an agent.]] - rationale - gateway/security/egress_filter.py
+- [[Get egress attempt log, optionally filtered by agent.]] - rationale - gateway/security/egress_filter.py
+- [[Get summary statistics of egress attempts.]] - rationale - gateway/security/egress_filter.py
+- [[Get the effective allowlist for a specific agent.]] - rationale - gateway/security/egress_config.py
+- [[Get the global egress filter configuration.]] - rationale - gateway/security/egress_config.py
+- [[IP allowlist and private-IP SSRF protection.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
+- [[Interactive egress approval flow (allow once  deny).]] - rationale - gateway/tests/test_egress_filter.py
+- [[Message with PII gets sanitized and logged correctly.]] - rationale - gateway/tests/test_security_integration.py
+- [[Multiple messages through pipeline concurrently — thread safety.]] - rationale - gateway/tests/test_security_integration.py
+- [[None of the four domains should match the default denylist.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Only DENY decisions are persisted to the tamper-evident audit store.      ALLOW]] - rationale - gateway/tests/test_egress_filter.py
+- [[Outbound responses have credentials blocked for untrusted sources.]] - rationale - gateway/tests/test_security_integration.py
+- [[Per-agent policies override the default.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Port 465 on an un-allowlisted domain is still denied in enforce mode.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Ports 465 (SMTPS), 587 (SMTP submission), 993 (IMAPS) must be allowed     by the]] - rationale - gateway/tests/test_egress_filter.py
+- [[Private IPs are blocked by default to prevent SSRF.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Private IPs pass if explicitly in the EgressPolicy allowlist (SSRF check).]] - rationale - gateway/tests/test_egress_filter.py
+- [[Public entry — records the decision for the SOC heat-map (SCRUM-80),         the]] - rationale - gateway/security/egress_filter.py
+- [[Record a time-limited interactive approval for a domain.          Called by the]] - rationale - gateway/security/egress_filter.py
+- [[Resolve each configured bot's OWN Telegram token, distinct from the default.]] - rationale - gateway/ingest_api/lifespan.py
+- [[Result of an approval request.]] - rationale - gateway/security/egress_approval.py
+- [[Return True if domain matches any pattern (exact or ``.`` wildcard).      Sin]] - rationale - gateway/security/egress_config.py
+- [[Return top destination domains by volume.]] - rationale - gateway/security/egress_filter.py
+- [[Send pending egress notifications via Telegram. Called from request handler.]] - rationale - gateway/security/egress_filter.py
+- [[Sensitive audit data can be encrypted at rest.]] - rationale - gateway/tests/test_security_integration.py
+- [[Set a per-agent egress policy.]] - rationale - gateway/security/egress_filter.py
+- [[Set interactive egress approval queue.]] - rationale - gateway/security/egress_filter.py
+- [[Set optional event bus for real-time egress telemetry.]] - rationale - gateway/security/egress_filter.py
+- [[Set the Telegram notifier for egress approval requests.]] - rationale - gateway/security/egress_filter.py
+- [[Set the global egress filter configuration.]] - rationale - gateway/security/egress_config.py
+- [[Test EgressFilter with enforcemonitor modes.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test EgressFilterConfig functionality.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test URL parsing for domains and ports.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test allowlist with denylist in strict mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test basic allowlist functionality.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test config creation from environment in enforce mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test config creation from environment in monitor mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test default configuration values._1]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test denylist behavior in monitor mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test denylist wildcard matching.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test handling of invalid modes.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test port-based filtering.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test specific egress mode environment variable.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test that config can be saved and retrieved.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test that denylist overrides allowlist in strict mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test that enforce mode blocks domains not in allowlist.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test that logging differs between enforce and monitor modes.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test that monitor mode allows unknown domains but logs them.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test that private IPs are blocked regardless of mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test the management API endpoints (would need FastAPI test client).]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test wildcard matching in allowlist.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[TestAuditStorePersistence]] - code - gateway/tests/test_egress_filter.py
+- [[TestEgressAttempt]] - code - gateway/tests/test_egress_filter.py
+- [[TestEgressFilter]] - code - gateway/tests/test_security_hardening.py
+- [[TestEgressFilterConfig]] - code - gateway/tests/test_egress_enforce.py
+- [[TestEgressFilterEnforcement]] - code - gateway/tests/test_egress_enforce.py
+- [[TestEgressManagementAPI]] - code - gateway/tests/test_egress_enforce.py
+- [[TestEgressPolicy]] - code - gateway/tests/test_egress_filter.py
+- [[TestEnforceMode]] - code - gateway/tests/test_egress_filter.py
+- [[TestIPRules]] - code - gateway/tests/test_egress_filter.py
+- [[TestInteractiveApproval]] - code - gateway/tests/test_egress_filter.py
+- [[TestLogging]] - code - gateway/tests/test_egress_filter.py
+- [[TestMonitorMode_2]] - code - gateway/tests/test_egress_filter.py
+- [[TestOpenClawResearchDomainsAllowlisted]] - code - gateway/tests/test_egress_filter.py
+- [[TestPerAgentPolicy]] - code - gateway/tests/test_egress_filter.py
+- [[TestSMTPIMAPPorts]] - code - gateway/tests/test_egress_filter.py
+- [[TestURLParsing]] - code - gateway/tests/test_egress_filter.py
+- [[Timed approval for one domain must not allow other domains.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Unit tests for EgressPolicy matching methods.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Update egress allowlist configuration (owner only).]] - rationale - gateway/web/management.py
+- [[Verify that OpenClaw's web_searchresearch destinations are pre-approved.      T]] - rationale - gateway/tests/test_egress_filter.py
+- [[When both PII sanitizer and prompt guard detect issues.]] - rationale - gateway/tests/test_security_integration.py
+- [[_build_per_bot_telegram_tokens()]] - code - gateway/ingest_api/lifespan.py
+- [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
+- [[_make_deny_all_filter()]] - code - gateway/tests/test_egress_filter.py
+- [[_make_filter()]] - code - gateway/tests/test_egress_filter.py
+- [[domain_matches()]] - code - gateway/security/egress_config.py
+- [[egress_config.py]] - code - gateway/security/egress_config.py
+- [[egress_filter()]] - code - gateway/tests/test_e2e_proxy.py
+- [[egress_filter()_1]] - code - gateway/tests/test_security_integration.py
+- [[egress_filter.py]] - code - gateway/security/egress_filter.py
+- [[encrypted_store()]] - code - gateway/tests/test_security_integration.py
+- [[flush_notifications with no notifier set should not crash.]] - rationale - gateway/tests/test_egress_filter.py
+- [[get_egress_config()]] - code - gateway/security/egress_config.py
+- [[grant_timed_approval should purge expired entries on each call.]] - rationale - gateway/tests/test_egress_filter.py
+- [[grant_timed_approval with a malformed date should not raise or store anything.]] - rationale - gateway/tests/test_egress_filter.py
+- [[health_report.py]] - code - gateway/security/health_report.py
+- [[http_connect_proxy policy allows CONNECT smtp.gmail.com465.]] - rationale - gateway/tests/test_egress_filter.py
+- [[http_connect_proxy policy allows CONNECT smtp.mail.me.com587.]] - rationale - gateway/tests/test_egress_filter.py
+- [[http_proxy.py]] - code - gateway/proxy/http_proxy.py
+- [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
+- [[lifespan.py]] - code - gateway/ingest_api/lifespan.py
+- [[prompt_guard()_2]] - code - gateway/tests/test_security_integration.py
+- [[prompt_guard.py]] - code - gateway/security/prompt_guard.py
+- [[sanitizer()_4]] - code - gateway/tests/test_security_integration.py
+- [[sanitizer.py]] - code - gateway/ingest_api/sanitizer.py
+- [[set_egress_config()]] - code - gateway/security/egress_config.py
+- [[sk- key families with hyphensunderscores were missed by a-zA-Z0-9{20,}.]] - rationale - gateway/tests/test_security_integration.py
+- [[state.py]] - code - gateway/ingest_api/state.py
+- [[test_egress_blocks_unauthorized_after_trust_check()]] - code - gateway/tests/test_security_integration.py
+- [[test_egress_enforce.py]] - code - gateway/tests/test_egress_enforce.py
+- [[test_egress_filter.py]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_flush_without_notifier()]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_no_notification_on_allow()]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_notifies_on_deny()]] - code - gateway/tests/test_egress_filter.py
+- [[test_encrypted_store_in_pipeline()]] - code - gateway/tests/test_security_integration.py
+- [[test_full_pipeline_clean_message()]] - code - gateway/tests/test_security_integration.py
+- [[test_full_pipeline_pii_message()]] - code - gateway/tests/test_security_integration.py
+- [[test_grant_timed_approval_allows_domain()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_cleans_stale_entries()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_does_not_affect_other_domains()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_expired_falls_back_to_deny()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_invalid_iso_is_ignored()]] - code - gateway/tests/test_egress_filter.py
+- [[test_hyphenated_sk_keys_are_blocked()]] - code - gateway/tests/test_security_integration.py
+- [[test_pii_and_prompt_guard_both_trigger()]] - code - gateway/tests/test_security_integration.py
+- [[test_pipeline_concurrent_messages()]] - code - gateway/tests/test_security_integration.py
+- [[test_response_credential_blocking()]] - code - gateway/tests/test_security_integration.py
+- [[test_security_integration.py]] - code - gateway/tests/test_security_integration.py
+- [[test_trust_insufficient_action_blocked()]] - code - gateway/tests/test_security_integration.py
+- [[trust_manager()_4]] - code - gateway/tests/test_security_integration.py
+- [[update_egress_allowlist()]] - code - gateway/web/management.py
+- [[web_config.py]] - code - gateway/proxy/web_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -259,57 +298,90 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 55 edges to [[_COMMUNITY_Community 8]]
-- 22 edges to [[_COMMUNITY_Community 92]]
-- 18 edges to [[_COMMUNITY_Community 58]]
-- 17 edges to [[_COMMUNITY_Community 13]]
-- 16 edges to [[_COMMUNITY_Community 31]]
-- 14 edges to [[_COMMUNITY_Community 47]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 71]]
-- 8 edges to [[_COMMUNITY_Community 65]]
-- 8 edges to [[_COMMUNITY_Community 301]]
-- 8 edges to [[_COMMUNITY_Community 232]]
-- 8 edges to [[_COMMUNITY_Community 101]]
-- 7 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 70]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 135]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 107]]
-- 4 edges to [[_COMMUNITY_Community 944]]
-- 4 edges to [[_COMMUNITY_Community 395]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 235]]
-- 2 edges to [[_COMMUNITY_Community 432]]
-- 1 edge to [[_COMMUNITY_Community 883]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 272]]
-- 1 edge to [[_COMMUNITY_Community 668]]
-- 1 edge to [[_COMMUNITY_Community 1418]]
-- 1 edge to [[_COMMUNITY_Community 174]]
-- 1 edge to [[_COMMUNITY_Community 1589]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 1507]]
-- 1 edge to [[_COMMUNITY_Community 1331]]
-- 1 edge to [[_COMMUNITY_Community 665]]
-- 1 edge to [[_COMMUNITY_Community 1103]]
-- 1 edge to [[_COMMUNITY_Community 949]]
-- 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Community 347]]
+- 59 edges to [[_COMMUNITY_Community 7]]
+- 57 edges to [[_COMMUNITY_Community 278]]
+- 31 edges to [[_COMMUNITY_Community 54]]
+- 20 edges to [[_COMMUNITY_Community 6]]
+- 13 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 149]]
+- 11 edges to [[_COMMUNITY_Community 17]]
+- 10 edges to [[_COMMUNITY_Community 252]]
+- 9 edges to [[_COMMUNITY_Community 60]]
+- 8 edges to [[_COMMUNITY_Community 178]]
+- 7 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 182]]
+- 6 edges to [[_COMMUNITY_Community 1239]]
+- 6 edges to [[_COMMUNITY_Community 585]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 75]]
+- 5 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 208]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 301]]
+- 3 edges to [[_COMMUNITY_Community 1012]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 186]]
+- 3 edges to [[_COMMUNITY_Community 580]]
+- 3 edges to [[_COMMUNITY_Community 452]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 250]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 299]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 714]]
+- 2 edges to [[_COMMUNITY_Community 802]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 342]]
+- 2 edges to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 423]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 881]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 269]]
+- 1 edge to [[_COMMUNITY_Community 544]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 540]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 425]]
+- 1 edge to [[_COMMUNITY_Community 392]]
+- 1 edge to [[_COMMUNITY_Community 336]]
+- 1 edge to [[_COMMUNITY_Community 662]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 541]]
+- 1 edge to [[_COMMUNITY_Community 596]]
+- 1 edge to [[_COMMUNITY_Community 255]]
+- 1 edge to [[_COMMUNITY_Community 226]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 1234]]
+- 1 edge to [[_COMMUNITY_Community 620]]
+- 1 edge to [[_COMMUNITY_Community 1339]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 292]]
+- 1 edge to [[_COMMUNITY_Community 1076]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[RBACConfig]] - degree 85, connects to 27 communities
-- [[Role]] - degree 56, connects to 14 communities
-- [[rbac_config.py]] - degree 45, connects to 14 communities
-- [[test_group_rbac.py]] - degree 21, connects to 8 communities
-- [[test_soc_realtime_coverage.py]] - degree 54, connects to 7 communities
+- [[lifespan.py]] - degree 133, connects to 64 communities
+- [[state.py]] - degree 36, connects to 18 communities
+- [[EgressFilterConfig]] - degree 99, connects to 9 communities
+- [[EgressFilter_1]] - degree 96, connects to 8 communities
+- [[test_security_integration.py]] - degree 38, connects to 8 communities

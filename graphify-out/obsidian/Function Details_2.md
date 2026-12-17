@@ -1,21 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/ledger.py.md"
 type: "document"
-community: "web_proxy.py"
-location: "L36"
+community: "Community 703"
+location: "L39"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/Community_703
 ---
 
 # Function Details
 
 ## Connections
-- [[RateLimiter.check(domain, rpm_limit)]] - `contains` [EXTRACTED]
-- [[WebProxy._audit(event_type, url, metadata)]] - `contains` [EXTRACTED]
-- [[WebProxy.check_request(url, method, headers)]] - `contains` [EXTRACTED]
-- [[WebProxy.scan_response(url, body, content_type, status_code, response_size)]] - `contains` [EXTRACTED]
-- [[web_proxy.py_1]] - `contains` [EXTRACTED]
+- [[enforce_retention()]] - `contains` [EXTRACTED]
+- [[initialize()]] - `contains` [EXTRACTED]
+- [[ledger.py_2]] - `contains` [EXTRACTED]
+- [[query(page, page_size, source, since, until, forwarded_to)]] - `contains` [EXTRACTED]
+- [[record(source, content, original_content, sanitized, redaction_count, redaction_types, forwarded_to, content_type, metadata)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/web_proxypy
+#graphify/document #graphify/EXTRACTED #community/Community_703

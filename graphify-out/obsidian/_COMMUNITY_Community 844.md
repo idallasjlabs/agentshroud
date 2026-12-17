@@ -8,21 +8,21 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[Action Feed]] - document - dashboard/README.md
-- [[AgentShroud Dashboard]] - document - dashboard/README.md
-- [[Components (to be implemented in Week 2)]] - document - dashboard/README.md
-- [[Data Ledger Viewer]] - document - dashboard/README.md
-- [[Features]] - document - dashboard/README.md
-- [[Implementation Status_1]] - document - dashboard/README.md
-- [[Kill Switch]] - document - dashboard/README.md
-- [[Memory Browser]] - document - dashboard/README.md
-- [[Network Inspector]] - document - dashboard/README.md
-- [[Read-Only Filesystem (Planned)]] - concept - docs/security/container-policy.md
-- [[Secret Management Hierarchy (1Password → Docker Secrets → Env)]] - rationale - docs/security/container-policy.md
-- [[Tech Stack]] - document - dashboard/README.md
-- [[Wazuh CVE-2025-24016 (CVSS 9.9)]] - concept - docs/security/security-supply-chain.md
-- [[container-policy]] - document - docs/security/container-policy.md
-- [[security-supply-chain]] - document - docs/security/security-supply-chain.md
+- [[Any_89]] - code - voice_gateway/tts.py
+- [[Frequencies well below the Nyquist (≤3 kHz) must pass through with minimal     a]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Kaiser-windowed sinc anti-aliasing filter suppresses content above the output]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Resample raw S16LE mono PCM from src_rate Hz to dst_rate Hz.      For downsa]] - rationale - voice_gateway/tts.py
+- [[Return text suitable for TTS synthesis on the ESP32 voice interface.      Two]] - rationale - voice_gateway/tts.py
+- [[Split an agent reply into ordered sentence-sized TTS chunks.      Applies normal]] - rationale - voice_gateway/tts.py
+- [[Synthesize text to raw S16LE PCM mono audio bytes at TARGET_SAMPLE_RATE.]] - rationale - voice_gateway/tts.py
+- [[_get_pipeline()]] - code - voice_gateway/tts.py
+- [[_resample_s16le_mono()]] - code - voice_gateway/tts.py
+- [[normalize_for_speech()]] - code - voice_gateway/tts.py
+- [[split_for_speech()]] - code - voice_gateway/tts.py
+- [[synthesize()]] - code - voice_gateway/tts.py
+- [[test_resample_antialias_attenuates_above_nyquist()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_resample_passband_preserved()]] - code - gateway/tests/test_voice_gateway.py
+- [[tts.py]] - code - voice_gateway/tts.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +32,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 171]]
-- 1 edge to [[_COMMUNITY_Community 598]]
-- 1 edge to [[_COMMUNITY_Community 773]]
-- 1 edge to [[_COMMUNITY_Community 999]]
-- 1 edge to [[_COMMUNITY_Community 480]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 995]]
+- 1 edge to [[_COMMUNITY_Community 167]]
 
 ## Top bridge nodes
-- [[container-policy]] - degree 5, connects to 1 community
-- [[AgentShroud Dashboard]] - degree 5, connects to 1 community
-- [[Kill Switch]] - degree 3, connects to 1 community
-- [[security-supply-chain]] - degree 3, connects to 1 community
-- [[Read-Only Filesystem (Planned)]] - degree 2, connects to 1 community
+- [[tts.py]] - degree 7, connects to 2 communities
+- [[normalize_for_speech()]] - degree 6, connects to 2 communities
+- [[split_for_speech()]] - degree 5, connects to 2 communities
+- [[_resample_s16le_mono()]] - degree 6, connects to 1 community
+- [[test_resample_antialias_attenuates_above_nyquist()]] - degree 3, connects to 1 community

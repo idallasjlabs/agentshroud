@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1042
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.ompagentsi-session-prompt]] - document - .omp/agents/i-session-prompt.md
-- [[Re-injection Command (for reference)_4]] - document - .omp/agents/i-session-prompt.md
-- [[Role_46]] - document - .omp/agents/i-session-prompt.md
-- [[Rules_7]] - document - .omp/agents/i-session-prompt.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_4]] - document - .omp/agents/i-session-prompt.md
-- [[Step 1 — Survey the Repo_4]] - document - .omp/agents/i-session-prompt.md
-- [[Step 2 — Answer Six Questions_4]] - document - .omp/agents/i-session-prompt.md
-- [[Step 3 — Write SESSION_PROMPT_4]] - document - .omp/agents/i-session-prompt.md
-- [[Step 4 — Write the File_4]] - document - .omp/agents/i-session-prompt.md
-- [[Step 5 — Inject into All Three LLMs_4]] - document - .omp/agents/i-session-prompt.md
-- [[Step 6 — Confirm_4]] - document - .omp/agents/i-session-prompt.md
-- [[Trigger_5]] - document - .omp/agents/i-session-prompt.md
-- [[Workflow Survey → Draft → Inject → Confirm_4]] - document - .omp/agents/i-session-prompt.md
+- [[1. Schema Validation_3]] - document - .github/agents/i-data.agent.md
+- [[2. Partition Coverage_3]] - document - .github/agents/i-data.agent.md
+- [[3. Data Quality Checks_3]] - document - .github/agents/i-data.agent.md
+- [[4. Cross-Site Comparison_3]] - document - .github/agents/i-data.agent.md
+- [[Critical Cost Control_3]] - document - .github/agents/i-data.agent.md
+- [[Role_121]] - document - .github/agents/i-data.agent.md
+- [[Skill Data Validation (DATA-VAL)_3]] - document - .github/agents/i-data.agent.md
+- [[Test Data Validation Pattern_3]] - document - .github/agents/i-data.agent.md
+- [[Validation Layers_3]] - document - .github/agents/i-data.agent.md
+- [[i-data.agent]] - document - .github/agents/i-data.agent.md
 
 ## Live Query (requires Dataview plugin)
 

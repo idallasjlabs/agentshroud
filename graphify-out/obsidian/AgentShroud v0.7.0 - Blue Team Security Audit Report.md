@@ -22,7 +22,7 @@ tags:
 - [[7. Recommendations by Severity]] - `contains` [EXTRACTED]
 - [[8. Red Team Readiness Assessment]] - `contains` [EXTRACTED]
 - [[9. Final Assessment]] - `contains` [EXTRACTED]
-- [[Executive Summary]] - `contains` [EXTRACTED]
+- [[Executive Summary_1]] - `contains` [EXTRACTED]
 - [[blue-team-audit-v0.7.0]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_193

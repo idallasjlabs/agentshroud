@@ -1,17 +1,17 @@
 ---
 source_file: ".cursor/agents/i-observability.md"
 type: "document"
-community: ".cursor/agents/i-observability.md"
+community: "Community 1844"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/cursor/agents/i-observabilitymd
+  - community/Community_1844
 ---
 
 # Skill: observability
 
 ## Connections
-- [[dot-cursoragentsi-observability]] - `contains` [EXTRACTED]
+- [[i-observability_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/cursor/agents/i-observabilitymd
+#graphify/document #graphify/EXTRACTED #community/Community_1844

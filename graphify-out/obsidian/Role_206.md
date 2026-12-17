@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-tw.agent.md"
+source_file: ".opencode/agents/i-production.md"
 type: "document"
-community: "Community 438"
-location: "L13"
+community: "Community 670"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_438
+  - community/Community_670
 ---
 
 # Role
 
 ## Connections
-- [[Skill Technical Writer (TW)_5]] - `contains` [EXTRACTED]
+- [[Skill Incident Response (INCIDENT)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_438
+#graphify/document #graphify/EXTRACTED #community/Community_670

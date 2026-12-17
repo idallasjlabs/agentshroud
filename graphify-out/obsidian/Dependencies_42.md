@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-ti.agent.md"
+source_file: "docker/config/openclaw/skills/i-bs/SKILL.md"
 type: "document"
-community: "Community 550"
-location: "L307"
+community: "Community 651"
+location: "L297"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_550
+  - community/Community_651
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_5]] - `contains` [EXTRACTED]
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_550
+#graphify/document #graphify/EXTRACTED #community/Community_651

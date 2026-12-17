@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-gitops.md"
 type: "document"
-community: "Community 2276"
+community: "Community 1882"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2276
+  - community/Community_1882
 ---
 
 # i-gitops.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill gitops_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2276
+#graphify/document #graphify/EXTRACTED #community/Community_1882

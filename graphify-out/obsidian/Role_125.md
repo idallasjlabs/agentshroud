@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-cr.md"
+source_file: ".github/agents/i-mcpm-auth-reset.agent.md"
 type: "document"
-community: "Community 1520"
-location: "L11"
+community: "Community 205"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1520
+  - community/Community_205
 ---
 
 # Role
 
 ## Connections
-- [[Skill Code Review (CR)_5]] - `contains` [EXTRACTED]
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1520
+#graphify/document #graphify/EXTRACTED #community/Community_205

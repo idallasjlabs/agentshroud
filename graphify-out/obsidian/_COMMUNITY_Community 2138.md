@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill value-stream-mapping_1]] - document - docker/config/hermes/skills/i-value-stream-mapping/SKILL.md
-- [[hermesskillsi-value-stream-mappingSKILL]] - document - docker/config/hermes/skills/i-value-stream-mapping/SKILL.md
+- [[SKILL_135]] - document - docker/config/hermes/skills/i-value-stream-mapping/SKILL.md
+- [[Skill value-stream-mapping_6]] - document - docker/config/hermes/skills/i-value-stream-mapping/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-ux.md"
 type: "document"
-community: "Community 384"
+community: "Community 246"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_384
+  - community/Community_246
 ---
 
 # i-ux.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill UX Expert (UX)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_384
+#graphify/document #graphify/EXTRACTED #community/Community_246

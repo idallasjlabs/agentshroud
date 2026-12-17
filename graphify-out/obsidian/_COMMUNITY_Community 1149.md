@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1149
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Claude (Codex on Marvin)]] - document - docs/security/history-purge-plan.md
-- [[Git History Purge Plan]] - document - docs/security/history-purge-plan.md
-- [[GitHub Cache Warning]] - document - docs/security/history-purge-plan.md
-- [[Pi]] - document - docs/security/history-purge-plan.md
-- [[Post-Purge — Other Instances]] - document - docs/security/history-purge-plan.md
-- [[Post-Rotation Verification]] - document - docs/security/history-purge-plan.md
-- [[Pre-Purge Checklist]] - document - docs/security/history-purge-plan.md
-- [[Procedure]] - document - docs/security/history-purge-plan.md
-- [[Secret Rotation Checklist]] - document - docs/security/history-purge-plan.md
-- [[Trillian (when back online)]] - document - docs/security/history-purge-plan.md
-- [[history-purge-plan]] - document - docs/security/history-purge-plan.md
+- [[.test_credential_never_in_logs()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_get_status_structure()]] - code - gateway/tests/test_credential_injector.py
+- [[Create a temp secrets directory with a test credential.]] - rationale - gateway/tests/test_credential_injector.py
+- [[CredentialInjector with a custom mapping pointing at the temp secrets.]] - rationale - gateway/tests/test_credential_injector.py
+- [[TestStatus]] - code - gateway/tests/test_credential_injector.py
+- [[Verify that raw credential values never appear in log output.]] - rationale - gateway/tests/test_credential_injector.py
+- [[injector()]] - code - gateway/tests/test_credential_injector.py
+- [[secrets_dir()]] - code - gateway/tests/test_credential_injector.py
+- [[test_credential_injector.py]] - code - gateway/tests/test_credential_injector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +24,14 @@ members: 11
 TABLE source_file, type FROM #community/Community_1149
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1086]]
+- 1 edge to [[_COMMUNITY_Community 1243]]
+- 1 edge to [[_COMMUNITY_Community 1332]]
+- 1 edge to [[_COMMUNITY_Community 805]]
+- 1 edge to [[_COMMUNITY_Community 733]]
+
+## Top bridge nodes
+- [[test_credential_injector.py]] - degree 7, connects to 4 communities
+- [[injector()]] - degree 3, connects to 1 community

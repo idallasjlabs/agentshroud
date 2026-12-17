@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1362
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Input Requirements_34]] - document - .agents/skills/oracle/SKILL.md
-- [[Oracle — Feedback Analyst_2]] - document - .agents/skills/oracle/SKILL.md
-- [[Output Format_49]] - document - .agents/skills/oracle/SKILL.md
-- [[Persona_28]] - document - .agents/skills/oracle/SKILL.md
-- [[Quality Checklist_34]] - document - .agents/skills/oracle/SKILL.md
-- [[Role_99]] - document - .agents/skills/oracle/SKILL.md
-- [[System Prompt_28]] - document - .agents/skills/oracle/SKILL.md
-- [[skillsoracleSKILL]] - document - .agents/skills/oracle/SKILL.md
+- [[appendLog()_1]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[browse.js_1]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[browserFetch()_1]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[fs_1]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[path_1]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[{ chromium }_1]] - code - docker/config/hermes/skills/i-browser/browse.js
 
 ## Live Query (requires Dataview plugin)
 

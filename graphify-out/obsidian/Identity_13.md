@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/aws.md"
+source_file: "docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md"
 type: "document"
-community: "Community 282"
-location: "L9"
+community: "Community 1285"
+location: "L4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_1285
 ---
 
 # Identity
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_5]] - `contains` [EXTRACTED]
+- [[SOUL_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_282
+#graphify/document #graphify/EXTRACTED #community/Community_1285

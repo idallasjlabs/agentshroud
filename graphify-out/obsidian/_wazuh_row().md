@@ -1,19 +1,22 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "discover_upstream_versions.py"
+community: "Community 39"
 location: "L723"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/Community_39
 ---
 
 # _wazuh_row()
 
 ## Connections
-- [[Any_49]] - `references` [EXTRACTED]
-- [[Path_44]] - `references` [EXTRACTED]
+- [[.github_versions()_1]] - `calls` [EXTRACTED]
+- [[.hub_tags()_1]] - `calls` [EXTRACTED]
+- [[.url_ok()_1]] - `calls` [EXTRACTED]
+- [[Any_83]] - `references` [EXTRACTED]
+- [[Path_52]] - `references` [EXTRACTED]
 - [[_edit()]] - `calls` [EXTRACTED]
 - [[_numeric()]] - `calls` [EXTRACTED]
 - [[_row()]] - `calls` [EXTRACTED]
@@ -23,4 +26,4 @@ tags:
 - [[is_stable()]] - `calls` [EXTRACTED]
 - [[pick_latest_stable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/Community_39

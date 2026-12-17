@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/browser.md"
+source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 329"
-location: "L299"
+community: "Community 118"
+location: "L320"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_329
+  - community/Community_118
 ---
 
 # Security Guarantees
 
 ## Connections
-- [[Browser — Secure Browser Automation_10]] - `contains` [EXTRACTED]
+- [[SecureBrowser Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_329
+#graphify/document #graphify/EXTRACTED #community/Community_118

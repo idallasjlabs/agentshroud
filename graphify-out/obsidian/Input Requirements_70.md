@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/socrates/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-apollo/SKILL.md"
 type: "document"
-community: "Community 687"
-location: "L34"
+community: "Community 920"
+location: "L127"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_687
+  - community/Community_920
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Socrates — Dialogue Architect_5]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_687
+#graphify/document #graphify/EXTRACTED #community/Community_920

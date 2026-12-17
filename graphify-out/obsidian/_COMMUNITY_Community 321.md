@@ -1,43 +1,40 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 321
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.__call__()_8]] - code - gateway/inbound_edge/edge_app.py
-- [[._send_plain()]] - code - gateway/inbound_edge/edge_app.py
-- [[ASGI guard in front of the SDK route allowlist, size cap, no JSON-RPC batches.]] - rationale - gateway/inbound_edge/edge_app.py
-- [[EdgeGuard]] - code - gateway/inbound_edge/edge_app.py
-- [[FUZZ]] - code
-- [[The route allowlist is enforced by EdgeGuard itself, not inherited from the SDK…]] - rationale - gateway/tests/test_edge_fuzz.py
-- [[__getattr__()]] - code - gateway/tests/test_edge_fuzz.py
-- [[_keys()]] - code - gateway/tests/test_edge_fuzz.py
-- [[boom()_16]] - code - gateway/tests/test_edge_fuzz.py
-- [[fixture_138]] - code
-- [[given]] - code
-- [[handler()_6]] - code - gateway/tests/test_edge_fuzz.py
-- [[inner()]] - code - gateway/tests/test_edge_fuzz.py
-- [[method()_1]] - code - gateway/tests/test_edge_fuzz.py
-- [[no_exec()]] - code - gateway/tests/test_edge_fuzz.py
-- [[parametrize_29]] - code
-- [[permissive()]] - code - gateway/tests/test_edge_fuzz.py
-- [[replay()]] - code - gateway/inbound_edge/edge_app.py
-- [[test_control_characters_rejected_in_single_line_fields()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_control_characters_rejected_in_task()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_edge_fuzz.py]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_edge_guard_allowlist_holds_even_if_inner_app_serves_everything()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_edge_guard_never_500s_or_passes_batches()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_enums_and_types()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_gateway_rpc_parser_rejects_junk_without_500()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_lab_search_length_cap()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_max_results_enum()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_shellish_input_never_executes()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_ticket_format()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_unknown_keys_always_rejected()]] - code - gateway/tests/test_edge_fuzz.py
+- [[Accessibility Requirements_3]] - document - .github/agents/i-ui.agent.md
+- [[Anti-Patterns to Flag_30]] - document - .github/agents/i-ui.agent.md
+- [[BEM (Block Element Modifier)_3]] - document - .github/agents/i-ui.agent.md
+- [[Breakpoints (mobile-first)_3]] - document - .github/agents/i-ui.agent.md
+- [[Button_3]] - document - .github/agents/i-ui.agent.md
+- [[CSS Architecture Recommendations_3]] - document - .github/agents/i-ui.agent.md
+- [[CSS Modules (React  Next.js)_3]] - document - .github/agents/i-ui.agent.md
+- [[Component Patterns_3]] - document - .github/agents/i-ui.agent.md
+- [[Component contract rules_3]] - document - .github/agents/i-ui.agent.md
+- [[Component file structure_3]] - document - .github/agents/i-ui.agent.md
+- [[Container Query Pattern (preferred over breakpoints for components)_3]] - document - .github/agents/i-ui.agent.md
+- [[Core Discipline Structure → Component → Layout → Validate_3]] - document - .github/agents/i-ui.agent.md
+- [[Dark  Light Theme Implementation_3]] - document - .github/agents/i-ui.agent.md
+- [[Dashboard Grid_3]] - document - .github/agents/i-ui.agent.md
+- [[Data Table_3]] - document - .github/agents/i-ui.agent.md
+- [[Dependencies_22]] - document - .github/agents/i-ui.agent.md
+- [[Form Field_3]] - document - .github/agents/i-ui.agent.md
+- [[Modal  Dialog_3]] - document - .github/agents/i-ui.agent.md
+- [[Navigation_3]] - document - .github/agents/i-ui.agent.md
+- [[React  Next.js Component Architecture_3]] - document - .github/agents/i-ui.agent.md
+- [[Responsive Layout System_3]] - document - .github/agents/i-ui.agent.md
+- [[Role_145]] - document - .github/agents/i-ui.agent.md
+- [[Rules_30]] - document - .github/agents/i-ui.agent.md
+- [[Skill UI Expert (UI)_3]] - document - .github/agents/i-ui.agent.md
+- [[UI Validation Checklist_3]] - document - .github/agents/i-ui.agent.md
+- [[Utility-First (Tailwind  custom utilities)_3]] - document - .github/agents/i-ui.agent.md
+- [[i-ui.agent]] - document - .github/agents/i-ui.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,16 +42,3 @@ members: 30
 TABLE source_file, type FROM #community/Community_321
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 322]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 355]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-
-## Top bridge nodes
-- [[test_edge_fuzz.py]] - degree 20, connects to 5 communities
-- [[EdgeGuard]] - degree 11, connects to 2 communities
-- [[test_shellish_input_never_executes()]] - degree 7, connects to 2 communities

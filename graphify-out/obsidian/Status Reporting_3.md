@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-pm.md"
+source_file: ".github/agents/i-pm.agent.md"
 type: "document"
-community: "Community 645"
-location: "L109"
+community: "Community 545"
+location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_645
+  - community/Community_545
 ---
 
 # Status Reporting
@@ -17,4 +17,4 @@ tags:
 - [[README.md Updates_3]] - `contains` [EXTRACTED]
 - [[Skill Project Management (PM)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_645
+#graphify/document #graphify/EXTRACTED #community/Community_545

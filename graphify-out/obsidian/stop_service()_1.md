@@ -1,24 +1,23 @@
 ---
-source_file: "gateway/cli/main.py"
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "cli/main.py"
-location: "L241"
+community: "Community 8"
+location: "L632"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cli/mainpy
+  - community/Community_8
 ---
 
 # stop_service()
 
 ## Connections
-- [[SCLClient]] - `uses` [INFERRED]
-- [[Stop a service container.]] - `rationale_for` [EXTRACTED]
-- [[_output()]] - `calls` [EXTRACTED]
-- [[argument]] - `references` [EXTRACTED]
-- [[climain.py]] - `contains` [EXTRACTED]
-- [[command_6]] - `references` [EXTRACTED]
-- [[option_1]] - `references` [EXTRACTED]
-- [[pass_context]] - `references` [EXTRACTED]
+- [[JSONResponse_1]] - `references` [EXTRACTED]
+- [[SCLCaller_1]] - `references` [EXTRACTED]
+- [[ServiceActionRequest]] - `references` [EXTRACTED]
+- [[ServiceManager]] - `calls` [EXTRACTED]
+- [[_confirmation_required()]] - `calls` [EXTRACTED]
+- [[_log_audit()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cli/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

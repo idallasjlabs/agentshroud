@@ -13,10 +13,10 @@ members: 12
 - [[Browser-Fetch Skill for 1Password Share Links]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 - [[Future Telegram Integration (When Auto-Discovered)]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 - [[Installation Status]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Integration with AgentShroud Workflow_1]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Overview_31]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Integration with AgentShroud Workflow]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Overview_14]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 - [[Performance]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Quick Reference_15]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Quick Reference_10]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 - [[Tested Scenarios]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 - [[Traditional (Insecure) Method ❌]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 - [[Workflow Secure Credential Sharing]] - document - docs/reference/BROWSER_FETCH_SKILL.md
@@ -31,9 +31,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 1473]]
 - 1 edge to [[_COMMUNITY_Community 1617]]
-- 1 edge to [[_COMMUNITY_Community 1769]]
-- 1 edge to [[_COMMUNITY_Community 1933]]
 - 1 edge to [[_COMMUNITY_Community 1934]]
+- 1 edge to [[_COMMUNITY_Community 1933]]
+- 1 edge to [[_COMMUNITY_Community 1769]]
 
 ## Top bridge nodes
 - [[Browser-Fetch Skill for 1Password Share Links]] - degree 14, connects to 5 communities

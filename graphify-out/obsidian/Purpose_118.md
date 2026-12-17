@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ti/README.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/ssh_config.py.md"
 type: "document"
-community: "Technical Illustrator (TI)"
-location: "L6"
+community: "Community 945"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Illustrator_TI
+  - community/Community_945
 ---
 
 # Purpose
 
 ## Connections
-- [[Technical Illustrator (TI)]] - `contains` [EXTRACTED]
+- [[ssh_config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_TI
+#graphify/document #graphify/EXTRACTED #community/Community_945

@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-odev.agent.md"
 type: "document"
-community: "Community 495"
+community: "Community 399"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_495
+  - community/Community_399
 ---
 
 # i-odev.agent.md
 
 ## Connections
-- [[Skill OpenClaw Dev Workflow (ODEV)_5]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_495
+#graphify/document #graphify/EXTRACTED #community/Community_399

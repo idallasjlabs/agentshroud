@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1157
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_no_history()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_no_previous_version()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_successful_rollback()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[BaseModel_14]] - code
-- [[Request for rollback operation.]] - rationale - gateway/ingest_api/version_routes.py
-- [[Rollback to the previous version.]] - rationale - gateway/tools/agentshroud_manager.py
-- [[Rollback to the previous version. Requires approval_id.]] - rationale - gateway/ingest_api/version_routes.py
-- [[RollbackRequest]] - code - gateway/ingest_api/version_routes.py
-- [[TestRollback]] - code - gateway/tests/test_agentshroud_manager.py
-- [[rollback()]] - code - gateway/tools/agentshroud_manager.py
-- [[rollback_version()]] - code - gateway/ingest_api/version_routes.py
+- [[.mgr_with_engine()]] - code - gateway/tests/test_soc_services.py
+- [[.test_get_logs_module_filter_case_insensitive()]] - code - gateway/tests/test_soc_services.py
+- [[.test_get_logs_module_filter_empty_returns_all()]] - code - gateway/tests/test_soc_services.py
+- [[.test_get_logs_module_filter_excludes_non_matching()]] - code - gateway/tests/test_soc_services.py
+- [[.test_get_logs_module_filter_keeps_matching_lines()]] - code - gateway/tests/test_soc_services.py
+- [[.test_get_logs_no_engine_returns_empty()]] - code - gateway/tests/test_soc_services.py
+- [[.test_get_logs_no_filter_returns_tail()]] - code - gateway/tests/test_soc_services.py
+- [[TestServiceManagerGetLogs]] - code - gateway/tests/test_soc_services.py
+- [[Unit tests for ServiceManager.get_logs — including module_filter behaviour.]] - rationale - gateway/tests/test_soc_services.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,16 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 753]]
-- 3 edges to [[_COMMUNITY_Community 1235]]
-- 3 edges to [[_COMMUNITY_Community 1024]]
-- 1 edge to [[_COMMUNITY_Community 1583]]
-- 1 edge to [[_COMMUNITY_Community 1323]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[rollback()]] - degree 11, connects to 5 communities
-- [[rollback_version()]] - degree 6, connects to 2 communities
-- [[RollbackRequest]] - degree 4, connects to 1 community
-- [[TestRollback]] - degree 4, connects to 1 community
-- [[.test_no_previous_version()]] - degree 3, connects to 1 community
+- [[TestServiceManagerGetLogs]] - degree 10, connects to 2 communities
+- [[.mgr_with_engine()]] - degree 2, connects to 1 community
+- [[.test_get_logs_no_engine_returns_empty()]] - degree 2, connects to 1 community

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "rationale"
-community: "ScanResult"
+community: "Community 221"
 location: "L108"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ScanResult
+  - community/Community_221
 ---
 
 # Aggregated result of scanning a skill file or an entire skill tree.
 
 ## Connections
-- [[ScanResult_1]] - `rationale_for` [EXTRACTED]
+- [[ScanResult_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ScanResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_221

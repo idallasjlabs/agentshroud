@@ -1,20 +1,20 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: ".new"
+community: "Community 454"
 location: "L1063"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/new
+  - community/Community_454
 ---
 
 # approvals_list_empty()
 
 ## Connections
-- [[dot-new()]] - `calls` [EXTRACTED]
-- [[dot-ok()_2]] - `calls` [EXTRACTED]
+- [[.new()_2]] - `calls` [EXTRACTED]
+- [[.ok()]] - `calls` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 - [[run_approvals_list()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/new
+#graphify/code #graphify/EXTRACTED #community/Community_454

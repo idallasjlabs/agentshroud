@@ -1,71 +1,62 @@
 ---
 type: community
-members: 58
+members: 49
 ---
 
 # Community 92
 
-**Members:** 58 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[.__init__()_100]] - code - gateway/soc/websocket.py
-- [[.setup_method()_29]] - code - gateway/tests/test_soc_auth.py
-- [[.setup_method()_30]] - code - gateway/tests/test_soc_auth.py
-- [[.test_bearer_header_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_different_keys_produce_different_tokens()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_different_owners_produce_different_tokens()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_empty_first_file_falls_to_second()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_empty_token_rejected()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_expired_token_rejected()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_explicit_env_wins()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_handler_exception_is_swallowed()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_invalid_token_closes_4003()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_invalid_token_rejected()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_issue_and_redeem()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_issue_returns_hex_string()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_issue_session_token_prunes_expired()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_issue_ws_token_prunes_expired()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_legacy_env_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_missing_first_file_falls_to_second()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_multiple_tokens_independent()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_no_sources_returns_empty()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_raw_gateway_password_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_redeem_expired_ws_token_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_single_use()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_token_file_env()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_unauthorized_closes_4003()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_valid_ws_token_accepts()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_verify_after_clear_returns_none()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_verify_expired_token_returns_none()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_verify_unknown_token_returns_none()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_verify_valid_token()]] - code - gateway/tests/test_soc_auth.py
-- [[Clear token store before each test.]] - rationale - gateway/tests/test_soc_auth.py
-- [[Consume a WS token and return the user_id, or None if invalidexpired.]] - rationale - gateway/soc/auth.py
-- [[Derive an HMAC session token and register it in the session store.]] - rationale - gateway/soc/auth.py
-- [[FastAPI WebSocket route handler for wssoc.]] - rationale - gateway/soc/websocket.py
-- [[Issue a short-lived, single-use WebSocket token for a user.]] - rationale - gateway/soc/auth.py
-- [[Make runsecrets reads deterministic (raise OSError) on any host.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[Read the gateway auth token from envsecret. Resolution order (matches…]] - rationale - gateway/soc/auth.py
-- [[Return user_id if token is a valid unexpired session token, else None.]] - rationale - gateway/soc/auth.py
-- [[TestGetConfigToken]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestSessionTokens]] - code - gateway/tests/test_soc_auth.py
-- [[TestTokenStorePruning]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestWSSOCEndpoint]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestWSTokens]] - code - gateway/tests/test_soc_auth.py
-- [[Tests for gatewaysocauth.py — SCL authentication and WS token issuance.]] - rationale - gateway/tests/test_soc_auth.py
-- [[WebSocket_1]] - code
-- [[_block_run_secrets()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_get_config_token()]] - code - gateway/soc/auth.py
-- [[_make_ws()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_verify_session_token()]] - code - gateway/soc/auth.py
-- [[guarded_open()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[issue_session_token()]] - code - gateway/soc/auth.py
-- [[issue_ws_token()]] - code - gateway/soc/auth.py
-- [[redeem_ws_token()]] - code - gateway/soc/auth.py
-- [[soc_websocket()]] - code - gateway/soc/router.py
-- [[test_soc_auth.py]] - code - gateway/tests/test_soc_auth.py
-- [[websocket_4]] - code
-- [[ws_soc_endpoint()]] - code - gateway/soc/websocket.py
+- [[.contributing()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.readme()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.security_md()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_actual_test_count_meets_minimum()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_all_module_attrs_exist_after_init()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_architecture_diagram_present()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_branch_naming_convention()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_claims_75_security_modules()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_endpoint_reports_no_key_collisions_and_high_total()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_every_pipeline_module_attr_is_a_lifespan_kwarg()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_has_disclosure_policy()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_has_security_contact()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_has_supported_versions()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_lists_security_features()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_manage_modules_endpoint_uses_the_same_registry()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_mentions_coverage_requirement()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_mentions_mit_license()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_mentions_pytest()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_mentions_python_311()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_mentions_test_directory()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_module_has_implementation()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_pytest_command_syntax()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_python_version_claim()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_quickstart_section_present()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_readme_p1_count_matches_middleware_manager()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_security_modules_listed()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_version_table_present()]] - code - gateway/tests/test_docs_accuracy.py
+- [[Every SecurityPipeline.ALL_MODULE_ATTRS name must be passed as a kwarg     in li]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Execute the real endpoint against a fully-populated app_state and         verify]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[README claims Python 3.9+.]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[TestContributingMdAccuracy]] - code - gateway/tests/test_docs_accuracy.py
+- [[TestLifespanWiresEveryPipelineModule]] - code - gateway/tests/test_docs_accuracy.py
+- [[TestManageModulesEndpointAccuracy]] - code - gateway/tests/test_docs_accuracy.py
+- [[TestReadmeAccuracy]] - code - gateway/tests/test_docs_accuracy.py
+- [[TestReadmeModulesMatchCode]] - code - gateway/tests/test_docs_accuracy.py
+- [[TestSecurityMdAccuracy]] - code - gateway/tests/test_docs_accuracy.py
+- [[TestTestCountAccuracy]] - code - gateway/tests/test_docs_accuracy.py
+- [[The endpoint's P1 section must be generated from ALL_MODULE_ATTRS,         not a]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[The test command in CONTRIBUTING.md should be valid.]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[This representative sample of modules mentioned in README should exist as code.]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Verify managemodules enumerates every module MiddlewareManager wires.      Mid]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Verify CONTRIBUTING.md references are correct.]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Verify README.md claims match actual implementation.]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Verify SECURITY.md content.]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Verify each module listed in README has actual implementation.]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Verify test count claims in READMEdocs are reasonable.]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[We should have at least 350 tests (README says 351+).]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[_read_file()]] - code - gateway/tests/test_docs_accuracy.py
+- [[test_docs_accuracy.py]] - code - gateway/tests/test_docs_accuracy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,14 +66,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 27]]
+- 10 edges to [[_COMMUNITY_Community 278]]
+- 8 edges to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[ws_soc_endpoint()]] - degree 16, connects to 3 communities
-- [[issue_ws_token()]] - degree 15, connects to 2 communities
-- [[issue_session_token()]] - degree 14, connects to 2 communities
-- [[redeem_ws_token()]] - degree 14, connects to 2 communities
-- [[_get_config_token()]] - degree 12, connects to 2 communities
+- [[test_docs_accuracy.py]] - degree 11, connects to 3 communities
+- [[TestReadmeAccuracy]] - degree 11, connects to 2 communities
+- [[TestContributingMdAccuracy]] - degree 11, connects to 2 communities
+- [[TestSecurityMdAccuracy]] - degree 10, connects to 2 communities
+- [[TestManageModulesEndpointAccuracy]] - degree 8, connects to 2 communities

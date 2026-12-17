@@ -1,40 +1,38 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # Community 387
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[APPLE-SERVICES-SETUP]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Access Pattern]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[App-Specific Password (if 2FA enabled)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Apple ID Creation]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Apple Services Setup Guide]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[CalDAV Server]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[CardDAV Server]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Credential Storage]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[IMAP Settings (Incoming Mail)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Notes Access Options]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Phase 1 Email]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Phase 2 Calendar]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Phase 3 Contacts]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[SMTP Settings (Outgoing Mail)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Test Access]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Two-Factor Authentication]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[iCloud Services_5]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[🎯 Next Steps_1]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[📅 Calendar (CalDAV)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[📋 Setup Checklist]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[📚 Documentation Links]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[📝 Notes]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[📞 Contacts (CardDAV)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[📧 Apple Mail (IMAPSMTP)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[🔐 App-Specific Passwords]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[🚨 Security Notes]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[🤖 Bot Integration Plan]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Agent Interaction Protocol_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Architecture Context_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Critical Rules_15]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D0 — Planning & Scoping_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D1 — Team & Expertise Identification_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D2 — Problem Description (Data Collection & Characterization)_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D3 — Interim Containment Assessment_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D4 — Root Cause Analysis (Correlated Event Detection)_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D5 — Permanent Corrective Action Definition_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D6 — Implementation Verification_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D7 — Systemic Prevention_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D8 — Documentation & Recognition_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[How to Collaborate with the AWS Agent_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[How to Interact with the Human Investigator_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Input Requirements_54]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Learning System and XML Configuration Parsing_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Overview_6]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Step 1 Collect the Error Event Data_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Step 2 Collect ALL Data in the Time Window_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Step 3 Collect Alarms and Events_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Step 4 Build the IS  IS NOT Matrix_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Step 5 Establish Baseline_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[The 8D Investigation Process_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[eightd-root-cause-analysis_3]] - document - .opencode/agents/eightd-root-cause-analysis.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,9 +40,3 @@ members: 27
 TABLE source_file, type FROM #community/Community_387
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 508]]
-
-## Top bridge nodes
-- [[APPLE-SERVICES-SETUP]] - degree 2, connects to 1 community

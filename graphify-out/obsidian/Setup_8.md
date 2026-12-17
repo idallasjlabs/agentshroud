@@ -1,17 +1,21 @@
 ---
-source_file: ".omp/agents/icloud.md"
+source_file: "gateway/README.md"
 type: "document"
-community: "iCloud Services"
-location: "L11"
+community: "Community 504"
+location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Community_504
 ---
 
 # Setup
 
 ## Connections
-- [[iCloud Services_7]] - `contains` [EXTRACTED]
+- [[1. Install Dependencies]] - `contains` [EXTRACTED]
+- [[2. Configure]] - `contains` [EXTRACTED]
+- [[3. Run]] - `contains` [EXTRACTED]
+- [[4. Test]] - `contains` [EXTRACTED]
+- [[Gateway Layer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Community_504

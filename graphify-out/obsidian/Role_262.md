@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-data/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-cr/SKILL.md"
 type: "document"
-community: "Community 1207"
+community: "Community 151"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1207
+  - community/Community_151
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_6]] - `contains` [EXTRACTED]
+- [[Skill Code Review (CR)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1207
+#graphify/document #graphify/EXTRACTED #community/Community_151

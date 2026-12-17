@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1644
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.agentsskillsi-psREADME]] - document - .agents/skills/i-ps/README.md
-- [[Production Safety Checklist (PROD-SAFETY)_1]] - document - .agents/skills/i-ps/README.md
-- [[Purpose_107]] - document - .agents/skills/i-ps/README.md
-- [[Related Skills_37]] - document - .agents/skills/i-ps/README.md
-- [[Usage_47]] - document - .agents/skills/i-ps/README.md
+- [[Playbook_28]] - document - .omp/agents/i-security-scanner.md
+- [[Testing types owned (priority order)_28]] - document - .omp/agents/i-security-scanner.md
+- [[i-security-scanner — Security scanner (pre-commit)_3]] - document - .omp/agents/i-security-scanner.md
+- [[i-security-scanner_2]] - document - .omp/agents/i-security-scanner.md
 
 ## Live Query (requires Dataview plugin)
 

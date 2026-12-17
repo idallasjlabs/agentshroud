@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "._filter_outbound"
+community: "Community 81"
 location: "L3273"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_filter_outbound
+  - community/Community_81
 ---
 
 # Return minimal getUpdates payload entries containing only update_id.
 
 ## Connections
-- [[dot-_build_ack_only_updates()]] - `rationale_for` [EXTRACTED]
+- [[._build_ack_only_updates()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_filter_outbound
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

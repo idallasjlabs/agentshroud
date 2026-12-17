@@ -1,23 +1,23 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-browser/SKILL.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
+community: "Community 315"
 location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_315
 ---
 
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_6]] - `contains` [EXTRACTED]
-- [[Click Element_4]] - `contains` [EXTRACTED]
-- [[Extract Data_4]] - `contains` [EXTRACTED]
-- [[Fetch JavaScript-Heavy Page (Node.js)_3]] - `contains` [EXTRACTED]
-- [[Fill Form_3]] - `contains` [EXTRACTED]
-- [[Navigate to URL_4]] - `contains` [EXTRACTED]
-- [[Take Screenshot_4]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_10]] - `contains` [EXTRACTED]
+- [[Click Element_7]] - `contains` [EXTRACTED]
+- [[Extract Data_7]] - `contains` [EXTRACTED]
+- [[Fetch JavaScript-Heavy Page (Node.js)_7]] - `contains` [EXTRACTED]
+- [[Fill Form_7]] - `contains` [EXTRACTED]
+- [[Navigate to URL_7]] - `contains` [EXTRACTED]
+- [[Take Screenshot_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_315

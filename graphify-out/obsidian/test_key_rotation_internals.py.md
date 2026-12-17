@@ -1,21 +1,20 @@
 ---
 source_file: "gateway/tests/test_key_rotation_internals.py"
 type: "code"
-community: "KeyRotationManager"
+community: "Community 444"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/Community_444
 ---
 
 # test_key_rotation_internals.py
 
 ## Connections
-- [[Behavior tests for KeyRotationManager internals and guard branches. The…]] - `rationale_for` [EXTRACTED]
 - [[CredentialInfo]] - `imports` [EXTRACTED]
 - [[CredentialValidator]] - `imports` [EXTRACTED]
-- [[KeyRotationConfig]] - `imports` [EXTRACTED]
+- [[KeyRotationConfig_1]] - `imports` [EXTRACTED]
 - [[KeyRotationManager]] - `imports` [EXTRACTED]
 - [[RotationStatus]] - `imports` [EXTRACTED]
 - [[TestCheckAndRotateDisabled]] - `contains` [EXTRACTED]
@@ -26,8 +25,6 @@ tags:
 - [[TestStatusHelpers]] - `contains` [EXTRACTED]
 - [[TestStoreIn1Password]] - `contains` [EXTRACTED]
 - [[_old_cred()]] - `contains` [EXTRACTED]
-- [[key_rotation.py]] - `imports_from` [EXTRACTED]
-- [[key_rotation_config.py]] - `imports_from` [EXTRACTED]
-- [[manager()]] - `contains` [EXTRACTED]
+- [[manager()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/code #graphify/EXTRACTED #community/Community_444

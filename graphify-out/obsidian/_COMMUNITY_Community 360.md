@@ -1,41 +1,39 @@
 ---
 type: community
-members: 28
+members: 26
 ---
 
 # Community 360
 
-**Members:** 28 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[._make_report()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.load_all()_1]] - code - gateway/security/intel_report.py
-- [[.store()_1]] - code - gateway/tests/test_intel_pipeline.py
-- [[.store_dir()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_chain_hash_links_reports()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_integrity_check_fails_for_tampered_file()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_integrity_check_passes_for_saved_report()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_load_all_returns_all_reports()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_load_all_skips_malformed_files()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_load_latest_returns_none_when_empty()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_multiple_saves_latest_is_newest()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_report_with_whitespace_only_id_rejected()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_report_with_whitespace_only_source_rejected()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_save_and_load_latest()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_save_with_corrupt_previous_file_falls_back_to_genesis()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_store_creates_directory()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_verify_chain_empty_store_is_valid()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_verify_chain_fails_for_tampered_entry()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_verify_chain_passes_for_intact_store()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.verify_chain()_1]] - code - gateway/security/intel_report.py
-- [[If the previous report file is corrupt, save must not raise.]] - rationale - gateway/tests/test_intel_pipeline.py
-- [[IntelReportStore]] - code - gateway/security/intel_report.py
-- [[Load all reports in chronological order (oldest first).]] - rationale - gateway/security/intel_report.py
-- [[Path_43]] - code
-- [[Persistent store for competitive intelligence reports. Each report is saved as…]] - rationale - gateway/security/intel_report.py
-- [[TestIntelReportStore]] - code - gateway/tests/test_intel_pipeline.py
-- [[Walk the entire report chain and verify hash linkage. Returns (True, Chain…]] - rationale - gateway/security/intel_report.py
-- [[fixture_113]] - code
+- [[API  Function Reference]] - document - .agents/agents/i-tw.md
+- [[Anti-Patterns to Flag_5]] - document - .agents/agents/i-tw.md
+- [[Architecture Decision Record (ADR)]] - document - .agents/agents/i-tw.md
+- [[Changelog Entry]] - document - .agents/agents/i-tw.md
+- [[Core Discipline Understand → Structure → Write → Validate]] - document - .agents/agents/i-tw.md
+- [[Dependencies_3]] - document - .agents/agents/i-tw.md
+- [[Document Structure]] - document - .agents/agents/i-tw.md
+- [[Document-Type Patterns]] - document - .agents/agents/i-tw.md
+- [[Expected output]] - document - .agents/agents/i-tw.md
+- [[Expected ok]] - document - .agents/agents/i-tw.md
+- [[Expected INFO Re-queued 3 jobs]] - document - .agents/agents/i-tw.md
+- [[Formatting]] - document - .agents/agents/i-tw.md
+- [[If not → escalate to field team via ops-alerts]] - document - .agents/agents/i-tw.md
+- [[Query the control DB]] - document - .agents/agents/i-tw.md
+- [[README — Entry Point for a Repo or Service]] - document - .agents/agents/i-tw.md
+- [[Role_32]] - document - .agents/agents/i-tw.md
+- [[Rules_5]] - document - .agents/agents/i-tw.md
+- [[Runbook — Operational Decision Tree]] - document - .agents/agents/i-tw.md
+- [[Skill Technical Writer (TW)]] - document - .agents/agents/i-tw.md
+- [[Validation Checklist_2]] - document - .agents/agents/i-tw.md
+- [[Voice & Tone]] - document - .agents/agents/i-tw.md
+- [[What Belongs Where]] - document - .agents/agents/i-tw.md
+- [[Writing Style Rules]] - document - .agents/agents/i-tw.md
+- [[INFO Extracted 1,204 records → s3my-bucketlanding...]] - document - .agents/agents/i-tw.md
+- [[i-tw]] - document - .agents/agents/i-tw.md
+- [[→ {site site1, test_mode True, output_prefix _testsite1}]] - document - .agents/agents/i-tw.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +41,3 @@ members: 28
 TABLE source_file, type FROM #community/Community_360
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 229]]
-- 5 edges to [[_COMMUNITY_Community 1159]]
-- 3 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-
-## Top bridge nodes
-- [[IntelReportStore]] - degree 29, connects to 4 communities
-- [[TestIntelReportStore]] - degree 22, connects to 2 communities
-- [[._make_report()]] - degree 13, connects to 1 community
-- [[.load_all()_1]] - degree 4, connects to 1 community

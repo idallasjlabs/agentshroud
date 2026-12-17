@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "rationale"
-community: "SecurityFinding"
+community: "Community 403"
 location: "L219"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecurityFinding
+  - community/Community_403
 ---
 
 # Scan git hooks directory for malicious content.
 
 ## Connections
-- [[dot-_scan_git_hooks()]] - `rationale_for` [EXTRACTED]
+- [[._scan_git_hooks()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecurityFinding
+#graphify/rationale #graphify/EXTRACTED #community/Community_403

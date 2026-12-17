@@ -1,23 +1,24 @@
 ---
-source_file: ".opencode/agents/sec-offense.md"
+source_file: "docker/config/openclaw/skills/i-sec-offense/SKILL.md"
 type: "document"
-community: "Community 724"
-location: "L7"
+community: "Community 696"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_724
+  - community/Community_696
 ---
 
 # AgentShroud Red Team Adversarial Tester
 
 ## Connections
-- [[.opencodeagentssec-offense]] - `contains` [EXTRACTED]
 - [[Adversary Model_7]] - `contains` [EXTRACTED]
 - [[Attack Phases_7]] - `contains` [EXTRACTED]
-- [[Critical Rules_24]] - `contains` [EXTRACTED]
-- [[Infrastructure_20]] - `contains` [EXTRACTED]
-- [[Output_17]] - `contains` [EXTRACTED]
+- [[Critical Rules_23]] - `contains` [EXTRACTED]
+- [[Infrastructure_16]] - `contains` [EXTRACTED]
+- [[Output_15]] - `contains` [EXTRACTED]
+- [[SKILL_152]] - `contains` [EXTRACTED]
+- [[SKILL_188]] - `contains` [EXTRACTED]
 - [[Writing Exploit Tests_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_724
+#graphify/document #graphify/EXTRACTED #community/Community_696

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "app"
+community: "Community 924"
 location: "L62"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_924
 ---
 
 # Response always includes a 'status' field.
 
 ## Connections
-- [[dot-test_response_has_status_field()]] - `rationale_for` [EXTRACTED]
+- [[.test_response_has_status_field()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/app
+#graphify/rationale #graphify/EXTRACTED #community/Community_924

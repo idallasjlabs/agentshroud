@@ -1,17 +1,19 @@
 ---
-source_file: ""
+source_file: "voice_gateway/server.py"
 type: "code"
-community: "_FakeWSConnect"
+community: "Community 167"
+location: "L425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeWSConnect
+  - community/Community_167
 ---
 
-# websocket
+# WebSocket
 
 ## Connections
-- [[hermes_dashboard_ws_proxy()]] - `references` [EXTRACTED]
-- [[slack_ws_relay()]] - `references` [EXTRACTED]
+- [[_keepalive()]] - `references` [EXTRACTED]
+- [[_send_state()]] - `references` [EXTRACTED]
+- [[voice_endpoint()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeWSConnect
+#graphify/code #graphify/EXTRACTED #community/Community_167

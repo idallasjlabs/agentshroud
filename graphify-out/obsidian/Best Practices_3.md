@@ -1,20 +1,20 @@
 ---
-source_file: ".cursor/agents/i-mcpm-aws-profile.md"
+source_file: ".agents/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
-location: "L299"
+community: "Community 201"
+location: "L297"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
+  - community/Community_201
 ---
 
 # Best Practices
 
 ## Connections
-- [[MCP-Specific_3]] - `contains` [EXTRACTED]
-- [[Organization_3]] - `contains` [EXTRACTED]
-- [[Security_8]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_3]] - `contains` [EXTRACTED]
+- [[MCP-Specific_1]] - `contains` [EXTRACTED]
+- [[Organization_1]] - `contains` [EXTRACTED]
+- [[Security_2]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
+#graphify/document #graphify/EXTRACTED #community/Community_201

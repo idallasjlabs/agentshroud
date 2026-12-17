@@ -1,28 +1,25 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L682"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # update_service()
 
 ## Connections
-- [[Action]] - `uses` [INFERRED]
-- [[AuditResult]] - `uses` [INFERRED]
 - [[JSONResponse_1]] - `references` [EXTRACTED]
 - [[Pull the latest image for a container and restart it.]] - `rationale_for` [EXTRACTED]
-- [[Resource]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
+- [[SCLCaller_1]] - `references` [EXTRACTED]
 - [[ServiceActionRequest]] - `references` [EXTRACTED]
-- [[ServiceManager]] - `uses` [INFERRED]
+- [[ServiceManager]] - `calls` [EXTRACTED]
 - [[_confirmation_required()]] - `calls` [EXTRACTED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
-- [[post_9]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
+- [[upgrade_hermes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

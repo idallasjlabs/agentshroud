@@ -1,17 +1,17 @@
 ---
-source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Credential Security Policy"
-location: "L383"
+community: "Community 839"
+location: "L1011"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Credential_Security_Policy
+  - community/Community_839
 ---
 
 # Summary
 
 ## Connections
-- [[Credential Security Policy]] - `contains` [EXTRACTED]
+- [[0.7.0 - 2026-02-25]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Credential_Security_Policy
+#graphify/document #graphify/EXTRACTED #community/Community_839

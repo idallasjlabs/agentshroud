@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "Community 2048"
+community: "Community 1395"
 location: "L1181"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2048
+  - community/Community_1395
 ---
 
 # Regression guard (2026-08-30): the report scanned :latest tags         while dep
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_prefers_running_image_over_configured_tag()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2048
+#graphify/rationale #graphify/EXTRACTED #community/Community_1395

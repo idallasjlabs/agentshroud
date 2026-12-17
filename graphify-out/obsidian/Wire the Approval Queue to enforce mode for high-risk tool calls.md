@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/02-human-in-the-loop.md"
 type: "document"
-community: "Remediation"
+community: "Community 816"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Remediation
+  - community/Community_816
 ---
 
 # Wire the Approval Queue to enforce mode for high-risk tool calls
@@ -18,7 +18,7 @@ tags:
 - [[Problem_5]] - `contains` [EXTRACTED]
 - [[Remediation_3]] - `contains` [EXTRACTED]
 - [[Root Cause_4]] - `contains` [EXTRACTED]
-- [[Severity_4]] - `contains` [EXTRACTED]
-- [[Verification_15]] - `contains` [EXTRACTED]
+- [[Severity_5]] - `contains` [EXTRACTED]
+- [[Verification_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Remediation
+#graphify/document #graphify/EXTRACTED #community/Community_816

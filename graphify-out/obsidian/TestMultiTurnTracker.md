@@ -1,43 +1,24 @@
 ---
-source_file: "gateway/tests/test_multi_turn_tracker.py"
+source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "TestMultiTurnTracker"
-location: "L42"
+community: "Community 13"
+location: "L370"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestMultiTurnTracker
+  - graphify/INFERRED
+  - community/Community_13
 ---
 
 # TestMultiTurnTracker
 
 ## Connections
-- [[dot-test_agent_response_analysis()]] - `method` [EXTRACTED]
-- [[dot-test_alert_callbacks()]] - `method` [EXTRACTED]
-- [[dot-test_basic_message_tracking()]] - `method` [EXTRACTED]
-- [[dot-test_blocked_session_behavior()]] - `method` [EXTRACTED]
-- [[dot-test_credential_detection()]] - `method` [EXTRACTED]
-- [[dot-test_cumulative_scoring()]] - `method` [EXTRACTED]
-- [[dot-test_disabled_tracker()]] - `method` [EXTRACTED]
-- [[dot-test_edge_cases()]] - `method` [EXTRACTED]
-- [[dot-test_file_reference_detection()]] - `method` [EXTRACTED]
-- [[dot-test_global_stats()]] - `method` [EXTRACTED]
-- [[dot-test_infrastructure_detection()]] - `method` [EXTRACTED]
-- [[dot-test_initialization()_1]] - `method` [EXTRACTED]
-- [[dot-test_pii_fragment_detection()]] - `method` [EXTRACTED]
-- [[dot-test_repeated_query_detection()]] - `method` [EXTRACTED]
-- [[dot-test_sequential_extraction_detection()]] - `method` [EXTRACTED]
-- [[dot-test_session_blocking()]] - `method` [EXTRACTED]
-- [[dot-test_session_cleanup()]] - `method` [EXTRACTED]
-- [[dot-test_session_reset()]] - `method` [EXTRACTED]
-- [[dot-test_session_stats()]] - `method` [EXTRACTED]
-- [[dot-test_system_info_detection()]] - `method` [EXTRACTED]
-- [[dot-test_threshold_warnings()]] - `method` [EXTRACTED]
-- [[dot-test_tool_name_detection()]] - `method` [EXTRACTED]
-- [[AlertLevel]] - `uses` [INFERRED]
-- [[DisclosureCategory]] - `uses` [INFERRED]
-- [[MultiTurnTracker]] - `uses` [INFERRED]
-- [[Test cases for MultiTurnTracker class.]] - `rationale_for` [EXTRACTED]
-- [[test_multi_turn_tracker.py]] - `contains` [EXTRACTED]
+- [[.test_blocked_non_owner_denied()]] - `method` [EXTRACTED]
+- [[.test_blocked_owner_exempted()]] - `method` [EXTRACTED]
+- [[.test_tracker_exception_fails_closed()]] - `method` [EXTRACTED]
+- [[MiddlewareManager]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[UserSessionManager]] - `uses` [INFERRED]
+- [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiTurnTracker
+#graphify/code #graphify/INFERRED #community/Community_13

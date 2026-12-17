@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/graphify.md"
+source_file: "docker/config/openclaw/skills/i-sad/README.md"
 type: "document"
-community: "Community 556"
-location: "L12"
+community: "Community 1477"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_556
+  - community/Community_1477
 ---
 
 # Usage
 
 ## Connections
-- [[graphify_3]] - `contains` [EXTRACTED]
+- [[System Audit Documentation_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_556
+#graphify/document #graphify/EXTRACTED #community/Community_1477

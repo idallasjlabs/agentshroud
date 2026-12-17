@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/mnemosyne/README.md"
+source_file: ".agents/skills/i-pr/README.md"
 type: "document"
-community: "Mnemosyne — Retention Engineer"
+community: "Community 1642"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mnemosyne__Retention_Engineer
+  - community/Community_1642
 ---
 
 # Related Skills
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_8]] - `contains` [EXTRACTED]
+- [[Pull Request Generator (PR)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer
+#graphify/document #graphify/EXTRACTED #community/Community_1642

@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/mac-app-discovery.md"
+source_file: "docker/config/openclaw/skills/i-mac/SKILL.md"
 type: "document"
-community: "Community 501"
-location: "L182"
+community: "Community 238"
+location: "L186"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_501
+  - community/Community_238
 ---
 
 # Phase 2 — Deduplication & Normalization
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Discovery Strategy_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_501
+#graphify/document #graphify/EXTRACTED #community/Community_238

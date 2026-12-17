@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 628
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.opencodeagentsi-qa]] - document - .opencode/agents/i-qa.md
-- [[A. AWS Glue Jobs_7]] - document - .opencode/agents/i-qa.md
-- [[B. AWS Step Functions_7]] - document - .opencode/agents/i-qa.md
-- [[C. AWS Athena_7]] - document - .opencode/agents/i-qa.md
-- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_7]] - document - .opencode/agents/i-qa.md
-- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_7]] - document - .opencode/agents/i-qa.md
-- [[F. IAM Policies_7]] - document - .opencode/agents/i-qa.md
-- [[G. Tailscale  Network_7]] - document - .opencode/agents/i-qa.md
-- [[General Rules_7]] - document - .opencode/agents/i-qa.md
-- [[H. Service Control for Production Testing_7]] - document - .opencode/agents/i-qa.md
-- [[H.1 Pause Glue Jobs Before Testing_7]] - document - .opencode/agents/i-qa.md
-- [[H.2 Pause Step Functions Before Testing_7]] - document - .opencode/agents/i-qa.md
-- [[H.3 Database Tables for Test Data_7]] - document - .opencode/agents/i-qa.md
-- [[H.4 Cleanup Verification Checklist_7]] - document - .opencode/agents/i-qa.md
-- [[Objective_13]] - document - .opencode/agents/i-qa.md
-- [[Output Format_96]] - document - .opencode/agents/i-qa.md
-- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_7]] - document - .opencode/agents/i-qa.md
-- [[Role_249]] - document - .opencode/agents/i-qa.md
-- [[Skill Quality Assurance (QA)_7]] - document - .opencode/agents/i-qa.md
-- [[Testing Hierarchy_7]] - document - .opencode/agents/i-qa.md
+- [[Approve Claude Code Prompt]] - document - skills/openclaw/tmux/SKILL.md
+- [[Capture Output]] - document - skills/openclaw/tmux/SKILL.md
+- [[Check All Sessions Status]] - document - skills/openclaw/tmux/SKILL.md
+- [[Check if Session Needs Input]] - document - skills/openclaw/tmux/SKILL.md
+- [[Claude Code Session Patterns]] - document - skills/openclaw/tmux/SKILL.md
+- [[Common Commands_3]] - document - skills/openclaw/tmux/SKILL.md
+- [[Example Sessions]] - document - skills/openclaw/tmux/SKILL.md
+- [[List Sessions]] - document - skills/openclaw/tmux/SKILL.md
+- [[Notes_7]] - document - skills/openclaw/tmux/SKILL.md
+- [[SKILL_244]] - document - skills/openclaw/tmux/SKILL.md
+- [[Send Keys]] - document - skills/openclaw/tmux/SKILL.md
+- [[Send Task to Session]] - document - skills/openclaw/tmux/SKILL.md
+- [[Sending Input Safely]] - document - skills/openclaw/tmux/SKILL.md
+- [[Session Management]] - document - skills/openclaw/tmux/SKILL.md
+- [[When NOT to Use_2]] - document - skills/openclaw/tmux/SKILL.md
+- [[When to Use_3]] - document - skills/openclaw/tmux/SKILL.md
+- [[WindowPane Navigation]] - document - skills/openclaw/tmux/SKILL.md
+- [[tmux Session Control]] - document - skills/openclaw/tmux/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

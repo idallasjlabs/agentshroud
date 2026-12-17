@@ -1,22 +1,23 @@
 ---
-source_file: "docs/runbooks/RUNBOOK.md"
+source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 658"
-location: "L53"
+community: "Community 1328"
+location: "L787"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_658
+  - community/Community_1328
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Fatal glibc error Cannot allocate TLS block]] - `contains` [EXTRACTED]
-- [[AgentShroud Deployment & Troubleshooting Runbook]] - `contains` [EXTRACTED]
-- [[Colima won't start]] - `contains` [EXTRACTED]
-- [[Container starts but unhealthy]] - `contains` [EXTRACTED]
-- [[Docker says Cannot connect to Docker daemon]] - `contains` [EXTRACTED]
-- [[Tests failing after deploy]] - `contains` [EXTRACTED]
+- [[1Password Authentication Failed]] - `contains` [EXTRACTED]
+- [[AgentShroud Setup Guide]] - `contains` [EXTRACTED]
+- [[Container Unhealthy]] - `contains` [EXTRACTED]
+- [[Gmail Connection Issues]] - `contains` [EXTRACTED]
+- [[Performance Issues_1]] - `contains` [EXTRACTED]
+- [[Port Already in Use_1]] - `contains` [EXTRACTED]
+- [[Tests Failing_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_658
+#graphify/document #graphify/EXTRACTED #community/Community_1328

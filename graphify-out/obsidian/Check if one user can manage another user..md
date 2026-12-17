@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "rationale"
-community: "Role"
+community: "Community 301"
 location: "L373"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Role
+  - community/Community_301
 ---
 
 # Check if one user can manage another user.
 
 ## Connections
-- [[dot-can_user_manage_user()]] - `rationale_for` [EXTRACTED]
+- [[.can_user_manage_user()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Role
+#graphify/rationale #graphify/EXTRACTED #community/Community_301

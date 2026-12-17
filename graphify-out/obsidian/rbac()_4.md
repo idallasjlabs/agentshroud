@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_group_rbac.py"
+source_file: "gateway/tests/test_shared_memory.py"
 type: "code"
-community: "GroupRoleResolver"
-location: "L79"
+community: "Community 199"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/Community_199
 ---
 
 # rbac()
 
 ## Connections
-- [[RBACConfig]] - `uses` [INFERRED]
-- [[fixture_83]] - `references` [EXTRACTED]
-- [[test_group_rbac.py]] - `contains` [EXTRACTED]
+- [[RBACConfig_1]] - `calls` [EXTRACTED]
+- [[TeamsConfig]] - `calls` [EXTRACTED]
+- [[test_shared_memory.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/Community_199

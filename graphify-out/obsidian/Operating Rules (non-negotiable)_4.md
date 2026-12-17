@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-aws.agent.md"
+source_file: ".omp/agents/aws.md"
 type: "document"
-community: "Community 280"
-location: "L31"
+community: "Community 213"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_213
 ---
 
 # Operating Rules (Non-Negotiable)
@@ -20,4 +20,4 @@ tags:
 - [[Rule 5 Safe Tagging_4]] - `contains` [EXTRACTED]
 - [[Rule 6 Never Delete Automatically_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_280
+#graphify/document #graphify/EXTRACTED #community/Community_213

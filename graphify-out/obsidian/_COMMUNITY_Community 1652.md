@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1652
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_115]] - document - .agents/skills/sec-offense/README.md
-- [[Red Team Adversarial Tester (SEC-OFFENSE)]] - document - .agents/skills/sec-offense/README.md
-- [[Related Skills_45]] - document - .agents/skills/sec-offense/README.md
-- [[Usage_55]] - document - .agents/skills/sec-offense/README.md
-- [[sec-offenseREADME]] - document - .agents/skills/sec-offense/README.md
+- [[Playbook_35]] - document - .opencode/agents/i-release-gate.md
+- [[Testing types owned (priority order)_35]] - document - .opencode/agents/i-release-gate.md
+- [[i-release-gate — Release gate and operational readiness (release  post-deploy)_4]] - document - .opencode/agents/i-release-gate.md
+- [[i-release-gate_3]] - document - .opencode/agents/i-release-gate.md
 
 ## Live Query (requires Dataview plugin)
 

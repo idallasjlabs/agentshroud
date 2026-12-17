@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "sunday-upgrade-apply.sh"
+community: "Community 77"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-upgrade-applysh
+  - community/Community_77
 ---
 
 # sunday-upgrade-apply.sh
@@ -15,7 +15,7 @@ tags:
 - [[AGENTSHROUD_HERMES_DISABLE_TELEGRAM]] - `defines` [EXTRACTED]
 - [[Exclusive mkdir run lock + HEAD-pinned build guard (PR 475)]] - `rationale_for` [EXTRACTED]
 - [[Exit 50 build failed and rollback failed (stack may be degraded)]] - `references` [EXTRACTED]
-- [[PATH_71]] - `defines` [EXTRACTED]
+- [[PATH_10]] - `defines` [EXTRACTED]
 - [[Refuse to build with uncommitted changes in build context]] - `rationale_for` [EXTRACTED]
 - [[Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]] - `references` [EXTRACTED]
 - [[Sunday Upgrade Report 2026-09-14 (dev account)]] - `references` [EXTRACTED]
@@ -52,23 +52,21 @@ tags:
 - [[auto_remediate_cves.py]] - `conceptually_related_to` [EXTRACTED]
 - [[check_noop_gate()]] - `defines` [EXTRACTED]
 - [[check_openclaw()]] - `conceptually_related_to` [INFERRED]
-- [[container-runtime.sh]] - `imports_from` [INFERRED]
 - [[dev-result-date.json dev-prod handoff contract]] - `shares_data_with` [EXTRACTED]
-- [[die()_3]] - `defines` [EXTRACTED]
-- [[err()_2]] - `defines` [EXTRACTED]
-- [[log()_11]] - `defines` [EXTRACTED]
+- [[die()_2]] - `defines` [EXTRACTED]
+- [[err()_1]] - `defines` [EXTRACTED]
+- [[log()_9]] - `defines` [EXTRACTED]
 - [[phase_apply()]] - `defines` [EXTRACTED]
 - [[phase_baseline()]] - `defines` [EXTRACTED]
 - [[phase_discover()]] - `defines` [EXTRACTED]
 - [[phase_preflight()]] - `defines` [EXTRACTED]
 - [[phase_scan()]] - `defines` [EXTRACTED]
 - [[phase_verify()]] - `defines` [EXTRACTED]
-- [[sunday-scan.sh]] - `imports_from` [INFERRED]
 - [[sunday-upgrade-apply.sh script]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-20-dev]] - `references` [EXTRACTED]
 - [[upgrade-2026-10-18]] - `references` [EXTRACTED]
 - [[versions.env]] - `imports_from` [INFERRED]
-- [[warn()_6]] - `defines` [EXTRACTED]
+- [[warn()_5]] - `defines` [EXTRACTED]
 - [[write_handoff()]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh
+#graphify/code #graphify/EXTRACTED #community/Community_77

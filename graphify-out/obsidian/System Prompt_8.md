@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/daedalus.md"
+source_file: ".agents/skills/athena/SKILL.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L68"
+community: "Community 940"
+location: "L118"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_940
 ---
 
 # System Prompt
 
 ## Connections
-- [[Daedalus — Concept Illustrator]] - `contains` [EXTRACTED]
+- [[description of what this does_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_940

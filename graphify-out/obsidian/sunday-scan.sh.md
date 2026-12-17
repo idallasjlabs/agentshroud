@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "sunday-scan.sh"
+community: "Community 129"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-scansh
+  - community/Community_129
 ---
 
 # sunday-scan.sh
@@ -24,11 +24,10 @@ tags:
 - [[_sunday_trivy_db_fresh()]] - `defines` [EXTRACTED]
 - [[_sunday_trivy_json()]] - `defines` [EXTRACTED]
 - [[_sunday_warn_expiring_acceptances()]] - `defines` [EXTRACTED]
-- [[die()_2]] - `defines` [EXTRACTED]
-- [[err()_1]] - `defines` [EXTRACTED]
+- [[die()_1]] - `defines` [EXTRACTED]
+- [[err()]] - `defines` [EXTRACTED]
 - [[log()_7]] - `defines` [EXTRACTED]
 - [[sunday-scan.sh script]] - `contains` [EXTRACTED]
-- [[sunday-upgrade-apply.sh]] - `imports_from` [INFERRED]
 - [[sunday_anchor_action()]] - `defines` [EXTRACTED]
 - [[sunday_apply_past_deploy()]] - `defines` [EXTRACTED]
 - [[sunday_apply_phase_mark()]] - `defines` [EXTRACTED]
@@ -82,6 +81,6 @@ tags:
 - [[sunday_wait_docker()]] - `defines` [EXTRACTED]
 - [[sunday_wait_for_dev_signal()]] - `defines` [EXTRACTED]
 - [[sunday_write_launcher_status()]] - `defines` [EXTRACTED]
-- [[warn()_4]] - `defines` [EXTRACTED]
+- [[warn()_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-scansh
+#graphify/code #graphify/EXTRACTED #community/Community_129

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/graphify.md"
+source_file: ".github/agents/graphify.agent.md"
 type: "document"
-community: "Community 556"
-location: "L382"
+community: "Community 461"
+location: "L385"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_556
+  - community/Community_461
 ---
 
 # For --update and --cluster-only
 
 ## Connections
-- [[graphify_3]] - `contains` [EXTRACTED]
+- [[graphify_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_556
+#graphify/document #graphify/EXTRACTED #community/Community_461

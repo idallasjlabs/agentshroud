@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-mcpm-aws-profile.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 200"
-location: "L301"
+community: "Community 839"
+location: "L703"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_839
 ---
 
 # Security
 
 ## Connections
-- [[Best Practices_5]] - `contains` [EXTRACTED]
+- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_200
+#graphify/document #graphify/EXTRACTED #community/Community_839

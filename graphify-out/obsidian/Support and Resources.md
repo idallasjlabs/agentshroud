@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.9/release-notes-v0.9.0.md"
 type: "document"
-community: "Release Notes - AgentShroud v0.9.0"
+community: "Community 184"
 location: "L411"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Release_Notes_-_AgentShroud_v090
+  - community/Community_184
 ---
 
 # Support and Resources
@@ -17,4 +17,4 @@ tags:
 - [[🔧 Troubleshooting]] - `contains` [EXTRACTED]
 - [[🤝 Community and Support]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Release_Notes_-_AgentShroud_v090
+#graphify/document #graphify/EXTRACTED #community/Community_184

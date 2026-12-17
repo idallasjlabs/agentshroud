@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 757
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.test_adds_connection_close_when_absent()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[.test_forces_connection_close_on_plain_request()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[.test_host_header_match_is_case_insensitive()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[.test_output_after_client_half_close_reaches_client()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[.test_preserves_other_headers_and_order()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[.test_rewrites_host_header_to_target()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[.test_websocket_upgrade_keeps_connection_header_untouched()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[A WebSocket upgrade MUST keep Connection Upgrade (not close) or the handshake…]] - rationale - gateway/tests/test_hermes_dashboard_bridge.py
-- [[Forcing Connection close makes every request single-shot per TCP connection,…]] - rationale - gateway/tests/test_hermes_dashboard_bridge.py
-- [[TestDockerProxyRelayHalfClose]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[TestRewriteRequestHeaders]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[Tests for the Hermes dashboard bridge's HTTP header rewrite (2026-07 502400…]] - rationale - gateway/tests/test_hermes_dashboard_bridge.py
-- [[bridge_module()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[fixture_5]] - code
-- [[relay_module()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[scenario()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[test_hermes_dashboard_bridge.py]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[Configuration  Environment Variables_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Function Details_8]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Hash Chain Structure_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Key Classes  Functions_11]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[MCPAuditTrail.generate_report()]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[MCPAuditTrail.log_tool_call(agent_id, server_name, tool_name, parameters, findings_count, threat_level, blocked, block_reason, pii_redacted, call_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[MCPAuditTrail.log_tool_result(call_id, agent_id, server_name, tool_name, success, error_message, result_summary, findings_count, threat_level, pii_redacted)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[MCPAuditTrail.start_call(call_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[MCPAuditTrail.verify_chain()]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Purpose_129]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Query Methods]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Related_14]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Responsibilities_13]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[mcp_audit.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[mcp_audit.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +30,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_757
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1092]]
-
-## Top bridge nodes
-- [[scenario()]] - degree 2, connects to 1 community

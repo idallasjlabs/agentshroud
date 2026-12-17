@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: ".github/agents/i-eightd.agent.md"
 type: "document"
-community: "4. GitHub Copilot CLI (QUATERNARY Agent)"
-location: "L346"
+community: "Community 382"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/4_GitHub_Copilot_CLI_QUATERNARY_Agent
+  - community/Community_382
 ---
 
 # Overview
 
 ## Connections
-- [[4. GitHub Copilot CLI (QUATERNARY Agent)]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/4_GitHub_Copilot_CLI_QUATERNARY_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_382

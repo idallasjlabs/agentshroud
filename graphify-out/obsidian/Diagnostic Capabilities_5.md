@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mcpm-doctor.agent.md"
+source_file: ".opencode/agents/i-mcpm-doctor.md"
 type: "document"
-community: "Community 672"
-location: "L24"
+community: "Community 567"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_672
+  - community/Community_567
 ---
 
 # Diagnostic Capabilities
@@ -18,4 +18,4 @@ tags:
 - [[4. Test AWS API MCP Server_5]] - `contains` [EXTRACTED]
 - [[Skill MCP Doctor (MCPM-DOCTOR)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_672
+#graphify/document #graphify/EXTRACTED #community/Community_567

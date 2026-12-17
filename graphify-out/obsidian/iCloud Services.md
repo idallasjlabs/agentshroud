@@ -1,25 +1,25 @@
 ---
 source_file: ".agents/agents/icloud.md"
 type: "document"
-community: "iCloud Services"
+community: "Community 316"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Community_316
 ---
 
 # iCloud Services
 
 ## Connections
-- [[dot-agentsagentsicloud]] - `contains` [EXTRACTED]
 - [[Calendar Operations]] - `contains` [EXTRACTED]
-- [[Configuration_11]] - `contains` [EXTRACTED]
+- [[Configuration]] - `contains` [EXTRACTED]
 - [[Contact Operations]] - `contains` [EXTRACTED]
 - [[Mail Operations]] - `contains` [EXTRACTED]
 - [[Notes Operations]] - `contains` [EXTRACTED]
-- [[Security_13]] - `contains` [EXTRACTED]
-- [[Setup_2]] - `contains` [EXTRACTED]
-- [[Troubleshooting_42]] - `contains` [EXTRACTED]
+- [[Security_1]] - `contains` [EXTRACTED]
+- [[Setup]] - `contains` [EXTRACTED]
+- [[Troubleshooting_3]] - `contains` [EXTRACTED]
+- [[icloud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Community_316

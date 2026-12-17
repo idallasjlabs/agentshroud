@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "firmware/voice-terminal/main/ota.c"
 type: "code"
-community: "iot_button_register_cb"
+community: "Community 1316"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iot_button_register_cb
+  - community/Community_1316
 ---
 
 # esp_err_t
 
 ## Connections
-- [[bsp_iot_button_create()_1]] - `references` [EXTRACTED]
+- [[_http_event_handler()]] - `references` [EXTRACTED]
+- [[ota_check()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iot_button_register_cb
+#graphify/code #graphify/EXTRACTED #community/Community_1316

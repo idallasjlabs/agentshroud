@@ -1,39 +1,33 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "Community 10"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_10
 ---
 
 # test_soc_router_coverage.py
 
 ## Connections
 - [[ApprovalMode]] - `imports` [EXTRACTED]
-- [[ApprovalQueueItem]] - `imports` [EXTRACTED]
+- [[ApprovalQueueItem_3]] - `imports` [EXTRACTED]
 - [[AuditResult]] - `imports` [EXTRACTED]
-- [[Coverage tests for gatewaysocrouter.py — SCL REST endpoints. Strategy a…]] - `rationale_for` [EXTRACTED]
 - [[FakeAuditStore_1]] - `contains` [EXTRACTED]
 - [[FakeCaller_1]] - `contains` [EXTRACTED]
 - [[FakeGroup]] - `contains` [EXTRACTED]
-- [[Role]] - `imports` [EXTRACTED]
+- [[Role_1]] - `imports` [EXTRACTED]
 - [[_FakeDecideQueue]] - `contains` [EXTRACTED]
 - [[_Svc]] - `contains` [EXTRACTED]
 - [[_fake_contributor_manager()]] - `contains` [EXTRACTED]
 - [[_make_service_manager()]] - `contains` [EXTRACTED]
 - [[_pending_item()]] - `contains` [EXTRACTED]
-- [[client()_20]] - `contains` [EXTRACTED]
-- [[fastapi]] - `imports_from` [EXTRACTED]
+- [[client()_16]] - `contains` [EXTRACTED]
 - [[get_caller()]] - `imports` [EXTRACTED]
 - [[holder()_1]] - `contains` [EXTRACTED]
-- [[httpx_1]] - `imports_from` [EXTRACTED]
 - [[ks_engine()]] - `contains` [EXTRACTED]
-- [[rbac_config.py]] - `imports_from` [EXTRACTED]
-- [[socauth.py]] - `imports_from` [EXTRACTED]
-- [[socrouter.py]] - `imports` [EXTRACTED]
 - [[state()_1]] - `contains` [EXTRACTED]
 - [[test_add_collaborator()]] - `contains` [EXTRACTED]
 - [[test_add_group_member_paths()]] - `contains` [EXTRACTED]
@@ -188,4 +182,4 @@ tags:
 - [[test_upgrade_hermes_restarts_the_real_container_name()]] - `contains` [EXTRACTED]
 - [[test_websocket_route_dispatch()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_10

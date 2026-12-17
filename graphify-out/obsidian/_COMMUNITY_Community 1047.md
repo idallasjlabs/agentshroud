@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1047
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.opencodeagentsi-tdd]] - document - .opencode/agents/i-tdd.md
-- [[Anti-Patterns to Flag_10]] - document - .opencode/agents/i-tdd.md
-- [[Core Discipline Red → Green → Refactor_4]] - document - .opencode/agents/i-tdd.md
-- [[Glue Job Logic  →  test transformations outside Spark_4]] - document - .opencode/agents/i-tdd.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_4]] - document - .opencode/agents/i-tdd.md
-- [[Python  Boto3  AWS  →  `moto`_4]] - document - .opencode/agents/i-tdd.md
-- [[Role_50]] - document - .opencode/agents/i-tdd.md
-- [[Rules_10]] - document - .opencode/agents/i-tdd.md
-- [[Skill Test-Driven Development (TDD)_4]] - document - .opencode/agents/i-tdd.md
-- [[Stack-Specific Testing Patterns_4]] - document - .opencode/agents/i-tdd.md
-- [[Step Function Input Validation_4]] - document - .opencode/agents/i-tdd.md
-- [[Test Structure_4]] - document - .opencode/agents/i-tdd.md
-- [[Zabbix API  →  `unittest.mock`_4]] - document - .opencode/agents/i-tdd.md
+- [[1. Schema Validation_2]] - document - .cursor/agents/i-data.md
+- [[2. Partition Coverage_2]] - document - .cursor/agents/i-data.md
+- [[3. Data Quality Checks_2]] - document - .cursor/agents/i-data.md
+- [[4. Cross-Site Comparison_2]] - document - .cursor/agents/i-data.md
+- [[Critical Cost Control_2]] - document - .cursor/agents/i-data.md
+- [[Role_86]] - document - .cursor/agents/i-data.md
+- [[Skill Data Validation (DATA-VAL)_2]] - document - .cursor/agents/i-data.md
+- [[Test Data Validation Pattern_2]] - document - .cursor/agents/i-data.md
+- [[Validation Layers_2]] - document - .cursor/agents/i-data.md
+- [[i-data_1]] - document - .cursor/agents/i-data.md
 
 ## Live Query (requires Dataview plugin)
 

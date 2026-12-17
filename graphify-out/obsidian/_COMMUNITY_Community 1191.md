@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Community 1191
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Attaching files (`--file`)]] - document - skills/openclaw/oracle/SKILL.md
-- [[Commands (preferred)]] - document - skills/openclaw/oracle/SKILL.md
-- [[Engines (API vs browser)]] - document - skills/openclaw/oracle/SKILL.md
-- [[Golden path]] - document - skills/openclaw/oracle/SKILL.md
-- [[Main use case (browser, GPT‑5.2 Pro)]] - document - skills/openclaw/oracle/SKILL.md
-- [[Prompt template (high signal)]] - document - skills/openclaw/oracle/SKILL.md
-- [[Safety]] - document - skills/openclaw/oracle/SKILL.md
-- [[Sessions + slugs]] - document - skills/openclaw/oracle/SKILL.md
-- [[openclaworacleSKILL]] - document - skills/openclaw/oracle/SKILL.md
-- [[oracle — best use]] - document - skills/openclaw/oracle/SKILL.md
-- [[“Exhaustive prompt” restoration pattern]] - document - skills/openclaw/oracle/SKILL.md
+- [[Input Requirements_27]] - document - .cursor/agents/oracle.md
+- [[Oracle — Feedback Analyst_3]] - document - .cursor/agents/oracle.md
+- [[Output Format_38]] - document - .cursor/agents/oracle.md
+- [[Persona_21]] - document - .cursor/agents/oracle.md
+- [[Quality Checklist_24]] - document - .cursor/agents/oracle.md
+- [[Role_109]] - document - .cursor/agents/oracle.md
+- [[System Prompt_21]] - document - .cursor/agents/oracle.md
+- [[oracle_1]] - document - .cursor/agents/oracle.md
 
 ## Live Query (requires Dataview plugin)
 

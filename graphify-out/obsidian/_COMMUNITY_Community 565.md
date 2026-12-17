@@ -1,34 +1,32 @@
 ---
 type: community
-members: 21
+members: 19
 ---
 
 # Community 565
 
-**Members:** 21 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.cursoragentsi-ps]] - document - .cursor/agents/i-ps.md
-- [[1. Change Documentation_3]] - document - .cursor/agents/i-ps.md
-- [[2. Testing Evidence_3]] - document - .cursor/agents/i-ps.md
-- [[3. Backups & Rollback_3]] - document - .cursor/agents/i-ps.md
-- [[4. Blast Radius_10]] - document - .cursor/agents/i-ps.md
-- [[5. Observability_3]] - document - .cursor/agents/i-ps.md
-- [[6. Security_3]] - document - .cursor/agents/i-ps.md
-- [[7. Communication_3]] - document - .cursor/agents/i-ps.md
-- [[8. Service Control Commands_3]] - document - .cursor/agents/i-ps.md
-- [[Emergency Stop (P1 Incidents Only)_3]] - document - .cursor/agents/i-ps.md
-- [[If Something Goes Wrong_3]] - document - .cursor/agents/i-ps.md
-- [[Immediate (0–15 min)_3]] - document - .cursor/agents/i-ps.md
-- [[Invoke Before_3]] - document - .cursor/agents/i-ps.md
-- [[Pause Before Testing (Copy-Paste Ready)_3]] - document - .cursor/agents/i-ps.md
-- [[Post-Deployment Verification_3]] - document - .cursor/agents/i-ps.md
-- [[Pre-Deployment Checklist_3]] - document - .cursor/agents/i-ps.md
-- [[Resume After Testing (MANDATORY)_3]] - document - .cursor/agents/i-ps.md
-- [[Role_236]] - document - .cursor/agents/i-ps.md
-- [[Short-Term (15 min – 24 hr)_3]] - document - .cursor/agents/i-ps.md
-- [[Sign-Off_3]] - document - .cursor/agents/i-ps.md
-- [[Skill Production Safety Checklist (PROD-SAFETY)_3]] - document - .cursor/agents/i-ps.md
+- [[Anti-Patterns to Flag_40]] - document - .opencode/agents/i-bs.md
+- [[Brand Audit Checklist_5]] - document - .opencode/agents/i-bs.md
+- [[Brand System Components_5]] - document - .opencode/agents/i-bs.md
+- [[Color Token Definition_5]] - document - .opencode/agents/i-bs.md
+- [[Core Discipline Audit → Define → Apply → Enforce_5]] - document - .opencode/agents/i-bs.md
+- [[Deck  Slide Master Rules_5]] - document - .opencode/agents/i-bs.md
+- [[Dependencies_30]] - document - .opencode/agents/i-bs.md
+- [[Diagram Theme Block (Mermaid)_5]] - document - .opencode/agents/i-bs.md
+- [[File & Directory Conventions_5]] - document - .opencode/agents/i-bs.md
+- [[HTML  CSS Brand Variables_5]] - document - .opencode/agents/i-bs.md
+- [[Patterns by Output Type_5]] - document - .opencode/agents/i-bs.md
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_5]] - document - .opencode/agents/i-bs.md
+- [[Role_190]] - document - .opencode/agents/i-bs.md
+- [[Rules_40]] - document - .opencode/agents/i-bs.md
+- [[Skill Branding Specialist (BS)_5]] - document - .opencode/agents/i-bs.md
+- [[Typography Scale_5]] - document - .opencode/agents/i-bs.md
+- [[Validate contrast ratio_5]] - document - .opencode/agents/i-bs.md
+- [[Voice & Tone Guide_5]] - document - .opencode/agents/i-bs.md
+- [[i-bs_3]] - document - .opencode/agents/i-bs.md
 
 ## Live Query (requires Dataview plugin)
 

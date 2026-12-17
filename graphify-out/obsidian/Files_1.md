@@ -1,17 +1,17 @@
 ---
-source_file: "docs/reference/QUICK_REFERENCE.md"
+source_file: "docs/reference/BROWSER_FETCH_SKILL.md"
 type: "document"
-community: "docs/README.md"
-location: "L125"
+community: "Community 1933"
+location: "L142"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/docs/READMEmd
+  - community/Community_1933
 ---
 
 # Files
 
 ## Connections
-- [[Quick Reference Card]] - `contains` [EXTRACTED]
+- [[Technical Details]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/docs/READMEmd
+#graphify/document #graphify/EXTRACTED #community/Community_1933

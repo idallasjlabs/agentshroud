@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1541
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Approval Process]] - document - branding/guidelines/brand-guidelines.md
-- [[Co-Branding Guidelines]] - document - branding/guidelines/brand-guidelines.md
-- [[Color Constraints]] - document - branding/guidelines/brand-guidelines.md
-- [[Placement Rules]] - document - branding/guidelines/brand-guidelines.md
-- [[Principles]] - document - branding/guidelines/brand-guidelines.md
-- [[Prohibited Uses]] - document - branding/guidelines/brand-guidelines.md
+- [[bad()]] - code - tests/startup_smoke/test_launchd_install.sh
+- [[ok()_2]] - code - tests/startup_smoke/test_launchd_install.sh
+- [[run_install()]] - code - tests/startup_smoke/test_launchd_install.sh
+- [[test_launchd_install.sh]] - code - tests/startup_smoke/test_launchd_install.sh
+- [[test_launchd_install.sh script]] - code - tests/startup_smoke/test_launchd_install.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +20,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1541
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1284]]
-
-## Top bridge nodes
-- [[Co-Branding Guidelines]] - degree 6, connects to 1 community

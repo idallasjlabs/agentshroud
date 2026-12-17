@@ -1,22 +1,20 @@
 ---
-source_file: ".cursor/agents/browser.md"
+source_file: "docker/config/openclaw/skills/i-icloud/SKILL.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
-location: "L283"
+community: "Community 381"
+location: "L142"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_381
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Action requires approval but none granted_3]] - `contains` [EXTRACTED]
-- [[Browser timeout_4]] - `contains` [EXTRACTED]
-- [[CAPTCHA detected_4]] - `contains` [EXTRACTED]
-- [[Rate limit exceeded_3]] - `contains` [EXTRACTED]
-- [[URL not in allowlist_4]] - `contains` [EXTRACTED]
-- [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
+- [[401 Unauthorized_7]] - `contains` [EXTRACTED]
+- [[CalendarContacts not found_7]] - `contains` [EXTRACTED]
+- [[Connection timeout_7]] - `contains` [EXTRACTED]
+- [[iCloud Services_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_381

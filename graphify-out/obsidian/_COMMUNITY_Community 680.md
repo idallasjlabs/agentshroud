@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 680
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.opencodeagentsi-pm]] - document - .opencode/agents/i-pm.md
-- [[Assigning Work_7]] - document - .opencode/agents/i-pm.md
-- [[CHANGELOG.md Updates_7]] - document - .opencode/agents/i-pm.md
-- [[Continuity Files_7]] - document - .opencode/agents/i-pm.md
-- [[Definition of Done (from CLAUDE.md)_7]] - document - .opencode/agents/i-pm.md
-- [[Escalation_7]] - document - .opencode/agents/i-pm.md
-- [[Known Risks_7]] - document - .opencode/agents/i-pm.md
-- [[Project Roadmap_7]] - document - .opencode/agents/i-pm.md
-- [[Quick Status (for chatTelegram)_7]] - document - .opencode/agents/i-pm.md
-- [[README.md Updates_7]] - document - .opencode/agents/i-pm.md
-- [[Risk Management_7]] - document - .opencode/agents/i-pm.md
-- [[Role_270]] - document - .opencode/agents/i-pm.md
-- [[Skill Project Management (PM)_7]] - document - .opencode/agents/i-pm.md
-- [[Status Reporting_7]] - document - .opencode/agents/i-pm.md
-- [[Task Coordination_7]] - document - .opencode/agents/i-pm.md
-- [[Tracking Format_7]] - document - .opencode/agents/i-pm.md
-- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_7]] - document - .opencode/agents/i-pm.md
-- [[`session-notesCONTINUE.md` (always current)_7]] - document - .opencode/agents/i-pm.md
-- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_7]] - document - .opencode/agents/i-pm.md
+- [[Configuration  Environment Variables_29]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Function Details_48]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Key Classes  Functions_51]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Purpose_169]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Related_55]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Responsibilities_53]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.check_tool_usage(session_id, agent_id, tool_name, required_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.deregister(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.get_active(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.get_audit_log(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.get_flagged_events(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.kill_agent(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.kill_all(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.register_spawn(session_id, agent_id, parent_id, parent_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Threat Model_24]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[subagent_monitor.py_2]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[subagent_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
 
 ## Live Query (requires Dataview plugin)
 

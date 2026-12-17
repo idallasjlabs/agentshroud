@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "asyncio"
+community: "Community 56"
 location: "L3396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_56
 ---
 
 # test_bare_listen_starts_fresh()
@@ -14,7 +14,6 @@ tags:
 ## Connections
 - [[A bare LISTEN after a stale partial upload must NOT prepend old audio.]] - `rationale_for` [EXTRACTED]
 - [[_mock_ws()]] - `calls` [EXTRACTED]
-- [[asyncio_45]] - `references` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/Community_56

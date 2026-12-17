@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-aws.agent.md"
+source_file: ".omp/agents/aws.md"
 type: "document"
-community: "Community 280"
-location: "L385"
+community: "Community 213"
+location: "L381"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_213
 ---
 
 # Cross-Account & Future Proofing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AWS Cloud Management & FinOps Agent_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_280
+#graphify/document #graphify/EXTRACTED #community/Community_213

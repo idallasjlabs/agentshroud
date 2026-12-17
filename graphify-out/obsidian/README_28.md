@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/mac-app-discovery/README.md"
 type: "document"
-community: "Community 2085"
+community: "Community 1500"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2085
+  - community/Community_1500
 ---
 
 # README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[macOS System Administrator (MAC)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2085
+#graphify/document #graphify/EXTRACTED #community/Community_1500

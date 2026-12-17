@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-mm/SKILL.md"
 type: "document"
-community: "Technical Illustrator (i-ti)"
+community: "Community 977"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Illustrator_i-ti
+  - community/Community_977
 ---
 
 # Mindmap Architect (MM)
@@ -14,4 +14,4 @@ tags:
 - [[Technical Illustrator (i-ti)]] - `references` [EXTRACTED]
 - [[Technical Writing (i-tw)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_i-ti
+#graphify/document #graphify/EXTRACTED #community/Community_977

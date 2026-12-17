@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "test_voice_gateway.py"
+community: "Community 27"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_gatewaypy
+  - community/Community_27
 ---
 
 # test_health_supports_head()
 
 ## Connections
-- [[External uptime monitors (e.g. UptimeRobot) probe with HEAD; a 405 makes a…]] - `rationale_for` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[External uptime monitors (e.g. UptimeRobot) probe with HEAD; a 405     makes a h]] - `rationale_for` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy
+#graphify/code #graphify/EXTRACTED #community/Community_27

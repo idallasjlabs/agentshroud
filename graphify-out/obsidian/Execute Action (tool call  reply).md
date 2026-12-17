@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-07-data-flow.svg"
 type: "concept"
-community: "Audit Ledger (SHA-256 hash only)"
+community: "Community 560"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Audit_Ledger_SHA-256_hash_only
+  - community/Community_560
 ---
 
 # Execute Action (tool call / reply)
@@ -14,4 +14,4 @@ tags:
 - [[LLM Inference (OpenAI  Anthropic)]] - `calls` [EXTRACTED]
 - [[PII Sanitizer (Presidio  regex)]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Audit_Ledger_SHA-256_hash_only
+#graphify/concept #graphify/EXTRACTED #community/Community_560

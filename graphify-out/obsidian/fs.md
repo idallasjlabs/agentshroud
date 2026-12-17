@@ -1,17 +1,17 @@
 ---
-source_file: "tests/startup_smoke/test_apply_patches.js"
+source_file: ".agents/skills/browser/browse.js"
 type: "code"
-community: "test_apply_patches.js"
-location: "L24"
+community: "Community 1358"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_apply_patchesjs
+  - community/Community_1358
 ---
 
 # fs
 
 ## Connections
-- [[test_apply_patches.js]] - `contains` [EXTRACTED]
+- [[browse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_apply_patchesjs
+#graphify/code #graphify/EXTRACTED #community/Community_1358

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2043
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Quick start_4]] - document - skills/openclaw/nano-pdf/SKILL.md
-- [[nano-pdf]] - document - skills/openclaw/nano-pdf/SKILL.md
-- [[nano-pdfSKILL]] - document - skills/openclaw/nano-pdf/SKILL.md
+- [[.test_config_from_env()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[Test configuration from environment variables.]] - rationale - gateway/tests/test_memory_lifecycle.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,9 @@ members: 3
 TABLE source_file, type FROM #community/Community_2043
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 36]]
+
+## Top bridge nodes
+- [[.test_config_from_env()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-architecture-review.md"
 type: "document"
-community: "Community 2247"
+community: "Community 1831"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2247
+  - community/Community_1831
 ---
 
 # i-architecture-review.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill architecture-review_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2247
+#graphify/document #graphify/EXTRACTED #community/Community_1831

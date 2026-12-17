@@ -1,51 +1,46 @@
 ---
 type: community
-members: 38
+members: 33
 ---
 
 # Community 190
 
-**Members:** 38 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[.test_claude_duet_allows_both_claude_callbacks()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_claude_profile_covers_every_claude_surface()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_connection_support_and_docs_are_exposed()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_connection_types_of_shipped_vendors()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_delegate_is_write_everywhere()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_duplicate_vendor_refuses()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_env_cannot_enable_an_unimplemented_chat_bridge()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_env_enables_a_disabled_profile()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_env_enables_shipped_claude_duet()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_env_list_tolerates_spaces_and_empty_items()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_env_never_disables_or_touches_other_vendors()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_every_shipped_vendor_is_disabled_and_enforcing()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_file_name_must_match_vendor()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_floor_follows_global_pii_config()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_invalid_profile_refuses_to_load()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_loads()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_missing_directory_refuses()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_monitor_needs_ack_and_warns_loudly()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_profile_flag_stands_when_env_unset()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_threshold_may_be_raised()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_unconfirmed_vendors_cannot_register_or_write()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_unknown_vendor_in_env_refuses()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_unparseable_yaml_refuses()]] - code - gateway/tests/test_edge_profiles.py
-- [[A vendor whose custom-MCP support is not confirmed ships with no redirect URI…]] - rationale - gateway/tests/test_edge_profiles.py
-- [[Duet, chat and Cowork share one Claude account and client identity, so the edge…]] - rationale - gateway/tests/test_edge_profiles.py
-- [[TestDlpFloor]] - code - gateway/tests/test_edge_profiles.py
-- [[TestEnableFromEnvironment]] - code - gateway/tests/test_edge_profiles.py
-- [[TestFailClosed]] - code - gateway/tests/test_edge_profiles.py
-- [[TestMonitorMode_2]] - code - gateway/tests/test_edge_profiles.py
-- [[TestShippedProfiles]] - code - gateway/tests/test_edge_profiles.py
-- [[TestValidProfile]] - code - gateway/tests/test_edge_profiles.py
-- [[The per-host on switch lives in docker.env, not in the tracked profile, so a…]] - rationale - gateway/tests/test_edge_profiles.py
-- [[_no_enable_env()]] - code - gateway/tests/test_edge_profiles.py
-- [[_variant()]] - code - gateway/tests/test_edge_profiles.py
-- [[_write()_2]] - code - gateway/tests/test_edge_profiles.py
-- [[fixture_117]] - code
-- [[parametrize_20]] - code
-- [[test_edge_profiles.py]] - code - gateway/tests/test_edge_profiles.py
+- [[1. Starting and Stopping AgentShroud]] - document - docs/operations/runbook.md
+- [[2. Health Monitoring]] - document - docs/operations/runbook.md
+- [[3. Viewing Audit Logs]] - document - docs/operations/runbook.md
+- [[4. Handling Alerts]] - document - docs/operations/runbook.md
+- [[5. API Key Rotation]] - document - docs/operations/runbook.md
+- [[6. System Updates]] - document - docs/operations/runbook.md
+- [[7. Backup and Restore Procedures]] - document - docs/operations/runbook.md
+- [[8. Common Troubleshooting Scenarios]] - document - docs/operations/runbook.md
+- [[Admin API Token]] - document - docs/operations/runbook.md
+- [[AgentShroud Operations Runbook]] - document - docs/operations/runbook.md
+- [[AgentShroud Updates]] - document - docs/operations/runbook.md
+- [[Alert Severity Levels]] - document - docs/operations/runbook.md
+- [[Backup Procedures]] - document - docs/operations/runbook.md
+- [[Command-Line Access]] - document - docs/operations/runbook.md
+- [[Configuration Updates]] - document - docs/operations/runbook.md
+- [[Critical Alert Response]] - document - docs/operations/runbook.md
+- [[Dashboard Access]] - document - docs/operations/runbook.md
+- [[Database Locked Errors]] - document - docs/operations/runbook.md
+- [[High Alert Response]] - document - docs/operations/runbook.md
+- [[High Memory Usage]] - document - docs/operations/runbook.md
+- [[OpenClaw API Key]] - document - docs/operations/runbook.md
+- [[Performance Issues]] - document - docs/operations/runbook.md
+- [[Restart Procedure]] - document - docs/operations/runbook.md
+- [[Restore Procedures]] - document - docs/operations/runbook.md
+- [[SSL Certificates]] - document - docs/operations/runbook.md
+- [[SSLTLS Certificate Issues]] - document - docs/operations/runbook.md
+- [[Service Won't Start]] - document - docs/operations/runbook.md
+- [[Starting the System]] - document - docs/operations/runbook.md
+- [[Stopping the System]] - document - docs/operations/runbook.md
+- [[System Architecture Overview]] - document - docs/operations/runbook.md
+- [[System Health Checks]] - document - docs/operations/runbook.md
+- [[Web Interface Access]] - document - docs/operations/runbook.md
+- [[runbook]] - document - docs/operations/runbook.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,12 +48,3 @@ members: 38
 TABLE source_file, type FROM #community/Community_190
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-
-## Top bridge nodes
-- [[test_edge_profiles.py]] - degree 11, connects to 2 communities
-- [[TestDlpFloor]] - degree 4, connects to 1 community
-- [[.test_floor_follows_global_pii_config()]] - degree 2, connects to 1 community

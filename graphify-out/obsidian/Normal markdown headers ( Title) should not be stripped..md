@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 390"
 location: "L232"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_390
 ---
 
 # Normal markdown headers (# Title) should not be stripped.
 
 ## Connections
-- [[dot-test_preserves_legitimate_markdown()]] - `rationale_for` [EXTRACTED]
+- [[.test_preserves_legitimate_markdown()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_390

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "Community 53"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/Community_53
 ---
 
 # delegation.py
@@ -17,7 +17,5 @@ tags:
 - [[DelegationManager]] - `contains` [EXTRACTED]
 - [[DelegationPrivilege]] - `contains` [EXTRACTED]
 - [[Enum]] - `imports_from` [EXTRACTED]
-- [[Owner-Away Privilege Delegation (v0.9.0 Tranche 1) Owner can delegate specific…]] - `rationale_for` [EXTRACTED]
-- [[test_delegation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/Community_53

@@ -1,22 +1,19 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "test_llm_proxy_failover.py"
+community: "Community 188"
 location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxy_failoverpy
+  - community/Community_188
 ---
 
 # test_proxy_failover_ollama_unreachable_returns_original_429()
 
 ## Connections
 - [[_call_proxy()]] - `calls` [EXTRACTED]
-- [[asyncio_84]] - `references` [EXTRACTED]
-- [[make_proxy()_1]] - `calls` [EXTRACTED]
-- [[mock_forward()_18]] - `contains` [EXTRACTED]
-- [[mock_forward()_12]] - `indirect_call` [INFERRED]
+- [[make_proxy()]] - `calls` [EXTRACTED]
 - [[test_llm_proxy_failover.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy
+#graphify/code #graphify/EXTRACTED #community/Community_188

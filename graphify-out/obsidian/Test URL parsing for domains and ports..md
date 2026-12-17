@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_enforce.py"
 type: "rationale"
-community: "EgressFilter"
+community: "Community 5"
 location: "L225"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/Community_5
 ---
 
 # Test URL parsing for domains and ports.
 
 ## Connections
-- [[dot-test_url_parsing()]] - `rationale_for` [EXTRACTED]
+- [[.test_url_parsing()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

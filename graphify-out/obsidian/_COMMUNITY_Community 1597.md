@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1597
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_get_missing_returns_none()]] - code - gateway/tests/test_report_store.py
-- [[.test_list_filter_by_bot()]] - code - gateway/tests/test_report_store.py
-- [[.test_list_returns_metadata_without_content()]] - code - gateway/tests/test_report_store.py
-- [[.test_round_trip()]] - code - gateway/tests/test_report_store.py
-- [[.test_tags_preserved()]] - code - gateway/tests/test_report_store.py
-- [[TestSaveAndGet]] - code - gateway/tests/test_report_store.py
+- [[Playbook_8]] - document - .cursor/agents/i-code-reviewer.md
+- [[Testing types owned (priority order)_8]] - document - .cursor/agents/i-code-reviewer.md
+- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_1]] - document - .cursor/agents/i-code-reviewer.md
+- [[i-code-reviewer_1]] - document - .cursor/agents/i-code-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1597
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1491]]
-
-## Top bridge nodes
-- [[TestSaveAndGet]] - degree 6, connects to 1 community

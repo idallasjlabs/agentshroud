@@ -8,7 +8,7 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[STPA-Sec Methodology_1]] - concept - docker/config/hermes/skills/i-sec-defense/SKILL.md
+- [[STPA-Sec Methodology]] - concept - docker/config/hermes/skills/i-sec-defense/SKILL.md
 - [[Steve Hay's Phase 1 Probes (RedBlue Team Assessment)]] - concept - docker/config/hermes/skills/i-sec-offense/SKILL.md
 - [[i-sec README (Security Review, SecureClaw)]] - document - docker/config/hermes/skills/i-sec/README.md
 - [[i-sec SKILL (Security Review  SEC, SecureClaw)]] - document - docker/config/hermes/skills/i-sec/SKILL.md

@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 948
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.setup_method()_5]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_adblock_format()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_adblock_format_invalid_chars()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_blank_whitespace()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_comment_line()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_domain_only()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_empty_line()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_hosts_format_localhost()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_hosts_format_localhost_skip()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_hosts_format_zero()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_inline_comment_stripped()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_invalid_no_dot()]] - code - gateway/tests/test_dns_blocklist.py
-- [[TestParseHostsLine]] - code - gateway/tests/test_dns_blocklist.py
-- [[parse_hosts_line() — hosts format, adblock format, comments, empty, localhost.]] - rationale - gateway/tests/test_dns_blocklist.py
+- [[Additional Patches]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Behavior]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Patch 1 Main Agent as Default]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Patch 2 Telegram Binding]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Patch 3 Telegram Bot Token (if $TELEGRAM_BOT_TOKEN is set)]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Patches Applied]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Purpose_120]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Related Notes_6]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Usage_138]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Why Required]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[apply-patches.js_2]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[apply-patches.js_1]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +27,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_948
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 73]]
-
-## Top bridge nodes
-- [[TestParseHostsLine]] - degree 15, connects to 1 community
-- [[.setup_method()_5]] - degree 2, connects to 1 community

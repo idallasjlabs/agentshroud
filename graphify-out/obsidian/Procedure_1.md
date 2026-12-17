@@ -1,12 +1,12 @@
 ---
 source_file: "prompts/sunday-upgrade.md"
 type: "document"
-community: "Community 1196"
-location: "L146"
+community: "Community 1134"
+location: "L147"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1196
+  - community/Community_1134
 ---
 
 # Procedure
@@ -25,4 +25,4 @@ tags:
 - [[9. Close the session — the very last action, on every path]] - `contains` [EXTRACTED]
 - [[AgentShroud Weekly Upgrade — Sunday Maintenance Run]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1196
+#graphify/document #graphify/EXTRACTED #community/Community_1134

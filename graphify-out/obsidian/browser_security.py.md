@@ -1,24 +1,23 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "BrowserSecurityGuard"
+community: "Community 278"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/Community_278
 ---
 
 # browser_security.py
 
 ## Connections
-- [[Browser Security Module - Detects social engineering in web content. Provides…]] - `rationale_for` [EXTRACTED]
 - [[BrowserSecurityGuard]] - `contains` [EXTRACTED]
 - [[CredentialEntryBlocked]] - `contains` [EXTRACTED]
+- [[Enum]] - `imports_from` [EXTRACTED]
 - [[ThreatAssessment]] - `contains` [EXTRACTED]
 - [[ThreatLevel_1]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[test_browser_security.py]] - `imports_from` [EXTRACTED]
+- [[web_proxy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/Community_278

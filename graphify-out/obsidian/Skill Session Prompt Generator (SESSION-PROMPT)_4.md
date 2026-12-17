@@ -1,22 +1,22 @@
 ---
 source_file: ".omp/agents/i-session-prompt.md"
 type: "document"
-community: "Community 1042"
+community: "Community 890"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1042
+  - community/Community_890
 ---
 
 # Skill: Session Prompt Generator (SESSION-PROMPT)
 
 ## Connections
-- [[.ompagentsi-session-prompt]] - `contains` [EXTRACTED]
 - [[Re-injection Command (for reference)_4]] - `contains` [EXTRACTED]
-- [[Role_46]] - `contains` [EXTRACTED]
-- [[Rules_7]] - `contains` [EXTRACTED]
-- [[Trigger_5]] - `contains` [EXTRACTED]
+- [[Role_174]] - `contains` [EXTRACTED]
+- [[Rules_34]] - `contains` [EXTRACTED]
+- [[Trigger_4]] - `contains` [EXTRACTED]
 - [[Workflow Survey → Draft → Inject → Confirm_4]] - `contains` [EXTRACTED]
+- [[i-session-prompt_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1042
+#graphify/document #graphify/EXTRACTED #community/Community_890

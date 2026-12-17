@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 933
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Configuration  Environment Variables_16]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Function Details_27]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Key Classes  Functions_29]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Purpose_37]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Related_29]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Responsibilities_29]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Security Feature Registry]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[_validate_runtime(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[get_features_for_runtime(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[get_missing_features(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[get_security_options(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[security.py_1]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[security.py]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[warn_missing_features(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Common Issues_2]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Configuration Files_9]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Environment Variables (required)]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Health Checks]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Key Ports]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Kill Switch_1]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Logs_1]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Quick Reference — AgentShroud]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Quick Reference_14]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Related Notes]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Security Mode Toggle]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Start  Stop]] - document - docs/vault/00 - START HERE/Quick Reference.md
 
 ## Live Query (requires Dataview plugin)
 

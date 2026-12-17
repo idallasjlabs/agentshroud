@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_oauth_security.py"
 type: "code"
-community: "OAuthSecurityValidator"
+community: "Community 254"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OAuthSecurityValidator
+  - community/Community_254
 ---
 
 # validator()
 
 ## Connections
-- [[OAuthSecurityValidator]] - `uses` [INFERRED]
-- [[fixture_7]] - `references` [EXTRACTED]
+- [[OAuthSecurityValidator]] - `calls` [EXTRACTED]
 - [[test_oauth_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator
+#graphify/code #graphify/EXTRACTED #community/Community_254

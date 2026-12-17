@@ -1,17 +1,18 @@
 ---
-source_file: "docs/vault/05 - Dependencies/python-jose.md"
+source_file: ".agents/skills/i-tdd/README.md"
 type: "document"
-community: "python-jose"
-location: "L15"
+community: "Community 637"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/python-jose
+  - community/Community_637
 ---
 
 # Purpose
 
 ## Connections
-- [[python-jose_1]] - `contains` [EXTRACTED]
+- [[Test-Driven Development (TDD)]] - `contains` [EXTRACTED]
+- [[Test-Driven Development README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/python-jose
+#graphify/document #graphify/EXTRACTED #community/Community_637

@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1755
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_five_running_zero_findings()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_four_running_with_noncritical_findings()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_one_when_not_run()_2]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_two_with_criticals()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreRuntimeProtection]] - code - gateway/tests/test_scorecard_scoring.py
+- [[extract_fn()]] - code - tests/startup_smoke/test_sunday_upgrade_session_guard.sh
+- [[test_sunday_upgrade_session_guard.sh]] - code - tests/startup_smoke/test_sunday_upgrade_session_guard.sh
+- [[test_sunday_upgrade_session_guard.sh script]] - code - tests/startup_smoke/test_sunday_upgrade_session_guard.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +18,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1755
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1174]]
-
-## Top bridge nodes
-- [[TestScoreRuntimeProtection]] - degree 5, connects to 1 community

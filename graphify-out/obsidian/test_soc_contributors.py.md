@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_contributors.py"
 type: "code"
-community: "ContributorManager"
+community: "Community 489"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/Community_489
 ---
 
 # test_soc_contributors.py
@@ -14,13 +14,9 @@ tags:
 ## Connections
 - [[ContributorManager]] - `imports` [EXTRACTED]
 - [[ProgressiveLockdown]] - `imports` [EXTRACTED]
-- [[Role]] - `imports` [EXTRACTED]
+- [[Role_1]] - `imports` [EXTRACTED]
 - [[TestLockdownLevelWiring]] - `contains` [EXTRACTED]
 - [[TestPausedFieldWiring]] - `contains` [EXTRACTED]
-- [[Tests for gatewaysoccontributors.py — ContributorManager record building. No…]] - `rationale_for` [EXTRACTED]
-- [[_FakeRBAC_2]] - `contains` [EXTRACTED]
-- [[contributors.py]] - `imports_from` [EXTRACTED]
-- [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
-- [[rbac_config.py]] - `imports_from` [EXTRACTED]
+- [[_FakeRBAC_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContributorManager
+#graphify/code #graphify/EXTRACTED #community/Community_489

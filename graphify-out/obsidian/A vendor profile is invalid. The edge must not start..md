@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "rationale"
-community: "Community 3"
+community: "Community 54"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_54
 ---
 
 # A vendor profile is invalid. The edge must not start.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ProfileError]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_3
+#graphify/rationale #graphify/EXTRACTED #community/Community_54

@@ -1,31 +1,28 @@
 ---
 type: community
-members: 18
+members: 15
 ---
 
 # Community 728
 
-**Members:** 18 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Action groups]] - document - skills/openclaw/slack/SKILL.md
-- [[Actions_1]] - document - skills/openclaw/slack/SKILL.md
-- [[Delete a message]] - document - skills/openclaw/slack/SKILL.md
-- [[Edit a message]] - document - skills/openclaw/slack/SKILL.md
-- [[Emoji list]] - document - skills/openclaw/slack/SKILL.md
-- [[Ideas to try]] - document - skills/openclaw/slack/SKILL.md
-- [[Inputs to collect]] - document - skills/openclaw/slack/SKILL.md
-- [[List pinned items]] - document - skills/openclaw/slack/SKILL.md
-- [[List reactions]] - document - skills/openclaw/slack/SKILL.md
-- [[Member info]] - document - skills/openclaw/slack/SKILL.md
-- [[Overview_33]] - document - skills/openclaw/slack/SKILL.md
-- [[Pin a message]] - document - skills/openclaw/slack/SKILL.md
-- [[React to a message]] - document - skills/openclaw/slack/SKILL.md
-- [[Read recent messages]] - document - skills/openclaw/slack/SKILL.md
-- [[Send a message]] - document - skills/openclaw/slack/SKILL.md
-- [[Slack Actions]] - document - skills/openclaw/slack/SKILL.md
-- [[Unpin a message]] - document - skills/openclaw/slack/SKILL.md
-- [[slackSKILL]] - document - skills/openclaw/slack/SKILL.md
+- [[Guardrails_18]] - document - .github/agents/i-crpr.agent.md
+- [[Invocation_10]] - document - .github/agents/i-crpr.agent.md
+- [[Role_119]] - document - .github/agents/i-crpr.agent.md
+- [[Skill Create PR with Pre-Flight Audit (CRPR)_3]] - document - .github/agents/i-crpr.agent.md
+- [[Step 0 — Pre-flight checks_3]] - document - .github/agents/i-crpr.agent.md
+- [[Step 1 — Check for an in-progress merge_3]] - document - .github/agents/i-crpr.agent.md
+- [[Step 2 — Merge without committing_3]] - document - .github/agents/i-crpr.agent.md
+- [[Step 3 — Audit the pending merge_3]] - document - .github/agents/i-crpr.agent.md
+- [[Step 3a — Present and resolve confirmed regressions_3]] - document - .github/agents/i-crpr.agent.md
+- [[Step 3b — Re-audit to confirm clean_3]] - document - .github/agents/i-crpr.agent.md
+- [[Step 3c — Commit the merge_3]] - document - .github/agents/i-crpr.agent.md
+- [[Step 4 — Push the branch_3]] - document - .github/agents/i-crpr.agent.md
+- [[Step 5 — Generate the PR description_3]] - document - .github/agents/i-crpr.agent.md
+- [[Step 6 — Create the PR_3]] - document - .github/agents/i-crpr.agent.md
+- [[i-crpr.agent]] - document - .github/agents/i-crpr.agent.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -13,14 +13,14 @@ members: 15
 - [[ConsentFramework.get_whitelist()  get_blacklist()]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 - [[ConsentFramework.validate_config(config)]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 - [[ConsentFramework.validate_configs(configs)]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Function Details_44]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Key Classes  Functions_46]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Purpose_172]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Related_48]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Responsibilities_51]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Function Details_31]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Key Classes  Functions_34]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Purpose_152]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Related_38]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Responsibilities_36]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 - [[Secret Patterns in Environment Variables]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 - [[Shell Injection Patterns Detected]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Threat Model_20]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Threat Model_7]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 - [[consent_framework.py_2]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 - [[consent_framework.py_1]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 

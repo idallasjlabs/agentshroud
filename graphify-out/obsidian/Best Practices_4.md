@@ -1,20 +1,22 @@
 ---
-source_file: "docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md"
+source_file: ".cursor/agents/browser.md"
 type: "document"
-community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
-location: "L296"
+community: "Community 274"
+location: "L229"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
+  - community/Community_274
 ---
 
 # Best Practices
 
 ## Connections
-- [[MCP-Specific_4]] - `contains` [EXTRACTED]
-- [[Organization_4]] - `contains` [EXTRACTED]
-- [[Security_9]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_4]] - `contains` [EXTRACTED]
+- [[1. Always Specify Risk Level_2]] - `contains` [EXTRACTED]
+- [[2. Use Allowlisting Liberally_2]] - `contains` [EXTRACTED]
+- [[3. Take Screenshots for Audit Trail_2]] - `contains` [EXTRACTED]
+- [[4. Handle CAPTCHAs Gracefully_2]] - `contains` [EXTRACTED]
+- [[5. Never Extract Credentials_2]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
+#graphify/document #graphify/EXTRACTED #community/Community_274

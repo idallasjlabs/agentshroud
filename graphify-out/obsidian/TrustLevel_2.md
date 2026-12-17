@@ -1,17 +1,25 @@
 ---
-source_file: "docs/data/data-dictionary.md"
-type: "document"
-community: "AgentShroud Data Dictionary"
-location: "L83"
+source_file: "gateway/tests/test_progressive_trust_integration.py"
+type: "code"
+community: "Community 6"
+location: "L63"
 tags:
-  - graphify/document
-  - graphify/EXTRACTED
-  - community/AgentShroud_Data_Dictionary
+  - graphify/code
+  - graphify/INFERRED
+  - community/Community_6
 ---
 
 # TrustLevel
 
 ## Connections
-- [[Security Management Entities]] - `contains` [EXTRACTED]
+- [[ProgressiveTrustConfig]] - `uses` [INFERRED]
+- [[PromotionThreshold]] - `uses` [INFERRED]
+- [[ToolACLEnforcer]] - `uses` [INFERRED]
+- [[TrustConfig]] - `uses` [INFERRED]
+- [[TrustLevel]] - `uses` [INFERRED]
+- [[TrustLevel_1]] - `uses` [INFERRED]
+- [[TrustManager_1]] - `uses` [INFERRED]
+- [[ViolationType]] - `uses` [INFERRED]
+- [[_set_state()]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Data_Dictionary
+#graphify/code #graphify/INFERRED #community/Community_6

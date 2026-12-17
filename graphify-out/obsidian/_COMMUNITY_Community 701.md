@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 701
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[1. Enhanced Management Dashboard Routes (`gatewaywebmanagement.py`)]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[2. Responsive CSS Framework (`gatewaywebstaticagentshroud-dashboard.css`)]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[3. Main Dashboard Template (`gatewaywebtemplatesdashboard.html`)]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[AgentShroud Web Control Center - Implementation Summary]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[WEB_CONTROL_CENTER_SUMMARY]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[✅ Dashboard Pages Created]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[✅ Design Principles Met]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[✅ Technical Implementation]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[✨ Security Features]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🌐 Access Points]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🎨 Branding Compliance]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🎯 Key Features Implemented]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[📋 Task Completed Successfully]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[📱 Device Compatibility]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🔄 Next Steps]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🔧 Architecture]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🚀 What Was Built]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🚢 Deployment Status]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[1. Scope of Change_2]] - document - .cursor/agents/i-pca.md
+- [[2. What Changes and Why_2]] - document - .cursor/agents/i-pca.md
+- [[3. Scalability Gate_2]] - document - .cursor/agents/i-pca.md
+- [[4. Blast Radius_4]] - document - .cursor/agents/i-pca.md
+- [[5. Known Limits and Assumptions_2]] - document - .cursor/agents/i-pca.md
+- [[6. Alternatives Considered_2]] - document - .cursor/agents/i-pca.md
+- [[7. Open Questions_2]] - document - .cursor/agents/i-pca.md
+- [[8. Verification Plan_2]] - document - .cursor/agents/i-pca.md
+- [[9. Current Production Status Reviewed_2]] - document - .cursor/agents/i-pca.md
+- [[Closing Gate_2]] - document - .cursor/agents/i-pca.md
+- [[Output Format Rules_2]] - document - .cursor/agents/i-pca.md
+- [[Output Sections (ALL required)_2]] - document - .cursor/agents/i-pca.md
+- [[Persisted Artifact Mode (opt-in repos only)_2]] - document - .cursor/agents/i-pca.md
+- [[Role_95]] - document - .cursor/agents/i-pca.md
+- [[Skill Pre-Change Analysis (PCA)_2]] - document - .cursor/agents/i-pca.md
+- [[i-pca_1]] - document - .cursor/agents/i-pca.md
 
 ## Live Query (requires Dataview plugin)
 

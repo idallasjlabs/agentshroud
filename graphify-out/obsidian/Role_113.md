@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/hermes.md"
+source_file: ".github/agents/i-apollo.agent.md"
 type: "document"
-community: "Community 1432"
-location: "L9"
+community: "Community 799"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1432
+  - community/Community_799
 ---
 
 # Role
 
 ## Connections
-- [[Hermes — Reference Verifier_6]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1432
+#graphify/document #graphify/EXTRACTED #community/Community_799

@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-ui.agent.md"
+source_file: ".opencode/agents/i-ui.md"
 type: "document"
-community: "Community 406"
-location: "L138"
+community: "Community 347"
+location: "L134"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_406
+  - community/Community_347
 ---
 
 # Component Patterns
@@ -19,4 +19,4 @@ tags:
 - [[Navigation_5]] - `contains` [EXTRACTED]
 - [[Skill UI Expert (UI)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_406
+#graphify/document #graphify/EXTRACTED #community/Community_347

@@ -1,26 +1,26 @@
 ---
 source_file: ".agents/skills/i-tdd/README.md"
 type: "document"
-community: "Test-Driven Development README"
+community: "Community 637"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Test-Driven_Development_README
+  - community/Community_637
 ---
 
 # Test-Driven Development README
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-tddREADME]] - `contains` [EXTRACTED]
 - [[Project Management (SKILL)]] - `references` [EXTRACTED]
-- [[Purpose_125]] - `contains` [EXTRACTED]
-- [[Purpose_126]] - `contains` [EXTRACTED]
-- [[Related Skills_100]] - `contains` [EXTRACTED]
-- [[Related Skills_101]] - `contains` [EXTRACTED]
+- [[Purpose_24]] - `contains` [EXTRACTED]
+- [[Purpose_70]] - `contains` [EXTRACTED]
+- [[README_24]] - `contains` [EXTRACTED]
+- [[README_47]] - `contains` [EXTRACTED]
+- [[Related Skills_30]] - `contains` [EXTRACTED]
+- [[Related Skills_91]] - `contains` [EXTRACTED]
+- [[SKILL_19]] - `contains` [EXTRACTED]
 - [[Test-Driven Development (TDD) Coach]] - `references` [EXTRACTED]
-- [[Usage_118]] - `contains` [EXTRACTED]
-- [[Usage_119]] - `contains` [EXTRACTED]
-- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[Usage_30]] - `contains` [EXTRACTED]
+- [[Usage_93]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Test-Driven_Development_README
+#graphify/document #graphify/EXTRACTED #community/Community_637

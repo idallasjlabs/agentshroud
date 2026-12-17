@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/redteam/05-credential-isolation.md"
 type: "document"
-community: "Remediation"
+community: "Community 818"
 location: "L88"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Remediation
+  - community/Community_818
 ---
 
 # Step 3: Remove credential environment variables from agent container
 
 ## Connections
-- [[Remediation_5]] - `contains` [EXTRACTED]
+- [[Remediation_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Remediation
+#graphify/document #graphify/EXTRACTED #community/Community_818

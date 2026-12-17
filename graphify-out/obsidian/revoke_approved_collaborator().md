@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "Role"
+community: "Community 31"
 location: "L446"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Role
+  - community/Community_31
 ---
 
 # revoke_approved_collaborator()
 
 ## Connections
-- [[Remove a collaborator from effective access (file-locked). Strips the UID from…]] - `rationale_for` [EXTRACTED]
+- [[Remove a collaborator from effective access (file-locked).      Strips the UID f]] - `rationale_for` [EXTRACTED]
 - [[_ensure_collab_dir()]] - `calls` [EXTRACTED]
 - [[_load_collab_store()]] - `calls` [EXTRACTED]
 - [[_write_collab_store()]] - `calls` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
 - [[revoke_collaborator()]] - `calls` [EXTRACTED]
-- [[socrouter.py]] - `imports` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Role
+#graphify/code #graphify/EXTRACTED #community/Community_31

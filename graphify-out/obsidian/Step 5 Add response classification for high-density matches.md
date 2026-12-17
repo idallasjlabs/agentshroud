@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/redteam/06-outbound-info-filter.md"
 type: "document"
-community: "Implement gateway-level outbound information filtering module"
+community: "Community 769"
 location: "L286"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Implement_gateway-level_outbound_information_filtering_module
+  - community/Community_769
 ---
 
 # Step 5: Add response classification for high-density matches
 
 ## Connections
-- [[Remediation_2]] - `contains` [EXTRACTED]
+- [[Remediation_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_filtering_module
+#graphify/document #graphify/EXTRACTED #community/Community_769

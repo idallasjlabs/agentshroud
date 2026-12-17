@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_bot_boot_live.sh"
+source_file: "scripts/smoke.d/test-sunday-upgrade-scan.sh"
 type: "code"
-community: "test_bot_boot_live.sh"
-location: "L29"
+community: "Community 119"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_bot_boot_livesh
+  - community/Community_119
 ---
 
 # check()
 
 ## Connections
-- [[test_bot_boot_live.sh]] - `defines` [EXTRACTED]
-- [[test_bot_boot_live.sh script]] - `calls` [EXTRACTED]
+- [[test-sunday-upgrade-scan.sh]] - `defines` [EXTRACTED]
+- [[test-sunday-upgrade-scan.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_bot_boot_livesh
+#graphify/code #graphify/EXTRACTED #community/Community_119

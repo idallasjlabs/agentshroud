@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-eightd/SKILL.md"
+source_file: ".agents/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "The 8D Investigation Process"
-location: "L105"
+community: "Community 380"
+location: "L99"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/Community_380
 ---
 
 # D1 — Team & Expertise Identification
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[The 8D Investigation Process]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/document #graphify/EXTRACTED #community/Community_380

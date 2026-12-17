@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/graphify.md"
+source_file: ".omp/agents/graphify.md"
 type: "document"
-community: "Community 564"
-location: "L283"
+community: "Community 472"
+location: "L282"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_564
+  - community/Community_472
 ---
 
 # Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What You Must Do When Invoked_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_564
+#graphify/document #graphify/EXTRACTED #community/Community_472

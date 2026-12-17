@@ -1,11 +1,11 @@
 ---
 source_file: "AGENTS.md"
 type: "concept"
-community: "AGENTS.md — Codex CLI Guidance"
+community: "Community 1357"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AGENTSmd__Codex_CLI_Guidance
+  - community/Community_1357
 ---
 
 # Codex Safe Refactor Role
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AGENTS.md — Codex CLI Guidance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AGENTSmd__Codex_CLI_Guidance
+#graphify/concept #graphify/EXTRACTED #community/Community_1357

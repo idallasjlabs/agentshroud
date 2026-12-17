@@ -1,21 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/agent_isolation.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md"
 type: "document"
-community: "agent_isolation.py"
-location: "L44"
+community: "Community 677"
+location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agent_isolationpy
+  - community/Community_677
 ---
 
 # Function Details
 
 ## Connections
-- [[IsolationVerifier.generate_compose()]] - `contains` [EXTRACTED]
-- [[IsolationVerifier.verify_network_isolation()]] - `contains` [EXTRACTED]
-- [[IsolationVerifier.verify_shared_nothing()]] - `contains` [EXTRACTED]
-- [[IsolationVerifier.verify_volume_isolation()]] - `contains` [EXTRACTED]
-- [[agent_isolation.py_2]] - `contains` [EXTRACTED]
+- [[clamav_scanner.py_2]] - `contains` [EXTRACTED]
+- [[generate_summary(report)]] - `contains` [EXTRACTED]
+- [[parse_clamscan_output(output, returncode)]] - `contains` [EXTRACTED]
+- [[run_clamscan(target, recursive, timeout, clamscan_bin, exclude_patterns)]] - `contains` [EXTRACTED]
+- [[save_report(report, log_dir)]] - `contains` [EXTRACTED]
+- [[update_virus_db(freshclam_bin, timeout)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agent_isolationpy
+#graphify/document #graphify/EXTRACTED #community/Community_677

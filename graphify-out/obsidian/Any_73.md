@@ -1,19 +1,32 @@
 ---
-source_file: ""
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "MCPInspector"
+community: "Community 8"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPInspector
+  - community/Community_8
 ---
 
 # Any
 
 ## Connections
-- [[dot-_redact_pii()]] - `references` [EXTRACTED]
-- [[dot-_scan_value()]] - `references` [EXTRACTED]
-- [[dot-inspect_tool_call()]] - `references` [EXTRACTED]
-- [[dot-inspect_tool_result()]] - `references` [EXTRACTED]
+- [[AuditLogEntry]] - `uses` [INFERRED]
+- [[AuditResult]] - `uses` [INFERRED]
+- [[ContributorManager]] - `uses` [INFERRED]
+- [[SCLCaller]] - `uses` [INFERRED]
+- [[SCLConfirmationRequired]] - `uses` [INFERRED]
+- [[SCLInterface]] - `uses` [INFERRED]
+- [[ServiceManager]] - `uses` [INFERRED]
+- [[_deployment_state()]] - `references` [EXTRACTED]
+- [[_edge_snapshot()]] - `references` [EXTRACTED]
+- [[_hosted_edge_rows()]] - `references` [EXTRACTED]
+- [[_hosted_status()]] - `references` [EXTRACTED]
+- [[_log_audit()]] - `references` [EXTRACTED]
+- [[_profile_catalog()]] - `references` [EXTRACTED]
+- [[_run_killswitch()]] - `references` [EXTRACTED]
+- [[_unhooked_hosted_rows()]] - `references` [EXTRACTED]
+- [[auth_ws_token()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPInspector
+#graphify/code #graphify/EXTRACTED #community/Community_8

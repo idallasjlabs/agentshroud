@@ -1,31 +1,31 @@
 ---
 type: community
-members: 135
+members: 119
 ---
 
 # Community 17
 
-**Members:** 135 nodes
+**Members:** 119 nodes
 
 ## Members
-- [[.__init__()_111]] - code - gateway/proxy/forwarder.py
-- [[.__init__()_112]] - code - gateway/proxy/sidecar.py
-- [[.__init__()_113]] - code - gateway/tests/test_e2e_proxy.py
-- [[.__init__()_114]] - code - gateway/tests/test_e2e_proxy.py
-- [[.forward()]] - code - gateway/proxy/forwarder.py
-- [[.forward()_1]] - code - gateway/tests/test_e2e_proxy.py
-- [[.get_stats()_9]] - code - gateway/proxy/forwarder.py
-- [[.get_stats()_10]] - code - gateway/proxy/sidecar.py
-- [[.health_check()_3]] - code - gateway/proxy/forwarder.py
-- [[.process_inbound()_4]] - code - gateway/tests/test_e2e_proxy.py
-- [[.process_outbound()_2]] - code - gateway/tests/test_e2e_proxy.py
-- [[.scan()_2]] - code - gateway/proxy/sidecar.py
+- [[.__init__()_40]] - code - gateway/proxy/forwarder.py
+- [[.__init__()_52]] - code - gateway/proxy/sidecar.py
+- [[.__init__()_169]] - code - gateway/tests/test_e2e_proxy.py
+- [[.__init__()_170]] - code - gateway/tests/test_e2e_proxy.py
+- [[.forward()_1]] - code - gateway/proxy/forwarder.py
+- [[.forward()_4]] - code - gateway/tests/test_e2e_proxy.py
+- [[.get_stats()_2]] - code - gateway/proxy/forwarder.py
+- [[.get_stats()_7]] - code - gateway/proxy/sidecar.py
+- [[.health_check()_1]] - code - gateway/proxy/forwarder.py
+- [[.process_inbound()_1]] - code - gateway/tests/test_e2e_proxy.py
+- [[.process_outbound()_1]] - code - gateway/tests/test_e2e_proxy.py
+- [[.scan()]] - code - gateway/proxy/sidecar.py
 - [[.set_response_handler()]] - code - gateway/proxy/forwarder.py
-- [[.to_dict()_14]] - code - gateway/security/canary.py
-- [[A pipeline-blocked outbound response must NOT be delivered. Regression test…]] - rationale - gateway/tests/test_e2e_proxy.py
-- [[Any_43]] - code
-- [[Any_44]] - code
-- [[Any_83]] - code
+- [[.to_dict()_5]] - code - gateway/security/canary.py
+- [[A pipeline-blocked outbound response must NOT be delivered.      Regression test]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Any_23]] - code - gateway/proxy/forwarder.py
+- [[Any_30]] - code - gateway/proxy/sidecar.py
+- [[Any_43]] - code - gateway/security/canary.py
 - [[Canary result should serialize to dict properly.]] - rationale - gateway/tests/test_canary.py
 - [[Canary should detect that fake PII was stripped.]] - rationale - gateway/tests/test_canary.py
 - [[Canary should fail proxy check with unhealthy forwarder.]] - rationale - gateway/tests/test_canary.py
@@ -34,16 +34,15 @@ members: 135
 - [[Canary should pass when pipeline is properly configured.]] - rationale - gateway/tests/test_canary.py
 - [[Canary should verify audit chain integrity.]] - rationale - gateway/tests/test_canary.py
 - [[CanaryCheck]] - code - gateway/security/canary.py
-- [[CanaryResult_2]] - code - gateway/security/canary.py
+- [[CanaryResult]] - code - gateway/security/canary.py
 - [[Check if the OpenClaw backend is healthy.]] - rationale - gateway/proxy/forwarder.py
 - [[Configuration for the HTTP forwarder.]] - rationale - gateway/proxy/forwarder.py
 - [[Configure egress filter to block a domain — verify denied.]] - rationale - gateway/tests/test_e2e_proxy.py
-- [[E2E Proxy Pipeline Tests — verify security pipeline actually works. These tests…]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Forward a request to the OpenClaw backend.]] - rationale - gateway/proxy/forwarder.py
 - [[ForwardResult]] - code - gateway/proxy/forwarder.py
 - [[Forwarder stub returning a canned bot response body.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[ForwarderConfig]] - code - gateway/proxy/forwarder.py
-- [[Forwards sanitized requests to the OpenClaw backend. In production, uses…]] - rationale - gateway/proxy/forwarder.py
+- [[Forwards sanitized requests to the OpenClaw backend.      In production, uses ai]] - rationale - gateway/proxy/forwarder.py
 - [[HTTPForwarder]] - code - gateway/proxy/forwarder.py
 - [[If the outbound pipeline crashes, the bot response must be withheld.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Individual canary check result.]] - rationale - gateway/security/canary.py
@@ -56,18 +55,17 @@ members: 135
 - [[Response from sidecar scan.]] - rationale - gateway/proxy/sidecar.py
 - [[Result of forwarding a request.]] - rationale - gateway/proxy/forwarder.py
 - [[Result of running the canary system.]] - rationale - gateway/security/canary.py
-- [[Run the canary verification system. Args pipeline SecurityPipeline instance…]] - rationale - gateway/security/canary.py
+- [[Run the canary verification system.      Args         pipeline SecurityPipelin]] - rationale - gateway/security/canary.py
 - [[Scan a message through the security pipeline.]] - rationale - gateway/proxy/sidecar.py
-- [[ScanRequest_1]] - code - gateway/proxy/sidecar.py
+- [[ScanRequest]] - code - gateway/proxy/sidecar.py
 - [[ScanResponse]] - code - gateway/proxy/sidecar.py
 - [[Send 10 messages — verify all in ledger with valid SHA-256 chain.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Send command requiring approval — verify queued, not forwarded.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Send message with SSN — verify it's redacted before forwarding.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Send prompt injection — verify blocked, not forwarded.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Set a mock response handler for testing.]] - rationale - gateway/proxy/forwarder.py
-- [[Sidecar security scanner — reduced security, traffic can bypass. This is for…]] - rationale - gateway/proxy/sidecar.py
+- [[Sidecar security scanner — reduced security, traffic can bypass.      This is fo]] - rationale - gateway/proxy/sidecar.py
 - [[SidecarScanner]] - code - gateway/proxy/sidecar.py
-- [[Tests for the canary verification system.]] - rationale - gateway/tests/test_canary.py
 - [[Trigger freeze mode — verify pipeline blocks all traffic.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Verify allowed domains pass egress check.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Verify both inbound and outbound are in audit chain.]] - rationale - gateway/tests/test_e2e_proxy.py
@@ -81,29 +79,19 @@ members: 135
 - [[Verify processing time is tracked.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Verify sidecar scanner works.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Verify single-entry chain is valid.]] - rationale - gateway/tests/test_e2e_proxy.py
-- [[Verify that direct connection to OpenClaw internal port fails. In Docker proxy…]] - rationale - gateway/tests/test_e2e_proxy.py
-- [[Verify webhook receiver blocks prompt injection.]] - rationale - gateway/tests/test_e2e_proxy.py
-- [[Verify webhook receiver routes through pipeline.]] - rationale - gateway/tests/test_e2e_proxy.py
-- [[Verify webhook receiver strips PII.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify that direct connection to OpenClaw internal port fails.      In Docker pr]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[_PassInboundPipeline]] - code - gateway/tests/test_e2e_proxy.py
-- [[_StubForwarder]] - code - gateway/tests/test_e2e_proxy.py
-- [[asyncio_49]] - code
-- [[asyncio_84]] - code
-- [[blocking_outbound()]] - code - gateway/tests/test_e2e_proxy.py
-- [[canary.py_2]] - code - gateway/security/canary.py
-- [[canary_pipeline()]] - code - gateway/tests/test_canary.py
-- [[crashing_outbound()]] - code - gateway/tests/test_e2e_proxy.py
-- [[fixture_88]] - code
-- [[fixture_89]] - code
-- [[forwarder()]] - code - gateway/tests/test_e2e_proxy.py
-- [[forwarder.py_2]] - code - gateway/proxy/forwarder.py
+- [[_StubForwarder_2]] - code - gateway/tests/test_e2e_proxy.py
+- [[canary.py]] - code - gateway/security/canary.py
+- [[forwarder()_1]] - code - gateway/tests/test_e2e_proxy.py
+- [[forwarder.py]] - code - gateway/proxy/forwarder.py
 - [[healthy_forwarder()]] - code - gateway/tests/test_canary.py
-- [[pii_config()_1]] - code - gateway/tests/test_e2e_proxy.py
-- [[pipeline()_2]] - code - gateway/tests/test_e2e_proxy.py
-- [[prompt_guard()_1]] - code - gateway/tests/test_e2e_proxy.py
+- [[pii_config()]] - code - gateway/tests/test_e2e_proxy.py
+- [[pipeline()]] - code - gateway/tests/test_e2e_proxy.py
+- [[prompt_guard()]] - code - gateway/tests/test_e2e_proxy.py
 - [[run_canary()]] - code - gateway/security/canary.py
-- [[sanitizer()_4]] - code - gateway/tests/test_e2e_proxy.py
-- [[sidecar.py_2]] - code - gateway/proxy/sidecar.py
+- [[sanitizer()_1]] - code - gateway/tests/test_e2e_proxy.py
+- [[sidecar.py]] - code - gateway/proxy/sidecar.py
 - [[test_approval_queue_enforced()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_audit_chain_empty_valid()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_audit_chain_integrity()]] - code - gateway/tests/test_e2e_proxy.py
@@ -136,12 +124,8 @@ members: 135
 - [[test_sidecar_scanner()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_tampered_audit_detected()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_trust_level_enforced()]] - code - gateway/tests/test_e2e_proxy.py
-- [[test_webhook_blocks_injection()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_webhook_outbound_block_withheld()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_webhook_outbound_pipeline_crash_fails_closed()]] - code - gateway/tests/test_e2e_proxy.py
-- [[test_webhook_receiver_processes()]] - code - gateway/tests/test_e2e_proxy.py
-- [[test_webhook_strips_pii()]] - code - gateway/tests/test_e2e_proxy.py
-- [[trust_manager()_4]] - code - gateway/tests/test_e2e_proxy.py
 - [[unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
 
 ## Live Query (requires Dataview plugin)
@@ -152,22 +136,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 7]]
-- 13 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 432]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 272]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 16 edges to [[_COMMUNITY_Community 54]]
+- 14 edges to [[_COMMUNITY_Community 149]]
+- 11 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 752]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[test_e2e_proxy.py]] - degree 63, connects to 10 communities
-- [[test_canary.py]] - degree 27, connects to 4 communities
-- [[canary_pipeline()]] - degree 7, connects to 4 communities
-- [[run_canary()]] - degree 15, connects to 3 communities
-- [[test_inbound_outbound_both_audited()]] - degree 5, connects to 2 communities
+- [[test_e2e_proxy.py]] - degree 52, connects to 5 communities
+- [[_PassInboundPipeline]] - degree 23, connects to 5 communities
+- [[_StubForwarder_2]] - degree 22, connects to 5 communities
+- [[test_canary.py]] - degree 19, connects to 3 communities
+- [[run_canary()]] - degree 14, connects to 2 communities

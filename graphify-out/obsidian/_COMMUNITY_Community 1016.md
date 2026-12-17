@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1016
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[._audit()]] - code - gateway/proxy/web_proxy.py
-- [[.check_request()]] - code - gateway/proxy/web_proxy.py
-- [[.flagged()]] - code - gateway/proxy/web_proxy.py
-- [[.get_stats()]] - code - gateway/proxy/web_proxy.py
-- [[.scan_response()_1]] - code - gateway/proxy/web_proxy.py
-- [[.to_dict()]] - code - gateway/proxy/web_proxy.py
-- [[Any_3]] - code
-- [[Check an outbound HTTP request before it's sent. This is the pre-flight check.…]] - rationale - gateway/proxy/web_proxy.py
-- [[Get proxy statistics.]] - rationale - gateway/proxy/web_proxy.py
-- [[Record an audit entry in the hash chain.]] - rationale - gateway/proxy/web_proxy.py
-- [[Result of proxying a web request.]] - rationale - gateway/proxy/web_proxy.py
-- [[Scan a response body for prompt injection, PII, and hidden content. This is…]] - rationale - gateway/proxy/web_proxy.py
-- [[WebProxyResult]] - code - gateway/proxy/web_proxy.py
+- [[Check gateway and bot status]] - rationale - src/interfaces/chat_console.py
+- [[Display chat console banner]] - rationale - src/interfaces/chat_console.py
+- [[Read gateway password from secrets file or environment.]] - rationale - src/interfaces/chat_console.py
+- [[Send message to OpenClaw via gateway]] - rationale - src/interfaces/chat_console.py
+- [[_read_auth_token()]] - code - src/interfaces/chat_console.py
+- [[chat_console.py]] - code - src/interfaces/chat_console.py
+- [[check_status()]] - code - src/interfaces/chat_console.py
+- [[main()_37]] - code - src/interfaces/chat_console.py
+- [[print_banner()]] - code - src/interfaces/chat_console.py
+- [[print_help()]] - code - src/interfaces/chat_console.py
+- [[send_message()]] - code - src/interfaces/chat_console.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,15 +26,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_1016
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-
-## Top bridge nodes
-- [[WebProxyResult]] - degree 8, connects to 2 communities
-- [[.scan_response()_1]] - degree 5, connects to 2 communities
-- [[._audit()]] - degree 5, connects to 1 community
-- [[.check_request()]] - degree 4, connects to 1 community
-- [[.get_stats()]] - degree 3, connects to 1 community

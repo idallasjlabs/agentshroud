@@ -1,20 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/auth.py.md"
 type: "document"
-community: "router.py"
-location: "L36"
+community: "Community 702"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/routerpy
+  - community/Community_702
 ---
 
 # Function Details
 
 ## Connections
-- [[forward_to_agent(target, sanitized_content, ledger_id, metadata)]] - `contains` [EXTRACTED]
-- [[health_check(target)]] - `contains` [EXTRACTED]
-- [[resolve_target(request)]] - `contains` [EXTRACTED]
-- [[router.py]] - `contains` [EXTRACTED]
+- [[RateLimiter.check(client_id)]] - `contains` [EXTRACTED]
+- [[auth.py_3]] - `contains` [EXTRACTED]
+- [[create_auth_dependency(config)]] - `contains` [EXTRACTED]
+- [[get_auth_dependency(config)]] - `contains` [EXTRACTED]
+- [[verify_token(token, expected_token)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/routerpy
+#graphify/document #graphify/EXTRACTED #community/Community_702

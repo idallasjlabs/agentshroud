@@ -1,36 +1,33 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 516
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[.test_bot_id_filter_matches_bot_image()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_bot_id_filter_unknown_bot_returns_all()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_corrupt_report_file_is_skipped()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_critical_report_status_is_critical()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_each_entry_has_image_key()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_ignores_non_image_prefixed_files()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_empty_list_when_dir_missing()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_empty_when_no_image_reports()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_one_entry_per_report_file()]] - code - gateway/tests/test_scanner_integration.py
-- [[A JSON-corrupt file is silently skipped, others are still returned.]] - rationale - gateway/tests/test_scanner_integration.py
-- [[Any_73]] - code
-- [[Directory exists but contains only fs scan files — returns .]] - rationale - gateway/tests/test_scanner_integration.py
-- [[Files named trivy-.json (fs scans) are not included.]] - rationale - gateway/tests/test_scanner_integration.py
-- [[Path_31]] - code
-- [[Return per-image Trivy scan summaries from saved image reports. Reads reports…]] - rationale - gateway/security/scanner_integration.py
-- [[TestGetTrivyImageSummaries]] - code - gateway/tests/test_scanner_integration.py
-- [[Unknown bot_id with no config match falls through and returns all entries.]] - rationale - gateway/tests/test_scanner_integration.py
-- [[Write a fake image report file in the expected filename format.]] - rationale - gateway/tests/test_scanner_integration.py
-- [[_clean_trivy_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[_critical_trivy_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[_write_image_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[bot_id + config param restricts results to that bot's image.]] - rationale - gateway/tests/test_scanner_integration.py
-- [[get_trivy_image_summaries()]] - code - gateway/security/scanner_integration.py
+- [[.test_agent_label_falls_back_when_source_missing()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_send_failure_is_swallowed()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_all_agents_omitting_bot_tokens_preserves_default_behavior()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_all_agents_runs_each_independently_and_isolates_failure()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_all_agents_uses_per_agent_token_when_provided()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_check_scoped_to_agent_registry_and_repo()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_hermes_zero_stays_silent_via_all_agents()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_hermes_zero_still_reports_when_always_report_zero()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_openclaw_zero_stays_silent()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_zero_report_send_failure_is_swallowed()]] - code - gateway/tests/test_daily_cve_report.py
+- [[2026-08-04 fix Hermes zero-CVE heartbeats confused the owner because         th]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[2026-08-04 each wrapped agent's alert must go out via ITS OWN bot         token]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[A Telegram failure on the new-CVE alert path never raises.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[A Telegram failure on the zero-report path never raises.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Backward compatibility no bot_tokens arg means every agent still         gets t]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[If the per-agent source config is missing, the label falls back gracefully.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[OpenClaw and Hermes are processed on fully separate paths; one failing         n]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Owner wants to SEE a Hermes report even with 0 new advisories.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[TestPerAgentUpstreamChecks]] - code - gateway/tests/test_daily_cve_report.py
+- [[check_upstream_cves(agent_id=...) selects that agent's OWN repo + list.]] - rationale - gateway/tests/test_daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,16 +37,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 233]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 803]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 1322]]
-- 1 edge to [[_COMMUNITY_Community 515]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[Any_73]] - degree 16, connects to 4 communities
-- [[get_trivy_image_summaries()]] - degree 14, connects to 3 communities
-- [[_write_image_report()]] - degree 11, connects to 1 community
-- [[TestGetTrivyImageSummaries]] - degree 10, connects to 1 community
-- [[_clean_trivy_report()]] - degree 10, connects to 1 community
+- [[TestPerAgentUpstreamChecks]] - degree 11, connects to 1 community

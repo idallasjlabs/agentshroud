@@ -1,16 +1,19 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "Community 300"
+community: "Community 208"
+location: "L17"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_300
+  - graphify/INFERRED
+  - community/Community_208
 ---
 
 # Path
 
 ## Connections
-- [[_build_tree()]] - `references` [EXTRACTED]
+- [[ForwardRequest]] - `uses` [INFERRED]
+- [[RouterConfig]] - `uses` [INFERRED]
+- [[_parse_env_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/INFERRED #community/Community_208

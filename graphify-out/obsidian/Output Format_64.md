@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/oracle.md"
+source_file: ".omp/agents/i-sec.md"
 type: "document"
-community: "Community 1434"
-location: "L27"
+community: "Community 887"
+location: "L83"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1434
+  - community/Community_887
 ---
 
 # Output Format
 
 ## Connections
-- [[Oracle — Feedback Analyst_7]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1434
+#graphify/document #graphify/EXTRACTED #community/Community_887

@@ -8,9 +8,9 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
+- [[SKILL_210]] - document - skills/openclaw/camsnap/SKILL.md
 - [[camsnap]] - document - skills/openclaw/camsnap/SKILL.md
 - [[camsnap CLI]] - concept - skills/openclaw/camsnap/SKILL.md
-- [[camsnapSKILL]] - document - skills/openclaw/camsnap/SKILL.md
 - [[ffmpeg dependency]] - concept - skills/openclaw/camsnap/SKILL.md
 
 ## Live Query (requires Dataview plugin)

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-tw.md"
+source_file: ".github/agents/i-tw.agent.md"
 type: "document"
-community: "Community 422"
-location: "L110"
+community: "Community 361"
+location: "L113"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_422
+  - community/Community_361
 ---
 
 # Expected: [INFO] Re-queued 3 jobs
 
 ## Connections
-- [[.cursoragentsi-tw]] - `contains` [EXTRACTED]
+- [[i-tw.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_422
+#graphify/document #graphify/EXTRACTED #community/Community_361

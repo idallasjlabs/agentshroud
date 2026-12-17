@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/mac-app-discovery/SKILL.md"
+source_file: ".github/agents/i-mac.agent.md"
 type: "document"
-community: "Community 475"
+community: "Community 397"
 location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_475
+  - community/Community_397
 ---
 
 # Phase 1 — Raw Collection
@@ -24,4 +24,4 @@ tags:
 - [[9. Browser Extensions (optional but useful)_3]] - `contains` [EXTRACTED]
 - [[Discovery Strategy_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_475
+#graphify/document #graphify/EXTRACTED #community/Community_397

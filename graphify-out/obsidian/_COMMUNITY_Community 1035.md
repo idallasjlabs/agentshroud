@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1035
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[A competitive-intel body with multiple CVEs is not collapsed into redaction…]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[CVE IDs with 5-digit suffix must also be excluded.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[CVE identifiers must NOT be treated as US_SSN.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[Real SSNs (not preceded by uppercase) must still be detected.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[Regression tests for the tightened US_SSN regex. CVE-2024-NNNN identifiers…]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[SSN at the very start of a string (no preceding character) is still flagged.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[asyncio_11]] - code
-- [[test_cve_dense_report_body_preserved()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_cve_pattern_not_flagged_as_ssn()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_cve_with_five_digit_suffix_not_flagged()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_real_ssn_still_flagged()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_ssn_at_start_of_string_still_flagged()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_us_ssn_regex_tightened.py]] - code - gateway/tests/test_us_ssn_regex_tightened.py
+- [[Allowed Syscall Categories]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
+- [[Applied By]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
+- [[Architecture Support]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
+- [[Blocked Syscalls (Notable)]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
+- [[Default Action]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
+- [[Gateway vs Bot Profile Differences]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
+- [[Purpose_181]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
+- [[Related Notes_25]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
+- [[Seccomp Profiles]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
+- [[seccomp-profiles]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
 
 ## Live Query (requires Dataview plugin)
 

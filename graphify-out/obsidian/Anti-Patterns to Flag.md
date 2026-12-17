@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec.agent.md"
+source_file: ".agents/agents/i-bs.md"
 type: "document"
-community: "Skill: Security Review (SEC)"
-location: "L103"
+community: "Community 530"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Security_Review_SEC
+  - community/Community_530
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Security Review (SEC)]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/Community_530

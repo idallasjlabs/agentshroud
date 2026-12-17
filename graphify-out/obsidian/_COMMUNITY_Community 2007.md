@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2007
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Malformed domain labels should be rejected before approval queueing.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[check_async()_45]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.hardening()]] - code - gateway/tests/test_approval_hardening.py
+- [[Create approval hardening instance for testing.]] - rationale - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 156]]
 
 ## Top bridge nodes
-- [[.test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval()]] - degree 5, connects to 3 communities
+- [[.hardening()]] - degree 3, connects to 2 communities

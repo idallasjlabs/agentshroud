@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1895
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_19]] - document - .github/agents/i-release-gate.agent.md
-- [[Testing types owned (priority order)_19]] - document - .github/agents/i-release-gate.agent.md
-- [[i-release-gate — Release gate and operational readiness (release  post-deploy)_2]] - document - .github/agents/i-release-gate.agent.md
-- [[i-release-gate.agent]] - document - .github/agents/i-release-gate.agent.md
+- [[Skill architecture-review_5]] - document - .opencode/agents/i-architecture-review.md
+- [[i-architecture-review_3]] - document - .opencode/agents/i-architecture-review.md
 
 ## Live Query (requires Dataview plugin)
 

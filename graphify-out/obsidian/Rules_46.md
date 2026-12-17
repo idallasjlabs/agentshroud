@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-tw.md"
+source_file: ".opencode/agents/i-ui.md"
 type: "document"
-community: "Community 422"
-location: "L25"
+community: "Community 347"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_422
+  - community/Community_347
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Technical Writer (TW)_3]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_422
+#graphify/document #graphify/EXTRACTED #community/Community_347

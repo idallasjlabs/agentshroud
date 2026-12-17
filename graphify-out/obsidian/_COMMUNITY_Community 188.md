@@ -1,51 +1,47 @@
 ---
 type: community
-members: 38
+members: 34
 ---
 
 # Community 188
 
-**Members:** 38 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[.__init__()_106]] - code - gateway/security/module_stats.py
-- [[.record()_2]] - code - gateway/security/module_stats.py
-- [[.reset()]] - code - gateway/security/module_stats.py
-- [[.setup_method()_22]] - code - gateway/tests/test_module_stats.py
-- [[.setup_method()_23]] - code - gateway/tests/test_module_stats.py
-- [[.snapshot()]] - code - gateway/security/module_stats.py
-- [[.test_allowed_egress_counts_as_allowed()]] - code - gateway/tests/test_module_stats.py
-- [[.test_denied_egress_counts_as_blocked()]] - code - gateway/tests/test_module_stats.py
-- [[.test_record_decision_helper()]] - code - gateway/tests/test_module_stats.py
-- [[.test_record_decision_never_raises()]] - code - gateway/tests/test_module_stats.py
-- [[.test_tool_acl_can_use_tool_records()]] - code - gateway/tests/test_module_stats.py
-- [[Decision]] - code - gateway/security/module_stats.py
-- [[Enum_24]] - code
-- [[Ergonomic recorder for enforcement points — never raises. ``sanitized=True``…]] - rationale - gateway/security/module_stats.py
-- [[Live per-module enforcement counters (SCRUM-80). Feeds the SOC dashboard's per-…]] - rationale - gateway/security/module_stats.py
-- [[ModuleStatsCollector]] - code - gateway/security/module_stats.py
-- [[Record one enforcement decision for ``module``. Never raises an…]] - rationale - gateway/security/module_stats.py
-- [[Return a per-module stats snapshot with totals and block rate.]] - rationale - gateway/security/module_stats.py
-- [[SCRUM-80 F1 regression — a DENIED egress attempt must count as blocked. The…]] - rationale - gateway/tests/test_module_stats.py
-- [[SCRUM-80 — the record helper + wrapped enforcement points feed real data.]] - rationale - gateway/tests/test_module_stats.py
-- [[TestEgressWiringEndToEnd]] - code - gateway/tests/test_module_stats.py
-- [[TestEnforcementWiring]] - code - gateway/tests/test_module_stats.py
-- [[Tests for ModuleStatsCollector (SCRUM-80) — live per-module enforcement counts.]] - rationale - gateway/tests/test_module_stats.py
-- [[Thread-safe per-module allowblocksanitize counters.]] - rationale - gateway/security/module_stats.py
-- [[get_collector()]] - code - gateway/security/module_stats.py
-- [[module_stats.py]] - code - gateway/security/module_stats.py
-- [[record_decision()]] - code - gateway/security/module_stats.py
-- [[str_12]] - code
-- [[test_block_rate_computed()]] - code - gateway/tests/test_module_stats.py
-- [[test_empty_module_zero_rate_not_division_error()]] - code - gateway/tests/test_module_stats.py
-- [[test_module_stats.py]] - code - gateway/tests/test_module_stats.py
-- [[test_record_and_snapshot()]] - code - gateway/tests/test_module_stats.py
-- [[test_record_ignores_invalid_decision_safely()]] - code - gateway/tests/test_module_stats.py
-- [[test_reset()]] - code - gateway/tests/test_module_stats.py
-- [[test_sanitize_decision()]] - code - gateway/tests/test_module_stats.py
-- [[test_thread_safe_under_concurrency()]] - code - gateway/tests/test_module_stats.py
-- [[test_unknown_module_created_on_demand()]] - code - gateway/tests/test_module_stats.py
-- [[worker()_1]] - code - gateway/tests/test_module_stats.py
+- [[A healthy 200 message body must NOT be failed over.]] - rationale - gateway/tests/test_llm_proxy_failover.py
+- [[A real production incident a stalled chunked response from a local     model ba]] - rationale - gateway/tests/test_llm_proxy_failover.py
+- [[Failover for a qwen3 local ref must dispatch to LM Studio (not Ollama,     which]] - rationale - gateway/tests/test_llm_proxy_failover.py
+- [[HTTP 200 with an overloaded_error body must trigger local failover.]] - rationale - gateway/tests/test_llm_proxy_failover.py
+- [[HTTP 529 with an overloaded_error body must trigger local failover.]] - rationale - gateway/tests/test_llm_proxy_failover.py
+- [[LLMProxy_1]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[Same freeze, but on the HTTPError branch's e.read() — also moved off     the eve]] - rationale - gateway/tests/test_llm_proxy_failover.py
+- [[Updated 2026-06-15 a plain 429 that escaped the upstream retry loop     NOW tri]] - rationale - gateway/tests/test_llm_proxy_failover.py
+- [[Without the interactive flag the 3-retry loop is unchanged (guards the     herme]] - rationale - gateway/tests/test_llm_proxy_failover.py
+- [[_call_proxy()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[make_proxy()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_already_local_request_does_not_failover()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_failover_notification_cooldown()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_failover_notification_distinguishes_translated_vs_not()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_failover_routes_qwen3_to_lm_studio_with_normalized_model()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_forward_request_default_still_retries_429()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_forward_request_interactive_header_skips_retries()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_forward_request_slow_http_error_read_does_not_block_event_loop()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_forward_request_slow_read_does_not_block_event_loop()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_llm_proxy_failover.py]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_per_request_opt_out_header_skips_failover()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_proxy_failover_anthropic_overloaded_529()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_proxy_failover_anthropic_overloaded_http200()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_proxy_failover_anthropic_quota_success()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_proxy_failover_flag_off_returns_429()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_proxy_failover_gemini_ollama_down_no_false_notice()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_proxy_failover_gemini_quota_success()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_proxy_failover_gemini_streaming_passthrough()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_proxy_failover_gemini_tools_passthrough()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_proxy_failover_ollama_unreachable_returns_original_429()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_proxy_failover_openai_quota_dropin()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_proxy_normal_200_passthrough_untouched()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[test_proxy_post_retry_429_now_failovers()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[x-agentshroud-interactive 1 → the first 429 returns immediately (no     2s4s8]] - rationale - gateway/tests/test_llm_proxy_failover.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,18 +51,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 39]]
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[record_decision()]] - degree 16, connects to 7 communities
-- [[test_module_stats.py]] - degree 19, connects to 3 communities
-- [[TestEgressWiringEndToEnd]] - degree 7, connects to 2 communities
-- [[get_collector()]] - degree 11, connects to 1 community
-- [[TestEnforcementWiring]] - degree 7, connects to 1 community
+- [[test_llm_proxy_failover.py]] - degree 24, connects to 1 community
+- [[make_proxy()]] - degree 24, connects to 1 community
+- [[LLMProxy_1]] - degree 2, connects to 1 community

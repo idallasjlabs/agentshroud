@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-ti.md"
 type: "document"
-community: "Skill: Technical Illustrator (TI)"
+community: "Community 439"
 location: "L254"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Technical_Illustrator_TI
+  - community/Community_439
 ---
 
 # Validate syntax without exporting
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Rendering and Export_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI
+#graphify/document #graphify/EXTRACTED #community/Community_439

@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1622
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[CodexBar CLI quick ref (usage + cost)]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
-- [[Commands_1]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
-- [[Cost JSON fields]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
-- [[Install]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
-- [[Notes_3]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
-- [[codexbar-cli]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
+- [[Owned testing types_2]] - document - .agents/skills/i-integration-qa/SKILL.md
+- [[SKILL_28]] - document - .agents/skills/i-integration-qa/SKILL.md
+- [[Skill Integration and regression QA (PRCI)]] - document - .agents/skills/i-integration-qa/SKILL.md
+- [[Steps_2]] - document - .agents/skills/i-integration-qa/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

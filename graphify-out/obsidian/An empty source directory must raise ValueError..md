@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "rationale"
-community: ".from_source"
+community: "Community 91"
 location: "L144"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/from_source
+  - community/Community_91
 ---
 
 # An empty source directory must raise ValueError.
 
 ## Connections
-- [[dot-test_from_empty_source_raises()]] - `rationale_for` [EXTRACTED]
+- [[.test_from_empty_source_raises()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/from_source
+#graphify/rationale #graphify/EXTRACTED #community/Community_91

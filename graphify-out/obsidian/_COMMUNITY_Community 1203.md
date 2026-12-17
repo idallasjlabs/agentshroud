@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1203
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.cursoragentsi-data]] - document - .cursor/agents/i-data.md
-- [[1. Schema Validation_1]] - document - .cursor/agents/i-data.md
-- [[2. Partition Coverage_1]] - document - .cursor/agents/i-data.md
-- [[3. Data Quality Checks_1]] - document - .cursor/agents/i-data.md
-- [[4. Cross-Site Comparison_1]] - document - .cursor/agents/i-data.md
-- [[Critical Cost Control_1]] - document - .cursor/agents/i-data.md
-- [[Role_65]] - document - .cursor/agents/i-data.md
-- [[Skill Data Validation (DATA-VAL)_1]] - document - .cursor/agents/i-data.md
-- [[Test Data Validation Pattern_1]] - document - .cursor/agents/i-data.md
-- [[Validation Layers_1]] - document - .cursor/agents/i-data.md
+- [[Contributing Factors]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Follow-Up Actions]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Incident Summary]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Remediation]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Root Cause]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Test Added to Prevent Recurrence (MANDATORY)]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Timeline]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[postmortem]] - document - .github/ISSUE_TEMPLATE/postmortem.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: ".omp/agents/browser.md"
 type: "document"
-community: "Community 306"
-location: "L269"
+community: "Community 275"
+location: "L268"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/Community_275
 ---
 
 # Limitations
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_306
+#graphify/document #graphify/EXTRACTED #community/Community_275

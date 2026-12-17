@@ -1,26 +1,25 @@
 ---
 source_file: "gateway/tests/test_web_api_coverage.py"
 type: "code"
-community: "test_web_api_coverage.py"
+community: "Community 1996"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_web_api_coveragepy
+  - community/Community_1996
 ---
 
 # test_web_api_coverage.py
 
 ## Connections
-- [[Coverage tests for gatewaywebapi.py (management REST API). Exercises auth,…]] - `rationale_for` [EXTRACTED]
 - [[KillSwitchAction]] - `imports` [EXTRACTED]
 - [[ModeRequest]] - `imports` [EXTRACTED]
 - [[TestAgentshroudUpdates]] - `contains` [EXTRACTED]
 - [[TestBotUpdates]] - `contains` [EXTRACTED]
-- [[TestConfig]] - `contains` [EXTRACTED]
+- [[TestConfig_1]] - `contains` [EXTRACTED]
 - [[TestDefaultBotDockerfile]] - `contains` [EXTRACTED]
 - [[TestGetEngineHelper]] - `contains` [EXTRACTED]
-- [[TestKillSwitch]] - `contains` [EXTRACTED]
+- [[TestKillSwitch_1]] - `contains` [EXTRACTED]
 - [[TestLogs]] - `contains` [EXTRACTED]
 - [[TestMgmtWsTokens]] - `contains` [EXTRACTED]
 - [[TestMode]] - `contains` [EXTRACTED]
@@ -40,9 +39,7 @@ tags:
 - [[_gitless_run()]] - `contains` [EXTRACTED]
 - [[_module_state_guard()]] - `contains` [EXTRACTED]
 - [[_resolve_bot_container()]] - `imports` [EXTRACTED]
-- [[api.py_2]] - `imports_from` [EXTRACTED]
-- [[client()_8]] - `contains` [EXTRACTED]
-- [[fastapi]] - `imports_from` [EXTRACTED]
-- [[require_auth()]] - `imports` [EXTRACTED]
+- [[client()_21]] - `contains` [EXTRACTED]
+- [[require_auth()_1]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_web_api_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_1996

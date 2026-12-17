@@ -26,8 +26,8 @@ members: 22
 - [[Progress Updates (Critical)]] - document - skills/openclaw/coding-agent/SKILL.md
 - [[Quick Start One-Shot Tasks]] - document - skills/openclaw/coding-agent/SKILL.md
 - [[Reviewing PRs]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[SKILL_213]] - document - skills/openclaw/coding-agent/SKILL.md
 - [[The Pattern workdir + background + pty]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[coding-agentSKILL]] - document - skills/openclaw/coding-agent/SKILL.md
 - [[⚠️ PTY Mode Required!]] - document - skills/openclaw/coding-agent/SKILL.md
 - [[⚠️ Rules]] - document - skills/openclaw/coding-agent/SKILL.md
 
@@ -43,5 +43,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 976]]
 
 ## Top bridge nodes
-- [[coding-agentSKILL]] - degree 8, connects to 1 community
+- [[SKILL_213]] - degree 8, connects to 1 community
 - [[Codex CLI]] - degree 7, connects to 1 community

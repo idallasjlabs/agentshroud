@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "FileSandbox"
+community: "Community 52"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/Community_52
 ---
 
 # file_sandbox.py
@@ -20,9 +20,5 @@ tags:
 - [[PIIScanResult]] - `contains` [EXTRACTED]
 - [[PIIScanner]] - `contains` [EXTRACTED]
 - [[StagingPattern]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
-- [[test_file_sandbox.py]] - `imports_from` [EXTRACTED]
-- [[test_privilege_separation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/Community_52

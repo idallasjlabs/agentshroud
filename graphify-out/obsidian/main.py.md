@@ -1,19 +1,27 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/main.py.md"
-type: "document"
-community: "Architecture Overview.md"
+source_file: "chatbot/main.py"
+type: "code"
+community: "Community 63"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Architecture_Overviewmd
+  - community/Community_63
 ---
 
-# main.py.md
+# main.py
 
 ## Connections
-- [[Architecture Overview_2]] - `references` [EXTRACTED]
-- [[Data Flow]] - `references` [EXTRACTED]
-- [[main.py_1]] - `contains` [EXTRACTED]
+- [[ChatRequest]] - `contains` [EXTRACTED]
+- [[ChatResponse]] - `contains` [EXTRACTED]
+- [[FastAPI]] - `imports_from` [EXTRACTED]
+- [[Isaiah Chat Service - Phase 3 MVP Minimal chat service with Isaiah's personality]] - `rationale_for` [EXTRACTED]
+- [[_check_rate_limit()]] - `contains` [EXTRACTED]
+- [[_get_auth_token()]] - `contains` [EXTRACTED]
+- [[chat()]] - `contains` [EXTRACTED]
+- [[health_check()]] - `contains` [EXTRACTED]
+- [[lifespan()]] - `contains` [EXTRACTED]
+- [[load_persona_files()]] - `contains` [EXTRACTED]
+- [[require_auth()]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
+#graphify/code #graphify/EXTRACTED #community/Community_63

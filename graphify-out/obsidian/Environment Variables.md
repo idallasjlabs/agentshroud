@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/config.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md"
 type: "document"
-community: "config.py"
-location: "L43"
+community: "Community 433"
+location: "L150"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/configpy
+  - community/Community_433
 ---
 
-# Environment Variables
+# Environment variables
 
 ## Connections
-- [[config.py_1]] - `contains` [EXTRACTED]
+- [[Configuration_14]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/configpy
+#graphify/document #graphify/EXTRACTED #community/Community_433

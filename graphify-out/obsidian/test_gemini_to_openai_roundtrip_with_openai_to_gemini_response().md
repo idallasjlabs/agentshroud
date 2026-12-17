@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_gemini_openai_translator.py"
 type: "code"
-community: "test_gemini_openai_translator.py"
+community: "Community 105"
 location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_gemini_openai_translatorpy
+  - community/Community_105
 ---
 
 # test_gemini_to_openai_roundtrip_with_openai_to_gemini_response()
 
 ## Connections
 - [[gemini_to_openai_response()]] - `calls` [EXTRACTED]
-- [[openai_to_gemini_response (existing failover direction) and…]] - `rationale_for` [EXTRACTED]
+- [[openai_to_gemini_response (existing failover direction) and     gemini_to_openai]] - `rationale_for` [EXTRACTED]
 - [[openai_to_gemini_response()]] - `calls` [EXTRACTED]
 - [[test_gemini_openai_translator.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_gemini_openai_translatorpy
+#graphify/code #graphify/EXTRACTED #community/Community_105

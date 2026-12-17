@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mcpm-auth-reset.agent.md"
+source_file: ".github/agents/i-vulcan.agent.md"
 type: "document"
-community: "Community 281"
+community: "Community 1113"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_281
+  - community/Community_1113
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_3]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_281
+#graphify/document #graphify/EXTRACTED #community/Community_1113

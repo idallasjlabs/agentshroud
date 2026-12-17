@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1028
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.test_all_pass()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_empty_host_list_is_not_ok()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_mixed_pass_fail_unreachable()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_on_host_callback_invoked_per_host()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_output_tail_is_truncated()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_runner_exception_marks_unreachable()]] - code - gateway/tests/test_multi_host_test.py
-- [[Return a runner that looks up (exit_code, output) by host name.]] - rationale - gateway/tests/test_multi_host_test.py
-- [[Run ``command`` on each host via ``runner`` and aggregate the results. A runner…]] - rationale - gateway/tools/multi_host_test.py
-- [[TestRunMultiHost]] - code - gateway/tests/test_multi_host_test.py
-- [[_boom()_1]] - code - gateway/tests/test_multi_host_test.py
-- [[_fake_runner()]] - code - gateway/tests/test_multi_host_test.py
-- [[_run()_3]] - code - gateway/tests/test_multi_host_test.py
-- [[run_multi_host()]] - code - gateway/tools/multi_host_test.py
+- [[.render_summary()]] - code - gateway/tools/multi_host_test.py
+- [[.test_dry_run_default_command()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_dry_run_touches_nothing()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_main_all_pass_with_injected_runner()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_main_default_hosts()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_main_failure_nonzero_exit()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_main_unreachable_nonzero_exit()]] - code - gateway/tests/test_multi_host_test.py
+- [[CLI entry point. Returns the aggregated exit code (0 = all passed).]] - rationale - gateway/tools/multi_host_test.py
+- [[Render an aligned PASSFAIL table plus a totals line.]] - rationale - gateway/tools/multi_host_test.py
+- [[TestMain]] - code - gateway/tests/test_multi_host_test.py
+- [[main()_16]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +28,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 666]]
-- 3 edges to [[_COMMUNITY_Community 877]]
-- 2 edges to [[_COMMUNITY_Community 878]]
-- 2 edges to [[_COMMUNITY_Community 587]]
-- 1 edge to [[_COMMUNITY_Community 399]]
-- 1 edge to [[_COMMUNITY_Community 1409]]
+- 4 edges to [[_COMMUNITY_Community 1027]]
+- 3 edges to [[_COMMUNITY_Community 572]]
+- 3 edges to [[_COMMUNITY_Community 1090]]
+- 2 edges to [[_COMMUNITY_Community 877]]
+- 2 edges to [[_COMMUNITY_Community 666]]
+- 1 edge to [[_COMMUNITY_Community 1248]]
+- 1 edge to [[_COMMUNITY_Community 1029]]
+- 1 edge to [[_COMMUNITY_Community 1489]]
 
 ## Top bridge nodes
-- [[run_multi_host()]] - degree 15, connects to 6 communities
-- [[_fake_runner()]] - degree 11, connects to 2 communities
-- [[TestRunMultiHost]] - degree 8, connects to 2 communities
+- [[main()_16]] - degree 17, connects to 6 communities
+- [[TestMain]] - degree 10, connects to 3 communities
+- [[.test_main_all_pass_with_injected_runner()]] - degree 3, connects to 1 community
+- [[.test_main_failure_nonzero_exit()]] - degree 3, connects to 1 community
+- [[.test_main_unreachable_nonzero_exit()]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-cr.md"
+source_file: ".agents/skills/i-cr/SKILL.md"
 type: "document"
-community: "Skill: Code Review (CR)"
-location: "L27"
+community: "Community 98"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Code_Review_CR
+  - community/Community_98
 ---
 
 # Production-Specific Review Checks
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Code Review (CR)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Code_Review_CR
+#graphify/document #graphify/EXTRACTED #community/Community_98

@@ -1,176 +1,171 @@
 ---
 type: community
-members: 163
+members: 158
 ---
 
 # Community 10
 
-**Members:** 163 nodes
+**Members:** 158 nodes
 
 ## Members
-- [[.__init__()_38]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.__init__()_218]] - code - gateway/security/trust_manager.py
-- [[.__post_init__()_4]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.__post_init__()_8]] - code - gateway/security/trust_manager.py
-- [[._init_db()_2]] - code - gateway/security/trust_manager.py
-- [[._missing_()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[._pipeline_with_trust()]] - code - gateway/tests/test_pipeline_unit.py
-- [[._propagate()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[._shared_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.build_full_mesh()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.close()_7]] - code - gateway/security/trust_manager.py
-- [[.get_history()]] - code - gateway/security/trust_manager.py
-- [[.get_incidents()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.incident_count()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.peers_of()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.record_incident()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.register_peer()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.register_trust_manager()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.setup_method()_19]] - code - gateway/tests/test_security_hardening.py
-- [[.teardown_method()_6]] - code - gateway/tests/test_security_hardening.py
-- [[.test_10000_lookups_under_1s()]] - code - gateway/tests/test_performance.py
-- [[.test_action_allowed_basic()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_action_denied_high_trust()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_action_unknown_agent()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_adding_a_fourth_bot_extends_the_mesh_to_everyone()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_blocked_request_decays_trust_score()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_blocked_request_propagates_to_cross_bot_peer()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_bot_without_registered_trust_manager_is_skipped()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_clean_request_does_not_touch_trust_score()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_critical_severity_propagates_full_fraction()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_custom_points()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_default_config()_7]] - code - gateway/tests/test_trust_manager.py
-- [[.test_default_policy_is_sane()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_empty_bot_list_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_empty_ledger_has_no_incidents()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_event_type_validation()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_every_bot_shares_the_same_trust_manager()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_failure_decreases_score()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_fraction_above_one_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_from_string()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_get_incidents_by_source()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_get_incidents_with_limit()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_get_trust()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_get_trust_unknown()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_high_severity_propagates_full_fraction()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_history()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_history_empty_for_new_agent()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_history_recorded()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_incident_limit_retained()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_incident_on_one_bot_propagates_to_all_mesh_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_incident_record_fields()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_incidents_are_recorded()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_invalid_string_returns_none()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_low_severity_not_propagated()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_medium_severity_propagates_to_peer()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_no_self_propagation()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_non_string_returns_none()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_ordering()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_owner_exempted_block_does_not_decay_trust()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_persistence_across_instances()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_propagated_to_is_empty_for_no_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_propagation_limited_to_max_depth()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_propagation_registers_unregistered_peer_agent()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_rate_limiting_prevents_rapid_escalation()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_register_agent()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_register_idempotent()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_register_peer()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_register_peer_is_bidirectional_by_default()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_score_never_negative()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_single_bot_has_no_peers_and_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_sqlite_persistence()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_success_increases_score()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_three_bots_form_a_full_mesh()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_thresholds_populated()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_trust_escalation_attack()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_trust_level_ordering()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_trust_level_progression()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_trust_update_performance()]] - code - gateway/tests/test_performance.py
-- [[.test_two_bots_are_mutual_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_unregistered_bot_has_no_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_violation_large_decrease()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_zero_decay_fraction_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_zero_max_depth_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.vouch_for_agent()]] - code - gateway/security/trust_manager.py
-- [[1000 trust updates (mix of successfailure).]] - rationale - gateway/tests/test_performance.py
-- [[10000 trust lookups in under 1 second.]] - rationale - gateway/tests/test_performance.py
-- [[A single cross-bot incident recorded in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[An incident on openclaw should not re-apply to openclaw via the ledger.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Attach a TrustManager instance to a bot name.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[BotIncidentSeverity]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[Build a ledger where every bot in bot_ids is a mutual peer of every other…]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Config with strict thresholds.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Configuration for how incidents decay peer trust scores. Attributes…]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Create a temporary trust database.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Create a trust manager with temp DB.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Cross-Bot Trust Ledger — Module 27 (v1.2.0) IEC 62443 FR6 (Audit Log …]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[CrossBotTrustLedger]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[Default propagation policy.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Depth-2 propagation A → B → C but NOT C → D when max_depth=2.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[End-to-end a real incident on bot A decays trust on bots B and C in a 3-bot…]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Get trust history for an agent.]] - rationale - gateway/security/trust_manager.py
-- [[IncidentRecord]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[IntEnum_1]] - code
-- [[Log an incident and propagate trust decay to registered peers. Args…]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Manage progressive trust for agents.]] - rationale - gateway/security/trust_manager.py
-- [[Ordered severity levels for cross-bot incidents. Values map to IEC 62443 SLIR…]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Owner messages that would trip a guard are logged but never blocked —…]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[Owner vouches for an agent, unlocking VERIFIEDFULL promotion.]] - rationale - gateway/security/trust_manager.py
-- [[Peer agent not registered in TrustManager should be auto-registered.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Propagation to a peer with no registered TrustManager must not raise.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Rapid successes should be capped by rate limiting.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Recursive BFS propagation up to max_propagation_depth hops.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Register bot_b as a peer of bot_a. Args bot_a Source bot name. bot_b Peer…]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Return incidents, optionally filtered by source bot. Args source_bot If…]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Return the number of incidents currently in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Return the registered peers for bot_name (empty list if none).]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[SecurityPipeline._maybe_record_trust_violation — centralized hook that fires…]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[Shared trust decay channel for multi-bot deployments. Usage ledger =…]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Test configuration options.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test trust history tracking.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test trust level hierarchy and thresholds.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test trust survives restart.]] - rationale - gateway/tests/test_trust_manager.py
-- [[TestBotIncidentSeverity]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestBuildFullMesh]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestConfig_1]] - code - gateway/tests/test_trust_manager.py
-- [[TestCrossBotTrustLedgerConstruction]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestGetIncidentsLimit]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestHistory]] - code - gateway/tests/test_trust_manager.py
-- [[TestIncidentAudit]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestIncidentPropagation]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestPersistence_1]] - code - gateway/tests/test_trust_manager.py
-- [[TestTrustDecayPolicyValidation]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestTrustLevels_1]] - code - gateway/tests/test_trust_manager.py
-- [[TestTrustManager]] - code - gateway/tests/test_security_hardening.py
-- [[TestTrustManagerHardened]] - code - gateway/tests/test_security_hardening.py
-- [[TestTrustManagerPerformance]] - code - gateway/tests/test_performance.py
-- [[TestTrustViolationRecording]] - code - gateway/tests/test_pipeline_unit.py
-- [[Tests for Module 27 — Cross-Bot Trust Ledger. IEC 62443 FR6 (Audit Log …]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Tests for Progressive Trust System.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Tests for trust manager hardening.]] - rationale - gateway/tests/test_security_hardening.py
-- [[The exact scenario the user asked for add a 4th bot and it just works.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Trust check 10000 lookups in  1s.]] - rationale - gateway/tests/test_performance.py
-- [[Trust manager starting at untrusted.]] - rationale - gateway/tests/test_trust_manager.py
-- [[TrustConfig]] - code - gateway/security/trust_manager.py
-- [[TrustDecayPolicy]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[TrustManager]] - code - gateway/security/trust_manager.py
-- [[Unknown event types should not inject SQL.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Verify you can't jump from UNTRUSTED to FULL in one step.]] - rationale - gateway/tests/test_security_hardening.py
-- [[build_full_mesh N-agent-scalable topology construction. Adding a 3rd4thNth…]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[cross_bot_trust_ledger.py]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[fixture_33]] - code
-- [[fixture_137]] - code
-- [[hermes_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[ledger()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[manager()_4]] - code - gateway/tests/test_trust_manager.py
-- [[openclaw_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[policy()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[strict_config()_3]] - code - gateway/tests/test_trust_manager.py
-- [[strict_manager()]] - code - gateway/tests/test_trust_manager.py
-- [[test_cross_bot_trust_ledger.py]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[test_trust_manager.py]] - code - gateway/tests/test_trust_manager.py
-- [[trust_db()]] - code - gateway/tests/test_trust_manager.py
-- [[trust_manager.py]] - code - gateway/security/trust_manager.py
+- [[.__init__()_216]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.__init__()_217]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.__init__()_218]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.__init__()_219]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.__init__()_220]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.get_pending()_2]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.get_recent_entries()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.is_group_admin()_2]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.is_owner()_5]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.model_dump()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.model_dump()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.require()_2]] - code - gateway/tests/test_soc_router_coverage.py
+- [[Bug 1 fix 'ok' must reflect whether the removal actually took effect,     not b]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[FakeAuditStore_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[FakeCaller_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[FakeGroup]] - code - gateway/tests/test_soc_router_coverage.py
+- [[Mirrors EnhancedApprovalQueue's public surface (gatewayapproval_queueenhanced_]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[Mock container engine + two configured bots for the shared kill switch.]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[SOC agent-cves surfaces auto-registered under_review advisories honestly.]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[Stands in for SCLCaller RBAC require() is a no-op, owner is switchable.]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[_FakeDecideQueue]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_Svc]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_fake_contributor_manager()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_make_service_manager()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_pending_item()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[client()_16]] - code - gateway/tests/test_soc_router_coverage.py
+- [[holder()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[ks_engine()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[state()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_add_collaborator()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_add_group_member_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_agent_cves_known_and_unknown()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_agent_cves_registry_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_agent_cves_reports_under_review()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_approve_calls_decide()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_body_optional()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_deny_calls_decide()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_missing_queue_is_503()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_pending_no_queue_is_empty()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_pending_queue_error_is_not_empty_success()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_pending_uses_get_pending()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_unexpected_error_is_500()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_unknown_id_is_404()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_audit_export_unavailable()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_audit_verify_chain_raises()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_audit_verify_chain_unavailable()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_audit_verify_chain_valid()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_auth_login_dev_mode_omits_secure_flag()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_auth_login_no_configured_token()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_auth_login_success_sets_secure_cookie()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_auth_login_wrong_token()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_auth_ws_token()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_collaborator_activity_filters()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_collaborator_activity_no_tracker()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_collaborator_activity_pairing()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_command_center_has_approvals_tab()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_config_integrity_acknowledge()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_correlation_fallback_builder()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_correlation_unavailable_on_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_correlation_via_engine()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_create_delegation_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_create_group_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_cve_report_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_dashboard_fallback_when_template_missing()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_dashboard_serves_template_with_cache_busting()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_delete_group_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_docker_exec_bot_create_failures()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_docker_exec_bot_socket_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_docker_exec_bot_success_and_frame_parsing()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_deny()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_deny_missing_queue()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_history_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_history_revoke_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_log_filters_egress_events()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_rule_override_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_rule_remove_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_emergency_block_confirmed()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_emergency_block_filter_raises_still_ok()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_emergency_block_requires_confirmation()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_fetch_latest_release_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_fetch_latest_release_success()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_file_hash_existing_and_missing()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_get_config_variants()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_get_group()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_get_modules_modes()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_get_modules_unavailable()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_get_updates_variants()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_get_user_found_and_missing()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_group_memory_clear()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_group_memory_clear_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_group_memory_read()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_health_healthy_and_degraded()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_disconnect_engine_failure_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_disconnect_owner_gate()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_disconnect_stops_and_removes_every_bot()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_engine_unavailable_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_failure_is_audited_as_failed()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_freeze_engine_failure_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_freeze_pauses_every_bot()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_freeze_requires_confirm()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_shutdown_engine_failure_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_shutdown_requires_confirm()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_shutdown_runs_compose_down()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_list_bots_default_and_configured()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_list_delegations()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_list_groups_empty_and_populated()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_list_services_and_bot_filter()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_list_users()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_llm_failover_stats()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_log_audit_survives_app_state_failure()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_minimal_dashboard_html_contents()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_pause_collaborator_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_privacy_policies()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_remove_group_member_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_rename_group_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_revoke_collaborator()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_revoke_collaborator_ok_reflects_actual_result()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_revoke_delegation_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_risk_defaults_low_on_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_risk_fallback_builder()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_risk_level_label_boundaries()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_risk_summary()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_risk_summary_fallback_on_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_risk_via_engine_critical()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_sbom_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_scan_results()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_scanners_aggregate()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_scanners_aggregate_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_scanners_recent()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_scorecard_global_bot_and_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_security_alerts_dispatcher_raises()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_security_alerts_no_dispatcher()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_security_alerts_with_dispatcher()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_security_events_no_store()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_security_events_with_filters()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_service_logs()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_service_restart()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_service_start()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_service_stop_confirmation_then_stop()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_service_update()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_services_rebuild()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_group_mode_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_log_level()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_module_mode_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_user_collab_mode()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_user_role_invalid()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_user_role_non_owner_denied()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_user_role_owner_success()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_soc_router_coverage.py]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_ssh_compose_no_host()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_tool_acl()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_trivy_summary()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_unpause_collaborator_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_update_display_name()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_upgrade_hermes_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_upgrade_hermes_restarts_the_real_container_name()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_websocket_route_dispatch()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[update_service() must be called with the real container name     (agentshroud-he]] - rationale - gateway/tests/test_soc_router_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -180,34 +175,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 7]]
-- 13 edges to [[_COMMUNITY_Community 180]]
-- 13 edges to [[_COMMUNITY_Community 58]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 518]]
-- 8 edges to [[_COMMUNITY_Community 149]]
-- 8 edges to [[_COMMUNITY_Community 17]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 950]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 430]]
-- 3 edges to [[_COMMUNITY_Community 485]]
-- 3 edges to [[_COMMUNITY_Community 276]]
-- 3 edges to [[_COMMUNITY_Community 347]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 588]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 1760]]
-- 1 edge to [[_COMMUNITY_Community 1610]]
-- 1 edge to [[_COMMUNITY_Community 1178]]
+- 25 edges to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 1239]]
+- 7 edges to [[_COMMUNITY_Community 301]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[TrustManager]] - degree 114, connects to 19 communities
-- [[trust_manager.py]] - degree 24, connects to 11 communities
-- [[TrustConfig]] - degree 38, connects to 4 communities
-- [[test_trust_manager.py]] - degree 16, connects to 4 communities
-- [[CrossBotTrustLedger]] - degree 40, connects to 3 communities
+- [[test_soc_router_coverage.py]] - degree 169, connects to 6 communities
+- [[_FakeDecideQueue]] - degree 14, connects to 4 communities
+- [[FakeGroup]] - degree 14, connects to 3 communities
+- [[FakeCaller_1]] - degree 13, connects to 3 communities
+- [[FakeAuditStore_1]] - degree 8, connects to 3 communities

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/sec-offense.md"
+source_file: "skills/custom/agentshroud-redteam/SKILL.md"
 type: "document"
-community: "Community 722"
-location: "L355"
+community: "Community 581"
+location: "L354"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_722
+  - community/Community_581
 ---
 
 # Output
 
 ## Connections
-- [[AgentShroud Red Team Adversarial Tester_6]] - `contains` [EXTRACTED]
+- [[AgentShroud Red Team Adversarial Tester_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_722
+#graphify/document #graphify/EXTRACTED #community/Community_581

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 40
+members: 39
 ---
 
 # Community 178
 
-**Members:** 40 nodes
+**Members:** 39 nodes
 
 ## Members
 - [[.test_all_clean()_1]] - code - gateway/tests/test_security_toolchain.py
@@ -25,17 +25,17 @@ members: 40
 - [[.test_perfect_score()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_score_floor()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_trend_empty_db()]] - code - gateway/tests/test_security_toolchain.py
-- [[Any_27]] - code
-- [[Calculate score for a single tool (0-100). Args summary Tool summary dict…]] - rationale - gateway/security/health_report.py
-- [[Calculate weighted overall security score. Args summaries Dict mapping tool…]] - rationale - gateway/security/health_report.py
-- [[Connection]] - code
-- [[Convert score to letter grade. Args score Numeric score (0-100). Returns…]] - rationale - gateway/security/health_report.py
-- [[Format a health report as a human-readable string. Args report Full report…]] - rationale - gateway/security/health_report.py
-- [[Generate a full health report. Args summaries Dict mapping tool name to…]] - rationale - gateway/security/health_report.py
-- [[Get score trend for the last N days. Args days Number of days to look back.…]] - rationale - gateway/security/health_report.py
-- [[Initialize the SQLite database for history tracking. Args db_path Path to…]] - rationale - gateway/security/health_report.py
-- [[Path_16]] - code
-- [[Save a health report to history. Args score Overall score. grade Letter…]] - rationale - gateway/security/health_report.py
+- [[Any_49]] - code - gateway/security/health_report.py
+- [[Calculate score for a single tool (0-100).      Args         summary Tool summ]] - rationale - gateway/security/health_report.py
+- [[Calculate weighted overall security score.      Args         summaries Dict ma]] - rationale - gateway/security/health_report.py
+- [[Connection_1]] - code - gateway/security/health_report.py
+- [[Convert score to letter grade.      Args         score Numeric score (0-100).]] - rationale - gateway/security/health_report.py
+- [[Format a health report as a human-readable string.      Args         report Fu]] - rationale - gateway/security/health_report.py
+- [[Generate a full health report.      Args         summaries Dict mapping tool n]] - rationale - gateway/security/health_report.py
+- [[Get score trend for the last N days.      Args         days Number of days to]] - rationale - gateway/security/health_report.py
+- [[Initialize the SQLite database for history tracking.      Args         db_path]] - rationale - gateway/security/health_report.py
+- [[Path_15]] - code - gateway/security/health_report.py
+- [[Save a health report to history.      Args         score Overall score.]] - rationale - gateway/security/health_report.py
 - [[TestHealthOverallScore]] - code - gateway/tests/test_security_toolchain.py
 - [[TestHealthReport]] - code - gateway/tests/test_security_toolchain.py
 - [[TestHealthScoring]] - code - gateway/tests/test_security_toolchain.py
@@ -44,7 +44,6 @@ members: 40
 - [[format_report()]] - code - gateway/security/health_report.py
 - [[generate_report()]] - code - gateway/security/health_report.py
 - [[get_trend()]] - code - gateway/security/health_report.py
-- [[health_report.py_2]] - code - gateway/security/health_report.py
 - [[init_db()]] - code - gateway/security/health_report.py
 - [[save_to_history()]] - code - gateway/security/health_report.py
 - [[score_to_grade()]] - code - gateway/security/health_report.py
@@ -57,13 +56,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 105]]
+- 9 edges to [[_COMMUNITY_Community 580]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[health_report.py_2]] - degree 11, connects to 3 communities
-- [[generate_report()]] - degree 12, connects to 1 community
-- [[TestHealthScoring]] - degree 11, connects to 1 community
-- [[calculate_tool_score()]] - degree 11, connects to 1 community
-- [[calculate_overall_score()]] - degree 9, connects to 1 community
+- [[generate_report()]] - degree 12, connects to 2 communities
+- [[TestHealthScoring]] - degree 12, connects to 2 communities
+- [[calculate_tool_score()]] - degree 11, connects to 2 communities
+- [[calculate_overall_score()]] - degree 9, connects to 2 communities
+- [[score_to_grade()]] - degree 9, connects to 2 communities

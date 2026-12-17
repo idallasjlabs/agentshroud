@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "test_approval_hardening.py"
+community: "Community 367"
 location: "L102"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_approval_hardeningpy
+  - community/Community_367
 ---
 
 # Record of a denied approval request.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DeniedRequest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_approval_hardeningpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_367

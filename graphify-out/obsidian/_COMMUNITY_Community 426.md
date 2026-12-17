@@ -21,7 +21,7 @@ members: 26
 - [[The Problems with Trusted Chat]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[Via Console]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[Via Control UI]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Via Telegram_1]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Via Telegram]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[Why This Rule]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[✅ Summary]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[🎓 Why No Exceptions]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
@@ -43,10 +43,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 331]]
-- 1 edge to [[_COMMUNITY_Community 633]]
 - 1 edge to [[_COMMUNITY_Community 1067]]
 - 1 edge to [[_COMMUNITY_Community 991]]
+- 1 edge to [[_COMMUNITY_Community 331]]
+- 1 edge to [[_COMMUNITY_Community 633]]
 
 ## Top bridge nodes
 - [[System Instructions Credential Security (Ultra-Conservative)]] - degree 15, connects to 2 communities

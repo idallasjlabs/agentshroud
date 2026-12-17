@@ -11,20 +11,20 @@ members: 32
 - [[1. Pre-cache the Lima disk image]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[2. Start Colima]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[3. Apply the VPN networking fix]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[4. Verify]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[4. Verify_1]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[ADR-006-multi-runtime-support]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[ADR-006 Multi-Runtime Container Support]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Cisco AnyConnect VPN Networking Fix]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Cisco AnyConnect VPN Networking Fix (col0 vmnet route)]] - concept - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Colima (primary macOS runtime)]] - concept - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Colima Initial Setup Procedure]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Consequences_2]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Context_3]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Decision_5]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Consequences_5]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Context_6]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Decision_7]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Docker Desktop (network topology diagram)]] - image - docs/diagrams/images/diagram-05-network-topology.svg
 - [[Fix (Colima)]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Fix (Docker Desktop)]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Mitigation_1]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Mitigation_2]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Multi-Runtime Support (DockerPodmanApple Containers)]] - concept - docs/architecture/deployment-diagram.md
 - [[Negative]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Per-Host Runtime Selection]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
@@ -32,7 +32,7 @@ members: 32
 - [[Problem_2]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Roadmap]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Runtime Abstraction Layer]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Status_3]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Status_5]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Supported Runtimes]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Tailscale (encrypted overlay network)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
 - [[Tailscale Overlay Network (tail240ea8.ts.net)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg

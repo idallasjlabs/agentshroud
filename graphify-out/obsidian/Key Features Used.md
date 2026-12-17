@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/05 - Dependencies/httpx.md"
 type: "document"
-community: "httpx"
+community: "Community 1286"
 location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/httpx
+  - community/Community_1286
 ---
 
 # Key Features Used
 
 ## Connections
-- [[httpx]] - `contains` [EXTRACTED]
+- [[httpx_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/httpx
+#graphify/document #graphify/EXTRACTED #community/Community_1286

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 17
 ---
 
 # Community 632
 
-**Members:** 20 nodes
+**Members:** 17 nodes
 
 ## Members
 - [[.create_skill()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
@@ -16,13 +16,10 @@ members: 20
 - [[.test_rejects_symlink_directory()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
 - [[.test_rejects_symlink_to_external_file()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
 - [[Basic validation of a skill]] - rationale - skills/openclaw/skill-creator/scripts/quick_validate.py
-- [[Package a skill folder into a .skill file. Args skill_path Path to the skill…]] - rationale - skills/openclaw/skill-creator/scripts/package_skill.py
-- [[Quick validation script for skills - minimal version]] - rationale - skills/openclaw/skill-creator/scripts/quick_validate.py
-- [[Regression tests for skill packaging security behavior.]] - rationale - skills/openclaw/skill-creator/scripts/test_package_skill.py
-- [[Skill Packager - Creates a distributable .skill file of a skill folder Usage…]] - rationale - skills/openclaw/skill-creator/scripts/package_skill.py
+- [[Package a skill folder into a .skill file.      Args         skill_path Path t]] - rationale - skills/openclaw/skill-creator/scripts/package_skill.py
 - [[TestCase]] - code
 - [[TestPackageSkillSecurity]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
-- [[main()_31]] - code - skills/openclaw/skill-creator/scripts/package_skill.py
+- [[main()_36]] - code - skills/openclaw/skill-creator/scripts/package_skill.py
 - [[package_skill()]] - code - skills/openclaw/skill-creator/scripts/package_skill.py
 - [[package_skill.py]] - code - skills/openclaw/skill-creator/scripts/package_skill.py
 - [[quick_validate.py]] - code - skills/openclaw/skill-creator/scripts/quick_validate.py

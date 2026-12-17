@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_path_isolation.py"
+source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "run"
-location: "L24"
+community: "Community 915"
+location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_915
 ---
 
 # Test default configuration values.
 
 ## Connections
-- [[dot-test_default_config()_8]] - `rationale_for` [EXTRACTED]
+- [[.test_default_config()_7]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/Community_915

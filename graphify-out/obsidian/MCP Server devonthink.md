@@ -1,13 +1,13 @@
 ---
 source_file: ".mcp.json"
 type: "code"
-community: "MCP Server: devonthink"
+community: "Community 2392"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCP_Server_devonthink
+  - community/Community_2392
 ---
 
 # MCP Server: devonthink
 
-#graphify/code #graphify/EXTRACTED #community/MCP_Server_devonthink
+#graphify/code #graphify/EXTRACTED #community/Community_2392

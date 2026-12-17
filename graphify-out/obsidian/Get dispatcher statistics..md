@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "ContainerSnapshot"
+community: "Community 1096"
 location: "L221"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - community/Community_1096
 ---
 
 # Get dispatcher statistics.
 
 ## Connections
-- [[dot-get_stats()]] - `rationale_for` [EXTRACTED]
+- [[.get_stats()_12]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/rationale #graphify/EXTRACTED #community/Community_1096

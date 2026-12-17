@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 854
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[1. Pull Latest Code]] - document - docs/runbooks/deployment.md
-- [[2. Run Tests]] - document - docs/runbooks/deployment.md
-- [[3. Update Dependencies (if changed)]] - document - docs/runbooks/deployment.md
-- [[4. Build Containers]] - document - docs/runbooks/deployment.md
-- [[5. Deploy]] - document - docs/runbooks/deployment.md
-- [[6. Verify]] - document - docs/runbooks/deployment.md
-- [[Deployment Runbook — AgentShroud]] - document - docs/runbooks/deployment.md
-- [[Environment Variables_5]] - document - docs/runbooks/deployment.md
-- [[First-Time Setup]] - document - docs/runbooks/deployment.md
-- [[Prerequisites_1]] - document - docs/runbooks/deployment.md
-- [[Quick Summary]] - document - docs/runbooks/deployment.md
-- [[Rolling Back]] - document - docs/runbooks/deployment.md
-- [[Standard Deployment]] - document - docs/runbooks/deployment.md
-- [[Version Tagging]] - document - docs/runbooks/deployment.md
-- [[deployment]] - document - docs/runbooks/deployment.md
+- [[.test_adds_connection_close_when_absent()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[.test_forces_connection_close_on_plain_request()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[.test_host_header_match_is_case_insensitive()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[.test_output_after_client_half_close_reaches_client()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[.test_preserves_other_headers_and_order()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[.test_rewrites_host_header_to_target()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[.test_websocket_upgrade_keeps_connection_header_untouched()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[A WebSocket upgrade MUST keep Connection Upgrade (not close) or the         han]] - rationale - gateway/tests/test_hermes_dashboard_bridge.py
+- [[Forcing Connection close makes every request single-shot per TCP         connec]] - rationale - gateway/tests/test_hermes_dashboard_bridge.py
+- [[TestDockerProxyRelayHalfClose]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[TestRewriteRequestHeaders]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[bridge_module()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[relay_module()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[test_hermes_dashboard_bridge.py]] - code - gateway/tests/test_hermes_dashboard_bridge.py
 
 ## Live Query (requires Dataview plugin)
 

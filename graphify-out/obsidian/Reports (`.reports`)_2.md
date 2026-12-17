@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/aws/SKILL.md"
+source_file: ".cursor/agents/aws.md"
 type: "document"
-community: "Community 256"
-location: "L193"
+community: "Community 209"
+location: "L195"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_209
 ---
 
 # Reports (`./reports/`)
 
 ## Connections
-- [[Deliverables_3]] - `contains` [EXTRACTED]
+- [[Deliverables_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_256
+#graphify/document #graphify/EXTRACTED #community/Community_209

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/sbom-verify.sh"
 type: "code"
-community: "sbom-verify.sh"
+community: "Community 1999"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sbom-verifysh
+  - community/Community_1999
 ---
 
 # sbom-verify.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sbom-verify.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sbom-verifysh
+#graphify/code #graphify/EXTRACTED #community/Community_1999

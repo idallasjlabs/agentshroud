@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-cicd.agent.md"
 type: "document"
-community: "Community 1512"
+community: "Community 1300"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1512
+  - community/Community_1300
 ---
 
 # i-cicd.agent.md
 
 ## Connections
-- [[Skill CICD Pipeline Advisor (CICD)_5]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1512
+#graphify/document #graphify/EXTRACTED #community/Community_1300

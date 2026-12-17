@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1332
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.test_api_endpoint_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_docs_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_github_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_https_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_news_site_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_public_ip_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_stackoverflow_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[Ensure normal browsing URLs pass through.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[TestLegitimateURLsAllowed]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_get_all_loaded_values_method()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_returns_empty_when_dir_missing()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_returns_values_meeting_min_len()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_strips_trailing_newline()]] - code - gateway/tests/test_credential_injector.py
+- [[CredentialInjector.get_all_loaded_values returns all loaded credential values.]] - rationale - gateway/tests/test_credential_injector.py
+- [[TestLoadAllSecretFileValues]] - code - gateway/tests/test_credential_injector.py
+- [[load_all_secret_file_values reads all Docker secret files for scrubbing.]] - rationale - gateway/tests/test_credential_injector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1093]]
-- 1 edge to [[_COMMUNITY_Community 1248]]
+- 1 edge to [[_COMMUNITY_Community 1149]]
+- 1 edge to [[_COMMUNITY_Community 733]]
 
 ## Top bridge nodes
-- [[TestLegitimateURLsAllowed]] - degree 10, connects to 2 communities
+- [[TestLoadAllSecretFileValues]] - degree 6, connects to 1 community
+- [[.test_get_all_loaded_values_method()]] - degree 3, connects to 1 community

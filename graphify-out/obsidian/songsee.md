@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/songsee/SKILL.md"
 type: "document"
-community: "songsee/SKILL.md"
+community: "Community 1992"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/songsee/SKILLmd
+  - community/Community_1992
 ---
 
 # songsee
 
 ## Connections
-- [[songseeSKILL]] - `contains` [EXTRACTED]
+- [[SKILL_240]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/songsee/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_1992

@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/peekaboo/SKILL.md"
 type: "document"
-community: "Examples"
+community: "Community 710"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Examples
+  - community/Community_710
 ---
 
 # Peekaboo
@@ -15,9 +15,9 @@ tags:
 - [[Common capture parameters]] - `contains` [EXTRACTED]
 - [[Common motiontyping parameters]] - `contains` [EXTRACTED]
 - [[Common targeting parameters (most interaction commands)]] - `contains` [EXTRACTED]
-- [[Examples_2]] - `contains` [EXTRACTED]
+- [[Examples]] - `contains` [EXTRACTED]
 - [[Features (all CLI capabilities, excluding agentMCP)]] - `contains` [EXTRACTED]
 - [[Quickstart (happy path)]] - `contains` [EXTRACTED]
-- [[peekabooSKILL]] - `contains` [EXTRACTED]
+- [[SKILL_235]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Examples
+#graphify/document #graphify/EXTRACTED #community/Community_710

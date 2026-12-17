@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "rationale"
-community: "TrustLevel"
+community: "Community 6"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/Community_6
 ---
 
 # Test trust level hierarchy and thresholds.
 
 ## Connections
-- [[TestTrustLevels]] - `rationale_for` [EXTRACTED]
+- [[TestTrustLevels_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustLevel
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

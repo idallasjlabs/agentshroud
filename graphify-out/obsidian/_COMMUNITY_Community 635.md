@@ -1,32 +1,31 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 635
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.agentsagentsi-mcpm-doctor]] - document - .agents/agents/i-mcpm-doctor.md
-- [[1. Check MCP Configuration_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[2. Test GitHub MCP Server_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[3. Test Atlassian MCP Server_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[4. Test AWS API MCP Server_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Common Issues & Fixes_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Diagnostic Capabilities_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Diagnostic Workflow_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue AWS credentials not found_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue Atlassian OAuth token expired_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue Docker not found_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue GitHub MCP authentication failed_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue npx not found_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue uvx not found_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Output Format_97]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Related Skills_115]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Role_251]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[When to Invoke_18]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Architecture_7]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[Audit Methodology]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[Colima VM Networking]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[Container Security Audit — AgentShroud v0.8.0]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[Controls Summary]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[Findings & Mitigations]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[Items Pending Image Rebuild]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[container-security-audit-v0.8.0]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[🔴 C1 SSH Config Bypass (`-F devnull`)]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[🔴 C2 Raw TCP to Host Port 22]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[🔴 C3 PID1 Environment Readable (`proc1environ`)]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[🟠 H1 Writable `~.ssh` Directory]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[🟠 H2 Secrets in Environment Variables]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[🟠 H3 `resolv.conf` Leaks DNS Architecture]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[🟠 H4 All Internal Container Ports Reachable]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[🟡 M1 `apt` Available (Permissions Blocked)]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[🟡 M2 `perl` and `bash` Available as Interpreters]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[🟡 M3 `proc1ns` Namespace Files Visible]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
 
 ## Live Query (requires Dataview plugin)
 

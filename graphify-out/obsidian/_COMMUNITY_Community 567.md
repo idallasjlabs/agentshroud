@@ -1,34 +1,32 @@
 ---
 type: community
-members: 21
+members: 19
 ---
 
 # Community 567
 
-**Members:** 21 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[1. Change Documentation_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[2. Testing Evidence_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[3. Backups & Rollback_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[4. Blast Radius_11]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[5. Observability_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[6. Security_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[7. Communication_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[8. Service Control Commands_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[Emergency Stop (P1 Incidents Only)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[If Something Goes Wrong_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[Immediate (0–15 min)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[Invoke Before_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[Pause Before Testing (Copy-Paste Ready)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[Post-Deployment Verification_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[Pre-Deployment Checklist_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[Resume After Testing (MANDATORY)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[Role_237]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[Short-Term (15 min – 24 hr)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[Sign-Off_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[Skill Production Safety Checklist (PROD-SAFETY)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[openclawskillsi-psSKILL]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[1. Check MCP Configuration_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[2. Test GitHub MCP Server_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[3. Test Atlassian MCP Server_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[4. Test AWS API MCP Server_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Common Issues & Fixes_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Diagnostic Capabilities_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Diagnostic Workflow_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Issue AWS credentials not found_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Issue Atlassian OAuth token expired_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Issue Docker not found_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Issue GitHub MCP authentication failed_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Issue npx not found_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Issue uvx not found_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Output Format_76]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Related Skills_54]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Role_199]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)_5]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[When to Invoke_17]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[i-mcpm-doctor_3]] - document - .opencode/agents/i-mcpm-doctor.md
 
 ## Live Query (requires Dataview plugin)
 

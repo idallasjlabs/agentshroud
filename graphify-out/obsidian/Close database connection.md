@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "test_security_integration.py"
+community: "Community 19"
 location: "L402"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/Community_19
 ---
 
 # Close database connection
 
 ## Connections
-- [[dot-close()_23]] - `rationale_for` [EXTRACTED]
+- [[.close()_7]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

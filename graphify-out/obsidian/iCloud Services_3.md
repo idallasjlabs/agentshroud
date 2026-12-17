@@ -1,26 +1,25 @@
 ---
-source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
+source_file: ".github/agents/i-icloud.agent.md"
 type: "document"
-community: "iCloud Services"
-location: "L6"
+community: "Community 317"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Community_317
 ---
 
 # iCloud Services
 
 ## Connections
 - [[Calendar Operations_3]] - `contains` [EXTRACTED]
-- [[Configuration_14]] - `contains` [EXTRACTED]
+- [[Configuration_3]] - `contains` [EXTRACTED]
 - [[Contact Operations_3]] - `contains` [EXTRACTED]
 - [[Mail Operations_3]] - `contains` [EXTRACTED]
 - [[Notes Operations_3]] - `contains` [EXTRACTED]
-- [[Security_16]] - `contains` [EXTRACTED]
-- [[Setup_5]] - `contains` [EXTRACTED]
-- [[Troubleshooting_45]] - `contains` [EXTRACTED]
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-icloudSKILL]] - `contains` [EXTRACTED]
+- [[Security_6]] - `contains` [EXTRACTED]
+- [[Setup_3]] - `contains` [EXTRACTED]
+- [[Troubleshooting_14]] - `contains` [EXTRACTED]
+- [[i-icloud.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Community_317

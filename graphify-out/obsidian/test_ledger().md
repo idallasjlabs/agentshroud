@@ -1,22 +1,21 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 19"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_19
 ---
 
 # test_ledger()
 
 ## Connections
-- [[Create an initialized in-memory ledger for testing Yields the ledger, then…]] - `rationale_for` [EXTRACTED]
-- [[DataLedger]] - `uses` [INFERRED]
-- [[GatewayConfig]] - `uses` [INFERRED]
-- [[LedgerConfig]] - `uses` [INFERRED]
+- [[Create an initialized in-memory ledger for testing      Yields the ledger, then]] - `rationale_for` [EXTRACTED]
+- [[DataLedger]] - `calls` [EXTRACTED]
+- [[GatewayConfig_2]] - `references` [EXTRACTED]
+- [[LedgerConfig]] - `calls` [EXTRACTED]
 - [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture_108]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_19

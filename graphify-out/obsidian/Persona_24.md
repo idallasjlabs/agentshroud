@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/mnemosyne.md"
+source_file: ".github/agents/i-athena.agent.md"
 type: "document"
-community: "Community 1358"
-location: "L16"
+community: "Community 937"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1358
+  - community/Community_937
 ---
 
 # Persona
 
 ## Connections
-- [[Mnemosyne — Retention Engineer]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1358
+#graphify/document #graphify/EXTRACTED #community/Community_937

@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2262
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Skill bdd_5]] - document - .github/agents/i-bdd.agent.md
-- [[i-bdd.agent]] - document - .github/agents/i-bdd.agent.md
+- [[__init__.py_11]] - code - gateway/skills/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

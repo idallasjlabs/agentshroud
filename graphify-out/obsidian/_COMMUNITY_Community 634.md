@@ -1,32 +1,31 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 634
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.agentsagentsi-bs]] - document - .agents/agents/i-bs.md
-- [[Anti-Patterns to Flag_59]] - document - .agents/agents/i-bs.md
-- [[Brand Audit Checklist_3]] - document - .agents/agents/i-bs.md
-- [[Brand System Components_3]] - document - .agents/agents/i-bs.md
-- [[Color Token Definition_3]] - document - .agents/agents/i-bs.md
-- [[Core Discipline Audit → Define → Apply → Enforce_3]] - document - .agents/agents/i-bs.md
-- [[Deck  Slide Master Rules_3]] - document - .agents/agents/i-bs.md
-- [[Dependencies_45]] - document - .agents/agents/i-bs.md
-- [[Diagram Theme Block (Mermaid)_3]] - document - .agents/agents/i-bs.md
-- [[File & Directory Conventions_3]] - document - .agents/agents/i-bs.md
-- [[HTML  CSS Brand Variables_3]] - document - .agents/agents/i-bs.md
-- [[Patterns by Output Type_3]] - document - .agents/agents/i-bs.md
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_3]] - document - .agents/agents/i-bs.md
-- [[Role_250]] - document - .agents/agents/i-bs.md
-- [[Rules_62]] - document - .agents/agents/i-bs.md
-- [[Skill Branding Specialist (BS)_3]] - document - .agents/agents/i-bs.md
-- [[Typography Scale_3]] - document - .agents/agents/i-bs.md
-- [[Validate contrast ratio_3]] - document - .agents/agents/i-bs.md
-- [[Voice & Tone Guide_3]] - document - .agents/agents/i-bs.md
+- [[Blue Team Security Assessment — AgentShroud v0.8.0 Round 2]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[CRITICAL Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[Executive Summary_3]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[HIGH Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[LOW Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[MEDIUM Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-C1 RBAC Management Endpoints Missing Authentication]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-H1 1Password CLI Download Without Checksum Verification (Bot Dockerfile)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-H2 Bot Dockerfile Missing setuidsetgid Bit Stripping (CIS 4.8)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-L1 No Global Security Headers Middleware for API Responses]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-L2 WebSocket Connection Leak in `webapi.py`]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-L3 OCI Image Version Labels Outdated]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-M1 Missing `aiohttp` in `requirements.txt`]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-M2 WebSocket Endpoints in `webapi.py` Use Full Auth Token (Not Scoped)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-M3 Trivy Downloads Without Checksum Verification (Both Dockerfiles)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[Recommendations]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[Verification of Round 1 Fixes]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[blue-team-assessment-v0.8.0-r2]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
 
 ## Live Query (requires Dataview plugin)
 

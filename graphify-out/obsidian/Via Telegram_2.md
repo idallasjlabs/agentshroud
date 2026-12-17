@@ -1,17 +1,17 @@
 ---
-source_file: "docker/SYSTEM-INSTRUCTIONS-SECURITY.md"
+source_file: "docs/architecture/WORKSPACE_USAGE.md"
 type: "document"
-community: "System Instructions: Credential Security (Ultra-Conservative)"
-location: "L304"
+community: "Community 169"
+location: "L316"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/System_Instructions_Credential_Security_Ultra-Conservative
+  - community/Community_169
 ---
 
 # Via Telegram
 
 ## Connections
-- [[💬 Example Conversations]] - `contains` [EXTRACTED]
+- [[Integration with Bot]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/System_Instructions_Credential_Security_Ultra-Conservative
+#graphify/document #graphify/EXTRACTED #community/Community_169

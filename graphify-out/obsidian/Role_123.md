@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-cr.agent.md"
+source_file: ".github/agents/i-hdev.agent.md"
 type: "document"
-community: "Community 1513"
-location: "L15"
+community: "Community 396"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1513
+  - community/Community_396
 ---
 
 # Role
 
 ## Connections
-- [[Skill Code Review (CR)_4]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1513
+#graphify/document #graphify/EXTRACTED #community/Community_396

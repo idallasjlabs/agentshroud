@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/mcp.json"
+source_file: ".pi/mcp.json"
 type: "code"
-community: ".omp/mcp.json"
+community: "Community 524"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/omp/mcpjson
+  - community/Community_524
 ---
 
 # autoOpenFile
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[xmind_4]] - `requires_env` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/omp/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_524

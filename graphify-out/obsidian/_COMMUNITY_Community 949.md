@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 949
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_readonly_allowed_read_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_readonly_allowed_web_search_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_readonly_denied_email_sending_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_readonly_denied_external_api_calls_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_readonly_denied_file_deletion_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_readonly_denied_skill_installation_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[Read-only member IS allowed read tool in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Read-only member IS allowed web_search (low-risk) in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Read-only member denied email_sending even when called from group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Read-only member denied external_api_calls in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Read-only member denied file_deletion in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Read-only member denied skill_installation in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Read-only members must be denied high-risk tools in any group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[TestReadOnlyMemberGroupContext]] - code - gateway/tests/test_group_rbac.py
+- [[description of what this does_4]] - document - .omp/agents/athena.md
+- [[Athena — Knowledge Distiller_5]] - document - .omp/agents/athena.md
+- [[Input Requirements_41]] - document - .omp/agents/athena.md
+- [[Output Format_57]] - document - .omp/agents/athena.md
+- [[Persona_32]] - document - .omp/agents/athena.md
+- [[Quality Checklist_37]] - document - .omp/agents/athena.md
+- [[Role_149]] - document - .omp/agents/athena.md
+- [[System Prompt_32]] - document - .omp/agents/athena.md
+- [[User Prompt Template_16]] - document - .omp/agents/athena.md
+- [[athena_2]] - document - .omp/agents/athena.md
+- [[cheatsheet_4]] - document - .omp/agents/athena.md
+- [[show_notes_4]] - document - .omp/agents/athena.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +27,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_949
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 5]]
-
-## Top bridge nodes
-- [[TestReadOnlyMemberGroupContext]] - degree 8, connects to 1 community

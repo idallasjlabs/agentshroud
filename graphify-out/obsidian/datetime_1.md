@@ -1,17 +1,19 @@
 ---
-source_file: ""
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "archive_old_events"
+community: "Community 54"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/archive_old_events
+  - community/Community_54
 ---
 
 # datetime
 
 ## Connections
-- [[archive_old_events()]] - `references` [EXTRACTED]
-- [[audit_archive.py]] - `imports_from` [EXTRACTED]
+- [[.__init__()_20]] - `references` [EXTRACTED]
+- [[EnvelopeSigner_1]] - `uses` [INFERRED]
+- [[facades.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/archive_old_events
+#graphify/code #graphify/EXTRACTED #community/Community_54

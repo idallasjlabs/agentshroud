@@ -8,26 +8,26 @@ members: 20
 **Members:** 20 nodes
 
 ## Members
-- [[.agentsskillsi-qaSKILL]] - document - .agents/skills/i-qa/SKILL.md
-- [[A. AWS Glue Jobs]] - document - .agents/skills/i-qa/SKILL.md
-- [[B. AWS Step Functions]] - document - .agents/skills/i-qa/SKILL.md
-- [[C. AWS Athena]] - document - .agents/skills/i-qa/SKILL.md
-- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)]] - document - .agents/skills/i-qa/SKILL.md
-- [[E. MySQL — On-Site Zabbix Databases (200+ sites)]] - document - .agents/skills/i-qa/SKILL.md
-- [[F. IAM Policies]] - document - .agents/skills/i-qa/SKILL.md
-- [[G. Tailscale  Network]] - document - .agents/skills/i-qa/SKILL.md
-- [[General Rules]] - document - .agents/skills/i-qa/SKILL.md
-- [[H. Service Control for Production Testing]] - document - .agents/skills/i-qa/SKILL.md
-- [[H.1 Pause Glue Jobs Before Testing]] - document - .agents/skills/i-qa/SKILL.md
-- [[H.2 Pause Step Functions Before Testing]] - document - .agents/skills/i-qa/SKILL.md
-- [[H.3 Database Tables for Test Data]] - document - .agents/skills/i-qa/SKILL.md
-- [[H.4 Cleanup Verification Checklist]] - document - .agents/skills/i-qa/SKILL.md
-- [[Objective_6]] - document - .agents/skills/i-qa/SKILL.md
-- [[Output Format_73]] - document - .agents/skills/i-qa/SKILL.md
-- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT]] - document - .agents/skills/i-qa/SKILL.md
-- [[Role_162]] - document - .agents/skills/i-qa/SKILL.md
-- [[Skill Quality Assurance (QA)]] - document - .agents/skills/i-qa/SKILL.md
-- [[Testing Hierarchy]] - document - .agents/skills/i-qa/SKILL.md
+- [[A. AWS Glue Jobs_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[B. AWS Step Functions_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[C. AWS Athena_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[F. IAM Policies_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[G. Tailscale  Network_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[General Rules_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[H. Service Control for Production Testing_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[H.1 Pause Glue Jobs Before Testing_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[H.2 Pause Step Functions Before Testing_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[H.3 Database Tables for Test Data_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[H.4 Cleanup Verification Checklist_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[Objective_3]] - document - .agents/skills/i-qa/SKILL.md
+- [[Output Format_20]] - document - .agents/skills/i-qa/SKILL.md
+- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[Role_63]] - document - .agents/skills/i-qa/SKILL.md
+- [[SKILL_45]] - document - .agents/skills/i-qa/SKILL.md
+- [[Skill Quality Assurance (QA)_1]] - document - .agents/skills/i-qa/SKILL.md
+- [[Testing Hierarchy_1]] - document - .agents/skills/i-qa/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,4 +40,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[Skill Quality Assurance (QA)]] - degree 7, connects to 1 community
+- [[Skill Quality Assurance (QA)_1]] - degree 7, connects to 1 community

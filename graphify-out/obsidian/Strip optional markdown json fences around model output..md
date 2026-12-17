@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "._filter_outbound"
+community: "Community 81"
 location: "L2762"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_filter_outbound
+  - community/Community_81
 ---
 
 # Strip optional markdown json fences around model output.
 
 ## Connections
-- [[dot-_strip_json_fence()]] - `rationale_for` [EXTRACTED]
+- [[._strip_json_fence()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_filter_outbound
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

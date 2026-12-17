@@ -1,18 +1,18 @@
 ---
 source_file: "skills/custom/securebrowser/references/security-policies.md"
 type: "document"
-community: "SecureBrowser Security Policies"
+community: "Community 285"
 location: "L269"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SecureBrowser_Security_Policies
+  - community/Community_285
 ---
 
 # Compliance
 
 ## Connections
 - [[SecureBrowser Security Policies]] - `contains` [EXTRACTED]
-- [[Standards Alignment_2]] - `contains` [EXTRACTED]
+- [[Standards Alignment_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Security_Policies
+#graphify/document #graphify/EXTRACTED #community/Community_285

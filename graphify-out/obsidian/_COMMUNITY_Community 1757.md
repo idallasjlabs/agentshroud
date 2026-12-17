@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1757
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_contextvar_takes_precedence_over_default()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_default_is_openclaw_when_not_injected()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_injected_default_overrides_openclaw()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestDefaultBotId]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_active_bot_id returns the constructor-injected default when no contextvar is…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_invalid_json_returns_empty()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_reads_daemon_json()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestDaemonConfigReader]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +20,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[TestDefaultBotId]] - degree 6, connects to 2 communities
+- [[TestDaemonConfigReader]] - degree 3, connects to 1 community
+- [[.test_reads_daemon_json()]] - degree 2, connects to 1 community
+- [[.test_invalid_json_returns_empty()]] - degree 2, connects to 1 community

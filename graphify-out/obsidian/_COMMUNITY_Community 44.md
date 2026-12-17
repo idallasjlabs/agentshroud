@@ -1,94 +1,85 @@
 ---
 type: community
-members: 81
+members: 72
 ---
 
 # Community 44
 
-**Members:** 81 nodes
+**Members:** 72 nodes
 
 ## Members
-- [[.test_attachments_scanned()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_blocks_scanned_even_when_text_present()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_chat_postmessage_content_scanned()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_chat_update_content_scanned()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_connections_open_missing_url_passthrough()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_connections_open_rewrites_url()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_connections_open_skips_content_pipeline()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_connections_open_slack_error_passthrough()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_consume_relay_token_one_time()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_consume_relay_token_unknown()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_each_reconnect_issues_unique_token()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_event_without_user_ignored()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_file_upload_initial_comment_scanned()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_get_stats_returns_counters()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_is_owner_channel_empty_owner_uid_always_false()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_is_owner_channel_matches_owner_uid()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_is_owner_channel_no_match_for_other()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_message_event_records_activity()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_message_preview_truncated_to_80_chars()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_no_bot_token_returns_error()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_no_tracker_does_not_raise()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_message_event_ignored()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_message_method_not_scanned()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_owner_clean_message_passes()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_owner_high_risk_leakage_blocked_before_pipeline()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_owner_info_filter_redaction_blocks()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_owner_pipeline_exception_fail_closed()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_owner_tailscale_hostname_blocked()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_outbound_blocked_returns_error()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_owner_channel_uses_full_trust()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_owner_pipeline_exception_fail_open()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_post_ephemeral_scanned()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_sanitized_text_replaces_original()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_structured_field_sanitization_blocks_delivery()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_system_notification_skips_pipeline()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_text_sanitization_still_applied()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_tracker_error_does_not_propagate()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_urlencoded_body_parsed()]] - code - gateway/tests/test_slack_proxy.py
-- [[A secret hidden in blocks must be caught even if `text` is benign.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Create a SlackAPIProxy with test credentials and no real IO.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Each call to apps.connections.open issues a distinct relay token.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[If the pipeline wants to redact inside blocks JSON, delivery is blocked…]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Legacy attachments are scanned for leaked content.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Non-owner channel Tailscale hostname triggers leakage pre-check → blocked.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Non-owner channel clean message with no leakage passes through.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Non-owner channel high-risk leakage detected before pipeline → blocked.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Non-owner channel pipeline exception → blocked (fail-closed).]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Non-owner channel pipeline passes but info_filter_redaction_count  0 →…]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Owner channel pipeline called with user_trust_level=FULL, message forwarded.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Owner channel pipeline exception → logged but message still forwarded.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[P0 security Slack outbound must differentiate owner vs collaborator channels.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Plain-text sanitization keeps working (redacted text forwarded).]] - rationale - gateway/tests/test_slack_proxy.py
-- [[TestHandleEvent]] - code - gateway/tests/test_slack_proxy.py
-- [[TestMultiFieldOutboundScanning]] - code - gateway/tests/test_slack_proxy.py
-- [[TestOwnerChannelFiltering]] - code - gateway/tests/test_slack_proxy.py
-- [[TestProxyOutbound]] - code - gateway/tests/test_slack_proxy.py
-- [[TestSocketModeRelay]] - code - gateway/tests/test_slack_proxy.py
-- [[Tests for SlackAPIProxy — outbound Slack API proxying through SecurityPipeline.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Tests for SlackAPIProxy.handle_event() — inbound Socket Mode event processing.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[_make_proxy()_1]] - code - gateway/tests/test_slack_proxy.py
-- [[_pass_result()]] - code - gateway/tests/test_slack_proxy.py
-- [[apps.connections.open Slack error response returned unchanged.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[apps.connections.open pipeline is NOT invoked (not a message method).]] - rationale - gateway/tests/test_slack_proxy.py
-- [[apps.connections.open real WSS URL is stored and relay URL returned.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[apps.connections.open response without url field returned unchanged.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[asyncio_38]] - code
-- [[blocksattachments and upload text must be scanned, not just `text`. Regression…]] - rationale - gateway/tests/test_slack_proxy.py
-- [[chat.postEphemeral text goes through the pipeline like postMessage.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[consume_relay_token returns None for unknown tokens.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[consume_relay_token returns the URL once then None.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[files.upload initial_commenttitle text is scanned.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[handle_event ignores message events with no user field.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[handle_event ignores non-message event types.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[handle_event is a no-op and does not raise when tracker is None.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[handle_event records inbound activity for message events.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[handle_event swallows tracker exceptions (non-fatal).]] - rationale - gateway/tests/test_slack_proxy.py
-- [[handle_event truncates message_preview to 80 characters.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[scan()]] - code - gateway/tests/test_slack_proxy.py
-- [[scan()_1]] - code - gateway/tests/test_slack_proxy.py
-- [[scan()_2]] - code - gateway/tests/test_slack_proxy.py
-- [[test_slack_proxy.py]] - code - gateway/tests/test_slack_proxy.py
+- [[._gen()]] - code - gateway/tests/test_main_endpoints.py
+- [[._patches()]] - code - gateway/tests/test_main_endpoints.py
+- [[._run_proxy()]] - code - gateway/tests/test_main_endpoints.py
+- [[.setup_method()_8]] - code - gateway/tests/test_main_endpoints.py
+- [[.teardown_method()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_404_error()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_alerts_accepted_from_localhost()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_alerts_rejected_from_non_localhost()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_approval_decision()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_approval_queue_list()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_bots_inventory_matches_the_real_container_name()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_clamav_default_target_passes_allowlist()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_clamav_invalid_target_returns_400()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_decoded_body_drops_upstream_encoding_and_recomputes_length()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_discard_blocked_message_not_found_returns_error()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_forward_middleware_allowed()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_forward_middleware_blocking()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_forward_middleware_error_handling()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_google_proxy_json_body_passthrough()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_google_proxy_non_json_body_passthrough()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_mcp_proxy_endpoint()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_method_not_allowed()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_multiple_set_cookie_headers_are_not_folded()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_openscap_default_profile_passes_regex()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_openscap_invalid_profile_returns_400()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_openscap_semicolon_profile_returns_400()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_quarantine_summary_counts_inbound_and_outbound()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_release_blocked_outbound_marks_item_released()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_status_endpoint()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_trivy_default_scan_type_passes_allowlist()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_trivy_invalid_scan_type_returns_400()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_upstream_200_streams_sse_as_before()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_upstream_400_returns_400_with_body()]] - code - gateway/tests/test_main_endpoints.py
+- [[apialerts must reject non-localhost callers (S1 fix).]] - rationale - gateway/tests/test_main_endpoints.py
+- [[2026-10-16 a streaming request whose upstream answers 4xx must get that     sta]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Allowlist validation on ClamAV target, Trivy scan type, OpenSCAP profile.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[First item yielded by proxy_messages_streaming(with_head=True).      Carries the]] - rationale - gateway/proxy/llm_proxy.py
+- [[Handler returns ok=True when called from 127.0.0.1.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[JSON upstream responses must stay JSON.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Plain-text upstream errors must not turn into gateway 500s.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Regression tests for v1beta proxy response handling.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[StreamHead]] - code - gateway/proxy/llm_proxy.py
+- [[Test forward endpoint with middleware integration.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test mcpproxy endpoint.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test status endpoint.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test 404 handling for non-existent endpoints.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test 405 handling for wrong HTTP methods.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test MCP proxy endpoint basic functionality.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test approval queue endpoints.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test basic status endpoint functionality.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test error handling across endpoints.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test listing pending approvals.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test making approval decisions.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test quarantine management endpoints in main.py.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test that middleware allows requests when they pass checks.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test that middleware can block requests with HTTP 403.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test that middleware errors cause requests to be blocked.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[TestAlertsLocalhostEnforcement]] - code - gateway/tests/test_main_endpoints.py
+- [[TestApprovalEndpoints]] - code - gateway/tests/test_main_endpoints.py
+- [[TestErrorHandling]] - code - gateway/tests/test_main_endpoints.py
+- [[TestForwardEndpoint]] - code - gateway/tests/test_main_endpoints.py
+- [[TestGoogleAPIProxy]] - code - gateway/tests/test_main_endpoints.py
+- [[TestHealthCheckDetailBotsInventory]] - code - gateway/tests/test_main_endpoints.py
+- [[TestHermesDashboardProxyHeaders]] - code - gateway/tests/test_main_endpoints.py
+- [[TestMCPProxyEndpoint]] - code - gateway/tests/test_main_endpoints.py
+- [[TestQuarantineEndpoints]] - code - gateway/tests/test_main_endpoints.py
+- [[TestScanParameterAllowlists]] - code - gateway/tests/test_main_endpoints.py
+- [[TestStatusEndpoint]] - code - gateway/tests/test_main_endpoints.py
+- [[TestStreamingProxyStatusPropagation]] - code - gateway/tests/test_main_endpoints.py
+- [[health_check_detail's per-bot inventory must key the Docker lookup by     each b]] - rationale - gateway/tests/test_main_endpoints.py
+- [[hermes_dashboard_proxy must relay upstream headers header-by-header.      Found]] - rationale - gateway/tests/test_main_endpoints.py
+- [[test_main_endpoints.py]] - code - gateway/tests/test_main_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -98,14 +89,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 431]]
-- 2 edges to [[_COMMUNITY_Community 432]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 14 edges to [[_COMMUNITY_Community 278]]
+- 12 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 886]]
+- 2 edges to [[_COMMUNITY_Community 855]]
+- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 1558]]
+- 1 edge to [[_COMMUNITY_Community 939]]
 
 ## Top bridge nodes
-- [[test_slack_proxy.py]] - degree 12, connects to 3 communities
-- [[_make_proxy()_1]] - degree 35, connects to 1 community
-- [[TestHandleEvent]] - degree 9, connects to 1 community
-- [[.test_attachments_scanned()]] - degree 7, connects to 1 community
-- [[.test_structured_field_sanitization_blocks_delivery()]] - degree 7, connects to 1 community
+- [[StreamHead]] - degree 25, connects to 5 communities
+- [[test_main_endpoints.py]] - degree 22, connects to 4 communities
+- [[.test_forward_middleware_blocking()]] - degree 4, connects to 2 communities
+- [[.test_forward_middleware_error_handling()]] - degree 4, connects to 2 communities
+- [[.test_alerts_accepted_from_localhost()]] - degree 4, connects to 2 communities

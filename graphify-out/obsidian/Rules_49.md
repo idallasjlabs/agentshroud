@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-tw.md"
+source_file: "docker/bot-capabilities.md"
 type: "document"
-community: "Community 439"
+community: "Community 1067"
 location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_439
+  - community/Community_1067
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Technical Writer (TW)_6]] - `contains` [EXTRACTED]
+- [[Trademark Statements]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_439
+#graphify/document #graphify/EXTRACTED #community/Community_1067

@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-pm.agent.md"
+source_file: ".opencode/agents/i-pm.md"
 type: "document"
-community: "Community 673"
-location: "L127"
+community: "Community 569"
+location: "L123"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_673
+  - community/Community_569
 ---
 
 # CHANGELOG.md Updates
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Status Reporting_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_673
+#graphify/document #graphify/EXTRACTED #community/Community_569

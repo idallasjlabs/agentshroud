@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "Community 119"
+community: "Community 122"
 location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_122
 ---
 
 # test_block_action_clean_content_passes_unchanged()
 
 ## Connections
 - [[_regex_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_24]] - `references` [EXTRACTED]
 - [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_122

@@ -1,18 +1,17 @@
 ---
-source_file: ".agents/skills/i-pm/README.md"
+source_file: "docker/config/openclaw/skills/i-data/README.md"
 type: "document"
-community: "Community 685"
+community: "Community 1693"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_685
+  - community/Community_1693
 ---
 
 # Related Skills
 
 ## Connections
-- [[Project Management (PM)_2]] - `contains` [EXTRACTED]
-- [[Project Management (README)]] - `contains` [EXTRACTED]
+- [[Data Validation (DATA-VAL)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_685
+#graphify/document #graphify/EXTRACTED #community/Community_1693

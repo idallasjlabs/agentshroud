@@ -1,24 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Runtime/compose_generator.py.md"
 type: "document"
-community: "compose_generator.py"
-location: "L10"
+community: "Community 907"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/compose_generatorpy
+  - community/Community_907
 ---
 
-# compose_generator.py
+# compose_generator.py.md
 
 ## Connections
-- [[Configuration  Environment Variables_2]] - `contains` [EXTRACTED]
-- [[Default Service Configuration]] - `contains` [EXTRACTED]
-- [[Function Details_3]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_3]] - `contains` [EXTRACTED]
-- [[Purpose_3]] - `contains` [EXTRACTED]
-- [[Related_3]] - `contains` [EXTRACTED]
-- [[Responsibilities_3]] - `contains` [EXTRACTED]
-- [[compose_generator.py]] - `contains` [EXTRACTED]
+- [[compose_generator.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/compose_generatorpy
+#graphify/document #graphify/EXTRACTED #community/Community_907

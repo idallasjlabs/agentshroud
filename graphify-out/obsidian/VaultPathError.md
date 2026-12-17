@@ -1,23 +1,24 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "ObsidianVault"
+community: "Community 88"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ObsidianVault
+  - community/Community_88
 ---
 
 # VaultPathError
 
 ## Connections
-- [[dot-_note_path()]] - `calls` [EXTRACTED]
-- [[dot-_project_append()]] - `calls` [EXTRACTED]
-- [[dot-_read()]] - `calls` [EXTRACTED]
-- [[dot-run_tool()]] - `calls` [EXTRACTED]
+- [[._note_path()]] - `calls` [EXTRACTED]
+- [[._project_append()]] - `calls` [EXTRACTED]
+- [[._read()]] - `calls` [EXTRACTED]
+- [[.run_tool()]] - `calls` [EXTRACTED]
 - [[A vault path failed a guardrail. It never reaches the REST API.]] - `rationale_for` [EXTRACTED]
-- [[ValueError_3]] - `inherits` [EXTRACTED]
+- [[EnvelopeSigner_1]] - `uses` [INFERRED]
+- [[ValueError]] - `inherits` [EXTRACTED]
 - [[_vault_date()]] - `calls` [EXTRACTED]
 - [[_vault_in()]] - `calls` [EXTRACTED]
 - [[_vault_norm()]] - `calls` [EXTRACTED]
@@ -26,4 +27,4 @@ tags:
 - [[assert_vault_writable()]] - `calls` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ObsidianVault
+#graphify/code #graphify/EXTRACTED #community/Community_88

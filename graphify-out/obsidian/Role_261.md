@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-pm.agent.md"
+source_file: "docker/config/openclaw/skills/i-cicd/SKILL.md"
 type: "document"
-community: "Community 673"
-location: "L13"
+community: "Community 1464"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_673
+  - community/Community_1464
 ---
 
 # Role
 
 ## Connections
-- [[Skill Project Management (PM)_5]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_673
+#graphify/document #graphify/EXTRACTED #community/Community_1464

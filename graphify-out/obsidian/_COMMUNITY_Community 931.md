@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 931
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Configuration  Environment Variables_14]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[ConnectionPool.get_or_create(server_name, config)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[Function Details_25]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[Key Classes  Functions_27]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[MCPProxy._execute_tool_call(tool_call, sanitized_params)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[MCPProxy.check_approval_required(tool_call)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[MCPProxy.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[MCPProxy.process_tool_call(tool_call, execute)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[MCPProxy.process_tool_result(tool_result, agent_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[Purpose_35]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[Related_27]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[Responsibilities_27]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[StdioConnection.send_request(method, params)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[mcp_proxy.py]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[._make_dispatcher()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_cleanup_seen()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_critical_alert_notified()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_dedup()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_get_digest()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_get_stats()_2]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_high_alert_notified()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_log_to_jsonl()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_low_alert_buffered()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_medium_alert_buffered()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_notify_failure()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_rate_limiting()]] - code - gateway/tests/test_security_toolchain.py
+- [[TestAlertDispatcher]] - code - gateway/tests/test_security_toolchain.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 580]]
 
 ## Top bridge nodes
-- [[mcp_proxy.py]] - degree 7, connects to 1 community
+- [[TestAlertDispatcher]] - degree 14, connects to 2 communities
+- [[._make_dispatcher()]] - degree 13, connects to 1 community

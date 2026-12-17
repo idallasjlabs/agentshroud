@@ -1,23 +1,24 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "discover_upstream_versions.py"
+community: "Community 39"
 location: "L818"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/Community_39
 ---
 
 # _image_rows()
 
 ## Connections
-- [[Any_49]] - `references` [EXTRACTED]
-- [[Path_44]] - `references` [EXTRACTED]
+- [[.hub_tags()_1]] - `calls` [EXTRACTED]
+- [[Any_83]] - `references` [EXTRACTED]
+- [[Path_52]] - `references` [EXTRACTED]
 - [[_edit()]] - `calls` [EXTRACTED]
 - [[_row()]] - `calls` [EXTRACTED]
 - [[_tag_pattern()]] - `calls` [EXTRACTED]
 - [[build_inventory()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/Community_39

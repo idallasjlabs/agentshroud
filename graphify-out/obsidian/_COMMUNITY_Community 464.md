@@ -1,38 +1,34 @@
 ---
 type: community
-members: 25
+members: 21
 ---
 
 # Community 464
 
-**Members:** 25 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_5]] - document - .github/agents/i-eightd.agent.md
-- [[Agent Interaction Protocol_5]] - document - .github/agents/i-eightd.agent.md
-- [[Architecture Context_5]] - document - .github/agents/i-eightd.agent.md
-- [[Critical Rules_16]] - document - .github/agents/i-eightd.agent.md
-- [[D0 — Planning & Scoping_5]] - document - .github/agents/i-eightd.agent.md
-- [[D1 — Team & Expertise Identification_5]] - document - .github/agents/i-eightd.agent.md
-- [[D2 — Problem Description (Data Collection & Characterization)_5]] - document - .github/agents/i-eightd.agent.md
-- [[D3 — Interim Containment Assessment_5]] - document - .github/agents/i-eightd.agent.md
-- [[D4 — Root Cause Analysis (Correlated Event Detection)_5]] - document - .github/agents/i-eightd.agent.md
-- [[D5 — Permanent Corrective Action Definition_5]] - document - .github/agents/i-eightd.agent.md
-- [[D6 — Implementation Verification_5]] - document - .github/agents/i-eightd.agent.md
-- [[D7 — Systemic Prevention_5]] - document - .github/agents/i-eightd.agent.md
-- [[D8 — Documentation & Recognition_5]] - document - .github/agents/i-eightd.agent.md
-- [[How to Collaborate with the AWS Agent_5]] - document - .github/agents/i-eightd.agent.md
-- [[How to Interact with the Human Investigator_5]] - document - .github/agents/i-eightd.agent.md
-- [[Input Requirements_59]] - document - .github/agents/i-eightd.agent.md
-- [[Learning System and XML Configuration Parsing_3]] - document - .github/agents/i-eightd.agent.md
-- [[Overview_23]] - document - .github/agents/i-eightd.agent.md
-- [[Step 1 Collect the Error Event Data_5]] - document - .github/agents/i-eightd.agent.md
-- [[Step 2 Collect ALL Data in the Time Window_5]] - document - .github/agents/i-eightd.agent.md
-- [[Step 3 Collect Alarms and Events_5]] - document - .github/agents/i-eightd.agent.md
-- [[Step 4 Build the IS  IS NOT Matrix_5]] - document - .github/agents/i-eightd.agent.md
-- [[Step 5 Establish Baseline_5]] - document - .github/agents/i-eightd.agent.md
-- [[The 8D Investigation Process_5]] - document - .github/agents/i-eightd.agent.md
-- [[i-eightd.agent]] - document - .github/agents/i-eightd.agent.md
+- [[graphify_4]] - document - .cursor/agents/graphify.md
+- [[For --update and --cluster-only_2]] - document - .cursor/agents/graphify.md
+- [[For graphify add and --watch_2]] - document - .cursor/agents/graphify.md
+- [[For graphify query_2]] - document - .cursor/agents/graphify.md
+- [[For the commit hook and native CLAUDE.md integration_2]] - document - .cursor/agents/graphify.md
+- [[Honesty Rules_2]] - document - .cursor/agents/graphify.md
+- [[Interpreter guard for subcommands_2]] - document - .cursor/agents/graphify.md
+- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_2]] - document - .cursor/agents/graphify.md
+- [[Step 1 - Ensure graphify is installed_2]] - document - .cursor/agents/graphify.md
+- [[Step 2 - Detect files_2]] - document - .cursor/agents/graphify.md
+- [[Step 2.5 - Video and audio (only if video files detected)_2]] - document - .cursor/agents/graphify.md
+- [[Step 3 - Extract entities and relationships_2]] - document - .cursor/agents/graphify.md
+- [[Step 4 - Build graph, cluster, analyze, generate outputs_2]] - document - .cursor/agents/graphify.md
+- [[Step 5 - Label communities_2]] - document - .cursor/agents/graphify.md
+- [[Step 6 - Generate Obsidian vault (opt-in) + HTML_2]] - document - .cursor/agents/graphify.md
+- [[Step 9 - Save manifest, update cost tracker, clean up, and report_2]] - document - .cursor/agents/graphify.md
+- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_2]] - document - .cursor/agents/graphify.md
+- [[Usage_44]] - document - .cursor/agents/graphify.md
+- [[What You Must Do When Invoked_2]] - document - .cursor/agents/graphify.md
+- [[What graphify is for_2]] - document - .cursor/agents/graphify.md
+- [[graphify_3]] - document - .cursor/agents/graphify.md
 
 ## Live Query (requires Dataview plugin)
 

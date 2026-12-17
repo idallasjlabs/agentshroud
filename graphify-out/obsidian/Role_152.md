@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm-auth-reset.md"
+source_file: ".omp/agents/hermes.md"
 type: "document"
-community: "Community 283"
+community: "Community 1212"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_283
+  - community/Community_1212
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_4]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_283
+#graphify/document #graphify/EXTRACTED #community/Community_1212

@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1227
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Common Missing Domains]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Diagnosis_1]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Egress Filter Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Egress Filter Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Egress Filter Not Initialized]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Fix Add Domain to Allowlist]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[HTTP 403 — Egress Blocked]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Monitor Mode — Egress Not Enforced]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[RFC1918 Blocked]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Related Notes_28]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[cmd_buildkit()]] - code - docker/scripts/docker-cleanup.sh
+- [[cmd_diagnose()]] - code - docker/scripts/docker-cleanup.sh
+- [[cmd_nuclear()]] - code - docker/scripts/docker-cleanup.sh
+- [[cmd_restart()]] - code - docker/scripts/docker-cleanup.sh
+- [[cmd_safe_prune()]] - code - docker/scripts/docker-cleanup.sh
+- [[docker-cleanup.sh]] - code - docker/scripts/docker-cleanup.sh
+- [[docker-cleanup.sh script]] - code - docker/scripts/docker-cleanup.sh
+- [[usage()]] - code - docker/scripts/docker-cleanup.sh
 
 ## Live Query (requires Dataview plugin)
 

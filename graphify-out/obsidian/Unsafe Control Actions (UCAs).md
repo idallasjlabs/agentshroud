@@ -1,12 +1,12 @@
 ---
-source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
+source_file: ".agents/agents/sec-defense.md"
 type: "document"
-community: "agentshroud-blueteam/SKILL.md"
-location: "L28"
+community: "Community 725"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agentshroud-blueteam/SKILLmd
+  - community/Community_725
 ---
 
 # Unsafe Control Actions (UCAs)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Methodology]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_725

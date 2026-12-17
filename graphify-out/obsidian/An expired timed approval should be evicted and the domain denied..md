@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "EgressFilter"
+community: "Community 5"
 location: "L543"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/Community_5
 ---
 
 # An expired timed approval should be evicted and the domain denied.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_grant_timed_approval_expired_falls_back_to_deny()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

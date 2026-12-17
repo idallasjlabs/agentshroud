@@ -1,32 +1,30 @@
 ---
-source_file: "gateway/proxy/http_proxy.py"
-type: "code"
-community: "WebProxy"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md"
+type: "document"
+community: "Community 418"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/Community_418
 ---
 
 # http_proxy.py
 
 ## Connections
-- [[NOTE api.telegram.org is intentionally NOT listed here. The bot is]] - `rationale_for` [EXTRACTED]
-- [[EgressAction]] - `imports` [EXTRACTED]
-- [[EgressFilter]] - `imports` [EXTRACTED]
-- [[HTTP CONNECT proxy server — intercepts all bot outbound traffic. Listens on…]] - `rationale_for` [EXTRACTED]
-- [[HTTPConnectProxy]] - `contains` [EXTRACTED]
-- [[WebProxy]] - `imports` [EXTRACTED]
-- [[WebProxyConfig]] - `imports` [EXTRACTED]
-- [[egress_config.py]] - `imports_from` [EXTRACTED]
-- [[egress_filter.py]] - `imports_from` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[run_clamscan()_1]] - `imports` [EXTRACTED]
-- [[state.py]] - `imports_from` [EXTRACTED]
-- [[test_http_proxy.py]] - `imports_from` [EXTRACTED]
-- [[test_http_proxy_coverage.py]] - `imports_from` [EXTRACTED]
-- [[web_config.py_2]] - `imports_from` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[CONNECT Retry Logic]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_1]] - `contains` [EXTRACTED]
+- [[Constructor Parameters]] - `contains` [EXTRACTED]
+- [[Domain Policy Decision Tree]] - `contains` [EXTRACTED]
+- [[Function Details_7]] - `contains` [EXTRACTED]
+- [[Internal State (`_stats`)]] - `contains` [EXTRACTED]
+- [[Key Classes]] - `contains` [EXTRACTED]
+- [[Module-level Constants]] - `contains` [EXTRACTED]
+- [[Purpose_128]] - `contains` [EXTRACTED]
+- [[Related_12]] - `contains` [EXTRACTED]
+- [[Responsibilities_12]] - `contains` [EXTRACTED]
+- [[Security Notes_6]] - `contains` [EXTRACTED]
+- [[TCP Keepalive]] - `contains` [EXTRACTED]
+- [[http_proxy.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/document #graphify/EXTRACTED #community/Community_418

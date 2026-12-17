@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/eightd-root-cause-analysis.md"
+source_file: ".opencode/agents/mnemosyne.md"
 type: "document"
-community: "Community 444"
-location: "L40"
+community: "Community 1221"
+location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_444
+  - community/Community_1221
 ---
 
 # Input Requirements
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_2]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_444
+#graphify/document #graphify/EXTRACTED #community/Community_1221

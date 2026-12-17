@@ -1,23 +1,17 @@
 ---
-source_file: ".github/agents/i-browser.agent.md"
+source_file: "docker/config/openclaw/skills/i-cicd/README.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
-location: "L60"
+community: "Community 1456"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_1456
 ---
 
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_8]] - `contains` [EXTRACTED]
-- [[Click Element_6]] - `contains` [EXTRACTED]
-- [[Extract Data_6]] - `contains` [EXTRACTED]
-- [[Fetch JavaScript-Heavy Page (Node.js)_5]] - `contains` [EXTRACTED]
-- [[Fill Form_5]] - `contains` [EXTRACTED]
-- [[Navigate to URL_6]] - `contains` [EXTRACTED]
-- [[Take Screenshot_6]] - `contains` [EXTRACTED]
+- [[CICD Pipeline Advisor (CICD)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_1456

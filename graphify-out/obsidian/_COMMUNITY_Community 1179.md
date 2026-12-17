@@ -9,15 +9,15 @@ members: 11
 
 ## Members
 - [[Conditional memory writes (memoryYYYY-MM-DD.md, MEMORY.md)]] - concept - skills/openclaw/healthcheck/SKILL.md
+- [[SKILL_217]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[SKILL_219]] - document - skills/openclaw/github/SKILL.md
+- [[SKILL_222]] - document - skills/openclaw/healthcheck/SKILL.md
 - [[Stable-named cron scheduling for periodic audits]] - concept - skills/openclaw/healthcheck/SKILL.md
 - [[gh CLI (GitHub)]] - concept - skills/openclaw/github/SKILL.md
 - [[gh-issues Claims File (dedup tracking)]] - concept - skills/openclaw/gh-issues/SKILL.md
 - [[gh-issues Cursor File (cron sequential tracking)]] - concept - skills/openclaw/gh-issues/SKILL.md
 - [[gh-issues PR Review Handler (Phase 6)]] - concept - skills/openclaw/gh-issues/SKILL.md
 - [[gh-issues Sub-agent Spawn (Phase 5)]] - concept - skills/openclaw/gh-issues/SKILL.md
-- [[gh-issuesSKILL]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[githubSKILL]] - document - skills/openclaw/github/SKILL.md
-- [[healthcheckSKILL]] - document - skills/openclaw/healthcheck/SKILL.md
 - [[openclaw security audit command family]] - concept - skills/openclaw/healthcheck/SKILL.md
 
 ## Live Query (requires Dataview plugin)
@@ -34,6 +34,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 674]]
 
 ## Top bridge nodes
-- [[gh-issuesSKILL]] - degree 7, connects to 2 communities
-- [[githubSKILL]] - degree 4, connects to 2 communities
-- [[healthcheckSKILL]] - degree 4, connects to 1 community
+- [[SKILL_217]] - degree 7, connects to 2 communities
+- [[SKILL_219]] - degree 4, connects to 2 communities
+- [[SKILL_222]] - degree 4, connects to 1 community

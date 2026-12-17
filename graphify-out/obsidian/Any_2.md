@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "DockerEngine"
+community: "Community 463"
+location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/Community_463
 ---
 
 # Any
 
 ## Connections
-- [[dot-inspect()_1]] - `references` [EXTRACTED]
+- [[._append_audit_event()]] - `references` [EXTRACTED]
+- [[.broadcast()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DockerEngine
+#graphify/code #graphify/EXTRACTED #community/Community_463

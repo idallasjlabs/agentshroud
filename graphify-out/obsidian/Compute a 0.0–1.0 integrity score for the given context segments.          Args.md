@@ -1,0 +1,17 @@
+---
+source_file: "gateway/security/context_integrity.py"
+type: "rationale"
+community: "Community 802"
+location: "L78"
+tags:
+  - graphify/rationale
+  - graphify/EXTRACTED
+  - community/Community_802
+---
+
+# Compute a 0.0–1.0 integrity score for the given context segments.          Args:
+
+## Connections
+- [[.score_context()]] - `rationale_for` [EXTRACTED]
+
+#graphify/rationale #graphify/EXTRACTED #community/Community_802

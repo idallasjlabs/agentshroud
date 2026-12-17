@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1315
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Excessive False Positives]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
-- [[PII Engine Not Initialized]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
-- [[PII Not Being Detected]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
-- [[PII Pipeline Errors_2]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
-- [[PII Pipeline Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
-- [[Redaction Breaking JSONStructured Data]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
-- [[Related Notes_41]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
-- [[Tool Result PII Not Scanned]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
-- [[spaCy Model Issues]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
+- [[03-threat-model]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[1. Trust boundaries]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[2. Threats, controls, tests and residual risk]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[3. Taxonomy corrections versus the brief]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[4. Mutation evidence (2026-11-09)]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[5. Defects found while building]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[Inbound MCP Edge — Threat Model]] - document - docs/inbound-mcp-edge/03-threat-model.md
 
 ## Live Query (requires Dataview plugin)
 

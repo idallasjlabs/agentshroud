@@ -1,49 +1,45 @@
 ---
 type: community
-members: 36
+members: 32
 ---
 
 # Community 215
 
-**Members:** 36 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Access Denied_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Token expired (SSO)_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Unable to locate credentials_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[.ompagentsi-mcpm-aws-profile]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[AWS Profile Basics_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[AWS SSO Configuration_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Best Practices_9]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Check Current Profile_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Configuration Files_8]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Configure New Profile_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Default Profile vs Named Profiles_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Initial SSO Setup_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[List Available Profiles_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Login to SSO_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[MCP Not Using Profile_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[MCP-Specific_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Method 1 Set Environment Variable (Session)_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Method 2 Set Permanently (Shell Config)_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Method 3 Configure in .mcp.json_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Multi-Account AWS Access_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Option 1 Interactive Configuration_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Option 2 Manual Configuration_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Organization_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Quick Reference_10]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Related Skills_92]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Role_142]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Scenario Development → Production_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Security_19]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Switch AWS Profile for MCP_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Troubleshooting_25]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Use SSO Profile with MCP_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Using AssumeRole for Cross-Account Access_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[View Configured Profiles_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[What is an AWS Profile_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[When to Invoke_6]] - document - .omp/agents/i-mcpm-aws-profile.md
+- [[COLLABORATOR_IDS]] - code - docker/config/openclaw/apply-patches.js
+- [[COLLAB_LOCAL_INFO_ONLY]] - code - docker/config/openclaw/apply-patches.js
+- [[GROUP_CHAT_IDS]] - code - docker/config/openclaw/apply-patches.js
+- [[MODEL_MODE]] - code - docker/config/openclaw/apply-patches.js
+- [[_COLLAB_TOOL_DENY]] - code - docker/config/openclaw/apply-patches.js
+- [[_COLLAB_TOOL_DENY_FULL_ACCESS]] - code - docker/config/openclaw/apply-patches.js
+- [[_GROUP_TOOL_DENY]] - code - docker/config/openclaw/apply-patches.js
+- [[_is_global_full_access]] - code - docker/config/openclaw/apply-patches.js
+- [[_rawGroupIds]] - code - docker/config/openclaw/apply-patches.js
+- [[_resolveCollabDenyList()]] - code - docker/config/openclaw/apply-patches.js
+- [[_resolveCollabToolConfig()]] - code - docker/config/openclaw/apply-patches.js
+- [[_userOverrides]] - code - docker/config/openclaw/apply-patches.js
+- [[allAllowedOrigins]] - code - docker/config/openclaw/apply-patches.js
+- [[allowedOrigins]] - code - docker/config/openclaw/apply-patches.js
+- [[apply-patches.js]] - code - docker/config/openclaw/apply-patches.js
+- [[cIdx]] - code - docker/config/openclaw/apply-patches.js
+- [[config]] - code - docker/config/openclaw/apply-patches.js
+- [[desiredAllowFrom]] - code - docker/config/openclaw/apply-patches.js
+- [[desiredProvider]] - code - docker/config/openclaw/apply-patches.js
+- [[extraOrigins]] - code - docker/config/openclaw/apply-patches.js
+- [[fs_2]] - code - docker/config/openclaw/apply-patches.js
+- [[gpIdx]] - code - docker/config/openclaw/apply-patches.js
+- [[hasChannelWideFallback]] - code - docker/config/openclaw/apply-patches.js
+- [[hasMain]] - code - docker/config/openclaw/apply-patches.js
+- [[hasOwnerBinding]] - code - docker/config/openclaw/apply-patches.js
+- [[missingOrigins]] - code - docker/config/openclaw/apply-patches.js
+- [[missingProxies]] - code - docker/config/openclaw/apply-patches.js
+- [[path_2]] - code - docker/config/openclaw/apply-patches.js
+- [[providerModels]] - code - docker/config/openclaw/apply-patches.js
+- [[staleGroupBindings]] - code - docker/config/openclaw/apply-patches.js
+- [[trustedProxies]] - code - docker/config/openclaw/apply-patches.js
+- [[{ profile _genericProfile, deny _genericCollabDeny }]] - code - docker/config/openclaw/apply-patches.js
 
 ## Live Query (requires Dataview plugin)
 

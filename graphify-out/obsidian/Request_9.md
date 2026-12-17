@@ -1,37 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/web/installer.py"
 type: "code"
-community: "test_main_simple.py"
+community: "Community 279"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_main_simplepy
+  - community/Community_279
 ---
 
 # Request
 
 ## Connections
-- [[auth_dep()_4]] - `references` [EXTRACTED]
-- [[cors_middleware()]] - `references` [EXTRACTED]
-- [[create_report()]] - `references` [EXTRACTED]
-- [[get_my_permissions()]] - `references` [EXTRACTED]
-- [[get_user_permissions()]] - `references` [EXTRACTED]
-- [[global_exception_handler()]] - `references` [EXTRACTED]
-- [[google_api_proxy()]] - `references` [EXTRACTED]
-- [[hermes_dashboard_proxy()]] - `references` [EXTRACTED]
-- [[limit_request_body()]] - `references` [EXTRACTED]
-- [[list_users_and_roles()]] - `references` [EXTRACTED]
-- [[llm_api_proxy()]] - `references` [EXTRACTED]
-- [[llm_api_v1_prefix_alias()]] - `references` [EXTRACTED]
-- [[llm_openai_chat_alias()]] - `references` [EXTRACTED]
-- [[log_requests()]] - `references` [EXTRACTED]
-- [[mcp_proxy_endpoint()]] - `references` [EXTRACTED]
-- [[mcp_result_endpoint()]] - `references` [EXTRACTED]
-- [[ollama_api_proxy()]] - `references` [EXTRACTED]
-- [[receive_security_alert()]] - `references` [EXTRACTED]
-- [[security_headers_middleware()]] - `references` [EXTRACTED]
-- [[set_user_role()]] - `references` [EXTRACTED]
-- [[slack_api_proxy()]] - `references` [EXTRACTED]
-- [[telegram_api_proxy()]] - `references` [EXTRACTED]
+- [[installer_page()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_main_simplepy
+#graphify/code #graphify/EXTRACTED #community/Community_279

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/SKILL.md"
+source_file: ".omp/agents/browser.md"
 type: "document"
-community: "Community 309"
-location: "L86"
+community: "Community 275"
+location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_275
 ---
 
 # Take Screenshot
 
 ## Connections
-- [[Usage_110]] - `contains` [EXTRACTED]
+- [[Usage_50]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_309
+#graphify/document #graphify/EXTRACTED #community/Community_275

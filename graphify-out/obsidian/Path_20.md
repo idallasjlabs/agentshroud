@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "Community 872"
+community: "Community 107"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_872
+  - community/Community_107
 ---
 
 # Path
 
 ## Connections
-- [[save_report()_1]] - `references` [EXTRACTED]
+- [[.__init__()_131]] - `references` [EXTRACTED]
+- [[.from_dict()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_872
+#graphify/code #graphify/EXTRACTED #community/Community_107

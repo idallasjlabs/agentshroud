@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
+- [[SKILL_215]] - document - skills/openclaw/eightctl/SKILL.md
 - [[eightctl]] - document - skills/openclaw/eightctl/SKILL.md
 - [[eightctl CLI]] - concept - skills/openclaw/eightctl/SKILL.md
-- [[eightctlSKILL]] - document - skills/openclaw/eightctl/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

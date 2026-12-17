@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-pm.md"
+source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 636"
-location: "L10"
+community: "Community 127"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_636
+  - community/Community_127
 ---
 
 # Role
 
 ## Connections
-- [[Skill Project Management (PM)_2]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_636
+#graphify/document #graphify/EXTRACTED #community/Community_127

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "Community 2004"
+community: "Community 1245"
 location: "L550"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2004
+  - community/Community_1245
 ---
 
 # The 06:05 check and the 07:00 GHSA ingest share one diff; an advisory     still
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestUpstreamAlertDedup]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2004
+#graphify/rationale #graphify/EXTRACTED #community/Community_1245

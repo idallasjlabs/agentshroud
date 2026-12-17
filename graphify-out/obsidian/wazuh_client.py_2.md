@@ -1,26 +1,26 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/wazuh_client.py.md"
 type: "document"
-community: "wazuh_client.py"
+community: "Community 718"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/wazuh_clientpy
+  - community/Community_718
 ---
 
 # wazuh_client.py
 
 ## Connections
-- [[Configuration  Environment Variables_18]] - `contains` [EXTRACTED]
-- [[Function Details_32]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_35]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_31]] - `contains` [EXTRACTED]
+- [[Function Details_51]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_54]] - `contains` [EXTRACTED]
 - [[Key Rule ID Sets]] - `contains` [EXTRACTED]
-- [[Purpose_156]] - `contains` [EXTRACTED]
-- [[Related_39]] - `contains` [EXTRACTED]
-- [[Responsibilities_39]] - `contains` [EXTRACTED]
-- [[Threat Model_19]] - `contains` [EXTRACTED]
+- [[Purpose_172]] - `contains` [EXTRACTED]
+- [[Related_58]] - `contains` [EXTRACTED]
+- [[Responsibilities_56]] - `contains` [EXTRACTED]
+- [[Threat Model_27]] - `contains` [EXTRACTED]
 - [[Wazuh Level to Severity Mapping]] - `contains` [EXTRACTED]
 - [[wazuh_client.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/wazuh_clientpy
+#graphify/document #graphify/EXTRACTED #community/Community_718

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/reviews/phase-review-2026-03-03.md"
+source_file: "docs/setup/IMESSAGE_STATUS.md"
 type: "document"
-community: "3. Brutally Honest Self-Assessment"
-location: "L28"
+community: "Community 1064"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/3_Brutally_Honest_Self-Assessment
+  - community/Community_1064
 ---
 
 # What This Means
 
 ## Connections
-- [[1. Accomplishments This Phase (Feb 25 – Mar 3)]] - `contains` [EXTRACTED]
+- [[iMessage Integration Status]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/3_Brutally_Honest_Self-Assessment
+#graphify/document #graphify/EXTRACTED #community/Community_1064

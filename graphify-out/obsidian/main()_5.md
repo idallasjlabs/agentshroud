@@ -1,19 +1,19 @@
 ---
-source_file: "scripts/export-email-reports.py"
+source_file: "docker/bots/hermes/resolve_model.py"
 type: "code"
-community: "export-email-reports.py"
-location: "L136"
+community: "Community 94"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-email-reportspy
+  - community/Community_94
 ---
 
 # main()
 
 ## Connections
-- [[_parse_since()]] - `calls` [EXTRACTED]
-- [[export-email-reports.py]] - `contains` [EXTRACTED]
-- [[export_bot()]] - `calls` [EXTRACTED]
+- [[CLI `resolve_model.py modelprovider`. Defaults to 'model'.]] - `rationale_for` [EXTRACTED]
+- [[_resolve_from_env()]] - `calls` [EXTRACTED]
+- [[resolve_model.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-email-reportspy
+#graphify/code #graphify/EXTRACTED #community/Community_94

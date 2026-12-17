@@ -1,17 +1,17 @@
 ---
-source_file: "opencode.json"
+source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "mcp"
+community: "Community 1314"
 location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp
+  - community/Community_1314
 ---
 
 # $schema
 
 ## Connections
-- [[opencode.json]] - `contains` [EXTRACTED]
+- [[schema.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp
+#graphify/code #graphify/EXTRACTED #community/Community_1314

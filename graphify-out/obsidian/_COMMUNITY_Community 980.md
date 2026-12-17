@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[.agentsskillsi-tddSKILL]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Anti-Patterns to Flag_50]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Core Discipline Red → Green → Refactor_5]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Glue Job Logic  →  test transformations outside Spark_5]] - document - .agents/skills/i-tdd/SKILL.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_5]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Python  Boto3  AWS  →  `moto`_5]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Role_223]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Rules_52]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Skill Test-Driven Development (TDD)_5]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Stack-Specific Testing Patterns_5]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Step Function Input Validation_5]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Test Structure_7]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Zabbix API  →  `unittest.mock`_5]] - document - .agents/skills/i-tdd/SKILL.md
+- [[Anti-Patterns to Flag_11]] - document - .agents/skills/i-tdd/SKILL.md
+- [[Core Discipline Red → Green → Refactor_1]] - document - .agents/skills/i-tdd/SKILL.md
+- [[Glue Job Logic  →  test transformations outside Spark_1]] - document - .agents/skills/i-tdd/SKILL.md
+- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_1]] - document - .agents/skills/i-tdd/SKILL.md
+- [[Python  Boto3  AWS  →  `moto`_1]] - document - .agents/skills/i-tdd/SKILL.md
+- [[Role_67]] - document - .agents/skills/i-tdd/SKILL.md
+- [[Rules_11]] - document - .agents/skills/i-tdd/SKILL.md
+- [[SKILL_55]] - document - .agents/skills/i-tdd/SKILL.md
+- [[Skill Test-Driven Development (TDD)_1]] - document - .agents/skills/i-tdd/SKILL.md
+- [[Stack-Specific Testing Patterns_1]] - document - .agents/skills/i-tdd/SKILL.md
+- [[Step Function Input Validation_1]] - document - .agents/skills/i-tdd/SKILL.md
+- [[Test Structure_2]] - document - .agents/skills/i-tdd/SKILL.md
+- [[Zabbix API  →  `unittest.mock`_1]] - document - .agents/skills/i-tdd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,4 +33,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[Skill Test-Driven Development (TDD)_5]] - degree 8, connects to 1 community
+- [[Skill Test-Driven Development (TDD)_1]] - degree 8, connects to 1 community

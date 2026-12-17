@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1003
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Configuration  Environment Variables_19]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[Function Details_32]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[Key Classes  Functions_34]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[MCPProxyConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[MCPProxyConfig.from_dict(data)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[MCPServerConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[PermissionLevel Ordering]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[PermissionLevel comparison operators]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[Purpose_53]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[Related_34]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[Responsibilities_34]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[mcp_config.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[mcp_config.py]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[After Config Change]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[After Secret Rotation]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Bot Only Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Full Stack Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Gateway Only Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Related Notes_69]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Restart Procedure_2]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Restart Procedure_1]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Restart Verification]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[When to Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Zero-Downtime Restart (Advanced)]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
 
 ## Live Query (requires Dataview plugin)
 

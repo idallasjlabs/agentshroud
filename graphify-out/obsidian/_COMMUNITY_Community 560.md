@@ -40,8 +40,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 1271]]
 - 1 edge to [[_COMMUNITY_Community 1281]]
-- 1 edge to [[_COMMUNITY_Community 731]]
 - 1 edge to [[_COMMUNITY_Community 778]]
+- 1 edge to [[_COMMUNITY_Community 731]]
 
 ## Top bridge nodes
 - [[Audit Ledger (SHA-256 hash only)]] - degree 7, connects to 3 communities

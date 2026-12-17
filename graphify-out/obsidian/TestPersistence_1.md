@@ -1,25 +1,20 @@
 ---
-source_file: "gateway/tests/test_enhanced_approval.py"
+source_file: "gateway/tests/test_report_store.py"
 type: "code"
-community: "EnhancedApprovalQueue"
-location: "L317"
+community: "Community 1234"
+location: "L90"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/EnhancedApprovalQueue
+  - graphify/EXTRACTED
+  - community/Community_1234
 ---
 
 # TestPersistence
 
 ## Connections
-- [[dot-test_restart_recovery_preserves_timeout_action()]] - `method` [EXTRACTED]
-- [[dot-test_restore_pending_items()]] - `method` [EXTRACTED]
-- [[ApprovalQueueConfig]] - `uses` [INFERRED]
-- [[ApprovalStore]] - `uses` [INFERRED]
-- [[EnhancedApprovalQueue]] - `uses` [INFERRED]
-- [[Test SQLite persistence across restarts.]] - `rationale_for` [EXTRACTED]
-- [[ToolRiskConfig]] - `uses` [INFERRED]
-- [[ToolRiskPolicy]] - `uses` [INFERRED]
-- [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
+- [[.test_delete()]] - `method` [EXTRACTED]
+- [[.test_survives_new_instance()]] - `method` [EXTRACTED]
+- [[ReportStore]] - `uses` [INFERRED]
+- [[test_report_store.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/Community_1234

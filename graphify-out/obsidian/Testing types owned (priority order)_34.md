@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-integration-qa.md"
 type: "document"
-community: "Community 1924"
+community: "Community 1651"
 location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1924
+  - community/Community_1651
 ---
 
 # Testing types owned (priority order)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-integration-qa — Integration and regression QA (PRCI)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1924
+#graphify/document #graphify/EXTRACTED #community/Community_1651

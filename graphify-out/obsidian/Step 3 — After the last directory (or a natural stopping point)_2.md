@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/skills/i-hdev/SKILL.md"
 type: "document"
-community: "Mode A — Single task"
+community: "Community 375"
 location: "L447"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mode_A__Single_task
+  - community/Community_375
 ---
 
 # Step 3 — After the last directory (or a natural stopping point)
 
 ## Connections
-- [[Mode B — Comprehensive review sweep_4]] - `contains` [EXTRACTED]
+- [[Mode B — Comprehensive review sweep_14]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task
+#graphify/document #graphify/EXTRACTED #community/Community_375

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "rationale"
-community: "FileIntegrityRecord"
+community: "Community 344"
 location: "L326"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileIntegrityRecord
+  - community/Community_344
 ---
 
 # Get alerts from the last N hours.
 
 ## Connections
-- [[dot-get_recent_alerts()]] - `rationale_for` [EXTRACTED]
+- [[.get_recent_alerts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileIntegrityRecord
+#graphify/rationale #graphify/EXTRACTED #community/Community_344

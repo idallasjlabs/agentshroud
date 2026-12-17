@@ -1,19 +1,19 @@
 ---
-source_file: "branding/README.md"
+source_file: "branding/typography/typography.md"
 type: "document"
-community: "AgentShroud Brand Guidelines"
-location: "L54"
+community: "Community 985"
+location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Brand_Guidelines
+  - community/Community_985
 ---
 
 # Usage Guidelines
 
 ## Connections
-- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
-- [[Do's]] - `contains` [EXTRACTED]
-- [[Don'ts]] - `contains` [EXTRACTED]
+- [[AgentShroud Typography Guidelines]] - `contains` [EXTRACTED]
+- [[Do's_1]] - `contains` [EXTRACTED]
+- [[Don'ts_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines
+#graphify/document #graphify/EXTRACTED #community/Community_985

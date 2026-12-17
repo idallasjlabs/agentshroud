@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_event_bus.py"
 type: "code"
-community: "make_event"
+community: "Community 250"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Community_250
 ---
 
 # test_auth_failure_escalation()
 
 ## Connections
 - [[3+ auth failures in 5 min escalates to critical]] - `rationale_for` [EXTRACTED]
-- [[asyncio_38]] - `references` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[test_event_bus.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/Community_250

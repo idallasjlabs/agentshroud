@@ -1,12 +1,12 @@
 ---
 source_file: "docs/diagrams/07-team-planning.md"
 type: "document"
-community: "02-infrastructure.md"
+community: "Community 646"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/02-infrastructuremd
+  - community/Community_646
 ---
 
 # 07-team-planning.md
@@ -17,4 +17,4 @@ tags:
 - [[Dependency Graph — Component Deployment Order]] - `conceptually_related_to` [EXTRACTED]
 - [[Roadmap  Timeline — Development Phases]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/02-infrastructuremd
+#graphify/document #graphify/EXTRACTED #community/Community_646

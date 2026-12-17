@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "SessionContext"
+community: "Community 427"
 location: "L364"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SessionContext
+  - community/Community_427
 ---
 
 # Remove old sessions to prevent memory bloat.
 
 ## Connections
-- [[dot-_cleanup_old_sessions()]] - `rationale_for` [EXTRACTED]
+- [[._cleanup_old_sessions()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SessionContext
+#graphify/rationale #graphify/EXTRACTED #community/Community_427

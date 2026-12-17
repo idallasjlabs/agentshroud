@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-gg/SKILL.md"
+source_file: "docker/config/hermes/skills/i-mc/SKILL.md"
 type: "document"
-community: "Community 1276"
-location: "L70"
+community: "Community 1071"
+location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1276
+  - community/Community_1071
 ---
 
 # Emergency Hotfix
 
 ## Connections
-- [[Skill Git Workflow Guardian (GIT-GUARD)_5]] - `contains` [EXTRACTED]
+- [[GSDE&G Development Master Checklist_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1276
+#graphify/document #graphify/EXTRACTED #community/Community_1071

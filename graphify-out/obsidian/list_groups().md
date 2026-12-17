@@ -1,22 +1,19 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L1176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # list_groups()
 
 ## Connections
-- [[Action]] - `uses` [INFERRED]
-- [[Resource]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()_1]] - `calls` [EXTRACTED]
-- [[get_10]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[SCLCaller_1]] - `references` [EXTRACTED]
+- [[_app_state()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

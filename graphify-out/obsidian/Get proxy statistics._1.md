@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "rationale"
-community: "WebProxyResult"
+community: "Community 714"
 location: "L629"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/WebProxyResult
+  - community/Community_714
 ---
 
 # Get proxy statistics.
 
 ## Connections
-- [[dot-get_stats()_15]] - `rationale_for` [EXTRACTED]
+- [[.get_stats()_10]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/WebProxyResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_714

@@ -1,23 +1,21 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
+community: "Community 32"
 location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/Community_32
 ---
 
 # test_tunnel_all_attempts_fail_returns_502()
 
 ## Connections
 - [[HTTPConnectProxy]] - `calls` [EXTRACTED]
-- [[_MockWriter]] - `calls` [EXTRACTED]
-- [[_always_fail()]] - `indirect_call` [INFERRED]
-- [[_fake_sleep()]] - `contains` [EXTRACTED]
-- [[_fake_sleep()_1]] - `indirect_call` [INFERRED]
-- [[_make_stream()]] - `calls` [EXTRACTED]
+- [[HTTPConnectProxy_1]] - `calls` [EXTRACTED]
+- [[_MockWriter_1]] - `calls` [EXTRACTED]
+- [[_make_stream()_1]] - `calls` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_32

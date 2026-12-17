@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1380
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Check Status]] - document - docker/README.md
-- [[Hermes  HCI]] - document - docker/README.md
-- [[Port Reference]] - document - docker/README.md
-- [[Start the Stack]] - document - docker/README.md
-- [[Stop the Stack]] - document - docker/README.md
-- [[Test Chat]] - document - docker/README.md
-- [[Usage_27]] - document - docker/README.md
-- [[View Logs]] - document - docker/README.md
+- [[CodexBar CLI quick ref (usage + cost)]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
+- [[Commands_3]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
+- [[Cost JSON fields]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
+- [[Install]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
+- [[Notes_5]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
+- [[codexbar-cli]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +21,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1380
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 654]]
-
-## Top bridge nodes
-- [[Usage_27]] - degree 8, connects to 1 community

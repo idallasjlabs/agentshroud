@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ws_e_rt2_inbound_encoding.py"
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "Community 149"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/Community_149
 ---
 
 # test_ws_e_rt2_inbound_encoding.py
@@ -21,13 +21,7 @@ tags:
 - [[PromptGuard]] - `imports` [EXTRACTED]
 - [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[ToolResultInjectionScanner]] - `imports` [EXTRACTED]
-- [[WS-E RT-2 — Inbound encoding bypass (HIGH) regression tests. Before this fix an…]] - `rationale_for` [EXTRACTED]
 - [[_make_pipeline()_4]] - `contains` [EXTRACTED]
-- [[encoding_detector.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[pipeline.py]] - `imports_from` [EXTRACTED]
-- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[test_encoding_detector_decodes_rot13_injection()]] - `contains` [EXTRACTED]
 - [[test_encoding_detector_rot13_can_be_disabled()]] - `contains` [EXTRACTED]
 - [[test_encoding_detector_rot13_empty_text()]] - `contains` [EXTRACTED]
@@ -49,6 +43,5 @@ tags:
 - [[test_tool_injection_encoded_check_uses_full_ruleset()]] - `contains` [EXTRACTED]
 - [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - `contains` [EXTRACTED]
 - [[test_tool_injection_scan_blocks_encoded_lower_ranked_rule()]] - `contains` [EXTRACTED]
-- [[tool_result_injection.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/Community_149

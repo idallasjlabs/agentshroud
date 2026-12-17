@@ -1,18 +1,18 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "sunday-scan.sh"
+community: "Community 664"
 location: "L1048"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-scansh
+  - community/Community_664
 ---
 
 # sunday_stop_apply()
 
 ## Connections
 - [[sunday-scan.sh]] - `defines` [EXTRACTED]
-- [[warn()_4]] - `calls` [EXTRACTED]
+- [[warn()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-scansh
+#graphify/code #graphify/EXTRACTED #community/Community_664

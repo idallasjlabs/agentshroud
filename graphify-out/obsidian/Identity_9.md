@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/aws.md"
+source_file: ".omp/agents/aws.md"
 type: "document"
-community: "Community 254"
-location: "L10"
+community: "Community 213"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_213
 ---
 
 # Identity
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_1]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_254
+#graphify/document #graphify/EXTRACTED #community/Community_213

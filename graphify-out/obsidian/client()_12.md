@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/tests/test_op_proxy.py"
 type: "code"
-community: "test_soc_edge.py"
-location: "L135"
+community: "Community 303"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/Community_303
 ---
 
 # client()
 
 ## Connections
-- [[fixture_97]] - `references` [EXTRACTED]
-- [[test_soc_edge.py]] - `contains` [EXTRACTED]
+- [[test_op_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/Community_303

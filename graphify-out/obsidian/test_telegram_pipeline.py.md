@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_pipeline.py"
 type: "code"
-community: "test_telegram_pipeline.py"
+community: "Community 354"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_pipelinepy
+  - community/Community_354
 ---
 
 # test_telegram_pipeline.py
 
 ## Connections
-- [[Integration tests SecurityPipeline wired into TelegramAPIProxy message paths.…]] - `rationale_for` [EXTRACTED]
 - [[PipelineAction]] - `imports` [EXTRACTED]
 - [[PipelineResult]] - `imports` [EXTRACTED]
 - [[TelegramAPIProxy]] - `imports` [EXTRACTED]
@@ -26,9 +25,7 @@ tags:
 - [[TestOutboundPipelineWired]] - `contains` [EXTRACTED]
 - [[_getUpdates_response()]] - `contains` [EXTRACTED]
 - [[_make_pipeline_result()]] - `contains` [EXTRACTED]
-- [[_make_proxy()_2]] - `contains` [EXTRACTED]
-- [[_make_update()_2]] - `contains` [EXTRACTED]
-- [[pipeline.py]] - `imports_from` [EXTRACTED]
-- [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
+- [[_make_proxy()_4]] - `contains` [EXTRACTED]
+- [[_make_update()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/Community_354

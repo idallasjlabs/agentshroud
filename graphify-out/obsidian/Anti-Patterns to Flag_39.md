@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mm.md"
+source_file: ".omp/agents/i-ux.md"
 type: "document"
-community: "Community 407"
+community: "Community 244"
 location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_407
+  - community/Community_244
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_6]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_407
+#graphify/document #graphify/EXTRACTED #community/Community_244

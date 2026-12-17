@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_subagent_monitor.py"
 type: "code"
-community: "SubagentMonitor"
+community: "Community 124"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/Community_124
 ---
 
 # strict_monitor()
 
 ## Connections
-- [[SubagentMonitor]] - `uses` [INFERRED]
-- [[fixture_122]] - `references` [EXTRACTED]
+- [[SubagentMonitor]] - `calls` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/EXTRACTED #community/Community_124

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: ".omp/agents/browser.md"
 type: "document"
-community: "Community 306"
-location: "L185"
+community: "Community 275"
+location: "L184"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/Community_275
 ---
 
 # Audit Logging
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_306
+#graphify/document #graphify/EXTRACTED #community/Community_275

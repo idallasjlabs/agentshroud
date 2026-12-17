@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cli_coverage.py"
 type: "code"
-community: "Community 103"
+community: "Community 99"
 location: "L748"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_99
 ---
 
 # TestEdgeCommands
@@ -22,6 +22,7 @@ tags:
 - [[.test_status_json()]] - `method` [EXTRACTED]
 - [[.test_status_table_lists_vendors_and_recent()]] - `method` [EXTRACTED]
 - [[.test_unkill()]] - `method` [EXTRACTED]
+- [[SCLClient]] - `uses` [INFERRED]
 - [[test_cli_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_99

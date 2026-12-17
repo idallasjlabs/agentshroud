@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/sav/SKILL.md"
+source_file: ".cursor/agents/sav.md"
 type: "document"
-community: "Community 310"
-location: "L216"
+community: "Community 235"
+location: "L218"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_235
 ---
 
 # `04 - Environment Variables/[VAR_NAME].md` — ONE PER ENV VAR
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_310
+#graphify/document #graphify/EXTRACTED #community/Community_235

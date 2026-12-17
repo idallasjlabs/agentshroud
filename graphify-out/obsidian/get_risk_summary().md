@@ -1,24 +1,21 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # get_risk_summary()
 
 ## Connections
-- [[Action]] - `uses` [INFERRED]
-- [[Operator-ready risk summary with plain-English bullets and per-user risk map…]] - `rationale_for` [EXTRACTED]
-- [[Resource]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()_1]] - `calls` [EXTRACTED]
+- [[Operator-ready risk summary with plain-English bullets and per-user risk map (V9]] - `rationale_for` [EXTRACTED]
+- [[SCLCaller_1]] - `references` [EXTRACTED]
+- [[_app_state()]] - `calls` [EXTRACTED]
 - [[build_correlation_summary()]] - `calls` [EXTRACTED]
-- [[get_10]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

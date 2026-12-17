@@ -1,26 +1,24 @@
 ---
 source_file: "gateway/tests/test_edge_approvals.py"
 type: "code"
-community: "Community 0"
+community: "Community 1239"
 location: "L46"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_0
+  - graphify/EXTRACTED
+  - community/Community_1239
 ---
 
 # env()
 
 ## Connections
-- [[ApprovalQueueConfig]] - `uses` [INFERRED]
-- [[ApprovalStore]] - `uses` [INFERRED]
-- [[EdgeApprovals]] - `uses` [INFERRED]
-- [[EdgeStore]] - `uses` [INFERRED]
-- [[EnhancedApprovalQueue]] - `uses` [INFERRED]
-- [[MFAGuard]] - `uses` [INFERRED]
-- [[ToolRiskConfig]] - `uses` [INFERRED]
-- [[fixture_84]] - `references` [EXTRACTED]
-- [[notifier()]] - `indirect_call` [INFERRED]
+- [[ApprovalQueueConfig_2]] - `calls` [EXTRACTED]
+- [[ApprovalStore_1]] - `calls` [EXTRACTED]
+- [[EdgeApprovals]] - `calls` [EXTRACTED]
+- [[EdgeStore_4]] - `calls` [EXTRACTED]
+- [[EnhancedApprovalQueue]] - `calls` [EXTRACTED]
+- [[MFAGuard_2]] - `calls` [EXTRACTED]
+- [[ToolRiskConfig_1]] - `calls` [EXTRACTED]
 - [[test_edge_approvals.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_1239

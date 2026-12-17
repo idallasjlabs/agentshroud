@@ -1,42 +1,40 @@
 ---
 type: community
-members: 29
+members: 27
 ---
 
 # Community 341
 
-**Members:** 29 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Missing auth for a provider]] - document - docs/setup/SETUP_API_KEYS.md
-- [[API Keys Setup Guide]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Bot not responding on Telegram]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Change Default Model]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Check Telegram Channel Status]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Container won't start after adding Anthropic secret]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Create the Anthropic OAuth Token File]] - document - docs/setup/SETUP_API_KEYS.md
-- [[List Available Models]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Option 1 Use Anthropic Claude (Recommended)]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Option 2 Use OpenAI GPT-4]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Option A Via Control UI (Recommended)]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Option B Via Command Line]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Overview_17]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Quick Reference_14]] - document - docs/setup/SETUP_API_KEYS.md
-- [[SETUP_API_KEYS]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Security Notes_4]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 1 Save API Keys to Secret Files]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 2 Restart OpenClaw Container]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 3 Configure API Keys in OpenClaw]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 4 Set Default Model]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 5 Verify Configuration]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 6 Add Telegram Bot]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 7 Test the Bot]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Summary Checklist]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Test via Control UI]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Test via Telegram]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Troubleshooting_44]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Verify OpenAI Key Exists]] - document - docs/setup/SETUP_API_KEYS.md
-- [[View Configured Providers]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Anti-Patterns to Flag_33]] - document - .omp/agents/i-mm.md
+- [[Brainstorming Session Map_4]] - document - .omp/agents/i-mm.md
+- [[Core Discipline Frame → Structure → Generate → Validate_4]] - document - .omp/agents/i-mm.md
+- [[Curriculum Design (with `i-atlas`)_4]] - document - .omp/agents/i-mm.md
+- [[Decision Tree Map_4]] - document - .omp/agents/i-mm.md
+- [[Dependencies_25]] - document - .omp/agents/i-mm.md
+- [[Example FODL Pipeline Overview_4]] - document - .omp/agents/i-mm.md
+- [[Export and Sharing Conventions_4]] - document - .omp/agents/i-mm.md
+- [[Hierarchy Design — Outline First_4]] - document - .omp/agents/i-mm.md
+- [[Invocation Pattern_4]] - document - .omp/agents/i-mm.md
+- [[Knowledge Map (PKE  OKE integration)_4]] - document - .omp/agents/i-mm.md
+- [[MCP Tool markmap-mcp-server_4]] - document - .omp/agents/i-mm.md
+- [[MCP Tool xmind-generator-mcp_4]] - document - .omp/agents/i-mm.md
+- [[Markdown-to-Mindmap Conversion_4]] - document - .omp/agents/i-mm.md
+- [[Markmap Generation via MCP_4]] - document - .omp/agents/i-mm.md
+- [[Markmap Invocation Pattern_4]] - document - .omp/agents/i-mm.md
+- [[Markmap Source Format_4]] - document - .omp/agents/i-mm.md
+- [[Outline Template_4]] - document - .omp/agents/i-mm.md
+- [[Project Planning Map_4]] - document - .omp/agents/i-mm.md
+- [[Role_165]] - document - .omp/agents/i-mm.md
+- [[Rules_33]] - document - .omp/agents/i-mm.md
+- [[Skill Mindmap Architect (MM)_4]] - document - .omp/agents/i-mm.md
+- [[Use Case Patterns_4]] - document - .omp/agents/i-mm.md
+- [[Validation Checklist_12]] - document - .omp/agents/i-mm.md
+- [[When to Use Mindmaps vs Other Formats_4]] - document - .omp/agents/i-mm.md
+- [[XMind Generation via MCP_4]] - document - .omp/agents/i-mm.md
+- [[i-mm_2]] - document - .omp/agents/i-mm.md
 
 ## Live Query (requires Dataview plugin)
 

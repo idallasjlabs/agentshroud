@@ -19,7 +19,7 @@ members: 17
 - [[Key Design Decisions]] - document - docs/vault/00 - START HERE/System Overview.md
 - [[Least privilege MCP permissions]] - rationale - docs/vault/00 - START HERE/System Overview.md
 - [[PII redacted before forwarding]] - rationale - docs/vault/00 - START HERE/System Overview.md
-- [[Related Notes_73]] - document - docs/vault/00 - START HERE/System Overview.md
+- [[Related Notes_1]] - document - docs/vault/00 - START HERE/System Overview.md
 - [[Security Layers (in order)]] - document - docs/vault/00 - START HERE/System Overview.md
 - [[System Overview]] - document - docs/vault/00 - START HERE/System Overview.md
 - [[What It Is]] - document - docs/vault/00 - START HERE/System Overview.md

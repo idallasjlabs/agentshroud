@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-pm.md"
+source_file: "docker/config/hermes/skills/i-pm/SKILL.md"
 type: "document"
-community: "Community 677"
-location: "L30"
+community: "Community 650"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_677
+  - community/Community_650
 ---
 
 # `session-notes/CONTINUE.md` (always current)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Continuity Files_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_677
+#graphify/document #graphify/EXTRACTED #community/Community_650

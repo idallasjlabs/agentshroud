@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-eightd.agent.md"
+source_file: ".opencode/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "Community 464"
-location: "L143"
+community: "Community 387"
+location: "L139"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_464
+  - community/Community_387
 ---
 
 # Step 2: Collect ALL Data in the Time Window
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[D2 — Problem Description (Data Collection & Characterization)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_464
+#graphify/document #graphify/EXTRACTED #community/Community_387

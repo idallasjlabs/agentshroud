@@ -1,20 +1,21 @@
 ---
-source_file: ".agents/skills/mac-app-discovery/README.md"
+source_file: "docker/config/hermes/skills/i-mac/README.md"
 type: "document"
-community: "macOS System Administrator (MAC)"
+community: "Community 83"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/macOS_System_Administrator_MAC
+  - community/Community_83
 ---
 
 # macOS System Administrator (MAC)
 
 ## Connections
-- [[Purpose_60]] - `contains` [EXTRACTED]
-- [[Related Skills_24]] - `contains` [EXTRACTED]
-- [[Usage_30]] - `contains` [EXTRACTED]
-- [[mac-app-discoveryREADME]] - `contains` [EXTRACTED]
+- [[Purpose_51]] - `contains` [EXTRACTED]
+- [[README_47]] - `contains` [EXTRACTED]
+- [[README_56]] - `contains` [EXTRACTED]
+- [[Related Skills_69]] - `contains` [EXTRACTED]
+- [[Usage_73]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/macOS_System_Administrator_MAC
+#graphify/document #graphify/EXTRACTED #community/Community_83

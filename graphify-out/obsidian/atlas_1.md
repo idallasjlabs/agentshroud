@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/atlas.md"
 type: "document"
-community: "Community 1179"
+community: "Community 655"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1179
+  - community/Community_655
 ---
 
 # atlas.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Atlas — Curriculum Architect_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1179
+#graphify/document #graphify/EXTRACTED #community/Community_655

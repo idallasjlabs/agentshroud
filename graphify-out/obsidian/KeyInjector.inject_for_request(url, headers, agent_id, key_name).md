@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/key_vault.py.md"
 type: "document"
-community: "Function Details"
+community: "Community 615"
 location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_615
 ---
 
 # KeyInjector.inject_for_request(url, headers, agent_id, key_name)
 
 ## Connections
-- [[Function Details_14]] - `contains` [EXTRACTED]
+- [[Function Details_42]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_615

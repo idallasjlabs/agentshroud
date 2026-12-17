@@ -1,18 +1,17 @@
 ---
-source_file: "docs/vault/08 - Runbooks/Health Checks.md"
+source_file: "docs/vault/00 - START HERE/Quick Reference.md"
 type: "document"
-community: "Health Checks"
-location: "L1"
+community: "Community 933"
+location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Health_Checks
+  - community/Community_933
 ---
 
-# Health Checks.md
+# Health Checks
 
 ## Connections
-- [[Health Checks_1]] - `contains` [EXTRACTED]
-- [[Quick Reference_14]] - `references` [EXTRACTED]
+- [[Quick Reference — AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Health_Checks
+#graphify/document #graphify/EXTRACTED #community/Community_933

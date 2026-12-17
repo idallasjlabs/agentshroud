@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1158
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_is_delegated_returns_false_after_expiry()]] - code - gateway/tests/test_delegation.py
-- [[.test_is_delegated_returns_false_for_other_privilege()]] - code - gateway/tests/test_delegation.py
-- [[.test_is_delegated_returns_false_for_other_user()]] - code - gateway/tests/test_delegation.py
-- [[.test_is_delegated_returns_true_for_active()]] - code - gateway/tests/test_delegation.py
-- [[DelegationPrivilege]] - code - gateway/security/delegation.py
-- [[Enum_3]] - code
-- [[Owner-Away Privilege Delegation (v0.9.0 Tranche 1) Owner can delegate specific…]] - rationale - gateway/security/delegation.py
-- [[Subset of privileges that can be delegated by the owner.]] - rationale - gateway/security/delegation.py
-- [[TestIsDelegated]] - code - gateway/tests/test_delegation.py
-- [[delegation.py]] - code - gateway/security/delegation.py
-- [[str_2]] - code
+- [[A single corrupted SSE line logs a warning and is skipped — it must not     abor]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A stream that goes straight to 'done' with no sentence events (e.g.     everythi]] - rationale - gateway/tests/test_voice_gateway.py
+- [[SSE keepalive comments (' ...') and blank lines are ignored, not     treated as]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_call_agent_stream POSTs to forwardstream and yields each sentence     event a]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_sse_body()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_empty_stream_yields_nothing()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_skips_blank_and_comment_lines()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_yields_sentences_in_order()]] - code - gateway/tests/test_voice_gateway.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,18 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 1100]]
-- 4 edges to [[_COMMUNITY_Community 1018]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 1320]]
-- 2 edges to [[_COMMUNITY_Community 1321]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 1490]]
-- 1 edge to [[_COMMUNITY_Community 1741]]
-- 1 edge to [[_COMMUNITY_Community 1870]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 167]]
 
 ## Top bridge nodes
-- [[DelegationPrivilege]] - degree 22, connects to 10 communities
-- [[delegation.py]] - degree 7, connects to 4 communities
-- [[TestIsDelegated]] - degree 6, connects to 1 community
+- [[test_call_agent_stream_yields_sentences_in_order()]] - degree 4, connects to 2 communities
+- [[test_call_agent_stream_empty_stream_yields_nothing()]] - degree 4, connects to 2 communities
+- [[test_call_agent_stream_skips_blank_and_comment_lines()]] - degree 4, connects to 2 communities
+- [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - degree 4, connects to 2 communities
+- [[_sse_body()]] - degree 5, connects to 1 community

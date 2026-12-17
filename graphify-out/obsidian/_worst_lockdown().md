@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[_app_state()]] - `calls` [EXTRACTED]
 - [[_edge_snapshot()]] - `calls` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

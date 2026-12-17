@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-apollo/SKILL.md"
+source_file: ".opencode/agents/apollo.md"
 type: "document"
-community: "Community 918"
-location: "L132"
+community: "Community 828"
+location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_918
+  - community/Community_828
 ---
 
 # Output
 
 ## Connections
-- [[Apollo — Audio Systems Producer_9]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_918
+#graphify/document #graphify/EXTRACTED #community/Community_828

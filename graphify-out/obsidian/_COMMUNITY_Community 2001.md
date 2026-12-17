@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2001
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_raw_web_fetch_json_approval_cooldown_is_scheme_port_scoped()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Cooldown dedupe must not suppress approvals when schemeport risk changes.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[check_async()_39]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[smoke.sh_1]] - code - scripts/testing/smoke.sh
+- [[smoke.sh script_1]] - code - scripts/testing/smoke.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,11 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_2001
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-
-## Top bridge nodes
-- [[.test_raw_web_fetch_json_approval_cooldown_is_scheme_port_scoped()]] - degree 5, connects to 3 communities

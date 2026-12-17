@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "daily_cve_report.py"
+community: "Community 440"
 location: "L778"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/daily_cve_reportpy
+  - community/Community_440
 ---
 
 # _load_alerted_ghsa()
 
 ## Connections
-- [[Per-agent GHSA ids already alerted. Unreadable state means alert again, never…]] - `rationale_for` [EXTRACTED]
+- [[Per-agent GHSA ids already alerted. Unreadable state means alert again, never si]] - `rationale_for` [EXTRACTED]
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
 - [[run_upstream_cve_check()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/daily_cve_reportpy
+#graphify/code #graphify/EXTRACTED #community/Community_440

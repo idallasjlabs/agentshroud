@@ -1,21 +1,23 @@
 ---
-source_file: "gateway/proxy/forwarder.py"
-type: "code"
-community: "test_e2e_proxy.py"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Proxy Layer/forwarder.py.md"
+type: "document"
+community: "Community 957"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/Community_957
 ---
 
 # forwarder.py
 
 ## Connections
-- [[ForwardResult]] - `contains` [EXTRACTED]
-- [[ForwarderConfig]] - `contains` [EXTRACTED]
-- [[HTTPForwarder]] - `contains` [EXTRACTED]
-- [[test_canary.py]] - `imports_from` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports_from` [EXTRACTED]
+- [[Configuration  Environment Variables]] - `contains` [EXTRACTED]
+- [[Function Details_6]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_9]] - `contains` [EXTRACTED]
+- [[Purpose_127]] - `contains` [EXTRACTED]
+- [[Related_11]] - `contains` [EXTRACTED]
+- [[Responsibilities_11]] - `contains` [EXTRACTED]
+- [[forwarder.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/document #graphify/EXTRACTED #community/Community_957

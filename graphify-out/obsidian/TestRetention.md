@@ -1,19 +1,21 @@
 ---
 source_file: "gateway/tests/test_audit_chain.py"
 type: "code"
-community: "asyncio"
+community: "Community 19"
 location: "L273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_19
 ---
 
 # TestRetention
 
 ## Connections
-- [[dot-test_enforce_retention_deletes_expired()]] - `method` [EXTRACTED]
+- [[.test_enforce_retention_deletes_expired()]] - `method` [EXTRACTED]
+- [[DataLedger]] - `uses` [INFERRED]
+- [[LedgerConfig]] - `uses` [INFERRED]
 - [[Retention enforcement.]] - `rationale_for` [EXTRACTED]
 - [[test_audit_chain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/Community_19

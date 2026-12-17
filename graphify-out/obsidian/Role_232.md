@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-ti.agent.md"
+source_file: "docker/config/hermes/skills/i-hermes/SKILL.md"
 type: "document"
-community: "Community 550"
-location: "L13"
+community: "Community 1373"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_550
+  - community/Community_1373
 ---
 
 # Role
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_5]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_550
+#graphify/document #graphify/EXTRACTED #community/Community_1373

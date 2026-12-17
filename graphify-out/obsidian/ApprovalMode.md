@@ -1,37 +1,47 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "ApprovalMode"
+community: "Community 14"
 location: "L37"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ApprovalMode
+  - graphify/INFERRED
+  - community/Community_14
 ---
 
 # ApprovalMode
 
 ## Connections
-- [[dot-_load_rules()]] - `calls` [EXTRACTED]
-- [[dot-add_rule()]] - `references` [EXTRACTED]
-- [[dot-approve()]] - `references` [EXTRACTED]
-- [[dot-deny()]] - `references` [EXTRACTED]
+- [[._load_rules()]] - `calls` [EXTRACTED]
+- [[.add_rule()]] - `references` [EXTRACTED]
+- [[.approve()]] - `references` [EXTRACTED]
+- [[.deny()]] - `references` [EXTRACTED]
+- [[Any_31]] - `uses` [INFERRED]
 - [[Approval modes for rules.]] - `rationale_for` [EXTRACTED]
-- [[Enum_42]] - `inherits` [EXTRACTED]
+- [[AuthRequired]] - `uses` [INFERRED]
+- [[Enum]] - `inherits` [EXTRACTED]
+- [[Exception_1]] - `uses` [INFERRED]
+- [[FakeAuditStore_1]] - `uses` [INFERRED]
+- [[FakeCaller_1]] - `uses` [INFERRED]
+- [[FakeGroup]] - `uses` [INFERRED]
+- [[MCPProxyRequest]] - `uses` [INFERRED]
+- [[MCPResultRequest]] - `uses` [INFERRED]
+- [[OpProxyRequest]] - `uses` [INFERRED]
+- [[Request_2]] - `uses` [INFERRED]
+- [[SSHExecRequest]] - `uses` [INFERRED]
+- [[SSHWriteFileRequest]] - `uses` [INFERRED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[TestEgressApprovalAPI]] - `uses` [INFERRED]
 - [[TestEgressApprovalQueue]] - `uses` [INFERRED]
-- [[approve_egress()]] - `uses` [INFERRED]
-- [[egress_add_rule()]] - `uses` [INFERRED]
+- [[WebSocket_2]] - `uses` [INFERRED]
+- [[_FakeDecideQueue]] - `uses` [INFERRED]
+- [[_OutboundScan]] - `uses` [INFERRED]
+- [[_Svc]] - `uses` [INFERRED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
-- [[egress_approve()]] - `uses` [INFERRED]
-- [[egress_deny()]] - `uses` [INFERRED]
-- [[ingest_apimain.py]] - `imports` [EXTRACTED]
-- [[override_egress_rule()]] - `uses` [INFERRED]
-- [[socrouter.py]] - `imports` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_egress_approval.py]] - `imports` [EXTRACTED]
-- [[test_egress_approve_mode_mapping()]] - `uses` [INFERRED]
 - [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalMode
+#graphify/code #graphify/INFERRED #community/Community_14

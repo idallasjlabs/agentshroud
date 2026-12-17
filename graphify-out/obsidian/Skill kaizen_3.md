@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-kaizen.md"
+source_file: ".github/agents/i-kaizen.agent.md"
 type: "document"
-community: "Community 2108"
-location: "L8"
+community: "Community 1813"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2108
+  - community/Community_1813
 ---
 
 # Skill: kaizen
 
 ## Connections
-- [[.cursoragentsi-kaizen]] - `contains` [EXTRACTED]
+- [[i-kaizen.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2108
+#graphify/document #graphify/EXTRACTED #community/Community_1813

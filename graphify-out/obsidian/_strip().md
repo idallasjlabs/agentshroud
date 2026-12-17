@@ -12,10 +12,9 @@ tags:
 # _strip()
 
 ## Connections
-- [[Any_8]] - `references` [EXTRACTED]
+- [[Any_75]] - `references` [EXTRACTED]
 - [[_compose()]] - `calls` [EXTRACTED]
 - [[_merge()]] - `calls` [EXTRACTED]
-- [[_strip()]] - `calls` [EXTRACTED]
 - [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_76

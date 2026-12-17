@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/daedalus.md"
+source_file: ".cursor/agents/apollo.md"
 type: "document"
-community: "Community 1141"
-location: "L80"
+community: "Community 803"
+location: "L139"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1141
+  - community/Community_803
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Daedalus — Concept Illustrator_4]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1141
+#graphify/document #graphify/EXTRACTED #community/Community_803

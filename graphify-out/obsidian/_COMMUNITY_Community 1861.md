@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1861
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Optional Requirements]] - document - docs/setup/setup-guide.md
-- [[Prerequisites_4]] - document - docs/setup/setup-guide.md
-- [[Supported Platforms]] - document - docs/setup/setup-guide.md
-- [[System Requirements_1]] - document - docs/setup/setup-guide.md
+- [[SKILL_174]] - document - docker/config/openclaw/skills/i-observability/SKILL.md
+- [[Skill observability_7]] - document - docker/config/openclaw/skills/i-observability/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1861
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1305]]
-
-## Top bridge nodes
-- [[Prerequisites_4]] - degree 4, connects to 1 community

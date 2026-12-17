@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1732
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Manual Update Process]] - document - docs/setup/setup-guide.md
-- [[Rollback If Needed]] - document - docs/setup/setup-guide.md
-- [[Update AgentShroud]] - document - docs/setup/setup-guide.md
-- [[Update OpenClaw]] - document - docs/setup/setup-guide.md
-- [[Updating]] - document - docs/setup/setup-guide.md
+- [[Color Profiles]] - document - branding/guidelines/brand-guidelines.md
+- [[File Formats & Deliverables]] - document - branding/guidelines/brand-guidelines.md
+- [[Logo Files_2]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1305]]
+- 1 edge to [[_COMMUNITY_Community 1121]]
 
 ## Top bridge nodes
-- [[Updating]] - degree 5, connects to 1 community
+- [[File Formats & Deliverables]] - degree 3, connects to 1 community

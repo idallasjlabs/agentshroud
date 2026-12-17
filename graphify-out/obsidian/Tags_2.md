@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/sav/SKILL.md"
+source_file: ".cursor/agents/sav.md"
 type: "document"
-community: "Community 310"
-location: "L23"
+community: "Community 235"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_235
 ---
 
 # Tags
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OBSIDIAN VAULT RULES (Follow These Exactly)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_310
+#graphify/document #graphify/EXTRACTED #community/Community_235

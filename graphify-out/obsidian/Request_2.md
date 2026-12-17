@@ -1,19 +1,52 @@
 ---
-source_file: ""
+source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "decide_approval"
+community: "Community 301"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/decide_approval
+  - community/Community_301
 ---
 
 # Request
 
 ## Connections
-- [[auth_dep()_3]] - `references` [EXTRACTED]
-- [[decide_approval()]] - `references` [EXTRACTED]
-- [[list_pending_approvals()]] - `references` [EXTRACTED]
-- [[submit_approval_request()]] - `references` [EXTRACTED]
+- [[Action_1]] - `uses` [INFERRED]
+- [[ApprovalMode]] - `uses` [INFERRED]
+- [[ApprovalRequest_3]] - `uses` [INFERRED]
+- [[AuditExportConfig_1]] - `uses` [INFERRED]
+- [[AuditExporter]] - `uses` [INFERRED]
+- [[LedgerEntry_1]] - `uses` [INFERRED]
+- [[LedgerQueryResponse_1]] - `uses` [INFERRED]
+- [[MiddlewareManager]] - `uses` [INFERRED]
+- [[Resource_1]] - `uses` [INFERRED]
+- [[Role_1]] - `uses` [INFERRED]
+- [[SSHExecRequest_1]] - `uses` [INFERRED]
+- [[SSHExecResponse]] - `uses` [INFERRED]
+- [[SSHWriteFileRequest_1]] - `uses` [INFERRED]
+- [[SSHWriteFileResponse]] - `uses` [INFERRED]
+- [[auth_dep()]] - `references` [EXTRACTED]
+- [[cors_middleware()]] - `references` [EXTRACTED]
+- [[create_report()]] - `references` [EXTRACTED]
+- [[get_my_permissions()]] - `references` [EXTRACTED]
+- [[get_user_permissions()]] - `references` [EXTRACTED]
+- [[global_exception_handler()]] - `references` [EXTRACTED]
+- [[google_api_proxy()]] - `references` [EXTRACTED]
+- [[hermes_dashboard_proxy()]] - `references` [EXTRACTED]
+- [[limit_request_body()]] - `references` [EXTRACTED]
+- [[list_users_and_roles()]] - `references` [EXTRACTED]
+- [[llm_api_proxy()]] - `references` [EXTRACTED]
+- [[llm_api_v1_prefix_alias()]] - `references` [EXTRACTED]
+- [[llm_openai_chat_alias()]] - `references` [EXTRACTED]
+- [[log_requests()]] - `references` [EXTRACTED]
+- [[mcp_proxy_endpoint()]] - `references` [EXTRACTED]
+- [[mcp_result_endpoint()]] - `references` [EXTRACTED]
+- [[ollama_api_proxy()]] - `references` [EXTRACTED]
+- [[receive_security_alert()]] - `references` [EXTRACTED]
+- [[security_headers_middleware()]] - `references` [EXTRACTED]
+- [[set_user_role()]] - `references` [EXTRACTED]
+- [[slack_api_proxy()]] - `references` [EXTRACTED]
+- [[telegram_api_proxy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/decide_approval
+#graphify/code #graphify/EXTRACTED #community/Community_301

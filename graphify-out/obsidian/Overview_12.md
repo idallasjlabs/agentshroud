@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: "docs/architecture/per-agent-isolation.md"
 type: "document"
-community: "3. Codex CLI (TERTIARY Agent)"
-location: "L223"
+community: "Community 983"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/3_Codex_CLI_TERTIARY_Agent
+  - community/Community_983
 ---
 
 # Overview
 
 ## Connections
-- [[3. Codex CLI (TERTIARY Agent)]] - `contains` [EXTRACTED]
+- [[Per-Agent Container Isolation Architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/3_Codex_CLI_TERTIARY_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_983

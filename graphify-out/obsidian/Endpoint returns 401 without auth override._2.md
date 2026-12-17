@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_channel_ownership.py"
+source_file: "gateway/tests/test_op_proxy.py"
 type: "rationale"
-community: "Community 582"
-location: "L122"
+community: "Community 303"
+location: "L185"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_582
+  - community/Community_303
 ---
 
 # Endpoint returns 401 without auth override.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_requires_auth()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_582
+#graphify/rationale #graphify/EXTRACTED #community/Community_303

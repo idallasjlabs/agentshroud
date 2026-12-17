@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1360
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Hermes — Reference Verifier_1]] - document - .agents/skills/hermes/SKILL.md
-- [[Input Requirements_32]] - document - .agents/skills/hermes/SKILL.md
-- [[Output Format_47]] - document - .agents/skills/hermes/SKILL.md
-- [[Persona_26]] - document - .agents/skills/hermes/SKILL.md
-- [[Quality Checklist_32]] - document - .agents/skills/hermes/SKILL.md
-- [[Role_97]] - document - .agents/skills/hermes/SKILL.md
-- [[System Prompt_26]] - document - .agents/skills/hermes/SKILL.md
-- [[hermesSKILL]] - document - .agents/skills/hermes/SKILL.md
+- [[Browser Fetch Skill]] - document - skills/custom/browser-fetch/SKILL.md
+- [[Features_5]] - document - skills/custom/browser-fetch/SKILL.md
+- [[SKILL_202]] - document - skills/custom/browser-fetch/SKILL.md
+- [[Security_27]] - document - skills/custom/browser-fetch/SKILL.md
+- [[Usage_144]] - document - skills/custom/browser-fetch/SKILL.md
+- [[Use Cases_3]] - document - skills/custom/browser-fetch/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

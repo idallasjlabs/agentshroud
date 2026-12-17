@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/asb"
 type: "code"
-community: "sunday-upgrade-apply.sh"
+community: "Community 77"
 location: "L60-L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-upgrade-applysh
+  - community/Community_77
 ---
 
 # COMPOSE (asb compose command string)
@@ -16,4 +16,4 @@ tags:
 - [[PROJECT (compose project name)]] - `shares_data_with` [EXTRACTED]
 - [[sunday-upgrade-apply main sequence]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh
+#graphify/code #graphify/EXTRACTED #community/Community_77

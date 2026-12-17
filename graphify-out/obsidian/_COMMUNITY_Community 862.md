@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 862
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Configuration  Environment Variables_8]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Function Details_16]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Key Classes  Functions_18]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Methods Filtered (Inbound)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Methods Filtered (Outbound)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Purpose_19]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Related_18]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Responsibilities_18]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[TelegramAPIProxy._filter_inbound_updates(response_data)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[TelegramAPIProxy._filter_outbound(body, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[TelegramAPIProxy._forward_to_telegram(url, body, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[TelegramAPIProxy.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[TelegramAPIProxy.proxy_request(bot_token, method, body, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[telegram_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[telegram_proxy.py]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[Backup]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Cleanup Warning]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Docker Volumes]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Inspecting Volumes]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Related Notes_54]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Volume Details]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Volume Inventory]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[agentshroud-browsers]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[agentshroud-config]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[agentshroud-ssh]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[agentshroud-workspace]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[gateway-data]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[volumes]] - document - docs/vault/06 - Containers & Services/volumes.md
 
 ## Live Query (requires Dataview plugin)
 

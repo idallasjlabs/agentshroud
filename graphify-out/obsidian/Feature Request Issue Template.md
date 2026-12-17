@@ -1,13 +1,13 @@
 ---
 source_file: ".github/ISSUE_TEMPLATE/feature_request.yml"
 type: "document"
-community: "Feature Request Issue Template"
+community: "Community 2769"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feature_Request_Issue_Template
+  - community/Community_2769
 ---
 
 # Feature Request Issue Template
 
-#graphify/document #graphify/EXTRACTED #community/Feature_Request_Issue_Template
+#graphify/document #graphify/EXTRACTED #community/Community_2769

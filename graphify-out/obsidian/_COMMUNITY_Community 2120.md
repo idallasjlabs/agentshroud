@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
+- [[extraction-spec_1]] - document - docker/config/hermes/skills/graphify/references/extraction-spec.md
 - [[graphify reference extraction subagent prompt_1]] - document - docker/config/hermes/skills/graphify/references/extraction-spec.md
-- [[hermesskillsgraphifyreferencesextraction-spec]] - document - docker/config/hermes/skills/graphify/references/extraction-spec.md
 
 ## Live Query (requires Dataview plugin)
 

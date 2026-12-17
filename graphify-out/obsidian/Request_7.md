@@ -1,16 +1,24 @@
 ---
-source_file: ""
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "detect_runtime"
+community: "Community 8"
+location: "L3248"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/detect_runtime
+  - graphify/INFERRED
+  - community/Community_8
 ---
 
 # Request
 
 ## Connections
-- [[installer_page()]] - `references` [EXTRACTED]
+- [[AuditLogEntry]] - `uses` [INFERRED]
+- [[AuditResult]] - `uses` [INFERRED]
+- [[ContributorManager]] - `uses` [INFERRED]
+- [[SCLCaller]] - `uses` [INFERRED]
+- [[SCLConfirmationRequired]] - `uses` [INFERRED]
+- [[SCLInterface]] - `uses` [INFERRED]
+- [[ServiceManager]] - `uses` [INFERRED]
+- [[soc_dashboard()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/detect_runtime
+#graphify/code #graphify/INFERRED #community/Community_8

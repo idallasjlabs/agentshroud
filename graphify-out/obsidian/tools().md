@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "test_scanner_integration_coverage.py"
+community: "Community 310"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integration_coveragepy
+  - community/Community_310
 ---
 
 # tools()
 
 ## Connections
 - [[Replace shutil.which with a controllable name → path mapping.]] - `rationale_for` [EXTRACTED]
-- [[fixture_54]] - `references` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_310

@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-security-scanner.agent.md"
 type: "document"
-community: "Community 1896"
+community: "Community 1593"
 location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1896
+  - community/Community_1593
 ---
 
 # i-security-scanner — Security scanner (pre-commit)
@@ -16,4 +16,4 @@ tags:
 - [[Testing types owned (priority order)_20]] - `contains` [EXTRACTED]
 - [[i-security-scanner.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1896
+#graphify/document #graphify/EXTRACTED #community/Community_1593

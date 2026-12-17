@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 405
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_37]] - document - .github/agents/i-mm.agent.md
-- [[Brainstorming Session Map_5]] - document - .github/agents/i-mm.agent.md
-- [[Core Discipline Frame → Structure → Generate → Validate_5]] - document - .github/agents/i-mm.agent.md
-- [[Curriculum Design (with `i-atlas`)_5]] - document - .github/agents/i-mm.agent.md
-- [[Decision Tree Map_5]] - document - .github/agents/i-mm.agent.md
-- [[Dependencies_28]] - document - .github/agents/i-mm.agent.md
-- [[Example FODL Pipeline Overview_5]] - document - .github/agents/i-mm.agent.md
-- [[Export and Sharing Conventions_5]] - document - .github/agents/i-mm.agent.md
-- [[Hierarchy Design — Outline First_5]] - document - .github/agents/i-mm.agent.md
-- [[Invocation Pattern_5]] - document - .github/agents/i-mm.agent.md
-- [[Knowledge Map (PKE  OKE integration)_5]] - document - .github/agents/i-mm.agent.md
-- [[MCP Tool markmap-mcp-server_5]] - document - .github/agents/i-mm.agent.md
-- [[MCP Tool xmind-generator-mcp_5]] - document - .github/agents/i-mm.agent.md
-- [[Markdown-to-Mindmap Conversion_5]] - document - .github/agents/i-mm.agent.md
-- [[Markmap Generation via MCP_5]] - document - .github/agents/i-mm.agent.md
-- [[Markmap Invocation Pattern_5]] - document - .github/agents/i-mm.agent.md
-- [[Markmap Source Format_5]] - document - .github/agents/i-mm.agent.md
-- [[Outline Template_5]] - document - .github/agents/i-mm.agent.md
-- [[Project Planning Map_5]] - document - .github/agents/i-mm.agent.md
-- [[Role_189]] - document - .github/agents/i-mm.agent.md
-- [[Rules_39]] - document - .github/agents/i-mm.agent.md
-- [[Skill Mindmap Architect (MM)_5]] - document - .github/agents/i-mm.agent.md
-- [[Use Case Patterns_5]] - document - .github/agents/i-mm.agent.md
-- [[Validation Checklist_10]] - document - .github/agents/i-mm.agent.md
-- [[When to Use Mindmaps vs Other Formats_5]] - document - .github/agents/i-mm.agent.md
-- [[XMind Generation via MCP_5]] - document - .github/agents/i-mm.agent.md
-- [[i-mm.agent]] - document - .github/agents/i-mm.agent.md
+- [[Approval Router — `gatewayingest_apiroutesapproval.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Core  Root — main.py]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Dashboard API Router — `gatewaywebdashboard_endpoints.py` (prefix `api`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Dashboard Router — `gatewayingest_apiroutesdashboard.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Endpoints_1]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Environment Variables Used_3]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Forward Router — `gatewayingest_apiroutesforward.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Health Router — `gatewayingest_apirouteshealth.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Key Dependencies — Modules Wired at Init]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Known Issues  Notes_3]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Lifespan  Startup]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Management API Router — `gatewaywebapi.py` (prefix `api`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Management Dashboard Router — `gatewaywebmanagement.py` (prefix `manage`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Middleware (applied to all requests, outermost first)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Overview_26]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[POST forward — 5-Step Security Pipeline]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Related_4]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[SOC Router — `gatewaysocrouter.py` (prefix `socv1`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Security Notes_4]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Static Mounts]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Version Router — `gatewayingest_apiversion_routes.py` (prefix `apiv1versions`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[WebSocket Endpoints]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[main.py_4]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[main.py_3]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 
 ## Live Query (requires Dataview plugin)
 

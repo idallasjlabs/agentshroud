@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-18-runbook.svg"
 type: "concept"
-community: "What is the symptom?"
+community: "Community 1469"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/What_is_the_symptom
+  - community/Community_1469
 ---
 
 # Context limit exceeded, bot resets mid-conversation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[What is the symptom]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/What_is_the_symptom
+#graphify/concept #graphify/EXTRACTED #community/Community_1469

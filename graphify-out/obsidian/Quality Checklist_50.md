@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-atlas/SKILL.md"
+source_file: ".opencode/agents/mnemosyne.md"
 type: "document"
-community: "Community 424"
-location: "L201"
+community: "Community 1221"
+location: "L102"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_424
+  - community/Community_1221
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Atlas — Curriculum Architect_5]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_424
+#graphify/document #graphify/EXTRACTED #community/Community_1221

@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-cr.md"
+source_file: ".github/agents/i-cr.agent.md"
 type: "document"
-community: "Community 1460"
-location: "L27"
+community: "Community 1304"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1460
+  - community/Community_1304
 ---
 
 # Production-Specific Review Checks
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Code Review (CR)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1460
+#graphify/document #graphify/EXTRACTED #community/Community_1304

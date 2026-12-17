@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: ".test_stats"
+community: "Community 104"
 location: "L461"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_stats
+  - community/Community_104
 ---
 
 # Test filter statistics.
 
 ## Connections
-- [[dot-test_stats()_1]] - `rationale_for` [EXTRACTED]
+- [[.test_stats()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_stats
+#graphify/rationale #graphify/EXTRACTED #community/Community_104

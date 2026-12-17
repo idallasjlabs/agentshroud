@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1461
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[_count_recent_restarts()]] - code - docker/bots/hermes/crashwatch.sh
-- [[_log()]] - code - docker/bots/hermes/crashwatch.sh
-- [[_read_last_alert_epoch()]] - code - docker/bots/hermes/crashwatch.sh
-- [[_telegram_alert()]] - code - docker/bots/hermes/crashwatch.sh
-- [[_write_last_alert_epoch()]] - code - docker/bots/hermes/crashwatch.sh
-- [[crashwatch.sh]] - code - docker/bots/hermes/crashwatch.sh
-- [[crashwatch.sh script]] - code - docker/bots/hermes/crashwatch.sh
+- [[Project Management (PM)_2]] - document - docker/config/openclaw/skills/i-pm/README.md
+- [[Purpose_96]] - document - docker/config/openclaw/skills/i-pm/README.md
+- [[README_101]] - document - docker/config/openclaw/skills/i-pm/README.md
+- [[Related Skills_120]] - document - docker/config/openclaw/skills/i-pm/README.md
+- [[Usage_122]] - document - docker/config/openclaw/skills/i-pm/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1753
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_five_with_soc_correlation_and_killswitch()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_four_with_soc_correlation()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_one_baseline_neither_running()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_three_with_falco_and_wazuh()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreIncidentResponse]] - code - gateway/tests/test_scorecard_scoring.py
+- [[check()_15]] - code - tests/startup_smoke/test_openclaw_photo.sh
+- [[test_openclaw_photo.sh]] - code - tests/startup_smoke/test_openclaw_photo.sh
+- [[test_openclaw_photo.sh script]] - code - tests/startup_smoke/test_openclaw_photo.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +18,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1753
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1174]]
-
-## Top bridge nodes
-- [[TestScoreIncidentResponse]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "code"
-community: "Community 3"
-location: "L88"
+community: "Community 54"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_54
 ---
 
 # _schema_validator()
@@ -16,4 +16,4 @@ tags:
 - [[load_profiles()]] - `calls` [EXTRACTED]
 - [[profiles.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_54

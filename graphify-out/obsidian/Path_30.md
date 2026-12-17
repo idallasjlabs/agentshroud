@@ -1,16 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_credential_injector.py"
 type: "code"
-community: "Community 0"
+community: "Community 805"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_805
 ---
 
 # Path
 
 ## Connections
-- [[.__init__()_105]] - `references` [EXTRACTED]
+- [[._make_anthropic_injector()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_805

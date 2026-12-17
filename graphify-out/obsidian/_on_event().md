@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/soc/websocket.py"
+source_file: "firmware/voice-terminal/main/ws_client.c"
 type: "code"
-community: "SOCWebSocketHandler"
-location: "L63"
+community: "Community 618"
+location: "L32"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/SOCWebSocketHandler
+  - graphify/EXTRACTED
+  - community/Community_618
 ---
 
 # _on_event()
 
 ## Connections
-- [[dot-_event_fan_out()]] - `indirect_call` [INFERRED]
+- [[esp_event_base_t_1]] - `references` [EXTRACTED]
+- [[ws_client.c]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SOCWebSocketHandler
+#graphify/code #graphify/EXTRACTED #community/Community_618

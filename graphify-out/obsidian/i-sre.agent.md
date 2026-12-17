@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-sre.agent.md"
 type: "document"
-community: "Community 2276"
+community: "Community 1824"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2276
+  - community/Community_1824
 ---
 
 # i-sre.agent.md
 
 ## Connections
-- [[Skill sre_5]] - `contains` [EXTRACTED]
+- [[Skill sre_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2276
+#graphify/document #graphify/EXTRACTED #community/Community_1824

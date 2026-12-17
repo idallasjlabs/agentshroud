@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1490
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[._cleanup_expired()]] - code - gateway/security/delegation.py
-- [[.get_active_delegations()]] - code - gateway/security/delegation.py
-- [[.get_delegations_for_user()]] - code - gateway/security/delegation.py
-- [[.is_delegated()]] - code - gateway/security/delegation.py
-- [[Return True if the user currently holds the delegated privilege.]] - rationale - gateway/security/delegation.py
-- [[Return all active delegations held by a specific user.]] - rationale - gateway/security/delegation.py
-- [[Return all currently active (non-expired) delegations.]] - rationale - gateway/security/delegation.py
+- [[About AgentShroud™]] - document - branding/guidelines/brand-guidelines.md
+- [[Approved Logo Assets for Media]] - document - branding/guidelines/brand-guidelines.md
+- [[Key Facts]] - document - branding/guidelines/brand-guidelines.md
+- [[Media Contact]] - document - branding/guidelines/brand-guidelines.md
+- [[Press Kit]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 1018]]
-- 2 edges to [[_COMMUNITY_Community 1320]]
-- 1 edge to [[_COMMUNITY_Community 1158]]
+- 1 edge to [[_COMMUNITY_Community 1121]]
 
 ## Top bridge nodes
-- [[.get_active_delegations()]] - degree 4, connects to 2 communities
-- [[.get_delegations_for_user()]] - degree 4, connects to 2 communities
-- [[.is_delegated()]] - degree 4, connects to 2 communities
-- [[._cleanup_expired()]] - degree 4, connects to 1 community
+- [[Press Kit]] - degree 5, connects to 1 community

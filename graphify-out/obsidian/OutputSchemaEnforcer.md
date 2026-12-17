@@ -1,26 +1,27 @@
 ---
 source_file: "gateway/security/output_schema.py"
 type: "code"
-community: "OutputSchemaEnforcer"
+community: "Community 255"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/Community_255
 ---
 
 # OutputSchemaEnforcer
 
 ## Connections
-- [[dot-__init__()_101]] - `method` [EXTRACTED]
-- [[dot-_register_default_schema()]] - `method` [EXTRACTED]
-- [[dot-register_schema()]] - `method` [EXTRACTED]
-- [[dot-validate()_1]] - `method` [EXTRACTED]
-- [[Validates outbound responses against structural schemas. Usage enforcer =…]] - `rationale_for` [EXTRACTED]
-- [[enforcer()]] - `uses` [INFERRED]
-- [[lifespan()]] - `uses` [INFERRED]
+- [[.__init__()_121]] - `method` [EXTRACTED]
+- [[._register_default_schema()]] - `method` [EXTRACTED]
+- [[.register_schema()]] - `method` [EXTRACTED]
+- [[.validate()_1]] - `method` [EXTRACTED]
+- [[TestOutputSchemaEnforcer]] - `uses` [INFERRED]
+- [[Validates outbound responses against structural schemas.      Usage          e]] - `rationale_for` [EXTRACTED]
+- [[enforcer()_1]] - `calls` [EXTRACTED]
+- [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[output_schema.py]] - `contains` [EXTRACTED]
 - [[test_output_schema.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/code #graphify/EXTRACTED #community/Community_255

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1654
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_117]] - document - .agents/skills/vulcan/README.md
-- [[Related Skills_47]] - document - .agents/skills/vulcan/README.md
-- [[Usage_57]] - document - .agents/skills/vulcan/README.md
-- [[Vulcan — Subject Matter Auditor_7]] - document - .agents/skills/vulcan/README.md
-- [[vulcanREADME]] - document - .agents/skills/vulcan/README.md
+- [[Playbook_37]] - document - .opencode/agents/i-system-nfr.md
+- [[Testing types owned (priority order)_37]] - document - .opencode/agents/i-system-nfr.md
+- [[i-system-nfr — System and non-functional tester (pre-release)_4]] - document - .opencode/agents/i-system-nfr.md
+- [[i-system-nfr_3]] - document - .opencode/agents/i-system-nfr.md
 
 ## Live Query (requires Dataview plugin)
 

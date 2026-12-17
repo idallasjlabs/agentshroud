@@ -1,18 +1,20 @@
 ---
-source_file: ".pi/mcp.json"
+source_file: "opencode.json"
 type: "code"
-community: ".pi/mcp.json"
-location: "L1"
+community: "Community 143"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pi/mcpjson
+  - community/Community_143
 ---
 
 # devonthink
 
 ## Connections
-- [[dot-llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_4]] - `references` [EXTRACTED]
-- [[dot-pimcp.json]] - `contains` [EXTRACTED]
+- [[command_5]] - `contains` [EXTRACTED]
+- [[enabled_6]] - `contains` [EXTRACTED]
+- [[mcp]] - `contains` [EXTRACTED]
+- [[type_33]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pi/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_143

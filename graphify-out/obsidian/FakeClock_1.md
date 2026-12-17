@@ -1,26 +1,24 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/tests/test_rate_limit_guard.py"
 type: "code"
-community: "Community 130"
-location: "L424"
+community: "Community 154"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_154
 ---
 
 # FakeClock
 
 ## Connections
-- [[.__call__()_5]] - `method` [EXTRACTED]
-- [[.__init__()_110]] - `method` [EXTRACTED]
+- [[.__call__()_15]] - `method` [EXTRACTED]
+- [[.__init__()_207]] - `method` [EXTRACTED]
 - [[.advance()_1]] - `method` [EXTRACTED]
-- [[.test_blocks_inside_window_still_escalate()]] - `calls` [EXTRACTED]
-- [[.test_decay_off_by_default_blocks_never_age_out()]] - `calls` [EXTRACTED]
-- [[.test_level_of_reflects_decay_without_new_blocks()]] - `calls` [EXTRACTED]
-- [[.test_old_blocks_age_out_when_window_set()]] - `calls` [EXTRACTED]
-- [[.test_realert_after_full_decay()]] - `calls` [EXTRACTED]
-- [[.test_suspension_is_sticky_under_decay()]] - `calls` [EXTRACTED]
-- [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
+- [[RateLimitConfig]] - `uses` [INFERRED]
+- [[RateLimitGuard]] - `uses` [INFERRED]
+- [[SecurityPipeline]] - `uses` [INFERRED]
+- [[clock()]] - `calls` [EXTRACTED]
+- [[test_rate_limit_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_154

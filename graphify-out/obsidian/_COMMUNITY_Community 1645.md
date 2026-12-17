@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1645
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_108]] - document - .agents/skills/icloud/README.md
-- [[Related Skills_38]] - document - .agents/skills/icloud/README.md
-- [[Usage_48]] - document - .agents/skills/icloud/README.md
-- [[iCloud Data Manager (ICLOUD)_2]] - document - .agents/skills/icloud/README.md
-- [[icloudREADME]] - document - .agents/skills/icloud/README.md
+- [[Playbook_29]] - document - .omp/agents/i-system-nfr.md
+- [[Testing types owned (priority order)_29]] - document - .omp/agents/i-system-nfr.md
+- [[i-system-nfr — System and non-functional tester (pre-release)_3]] - document - .omp/agents/i-system-nfr.md
+- [[i-system-nfr_2]] - document - .omp/agents/i-system-nfr.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/security/audit_archive.py"
 type: "code"
-community: "KeyRotationManager"
+community: "Community 146"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/Community_146
 ---
 
 # datetime
 
 ## Connections
-- [[dot-register_credential()]] - `references` [EXTRACTED]
-- [[key_rotation.py]] - `imports_from` [EXTRACTED]
+- [[archive_old_events()]] - `references` [EXTRACTED]
+- [[audit_archive.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/code #graphify/EXTRACTED #community/Community_146

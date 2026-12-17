@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-ux.md"
 type: "document"
-community: "Community 296"
+community: "Community 229"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/Community_229
 ---
 
 # i-ux.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill UX Expert (UX)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_296
+#graphify/document #graphify/EXTRACTED #community/Community_229

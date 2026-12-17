@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/sec-defense.md"
+source_file: ".cursor/agents/sec-defense.md"
 type: "document"
-community: "AgentShroud Blue Team Security Auditor"
+community: "Community 738"
 location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Blue_Team_Security_Auditor
+  - community/Community_738
 ---
 
 # Loss Categories
 
 ## Connections
-- [[Methodology_1]] - `contains` [EXTRACTED]
+- [[Methodology_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor
+#graphify/document #graphify/EXTRACTED #community/Community_738

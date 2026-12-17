@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: ".agents/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "4. GitHub Copilot CLI (QUATERNARY Agent)"
-location: "L349"
+community: "Community 201"
+location: "L352"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/4_GitHub_Copilot_CLI_QUATERNARY_Agent
+  - community/Community_201
 ---
 
 # Configuration Files
 
 ## Connections
-- [[4. GitHub Copilot CLI (QUATERNARY Agent)]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/4_GitHub_Copilot_CLI_QUATERNARY_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_201

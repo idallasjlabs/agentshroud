@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-pm/SKILL.md"
+source_file: ".omp/agents/i-pm.md"
 type: "document"
-community: "Community 653"
-location: "L92"
+community: "Community 564"
+location: "L94"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_653
+  - community/Community_564
 ---
 
 # Tracking Format
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Task Coordination_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_653
+#graphify/document #graphify/EXTRACTED #community/Community_564

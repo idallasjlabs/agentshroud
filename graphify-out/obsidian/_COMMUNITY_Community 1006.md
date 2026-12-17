@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1006
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Configuration  Environment Variables_22]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Environment Variables_10]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Function Details_35]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Key Classes  Functions_37]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Purpose_56]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Related_37]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Responsibilities_37]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Rootless Resolution Table]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[RuntimeConfig.effective_rootless (property)]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[RuntimeConfig.from_dict(data)]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[RuntimeConfig.from_env()]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[config.py_1]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[config.py]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[API Reference]] - document - docs/api/api-reference.md
+- [[AgentShroud v0.9.0]] - document - docs/api/integration-guide.md
+- [[AgentShroud v1.3.0]] - document - docs/api/api-reference.md
+- [[Authentication_1]] - document - docs/api/api-reference.md
+- [[Error responses]] - document - docs/api/api-reference.md
+- [[Example `GET managehealth`]] - document - docs/api/api-reference.md
+- [[Example `POST manageegress{request_id}approve`]] - document - docs/api/api-reference.md
+- [[Overview_9]] - document - docs/api/api-reference.md
+- [[Overview_10]] - document - docs/api/integration-guide.md
+- [[Source of truth]] - document - docs/api/api-reference.md
+- [[api-reference]] - document - docs/api/api-reference.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +26,12 @@ members: 13
 TABLE source_file, type FROM #community/Community_1006
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 417]]
+- 1 edge to [[_COMMUNITY_Community 1135]]
+
+## Top bridge nodes
+- [[API Reference]] - degree 8, connects to 1 community
+- [[AgentShroud v1.3.0]] - degree 4, connects to 1 community
+- [[AgentShroud v0.9.0]] - degree 2, connects to 1 community

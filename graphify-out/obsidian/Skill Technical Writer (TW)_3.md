@@ -1,23 +1,23 @@
 ---
-source_file: ".cursor/agents/i-tw.md"
+source_file: ".github/agents/i-tw.agent.md"
 type: "document"
-community: "Community 422"
-location: "L8"
+community: "Community 361"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_422
+  - community/Community_361
 ---
 
 # Skill: Technical Writer (TW)
 
 ## Connections
-- [[.cursoragentsi-tw]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_44]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_29]] - `contains` [EXTRACTED]
 - [[Core Discipline Understand → Structure → Write → Validate_3]] - `contains` [EXTRACTED]
 - [[Document Structure_3]] - `contains` [EXTRACTED]
 - [[Document-Type Patterns_3]] - `contains` [EXTRACTED]
-- [[Role_200]] - `contains` [EXTRACTED]
-- [[Rules_46]] - `contains` [EXTRACTED]
+- [[Role_144]] - `contains` [EXTRACTED]
+- [[Rules_29]] - `contains` [EXTRACTED]
+- [[i-tw.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_422
+#graphify/document #graphify/EXTRACTED #community/Community_361

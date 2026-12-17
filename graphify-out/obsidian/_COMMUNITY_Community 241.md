@@ -12,7 +12,7 @@ members: 33
 - [[ClamAV `SelfCheck Database status OK.`]] - document - docs/runbooks/troubleshooting.md
 - [[ClamAV `Socket for clamd not found yet, retrying (N1800)...`]] - document - docs/runbooks/troubleshooting.md
 - [[ClamAV `WARNING Can't query current.cvd.clamav.net`  `ERROR Database update process failed`]] - document - docs/runbooks/troubleshooting.md
-- [[Common Issues_2]] - document - docs/runbooks/troubleshooting.md
+- [[Common Issues_1]] - document - docs/runbooks/troubleshooting.md
 - [[Container Keeps Restarting]] - document - docs/runbooks/troubleshooting.md
 - [[ContextGuard False Positive Collaborator Block]] - rationale - docs/project/TELEGRAM_ISSUES.md
 - [[Dashboard Not Loading]] - document - docs/runbooks/troubleshooting.md
@@ -28,7 +28,7 @@ members: 33
 - [[PII Sanitizer Blocking Legitimate Content]] - document - docs/runbooks/troubleshooting.md
 - [[SSH Command Approval Stuck]] - document - docs/runbooks/troubleshooting.md
 - [[Tailscale Serve Not Working]] - document - docs/runbooks/troubleshooting.md
-- [[Tests Failing_1]] - document - docs/runbooks/troubleshooting.md
+- [[Tests Failing]] - document - docs/runbooks/troubleshooting.md
 - [[Troubleshooting Runbook — AgentShroud]] - document - docs/runbooks/troubleshooting.md
 - [[`POST apialerts - 404 (Nms)` (resolved in v0.9.0)]] - document - docs/runbooks/troubleshooting.md
 - [[`ERROR socket-modeSocketModeClientN Failed to retrieve a new WSS URL`]] - document - docs/runbooks/troubleshooting.md
@@ -50,8 +50,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 658]]
 - 1 edge to [[_COMMUNITY_Community 925]]
+- 1 edge to [[_COMMUNITY_Community 658]]
 
 ## Top bridge nodes
 - [[troubleshooting]] - degree 5, connects to 1 community

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "FileSandbox"
+community: "Community 278"
 location: "L164"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/Community_278
 ---
 
 # Agent cannot write to /etc/ system configuration.
 
 ## Connections
-- [[dot-test_etc_write_blocked()]] - `rationale_for` [EXTRACTED]
+- [[.test_etc_write_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

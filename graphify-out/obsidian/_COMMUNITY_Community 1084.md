@@ -31,10 +31,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 826]]
 - 1 edge to [[_COMMUNITY_Community 614]]
-- 1 edge to [[_COMMUNITY_Community 1623]]
 - 1 edge to [[_COMMUNITY_Community 1353]]
-- 1 edge to [[_COMMUNITY_Community 1534]]
+- 1 edge to [[_COMMUNITY_Community 1623]]
 - 1 edge to [[_COMMUNITY_Community 858]]
+- 1 edge to [[_COMMUNITY_Community 1534]]
 
 ## Top bridge nodes
 - [[PromptGuard Prompt Injection Defense (49 Patterns, 35+ Languages)]] - degree 5, connects to 2 communities

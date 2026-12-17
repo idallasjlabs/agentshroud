@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/github/SKILL.md"
 type: "document"
-community: "Community 1103"
+community: "Community 1179"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1103
+  - community/Community_1179
 ---
 
 # SKILL.md
@@ -17,4 +17,4 @@ tags:
 - [[SKILL_217]] - `semantically_similar_to` [INFERRED]
 - [[gh CLI (GitHub)]] - `implements` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1103
+#graphify/document #graphify/EXTRACTED #community/Community_1179

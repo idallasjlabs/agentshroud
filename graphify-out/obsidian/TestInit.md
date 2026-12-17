@@ -1,20 +1,23 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "MiddlewareManager"
+community: "Community 278"
 location: "L175"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - graphify/INFERRED
+  - community/Community_278
 ---
 
 # TestInit
 
 ## Connections
-- [[dot-test_full_init_success_and_getters()]] - `method` [EXTRACTED]
-- [[dot-test_init_all_modules_fail_falls_back_to_none()]] - `method` [EXTRACTED]
+- [[.test_full_init_success_and_getters()]] - `method` [EXTRACTED]
+- [[.test_init_all_modules_fail_falls_back_to_none()]] - `method` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/INFERRED #community/Community_278

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/generate-cve-page.py"
 type: "code"
-community: "list_cve_agents"
+community: "Community 711"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/list_cve_agents
+  - community/Community_711
 ---
 
 # _build_heading()
@@ -16,4 +16,4 @@ tags:
 - [[generate()]] - `calls` [EXTRACTED]
 - [[generate-cve-page.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/list_cve_agents
+#graphify/code #graphify/EXTRACTED #community/Community_711

@@ -1,18 +1,17 @@
 ---
-source_file: "docs/vault/09 - Diagrams/Network Topology.md"
+source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
 type: "document"
-community: "Network Topology"
-location: "L1"
+community: "Community 1033"
+location: "L145"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Network_Topology
+  - community/Community_1033
 ---
 
-# Network Topology.md
+# Network Topology
 
 ## Connections
-- [[Bot Network Isolation Design]] - `rationale_for` [EXTRACTED]
-- [[Network Topology_2]] - `contains` [EXTRACTED]
+- [[Architecture Overview_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Network_Topology
+#graphify/document #graphify/EXTRACTED #community/Community_1033

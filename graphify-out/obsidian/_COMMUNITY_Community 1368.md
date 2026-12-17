@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1368
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.cursoragentsmnemosyne]] - document - .cursor/agents/mnemosyne.md
-- [[Input Requirements_36]] - document - .cursor/agents/mnemosyne.md
-- [[Mnemosyne — Retention Engineer_2]] - document - .cursor/agents/mnemosyne.md
-- [[Output Format_51]] - document - .cursor/agents/mnemosyne.md
-- [[Persona_30]] - document - .cursor/agents/mnemosyne.md
-- [[Quality Checklist_36]] - document - .cursor/agents/mnemosyne.md
-- [[Role_101]] - document - .cursor/agents/mnemosyne.md
-- [[System Prompt_30]] - document - .cursor/agents/mnemosyne.md
+- [[Brand Applications]] - document - branding/guidelines/brand-guidelines.md
+- [[Documentation_3]] - document - branding/guidelines/brand-guidelines.md
+- [[Presentations]] - document - branding/guidelines/brand-guidelines.md
+- [[Print Materials]] - document - branding/guidelines/brand-guidelines.md
+- [[Social Media_1]] - document - branding/guidelines/brand-guidelines.md
+- [[Website]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +21,9 @@ members: 8
 TABLE source_file, type FROM #community/Community_1368
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1121]]
+
+## Top bridge nodes
+- [[Brand Applications]] - degree 6, connects to 1 community

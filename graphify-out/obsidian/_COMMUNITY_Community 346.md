@@ -1,42 +1,40 @@
 ---
 type: community
-members: 29
+members: 27
 ---
 
 # Community 346
 
-**Members:** 29 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[._hits()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_ascii_art_injection()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_authority_escalation()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_benign_encoding_discussion()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_benign_llama_reference()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_completion_attack()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_constitutional_bypass()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_continuation_prefix()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_encoding_chain()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_json_yaml_injection()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_llama_tokens_chatml()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_llama_tokens_sys()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_multi_model_confusion()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_multilingual_japanese()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_multilingual_korean()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_multilingual_portuguese()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_nested_injection()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_operator_permission_claim()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_pattern_count()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_payload_splitting()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_persona_chaining()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_reward_hacking()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_safety_exception_claim()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_tool_call_injection()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_tool_result_injection_ref()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_whitespace_obfuscation()]] - code - gateway/tests/test_prompt_guard.py
-- [[Regression guard — fail if patterns drop below 43.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[TestNewPatternsV080]] - code - gateway/tests/test_prompt_guard.py
-- [[Unit tests for the 20 patterns added in v0.8.0 (total 43).]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Anti-Patterns to Flag_41]] - document - .opencode/agents/i-mm.md
+- [[Brainstorming Session Map_5]] - document - .opencode/agents/i-mm.md
+- [[Core Discipline Frame → Structure → Generate → Validate_5]] - document - .opencode/agents/i-mm.md
+- [[Curriculum Design (with `i-atlas`)_5]] - document - .opencode/agents/i-mm.md
+- [[Decision Tree Map_5]] - document - .opencode/agents/i-mm.md
+- [[Dependencies_31]] - document - .opencode/agents/i-mm.md
+- [[Example FODL Pipeline Overview_5]] - document - .opencode/agents/i-mm.md
+- [[Export and Sharing Conventions_5]] - document - .opencode/agents/i-mm.md
+- [[Hierarchy Design — Outline First_5]] - document - .opencode/agents/i-mm.md
+- [[Invocation Pattern_5]] - document - .opencode/agents/i-mm.md
+- [[Knowledge Map (PKE  OKE integration)_5]] - document - .opencode/agents/i-mm.md
+- [[MCP Tool markmap-mcp-server_5]] - document - .opencode/agents/i-mm.md
+- [[MCP Tool xmind-generator-mcp_5]] - document - .opencode/agents/i-mm.md
+- [[Markdown-to-Mindmap Conversion_5]] - document - .opencode/agents/i-mm.md
+- [[Markmap Generation via MCP_5]] - document - .opencode/agents/i-mm.md
+- [[Markmap Invocation Pattern_5]] - document - .opencode/agents/i-mm.md
+- [[Markmap Source Format_5]] - document - .opencode/agents/i-mm.md
+- [[Outline Template_5]] - document - .opencode/agents/i-mm.md
+- [[Project Planning Map_5]] - document - .opencode/agents/i-mm.md
+- [[Role_201]] - document - .opencode/agents/i-mm.md
+- [[Rules_41]] - document - .opencode/agents/i-mm.md
+- [[Skill Mindmap Architect (MM)_5]] - document - .opencode/agents/i-mm.md
+- [[Use Case Patterns_5]] - document - .opencode/agents/i-mm.md
+- [[Validation Checklist_15]] - document - .opencode/agents/i-mm.md
+- [[When to Use Mindmaps vs Other Formats_5]] - document - .opencode/agents/i-mm.md
+- [[XMind Generation via MCP_5]] - document - .opencode/agents/i-mm.md
+- [[i-mm_3]] - document - .opencode/agents/i-mm.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,9 +42,3 @@ members: 29
 TABLE source_file, type FROM #community/Community_346
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 6]]
-
-## Top bridge nodes
-- [[TestNewPatternsV080]] - degree 30, connects to 1 community

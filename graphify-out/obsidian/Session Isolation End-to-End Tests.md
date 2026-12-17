@@ -1,14 +1,14 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "Session Isolation End-to-End Tests"
+community: "Community 2747"
 location: "line 491"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Session_Isolation_End-to-End_Tests
+  - community/Community_2747
 ---
 
 # Session Isolation End-to-End Tests
 
-#graphify/code #graphify/EXTRACTED #community/Session_Isolation_End-to-End_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_2747

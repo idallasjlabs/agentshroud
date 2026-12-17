@@ -1,18 +1,17 @@
 ---
-source_file: "skills/custom/securebrowser/README.md"
+source_file: ".omp/agents/icloud.md"
 type: "document"
-community: "SecureBrowser Skill"
-location: "L191"
+community: "Community 345"
+location: "L126"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SecureBrowser_Skill
+  - community/Community_345
 ---
 
 # Configuration
 
 ## Connections
-- [[Full Configuration Example]] - `contains` [EXTRACTED]
-- [[SecureBrowser Skill]] - `contains` [EXTRACTED]
+- [[iCloud Services_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_345

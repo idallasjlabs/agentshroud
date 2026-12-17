@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_triage_cve_mitigations.py"
 type: "rationale"
-community: "Community 69"
+community: "Community 62"
 location: "L215"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_62
 ---
 
 # Regression guard for the 2026-07-29 staleness incident.          RUNNING_VERSION
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_running_version_matches_pinned_openclaw_version()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_69
+#graphify/rationale #graphify/EXTRACTED #community/Community_62

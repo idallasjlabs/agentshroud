@@ -1,53 +1,49 @@
 ---
 type: community
-members: 40
+members: 36
 ---
 
 # Community 176
 
-**Members:** 40 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[.__init__()_96]] - code - gateway/security/data_exfil_volume_guard.py
-- [[._size()]] - code - gateway/security/data_exfil_volume_guard.py
-- [[.get_stats()_8]] - code - gateway/security/data_exfil_volume_guard.py
-- [[.observe()]] - code - gateway/security/data_exfil_volume_guard.py
-- [[.reset_session()]] - code - gateway/security/data_exfil_volume_guard.py
-- [[A blocked (undelivered) response must not consume the session budget, otherwise…]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
-- [[Clear cumulative + baseline state for a session (e.g. on new session).]] - rationale - gateway/security/data_exfil_volume_guard.py
-- [[Configuration for class`DataExfilVolumeGuard`.]] - rationale - gateway/security/data_exfil_volume_guard.py
-- [[Cumulative + adaptive outbound-volume anomaly detector, per session.]] - rationale - gateway/security/data_exfil_volume_guard.py
-- [[DataExfilVolumeConfig]] - code - gateway/security/data_exfil_volume_guard.py
-- [[DataExfilVolumeGuard]] - code - gateway/security/data_exfil_volume_guard.py
-- [[If the guard raises, non-owner outbound is blocked (fail-closed).]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
-- [[Observe one outbound response and decide allowblock. A blocked response is NOT…]] - rationale - gateway/security/data_exfil_volume_guard.py
-- [[Structured verdict returned by meth`DataExfilVolumeGuard.observe`.]] - rationale - gateway/security/data_exfil_volume_guard.py
-- [[Tests for DataExfilVolumeGuard — SCRUM-68 WS-B.1 deep-hardening module.…]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
-- [[The rolling baseline deque is trimmed to adaptive_window; old samples drop.]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
-- [[Tiny baselines must not turn ordinary small growth into spikes.]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
-- [[VolumeVerdict]] - code - gateway/security/data_exfil_volume_guard.py
-- [[_SessionState]] - code - gateway/security/data_exfil_volume_guard.py
-- [[_make_pipeline()_3]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[asyncio_44]] - code
-- [[data_exfil_volume_guard.py]] - code - gateway/security/data_exfil_volume_guard.py
-- [[test_accepts_str_and_bytes()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_adaptive_floor_prevents_noise_blocks()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_adaptive_needs_min_samples()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_adaptive_spike_blocks()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_adaptive_window_bounds_baseline_memory()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_blocked_response_does_not_add_to_cumulative()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_cumulative_cap_blocks_when_crossed()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_cumulative_is_per_session()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_data_exfil_volume_guard.py]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_disabled_never_blocks()_1]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_get_stats()_2]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_pipeline_allows_small_response()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_pipeline_blocks_and_downstream_not_reached()_1]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_pipeline_fail_closed_for_non_owner_on_error()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_pipeline_no_guard_is_unchanged()_1]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_reset_session_clears_state()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_single_response_over_cap_blocks()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_under_single_cap_allows()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[._all_not_run_patches()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_all_domains_have_required_fields()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_clean_tools_improve_score()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_compliance_new_keys_present()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_compute_weighted_subscore_full_score()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_compute_weighted_subscore_zero_for_empty_map()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_disa_stig_domain_map_valid()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_eu_ai_act_domain_map_valid()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_iso_42001_domain_map_valid()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_maturity_labels_valid()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_network_segmentation_baseline_three()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_nist_csf_domain_map_valid()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_overall_maturity_present()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_thirty_three_domains()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_scorecard_domain_ids_are_sequential()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_secrets_management_baseline_two()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_standard_basis_present()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_timestamp_present()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_totals_present()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_version_is_v090()]] - code - gateway/tests/test_scanner_integration.py
+- [[Compute the 33-domain Security Scorecard.      Domains 1–21 Container infrastru]] - rationale - gateway/security/scanner_integration.py
+- [[DISA STIG domain map references only valid domain IDs.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Determine composite compliance level using the weakest-link rule.      All 7 sub]] - rationale - gateway/security/scanner_integration.py
+- [[Determine the highest achieved IEC 62443 Security Level.      SL 1 All IEC-mapp]] - rationale - gateway/security/scanner_integration.py
+- [[EU AI Act domain map references only valid domain IDs.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[ISO 42001 domain map references only valid domain IDs.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[NIST CSF domain map references only valid domain IDs.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[New compliance sub-scores (EU AI Act, ISO 42001, NIST CSF, DISA STIG) appear in]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Return weighted sub-score as 0.0–100.0 percentage.]] - rationale - gateway/security/scanner_integration.py
+- [[TestComputeScorecard]] - code - gateway/tests/test_scanner_integration.py
+- [[_compute_weighted_subscore returns 0.0 for an empty domain map.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[_compute_weighted_subscore returns 100.0 when all domains score 5.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[_compute_weighted_subscore()]] - code - gateway/security/scanner_integration.py
+- [[_determine_compliance_level()]] - code - gateway/security/scanner_integration.py
+- [[_determine_iec_sl()]] - code - gateway/security/scanner_integration.py
+- [[compute_scorecard()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,14 +53,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 18]]
+- 29 edges to [[_COMMUNITY_Community 1097]]
+- 19 edges to [[_COMMUNITY_Community 233]]
+- 2 edges to [[_COMMUNITY_Community 620]]
+- 2 edges to [[_COMMUNITY_Community 580]]
+- 2 edges to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 490]]
+- 1 edge to [[_COMMUNITY_Community 684]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[DataExfilVolumeGuard]] - degree 25, connects to 2 communities
-- [[DataExfilVolumeConfig]] - degree 21, connects to 2 communities
-- [[_make_pipeline()_3]] - degree 6, connects to 2 communities
-- [[test_pipeline_no_guard_is_unchanged()_1]] - degree 4, connects to 2 communities
-- [[test_data_exfil_volume_guard.py]] - degree 23, connects to 1 community
+- [[compute_scorecard()]] - degree 61, connects to 9 communities
+- [[_compute_weighted_subscore()]] - degree 6, connects to 2 communities
+- [[TestComputeScorecard]] - degree 21, connects to 1 community
+- [[._all_not_run_patches()]] - degree 18, connects to 1 community
+- [[.test_clean_tools_improve_score()]] - degree 8, connects to 1 community

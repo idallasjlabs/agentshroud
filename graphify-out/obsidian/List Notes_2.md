@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/icloud.md"
 type: "document"
-community: "iCloud Services"
+community: "Community 325"
 location: "L107"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Community_325
 ---
 
 # List Notes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Notes Operations_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Community_325

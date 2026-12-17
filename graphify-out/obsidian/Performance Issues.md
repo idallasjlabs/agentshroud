@@ -1,17 +1,17 @@
 ---
-source_file: "docs/setup/setup-guide.md"
+source_file: "docs/operations/runbook.md"
 type: "document"
-community: "Troubleshooting"
-location: "L892"
+community: "Community 190"
+location: "L711"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Troubleshooting
+  - community/Community_190
 ---
 
 # Performance Issues
 
 ## Connections
-- [[Troubleshooting_5]] - `contains` [EXTRACTED]
+- [[8. Common Troubleshooting Scenarios]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Troubleshooting
+#graphify/document #graphify/EXTRACTED #community/Community_190

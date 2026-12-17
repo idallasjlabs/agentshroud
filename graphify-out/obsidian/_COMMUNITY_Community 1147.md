@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1147
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[00-discovery]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[1. Repo layout, build and test]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[2. Baseline measurements (run now)]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[3. Defense layers and reusable interfaces]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[4. Mechanisms the edge depends on]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[5. Hermes, local agents and networking]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[6. Pre-existing findings (not caused by this work)]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[7. External specs verified (2026-11-09)]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[8. Gaps this feature needs filled]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[9. Risks to existing services]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[Inbound MCP Edge — Phase 0 Discovery]] - document - docs/inbound-mcp-edge/00-discovery.md
+- [[AgentShroud Setup Guide]] - document - docs/setup/setup-guide.md
+- [[Environment Variables_1]] - document - docs/setup/setup-guide.md
+- [[Mac Studio Example]] - document - docs/setup/setup-guide.md
+- [[Multi-Instance Setup_1]] - document - docs/setup/setup-guide.md
+- [[Port Auto-Detection]] - document - docs/setup/setup-guide.md
+- [[Quick Start (5 minutes)]] - document - docs/setup/setup-guide.md
+- [[What is AgentShroud_2]] - document - docs/setup/setup-guide.md
+- [[What's Next]] - document - docs/setup/setup-guide.md
+- [[setup-guide]] - document - docs/setup/setup-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +24,15 @@ members: 11
 TABLE source_file, type FROM #community/Community_1147
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1513]]
+- 1 edge to [[_COMMUNITY_Community 1519]]
+- 1 edge to [[_COMMUNITY_Community 1706]]
+- 1 edge to [[_COMMUNITY_Community 1392]]
+- 1 edge to [[_COMMUNITY_Community 917]]
+- 1 edge to [[_COMMUNITY_Community 1328]]
+- 1 edge to [[_COMMUNITY_Community 1520]]
+
+## Top bridge nodes
+- [[AgentShroud Setup Guide]] - degree 12, connects to 7 communities

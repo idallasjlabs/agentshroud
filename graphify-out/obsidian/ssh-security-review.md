@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ssh-security-review.md"
 type: "document"
-community: "Recommendations for Production Deployment"
+community: "Community 1150"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Recommendations_for_Production_Deployment
+  - community/Community_1150
 ---
 
 # ssh-security-review.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SSH Security Review]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Recommendations_for_Production_Deployment
+#graphify/document #graphify/EXTRACTED #community/Community_1150

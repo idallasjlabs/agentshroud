@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "rationale"
-community: "Role"
+community: "Community 278"
 location: "L989"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Role
+  - community/Community_278
 ---
 
 # Get the RBAC manager for external access.
 
 ## Connections
-- [[dot-get_rbac_manager()]] - `rationale_for` [EXTRACTED]
+- [[.get_rbac_manager()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Role
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

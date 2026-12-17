@@ -1,22 +1,24 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "test_tool_acl.py"
+community: "Community 9"
 location: "L155"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_tool_aclpy
+  - graphify/INFERRED
+  - community/Community_9
 ---
 
 # TestGroupToolAllowlist
 
 ## Connections
-- [[dot-test_group_allowlist_grants_extra_tool()]] - `method` [EXTRACTED]
-- [[dot-test_project_allowed_tools_grant_access()]] - `method` [EXTRACTED]
+- [[.test_group_allowlist_grants_extra_tool()]] - `method` [EXTRACTED]
+- [[.test_project_allowed_tools_grant_access()]] - `method` [EXTRACTED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
+- [[Role_1]] - `uses` [INFERRED]
 - [[TeamsConfig]] - `uses` [INFERRED]
 - [[ToolACLConfig]] - `uses` [INFERRED]
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy
+#graphify/code #graphify/INFERRED #community/Community_9

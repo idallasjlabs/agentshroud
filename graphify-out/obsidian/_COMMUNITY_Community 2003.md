@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2003
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_raw_web_fetch_json_approval_normalizes_leading_dot_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Malformed host with leading dot should still queue approval for normalized…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[check_async()_41]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[telemetry-check.sh]] - code - scripts/testing/telemetry-check.sh
+- [[telemetry-check.sh script]] - code - scripts/testing/telemetry-check.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,11 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_2003
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-
-## Top bridge nodes
-- [[.test_raw_web_fetch_json_approval_normalizes_leading_dot_domain()]] - degree 5, connects to 3 communities

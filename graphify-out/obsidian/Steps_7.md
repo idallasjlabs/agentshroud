@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-unit-tdd/SKILL.md"
+source_file: ".agents/skills/i-test-architect/SKILL.md"
 type: "document"
-community: "Community 1809"
+community: "Community 1630"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1809
+  - community/Community_1630
 ---
 
 # Steps
 
 ## Connections
-- [[Skill Unit-level TDD (Implement stage)]] - `contains` [EXTRACTED]
+- [[Skill Test architecture (Plan stage)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1809
+#graphify/document #graphify/EXTRACTED #community/Community_1630

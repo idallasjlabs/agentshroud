@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_vault.py"
 type: "code"
-community: "lifespan.py"
+community: "Community 149"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/Community_149
 ---
 
 # test_key_vault.py
@@ -17,15 +17,13 @@ tags:
 - [[KeyVault]] - `imports` [EXTRACTED]
 - [[KeyVaultConfig]] - `imports` [EXTRACTED]
 - [[TestKeyInjection]] - `contains` [EXTRACTED]
-- [[TestKeyLeakDetection_1]] - `contains` [EXTRACTED]
+- [[TestKeyLeakDetection]] - `contains` [EXTRACTED]
 - [[TestKeyRedaction]] - `contains` [EXTRACTED]
 - [[TestKeyRotation]] - `contains` [EXTRACTED]
 - [[TestKeyScoping]] - `contains` [EXTRACTED]
 - [[TestKeyStorage]] - `contains` [EXTRACTED]
 - [[TestKeyVaultConfig]] - `contains` [EXTRACTED]
-- [[Tests for API key isolation and vault.]] - `rationale_for` [EXTRACTED]
 - [[config()]] - `contains` [EXTRACTED]
-- [[key_vault.py]] - `imports_from` [EXTRACTED]
 - [[vault()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/Community_149

@@ -1,18 +1,18 @@
 ---
-source_file: ".agents/agents/graphify.md"
+source_file: ".github/agents/graphify.agent.md"
 type: "document"
-community: "Community 556"
-location: "L49"
+community: "Community 461"
+location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_556
+  - community/Community_461
 ---
 
 # What You Must Do When Invoked
 
 ## Connections
-- [[graphify_3]] - `contains` [EXTRACTED]
+- [[graphify_5]] - `contains` [EXTRACTED]
 - [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_3]] - `contains` [EXTRACTED]
 - [[Step 1 - Ensure graphify is installed_3]] - `contains` [EXTRACTED]
 - [[Step 2 - Detect files_3]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[Step 9 - Save manifest, update cost tracker, clean up, and report_3]] - `contains` [EXTRACTED]
 - [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_556
+#graphify/document #graphify/EXTRACTED #community/Community_461

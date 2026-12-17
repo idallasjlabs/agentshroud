@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "Community 10"
 location: "L1429"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_10
 ---
 
 # test_group_memory_read()
 
 ## Connections
-- [[__init__()_24]] - `contains` [EXTRACTED]
-- [[get_group_memory()_1]] - `contains` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_10

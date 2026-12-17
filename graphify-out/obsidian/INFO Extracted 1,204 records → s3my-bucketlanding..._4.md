@@ -1,18 +1,18 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
+source_file: ".omp/agents/i-tw.md"
 type: "document"
-community: "Community 425"
-location: "L67"
+community: "Community 364"
+location: "L69"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_425
+  - community/Community_364
 ---
 
 # [INFO] Extracted 1,204 records → s3://my-bucket/landing/...
 
 ## Connections
 - [[Runbook — Operational Decision Tree_4]] - `contains` [EXTRACTED]
-- [[openclawskillsi-twSKILL]] - `contains` [EXTRACTED]
+- [[i-tw_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_425
+#graphify/document #graphify/EXTRACTED #community/Community_364

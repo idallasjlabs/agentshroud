@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 22
 ---
 
 # Community 913
 
-**Members:** 14 nodes
+**Members:** 22 nodes
 
 ## Members
 - [[7-Layer Security Architecture]] - concept - SECURITY.md
@@ -15,10 +15,18 @@ members: 14
 - [[Daily CVE Sync + Page Update Workflow]] - document - .github/workflows/update-cve-page.yml
 - [[Emergency Response]] - document - SECURITY.md
 - [[Kill Switch Operations]] - concept - CHEATSHEET.md
+- [[Layer 1 — Core Pipeline (P0)]] - document - SECURITY.md
+- [[Layer 2 — Middleware (P1)]] - document - SECURITY.md
+- [[Layer 3 — Output Protection]] - document - SECURITY.md
+- [[Layer 4 — Tool & Agent Control]] - document - SECURITY.md
+- [[Layer 5 — Network & Egress]] - document - SECURITY.md
+- [[Layer 6 — File & Memory Integrity]] - document - SECURITY.md
+- [[Layer 7 — Infrastructure & Supply Chain]] - document - SECURITY.md
 - [[Monitor Mode Warning]] - document - SECURITY.md
 - [[Pinned Vendor Versions Single Source of Truth (dockerversions.env)]] - rationale - .github/workflows/update-cve-page.yml
 - [[Reporting a Vulnerability]] - document - SECURITY.md
 - [[Response Timeline]] - document - SECURITY.md
+- [[Security Architecture_6]] - document - SECURITY.md
 - [[Security Scanning]] - document - SECURITY.md
 - [[Supported Versions]] - document - SECURITY.md
 - [[Upstream Agent CVE Tracking]] - document - SECURITY.md
@@ -32,10 +40,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 910]]
-- 1 edge to [[_COMMUNITY_Community 1283]]
-- 1 edge to [[_COMMUNITY_Community 1440]]
 - 1 edge to [[_COMMUNITY_Community 606]]
+- 1 edge to [[_COMMUNITY_Community 1283]]
 
 ## Top bridge nodes
-- [[AgentShroud™ Security Policy]] - degree 13, connects to 3 communities
+- [[AgentShroud™ Security Policy]] - degree 13, connects to 2 communities
 - [[Kill Switch Operations]] - degree 2, connects to 1 community

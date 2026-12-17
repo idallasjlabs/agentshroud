@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1206
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[author_2]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[description_2]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[hermesskillsi-browserpackage.json]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[keywords_2]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[license_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[main_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[name_2]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[scripts_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[test_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[version_2]] - code - docker/config/hermes/skills/i-browser/package.json
+- [[Input Requirements_16]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[Mnemosyne — Retention Engineer_2]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[Output Format_22]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[Persona_12]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[Quality Checklist_14]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[Role_72]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[SKILL_65]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[System Prompt_12]] - document - .agents/skills/mnemosyne/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

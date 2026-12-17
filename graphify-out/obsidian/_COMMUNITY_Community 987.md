@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 987
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.cursoragentsi-sec]] - document - .cursor/agents/i-sec.md
-- [[Anti-Patterns to Flag_2]] - document - .cursor/agents/i-sec.md
-- [[Core Principle_1]] - document - .cursor/agents/i-sec.md
-- [[Layer 1 Application Security_1]] - document - .cursor/agents/i-sec.md
-- [[Layer 2 Container Security_1]] - document - .cursor/agents/i-sec.md
-- [[Layer 3 Network Security_1]] - document - .cursor/agents/i-sec.md
-- [[Layer 4 Data Flow Security_1]] - document - .cursor/agents/i-sec.md
-- [[Output Format_14]] - document - .cursor/agents/i-sec.md
-- [[Review Layers_1]] - document - .cursor/agents/i-sec.md
-- [[Role_37]] - document - .cursor/agents/i-sec.md
-- [[SecureClaw-Specific Threat Model_1]] - document - .cursor/agents/i-sec.md
-- [[Skill Security Review (SEC)_1]] - document - .cursor/agents/i-sec.md
-- [[Verification Commands_1]] - document - .cursor/agents/i-sec.md
+- [[.__call__()_14]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.__init__()_206]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.advance()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_blocks_inside_window_still_escalate()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_decay_off_by_default_blocks_never_age_out()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_level_of_reflects_decay_without_new_blocks()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_old_blocks_age_out_when_window_set()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_realert_after_full_decay()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_rejects_non_positive_window()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_suspension_is_sticky_under_decay()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[FakeClock]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestDecay]] - code - gateway/tests/test_progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +27,17 @@ members: 13
 TABLE source_file, type FROM #community/Community_987
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 9 edges to [[_COMMUNITY_Community 226]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 541]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 358]]
+
+## Top bridge nodes
+- [[FakeClock]] - degree 14, connects to 5 communities
+- [[TestDecay]] - degree 12, connects to 5 communities
+- [[.test_decay_off_by_default_blocks_never_age_out()]] - degree 4, connects to 1 community
+- [[.test_old_blocks_age_out_when_window_set()]] - degree 4, connects to 1 community
+- [[.test_blocks_inside_window_still_escalate()]] - degree 4, connects to 1 community

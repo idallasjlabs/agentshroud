@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/browser.md"
+source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
 type: "document"
-community: "Community 312"
-location: "L297"
+community: "Community 314"
+location: "L295"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_312
+  - community/Community_314
 ---
 
 # "CAPTCHA detected"
 
 ## Connections
-- [[Troubleshooting_40]] - `contains` [EXTRACTED]
+- [[Troubleshooting_28]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_312
+#graphify/document #graphify/EXTRACTED #community/Community_314

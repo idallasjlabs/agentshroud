@@ -1,17 +1,17 @@
 ---
-source_file: "docker/bot-capabilities.md"
+source_file: ".agents/agents/i-ui.md"
 type: "document"
-community: "Trademark Statements"
-location: "L24"
+community: "Community 313"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Trademark_Statements
+  - community/Community_313
 ---
 
 # Rules
 
 ## Connections
-- [[Trademark Statements]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Trademark_Statements
+#graphify/document #graphify/EXTRACTED #community/Community_313

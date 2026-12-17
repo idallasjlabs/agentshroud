@@ -1,16 +1,21 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "parse_clamscan_output"
+community: "Community 549"
+location: "L268"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/parse_clamscan_output
+  - graphify/INFERRED
+  - community/Community_549
 ---
 
 # Path
 
 ## Connections
-- [[save_report()_1]] - `references` [EXTRACTED]
+- [[._make_monitor()]] - `references` [EXTRACTED]
+- [[KillSwitchConfig]] - `uses` [INFERRED]
+- [[KillSwitchMonitor]] - `uses` [INFERRED]
+- [[ModeRequest]] - `uses` [INFERRED]
+- [[SecurityPipeline]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_clamscan_output
+#graphify/code #graphify/INFERRED #community/Community_549

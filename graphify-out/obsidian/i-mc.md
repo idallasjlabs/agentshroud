@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-mc.md"
 type: "document"
-community: "Community 1562"
+community: "Community 936"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1562
+  - community/Community_936
 ---
 
 # i-mc.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GSDE&G Development Master Checklist]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1562
+#graphify/document #graphify/EXTRACTED #community/Community_936

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: ".test_security_architecture_filtering"
+community: "Community 104"
 location: "L151"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_architecture_filtering
+  - community/Community_104
 ---
 
 # Test that security module references are filtered.
 
 ## Connections
-- [[dot-test_security_architecture_filtering()]] - `rationale_for` [EXTRACTED]
+- [[.test_security_architecture_filtering()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_architecture_filtering
+#graphify/rationale #graphify/EXTRACTED #community/Community_104

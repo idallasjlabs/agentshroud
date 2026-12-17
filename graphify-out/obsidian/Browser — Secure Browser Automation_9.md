@@ -1,29 +1,21 @@
 ---
-source_file: ".omp/agents/browser.md"
+source_file: "docker/config/openclaw/skills/i-browser/README.md"
 type: "document"
-community: "Community 327"
-location: "L7"
+community: "Community 1688"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_327
+  - community/Community_1688
 ---
 
 # Browser — Secure Browser Automation
 
 ## Connections
-- [[.ompagentsbrowser]] - `contains` [EXTRACTED]
-- [[Approval Integration_7]] - `contains` [EXTRACTED]
-- [[Audit Logging_8]] - `contains` [EXTRACTED]
-- [[Best Practices_15]] - `contains` [EXTRACTED]
-- [[Core Security Principles_7]] - `contains` [EXTRACTED]
-- [[Example Apple ID Creation (Semi-Automated)_7]] - `contains` [EXTRACTED]
-- [[Limitations_8]] - `contains` [EXTRACTED]
-- [[Risk Levels_7]] - `contains` [EXTRACTED]
-- [[Security Architecture_9]] - `contains` [EXTRACTED]
-- [[Security Configuration_7]] - `contains` [EXTRACTED]
-- [[Security Guarantees_8]] - `contains` [EXTRACTED]
-- [[Troubleshooting_42]] - `contains` [EXTRACTED]
-- [[Usage_113]] - `contains` [EXTRACTED]
+- [[Purpose_78]] - `contains` [EXTRACTED]
+- [[README_83]] - `contains` [EXTRACTED]
+- [[Related Skills_99]] - `contains` [EXTRACTED]
+- [[SKILL_152]] - `contains` [EXTRACTED]
+- [[Usage_102]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_327
+#graphify/document #graphify/EXTRACTED #community/Community_1688

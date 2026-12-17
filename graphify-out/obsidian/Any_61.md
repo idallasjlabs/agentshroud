@@ -1,25 +1,21 @@
 ---
-source_file: ""
+source_file: "gateway/security/rbac.py"
 type: "code"
-community: "call_pipeline.py"
+community: "Community 301"
+location: "L187"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - graphify/INFERRED
+  - community/Community_301
 ---
 
 # Any
 
 ## Connections
-- [[dot-_count_denial()]] - `references` [EXTRACTED]
-- [[dot-_p0()]] - `references` [EXTRACTED]
-- [[dot-_record()_1]] - `references` [EXTRACTED]
-- [[dot-_scrub()]] - `references` [EXTRACTED]
-- [[dot-call_tool()]] - `references` [EXTRACTED]
-- [[dot-list_tools()]] - `references` [EXTRACTED]
-- [[dot-record_auth_denial()]] - `references` [EXTRACTED]
-- [[dot-run()_11]] - `references` [EXTRACTED]
-- [[_result()]] - `references` [EXTRACTED]
-- [[_string_leaves()]] - `references` [EXTRACTED]
+- [[.check_permission()]] - `references` [EXTRACTED]
+- [[.get_user_permissions_summary()]] - `references` [EXTRACTED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
+- [[Role_1]] - `uses` [INFERRED]
+- [[ToolTier_2]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/INFERRED #community/Community_301

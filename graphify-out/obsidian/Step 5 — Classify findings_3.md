@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-ab.md"
+source_file: ".github/agents/i-ab.agent.md"
 type: "document"
-community: "Community 890"
-location: "L137"
+community: "Community 727"
+location: "L141"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_890
+  - community/Community_727
 ---
 
 # Step 5 — Classify findings
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Audit Branch (AB) — Merge Regression Detection_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_890
+#graphify/document #graphify/EXTRACTED #community/Community_727

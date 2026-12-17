@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-qa.md"
+source_file: "docker/config/hermes/skills/i-socrates/SKILL.md"
 type: "document"
-community: "Community 628"
-location: "L31"
+community: "Community 695"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_628
+  - community/Community_695
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Quality Assurance (QA)_7]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_628
+#graphify/document #graphify/EXTRACTED #community/Community_695

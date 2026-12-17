@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "rationale"
-community: "DelegationPrivilege"
+community: "Community 53"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/Community_53
 ---
 
 # Raised when a delegation operation is invalid.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DelegationError]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/rationale #graphify/EXTRACTED #community/Community_53

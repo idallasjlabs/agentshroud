@@ -1,21 +1,22 @@
 ---
 source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "code"
-community: "CronStateMonitor"
+community: "Community 84"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/Community_84
 ---
 
 # _DedupDispatchFake
 
 ## Connections
-- [[dot-__call__()_14]] - `method` [EXTRACTED]
-- [[dot-__init__()_216]] - `method` [EXTRACTED]
-- [[dot-test_recovery_refail_realerts_through_real_dedup()]] - `calls` [EXTRACTED]
+- [[.__call__()_6]] - `method` [EXTRACTED]
+- [[.__init__()_162]] - `method` [EXTRACTED]
+- [[.test_recovery_refail_realerts_through_real_dedup()]] - `calls` [EXTRACTED]
+- [[CronStateMonitor]] - `uses` [INFERRED]
 - [[Mimics AlertDispatcher's id-based 24h dedup — the real downstream.]] - `rationale_for` [EXTRACTED]
 - [[test_cron_state_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/Community_84

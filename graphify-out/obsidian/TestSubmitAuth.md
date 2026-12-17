@@ -1,18 +1,20 @@
 ---
 source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "test_intel_endpoint.py"
+community: "Community 87"
 location: "L172"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_intel_endpointpy
+  - graphify/INFERRED
+  - community/Community_87
 ---
 
 # TestSubmitAuth
 
 ## Connections
-- [[dot-test_requires_auth()_2]] - `method` [EXTRACTED]
+- [[.test_requires_auth()_2]] - `method` [EXTRACTED]
+- [[CitationVerifier]] - `uses` [INFERRED]
+- [[FetchOutcome]] - `uses` [INFERRED]
 - [[test_intel_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy
+#graphify/code #graphify/INFERRED #community/Community_87

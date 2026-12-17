@@ -1,34 +1,32 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_1
 ---
 
 # approval.py
 
 ## Connections
-- [[Approval system routes. Human approval system endpoints - approve - Submit…]] - `rationale_for` [EXTRACTED]
 - [[ApprovalDecision]] - `imports` [EXTRACTED]
-- [[ApprovalQueueItem]] - `imports` [EXTRACTED]
-- [[ApprovalRequest]] - `imports` [EXTRACTED]
+- [[ApprovalQueueItem_3]] - `imports` [EXTRACTED]
+- [[ApprovalRequest_3]] - `imports` [EXTRACTED]
 - [[_validate_ws_token()]] - `imports` [EXTRACTED]
 - [[approval_websocket()]] - `contains` [EXTRACTED]
-- [[auth_dep()_3]] - `contains` [EXTRACTED]
+- [[auth.py]] - `imports_from` [EXTRACTED]
+- [[auth_dep()_1]] - `contains` [EXTRACTED]
 - [[create_auth_dependency()]] - `imports` [EXTRACTED]
 - [[decide_approval()]] - `contains` [EXTRACTED]
 - [[event_bus.py]] - `imports_from` [EXTRACTED]
-- [[fastapi]] - `imports_from` [EXTRACTED]
-- [[ingest_apiauth.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
 - [[list_pending_approvals()]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `imports_from` [EXTRACTED]
 - [[make_event()]] - `imports` [EXTRACTED]
+- [[models.py]] - `imports_from` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
 - [[submit_approval_request()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_1

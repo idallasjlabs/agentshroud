@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_metadata_guard.py"
 type: "code"
-community: "deep_security_test"
+community: "Community 137"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/Community_137
 ---
 
 # test_metadata_guard.py
@@ -15,8 +15,6 @@ tags:
 - [[DocumentTag]] - `imports` [EXTRACTED]
 - [[MetadataGuard]] - `imports` [EXTRACTED]
 - [[TestDocumentTagging]] - `contains` [EXTRACTED]
-- [[TestMetadataGuard_1]] - `contains` [EXTRACTED]
-- [[Tests for Metadata Channel Guard]] - `rationale_for` [EXTRACTED]
-- [[metadata_guard.py]] - `imports_from` [EXTRACTED]
+- [[TestMetadataGuard]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/Community_137

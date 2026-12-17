@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
+- [[SKILL_209]] - document - skills/openclaw/blucli/SKILL.md
 - [[blu CLI (BluesoundNAD control)]] - concept - skills/openclaw/blucli/SKILL.md
 - [[blucli (blu)]] - document - skills/openclaw/blucli/SKILL.md
-- [[blucliSKILL]] - document - skills/openclaw/blucli/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

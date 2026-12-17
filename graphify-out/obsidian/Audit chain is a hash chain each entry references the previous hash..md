@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "rationale"
-community: "SecurityPipeline"
+community: "Community 149"
 location: "L302"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/Community_149
 ---
 
 # Audit chain is a hash chain: each entry references the previous hash.
 
 ## Connections
-- [[dot-test_audit_chain_hash_chained()]] - `rationale_for` [EXTRACTED]
+- [[.test_audit_chain_hash_chained()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/rationale #graphify/EXTRACTED #community/Community_149

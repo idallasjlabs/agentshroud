@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/agents/aws.md"
 type: "document"
-community: "AWS Cloud Management & FinOps Agent"
+community: "Community 202"
 location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS_Cloud_Management__FinOps_Agent
+  - community/Community_202
 ---
 
 # Rule 2: Default Read-Only
 
 ## Connections
-- [[Operating Rules (Non-Negotiable)_4]] - `contains` [EXTRACTED]
+- [[Operating Rules (Non-Negotiable)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_202

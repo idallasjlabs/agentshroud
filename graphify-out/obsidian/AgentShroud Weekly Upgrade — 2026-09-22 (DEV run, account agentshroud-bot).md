@@ -35,7 +35,7 @@ tags:
 - [[7. What actually shipped (0300 run)]] - `contains` [EXTRACTED]
 - [[8. Manual follow-ups for Isaiah (0300 run)]] - `contains` [EXTRACTED]
 - [[9. Rollback instructions (0300 run)]] - `contains` [EXTRACTED]
-- [[Summary line_6]] - `contains` [EXTRACTED]
+- [[Summary line_3]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-22]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_286

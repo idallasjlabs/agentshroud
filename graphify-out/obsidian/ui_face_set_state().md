@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/ui_face.c"
 type: "code"
-community: "app_main.c"
+community: "Community 164"
 location: "L371"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/app_mainc
+  - community/Community_164
 ---
 
 # ui_face_set_state()
@@ -17,6 +17,6 @@ tags:
 - [[tts_task()]] - `calls` [INFERRED]
 - [[ui_face.c]] - `contains` [EXTRACTED]
 - [[voice_task()]] - `calls` [INFERRED]
-- [[ws_vg_state_t]] - `references` [EXTRACTED]
+- [[ws_vg_state_t_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/app_mainc
+#graphify/code #graphify/INFERRED #community/Community_164

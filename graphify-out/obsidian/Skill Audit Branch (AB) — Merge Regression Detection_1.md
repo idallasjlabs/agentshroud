@@ -1,23 +1,23 @@
 ---
 source_file: ".agents/skills/i-ab/SKILL.md"
 type: "document"
-community: "Skill: Audit Branch (AB) — Merge Regression Detection"
+community: "Community 831"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Audit_Branch_AB__Merge_Regression_Detection
+  - community/Community_831
 ---
 
 # Skill: Audit Branch (AB) — Merge Regression Detection
 
 ## Connections
-- [[dot-agentsskillsi-abSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[Guardrails_28]] - `contains` [EXTRACTED]
+- [[Guardrails_6]] - `contains` [EXTRACTED]
 - [[Invocation Forms_1]] - `contains` [EXTRACTED]
 - [[Jira  PR Comment Format_1]] - `contains` [EXTRACTED]
-- [[Role_250]] - `contains` [EXTRACTED]
+- [[Role_44]] - `contains` [EXTRACTED]
+- [[SKILL_9]] - `contains` [EXTRACTED]
+- [[SKILL_19]] - `contains` [EXTRACTED]
 - [[Step 1 — Verify the script exists_1]] - `contains` [EXTRACTED]
 - [[Step 2 — Determine the target_1]] - `contains` [EXTRACTED]
 - [[Step 3 — Run the audit script_1]] - `contains` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[Step 5 — Classify findings_1]] - `contains` [EXTRACTED]
 - [[Step 6 — Output the report_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Audit_Branch_AB__Merge_Regression_Detection
+#graphify/document #graphify/EXTRACTED #community/Community_831

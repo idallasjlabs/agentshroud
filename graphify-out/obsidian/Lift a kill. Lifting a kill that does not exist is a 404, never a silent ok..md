@@ -12,6 +12,6 @@ tags:
 # Lift a kill. Lifting a kill that does not exist is a 404, never a silent ok.
 
 ## Connections
-- [[edge_unkill()]] - `rationale_for` [EXTRACTED]
+- [[edge_unkill()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/Community_8

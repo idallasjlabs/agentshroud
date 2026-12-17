@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1086
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Boot Sequence (Numbered)]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Common Startup Failures]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[First-Boot Notes]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Overview_2]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Related Notes_16]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Stage 1 Gateway Container Startup]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Stage 2 Gateway Application Initialization (main.py lifespan)]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Stage 3 Health Check]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Stage 4 Bot Container Startup]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Stage 5 Fully Operational]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Startup Indicators]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Startup Sequence]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[.test_anthropic_default_strips_x_api_key()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_credential_injected_into_request()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_credential_not_injected_for_unknown_domain()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_has_credential_false_for_missing()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_has_credential_true_for_loaded()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_injection_disabled()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_strip_headers_removes_conflicting_header()]] - code - gateway/tests/test_credential_injector.py
+- [[Default Anthropic mapping must strip x-api-key (regression guard).]] - rationale - gateway/tests/test_credential_injector.py
+- [[TestCredentialInjection]] - code - gateway/tests/test_credential_injector.py
+- [[strip_headers must remove x-api-key before injecting Authorization Bearer.]] - rationale - gateway/tests/test_credential_injector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 3 edges to [[_COMMUNITY_Community 733]]
+- 1 edge to [[_COMMUNITY_Community 1149]]
 
 ## Top bridge nodes
-- [[Startup Sequence]] - degree 7, connects to 1 community
+- [[TestCredentialInjection]] - degree 8, connects to 1 community
+- [[.test_strip_headers_removes_conflicting_header()]] - degree 3, connects to 1 community
+- [[.test_anthropic_default_strips_x_api_key()]] - degree 3, connects to 1 community
+- [[.test_injection_disabled()]] - degree 2, connects to 1 community

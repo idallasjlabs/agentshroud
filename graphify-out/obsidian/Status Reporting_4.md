@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-pm/SKILL.md"
+source_file: ".omp/agents/i-pm.md"
 type: "document"
-community: "Community 653"
-location: "L106"
+community: "Community 564"
+location: "L108"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_653
+  - community/Community_564
 ---
 
 # Status Reporting
@@ -17,4 +17,4 @@ tags:
 - [[README.md Updates_4]] - `contains` [EXTRACTED]
 - [[Skill Project Management (PM)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_653
+#graphify/document #graphify/EXTRACTED #community/Community_564

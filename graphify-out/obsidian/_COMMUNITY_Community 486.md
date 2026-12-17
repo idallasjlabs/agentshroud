@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 486
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.__init__()_191]] - code - gateway/proxy/dns_forwarder.py
-- [[._make_protocol()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.connection_made()]] - code - gateway/proxy/dns_forwarder.py
-- [[.error_received()]] - code - gateway/proxy/dns_forwarder.py
-- [[.is_blocked()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.is_blocked()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_all_upstreams_fail_sends_servfail()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_blocked_a_query_returns_zero_ip()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_blocked_aaaa_query_returns_null_ipv6()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_blocked_other_qtype_returns_nxdomain()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_datagram_received_schedules_handler()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_error_received_logs()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_forwarded_query_relays_upstream_response()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_short_upstream_response_still_relayed()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_unparseable_short_query_no_servfail_sent()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[Blocklist stub that blocks every domain.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[Blocklist stub that blocks nothing.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[Build a minimal DNS query packet in wire format.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[DNSForwarderProtocol]] - code - gateway/proxy/dns_forwarder.py
-- [[TestDNSForwarderProtocol]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[UDP protocol handler for DNS forwarding with optional blocklist.]] - rationale - gateway/proxy/dns_forwarder.py
-- [[_BlockAll]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[_BlockNone]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[build_dns_query()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__aenter__()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__aexit__()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__aiter__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__anext__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__init__()_167]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__init__()_168]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.send()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_generic_exception_and_failing_close_swallowed()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_relay_with_trusted_origin()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_sec_websocket_protocol_token_authenticates()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_token_query_param_authenticates_ws()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_unauthorized_ws_closed_4401()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_upstream_ws_exception_closes_gracefully()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[Async context manager mimicking websockets.connect().]] - rationale - gateway/tests/test_dns_canvas_coverage.py
+- [[Drive the canvas ASGI app with scripted receive events; collect sends.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
+- [[Fake upstream WebSocket yields scripted messages, records sends.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
+- [[TestCanvasWebSocket]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_FakeUpstreamWS]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_FakeWSConnect]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_run_asgi()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_ws_scope()]] - code - gateway/tests/test_dns_canvas_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,13 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 336]]
-- 4 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 671]]
+- 5 edges to [[_COMMUNITY_Community 571]]
 - 4 edges to [[_COMMUNITY_Community 1012]]
+- 3 edges to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
-- [[DNSForwarderProtocol]] - degree 12, connects to 2 communities
-- [[build_dns_query()]] - degree 11, connects to 2 communities
-- [[TestDNSForwarderProtocol]] - degree 12, connects to 1 community
-- [[_BlockAll]] - degree 7, connects to 1 community
-- [[.test_forwarded_query_relays_upstream_response()]] - degree 5, connects to 1 community
+- [[_FakeUpstreamWS]] - degree 12, connects to 3 communities
+- [[_FakeWSConnect]] - degree 9, connects to 3 communities
+- [[TestCanvasWebSocket]] - degree 9, connects to 3 communities
+- [[_run_asgi()]] - degree 12, connects to 2 communities
+- [[_ws_scope()]] - degree 7, connects to 1 community

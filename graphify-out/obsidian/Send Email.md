@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/icloud.md"
 type: "document"
-community: "iCloud Services"
+community: "Community 316"
 location: "L90"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Community_316
 ---
 
 # Send Email
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mail Operations]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Community_316

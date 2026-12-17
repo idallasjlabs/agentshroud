@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 484
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[CONNECT Retry Logic]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Configuration  Environment Variables_29]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Constructor Parameters]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Domain Policy Decision Tree]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Function Details_43]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Internal State (`_stats`)]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Key Classes]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Module-level Constants]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Purpose_171]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Related_47]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Responsibilities_50]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Security Notes_5]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[TCP Keepalive]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy._agent_id_for_peer(peer)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy._clamav_scan_bytes(data bytes, host str)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy._handle_client(reader, writer)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy._process_connect(reader, writer)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy._relay(reader, writer, idle_timeout=120.0)` (static)]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy._relay_and_scan(reader, writer, host, scan_limit=410241024)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy.get_stats()`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy.start()`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy.stop()`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[http_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[http_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[.test_allowed_recipient_response_has_sanitized_body()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_allowed_recipient_returns_200()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_missing_required_fields_returns_422()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_missing_to_returns_422()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_owner_body_not_redacted()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_pii_redacted_for_unknown_recipient()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_requires_auth()_1]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_response_has_timestamp()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_unknown_recipient_no_queue_returns_403()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_unknown_recipient_queued_for_approval()]] - code - gateway/tests/test_channel_ownership.py
+- [[All responses include an ISO 8601 timestamp.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Allowed (owner) recipient receives the body verbatim — PII scan is skipped.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Approved response includes sanitized_body field.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Email to an allowed recipient returns 200 with status=approved.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Endpoint returns 401 without auth override._1]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Missing 'subject' or 'body' returns 422.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Missing 'to' field returns 422.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[PII in email body IS redacted before queuing for unknown recipients.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[TestEmailSend]] - code - gateway/tests/test_channel_ownership.py
+- [[Unknown recipient triggers approval queue and returns 202.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Unknown recipient with no approval queue configured returns 403.]] - rationale - gateway/tests/test_channel_ownership.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +36,13 @@ members: 24
 TABLE source_file, type FROM #community/Community_484
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+
+## Top bridge nodes
+- [[TestEmailSend]] - degree 11, connects to 1 community
+- [[.test_owner_body_not_redacted()]] - degree 3, connects to 1 community
+- [[.test_pii_redacted_for_unknown_recipient()]] - degree 3, connects to 1 community
+- [[.test_unknown_recipient_queued_for_approval()]] - degree 3, connects to 1 community

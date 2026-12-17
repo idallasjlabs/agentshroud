@@ -1,11 +1,11 @@
 ---
 source_file: "firmware/voice-terminal/test/test_wakeword_state/stubs/freertos/task.h"
 type: "code"
-community: "freertos/FreeRTOS.h stub (wakeword PTT test)"
+community: "Community 2366"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/freertos/FreeRTOSh_stub_wakeword_PTT_test
+  - community/Community_2366
 ---
 
 # freertos/task.h stub (wakeword PTT test)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[freertosFreeRTOS.h stub (wakeword PTT test)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/freertos/FreeRTOSh_stub_wakeword_PTT_test
+#graphify/code #graphify/EXTRACTED #community/Community_2366

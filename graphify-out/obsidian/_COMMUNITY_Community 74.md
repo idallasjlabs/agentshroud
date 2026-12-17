@@ -1,77 +1,65 @@
 ---
 type: community
-members: 64
+members: 52
 ---
 
 # Community 74
 
-**Members:** 64 nodes
+**Members:** 52 nodes
 
 ## Members
-- [[.__init__()_67]] - code - gateway/security/subagent_monitor.py
-- [[._log_event()]] - code - gateway/security/subagent_monitor.py
-- [[.check_tool_usage()]] - code - gateway/security/subagent_monitor.py
-- [[.deregister()]] - code - gateway/security/subagent_monitor.py
-- [[.get_active()]] - code - gateway/security/subagent_monitor.py
-- [[.get_audit_log()_3]] - code - gateway/security/subagent_monitor.py
-- [[.get_flagged_events()]] - code - gateway/security/subagent_monitor.py
-- [[.kill_agent()]] - code - gateway/security/subagent_monitor.py
-- [[.kill_all()]] - code - gateway/security/subagent_monitor.py
-- [[.register_spawn()]] - code - gateway/security/subagent_monitor.py
-- [[.test_audit_filterable_by_agent()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_audit_has_timestamps()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_default_mode_is_enforce()_5]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_deregister_frees_slot()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_deregister_logged()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_deregister_subagent()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_enforce_mode_blocks_over_limit()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_enforce_mode_blocks_trust_violation()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_generous_concurrent_default()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_kill_logs_event()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_kill_specific_agent()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_kill_switch_marks_all_for_termination()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_kill_switch_propagates_to_children()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_list_active_subagents()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_monitor_mode_allows_all_tools()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_monitor_mode_allows_over_limit()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_nested_subagent_inherits_chain()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_register_subagent()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_spawn_logged()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_subagent_cannot_exceed_parent()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_subagent_info_has_spawn_time()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_subagent_inherits_parent_trust()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_tool_usage_logged()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_tool_within_trust_allowed()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_trust_inheritance_default_on()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_trust_violation_flagged()]] - code - gateway/tests/test_subagent_monitor.py
-- [[Default mode is enforce after v0.8.0 enforcement hardening._2]] - rationale - gateway/tests/test_subagent_monitor.py
-- [[Enum_15]] - code
-- [[If sub-agent tries tool above its trust, flag it.]] - rationale - gateway/tests/test_subagent_monitor.py
-- [[In monitor mode, even trust violations are allowed (just flagged).]] - rationale - gateway/tests/test_subagent_monitor.py
-- [[Monitor mode flags but allows.]] - rationale - gateway/tests/test_subagent_monitor.py
-- [[SubagentEvent]] - code - gateway/security/subagent_monitor.py
-- [[SubagentEventType]] - code - gateway/security/subagent_monitor.py
-- [[SubagentInfo]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitor]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitorConfig]] - code - gateway/security/subagent_monitor.py
-- [[TestAuditTrail_1]] - code - gateway/tests/test_subagent_monitor.py
-- [[TestConcurrentLimits]] - code - gateway/tests/test_subagent_monitor.py
-- [[TestKillSwitch_1]] - code - gateway/tests/test_subagent_monitor.py
-- [[TestPermissionMonitoring]] - code - gateway/tests/test_subagent_monitor.py
-- [[TestSubagentMonitorConfig]] - code - gateway/tests/test_subagent_monitor.py
-- [[TestSubagentTracking]] - code - gateway/tests/test_subagent_monitor.py
-- [[TestTrustInheritance]] - code - gateway/tests/test_subagent_monitor.py
-- [[Tests for sub-agent oversight and monitoring.]] - rationale - gateway/tests/test_subagent_monitor.py
-- [[ToolCheckResult]] - code - gateway/security/subagent_monitor.py
-- [[default_config()_4]] - code - gateway/tests/test_subagent_monitor.py
-- [[fixture_49]] - code
-- [[monitor()_1]] - code - gateway/tests/test_subagent_monitor.py
-- [[monitor_config()_2]] - code - gateway/tests/test_subagent_monitor.py
-- [[str_10]] - code
-- [[strict_config()_2]] - code - gateway/tests/test_subagent_monitor.py
-- [[strict_monitor()]] - code - gateway/tests/test_subagent_monitor.py
-- [[subagent_monitor.py_2]] - code - gateway/security/subagent_monitor.py
-- [[test_subagent_monitor.py]] - code - gateway/tests/test_subagent_monitor.py
+- [[.__call__()_9]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[.__init__()_175]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[._listing()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[._path()_1]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[Defence in depth even if a path builder returned a protected path, no write is]] - rationale - gateway/tests/test_edge_obsidian_vault.py
+- [[FakeVault]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[Minimal Obsidian Local REST API GETPUTDELETEMOVE vault, POST searchsimp]] - rationale - gateway/tests/test_edge_obsidian_vault.py
+- [[_assert_wrapped()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[_base_files()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[_run()_3]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[_vault()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_append_conflict_fails_closed()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_archive_limits()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_archive_moves_every_file_but_sync()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_archive_refusals_and_partial_failure()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_archive_refuses_listed_traversal_names()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_edge_obsidian_vault.py]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_eleven_vault_tools_four_read_seven_write()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_folder_pinning_helpers()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_inbox_add_appends_wrapped_text()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_inbox_add_creates_missing_inbox()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_inert_neutralises_active_content()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_insert_under_heading_variants()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_journal_append_creates_then_appends()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_note_create_pins_path_and_refuses_existing()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_note_create_race_and_bad_folder()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_note_delete_never_reaches_protected_notes()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_note_delete_pins_path()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_open_tasks_skips_comment_blocks()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_project_add_task_line_and_provenance()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_project_add_task_without_due_and_work_project()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_project_append_bad_heading_and_conflict()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_project_append_only_touches_hub()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_project_enum_matches_owner_list()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_project_hub_sync_both()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_project_writes_need_existing_hub()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_read_builds_path_from_enum_and_title()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_read_guard_refuses_hidden_and_traversal()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_read_truncates_large_notes()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_reads_never_write_and_writes_send_bearer_only_to_base()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_search_drops_obsidian_hits_and_caps()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_search_respects_limit_and_odd_payloads()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_shared_write_guard_allows_expected_targets()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_shared_write_guard_refuses()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_slug_outside_enum_refused_by_schema()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_tasks_scopes()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_tasks_skip_bad_listing_names_and_truncate()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_title_traversal_refused_by_schema_and_facade()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_unknown_tool_and_client_settings()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_upstream_error_fails_closed()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_valid_titles_accepted()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_write_guard_blocks_a_buggy_builder()]] - code - gateway/tests/test_edge_obsidian_vault.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,17 +69,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 950]]
-- 1 edge to [[_COMMUNITY_Community 485]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[SubagentMonitor]] - degree 20, connects to 6 communities
-- [[SubagentMonitorConfig]] - degree 12, connects to 3 communities
-- [[subagent_monitor.py_2]] - degree 10, connects to 2 communities
-- [[SubagentEvent]] - degree 6, connects to 2 communities
-- [[SubagentEventType]] - degree 10, connects to 1 community
+- [[test_edge_obsidian_vault.py]] - degree 48, connects to 2 communities
+- [[FakeVault]] - degree 34, connects to 1 community
+- [[_assert_wrapped()]] - degree 5, connects to 1 community

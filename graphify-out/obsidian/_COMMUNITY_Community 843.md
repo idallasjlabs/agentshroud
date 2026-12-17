@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 843
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.cursoragentssec-defense]] - document - .cursor/agents/sec-defense.md
-- [[AgentShroud Blue Team Security Auditor_2]] - document - .cursor/agents/sec-defense.md
-- [[Audit Procedure_2]] - document - .cursor/agents/sec-defense.md
-- [[Critical Rules_2]] - document - .cursor/agents/sec-defense.md
-- [[Heat Map Legend_2]] - document - .cursor/agents/sec-defense.md
-- [[Infrastructure_2]] - document - .cursor/agents/sec-defense.md
-- [[Loss Categories_2]] - document - .cursor/agents/sec-defense.md
-- [[Methodology_2]] - document - .cursor/agents/sec-defense.md
-- [[Output Format_6]] - document - .cursor/agents/sec-defense.md
-- [[Phase 1 Code-Level Module Audit_2]] - document - .cursor/agents/sec-defense.md
-- [[Phase 2 Heat Map Reconstruction_2]] - document - .cursor/agents/sec-defense.md
-- [[Phase 3 Integration Gap Analysis_2]] - document - .cursor/agents/sec-defense.md
-- [[Phase 4 Configuration Audit_2]] - document - .cursor/agents/sec-defense.md
-- [[Phase 5 Steve Hay's Specific Probes_2]] - document - .cursor/agents/sec-defense.md
-- [[Unsafe Control Actions (UCAs)_2]] - document - .cursor/agents/sec-defense.md
+- [[Configuration  Environment Variables_30]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Function Details_49]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Key Classes  Functions_52]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Purpose_170]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Related_56]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Responsibilities_54]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Severity Order (for ranking)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Threat Model_25]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[generate_summary(report)_1]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[parse_trivy_output(raw)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[run_trivy_scan(target, scan_type, severity, timeout, trivy_bin)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[save_report(report, log_dir)_1]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[trivy_report.py_2]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[trivy_report.py_1]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 
 ## Live Query (requires Dataview plugin)
 

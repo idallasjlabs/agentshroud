@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 1325
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.approval_queue()]] - code - gateway/tests/test_egress_approval.py
-- [[.mock_app_state()]] - code - gateway/tests/test_egress_approval.py
-- [[.mock_auth()]] - code - gateway/tests/test_egress_approval.py
-- [[.temp_rules_file()]] - code - gateway/tests/test_egress_approval.py
-- [[Create EgressApprovalQueue instance for testing.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Create temporary rules file for testing.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Mock app_state with egress approval queue.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Mock authentication dependency.]] - rationale - gateway/tests/test_egress_approval.py
-- [[fixture_50]] - code
+- [[1. Summary line_6]] - document - reports/upgrade-2026-10-12.md
+- [[2. Environment mapping_6]] - document - reports/upgrade-2026-10-12.md
+- [[3. Upgrade table_4]] - document - reports/upgrade-2026-10-12.md
+- [[4. Security findings_6]] - document - reports/upgrade-2026-10-12.md
+- [[5. Verification evidence_7]] - document - reports/upgrade-2026-10-12.md
+- [[6. Breaking changes  needs human]] - document - reports/upgrade-2026-10-12.md
+- [[7. Rollback instructions_5]] - document - reports/upgrade-2026-10-12.md
+- [[8. Time spent_5]] - document - reports/upgrade-2026-10-12.md
+- [[Coverage gateway-side mitigation (owner directive — vendor patch is not the finish line)]] - document - reports/upgrade-2026-10-12.md
+- [[Sunday Upgrade 2026-10-12 — DEV run (on-demand, owner-requested pipeline-hardening exercise)]] - document - reports/upgrade-2026-10-12.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 436]]
-- 2 edges to [[_COMMUNITY_Community 1020]]
-- 2 edges to [[_COMMUNITY_Community 359]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 113]]
 
 ## Top bridge nodes
-- [[.mock_app_state()]] - degree 4, connects to 2 communities
-- [[.mock_auth()]] - degree 4, connects to 2 communities
-- [[.approval_queue()]] - degree 4, connects to 2 communities
-- [[.temp_rules_file()]] - degree 3, connects to 1 community
+- [[Sunday Upgrade 2026-10-12 — DEV run (on-demand, owner-requested pipeline-hardening exercise)]] - degree 9, connects to 1 community

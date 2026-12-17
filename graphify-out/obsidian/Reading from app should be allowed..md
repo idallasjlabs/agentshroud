@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "FileSandbox"
+community: "Community 278"
 location: "L538"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/Community_278
 ---
 
 # Reading from /app should be allowed.
 
 ## Connections
-- [[dot-test_app_read_allowed()]] - `rationale_for` [EXTRACTED]
+- [[.test_app_read_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

@@ -1,31 +1,33 @@
 ---
-source_file: ""
+source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "test_scanner_integration.py"
+community: "Community 81"
+location: "L2770"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integrationpy
+  - community/Community_81
 ---
 
 # Any
 
 ## Connections
-- [[_clamav_clean()]] - `references` [EXTRACTED]
-- [[_clamav_infected()]] - `references` [EXTRACTED]
-- [[_clean_trivy_report()]] - `references` [EXTRACTED]
-- [[_critical_trivy_report()]] - `references` [EXTRACTED]
-- [[_falco_clean()]] - `references` [EXTRACTED]
-- [[_falco_critical()]] - `references` [EXTRACTED]
-- [[_falco_not_run()]] - `references` [EXTRACTED]
-- [[_openscap_clean()]] - `references` [EXTRACTED]
-- [[_openscap_not_run()]] - `references` [EXTRACTED]
-- [[_openscap_warn()]] - `references` [EXTRACTED]
-- [[_trivy_clean()]] - `references` [EXTRACTED]
-- [[_trivy_critical()]] - `references` [EXTRACTED]
-- [[_trivy_not_run()]] - `references` [EXTRACTED]
-- [[_wazuh_clean()]] - `references` [EXTRACTED]
-- [[_wazuh_not_run()]] - `references` [EXTRACTED]
-- [[_write_image_report()]] - `references` [EXTRACTED]
+- [[._apply_outbound_model_error_rewrites()]] - `references` [EXTRACTED]
+- [[._apply_outbound_status_notices()]] - `references` [EXTRACTED]
+- [[._build_ack_only_updates()]] - `references` [EXTRACTED]
+- [[._check_collaborator_leakage()]] - `references` [EXTRACTED]
+- [[._extract_embedded_tool_call_json()]] - `references` [EXTRACTED]
+- [[._handle_outbound_tool_calls()]] - `references` [EXTRACTED]
+- [[._parse_tool_call_json()]] - `references` [EXTRACTED]
+- [[._redact_owner_ids()]] - `references` [EXTRACTED]
+- [[._resolve_text_field()]] - `references` [EXTRACTED]
+- [[._trigger_web_fetch_approval()]] - `references` [EXTRACTED]
+- [[._trigger_web_search_log()]] - `references` [EXTRACTED]
+- [[ApprovalMode]] - `uses` [INFERRED]
+- [[DelegationPrivilege]] - `uses` [INFERRED]
+- [[GroupWorkspaceManager]] - `uses` [INFERRED]
+- [[ProgressiveLockdown]] - `uses` [INFERRED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
+- [[RateLimiter]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_81

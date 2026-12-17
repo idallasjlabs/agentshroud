@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "test_security_integration.py"
+community: "Community 5"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/Community_5
 ---
 
 # test_full_pipeline_pii_message()
 
 ## Connections
 - [[Message with PII gets sanitized and logged correctly.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_87]] - `references` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_5

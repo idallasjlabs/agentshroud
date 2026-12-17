@@ -1,23 +1,20 @@
 ---
 source_file: "gateway/tests/test_edge_fuzz.py"
 type: "code"
-community: "Community 321"
+community: "Community 54"
 location: "L142"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_321
+  - graphify/EXTRACTED
+  - community/Community_54
 ---
 
 # test_shellish_input_never_executes()
 
 ## Connections
-- [[EnvelopeSigner]] - `uses` [INFERRED]
-- [[FUZZ]] - `references` [EXTRACTED]
-- [[HermesDelegate]] - `uses` [INFERRED]
-- [[LabSearch]] - `uses` [INFERRED]
-- [[given]] - `references` [EXTRACTED]
-- [[handler()_6]] - `indirect_call` [INFERRED]
+- [[EnvelopeSigner_1]] - `calls` [EXTRACTED]
+- [[HermesDelegate]] - `calls` [EXTRACTED]
+- [[LabSearch]] - `calls` [EXTRACTED]
 - [[test_edge_fuzz.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_321
+#graphify/code #graphify/EXTRACTED #community/Community_54

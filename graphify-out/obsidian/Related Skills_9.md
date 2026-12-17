@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/athena/README.md"
+source_file: ".agents/skills/eightd-root-cause-analysis/README.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
+community: "Community 1487"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1487
 ---
 
 # Related Skills
 
 ## Connections
-- [[Athena — Knowledge Distiller_8]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1487

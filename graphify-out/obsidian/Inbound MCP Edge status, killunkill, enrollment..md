@@ -12,6 +12,6 @@ tags:
 # Inbound MCP Edge: status, kill/unkill, enrollment.
 
 ## Connections
-- [[edge()_2]] - `rationale_for` [EXTRACTED]
+- [[edge()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/Community_72

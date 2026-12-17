@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-mm.md"
+source_file: ".github/agents/i-mm.agent.md"
 type: "document"
-community: "Community 372"
-location: "L16"
+community: "Community 318"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_372
+  - community/Community_318
 ---
 
 # Core Discipline: Frame → Structure → Generate → Validate
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Mindmap Architect (MM)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_372
+#graphify/document #graphify/EXTRACTED #community/Community_318

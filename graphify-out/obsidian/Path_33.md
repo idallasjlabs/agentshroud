@@ -1,23 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "code"
-community: "Path"
+community: "Community 76"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Path
+  - community/Community_76
 ---
 
 # Path
 
 ## Connections
-- [[_age()]] - `references` [EXTRACTED]
-- [[_bash()_1]] - `references` [EXTRACTED]
-- [[_block()]] - `references` [EXTRACTED]
-- [[_dev_launcher()]] - `references` [EXTRACTED]
-- [[_lock_script()]] - `references` [EXTRACTED]
-- [[_run_apply_guard()]] - `references` [EXTRACTED]
-- [[_tool()]] - `references` [EXTRACTED]
-- [[_wait_dev()]] - `references` [EXTRACTED]
+- [[_load()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Path
+#graphify/code #graphify/EXTRACTED #community/Community_76

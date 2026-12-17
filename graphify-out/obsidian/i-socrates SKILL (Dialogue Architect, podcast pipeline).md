@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-socrates/SKILL.md"
 type: "document"
-community: "i-socrates README (Dialogue Architect)"
+community: "Community 2137"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/i-socrates_README_Dialogue_Architect
+  - community/Community_2137
 ---
 
 # i-socrates SKILL (Dialogue Architect, podcast pipeline)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[i-socrates README (Dialogue Architect)]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/i-socrates_README_Dialogue_Architect
+#graphify/document #graphify/INFERRED #community/Community_2137

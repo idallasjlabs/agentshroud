@@ -17,7 +17,7 @@ tags:
 - [[P0 — Critical Path (1616 ✅)]] - `contains` [EXTRACTED]
 - [[P1 — Active Defense (1414 ✅)]] - `contains` [EXTRACTED]
 - [[P2 — Infrastructure (1010 ✅)]] - `contains` [EXTRACTED]
-- [[Summary_17]] - `contains` [EXTRACTED]
+- [[Summary_29]] - `contains` [EXTRACTED]
 - [[Verdict ✅ CONDITIONAL GO]] - `contains` [EXTRACTED]
 - [[enforcement-audit-v0.7.0]] - `contains` [EXTRACTED]
 

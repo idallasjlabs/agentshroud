@@ -1,17 +1,17 @@
 ---
-source_file: "browser-extension/package.json"
+source_file: "skills/custom/browser-fetch/package.json"
 type: "code"
-community: "browser-extension/package.json"
+community: "Community 1045"
 location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser-extension/packagejson
+  - community/Community_1045
 ---
 
 # name
 
 ## Connections
-- [[browser-extensionpackage.json]] - `contains` [EXTRACTED]
+- [[package.json_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser-extension/packagejson
+#graphify/code #graphify/EXTRACTED #community/Community_1045

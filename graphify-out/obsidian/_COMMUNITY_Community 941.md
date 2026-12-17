@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 941
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[._rewrite_known_runtime_errors()]] - code - gateway/proxy/telegram_proxy.py
-- [[.test_rewrite_known_runtime_errors_accepts_hyphen_delimiter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_accepts_underscore_delimiter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_handles_non_string_input()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_cannot_to_access_variant()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_healthcheck_skill_sandbox_error()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_http_status_without_body()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_memory_embedding_provider_error()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_no_response_generated_phrase()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_requires_skill_marker_for_healthcheck_branch()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_returns_none_for_unrelated_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Map recurring runtimeprovider failures to deterministic operator guidance.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[TestRuntimeRewriteHelpers]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Unit tests for deterministic runtime error rewrite helper behavior.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[description of what this does_2]] - document - .cursor/agents/athena.md
+- [[Athena — Knowledge Distiller_3]] - document - .cursor/agents/athena.md
+- [[Input Requirements_21]] - document - .cursor/agents/athena.md
+- [[Output Format_29]] - document - .cursor/agents/athena.md
+- [[Persona_16]] - document - .cursor/agents/athena.md
+- [[Quality Checklist_19]] - document - .cursor/agents/athena.md
+- [[Role_77]] - document - .cursor/agents/athena.md
+- [[System Prompt_16]] - document - .cursor/agents/athena.md
+- [[User Prompt Template_8]] - document - .cursor/agents/athena.md
+- [[athena_1]] - document - .cursor/agents/athena.md
+- [[cheatsheet_2]] - document - .cursor/agents/athena.md
+- [[show_notes_2]] - document - .cursor/agents/athena.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +27,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_941
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-
-## Top bridge nodes
-- [[TestRuntimeRewriteHelpers]] - degree 13, connects to 2 communities
-- [[._rewrite_known_runtime_errors()]] - degree 13, connects to 2 communities

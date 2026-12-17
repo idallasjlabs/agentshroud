@@ -1,17 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "Community 1239"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_1239
 ---
 
 # Path
 
 ## Connections
-- [[_load_contributor_logs()]] - `references` [EXTRACTED]
-- [[_parse_collaborator_log_dirs()]] - `references` [EXTRACTED]
+- [[.__init__()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_1239

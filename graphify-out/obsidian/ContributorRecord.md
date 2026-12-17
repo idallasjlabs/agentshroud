@@ -1,26 +1,22 @@
 ---
-source_file: "gateway/soc/models.py"
+source_file: "gateway/soc/contributors.py"
 type: "code"
-community: "ContributorManager"
-location: "L168"
+community: "Community 31"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/Community_31
 ---
 
 # ContributorRecord
 
 ## Connections
-- [[dot-_build_record()]] - `references` [EXTRACTED]
-- [[dot-get_contributor()]] - `references` [EXTRACTED]
-- [[dot-list_contributors()]] - `references` [EXTRACTED]
-- [[dot-test_construction()_2]] - `calls` [EXTRACTED]
-- [[BaseModel_8]] - `inherits` [EXTRACTED]
-- [[ContributorManager]] - `uses` [INFERRED]
-- [[TestContributorRecord]] - `uses` [INFERRED]
-- [[contributors.py]] - `imports` [EXTRACTED]
-- [[socmodels.py]] - `contains` [EXTRACTED]
-- [[test_soc_models.py]] - `imports` [EXTRACTED]
+- [[._build_record()]] - `references` [EXTRACTED]
+- [[.get_contributor()]] - `references` [EXTRACTED]
+- [[.list_contributors()]] - `references` [EXTRACTED]
+- [[ContributorRecord_1]] - `uses` [INFERRED]
+- [[Platform]] - `uses` [INFERRED]
+- [[UserRole_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ContributorManager
+#graphify/code #graphify/EXTRACTED #community/Community_31

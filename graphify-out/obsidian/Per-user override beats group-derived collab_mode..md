@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_config.py"
 type: "rationale"
-community: "GroupConfig"
+community: "Community 12"
 location: "L254"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupConfig
+  - community/Community_12
 ---
 
 # Per-user override beats group-derived collab_mode.
 
 ## Connections
-- [[dot-test_user_override_takes_precedence_over_group()]] - `rationale_for` [EXTRACTED]
+- [[.test_user_override_takes_precedence_over_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_12

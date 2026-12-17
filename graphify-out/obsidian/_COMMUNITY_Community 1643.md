@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1643
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.agentsskillsi-productionREADME]] - document - .agents/skills/i-production/README.md
-- [[Incident Response (INCIDENT)_1]] - document - .agents/skills/i-production/README.md
-- [[Purpose_106]] - document - .agents/skills/i-production/README.md
-- [[Related Skills_36]] - document - .agents/skills/i-production/README.md
-- [[Usage_46]] - document - .agents/skills/i-production/README.md
+- [[Playbook_27]] - document - .omp/agents/i-release-gate.md
+- [[Testing types owned (priority order)_27]] - document - .omp/agents/i-release-gate.md
+- [[i-release-gate — Release gate and operational readiness (release  post-deploy)_3]] - document - .omp/agents/i-release-gate.md
+- [[i-release-gate_2]] - document - .omp/agents/i-release-gate.md
 
 ## Live Query (requires Dataview plugin)
 

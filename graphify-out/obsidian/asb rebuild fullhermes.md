@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/asb"
 type: "code"
-community: "asb clean-rebuild [full|hermes]"
+community: "Community 1574"
 location: "L616-L636"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asb_clean-rebuild_fullhermes
+  - community/Community_1574
 ---
 
 # asb rebuild [full|hermes]
@@ -16,4 +16,4 @@ tags:
 - [[S16 asb rebuildclean-rebuild build with $_PROFILE_FLAG]] - `references` [EXTRACTED]
 - [[_PROFILE_FLAG]] - `shares_data_with` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asb_clean-rebuild_fullhermes
+#graphify/code #graphify/EXTRACTED #community/Community_1574

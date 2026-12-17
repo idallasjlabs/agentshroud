@@ -1,24 +1,19 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "Community 453"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_453
 ---
 
 # test_mcp_proxy_endpoint.py
 
 ## Connections
-- [[Integration tests for POST mcpproxy endpoint (P4 MCP proxy wiring).]] - `rationale_for` [EXTRACTED]
 - [[ProxyResult]] - `imports` [EXTRACTED]
 - [[TestMCPProxyEndpoint_1]] - `contains` [EXTRACTED]
-- [[client()_4]] - `contains` [EXTRACTED]
-- [[httpx_1]] - `imports_from` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
-- [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
-- [[state.py]] - `imports_from` [EXTRACTED]
+- [[client()_9]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_453

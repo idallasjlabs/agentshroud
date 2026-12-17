@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1843
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[_json_escape()_1]] - code - docker/scripts/agentshroud-ssh-write-file.sh
-- [[_read_token_file()_1]] - code - docker/scripts/agentshroud-ssh-write-file.sh
-- [[agentshroud-ssh-write-file.sh]] - code - docker/scripts/agentshroud-ssh-write-file.sh
-- [[agentshroud-ssh-write-file.sh script]] - code - docker/scripts/agentshroud-ssh-write-file.sh
+- [[Skill kanban_2]] - document - .cursor/agents/i-kanban.md
+- [[i-kanban_1]] - document - .cursor/agents/i-kanban.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/planning/reviews/phase-review-2026-02-24-b.md"
 type: "document"
-community: "Community 986"
-location: "L155"
+community: "Community 478"
+location: "L171"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_986
+  - community/Community_478
 ---
 
 # Summary
 
 ## Connections
-- [[1.5.2 (2026-08-23)]] - `contains` [EXTRACTED]
+- [[AgentShroud Phase Review — 2026-02-24-b]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_986
+#graphify/document #graphify/EXTRACTED #community/Community_478

@@ -1,26 +1,23 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L980"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # get_collaborator_activity()
 
 ## Connections
-- [[dot-test_filters_activity_by_bot_id_in_source()]] - `calls` [EXTRACTED]
-- [[Action]] - `uses` [INFERRED]
+- [[.test_filters_activity_by_bot_id_in_source()]] - `calls` [EXTRACTED]
 - [[JSONResponse_1]] - `references` [EXTRACTED]
-- [[Resource]] - `uses` [INFERRED]
-- [[Return full collaborator activity log. limit=0 returns all entries. Returns…]] - `rationale_for` [EXTRACTED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()_1]] - `calls` [EXTRACTED]
-- [[get_10]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[Return full collaborator activity log. limit=0 returns all entries.      Returns]] - `rationale_for` [EXTRACTED]
+- [[SCLCaller_1]] - `references` [EXTRACTED]
+- [[_app_state()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

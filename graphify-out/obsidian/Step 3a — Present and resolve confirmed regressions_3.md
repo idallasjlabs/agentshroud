@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-crpr.md"
+source_file: ".github/agents/i-crpr.agent.md"
 type: "document"
-community: "Community 891"
-location: "L120"
+community: "Community 728"
+location: "L124"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_891
+  - community/Community_728
 ---
 
 # Step 3a — Present and resolve confirmed regressions
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_891
+#graphify/document #graphify/EXTRACTED #community/Community_728

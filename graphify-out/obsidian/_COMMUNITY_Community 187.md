@@ -1,36 +1,33 @@
 ---
 type: community
-members: 38
+members: 35
 ---
 
 # Community 187
 
-**Members:** 38 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[.__init__()_85]] - code - gateway/security/config_integrity.py
+- [[.__init__()_79]] - code - gateway/security/config_integrity.py
 - [[._hash_file()]] - code - gateway/security/config_integrity.py
 - [[._load_baseline()]] - code - gateway/security/config_integrity.py
 - [[._save_baseline()]] - code - gateway/security/config_integrity.py
-- [[.check()_3]] - code - gateway/security/config_integrity.py
+- [[.check()_2]] - code - gateway/security/config_integrity.py
 - [[.format_alert_text()]] - code - gateway/security/config_integrity.py
 - [[.reset_baseline()]] - code - gateway/security/config_integrity.py
 - [[Accept current file hashes as the new baseline (owner-acknowledged rebuild).]] - rationale - gateway/security/config_integrity.py
-- [[Behavior tests for ConfigIntegrityMonitor…]] - rationale - gateway/tests/test_config_integrity_monitor.py
-- [[Compare current file hashes against baseline. Returns a list of change records…]] - rationale - gateway/security/config_integrity.py
-- [[Computes and verifies SHA256 hashes of monitored bot config files. At gateway…]] - rationale - gateway/security/config_integrity.py
-- [[Config Integrity Monitor — detects tampering with bot configuration files.…]] - rationale - gateway/security/config_integrity.py
+- [[Compare current file hashes against baseline.          Returns a list of change]] - rationale - gateway/security/config_integrity.py
+- [[Computes and verifies SHA256 hashes of monitored bot config files.      At gatew]] - rationale - gateway/security/config_integrity.py
 - [[ConfigIntegrityMonitor]] - code - gateway/security/config_integrity.py
 - [[Format Telegram alert text for detected config changes.]] - rationale - gateway/security/config_integrity.py
 - [[Load the last known baseline from disk. Returns empty dict if not found.]] - rationale - gateway/security/config_integrity.py
-- [[Path_22]] - code
+- [[Path_12]] - code - gateway/security/config_integrity.py
 - [[Persist the current hashes as the new baseline.]] - rationale - gateway/security/config_integrity.py
 - [[Return (bot_config_dir, baseline_path) rooted in an isolated tmp dir.]] - rationale - gateway/tests/test_config_integrity_monitor.py
 - [[Return hex SHA256 of a file, or None if the file does not exist.]] - rationale - gateway/security/config_integrity.py
 - [[_write_openclaw()]] - code - gateway/tests/test_config_integrity_monitor.py
 - [[config_integrity.py]] - code - gateway/security/config_integrity.py
 - [[dirs()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[fixture_64]] - code
 - [[test_added_file_is_detected()]] - code - gateway/tests/test_config_integrity_monitor.py
 - [[test_baseline_advances_only_when_clean()]] - code - gateway/tests/test_config_integrity_monitor.py
 - [[test_config_integrity_monitor.py]] - code - gateway/tests/test_config_integrity_monitor.py
@@ -55,8 +52,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
 - [[ConfigIntegrityMonitor]] - degree 26, connects to 2 communities

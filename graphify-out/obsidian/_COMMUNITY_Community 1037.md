@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1037
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Re-injection Command (for reference)_3]] - document - .github/agents/i-session-prompt.agent.md
-- [[Role_43]] - document - .github/agents/i-session-prompt.agent.md
-- [[Rules_5]] - document - .github/agents/i-session-prompt.agent.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_3]] - document - .github/agents/i-session-prompt.agent.md
-- [[Step 1 — Survey the Repo_3]] - document - .github/agents/i-session-prompt.agent.md
-- [[Step 2 — Answer Six Questions_3]] - document - .github/agents/i-session-prompt.agent.md
-- [[Step 3 — Write SESSION_PROMPT_3]] - document - .github/agents/i-session-prompt.agent.md
-- [[Step 4 — Write the File_3]] - document - .github/agents/i-session-prompt.agent.md
-- [[Step 5 — Inject into All Three LLMs_3]] - document - .github/agents/i-session-prompt.agent.md
-- [[Step 6 — Confirm_3]] - document - .github/agents/i-session-prompt.agent.md
-- [[Trigger_4]] - document - .github/agents/i-session-prompt.agent.md
-- [[Workflow Survey → Draft → Inject → Confirm_3]] - document - .github/agents/i-session-prompt.agent.md
-- [[i-session-prompt.agent]] - document - .github/agents/i-session-prompt.agent.md
+- [[Common Missing Domains]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Diagnosis_1]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Egress Filter Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Egress Filter Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Egress Filter Not Initialized]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Fix Add Domain to Allowlist]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[HTTP 403 — Egress Blocked]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Monitor Mode — Egress Not Enforced]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[RFC1918 Blocked]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Related Notes_57]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
 
 ## Live Query (requires Dataview plugin)
 

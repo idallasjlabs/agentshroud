@@ -1,18 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-athena/SKILL.md"
+source_file: "docker/config/hermes/skills/i-daedalus/SKILL.md"
 type: "document"
-community: "Community 1070"
-location: "L26"
+community: "Community 1145"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1070
+  - community/Community_1145
 ---
 
 # Output Format
 
 ## Connections
-- [[Athena — Knowledge Distiller_9]] - `contains` [EXTRACTED]
-- [[show_notes_6]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_8]] - `contains` [EXTRACTED]
+- [[architecture.puml (PlantUML)_6]] - `contains` [EXTRACTED]
+- [[diagramsREADME_6]] - `contains` [EXTRACTED]
+- [[flow.mmd (Mermaid)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1070
+#graphify/document #graphify/EXTRACTED #community/Community_1145

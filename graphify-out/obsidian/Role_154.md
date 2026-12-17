@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-ux.md"
+source_file: ".omp/agents/i-bs.md"
 type: "document"
-community: "Community 288"
-location: "L10"
+community: "Community 556"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/Community_556
 ---
 
 # Role
 
 ## Connections
-- [[Skill UX Expert (UX)_2]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_288
+#graphify/document #graphify/EXTRACTED #community/Community_556

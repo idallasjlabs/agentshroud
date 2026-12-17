@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-ux.agent.md"
+source_file: ".agents/skills/i-tw/SKILL.md"
 type: "document"
-community: "Skill: UX Expert (UX)"
-location: "L35"
+community: "Community 420"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/Community_420
 ---
 
 # Rules
 
 ## Connections
-- [[Skill UX Expert (UX)_5]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/document #graphify/EXTRACTED #community/Community_420

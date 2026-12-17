@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tdd/SKILL.md"
+source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 997"
-location: "L20"
+community: "Community 127"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_997
+  - community/Community_127
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_7]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_997
+#graphify/document #graphify/EXTRACTED #community/Community_127

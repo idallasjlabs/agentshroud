@@ -1,99 +1,54 @@
 ---
 type: community
-members: 86
+members: 41
 ---
 
 # Community 39
 
-**Members:** 86 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[.__init__()_215]] - code - gateway/security/egress_filter.py
-- [[._check_impl()]] - code - gateway/security/egress_filter.py
-- [[._is_ipv6()]] - code - gateway/security/egress_filter.py
-- [[._is_private_ip()_2]] - code - gateway/security/egress_filter.py
-- [[._matches_allowlist_domain()]] - code - gateway/security/egress_filter.py
-- [[._matches_any_pattern()]] - code - gateway/security/egress_config.py
-- [[._matches_ip_list()]] - code - gateway/security/egress_filter.py
-- [[._record()_2]] - code - gateway/security/egress_filter.py
-- [[.check()_6]] - code - gateway/security/egress_filter.py
-- [[.check_async()]] - code - gateway/security/egress_filter.py
-- [[.flush_notifications()]] - code - gateway/security/egress_filter.py
-- [[.get_effective_allowlist()]] - code - gateway/security/egress_config.py
-- [[.get_log()]] - code - gateway/security/egress_filter.py
-- [[.get_policy()_1]] - code - gateway/security/egress_filter.py
-- [[.get_stats()_18]] - code - gateway/security/egress_filter.py
-- [[.get_top_destinations()]] - code - gateway/security/egress_filter.py
-- [[.grant_timed_approval()]] - code - gateway/security/egress_filter.py
-- [[.is_denylisted()]] - code - gateway/security/egress_config.py
-- [[.set_approval_queue()]] - code - gateway/security/egress_filter.py
-- [[.set_event_bus()_2]] - code - gateway/security/egress_filter.py
-- [[.set_notifier()]] - code - gateway/security/egress_filter.py
-- [[.setup_method()_38]] - code - gateway/tests/test_security_hardening.py
-- [[.test_allowed_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_allowed_ip()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_allowed_specific_ip()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_denied_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_denied_ip()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_denied_port()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_deny_all_false()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_denylist_monitor_mode()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_denylist_overrides_allowlist()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_empty_ports_allows_all()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_enforce_mode_blocks_unknown_domains()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_log()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_logging_differences_by_mode()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_monitor_mode_allows_unknown_domains()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_per_agent_policy()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_port_filtering()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_private_ip_blocking()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_stats()_2]] - code - gateway/tests/test_security_hardening.py
-- [[.test_url_parsing()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_url_parsing()_1]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_url_port_extraction()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_wildcard_allowlist_matching()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_wildcard_base_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_wildcard_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[Async egress check with interactive approval for unknown domains.]] - rationale - gateway/security/egress_filter.py
-- [[Check if IP matches any IPCIDR in the list.]] - rationale - gateway/security/egress_filter.py
-- [[Check if a domain matches the denylist.]] - rationale - gateway/security/egress_config.py
-- [[Check if an outbound connection is allowed. Args agent_id The agent making…]] - rationale - gateway/security/egress_filter.py
-- [[Check if domain matches any domain in the allowlist (supports wildcards).]] - rationale - gateway/security/egress_filter.py
-- [[Check if domain matches any pattern in the list (supports wildcards).]] - rationale - gateway/security/egress_config.py
-- [[Check if host is a private, loopback, link-local, or reserved IP. Covers RFC…]] - rationale - gateway/security/egress_filter.py
-- [[Check if host looks like an IPv6 address.]] - rationale - gateway/security/egress_filter.py
-- [[Configuration for egress filtering enforcement.]] - rationale - gateway/security/egress_config.py
-- [[EgressAttempt]] - code - gateway/security/egress_filter.py
-- [[EgressFilter]] - code - gateway/security/egress_filter.py
-- [[EgressFilterConfig]] - code - gateway/security/egress_config.py
-- [[Filter outbound connections based on allowlists with enforcemonitor modes.]] - rationale - gateway/security/egress_filter.py
-- [[Get effective policy for an agent.]] - rationale - gateway/security/egress_filter.py
-- [[Get egress attempt log, optionally filtered by agent.]] - rationale - gateway/security/egress_filter.py
-- [[Get summary statistics of egress attempts.]] - rationale - gateway/security/egress_filter.py
-- [[Get the effective allowlist for a specific agent.]] - rationale - gateway/security/egress_config.py
-- [[Public entry — records the decision for the SOC heat-map (SCRUM-80), then…_1]] - rationale - gateway/security/egress_filter.py
-- [[Record a time-limited interactive approval for a domain. Called by the Telegram…]] - rationale - gateway/security/egress_filter.py
-- [[Return top destination domains by volume.]] - rationale - gateway/security/egress_filter.py
-- [[Send pending egress notifications via Telegram. Called from request handler.…]] - rationale - gateway/security/egress_filter.py
-- [[Set interactive egress approval queue.]] - rationale - gateway/security/egress_filter.py
-- [[Set optional event bus for real-time egress telemetry.]] - rationale - gateway/security/egress_filter.py
-- [[Set the Telegram notifier for egress approval requests.]] - rationale - gateway/security/egress_filter.py
-- [[Test EgressFilter with enforcemonitor modes.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test URL parsing for domains and ports.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test denylist behavior in monitor mode.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test port-based filtering.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test that denylist overrides allowlist in strict mode.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test that enforce mode blocks domains not in allowlist.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test that logging differs between enforce and monitor modes.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test that monitor mode allows unknown domains but logs them.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test that private IPs are blocked regardless of mode.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test wildcard matching in allowlist.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[TestEgressFilter]] - code - gateway/tests/test_security_hardening.py
-- [[TestEgressFilterEnforcement]] - code - gateway/tests/test_egress_enforce.py
-- [[egress_filter()]] - code - gateway/tests/test_security_integration.py
-- [[egress_filter()_1]] - code - gateway/tests/test_e2e_proxy.py
-- [[flush_notifications with no notifier set should not crash.]] - rationale - gateway/tests/test_egress_filter.py
-- [[test_egress_filter_flush_without_notifier()]] - code - gateway/tests/test_egress_filter.py
+- [[.github_versions()_1]] - code - scripts/discover_upstream_versions.py
+- [[.hub_tags()_1]] - code - scripts/discover_upstream_versions.py
+- [[All published versions of an npm package (via the npm CLI).]] - rationale - scripts/discover_upstream_versions.py
+- [[Any_83]] - code - scripts/discover_upstream_versions.py
+- [[Apply each BEHIND row and commit it on its own (pathspec-scoped), so a     bump]] - rationale - scripts/discover_upstream_versions.py
+- [[Merge each Dependabot PR whose CI is green into the run's branch, so its     bum]] - rationale - scripts/discover_upstream_versions.py
+- [[One row per pinned component in ``root``. Never omits a pin.]] - rationale - scripts/discover_upstream_versions.py
+- [[Path_52]] - code - scripts/discover_upstream_versions.py
+- [[Pattern_3]] - code - scripts/discover_upstream_versions.py
+- [[Tag records for a Docker Hub repository, newest first (via curl).      curl, not]] - rationale - scripts/discover_upstream_versions.py
+- [[The report's upgrade table — one line per row, nothing dropped.]] - rationale - scripts/discover_upstream_versions.py
+- [[Tracked Dockerfiles and compose files — never doc copies of them.]] - rationale - scripts/discover_upstream_versions.py
+- [[Write every BEHIND row's edits, without committing.]] - rationale - scripts/discover_upstream_versions.py
+- [[Write one BEHIND row's edits; mark it UPDATED. A row whose edit no     longer ma]] - rationale - scripts/discover_upstream_versions.py
+- [[_agent_rows()]] - code - scripts/discover_upstream_versions.py
+- [[_apply_row()]] - code - scripts/discover_upstream_versions.py
+- [[_arg_rows()]] - code - scripts/discover_upstream_versions.py
+- [[_conduit_row()]] - code - scripts/discover_upstream_versions.py
+- [[_edit()]] - code - scripts/discover_upstream_versions.py
+- [[_image_rows()]] - code - scripts/discover_upstream_versions.py
+- [[_numeric()]] - code - scripts/discover_upstream_versions.py
+- [[_pin_files()]] - code - scripts/discover_upstream_versions.py
+- [[_read_env()_1]] - code - scripts/discover_upstream_versions.py
+- [[_report_rows()]] - code - scripts/discover_upstream_versions.py
+- [[_row()]] - code - scripts/discover_upstream_versions.py
+- [[_tag_pattern()]] - code - scripts/discover_upstream_versions.py
+- [[_vkey()]] - code - scripts/discover_upstream_versions.py
+- [[_wazuh_row()]] - code - scripts/discover_upstream_versions.py
+- [[_yaml_list()]] - code - scripts/discover_upstream_versions.py
+- [[_yaml_scalar()]] - code - scripts/discover_upstream_versions.py
+- [[apply_and_commit()]] - code - scripts/discover_upstream_versions.py
+- [[apply_inventory()]] - code - scripts/discover_upstream_versions.py
+- [[build_inventory()]] - code - scripts/discover_upstream_versions.py
+- [[discover_upstream_versions.py]] - code - scripts/discover_upstream_versions.py
+- [[fetch_dockerhub_tags()]] - code - scripts/discover_upstream_versions.py
+- [[fetch_npm_versions()]] - code - scripts/discover_upstream_versions.py
+- [[main()_19]] - code - scripts/discover_upstream_versions.py
+- [[merge_green_dependabot()]] - code - scripts/discover_upstream_versions.py
+- [[render_markdown()]] - code - scripts/discover_upstream_versions.py
+- [[run_inventory()]] - code - scripts/discover_upstream_versions.py
+- [[v5.2.2'  'clamav-1.5.5' - '5.2.2'.]] - rationale - scripts/discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -103,30 +58,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 137]]
-- 17 edges to [[_COMMUNITY_Community 110]]
-- 10 edges to [[_COMMUNITY_Community 398]]
-- 7 edges to [[_COMMUNITY_Community 619]]
-- 5 edges to [[_COMMUNITY_Community 165]]
-- 5 edges to [[_COMMUNITY_Community 188]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 276]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 159]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 13 edges to [[_COMMUNITY_Community 1457]]
+- 6 edges to [[_COMMUNITY_Community 589]]
+- 6 edges to [[_COMMUNITY_Community 435]]
+- 4 edges to [[_COMMUNITY_Community 108]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 1602]]
+- 2 edges to [[_COMMUNITY_Community 1233]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 351]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 1499]]
 
 ## Top bridge nodes
-- [[EgressFilter]] - degree 75, connects to 17 communities
-- [[EgressFilterConfig]] - degree 65, connects to 12 communities
-- [[TestEgressFilter]] - degree 21, connects to 3 communities
-- [[test_egress_filter_flush_without_notifier()]] - degree 6, connects to 3 communities
-- [[EgressAttempt]] - degree 8, connects to 2 communities
+- [[discover_upstream_versions.py]] - degree 41, connects to 11 communities
+- [[Any_83]] - degree 19, connects to 3 communities
+- [[_wazuh_row()]] - degree 13, connects to 3 communities
+- [[run_inventory()]] - degree 11, connects to 2 communities
+- [[_report_rows()]] - degree 9, connects to 2 communities

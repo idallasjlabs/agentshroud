@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1712
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_152]] - document - docker/config/openclaw/skills/i-socrates/README.md
-- [[Related Skills_82]] - document - docker/config/openclaw/skills/i-socrates/README.md
-- [[Socrates — Dialogue Architect_2]] - document - docker/config/openclaw/skills/i-socrates/README.md
-- [[Usage_92]] - document - docker/config/openclaw/skills/i-socrates/README.md
-- [[openclawskillsi-socratesREADME]] - document - docker/config/openclaw/skills/i-socrates/README.md
+- [[.test_empty_files_skipped()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_invalid_then_valid()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_missing_dir_returns_none()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestLoadLatestJson_1]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,12 @@ members: 5
 TABLE source_file, type FROM #community/Community_1712
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+
+## Top bridge nodes
+- [[TestLoadLatestJson_1]] - degree 4, connects to 1 community
+- [[.test_empty_files_skipped()]] - degree 2, connects to 1 community
+- [[.test_invalid_then_valid()]] - degree 2, connects to 1 community

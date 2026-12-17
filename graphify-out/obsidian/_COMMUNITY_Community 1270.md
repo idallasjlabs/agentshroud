@@ -9,7 +9,7 @@ members: 10
 
 ## Members
 - [[AgentShroud v1.2.0 — Blue Team Security Assessment]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[Method]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[Method_1]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
 - [[Previously FIXED findings — verification]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
 - [[Previously OPEN findings — current status]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
 - [[blue-team-assessment-v1.2.0]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md

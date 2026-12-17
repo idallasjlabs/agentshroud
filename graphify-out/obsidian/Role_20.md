@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/daedalus/SKILL.md"
+source_file: ".agents/agents/i-mm.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L8"
+community: "Community 312"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_312
 ---
 
 # Role
 
 ## Connections
-- [[Daedalus — Concept Illustrator_1]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_312

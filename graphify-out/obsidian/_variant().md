@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_edge_profiles.py"
 type: "code"
-community: "Community 190"
+community: "Community 157"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_157
 ---
 
 # _variant()
 
 ## Connections
 - [[.test_connection_support_and_docs_are_exposed()]] - `calls` [EXTRACTED]
+- [[.test_daily_vault_writes_defaults_to_zero()]] - `calls` [EXTRACTED]
 - [[.test_env_cannot_enable_an_unimplemented_chat_bridge()]] - `calls` [EXTRACTED]
 - [[.test_env_enables_a_disabled_profile()]] - `calls` [EXTRACTED]
 - [[.test_env_list_tolerates_spaces_and_empty_items()]] - `calls` [EXTRACTED]
@@ -24,4 +25,4 @@ tags:
 - [[.test_unknown_vendor_in_env_refuses()]] - `calls` [EXTRACTED]
 - [[test_edge_profiles.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_157

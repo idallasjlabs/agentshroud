@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/agents/i-prod-safety.md"
 type: "document"
-community: "Community 2068"
+community: "Community 1794"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2068
+  - community/Community_1794
 ---
 
 # Skill: Production Safety (PROD-SAFETY)
 
 ## Connections
-- [[.agentsagentsi-prod-safety]] - `contains` [EXTRACTED]
+- [[i-prod-safety]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2068
+#graphify/document #graphify/EXTRACTED #community/Community_1794

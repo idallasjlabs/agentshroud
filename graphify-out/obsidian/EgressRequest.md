@@ -1,26 +1,23 @@
 ---
-source_file: "gateway/soc/models.py"
+source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "soc/models.py"
-location: "L122"
+community: "Community 14"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/Community_14
 ---
 
 # EgressRequest
 
 ## Connections
-- [[dot-test_approved_status()]] - `calls` [EXTRACTED]
-- [[dot-test_construction()]] - `calls` [EXTRACTED]
-- [[dot-test_pending_status_default()]] - `calls` [EXTRACTED]
-- [[dot-test_red_risk_high_threat()]] - `calls` [EXTRACTED]
-- [[BaseModel_8]] - `inherits` [EXTRACTED]
-- [[TestEgressRequest]] - `uses` [INFERRED]
-- [[TestEgressRequestModel]] - `uses` [INFERRED]
-- [[socmodels.py]] - `contains` [EXTRACTED]
-- [[test_soc_egress.py]] - `imports` [EXTRACTED]
-- [[test_soc_models.py]] - `imports` [EXTRACTED]
+- [[.request_approval()]] - `calls` [EXTRACTED]
+- [[.test_cleanup_expired_requests()]] - `calls` [EXTRACTED]
+- [[Represents a pending egress approval request.]] - `rationale_for` [EXTRACTED]
+- [[TestEgressApprovalAPI]] - `uses` [INFERRED]
+- [[TestEgressApprovalQueue]] - `uses` [INFERRED]
+- [[egress_approval.py]] - `contains` [EXTRACTED]
+- [[test_egress_approval.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_14

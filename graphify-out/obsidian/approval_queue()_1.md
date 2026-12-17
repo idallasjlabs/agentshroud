@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "test_security_integration.py"
+community: "Community 60"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/Community_60
 ---
 
 # approval_queue()
 
 ## Connections
-- [[ApprovalQueue]] - `uses` [INFERRED]
-- [[ApprovalQueueConfig]] - `uses` [INFERRED]
-- [[fixture_135]] - `references` [EXTRACTED]
+- [[ApprovalQueue]] - `calls` [EXTRACTED]
+- [[ApprovalQueueConfig_2]] - `calls` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_60

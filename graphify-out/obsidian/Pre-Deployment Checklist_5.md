@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-ps.agent.md"
+source_file: ".opencode/agents/i-ps.md"
 type: "document"
-community: "Community 592"
-location: "L26"
+community: "Community 475"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_592
+  - community/Community_475
 ---
 
 # Pre-Deployment Checklist
@@ -15,11 +15,11 @@ tags:
 - [[1. Change Documentation_5]] - `contains` [EXTRACTED]
 - [[2. Testing Evidence_5]] - `contains` [EXTRACTED]
 - [[3. Backups & Rollback_5]] - `contains` [EXTRACTED]
-- [[4. Blast Radius_12]] - `contains` [EXTRACTED]
+- [[4. Blast Radius_11]] - `contains` [EXTRACTED]
 - [[5. Observability_5]] - `contains` [EXTRACTED]
 - [[6. Security_5]] - `contains` [EXTRACTED]
 - [[7. Communication_5]] - `contains` [EXTRACTED]
 - [[8. Service Control Commands_5]] - `contains` [EXTRACTED]
 - [[Skill Production Safety Checklist (PROD-SAFETY)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_592
+#graphify/document #graphify/EXTRACTED #community/Community_475

@@ -1,23 +1,22 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "test_e2e_watchtower.py"
+community: "Community 54"
 location: "L67"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_e2e_watchtowerpy
+  - graphify/EXTRACTED
+  - community/Community_54
 ---
 
 # pipeline()
 
 ## Connections
-- [[CanaryTripwire]] - `uses` [INFERRED]
-- [[ContextGuard]] - `uses` [INFERRED]
-- [[EncodingDetector]] - `uses` [INFERRED]
-- [[PromptGuard]] - `uses` [INFERRED]
-- [[SecurityPipeline]] - `uses` [INFERRED]
-- [[fixture_93]] - `references` [EXTRACTED]
+- [[CanaryTripwire]] - `calls` [EXTRACTED]
+- [[ContextGuard]] - `calls` [EXTRACTED]
+- [[EncodingDetector]] - `calls` [EXTRACTED]
+- [[PromptGuard]] - `calls` [EXTRACTED]
+- [[SecurityPipeline]] - `calls` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/EXTRACTED #community/Community_54

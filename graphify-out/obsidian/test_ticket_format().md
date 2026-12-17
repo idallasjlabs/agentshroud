@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/tests/test_edge_fuzz.py"
 type: "code"
-community: "Community 321"
+community: "Community 88"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_321
+  - community/Community_88
 ---
 
 # test_ticket_format()
 
 ## Connections
-- [[FUZZ]] - `references` [EXTRACTED]
-- [[given]] - `references` [EXTRACTED]
 - [[test_edge_fuzz.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_321
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-daedalus.agent.md"
+source_file: ".agents/skills/oracle/SKILL.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L19"
+community: "Community 1180"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_1180
 ---
 
 # Persona
 
 ## Connections
-- [[Daedalus — Concept Illustrator_5]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_1180

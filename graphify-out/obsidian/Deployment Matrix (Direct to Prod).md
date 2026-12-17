@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/skills/i-cicd/SKILL.md"
 type: "concept"
-community: "CI/CD Pipeline Advisor (SKILL)"
+community: "Community 289"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CI/CD_Pipeline_Advisor_SKILL
+  - community/Community_289
 ---
 
 # Deployment Matrix (Direct to Prod)
 
 ## Connections
 - [[CICD Pipeline Advisor (SKILL)]] - `references` [EXTRACTED]
-- [[Skill CICD Pipeline Advisor (CICD)_7]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)_6]] - `contains` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_SKILL
+#graphify/concept #graphify/EXTRACTED #community/Community_289

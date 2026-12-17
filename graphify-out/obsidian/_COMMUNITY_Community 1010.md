@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1010
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Approval Queue Health]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Basic Status (No Auth)]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Bot Health Check]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Container Health Check]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Full Health Report (Auth Required)]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Gateway Health Endpoints]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Health Check Intervals (Docker)]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Health Checks_1]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Health Checks]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Ledger Health]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Monitoring Script]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Related Notes_13]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Security Health Report]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[.process_inbound()_6]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_attach_lockdown_replaces_instance()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_falco_critical_escalates_instance_shared_with_telegram()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_proxy_falls_back_to_private_instance_when_standalone()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_proxy_uses_injected_instance()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[FakePipelineResult]] - code - gateway/tests/test_progressive_lockdown.py
+- [[PassthroughPipeline]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TelegramAPIProxy_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestLifespanWiring]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestTelegramProxyInjection]] - code - gateway/tests/test_progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 8 edges to [[_COMMUNITY_Community 226]]
+- 8 edges to [[_COMMUNITY_Community 358]]
+- 6 edges to [[_COMMUNITY_Community 541]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[Health Checks]] - degree 2, connects to 1 community
+- [[PassthroughPipeline]] - degree 11, connects to 5 communities
+- [[TelegramAPIProxy_1]] - degree 11, connects to 5 communities
+- [[TestTelegramProxyInjection]] - degree 8, connects to 5 communities
+- [[TestLifespanWiring]] - degree 7, connects to 5 communities
+- [[FakePipelineResult]] - degree 6, connects to 5 communities

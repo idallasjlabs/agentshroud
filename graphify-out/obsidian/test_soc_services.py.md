@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services.py"
 type: "code"
-community: "ServiceManager"
+community: "Community 90"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/Community_90
 ---
 
 # test_soc_services.py
@@ -19,7 +19,5 @@ tags:
 - [[TestServiceDescriptorDefaults]] - `contains` [EXTRACTED]
 - [[TestServiceManagerGetLogs]] - `contains` [EXTRACTED]
 - [[TestServiceManagerImport]] - `contains` [EXTRACTED]
-- [[Tests for gatewaysocservices.py — ServiceManager unit tests.]] - `rationale_for` [EXTRACTED]
-- [[socmodels.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/Community_90

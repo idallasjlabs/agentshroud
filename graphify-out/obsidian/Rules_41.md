@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mm.md"
+source_file: ".opencode/agents/i-mm.md"
 type: "document"
-community: "Community 407"
+community: "Community 346"
 location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_407
+  - community/Community_346
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_6]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_407
+#graphify/document #graphify/EXTRACTED #community/Community_346

@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1426
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Input Requirements_43]] - document - .github/agents/i-oracle.agent.md
-- [[Oracle — Feedback Analyst_5]] - document - .github/agents/i-oracle.agent.md
-- [[Output Format_58]] - document - .github/agents/i-oracle.agent.md
-- [[Persona_37]] - document - .github/agents/i-oracle.agent.md
-- [[Quality Checklist_43]] - document - .github/agents/i-oracle.agent.md
-- [[Role_109]] - document - .github/agents/i-oracle.agent.md
-- [[System Prompt_37]] - document - .github/agents/i-oracle.agent.md
-- [[i-oracle.agent]] - document - .github/agents/i-oracle.agent.md
+- [[Browser — Secure Browser Automation_1]] - document - .agents/skills/browser/README.md
+- [[Purpose_4]] - document - .agents/skills/browser/README.md
+- [[README_4]] - document - .agents/skills/browser/README.md
+- [[Related Skills_7]] - document - .agents/skills/browser/README.md
+- [[Usage_7]] - document - .agents/skills/browser/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 1790
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[cleanup()]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[err()_1]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[log()_7]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[test_sunday_upgrade_head_guard.sh]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[test_sunday_upgrade_head_guard.sh script]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[Skill kanban]] - document - .agents/agents/i-kanban.md
+- [[i-kanban]] - document - .agents/agents/i-kanban.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1414
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Redirect every Path(...) constructed inside the module into a sandbox. Absolute…]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[Replace _app_state_has with a controllable membership set.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[Replace shutil.which with a controllable name → path mapping.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[fake_path()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[fixture_47]] - code
-- [[flags()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[fs()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[tools()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[Code Review (CR)]] - document - .agents/skills/i-cr/README.md
+- [[Purpose_10]] - document - .agents/skills/i-cr/README.md
+- [[README_10]] - document - .agents/skills/i-cr/README.md
+- [[Related Skills_13]] - document - .agents/skills/i-cr/README.md
+- [[Usage_15]] - document - .agents/skills/i-cr/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +20,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1414
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 220]]
-
-## Top bridge nodes
-- [[fs()]] - degree 4, connects to 1 community
-- [[flags()]] - degree 3, connects to 1 community
-- [[tools()]] - degree 3, connects to 1 community

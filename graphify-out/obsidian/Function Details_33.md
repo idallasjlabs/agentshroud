@@ -1,23 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/drift_detector.py.md"
 type: "document"
-community: "mcp_audit.py"
-location: "L29"
+community: "Community 607"
+location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/mcp_auditpy
+  - community/Community_607
 ---
 
 # Function Details
 
 ## Connections
-- [[MCPAuditTrail.generate_report()]] - `contains` [EXTRACTED]
-- [[MCPAuditTrail.log_tool_call(agent_id, server_name, tool_name, parameters, findings_count, threat_level, blocked, block_reason, pii_redacted, call_id)]] - `contains` [EXTRACTED]
-- [[MCPAuditTrail.log_tool_result(call_id, agent_id, server_name, tool_name, success, error_message, result_summary, findings_count, threat_level, pii_redacted)]] - `contains` [EXTRACTED]
-- [[MCPAuditTrail.start_call(call_id)]] - `contains` [EXTRACTED]
-- [[MCPAuditTrail.verify_chain()]] - `contains` [EXTRACTED]
-- [[Query Methods]] - `contains` [EXTRACTED]
-- [[mcp_audit.py_2]] - `contains` [EXTRACTED]
+- [[ContainerSnapshot.config_hash()]] - `contains` [EXTRACTED]
+- [[DriftDetector.acknowledge_alert(alert_id)]] - `contains` [EXTRACTED]
+- [[DriftDetector.check_drift(current)]] - `contains` [EXTRACTED]
+- [[DriftDetector.get_alerts(container_id, unacknowledged_only, limit)]] - `contains` [EXTRACTED]
+- [[DriftDetector.set_baseline(snapshot)]] - `contains` [EXTRACTED]
+- [[drift_detector.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/mcp_auditpy
+#graphify/document #graphify/EXTRACTED #community/Community_607

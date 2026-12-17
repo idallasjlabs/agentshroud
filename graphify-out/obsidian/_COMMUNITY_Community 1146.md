@@ -9,16 +9,16 @@ members: 11
 
 ## Members
 - [[Daedalus — Concept Illustrator_10]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[Input Requirements_68]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[Output Format_93]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[Persona_52]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[Quality Checklist_60]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[Role_246]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[System Prompt_52]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[Input Requirements_73]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[Output Format_101]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[Persona_58]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[Quality Checklist_66]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[Role_264]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[SKILL_154]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[System Prompt_58]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
 - [[architecture.puml (PlantUML)_7]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[diagramsREADME_8]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[diagramsREADME_7]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
 - [[flow.mmd (Mermaid)_7]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[openclawskillsi-daedalusSKILL]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

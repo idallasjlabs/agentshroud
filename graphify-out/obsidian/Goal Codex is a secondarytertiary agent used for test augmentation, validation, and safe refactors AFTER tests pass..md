@@ -23,6 +23,7 @@ tags:
 - [[7) CODEX CLI OPERATIONAL RULES]] - `contains` [EXTRACTED]
 - [[8) CODEX CLI CONFIGURATION]] - `contains` [EXTRACTED]
 - [[9) CONFIGURATION FILES]] - `contains` [EXTRACTED]
+- [[AGENTS]] - `contains` [EXTRACTED]
 - [[AGENTS.md — Codex CLI Guidance]] - `contains` [EXTRACTED]
 - [[Testing Agent Workflow_1]] - `contains` [EXTRACTED]
 

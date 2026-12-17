@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-ui.md"
+source_file: "docker/config/hermes/skills/i-ui/SKILL.md"
 type: "document"
-community: "Community 408"
-location: "L363"
+community: "Community 379"
+location: "L361"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_408
+  - community/Community_379
 ---
 
 # Component contract rules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[React  Next.js Component Architecture_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_408
+#graphify/document #graphify/EXTRACTED #community/Community_379

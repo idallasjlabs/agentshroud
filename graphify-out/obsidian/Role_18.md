@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/athena.md"
+source_file: ".agents/agents/i-mcpm-doctor.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L9"
+community: "Community 534"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_534
 ---
 
 # Role
 
 ## Connections
-- [[Athena — Knowledge Distiller_7]] - `contains` [EXTRACTED]
+- [[Skill MCP Doctor (MCPM-DOCTOR)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_534

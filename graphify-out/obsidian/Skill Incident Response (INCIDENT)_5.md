@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-production/SKILL.md"
+source_file: ".opencode/agents/i-production.md"
 type: "document"
-community: "Community 740"
-location: "L5"
+community: "Community 670"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_740
+  - community/Community_670
 ---
 
 # Skill: Incident Response (INCIDENT)
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Incident Response Workflow_5]] - `contains` [EXTRACTED]
 - [[Post-Incident_5]] - `contains` [EXTRACTED]
-- [[Role_174]] - `contains` [EXTRACTED]
+- [[Role_206]] - `contains` [EXTRACTED]
 - [[Severity Matrix_5]] - `contains` [EXTRACTED]
-- [[hermesskillsi-productionSKILL]] - `contains` [EXTRACTED]
+- [[i-production_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_740
+#graphify/document #graphify/EXTRACTED #community/Community_670

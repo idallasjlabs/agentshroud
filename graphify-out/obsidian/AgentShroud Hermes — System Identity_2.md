@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/SOUL.md"
+source_file: "docker/config/openclaw/agents/hermes-soul.md"
 type: "document"
-community: "AgentShroud Hermes — System Identity"
+community: "Community 1377"
 location: "L2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Hermes__System_Identity
+  - community/Community_1377
 ---
 
 # AgentShroud Hermes — System Identity
@@ -18,6 +18,6 @@ tags:
 - [[Remote Hosts (SSH via gateway)_2]] - `contains` [EXTRACTED]
 - [[Trademark Notice_2]] - `contains` [EXTRACTED]
 - [[Your Role_2]] - `contains` [EXTRACTED]
-- [[hermesSOUL]] - `contains` [EXTRACTED]
+- [[hermes-soul_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Hermes__System_Identity
+#graphify/document #graphify/EXTRACTED #community/Community_1377

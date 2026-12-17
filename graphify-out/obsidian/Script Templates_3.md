@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/aws.md"
+source_file: ".github/agents/i-aws.agent.md"
 type: "document"
-community: "Community 259"
-location: "L266"
+community: "Community 204"
+location: "L269"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_204
 ---
 
 # Script Templates
 
 ## Connections
-- [[Deliverables_4]] - `contains` [EXTRACTED]
+- [[Deliverables_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_259
+#graphify/document #graphify/EXTRACTED #community/Community_204

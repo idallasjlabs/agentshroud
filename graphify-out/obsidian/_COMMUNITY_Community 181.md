@@ -1,53 +1,48 @@
 ---
 type: community
-members: 40
+members: 35
 ---
 
 # Community 181
 
-**Members:** 40 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[.config()]] - code - gateway/tests/test_config_validation.py
-- [[.config()_1]] - code - gateway/tests/test_config_validation.py
-- [[.config()_2]] - code - gateway/tests/test_config_validation.py
-- [[.test_approval_queue_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[.test_approval_queue_enabled()_1]] - code - gateway/tests/test_config_validation.py
-- [[.test_container_hardening()]] - code - gateway/tests/test_config_validation.py
-- [[.test_drift_detector_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[.test_egress_filter_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[.test_encrypted_store_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[.test_extensive_approval_actions()]] - code - gateway/tests/test_config_validation.py
-- [[.test_has_auth_token()]] - code - gateway/tests/test_config_validation.py
-- [[.test_has_auth_token_placeholder()]] - code - gateway/tests/test_config_validation.py
-- [[.test_has_gateway_bind()]] - code - gateway/tests/test_config_validation.py
-- [[.test_has_gateway_port()]] - code - gateway/tests/test_config_validation.py
-- [[.test_has_log_level()]] - code - gateway/tests/test_config_validation.py
-- [[.test_has_memory_limit()]] - code - gateway/tests/test_config_validation.py
-- [[.test_has_seccomp_profile()]] - code - gateway/tests/test_config_validation.py
-- [[.test_kill_switch_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[.test_kill_switch_enabled()_1]] - code - gateway/tests/test_config_validation.py
-- [[.test_long_retention()]] - code - gateway/tests/test_config_validation.py
-- [[.test_pii_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[.test_pii_enabled()_1]] - code - gateway/tests/test_config_validation.py
-- [[.test_pii_engine_presidio()]] - code - gateway/tests/test_config_validation.py
-- [[.test_prompt_guard_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[.test_rootless()]] - code - gateway/tests/test_config_validation.py
-- [[.test_ssh_requires_approval()]] - code - gateway/tests/test_config_validation.py
-- [[.test_ssh_requires_approval()_1]] - code - gateway/tests/test_config_validation.py
-- [[.test_tailscale_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[.test_telemetry_disabled()]] - code - gateway/tests/test_config_validation.py
-- [[.test_trust_manager_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[Parse a .env file into a dict (ignoring comments and blanks).]] - rationale - gateway/tests/test_config_validation.py
-- [[Path_5]] - code
-- [[TestMinimalConfig]] - code - gateway/tests/test_config_validation.py
-- [[TestParanoidConfig]] - code - gateway/tests/test_config_validation.py
-- [[TestRecommendedConfig]] - code - gateway/tests/test_config_validation.py
-- [[_parse_env_file()]] - code - gateway/tests/test_config_validation.py
-- [[fixture_11]] - code
-- [[minimal.env should have reasonable defaults.]] - rationale - gateway/tests/test_config_validation.py
-- [[paranoid.env should enable ALL security features.]] - rationale - gateway/tests/test_config_validation.py
-- [[recommended.env should balance security and usability.]] - rationale - gateway/tests/test_config_validation.py
+- [[.test_allows_file_named_environ_elsewhere()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_allows_plain_command()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_allows_unrelated_file()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_base64_padding_is_credential()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_blocks_cat_proc_environ_pattern()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_blocks_env_command()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_blocks_exact_proc_self_environ()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_blocks_indirect_var_expansion()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_blocks_printenv()_1]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_blocks_wildcard_proc_pid_environ()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_clean_output_unchanged_and_no_leakage()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_clear_resets_leakages()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_critical_leakage_yields_critical_risk()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_empty_command_is_allowed()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_export_writes_valid_json_report()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_long_alphanumeric_is_credential()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_many_medium_yields_medium_risk()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_multiple_high_yields_high_risk()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_named_var_with_short_value_uses_redacted_marker()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_no_activity_is_low_risk()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_plain_word_is_not_credential()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_scrubs_credential_looking_value_for_unknown_var()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_scrubs_named_credential_env_var()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_scrubs_openai_key_pattern()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_short_value_is_not_credential()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_summary_aggregates_by_severity_and_method()]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_unparseable_text_is_allowed()]] - code - gateway/tests/test_env_guard_class.py
+- [[TestCheckCommandExecution]] - code - gateway/tests/test_env_guard_class.py
+- [[TestCheckFileAccess]] - code - gateway/tests/test_env_guard_class.py
+- [[TestLooksLikeCredential]] - code - gateway/tests/test_env_guard_class.py
+- [[TestMonitorEnvironmentAccess]] - code - gateway/tests/test_env_guard_class.py
+- [[TestScrubCommandOutput]] - code - gateway/tests/test_env_guard_class.py
+- [[TestSummaryAndExport]] - code - gateway/tests/test_env_guard_class.py
+- [[guard()_2]] - code - gateway/tests/test_env_guard_class.py
+- [[test_env_guard_class.py]] - code - gateway/tests/test_env_guard_class.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,10 +52,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[TestParanoidConfig]] - degree 21, connects to 1 community
-- [[TestRecommendedConfig]] - degree 8, connects to 1 community
-- [[TestMinimalConfig]] - degree 7, connects to 1 community
-- [[_parse_env_file()]] - degree 6, connects to 1 community
+- [[TestCheckCommandExecution]] - degree 9, connects to 1 community
+- [[test_env_guard_class.py]] - degree 8, connects to 1 community
+- [[TestScrubCommandOutput]] - degree 7, connects to 1 community
+- [[TestCheckFileAccess]] - degree 6, connects to 1 community
+- [[TestLooksLikeCredential]] - degree 6, connects to 1 community

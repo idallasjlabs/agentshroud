@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/event_adapter.py"
 type: "rationale"
-community: "soc/models.py"
+community: "Community 90"
 location: "L208"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/Community_90
 ---
 
 # Collect recent SecurityEvents from AuditStore (async-safe read).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[collect_recent_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/soc/modelspy
+#graphify/rationale #graphify/EXTRACTED #community/Community_90

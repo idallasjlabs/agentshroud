@@ -1,25 +1,17 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: "docs/setup/APPLE-SERVICES-SETUP.md"
 type: "document"
-community: "Community 412"
-location: "L7"
+community: "Community 357"
+location: "L162"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_412
+  - community/Community_357
 ---
 
 # iCloud Services
 
 ## Connections
-- [[.opencodeagentsicloud]] - `contains` [EXTRACTED]
-- [[Calendar Operations_7]] - `contains` [EXTRACTED]
-- [[Configuration_19]] - `contains` [EXTRACTED]
-- [[Contact Operations_7]] - `contains` [EXTRACTED]
-- [[Mail Operations_7]] - `contains` [EXTRACTED]
-- [[Notes Operations_7]] - `contains` [EXTRACTED]
-- [[Security_26]] - `contains` [EXTRACTED]
-- [[Setup_9]] - `contains` [EXTRACTED]
-- [[Troubleshooting_52]] - `contains` [EXTRACTED]
+- [[📋 Setup Checklist]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_412
+#graphify/document #graphify/EXTRACTED #community/Community_357

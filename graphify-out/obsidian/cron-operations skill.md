@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt"
 type: "concept"
-community: "competitive-report-*.md dated reports"
+community: "Community 1139"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/competitive-report-md_dated_reports
+  - community/Community_1139
 ---
 
 # cron-operations skill
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hermes Competitive Intelligence Email (AMPM)_1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/competitive-report-md_dated_reports
+#graphify/concept #graphify/EXTRACTED #community/Community_1139

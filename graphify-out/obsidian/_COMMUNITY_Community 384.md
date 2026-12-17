@@ -1,40 +1,38 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # Community 384
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[Accessibility Requirements_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Anti-Patterns to Flag_36]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[BEM (Block Element Modifier)_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Breakpoints (mobile-first)_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Button_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[CSS Architecture Recommendations_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[CSS Modules (React  Next.js)_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Component Patterns_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Component contract rules_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Component file structure_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Container Query Pattern (preferred over breakpoints for components)_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Core Discipline Structure → Component → Layout → Validate_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Dark  Light Theme Implementation_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Dashboard Grid_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Data Table_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Dependencies_27]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Form Field_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Modal  Dialog_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Navigation_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[React  Next.js Component Architecture_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Responsive Layout System_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Role_185]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Rules_38]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Skill UI Expert (UI)_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[UI Validation Checklist_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Utility-First (Tailwind  custom utilities)_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[openclawskillsi-uiSKILL]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Agent Interaction Protocol_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Architecture Context_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Critical Rules_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D0 — Planning & Scoping_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D1 — Team & Expertise Identification_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D2 — Problem Description (Data Collection & Characterization)_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D3 — Interim Containment Assessment_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D4 — Root Cause Analysis (Correlated Event Detection)_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D5 — Permanent Corrective Action Definition_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D6 — Implementation Verification_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D7 — Systemic Prevention_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D8 — Documentation & Recognition_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[How to Collaborate with the AWS Agent_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[How to Interact with the Human Investigator_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Input Requirements_14]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Learning System and XML Configuration Parsing_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Overview_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[SKILL_6]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Step 1 Collect the Error Event Data_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Step 2 Collect ALL Data in the Time Window_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Step 3 Collect Alarms and Events_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Step 4 Build the IS  IS NOT Matrix_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Step 5 Establish Baseline_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[The 8D Investigation Process_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

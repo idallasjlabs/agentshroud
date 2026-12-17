@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "version_routes.py"
+community: "Community 753"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/version_routespy
+  - community/Community_753
 ---
 
 # tmp_db()
 
 ## Connections
 - [[Create a temporary database for testing.]] - `rationale_for` [EXTRACTED]
-- [[fixture_124]] - `references` [EXTRACTED]
 - [[test_agentshroud_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/version_routespy
+#graphify/code #graphify/EXTRACTED #community/Community_753

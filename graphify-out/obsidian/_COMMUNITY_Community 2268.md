@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2268
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Skill incident-response_5]] - document - .github/agents/i-incident-response.agent.md
-- [[i-incident-response.agent]] - document - .github/agents/i-incident-response.agent.md
+- [[Startup Flow Diagram (vault note)]] - document - docs/vault/09 - Diagrams/Startup Flow Diagram.md
 
 ## Live Query (requires Dataview plugin)
 

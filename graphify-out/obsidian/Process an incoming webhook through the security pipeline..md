@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "rationale"
-community: ".process_webhook"
+community: "Community 752"
 location: "L105"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/process_webhook
+  - community/Community_752
 ---
 
 # Process an incoming webhook through the security pipeline.
 
 ## Connections
-- [[dot-process_webhook()]] - `rationale_for` [EXTRACTED]
+- [[.process_webhook()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/process_webhook
+#graphify/rationale #graphify/EXTRACTED #community/Community_752

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1673
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[MCP Doctor (MCPM-DOCTOR)_1]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[Purpose_123]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[Related Skills_53]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[Usage_63]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[hermesskillsi-mcpm-doctorREADME]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
+- [[Get API key from argument first, then environment.]] - rationale - skills/openclaw/nano-banana-pro/scripts/generate_image.py
+- [[generate_image.py]] - code - skills/openclaw/nano-banana-pro/scripts/generate_image.py
+- [[get_api_key()]] - code - skills/openclaw/nano-banana-pro/scripts/generate_image.py
+- [[main()_33]] - code - skills/openclaw/nano-banana-pro/scripts/generate_image.py
 
 ## Live Query (requires Dataview plugin)
 

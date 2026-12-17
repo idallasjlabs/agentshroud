@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/01 - Architecture/Startup Sequence.md"
+source_file: ".cursor/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "Startup Sequence"
+community: "Community 383"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Startup_Sequence
+  - community/Community_383
 ---
 
 # Overview
 
 ## Connections
-- [[Startup Sequence]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Startup_Sequence
+#graphify/document #graphify/EXTRACTED #community/Community_383

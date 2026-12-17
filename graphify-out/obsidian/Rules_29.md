@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-ux.md"
+source_file: ".github/agents/i-tw.agent.md"
 type: "document"
-community: "Community 305"
-location: "L31"
+community: "Community 361"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_305
+  - community/Community_361
 ---
 
 # Rules
 
 ## Connections
-- [[Skill UX Expert (UX)_7]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_305
+#graphify/document #graphify/EXTRACTED #community/Community_361

@@ -10,13 +10,13 @@ members: 9
 ## Members
 - [[Branch Naming_6]] - document - docker/config/hermes/skills/i-gg/SKILL.md
 - [[Commit Messages  (Conventional Commits)_6]] - document - docker/config/hermes/skills/i-gg/SKILL.md
-- [[Emergency Hotfix_14]] - document - docker/config/hermes/skills/i-gg/SKILL.md
+- [[Emergency Hotfix_12]] - document - docker/config/hermes/skills/i-gg/SKILL.md
 - [[Mandatory Workflow  (10 steps)_6]] - document - docker/config/hermes/skills/i-gg/SKILL.md
 - [[Protected Branch_6]] - document - docker/config/hermes/skills/i-gg/SKILL.md
 - [[REFUSE These_6]] - document - docker/config/hermes/skills/i-gg/SKILL.md
-- [[Role_278]] - document - docker/config/hermes/skills/i-gg/SKILL.md
+- [[Role_230]] - document - docker/config/hermes/skills/i-gg/SKILL.md
+- [[SKILL_95]] - document - docker/config/hermes/skills/i-gg/SKILL.md
 - [[Skill Git Workflow Guardian (GIT-GUARD)_6]] - document - docker/config/hermes/skills/i-gg/SKILL.md
-- [[hermesskillsi-ggSKILL]] - document - docker/config/hermes/skills/i-gg/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

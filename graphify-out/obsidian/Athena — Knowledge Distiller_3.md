@@ -1,21 +1,21 @@
 ---
-source_file: "docker/config/hermes/skills/i-athena/SKILL.md"
+source_file: ".cursor/agents/athena.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L6"
+community: "Community 941"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_941
 ---
 
 # Athena — Knowledge Distiller
 
 ## Connections
-- [[Input Requirements_3]] - `contains` [EXTRACTED]
-- [[Output Format_10]] - `contains` [EXTRACTED]
-- [[Persona_3]] - `contains` [EXTRACTED]
-- [[Role_14]] - `contains` [EXTRACTED]
-- [[hermesskillsi-athenaSKILL]] - `contains` [EXTRACTED]
+- [[Input Requirements_21]] - `contains` [EXTRACTED]
+- [[Output Format_29]] - `contains` [EXTRACTED]
+- [[Persona_16]] - `contains` [EXTRACTED]
+- [[Role_77]] - `contains` [EXTRACTED]
+- [[athena_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_941

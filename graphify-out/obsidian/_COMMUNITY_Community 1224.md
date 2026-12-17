@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1224
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Alternate Compose Files]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
-- [[Networks_1]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
-- [[Related Notes_25]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
-- [[Secrets Files]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
-- [[Services]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
-- [[Volumes_2]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
-- [[agentshroud (agentshroud-bot)]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
-- [[docker-compose.yml_1]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
-- [[docker-compose.yml]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
-- [[gateway (agentshroud-gateway)]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[Default Ports]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[Environment Variables_3]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[Key Class `PortManager`]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[Purpose_124]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[Related Notes_10]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[`resolve_ports(desired dictstr, int) → dictstr, int`]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[port_manager.py_1]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[port_manager.py]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
 
 ## Live Query (requires Dataview plugin)
 

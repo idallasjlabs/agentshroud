@@ -1,34 +1,33 @@
 ---
 type: community
-members: 44
+members: 43
 ---
 
 # Community 138
 
-**Members:** 44 nodes
+**Members:** 43 nodes
 
 ## Members
 - [[--noproxy gateway is required so the call reaches the control-plane directly.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[A command with quotesmetacharacters cannot inject extra JSON fields. This is…]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[An explicitly set GATEWAY_AUTH_TOKEN takes priority over the _FILE (back-…]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Belt-and-suspenders the wrapper must not contain a literal empty Bearer. The…]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[CompletedProcess_1]] - code
+- [[A command with quotesmetacharacters cannot inject extra JSON fields.      This]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
+- [[An explicitly set GATEWAY_AUTH_TOKEN takes priority over the _FILE (back-compat]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
+- [[Belt-and-suspenders the wrapper must not contain a literal empty Bearer.      T]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
+- [[CompletedProcess_2]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
 - [[Extract the 'Bearer token' value from the captured curl argv.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
 - [[GATEWAY_AUTH_TOKEN_FILE contents become the Bearer token (Hermes path).]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Hermes' belt-and-suspenders tirith trust must be scoped, never blanket. It may…]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
+- [[Hermes' belt-and-suspenders tirith trust must be scoped, never blanket.      It]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
 - [[Literal newlinestabsbackslashesquotes round-trip through JSON safely.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
 - [[OPENCLAW_GATEWAY_PASSWORD_FILE contents become the Bearer token.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Proof the exemption is NARROW an EXTERNAL http curl is still flaggable. We…]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Pull the _json_escape helper + payload-build block out of the wrapper. We run…]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
+- [[Proof the exemption is NARROW an EXTERNAL http curl is still flaggable.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
+- [[Pull the _json_escape helper + payload-build block out of the wrapper.      We r]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
 - [[Return the contents of ``` fenced code blocks (the runnable recipes).]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Run the real wrapper with a fake `curl` that records its argv. The stub curl…]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
+- [[Run the real wrapper with a fake `curl` that records its argv.      The stub cur]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
 - [[Run the wrapper's shell payload builder and return the emitted JSON text.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[The documented agent-facing RECIPE (fenced code) must be scanner-clean. This is…]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[The interpreter-free builder produces valid JSON for a normal command. PATH is…]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
+- [[The documented agent-facing RECIPE (fenced code) must be scanner-clean.      Thi]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
+- [[The interpreter-free builder produces valid JSON for a normal command.      PATH]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
 - [[The wrapper hard-codes the internal control-plane endpoint and nothing else.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[The wrapper must NOT shell out to python3python for JSON building. Regression…]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Validate the internal-gateway SSH-exec wrapper fix for both bots. Bug both bot…]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[With NO token source the wrapper must fail loudly and NOT call curl. Guards…]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
+- [[The wrapper must NOT shell out to python3python for JSON building.      Regress]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
+- [[With NO token source the wrapper must fail loudly and NOT call curl.      Guards]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
 - [[Wrapper is COPY'd into and chmod'd in BOTH bot Dockerfiles.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
 - [[_bearer_from_argv()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
 - [[_build_payload_via_shell()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py

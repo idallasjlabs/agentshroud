@@ -1,20 +1,24 @@
 ---
 source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "DockerEngine"
+community: "Community 106"
 location: "L637"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/DockerEngine
+  - graphify/INFERRED
+  - community/Community_106
 ---
 
 # TestContainerInfo
 
 ## Connections
-- [[dot-test_defaults()]] - `method` [EXTRACTED]
-- [[dot-test_with_data()]] - `method` [EXTRACTED]
-- [[ContainerInfo]] - `uses` [INFERRED]
+- [[.test_defaults()_1]] - `method` [EXTRACTED]
+- [[.test_with_data()]] - `method` [EXTRACTED]
+- [[AppleContainerEngine]] - `uses` [INFERRED]
+- [[ContainerInfo_2]] - `uses` [INFERRED]
+- [[DockerEngine]] - `uses` [INFERRED]
+- [[PodmanEngine]] - `uses` [INFERRED]
+- [[ServiceDef]] - `uses` [INFERRED]
 - [[test_runtime_engines.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DockerEngine
+#graphify/code #graphify/INFERRED #community/Community_106

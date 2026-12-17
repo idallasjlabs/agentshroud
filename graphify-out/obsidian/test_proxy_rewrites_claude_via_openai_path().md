@@ -1,22 +1,19 @@
 ---
 source_file: "gateway/tests/test_claude_via_openai_path.py"
 type: "code"
-community: "test_anthropic_openai_translator.py"
+community: "Community 69"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_anthropic_openai_translatorpy
+  - community/Community_69
 ---
 
 # test_proxy_rewrites_claude_via_openai_path()
 
 ## Connections
-- [[LLMProxy]] - `uses` [INFERRED]
-- [[The combined path v1chatcompletions with model=claude- must end up POSTing…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_82]] - `references` [EXTRACTED]
-- [[fake_open()_2]] - `indirect_call` [INFERRED]
-- [[mock_forward()_6]] - `indirect_call` [INFERRED]
+- [[LLMProxy]] - `calls` [EXTRACTED]
+- [[The combined path v1chatcompletions with model=claude- must     end up POST]] - `rationale_for` [EXTRACTED]
 - [[test_claude_via_openai_path.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy
+#graphify/code #graphify/EXTRACTED #community/Community_69

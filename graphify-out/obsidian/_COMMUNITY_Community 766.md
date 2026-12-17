@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 766
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.opencodeagentsi-production]] - document - .opencode/agents/i-production.md
-- [[Follow-up (within 48 hours)_2]] - document - .opencode/agents/i-production.md
-- [[Glue Job Rollback_2]] - document - .opencode/agents/i-production.md
-- [[Immediate (within 2 hours)_2]] - document - .opencode/agents/i-production.md
-- [[Incident Response Workflow_2]] - document - .opencode/agents/i-production.md
-- [[Phase 1 ASSESS (Max 5 minutes)_2]] - document - .opencode/agents/i-production.md
-- [[Phase 2 COMMUNICATE (Concurrent with assess)_2]] - document - .opencode/agents/i-production.md
-- [[Phase 3 MITIGATE (Rollback First!)_2]] - document - .opencode/agents/i-production.md
-- [[Post-Incident_2]] - document - .opencode/agents/i-production.md
-- [[Post-Mortem Template_2]] - document - .opencode/agents/i-production.md
-- [[RDS Rollback (Point-in-Time or Snapshot)_2]] - document - .opencode/agents/i-production.md
-- [[Role_7]] - document - .opencode/agents/i-production.md
-- [[S3 Data Rollback_2]] - document - .opencode/agents/i-production.md
-- [[Severity Matrix_2]] - document - .opencode/agents/i-production.md
-- [[Skill Incident Response (INCIDENT)_2]] - document - .opencode/agents/i-production.md
-- [[Step Function Rollback_2]] - document - .opencode/agents/i-production.md
-- [[Zabbix Rollback_2]] - document - .opencode/agents/i-production.md
+- [[Configuration  Environment Variables_20]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[Default Allowlist]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[Default Denylist Categories]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[EgressFilterConfig._matches_any_pattern(domain, patterns)]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[EgressFilterConfig.from_environment()]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[EgressFilterConfig.get_effective_allowlist(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[EgressFilterConfig.is_denylisted(domain)]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[Function Details_34]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[Key Classes  Functions_37]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[Purpose_155]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[Related_41]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[Responsibilities_39]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[Threat Model_10]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[egress_config.py_2]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[egress_config.py_1]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
 
 ## Live Query (requires Dataview plugin)
 

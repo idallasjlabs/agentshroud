@@ -47,8 +47,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 999]]
-- 1 edge to [[_COMMUNITY_Community 508]]
+- 1 edge to [[_COMMUNITY_Community 268]]
+- 1 edge to [[_COMMUNITY_Community 1236]]
 
 ## Top bridge nodes
 - [[AgentShroud Security Value Proposition - Revised]] - degree 9, connects to 2 communities

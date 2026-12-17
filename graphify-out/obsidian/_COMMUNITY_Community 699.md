@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 699
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Blue Team Security Assessment — AgentShroud v0.8.0 Round 2]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[CRITICAL Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[Executive Summary_13]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[HIGH Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[LOW Findings_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[MEDIUM Findings_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[R2-C1 RBAC Management Endpoints Missing Authentication]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[R2-H1 1Password CLI Download Without Checksum Verification (Bot Dockerfile)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[R2-H2 Bot Dockerfile Missing setuidsetgid Bit Stripping (CIS 4.8)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[R2-L1 No Global Security Headers Middleware for API Responses]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[R2-L2 WebSocket Connection Leak in `webapi.py`]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[R2-L3 OCI Image Version Labels Outdated]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[R2-M1 Missing `aiohttp` in `requirements.txt`]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[R2-M2 WebSocket Endpoints in `webapi.py` Use Full Auth Token (Not Scoped)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[R2-M3 Trivy Downloads Without Checksum Verification (Both Dockerfiles)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[Recommendations_2]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[Verification of Round 1 Fixes]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[blue-team-assessment-v0.8.0-r2]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[1. Scope of Change]] - document - .agents/agents/i-pca.md
+- [[2. What Changes and Why]] - document - .agents/agents/i-pca.md
+- [[3. Scalability Gate]] - document - .agents/agents/i-pca.md
+- [[4. Blast Radius]] - document - .agents/agents/i-pca.md
+- [[5. Known Limits and Assumptions]] - document - .agents/agents/i-pca.md
+- [[6. Alternatives Considered]] - document - .agents/agents/i-pca.md
+- [[7. Open Questions]] - document - .agents/agents/i-pca.md
+- [[8. Verification Plan]] - document - .agents/agents/i-pca.md
+- [[9. Current Production Status Reviewed]] - document - .agents/agents/i-pca.md
+- [[Closing Gate]] - document - .agents/agents/i-pca.md
+- [[Output Format Rules]] - document - .agents/agents/i-pca.md
+- [[Output Sections (ALL required)]] - document - .agents/agents/i-pca.md
+- [[Persisted Artifact Mode (opt-in repos only)]] - document - .agents/agents/i-pca.md
+- [[Role_22]] - document - .agents/agents/i-pca.md
+- [[Skill Pre-Change Analysis (PCA)]] - document - .agents/agents/i-pca.md
+- [[i-pca]] - document - .agents/agents/i-pca.md
 
 ## Live Query (requires Dataview plugin)
 

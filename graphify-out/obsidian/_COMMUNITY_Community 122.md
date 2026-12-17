@@ -1,59 +1,56 @@
 ---
 type: community
-members: 46
+members: 43
 ---
 
 # Community 122
 
-**Members:** 46 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[.__init__()_208]] - code - gateway/security/instruction_envelope.py
-- [[._compute_signature()]] - code - gateway/security/instruction_envelope.py
-- [[.sign()]] - code - gateway/security/instruction_envelope.py
-- [[.test_different_keys_fail_verification()]] - code - gateway/tests/test_instruction_envelope.py
-- [[.test_different_signers_same_key_verify()]] - code - gateway/tests/test_instruction_envelope.py
-- [[.test_envelope_wraps_system_prompt()]] - code - gateway/tests/test_instruction_envelope.py
-- [[.test_envelope_wraps_tool_result()]] - code - gateway/tests/test_instruction_envelope.py
-- [[.test_sign_and_verify_roundtrip()]] - code - gateway/tests/test_instruction_envelope.py
-- [[.test_tampered_content_fails()]] - code - gateway/tests/test_instruction_envelope.py
-- [[.test_tampered_signature_fails()]] - code - gateway/tests/test_instruction_envelope.py
-- [[.verify()]] - code - gateway/security/instruction_envelope.py
-- [[.wrap_system_prompt()]] - code - gateway/security/instruction_envelope.py
-- [[.wrap_tool_result()]] - code - gateway/security/instruction_envelope.py
-- [[A signed instruction or tool result.]] - rationale - gateway/security/instruction_envelope.py
-- [[Convenience sign a system prompt as issuer='system'.]] - rationale - gateway/security/instruction_envelope.py
-- [[Convenience sign a tool result as issuer='tooltool_name'.]] - rationale - gateway/security/instruction_envelope.py
-- [[EnvelopeSigner]] - code - gateway/security/instruction_envelope.py
-- [[Envelopes signed with one key should not verify with a different key.]] - rationale - gateway/tests/test_instruction_envelope.py
-- [[InstructionEnvelope]] - code - gateway/security/instruction_envelope.py
-- [[Modifying content after signing should fail verification.]] - rationale - gateway/tests/test_instruction_envelope.py
-- [[Modifying the signature directly should fail verification.]] - rationale - gateway/tests/test_instruction_envelope.py
-- [[Return True if the envelope's signature is valid.]] - rationale - gateway/security/instruction_envelope.py
-- [[Return ``(content, source)`` if ``wrapped`` is intact and correctly signed.]] - rationale - gateway/security/instruction_envelope.py
-- [[Return ``content`` wrapped and signed as untrusted third-party input.]] - rationale - gateway/security/instruction_envelope.py
-- [[Return a signed envelope for content.]] - rationale - gateway/security/instruction_envelope.py
-- [[Signed Instruction Envelopes — C46 Wraps instructions and tool results in HMAC-…]] - rationale - gateway/security/instruction_envelope.py
-- [[Signs and verifies InstructionEnvelopes. Usage signer = EnvelopeSigner() env…]] - rationale - gateway/security/instruction_envelope.py
-- [[TestEnvelopeSigner]] - code - gateway/tests/test_instruction_envelope.py
-- [[Tests for EnvelopeSigner (C46 — Signed Instruction Envelopes).]] - rationale - gateway/tests/test_instruction_envelope.py
-- [[Two signers sharing the same key can cross-verify envelopes.]] - rationale - gateway/tests/test_instruction_envelope.py
-- [[_defang()]] - code - gateway/security/instruction_envelope.py
-- [[_id()]] - code - gateway/tests/test_untrusted_envelope.py
-- [[fixture_131]] - code
-- [[instruction_envelope.py]] - code - gateway/security/instruction_envelope.py
-- [[sign() + verify() should return True for unmodified content.]] - rationale - gateway/tests/test_instruction_envelope.py
-- [[signer()]] - code - gateway/tests/test_instruction_envelope.py
-- [[test_embedded_delimiters_are_neutralised()]] - code - gateway/tests/test_untrusted_envelope.py
-- [[test_instruction_envelope.py]] - code - gateway/tests/test_instruction_envelope.py
-- [[test_signature_verifies_and_detects_tampering()]] - code - gateway/tests/test_untrusted_envelope.py
-- [[test_source_is_sanitised()]] - code - gateway/tests/test_untrusted_envelope.py
-- [[test_untrusted_envelope.py]] - code - gateway/tests/test_untrusted_envelope.py
-- [[test_wrapped_content_is_delimited_and_labelled()]] - code - gateway/tests/test_untrusted_envelope.py
-- [[unwrap_untrusted()]] - code - gateway/security/instruction_envelope.py
-- [[wrap_system_prompt() sets issuer='system' and passes verification.]] - rationale - gateway/tests/test_instruction_envelope.py
-- [[wrap_tool_result() sets issuer='toolname' and passes verification.]] - rationale - gateway/tests/test_instruction_envelope.py
-- [[wrap_untrusted()]] - code - gateway/security/instruction_envelope.py
+- [[.__init__()_208]] - code - gateway/tests/test_sanitizer.py
+- [[.__init__()_209]] - code - gateway/tests/test_sanitizer.py
+- [[.analyze()_2]] - code - gateway/tests/test_sanitizer.py
+- [[.anonymize()]] - code - gateway/tests/test_sanitizer.py
+- [[Bare 10-digit Telegram UID must pass through unchanged — no PHONE_NUMBER.]] - rationale - gateway/tests/test_sanitizer.py
+- [[Phone number with separator must still be redacted.]] - rationale - gateway/tests/test_sanitizer.py
+- [[Regex-only path must not match bare 10-digit digit string as phone number.]] - rationale - gateway/tests/test_sanitizer.py
+- [[Returns a single PERSON hit at a fixed score (0.92, just above the floor).]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test content with multiple PII types]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test content with no PII]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test credit card redaction]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test email address redaction]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test empty content handling]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test phone number redaction]] - rationale - gateway/tests/test_sanitizer.py
+- [[UID in parens — as written in contributor logs — must not be redacted.]] - rationale - gateway/tests/test_sanitizer.py
+- [[_FakeAnalyzer]] - code - gateway/tests/test_sanitizer.py
+- [[_FakeAnonymizer]] - code - gateway/tests/test_sanitizer.py
+- [[_FakeRecognizerResult_1]] - code - gateway/tests/test_sanitizer.py
+- [[_presidio_sanitizer()]] - code - gateway/tests/test_sanitizer.py
+- [[_regex_sanitizer()]] - code - gateway/tests/test_sanitizer.py
+- [[test_block_action_blocks_and_withholds_pii()]] - code - gateway/tests/test_sanitizer.py
+- [[test_block_action_clean_content_passes_unchanged()]] - code - gateway/tests/test_sanitizer.py
+- [[test_credit_card_detection()]] - code - gateway/tests/test_sanitizer.py
+- [[test_email_detection()]] - code - gateway/tests/test_sanitizer.py
+- [[test_empty_content()]] - code - gateway/tests/test_sanitizer.py
+- [[test_min_confidence_above_one_rejected()]] - code - gateway/tests/test_sanitizer.py
+- [[test_min_confidence_at_floor_is_identical_to_default()]] - code - gateway/tests/test_sanitizer.py
+- [[test_min_confidence_can_be_raised()]] - code - gateway/tests/test_sanitizer.py
+- [[test_min_confidence_cannot_be_lowered_below_floor()]] - code - gateway/tests/test_sanitizer.py
+- [[test_mixed_pii()]] - code - gateway/tests/test_sanitizer.py
+- [[test_monitor_mode_reports_but_never_mutates()]] - code - gateway/tests/test_sanitizer.py
+- [[test_no_pii()]] - code - gateway/tests/test_sanitizer.py
+- [[test_per_call_action_override()]] - code - gateway/tests/test_sanitizer.py
+- [[test_per_call_invalid_action_rejected()]] - code - gateway/tests/test_sanitizer.py
+- [[test_phone_detection()]] - code - gateway/tests/test_sanitizer.py
+- [[test_raised_threshold_with_block_only_blocks_above_threshold()]] - code - gateway/tests/test_sanitizer.py
+- [[test_real_phone_still_redacted()]] - code - gateway/tests/test_sanitizer.py
+- [[test_redact_action_unchanged_and_not_blocked()]] - code - gateway/tests/test_sanitizer.py
+- [[test_regex_fallback_requires_separator()]] - code - gateway/tests/test_sanitizer.py
+- [[test_sanitizer.py]] - code - gateway/tests/test_sanitizer.py
+- [[test_ssn_detection()]] - code - gateway/tests/test_sanitizer.py
+- [[test_telegram_uid_not_redacted_as_phone()]] - code - gateway/tests/test_sanitizer.py
+- [[test_uid_inside_parens_preserved()]] - code - gateway/tests/test_sanitizer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,18 +60,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 322]]
-- 4 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 321]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 13 edges to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[EnvelopeSigner]] - degree 34, connects to 8 communities
-- [[InstructionEnvelope]] - degree 12, connects to 2 communities
-- [[instruction_envelope.py]] - degree 11, connects to 2 communities
-- [[wrap_untrusted()]] - degree 11, connects to 1 community
-- [[unwrap_untrusted()]] - degree 8, connects to 1 community
+- [[test_sanitizer.py]] - degree 30, connects to 1 community
+- [[_regex_sanitizer()]] - degree 11, connects to 1 community
+- [[_presidio_sanitizer()]] - degree 8, connects to 1 community
+- [[_FakeAnalyzer]] - degree 7, connects to 1 community
+- [[_FakeRecognizerResult_1]] - degree 5, connects to 1 community

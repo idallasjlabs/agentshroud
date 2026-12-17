@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-production.md"
+source_file: "docker/config/openclaw/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 738"
-location: "L14"
+community: "Community 742"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_738
+  - community/Community_742
 ---
 
 # Severity Matrix
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Incident Response (INCIDENT)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_738
+#graphify/document #graphify/EXTRACTED #community/Community_742

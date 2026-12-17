@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-aws.agent.md"
 type: "document"
-community: "Community 280"
+community: "Community 204"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_204
 ---
 
 # i-aws.agent.md
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_4]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_280
+#graphify/document #graphify/EXTRACTED #community/Community_204

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/sf/SKILL-20261003-1855.md"
+source_file: ".cursor/agents/sf.md"
 type: "document"
-community: "Community 1060"
-location: "L8"
+community: "Community 882"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1060
+  - community/Community_882
 ---
 
 # Identity
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_6]] - `contains` [EXTRACTED]
+- [[Salesforce CLI (`sf`) Agent_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1060
+#graphify/document #graphify/EXTRACTED #community/Community_882

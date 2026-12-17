@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "Community 132"
+community: "Community 80"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_80
 ---
 
 # _keypair()
@@ -20,4 +20,4 @@ tags:
 - [[.test_wrong_key_refuses()]] - `calls` [EXTRACTED]
 - [[test_edge_descriptors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_80

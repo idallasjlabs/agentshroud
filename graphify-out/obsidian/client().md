@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/tests/test_api_contract_fuzz.py"
+source_file: "chatbot/test_main.py"
 type: "code"
-community: "app"
-location: "L144"
+community: "Community 63"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_63
 ---
 
 # client()
 
 ## Connections
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_36]] - `references` [EXTRACTED]
-- [[test_api_contract_fuzz.py]] - `contains` [EXTRACTED]
+- [[test_main.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/Community_63

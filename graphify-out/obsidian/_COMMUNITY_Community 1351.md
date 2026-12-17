@@ -26,10 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1783]]
-- 1 edge to [[_COMMUNITY_Community 1938]]
 - 1 edge to [[_COMMUNITY_Community 1264]]
 - 1 edge to [[_COMMUNITY_Community 1222]]
+- 1 edge to [[_COMMUNITY_Community 1938]]
+- 1 edge to [[_COMMUNITY_Community 1783]]
 
 ## Top bridge nodes
 - [[STRIDE Threat Analysis]] - degree 7, connects to 4 communities

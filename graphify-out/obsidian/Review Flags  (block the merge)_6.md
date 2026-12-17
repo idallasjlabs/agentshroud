@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-cicd.md"
+source_file: "docker/config/hermes/skills/i-cicd/SKILL.md"
 type: "document"
-community: "Community 1519"
-location: "L42"
+community: "Community 289"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1519
+  - community/Community_289
 ---
 
 # Review Flags  (block the merge)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill CICD Pipeline Advisor (CICD)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1519
+#graphify/document #graphify/EXTRACTED #community/Community_289

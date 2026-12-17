@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1650
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_113]] - document - .agents/skills/sav/README.md
-- [[Related Skills_43]] - document - .agents/skills/sav/README.md
-- [[System Audit Vault]] - document - .agents/skills/sav/README.md
-- [[Usage_53]] - document - .agents/skills/sav/README.md
-- [[savREADME]] - document - .agents/skills/sav/README.md
+- [[Playbook_33]] - document - .opencode/agents/i-data-ai-ot.md
+- [[Testing types owned (priority order)_33]] - document - .opencode/agents/i-data-ai-ot.md
+- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_4]] - document - .opencode/agents/i-data-ai-ot.md
+- [[i-data-ai-ot_3]] - document - .opencode/agents/i-data-ai-ot.md
 
 ## Live Query (requires Dataview plugin)
 

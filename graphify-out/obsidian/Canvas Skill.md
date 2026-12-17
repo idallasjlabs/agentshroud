@@ -1,25 +1,25 @@
 ---
 source_file: "skills/openclaw/canvas/SKILL.md"
 type: "document"
-community: "Canvas Skill"
+community: "Community 446"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/Community_446
 ---
 
 # Canvas Skill
 
 ## Connections
 - [[Actions]] - `contains` [EXTRACTED]
-- [[Configuration_21]] - `contains` [EXTRACTED]
+- [[Configuration_27]] - `contains` [EXTRACTED]
 - [[Debugging]] - `contains` [EXTRACTED]
-- [[How It Works]] - `contains` [EXTRACTED]
-- [[Overview_32]] - `contains` [EXTRACTED]
+- [[How It Works_3]] - `contains` [EXTRACTED]
+- [[Overview_31]] - `contains` [EXTRACTED]
+- [[SKILL_211]] - `contains` [EXTRACTED]
 - [[Tips_1]] - `contains` [EXTRACTED]
 - [[URL Path Structure]] - `contains` [EXTRACTED]
-- [[Workflow_12]] - `contains` [EXTRACTED]
-- [[canvasSKILL]] - `contains` [EXTRACTED]
+- [[Workflow_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_446

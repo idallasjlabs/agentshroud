@@ -1,20 +1,18 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "soc.js"
+community: "Community 790"
 location: "L694"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/socjs
+  - community/Community_790
 ---
 
 # _renderServices()
 
 ## Connections
-- [[_esc()_1]] - `calls` [EXTRACTED]
 - [[_loadServices()]] - `calls` [EXTRACTED]
-- [[_uptime()]] - `calls` [EXTRACTED]
 - [[soc.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/socjs
+#graphify/code #graphify/EXTRACTED #community/Community_790

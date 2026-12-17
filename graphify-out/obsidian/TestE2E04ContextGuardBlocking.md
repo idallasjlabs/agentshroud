@@ -1,19 +1,30 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "test_e2e_watchtower.py"
+community: "Community 54"
 location: "L177"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_e2e_watchtowerpy
+  - graphify/INFERRED
+  - community/Community_54
 ---
 
 # TestE2E04ContextGuardBlocking
 
 ## Connections
-- [[dot-test_cross_context_injection_blocked()]] - `method` [EXTRACTED]
+- [[.test_cross_context_injection_blocked()]] - `method` [EXTRACTED]
+- [[AuditChain]] - `uses` [INFERRED]
+- [[CanaryTripwire]] - `uses` [INFERRED]
+- [[ContextGuard]] - `uses` [INFERRED]
 - [[E2E-04 ContextGuard detects session-level injection in multi-turn context.]] - `rationale_for` [EXTRACTED]
+- [[EncodingDetector]] - `uses` [INFERRED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
+- [[PipelineAction]] - `uses` [INFERRED]
+- [[PromptGuard]] - `uses` [INFERRED]
+- [[SecurityPipeline]] - `uses` [INFERRED]
+- [[TrustConfig]] - `uses` [INFERRED]
+- [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/INFERRED #community/Community_54

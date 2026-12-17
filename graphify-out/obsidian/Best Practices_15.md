@@ -1,22 +1,20 @@
 ---
-source_file: ".omp/agents/browser.md"
+source_file: "docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "Community 327"
-location: "L228"
+community: "Community 162"
+location: "L296"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_327
+  - community/Community_162
 ---
 
 # Best Practices
 
 ## Connections
-- [[1. Always Specify Risk Level_7]] - `contains` [EXTRACTED]
-- [[2. Use Allowlisting Liberally_7]] - `contains` [EXTRACTED]
-- [[3. Take Screenshots for Audit Trail_7]] - `contains` [EXTRACTED]
-- [[4. Handle CAPTCHAs Gracefully_7]] - `contains` [EXTRACTED]
-- [[5. Never Extract Credentials_7]] - `contains` [EXTRACTED]
-- [[Browser — Secure Browser Automation_9]] - `contains` [EXTRACTED]
+- [[MCP-Specific_7]] - `contains` [EXTRACTED]
+- [[Organization_7]] - `contains` [EXTRACTED]
+- [[Security_24]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_327
+#graphify/document #graphify/EXTRACTED #community/Community_162

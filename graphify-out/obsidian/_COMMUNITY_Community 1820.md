@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1820
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[max_response_bytes]] - code - config/inbound-edge/schema.json
-- [[maximum_2]] - code - config/inbound-edge/schema.json
-- [[minimum_1]] - code - config/inbound-edge/schema.json
-- [[type_30]] - code - config/inbound-edge/schema.json
+- [[Skill scrum_3]] - document - .github/agents/i-scrum.agent.md
+- [[i-scrum.agent]] - document - .github/agents/i-scrum.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1820
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 784]]
-
-## Top bridge nodes
-- [[max_response_bytes]] - degree 4, connects to 1 community

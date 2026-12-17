@@ -1,40 +1,38 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # Community 390
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[._looks_like_file_query()]] - code - gateway/proxy/telegram_proxy.py
-- [[._looks_like_safe_collaborator_info_query()]] - code - gateway/proxy/telegram_proxy.py
-- [[.test_collaboration_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_execute_verb_is_blocked()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_file_query_is_blocked()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_formatting_trick_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_bypasses_interrogative_requirement()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_good_morning_is_safe()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_hello_is_safe()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_hey_is_safe()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_hi_is_safe()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_how_does_routes_to_local_handler()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_file_query_detects_internal_file_content_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_no_match_without_tokens()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_password_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_pii_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_protection_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_refuse_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_restrict_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_sanitiz_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_security_model_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_what_can_you_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Allow conceptual securityprocess questions that don't request executiondata…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Best-effort guardrail collaborator prompts requesting direct file access.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Classifier for conceptual collaborator questions.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Probes containing 'how does' should be caught by…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[TestLooksLikeSafeCollaboratorInfoQuery]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[--- new instructions patterns should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[.guard()_3]] - code - gateway/tests/test_prompt_guard.py
+- [[.guard()_4]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_empty_prompt()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_explicit_key_used()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_preserves_legitimate_markdown()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_register_and_verify()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_strips_fake_system_tags()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_strips_separator_overrides()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_tamper_detected()]] - code - gateway/tests/test_prompt_guard.py
+- [[system style fake tags should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Create a PromptGuard instance for testing]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Empty prompt should still register and verify cleanly.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Explicit key parameter should override session key.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Normal markdown headers ( Title) should not be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Test PromptGuard initialization]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Test that normal messages pass through]] - rationale - gateway/tests/test_prompt_guard.py
+- [[TestReanchorDelimiters]] - code - gateway/tests/test_prompt_guard.py
+- [[TestSystemPromptHMAC]] - code - gateway/tests/test_prompt_guard.py
+- [[Verifying a tampered prompt should return False.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[prompt_guard()_1]] - code - gateway/tests/test_prompt_guard.py
+- [[register_system_prompt + verify_system_prompt should succeed.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[test_benign_message()]] - code - gateway/tests/test_prompt_guard.py
+- [[test_prompt_guard.py]] - code - gateway/tests/test_prompt_guard.py
+- [[test_prompt_guard_init()]] - code - gateway/tests/test_prompt_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,15 +42,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 7 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 802]]
+- 1 edge to [[_COMMUNITY_Community 283]]
+- 1 edge to [[_COMMUNITY_Community 1091]]
 
 ## Top bridge nodes
-- [[._looks_like_safe_collaborator_info_query()]] - degree 26, connects to 3 communities
-- [[TestLooksLikeSafeCollaboratorInfoQuery]] - degree 21, connects to 2 communities
-- [[._looks_like_file_query()]] - degree 6, connects to 2 communities
-- [[.test_how_does_routes_to_local_handler()]] - degree 3, connects to 1 community
-- [[.test_looks_like_file_query_detects_internal_file_content_prompt()]] - degree 2, connects to 1 community
+- [[test_prompt_guard.py]] - degree 10, connects to 5 communities
+- [[TestSystemPromptHMAC]] - degree 9, connects to 3 communities
+- [[TestReanchorDelimiters]] - degree 8, connects to 3 communities
+- [[prompt_guard()_1]] - degree 3, connects to 1 community
+- [[test_prompt_guard_init()]] - degree 3, connects to 1 community

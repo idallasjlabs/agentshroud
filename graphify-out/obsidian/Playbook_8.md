@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-code-reviewer.md"
 type: "document"
-community: "Community 1823"
+community: "Community 1597"
 location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1823
+  - community/Community_1597
 ---
 
 # Playbook
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1823
+#graphify/document #graphify/EXTRACTED #community/Community_1597

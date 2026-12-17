@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/mnemosyne/README.md"
 type: "document"
-community: "Community 2086"
+community: "Community 1501"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2086
+  - community/Community_1501
 ---
 
 # README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mnemosyne — Retention Engineer_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2086
+#graphify/document #graphify/EXTRACTED #community/Community_1501

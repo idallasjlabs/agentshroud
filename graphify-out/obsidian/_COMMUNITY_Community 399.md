@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 399
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.test_255_is_unreachable()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_any_error_since_boot_blocks_regardless_of_successes()]] - code - gateway/tests/test_soak_status.py
-- [[.test_below_threshold_not_soaked()]] - code - gateway/tests/test_soak_status.py
-- [[.test_empty_heartbeat_file_skip_alone_is_not_soaked()]] - code - gateway/tests/test_soak_status.py
-- [[.test_empty_heartbeat_file_skip_does_not_mask_a_real_error()]] - code - gateway/tests/test_soak_status.py
-- [[.test_empty_heartbeat_file_skip_is_benign_not_blocking()]] - code - gateway/tests/test_soak_status.py
-- [[.test_empty_job_list()]] - code - gateway/tests/test_soak_status.py
-- [[.test_missing_state_key_does_not_crash()]] - code - gateway/tests/test_soak_status.py
-- [[.test_no_runs_since_boot_not_soaked()]] - code - gateway/tests/test_soak_status.py
-- [[.test_nonzero_is_fail()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_one_success_since_boot_meets_default_threshold()]] - code - gateway/tests/test_soak_status.py
-- [[.test_other_skipped_status_counts_as_not_ok()]] - code - gateway/tests/test_soak_status.py
-- [[.test_runs_before_boot_are_ignored()]] - code - gateway/tests/test_soak_status.py
-- [[.test_zero_is_pass()]] - code - gateway/tests/test_multi_host_test.py
-- [[2026-09-19 root cause 'heartbeat skipped empty-heartbeat-file' is OpenClaw's…]] - rationale - gateway/tests/test_soak_status.py
-- [[A benign heartbeat skip must not hide an actual failing job.]] - rationale - gateway/tests/test_soak_status.py
-- [[A job that last succeeded before this boot proves nothing about THIS deploy —…]] - rationale - gateway/tests/test_soak_status.py
-- [[A skip for any OTHER reason (not the known-benign empty-heartbeat- file case…]] - rationale - gateway/tests/test_soak_status.py
-- [[An actively-failing job since redeploy must block soak even if other jobs…]] - rationale - gateway/tests/test_soak_status.py
-- [[Map a runner exit code to a HostStatus.]] - rationale - gateway/tools/multi_host_test.py
-- [[TestClassify_1]] - code - gateway/tests/test_multi_host_test.py
-- [[TestClassify_2]] - code - gateway/tests/test_soak_status.py
-- [[Tests for scriptssoak_status.py's classify() — the soak-period gate. This gate…]] - rationale - gateway/tests/test_soak_status.py
-- [[The benign skip alone proves nothing — still need a real success.]] - rationale - gateway/tests/test_soak_status.py
-- [[_job()]] - code - gateway/tests/test_soak_status.py
-- [[classify()_2]] - code - gateway/tools/multi_host_test.py
-- [[test_soak_status.py]] - code - gateway/tests/test_soak_status.py
+- [[Guardrails_20]] - document - .github/agents/i-odev.agent.md
+- [[Invocation_12]] - document - .github/agents/i-odev.agent.md
+- [[Jira ticket — every development batch gets one_7]] - document - .github/agents/i-odev.agent.md
+- [[Mode A — Single task_7]] - document - .github/agents/i-odev.agent.md
+- [[Mode B — Comprehensive review sweep_9]] - document - .github/agents/i-odev.agent.md
+- [[Reviewers and fixer available to you_7]] - document - .github/agents/i-odev.agent.md
+- [[Role_131]] - document - .github/agents/i-odev.agent.md
+- [[Skill OpenClaw Dev Workflow (ODEV)_3]] - document - .github/agents/i-odev.agent.md
+- [[Step 1 — Sync and confirm clean state_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 10 — Notify the owner_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 11 — Merge (only on explicit owner instruction)_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 12 — Clean up_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 2 — Create a branch + worktree_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 2b — Create the Jira ticket_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 3 — Write and edit code_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 4 — Test and lint_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 5 — Multi-LLM review_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 6 — Build and validate containers_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 7 — Update documentation and website_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 8 — Update the knowledge graph_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 9 — Push and open the PR_7]] - document - .github/agents/i-odev.agent.md
+- [[Step 9b — Update the Jira ticket with the PR link_7]] - document - .github/agents/i-odev.agent.md
+- [[Tools you have for this workflow_7]] - document - .github/agents/i-odev.agent.md
+- [[i-odev.agent]] - document - .github/agents/i-odev.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,12 +39,3 @@ members: 27
 TABLE source_file, type FROM #community/Community_399
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 878]]
-- 2 edges to [[_COMMUNITY_Community 877]]
-- 1 edge to [[_COMMUNITY_Community 1028]]
-
-## Top bridge nodes
-- [[classify()_2]] - degree 19, connects to 3 communities
-- [[TestClassify_1]] - degree 5, connects to 2 communities

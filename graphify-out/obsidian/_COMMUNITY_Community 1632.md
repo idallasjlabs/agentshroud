@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1632
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_8]] - document - .agents/skills/daedalus/README.md
-- [[Purpose_99]] - document - .agents/skills/daedalus/README.md
-- [[Related Skills_29]] - document - .agents/skills/daedalus/README.md
-- [[Usage_39]] - document - .agents/skills/daedalus/README.md
-- [[daedalusREADME]] - document - .agents/skills/daedalus/README.md
+- [[daily_delegations]] - code - config/inbound-edge/schema.json
+- [[maximum_4]] - code - config/inbound-edge/schema.json
+- [[minimum_4]] - code - config/inbound-edge/schema.json
+- [[type_19]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1632
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 663]]
+
+## Top bridge nodes
+- [[daily_delegations]] - degree 4, connects to 1 community

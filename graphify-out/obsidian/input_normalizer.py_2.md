@@ -1,27 +1,27 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/input_normalizer.py.md"
 type: "document"
-community: "input_normalizer.py"
+community: "Community 780"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/input_normalizerpy
+  - community/Community_780
 ---
 
 # input_normalizer.py
 
 ## Connections
-- [[Environment Variables_16]] - `contains` [EXTRACTED]
-- [[Function Details_42]] - `contains` [EXTRACTED]
+- [[Environment Variables_14]] - `contains` [EXTRACTED]
+- [[Function Details_41]] - `contains` [EXTRACTED]
 - [[Invisible Characters Stripped]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_45]] - `contains` [EXTRACTED]
-- [[Mode Enforce vs Monitor_10]] - `contains` [EXTRACTED]
-- [[Purpose_178]] - `contains` [EXTRACTED]
-- [[Related_49]] - `contains` [EXTRACTED]
-- [[Responsibilities_49]] - `contains` [EXTRACTED]
-- [[Threat Model_24]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_44]] - `contains` [EXTRACTED]
+- [[Mode Enforce vs Monitor_9]] - `contains` [EXTRACTED]
+- [[Purpose_162]] - `contains` [EXTRACTED]
+- [[Related_48]] - `contains` [EXTRACTED]
+- [[Responsibilities_46]] - `contains` [EXTRACTED]
+- [[Threat Model_17]] - `contains` [EXTRACTED]
 - [[Usage Context]] - `contains` [EXTRACTED]
 - [[input_normalizer.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/input_normalizerpy
+#graphify/document #graphify/EXTRACTED #community/Community_780

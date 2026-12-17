@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 902
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
+- [[_rollback()]] - code - scripts/update-agentshroud.sh
 - [[_svc_container()]] - code - scripts/post-deploy-check.sh
-- [[check()_15]] - code - scripts/post-deploy-check.sh
-- [[deployment-mode.sh]] - code - scripts/lib/deployment-mode.sh
-- [[deployment-mode.sh script]] - code - scripts/lib/deployment-mode.sh
-- [[deployment_edge_funnel_enabled()]] - code - scripts/lib/deployment-mode.sh
-- [[deployment_mode_resolve()]] - code - scripts/lib/deployment-mode.sh
-- [[deployment_profile_flags()]] - code - scripts/lib/deployment-mode.sh
-- [[deployment_runs_edge()]] - code - scripts/lib/deployment-mode.sh
-- [[deployment_runs_local_agents()]] - code - scripts/lib/deployment-mode.sh
-- [[deployment_up_flags()]] - code - scripts/lib/deployment-mode.sh
+- [[check()_1]] - code - scripts/post-deploy-check.sh
 - [[post-deploy-check.sh]] - code - scripts/post-deploy-check.sh
 - [[post-deploy-check.sh script]] - code - scripts/post-deploy-check.sh
+- [[restore-backup.sh]] - code - scripts/restore-backup.sh
+- [[restore-backup.sh script]] - code - scripts/restore-backup.sh
+- [[restore_tar_to_volume()]] - code - scripts/restore-backup.sh
 - [[run_test()]] - code - scripts/smoke.sh
-- [[scriptssmoke.sh]] - code - scripts/smoke.sh
-- [[smoke.sh script_1]] - code - scripts/smoke.sh
+- [[smoke.sh]] - code - scripts/smoke.sh
+- [[smoke.sh script]] - code - scripts/smoke.sh
+- [[update-agentshroud.sh]] - code - scripts/update-agentshroud.sh
+- [[update-agentshroud.sh script]] - code - scripts/update-agentshroud.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 351]]
 - 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[post-deploy-check.sh]] - degree 7, connects to 2 communities
+- [[update-agentshroud.sh]] - degree 5, connects to 2 communities
+- [[post-deploy-check.sh]] - degree 6, connects to 1 community

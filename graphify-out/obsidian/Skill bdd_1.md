@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/agents/i-bdd.md"
+source_file: ".agents/skills/i-bdd/SKILL.md"
 type: "document"
-community: ".agents/agents/i-bdd.md"
-location: "L8"
+community: "Community 98"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-bddmd
+  - community/Community_98
 ---
 
 # Skill: bdd
 
 ## Connections
-- [[dot-agentsagentsi-bdd]] - `contains` [EXTRACTED]
+- [[SKILL_12]] - `contains` [EXTRACTED]
+- [[SKILL_19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-bddmd
+#graphify/document #graphify/EXTRACTED #community/Community_98

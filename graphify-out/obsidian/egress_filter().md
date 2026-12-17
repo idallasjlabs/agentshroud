@@ -1,21 +1,20 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "EgressFilter"
+community: "Community 5"
 location: "L71"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/EgressFilter
+  - graphify/EXTRACTED
+  - community/Community_5
 ---
 
 # egress_filter()
 
 ## Connections
-- [[EgressFilter]] - `uses` [INFERRED]
-- [[EgressFilterConfig]] - `uses` [INFERRED]
-- [[EgressPolicy]] - `uses` [INFERRED]
-- [[fixture_33]] - `references` [EXTRACTED]
+- [[EgressFilter_1]] - `calls` [EXTRACTED]
+- [[EgressFilterConfig]] - `calls` [EXTRACTED]
+- [[EgressPolicy]] - `calls` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/Community_5

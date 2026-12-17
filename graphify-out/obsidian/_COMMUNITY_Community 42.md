@@ -1,95 +1,90 @@
 ---
 type: community
-members: 82
+members: 77
 ---
 
 # Community 42
 
-**Members:** 82 nodes
+**Members:** 77 nodes
 
 ## Members
-- [[MATURITY_DESC]] - code - gateway/soc/static/soc.js
-- [[MATURITY_LEVELS]] - code - gateway/soc/static/soc.js
-- [[SCANNER_INFO]] - code - gateway/soc/static/soc.js
-- [[_AGENT_STATUS_BADGE]] - code - gateway/soc/static/soc.js
-- [[_DEPLOYMENT_LABEL]] - code - gateway/soc/static/soc.js
-- [[_LOCKDOWN_BADGE]] - code - gateway/soc/static/soc.js
-- [[_ago()]] - code - gateway/soc/static/soc.js
-- [[_allGroups]] - code - gateway/soc/static/soc.js
-- [[_api()]] - code - gateway/soc/static/soc.js
-- [[_appendLogLine()]] - code - gateway/soc/static/soc.js
-- [[_applyAndRenderSbom()]] - code - gateway/soc/static/soc.js
-- [[_botContainerName()]] - code - gateway/soc/static/soc.js
-- [[_botParam()]] - code - gateway/soc/static/soc.js
-- [[_confirm()]] - code - gateway/soc/static/soc.js
-- [[_connectWS()]] - code - gateway/soc/static/soc.js
-- [[_connectionHtml()]] - code - gateway/soc/static/soc.js
-- [[_delete()]] - code - gateway/soc/static/soc.js
-- [[_denialsText()]] - code - gateway/soc/static/soc.js
-- [[_deploymentHtml()]] - code - gateway/soc/static/soc.js
-- [[_edgeError()]] - code - gateway/soc/static/soc.js
-- [[_edgeKillBtn()]] - code - gateway/soc/static/soc.js
-- [[_edgeLiveEvent()]] - code - gateway/soc/static/soc.js
-- [[_edgeRecent]] - code - gateway/soc/static/soc.js
-- [[_edgeTime()]] - code - gateway/soc/static/soc.js
-- [[_edgeUnkillBtn()]] - code - gateway/soc/static/soc.js
-- [[_esc()_1]] - code - gateway/soc/static/soc.js
-- [[_eventFeed]] - code - gateway/soc/static/soc.js
-- [[_get()]] - code - gateway/soc/static/soc.js
-- [[_handleWSEvent()]] - code - gateway/soc/static/soc.js
-- [[_initBotSelector()]] - code - gateway/soc/static/soc.js
-- [[_initTheme()]] - code - gateway/soc/static/soc.js
-- [[_loadAgentCves()]] - code - gateway/soc/static/soc.js
-- [[_loadAgents()]] - code - gateway/soc/static/soc.js
-- [[_loadApprovals()]] - code - gateway/soc/static/soc.js
-- [[_loadConfig()]] - code - gateway/soc/static/soc.js
-- [[_loadContributors()]] - code - gateway/soc/static/soc.js
-- [[_loadEdge()]] - code - gateway/soc/static/soc.js
-- [[_loadEgress()]] - code - gateway/soc/static/soc.js
-- [[_loadLogs()]] - code - gateway/soc/static/soc.js
-- [[_loadOverview()]] - code - gateway/soc/static/soc.js
-- [[_loadScanners()]] - code - gateway/soc/static/soc.js
-- [[_loadScorecard()]] - code - gateway/soc/static/soc.js
-- [[_loadSecurity()]] - code - gateway/soc/static/soc.js
-- [[_loadServices()]] - code - gateway/soc/static/soc.js
-- [[_post()_1]] - code - gateway/soc/static/soc.js
-- [[_put()]] - code - gateway/soc/static/soc.js
-- [[_registerTab()]] - code - gateway/soc/static/soc.js
-- [[_renderActivityLog()]] - code - gateway/soc/static/soc.js
-- [[_renderAgentCveTable()]] - code - gateway/soc/static/soc.js
-- [[_renderComplianceBadges()]] - code - gateway/soc/static/soc.js
-- [[_renderCorrelation()]] - code - gateway/soc/static/soc.js
-- [[_renderEdgeRecent()]] - code - gateway/soc/static/soc.js
-- [[_renderEgressHistory()]] - code - gateway/soc/static/soc.js
-- [[_renderEgressRules()]] - code - gateway/soc/static/soc.js
-- [[_renderGroupMembers()]] - code - gateway/soc/static/soc.js
-- [[_renderGroups()]] - code - gateway/soc/static/soc.js
-- [[_renderOverviewFeed()]] - code - gateway/soc/static/soc.js
-- [[_renderPendingEgress()]] - code - gateway/soc/static/soc.js
-- [[_renderSbom()]] - code - gateway/soc/static/soc.js
-- [[_renderSbomPackageTable()]] - code - gateway/soc/static/soc.js
-- [[_renderScanners()]] - code - gateway/soc/static/soc.js
-- [[_renderScorecard()]] - code - gateway/soc/static/soc.js
-- [[_renderSecurityTable()]] - code - gateway/soc/static/soc.js
-- [[_renderServices()]] - code - gateway/soc/static/soc.js
-- [[_renderTrivyCveTable()]] - code - gateway/soc/static/soc.js
-- [[_renderUsers()]] - code - gateway/soc/static/soc.js
-- [[_replayLogsTab()]] - code - gateway/soc/static/soc.js
-- [[_sbomGetVal()]] - code - gateway/soc/static/soc.js
-- [[_sbomPackagesAll]] - code - gateway/soc/static/soc.js
-- [[_setText()]] - code - gateway/soc/static/soc.js
-- [[_setWSStatus()]] - code - gateway/soc/static/soc.js
-- [[_sevBadge()]] - code - gateway/soc/static/soc.js
-- [[_showDeviceTokenAlert()]] - code - gateway/soc/static/soc.js
-- [[_showLoginModal()]] - code - gateway/soc/static/soc.js
-- [[_showTab()]] - code - gateway/soc/static/soc.js
-- [[_statusBadge()]] - code - gateway/soc/static/soc.js
-- [[_tabLoaders]] - code - gateway/soc/static/soc.js
-- [[_toast()]] - code - gateway/soc/static/soc.js
-- [[_token]] - code - gateway/soc/static/soc.js
-- [[_ts()]] - code - gateway/soc/static/soc.js
-- [[_uptime()]] - code - gateway/soc/static/soc.js
-- [[soc.js]] - code - gateway/soc/static/soc.js
+- [[.__init__()_100]] - code - gateway/security/group_workspace.py
+- [[._is_owner()_1]] - code - gateway/security/group_workspace.py
+- [[._require_memory()]] - code - gateway/security/group_workspace.py
+- [[.append_dm_memory()]] - code - gateway/security/group_workspace.py
+- [[.append_group_memory()]] - code - gateway/security/group_workspace.py
+- [[.can_access()]] - code - gateway/security/group_workspace.py
+- [[.dm_workspace_id()]] - code - gateway/security/group_workspace.py
+- [[.group_workspace_id()]] - code - gateway/security/group_workspace.py
+- [[.proxy()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.read_dm_memory()]] - code - gateway/security/group_workspace.py
+- [[.read_group_memory()]] - code - gateway/security/group_workspace.py
+- [[.resolve_workspace()]] - code - gateway/security/group_workspace.py
+- [[.test_cross_group_member_blocked()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_disabled_gate_returns_none_manager()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_disabled_manager_denies_group_resolve()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_disabled_manager_still_allows_dm()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_context_needs_no_membership()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_context_resolves_to_user_namespace()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_workspace_id_differs_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_write_invisible_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_enabled_default_true()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_group_a_write_invisible_from_group_b()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_group_keyed_by_raw_chat_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_group_write_invisible_from_dm()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_manager_is_wired()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_allowed_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_can_access_group_workspace()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_contextvar_preserved()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_of_a_cannot_read_group_b_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_of_a_denied_group_b()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_resolves_to_shared_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_members_share_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_memory_helpers_require_shared_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_no_rbac_owner_check_is_false()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_no_teams_config_fails_closed()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_non_member_blocked_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_non_member_contextvar_isolated_to_none()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_owner_allowed_in_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_rbac_without_is_owner_callable()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_cannot_access()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_cannot_read_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_cannot_write_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_resolve_raises()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_system_owner_can_access_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_two_members_of_same_group_share_one_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_unknown_group_denied()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_workspace_ids_are_distinct_per_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[Append to a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
+- [[Append to a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
+- [[Canonical workspace id for a direct-message context ``dm-{user_id}``.]] - rationale - gateway/security/group_workspace.py
+- [[Canonical workspace id for a group chat_id ``group-{chat_id}``.]] - rationale - gateway/security/group_workspace.py
+- [[GroupAccessDenied]] - code - gateway/security/group_workspace.py
+- [[GroupWorkspaceManager]] - code - gateway/security/group_workspace.py
+- [[Raised when a user is not permitted to access a group workspace.      Subclasses]] - rationale - gateway/security/group_workspace.py
+- [[Read a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
+- [[Read a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
+- [[Resolve and access-control shared group workspaces.      Args         teams_con]] - rationale - gateway/security/group_workspace.py
+- [[Resolve the workspacecontext for an inbound message, fail-closed.          Retu]] - rationale - gateway/security/group_workspace.py
+- [[Resolved workspacecontext identity for a single inbound message.      Attribute]] - rationale - gateway/security/group_workspace.py
+- [[Return True if user_id is the system owner (oversight override).]] - rationale - gateway/security/group_workspace.py
+- [[Return True if user_id may access the workspace for ``group_chat_id``.]] - rationale - gateway/security/group_workspace.py
+- [[Simulate the chokepoint a non-member's active group id is cleared.]] - rationale - gateway/tests/test_group_workspace_manager.py
+- [[TestConfigGate]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestCrossGroupIsolation]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestDefensiveGuards]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestDmIsolation]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestInboundChokepointWiring]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestMembersShareGroupWorkspace]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestNonMemberDenied]] - code - gateway/tests/test_group_workspace_manager.py
+- [[WorkspaceContext]] - code - gateway/security/group_workspace.py
+- [[group_workspace.py]] - code - gateway/security/group_workspace.py
+- [[manager()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[rbac()_2]] - code - gateway/tests/test_group_workspace_manager.py
+- [[session_manager()_2]] - code - gateway/tests/test_group_workspace_manager.py
+- [[shared_memory()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[teams()_4]] - code - gateway/tests/test_group_workspace_manager.py
+- [[test_group_workspace_manager.py]] - code - gateway/tests/test_group_workspace_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -97,3 +92,19 @@ members: 82
 TABLE source_file, type FROM #community/Community_42
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 14 edges to [[_COMMUNITY_Community 12]]
+- 13 edges to [[_COMMUNITY_Community 9]]
+- 13 edges to [[_COMMUNITY_Community 11]]
+- 12 edges to [[_COMMUNITY_Community 81]]
+- 9 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+
+## Top bridge nodes
+- [[GroupWorkspaceManager]] - degree 38, connects to 5 communities
+- [[test_group_workspace_manager.py]] - degree 19, connects to 5 communities
+- [[TestInboundChokepointWiring]] - degree 17, connects to 5 communities
+- [[TestNonMemberDenied]] - degree 14, connects to 5 communities
+- [[TestMembersShareGroupWorkspace]] - degree 13, connects to 5 communities

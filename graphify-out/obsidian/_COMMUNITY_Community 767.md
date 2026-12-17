@@ -15,14 +15,14 @@ members: 17
 - [[Apple Reminders — Items Recovered]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[B. Professional Branded Web Command Center]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[C. TextCLI Command Center]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Collaborators_2]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Collaborators]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[D. SSH Chat Interface]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[E. Full Documentation]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[F. Final Hardening + Release]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[G. Trademark  IP]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Infrastructure_10]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Infrastructure_17]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[MASTER-FEATURE-LIST]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Summary_38]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Summary_27]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[v1.0.0 — Fortress (Polish + Public Release)]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[⚠️ STATUS UPDATE — 2026-07-09 (read before the per-item marks below)]] - document - docs/planning/MASTER-FEATURE-LIST.md
 
@@ -34,9 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1122]]
 - 1 edge to [[_COMMUNITY_Community 468]]
 - 1 edge to [[_COMMUNITY_Community 1259]]
-- 1 edge to [[_COMMUNITY_Community 1122]]
 
 ## Top bridge nodes
 - [[AgentShroud — Master Feature List (Everything Ever Mentioned)]] - degree 10, connects to 3 communities

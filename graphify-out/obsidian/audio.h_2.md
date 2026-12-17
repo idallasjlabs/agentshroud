@@ -1,14 +1,14 @@
 ---
 source_file: "firmware/voice-terminal/test/test_wakeword_state/stubs/audio.h"
 type: "code"
-community: "Community 1777"
+community: "Community 2244"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1777
+  - community/Community_2244
 ---
 
 # audio.h
 
-#graphify/code #graphify/EXTRACTED #community/Community_1777
+#graphify/code #graphify/EXTRACTED #community/Community_2244

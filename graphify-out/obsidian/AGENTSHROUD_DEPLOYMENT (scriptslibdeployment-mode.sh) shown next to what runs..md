@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "rationale"
-community: "Community 3"
+community: "Community 250"
 location: "L370"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_250
 ---
 
 # AGENTSHROUD_DEPLOYMENT (scripts/lib/deployment-mode.sh) shown next to what runs.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDeploymentMode]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_3
+#graphify/rationale #graphify/EXTRACTED #community/Community_250

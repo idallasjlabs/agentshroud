@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 896
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.opencodeagentssad]] - document - .opencode/agents/sad.md
-- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_7]] - document - .opencode/agents/sad.md
-- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_7]] - document - .opencode/agents/sad.md
-- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_7]] - document - .opencode/agents/sad.md
-- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_7]] - document - .opencode/agents/sad.md
-- [[SECTION 13 — QUICK REFERENCE CARD_7]] - document - .opencode/agents/sad.md
-- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_7]] - document - .opencode/agents/sad.md
-- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_7]] - document - .opencode/agents/sad.md
-- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_7]] - document - .opencode/agents/sad.md
-- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_7]] - document - .opencode/agents/sad.md
-- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_7]] - document - .opencode/agents/sad.md
-- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_7]] - document - .opencode/agents/sad.md
-- [[SECTION 8 — DATA FLOW_7]] - document - .opencode/agents/sad.md
-- [[SECTION 9 — ERROR CATALOG_7]] - document - .opencode/agents/sad.md
-- [[System Audit & Documentation_7]] - document - .opencode/agents/sad.md
+- [[Auth Preflight (run FIRST, before any other `sf` command)_5]] - document - .opencode/agents/sf.md
+- [[Command Map_6]] - document - .opencode/agents/sf.md
+- [[Data investigation_6]] - document - .opencode/agents/sf.md
+- [[Failed deploy triage_6]] - document - .opencode/agents/sf.md
+- [[Identity_12]] - document - .opencode/agents/sf.md
+- [[Operating Rules (non-negotiable)_6]] - document - .opencode/agents/sf.md
+- [[Output Format_82]] - document - .opencode/agents/sf.md
+- [[Risks_6]] - document - .opencode/agents/sf.md
+- [[Safe deploy_6]] - document - .opencode/agents/sf.md
+- [[Salesforce CLI (`sf`) Agent_6]] - document - .opencode/agents/sf.md
+- [[Verify the Environment_6]] - document - .opencode/agents/sf.md
+- [[Workflows_6]] - document - .opencode/agents/sf.md
+- [[sf_3]] - document - .opencode/agents/sf.md
 
 ## Live Query (requires Dataview plugin)
 

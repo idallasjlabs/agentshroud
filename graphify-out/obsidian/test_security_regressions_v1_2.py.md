@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "RBACConfig"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_11
 ---
 
 # test_security_regressions_v1_2.py
@@ -20,16 +20,12 @@ tags:
 - [[TestHermesEgressAllowlist]] - `contains` [EXTRACTED]
 - [[TestHermesTrustSeeding]] - `contains` [EXTRACTED]
 - [[TestSessionPathSeparation]] - `contains` [EXTRACTED]
-- [[TrustLevel]] - `imports` [EXTRACTED]
-- [[TrustManager]] - `imports` [EXTRACTED]
+- [[TrustLevel_1]] - `imports` [EXTRACTED]
+- [[TrustManager_1]] - `imports` [EXTRACTED]
 - [[UserSessionManager]] - `imports` [EXTRACTED]
-- [[session_manager()_2]] - `contains` [EXTRACTED]
-- [[session_manager.py]] - `imports_from` [EXTRACTED]
-- [[shared_memory.py]] - `imports_from` [EXTRACTED]
+- [[session_manager()_3]] - `contains` [EXTRACTED]
 - [[smm()]] - `contains` [EXTRACTED]
 - [[tmp_workspace()_1]] - `contains` [EXTRACTED]
-- [[trust_manager()_1]] - `contains` [EXTRACTED]
-- [[trust_manager.py]] - `imports_from` [EXTRACTED]
-- [[v1.2.0 Security Regression Tests Every test in this file corresponds to a…]] - `rationale_for` [EXTRACTED]
+- [[trust_manager()_5]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Community_11

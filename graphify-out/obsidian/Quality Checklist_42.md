@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mnemosyne.agent.md"
+source_file: ".omp/agents/oracle.md"
 type: "document"
-community: "Community 1425"
-location: "L106"
+community: "Community 1216"
+location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1425
+  - community/Community_1216
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_4]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1425
+#graphify/document #graphify/EXTRACTED #community/Community_1216

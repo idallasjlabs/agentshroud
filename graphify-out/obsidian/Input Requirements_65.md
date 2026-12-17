@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-athena/SKILL.md"
+source_file: "docker/config/hermes/skills/i-hermes/SKILL.md"
 type: "document"
-community: "Community 1070"
-location: "L21"
+community: "Community 1373"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1070
+  - community/Community_1373
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Athena — Knowledge Distiller_9]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1070
+#graphify/document #graphify/EXTRACTED #community/Community_1373

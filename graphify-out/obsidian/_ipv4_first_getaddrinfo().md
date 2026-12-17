@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "Role"
+community: "Community 31"
 location: "L63"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Role
+  - graphify/EXTRACTED
+  - community/Community_31
 ---
 
 # _ipv4_first_getaddrinfo()
 
 ## Connections
-- [[telegram_proxy.py]] - `indirect_call` [INFERRED]
+- [[telegram_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Role
+#graphify/code #graphify/EXTRACTED #community/Community_31

@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1208
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[CONFIG_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[args_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[createEvent()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[getCredentials()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[hermesskillsi-icloudscriptscalendar.js]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[https_3]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[listEvents()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[makeRequest()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[parseCalendarData()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[{ execSync }_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[Current model logic]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Inputs]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Model usage]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Output_17]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Overview_33]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Quick start]] - document - skills/openclaw/model-usage/SKILL.md
+- [[References_5]] - document - skills/openclaw/model-usage/SKILL.md
+- [[SKILL_225]] - document - skills/openclaw/model-usage/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

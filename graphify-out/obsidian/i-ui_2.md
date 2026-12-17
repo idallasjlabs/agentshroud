@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-ui.md"
 type: "document"
-community: "Community 664"
+community: "Community 343"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_664
+  - community/Community_343
 ---
 
 # i-ui.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill UI Expert (UI)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_664
+#graphify/document #graphify/EXTRACTED #community/Community_343

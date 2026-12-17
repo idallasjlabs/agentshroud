@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 472
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.agentsagentsi-hdev]] - document - .agents/agents/i-hdev.md
-- [[Guardrails_30]] - document - .agents/agents/i-hdev.md
-- [[Invocation_14]] - document - .agents/agents/i-hdev.md
-- [[Jira ticket — every development batch gets one_6]] - document - .agents/agents/i-hdev.md
-- [[Mode A — Single task_6]] - document - .agents/agents/i-hdev.md
-- [[Mode B — Comprehensive review sweep_8]] - document - .agents/agents/i-hdev.md
-- [[Reviewers and fixer available to you_6]] - document - .agents/agents/i-hdev.md
-- [[Role_209]] - document - .agents/agents/i-hdev.md
-- [[Skill Hermes Dev Workflow (HDEV)_3]] - document - .agents/agents/i-hdev.md
-- [[Step 1 — Sync and confirm clean state_6]] - document - .agents/agents/i-hdev.md
-- [[Step 10 — Notify the owner_6]] - document - .agents/agents/i-hdev.md
-- [[Step 11 — Merge (only on explicit owner instruction)_6]] - document - .agents/agents/i-hdev.md
-- [[Step 12 — Clean up_6]] - document - .agents/agents/i-hdev.md
-- [[Step 2 — Create a branch + worktree_6]] - document - .agents/agents/i-hdev.md
-- [[Step 2b — Create the Jira ticket_6]] - document - .agents/agents/i-hdev.md
-- [[Step 3 — Write and edit code_6]] - document - .agents/agents/i-hdev.md
-- [[Step 4 — Test and lint_6]] - document - .agents/agents/i-hdev.md
-- [[Step 5 — Multi-LLM review_6]] - document - .agents/agents/i-hdev.md
-- [[Step 6 — Build and validate containers_6]] - document - .agents/agents/i-hdev.md
-- [[Step 7 — Update documentation and website_6]] - document - .agents/agents/i-hdev.md
-- [[Step 8 — Update the knowledge graph_6]] - document - .agents/agents/i-hdev.md
-- [[Step 9 — Push and open the PR_6]] - document - .agents/agents/i-hdev.md
-- [[Step 9b — Update the Jira ticket with the PR link_6]] - document - .agents/agents/i-hdev.md
-- [[Tools you have for this workflow_6]] - document - .agents/agents/i-hdev.md
+- [[graphify_7]] - document - .omp/agents/graphify.md
+- [[For --update and --cluster-only_4]] - document - .omp/agents/graphify.md
+- [[For graphify add and --watch_4]] - document - .omp/agents/graphify.md
+- [[For graphify query_4]] - document - .omp/agents/graphify.md
+- [[For the commit hook and native CLAUDE.md integration_4]] - document - .omp/agents/graphify.md
+- [[Honesty Rules_4]] - document - .omp/agents/graphify.md
+- [[Interpreter guard for subcommands_4]] - document - .omp/agents/graphify.md
+- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_4]] - document - .omp/agents/graphify.md
+- [[Step 1 - Ensure graphify is installed_4]] - document - .omp/agents/graphify.md
+- [[Step 2 - Detect files_4]] - document - .omp/agents/graphify.md
+- [[Step 2.5 - Video and audio (only if video files detected)_4]] - document - .omp/agents/graphify.md
+- [[Step 3 - Extract entities and relationships_4]] - document - .omp/agents/graphify.md
+- [[Step 4 - Build graph, cluster, analyze, generate outputs_4]] - document - .omp/agents/graphify.md
+- [[Step 5 - Label communities_4]] - document - .omp/agents/graphify.md
+- [[Step 6 - Generate Obsidian vault (opt-in) + HTML_4]] - document - .omp/agents/graphify.md
+- [[Step 9 - Save manifest, update cost tracker, clean up, and report_4]] - document - .omp/agents/graphify.md
+- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_4]] - document - .omp/agents/graphify.md
+- [[Usage_51]] - document - .omp/agents/graphify.md
+- [[What You Must Do When Invoked_4]] - document - .omp/agents/graphify.md
+- [[What graphify is for_4]] - document - .omp/agents/graphify.md
+- [[graphify_6]] - document - .omp/agents/graphify.md
 
 ## Live Query (requires Dataview plugin)
 

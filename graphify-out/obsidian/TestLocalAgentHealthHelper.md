@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "Community 1756"
+community: "Community 250"
 location: "L328"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_1756
+  - graphify/INFERRED
+  - community/Community_250
 ---
 
 # TestLocalAgentHealthHelper
@@ -14,6 +14,15 @@ tags:
 ## Connections
 - [[.test_engine_failure_is_empty_not_raise()]] - `method` [EXTRACTED]
 - [[.test_maps_container_status_and_health()]] - `method` [EXTRACTED]
+- [[Action_1]] - `uses` [INFERRED]
+- [[EdgeService]] - `uses` [INFERRED]
+- [[EventBus]] - `uses` [INFERRED]
+- [[LockdownLevel_1]] - `uses` [INFERRED]
+- [[ProgressiveLockdown]] - `uses` [INFERRED]
+- [[Resource_1]] - `uses` [INFERRED]
+- [[Role_1]] - `uses` [INFERRED]
+- [[SOCWebSocketHandler]] - `uses` [INFERRED]
+- [[VendorStats]] - `uses` [INFERRED]
 - [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1756
+#graphify/code #graphify/INFERRED #community/Community_250

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/vulcan/README.md"
 type: "document"
-community: "Community 2102"
+community: "Community 1577"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2102
+  - community/Community_1577
 ---
 
 # README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Vulcan — Subject Matter Auditor_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2102
+#graphify/document #graphify/EXTRACTED #community/Community_1577

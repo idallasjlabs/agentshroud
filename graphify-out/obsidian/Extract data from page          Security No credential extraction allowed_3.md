@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "rationale"
-community: "Community 160"
+community: "Community 132"
 location: "L350"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_160
+  - community/Community_132
 ---
 
 # Extract data from page          Security: No credential extraction allowed
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.extract()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_160
+#graphify/rationale #graphify/EXTRACTED #community/Community_132

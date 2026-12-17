@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Files Changed]] - `contains` [EXTRACTED]
-- [[Next Steps_8]] - `contains` [EXTRACTED]
+- [[Next Steps_2]] - `contains` [EXTRACTED]
 - [[PHASE_3A_3B_IMPLEMENTATION]] - `contains` [EXTRACTED]
 - [[Phase 3A Security Completion (COMPLETE)]] - `contains` [EXTRACTED]
 - [[Phase 3B.1 Kill Switch (COMPLETE)]] - `contains` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_config.py.md"
+source_file: ".agents/skills/i-cicd/README.md"
 type: "document"
-community: "web_config.py"
-location: "L12"
+community: "Community 1413"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/web_configpy
+  - community/Community_1413
 ---
 
 # Purpose
 
 ## Connections
-- [[web_config.py_1]] - `contains` [EXTRACTED]
+- [[CICD Pipeline Advisor (CICD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/web_configpy
+#graphify/document #graphify/EXTRACTED #community/Community_1413

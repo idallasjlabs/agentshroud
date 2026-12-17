@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
+source_file: ".omp/agents/browser.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
-location: "L23"
+community: "Community 275"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_275
 ---
 
 # Security Architecture
 
 ## Connections
-- [[Browser — Secure Browser Automation_6]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_275

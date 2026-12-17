@@ -1,23 +1,23 @@
 ---
 source_file: ".opencode/agents/mnemosyne.md"
 type: "document"
-community: "Community 1433"
+community: "Community 1221"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1433
+  - community/Community_1221
 ---
 
 # Mnemosyne — Retention Engineer
 
 ## Connections
-- [[.opencodeagentsmnemosyne]] - `contains` [EXTRACTED]
-- [[Input Requirements_48]] - `contains` [EXTRACTED]
-- [[Output Format_63]] - `contains` [EXTRACTED]
-- [[Persona_42]] - `contains` [EXTRACTED]
-- [[Quality Checklist_48]] - `contains` [EXTRACTED]
-- [[Role_114]] - `contains` [EXTRACTED]
-- [[System Prompt_42]] - `contains` [EXTRACTED]
+- [[Input Requirements_56]] - `contains` [EXTRACTED]
+- [[Output Format_79]] - `contains` [EXTRACTED]
+- [[Persona_44]] - `contains` [EXTRACTED]
+- [[Quality Checklist_50]] - `contains` [EXTRACTED]
+- [[Role_216]] - `contains` [EXTRACTED]
+- [[System Prompt_44]] - `contains` [EXTRACTED]
+- [[mnemosyne_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1433
+#graphify/document #graphify/EXTRACTED #community/Community_1221

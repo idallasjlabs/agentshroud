@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/DEVICE_PAIRING.md"
 type: "document"
-community: "AgentShroud Device Pairing Management"
+community: "Community 331"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Device_Pairing_Management
+  - community/Community_331
 ---
 
 # AgentShroud Device Pairing Management
@@ -15,18 +15,18 @@ tags:
 - [[Approving Device Pairing Requests]] - `contains` [EXTRACTED]
 - [[Common Scenarios]] - `contains` [EXTRACTED]
 - [[DEVICE_PAIRING]] - `contains` [EXTRACTED]
-- [[File Locations_1]] - `contains` [EXTRACTED]
+- [[File Locations_2]] - `contains` [EXTRACTED]
 - [[Finding Pending Pairing Requests]] - `contains` [EXTRACTED]
 - [[How Device Pairing Works]] - `contains` [EXTRACTED]
 - [[Integration with AgentShroud Workflow_1]] - `contains` [EXTRACTED]
 - [[Listing Paired Devices]] - `contains` [EXTRACTED]
-- [[Overview_25]] - `contains` [EXTRACTED]
+- [[Overview_20]] - `contains` [EXTRACTED]
 - [[Quick Reference Commands]] - `contains` [EXTRACTED]
 - [[Rejecting Pairing Requests]] - `contains` [EXTRACTED]
 - [[Revoking Device Access]] - `contains` [EXTRACTED]
 - [[Security Best Practices_8]] - `contains` [EXTRACTED]
-- [[Security Notes_3]] - `contains` [EXTRACTED]
-- [[Troubleshooting_39]] - `contains` [EXTRACTED]
+- [[Security Notes_1]] - `contains` [EXTRACTED]
+- [[Troubleshooting_47]] - `contains` [EXTRACTED]
 - [[Why Device Pairing Matters]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management
+#graphify/document #graphify/EXTRACTED #community/Community_331

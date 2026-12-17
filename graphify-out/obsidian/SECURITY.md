@@ -1,12 +1,12 @@
 ---
 source_file: "SECURITY.md"
 type: "document"
-community: "README.md"
+community: "Community 1283"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/READMEmd
+  - community/Community_1283
 ---
 
 # SECURITY.md
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[AgentShroud™ Security Policy]] - `contains` [EXTRACTED]
 - [[CONTRIBUTING]] - `references` [EXTRACTED]
-- [[README]] - `references` [EXTRACTED]
+- [[README_37]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/READMEmd
+#graphify/document #graphify/EXTRACTED #community/Community_1283

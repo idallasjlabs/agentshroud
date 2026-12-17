@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/01 - Architecture/Shutdown & Recovery.md"
 type: "document"
-community: "Shutdown & Recovery"
+community: "Community 690"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Shutdown__Recovery
+  - community/Community_690
 ---
 
 # Shutdown Sequence
 
 ## Connections
-- [[Graceful Shutdown]] - `contains` [EXTRACTED]
+- [[Graceful Shutdown_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Shutdown__Recovery
+#graphify/document #graphify/EXTRACTED #community/Community_690

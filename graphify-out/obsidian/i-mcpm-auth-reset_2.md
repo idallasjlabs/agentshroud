@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-mcpm-auth-reset.md"
 type: "document"
-community: "Community 274"
+community: "Community 214"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_274
+  - community/Community_214
 ---
 
 # i-mcpm-auth-reset.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_274
+#graphify/document #graphify/EXTRACTED #community/Community_214

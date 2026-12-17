@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-production.md"
 type: "document"
-community: "Phase 3: MITIGATE (Rollback First!)"
+community: "Community 644"
 location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phase_3_MITIGATE_Rollback_First
+  - community/Community_644
 ---
 
 # Phase 1: ASSESS (Max 5 minutes)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Incident Response Workflow]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First
+#graphify/document #graphify/EXTRACTED #community/Community_644

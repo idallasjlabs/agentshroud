@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1498
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[._proxy()]] - code - gateway/tests/test_edge_approvals.py
-- [[._run()_2]] - code - gateway/tests/test_edge_approvals.py
-- [[._update()]] - code - gateway/tests/test_edge_approvals.py
-- [[.test_non_owner_tap_is_flagged_not_owner()]] - code - gateway/tests/test_edge_approvals.py
-- [[.test_owner_tap_reaches_edge_and_is_not_forwarded()]] - code - gateway/tests/test_edge_approvals.py
-- [[TestTelegramDispatch]] - code - gateway/tests/test_edge_approvals.py
-- [[The proxy routes edge_appr buttons to the edge with the owner check.]] - rationale - gateway/tests/test_edge_approvals.py
+- [[sunday_restore_stack()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_stack_check()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_stack_rollback()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_stack_start()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_wait_docker()]] - code - scripts/lib/sunday-scan.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 664]]
+- 1 edge to [[_COMMUNITY_Community 1497]]
 
 ## Top bridge nodes
-- [[TestTelegramDispatch]] - degree 8, connects to 2 communities
-- [[._proxy()]] - degree 4, connects to 2 communities
-- [[._run()_2]] - degree 6, connects to 1 community
+- [[sunday_wait_docker()]] - degree 4, connects to 3 communities
+- [[sunday_restore_stack()]] - degree 6, connects to 2 communities
+- [[sunday_stack_check()]] - degree 2, connects to 1 community
+- [[sunday_stack_start()]] - degree 2, connects to 1 community
+- [[sunday_stack_rollback()]] - degree 2, connects to 1 community

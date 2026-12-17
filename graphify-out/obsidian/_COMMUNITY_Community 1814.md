@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1814
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Brand Identity_2]] - document - branding/guidelines/brand-guidelines.md
-- [[Mission]] - document - branding/guidelines/brand-guidelines.md
-- [[Values_4]] - document - branding/guidelines/brand-guidelines.md
-- [[Vision]] - document - branding/guidelines/brand-guidelines.md
+- [[Skill kanban_3]] - document - .github/agents/i-kanban.agent.md
+- [[i-kanban.agent]] - document - .github/agents/i-kanban.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1814
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1284]]
-
-## Top bridge nodes
-- [[Brand Identity_2]] - degree 4, connects to 1 community

@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/skills/i-browser/browse.js"
 type: "rationale"
-community: "Audit-log-every-fetch design rationale"
+community: "Community 2565"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Audit-log-every-fetch_design_rationale
+  - community/Community_2565
 ---
 
 # Audit-log-every-fetch design rationale
 
-#graphify/rationale #graphify/EXTRACTED #community/Audit-log-every-fetch_design_rationale
+#graphify/rationale #graphify/EXTRACTED #community/Community_2565

@@ -1,23 +1,21 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "test_e2e_proxy.py"
+community: "Community 17"
 location: "L474"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/Community_17
 ---
 
 # test_webhook_outbound_pipeline_crash_fails_closed()
 
 ## Connections
 - [[If the outbound pipeline crashes, the bot response must be withheld.]] - `rationale_for` [EXTRACTED]
-- [[WebhookReceiver]] - `uses` [INFERRED]
+- [[WebhookReceiver]] - `calls` [EXTRACTED]
 - [[_PassInboundPipeline]] - `calls` [EXTRACTED]
-- [[_StubForwarder]] - `calls` [EXTRACTED]
-- [[asyncio_26]] - `references` [EXTRACTED]
-- [[crashing_outbound()]] - `indirect_call` [INFERRED]
+- [[_StubForwarder_2]] - `calls` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_17

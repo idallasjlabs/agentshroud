@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1809
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Owned testing types_7]] - document - .agents/skills/i-unit-tdd/SKILL.md
-- [[Skill Unit-level TDD (Implement stage)]] - document - .agents/skills/i-unit-tdd/SKILL.md
-- [[Steps_7]] - document - .agents/skills/i-unit-tdd/SKILL.md
-- [[i-unit-tddSKILL]] - document - .agents/skills/i-unit-tdd/SKILL.md
+- [[Skill incident-response_3]] - document - .github/agents/i-incident-response.agent.md
+- [[i-incident-response.agent]] - document - .github/agents/i-incident-response.agent.md
 
 ## Live Query (requires Dataview plugin)
 

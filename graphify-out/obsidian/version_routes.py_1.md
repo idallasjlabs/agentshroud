@@ -1,18 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/version_routes.py.md"
 type: "document"
-community: "version_routes.py"
+community: "Community 705"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/version_routespy
+  - community/Community_705
 ---
 
 # version_routes.py.md
 
 ## Connections
-- [[Architecture Overview_2]] - `references` [EXTRACTED]
 - [[version_routes.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/version_routespy
+#graphify/document #graphify/EXTRACTED #community/Community_705

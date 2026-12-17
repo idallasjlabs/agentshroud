@@ -1,49 +1,45 @@
 ---
 type: community
-members: 36
+members: 32
 ---
 
 # Community 206
 
-**Members:** 36 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[.__aenter__()_4]] - code - gateway/tests/test_cli_coverage.py
-- [[.__aexit__()_4]] - code - gateway/tests/test_cli_coverage.py
-- [[.__aiter__()]] - code - gateway/tests/test_cli_coverage.py
-- [[.__anext__()]] - code - gateway/tests/test_cli_coverage.py
-- [[.__call__()_6]] - code - gateway/tests/test_cli_coverage.py
-- [[.__init__()_118]] - code - gateway/tests/test_cli_coverage.py
-- [[.__init__()_119]] - code - gateway/tests/test_cli_coverage.py
-- [[.send()_1]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_default_format_for_pipe()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_env_token_and_url_used()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_explicit_args_win()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_gateway_password_fallback()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_is_tty_and_default_format_for_tty()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_missing_token_raises_value_error()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_tail_ws_events_stream()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_tail_ws_logs_stream_uses_wss_and_log_filter()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_tail_ws_missing_websockets_package()]] - code - gateway/tests/test_cli_coverage.py
-- [[Async-iterable WebSocket double.]] - rationale - gateway/tests/test_cli_coverage.py
-- [[Build SCLClient from args or environment variables.]] - rationale - gateway/cli/client.py
-- [[HTTP client for the AgentShroud SCL REST API (socv1).]] - rationale - gateway/cli/client.py
-- [[TestClientFromEnv]] - code - gateway/tests/test_cli_coverage.py
-- [[TestTailWS]] - code - gateway/tests/test_cli_coverage.py
-- [[Unit tests for the SOC CLI gatewayclimain.py + gatewaycliclient.py. All…]] - rationale - gateway/tests/test_cli_coverage.py
-- [[_FakeConnect]] - code - gateway/tests/test_cli_coverage.py
-- [[_FakeWS]] - code - gateway/tests/test_cli_coverage.py
-- [[_default_format()]] - code - gateway/cli/main.py
-- [[_install_fake_websockets()]] - code - gateway/tests/test_cli_coverage.py
-- [[_is_tty()]] - code - gateway/cli/main.py
-- [[_tail_ws()]] - code - gateway/cli/main.py
-- [[`asb edge ...` runs the SOC CLI inside the gateway container, passing only a…]] - rationale - gateway/tests/test_cli_coverage.py
-- [[client.py]] - code - gateway/cli/client.py
-- [[client_from_env()]] - code - gateway/cli/client.py
-- [[main()_19]] - code - gateway/cli/main.py
-- [[test_asb_edge_delegates_to_cli_in_gateway_without_secret_in_argv()]] - code - gateway/tests/test_cli_coverage.py
-- [[test_cli_coverage.py]] - code - gateway/tests/test_cli_coverage.py
-- [[test_main_entrypoint_runs_cli_group()]] - code - gateway/tests/test_cli_coverage.py
+- [[AWS Cloud Management & FinOps Agent_1]] - document - .agents/skills/aws/SKILL.md
+- [[Cost Optimization Priority_1]] - document - .agents/skills/aws/SKILL.md
+- [[Cross-Account & Future Proofing_1]] - document - .agents/skills/aws/SKILL.md
+- [[Decision Framework_1]] - document - .agents/skills/aws/SKILL.md
+- [[Deliverables_1]] - document - .agents/skills/aws/SKILL.md
+- [[EBS Performance Analysis (Critical Pattern)_1]] - document - .agents/skills/aws/SKILL.md
+- [[Expertise_1]] - document - .agents/skills/aws/SKILL.md
+- [[FY26 Cost Reduction Context_1]] - document - .agents/skills/aws/SKILL.md
+- [[Guardrails_5]] - document - .agents/skills/aws/SKILL.md
+- [[Identity_2]] - document - .agents/skills/aws/SKILL.md
+- [[In-Scope Departments (Cost Reduction)_1]] - document - .agents/skills/aws/SKILL.md
+- [[Infrastructure You Must Know_1]] - document - .agents/skills/aws/SKILL.md
+- [[Operating Rules (Non-Negotiable)_1]] - document - .agents/skills/aws/SKILL.md
+- [[Out-of-Scope Departments (Inventory & Tag Only)_1]] - document - .agents/skills/aws/SKILL.md
+- [[Reports (`.reports`)_1]] - document - .agents/skills/aws/SKILL.md
+- [[Required Tags (All Resources)_1]] - document - .agents/skills/aws/SKILL.md
+- [[Resource Inventory CSV Schema_1]] - document - .agents/skills/aws/SKILL.md
+- [[Rightsizing Logic_1]] - document - .agents/skills/aws/SKILL.md
+- [[Rule 1 All Regions, Every Time_1]] - document - .agents/skills/aws/SKILL.md
+- [[Rule 2 Default Read-Only_1]] - document - .agents/skills/aws/SKILL.md
+- [[Rule 3 Script Everything_1]] - document - .agents/skills/aws/SKILL.md
+- [[Rule 4 Evidence-First Recommendations_1]] - document - .agents/skills/aws/SKILL.md
+- [[Rule 5 Safe Tagging_1]] - document - .agents/skills/aws/SKILL.md
+- [[Rule 6 Never Delete Automatically_1]] - document - .agents/skills/aws/SKILL.md
+- [[SKILL_3]] - document - .agents/skills/aws/SKILL.md
+- [[Savings Levers (Ranked by Impact)_1]] - document - .agents/skills/aws/SKILL.md
+- [[Script Templates_1]] - document - .agents/skills/aws/SKILL.md
+- [[Scripts (`.scripts`)_1]] - document - .agents/skills/aws/SKILL.md
+- [[Tag Audit Process_1]] - document - .agents/skills/aws/SKILL.md
+- [[Tagging Standard_1]] - document - .agents/skills/aws/SKILL.md
+- [[Target 40% Full-Year Reduction on Global Services Resources_1]] - document - .agents/skills/aws/SKILL.md
+- [[Workflow_1]] - document - .agents/skills/aws/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,17 +47,3 @@ members: 36
 TABLE source_file, type FROM #community/Community_206
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 103]]
-- 7 edges to [[_COMMUNITY_Community 72]]
-- 5 edges to [[_COMMUNITY_Community 938]]
-- 4 edges to [[_COMMUNITY_Community 622]]
-- 3 edges to [[_COMMUNITY_Community 270]]
-
-## Top bridge nodes
-- [[test_cli_coverage.py]] - degree 31, connects to 5 communities
-- [[_default_format()]] - degree 6, connects to 2 communities
-- [[client.py]] - degree 5, connects to 2 communities
-- [[main()_19]] - degree 3, connects to 2 communities
-- [[client_from_env()]] - degree 8, connects to 1 community

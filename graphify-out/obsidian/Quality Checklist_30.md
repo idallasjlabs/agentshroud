@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/mnemosyne.md"
+source_file: ".github/agents/i-daedalus.agent.md"
 type: "document"
-community: "Community 1358"
-location: "L103"
+community: "Community 1005"
+location: "L83"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1358
+  - community/Community_1005
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Mnemosyne — Retention Engineer]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1358
+#graphify/document #graphify/EXTRACTED #community/Community_1005

@@ -1,28 +1,34 @@
 ---
 source_file: "gateway/security/memory_config.py"
 type: "code"
-community: "test_memory_lifecycle.py"
+community: "Community 36"
 location: "L21"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_memory_lifecyclepy
+  - graphify/INFERRED
+  - community/Community_36
 ---
 
 # MemoryIntegrityConfig
 
 ## Connections
-- [[dot-__init__()_135]] - `references` [EXTRACTED]
-- [[dot-setup_method()_33]] - `calls` [EXTRACTED]
-- [[dot-test_default_config()_5]] - `calls` [EXTRACTED]
+- [[.setup_method()_9]] - `calls` [EXTRACTED]
+- [[.test_default_config()_4]] - `calls` [EXTRACTED]
+- [[Any_54]] - `uses` [INFERRED]
 - [[Configuration for memory file integrity monitoring.]] - `rationale_for` [EXTRACTED]
+- [[FileIntegrityRecord]] - `uses` [INFERRED]
+- [[MemoryIntegrityConfig_1]] - `uses` [INFERRED]
 - [[MemoryIntegrityMonitor]] - `uses` [INFERRED]
+- [[ModificationSource]] - `uses` [INFERRED]
+- [[Path_17]] - `uses` [INFERRED]
 - [[TestMemoryIntegrityConfig]] - `uses` [INFERRED]
 - [[TestMemoryIntegrityMonitor]] - `uses` [INFERRED]
-- [[lifespan()]] - `uses` [INFERRED]
+- [[TestMemoryLifecycleManager]] - `uses` [INFERRED]
+- [[TestMemorySecurityIntegration]] - `uses` [INFERRED]
+- [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[memory_config.py]] - `contains` [EXTRACTED]
 - [[memory_integrity.py]] - `imports` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy
+#graphify/code #graphify/INFERRED #community/Community_36

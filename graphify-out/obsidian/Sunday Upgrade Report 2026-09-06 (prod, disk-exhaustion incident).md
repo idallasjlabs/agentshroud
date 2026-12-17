@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-06-prod.md"
 type: "document"
-community: "check-vendor-compat.sh"
+community: "Community 1114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/check-vendor-compatsh
+  - community/Community_1114
 ---
 
 # Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)
@@ -17,4 +17,4 @@ tags:
 - [[phase_preflight()]] - `references` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/check-vendor-compatsh
+#graphify/document #graphify/EXTRACTED #community/Community_1114

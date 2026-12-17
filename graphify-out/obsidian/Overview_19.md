@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "docs/security/security-supply-chain.md"
 type: "document"
-community: "3. AWS Glue MCP Server"
-location: "L880"
+community: "Community 773"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/3_AWS_Glue_MCP_Server
+  - community/Community_773
 ---
 
 # Overview
 
 ## Connections
-- [[3. AWS Glue MCP Server]] - `contains` [EXTRACTED]
+- [[Security Supply Chain Analysis]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/3_AWS_Glue_MCP_Server
+#graphify/document #graphify/EXTRACTED #community/Community_773

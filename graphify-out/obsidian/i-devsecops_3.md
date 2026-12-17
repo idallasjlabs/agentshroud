@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-devsecops.md"
 type: "document"
-community: "Community 2293"
+community: "Community 1912"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2293
+  - community/Community_1912
 ---
 
 # i-devsecops.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill devsecops_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2293
+#graphify/document #graphify/EXTRACTED #community/Community_1912

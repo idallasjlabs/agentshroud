@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/trust_manager.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/drift_detector.py.md"
 type: "document"
-community: "trust_manager.py"
-location: "L105"
+community: "Community 607"
+location: "L92"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/trust_managerpy
+  - community/Community_607
 ---
 
 # Database Schema
 
 ## Connections
-- [[trust_manager.py_2]] - `contains` [EXTRACTED]
+- [[drift_detector.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/trust_managerpy
+#graphify/document #graphify/EXTRACTED #community/Community_607

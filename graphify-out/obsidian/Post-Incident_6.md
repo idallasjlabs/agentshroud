@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-production.md"
+source_file: "docker/config/hermes/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 733"
-location: "L133"
+community: "Community 740"
+location: "L130"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_733
+  - community/Community_740
 ---
 
 # Post-Incident
@@ -17,4 +17,4 @@ tags:
 - [[Post-Mortem Template_6]] - `contains` [EXTRACTED]
 - [[Skill Incident Response (INCIDENT)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_733
+#graphify/document #graphify/EXTRACTED #community/Community_740

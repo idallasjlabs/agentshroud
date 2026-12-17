@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[Competitive Intelligence Protocol_1]] - document - docker/config/hermes/agents/openclaw-identity.md
-- [[Competitive Intelligence Protocol_2]] - document - docker/config/openclaw/agents/openclaw-identity.md
-- [[IDENTITY.md - Who I Am_1]] - document - docker/config/hermes/agents/openclaw-identity.md
-- [[IDENTITY.md - Who I Am_2]] - document - docker/config/openclaw/agents/openclaw-identity.md
-- [[My Owner_1]] - document - docker/config/hermes/agents/openclaw-identity.md
-- [[My Owner_2]] - document - docker/config/openclaw/agents/openclaw-identity.md
-- [[My Responsibilities_1]] - document - docker/config/hermes/agents/openclaw-identity.md
-- [[My Responsibilities_2]] - document - docker/config/openclaw/agents/openclaw-identity.md
-- [[My Role_1]] - document - docker/config/hermes/agents/openclaw-identity.md
-- [[My Role_2]] - document - docker/config/openclaw/agents/openclaw-identity.md
-- [[hermesagentsopenclaw-identity]] - document - docker/config/hermes/agents/openclaw-identity.md
-- [[openclawagentsopenclaw-identity]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[Competitive Intelligence Protocol]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[Competitive Intelligence Protocol_1]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[IDENTITY.md - Who I Am]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[IDENTITY.md - Who I Am_1]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[My Owner]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[My Owner_1]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[My Responsibilities]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[My Responsibilities_1]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[My Role]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[My Role_1]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[openclaw-identity]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[openclaw-identity_1]] - document - docker/config/openclaw/agents/openclaw-identity.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,4 +32,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 647]]
 
 ## Top bridge nodes
-- [[Competitive Intelligence Protocol_2]] - degree 3, connects to 1 community
+- [[Competitive Intelligence Protocol_1]] - degree 3, connects to 1 community

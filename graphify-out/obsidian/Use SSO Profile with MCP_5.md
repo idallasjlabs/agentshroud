@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mcpm-aws-profile.agent.md"
+source_file: ".opencode/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "Community 214"
-location: "L199"
+community: "Community 175"
+location: "L195"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_175
 ---
 
 # Use SSO Profile with MCP
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AWS SSO Configuration_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_214
+#graphify/document #graphify/EXTRACTED #community/Community_175

@@ -1,153 +1,52 @@
 ---
 type: community
-members: 319
+members: 100
 ---
 
 # Community 2
 
-**Members:** 319 nodes
+**Members:** 100 nodes
 
 ## Members
-- [[NOTE `timeout or host.max_session_seconds` treats 0 as falsy (same]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.__init__()_92]] - code - gateway/ingest_api/ledger.py
-- [[.__init__()_142]] - code - gateway/ingest_api/router.py
-- [[.__init__()_219]] - code - gateway/approval_queue/queue.py
-- [[._append_audit_event()]] - code - gateway/approval_queue/queue.py
+- [[.__init__()_33]] - code - gateway/ingest_api/router.py
 - [[._build_forward_payload()]] - code - gateway/ingest_api/router.py
-- [[._expire_stale()]] - code - gateway/approval_queue/queue.py
-- [[._hash_content()]] - code - gateway/ingest_api/ledger.py
-- [[._load_pending_store()]] - code - gateway/approval_queue/queue.py
-- [[._persist_pending_store()]] - code - gateway/approval_queue/queue.py
-- [[.broadcast()_1]] - code - gateway/approval_queue/queue.py
-- [[.cleanup_decided()]] - code - gateway/approval_queue/queue.py
-- [[.close()_6]] - code - gateway/ingest_api/ledger.py
-- [[.connect()_2]] - code - gateway/approval_queue/queue.py
-- [[.decide()_1]] - code - gateway/approval_queue/queue.py
-- [[.delete_entry()]] - code - gateway/ingest_api/ledger.py
-- [[.disabled_client()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.disconnect()_1]] - code - gateway/approval_queue/queue.py
-- [[.enforce_retention()]] - code - gateway/ingest_api/ledger.py
-- [[.expand_key_path()]] - code - gateway/ingest_api/ssh_config.py
-- [[.expand_known_hosts()]] - code - gateway/ingest_api/ssh_config.py
 - [[.forward_to_agent()]] - code - gateway/ingest_api/router.py
 - [[.forward_to_agent_stream()]] - code - gateway/ingest_api/router.py
-- [[.get_entry()]] - code - gateway/ingest_api/ledger.py
-- [[.get_item()_2]] - code - gateway/approval_queue/queue.py
-- [[.get_pending()_2]] - code - gateway/approval_queue/queue.py
-- [[.get_stats()_7]] - code - gateway/ingest_api/ledger.py
-- [[.health_check()_4]] - code - gateway/ingest_api/router.py
-- [[.initialize()]] - code - gateway/ingest_api/ledger.py
-- [[.ledger()]] - code - gateway/tests/test_performance.py
-- [[.ledger()_1]] - code - gateway/tests/test_performance.py
+- [[.health_check()]] - code - gateway/ingest_api/router.py
 - [[.list_targets()]] - code - gateway/ingest_api/router.py
-- [[.no_approval_client()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.query()]] - code - gateway/ingest_api/ledger.py
-- [[.record()_1]] - code - gateway/ingest_api/ledger.py
+- [[.process_inbound()_3]] - code - gateway/tests/test_forward_routing.py
+- [[.process_outbound()_3]] - code - gateway/tests/test_forward_routing.py
 - [[.register_bots()]] - code - gateway/ingest_api/router.py
 - [[.resolve_target()]] - code - gateway/ingest_api/router.py
-- [[.test_config_with_tool_result_pii()]] - code - gateway/tests/test_tool_result_pii.py
-- [[.test_get_module_mode_no_env_override()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_global_monitor_override_downgrades_all()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_ssh_approval_sanitizes_command_pii()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ssh_command_uses_strict_checking()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ssh_disabled_config()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_ssh_exec_disabled_returns_503()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_ssh_hosts_list()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_strict_host_key_checking_in_source()]] - code - gateway/tests/test_security_fixes.py
-- [[.validate_default_url()]] - code - gateway/ingest_api/config.py
-- [[.validate_targets()]] - code - gateway/ingest_api/config.py
-- [[AGENTSHROUD_MODE=monitor must downgrade ALL modules to monitor.]] - rationale - gateway/tests/test_all_modules_enforce.py
-- [[Accept a WebSocket connection and add to connected set Args websocket…]] - rationale - gateway/approval_queue/queue.py
+- [[.test_blocked_outbound_replaced_with_policy_notice()]] - code - gateway/tests/test_forward_routing.py
 - [[AgentTarget]] - code - gateway/ingest_api/models.py
+- [[AgentTarget_1]] - code - gateway/ingest_api/router.py
 - [[AgentTarget accepts custom chat_path and health_path.]] - rationale - gateway/tests/test_router.py
 - [[AgentTarget defaults chat_path and health_path correctly.]] - rationale - gateway/tests/test_router.py
-- [[Any_37]] - code
-- [[Any_58]] - code
-- [[Any_85]] - code
-- [[AppState]] - code - gateway/ingest_api/state.py
-- [[Application state container for the AgentShroud Gateway]] - rationale - gateway/ingest_api/state.py
-- [[Approval queue details must be PII-sanitized before storage]] - rationale - gateway/tests/test_security_fixes.py
-- [[ApprovalQueue]] - code - gateway/approval_queue/queue.py
-- [[Async SQLite-backed data ledger Records all content forwarded through the…]] - rationale - gateway/ingest_api/ledger.py
-- [[Audit Chain Verification Tests — integrity, tamper detection, concurrency.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Audit chain 1000 entries in  5s.]] - rationale - gateway/tests/test_performance.py
-- [[BaseModel_7]] - code
-- [[Best-effort JSONL persistence for queue lifecycle events.]] - rationale - gateway/approval_queue/queue.py
-- [[Both bots must be reachable via the same router without conflict.]] - rationale - gateway/tests/test_router.py
+- [[Any_19]] - code - gateway/ingest_api/router.py
 - [[Build a fake httpx.Response whose .json() returns body.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Build the outbound payload for `target`, shared by the blocking and streaming…]] - rationale - gateway/ingest_api/router.py
-- [[Check all pending items and expire those past timeout Returns List of expired…]] - rationale - gateway/approval_queue/queue.py
-- [[Check health of one or all agent targets Args target Specific target to…]] - rationale - gateway/ingest_api/router.py
-- [[Close database connection]] - rationale - gateway/ingest_api/ledger.py
-- [[Collaborator daily greeting — fires on the first inbound Telegram message from…]] - rationale - gateway/proxy/collaborator_greeter.py
-- [[Complete gateway configuration]] - rationale - gateway/ingest_api/config.py
-- [[Configuration for a single SSH host]] - rationale - gateway/ingest_api/ssh_config.py
-- [[Container for application-wide state]] - rationale - gateway/ingest_api/state.py
-- [[Create a new ledger entry Args source Source identifier (shortcut,…]] - rationale - gateway/ingest_api/ledger.py
+- [[Build the outbound payload for `target`, shared by the blocking and         stre]] - rationale - gateway/ingest_api/router.py
+- [[Check health of one or all agent targets          Args             target Spec]] - rationale - gateway/ingest_api/router.py
 - [[Create a router configuration for testing]] - rationale - gateway/tests/test_router.py
 - [[Create a router instance for testing]] - rationale - gateway/tests/test_router.py
-- [[Create an initialized in-memory ledger for testing Yields the ledger, then…]] - rationale - gateway/tests/conftest.py
-- [[Create database, tables, and run initial cleanup Must be called before using…]] - rationale - gateway/ingest_api/ledger.py
-- [[Data ledger configuration]] - rationale - gateway/ingest_api/config.py
-- [[DataLedger]] - code - gateway/ingest_api/ledger.py
-- [[Delete entries older than retention_days Returns Number of entries deleted]] - rationale - gateway/ingest_api/ledger.py
-- [[Determine which agent should receive this content Args request Forward…]] - rationale - gateway/ingest_api/router.py
+- [[Determine which agent should receive this content          Args             req]] - rationale - gateway/ingest_api/router.py
 - [[Downstream agent target]] - rationale - gateway/ingest_api/models.py
 - [[Empty choices list raises ForwardError.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Exception_14]] - code
-- [[Fetch a single ledger entry by ID Args entry_id Entry UUID Returns…]] - rationale - gateway/ingest_api/ledger.py
-- [[Fetch a single queue item by ID Args request_id Request UUID Returns…]] - rationale - gateway/approval_queue/queue.py
-- [[Forget this' - permanently delete a ledger entry Implements right to erasure.…]] - rationale - gateway/ingest_api/ledger.py
-- [[Forward sanitized content to agent via HTTP POST Args target Agent target to…]] - rationale - gateway/ingest_api/router.py
+- [[Forward sanitized content to agent via HTTP POST          Args             targ]] - rationale - gateway/ingest_api/router.py
 - [[ForwardError]] - code - gateway/ingest_api/router.py
-- [[GatewayConfig]] - code - gateway/ingest_api/config.py
-- [[Get aggregate statistics Returns Dictionary with total entries, by source, etc.]] - rationale - gateway/ingest_api/ledger.py
-- [[Get all pending (not expired, not decided) items First expires any stale items.…]] - rationale - gateway/approval_queue/queue.py
-- [[In-memory approval queue with WebSocket notifications Actions requiring…]] - rationale - gateway/approval_queue/queue.py
-- [[Initialize approval queue Args config Approval queue configuration mfa_guard…]] - rationale - gateway/approval_queue/queue.py
-- [[Initialize router Args config Router configuration]] - rationale - gateway/ingest_api/router.py
-- [[LedgerConfig]] - code - gateway/ingest_api/config.py
-- [[LedgerEntry]] - code - gateway/ingest_api/models.py
-- [[LedgerQueryResponse]] - code - gateway/ingest_api/models.py
-- [[Live regression 2026-08-07 Hermes's own internal LLM failover (Anthropic…]] - rationale - gateway/tests/test_router_streaming.py
-- [[Load queue items from store file when present.]] - rationale - gateway/approval_queue/queue.py
+- [[ForwardRequest_1]] - code - gateway/ingest_api/router.py
+- [[Inbound passes; outbound returns blocked=True with the original text intact.]] - rationale - gateway/tests/test_forward_routing.py
+- [[Initialize router          Args             config Router configuration]] - rationale - gateway/ingest_api/router.py
+- [[Live regression 2026-08-07 Hermes's own internal LLM failover     (Anthropic cr]] - rationale - gateway/tests/test_router_streaming.py
 - [[Malformed OpenAI response (missing choices) raises ForwardError, not KeyError.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Multi-agent router configuration]] - rationale - gateway/ingest_api/config.py
-- [[MultiAgentRouter]] - code - gateway/ingest_api/router.py
-- [[Paginated ledger query results]] - rationale - gateway/ingest_api/models.py
-- [[Persist queue items to disk for restart durability (best effort). Uses atomic…]] - rationale - gateway/approval_queue/queue.py
-- [[Populate routing targets from the bots registry. Iterates all BotConfig entries…]] - rationale - gateway/ingest_api/router.py
-- [[Process an approval decision Args request_id Request UUID approved Whether…]] - rationale - gateway/approval_queue/queue.py
-- [[Query ledger entries with pagination and filters Args page Page number…]] - rationale - gateway/ingest_api/ledger.py
-- [[Queue should restore persisted items from store file on startup.]] - rationale - gateway/tests/test_approval_queue.py
+- [[Populate routing targets from the bots registry.          Iterates all BotConfig]] - rationale - gateway/ingest_api/router.py
 - [[Raised when forwarding to agent fails]] - rationale - gateway/ingest_api/router.py
 - [[Raised when no valid routing target found]] - rationale - gateway/ingest_api/router.py
-- [[Re-initializing must not orphan the first aiosqlite connection. aiosqlite…]] - rationale - gateway/tests/test_ledger.py
-- [[Remove a WebSocket connection from connected set Args websocket WebSocket…]] - rationale - gateway/approval_queue/queue.py
-- [[Remove decided (approvedrejectedexpired) items older than max_age_seconds.…]] - rationale - gateway/approval_queue/queue.py
-- [[Return all configured agent targets Returns List of AgentTarget objects]] - rationale - gateway/ingest_api/router.py
-- [[RouterConfig]] - code - gateway/ingest_api/config.py
-- [[RouterConfig must accept the Hermes Docker service hostname.]] - rationale - gateway/tests/test_config.py
-- [[RouterConfig should accept single-label Docker service hostnames.]] - rationale - gateway/tests/test_config.py
+- [[Regression forward returned out_result.sanitized_message without checking]] - rationale - gateway/tests/test_forward_routing.py
+- [[Return all configured agent targets          Returns             List of AgentT]] - rationale - gateway/ingest_api/router.py
+- [[RouterConfig_1]] - code - gateway/ingest_api/router.py
 - [[RouterError]] - code - gateway/ingest_api/router.py
-- [[Routes content to appropriate agent containers Routing priority 1. Explicit…]] - rationale - gateway/ingest_api/router.py
-- [[SHA-256 hash of content string Args content Text to hash Returns Hexadecimal…]] - rationale - gateway/ingest_api/ledger.py
-- [[SSH exec requiring approval sanitizes PII in command before storing]] - rationale - gateway/tests/test_security_fixes.py
-- [[SSH execute builds command with StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
-- [[SSHConfig]] - code - gateway/ingest_api/ssh_config.py
-- [[SSHHostConfig]] - code - gateway/ingest_api/ssh_config.py
-- [[Send a JSON message to all connected WebSocket clients Silently removes clients…]] - rationale - gateway/approval_queue/queue.py
-- [[Set up app state and provide TestClient.]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Set up app state and provide TestClient._1]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Single entry from the data ledger]] - rationale - gateway/ingest_api/models.py
-- [[Source code uses StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
-- [[Store configuration Actual database connection created in initialize(). Args…]] - rationale - gateway/ingest_api/ledger.py
-- [[Stream sanitized content to an OpenAI-compatible agent, yielding text deltas as…]] - rationale - gateway/ingest_api/router.py
-- [[Test SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_proxy.py
-- [[Test configuration loading and validation]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test creating a ledger entry]] - rationale - gateway/tests/test_ledger.py
-- [[Test deleting a ledger entry]] - rationale - gateway/tests/test_ledger.py
-- [[Test deleting a non-existent entry]] - rationale - gateway/tests/test_ledger.py
+- [[Stream sanitized content to an OpenAI-compatible agent, yielding text         de]] - rationale - gateway/ingest_api/router.py
 - [[Test forwarding handles HTTP error responses]] - rationale - gateway/tests/test_router.py
 - [[Test forwarding handles timeout exception]] - rationale - gateway/tests/test_router.py
 - [[Test forwarding handles unexpected exceptions]] - rationale - gateway/tests/test_router.py
@@ -155,127 +54,29 @@ members: 319
 - [[Test health check for offline agent]] - rationale - gateway/tests/test_router.py
 - [[Test health check for single target]] - rationale - gateway/tests/test_router.py
 - [[Test health check with healthy agent]] - rationale - gateway/tests/test_router.py
-- [[Test ledger query with source filter]] - rationale - gateway/tests/test_ledger.py
 - [[Test listing all configured targets]] - rationale - gateway/tests/test_router.py
-- [[Test paginated ledger query]] - rationale - gateway/tests/test_ledger.py
-- [[Test querying ledger with forwarded_to filter]] - rationale - gateway/tests/test_ledger.py
-- [[Test querying ledger with time range filters]] - rationale - gateway/tests/test_ledger.py
-- [[Test require_approval=false executes directly (Finding 5)]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Test retrieving a ledger entry by ID]] - rationale - gateway/tests/test_ledger.py
 - [[Test routing to default target]] - rationale - gateway/tests/test_router.py
 - [[Test routing with explicit route_to]] - rationale - gateway/tests/test_router.py
 - [[Test routing with invalid explicit target falls back to default]] - rationale - gateway/tests/test_router.py
-- [[Test stats calculation]] - rationale - gateway/tests/test_ledger.py
-- [[Test that SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Test that configuration has sensible defaults]] - rationale - gateway/tests/test_config.py
-- [[Test that configuration includes tool result PII settings]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[TestApprovalQueuePIISanitization]] - code - gateway/tests/test_security_fixes.py
-- [[TestAuditChainPerformance]] - code - gateway/tests/test_performance.py
-- [[TestConfigurationLoading]] - code - gateway/tests/test_tool_result_pii.py
-- [[TestGetModuleModeEnforceDefault]] - code - gateway/tests/test_all_modules_enforce.py
-- [[TestSSHDisabled]] - code - gateway/tests/test_ssh_proxy.py
-- [[TestSSHDisabledEndpoint]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestSSHHosts]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestSSHRequireApprovalFalse]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestSSHStrictHostKeyChecking]] - code - gateway/tests/test_security_fixes.py
-- [[Tests for MultiAgentRouter.forward_to_agent_stream — SSE relay to an OpenAI-…]] - rationale - gateway/tests/test_router_streaming.py
-- [[Tests for POST mcpresult endpoint and mcp_proxy_data  proxy_allowed_domains…]] - rationale - gateway/tests/test_mcp_result_endpoint.py
-- [[Tests for POST sshwrite_file — structured (non-shell-string) file writes.…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Tests for SSH API endpoints]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Tests for SSH Proxy module]] - rationale - gateway/tests/test_ssh_proxy.py
-- [[Tests for data ledger]] - rationale - gateway/tests/test_ledger.py
-- [[Tests for multi-agent router]] - rationale - gateway/tests/test_router.py
-- [[Tests for v0.2.0 peer review security fixes Covers - CRITICAL-1 SSH…]] - rationale - gateway/tests/test_security_fixes.py
-- [[Tests for §2.2 OpenAI-compatible target translation in MultiAgentRouter.…]] - rationale - gateway/tests/test_router_openai_translation.py
+- [[TestOutboundBlockedNotDelivered]] - code - gateway/tests/test_forward_routing.py
 - [[The OpenAI payload must include a non-empty model field.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Top-level SSH proxy configuration]] - rationale - gateway/ingest_api/ssh_config.py
-- [[Validate that default_url uses httphttps and targets an internal Docker host.…]] - rationale - gateway/ingest_api/config.py
-- [[Validate that each target URL uses httphttps and targets an internal Docker…]] - rationale - gateway/ingest_api/config.py
-- [[Verify SSH proxy uses StrictHostKeyChecking=yes, not accept-new]] - rationale - gateway/tests/test_security_fixes.py
-- [[Verify get_module_mode returns enforce when no override is set.]] - rationale - gateway/tests/test_all_modules_enforce.py
-- [[WebSocket_3]] - code
-- [[_aiter_lines()_2]] - code - gateway/tests/test_router_streaming.py
+- [[_BlockedOutboundPipeline]] - code - gateway/tests/test_forward_routing.py
 - [[_mock_response()]] - code - gateway/tests/test_router_openai_translation.py
 - [[_mock_stream_response()]] - code - gateway/tests/test_router_streaming.py
-- [[_raise_connect()]] - code - gateway/tests/test_router.py
 - [[_sse_lines()]] - code - gateway/tests/test_router_streaming.py
-- [[asyncio_40]] - code
-- [[asyncio_57]] - code
-- [[asyncio_58]] - code
-- [[asyncio_59]] - code
-- [[auth_headers()]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[auth_headers()_1]] - code - gateway/tests/test_ssh_endpoints.py
-- [[auth_headers()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[client()_6]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[client()_11]] - code - gateway/tests/test_ssh_endpoints.py
-- [[client()_12]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[collaborator_greeter.py]] - code - gateway/proxy/collaborator_greeter.py
-- [[field_validator_1]] - code
-- [[field_validator_3]] - code
-- [[fixture_30]] - code
-- [[fixture_60]] - code
-- [[fixture_61]] - code
-- [[fixture_62]] - code
-- [[fixture_73]] - code
-- [[fixture_104]] - code
-- [[fixture_105]] - code
-- [[fixture_106]] - code
 - [[forward_to_agent builds URL from target.chat_path.]] - rationale - gateway/tests/test_router.py
 - [[forward_to_agent extracts choices0.message.content and returns a string.]] - rationale - gateway/tests/test_router_openai_translation.py
 - [[forward_to_agent passes response.json() through unchanged for chat targets.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[forward_to_agent sends the generic {content, ledger_id, ...} body for chat…]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[forward_to_agent sends {model, messages} when chat_path ends…]] - rationale - gateway/tests/test_router_openai_translation.py
+- [[forward_to_agent sends the generic {content, ledger_id, ...} body for chat targ]] - rationale - gateway/tests/test_router_openai_translation.py
+- [[forward_to_agent sends {model, messages} when chat_path ends v1chatcompleti]] - rationale - gateway/tests/test_router_openai_translation.py
 - [[health_check builds URL from target.health_path.]] - rationale - gateway/tests/test_router.py
-- [[httpx]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[ingest_apirouter.py]] - code - gateway/ingest_api/router.py
-- [[json()_1]] - code - gateway/tests/test_router.py
-- [[ledger()_1]] - code - gateway/tests/test_audit_chain.py
-- [[ledger.py_2]] - code - gateway/ingest_api/ledger.py
 - [[load_config computes CORS origins from the configured port.]] - rationale - gateway/tests/test_router.py
-- [[mock_get()]] - code - gateway/tests/test_router.py
-- [[mock_get()_1]] - code - gateway/tests/test_router.py
-- [[mock_post()]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_1]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_2]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_3]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_4]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_5]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_6]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_7]] - code - gateway/tests/test_router.py
-- [[mock_post()_8]] - code - gateway/tests/test_router.py
-- [[mock_post()_9]] - code - gateway/tests/test_router.py
-- [[mock_post()_10]] - code - gateway/tests/test_router.py
-- [[mock_stream()_17]] - code - gateway/tests/test_router_streaming.py
-- [[mock_stream()_18]] - code - gateway/tests/test_router_streaming.py
-- [[mock_stream()_19]] - code - gateway/tests/test_router_streaming.py
-- [[mock_stream()_20]] - code - gateway/tests/test_router_streaming.py
-- [[mock_stream()_21]] - code - gateway/tests/test_router_streaming.py
-- [[mock_stream()_22]] - code - gateway/tests/test_router_streaming.py
-- [[mock_stream()_23]] - code - gateway/tests/test_router_streaming.py
-- [[proxy()_1]] - code - gateway/tests/test_ssh_proxy.py
-- [[proxy.py]] - code - gateway/ssh_proxy/proxy.py
-- [[raise_for_status()]] - code - gateway/tests/test_router.py
-- [[raise_for_status()_1]] - code - gateway/tests/test_router.py
-- [[route_to='hermes' must resolve to the Hermes AgentTarget.]] - rationale - gateway/tests/test_router.py
-- [[router()_1]] - code - gateway/tests/test_router_openai_translation.py
-- [[router()_2]] - code - gateway/tests/test_router.py
-- [[router()_3]] - code - gateway/tests/test_router_streaming.py
+- [[router()_1]] - code - gateway/tests/test_router.py
+- [[router.py]] - code - gateway/ingest_api/router.py
 - [[router_config()]] - code - gateway/tests/test_router.py
-- [[ssh_config()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[ssh_config()_1]] - code - gateway/tests/test_ssh_proxy.py
-- [[ssh_config()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[ssh_config.py_2]] - code - gateway/ingest_api/ssh_config.py
-- [[state.py]] - code - gateway/ingest_api/state.py
 - [[test_agent_target_custom_paths()]] - code - gateway/tests/test_router.py
 - [[test_agent_target_default_paths()]] - code - gateway/tests/test_router.py
-- [[test_audit_chain.py]] - code - gateway/tests/test_audit_chain.py
-- [[test_config()]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[test_config_defaults()]] - code - gateway/tests/test_config.py
-- [[test_config_with_ssh()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[test_config_with_ssh()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[test_cors_origins_include_configured_port()]] - code - gateway/tests/test_router.py
-- [[test_delete_entry()]] - code - gateway/tests/test_ledger.py
-- [[test_delete_nonexistent()]] - code - gateway/tests/test_ledger.py
 - [[test_forward_to_agent_http_error()]] - code - gateway/tests/test_router.py
 - [[test_forward_to_agent_offline()]] - code - gateway/tests/test_router.py
 - [[test_forward_to_agent_timeout()]] - code - gateway/tests/test_router.py
@@ -283,42 +84,22 @@ members: 319
 - [[test_forward_uses_chat_path()]] - code - gateway/tests/test_router.py
 - [[test_generic_target_returns_json_as_is()]] - code - gateway/tests/test_router_openai_translation.py
 - [[test_generic_target_sends_content_body()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_get_entry()]] - code - gateway/tests/test_ledger.py
-- [[test_get_stats()_1]] - code - gateway/tests/test_ledger.py
 - [[test_health_check_healthy_agent()]] - code - gateway/tests/test_router.py
 - [[test_health_check_offline_agent()]] - code - gateway/tests/test_router.py
 - [[test_health_check_single_target()]] - code - gateway/tests/test_router.py
 - [[test_health_check_uses_health_path()]] - code - gateway/tests/test_router.py
-- [[test_hermes_and_openclaw_coexist()]] - code - gateway/tests/test_router.py
-- [[test_initialize_is_idempotent()]] - code - gateway/tests/test_ledger.py
-- [[test_ledger()]] - code - gateway/tests/conftest.py
-- [[test_ledger.py]] - code - gateway/tests/test_ledger.py
 - [[test_list_targets()]] - code - gateway/tests/test_router.py
-- [[test_mcp_result_endpoint.py]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[test_openai_empty_choices_raises_forward_error()]] - code - gateway/tests/test_router_openai_translation.py
 - [[test_openai_malformed_response_raises_forward_error()]] - code - gateway/tests/test_router_openai_translation.py
 - [[test_openai_payload_includes_model()]] - code - gateway/tests/test_router_openai_translation.py
 - [[test_openai_target_returns_content_string()]] - code - gateway/tests/test_router_openai_translation.py
 - [[test_openai_target_sends_messages_body()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_query_ledger()]] - code - gateway/tests/test_ledger.py
-- [[test_query_with_filter()]] - code - gateway/tests/test_ledger.py
-- [[test_query_with_forwarded_to_filter()]] - code - gateway/tests/test_ledger.py
-- [[test_query_with_time_filters()]] - code - gateway/tests/test_ledger.py
-- [[test_record_entry()]] - code - gateway/tests/test_ledger.py
 - [[test_resolve_target_default()]] - code - gateway/tests/test_router.py
 - [[test_resolve_target_explicit()]] - code - gateway/tests/test_router.py
 - [[test_resolve_target_invalid_explicit()]] - code - gateway/tests/test_router.py
-- [[test_resolves_hermes_target()]] - code - gateway/tests/test_router.py
 - [[test_router.py]] - code - gateway/tests/test_router.py
-- [[test_router_config_accepts_docker_service_hostname()]] - code - gateway/tests/test_config.py
-- [[test_router_config_accepts_hermes_hostname()]] - code - gateway/tests/test_config.py
 - [[test_router_openai_translation.py]] - code - gateway/tests/test_router_openai_translation.py
 - [[test_router_streaming.py]] - code - gateway/tests/test_router_streaming.py
-- [[test_security_fixes.py]] - code - gateway/tests/test_security_fixes.py
-- [[test_ssh_endpoints.py]] - code - gateway/tests/test_ssh_endpoints.py
-- [[test_ssh_proxy.py]] - code - gateway/tests/test_ssh_proxy.py
-- [[test_ssh_write_file_endpoint.py]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[test_store_restores_items_on_init()]] - code - gateway/tests/test_approval_queue.py
 - [[test_stream_ignores_lines_without_data_prefix()]] - code - gateway/tests/test_router_streaming.py
 - [[test_stream_payload_sets_stream_true()]] - code - gateway/tests/test_router_streaming.py
 - [[test_stream_raises_forward_error_on_connect_failure()]] - code - gateway/tests/test_router_streaming.py
@@ -336,66 +117,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 132 edges to [[_COMMUNITY_Community 0]]
-- 27 edges to [[_COMMUNITY_Community 1]]
-- 22 edges to [[_COMMUNITY_Community 131]]
-- 18 edges to [[_COMMUNITY_Community 18]]
-- 18 edges to [[_COMMUNITY_Community 14]]
-- 12 edges to [[_COMMUNITY_Community 276]]
-- 8 edges to [[_COMMUNITY_Community 460]]
-- 8 edges to [[_COMMUNITY_Community 93]]
-- 6 edges to [[_COMMUNITY_Community 227]]
-- 6 edges to [[_COMMUNITY_Community 155]]
-- 6 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 115]]
-- 4 edges to [[_COMMUNITY_Community 589]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 161]]
-- 3 edges to [[_COMMUNITY_Community 1023]]
-- 3 edges to [[_COMMUNITY_Community 211]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 1604]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 588]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 807]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 1245]]
-- 1 edge to [[_COMMUNITY_Community 751]]
-- 1 edge to [[_COMMUNITY_Community 1327]]
-- 1 edge to [[_COMMUNITY_Community 348]]
-- 1 edge to [[_COMMUNITY_Community 1506]]
-- 1 edge to [[_COMMUNITY_Community 623]]
-- 1 edge to [[_COMMUNITY_Community 1885]]
-- 1 edge to [[_COMMUNITY_Community 1602]]
-- 1 edge to [[_COMMUNITY_Community 1887]]
-- 1 edge to [[_COMMUNITY_Community 1886]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 709]]
-- 1 edge to [[_COMMUNITY_Community 167]]
-- 1 edge to [[_COMMUNITY_Community 1020]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 323]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 1570]]
-- 1 edge to [[_COMMUNITY_Community 540]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 336]]
-- 1 edge to [[_COMMUNITY_Community 321]]
+- 28 edges to [[_COMMUNITY_Community 208]]
+- 16 edges to [[_COMMUNITY_Community 60]]
+- 13 edges to [[_COMMUNITY_Community 96]]
+- 10 edges to [[_COMMUNITY_Community 93]]
+- 3 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[httpx]] - degree 27, connects to 16 communities
-- [[state.py]] - degree 40, connects to 14 communities
-- [[test_security_fixes.py]] - degree 21, connects to 11 communities
-- [[AppState]] - degree 16, connects to 10 communities
-- [[GatewayConfig]] - degree 48, connects to 7 communities
+- [[AgentTarget]] - degree 58, connects to 6 communities
+- [[router.py]] - degree 11, connects to 6 communities
+- [[ForwardError]] - degree 16, connects to 4 communities
+- [[test_router.py]] - degree 26, connects to 2 communities
+- [[test_router_streaming.py]] - degree 15, connects to 2 communities

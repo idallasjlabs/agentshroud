@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mcpm-doctor.agent.md"
+source_file: ".opencode/agents/i-mcpm-doctor.md"
 type: "document"
-community: "Community 672"
-location: "L114"
+community: "Community 567"
+location: "L110"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_672
+  - community/Community_567
 ---
 
 # Issue: "uvx not found"
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Common Issues & Fixes_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_672
+#graphify/document #graphify/EXTRACTED #community/Community_567

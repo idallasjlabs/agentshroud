@@ -12,6 +12,6 @@ tags:
 # E2: YAML indentation error in `docker-compose.trillian.yml`
 
 ## Connections
-- [[🔴 ERRORS (must fix)]] - `contains` [EXTRACTED]
+- [[🔴 ERRORS (must fix)_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_144

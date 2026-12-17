@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/browser/browse.js"
 type: "code"
-community: "Community 2035"
+community: "Community 1358"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2035
+  - community/Community_1358
 ---
 
 # browse.js
@@ -18,4 +18,4 @@ tags:
 - [[path]] - `contains` [EXTRACTED]
 - [[{ chromium }]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2035
+#graphify/code #graphify/EXTRACTED #community/Community_1358

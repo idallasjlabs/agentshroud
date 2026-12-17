@@ -1,22 +1,25 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/session_security.py.md"
 type: "document"
-community: "url_analyzer.py"
-location: "L34"
+community: "Community 772"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/url_analyzerpy
+  - community/Community_772
 ---
 
 # Function Details
 
 ## Connections
-- [[URLAnalyzer._check_base64(parsed, result)]] - `contains` [EXTRACTED]
-- [[URLAnalyzer._is_private_ip(ip_str)]] - `contains` [EXTRACTED]
-- [[URLAnalyzer._is_ssrf(hostname)]] - `contains` [EXTRACTED]
-- [[URLAnalyzer.analyze(url)]] - `contains` [EXTRACTED]
-- [[URLAnalyzer.analyze_and_pin(url)]] - `contains` [EXTRACTED]
-- [[url_analyzer.py_2]] - `contains` [EXTRACTED]
+- [[SessionManager.__init__(max_session_age, max_sessions_per_ip, rate_limit_window)]] - `contains` [EXTRACTED]
+- [[SessionManager.cleanup_expired()]] - `contains` [EXTRACTED]
+- [[SessionManager.create_session(ip, user_agent)]] - `contains` [EXTRACTED]
+- [[SessionManager.destroy_session(session_id)]] - `contains` [EXTRACTED]
+- [[SessionManager.register_event_source(session_id, source)]] - `contains` [EXTRACTED]
+- [[SessionManager.rotate_session(old_session_id, ip, user_agent)]] - `contains` [EXTRACTED]
+- [[SessionManager.validate_event(session_id, source, event)]] - `contains` [EXTRACTED]
+- [[SessionManager.validate_session(session_id, ip, user_agent)]] - `contains` [EXTRACTED]
+- [[session_security.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/url_analyzerpy
+#graphify/document #graphify/EXTRACTED #community/Community_772

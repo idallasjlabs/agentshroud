@@ -1,26 +1,28 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "TestInjectionDetection"
-location: "L183"
+community: "Community 24"
+location: "L265"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestInjectionDetection
+  - graphify/INFERRED
+  - community/Community_24
 ---
 
 # TestPIIDetection
 
 ## Connections
-- [[dot-test_clean_result_passes_through()]] - `method` [EXTRACTED]
-- [[dot-test_credit_card_detected()_1]] - `method` [EXTRACTED]
-- [[dot-test_credit_card_redacted()_1]] - `method` [EXTRACTED]
-- [[dot-test_email_detected_but_low_threat()]] - `method` [EXTRACTED]
-- [[dot-test_pii_in_tool_result_redacted()]] - `method` [EXTRACTED]
-- [[dot-test_ssn_detected_in_params()]] - `method` [EXTRACTED]
-- [[dot-test_ssn_redacted_in_params()]] - `method` [EXTRACTED]
-- [[FindingType]] - `uses` [INFERRED]
-- [[ThreatLevel_2]] - `uses` [INFERRED]
-- [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
+- [[.test_aws_key_in_response_flagged()]] - `method` [EXTRACTED]
+- [[.test_pii_in_response_flagged()]] - `method` [EXTRACTED]
+- [[.test_pii_in_url_flagged()]] - `method` [EXTRACTED]
+- [[.test_private_key_in_response_flagged()]] - `method` [EXTRACTED]
+- [[.test_ssn_in_url_flagged()_1]] - `method` [EXTRACTED]
+- [[AuditChain]] - `uses` [INFERRED]
+- [[DomainSettings]] - `uses` [INFERRED]
+- [[ProxyAction]] - `uses` [INFERRED]
+- [[RateLimiter_1]] - `uses` [INFERRED]
+- [[WebProxy_1]] - `uses` [INFERRED]
+- [[WebProxyConfig]] - `uses` [INFERRED]
+- [[test_web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInjectionDetection
+#graphify/code #graphify/INFERRED #community/Community_24

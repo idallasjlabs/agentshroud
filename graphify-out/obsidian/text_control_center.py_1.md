@@ -1,20 +1,17 @@
 ---
-source_file: "src/interfaces/text_control_center.py"
-type: "code"
-community: "ControlCenter"
+source_file: "docs/vault/02 - Modules/Other/text_control_center.py.md"
+type: "document"
+community: "Community 1379"
 location: "L1"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/ControlCenter
+  - community/Community_1379
 ---
 
-# text_control_center.py
+# text_control_center.py.md
 
 ## Connections
-- [[ANSI]] - `contains` [EXTRACTED]
-- [[AgentShroud Text Control Center - Full Terminal TUI Dashboard Usage python3…]] - `rationale_for` [EXTRACTED]
-- [[ControlCenter]] - `contains` [EXTRACTED]
-- [[main()_25]] - `contains` [EXTRACTED]
+- [[text_control_center.py  agentshroud_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ControlCenter
+#graphify/document #graphify/EXTRACTED #community/Community_1379

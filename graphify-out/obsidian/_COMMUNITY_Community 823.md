@@ -1,29 +1,27 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 823
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[App + window management]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Capture screenshots + analyze]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Common capture parameters]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Common motiontyping parameters]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Common targeting parameters (most interaction commands)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Examples]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Features (all CLI capabilities, excluding agentMCP)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Keyboard input]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Live capture (motion-aware)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Menus, menubar, dock]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Mouse + gesture input]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Peekaboo]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Quickstart (happy path)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[See - click - type (most reliable flow)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Target by window id]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[peekabooSKILL]] - document - skills/openclaw/peekaboo/SKILL.md
+- [[Environment Variables_2]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Fail-Closed Design]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Fail-Closed Patch]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Gateway Communication]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Gateway Endpoints Called]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[How It Works_1]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Key Behavior]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Message Types Intercepted]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Process Architecture]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Purpose_122]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Related Notes_8]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Usage_139]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[mcp-proxy-wrapper.js_2]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[mcp-proxy-wrapper.js_1]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
 
 ## Live Query (requires Dataview plugin)
 

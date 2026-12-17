@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 493
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Guardrails_34]] - document - .github/agents/i-hdev.agent.md
-- [[Invocation_18]] - document - .github/agents/i-hdev.agent.md
-- [[Jira ticket — every development batch gets one_10]] - document - .github/agents/i-hdev.agent.md
-- [[Mode A — Single task_10]] - document - .github/agents/i-hdev.agent.md
-- [[Mode B — Comprehensive review sweep_12]] - document - .github/agents/i-hdev.agent.md
-- [[Reviewers and fixer available to you_10]] - document - .github/agents/i-hdev.agent.md
-- [[Role_215]] - document - .github/agents/i-hdev.agent.md
-- [[Skill Hermes Dev Workflow (HDEV)_5]] - document - .github/agents/i-hdev.agent.md
-- [[Step 1 — Sync and confirm clean state_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 10 — Notify the owner_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 11 — Merge (only on explicit owner instruction)_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 12 — Clean up_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 2 — Create a branch + worktree_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 2b — Create the Jira ticket_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 3 — Write and edit code_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 4 — Test and lint_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 5 — Multi-LLM review_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 6 — Build and validate containers_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 7 — Update documentation and website_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 8 — Update the knowledge graph_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 9 — Push and open the PR_10]] - document - .github/agents/i-hdev.agent.md
-- [[Step 9b — Update the Jira ticket with the PR link_10]] - document - .github/agents/i-hdev.agent.md
-- [[Tools you have for this workflow_10]] - document - .github/agents/i-hdev.agent.md
-- [[i-hdev.agent]] - document - .github/agents/i-hdev.agent.md
+- [[AgentShroud v0.8.0 — Blue Team Security Assessment]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[C1 Hardcoded Owner User ID in middleware.py94]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[C2 Hardcoded Owner User ID in webhook_receiver.py45]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[C3 Bot Tokens Partially Exposed in Chat History]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[CRITICAL — Must Fix Before Release_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[H1 Telegram Proxy middleware_manager Never Initialized]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[H2 FileSandbox _extract_file_paths Regex Too Broad]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[H3 Gateway Password Still in auth.token]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[HIGH — Should Fix]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[L1 State Dir is a Symlink]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[L2 Browser Control Enabled]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[L3 Memory Index Not Built]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[LOW — Informational_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[M1 No Rate Limiting on Security Endpoints]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[M2 subprocess Calls Use Lists (Good) but No Resource Limits]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[M3 Pi-hole Web Password in Secrets File]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[MEDIUM — Recommended]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[Remediation Plan]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[Summary_37]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[blue-team-assessment-v0.8.0]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
 
 ## Live Query (requires Dataview plugin)
 

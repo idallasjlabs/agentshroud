@@ -1,17 +1,18 @@
 ---
-source_file: ""
+source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "generate_branding_assets.py"
+community: "Community 90"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_branding_assetspy
+  - community/Community_90
 ---
 
 # Path
 
 ## Connections
-- [[ensure()]] - `references` [EXTRACTED]
-- [[save()]] - `references` [EXTRACTED]
+- [[_rel()]] - `references` [EXTRACTED]
+- [[gap_report_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy
+#graphify/code #graphify/EXTRACTED #community/Community_90

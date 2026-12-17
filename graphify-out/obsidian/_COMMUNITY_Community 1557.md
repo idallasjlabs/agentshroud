@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1557
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Session Issue Register — 2026-03-14]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
-- [[Issue Register]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
-- [[Linked Artifacts]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
-- [[Recommended Next Closure Sequence]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
-- [[Summary_28]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
-- [[session-issue-register-2026-03-14]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
+- [[.test_read_generic_exception_yields_none()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_read_nonzero_returncode_yields_none()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_read_success_strips_whitespace()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_read_timeout_yields_none()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[TestReadFrom1Password]] - code - gateway/tests/test_key_rotation_internals.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +20,11 @@ members: 6
 TABLE source_file, type FROM #community/Community_1557
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 444]]
+- 1 edge to [[_COMMUNITY_Community 372]]
+
+## Top bridge nodes
+- [[TestReadFrom1Password]] - degree 10, connects to 3 communities

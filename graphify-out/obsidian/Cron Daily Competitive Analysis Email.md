@@ -1,13 +1,13 @@
 ---
 source_file: "docker/bots/openclaw/config/cron/jobs.json"
 type: "document"
-community: "Cron: Daily Competitive Analysis Email"
+community: "Community 2488"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cron_Daily_Competitive_Analysis_Email
+  - community/Community_2488
 ---
 
 # Cron: Daily Competitive Analysis Email
 
-#graphify/document #graphify/EXTRACTED #community/Cron_Daily_Competitive_Analysis_Email
+#graphify/document #graphify/EXTRACTED #community/Community_2488

@@ -1,34 +1,32 @@
 ---
 type: community
-members: 21
+members: 19
 ---
 
 # Community 571
 
-**Members:** 21 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Final Assessment Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[Blue Team Security Assessment — AgentShroud v0.8.0 Round 3 (Final)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[Executive Summary_12]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[Fixes Applied_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[LOW Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[MEDIUM Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[Overall Security Posture STRONG 🟢]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[R3-L1 No Global Security Headers Middleware (Reopened from R2-L1)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[R3-L2 WebSocket Connection Leak in ws_logs (Reopened from R2-L2)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[R3-L3 OCI Image Version Labels Still Outdated (Reopened from R2-L3)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[R3-L4 Dashboard WS Activity Endpoint Accepts Both Master and Scoped Tokens]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[R3-L5 Backup Files Contain Pre-Hardening Code]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[R3-M1 Missing `aiohttp` Dependency in requirements.txt (Reopened from R2-M1)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[R3-M2 Management WebSocket Endpoints Still Use Master Auth Token (Reopened from R2-M2)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[R3-M3 Stale Version String in Root Dashboard HTML]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[Round 1 Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[Round 2 Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[Round 3 New Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[Summary_47]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[Verification of ALL Prior Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[blue-team-assessment-v0.8.0-r3]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[.test_authorized_request_proxied_upstream()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_basic_auth_invalid_base64()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_basic_auth_no_password_configured()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_basic_auth_not_basic_scheme()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_basic_auth_valid()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_basic_auth_wrong_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_build_proxy_headers_strips_hop_by_hop_and_auth()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_read_password_env_fallback()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_read_password_from_file()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_skip_basic_auth_bypasses_gate()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_token_auth_empty_expected_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_token_auth_valid()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_token_auth_wrong_and_missing()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_unauthorized_returns_401()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_upstream_failure_returns_502()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[TestCanvasAuthHelpers]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[TestCanvasHTTP]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_basic()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_http_scope()]] - code - gateway/tests/test_dns_canvas_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,3 +34,16 @@ members: 21
 TABLE source_file, type FROM #community/Community_571
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 486]]
+- 4 edges to [[_COMMUNITY_Community 671]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 1012]]
+
+## Top bridge nodes
+- [[TestCanvasAuthHelpers]] - degree 14, connects to 3 communities
+- [[TestCanvasHTTP]] - degree 7, connects to 3 communities
+- [[_basic()]] - degree 7, connects to 2 communities
+- [[_http_scope()]] - degree 5, connects to 1 community
+- [[.test_authorized_request_proxied_upstream()]] - degree 4, connects to 1 community

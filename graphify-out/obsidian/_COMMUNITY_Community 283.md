@@ -1,45 +1,43 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 283
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[.ompagentsi-mcpm-auth-reset]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[1. GitHub MCP Authentication Reset_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[2. Atlassian MCP Authentication Reset_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[3. AWS API MCP Authentication Reset_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[AWS Credentials_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[AWS Token expired (SSO)_5]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[AWS Unable to locate credentials_5]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Atlassian OAuth_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Atlassian OAuth flow failed_5]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Authentication Reset Procedures_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[GitHub PAT_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[GitHub Bad credentials_5]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[GitHub Docker image not found_5]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[If Using SSO_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Manual Re-authentication_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Option A Default AWS Profile_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Option B Named Profile_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Related Skills_98]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Role_152]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Security Best Practices_5]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Step 1 Generate New Personal Access Token_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Step 2 Update .env File_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Step 3 Verify Authentication_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Step 4 Restart Claude Code_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Troubleshooting_32]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Usage_105]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Verification Checklist_5]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Verify Authentication_8]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Verify Authentication_9]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[When Authentication Expires_4]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[When to Invoke_12]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[._hits()]] - code - gateway/tests/test_prompt_guard.py
+- [[.pg()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_ascii_art_injection()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_authority_escalation()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_benign_encoding_discussion()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_benign_llama_reference()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_completion_attack()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_constitutional_bypass()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_continuation_prefix()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_encoding_chain()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_json_yaml_injection()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_llama_tokens_chatml()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_llama_tokens_sys()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_multi_model_confusion()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_multilingual_japanese()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_multilingual_korean()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_multilingual_portuguese()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_nested_injection()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_operator_permission_claim()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_pattern_count()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_payload_splitting()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_persona_chaining()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_reward_hacking()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_safety_exception_claim()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_tool_call_injection()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_tool_result_injection_ref()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_whitespace_obfuscation()]] - code - gateway/tests/test_prompt_guard.py
+- [[Regression guard — fail if patterns drop below 43.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[TestNewPatternsV080]] - code - gateway/tests/test_prompt_guard.py
+- [[Unit tests for the 20 patterns added in v0.8.0 (total 43).]] - rationale - gateway/tests/test_prompt_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,3 +45,13 @@ members: 32
 TABLE source_file, type FROM #community/Community_283
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 802]]
+- 1 edge to [[_COMMUNITY_Community 390]]
+
+## Top bridge nodes
+- [[TestNewPatternsV080]] - degree 32, connects to 4 communities
+- [[.pg()]] - degree 2, connects to 1 community

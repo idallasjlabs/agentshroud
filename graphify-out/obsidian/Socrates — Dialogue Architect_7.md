@@ -1,28 +1,20 @@
 ---
-source_file: "docker/config/openclaw/skills/i-socrates/SKILL.md"
+source_file: "docker/config/hermes/skills/i-socrates/README.md"
 type: "document"
-community: "Community 697"
-location: "L6"
+community: "Community 1682"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_697
+  - community/Community_1682
 ---
 
 # Socrates — Dialogue Architect
 
 ## Connections
-- [[Dialogue Techniques_4]] - `contains` [EXTRACTED]
-- [[ElevenLabs v3 Audio Tags_4]] - `contains` [EXTRACTED]
-- [[Input Requirements_72]] - `contains` [EXTRACTED]
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_4]] - `contains` [EXTRACTED]
-- [[Output Format_106]] - `contains` [EXTRACTED]
-- [[Persona_56]] - `contains` [EXTRACTED]
-- [[Quality Checklist_64]] - `contains` [EXTRACTED]
-- [[Role_274]] - `contains` [EXTRACTED]
-- [[Speaker Definitions_4]] - `contains` [EXTRACTED]
-- [[System Prompt_56]] - `contains` [EXTRACTED]
-- [[User Prompt Template_24]] - `contains` [EXTRACTED]
-- [[openclawskillsi-socratesSKILL]] - `contains` [EXTRACTED]
+- [[Purpose_69]] - `contains` [EXTRACTED]
+- [[README_74]] - `contains` [EXTRACTED]
+- [[Related Skills_90]] - `contains` [EXTRACTED]
+- [[Usage_92]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_697
+#graphify/document #graphify/EXTRACTED #community/Community_1682

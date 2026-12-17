@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1486
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ARM64 Support]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[Gateway Usage_1]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[Purpose_88]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[Related Notes_61]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[Script Usage]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[Trivy]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[trivy]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[Purpose_110]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[README_115]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[Related Skills_134]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[Usage_136]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[Vulcan — Subject Matter Auditor_9]] - document - docker/config/openclaw/skills/i-vulcan/README.md
 
 ## Live Query (requires Dataview plugin)
 

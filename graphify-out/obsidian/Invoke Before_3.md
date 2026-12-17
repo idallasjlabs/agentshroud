@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-ps.md"
+source_file: ".github/agents/i-ps.agent.md"
 type: "document"
-community: "Community 565"
-location: "L14"
+community: "Community 462"
+location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_565
+  - community/Community_462
 ---
 
 # Invoke Before
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Production Safety Checklist (PROD-SAFETY)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_565
+#graphify/document #graphify/EXTRACTED #community/Community_462

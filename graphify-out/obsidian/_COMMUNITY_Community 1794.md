@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1794
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.agentsagentsi-data-ai-ot]] - document - .agents/agents/i-data-ai-ot.md
-- [[Playbook_1]] - document - .agents/agents/i-data-ai-ot.md
-- [[Testing types owned (priority order)_1]] - document - .agents/agents/i-data-ai-ot.md
-- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)]] - document - .agents/agents/i-data-ai-ot.md
+- [[Skill Production Safety (PROD-SAFETY)]] - document - .agents/agents/i-prod-safety.md
+- [[i-prod-safety]] - document - .agents/agents/i-prod-safety.md
 
 ## Live Query (requires Dataview plugin)
 

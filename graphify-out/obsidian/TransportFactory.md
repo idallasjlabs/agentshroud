@@ -1,16 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/ingest_api/email_service.py"
 type: "code"
-community: "GatewayEmailService"
+community: "Community 207"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/Community_207
 ---
 
 # TransportFactory
 
 ## Connections
-- [[dot-__init__()_87]] - `references` [EXTRACTED]
+- [[.__init__()_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/code #graphify/EXTRACTED #community/Community_207

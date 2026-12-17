@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1030
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[._make_dispatcher()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_cleanup_seen()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_critical_alert_notified()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_dedup()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_get_digest()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_get_stats()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_high_alert_notified()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_log_to_jsonl()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_low_alert_buffered()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_medium_alert_buffered()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_notify_failure()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_rate_limiting()]] - code - gateway/tests/test_security_toolchain.py
-- [[TestAlertDispatcher]] - code - gateway/tests/test_security_toolchain.py
+- [[._setup_proxy_with_capture()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_collab_notified_at_alert_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_collab_notified_at_escalated_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_collab_notified_at_suspended_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_collab_notified_only_once_per_level()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_no_collab_notice_below_alert()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_owner_also_notified_on_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[Owner should receive an escalation notice on the 3rd block.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[TestCollabLockdownNotifications]] - code - gateway/tests/test_progressive_lockdown.py
+- [[The 4th block stays at ALERT but must NOT fire a second notification.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[Verify _quarantine_blocked_message sends threshold warnings to the collaborator.]] - rationale - gateway/tests/test_progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 177]]
+- 2 edges to [[_COMMUNITY_Community 358]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 541]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 226]]
 
 ## Top bridge nodes
-- [[TestAlertDispatcher]] - degree 14, connects to 2 communities
-- [[._make_dispatcher()]] - degree 13, connects to 1 community
+- [[TestCollabLockdownNotifications]] - degree 13, connects to 5 communities
+- [[._setup_proxy_with_capture()]] - degree 8, connects to 1 community

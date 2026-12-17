@@ -1,61 +1,56 @@
 ---
 type: community
-members: 48
+members: 43
 ---
 
 # Community 116
 
-**Members:** 48 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[._line_at()]] - code - gateway/security/skill_guard.py
-- [[.test_1password_env_dump_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_absolute_system_path_write_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_at_limit_file_scans_normally()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_base64_exec_payload_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_binary_content_is_scanned_not_crash()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_clean_skill_allows()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_clean_skill_tree_allows()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_crypto_miner_indicator_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_curl_pipe_to_shell_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_dotdot_traversal_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_empty_content_allows()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_eval_of_decoded_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_large_opaque_base64_blob_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_line_at_out_of_range_returns_empty()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_manifest_all_tools_wildcard_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_manifest_disable_approval_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_manifest_sudo_command_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_normal_relative_import_no_false_positive()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_oversized_file_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reads_aws_credentials_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reads_env_secrets_file_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reads_ssh_private_key_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_requests_post_to_external_host_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reverse_shell_indicator_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_scan_rejects_non_string_content()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_severity_ordering()_1]] - code - gateway/tests/test_skill_guard.py
-- [[.test_single_dotdot_traversal_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_subprocess_shell_true_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_tree_blocks_on_any_critical()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_tree_flags_on_medium()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_urllib_urlopen_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_wget_pipe_sh_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[Ordered severity ladder (``IntEnum`` so comparisons work).]] - rationale - gateway/security/skill_guard.py
-- [[Scan skill  MCP  agent-definition payloads for supply-chain risk. Usage…]] - rationale - gateway/security/skill_guard.py
-- [[Severity_1]] - code - gateway/security/skill_guard.py
-- [[SkillGuard]] - code - gateway/security/skill_guard.py
-- [[TestAggregation]] - code - gateway/tests/test_skill_guard.py
-- [[TestCleanSkill]] - code - gateway/tests/test_skill_guard.py
-- [[TestExecOfDownload]] - code - gateway/tests/test_skill_guard.py
-- [[TestExfiltration]] - code - gateway/tests/test_skill_guard.py
-- [[TestKnownMalicious]] - code - gateway/tests/test_skill_guard.py
-- [[TestObfuscation]] - code - gateway/tests/test_skill_guard.py
-- [[TestOversizedUnscannable]] - code - gateway/tests/test_skill_guard.py
-- [[TestPathTraversal]] - code - gateway/tests/test_skill_guard.py
-- [[TestPrivilegeEscalation_1]] - code - gateway/tests/test_skill_guard.py
-- [[TestSecretAccess]] - code - gateway/tests/test_skill_guard.py
-- [[_finding_categories()]] - code - gateway/tests/test_skill_guard.py
+- [[.is_blocked()]] - code - gateway/proxy/dns_blocklist.py
+- [[.is_blocked()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.setup_method()_3]] - code - gateway/tests/test_dns_blocklist.py
+- [[.stats()]] - code - gateway/proxy/dns_blocklist.py
+- [[.stop()]] - code - gateway/proxy/dns_blocklist.py
+- [[.test_allowlist_overrides_blocklist()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_case_normalization()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_custom_denylist()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_download_failure_falls_back_to_cache()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_download_failure_no_cache_returns_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_download_success_caches_to_disk()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_exact_match()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_hosts_line_without_domain_returns_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_not_blocked()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_parent_allowlist_overrides_grandparent_block()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_parent_domain_wildcard()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_periodic_loop_survives_errors_until_cancelled()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_start_creates_task()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_stats_attributes()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_stats_returns_counts()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_stop_cancels_task()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_system_allowlist()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_trailing_dot_normalization()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_update_rebuilds_blocked_domains()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_wildcard_denylist_blocks_subdomains()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[Blocklist stub that blocks nothing.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
+- [[Check if a domain should be blocked.          Checks the domain and all parent d]] - rationale - gateway/proxy/dns_blocklist.py
+- [[DNSBlocklist]] - code - gateway/proxy/dns_blocklist.py
+- [[Domain blocklist with Pi-hole-compatible list parsing.]] - rationale - gateway/proxy/dns_blocklist.py
+- [[Lifecycle start_periodic_updates()stop() task management.]] - rationale - gateway/tests/test_dns_blocklist.py
+- [[Return blocklist statistics.]] - rationale - gateway/proxy/dns_blocklist.py
+- [[Stop periodic updates.]] - rationale - gateway/proxy/dns_blocklist.py
+- [[TestBlocklistDownload]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[TestBlocklistUpdate]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[TestBlocklistWildcardsAndAllowlist]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[TestIsBlocked]] - code - gateway/tests/test_dns_blocklist.py
+- [[TestLifecycle]] - code - gateway/tests/test_dns_blocklist.py
+- [[TestStats]] - code - gateway/tests/test_dns_blocklist.py
+- [[_BlockNone]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[is_blocked() — exact match, parent-domain wildcard, allowlist, denylist, case.]] - rationale - gateway/tests/test_dns_blocklist.py
+- [[stats() returns the expected keys.]] - rationale - gateway/tests/test_dns_blocklist.py
+- [[stats() — verify blockedallowlistdenylist counts.]] - rationale - gateway/tests/test_dns_blocklist.py
+- [[test_dns_blocklist.py]] - code - gateway/tests/test_dns_blocklist.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,15 +60,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 300]]
-- 14 edges to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 1250]]
+- 9 edges to [[_COMMUNITY_Community 1012]]
+- 9 edges to [[_COMMUNITY_Community 671]]
+- 7 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 1246]]
+- 3 edges to [[_COMMUNITY_Community 852]]
+- 3 edges to [[_COMMUNITY_Community 791]]
+- 3 edges to [[_COMMUNITY_Community 486]]
+- 2 edges to [[_COMMUNITY_Community 571]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 1397]]
+- 1 edge to [[_COMMUNITY_Community 1225]]
+- 1 edge to [[_COMMUNITY_Community 897]]
 
 ## Top bridge nodes
-- [[SkillGuard]] - degree 51, connects to 4 communities
-- [[Severity_1]] - degree 12, connects to 3 communities
-- [[_finding_categories()]] - degree 25, connects to 2 communities
-- [[TestAggregation]] - degree 12, connects to 2 communities
-- [[TestCleanSkill]] - degree 7, connects to 2 communities
+- [[DNSBlocklist]] - degree 59, connects to 13 communities
+- [[_BlockNone]] - degree 6, connects to 3 communities
+- [[test_dns_blocklist.py]] - degree 6, connects to 2 communities
+- [[TestBlocklistWildcardsAndAllowlist]] - degree 6, connects to 2 communities
+- [[TestBlocklistDownload]] - degree 6, connects to 2 communities

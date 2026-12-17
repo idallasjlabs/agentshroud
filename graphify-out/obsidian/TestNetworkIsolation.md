@@ -1,22 +1,23 @@
 ---
 source_file: "gateway/tests/test_agent_isolation.py"
 type: "code"
-community: "AgentRegistry"
+community: "Community 7"
 location: "L79"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/AgentRegistry
+  - graphify/INFERRED
+  - community/Community_7
 ---
 
 # TestNetworkIsolation
 
 ## Connections
-- [[dot-test_separate_networks_pass()]] - `method` [EXTRACTED]
-- [[dot-test_shared_network_detected()]] - `method` [EXTRACTED]
+- [[.test_separate_networks_pass()]] - `method` [EXTRACTED]
+- [[.test_shared_network_detected()]] - `method` [EXTRACTED]
 - [[AgentRegistry]] - `uses` [INFERRED]
+- [[ContainerConfig]] - `uses` [INFERRED]
 - [[IsolationStatus]] - `uses` [INFERRED]
 - [[IsolationVerifier]] - `uses` [INFERRED]
 - [[test_agent_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/INFERRED #community/Community_7

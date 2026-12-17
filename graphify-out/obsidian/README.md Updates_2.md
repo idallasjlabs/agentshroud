@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-pm.md"
 type: "document"
-community: "Skill: Project Management (PM)"
+community: "Community 548"
 location: "L121"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Project_Management_PM
+  - community/Community_548
 ---
 
 # README.md Updates
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Status Reporting_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM
+#graphify/document #graphify/EXTRACTED #community/Community_548

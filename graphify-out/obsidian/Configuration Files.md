@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/00 - START HERE/Quick Reference.md"
+source_file: ".agents/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "Quick Reference — AgentShroud"
-location: "L149"
+community: "Community 163"
+location: "L354"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Quick_Reference__AgentShroud
+  - community/Community_163
 ---
 
 # Configuration Files
 
 ## Connections
-- [[Quick Reference — AgentShroud]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Quick_Reference__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_163

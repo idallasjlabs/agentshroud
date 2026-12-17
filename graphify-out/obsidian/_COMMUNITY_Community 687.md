@@ -1,31 +1,30 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Community 687
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Dialogue Adaptations_2]] - document - .agents/skills/socrates/SKILL.md
-- [[Dialogue Techniques_2]] - document - .agents/skills/socrates/SKILL.md
-- [[EXPERT_2]] - document - .agents/skills/socrates/SKILL.md
-- [[ElevenLabs v3 Audio Tags_2]] - document - .agents/skills/socrates/SKILL.md
-- [[Episode Closing (Mandatory for OKE)_2]] - document - .agents/skills/socrates/SKILL.md
-- [[Expert Persona_2]] - document - .agents/skills/socrates/SKILL.md
-- [[HOST_2]] - document - .agents/skills/socrates/SKILL.md
-- [[Input Requirements_70]] - document - .agents/skills/socrates/SKILL.md
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_2]] - document - .agents/skills/socrates/SKILL.md
-- [[Output Format_104]] - document - .agents/skills/socrates/SKILL.md
-- [[Persona_54]] - document - .agents/skills/socrates/SKILL.md
-- [[Quality Checklist_62]] - document - .agents/skills/socrates/SKILL.md
-- [[Role_272]] - document - .agents/skills/socrates/SKILL.md
-- [[Socrates — Dialogue Architect_5]] - document - .agents/skills/socrates/SKILL.md
-- [[Speaker Definitions_2]] - document - .agents/skills/socrates/SKILL.md
-- [[System Prompt_54]] - document - .agents/skills/socrates/SKILL.md
-- [[User Prompt Template_22]] - document - .agents/skills/socrates/SKILL.md
-- [[socratesSKILL]] - document - .agents/skills/socrates/SKILL.md
+- [[_RETRY_TEST()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_SPACE()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_bounce()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_enforce_for()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_guard_says()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_hc()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_head_check()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_lock_try()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_mk()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_render_build()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_up_says()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_ver_verdict()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_wait_result()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[check()_10]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[hc_run()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[test_colima_and_sdk_patch_fallback_resolution.sh]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[test_colima_and_sdk_patch_fallback_resolution.sh script]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
 
 ## Live Query (requires Dataview plugin)
 

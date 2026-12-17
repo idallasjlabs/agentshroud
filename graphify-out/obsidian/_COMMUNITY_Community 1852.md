@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1852
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Current Status_6]] - document - docs/integrations/README.md
-- [[Integrations Documentation]] - document - docs/integrations/README.md
-- [[Planned Documents_3]] - document - docs/integrations/README.md
-- [[integrationsREADME]] - document - docs/integrations/README.md
+- [[Env-split cron reconciliation (AGENTSHROUD_PROD_CRON_KEEP)]] - rationale - docker/bots/hermes/init-config.sh
+- [[Missing-secret visibility banner (expected secrets loop)]] - rationale - docker/bots/hermes/start.sh
 
 ## Live Query (requires Dataview plugin)
 

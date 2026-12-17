@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/athena.md"
+source_file: ".agents/agents/atlas.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L151"
+community: "Community 643"
+location: "L203"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_643
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[description of what this does_2]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_643

@@ -24,8 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1725]]
 - 1 edge to [[_COMMUNITY_Community 1383]]
+- 1 edge to [[_COMMUNITY_Community 1725]]
 
 ## Top bridge nodes
 - [[Enterprise Governance Proxy System (invention)]] - degree 8, connects to 2 communities

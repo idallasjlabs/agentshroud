@@ -1,21 +1,22 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "test_scanner_integration.py"
+community: "Community 233"
 location: "L835"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integrationpy
+  - community/Community_233
 ---
 
 # get_fluent_bit_summary()
 
 ## Connections
-- [[Any_30]] - `references` [EXTRACTED]
-- [[Return Fluent Bit log collector status. Fluent Bit is a log shipper, not a…]] - `rationale_for` [EXTRACTED]
+- [[Any_64]] - `references` [EXTRACTED]
+- [[Path_19]] - `calls` [EXTRACTED]
+- [[Return Fluent Bit log collector status.      Fluent Bit is a log shipper, not a]] - `rationale_for` [EXTRACTED]
 - [[_is_fluent_bit_running()]] - `calls` [EXTRACTED]
 - [[aggregate_results()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_233

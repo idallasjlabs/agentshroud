@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "docs/compliance/iec-62443-matrix.md"
 type: "document"
-community: "MCP Server Configuration for Additional Services"
-location: "L15"
+community: "Community 258"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MCP_Server_Configuration_for_Additional_Services
+  - community/Community_258
 ---
 
 # Overview
 
 ## Connections
-- [[MCP Server Configuration for Additional Services]] - `contains` [EXTRACTED]
+- [[IEC 62443 Compliance Matrix — AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MCP_Server_Configuration_for_Additional_Services
+#graphify/document #graphify/EXTRACTED #community/Community_258

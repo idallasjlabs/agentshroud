@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_blocklist.py"
 type: "code"
-community: "DNSBlocklist"
+community: "Community 116"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/Community_116
 ---
 
 # test_dns_blocklist.py
@@ -18,8 +18,5 @@ tags:
 - [[TestLoadFromText]] - `contains` [EXTRACTED]
 - [[TestParseHostsLine]] - `contains` [EXTRACTED]
 - [[TestStats]] - `contains` [EXTRACTED]
-- [[Tests for the in-process DNS blocklist (replaced Pi-hole integration).]] - `rationale_for` [EXTRACTED]
-- [[asyncio_79]] - `imports` [EXTRACTED]
-- [[dns_blocklist.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/code #graphify/EXTRACTED #community/Community_116

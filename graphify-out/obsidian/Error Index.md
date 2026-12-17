@@ -1,26 +1,17 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Error Index.md"
 type: "document"
-community: "Error Index"
-location: "L9"
+community: "Community 1002"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Error_Index
+  - community/Community_1002
 ---
 
-# Error Index
+# Error Index.md
 
 ## Connections
-- [[Auth Errors_2]] - `contains` [EXTRACTED]
-- [[Container Errors]] - `contains` [EXTRACTED]
-- [[Egress Filter Errors_2]] - `contains` [EXTRACTED]
 - [[Error Index_1]] - `contains` [EXTRACTED]
-- [[HTTP Status Codes]] - `contains` [EXTRACTED]
-- [[MCP Proxy Errors]] - `contains` [EXTRACTED]
-- [[PII Pipeline Errors]] - `contains` [EXTRACTED]
-- [[Prompt Injection Blocks]] - `contains` [EXTRACTED]
-- [[Related Notes_16]] - `contains` [EXTRACTED]
-- [[Startup Errors]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Error_Index
+#graphify/document #graphify/EXTRACTED #community/Community_1002

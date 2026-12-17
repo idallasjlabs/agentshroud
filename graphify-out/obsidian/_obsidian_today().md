@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "test_edge_service_routes.py"
+community: "Community 54"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/Community_54
 ---
 
 # _obsidian_today()
@@ -15,6 +15,5 @@ tags:
 - [[Today' for vault_tasks in the owner's timezone (GATEWAY_TZ).]] - `rationale_for` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[service.py]] - `contains` [EXTRACTED]
-- [[test_obsidian_today_uses_gateway_tz_and_falls_back()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/Community_54

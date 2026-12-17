@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-qa.md"
+source_file: "docker/config/hermes/skills/i-mcpm-doctor/SKILL.md"
 type: "document"
-community: "Community 601"
-location: "L32"
+community: "Community 550"
+location: "L154"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_601
+  - community/Community_550
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Quality Assurance (QA)_3]] - `contains` [EXTRACTED]
+- [[Skill MCP Doctor (MCPM-DOCTOR)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_601
+#graphify/document #graphify/EXTRACTED #community/Community_550

@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-gitops/SKILL.md"
 type: "document"
-community: "Hermes Dev Workflow (HDEV) Skill"
+community: "Community 976"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Hermes_Dev_Workflow_HDEV_Skill
+  - community/Community_976
 ---
 
 # gitops Skill (stub)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GIT-GUARD Skill]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Hermes_Dev_Workflow_HDEV_Skill
+#graphify/document #graphify/INFERRED #community/Community_976

@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "RBACConfig"
+community: "Community 11"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_11
 ---
 
 # smm()
 
 ## Connections
-- [[SharedMemoryManager]] - `uses` [INFERRED]
-- [[fixture_73]] - `references` [EXTRACTED]
+- [[SharedMemoryManager]] - `calls` [EXTRACTED]
 - [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Community_11

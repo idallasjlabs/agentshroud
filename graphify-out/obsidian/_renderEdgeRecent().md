@@ -1,23 +1,20 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "Community 42"
+community: "Community 1025"
 location: "L1741"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_1025
 ---
 
 # _renderEdgeRecent()
 
 ## Connections
-- [[_edgeKillBtn()]] - `calls` [EXTRACTED]
 - [[_edgeLiveEvent()]] - `calls` [EXTRACTED]
-- [[_edgeTime()]] - `calls` [EXTRACTED]
-- [[_esc()_1]] - `calls` [EXTRACTED]
 - [[_loadEdge()]] - `calls` [EXTRACTED]
 - [[_setText()]] - `calls` [EXTRACTED]
 - [[soc.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_1025

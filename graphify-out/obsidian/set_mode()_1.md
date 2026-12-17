@@ -1,23 +1,24 @@
 ---
-source_file: "gateway/cli/main.py"
+source_file: "gateway/web/api.py"
 type: "code"
-community: "cli/main.py"
-location: "L319"
+community: "Community 549"
+location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cli/mainpy
+  - community/Community_549
 ---
 
 # set_mode()
 
 ## Connections
-- [[SCLClient]] - `uses` [INFERRED]
-- [[Set collaboration mode for a group.]] - `rationale_for` [EXTRACTED]
-- [[_output()]] - `calls` [EXTRACTED]
-- [[argument]] - `references` [EXTRACTED]
-- [[climain.py]] - `contains` [EXTRACTED]
-- [[command_6]] - `references` [EXTRACTED]
-- [[pass_context]] - `references` [EXTRACTED]
+- [[.test_auto_revert_restores_enforce()]] - `calls` [EXTRACTED]
+- [[.test_revert_task_created_on_put()]] - `calls` [EXTRACTED]
+- [[.test_second_put_cancels_previous_task()]] - `calls` [EXTRACTED]
+- [[HTTPException]] - `calls` [INFERRED]
+- [[ModeRequest]] - `references` [EXTRACTED]
+- [[Set AGENTSHROUD_MODE at runtime with automatic revert to 'enforce'.]] - `rationale_for` [EXTRACTED]
+- [[api.py]] - `contains` [EXTRACTED]
+- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cli/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_549

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/trust_manager.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/dns_filter.py.md"
 type: "document"
-community: "trust_manager.py"
-location: "L99"
+community: "Community 717"
+location: "L80"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/trust_managerpy
+  - community/Community_717
 ---
 
 # Mode: Enforce vs Monitor
 
 ## Connections
-- [[trust_manager.py_2]] - `contains` [EXTRACTED]
+- [[dns_filter.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/trust_managerpy
+#graphify/document #graphify/EXTRACTED #community/Community_717

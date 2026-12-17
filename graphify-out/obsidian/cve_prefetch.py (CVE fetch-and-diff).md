@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/cron/scripts/cve_prefetch.py"
 type: "code"
-community: "OpenClaw Cron Jobs Reference & Recreation Guide"
+community: "Community 916"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OpenClaw_Cron_Jobs_Reference__Recreation_Guide
+  - community/Community_916
 ---
 
 # cve_prefetch.py (CVE fetch-and-diff)
@@ -14,4 +14,4 @@ tags:
 - [[CVE Triage 3-Job Pipeline]] - `rationale_for` [EXTRACTED]
 - [[OpenClaw Cron Jobs Reference & Recreation Guide]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OpenClaw_Cron_Jobs_Reference__Recreation_Guide
+#graphify/code #graphify/EXTRACTED #community/Community_916

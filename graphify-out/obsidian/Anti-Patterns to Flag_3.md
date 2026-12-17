@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-tdd.md"
+source_file: ".agents/agents/i-tdd.md"
 type: "document"
-community: "Skill: Test-Driven Development (TDD)"
-location: "L38"
+community: "Community 868"
+location: "L39"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Test-Driven_Development_TDD
+  - community/Community_868
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_1]] - `contains` [EXTRACTED]
+- [[Skill Test-Driven Development (TDD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD
+#graphify/document #graphify/EXTRACTED #community/Community_868

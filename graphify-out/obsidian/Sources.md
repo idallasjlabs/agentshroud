@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md"
 type: "document"
-community: "MCP Server Configuration for Additional Services"
-location: "L1835"
+community: "Community 471"
+location: "L269"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MCP_Server_Configuration_for_Additional_Services
+  - community/Community_471
 ---
 
 # Sources
 
 ## Connections
-- [[MCP Server Configuration for Additional Services]] - `contains` [EXTRACTED]
+- [[ESP32-S3-BOX-3 Voice Terminal for Hermes (behind AgentShroud)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MCP_Server_Configuration_for_Additional_Services
+#graphify/document #graphify/EXTRACTED #community/Community_471

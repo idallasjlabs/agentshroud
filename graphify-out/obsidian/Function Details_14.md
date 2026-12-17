@@ -1,25 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/key_vault.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md"
 type: "document"
-community: "Function Details"
-location: "L41"
+community: "Community 760"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_760
 ---
 
 # Function Details
 
 ## Connections
-- [[KeyInjector.inject_for_request(url, headers, agent_id, key_name)]] - `contains` [EXTRACTED]
-- [[KeyLeakDetector.scan_outbound(text)]] - `contains` [EXTRACTED]
-- [[KeyVault.check_value_match(text)]] - `contains` [EXTRACTED]
-- [[KeyVault.get_audit_log()]] - `contains` [EXTRACTED]
-- [[KeyVault.get_key(name, agent_id)]] - `contains` [EXTRACTED]
-- [[KeyVault.redact(text)]] - `contains` [EXTRACTED]
-- [[KeyVault.rotate_key(name, new_value)]] - `contains` [EXTRACTED]
-- [[KeyVault.store_key(name, value, scopes)]] - `contains` [EXTRACTED]
-- [[key_vault.py_2]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy._filter_inbound_updates(response_data)]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy._filter_outbound(body, content_type)]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy._forward_to_telegram(url, body, content_type)]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy.get_stats()]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy.proxy_request(bot_token, method, body, content_type)]] - `contains` [EXTRACTED]
+- [[telegram_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_760

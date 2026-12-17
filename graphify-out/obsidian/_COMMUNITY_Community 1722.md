@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1722
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[log()_6]] - code - docker/wazuh/services.d/wazuh-watchdog/run
-- [[missing()]] - code - docker/wazuh/services.d/wazuh-watchdog/run
-- [[restart()_1]] - code - docker/wazuh/services.d/wazuh-watchdog/run
-- [[run]] - code - docker/wazuh/services.d/wazuh-watchdog/run
-- [[run script]] - code - docker/wazuh/services.d/wazuh-watchdog/run
+- [[CLI]] - document - skills/openclaw/voice-call/SKILL.md
+- [[SKILL_247]] - document - skills/openclaw/voice-call/SKILL.md
+- [[Tool]] - document - skills/openclaw/voice-call/SKILL.md
+- [[Voice Call]] - document - skills/openclaw/voice-call/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

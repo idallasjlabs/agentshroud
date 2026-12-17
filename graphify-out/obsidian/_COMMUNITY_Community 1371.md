@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1371
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AgentShroud — Collaborator Knowledge Base]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[Collaboration Guidelines]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[Contact_2]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[Project Goals_1]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[What Does It Do]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[What is AgentShroud_1]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[Who Can Use It]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[workspacePUBLIC-INFO]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[Expected Behavior]] - document - docs/vault/02 - Modules/JavaScript/browser-fetch.js.md
+- [[Purpose_121]] - document - docs/vault/02 - Modules/JavaScript/browser-fetch.js.md
+- [[Related Notes_7]] - document - docs/vault/02 - Modules/JavaScript/browser-fetch.js.md
+- [[Security Controls_1]] - document - docs/vault/02 - Modules/JavaScript/browser-fetch.js.md
+- [[browser-fetch.js_2]] - document - docs/vault/02 - Modules/JavaScript/browser-fetch.js.md
+- [[browser-fetch.js_1]] - document - docs/vault/02 - Modules/JavaScript/browser-fetch.js.md
 
 ## Live Query (requires Dataview plugin)
 

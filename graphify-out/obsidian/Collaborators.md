@@ -1,19 +1,17 @@
 ---
-source_file: "docs/setup-slack.md"
+source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "Collaborators"
-location: "L156"
+community: "Community 767"
+location: "L388"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Collaborators
+  - community/Community_767
 ---
 
 # Collaborators
 
 ## Connections
-- [[Collaborator Session Isolation (blocked functionsskills)]] - `semantically_similar_to` [INFERRED]
-- [[Collaborators_1]] - `conceptually_related_to` [EXTRACTED]
-- [[Slack Channel Setup]] - `contains` [EXTRACTED]
+- [[AgentShroud — Master Feature List (Everything Ever Mentioned)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Collaborators
+#graphify/document #graphify/EXTRACTED #community/Community_767

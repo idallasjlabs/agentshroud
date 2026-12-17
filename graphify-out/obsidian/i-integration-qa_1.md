@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-integration-qa.md"
 type: "document"
-community: "Community 2126"
+community: "Community 1599"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2126
+  - community/Community_1599
 ---
 
 # i-integration-qa.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-integration-qa — Integration and regression QA (PRCI)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2126
+#graphify/document #graphify/EXTRACTED #community/Community_1599

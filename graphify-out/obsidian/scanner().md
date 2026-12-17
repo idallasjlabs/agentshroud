@@ -1,20 +1,18 @@
 ---
 source_file: "gateway/tests/test_tool_result_injection.py"
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "Community 102"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/Community_102
 ---
 
 # scanner()
 
 ## Connections
-- [[ToolResultInjectionScanner]] - `uses` [INFERRED]
-- [[_scanner_summary()]] - `indirect_call` [INFERRED]
-- [[fixture_115]] - `references` [EXTRACTED]
+- [[ToolResultInjectionScanner]] - `calls` [EXTRACTED]
 - [[test_tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/Community_102

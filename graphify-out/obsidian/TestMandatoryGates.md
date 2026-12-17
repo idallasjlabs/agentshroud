@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "_w"
+community: "Community 1759"
 location: "L1034"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_w
+  - community/Community_1759
 ---
 
 # TestMandatoryGates
 
 ## Connections
-- [[dot-test_gates_pass_with_full_evidence()]] - `method` [EXTRACTED]
-- [[dot-test_gates_zero_affected_domains()]] - `method` [EXTRACTED]
+- [[.test_gates_pass_with_full_evidence()]] - `method` [EXTRACTED]
+- [[.test_gates_zero_affected_domains()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_w
+#graphify/code #graphify/EXTRACTED #community/Community_1759

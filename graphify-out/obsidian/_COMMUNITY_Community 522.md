@@ -1,35 +1,29 @@
 ---
 type: community
-members: 23
+members: 17
 ---
 
 # Community 522
 
-**Members:** 23 nodes
+**Members:** 17 nodes
 
 ## Members
 - [[.llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh_2]] - code - .mcp.json
-- [[.llm_settingsmcp-serversatlassianidallasjmcp-atlassian.sh_2]] - code - .mcp.json
 - [[.llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_2]] - code - .mcp.json
 - [[.llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_2]] - code - .mcp.json
-- [[.llm_settingsmcp-serversgithubdefaultgithub-mcp-wrapper.sh_2]] - code - .mcp.json
-- [[.llm_settingsmcp-serversgithubidallasjgithub-mcp-wrapper.sh_2]] - code - .mcp.json
 - [[.llm_settingsmcp-servershome-assistantmcp-ha.sh_2]] - code - .mcp.json
 - [[.mcp.json]] - code - .mcp.json
 - [[opthomebrewbinnpx_2]] - code - .mcp.json
-- [[PATH_8]] - code - .mcp.json
-- [[atlassian-agentshroud_3]] - code - .mcp.json
-- [[atlassian-idallasj_3]] - code - .mcp.json
-- [[autoOpenFile_3]] - code - .mcp.json
-- [[devonthink_3]] - code - .mcp.json
-- [[github_3]] - code - .mcp.json
-- [[github-agentshroud_3]] - code - .mcp.json
-- [[github-idallasj_3]] - code - .mcp.json
-- [[home-assistant_3]] - code - .mcp.json
-- [[outputPath_3]] - code - .mcp.json
-- [[safari_3]] - code - .mcp.json
+- [[PATH_2]] - code - .mcp.json
+- [[atlassian-agentshroud_2]] - code - .mcp.json
+- [[autoOpenFile_2]] - code - .mcp.json
+- [[devonthink_2]] - code - .mcp.json
+- [[github-agentshroud_2]] - code - .mcp.json
+- [[home-assistant_2]] - code - .mcp.json
+- [[outputPath_2]] - code - .mcp.json
+- [[safari_2]] - code - .mcp.json
 - [[safari-mcp_2]] - code - .mcp.json
-- [[xmind_3]] - code - .mcp.json
+- [[xmind_2]] - code - .mcp.json
 - [[xmind-generator-mcp_2]] - code - .mcp.json
 
 ## Live Query (requires Dataview plugin)

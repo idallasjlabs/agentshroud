@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_file_sandbox_message_gate.py"
 type: "code"
-community: "test_file_sandbox_message_gate.py"
+community: "Community 308"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandbox_message_gatepy
+  - community/Community_308
 ---
 
 # session_manager()
 
 ## Connections
-- [[UserSessionManager]] - `uses` [INFERRED]
-- [[fixture_71]] - `references` [EXTRACTED]
+- [[UserSessionManager]] - `calls` [EXTRACTED]
 - [[test_file_sandbox_message_gate.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy
+#graphify/code #graphify/EXTRACTED #community/Community_308

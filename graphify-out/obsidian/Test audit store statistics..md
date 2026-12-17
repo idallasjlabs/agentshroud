@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "TestAuditStore"
+community: "Community 981"
 location: "L146"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestAuditStore
+  - community/Community_981
 ---
 
 # Test audit store statistics.
 
 ## Connections
-- [[dot-test_stats()]] - `rationale_for` [EXTRACTED]
+- [[.test_stats()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestAuditStore
+#graphify/rationale #graphify/EXTRACTED #community/Community_981

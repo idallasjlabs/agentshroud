@@ -1,62 +1,57 @@
 ---
 type: community
-members: 49
+members: 44
 ---
 
 # Community 111
 
-**Members:** 49 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[.__init__()_115]] - code - gateway/security/git_guard.py
-- [[._analyze_file_content()]] - code - gateway/security/git_guard.py
-- [[._analyze_script_content()]] - code - gateway/security/git_guard.py
-- [[._analyze_script_file()]] - code - gateway/security/git_guard.py
-- [[._make_hook()]] - code - gateway/tests/test_git_guard.py
-- [[._quarantine_suspicious_files()]] - code - gateway/security/git_guard.py
-- [[._scan_git_hooks()]] - code - gateway/security/git_guard.py
-- [[._scan_package_json()]] - code - gateway/security/git_guard.py
-- [[._scan_pyproject_toml()]] - code - gateway/security/git_guard.py
-- [[._scan_setup_py()]] - code - gateway/security/git_guard.py
-- [[.scan_content()]] - code - gateway/security/git_guard.py
-- [[.scan_git_repository()]] - code - gateway/security/git_guard.py
-- [[.test_clean_hook_passes()]] - code - gateway/tests/test_git_guard.py
-- [[.test_clean_repo_no_findings()]] - code - gateway/tests/test_git_guard.py
-- [[.test_curl_in_hook_flagged()]] - code - gateway/tests/test_git_guard.py
-- [[.test_default_mode_is_enforce()_7]] - code - gateway/tests/test_round2_hardening.py
-- [[.test_finding_has_file_path()]] - code - gateway/tests/test_git_guard.py
-- [[.test_nc_flagged()]] - code - gateway/tests/test_git_guard.py
-- [[.test_no_git_dir_returns_empty()]] - code - gateway/tests/test_git_guard.py
-- [[.test_reverse_shell_flagged()]] - code - gateway/tests/test_git_guard.py
-- [[.test_scan_repository_default_enforce()]] - code - gateway/tests/test_round2_hardening.py
-- [[.test_wget_flagged()]] - code - gateway/tests/test_git_guard.py
-- [[A security finding in git hooks or install scripts.]] - rationale - gateway/security/git_guard.py
-- [[Analyze a script file for malicious patterns.]] - rationale - gateway/security/git_guard.py
-- [[Analyze file content for malicious patterns.]] - rationale - gateway/security/git_guard.py
-- [[Analyze script content string for malicious patterns.]] - rationale - gateway/security/git_guard.py
-- [[Args mode 'monitor' (log findings) or 'enforce' (quarantine suspicious files)]] - rationale - gateway/security/git_guard.py
-- [[Convenience function to scan a repository.]] - rationale - gateway/security/git_guard.py
-- [[Enum_26]] - code
-- [[Git Hook Guard - Security Hardening Module Scan git hooks and package…]] - rationale - gateway/security/git_guard.py
-- [[GitGuard]] - code - gateway/security/git_guard.py
-- [[Monitor and analyze git hooks and package installation scripts.]] - rationale - gateway/security/git_guard.py
-- [[Move suspicious files to quarantine directory.]] - rationale - gateway/security/git_guard.py
-- [[Path_32]] - code
-- [[Scan a git repository for malicious hooks and scripts. Args repo_path Path to…]] - rationale - gateway/security/git_guard.py
-- [[Scan arbitrary text content for malicious gitsupply-chain patterns. This is…]] - rationale - gateway/security/git_guard.py
-- [[Scan git hooks directory for malicious content.]] - rationale - gateway/security/git_guard.py
-- [[Scan package.json for suspicious install scripts.]] - rationale - gateway/security/git_guard.py
-- [[Scan pyproject.toml for suspicious build scripts.]] - rationale - gateway/security/git_guard.py
-- [[Scan setup.py for suspicious installation scripts.]] - rationale - gateway/security/git_guard.py
-- [[SecurityFinding]] - code - gateway/security/git_guard.py
-- [[TestGitGuard]] - code - gateway/tests/test_git_guard.py
-- [[TestGitGuardDefaultEnforce]] - code - gateway/tests/test_round2_hardening.py
-- [[Threat levels for detected issues.]] - rationale - gateway/security/git_guard.py
-- [[ThreatLevel_2]] - code - gateway/security/git_guard.py
-- [[git_guard.py]] - code - gateway/security/git_guard.py
-- [[scan_repository()]] - code - gateway/security/git_guard.py
-- [[str_14]] - code
-- [[test_git_guard.py]] - code - gateway/tests/test_git_guard.py
+- [[._n()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_agent_reply_from_log()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_angle_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_blockquote_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_bold_double_star_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_bold_double_underscore_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_bullet_list_marker_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_code_fence_delimiter_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_credential_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_credential_var_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_email_address_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_heading_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_horizontal_rule_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_image_link_reduced_to_alt()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_inline_code_backtick_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_internal_host_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_internal_url_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_italic_star_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_lock_emoji_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_lowercase_bracket_not_matched()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_markdown_link_reduced_to_text()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_model_info_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_numbered_list_marker_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_person_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_phone_number_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_plain_prose_unchanged()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_port_inline_colon()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_port_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_raw_secret_value_not_present_after_normalise()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_secret_path_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_security_module_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_tool_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_unknown_angle_token_fallback()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_unknown_bracket_token_fallback()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_us_ssn_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_user_id_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_user_id_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[If a secret somehow reaches normalise (shouldn't — pipeline redacted it),]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Reproduces the 2026-06-27 1238 agent reply that triggered SCRUM-46.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Reproduces the exact log pattern httpgatewayPORT]] - rationale - gateway/tests/test_voice_gateway.py
+- [[TestNormalizeForSpeech]] - code - gateway/tests/test_voice_gateway.py
+- [[Unit tests for voice_gateway.tts.normalize_for_speech.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[1, possible, note — not uppercase-only, must not be touched.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[🔒 REDACTED Credentials cannot be displayed via Telegram]] - rationale - gateway/tests/test_voice_gateway.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,18 +61,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 67]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 844]]
 
 ## Top bridge nodes
-- [[GitGuard]] - degree 45, connects to 9 communities
-- [[git_guard.py]] - degree 9, connects to 2 communities
-- [[scan_repository()]] - degree 5, connects to 1 community
-- [[TestGitGuardDefaultEnforce]] - degree 4, connects to 1 community
+- [[TestNormalizeForSpeech]] - degree 39, connects to 1 community
+- [[._n()]] - degree 38, connects to 1 community

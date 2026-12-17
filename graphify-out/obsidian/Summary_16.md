@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/reviews/phase-review-2026-02-24.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "1. Accomplishments This Phase"
-location: "L228"
+community: "Community 688"
+location: "L880"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_Accomplishments_This_Phase
+  - community/Community_688
 ---
 
 # Summary
 
 ## Connections
-- [[AgentShroud Phase Review — 2026-02-24]] - `contains` [EXTRACTED]
+- [[Unreleased — featv0.8.0-enforcement-hardening (session 3 — 2026-03-15)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_Accomplishments_This_Phase
+#graphify/document #graphify/EXTRACTED #community/Community_688

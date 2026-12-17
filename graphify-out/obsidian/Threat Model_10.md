@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/trust_manager.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/egress_config.py.md"
 type: "document"
-community: "trust_manager.py"
+community: "Community 766"
 location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/trust_managerpy
+  - community/Community_766
 ---
 
 # Threat Model
 
 ## Connections
-- [[trust_manager.py_2]] - `contains` [EXTRACTED]
+- [[egress_config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/trust_managerpy
+#graphify/document #graphify/EXTRACTED #community/Community_766

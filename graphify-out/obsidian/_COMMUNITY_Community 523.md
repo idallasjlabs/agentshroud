@@ -1,35 +1,29 @@
 ---
 type: community
-members: 23
+members: 17
 ---
 
 # Community 523
 
-**Members:** 23 nodes
+**Members:** 17 nodes
 
 ## Members
 - [[.llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh_3]] - code - .omp/mcp.json
-- [[.llm_settingsmcp-serversatlassianidallasjmcp-atlassian.sh_3]] - code - .omp/mcp.json
 - [[.llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_3]] - code - .omp/mcp.json
 - [[.llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_3]] - code - .omp/mcp.json
-- [[.llm_settingsmcp-serversgithubdefaultgithub-mcp-wrapper.sh_3]] - code - .omp/mcp.json
-- [[.llm_settingsmcp-serversgithubidallasjgithub-mcp-wrapper.sh_3]] - code - .omp/mcp.json
 - [[.llm_settingsmcp-servershome-assistantmcp-ha.sh_3]] - code - .omp/mcp.json
-- [[.ompmcp.json]] - code - .omp/mcp.json
 - [[opthomebrewbinnpx_3]] - code - .omp/mcp.json
-- [[PATH_9]] - code - .omp/mcp.json
-- [[atlassian-agentshroud_4]] - code - .omp/mcp.json
-- [[atlassian-idallasj_4]] - code - .omp/mcp.json
-- [[autoOpenFile_4]] - code - .omp/mcp.json
-- [[devonthink_4]] - code - .omp/mcp.json
-- [[github_4]] - code - .omp/mcp.json
-- [[github-agentshroud_4]] - code - .omp/mcp.json
-- [[github-idallasj_4]] - code - .omp/mcp.json
-- [[home-assistant_4]] - code - .omp/mcp.json
-- [[outputPath_4]] - code - .omp/mcp.json
-- [[safari_4]] - code - .omp/mcp.json
+- [[PATH_3]] - code - .omp/mcp.json
+- [[atlassian-agentshroud_3]] - code - .omp/mcp.json
+- [[autoOpenFile_3]] - code - .omp/mcp.json
+- [[devonthink_3]] - code - .omp/mcp.json
+- [[github-agentshroud_3]] - code - .omp/mcp.json
+- [[home-assistant_3]] - code - .omp/mcp.json
+- [[mcp.json_2]] - code - .omp/mcp.json
+- [[outputPath_3]] - code - .omp/mcp.json
+- [[safari_3]] - code - .omp/mcp.json
 - [[safari-mcp_3]] - code - .omp/mcp.json
-- [[xmind_4]] - code - .omp/mcp.json
+- [[xmind_3]] - code - .omp/mcp.json
 - [[xmind-generator-mcp_3]] - code - .omp/mcp.json
 
 ## Live Query (requires Dataview plugin)

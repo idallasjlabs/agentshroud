@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-ps.md"
+source_file: ".github/agents/i-ps.agent.md"
 type: "document"
-community: "Community 565"
-location: "L152"
+community: "Community 462"
+location: "L155"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_565
+  - community/Community_462
 ---
 
 # Post-Deployment Verification
@@ -17,4 +17,4 @@ tags:
 - [[Sign-Off_3]] - `contains` [EXTRACTED]
 - [[Skill Production Safety Checklist (PROD-SAFETY)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_565
+#graphify/document #graphify/EXTRACTED #community/Community_462

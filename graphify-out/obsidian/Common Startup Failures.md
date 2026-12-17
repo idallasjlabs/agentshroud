@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/01 - Architecture/Startup Sequence.md"
 type: "document"
-community: "Startup Sequence"
+community: "Community 860"
 location: "L158"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Startup_Sequence
+  - community/Community_860
 ---
 
 # Common Startup Failures
 
 ## Connections
-- [[Startup Sequence]] - `contains` [EXTRACTED]
+- [[Startup Sequence_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Startup_Sequence
+#graphify/document #graphify/EXTRACTED #community/Community_860

@@ -12,10 +12,10 @@ tags:
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[Purpose_176]] - `contains` [EXTRACTED]
-- [[Related Skills_118]] - `contains` [EXTRACTED]
-- [[Usage_134]] - `contains` [EXTRACTED]
-- [[hermesskillsi-atlasREADME]] - `contains` [EXTRACTED]
-- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[Purpose_39]] - `contains` [EXTRACTED]
+- [[README_44]] - `contains` [EXTRACTED]
+- [[README_47]] - `contains` [EXTRACTED]
+- [[Related Skills_57]] - `contains` [EXTRACTED]
+- [[Usage_60]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1666

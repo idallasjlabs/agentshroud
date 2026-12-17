@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-mcpm-aws-profile.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 202"
-location: "L301"
+community: "Community 1307"
+location: "L972"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_1307
 ---
 
 # Security
 
 ## Connections
-- [[Best Practices_6]] - `contains` [EXTRACTED]
+- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_202
+#graphify/document #graphify/EXTRACTED #community/Community_1307

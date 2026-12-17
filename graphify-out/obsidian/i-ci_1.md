@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-ci.md"
 type: "document"
-community: "Community 2251"
+community: "Community 1838"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2251
+  - community/Community_1838
 ---
 
 # i-ci.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill ci_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2251
+#graphify/document #graphify/EXTRACTED #community/Community_1838

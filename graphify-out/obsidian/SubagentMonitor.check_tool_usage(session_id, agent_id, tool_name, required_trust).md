@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md"
 type: "document"
-community: "Function Details"
+community: "Community 680"
 location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_680
 ---
 
 # SubagentMonitor.check_tool_usage(session_id, agent_id, tool_name, required_trust)
 
 ## Connections
-- [[Function Details_20]] - `contains` [EXTRACTED]
+- [[Function Details_48]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_680

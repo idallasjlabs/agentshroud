@@ -1,13 +1,13 @@
 ---
 source_file: "skills/custom/browser-fetch/package.json"
 type: "code"
-community: "browser-fetch package.json"
+community: "Community 2864"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser-fetch_packagejson
+  - community/Community_2864
 ---
 
 # browser-fetch package.json
 
-#graphify/code #graphify/EXTRACTED #community/browser-fetch_packagejson
+#graphify/code #graphify/EXTRACTED #community/Community_2864

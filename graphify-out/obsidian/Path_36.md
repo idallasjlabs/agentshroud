@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_lifespan_prune.py"
 type: "code"
-community: "parse_trivy_output"
+community: "Community 662"
+location: "L43"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/parse_trivy_output
+  - graphify/INFERRED
+  - community/Community_662
 ---
 
 # Path
 
 ## Connections
-- [[save_report()]] - `references` [EXTRACTED]
+- [[CollaboratorActivityTracker]] - `uses` [INFERRED]
+- [[_make_md()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_trivy_output
+#graphify/code #graphify/INFERRED #community/Community_662

@@ -1,13 +1,13 @@
 ---
 source_file: "docs/api/openapi.json"
 type: "document"
-community: "AgentShroud Gateway OpenAPI Spec v1.2.1"
+community: "Community 2584"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Gateway_OpenAPI_Spec_v121
+  - community/Community_2584
 ---
 
 # AgentShroud Gateway OpenAPI Spec v1.2.1
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Gateway_OpenAPI_Spec_v121
+#graphify/document #graphify/EXTRACTED #community/Community_2584

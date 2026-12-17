@@ -1,22 +1,26 @@
 ---
-source_file: "gateway/security/prompt_guard.py"
+source_file: "gateway/proxy/web_content_scanner.py"
 type: "code"
-community: "SecurityPipeline"
-location: "L36"
+community: "Community 70"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/Community_70
 ---
 
 # ScanResult
 
 ## Connections
-- [[dot-_blocking_prompt_guard()]] - `calls` [EXTRACTED]
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[dot-scan_tool_result()_1]] - `calls` [EXTRACTED]
-- [[TestPromptGuardToolResultTrustGate]] - `uses` [INFERRED]
-- [[prompt_guard.py]] - `contains` [EXTRACTED]
-- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
+- [[._scan_encoded_payloads()]] - `references` [EXTRACTED]
+- [[._scan_hidden_content()]] - `references` [EXTRACTED]
+- [[._scan_pii()]] - `references` [EXTRACTED]
+- [[._scan_prompt_injection()]] - `references` [EXTRACTED]
+- [[._scan_xml_dtd()]] - `references` [EXTRACTED]
+- [[._scan_zero_width()]] - `references` [EXTRACTED]
+- [[.flagged()_1]] - `method` [EXTRACTED]
+- [[.scan()_1]] - `references` [EXTRACTED]
+- [[Result of scanning web content.]] - `rationale_for` [EXTRACTED]
+- [[web_content_scanner.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/Community_70

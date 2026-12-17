@@ -1,16 +1,19 @@
 ---
-source_file: ""
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "A2APeerTestDouble"
+community: "Community 88"
+location: "L436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APeerTestDouble
+  - community/Community_88
 ---
 
 # Response
 
 ## Connections
-- [[dot-_handle()]] - `references` [EXTRACTED]
+- [[._check()]] - `references` [EXTRACTED]
+- [[._put()]] - `references` [EXTRACTED]
+- [[EnvelopeSigner_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APeerTestDouble
+#graphify/code #graphify/EXTRACTED #community/Community_88

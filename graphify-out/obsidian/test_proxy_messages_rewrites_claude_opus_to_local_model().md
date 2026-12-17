@@ -1,21 +1,19 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "test_llm_proxy.py"
+community: "Community 30"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxypy
+  - community/Community_30
 ---
 
 # test_proxy_messages_rewrites_claude_opus_to_local_model()
 
 ## Connections
-- [[LLMProxy]] - `uses` [INFERRED]
+- [[LLMProxy]] - `calls` [EXTRACTED]
 - [[_FakeSanitizer]] - `calls` [EXTRACTED]
-- [[_fake_forward()_2]] - `indirect_call` [INFERRED]
-- [[asyncio_47]] - `references` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_30

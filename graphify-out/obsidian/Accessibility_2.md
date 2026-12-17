@@ -1,17 +1,17 @@
 ---
-source_file: "branding/colors/palette.md"
+source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 563"
-location: "L89"
+community: "Community 1311"
+location: "L326"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_563
+  - community/Community_1311
 ---
 
 # Accessibility
 
 ## Connections
-- [[Usage Guidelines_2]] - `contains` [EXTRACTED]
+- [[Animation Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_563
+#graphify/document #graphify/EXTRACTED #community/Community_1311

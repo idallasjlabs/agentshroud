@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-socrates.agent.md"
+source_file: "docker/config/openclaw/skills/i-qa/SKILL.md"
 type: "document"
-community: "Community 721"
-location: "L13"
+community: "Community 610"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_721
+  - community/Community_610
 ---
 
 # Role
 
 ## Connections
-- [[Socrates — Dialogue Architect_8]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_721
+#graphify/document #graphify/EXTRACTED #community/Community_610

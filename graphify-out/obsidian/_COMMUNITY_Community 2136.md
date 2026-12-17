@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill scrum_1]] - document - docker/config/hermes/skills/i-scrum/SKILL.md
-- [[hermesskillsi-scrumSKILL]] - document - docker/config/hermes/skills/i-scrum/SKILL.md
+- [[SKILL_122]] - document - docker/config/hermes/skills/i-scrum/SKILL.md
+- [[Skill scrum_6]] - document - docker/config/hermes/skills/i-scrum/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sad/SKILL.md"
+source_file: ".omp/agents/sad.md"
 type: "document"
-community: "Community 852"
-location: "L49"
+community: "Community 748"
+location: "L50"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_852
+  - community/Community_748
 ---
 
 # SECTION 4 — ALL EXTERNAL DEPENDENCIES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_852
+#graphify/document #graphify/EXTRACTED #community/Community_748

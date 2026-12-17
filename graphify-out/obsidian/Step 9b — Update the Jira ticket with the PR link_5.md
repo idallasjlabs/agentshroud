@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-odev/SKILL.md"
+source_file: ".cursor/agents/i-odev.md"
 type: "document"
-community: "Mode A — Single task"
-location: "L303"
+community: "Community 401"
+location: "L305"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mode_A__Single_task
+  - community/Community_401
 ---
 
 # Step 9b — Update the Jira ticket with the PR link
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task
+#graphify/document #graphify/EXTRACTED #community/Community_401

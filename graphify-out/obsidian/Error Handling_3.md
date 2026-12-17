@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/mac-app-discovery.md"
+source_file: ".agents/skills/mac-app-discovery/SKILL.md"
 type: "document"
-community: "Phase 1 — Raw Collection"
-location: "L341"
+community: "Community 406"
+location: "L344"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phase_1__Raw_Collection
+  - community/Community_406
 ---
 
 # Error Handling
 
 ## Connections
-- [[Mac App Discovery Skill_2]] - `contains` [EXTRACTED]
+- [[Mac App Discovery Skill_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phase_1__Raw_Collection
+#graphify/document #graphify/EXTRACTED #community/Community_406

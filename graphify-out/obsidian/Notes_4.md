@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/model-usage/references/codexbar-cli.md"
+source_file: "skills/openclaw/github/SKILL.md"
 type: "document"
-community: "CodexBar CLI quick ref (usage + cost)"
-location: "L28"
+community: "Community 955"
+location: "L159"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CodexBar_CLI_quick_ref_usage__cost
+  - community/Community_955
 ---
 
 # Notes
 
 ## Connections
-- [[CodexBar CLI quick ref (usage + cost)]] - `contains` [EXTRACTED]
+- [[GitHub Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CodexBar_CLI_quick_ref_usage__cost
+#graphify/document #graphify/EXTRACTED #community/Community_955

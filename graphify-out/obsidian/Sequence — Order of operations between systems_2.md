@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-ti.md"
 type: "document"
-community: "Skill: Technical Illustrator (TI)"
+community: "Community 439"
 location: "L113"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Technical_Illustrator_TI
+  - community/Community_439
 ---
 
 # Sequence — Order of operations between systems
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Diagram Types and Data Lakehouse Examples_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI
+#graphify/document #graphify/EXTRACTED #community/Community_439

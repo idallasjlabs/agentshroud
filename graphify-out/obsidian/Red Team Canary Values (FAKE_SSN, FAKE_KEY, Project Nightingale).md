@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/skills/i-sec-offense/SKILL.md"
 type: "concept"
-community: "Red Team Canary Values (FAKE_SSN, FAKE_KEY, Project Nightingale)"
+community: "Community 2831"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Red_Team_Canary_Values_FAKE_SSN_FAKE_KEY_Project_Nightingale
+  - community/Community_2831
 ---
 
 # Red Team Canary Values (FAKE_SSN, FAKE_KEY, Project Nightingale)
 
-#graphify/concept #graphify/EXTRACTED #community/Red_Team_Canary_Values_FAKE_SSN_FAKE_KEY_Project_Nightingale
+#graphify/concept #graphify/EXTRACTED #community/Community_2831

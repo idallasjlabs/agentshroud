@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 1979
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[log()_10]] - code - docker/scripts/security-report-retention.sh
-- [[security-report-retention.sh]] - code - docker/scripts/security-report-retention.sh
-- [[security-report-retention.sh script]] - code - docker/scripts/security-report-retention.sh
+- [[set-model.sh]] - code - docker/scripts/set-model.sh
+- [[set-model.sh script]] - code - docker/scripts/set-model.sh
 
 ## Live Query (requires Dataview plugin)
 

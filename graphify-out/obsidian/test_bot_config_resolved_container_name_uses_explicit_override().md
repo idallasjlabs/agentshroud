@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_config.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 26"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_26
 ---
 
 # test_bot_config_resolved_container_name_uses_explicit_override()
 
 ## Connections
 - [[BotConfig]] - `calls` [EXTRACTED]
-- [[Explicit container_name wins over the 'agentshroud-{id}' convention —…]] - `rationale_for` [EXTRACTED]
+- [[Explicit container_name wins over the 'agentshroud-{id}' convention —     regres]] - `rationale_for` [EXTRACTED]
 - [[test_config.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_26

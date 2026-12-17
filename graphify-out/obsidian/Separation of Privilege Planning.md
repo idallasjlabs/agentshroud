@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/redteam/04-separation-of-privilege.md"
 type: "document"
-community: "Enterprise Security Feature Priorities"
+community: "Community 1822"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Enterprise_Security_Feature_Priorities
+  - community/Community_1822
 ---
 
 # Separation of Privilege Planning
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Enterprise Security Feature Priorities]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Enterprise_Security_Feature_Priorities
+#graphify/document #graphify/EXTRACTED #community/Community_1822

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mnemosyne.agent.md"
+source_file: ".omp/agents/mnemosyne.md"
 type: "document"
-community: "Community 1425"
-location: "L19"
+community: "Community 1215"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1425
+  - community/Community_1215
 ---
 
 # Persona
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_4]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1425
+#graphify/document #graphify/EXTRACTED #community/Community_1215

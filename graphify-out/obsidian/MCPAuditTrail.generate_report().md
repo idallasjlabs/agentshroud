@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md"
 type: "document"
-community: "mcp_audit.py"
+community: "Community 757"
 location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/mcp_auditpy
+  - community/Community_757
 ---
 
 # MCPAuditTrail.generate_report()
 
 ## Connections
-- [[Function Details_33]] - `contains` [EXTRACTED]
+- [[Function Details_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/mcp_auditpy
+#graphify/document #graphify/EXTRACTED #community/Community_757

@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_jira_dev_ticket.py"
 type: "code"
-community: "test_jira_dev_ticket.py"
+community: "Community 152"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_jira_dev_ticketpy
+  - community/Community_152
 ---
 
 # test_jira_dev_ticket.py
 
 ## Connections
-- [[Tests for the generalized Jira dev-ticket helper (create  comment …]] - `rationale_for` [EXTRACTED]
 - [[_MockTransport]] - `contains` [EXTRACTED]
 - [[_load_module()]] - `contains` [EXTRACTED]
 - [[test_basic_auth_header_is_base64_email_colon_token()]] - `contains` [EXTRACTED]
@@ -49,4 +48,4 @@ tags:
 - [[test_transitions_url_rejects_empty_issue_key()]] - `contains` [EXTRACTED]
 - [[test_transitions_url_targets_arbitrary_issue()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_jira_dev_ticketpy
+#graphify/code #graphify/EXTRACTED #community/Community_152

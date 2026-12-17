@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "rationale"
-community: "Role"
+community: "Community 301"
 location: "L77"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Role
+  - community/Community_301
 ---
 
 # Build the permission matrix for all roles.
 
 ## Connections
-- [[dot-_build_permission_matrix()]] - `rationale_for` [EXTRACTED]
+- [[._build_permission_matrix()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Role
+#graphify/rationale #graphify/EXTRACTED #community/Community_301

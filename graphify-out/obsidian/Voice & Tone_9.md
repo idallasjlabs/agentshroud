@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-tw.md"
+source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 439"
-location: "L203"
+community: "Community 363"
+location: "L201"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_439
+  - community/Community_363
 ---
 
 # Voice & Tone
 
 ## Connections
-- [[Writing Style Rules_6]] - `contains` [EXTRACTED]
+- [[Writing Style Rules_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_439
+#graphify/document #graphify/EXTRACTED #community/Community_363

@@ -1,17 +1,17 @@
 ---
 source_file: "docs/architecture/WORKSPACE_USAGE.md"
 type: "document"
-community: "OpenClaw Workspace Usage Guide"
+community: "Community 169"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenClaw_Workspace_Usage_Guide
+  - community/Community_169
 ---
 
 # Using the Helper Script
 
 ## Connections
-- [[Quick Reference_2]] - `contains` [EXTRACTED]
+- [[Quick Reference_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenClaw_Workspace_Usage_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_169

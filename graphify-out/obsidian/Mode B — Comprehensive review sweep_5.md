@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-odev/SKILL.md"
+source_file: ".agents/skills/i-odev/references/mode-b-sweep.md"
 type: "document"
-community: "Mode A — Single task"
-location: "L354"
+community: "Community 1418"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mode_A__Single_task
+  - community/Community_1418
 ---
 
 # Mode B — Comprehensive review sweep
 
 ## Connections
-- [[Skill OpenClaw Dev Workflow (ODEV)_1]] - `contains` [EXTRACTED]
-- [[Step 1 — One branch + worktree for the whole sweep_3]] - `contains` [EXTRACTED]
-- [[Step 2 — Work through directories one at a time_3]] - `contains` [EXTRACTED]
-- [[Step 3 — After the last directory (or a natural stopping point)_3]] - `contains` [EXTRACTED]
+- [[Step 1 — One branch + worktree for the whole sweep_1]] - `contains` [EXTRACTED]
+- [[Step 2 — Work through directories one at a time_1]] - `contains` [EXTRACTED]
+- [[Step 3 — After the last directory (or a natural stopping point)_1]] - `contains` [EXTRACTED]
+- [[mode-b-sweep_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task
+#graphify/document #graphify/EXTRACTED #community/Community_1418

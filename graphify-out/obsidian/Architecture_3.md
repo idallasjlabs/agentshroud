@@ -1,17 +1,17 @@
 ---
-source_file: "docs/reference/BROWSER_FETCH_SKILL.md"
+source_file: "docs/architecture/per-agent-isolation.md"
 type: "document"
-community: "Technical Details"
-location: "L153"
+community: "Community 983"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Details
+  - community/Community_983
 ---
 
 # Architecture
 
 ## Connections
-- [[Technical Details]] - `contains` [EXTRACTED]
+- [[Per-Agent Container Isolation Architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Details
+#graphify/document #graphify/EXTRACTED #community/Community_983

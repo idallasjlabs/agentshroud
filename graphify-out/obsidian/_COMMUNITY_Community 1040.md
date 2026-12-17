@@ -15,12 +15,12 @@ members: 13
 - [[5. Documentation and version visibility]] - document - .agents/skills/i-release/SKILL.md
 - [[6. Close Jira]] - document - .agents/skills/i-release/SKILL.md
 - [[7. Rebuildrestart prod and dev from main]] - document - .agents/skills/i-release/SKILL.md
-- [[Guardrails_40]] - document - .agents/skills/i-release/SKILL.md
-- [[Invocation_24]] - document - .agents/skills/i-release/SKILL.md
-- [[Role_231]] - document - .agents/skills/i-release/SKILL.md
+- [[Guardrails_10]] - document - .agents/skills/i-release/SKILL.md
+- [[Invocation_6]] - document - .agents/skills/i-release/SKILL.md
+- [[Role_64]] - document - .agents/skills/i-release/SKILL.md
+- [[SKILL_47]] - document - .agents/skills/i-release/SKILL.md
 - [[Skill Release (i-release)]] - document - .agents/skills/i-release/SKILL.md
-- [[Steps_8]] - document - .agents/skills/i-release/SKILL.md
-- [[i-releaseSKILL]] - document - .agents/skills/i-release/SKILL.md
+- [[Steps_4]] - document - .agents/skills/i-release/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

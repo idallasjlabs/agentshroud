@@ -1,23 +1,23 @@
 ---
-source_file: ".github/agents/i-tw.agent.md"
+source_file: ".opencode/agents/i-tw.md"
 type: "document"
-community: "Community 438"
-location: "L11"
+community: "Community 365"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_438
+  - community/Community_365
 ---
 
 # Skill: Technical Writer (TW)
 
 ## Connections
-- [[Anti-Patterns to Flag_46]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_45]] - `contains` [EXTRACTED]
 - [[Core Discipline Understand → Structure → Write → Validate_5]] - `contains` [EXTRACTED]
 - [[Document Structure_5]] - `contains` [EXTRACTED]
 - [[Document-Type Patterns_5]] - `contains` [EXTRACTED]
-- [[Role_206]] - `contains` [EXTRACTED]
-- [[Rules_48]] - `contains` [EXTRACTED]
-- [[i-tw.agent]] - `contains` [EXTRACTED]
+- [[Role_213]] - `contains` [EXTRACTED]
+- [[Rules_45]] - `contains` [EXTRACTED]
+- [[i-tw_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_438
+#graphify/document #graphify/EXTRACTED #community/Community_365

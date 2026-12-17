@@ -1,40 +1,38 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # Community 391
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[.__init__()_91]] - code - gateway/runtime/podman_engine.py
-- [[._cmd()_1]] - code - gateway/runtime/podman_engine.py
-- [[._detect_compose()]] - code - gateway/runtime/podman_engine.py
-- [[.build()_2]] - code - gateway/runtime/podman_engine.py
-- [[.compose_down()_2]] - code - gateway/runtime/podman_engine.py
-- [[.compose_up()_2]] - code - gateway/runtime/podman_engine.py
-- [[.exec()_2]] - code - gateway/runtime/podman_engine.py
-- [[.generate_systemd()]] - code - gateway/runtime/podman_engine.py
-- [[.health_check()_2]] - code - gateway/runtime/podman_engine.py
-- [[.inspect()_2]] - code - gateway/runtime/podman_engine.py
-- [[.logs()_2]] - code - gateway/runtime/podman_engine.py
-- [[.network_create()_2]] - code - gateway/runtime/podman_engine.py
-- [[.network_rm()_2]] - code - gateway/runtime/podman_engine.py
-- [[.pause()_2]] - code - gateway/runtime/podman_engine.py
-- [[.pull()_2]] - code - gateway/runtime/podman_engine.py
-- [[.push()_2]] - code - gateway/runtime/podman_engine.py
-- [[.rm()_2]] - code - gateway/runtime/podman_engine.py
-- [[.run()_3]] - code - gateway/runtime/podman_engine.py
-- [[.stop()_8]] - code - gateway/runtime/podman_engine.py
-- [[.unpause()_2]] - code - gateway/runtime/podman_engine.py
-- [[.volume_create()_2]] - code - gateway/runtime/podman_engine.py
-- [[.volume_rm()_2]] - code - gateway/runtime/podman_engine.py
-- [[Any_35]] - code
-- [[Container engine backed by the Podman CLI.]] - rationale - gateway/runtime/podman_engine.py
-- [[Detect podman compose or podman-compose.]] - rationale - gateway/runtime/podman_engine.py
-- [[Generate a systemd unit file for a container.]] - rationale - gateway/runtime/podman_engine.py
-- [[PodmanEngine]] - code - gateway/runtime/podman_engine.py
+- [[1) v0.8.0 Baseline Delivery (Documented)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[2) Additional v0.8.0 Stabilization Work (Current Execution Cycle)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[3) Verification Evidence (Current Cycle)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[4) v0.8.0 Done Gate — 2026-03-14 Status]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[5) Items Still Remaining (Tracked Separately)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[5) Notes]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[6) Owner Readout — Daily Telegram Validation Checklist]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[A. Startup + baseline]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[AgentShroud v0.8.0 Watchtower — Execution Summary (Draft)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Assessmentquality loop support delivered]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[B. Collaborator onboarding]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Bot container verification (2026-03-14)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[C. Command contract (role split)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[D. Egress behavior]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Delivered capability groups (baseline)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[E. Leak-safety checks]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Executive Summary_6]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[F. Rate-limit UX]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[G. Daily evidence capture]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Gateway regression suites]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[P0P1 Fixes Applied (2026-03-14 cycle)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Security assessment (V8-7 quality loop pass — 2026-03-14)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Targeted stabilization tests addedexercised]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Telegram securityUX hardening delivered]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[v0.8.0-execution-summary-draft]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,12 +40,3 @@ members: 27
 TABLE source_file, type FROM #community/Community_391
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 1319]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 275]]
-
-## Top bridge nodes
-- [[PodmanEngine]] - degree 33, connects to 4 communities

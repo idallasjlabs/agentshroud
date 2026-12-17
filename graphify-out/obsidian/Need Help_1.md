@@ -1,17 +1,17 @@
 ---
-source_file: "branding/README.md"
+source_file: "docs/user-guide.md"
 type: "document"
-community: "AgentShroud Brand Guidelines"
-location: "L74"
+community: "Community 388"
+location: "L154"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Brand_Guidelines
+  - community/Community_388
 ---
 
 # Need Help?
 
 ## Connections
-- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[AgentShroud User Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines
+#graphify/document #graphify/EXTRACTED #community/Community_388

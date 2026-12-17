@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 947
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_cannot_set_tool_floor_above_prompt_floor()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[.test_cannot_set_tool_floor_below_minimum()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[.test_init_does_not_construct_bare_analyzer_engine()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[.test_init_wires_explicit_nlp_engine_when_model_present()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[.test_regex_fallback_when_model_absent()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[Presidio init must be deterministic and must NEVER trigger a runtime model…]] - rationale - gateway/tests/test_differential_pii_detector.py
-- [[TestDeterministicPresidioInit]] - code - gateway/tests/test_differential_pii_detector.py
-- [[The default-model auto-download path must never be taken. If Presidio is ever…]] - rationale - gateway/tests/test_differential_pii_detector.py
-- [[When the pinned model loads, Presidio is built with an explicit ``nlp_engine``…]] - rationale - gateway/tests/test_differential_pii_detector.py
-- [[__init__()_1]] - code - gateway/tests/test_differential_pii_detector.py
-- [[_fake_analyzer()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[_no_model()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[_spy()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[create_engine()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[02-design]] - document - docs/inbound-mcp-edge/02-design.md
+- [[1. Targets]] - document - docs/inbound-mcp-edge/02-design.md
+- [[2. Architecture]] - document - docs/inbound-mcp-edge/02-design.md
+- [[3. Pipeline order (gateway, every `toolscall`)]] - document - docs/inbound-mcp-edge/02-design.md
+- [[4. Sequences]] - document - docs/inbound-mcp-edge/02-design.md
+- [[5. OAuth and enrollment]] - document - docs/inbound-mcp-edge/02-design.md
+- [[6. Command Center (tailnet only)]] - document - docs/inbound-mcp-edge/02-design.md
+- [[7. Known limits]] - document - docs/inbound-mcp-edge/02-design.md
+- [[Delegation to Hermes]] - document - docs/inbound-mcp-edge/02-design.md
+- [[Inbound MCP Edge — Design]] - document - docs/inbound-mcp-edge/02-design.md
+- [[Read call]] - document - docs/inbound-mcp-edge/02-design.md
+- [[Write with approval]] - document - docs/inbound-mcp-edge/02-design.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +27,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_947
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1019]]
-- 1 edge to [[_COMMUNITY_Community 577]]
-
-## Top bridge nodes
-- [[TestDeterministicPresidioInit]] - degree 9, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sad.agent.md"
+source_file: ".opencode/agents/sad.md"
 type: "document"
-community: "Community 886"
-location: "L11"
+community: "Community 754"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_886
+  - community/Community_754
 ---
 
 # System Audit & Documentation
@@ -25,6 +25,6 @@ tags:
 - [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_5]] - `contains` [EXTRACTED]
 - [[SECTION 8 — DATA FLOW_5]] - `contains` [EXTRACTED]
 - [[SECTION 9 — ERROR CATALOG_5]] - `contains` [EXTRACTED]
-- [[i-sad.agent]] - `contains` [EXTRACTED]
+- [[sad_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_886
+#graphify/document #graphify/EXTRACTED #community/Community_754

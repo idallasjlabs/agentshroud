@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "GroupRegistry"
+community: "Community 31"
 location: "L296"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupRegistry
+  - community/Community_31
 ---
 
 # Return True if user_id is in the group.
 
 ## Connections
-- [[dot-is_member()_1]] - `rationale_for` [EXTRACTED]
+- [[.is_member()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupRegistry
+#graphify/rationale #graphify/EXTRACTED #community/Community_31

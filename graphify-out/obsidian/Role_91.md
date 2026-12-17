@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/oracle.md"
+source_file: ".cursor/agents/i-mcpm-doctor.md"
 type: "document"
-community: "Oracle — Feedback Analyst"
-location: "L9"
+community: "Community 547"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Oracle__Feedback_Analyst
+  - community/Community_547
 ---
 
 # Role
 
 ## Connections
-- [[Oracle — Feedback Analyst_7]] - `contains` [EXTRACTED]
+- [[Skill MCP Doctor (MCPM-DOCTOR)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst
+#graphify/document #graphify/EXTRACTED #community/Community_547

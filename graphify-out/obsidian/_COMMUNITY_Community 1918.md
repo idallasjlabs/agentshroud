@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1918
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.ompagentsi-test-architect]] - document - .omp/agents/i-test-architect.md
-- [[Playbook_30]] - document - .omp/agents/i-test-architect.md
-- [[Testing types owned (priority order)_30]] - document - .omp/agents/i-test-architect.md
-- [[i-test-architect — Test architect (planning)_3]] - document - .omp/agents/i-test-architect.md
+- [[Skill Production Safety (PROD-SAFETY)_5]] - document - .opencode/agents/i-prod-safety.md
+- [[i-prod-safety_3]] - document - .opencode/agents/i-prod-safety.md
 
 ## Live Query (requires Dataview plugin)
 

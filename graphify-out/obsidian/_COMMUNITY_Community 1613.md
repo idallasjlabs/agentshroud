@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1613
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Approval Required By]] - document - .github/ISSUE_TEMPLATE/gsd.md
-- [[Blast Radius]] - document - .github/ISSUE_TEMPLATE/gsd.md
-- [[Effort]] - document - .github/ISSUE_TEMPLATE/gsd.md
-- [[Outcome]] - document - .github/ISSUE_TEMPLATE/gsd.md
-- [[Problem_1]] - document - .github/ISSUE_TEMPLATE/gsd.md
-- [[gsd]] - document - .github/ISSUE_TEMPLATE/gsd.md
+- [[Brand Approval Process]] - document - branding/guidelines/brand-guidelines.md
+- [[ExternalPartnership Use]] - document - branding/guidelines/brand-guidelines.md
+- [[Internal Use]] - document - branding/guidelines/brand-guidelines.md
+- [[Prohibited Uses_1]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +19,9 @@ members: 6
 TABLE source_file, type FROM #community/Community_1613
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1121]]
+
+## Top bridge nodes
+- [[Brand Approval Process]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-hdev/references/mode-b-sweep.md"
 type: "document"
-community: "Community 2059"
+community: "Community 1416"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2059
+  - community/Community_1416
 ---
 
 # mode-b-sweep.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode B — Comprehensive review sweep_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2059
+#graphify/document #graphify/EXTRACTED #community/Community_1416

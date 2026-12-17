@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 494
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[1. System Profiler (most comprehensive single source)_5]] - document - .github/agents/i-mac.agent.md
-- [[10. Spotlight Catch-All_5]] - document - .github/agents/i-mac.agent.md
-- [[2. Applications Folders (catch drag-and-drop installs)_5]] - document - .github/agents/i-mac.agent.md
-- [[3. Homebrew (formulae + casks)_5]] - document - .github/agents/i-mac.agent.md
-- [[4. Mac App Store (via `mas` CLI)_5]] - document - .github/agents/i-mac.agent.md
-- [[5. Setapp Detection_5]] - document - .github/agents/i-mac.agent.md
-- [[6. Package Receipts (direct .pkg installs)_5]] - document - .github/agents/i-mac.agent.md
-- [[7. CLI Tools & Utilities (non-.app installs)_5]] - document - .github/agents/i-mac.agent.md
-- [[8. Launch Agents & Daemons (background services)_5]] - document - .github/agents/i-mac.agent.md
-- [[9. Browser Extensions (optional but useful)_5]] - document - .github/agents/i-mac.agent.md
-- [[A. `mac_app_catalog.json` — Machine-readable manifest_5]] - document - .github/agents/i-mac.agent.md
-- [[B. `mac_app_catalog.md` — Human-readable catalog_5]] - document - .github/agents/i-mac.agent.md
-- [[Discovery Strategy_5]] - document - .github/agents/i-mac.agent.md
-- [[Error Handling_15]] - document - .github/agents/i-mac.agent.md
-- [[Future Extensions (for collaborative sharing)_5]] - document - .github/agents/i-mac.agent.md
-- [[Mac App Discovery Skill_5]] - document - .github/agents/i-mac.agent.md
-- [[Performance Notes_5]] - document - .github/agents/i-mac.agent.md
-- [[Phase 1 — Raw Collection_5]] - document - .github/agents/i-mac.agent.md
-- [[Phase 2 — Deduplication & Normalization_5]] - document - .github/agents/i-mac.agent.md
-- [[Phase 3 — Categorization_5]] - document - .github/agents/i-mac.agent.md
-- [[Phase 4 — Enrichment_5]] - document - .github/agents/i-mac.agent.md
-- [[Phase 5 — Output Generation_5]] - document - .github/agents/i-mac.agent.md
-- [[When to Use This Skill_5]] - document - .github/agents/i-mac.agent.md
-- [[i-mac.agent]] - document - .github/agents/i-mac.agent.md
+- [[Final Assessment Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Blue Team Security Assessment — AgentShroud v0.8.0 Round 3 (Final)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Executive Summary_4]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Fixes Applied_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[LOW Findings_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[MEDIUM Findings_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Overall Security Posture STRONG 🟢]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-L1 No Global Security Headers Middleware (Reopened from R2-L1)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-L2 WebSocket Connection Leak in ws_logs (Reopened from R2-L2)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-L3 OCI Image Version Labels Still Outdated (Reopened from R2-L3)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-L4 Dashboard WS Activity Endpoint Accepts Both Master and Scoped Tokens]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-L5 Backup Files Contain Pre-Hardening Code]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-M1 Missing `aiohttp` Dependency in requirements.txt (Reopened from R2-M1)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-M2 Management WebSocket Endpoints Still Use Master Auth Token (Reopened from R2-M2)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-M3 Stale Version String in Root Dashboard HTML]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Round 1 Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Round 2 Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Round 3 New Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Summary_36]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Verification of ALL Prior Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[blue-team-assessment-v0.8.0-r3]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 
 ## Live Query (requires Dataview plugin)
 

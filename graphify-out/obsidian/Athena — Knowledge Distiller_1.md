@@ -1,21 +1,20 @@
 ---
-source_file: ".agents/skills/athena/SKILL.md"
+source_file: ".agents/skills/athena/README.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L6"
+community: "Community 1423"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1423
 ---
 
 # Athena — Knowledge Distiller
 
 ## Connections
-- [[Input Requirements_1]] - `contains` [EXTRACTED]
-- [[Output Format_7]] - `contains` [EXTRACTED]
-- [[Persona_1]] - `contains` [EXTRACTED]
-- [[Role_12]] - `contains` [EXTRACTED]
-- [[athenaSKILL]] - `contains` [EXTRACTED]
+- [[Purpose_1]] - `contains` [EXTRACTED]
+- [[README_1]] - `contains` [EXTRACTED]
+- [[Related Skills_4]] - `contains` [EXTRACTED]
+- [[Usage_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1423

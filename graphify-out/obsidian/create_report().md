@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "test_main_simple.py"
-location: "L926"
+community: "Community 1"
+location: "L932"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_main_simplepy
+  - community/Community_1
 ---
 
 # create_report()
 
 ## Connections
 - [[AuthRequired]] - `references` [EXTRACTED]
-- [[Request_9]] - `references` [EXTRACTED]
-- [[Store a report in the gateway-managed multi-bot report store. Body {bot…]] - `rationale_for` [EXTRACTED]
-- [[ingest_apimain.py]] - `contains` [EXTRACTED]
-- [[post]] - `references` [EXTRACTED]
+- [[HTTPException]] - `calls` [EXTRACTED]
+- [[Request_2]] - `references` [EXTRACTED]
+- [[Store a report in the gateway-managed multi-bot report store.      Body {bot]] - `rationale_for` [EXTRACTED]
+- [[main.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_main_simplepy
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,41 +1,40 @@
 ---
 type: community
-members: 28
+members: 27
 ---
 
 # Community 358
 
-**Members:** 28 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.test_allowed_path_different_item()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_allowed_path_passes()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_atlassian_token_allowed()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_brave_api_key_reference_allowed()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_disallowed_vault_blocked()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_disallowed_vault_returns_403()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_empty_reference_blocked()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_every_dedicated_op_ref_is_allowlisted()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_malformed_reference_returns_422()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_missing_op_prefix_blocked()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_op_subprocess_failure_returns_502()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_path_traversal_blocked()_1]] - code - gateway/tests/test_op_proxy.py
-- [[.test_path_traversal_returns_403()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_requires_auth()_2]] - code - gateway/tests/test_op_proxy.py
-- [[.test_valid_reference_returns_value()]] - code - gateway/tests/test_op_proxy.py
-- [[Endpoint returns 401 without auth override._1]] - rationale - gateway/tests/test_op_proxy.py
-- [[Real functional check, not a boot-time smoke test every op reference…]] - rationale - gateway/tests/test_op_proxy.py
-- [[Return True if the op reference matches an allowed path pattern.]] - rationale - gateway/ingest_api/main.py
-- [[SCRUM-81 Hermes weekly Jira review needs tokenemaildomain fields.]] - rationale - gateway/tests/test_op_proxy.py
-- [[TestIsOpReferenceAllowed]] - code - gateway/tests/test_op_proxy.py
-- [[TestOpProxyEndpoint]] - code - gateway/tests/test_op_proxy.py
-- [[TestOpRefAllowlistCoverage]] - code - gateway/tests/test_op_proxy.py
-- [[Tests for POST credentialsop-proxy endpoint (P2 credential isolation).]] - rationale - gateway/tests/test_op_proxy.py
-- [[The vault has no item literally titled Brave Search API Key — the real item…]] - rationale - gateway/tests/test_op_proxy.py
-- [[_is_op_reference_allowed()]] - code - gateway/ingest_api/main.py
-- [[client()_16]] - code - gateway/tests/test_op_proxy.py
-- [[fixture_112]] - code
-- [[test_op_proxy.py]] - code - gateway/tests/test_op_proxy.py
+- [[.__init__()_205]] - code - gateway/tests/test_progressive_lockdown.py
+- [[._run_owner_cmd()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[._run_owner_cmd()_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.is_owner()_3]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_locked_includes_unlock_hint()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_locked_lists_suspended_user()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_locked_no_active_lockdowns()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_locked_shows_all_non_normal_users()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_owner_messages_pass_despite_collab_suspension()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_suspended_drop_notice_respects_cooldown()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_suspended_user_gets_drop_notice()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_unlock_clears_suspended_drop_cooldown()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_unlock_known_user_succeeds()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_unlock_unknown_user_reports_no_state()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_unlock_without_user_id_shows_usage()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[Drive a single owner command through the proxy and capture admin notices.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[FakeRBAC]] - code - gateway/tests/test_progressive_lockdown.py
+- [[Owner messages must never be blocked by the suspension logic.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[Return a TelegramAPIProxy wired with fake deps (no real HTTP).]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[TestLockedCommand]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestSuspendedDropNotice]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestUnlockCommand]] - code - gateway/tests/test_progressive_lockdown.py
+- [[Verify suspended users get a drop notice (rate-limited to avoid spam).]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[_make_proxy()_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[_make_update()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[_wrap()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[test_progressive_lockdown.py]] - code - gateway/tests/test_progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,11 +44,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 18]]
+- 9 edges to [[_COMMUNITY_Community 226]]
+- 8 edges to [[_COMMUNITY_Community 1010]]
+- 6 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 541]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 987]]
+- 2 edges to [[_COMMUNITY_Community 1030]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[test_op_proxy.py]] - degree 8, connects to 2 communities
-- [[_is_op_reference_allowed()]] - degree 13, connects to 1 community
-- [[client()_16]] - degree 3, connects to 1 community
-- [[.test_requires_auth()_2]] - degree 3, connects to 1 community
+- [[test_progressive_lockdown.py]] - degree 23, connects to 8 communities
+- [[TestLockedCommand]] - degree 10, connects to 4 communities
+- [[TestUnlockCommand]] - degree 10, connects to 4 communities
+- [[TestSuspendedDropNotice]] - degree 9, connects to 4 communities
+- [[FakeRBAC]] - degree 8, connects to 4 communities

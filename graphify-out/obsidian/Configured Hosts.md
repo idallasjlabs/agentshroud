@@ -1,17 +1,18 @@
 ---
-source_file: "docs/vault/02 - Modules/Other/ssh_proxy.py.md"
+source_file: "docs/setup/OPENCLAW_SSH_SETUP.md"
 type: "document"
-community: "ssh_proxy.py"
-location: "L45"
+community: "Community 195"
+location: "L89"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ssh_proxypy
+  - community/Community_195
 ---
 
 # Configured Hosts
 
 ## Connections
-- [[ssh_proxy.py_1]] - `contains` [EXTRACTED]
+- [[Raspberry Pi (pi-dev)]] - `contains` [EXTRACTED]
+- [[SSH Configuration Details]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ssh_proxypy
+#graphify/document #graphify/EXTRACTED #community/Community_195

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1646
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_109]] - document - .agents/skills/mac-app-discovery/README.md
-- [[Related Skills_39]] - document - .agents/skills/mac-app-discovery/README.md
-- [[Usage_49]] - document - .agents/skills/mac-app-discovery/README.md
-- [[mac-app-discoveryREADME]] - document - .agents/skills/mac-app-discovery/README.md
-- [[macOS System Administrator (MAC)]] - document - .agents/skills/mac-app-discovery/README.md
+- [[Playbook_30]] - document - .omp/agents/i-test-architect.md
+- [[Testing types owned (priority order)_30]] - document - .omp/agents/i-test-architect.md
+- [[i-test-architect — Test architect (planning)_3]] - document - .omp/agents/i-test-architect.md
+- [[i-test-architect_2]] - document - .omp/agents/i-test-architect.md
 
 ## Live Query (requires Dataview plugin)
 

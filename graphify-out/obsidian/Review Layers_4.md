@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-sec.md"
 type: "document"
-community: "Community 1041"
+community: "Community 887"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1041
+  - community/Community_887
 ---
 
 # Review Layers
@@ -18,4 +18,4 @@ tags:
 - [[Layer 4 Data Flow Security_4]] - `contains` [EXTRACTED]
 - [[Skill Security Review (SEC)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1041
+#graphify/document #graphify/EXTRACTED #community/Community_887

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_api_contract_fuzz.py"
 type: "code"
-community: "app"
+community: "Community 1241"
 location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_1241
 ---
 
 # test_fuzz_surface_is_nonempty()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_api_contract_fuzz.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/Community_1241

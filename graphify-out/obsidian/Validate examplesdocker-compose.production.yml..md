@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_compose.py"
 type: "rationale"
-community: "TestProductionCompose"
+community: "Community 150"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestProductionCompose
+  - community/Community_150
 ---
 
 # Validate examples/docker-compose.production.yml.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestProductionCompose]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestProductionCompose
+#graphify/rationale #graphify/EXTRACTED #community/Community_150

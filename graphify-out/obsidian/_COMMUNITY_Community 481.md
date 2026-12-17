@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 481
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[graphify_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[For --update and --cluster-only_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[For graphify add and --watch_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[For graphify query_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[For the commit hook and native CLAUDE.md integration_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Honesty Rules_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Interpreter guard for subcommands_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Part A - Structural extraction for code files_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Part B - Semantic extraction (parallel subagents)_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Part C - Merge AST + semantic into final extraction_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 1 - Ensure graphify is installed_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 2 - Detect files_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 2.5 - Video and audio (only if video files detected)_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 3 - Extract entities and relationships_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 4 - Build graph, cluster, analyze, generate outputs_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 5 - Label communities_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 6 - Generate Obsidian vault (opt-in) + HTML_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 9 - Save manifest, update cost tracker, clean up, and report_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Usage_126]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[What You Must Do When Invoked_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[What graphify is for_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[hermesskillsgraphifySKILL]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[._calculate_risk_score()]] - code - gateway/security/tool_chain_analyzer.py
+- [[._cleanup_old_sessions()_1]] - code - gateway/security/tool_chain_analyzer.py
+- [[._detect_chain_patterns()]] - code - gateway/security/tool_chain_analyzer.py
+- [[._matches_source_pattern()]] - code - gateway/security/tool_chain_analyzer.py
+- [[._trigger_alert()_1]] - code - gateway/security/tool_chain_analyzer.py
+- [[.analyze_tool_call()]] - code - gateway/security/tool_chain_analyzer.py
+- [[A detected suspicious chain.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Analyze a tool call for suspicious chain patterns.          Args             se]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Calculate risk score for a detected chain.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ChainMatch]] - code - gateway/security/tool_chain_analyzer.py
+- [[ChainPattern]] - code - gateway/security/tool_chain_analyzer.py
+- [[Check if a call matches the source pattern, including parameter analysis.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Definition of a suspicious tool call pattern.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Detect if current call completes a suspicious pattern.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Remove old sessions to prevent memory bloat._1]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Represents a single tool call.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[SessionChainContext]] - code - gateway/security/tool_chain_analyzer.py
+- [[Tool call chain context for a session.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ToolCall]] - code - gateway/security/tool_chain_analyzer.py
+- [[Trigger alert callbacks for a detected chain.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[tool_chain_analyzer.py]] - code - gateway/security/tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +36,17 @@ members: 24
 TABLE source_file, type FROM #community/Community_481
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 10 edges to [[_COMMUNITY_Community 876]]
+- 7 edges to [[_COMMUNITY_Community 450]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 1254]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+
+## Top bridge nodes
+- [[tool_chain_analyzer.py]] - degree 10, connects to 3 communities
+- [[ChainMatch]] - degree 10, connects to 3 communities
+- [[.analyze_tool_call()]] - degree 9, connects to 1 community
+- [[._detect_chain_patterns()]] - degree 8, connects to 1 community
+- [[ChainPattern]] - degree 6, connects to 1 community

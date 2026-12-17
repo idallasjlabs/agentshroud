@@ -1,17 +1,17 @@
 ---
 source_file: ".github/mcp.json"
 type: "code"
-community: ".github/mcp.json"
+community: "Community 521"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/github/mcpjson
+  - community/Community_521
 ---
 
 # safari-mcp
 
 ## Connections
-- [[safari_2]] - `references` [EXTRACTED]
+- [[safari_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/github/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_521

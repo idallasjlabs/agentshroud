@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-22.md"
 type: "concept"
-community: "upgrade-2026-09-21.md"
+community: "Community 108"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/upgrade-2026-09-21md
+  - community/Community_108
 ---
 
 # falcoctl 0.14.2 requires Go >= 1.27 (GOTOOLCHAIN=local)
@@ -14,4 +14,4 @@ tags:
 - [[upgrade-2026-09-22]] - `references` [EXTRACTED]
 - [[upgrade-2026-09-25]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/upgrade-2026-09-21md
+#graphify/concept #graphify/EXTRACTED #community/Community_108

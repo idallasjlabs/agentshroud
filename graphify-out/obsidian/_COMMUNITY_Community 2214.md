@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_edge_cases()_1]] - code - gateway/tests/test_outbound_filter.py
-- [[Test edge cases and boundary conditions.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[.test_truncated_model_sentence_is_rewritten_to_active_model_hint()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Truncated 'current model' replies should be rewritten to deterministic model hin]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1410]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[.test_edge_cases()_1]] - degree 2, connects to 1 community
+- [[.test_truncated_model_sentence_is_rewritten_to_active_model_hint()]] - degree 4, connects to 3 communities

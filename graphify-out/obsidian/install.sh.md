@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/launchd/install.sh"
 type: "code"
-community: "Community 2024"
+community: "Community 1320"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2024
+  - community/Community_1320
 ---
 
 # install.sh
@@ -19,4 +19,4 @@ tags:
 - [[plist_label()]] - `defines` [EXTRACTED]
 - [[say()]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2024
+#graphify/code #graphify/EXTRACTED #community/Community_1320

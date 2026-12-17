@@ -1,11 +1,11 @@
 ---
 source_file: "docs/compliance/eu-ai-act-nist-matrix.md"
 type: "rationale"
-community: "EU AI Act & NIST Alignment Matrix"
+community: "Community 1963"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EU_AI_Act__NIST_Alignment_Matrix
+  - community/Community_1963
 ---
 
 # Governance Proxy Positioning (deployer compliance enabler)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EU AI Act & NIST Alignment Matrix]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EU_AI_Act__NIST_Alignment_Matrix
+#graphify/rationale #graphify/EXTRACTED #community/Community_1963

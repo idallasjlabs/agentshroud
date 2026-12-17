@@ -1,17 +1,21 @@
 ---
-source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md"
 type: "document"
-community: "iCloud Services"
-location: "L125"
+community: "Community 433"
+location: "L148"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Community_433
 ---
 
 # Configuration
 
 ## Connections
-- [[iCloud Services_3]] - `contains` [EXTRACTED]
+- [[Constructor dependencies (dependency injection)]] - `contains` [EXTRACTED]
+- [[Environment variables]] - `contains` [EXTRACTED]
+- [[Header pass-through policy]] - `contains` [EXTRACTED]
+- [[Retry policy (`_forward_request`)]] - `contains` [EXTRACTED]
+- [[llm_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Community_433

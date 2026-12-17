@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "run"
+community: "Community 85"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_85
 ---
 
 # prompt_protection.py
@@ -14,8 +14,6 @@ tags:
 ## Connections
 - [[PromptProtection]] - `contains` [EXTRACTED]
 - [[ProtectedContent]] - `contains` [EXTRACTED]
-- [[RedactionResult_1]] - `contains` [EXTRACTED]
-- [[System Prompt Protection for AgentShroud Gateway Prevents extraction of system…]] - `rationale_for` [EXTRACTED]
-- [[test_prompt_protection.py]] - `imports_from` [EXTRACTED]
+- [[RedactionResult_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/Community_85

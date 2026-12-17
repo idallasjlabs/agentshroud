@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2251
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_collaborator_security_monitoring_threshold_notice_is_normalized_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload threshold disclosures should normalize to policy-block notice.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[patch_slack_session_recreate.py]] - code - docker/bots/hermes/patch_slack_session_recreate.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,11 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2251
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-
-## Top bridge nodes
-- [[.test_collaborator_security_monitoring_threshold_notice_is_normalized_form()]] - degree 4, connects to 3 communities

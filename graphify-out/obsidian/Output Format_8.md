@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/sf/SKILL-20261003-1855.md"
+source_file: ".agents/agents/mnemosyne.md"
 type: "document"
-community: "Salesforce CLI (`sf`) Agent"
-location: "L91"
+community: "Community 1174"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce_CLI_sf_Agent
+  - community/Community_1174
 ---
 
 # Output Format
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_3]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_1174

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/falco_monitor.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/wazuh_client.py.md"
 type: "document"
-community: "falco_monitor.py"
+community: "Community 718"
 location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/falco_monitorpy
+  - community/Community_718
 ---
 
 # parse_alert(raw)
 
 ## Connections
-- [[Function Details_41]] - `contains` [EXTRACTED]
+- [[Function Details_51]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/falco_monitorpy
+#graphify/document #graphify/EXTRACTED #community/Community_718

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/browser.md"
+source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 327"
-location: "L296"
+community: "Community 118"
+location: "L310"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_327
+  - community/Community_118
 ---
 
 # "CAPTCHA detected"
 
 ## Connections
-- [[Troubleshooting_42]] - `contains` [EXTRACTED]
+- [[Troubleshooting_57]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_327
+#graphify/document #graphify/EXTRACTED #community/Community_118

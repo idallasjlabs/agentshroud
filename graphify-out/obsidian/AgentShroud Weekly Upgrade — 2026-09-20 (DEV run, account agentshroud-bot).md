@@ -12,12 +12,12 @@ tags:
 # AgentShroud Weekly Upgrade — 2026-09-20 (DEV run, account: agentshroud-bot)
 
 ## Connections
-- [[1. Summary line_5]] - `contains` [EXTRACTED]
-- [[2. Environment mapping_4]] - `contains` [EXTRACTED]
+- [[1. Summary line_1]] - `contains` [EXTRACTED]
+- [[2. Environment mapping_3]] - `contains` [EXTRACTED]
 - [[3. Upgrade table_3]] - `contains` [EXTRACTED]
 - [[4. Security findings_3]] - `contains` [EXTRACTED]
 - [[5. Verification evidence_3]] - `contains` [EXTRACTED]
-- [[6. Breaking changes  manual follow-ups]] - `contains` [EXTRACTED]
+- [[6. Breaking changes  manual follow-ups_3]] - `contains` [EXTRACTED]
 - [[7. Rollback instructions_3]] - `contains` [EXTRACTED]
 - [[8. Time spent_3]] - `contains` [EXTRACTED]
 - [[Appendix Detailed preflighttroubleshooting log]] - `contains` [EXTRACTED]

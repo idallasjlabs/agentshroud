@@ -1,24 +1,25 @@
 ---
-source_file: ".opencode/agents/eightd-root-cause-analysis.md"
+source_file: "docker/config/openclaw/skills/i-eightd/SKILL.md"
 type: "document"
-community: "Community 467"
-location: "L7"
+community: "Community 265"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_467
+  - community/Community_265
 ---
 
 # 8D Root Cause Analysis — Data-Driven Control System Investigation
 
 ## Connections
-- [[.opencodeagentseightd-root-cause-analysis]] - `contains` [EXTRACTED]
 - [[Agent Interaction Protocol_7]] - `contains` [EXTRACTED]
 - [[Architecture Context_7]] - `contains` [EXTRACTED]
-- [[Critical Rules_18]] - `contains` [EXTRACTED]
-- [[Input Requirements_61]] - `contains` [EXTRACTED]
-- [[Learning System and XML Configuration Parsing_5]] - `contains` [EXTRACTED]
-- [[Overview_25]] - `contains` [EXTRACTED]
+- [[Critical Rules_21]] - `contains` [EXTRACTED]
+- [[Input Requirements_74]] - `contains` [EXTRACTED]
+- [[Learning System (Continuous Improvement)_2]] - `contains` [EXTRACTED]
+- [[Overview_8]] - `contains` [EXTRACTED]
+- [[SKILL_157]] - `contains` [EXTRACTED]
 - [[The 8D Investigation Process_7]] - `contains` [EXTRACTED]
+- [[XML Configuration File Parsing_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_467
+#graphify/document #graphify/EXTRACTED #community/Community_265

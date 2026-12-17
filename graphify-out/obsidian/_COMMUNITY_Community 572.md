@@ -1,34 +1,32 @@
 ---
 type: community
-members: 21
+members: 19
 ---
 
 # Community 572
 
-**Members:** 21 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Blocked Command Patterns (via `_contains_env_access_patterns`)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[Blocked Commands]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[Blocked Paths]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[Environment Variables_13]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[EnvironmentGuard.check_command_execution(command, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[EnvironmentGuard.check_file_access(file_path, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[EnvironmentGuard.monitor_environment_access(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[EnvironmentGuard.scrub_command_output(output, command)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[Function Details_45]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[Global Singleton]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[Key Classes  Functions_48]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[Mode Enforce vs Monitor_7]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[Purpose_173]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[Related_52]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[Responsibilities_52]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[Threat Model_21]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[Tracked Credential Variable Names (subset)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[check_command(cmd)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[env_guard.py_2]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[env_guard.py_1]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
-- [[scrub_output(text)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[.all_ok()]] - code - gateway/tools/multi_host_test.py
+- [[.exit_code()]] - code - gateway/tools/multi_host_test.py
+- [[.failed()]] - code - gateway/tools/multi_host_test.py
+- [[.ok()_2]] - code - gateway/tools/multi_host_test.py
+- [[.passed()]] - code - gateway/tools/multi_host_test.py
+- [[.test_ok_only_when_pass()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_render_summary_all_pass_overall()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_render_summary_contains_hosts_and_overall()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_render_summary_empty()]] - code - gateway/tests/test_multi_host_test.py
+- [[.unreachable()]] - code - gateway/tools/multi_host_test.py
+- [[0 iff all hosts passed; 1 otherwise (incl. empty  any unreachable).]] - rationale - gateway/tools/multi_host_test.py
+- [[Aggregated outcome across all hosts.]] - rationale - gateway/tools/multi_host_test.py
+- [[HostResult]] - code - gateway/tools/multi_host_test.py
+- [[MultiHostResult]] - code - gateway/tools/multi_host_test.py
+- [[Result of running the command on a single host.]] - rationale - gateway/tools/multi_host_test.py
+- [[TestHostResult]] - code - gateway/tests/test_multi_host_test.py
+- [[TestMultiHostResultProperties]] - code - gateway/tests/test_multi_host_test.py
+- [[True only if every host passed (none failed or unreachable).]] - rationale - gateway/tools/multi_host_test.py
+- [[True only when the host ran the command and it exited 0.]] - rationale - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +36,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 8 edges to [[_COMMUNITY_Community 877]]
+- 4 edges to [[_COMMUNITY_Community 1248]]
+- 4 edges to [[_COMMUNITY_Community 1027]]
+- 4 edges to [[_COMMUNITY_Community 1090]]
+- 3 edges to [[_COMMUNITY_Community 1028]]
+- 2 edges to [[_COMMUNITY_Community 1029]]
+- 2 edges to [[_COMMUNITY_Community 1249]]
+- 2 edges to [[_COMMUNITY_Community 666]]
+- 2 edges to [[_COMMUNITY_Community 1489]]
 
 ## Top bridge nodes
-- [[env_guard.py_1]] - degree 2, connects to 1 community
+- [[MultiHostResult]] - degree 25, connects to 9 communities
+- [[HostResult]] - degree 23, connects to 9 communities
+- [[TestMultiHostResultProperties]] - degree 7, connects to 2 communities
+- [[TestHostResult]] - degree 5, connects to 2 communities

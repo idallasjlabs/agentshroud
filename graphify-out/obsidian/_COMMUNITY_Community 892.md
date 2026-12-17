@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 892
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.ompagentssad]] - document - .omp/agents/sad.md
-- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_6]] - document - .omp/agents/sad.md
-- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_6]] - document - .omp/agents/sad.md
-- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_6]] - document - .omp/agents/sad.md
-- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_6]] - document - .omp/agents/sad.md
-- [[SECTION 13 — QUICK REFERENCE CARD_6]] - document - .omp/agents/sad.md
-- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_6]] - document - .omp/agents/sad.md
-- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_6]] - document - .omp/agents/sad.md
-- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_6]] - document - .omp/agents/sad.md
-- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_6]] - document - .omp/agents/sad.md
-- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_6]] - document - .omp/agents/sad.md
-- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_6]] - document - .omp/agents/sad.md
-- [[SECTION 8 — DATA FLOW_6]] - document - .omp/agents/sad.md
-- [[SECTION 9 — ERROR CATALOG_6]] - document - .omp/agents/sad.md
-- [[System Audit & Documentation_6]] - document - .omp/agents/sad.md
+- [[Auth Preflight (run FIRST, before any other `sf` command)_4]] - document - .omp/agents/sf.md
+- [[Command Map_5]] - document - .omp/agents/sf.md
+- [[Data investigation_5]] - document - .omp/agents/sf.md
+- [[Failed deploy triage_5]] - document - .omp/agents/sf.md
+- [[Identity_10]] - document - .omp/agents/sf.md
+- [[Operating Rules (non-negotiable)_5]] - document - .omp/agents/sf.md
+- [[Output Format_68]] - document - .omp/agents/sf.md
+- [[Risks_5]] - document - .omp/agents/sf.md
+- [[Safe deploy_5]] - document - .omp/agents/sf.md
+- [[Salesforce CLI (`sf`) Agent_5]] - document - .omp/agents/sf.md
+- [[Verify the Environment_5]] - document - .omp/agents/sf.md
+- [[Workflows_5]] - document - .omp/agents/sf.md
+- [[sf_2]] - document - .omp/agents/sf.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,72 +1,62 @@
 ---
 type: community
-members: 59
+members: 49
 ---
 
 # Community 89
 
-**Members:** 59 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[.emit()_1]] - code - gateway/web/dashboard_endpoints.py
-- [[.test_critical_logged_when_setting_non_enforce()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_default_mode_is_enforce()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_get_module_mode_pinned_modules()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_get_module_mode_respect_global_override()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_invalid_token_raises_401()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_module_mode_resolution()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_no_critical_when_setting_enforce()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_observatory_mode_validation()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_pinned_modules_validation()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_response_includes_timestamp()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_returns_monitor_when_set()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_returns_observatory_when_set()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_security_pipeline_set_global_mode()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_security_pipeline_set_global_mode_missing_components()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_valid_token_authenticates()]] - code - gateway/tests/test_web_api_coverage.py
-- [[Alert counts by severity.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
-- [[Dashboard API endpoints for proxy status, alerts, SSH hosts, and logs. These…]] - rationale - gateway/web/dashboard_endpoints.py
-- [[FastAPI_1]] - code
-- [[HTTPAuthorizationCredentials]] - code
-- [[LogRecord_2]] - code
-- [[Logging handler that pushes records into the LogBuffer.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Minimal FastAPI app that mounts the management router with auth bypassed.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Recent securityaudit log entries. Optional ``bot=`` query parameter restricts…]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Require valid Bearer token for all management endpoints.]] - rationale - gateway/web/api.py
-- [[Reset AGENTSHROUD_MODE and cancel any revert task between tests.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[SSH host connectivity status.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[TCP connect to port 22 to check if host is reachable.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[TDD tests for D1 Observatory Mode apimode endpoint (v0.8.0). Tests 1. GET…]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test Observatory Mode configuration and endpoints.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test SecurityPipeline.set_global_mode method.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test module mode resolution with pinned modules.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test set_global_mode handles missing components gracefully.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test that get_module_mode respects AGENTSHROUD_MODE env var.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test that pinned modules always return enforce even in monitor mode.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test validation of observatory mode parameters.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test validation of pinned module names.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[TestCriticalLogging]] - code - gateway/tests/test_observatory_mode.py
-- [[TestGetMode]] - code - gateway/tests/test_observatory_mode.py
-- [[TestObservatoryMode]] - code - gateway/tests/test_observatory_mode.py
-- [[TestRequireAuth]] - code - gateway/tests/test_web_api_coverage.py
-- [[_check_host()]] - code - gateway/web/dashboard_endpoints.py
-- [[_make_app()]] - code - gateway/tests/test_observatory_mode.py
-- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
-- [[alerts_summary()]] - code - gateway/web/dashboard_endpoints.py
-- [[client()_3]] - code - gateway/tests/test_observatory_mode.py
-- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
-- [[fixture_16]] - code
-- [[get_10]] - code
-- [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
-- [[logs_recent()]] - code - gateway/web/dashboard_endpoints.py
-- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
-- [[require_auth()]] - code - gateway/web/api.py
-- [[reset_env_and_task()]] - code - gateway/tests/test_observatory_mode.py
-- [[ssh_hosts()_1]] - code - gateway/web/dashboard_endpoints.py
-- [[test_observatory_mode.py]] - code - gateway/tests/test_observatory_mode.py
+- [[._origin_with_branches()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_a_conflicting_pr_is_aborted_and_reported()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_a_rejected_commit_reverts_that_component_and_continues()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_agent_lookup_failure_is_unknown()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_agents_behind_are_written_to_versions_env()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_build_stage_golang_moves_to_the_newest_line()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_clamav_row_names_debian_and_upstream()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_conduit_new_hooks_are_held_with_the_diff()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_conduit_with_no_new_hooks_is_bumped()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_current_pin_still_gets_a_row()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_dependabot_prs_are_listed()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_digest_refreshed_within_the_same_tag()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_every_row_appears_in_the_report_table()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_floor_pin_is_report_only()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_github_arg_pin_behind_is_bumped_in_every_dockerfile()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_major_constrained_pin_stays_on_its_major()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_merges_green_prs_only()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_one_pathspec_commit_per_updated_component()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_own_build_args_are_not_upstream_pins()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_prerelease_tags_never_win()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_published_major_moves_arg_manager_image_and_apt_path()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_release_without_published_agent_package_is_not_applied()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_same_ref_twice_in_one_file_is_one_edit()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_tailscale_moves_to_newest_stable_tag()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_trailing_comment_survives_the_bump()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_unpinned_local_images_are_ignored()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_unreachable_source_is_unknown_never_current()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_unregistered_version_pin_is_reported_not_skipped()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_untagged_digest_follows_its_tracked_tag()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_untagged_digest_without_a_track_uses_newest_semver()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[TestCommitFailures]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[TestCommitRows]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[TestInventoryConduitAndAgents]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[TestInventoryImages]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[TestInventoryReportOnlyRows]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[TestInventoryRows]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[TestInventoryWazuh]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[TestMergeGreenDependabot]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[TestRenderMarkdown]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[TestRepeatedRefs]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[Tests for scriptsdiscover_upstream_versions.py — latest-release discovery.  Cop]] - rationale - gateway/tests/test_discover_upstream_versions.py
+- [[_committed_repo()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[_git()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[_repo()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[_rows()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[_sources()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[_wazuh_deb()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[gatewayDockerfile has two `FROM golang1.26-trixie@...` stages; the         202]] - rationale - gateway/tests/test_discover_upstream_versions.py
+- [[test_discover_upstream_versions.py]] - code - gateway/tests/test_discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -76,29 +66,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 437]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 1171]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 549]]
-- 1 edge to [[_COMMUNITY_Community 458]]
-- 1 edge to [[_COMMUNITY_Community 1104]]
-- 1 edge to [[_COMMUNITY_Community 1105]]
-- 1 edge to [[_COMMUNITY_Community 209]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 393]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 275]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 159]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 1153]]
+- 1 edge to [[_COMMUNITY_Community 589]]
+- 1 edge to [[_COMMUNITY_Community 1396]]
+- 1 edge to [[_COMMUNITY_Community 1602]]
+- 1 edge to [[_COMMUNITY_Community 1499]]
+- 1 edge to [[_COMMUNITY_Community 435]]
+- 1 edge to [[_COMMUNITY_Community 1233]]
 
 ## Top bridge nodes
-- [[require_auth()]] - degree 16, connects to 10 communities
-- [[test_observatory_mode.py]] - degree 24, connects to 9 communities
-- [[dashboard_endpoints.py]] - degree 18, connects to 4 communities
-- [[TestObservatoryMode]] - degree 12, connects to 2 communities
-- [[install_log_handler()]] - degree 5, connects to 2 communities
+- [[test_discover_upstream_versions.py]] - degree 27, connects to 8 communities
+- [[_sources()]] - degree 18, connects to 1 community

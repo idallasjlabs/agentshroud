@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/agentshroud-blueteam/references/steve-hay-plan.md"
 type: "document"
-community: "Community 1547"
+community: "Community 1991"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1547
+  - community/Community_1991
 ---
 
 # steve-hay-plan.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[plan_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1547
+#graphify/document #graphify/EXTRACTED #community/Community_1991

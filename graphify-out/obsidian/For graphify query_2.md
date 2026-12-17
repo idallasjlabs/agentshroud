@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/graphify.md"
+source_file: ".cursor/agents/graphify.md"
 type: "document"
-community: "What You Must Do When Invoked"
+community: "Community 464"
 location: "L388"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/What_You_Must_Do_When_Invoked
+  - community/Community_464
 ---
 
 # For /graphify query
 
 ## Connections
-- [[graphify_2]] - `contains` [EXTRACTED]
+- [[graphify_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked
+#graphify/document #graphify/EXTRACTED #community/Community_464

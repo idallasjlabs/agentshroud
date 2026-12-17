@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "test_security_integration.py"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/Community_19
 ---
 
 # test_ssh_write_file_endpoint.py
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[NOTE `timeout or host.max_session_seconds` treats 0 as falsy (same]] - `rationale_for` [EXTRACTED]
 - [[ApprovalQueue]] - `imports` [EXTRACTED]
-- [[ApprovalQueueConfig]] - `imports` [EXTRACTED]
+- [[ApprovalQueueConfig_2]] - `imports` [EXTRACTED]
 - [[DataLedger]] - `imports` [EXTRACTED]
-- [[GatewayConfig]] - `imports` [EXTRACTED]
+- [[GatewayConfig_1]] - `imports` [EXTRACTED]
 - [[LedgerConfig]] - `imports` [EXTRACTED]
 - [[MultiAgentRouter]] - `imports` [EXTRACTED]
 - [[PIIConfig]] - `imports` [EXTRACTED]
@@ -31,19 +31,10 @@ tags:
 - [[TestSSHWriteFileEndpoint]] - `contains` [EXTRACTED]
 - [[TestSSHWriteFileLedgerAudit]] - `contains` [EXTRACTED]
 - [[TestSSHWriteFileShellMetacharacterContentRoundTrip]] - `contains` [EXTRACTED]
-- [[Tests for POST sshwrite_file — structured (non-shell-string) file writes.…]] - `rationale_for` [EXTRACTED]
 - [[_b64()]] - `contains` [EXTRACTED]
 - [[auth_headers()_4]] - `contains` [EXTRACTED]
-- [[client()_19]] - `contains` [EXTRACTED]
-- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apirouter.py]] - `imports_from` [EXTRACTED]
-- [[ledger.py_2]] - `imports_from` [EXTRACTED]
-- [[proxy.py]] - `imports_from` [EXTRACTED]
-- [[queue.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer.py]] - `imports_from` [EXTRACTED]
+- [[client()_18]] - `contains` [EXTRACTED]
 - [[ssh_config()_2]] - `contains` [EXTRACTED]
-- [[ssh_config.py_2]] - `imports_from` [EXTRACTED]
 - [[test_config_with_ssh()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_19

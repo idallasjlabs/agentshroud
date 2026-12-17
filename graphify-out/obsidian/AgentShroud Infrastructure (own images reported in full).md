@@ -1,13 +1,13 @@
 ---
 source_file: "docs/index.html"
 type: "concept"
-community: "AgentShroud Infrastructure (own images reported in full)"
+community: "Community 2595"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_Infrastructure_own_images_reported_in_full
+  - community/Community_2595
 ---
 
 # AgentShroud Infrastructure (own images reported in full)
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Infrastructure_own_images_reported_in_full
+#graphify/concept #graphify/EXTRACTED #community/Community_2595

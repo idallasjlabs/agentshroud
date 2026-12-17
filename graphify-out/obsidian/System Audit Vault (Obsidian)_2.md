@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/sav/SKILL.md"
+source_file: ".cursor/agents/sav.md"
 type: "document"
-community: "Community 310"
-location: "L6"
+community: "Community 235"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_235
 ---
 
 # System Audit Vault (Obsidian)
@@ -16,6 +16,6 @@ tags:
 - [[OBSIDIAN VAULT RULES (Follow These Exactly)_2]] - `contains` [EXTRACTED]
 - [[OUTPUT FORMAT_2]] - `contains` [EXTRACTED]
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_2]] - `contains` [EXTRACTED]
-- [[savSKILL]] - `contains` [EXTRACTED]
+- [[sav_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_310
+#graphify/document #graphify/EXTRACTED #community/Community_235

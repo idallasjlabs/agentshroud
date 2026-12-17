@@ -1,25 +1,23 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/session_security.py.md"
+source_file: "docs/vault/02 - Modules/Runtime/docker_engine.py.md"
 type: "document"
-community: "Function Details"
-location: "L40"
+community: "Community 763"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_763
 ---
 
 # Function Details
 
 ## Connections
-- [[SessionManager.__init__(max_session_age, max_sessions_per_ip, rate_limit_window)]] - `contains` [EXTRACTED]
-- [[SessionManager.cleanup_expired()]] - `contains` [EXTRACTED]
-- [[SessionManager.create_session(ip, user_agent)]] - `contains` [EXTRACTED]
-- [[SessionManager.destroy_session(session_id)]] - `contains` [EXTRACTED]
-- [[SessionManager.register_event_source(session_id, source)]] - `contains` [EXTRACTED]
-- [[SessionManager.rotate_session(old_session_id, ip, user_agent)]] - `contains` [EXTRACTED]
-- [[SessionManager.validate_event(session_id, source, event)]] - `contains` [EXTRACTED]
-- [[SessionManager.validate_session(session_id, ip, user_agent)]] - `contains` [EXTRACTED]
-- [[session_security.py_2]] - `contains` [EXTRACTED]
+- [[DockerEngine._cmd(args, kwargs)]] - `contains` [EXTRACTED]
+- [[DockerEngine.compose_up(file, detach)]] - `contains` [EXTRACTED]
+- [[DockerEngine.health_check()]] - `contains` [EXTRACTED]
+- [[DockerEngine.inspect(name)]] - `contains` [EXTRACTED]
+- [[DockerEngine.ps(all)]] - `contains` [EXTRACTED]
+- [[DockerEngine.run(image, name, , ports, volumes, networks, env, privileged, caps, seccomp, detach, read_only, no_new_privileges)]] - `contains` [EXTRACTED]
+- [[docker_engine.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_763

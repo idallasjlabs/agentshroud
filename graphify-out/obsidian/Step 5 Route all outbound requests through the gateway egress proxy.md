@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/redteam/05-credential-isolation.md"
 type: "document"
-community: "Remediation"
+community: "Community 818"
 location: "L170"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Remediation
+  - community/Community_818
 ---
 
 # Step 5: Route all outbound requests through the gateway egress proxy
 
 ## Connections
-- [[Remediation_5]] - `contains` [EXTRACTED]
+- [[Remediation_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Remediation
+#graphify/document #graphify/EXTRACTED #community/Community_818

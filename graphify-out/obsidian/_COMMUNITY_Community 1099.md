@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 1099
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[._domain_matches_pattern()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[._is_domain_allowed()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[._is_internal_link()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[._url_has_blocked_patterns()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[.sanitize_images()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Check if URL contains any blocked patterns.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Check if a URL's domain is in the allowlist.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Check if domain matches pattern (supports wildcards).]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Check if this is an internal link (relative, anchor, etc.).]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Remove or warn about markdown images pointing to non-allowlisted domains.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[replace_image()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[replace_link()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[Integration]] - document - docs/vault/03 - Configuration/falco-rules.md
+- [[Network Enforcement]] - document - docs/vault/03 - Configuration/falco-rules.md
+- [[Priority Levels_1]] - document - docs/vault/03 - Configuration/falco-rules.md
+- [[Purpose_178]] - document - docs/vault/03 - Configuration/falco-rules.md
+- [[Related Notes_22]] - document - docs/vault/03 - Configuration/falco-rules.md
+- [[Rules Defined]] - document - docs/vault/03 - Configuration/falco-rules.md
+- [[Shell Spawning Exceptions]] - document - docs/vault/03 - Configuration/falco-rules.md
+- [[falco-rules]] - document - docs/vault/03 - Configuration/falco-rules.md
+- [[falco-rules.yaml]] - document - docs/vault/03 - Configuration/falco-rules.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +24,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_1099
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 945]]
-
-## Top bridge nodes
-- [[._is_domain_allowed()]] - degree 5, connects to 1 community
-- [[._is_internal_link()]] - degree 4, connects to 1 community
-- [[.sanitize_images()]] - degree 4, connects to 1 community
-- [[replace_link()]] - degree 4, connects to 1 community
-- [[._url_has_blocked_patterns()]] - degree 4, connects to 1 community

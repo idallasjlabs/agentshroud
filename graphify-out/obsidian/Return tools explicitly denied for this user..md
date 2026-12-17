@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "ToolACLEnforcer"
+community: "Community 9"
 location: "L577"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/Community_9
 ---
 
 # Return tools explicitly denied for this user.
 
 ## Connections
-- [[dot-get_denied_tools()]] - `rationale_for` [EXTRACTED]
+- [[.get_denied_tools()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/rationale #graphify/EXTRACTED #community/Community_9

@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 934
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Canary Checks]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[CanaryResult.to_dict()]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Environment Variables_9]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Function Details_28]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Key Classes  Functions_30]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Mode Enforce vs Monitor_6]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Operational Notes]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Purpose_38]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Related_30]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Responsibilities_30]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Threat Model_12]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[canary.py_1]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[canary.py]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[run_canary(pipeline, forwarder)]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[ADR-009-enforce-by-default]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[ADR-009 Enforce-by-Default Security Philosophy]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[Configuration_11]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[Consequences_8]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[Context_9]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[Decision_10]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[Migration from ADR-002]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[Negative Consequences_7]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[Policy Table]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[Positive Consequences_7]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[Related]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[Status_8]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +27,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_934
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[canary.py]] - degree 2, connects to 1 community

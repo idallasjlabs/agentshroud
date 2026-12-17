@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 12"
-location: "L9245"
+community: "Community 16"
+location: "L9361"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_16
 ---
 
 # hello' in a group triggers '✅ @agentshroud_hermes_bot online' when processed as
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_hello_in_group_sends_hermes_ack()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_12
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

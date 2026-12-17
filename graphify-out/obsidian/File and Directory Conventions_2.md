@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-ti.md"
 type: "document"
-community: "Skill: Technical Illustrator (TI)"
+community: "Community 439"
 location: "L265"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Technical_Illustrator_TI
+  - community/Community_439
 ---
 
 # File and Directory Conventions
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Technical Illustrator (TI)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI
+#graphify/document #graphify/EXTRACTED #community/Community_439

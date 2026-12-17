@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1741
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_create_egress_delegation()]] - code - gateway/tests/test_delegation.py
-- [[.test_create_user_management_delegation()]] - code - gateway/tests/test_delegation.py
-- [[.test_delegation_expires_correctly()]] - code - gateway/tests/test_delegation.py
-- [[.test_delegation_has_unique_id()]] - code - gateway/tests/test_delegation.py
-- [[TestDelegateBasic]] - code - gateway/tests/test_delegation.py
+- [[_fmt()]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
+- [[daily-checkin.sh]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
+- [[daily-checkin.sh script]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +18,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1741
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1158]]
-- 1 edge to [[_COMMUNITY_Community 1100]]
-
-## Top bridge nodes
-- [[TestDelegateBasic]] - degree 6, connects to 2 communities

@@ -1,41 +1,19 @@
 ---
-source_file: "gateway/soc/models.py"
+source_file: "gateway/soc/event_adapter.py"
 type: "code"
-community: "soc/models.py"
-location: "L31"
+community: "Community 90"
+location: "L23"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/soc/modelspy
+  - community/Community_90
 ---
 
 # Severity
 
 ## Connections
-- [[Enum_28]] - `inherits` [EXTRACTED]
-- [[TestCoerceToWSEvent]] - `uses` [INFERRED]
-- [[TestCoerceToWSEventExtra]] - `uses` [INFERRED]
-- [[TestCollectRecentEvents]] - `uses` [INFERRED]
-- [[TestEgressLogBotFilter]] - `uses` [INFERRED]
-- [[TestFromAnomalyAlert]] - `uses` [INFERRED]
-- [[TestFromAuditChainEntry]] - `uses` [INFERRED]
-- [[TestFromEgressAttempt]] - `uses` [INFERRED]
-- [[TestFromPipelineResult]] - `uses` [INFERRED]
-- [[TestMapSeverity]] - `uses` [INFERRED]
-- [[TestSecurityEvent]] - `uses` [INFERRED]
-- [[TestSecurityEventsBotFilter]] - `uses` [INFERRED]
-- [[_coerce_to_ws_event()]] - `uses` [INFERRED]
-- [[_map_severity()]] - `uses` [INFERRED]
-- [[collect_recent_events()]] - `uses` [INFERRED]
-- [[event_adapter.py]] - `imports` [EXTRACTED]
-- [[from_egress_attempt()]] - `uses` [INFERRED]
-- [[from_pipeline_result()]] - `uses` [INFERRED]
-- [[socmodels.py]] - `contains` [EXTRACTED]
-- [[str_15]] - `inherits` [EXTRACTED]
-- [[test_soc_bots.py]] - `imports` [EXTRACTED]
-- [[test_soc_models.py]] - `imports` [EXTRACTED]
-- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
-- [[test_soc_websocket.py]] - `imports` [EXTRACTED]
-- [[websocket.py]] - `imports` [EXTRACTED]
+- [[SecurityEvent_1]] - `uses` [INFERRED]
+- [[Severity_2]] - `uses` [INFERRED]
+- [[_map_severity()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/soc/modelspy
+#graphify/code #graphify/INFERRED #community/Community_90

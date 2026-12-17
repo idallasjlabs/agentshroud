@@ -1,43 +1,41 @@
 ---
 type: community
-members: 30
+members: 28
 ---
 
 # Community 306
 
-**Members:** 30 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[Action requires approval but none granted_3]] - document - .agents/agents/browser.md
-- [[Browser timeout_4]] - document - .agents/agents/browser.md
-- [[CAPTCHA detected_4]] - document - .agents/agents/browser.md
-- [[Rate limit exceeded_3]] - document - .agents/agents/browser.md
-- [[URL not in allowlist_4]] - document - .agents/agents/browser.md
-- [[.agentsagentsbrowser]] - document - .agents/agents/browser.md
-- [[1. Always Specify Risk Level_3]] - document - .agents/agents/browser.md
-- [[2. Use Allowlisting Liberally_3]] - document - .agents/agents/browser.md
-- [[3. Take Screenshots for Audit Trail_3]] - document - .agents/agents/browser.md
-- [[4. Handle CAPTCHAs Gracefully_3]] - document - .agents/agents/browser.md
-- [[5. Never Extract Credentials_3]] - document - .agents/agents/browser.md
-- [[Approval Integration_3]] - document - .agents/agents/browser.md
-- [[Audit Logging_4]] - document - .agents/agents/browser.md
-- [[Best Practices_11]] - document - .agents/agents/browser.md
-- [[Browser — Secure Browser Automation_5]] - document - .agents/agents/browser.md
-- [[Click Element_3]] - document - .agents/agents/browser.md
-- [[Core Security Principles_3]] - document - .agents/agents/browser.md
-- [[Example Apple ID Creation (Semi-Automated)_3]] - document - .agents/agents/browser.md
-- [[Extract Data_3]] - document - .agents/agents/browser.md
-- [[Fetch JavaScript-Heavy Page (Node.js)_2]] - document - .agents/agents/browser.md
-- [[Fill Form_2]] - document - .agents/agents/browser.md
-- [[Limitations_4]] - document - .agents/agents/browser.md
-- [[Navigate to URL_3]] - document - .agents/agents/browser.md
-- [[Risk Levels_3]] - document - .agents/agents/browser.md
-- [[Security Architecture_5]] - document - .agents/agents/browser.md
-- [[Security Configuration_3]] - document - .agents/agents/browser.md
-- [[Security Guarantees_4]] - document - .agents/agents/browser.md
-- [[Take Screenshot_3]] - document - .agents/agents/browser.md
-- [[Troubleshooting_37]] - document - .agents/agents/browser.md
-- [[Usage_109]] - document - .agents/agents/browser.md
+- [[.__init__()_76]] - code - gateway/security/canary_tripwire.py
+- [[.setup_method()_1]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_api_key_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_base64_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_case_insensitive()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_code_word_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_counter_increments()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_custom_config()_1]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_empty_input()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_no_canaries()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_normal_content_passes()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_plain_canary_detected()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_reversed_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_rot13_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_blocks_on_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_no_block_when_block_disabled()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_passes_clean_text()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_records_scan_method()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_returns_tripwire_response()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_spaced_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_url_encoded_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_zero_width_bypass()]] - code - gateway/tests/test_canary_tripwire.py
+- [[Bridge result returned by scan_response() for pipeline compatibility.]] - rationale - gateway/security/canary_tripwire.py
+- [[CanaryConfig]] - code - gateway/security/canary_tripwire.py
+- [[TestCanaryTripwire]] - code - gateway/tests/test_canary_tripwire.py
+- [[TripwireResponse]] - code - gateway/security/canary_tripwire.py
+- [[canary_tripwire.py]] - code - gateway/security/canary_tripwire.py
+- [[test_canary_tripwire.py]] - code - gateway/tests/test_canary_tripwire.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,3 +43,13 @@ members: 30
 TABLE source_file, type FROM #community/Community_306
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 10 edges to [[_COMMUNITY_Community 54]]
+
+## Top bridge nodes
+- [[TestCanaryTripwire]] - degree 25, connects to 1 community
+- [[TripwireResponse]] - degree 5, connects to 1 community
+- [[canary_tripwire.py]] - degree 4, connects to 1 community
+- [[test_canary_tripwire.py]] - degree 4, connects to 1 community
+- [[.test_custom_config()_1]] - degree 3, connects to 1 community

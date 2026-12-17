@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-data-ai-ot.md"
 type: "document"
-community: "Community 1794"
+community: "Community 1582"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1794
+  - community/Community_1582
 ---
 
 # Testing types owned (priority order)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1794
+#graphify/document #graphify/EXTRACTED #community/Community_1582

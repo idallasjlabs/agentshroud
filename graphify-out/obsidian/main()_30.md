@@ -1,20 +1,26 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L532"
+community: "Community 90"
+location: "L1254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/Community_90
 ---
 
 # main()
 
 ## Connections
-- [[create_app()]] - `calls` [EXTRACTED]
-- [[edge_app.py]] - `contains` [EXTRACTED]
-- [[settings_from_env()]] - `calls` [EXTRACTED]
-- [[verify_shipped_descriptors()]] - `calls` [EXTRACTED]
+- [[CLI entry point.      Args         argv Optional argv override (for tests).]] - `rationale_for` [EXTRACTED]
+- [[_rel()]] - `calls` [EXTRACTED]
+- [[gap_report_path()]] - `calls` [EXTRACTED]
+- [[render_gap_report()]] - `calls` [EXTRACTED]
+- [[rewrite_registry_text()_1]] - `calls` [EXTRACTED]
+- [[summarize()]] - `calls` [EXTRACTED]
+- [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
+- [[triage_agent()]] - `calls` [EXTRACTED]
+- [[triage_agent_full()]] - `calls` [EXTRACTED]
+- [[untriageable_reason()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/Community_90

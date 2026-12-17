@@ -1,18 +1,17 @@
 ---
-source_file: ".agents/skills/i-pm/README.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md"
 type: "document"
-community: "Project Management (SKILL)"
-location: "L6"
+community: "Community 900"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Project_Management_SKILL
+  - community/Community_900
 ---
 
 # Purpose
 
 ## Connections
-- [[Project Management (PM)_2]] - `contains` [EXTRACTED]
-- [[Project Management (README)]] - `contains` [EXTRACTED]
+- [[mcp_config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Project_Management_SKILL
+#graphify/document #graphify/EXTRACTED #community/Community_900

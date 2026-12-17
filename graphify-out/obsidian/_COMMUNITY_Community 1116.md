@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 1116
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Emergency Hotfix_4]] - document - .github/agents/i-mc.agent.md
-- [[GSDE&G Development Master Checklist_4]] - document - .github/agents/i-mc.agent.md
-- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
-- [[Phase 2 · TDD  → `tddSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
-- [[Phase 3 · QA  → `qaSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
-- [[Phase 4 · Code Review  → `crSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
-- [[Phase 5 · Pull Request  → `prSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
-- [[Phase 6 · CI  → `cicdSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
-- [[Phase 7 · Deploy  → `psSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
-- [[Quick Commands_4]] - document - .github/agents/i-mc.agent.md
-- [[Skill Index_4]] - document - .github/agents/i-mc.agent.md
-- [[i-mc.agent]] - document - .github/agents/i-mc.agent.md
+- [[Constraints_2]] - document - .cursor/agents/i-pr.md
+- [[Content Requirements_2]] - document - .cursor/agents/i-pr.md
+- [[Header_2]] - document - .cursor/agents/i-pr.md
+- [[Objective_4]] - document - .cursor/agents/i-pr.md
+- [[Role_97]] - document - .cursor/agents/i-pr.md
+- [[Safety_2]] - document - .cursor/agents/i-pr.md
+- [[Skill Pull Request (PR) Generator_2]] - document - .cursor/agents/i-pr.md
+- [[Technical Detail_2]] - document - .cursor/agents/i-pr.md
+- [[i-pr_1]] - document - .cursor/agents/i-pr.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Community 1266
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[author_4]] - code - skills/custom/browser-fetch/package.json
-- [[browser-fetchpackage.json]] - code - skills/custom/browser-fetch/package.json
-- [[description_4]] - code - skills/custom/browser-fetch/package.json
-- [[keywords_4]] - code - skills/custom/browser-fetch/package.json
-- [[license_3]] - code - skills/custom/browser-fetch/package.json
-- [[main_3]] - code - skills/custom/browser-fetch/package.json
-- [[name_4]] - code - skills/custom/browser-fetch/package.json
-- [[scripts_3]] - code - skills/custom/browser-fetch/package.json
-- [[test_3]] - code - skills/custom/browser-fetch/package.json
-- [[version_4]] - code - skills/custom/browser-fetch/package.json
+- [[CI Workflows]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Coverage Threshold]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Expected Pipeline (Inferred)]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Key Test Command]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Purpose_177]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Related Notes_20]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[ci-workflows]] - document - docs/vault/03 - Configuration/ci-workflows.md
 
 ## Live Query (requires Dataview plugin)
 

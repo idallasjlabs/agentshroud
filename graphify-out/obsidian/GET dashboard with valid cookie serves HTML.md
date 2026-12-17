@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_security_fixes.py"
+source_file: "gateway/tests/test_dashboard.py"
 type: "rationale"
-community: "asyncio"
-location: "L177"
+community: "Community 1"
+location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_1
 ---
 
 # GET /dashboard with valid cookie serves HTML
 
 ## Connections
-- [[dot-test_dashboard_cookie_auth_serves_html()]] - `rationale_for` [EXTRACTED]
+- [[test_dashboard_serves_html()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

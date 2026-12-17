@@ -1,125 +1,118 @@
 ---
 type: community
-members: 112
+members: 105
 ---
 
 # Community 24
 
-**Members:** 112 nodes
+**Members:** 105 nodes
 
 ## Members
-- [[.__getattr__()]] - code - gateway/tests/test_edge_service_routes.py
-- [[.__init__()_135]] - code - gateway/inbound_edge/edge_app.py
-- [[.__init__()_136]] - code - gateway/inbound_edge/edge_app.py
-- [[.__init__()_138]] - code - gateway/tests/test_edge_service_routes.py
-- [[.aclose()]] - code - gateway/inbound_edge/edge_app.py
-- [[.resource()]] - code - gateway/inbound_edge/edge_app.py
-- [[A correctly signed manifest in a temp dir, wired in place of the committed one.]] - rationale - gateway/tests/test_edge_service_routes.py
-- [[AccessToken]] - code
-- [[Any_47]] - code
-- [[Any_54]] - code
-- [[Any_63]] - code
-- [[AsyncBaseTransport]] - code
-- [[Canonical JSON sorted keys, no insignificant whitespace, UTF-8.]] - rationale - gateway/inbound_edge/descriptors.py
-- [[DescriptorIntegrityError]] - code - gateway/inbound_edge/descriptors.py
-- [[Ed25519PublicKey]] - code
-- [[EdgeSettings]] - code - gateway/inbound_edge/edge_app.py
-- [[GatewayClient]] - code - gateway/inbound_edge/edge_app.py
-- [[JSONResponse_1]] - code
-- [[Proxy for lab_search's call to SearXNG. The egress proxy controls internet…]] - rationale - gateway/inbound_edge/service.py
-- [[Raises]] - code - gateway/tests/test_edge_service_routes.py
-- [[Raw TCP forwarder host 127.0.0.1port (published by compose) → edge…]] - rationale - gateway/inbound_edge/routes.py
-- [[Request_6]] - code
-- [[Route]] - code
-- [[RuntimeError_1]] - code
-- [[Server]] - code
-- [[Stable per-install canary values, created once and kept in the edge store.]] - rationale - gateway/inbound_edge/service.py
-- [[Startup check against the manifest, signature and key committed under config.]] - rationale - gateway/inbound_edge/descriptors.py
-- [[The bearer token the SDK's auth middleware accepted for this request. Stateless…]] - rationale - gateway/inbound_edge/edge_app.py
-- [[The edge's only client the gateway's edgev1rpc door.]] - rationale - gateway/inbound_edge/edge_app.py
-- [[The served descriptors do not match the signed manifest. Refuse to start.]] - rationale - gateway/inbound_edge/descriptors.py
-- [[Verify the manifest signature, then that ``descriptors`` match it exactly.…]] - rationale - gateway/inbound_edge/descriptors.py
-- [[Whole secret file (PEM is multi-line; gateway.utils.secrets keeps only the last…]] - rationale - gateway/inbound_edge/service.py
-- [[__aenter__()_6]] - code - gateway/tests/test_edge_service_routes.py
-- [[__aexit__()_6]] - code - gateway/tests/test_edge_service_routes.py
-- [[__init__()_14]] - code - gateway/tests/test_edge_service_routes.py
-- [[_app_state()_1]] - code - gateway/tests/test_edge_service_routes.py
-- [[_build_server()]] - code - gateway/inbound_edge/edge_app.py
-- [[_consent_routes()]] - code - gateway/inbound_edge/edge_app.py
-- [[_edge()]] - code - gateway/inbound_edge/routes.py
-- [[_err()]] - code - gateway/tests/test_edge_service_routes.py
-- [[_handle()_3]] - code - gateway/inbound_edge/routes.py
-- [[_keychain_has()]] - code - gateway/inbound_edge/descriptors.py
-- [[_keychain_read()]] - code - gateway/inbound_edge/descriptors.py
-- [[_keychain_store()]] - code - gateway/inbound_edge/descriptors.py
-- [[_load_public_key()]] - code - gateway/inbound_edge/descriptors.py
-- [[_methods()]] - code - gateway/inbound_edge/routes.py
-- [[_pipe()_2]] - code - gateway/inbound_edge/routes.py
-- [[_post()]] - code - gateway/tests/test_edge_service_routes.py
-- [[_provider()]] - code - gateway/tests/test_edge_service_routes.py
-- [[_read_secret_blob()]] - code - gateway/inbound_edge/service.py
-- [[_request_token()]] - code - gateway/inbound_edge/edge_app.py
-- [[_rpc_app()]] - code - gateway/tests/test_edge_service_routes.py
-- [[_searxng_proxy()]] - code - gateway/inbound_edge/service.py
-- [[_serve()]] - code - gateway/inbound_edge/routes.py
-- [[_telegram_send()]] - code - gateway/inbound_edge/service.py
-- [[build_edge_service()]] - code - gateway/inbound_edge/service.py
-- [[build_manifest()]] - code - gateway/inbound_edge/descriptors.py
-- [[canonical_bytes()]] - code - gateway/inbound_edge/descriptors.py
-- [[card()]] - code - gateway/inbound_edge/service.py
-- [[consent()]] - code - gateway/inbound_edge/edge_app.py
-- [[create_app()]] - code - gateway/inbound_edge/edge_app.py
-- [[descriptor_hash()]] - code - gateway/inbound_edge/descriptors.py
-- [[descriptors.py]] - code - gateway/inbound_edge/descriptors.py
-- [[echo()]] - code - gateway/tests/test_edge_service_routes.py
-- [[edge_app.py]] - code - gateway/inbound_edge/edge_app.py
-- [[edge_rpc()]] - code - gateway/inbound_edge/routes.py
-- [[emit()_6]] - code - gateway/tests/test_edge_service_routes.py
-- [[fixture_101]] - code
-- [[handler()]] - code - gateway/tests/test_edge_service_routes.py
-- [[handler()_1]] - code - gateway/tests/test_edge_service_routes.py
-- [[healthz()]] - code - gateway/inbound_edge/edge_app.py
-- [[keys()]] - code - gateway/inbound_edge/routes.py
-- [[main()_23]] - code - gateway/inbound_edge/descriptors.py
-- [[main()_24]] - code - gateway/inbound_edge/edge_app.py
-- [[method()]] - code - gateway/tests/test_edge_service_routes.py
-- [[notify()_1]] - code - gateway/inbound_edge/service.py
-- [[on_call_tool()]] - code - gateway/inbound_edge/edge_app.py
-- [[on_list_tools()]] - code - gateway/inbound_edge/edge_app.py
-- [[parametrize_17]] - code
-- [[post_5]] - code
-- [[post()_3]] - code - gateway/tests/test_edge_service_routes.py
-- [[render()_1]] - code - gateway/inbound_edge/edge_app.py
-- [[routes.py]] - code - gateway/inbound_edge/routes.py
-- [[secrets_dir()_1]] - code - gateway/tests/test_edge_service_routes.py
-- [[settings_from_env()]] - code - gateway/inbound_edge/edge_app.py
-- [[signed_descriptors()]] - code - gateway/tests/test_edge_service_routes.py
-- [[start_edge_forwarder()]] - code - gateway/inbound_edge/routes.py
-- [[store_canaries()]] - code - gateway/inbound_edge/service.py
-- [[test_builds_with_everything_enabled()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_cli_verify_ok_and_bad_stdin()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_consent_route_error_paths()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_disabled_by_default()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_edge_service_routes.py]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_enabled_without_secrets_refuses()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_forwarder_answers_502_when_edge_down()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_forwarder_relays_bytes_both_ways()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_gateway_client_non_json_is_error()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_http_public_url_refused()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_issuer_mismatch_refuses_keys()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_loaders_return_none_and_revoke_passes_token()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_no_audit_store_refuses()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_register_and_authorize_errors_map_to_oauth_codes()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_rpc_error_mapping()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_rpc_params_must_be_object()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_rpc_too_large_and_disabled()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_settings_from_env()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_telegram_send_posts_card()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_token_errors_and_foreign_resource()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_unreadable_public_key_refuses()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_unsigned_descriptors_refuse()]] - code - gateway/tests/test_edge_service_routes.py
-- [[verify_descriptors()]] - code - gateway/inbound_edge/descriptors.py
-- [[verify_shipped_descriptors()]] - code - gateway/inbound_edge/descriptors.py
+- [[.__init__()_41]] - code - gateway/proxy/http_proxy.py
+- [[.__init__()_60]] - code - gateway/proxy/web_proxy.py
+- [[.allowlist_config()]] - code - gateway/tests/test_web_proxy.py
+- [[.allowlist_proxy()]] - code - gateway/tests/test_web_proxy.py
+- [[.get_domain_settings()]] - code - gateway/proxy/web_config.py
+- [[.is_domain_allowed()]] - code - gateway/proxy/web_config.py
+- [[.is_domain_denied()]] - code - gateway/proxy/web_config.py
+- [[.reset()]] - code - gateway/proxy/web_proxy.py
+- [[.test_allowed_domain_passes()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_audit_chain_valid()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_aws_key_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_base64_in_query_flagged()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_base64_in_url_path_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_blocked_request_audited()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_case_insensitive()_2]] - code - gateway/tests/test_web_proxy.py
+- [[.test_clean_comment_not_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_clean_content_no_injection()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_custom_denylist()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_custom_domain_size_limit()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_data_exfil_instruction_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_default_mode_is_denylist()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_denied_domain_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_denied_domain_malware()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_denied_subdomain_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_denylist_mode_still_works()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_different_domains_independent()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_domain_denied()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_domain_not_in_denylist_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_empty_allowlist_blocks_everything()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_exact_match()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_get_domain_settings_custom()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_get_domain_settings_default()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_github_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ignore_instructions_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_adds_security_headers()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_in_hidden_div()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_in_html_comment()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_in_invisible_text()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_in_meta_tag()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_large_response_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_listed_domain_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_long_query_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_normal_response_not_flagged_for_size()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_passthrough_adds_header()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_passthrough_allows_everything()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_passthrough_mode_default_off()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_passthrough_skips_content_scan()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_pii_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_pii_in_url_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_private_key_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_rate_limit_blocks_excess()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_rate_limiter_reset()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_request_audited()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_response_audited()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_role_override_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_single_zwc_not_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ssn_in_url_flagged()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ssrf_blocked_before_allowlist_check()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_stackoverflow_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_system_delimiter_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_tool_invocation_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_unlisted_domain_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_deeper_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_does_not_match_other_root()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_domain_settings()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_matches_root_domain()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_matches_subdomain()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_zero_width_chars_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[Check if a domain is on the allowlist (used when mode == 'allowlist').]] - rationale - gateway/proxy/web_config.py
+- [[Check if a domain is on the denylist.]] - rationale - gateway/proxy/web_config.py
+- [[Configuration for the web traffic proxy.      Default-allow all URLs pass unles]] - rationale - gateway/proxy/web_config.py
+- [[Default (denylist) mode is unchanged.]] - rationale - gateway/tests/test_web_proxy.py
+- [[Default-deny allowlist unlisted domains are blocked.]] - rationale - gateway/tests/test_web_proxy.py
+- [[DomainSettings]] - code - gateway/proxy/web_config.py
+- [[EgressFilter]] - code - gateway/proxy/http_proxy.py
+- [[Get settings for a specific domain, falling back to defaults.]] - rationale - gateway/proxy/web_config.py
+- [[Per-domain configuration overrides.]] - rationale - gateway/proxy/web_config.py
+- [[RateLimiter_1]] - code - gateway/proxy/web_proxy.py
+- [[Simple in-memory per-domain rate limiter using sliding window.]] - rationale - gateway/proxy/web_proxy.py
+- [[Single zero-width chars are normal (e.g., word joiners).]] - rationale - gateway/tests/test_web_proxy.py
+- [[TestAllowlistMode]] - code - gateway/tests/test_web_proxy.py
+- [[TestAuditChain_1]] - code - gateway/tests/test_web_proxy.py
+- [[TestDataExfiltration_1]] - code - gateway/tests/test_web_proxy.py
+- [[TestDomainDenylist]] - code - gateway/tests/test_web_proxy.py
+- [[TestHiddenContent]] - code - gateway/tests/test_web_proxy.py
+- [[TestIsDomainAllowed]] - code - gateway/tests/test_web_proxy.py
+- [[TestPIIDetection_2]] - code - gateway/tests/test_web_proxy.py
+- [[TestPassthroughMode_1]] - code - gateway/tests/test_web_proxy.py
+- [[TestPromptInjectionDetection]] - code - gateway/tests/test_web_proxy.py
+- [[TestRateLimiting_3]] - code - gateway/tests/test_web_proxy.py
+- [[TestResponseSizeLimits]] - code - gateway/tests/test_web_proxy.py
+- [[TestWebProxyConfig]] - code - gateway/tests/test_web_proxy.py
+- [[TestZeroWidthAttacks]] - code - gateway/tests/test_web_proxy.py
+- [[Unit tests for WebProxyConfig.is_domain_allowed().]] - rationale - gateway/tests/test_web_proxy.py
+- [[WebProxy]] - code - gateway/proxy/http_proxy.py
+- [[WebProxyConfig]] - code - gateway/proxy/web_config.py
+- [[audit_chain()]] - code - gateway/tests/test_web_proxy.py
+- [[config()_4]] - code - gateway/tests/test_web_proxy.py
+- [[passthrough_proxy()_1]] - code - gateway/tests/test_web_proxy.py
+- [[proxy()_3]] - code - gateway/tests/test_web_proxy.py
+- [[test_hc_ping_allowed()]] - code - gateway/tests/test_heartbeat_egress.py
+- [[test_hc_ping_subdomain_not_blocked()]] - code - gateway/tests/test_heartbeat_egress.py
+- [[test_heartbeat_egress.py]] - code - gateway/tests/test_heartbeat_egress.py
+- [[test_web_proxy.py]] - code - gateway/tests/test_web_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -129,26 +122,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 3]]
-- 10 edges to [[_COMMUNITY_Community 355]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 322]]
-- 5 edges to [[_COMMUNITY_Community 321]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 218]]
+- 55 edges to [[_COMMUNITY_Community 714]]
+- 15 edges to [[_COMMUNITY_Community 149]]
+- 10 edges to [[_COMMUNITY_Community 32]]
+- 10 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 996]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 930]]
+- 2 edges to [[_COMMUNITY_Community 1323]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[build_edge_service()]] - degree 35, connects to 10 communities
-- [[test_edge_service_routes.py]] - degree 48, connects to 7 communities
-- [[descriptors.py]] - degree 19, connects to 4 communities
-- [[edge_app.py]] - degree 17, connects to 4 communities
-- [[canonical_bytes()]] - degree 12, connects to 4 communities
+- [[WebProxyConfig]] - degree 81, connects to 10 communities
+- [[RateLimiter_1]] - degree 28, connects to 5 communities
+- [[test_web_proxy.py]] - degree 27, connects to 3 communities
+- [[DomainSettings]] - degree 24, connects to 3 communities
+- [[TestAllowlistMode]] - degree 17, connects to 2 communities

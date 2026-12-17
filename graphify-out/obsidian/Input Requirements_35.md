@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/hermes.md"
+source_file: ".github/agents/i-hermes.agent.md"
 type: "document"
-community: "Community 1367"
-location: "L22"
+community: "Community 1176"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1367
+  - community/Community_1176
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Hermes — Reference Verifier_2]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1367
+#graphify/document #graphify/EXTRACTED #community/Community_1176

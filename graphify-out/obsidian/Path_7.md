@@ -1,18 +1,17 @@
 ---
-source_file: ".github/mcp.json"
+source_file: "scripts/deploy.sh"
 type: "code"
-community: "Community 521"
-location: "L1"
+community: "Community 2040"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_521
+  - community/Community_2040
 ---
 
 # PATH
 
 ## Connections
-- [[safari_2]] - `requires_env` [EXTRACTED]
-- [[xmind_2]] - `requires_env` [EXTRACTED]
+- [[deploy.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_521
+#graphify/code #graphify/EXTRACTED #community/Community_2040

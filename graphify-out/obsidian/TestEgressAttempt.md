@@ -1,22 +1,26 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "_make_filter"
+community: "Community 5"
 location: "L252"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/_make_filter
+  - graphify/INFERRED
+  - community/Community_5
 ---
 
 # TestEgressAttempt
 
 ## Connections
-- [[dot-test_attempt_fields()]] - `method` [EXTRACTED]
-- [[dot-test_deny_has_details()]] - `method` [EXTRACTED]
+- [[.test_attempt_fields()]] - `method` [EXTRACTED]
+- [[.test_deny_has_details()]] - `method` [EXTRACTED]
+- [[ApprovalResult]] - `uses` [INFERRED]
 - [[EgressAction]] - `uses` [INFERRED]
 - [[EgressAttempt]] - `uses` [INFERRED]
 - [[EgressAttempt stores the right fields.]] - `rationale_for` [EXTRACTED]
+- [[EgressFilter_1]] - `uses` [INFERRED]
+- [[EgressFilterConfig]] - `uses` [INFERRED]
+- [[EgressPolicy]] - `uses` [INFERRED]
 - [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_filter
+#graphify/code #graphify/INFERRED #community/Community_5

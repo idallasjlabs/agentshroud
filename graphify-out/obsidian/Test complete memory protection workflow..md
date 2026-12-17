@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "test_memory_lifecycle.py"
+community: "Community 36"
 location: "L411"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_memory_lifecyclepy
+  - community/Community_36
 ---
 
 # Test complete memory protection workflow.
 
 ## Connections
-- [[dot-test_integrated_memory_protection()]] - `rationale_for` [EXTRACTED]
+- [[.test_integrated_memory_protection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_memory_lifecyclepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

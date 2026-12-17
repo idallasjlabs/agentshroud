@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1847
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[alert_critical()]] - code - docker/scripts/security-entrypoint.sh
-- [[log()_8]] - code - docker/scripts/security-entrypoint.sh
-- [[security-entrypoint.sh]] - code - docker/scripts/security-entrypoint.sh
-- [[security-entrypoint.sh script]] - code - docker/scripts/security-entrypoint.sh
+- [[Skill sdlc_2]] - document - .cursor/agents/i-sdlc.md
+- [[i-sdlc_1]] - document - .cursor/agents/i-sdlc.md
 
 ## Live Query (requires Dataview plugin)
 

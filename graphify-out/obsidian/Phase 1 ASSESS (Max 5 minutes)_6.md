@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-production.md"
+source_file: "docker/config/hermes/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 733"
-location: "L27"
+community: "Community 740"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_733
+  - community/Community_740
 ---
 
 # Phase 1: ASSESS (Max 5 minutes)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Incident Response Workflow_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_733
+#graphify/document #graphify/EXTRACTED #community/Community_740

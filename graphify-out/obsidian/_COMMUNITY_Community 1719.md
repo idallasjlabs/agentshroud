@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1719
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[op-auth-common.sh]] - code - docker/scripts/op-auth-common.sh
-- [[op-auth-common.sh script]] - code - docker/scripts/op-auth-common.sh
-- [[op-wrapper.sh]] - code - docker/scripts/op-wrapper.sh
-- [[op-wrapper.sh script]] - code - docker/scripts/op-wrapper.sh
-- [[op_authenticate()]] - code - docker/scripts/op-auth-common.sh
+- [[.test_second_message_after_window_sends_again()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_two_messages_within_window_send_only_one_mirror()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOwnerMirrorCoalescing]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mirror_to_owner_if_collaborator must coalesce within the window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,14 @@ members: 5
 TABLE source_file, type FROM #community/Community_1719
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+
+## Top bridge nodes
+- [[TestOwnerMirrorCoalescing]] - degree 8, connects to 2 communities
+- [[.test_two_messages_within_window_send_only_one_mirror()]] - degree 3, connects to 2 communities
+- [[.test_second_message_after_window_sends_again()]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/security-scan.sh"
 type: "code"
-community: "Community 1121"
+community: "Community 1529"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1121
+  - community/Community_1529
 ---
 
 # security-scan.sh
@@ -19,4 +19,4 @@ tags:
 - [[success()]] - `defines` [EXTRACTED]
 - [[warn()_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1121
+#graphify/code #graphify/EXTRACTED #community/Community_1529

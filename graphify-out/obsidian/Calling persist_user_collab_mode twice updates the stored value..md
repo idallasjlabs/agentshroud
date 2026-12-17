@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_config.py"
 type: "rationale"
-community: "GroupConfig"
+community: "Community 12"
 location: "L243"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupConfig
+  - community/Community_12
 ---
 
 # Calling persist_user_collab_mode twice updates the stored value.
 
 ## Connections
-- [[dot-test_persist_user_collab_mode_update()]] - `rationale_for` [EXTRACTED]
+- [[.test_persist_user_collab_mode_update()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_12

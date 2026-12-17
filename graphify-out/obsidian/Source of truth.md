@@ -1,17 +1,17 @@
 ---
-source_file: "docs/runbooks/hermes-openclaw-dev-workflow.md"
+source_file: "docs/api/api-reference.md"
 type: "document"
-community: "Starting a Development Task via Hermes / OpenClaw"
-location: "L149"
+community: "Community 1006"
+location: "L172"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Starting_a_Development_Task_via_Hermes_/_OpenClaw
+  - community/Community_1006
 ---
 
 # Source of truth
 
 ## Connections
-- [[Starting a Development Task via Hermes  OpenClaw]] - `contains` [EXTRACTED]
+- [[API Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Starting_a_Development_Task_via_Hermes_/_OpenClaw
+#graphify/document #graphify/EXTRACTED #community/Community_1006

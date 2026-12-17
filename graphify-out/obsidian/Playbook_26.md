@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-integration-qa.md"
 type: "document"
-community: "Community 1914"
+community: "Community 1641"
 location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1914
+  - community/Community_1641
 ---
 
 # Playbook
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-integration-qa — Integration and regression QA (PRCI)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1914
+#graphify/document #graphify/EXTRACTED #community/Community_1641

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "run"
+community: "Community 40"
 location: "L226"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_40
 ---
 
 # Ensure user's isolated directory exists.
 
 ## Connections
-- [[dot-_ensure_user_directory()]] - `rationale_for` [EXTRACTED]
+- [[._ensure_user_directory()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/Community_40

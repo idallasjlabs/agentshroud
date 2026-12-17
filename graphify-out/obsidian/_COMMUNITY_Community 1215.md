@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1215
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[container-net-diag.sh]] - code - docker/scripts/container-net-diag.sh
-- [[container-net-diag.sh script]] - code - docker/scripts/container-net-diag.sh
-- [[fail()_1]] - code - docker/scripts/container-net-diag.sh
-- [[has()]] - code - docker/scripts/container-net-diag.sh
-- [[header()]] - code - docker/scripts/container-net-diag.sh
-- [[http_test()]] - code - docker/scripts/container-net-diag.sh
-- [[info()_1]] - code - docker/scripts/container-net-diag.sh
-- [[pass()]] - code - docker/scripts/container-net-diag.sh
-- [[tcp_test()]] - code - docker/scripts/container-net-diag.sh
-- [[warn()_3]] - code - docker/scripts/container-net-diag.sh
+- [[Input Requirements_46]] - document - .omp/agents/mnemosyne.md
+- [[Mnemosyne — Retention Engineer_5]] - document - .omp/agents/mnemosyne.md
+- [[Output Format_65]] - document - .omp/agents/mnemosyne.md
+- [[Persona_36]] - document - .omp/agents/mnemosyne.md
+- [[Quality Checklist_41]] - document - .omp/agents/mnemosyne.md
+- [[Role_180]] - document - .omp/agents/mnemosyne.md
+- [[System Prompt_36]] - document - .omp/agents/mnemosyne.md
+- [[mnemosyne_2]] - document - .omp/agents/mnemosyne.md
 
 ## Live Query (requires Dataview plugin)
 

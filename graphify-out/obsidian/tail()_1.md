@@ -1,24 +1,25 @@
 ---
-source_file: "gateway/cli/main.py"
+source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "cli/main.py"
-location: "L480"
+community: "Community 1249"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cli/mainpy
+  - community/Community_1249
 ---
 
 # tail()
 
 ## Connections
-- [[SCLClient]] - `uses` [INFERRED]
-- [[Stream real-time events or logs via WebSocket.]] - `rationale_for` [EXTRACTED]
-- [[_tail_ws()]] - `calls` [EXTRACTED]
-- [[argument]] - `references` [EXTRACTED]
-- [[climain.py]] - `contains` [EXTRACTED]
-- [[command_6]] - `references` [EXTRACTED]
-- [[option_1]] - `references` [EXTRACTED]
-- [[pass_context]] - `references` [EXTRACTED]
+- [[.test_empty()]] - `calls` [EXTRACTED]
+- [[.test_keeps_last_n_lines()]] - `calls` [EXTRACTED]
+- [[.test_only_newlines()]] - `calls` [EXTRACTED]
+- [[.test_shorter_than_n()]] - `calls` [EXTRACTED]
+- [[.test_strips_trailing_newline()_1]] - `calls` [EXTRACTED]
+- [[Return the last ``lines`` non-trailing-empty lines of ``text``.]] - `rationale_for` [EXTRACTED]
+- [[multi_host_test.py]] - `contains` [EXTRACTED]
+- [[run_multi_host()]] - `calls` [EXTRACTED]
+- [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cli/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_1249

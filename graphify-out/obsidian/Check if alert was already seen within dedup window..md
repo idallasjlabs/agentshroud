@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "ContainerSnapshot"
+community: "Community 1096"
 location: "L104"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - community/Community_1096
 ---
 
 # Check if alert was already seen within dedup window.
 
 ## Connections
-- [[dot-_is_duplicate()]] - `rationale_for` [EXTRACTED]
+- [[._is_duplicate()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/rationale #graphify/EXTRACTED #community/Community_1096

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/graphify.md"
+source_file: ".omp/agents/graphify.md"
 type: "document"
-community: "Community 564"
-location: "L364"
+community: "Community 472"
+location: "L363"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_564
+  - community/Community_472
 ---
 
 # Interpreter guard for subcommands
 
 ## Connections
-- [[graphify_4]] - `contains` [EXTRACTED]
+- [[graphify_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_564
+#graphify/document #graphify/EXTRACTED #community/Community_472

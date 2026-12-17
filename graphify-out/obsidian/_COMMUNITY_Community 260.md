@@ -1,45 +1,43 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 260
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[.cursoragentsi-mcpm-auth-reset]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[1. GitHub MCP Authentication Reset_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[2. Atlassian MCP Authentication Reset_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[3. AWS API MCP Authentication Reset_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[AWS Credentials_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[AWS Token expired (SSO)_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[AWS Unable to locate credentials_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Atlassian OAuth_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Atlassian OAuth flow failed_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Authentication Reset Procedures_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[GitHub PAT_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[GitHub Bad credentials_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[GitHub Docker image not found_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[If Using SSO_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Manual Re-authentication_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Option A Default AWS Profile_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Option B Named Profile_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Related Skills_95]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Role_145]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Security Best Practices_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Step 1 Generate New Personal Access Token_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Step 2 Update .env File_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Step 3 Verify Authentication_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Step 4 Restart Claude Code_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Troubleshooting_29]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Usage_102]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Verification Checklist_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Verify Authentication_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Verify Authentication_3]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[When Authentication Expires_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[When to Invoke_9]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Action requires approval but none granted]] - document - .agents/agents/browser.md
+- [[Browser timeout]] - document - .agents/agents/browser.md
+- [[CAPTCHA detected]] - document - .agents/agents/browser.md
+- [[Rate limit exceeded]] - document - .agents/agents/browser.md
+- [[URL not in allowlist]] - document - .agents/agents/browser.md
+- [[1. Always Specify Risk Level]] - document - .agents/agents/browser.md
+- [[2. Use Allowlisting Liberally]] - document - .agents/agents/browser.md
+- [[3. Take Screenshots for Audit Trail]] - document - .agents/agents/browser.md
+- [[4. Handle CAPTCHAs Gracefully]] - document - .agents/agents/browser.md
+- [[5. Never Extract Credentials]] - document - .agents/agents/browser.md
+- [[Approval Integration]] - document - .agents/agents/browser.md
+- [[Audit Logging]] - document - .agents/agents/browser.md
+- [[Best Practices]] - document - .agents/agents/browser.md
+- [[Browser — Secure Browser Automation]] - document - .agents/agents/browser.md
+- [[Click Element]] - document - .agents/agents/browser.md
+- [[Core Security Principles]] - document - .agents/agents/browser.md
+- [[Example Apple ID Creation (Semi-Automated)]] - document - .agents/agents/browser.md
+- [[Extract Data]] - document - .agents/agents/browser.md
+- [[Fetch JavaScript-Heavy Page (Node.js)]] - document - .agents/agents/browser.md
+- [[Fill Form]] - document - .agents/agents/browser.md
+- [[Limitations]] - document - .agents/agents/browser.md
+- [[Navigate to URL]] - document - .agents/agents/browser.md
+- [[Risk Levels]] - document - .agents/agents/browser.md
+- [[Security Architecture]] - document - .agents/agents/browser.md
+- [[Security Configuration]] - document - .agents/agents/browser.md
+- [[Security Guarantees]] - document - .agents/agents/browser.md
+- [[Take Screenshot]] - document - .agents/agents/browser.md
+- [[Troubleshooting]] - document - .agents/agents/browser.md
+- [[Usage]] - document - .agents/agents/browser.md
+- [[browser]] - document - .agents/agents/browser.md
 
 ## Live Query (requires Dataview plugin)
 

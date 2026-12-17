@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ux/SKILL.md"
+source_file: ".omp/agents/i-ux.md"
 type: "document"
-community: "Community 297"
-location: "L123"
+community: "Community 244"
+location: "L125"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_297
+  - community/Community_244
 ---
 
 # User Flow Diagrams
@@ -16,4 +16,4 @@ tags:
 - [[Site Alarm Acknowledgment Flow_4]] - `contains` [EXTRACTED]
 - [[Skill UX Expert (UX)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_297
+#graphify/document #graphify/EXTRACTED #community/Community_244

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-mcpm.md"
+source_file: ".agents/agents/i-ui.md"
 type: "document"
-community: "Available MCP Servers"
+community: "Community 313"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Community_313
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)_1]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Community_313

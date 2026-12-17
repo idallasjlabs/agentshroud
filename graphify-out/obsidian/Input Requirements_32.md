@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/hermes/SKILL.md"
+source_file: ".github/agents/i-atlas.agent.md"
 type: "document"
-community: "Community 1360"
-location: "L20"
+community: "Community 645"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1360
+  - community/Community_645
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Hermes — Reference Verifier_1]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1360
+#graphify/document #graphify/EXTRACTED #community/Community_645

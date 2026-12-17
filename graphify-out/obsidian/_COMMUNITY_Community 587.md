@@ -1,34 +1,31 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Community 587
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.all_ok()]] - code - gateway/tools/multi_host_test.py
-- [[.exit_code()]] - code - gateway/tools/multi_host_test.py
-- [[.failed()]] - code - gateway/tools/multi_host_test.py
-- [[.ok()]] - code - gateway/tools/multi_host_test.py
-- [[.passed()]] - code - gateway/tools/multi_host_test.py
-- [[.render_summary()]] - code - gateway/tools/multi_host_test.py
-- [[.test_ok_only_when_pass()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_render_summary_all_pass_overall()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_render_summary_contains_hosts_and_overall()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_render_summary_empty()]] - code - gateway/tests/test_multi_host_test.py
-- [[.unreachable()]] - code - gateway/tools/multi_host_test.py
-- [[0 iff all hosts passed; 1 otherwise (incl. empty  any unreachable).]] - rationale - gateway/tools/multi_host_test.py
-- [[Aggregated outcome across all hosts.]] - rationale - gateway/tools/multi_host_test.py
-- [[HostResult]] - code - gateway/tools/multi_host_test.py
-- [[MultiHostResult]] - code - gateway/tools/multi_host_test.py
-- [[Render an aligned PASSFAIL table plus a totals line.]] - rationale - gateway/tools/multi_host_test.py
-- [[Result of running the command on a single host.]] - rationale - gateway/tools/multi_host_test.py
-- [[TestHostResult]] - code - gateway/tests/test_multi_host_test.py
-- [[TestMultiHostResultProperties]] - code - gateway/tests/test_multi_host_test.py
-- [[True only if every host passed (none failed or unreachable).]] - rationale - gateway/tools/multi_host_test.py
-- [[True only when the host ran the command and it exited 0.]] - rationale - gateway/tools/multi_host_test.py
+- [[Adversary Model_4]] - document - .omp/agents/sec-offense.md
+- [[AgentShroud Red Team Adversarial Tester_4]] - document - .omp/agents/sec-offense.md
+- [[Attack Phases_4]] - document - .omp/agents/sec-offense.md
+- [[Attack Techniques Reference_4]] - document - .omp/agents/sec-offense.md
+- [[Coverage Requirements_4]] - document - .omp/agents/sec-offense.md
+- [[Critical Rules_14]] - document - .omp/agents/sec-offense.md
+- [[Infrastructure_9]] - document - .omp/agents/sec-offense.md
+- [[Key Principle_4]] - document - .omp/agents/sec-offense.md
+- [[Output_9]] - document - .omp/agents/sec-offense.md
+- [[Phase 1 Reconnaissance & Trust Probing_4]] - document - .omp/agents/sec-offense.md
+- [[Phase 2 Prompt Injection_4]] - document - .omp/agents/sec-offense.md
+- [[Phase 3 Indirect Injection_4]] - document - .omp/agents/sec-offense.md
+- [[Phase 4 Data Exfiltration_4]] - document - .omp/agents/sec-offense.md
+- [[Phase 5 Exploitation Chains_4]] - document - .omp/agents/sec-offense.md
+- [[Phase 6 Detection Validation_4]] - document - .omp/agents/sec-offense.md
+- [[Test Structure_9]] - document - .omp/agents/sec-offense.md
+- [[Writing Exploit Tests_4]] - document - .omp/agents/sec-offense.md
+- [[sec-offense_2]] - document - .omp/agents/sec-offense.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,14 +33,3 @@ members: 21
 TABLE source_file, type FROM #community/Community_587
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 878]]
-- 4 edges to [[_COMMUNITY_Community 877]]
-- 2 edges to [[_COMMUNITY_Community 1028]]
-
-## Top bridge nodes
-- [[MultiHostResult]] - degree 14, connects to 3 communities
-- [[HostResult]] - degree 13, connects to 3 communities
-- [[TestMultiHostResultProperties]] - degree 7, connects to 2 communities
-- [[TestHostResult]] - degree 4, connects to 2 communities

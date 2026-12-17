@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_jira_weekly_review.py"
 type: "code"
-community: "test_jira_weekly_review.py"
+community: "Community 297"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_jira_weekly_reviewpy
+  - community/Community_297
 ---
 
 # test_jira_weekly_review.py
 
 ## Connections
-- [[Tests for the SCRUM-81 Hermes weekly Jira review script. The script lives in…]] - `rationale_for` [EXTRACTED]
 - [[_MockTransport_1]] - `contains` [EXTRACTED]
 - [[_get_fn_stub()]] - `contains` [EXTRACTED]
 - [[_load_module()_1]] - `contains` [EXTRACTED]
@@ -39,4 +38,4 @@ tags:
 - [[test_tenant_info_url_rejects_empty_domain()_1]] - `contains` [EXTRACTED]
 - [[test_tenant_info_url_targets_edge_endpoint()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_jira_weekly_reviewpy
+#graphify/code #graphify/EXTRACTED #community/Community_297

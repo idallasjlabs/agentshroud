@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/mac-app-discovery/SKILL.md"
+source_file: ".cursor/agents/apollo.md"
 type: "document"
-community: "Phase 1 — Raw Collection"
-location: "L344"
+community: "Community 803"
+location: "L123"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phase_1__Raw_Collection
+  - community/Community_803
 ---
 
 # Error Handling
 
 ## Connections
-- [[Mac App Discovery Skill_3]] - `contains` [EXTRACTED]
+- [[Technical Specification_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phase_1__Raw_Collection
+#graphify/document #graphify/EXTRACTED #community/Community_803

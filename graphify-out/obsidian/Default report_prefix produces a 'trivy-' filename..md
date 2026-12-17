@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "rationale"
-community: "parse_trivy_output"
+community: "Community 277"
 location: "L260"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/parse_trivy_output
+  - community/Community_277
 ---
 
 # Default report_prefix produces a 'trivy-' filename.
 
 ## Connections
-- [[dot-test_default_prefix()]] - `rationale_for` [EXTRACTED]
+- [[.test_default_prefix()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/parse_trivy_output
+#graphify/rationale #graphify/EXTRACTED #community/Community_277

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1825
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.cursoragentsi-integration-qa]] - document - .cursor/agents/i-integration-qa.md
-- [[Playbook_10]] - document - .cursor/agents/i-integration-qa.md
-- [[Testing types owned (priority order)_10]] - document - .cursor/agents/i-integration-qa.md
-- [[i-integration-qa — Integration and regression QA (PRCI)_1]] - document - .cursor/agents/i-integration-qa.md
+- [[Skill value-stream-mapping_3]] - document - .github/agents/i-value-stream-mapping.agent.md
+- [[i-value-stream-mapping.agent]] - document - .github/agents/i-value-stream-mapping.agent.md
 
 ## Live Query (requires Dataview plugin)
 

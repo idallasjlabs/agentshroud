@@ -1,22 +1,24 @@
 ---
-source_file: "scripts/soak_status.py"
+source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "classify"
-location: "L40"
+community: "Community 1248"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/classify
+  - community/Community_1248
 ---
 
 # classify()
 
 ## Connections
-- [[Any_12]] - `references` [EXTRACTED]
-- [[Return (soaked, message) for the given cron job list. soaked=True only if at…]] - `rationale_for` [EXTRACTED]
-- [[_is_benign_skip]] - `calls` [EXTRACTED]
-- [[_is_benign_skip()]] - `calls` [EXTRACTED]
-- [[main()_10]] - `calls` [EXTRACTED]
-- [[soak_status.py]] - `contains` [EXTRACTED]
+- [[.test_255_is_unreachable()]] - `calls` [EXTRACTED]
+- [[.test_nonzero_is_fail()]] - `calls` [EXTRACTED]
+- [[.test_zero_is_pass()]] - `calls` [EXTRACTED]
+- [[HostStatus]] - `references` [EXTRACTED]
+- [[Map a runner exit code to a HostStatus.]] - `rationale_for` [EXTRACTED]
+- [[multi_host_test.py]] - `contains` [EXTRACTED]
+- [[run_multi_host()]] - `calls` [EXTRACTED]
+- [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/classify
+#graphify/code #graphify/EXTRACTED #community/Community_1248

@@ -1,20 +1,20 @@
 ---
 source_file: "docker/config/openclaw/skills/i-pr/README.md"
 type: "document"
-community: "Pull Request Generator (PR)"
+community: "Community 1471"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Pull_Request_Generator_PR
+  - community/Community_1471
 ---
 
 # Pull Request Generator (PR)
 
 ## Connections
-- [[Purpose_107]] - `contains` [EXTRACTED]
-- [[Related Skills_71]] - `contains` [EXTRACTED]
-- [[Usage_77]] - `contains` [EXTRACTED]
-- [[openclawskillsi-prREADME]] - `contains` [EXTRACTED]
+- [[Purpose_97]] - `contains` [EXTRACTED]
+- [[README_102]] - `contains` [EXTRACTED]
+- [[Related Skills_121]] - `contains` [EXTRACTED]
+- [[Usage_123]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Pull_Request_Generator_PR
+#graphify/document #graphify/EXTRACTED #community/Community_1471

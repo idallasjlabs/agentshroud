@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "sync-cve-registry.py"
+community: "Community 64"
 location: "L147"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/sync-cve-registrypy
+  - community/Community_64
 ---
 
 # A sync step failed; the run must exit non-zero, never report "0 new".
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SyncError]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/sync-cve-registrypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_64

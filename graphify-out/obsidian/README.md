@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/apollo/README.md"
 type: "document"
-community: "Community 2061"
+community: "Community 1422"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2061
+  - community/Community_1422
 ---
 
 # README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Apollo — Audio Systems Producer_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2061
+#graphify/document #graphify/EXTRACTED #community/Community_1422

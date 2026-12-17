@@ -1,18 +1,17 @@
 ---
-source_file: ""
+source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "tool_chain_analyzer.py"
+community: "Community 1495"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tool_chain_analyzerpy
+  - community/Community_1495
 ---
 
-# Enum
+# enum
 
 ## Connections
-- [[ChainAction]] - `inherits` [EXTRACTED]
-- [[RiskLevel]] - `inherits` [EXTRACTED]
-- [[tool_chain_analyzer.py]] - `imports_from` [EXTRACTED]
+- [[additionalProperties_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/Community_1495

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 1989
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[._time_one_filter()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_performance()]] - code - gateway/tests/test_outbound_filter.py
-- [[Test that filtering performance is acceptable.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[toggle-readonly.sh]] - code - docker/scripts/toggle-readonly.sh
+- [[toggle-readonly.sh script]] - code - docker/scripts/toggle-readonly.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,10 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_1989
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1410]]
-
-## Top bridge nodes
-- [[.test_performance()]] - degree 3, connects to 1 community
-- [[._time_one_filter()]] - degree 2, connects to 1 community

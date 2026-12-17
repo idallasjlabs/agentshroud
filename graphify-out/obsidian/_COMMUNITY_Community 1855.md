@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1855
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Notes_4]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
-- [[POST_FABLE5_TASK_DELEGATION]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
-- [[Post-fable-5 Task Delegation]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
-- [[Task list]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
+- [[SKILL_76]] - document - docker/config/hermes/skills/i-agile/SKILL.md
+- [[Skill agile_6]] - document - docker/config/hermes/skills/i-agile/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

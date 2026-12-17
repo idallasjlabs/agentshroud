@@ -1,35 +1,32 @@
 ---
 type: community
-members: 22
+members: 19
 ---
 
 # Community 546
 
-**Members:** 22 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.test_admin_allowed_at_trust_3()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_admin_denied_at_trust_2()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_admin_private_tool_allowed_for_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_admin_private_tool_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_exec_denied_at_trust_1()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_memory_dot_search_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_memory_get_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_privacy_policy_overrides_patterns()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_privacy_policy_status_when_missing_file()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_allowed_for_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_agentshroud_memory_subpath()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_gateway_contributor_logs()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_memory_subpath()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_nested_private_reference()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_session_store_path()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_workspace_contributor_logs()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_redaction_event_summary()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_read_tool_at_trust_0()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_write_tool_allowed_at_trust_1()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_write_tool_denied_at_trust_0()]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestToolPermission]] - code - gateway/tests/test_mcp_permissions.py
+- [[Anti-Patterns to Flag_16]] - document - .cursor/agents/i-bs.md
+- [[Brand Audit Checklist_2]] - document - .cursor/agents/i-bs.md
+- [[Brand System Components_2]] - document - .cursor/agents/i-bs.md
+- [[Color Token Definition_2]] - document - .cursor/agents/i-bs.md
+- [[Core Discipline Audit → Define → Apply → Enforce_2]] - document - .cursor/agents/i-bs.md
+- [[Deck  Slide Master Rules_2]] - document - .cursor/agents/i-bs.md
+- [[Dependencies_12]] - document - .cursor/agents/i-bs.md
+- [[Diagram Theme Block (Mermaid)_2]] - document - .cursor/agents/i-bs.md
+- [[File & Directory Conventions_2]] - document - .cursor/agents/i-bs.md
+- [[HTML  CSS Brand Variables_2]] - document - .cursor/agents/i-bs.md
+- [[Patterns by Output Type_2]] - document - .cursor/agents/i-bs.md
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_2]] - document - .cursor/agents/i-bs.md
+- [[Role_82]] - document - .cursor/agents/i-bs.md
+- [[Rules_16]] - document - .cursor/agents/i-bs.md
+- [[Skill Branding Specialist (BS)_2]] - document - .cursor/agents/i-bs.md
+- [[Typography Scale_2]] - document - .cursor/agents/i-bs.md
+- [[Validate contrast ratio_2]] - document - .cursor/agents/i-bs.md
+- [[Voice & Tone Guide_2]] - document - .cursor/agents/i-bs.md
+- [[i-bs_1]] - document - .cursor/agents/i-bs.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,11 +34,3 @@ members: 22
 TABLE source_file, type FROM #community/Community_546
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 21]]
-
-## Top bridge nodes
-- [[TestToolPermission]] - degree 23, connects to 1 community
-- [[.test_privacy_policy_overrides_patterns()]] - degree 2, connects to 1 community
-- [[.test_privacy_policy_status_when_missing_file()]] - degree 2, connects to 1 community

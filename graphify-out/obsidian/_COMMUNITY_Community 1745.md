@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1745
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_trust_0_read_only()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_trust_1_write()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_trust_2_execute()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_trust_3_admin()]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestTrustMapping]] - code - gateway/tests/test_mcp_permissions.py
+- [[log()_2]] - code - docker/scripts/security-report-retention.sh
+- [[security-report-retention.sh]] - code - docker/scripts/security-report-retention.sh
+- [[security-report-retention.sh script]] - code - docker/scripts/security-report-retention.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +18,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1745
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 21]]
-
-## Top bridge nodes
-- [[TestTrustMapping]] - degree 6, connects to 1 community

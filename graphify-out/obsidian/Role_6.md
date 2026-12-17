@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-session-prompt.md"
+source_file: ".agents/agents/daedalus.md"
 type: "document"
-community: "Workflow: Survey → Draft → Inject → Confirm"
-location: "L9"
+community: "Community 1004"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workflow_Survey__Draft__Inject__Confirm
+  - community/Community_1004
 ---
 
 # Role
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_1]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm
+#graphify/document #graphify/EXTRACTED #community/Community_1004

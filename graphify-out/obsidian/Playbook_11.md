@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-release-gate.md"
 type: "document"
-community: "Community 1826"
+community: "Community 1600"
 location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1826
+  - community/Community_1600
 ---
 
 # Playbook
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-release-gate — Release gate and operational readiness (release  post-deploy)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1826
+#graphify/document #graphify/EXTRACTED #community/Community_1600

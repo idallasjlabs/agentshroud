@@ -1,19 +1,17 @@
 ---
-source_file: "docs/archive/SECURITY.md"
+source_file: "docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md"
 type: "document"
-community: "Security Architecture"
-location: "L269"
+community: "Community 601"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/Community_601
 ---
 
 # Threat Model
 
 ## Connections
-- [[Security Architecture_9]] - `contains` [EXTRACTED]
-- [[What We Don't Protect Against_1]] - `contains` [EXTRACTED]
-- [[What We Protect Against_1]] - `contains` [EXTRACTED]
+- [[alert_dispatcher.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/Community_601

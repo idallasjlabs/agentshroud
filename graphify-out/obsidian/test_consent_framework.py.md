@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_consent_framework.py"
 type: "code"
-community: "ServerConfig"
+community: "Community 370"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/Community_370
 ---
 
 # test_consent_framework.py
@@ -16,7 +16,7 @@ tags:
 - [[TestEnvironmentValidation]] - `contains` [EXTRACTED]
 - [[TestServerConfigValidation]] - `contains` [EXTRACTED]
 - [[TestWhitelistBlacklist]] - `contains` [EXTRACTED]
-- [[Tests for consent_framework module - MCP server config validation. TDD Written…]] - `rationale_for` [EXTRACTED]
+- [[consent_framework.py]] - `imports_from` [EXTRACTED]
 - [[framework()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/Community_370

@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/1password/SKILL.md"
+source_file: ".agents/agents/i-hdev.md"
 type: "document"
-community: "1Password CLI"
-location: "L64"
+community: "Community 393"
+location: "L365"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1Password_CLI
+  - community/Community_393
 ---
 
 # Guardrails
 
 ## Connections
-- [[1Password CLI]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1Password_CLI
+#graphify/document #graphify/EXTRACTED #community/Community_393

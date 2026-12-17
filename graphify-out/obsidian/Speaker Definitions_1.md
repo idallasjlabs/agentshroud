@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/socrates/SKILL.md"
 type: "document"
-community: "Socrates — Dialogue Architect"
+community: "Community 624"
 location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/Community_624
 ---
 
 # Speaker Definitions
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[EXPERT_1]] - `contains` [EXTRACTED]
 - [[HOST_1]] - `contains` [EXTRACTED]
-- [[Socrates — Dialogue Architect_4]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_624

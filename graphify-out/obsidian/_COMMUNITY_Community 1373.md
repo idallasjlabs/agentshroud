@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Hermes — Reference Verifier_3]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[Input Requirements_37]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[Output Format_52]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[Persona_31]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[Quality Checklist_37]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[Role_102]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[System Prompt_31]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[hermesskillsi-hermesSKILL]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Hermes — Reference Verifier_6]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Input Requirements_65]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Output Format_89]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Persona_51]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Quality Checklist_58]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Role_232]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[SKILL_98]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[System Prompt_51]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,4 +28,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[Hermes — Reference Verifier_3]] - degree 8, connects to 1 community
+- [[Hermes — Reference Verifier_6]] - degree 8, connects to 1 community

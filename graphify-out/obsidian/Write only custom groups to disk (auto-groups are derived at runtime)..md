@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "GroupRegistry"
+community: "Community 31"
 location: "L332"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupRegistry
+  - community/Community_31
 ---
 
 # Write only custom groups to disk (auto-groups are derived at runtime).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_persist_groups()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupRegistry
+#graphify/rationale #graphify/EXTRACTED #community/Community_31

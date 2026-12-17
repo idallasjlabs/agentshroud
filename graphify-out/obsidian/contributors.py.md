@@ -1,26 +1,24 @@
 ---
 source_file: "gateway/soc/contributors.py"
 type: "code"
-community: "soc/models.py"
+community: "Community 90"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/Community_90
 ---
 
 # contributors.py
 
 ## Connections
 - [[ContributorManager]] - `contains` [EXTRACTED]
-- [[ContributorRecord]] - `imports` [EXTRACTED]
+- [[ContributorRecord_1]] - `imports` [EXTRACTED]
 - [[Platform]] - `imports` [EXTRACTED]
-- [[RBACConfig]] - `imports` [EXTRACTED]
-- [[SOC Contributor Manager — wraps RBACConfig + TeamsConfig → ContributorRecord.]] - `rationale_for` [EXTRACTED]
-- [[UserRole]] - `imports` [EXTRACTED]
+- [[RBACConfig_1]] - `imports` [EXTRACTED]
+- [[UserRole_1]] - `imports` [EXTRACTED]
 - [[_role_enum()]] - `contains` [EXTRACTED]
 - [[load_paused_collaborator_ids()]] - `imports` [EXTRACTED]
-- [[socmodels.py]] - `imports_from` [EXTRACTED]
-- [[test_soc_contributors.py]] - `imports_from` [EXTRACTED]
+- [[models.py_1]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_90

@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 601
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.agentsagentsi-qa]] - document - .agents/agents/i-qa.md
-- [[A. AWS Glue Jobs_3]] - document - .agents/agents/i-qa.md
-- [[B. AWS Step Functions_3]] - document - .agents/agents/i-qa.md
-- [[C. AWS Athena_3]] - document - .agents/agents/i-qa.md
-- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_3]] - document - .agents/agents/i-qa.md
-- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_3]] - document - .agents/agents/i-qa.md
-- [[F. IAM Policies_3]] - document - .agents/agents/i-qa.md
-- [[G. Tailscale  Network_3]] - document - .agents/agents/i-qa.md
-- [[General Rules_3]] - document - .agents/agents/i-qa.md
-- [[H. Service Control for Production Testing_3]] - document - .agents/agents/i-qa.md
-- [[H.1 Pause Glue Jobs Before Testing_3]] - document - .agents/agents/i-qa.md
-- [[H.2 Pause Step Functions Before Testing_3]] - document - .agents/agents/i-qa.md
-- [[H.3 Database Tables for Test Data_3]] - document - .agents/agents/i-qa.md
-- [[H.4 Cleanup Verification Checklist_3]] - document - .agents/agents/i-qa.md
-- [[Objective_9]] - document - .agents/agents/i-qa.md
-- [[Output Format_90]] - document - .agents/agents/i-qa.md
-- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_3]] - document - .agents/agents/i-qa.md
-- [[Role_243]] - document - .agents/agents/i-qa.md
-- [[Skill Quality Assurance (QA)_3]] - document - .agents/agents/i-qa.md
-- [[Testing Hierarchy_3]] - document - .agents/agents/i-qa.md
+- [[Alert JSONL Format]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[AlertDispatcher._send_notification(alert)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[AlertDispatcher.cleanup_seen()]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[AlertDispatcher.dispatch(alert)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[AlertDispatcher.get_digest(clear)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Configuration_16]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Environment Variables_6]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Function Details_27]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Key Classes  Functions_30]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Mode Enforce vs Monitor_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Module-Level Constants]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Operational Notes]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Purpose_148]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Related_34]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Responsibilities_32]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Threat Model_3]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[alert_dispatcher.py_2]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[alert_dispatcher.py_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 
 ## Live Query (requires Dataview plugin)
 

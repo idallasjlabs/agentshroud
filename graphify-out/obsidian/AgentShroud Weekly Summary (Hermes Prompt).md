@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/agentshroud-weekly-summary.txt"
 type: "document"
-community: "Report Delivery Format Instructions"
+community: "Community 536"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Report_Delivery_Format_Instructions
+  - community/Community_536
 ---
 
 # AgentShroud Weekly Summary (Hermes Prompt)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Report Delivery Format Instructions]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Report_Delivery_Format_Instructions
+#graphify/document #graphify/EXTRACTED #community/Community_536

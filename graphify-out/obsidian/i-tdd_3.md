@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-tdd.md"
 type: "document"
-community: "Community 1541"
+community: "Community 895"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1541
+  - community/Community_895
 ---
 
 # i-tdd.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Test-Driven Development (TDD)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1541
+#graphify/document #graphify/EXTRACTED #community/Community_895

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/cron/prompts/ai-security-standards-watch.txt"
 type: "document"
-community: "Agentic AI Threat Intelligence Cron Prompt"
+community: "Community 1969"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Agentic_AI_Threat_Intelligence_Cron_Prompt
+  - community/Community_1969
 ---
 
 # AI Security Standards Watch Cron Prompt
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agentic AI Threat Intelligence Cron Prompt]] - `semantically_similar_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Agentic_AI_Threat_Intelligence_Cron_Prompt
+#graphify/document #graphify/INFERRED #community/Community_1969

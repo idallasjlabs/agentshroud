@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 54"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_54
 ---
 
 # 100 messages through process_inbound in under 5 seconds.
 
 ## Connections
-- [[dot-test_100_inbound_messages_under_5s()]] - `rationale_for` [EXTRACTED]
+- [[.test_100_inbound_messages_under_5s()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_54

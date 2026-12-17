@@ -1,39 +1,37 @@
 ---
 type: community
-members: 26
+members: 24
 ---
 
 # Community 425
 
-**Members:** 26 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[API  Function Reference_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Anti-Patterns to Flag_45]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Architecture Decision Record (ADR)_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Changelog Entry_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Core Discipline Understand → Structure → Write → Validate_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Dependencies_36]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Document Structure_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Document-Type Patterns_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Expected output_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Expected ok_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Expected INFO Re-queued 3 jobs_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Formatting_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[If not → escalate to field team via ops-alerts_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Query the control DB_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[README — Entry Point for a Repo or Service_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Role_203]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Rules_47]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Runbook — Operational Decision Tree_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Skill Technical Writer (TW)_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Validation Checklist_15]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Voice & Tone_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[What Belongs Where_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Writing Style Rules_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[INFO Extracted 1,204 records → s3my-bucketlanding..._4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[openclawskillsi-twSKILL]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[→ {site site1, test_mode True, output_prefix _testsite1}_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[.__init__()_55]] - code - gateway/proxy/telegram_egress_notify.py
+- [[._api_url()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[._async_send()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[._send_request()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[._token_for()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[.answer_callback()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[.cleanup_expired()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[.edit_decision_message()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[.get_pending_count()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[.handle_callback()_1]] - code - gateway/proxy/telegram_egress_notify.py
+- [[.notify_pending()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[.send_text()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[Async wrapper around sync Telegram API call.]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[EgressTelegramNotifier]] - code - gateway/proxy/telegram_egress_notify.py
+- [[Process inline button callback. Returns action result.          Actions allow_1]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[Remove pending requests older than max_age_seconds. Returns count removed.]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[Replace the inline keyboard approval message with a decision record.          Re]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[Return the Telegram bot token to use for a given agent_id.          If the agent]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[Send Telegram message with time-limited approvedeny buttons.          Buttons]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[Send a plain text message — public transport for other gateway         component]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[Send a request to Telegram Bot API (sync, run in executor).]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[Send answerCallbackQuery to dismiss the button loading state.          Pass ``to]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[Sends Telegram inline keyboard notifications for egress approval.      Supports]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[test_egress_telegram_notify.py]] - code - gateway/tests/test_egress_telegram_notify.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,3 +39,16 @@ members: 26
 TABLE source_file, type FROM #community/Community_425
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 1154]]
+- 3 edges to [[_COMMUNITY_Community 1317]]
+- 3 edges to [[_COMMUNITY_Community 189]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+
+## Top bridge nodes
+- [[EgressTelegramNotifier]] - degree 24, connects to 5 communities
+- [[.answer_callback()]] - degree 4, connects to 1 community
+- [[.edit_decision_message()]] - degree 4, connects to 1 community
+- [[test_egress_telegram_notify.py]] - degree 2, connects to 1 community

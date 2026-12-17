@@ -8,7 +8,7 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Future Enhancements]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Future Enhancements_1]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 - [[Priority 1 Auto-Discovery]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 - [[Priority 2 Enhanced Extraction]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 - [[Priority 3 Screenshot Capture]] - document - docs/reference/BROWSER_FETCH_SKILL.md
@@ -26,4 +26,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 1124]]
 
 ## Top bridge nodes
-- [[Future Enhancements]] - degree 6, connects to 1 community
+- [[Future Enhancements_1]] - degree 6, connects to 1 community

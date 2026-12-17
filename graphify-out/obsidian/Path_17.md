@@ -1,16 +1,21 @@
 ---
-source_file: ""
+source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "_make_cve"
+community: "Community 344"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_cve
+  - community/Community_344
 ---
 
 # Path
 
 ## Connections
-- [[dot-_run_generate()]] - `references` [EXTRACTED]
+- [[.__init__()_111]] - `references` [EXTRACTED]
+- [[._compute_file_hash()]] - `references` [EXTRACTED]
+- [[._detect_modification_source()]] - `references` [EXTRACTED]
+- [[.scan_file()]] - `references` [EXTRACTED]
+- [[MemoryIntegrityConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_cve
+#graphify/code #graphify/EXTRACTED #community/Community_344

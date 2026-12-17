@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "rationale"
-community: "MemoryLifecycleManager"
+community: "Community 110"
 location: "L375"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MemoryLifecycleManager
+  - community/Community_110
 ---
 
 # Get retention actions taken in the last N hours.
 
 ## Connections
-- [[dot-get_recent_actions()]] - `rationale_for` [EXTRACTED]
+- [[.get_recent_actions()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MemoryLifecycleManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_110

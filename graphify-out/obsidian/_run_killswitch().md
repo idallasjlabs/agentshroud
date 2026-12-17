@@ -12,17 +12,14 @@ tags:
 # _run_killswitch()
 
 ## Connections
-- [[Any_1]] - `references` [EXTRACTED]
-- [[AuditResult]] - `uses` [INFERRED]
-- [[Execute a kill switch mode via the shared engine-backed implementation.…]] - `rationale_for` [EXTRACTED]
-- [[JSONResponse]] - `references` [EXTRACTED]
-- [[KillSwitchError]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
+- [[Any_73]] - `references` [EXTRACTED]
+- [[Execute a kill switch mode via the shared engine-backed implementation.      SCR]] - `rationale_for` [EXTRACTED]
+- [[JSONResponse_1]] - `references` [EXTRACTED]
+- [[SCLCaller_1]] - `references` [EXTRACTED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
-- [[execute_killswitch()]] - `indirect_call` [INFERRED]
 - [[killswitch_disconnect()]] - `calls` [EXTRACTED]
 - [[killswitch_freeze()]] - `calls` [EXTRACTED]
 - [[killswitch_shutdown()]] - `calls` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,25 +1,29 @@
 ---
 source_file: "gateway/proxy/slack_socket_client.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
+community: "Community 133"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/Community_133
 ---
 
 # SlackSocketClient
 
 ## Connections
-- [[dot-__init__()_204]] - `method` [EXTRACTED]
-- [[dot-_connect_and_handle()]] - `method` [EXTRACTED]
-- [[dot-_get_wss_url()]] - `method` [EXTRACTED]
-- [[dot-run()_13]] - `method` [EXTRACTED]
-- [[dot-stop()_9]] - `method` [EXTRACTED]
-- [[Maintains a persistent Socket Mode WebSocket connection to Slack. Call run() as…]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_54]] - `method` [EXTRACTED]
+- [[._connect_and_handle()]] - `method` [EXTRACTED]
+- [[._get_wss_url()]] - `method` [EXTRACTED]
+- [[.run()_5]] - `method` [EXTRACTED]
+- [[.stop()_4]] - `method` [EXTRACTED]
+- [[Maintains a persistent Socket Mode WebSocket connection to Slack.      Call run(]] - `rationale_for` [EXTRACTED]
+- [[SlackAPIProxy]] - `uses` [INFERRED]
+- [[SlackSocketClient_1]] - `uses` [INFERRED]
+- [[TestComputeBackoff]] - `uses` [INFERRED]
+- [[TestSlackSocketClient]] - `uses` [INFERRED]
 - [[_make_client()]] - `calls` [EXTRACTED]
 - [[slack_socket_client.py]] - `contains` [EXTRACTED]
 - [[test_slack_socket_client.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/Community_133

@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_egress_monitor.py"
+source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "EgressEvent"
-location: "L26"
+community: "Community 109"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/Community_109
 ---
 
 # monitor_config()
 
 ## Connections
-- [[EgressMonitorConfig]] - `uses` [INFERRED]
-- [[fixture_61]] - `references` [EXTRACTED]
-- [[test_egress_monitor.py]] - `contains` [EXTRACTED]
+- [[DNSFilterConfig]] - `calls` [EXTRACTED]
+- [[test_dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/Community_109

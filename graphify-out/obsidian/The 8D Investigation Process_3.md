@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/eightd-root-cause-analysis/SKILL.md"
+source_file: ".github/agents/i-eightd.agent.md"
 type: "document"
-community: "Community 445"
-location: "L58"
+community: "Community 382"
+location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_445
+  - community/Community_382
 ---
 
 # The 8D Investigation Process
@@ -23,4 +23,4 @@ tags:
 - [[D7 — Systemic Prevention_3]] - `contains` [EXTRACTED]
 - [[D8 — Documentation & Recognition_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_445
+#graphify/document #graphify/EXTRACTED #community/Community_382

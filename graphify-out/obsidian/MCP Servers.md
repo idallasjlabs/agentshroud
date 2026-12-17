@@ -12,6 +12,6 @@ tags:
 # MCP Servers
 
 ## Connections
-- [[Configuration Files_2]] - `contains` [EXTRACTED]
+- [[Configuration Files_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_2028

@@ -1,20 +1,20 @@
 ---
 source_file: ".agents/skills/i-bs/README.md"
 type: "document"
-community: "Branding Specialist (BS)"
+community: "Community 1412"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Branding_Specialist_BS
+  - community/Community_1412
 ---
 
 # Branding Specialist (BS)
 
 ## Connections
-- [[dot-agentsskillsi-bsREADME]] - `contains` [EXTRACTED]
-- [[Purpose_52]] - `contains` [EXTRACTED]
-- [[Related Skills_16]] - `contains` [EXTRACTED]
-- [[Usage_22]] - `contains` [EXTRACTED]
+- [[Purpose_8]] - `contains` [EXTRACTED]
+- [[README_8]] - `contains` [EXTRACTED]
+- [[Related Skills_11]] - `contains` [EXTRACTED]
+- [[Usage_13]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Branding_Specialist_BS
+#graphify/document #graphify/EXTRACTED #community/Community_1412

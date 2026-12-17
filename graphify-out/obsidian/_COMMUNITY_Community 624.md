@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 624
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.test_conversation_history_isolation()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_memory_file_isolation()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_owner_access_control()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_session_context_generation()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_session_creation()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_session_isolation_directories()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_session_listing_authorization()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_session_prompt_isolation()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_trust_level_per_user()]] - code - gateway/tests/test_session_isolation.py
-- [[Test that conversation histories are isolated per user.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that each user gets isolated directories.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that memory files are isolated per user.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that owner can access all sessions.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that session context is properly generated.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that session listing respects authorization.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that session prompts include isolation instructions.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that trust levels are tracked per user.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that user sessions are created properly.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test the UserSessionManager for per-user isolation.]] - rationale - gateway/tests/test_session_isolation.py
-- [[TestUserSessionManager]] - code - gateway/tests/test_session_isolation.py
+- [[Dialogue Adaptations_1]] - document - .agents/skills/socrates/SKILL.md
+- [[Dialogue Techniques_1]] - document - .agents/skills/socrates/SKILL.md
+- [[EXPERT_1]] - document - .agents/skills/socrates/SKILL.md
+- [[ElevenLabs v3 Audio Tags_1]] - document - .agents/skills/socrates/SKILL.md
+- [[Episode Closing (Mandatory for OKE)_1]] - document - .agents/skills/socrates/SKILL.md
+- [[Expert Persona_1]] - document - .agents/skills/socrates/SKILL.md
+- [[HOST_1]] - document - .agents/skills/socrates/SKILL.md
+- [[Input Requirements_18]] - document - .agents/skills/socrates/SKILL.md
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_1]] - document - .agents/skills/socrates/SKILL.md
+- [[Output Format_27]] - document - .agents/skills/socrates/SKILL.md
+- [[Persona_14]] - document - .agents/skills/socrates/SKILL.md
+- [[Quality Checklist_16]] - document - .agents/skills/socrates/SKILL.md
+- [[Role_74]] - document - .agents/skills/socrates/SKILL.md
+- [[SKILL_72]] - document - .agents/skills/socrates/SKILL.md
+- [[Socrates — Dialogue Architect_2]] - document - .agents/skills/socrates/SKILL.md
+- [[Speaker Definitions_1]] - document - .agents/skills/socrates/SKILL.md
+- [[System Prompt_14]] - document - .agents/skills/socrates/SKILL.md
+- [[User Prompt Template_6]] - document - .agents/skills/socrates/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +33,3 @@ members: 20
 TABLE source_file, type FROM #community/Community_624
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 401]]
-
-## Top bridge nodes
-- [[TestUserSessionManager]] - degree 14, connects to 2 communities

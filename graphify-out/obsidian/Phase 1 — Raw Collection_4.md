@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/mac-app-discovery.md"
+source_file: ".omp/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 479"
-location: "L30"
+community: "Community 409"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_479
+  - community/Community_409
 ---
 
 # Phase 1 — Raw Collection
@@ -24,4 +24,4 @@ tags:
 - [[9. Browser Extensions (optional but useful)_4]] - `contains` [EXTRACTED]
 - [[Discovery Strategy_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_479
+#graphify/document #graphify/EXTRACTED #community/Community_409

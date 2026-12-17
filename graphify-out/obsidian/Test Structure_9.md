@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tdd/SKILL.md"
+source_file: ".omp/agents/sec-offense.md"
 type: "document"
-community: "Community 997"
-location: "L27"
+community: "Community 587"
+location: "L281"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_997
+  - community/Community_587
 ---
 
 # Test Structure
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_7]] - `contains` [EXTRACTED]
+- [[Writing Exploit Tests_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_997
+#graphify/document #graphify/EXTRACTED #community/Community_587

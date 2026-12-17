@@ -1,19 +1,18 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "sunday-scan.sh"
+community: "Community 1497"
 location: "L1398"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-scansh
+  - community/Community_1497
 ---
 
 # sunday_docker_conns()
 
 ## Connections
-- [[_guard_docker_connections()]] - `calls` [EXTRACTED]
 - [[sunday-scan.sh]] - `defines` [EXTRACTED]
 - [[sunday_timeout()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-scansh
+#graphify/code #graphify/EXTRACTED #community/Community_1497

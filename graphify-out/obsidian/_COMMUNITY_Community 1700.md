@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1700
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Mnemosyne — Retention Engineer_9]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
-- [[Purpose_140]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
-- [[Related Skills_70]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
-- [[Usage_80]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
-- [[openclawskillsi-mnemosyneREADME]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
+- [[Bot Account (Manual Setup Required)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Clone Repo on Pi_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 3 GitHub Setup_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Repo Access_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1700
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 514]]
+
+## Top bridge nodes
+- [[Phase 3 GitHub Setup_1]] - degree 4, connects to 1 community

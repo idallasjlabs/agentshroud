@@ -1,31 +1,31 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "run_multi_host"
+community: "Community 1027"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_multi_host
+  - community/Community_1027
 ---
 
 # run_multi_host()
 
 ## Connections
-- [[dot-test_all_pass()]] - `calls` [EXTRACTED]
-- [[dot-test_empty_host_list_is_not_ok()]] - `calls` [EXTRACTED]
-- [[dot-test_mixed_pass_fail_unreachable()]] - `calls` [EXTRACTED]
-- [[dot-test_on_host_callback_invoked_per_host()]] - `calls` [EXTRACTED]
-- [[dot-test_output_tail_is_truncated()]] - `calls` [EXTRACTED]
-- [[dot-test_runner_exception_marks_unreachable()]] - `calls` [EXTRACTED]
-- [[HostResult]] - `calls` [EXTRACTED]
+- [[.test_all_pass()_1]] - `calls` [EXTRACTED]
+- [[.test_empty_host_list_is_not_ok()]] - `calls` [EXTRACTED]
+- [[.test_mixed_pass_fail_unreachable()]] - `calls` [EXTRACTED]
+- [[.test_on_host_callback_invoked_per_host()]] - `calls` [EXTRACTED]
+- [[.test_output_tail_is_truncated()]] - `calls` [EXTRACTED]
+- [[.test_runner_exception_marks_unreachable()]] - `calls` [EXTRACTED]
+- [[HostResult]] - `references` [EXTRACTED]
 - [[HostRunner]] - `references` [EXTRACTED]
-- [[MultiHostResult]] - `calls` [EXTRACTED]
-- [[Run ``command`` on each host via ``runner`` and aggregate the results. A runner…]] - `rationale_for` [EXTRACTED]
-- [[classify()_1]] - `calls` [EXTRACTED]
-- [[main()_35]] - `calls` [EXTRACTED]
+- [[MultiHostResult]] - `references` [EXTRACTED]
+- [[Run ``command`` on each host via ``runner`` and aggregate the results.      A ru]] - `rationale_for` [EXTRACTED]
+- [[classify()]] - `calls` [EXTRACTED]
+- [[main()_16]] - `calls` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
-- [[tail()]] - `calls` [EXTRACTED]
+- [[tail()_1]] - `calls` [EXTRACTED]
 - [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_multi_host
+#graphify/code #graphify/EXTRACTED #community/Community_1027

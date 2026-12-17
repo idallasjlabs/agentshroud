@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/hermes.md"
+source_file: ".cursor/agents/i-mcpm-auth-reset.md"
 type: "document"
-community: "Hermes — Reference Verifier"
-location: "L9"
+community: "Community 210"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hermes__Reference_Verifier
+  - community/Community_210
 ---
 
 # Role
 
 ## Connections
-- [[Hermes — Reference Verifier_6]] - `contains` [EXTRACTED]
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier
+#graphify/document #graphify/EXTRACTED #community/Community_210

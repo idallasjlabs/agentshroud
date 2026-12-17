@@ -1,20 +1,20 @@
 ---
 source_file: ".agents/skills/sad/README.md"
 type: "document"
-community: "System Audit Documentation"
+community: "Community 1505"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/System_Audit_Documentation
+  - community/Community_1505
 ---
 
 # System Audit Documentation
 
 ## Connections
-- [[Purpose_63]] - `contains` [EXTRACTED]
-- [[Related Skills_27]] - `contains` [EXTRACTED]
-- [[Usage_33]] - `contains` [EXTRACTED]
-- [[sadREADME]] - `contains` [EXTRACTED]
+- [[Purpose_31]] - `contains` [EXTRACTED]
+- [[README_31]] - `contains` [EXTRACTED]
+- [[Related Skills_37]] - `contains` [EXTRACTED]
+- [[Usage_37]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/System_Audit_Documentation
+#graphify/document #graphify/EXTRACTED #community/Community_1505

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-athena/SKILL.md"
+source_file: ".opencode/agents/athena.md"
 type: "document"
-community: "Community 1074"
-location: "L131"
+community: "Community 953"
+location: "L132"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1074
+  - community/Community_953
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[description of what this does_7]] - `contains` [EXTRACTED]
+- [[description of what this does_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1074
+#graphify/document #graphify/EXTRACTED #community/Community_953

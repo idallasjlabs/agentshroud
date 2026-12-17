@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-production.md"
 type: "document"
-community: "Community 1185"
+community: "Community 668"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1185
+  - community/Community_668
 ---
 
 # i-production.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Incident Response (INCIDENT)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1185
+#graphify/document #graphify/EXTRACTED #community/Community_668

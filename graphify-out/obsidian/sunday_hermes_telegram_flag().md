@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 869"
-location: "L662"
+community: "Community 129"
+location: "L1075"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_869
+  - community/Community_129
 ---
 
 # sunday_hermes_telegram_flag()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sunday-scan.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_869
+#graphify/code #graphify/EXTRACTED #community/Community_129

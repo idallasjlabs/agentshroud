@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "[1.5.0] \"A2A Governance\" (2026-08-14)"
-location: "L715"
+community: "Community 839"
+location: "L221"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/150_A2A_Governance_2026-08-14
+  - community/Community_839
 ---
 
 # Summary
 
 ## Connections
-- [[1.0.0 — featv1.0.0 — Fortress (2026-03-31)]] - `contains` [EXTRACTED]
+- [[1.5.1 A2A Governance (2026-08-22)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/150_A2A_Governance_2026-08-14
+#graphify/document #graphify/EXTRACTED #community/Community_839

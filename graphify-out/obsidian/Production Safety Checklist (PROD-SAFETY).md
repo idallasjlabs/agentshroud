@@ -1,20 +1,20 @@
 ---
 source_file: ".agents/skills/i-ps/README.md"
 type: "document"
-community: "Production Safety Checklist (PROD-SAFETY)"
+community: "Community 1421"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Production_Safety_Checklist_PROD-SAFETY
+  - community/Community_1421
 ---
 
 # Production Safety Checklist (PROD-SAFETY)
 
 ## Connections
-- [[dot-agentsskillsi-psREADME]] - `contains` [EXTRACTED]
-- [[Purpose_58]] - `contains` [EXTRACTED]
-- [[Related Skills_22]] - `contains` [EXTRACTED]
-- [[Usage_28]] - `contains` [EXTRACTED]
+- [[Purpose_21]] - `contains` [EXTRACTED]
+- [[README_21]] - `contains` [EXTRACTED]
+- [[Related Skills_27]] - `contains` [EXTRACTED]
+- [[Usage_27]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Production_Safety_Checklist_PROD-SAFETY
+#graphify/document #graphify/EXTRACTED #community/Community_1421

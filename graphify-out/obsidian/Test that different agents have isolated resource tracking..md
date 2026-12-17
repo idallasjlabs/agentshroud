@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_resource_guard.py"
 type: "rationale"
-community: "TestResourceGuard"
+community: "Community 147"
 location: "L143"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestResourceGuard
+  - community/Community_147
 ---
 
 # Test that different agents have isolated resource tracking.
 
 ## Connections
-- [[dot-test_multiple_agents_isolated()]] - `rationale_for` [EXTRACTED]
+- [[.test_multiple_agents_isolated()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestResourceGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_147

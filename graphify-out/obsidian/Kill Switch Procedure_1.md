@@ -1,19 +1,26 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Kill Switch Procedure.md"
 type: "document"
-community: "Architecture Overview.md"
-location: "L1"
+community: "Community 797"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overviewmd
+  - community/Community_797
 ---
 
-# Kill Switch Procedure.md
+# Kill Switch Procedure
 
 ## Connections
+- [[Kill Switch Actions]] - `contains` [EXTRACTED]
+- [[Kill Switch Monitoring]] - `contains` [EXTRACTED]
 - [[Kill Switch Procedure]] - `contains` [EXTRACTED]
-- [[Quick Reference_14]] - `references` [EXTRACTED]
-- [[Shutdown & Recovery]] - `references` [EXTRACTED]
+- [[Method 1 Dashboard (Recommended)]] - `contains` [EXTRACTED]
+- [[Method 2 API]] - `contains` [EXTRACTED]
+- [[Method 3 Script]] - `contains` [EXTRACTED]
+- [[Method 4 Docker Direct (Last Resort)]] - `contains` [EXTRACTED]
+- [[Post-Kill Switch Procedure]] - `contains` [EXTRACTED]
+- [[Related Notes_68]] - `contains` [EXTRACTED]
+- [[When to Use]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
+#graphify/document #graphify/EXTRACTED #community/Community_797

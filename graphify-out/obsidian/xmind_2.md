@@ -1,22 +1,22 @@
 ---
-source_file: ".github/mcp.json"
+source_file: ".mcp.json"
 type: "code"
-community: ".github/mcp.json"
+community: "Community 522"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/github/mcpjson
+  - community/Community_522
 ---
 
 # xmind
 
 ## Connections
-- [[dot-githubmcp.json]] - `contains` [EXTRACTED]
-- [[opthomebrewbinnpx_1]] - `references` [EXTRACTED]
-- [[PATH_52]] - `requires_env` [EXTRACTED]
+- [[.mcp.json]] - `contains` [EXTRACTED]
+- [[opthomebrewbinnpx_2]] - `references` [EXTRACTED]
+- [[PATH_2]] - `requires_env` [EXTRACTED]
 - [[autoOpenFile_2]] - `requires_env` [EXTRACTED]
 - [[outputPath_2]] - `requires_env` [EXTRACTED]
-- [[xmind-generator-mcp_1]] - `references` [EXTRACTED]
+- [[xmind-generator-mcp_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/github/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_522

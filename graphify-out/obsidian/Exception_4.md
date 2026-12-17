@@ -1,16 +1,31 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "Community 1250"
+community: "Community 21"
+location: "L125"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_1250
+  - graphify/INFERRED
+  - community/Community_21
 ---
 
 # Exception
 
 ## Connections
-- [[SkillGuardBlocked]] - `inherits` [EXTRACTED]
+- [[.__init__()_202]] - `references` [EXTRACTED]
+- [[ConnectionPool]] - `uses` [INFERRED]
+- [[HttpSseConnection]] - `uses` [INFERRED]
+- [[MCPAuditTrail]] - `uses` [INFERRED]
+- [[MCPInspector]] - `uses` [INFERRED]
+- [[MCPPermissionManager]] - `uses` [INFERRED]
+- [[MCPProxy]] - `uses` [INFERRED]
+- [[MCPProxyConfig]] - `uses` [INFERRED]
+- [[MCPServerConfig]] - `uses` [INFERRED]
+- [[MCPToolCall]] - `uses` [INFERRED]
+- [[MCPToolConfig]] - `uses` [INFERRED]
+- [[MCPToolResult]] - `uses` [INFERRED]
+- [[MCPTransport]] - `uses` [INFERRED]
+- [[PermissionLevel]] - `uses` [INFERRED]
+- [[StdioConnection]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1250
+#graphify/code #graphify/INFERRED #community/Community_21

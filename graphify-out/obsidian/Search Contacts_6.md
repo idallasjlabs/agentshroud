@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/icloud.md"
+source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
 type: "document"
-community: "Community 409"
-location: "L58"
+community: "Community 376"
+location: "L57"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_409
+  - community/Community_376
 ---
 
 # Search Contacts
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Contact Operations_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_409
+#graphify/document #graphify/EXTRACTED #community/Community_376

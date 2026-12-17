@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Press Kit"
+community: "Community 1490"
 location: "L181"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Press_Kit
+  - community/Community_1490
 ---
 
 # About AgentShroud™
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Press Kit]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Press_Kit
+#graphify/document #graphify/EXTRACTED #community/Community_1490

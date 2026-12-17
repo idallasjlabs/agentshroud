@@ -1,19 +1,19 @@
 ---
 source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
 type: "document"
-community: "Credential Security Policy"
+community: "Community 421"
 location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Credential_Security_Policy
+  - community/Community_421
 ---
 
 # Option 4: Role-Based Access Control
 
 ## Connections
 - [[CREDENTIAL-SECURITY-POLICY]] - `references` [EXTRACTED]
-- [[Implementation Status_1]] - `contains` [EXTRACTED]
-- [[Implementation Strategy]] - `contains` [EXTRACTED]
+- [[Implementation Status]] - `contains` [EXTRACTED]
+- [[Implementation Strategy_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Credential_Security_Policy
+#graphify/document #graphify/EXTRACTED #community/Community_421

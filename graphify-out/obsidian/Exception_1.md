@@ -1,16 +1,32 @@
 ---
-source_file: ""
+source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "OAuthSecurityValidator"
+community: "Community 301"
+location: "L417"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/OAuthSecurityValidator
+  - graphify/INFERRED
+  - community/Community_301
 ---
 
 # Exception
 
 ## Connections
-- [[OAuthError]] - `inherits` [EXTRACTED]
+- [[.test_forward_middleware_error_handling()]] - `calls` [EXTRACTED]
+- [[Action_1]] - `uses` [INFERRED]
+- [[ApprovalMode]] - `uses` [INFERRED]
+- [[ApprovalRequest_3]] - `uses` [INFERRED]
+- [[AuditExportConfig_1]] - `uses` [INFERRED]
+- [[AuditExporter]] - `uses` [INFERRED]
+- [[LedgerEntry_1]] - `uses` [INFERRED]
+- [[LedgerQueryResponse_1]] - `uses` [INFERRED]
+- [[MiddlewareManager]] - `uses` [INFERRED]
+- [[Resource_1]] - `uses` [INFERRED]
+- [[Role_1]] - `uses` [INFERRED]
+- [[SSHExecRequest_1]] - `uses` [INFERRED]
+- [[SSHExecResponse]] - `uses` [INFERRED]
+- [[SSHWriteFileRequest_1]] - `uses` [INFERRED]
+- [[SSHWriteFileResponse]] - `uses` [INFERRED]
+- [[global_exception_handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator
+#graphify/code #graphify/INFERRED #community/Community_301

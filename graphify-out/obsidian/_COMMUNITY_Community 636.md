@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 636
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.agentsagentsi-pm]] - document - .agents/agents/i-pm.md
-- [[Assigning Work_2]] - document - .agents/agents/i-pm.md
-- [[CHANGELOG.md Updates_2]] - document - .agents/agents/i-pm.md
-- [[Continuity Files_2]] - document - .agents/agents/i-pm.md
-- [[Definition of Done (from CLAUDE.md)_2]] - document - .agents/agents/i-pm.md
-- [[Escalation_2]] - document - .agents/agents/i-pm.md
-- [[Known Risks_2]] - document - .agents/agents/i-pm.md
-- [[Project Roadmap_2]] - document - .agents/agents/i-pm.md
-- [[Quick Status (for chatTelegram)_2]] - document - .agents/agents/i-pm.md
-- [[README.md Updates_2]] - document - .agents/agents/i-pm.md
-- [[Risk Management_2]] - document - .agents/agents/i-pm.md
-- [[Role_252]] - document - .agents/agents/i-pm.md
-- [[Skill Project Management (PM)_2]] - document - .agents/agents/i-pm.md
-- [[Status Reporting_2]] - document - .agents/agents/i-pm.md
-- [[Task Coordination_2]] - document - .agents/agents/i-pm.md
-- [[Tracking Format_2]] - document - .agents/agents/i-pm.md
-- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_2]] - document - .agents/agents/i-pm.md
-- [[`session-notesCONTINUE.md` (always current)_2]] - document - .agents/agents/i-pm.md
-- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_2]] - document - .agents/agents/i-pm.md
+- [[All Dependencies_1]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[All Dependencies]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Authentication_2]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Bot  Docker Container Dependencies]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Configuration_23]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Core Framework]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Data Storage]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Dependency Notes]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Gateway Python Dependencies (`gatewayrequirements.txt`)]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Installed from External Sources]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Networking]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Node.js Packages (installed globally)]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[PII Detection_1]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Related Notes_38]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[System Packages (apt)]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Testing_1]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Utilities]] - document - docs/vault/05 - Dependencies/All Dependencies.md
 
 ## Live Query (requires Dataview plugin)
 

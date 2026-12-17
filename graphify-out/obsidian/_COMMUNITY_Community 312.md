@@ -1,43 +1,40 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 312
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Action requires approval but none granted_5]] - document - .cursor/agents/browser.md
-- [[Browser timeout_6]] - document - .cursor/agents/browser.md
-- [[CAPTCHA detected_6]] - document - .cursor/agents/browser.md
-- [[Rate limit exceeded_5]] - document - .cursor/agents/browser.md
-- [[URL not in allowlist_6]] - document - .cursor/agents/browser.md
-- [[.cursoragentsbrowser]] - document - .cursor/agents/browser.md
-- [[1. Always Specify Risk Level_5]] - document - .cursor/agents/browser.md
-- [[2. Use Allowlisting Liberally_5]] - document - .cursor/agents/browser.md
-- [[3. Take Screenshots for Audit Trail_5]] - document - .cursor/agents/browser.md
-- [[4. Handle CAPTCHAs Gracefully_5]] - document - .cursor/agents/browser.md
-- [[5. Never Extract Credentials_5]] - document - .cursor/agents/browser.md
-- [[Approval Integration_5]] - document - .cursor/agents/browser.md
-- [[Audit Logging_6]] - document - .cursor/agents/browser.md
-- [[Best Practices_13]] - document - .cursor/agents/browser.md
-- [[Browser — Secure Browser Automation_7]] - document - .cursor/agents/browser.md
-- [[Click Element_5]] - document - .cursor/agents/browser.md
-- [[Core Security Principles_5]] - document - .cursor/agents/browser.md
-- [[Example Apple ID Creation (Semi-Automated)_5]] - document - .cursor/agents/browser.md
-- [[Extract Data_5]] - document - .cursor/agents/browser.md
-- [[Fetch JavaScript-Heavy Page (Node.js)_4]] - document - .cursor/agents/browser.md
-- [[Fill Form_4]] - document - .cursor/agents/browser.md
-- [[Limitations_6]] - document - .cursor/agents/browser.md
-- [[Navigate to URL_5]] - document - .cursor/agents/browser.md
-- [[Risk Levels_5]] - document - .cursor/agents/browser.md
-- [[Security Architecture_7]] - document - .cursor/agents/browser.md
-- [[Security Configuration_5]] - document - .cursor/agents/browser.md
-- [[Security Guarantees_6]] - document - .cursor/agents/browser.md
-- [[Take Screenshot_5]] - document - .cursor/agents/browser.md
-- [[Troubleshooting_40]] - document - .cursor/agents/browser.md
-- [[Usage_111]] - document - .cursor/agents/browser.md
+- [[Anti-Patterns to Flag_1]] - document - .agents/agents/i-mm.md
+- [[Brainstorming Session Map]] - document - .agents/agents/i-mm.md
+- [[Core Discipline Frame → Structure → Generate → Validate]] - document - .agents/agents/i-mm.md
+- [[Curriculum Design (with `i-atlas`)]] - document - .agents/agents/i-mm.md
+- [[Decision Tree Map]] - document - .agents/agents/i-mm.md
+- [[Dependencies_1]] - document - .agents/agents/i-mm.md
+- [[Example FODL Pipeline Overview]] - document - .agents/agents/i-mm.md
+- [[Export and Sharing Conventions]] - document - .agents/agents/i-mm.md
+- [[Hierarchy Design — Outline First]] - document - .agents/agents/i-mm.md
+- [[Invocation Pattern]] - document - .agents/agents/i-mm.md
+- [[Knowledge Map (PKE  OKE integration)]] - document - .agents/agents/i-mm.md
+- [[MCP Tool markmap-mcp-server]] - document - .agents/agents/i-mm.md
+- [[MCP Tool xmind-generator-mcp]] - document - .agents/agents/i-mm.md
+- [[Markdown-to-Mindmap Conversion]] - document - .agents/agents/i-mm.md
+- [[Markmap Generation via MCP]] - document - .agents/agents/i-mm.md
+- [[Markmap Invocation Pattern]] - document - .agents/agents/i-mm.md
+- [[Markmap Source Format]] - document - .agents/agents/i-mm.md
+- [[Outline Template]] - document - .agents/agents/i-mm.md
+- [[Project Planning Map]] - document - .agents/agents/i-mm.md
+- [[Role_20]] - document - .agents/agents/i-mm.md
+- [[Rules_1]] - document - .agents/agents/i-mm.md
+- [[Skill Mindmap Architect (MM)]] - document - .agents/agents/i-mm.md
+- [[Use Case Patterns]] - document - .agents/agents/i-mm.md
+- [[Validation Checklist]] - document - .agents/agents/i-mm.md
+- [[When to Use Mindmaps vs Other Formats]] - document - .agents/agents/i-mm.md
+- [[XMind Generation via MCP]] - document - .agents/agents/i-mm.md
+- [[i-mm]] - document - .agents/agents/i-mm.md
 
 ## Live Query (requires Dataview plugin)
 

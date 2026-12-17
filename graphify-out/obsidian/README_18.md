@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-pm/README.md"
 type: "document"
-community: "Community 1915"
+community: "Community 685"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1915
+  - community/Community_685
 ---
 
 # README.md
@@ -15,4 +15,4 @@ tags:
 - [[Project Management (PM)]] - `contains` [EXTRACTED]
 - [[Project Management (README)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1915
+#graphify/document #graphify/EXTRACTED #community/Community_685

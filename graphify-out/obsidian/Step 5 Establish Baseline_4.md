@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/eightd-root-cause-analysis.md"
+source_file: ".omp/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "Community 448"
-location: "L170"
+community: "Community 386"
+location: "L169"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_448
+  - community/Community_386
 ---
 
 # Step 5: Establish Baseline
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[D2 — Problem Description (Data Collection & Characterization)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_448
+#graphify/document #graphify/EXTRACTED #community/Community_386

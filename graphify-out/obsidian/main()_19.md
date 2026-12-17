@@ -1,18 +1,20 @@
 ---
-source_file: "skills/openclaw/nano-banana-pro/scripts/generate_image.py"
+source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "generate_image.py"
-location: "L32"
+community: "Community 39"
+location: "L1348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_imagepy
+  - community/Community_39
 ---
 
 # main()
 
 ## Connections
-- [[generate_image.py]] - `contains` [EXTRACTED]
-- [[get_api_key()]] - `calls` [EXTRACTED]
+- [[Path_52]] - `calls` [EXTRACTED]
+- [[discover()]] - `calls` [EXTRACTED]
+- [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
+- [[run_inventory()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_imagepy
+#graphify/code #graphify/EXTRACTED #community/Community_39

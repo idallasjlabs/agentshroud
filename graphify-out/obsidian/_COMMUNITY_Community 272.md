@@ -1,45 +1,36 @@
 ---
 type: community
-members: 32
+members: 23
 ---
 
 # Community 272
 
-**Members:** 32 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[.__init__()_179]] - code - gateway/proxy/pipeline.py
-- [[.__init__()_180]] - code - gateway/proxy/pipeline.py
-- [[.__len__()_1]] - code - gateway/proxy/pipeline.py
-- [[.last_hash()_1]] - code - gateway/proxy/pipeline.py
-- [[.test_append_chain()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_append_owner_bypass_persists_high_severity()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_append_single()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_chain_continuity_preserved_across_wrap()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_content_hash_deterministic()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_default_window_is_10k()_1]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_different_content_different_hash()_1]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_entries_returns_copy()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_genesis()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_metadata()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_persisted_event_records_true_previous_hash()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_tamper_in_retained_window_detected()_1]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_unwrapped_chain_must_anchor_at_genesis()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_verify_chain_valid_after_wrap()_1]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_verify_tampered_chain_hash()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_verify_tampered_previous_hash()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_verify_valid()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_window_capped_at_max_entries()_1]] - code - gateway/tests/test_pipeline_unit.py
-- [[.total_appended()_1]] - code - gateway/proxy/pipeline.py
-- [[A self-consistent window on a forged anchor must fail when the chain never…]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[AuditChain]] - code - gateway/proxy/pipeline.py
-- [[SHA-256 hash chain for tamper-evident audit logging.]] - rationale - gateway/proxy/pipeline.py
-- [[TestAuditChain_1]] - code - gateway/tests/test_pipeline_unit.py
-- [[TestAuditChainBounded]] - code - gateway/tests/test_pipeline_unit.py
-- [[Tests for the SHA-256 hash chain.]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[The fire-and-forget SQLite log must record the entry's actual previous_hash,…]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[The in-memory window must be bounded; full history lives in SQLite.]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[append_owner_bypass writes to the hash chain AND persists a HIGH 'owner_bypass'…]] - rationale - gateway/tests/test_pipeline_unit.py
+- [[._check_description_parameter_mismatch()]] - code - gateway/security/approval_hardening.py
+- [[._check_misleading_language()]] - code - gateway/security/approval_hardening.py
+- [[._check_parameter_obfuscation()]] - code - gateway/security/approval_hardening.py
+- [[._check_repeat_request_patterns()]] - code - gateway/security/approval_hardening.py
+- [[._create_parameter_fingerprint()]] - code - gateway/security/approval_hardening.py
+- [[._format_parameters_with_highlighting()]] - code - gateway/security/approval_hardening.py
+- [[._normalize_description()]] - code - gateway/security/approval_hardening.py
+- [[.analyze_request()]] - code - gateway/security/approval_hardening.py
+- [[.format_hardened_message()]] - code - gateway/security/approval_hardening.py
+- [[.get_stats()_13]] - code - gateway/security/approval_hardening.py
+- [[.is_request_in_cooldown()]] - code - gateway/security/approval_hardening.py
+- [[Analyze an approval request for potential deception or social engineering.]] - rationale - gateway/security/approval_hardening.py
+- [[Any_42]] - code - gateway/security/approval_hardening.py
+- [[Check for misleading language patterns in description.]] - rationale - gateway/security/approval_hardening.py
+- [[Check for mismatch between description and actual parameters.]] - rationale - gateway/security/approval_hardening.py
+- [[Check for obfuscated or encoded parameters.]] - rationale - gateway/security/approval_hardening.py
+- [[Check for patterns indicating repeat request attempts.]] - rationale - gateway/security/approval_hardening.py
+- [[Check if a similar request is still in cooldown period.]] - rationale - gateway/security/approval_hardening.py
+- [[Create a fingerprint for request parameters.]] - rationale - gateway/security/approval_hardening.py
+- [[Format an approval message with hardening measures applied.]] - rationale - gateway/security/approval_hardening.py
+- [[Format parameters with risk highlighting.]] - rationale - gateway/security/approval_hardening.py
+- [[Get statistics about approval hardening.]] - rationale - gateway/security/approval_hardening.py
+- [[Normalize description by removing misleading language.]] - rationale - gateway/security/approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,19 +40,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 512]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 1587]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 2184]]
+- 11 edges to [[_COMMUNITY_Community 278]]
+- 6 edges to [[_COMMUNITY_Community 367]]
+- 1 edge to [[_COMMUNITY_Community 1678]]
 
 ## Top bridge nodes
-- [[AuditChain]] - degree 43, connects to 6 communities
-- [[.test_append_owner_bypass_persists_high_severity()]] - degree 5, connects to 2 communities
-- [[.test_persisted_event_records_true_previous_hash()]] - degree 5, connects to 2 communities
-- [[.__init__()_180]] - degree 3, connects to 2 communities
-- [[TestAuditChain_1]] - degree 13, connects to 1 community
+- [[.analyze_request()]] - degree 9, connects to 2 communities
+- [[._check_repeat_request_patterns()]] - degree 6, connects to 2 communities
+- [[._check_description_parameter_mismatch()]] - degree 5, connects to 2 communities
+- [[._check_parameter_obfuscation()]] - degree 5, connects to 2 communities
+- [[.format_hardened_message()]] - degree 5, connects to 2 communities

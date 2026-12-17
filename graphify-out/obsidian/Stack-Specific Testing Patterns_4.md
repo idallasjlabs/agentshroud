@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-tdd.md"
+source_file: ".omp/agents/i-tdd.md"
 type: "document"
-community: "Community 1047"
+community: "Community 891"
 location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1047
+  - community/Community_891
 ---
 
 # Stack-Specific Testing Patterns
@@ -19,4 +19,4 @@ tags:
 - [[Step Function Input Validation_4]] - `contains` [EXTRACTED]
 - [[Zabbix API  →  `unittest.mock`_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1047
+#graphify/document #graphify/EXTRACTED #community/Community_891

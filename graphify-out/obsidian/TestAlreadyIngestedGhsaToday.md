@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "test_daily_cve_report.py"
+community: "Community 66"
 location: "L1447"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_daily_cve_reportpy
+  - community/Community_66
 ---
 
 # TestAlreadyIngestedGhsaToday
 
 ## Connections
-- [[dot-test_returns_false_when_file_missing()_2]] - `method` [EXTRACTED]
-- [[dot-test_returns_false_when_ingested_yesterday()]] - `method` [EXTRACTED]
-- [[dot-test_returns_true_when_ingested_today()]] - `method` [EXTRACTED]
+- [[.test_returns_false_when_file_missing()_2]] - `method` [EXTRACTED]
+- [[.test_returns_false_when_ingested_yesterday()]] - `method` [EXTRACTED]
+- [[.test_returns_true_when_ingested_today()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_daily_cve_reportpy
+#graphify/code #graphify/EXTRACTED #community/Community_66

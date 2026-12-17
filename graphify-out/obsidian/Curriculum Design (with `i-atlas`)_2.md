@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-mm.md"
 type: "document"
-community: "Skill: Mindmap Architect (MM)"
+community: "Community 323"
 location: "L256"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Mindmap_Architect_MM
+  - community/Community_323
 ---
 
 # Curriculum Design (with `/i-atlas`)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Use Case Patterns_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM
+#graphify/document #graphify/EXTRACTED #community/Community_323

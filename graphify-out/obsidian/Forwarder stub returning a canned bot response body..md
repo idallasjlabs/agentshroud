@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "rationale"
-community: "test_e2e_proxy.py"
+community: "Community 17"
 location: "L410"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/Community_17
 ---
 
 # Forwarder stub returning a canned bot response body.
 
 ## Connections
-- [[_StubForwarder]] - `rationale_for` [EXTRACTED]
+- [[_StubForwarder_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_17

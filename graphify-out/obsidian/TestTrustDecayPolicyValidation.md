@@ -1,21 +1,26 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "code"
-community: "TrustManager"
+community: "Community 6"
 location: "L449"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TrustManager
+  - graphify/INFERRED
+  - community/Community_6
 ---
 
 # TestTrustDecayPolicyValidation
 
 ## Connections
-- [[dot-test_fraction_above_one_rejected()]] - `method` [EXTRACTED]
-- [[dot-test_zero_decay_fraction_rejected()]] - `method` [EXTRACTED]
-- [[dot-test_zero_max_depth_rejected()]] - `method` [EXTRACTED]
+- [[.test_fraction_above_one_rejected()]] - `method` [EXTRACTED]
+- [[.test_zero_decay_fraction_rejected()]] - `method` [EXTRACTED]
+- [[.test_zero_max_depth_rejected()]] - `method` [EXTRACTED]
+- [[BotIncidentSeverity]] - `uses` [INFERRED]
+- [[CrossBotTrustLedger]] - `uses` [INFERRED]
+- [[IncidentRecord]] - `uses` [INFERRED]
+- [[TrustConfig]] - `uses` [INFERRED]
 - [[TrustDecayPolicy]] - `uses` [INFERRED]
+- [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/Community_6

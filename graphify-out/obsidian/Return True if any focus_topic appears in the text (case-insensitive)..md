@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "rationale"
-community: "test_collaborator_responses.py"
+community: "Community 12"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_collaborator_responsespy
+  - community/Community_12
 ---
 
 # Return True if any focus_topic appears in the text (case-insensitive).
 
 ## Connections
-- [[dot-matches_topic()]] - `rationale_for` [EXTRACTED]
+- [[.matches_topic()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_collaborator_responsespy
+#graphify/rationale #graphify/EXTRACTED #community/Community_12

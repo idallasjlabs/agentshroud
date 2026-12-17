@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "a2a_policy.py"
+community: "Community 300"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/a2a_policypy
+  - community/Community_300
 ---
 
 # _BaseAddress
@@ -13,4 +14,4 @@ tags:
 ## Connections
 - [[_canonicalize_ip_literal()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/a2a_policypy
+#graphify/code #graphify/EXTRACTED #community/Community_300

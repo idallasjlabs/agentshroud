@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Header_7]] - `contains` [EXTRACTED]
-- [[Safety_8]] - `contains` [EXTRACTED]
+- [[Safety_7]] - `contains` [EXTRACTED]
 - [[Skill Pull Request (PR) Generator_7]] - `contains` [EXTRACTED]
 - [[Technical Detail_7]] - `contains` [EXTRACTED]
 

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1912
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.ompagentsi-code-reviewer]] - document - .omp/agents/i-code-reviewer.md
-- [[Playbook_24]] - document - .omp/agents/i-code-reviewer.md
-- [[Testing types owned (priority order)_24]] - document - .omp/agents/i-code-reviewer.md
-- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_3]] - document - .omp/agents/i-code-reviewer.md
+- [[Skill devsecops_5]] - document - .opencode/agents/i-devsecops.md
+- [[i-devsecops_3]] - document - .opencode/agents/i-devsecops.md
 
 ## Live Query (requires Dataview plugin)
 

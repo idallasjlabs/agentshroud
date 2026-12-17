@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "test_session_manager.py"
+community: "Community 107"
 location: "L86"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_session_managerpy
+  - community/Community_107
 ---
 
 # Create session from dictionary.
 
 ## Connections
-- [[dot-from_dict()_4]] - `rationale_for` [EXTRACTED]
+- [[.from_dict()_11]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_session_managerpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_107

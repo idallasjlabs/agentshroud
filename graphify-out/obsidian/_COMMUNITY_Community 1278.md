@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[.agentsskillsi-secREADME]] - document - .agents/skills/i-sec/README.md
-- [[Purpose_6]] - document - .agents/skills/i-sec/README.md
-- [[Related Skills]] - document - .agents/skills/i-sec/README.md
+- [[Purpose_23]] - document - .agents/skills/i-sec/README.md
+- [[README_23]] - document - .agents/skills/i-sec/README.md
+- [[Related Skills_29]] - document - .agents/skills/i-sec/README.md
 - [[Security Review (SEC)]] - document - .agents/skills/i-sec/README.md
-- [[Usage]] - document - .agents/skills/i-sec/README.md
-- [[hermesagentsi-security-reviewer]] - document - docker/config/hermes/agents/i-security-reviewer.md
-- [[openclawagentsi-security-reviewer]] - document - docker/config/openclaw/agents/i-security-reviewer.md
-- [[security-reviewer]] - document - docker/config/hermes/agents/i-security-reviewer.md
-- [[security-reviewer_1]] - document - docker/config/openclaw/agents/i-security-reviewer.md
+- [[Usage_29]] - document - .agents/skills/i-sec/README.md
+- [[i-security-reviewer_4]] - document - docker/config/hermes/agents/i-security-reviewer.md
+- [[i-security-reviewer_5]] - document - docker/config/openclaw/agents/i-security-reviewer.md
+- [[security-reviewer_5]] - document - docker/config/hermes/agents/i-security-reviewer.md
+- [[security-reviewer_6]] - document - docker/config/openclaw/agents/i-security-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 

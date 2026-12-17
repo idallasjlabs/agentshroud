@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 1787"
-location: "L2034"
+community: "Community 20"
+location: "L2037"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1787
+  - community/Community_20
 ---
 
 # Apply outbound text filters to known streaming response formats.          Also e
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._filter_streaming_event()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1787
+#graphify/rationale #graphify/EXTRACTED #community/Community_20

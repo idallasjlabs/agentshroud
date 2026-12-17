@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-ui.md"
+source_file: ".opencode/agents/i-tw.md"
 type: "document"
-community: "Community 411"
-location: "L392"
+community: "Community 365"
+location: "L248"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_411
+  - community/Community_365
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill UI Expert (UI)_7]] - `contains` [EXTRACTED]
+- [[→ {site site1, test_mode True, output_prefix _testsite1}_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_411
+#graphify/document #graphify/EXTRACTED #community/Community_365

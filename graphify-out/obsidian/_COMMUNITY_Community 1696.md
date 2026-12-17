@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Hermes — Podcast Production Orchestrator]] - document - docker/config/openclaw/skills/i-hermes/README.md
-- [[Purpose_49]] - document - docker/config/openclaw/skills/i-hermes/README.md
-- [[Related Skills_15]] - document - docker/config/openclaw/skills/i-hermes/README.md
-- [[Usage_16]] - document - docker/config/openclaw/skills/i-hermes/README.md
-- [[openclawskillsi-hermesREADME]] - document - docker/config/openclaw/skills/i-hermes/README.md
+- [[Hermes — Podcast Production Orchestrator_2]] - document - docker/config/openclaw/skills/i-hermes/README.md
+- [[Purpose_86]] - document - docker/config/openclaw/skills/i-hermes/README.md
+- [[README_91]] - document - docker/config/openclaw/skills/i-hermes/README.md
+- [[Related Skills_107]] - document - docker/config/openclaw/skills/i-hermes/README.md
+- [[Usage_111]] - document - docker/config/openclaw/skills/i-hermes/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,4 +25,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[Hermes — Podcast Production Orchestrator]] - degree 5, connects to 1 community
+- [[Hermes — Podcast Production Orchestrator_2]] - degree 5, connects to 1 community

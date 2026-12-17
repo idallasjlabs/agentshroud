@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_killswitch_monitor_behavior.py"
+source_file: "gateway/tests/test_alert_dispatcher_retry.py"
 type: "code"
-community: "KillSwitchMonitor"
-location: "L36"
+community: "Community 278"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchMonitor
+  - community/Community_278
 ---
 
 # dispatcher()
 
 ## Connections
-- [[fixture_89]] - `references` [EXTRACTED]
-- [[test_killswitch_monitor_behavior.py]] - `contains` [EXTRACTED]
+- [[AlertDispatcher]] - `calls` [EXTRACTED]
+- [[Path_25]] - `references` [EXTRACTED]
+- [[test_alert_dispatcher_retry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor
+#graphify/code #graphify/EXTRACTED #community/Community_278

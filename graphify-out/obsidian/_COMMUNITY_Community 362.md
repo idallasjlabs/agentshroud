@@ -1,41 +1,39 @@
 ---
 type: community
-members: 28
+members: 26
 ---
 
 # Community 362
 
-**Members:** 28 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[.teardown_method()_7]] - code - gateway/tests/test_resource_guard.py
-- [[.test_brief_spike_below_debounce_does_not_alert()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_check_resource_over_limit_blocked()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_check_resource_temp_files_limit()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_check_resource_under_limit_passes()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_invalid_resource_type()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_multiple_agents_isolated()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_request_count_limiting()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_resource_guard_config()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_stop_cancels_monitor_task()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_system_resource_monitoring_alerts_after_debounce()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_window_expiry_resets_usage()]] - code - gateway/tests/test_resource_guard.py
-- [[A single over-threshold sample followed by an under-threshold sample is…]] - rationale - gateway/tests/test_resource_guard.py
-- [[Sustained high CPU fires the alert after debounce samples are crossed.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test ResourceGuardConfig dataclass.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test handling of invalid resource types.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test request count per minute limiting.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test temp file count limiting.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test that different agents have isolated resource tracking.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test that resource usage over limits is blocked.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test that resource usage resets after time window.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test that resource usage under limits passes.]] - rationale - gateway/tests/test_resource_guard.py
-- [[TestResourceGuard]] - code - gateway/tests/test_resource_guard.py
-- [[Tests for Resource Exhaustion Guard]] - rationale - gateway/tests/test_resource_guard.py
-- [[asyncio_61]] - code
-- [[patch_7]] - code
-- [[stop() should cancel background monitor cleanly.]] - rationale - gateway/tests/test_resource_guard.py
-- [[test_resource_guard.py]] - code - gateway/tests/test_resource_guard.py
+- [[API  Function Reference_2]] - document - .cursor/agents/i-tw.md
+- [[Anti-Patterns to Flag_21]] - document - .cursor/agents/i-tw.md
+- [[Architecture Decision Record (ADR)_2]] - document - .cursor/agents/i-tw.md
+- [[Changelog Entry_2]] - document - .cursor/agents/i-tw.md
+- [[Core Discipline Understand → Structure → Write → Validate_2]] - document - .cursor/agents/i-tw.md
+- [[Dependencies_15]] - document - .cursor/agents/i-tw.md
+- [[Document Structure_2]] - document - .cursor/agents/i-tw.md
+- [[Document-Type Patterns_2]] - document - .cursor/agents/i-tw.md
+- [[Expected output_2]] - document - .cursor/agents/i-tw.md
+- [[Expected ok_2]] - document - .cursor/agents/i-tw.md
+- [[Expected INFO Re-queued 3 jobs_2]] - document - .cursor/agents/i-tw.md
+- [[Formatting_2]] - document - .cursor/agents/i-tw.md
+- [[If not → escalate to field team via ops-alerts_2]] - document - .cursor/agents/i-tw.md
+- [[Query the control DB_2]] - document - .cursor/agents/i-tw.md
+- [[README — Entry Point for a Repo or Service_2]] - document - .cursor/agents/i-tw.md
+- [[Role_105]] - document - .cursor/agents/i-tw.md
+- [[Rules_21]] - document - .cursor/agents/i-tw.md
+- [[Runbook — Operational Decision Tree_2]] - document - .cursor/agents/i-tw.md
+- [[Skill Technical Writer (TW)_2]] - document - .cursor/agents/i-tw.md
+- [[Validation Checklist_8]] - document - .cursor/agents/i-tw.md
+- [[Voice & Tone_2]] - document - .cursor/agents/i-tw.md
+- [[What Belongs Where_2]] - document - .cursor/agents/i-tw.md
+- [[Writing Style Rules_2]] - document - .cursor/agents/i-tw.md
+- [[INFO Extracted 1,204 records → s3my-bucketlanding..._2]] - document - .cursor/agents/i-tw.md
+- [[i-tw_1]] - document - .cursor/agents/i-tw.md
+- [[→ {site site1, test_mode True, output_prefix _testsite1}_2]] - document - .cursor/agents/i-tw.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,13 +41,3 @@ members: 28
 TABLE source_file, type FROM #community/Community_362
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 344]]
-
-## Top bridge nodes
-- [[test_resource_guard.py]] - degree 5, connects to 2 communities
-- [[TestResourceGuard]] - degree 16, connects to 1 community
-- [[.test_stop_cancels_monitor_task()]] - degree 5, connects to 1 community
-- [[.test_resource_guard_config()]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/smoke.sh"
 type: "code"
-community: "Community 2312"
+community: "Community 2001"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2312
+  - community/Community_2001
 ---
 
 # smoke.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[smoke.sh script_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2312
+#graphify/code #graphify/EXTRACTED #community/Community_2001

@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ui/SKILL.md"
+source_file: ".omp/agents/i-ui.md"
 type: "document"
-community: "Community 384"
-location: "L231"
+community: "Community 343"
+location: "L233"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_384
+  - community/Community_343
 ---
 
 # Dashboard Grid
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Responsive Layout System_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_384
+#graphify/document #graphify/EXTRACTED #community/Community_343

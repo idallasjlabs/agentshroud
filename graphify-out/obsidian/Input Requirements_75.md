@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/socrates.md"
+source_file: "docker/config/openclaw/skills/i-hermes/SKILL.md"
 type: "document"
-community: "Community 723"
-location: "L35"
+community: "Community 151"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_723
+  - community/Community_151
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Socrates — Dialogue Architect_9]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_723
+#graphify/document #graphify/EXTRACTED #community/Community_151

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_memory_lifecycle.py"
+source_file: "gateway/tests/test_killswitch_monitor.py"
 type: "rationale"
-community: "test_memory_lifecycle.py"
-location: "L36"
+community: "Community 423"
+location: "L28"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_memory_lifecyclepy
+  - community/Community_423
 ---
 
 # Test default configuration values.
 
 ## Connections
-- [[dot-test_default_config()_5]] - `rationale_for` [EXTRACTED]
+- [[.test_default_config()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_memory_lifecyclepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_423

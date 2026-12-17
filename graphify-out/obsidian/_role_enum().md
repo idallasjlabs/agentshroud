@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/soc/contributors.py"
 type: "code"
-community: "soc/models.py"
+community: "Community 90"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/Community_90
 ---
 
 # _role_enum()
 
 ## Connections
-- [[dot-_build_record()]] - `calls` [EXTRACTED]
-- [[UserRole]] - `uses` [INFERRED]
+- [[._build_record()]] - `calls` [EXTRACTED]
+- [[UserRole]] - `references` [EXTRACTED]
 - [[contributors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_90

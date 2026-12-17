@@ -1,19 +1,26 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "_StubAuditStore"
+community: "Community 58"
 location: "L445"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/_StubAuditStore
+  - graphify/INFERRED
+  - community/Community_58
 ---
 
 # _Event
 
 ## Connections
-- [[dot-__init__()_63]] - `method` [EXTRACTED]
-- [[dot-log_event()]] - `calls` [EXTRACTED]
-- [[_StubAuditStore]] - `contains` [EXTRACTED]
+- [[.__init__()_153]] - `method` [EXTRACTED]
+- [[.log_event()_1]] - `calls` [EXTRACTED]
+- [[A2AMethod]] - `uses` [INFERRED]
+- [[A2APolicyConfig]] - `uses` [INFERRED]
+- [[A2APolicyEngine_1]] - `uses` [INFERRED]
+- [[A2AProxy]] - `uses` [INFERRED]
+- [[A2AProxyResult]] - `uses` [INFERRED]
+- [[DifferentialPIIConfig]] - `uses` [INFERRED]
+- [[DifferentialPIIDetector]] - `uses` [INFERRED]
+- [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_StubAuditStore
+#graphify/code #graphify/INFERRED #community/Community_58

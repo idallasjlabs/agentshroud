@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1460
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.cursoragentsi-cr]] - document - .cursor/agents/i-cr.md
-- [[Feedback Guidelines_3]] - document - .cursor/agents/i-cr.md
-- [[Output Format_66]] - document - .cursor/agents/i-cr.md
-- [[Production-Specific Review Checks_3]] - document - .cursor/agents/i-cr.md
-- [[Review Principles_3]] - document - .cursor/agents/i-cr.md
-- [[Role_120]] - document - .cursor/agents/i-cr.md
-- [[Skill Code Review (CR)_3]] - document - .cursor/agents/i-cr.md
+- [[Oracle — Feedback Analyst_9]] - document - docker/config/openclaw/skills/i-oracle/README.md
+- [[Purpose_95]] - document - docker/config/openclaw/skills/i-oracle/README.md
+- [[README_100]] - document - docker/config/openclaw/skills/i-oracle/README.md
+- [[Related Skills_119]] - document - docker/config/openclaw/skills/i-oracle/README.md
+- [[Usage_121]] - document - docker/config/openclaw/skills/i-oracle/README.md
 
 ## Live Query (requires Dataview plugin)
 

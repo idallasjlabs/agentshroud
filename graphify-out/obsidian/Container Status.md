@@ -1,18 +1,17 @@
 ---
-source_file: "docs/security/VERIFICATION_RESULTS.md"
+source_file: "examples/docker-commands.md"
 type: "document"
-community: "Phase 3A/3B Implementation Verification Results"
-location: "L97"
+community: "Community 871"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phase_3A/3B_Implementation_Verification_Results
+  - community/Community_871
 ---
 
-# Container Status
+# Container status
 
 ## Connections
-- [[OpenClaw Bot Logs (Recent)]] - `contains` [EXTRACTED]
-- [[Phase 3A3B Implementation Verification Results]] - `contains` [EXTRACTED]
+- [[Docker Commands Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phase_3A/3B_Implementation_Verification_Results
+#graphify/document #graphify/EXTRACTED #community/Community_871

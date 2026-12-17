@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 1784
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Generate images using Google's Nano Banana Pro (Gemini 3 Pro Image) API. Usage…]] - rationale - skills/openclaw/nano-banana-pro/scripts/generate_image.py
-- [[Get API key from argument first, then environment.]] - rationale - skills/openclaw/nano-banana-pro/scripts/generate_image.py
-- [[generate_image.py]] - code - skills/openclaw/nano-banana-pro/scripts/generate_image.py
-- [[get_api_key()]] - code - skills/openclaw/nano-banana-pro/scripts/generate_image.py
-- [[main()_15]] - code - skills/openclaw/nano-banana-pro/scripts/generate_image.py
+- [[Skill chaos-engineering]] - document - .agents/agents/i-chaos-engineering.md
+- [[i-chaos-engineering]] - document - .agents/agents/i-chaos-engineering.md
 
 ## Live Query (requires Dataview plugin)
 

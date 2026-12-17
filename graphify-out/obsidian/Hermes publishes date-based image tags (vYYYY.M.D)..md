@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "rationale"
-community: "pick_latest_hermes_tag"
+community: "Community 1499"
 location: "L115"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/pick_latest_hermes_tag
+  - community/Community_1499
 ---
 
 # Hermes publishes date-based image tags (vYYYY.M.D).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestPickLatestHermesTag]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/pick_latest_hermes_tag
+#graphify/rationale #graphify/EXTRACTED #community/Community_1499

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/deployment.md"
 type: "document"
-community: "Deployment Runbook — AgentShroud"
+community: "Community 762"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Deployment_Runbook__AgentShroud
+  - community/Community_762
 ---
 
 # Standard Deployment
@@ -17,7 +17,7 @@ tags:
 - [[3. Update Dependencies (if changed)]] - `contains` [EXTRACTED]
 - [[4. Build Containers]] - `contains` [EXTRACTED]
 - [[5. Deploy]] - `contains` [EXTRACTED]
-- [[6. Verify_2]] - `contains` [EXTRACTED]
+- [[6. Verify_3]] - `contains` [EXTRACTED]
 - [[Deployment Runbook — AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Deployment_Runbook__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_762

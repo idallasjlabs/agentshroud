@@ -1,21 +1,19 @@
 ---
-source_file: "gateway/tests/test_egress_filter.py"
+source_file: "gateway/tests/test_edge_profiles.py"
 type: "code"
-community: "Community 165"
-location: "L91"
+community: "Community 157"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_165
+  - community/Community_157
 ---
 
 # TestMonitorMode
 
 ## Connections
-- [[.test_allowed_domain_still_allowed_in_monitor()]] - `method` [EXTRACTED]
-- [[.test_unlisted_domain_allowed_in_monitor()]] - `method` [EXTRACTED]
-- [[EgressAction]] - `uses` [INFERRED]
-- [[EgressFilter in monitor mode should allow but log unlisted destinations.]] - `rationale_for` [EXTRACTED]
-- [[test_egress_filter.py]] - `contains` [EXTRACTED]
+- [[.test_monitor_needs_ack_and_warns_loudly()]] - `method` [EXTRACTED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[test_edge_profiles.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_165
+#graphify/code #graphify/EXTRACTED #community/Community_157

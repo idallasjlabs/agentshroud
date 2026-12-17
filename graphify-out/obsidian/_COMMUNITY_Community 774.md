@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 774
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Additional Options]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Downloads directory]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Editor for composing]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Folder Aliases]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Gmail Configuration]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Himalaya Configuration Reference]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Minimal IMAP + SMTP Setup]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Multiple Accounts]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Notmuch Backend (local mail)]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[OAuth2 Authentication (for providers that support it)]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Password Options]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Password from command (recommended)]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Raw password (testing only, not recommended)]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Signature]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[System keyring (requires keyring feature)]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[configuration]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[iCloud Configuration]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Configuration_19]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[EgressFilter._is_private_ip(host)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[EgressFilter._record(agent_id, dest, port, action, rule)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[EgressFilter.check(agent_id, destination, port)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[EgressPolicy.matches_domain(domain)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Environment Variables_11]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Function Details_35]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Key Classes  Functions_38]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Mode Enforce vs Monitor_6]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Purpose_156]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Related_42]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Responsibilities_40]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Threat Model_11]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[egress_filter.py_2]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[egress_filter.py_1]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
 
 ## Live Query (requires Dataview plugin)
 

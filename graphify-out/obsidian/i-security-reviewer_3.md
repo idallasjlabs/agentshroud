@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-security-reviewer.md"
 type: "document"
-community: "Community 2302"
+community: "Community 1923"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2302
+  - community/Community_1923
 ---
 
 # i-security-reviewer.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[security-reviewer_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2302
+#graphify/document #graphify/EXTRACTED #community/Community_1923

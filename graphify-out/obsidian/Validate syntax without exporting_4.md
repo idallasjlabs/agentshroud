@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-ti.md"
+source_file: ".omp/agents/i-ti.md"
 type: "document"
-community: "Community 534"
-location: "L254"
+community: "Community 445"
+location: "L253"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_534
+  - community/Community_445
 ---
 
 # Validate syntax without exporting
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Rendering and Export_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_534
+#graphify/document #graphify/EXTRACTED #community/Community_445

@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Input Requirements_64]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Mnemosyne — Retention Engineer_10]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Output Format_86]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Persona_48]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Quality Checklist_56]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Role_224]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[System Prompt_48]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[hermesskillsi-mnemosyneSKILL]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Input Requirements_66]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Mnemosyne — Retention Engineer_8]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Output Format_91]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Persona_52]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Quality Checklist_59]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Role_238]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[SKILL_110]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[System Prompt_52]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

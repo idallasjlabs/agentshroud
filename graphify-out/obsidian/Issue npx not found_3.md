@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-mcpm-doctor.md"
+source_file: ".github/agents/i-mcpm-doctor.agent.md"
 type: "document"
-community: "Community 644"
-location: "L100"
+community: "Community 543"
+location: "L103"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_644
+  - community/Community_543
 ---
 
 # Issue: "npx not found"
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Common Issues & Fixes_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_644
+#graphify/document #graphify/EXTRACTED #community/Community_543

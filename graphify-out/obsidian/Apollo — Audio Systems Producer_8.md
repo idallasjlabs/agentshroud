@@ -1,20 +1,23 @@
 ---
-source_file: "docker/config/openclaw/skills/i-apollo/README.md"
+source_file: "docker/config/hermes/skills/i-apollo/SKILL.md"
 type: "document"
-community: "Community 1684"
-location: "L1"
+community: "Community 918"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1684
+  - community/Community_918
 ---
 
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[Purpose_130]] - `contains` [EXTRACTED]
-- [[Related Skills_60]] - `contains` [EXTRACTED]
-- [[Usage_70]] - `contains` [EXTRACTED]
-- [[openclawskillsi-apolloREADME]] - `contains` [EXTRACTED]
+- [[Input Requirements_60]] - `contains` [EXTRACTED]
+- [[Output_12]] - `contains` [EXTRACTED]
+- [[Quality Checklist_54]] - `contains` [EXTRACTED]
+- [[Role_221]] - `contains` [EXTRACTED]
+- [[SKILL_77]] - `contains` [EXTRACTED]
+- [[SKILL_89]] - `contains` [EXTRACTED]
+- [[Technical Specification_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1684
+#graphify/document #graphify/EXTRACTED #community/Community_918

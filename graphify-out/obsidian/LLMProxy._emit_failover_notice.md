@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "LLMProxy.proxy_messages (non-streaming)"
+community: "Community 271"
 location: "L592-L645"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LLMProxyproxy_messages_non-streaming
+  - community/Community_271
 ---
 
 # LLMProxy._emit_failover_notice
@@ -15,6 +15,5 @@ tags:
 - [[LLMProxy._get_local_model]] - `calls` [EXTRACTED]
 - [[LLMProxy.proxy_messages (non-streaming)]] - `calls` [EXTRACTED]
 - [[LLMProxy.proxy_messages_streaming]] - `calls` [EXTRACTED]
-- [[_telegram_send()_1]] - `semantically_similar_to` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/LLMProxyproxy_messages_non-streaming
+#graphify/code #graphify/EXTRACTED #community/Community_271

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "Community 6"
+community: "Community 278"
 location: "L189"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_6
+  - graphify/INFERRED
+  - community/Community_278
 ---
 
 # TestConcurrency
@@ -18,12 +18,28 @@ tags:
 - [[.test_prompt_guard_concurrent_scans()]] - `method` [EXTRACTED]
 - [[.test_trust_manager_rapid_updates()]] - `method` [EXTRACTED]
 - [[AlertDispatcher]] - `uses` [INFERRED]
+- [[ConsentDecision]] - `uses` [INFERRED]
 - [[ContainerSnapshot]] - `uses` [INFERRED]
 - [[ContextGuard]] - `uses` [INFERRED]
 - [[DriftDetector]] - `uses` [INFERRED]
+- [[EgressChannel]] - `uses` [INFERRED]
+- [[EgressEvent]] - `uses` [INFERRED]
+- [[EgressPolicy]] - `uses` [INFERRED]
+- [[EncryptedStore]] - `uses` [INFERRED]
+- [[EntropyCalculator]] - `uses` [INFERRED]
+- [[EnvironmentGuard]] - `uses` [INFERRED]
+- [[FileSandbox]] - `uses` [INFERRED]
+- [[FileSandboxConfig]] - `uses` [INFERRED]
+- [[GitGuard]] - `uses` [INFERRED]
+- [[LogSanitizer_1]] - `uses` [INFERRED]
+- [[MetadataGuard]] - `uses` [INFERRED]
+- [[PIIConfig_1]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
 - [[PromptGuard]] - `uses` [INFERRED]
+- [[Session]] - `uses` [INFERRED]
+- [[SubagentEventType]] - `uses` [INFERRED]
 - [[Test thread safety and race conditions in security modules.]] - `rationale_for` [EXTRACTED]
-- [[TrustManager]] - `uses` [INFERRED]
+- [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/INFERRED #community/Community_278

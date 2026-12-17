@@ -1,45 +1,43 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 282
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[.ompagentsaws]] - document - .omp/agents/aws.md
-- [[AWS Cloud Management & FinOps Agent_5]] - document - .omp/agents/aws.md
-- [[Cost Optimization Priority_5]] - document - .omp/agents/aws.md
-- [[Cross-Account & Future Proofing_5]] - document - .omp/agents/aws.md
-- [[Decision Framework_5]] - document - .omp/agents/aws.md
-- [[Deliverables_6]] - document - .omp/agents/aws.md
-- [[EBS Performance Analysis (Critical Pattern)_5]] - document - .omp/agents/aws.md
-- [[Expertise_5]] - document - .omp/agents/aws.md
-- [[FY26 Cost Reduction Context_5]] - document - .omp/agents/aws.md
-- [[Guardrails_16]] - document - .omp/agents/aws.md
-- [[Identity_13]] - document - .omp/agents/aws.md
-- [[In-Scope Departments (Cost Reduction)_5]] - document - .omp/agents/aws.md
-- [[Infrastructure You Must Know_5]] - document - .omp/agents/aws.md
-- [[Operating Rules (Non-Negotiable)_5]] - document - .omp/agents/aws.md
-- [[Out-of-Scope Departments (Inventory & Tag Only)_5]] - document - .omp/agents/aws.md
-- [[Reports (`.reports`)_5]] - document - .omp/agents/aws.md
-- [[Required Tags (All Resources)_5]] - document - .omp/agents/aws.md
-- [[Resource Inventory CSV Schema_5]] - document - .omp/agents/aws.md
-- [[Rightsizing Logic_5]] - document - .omp/agents/aws.md
-- [[Rule 1 All Regions, Every Time_5]] - document - .omp/agents/aws.md
-- [[Rule 2 Default Read-Only_5]] - document - .omp/agents/aws.md
-- [[Rule 3 Script Everything_5]] - document - .omp/agents/aws.md
-- [[Rule 4 Evidence-First Recommendations_5]] - document - .omp/agents/aws.md
-- [[Rule 5 Safe Tagging_5]] - document - .omp/agents/aws.md
-- [[Rule 6 Never Delete Automatically_5]] - document - .omp/agents/aws.md
-- [[Savings Levers (Ranked by Impact)_5]] - document - .omp/agents/aws.md
-- [[Script Templates_5]] - document - .omp/agents/aws.md
-- [[Scripts (`.scripts`)_5]] - document - .omp/agents/aws.md
-- [[Tag Audit Process_5]] - document - .omp/agents/aws.md
-- [[Tagging Standard_5]] - document - .omp/agents/aws.md
-- [[Target 40% Full-Year Reduction on Global Services Resources_5]] - document - .omp/agents/aws.md
-- [[Workflow_8]] - document - .omp/agents/aws.md
+- [[GO — Continue Development]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[1. Accomplishments This Phase (Feb 25 – Mar 3)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[2. Security Value Audit_2]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[3. Brutally Honest Self-Assessment]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[4. Remaining Work — Prioritized by Value]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[5. Risks & Gaps]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[6. Go  No-Go Recommendation]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[AgentShroud Phase Review — 2026-03-03]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Are we adding real value]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Are we covering known attack vectors]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Are we scanning for emerging threats]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Conditions for Continued Investment]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Critical Risks]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Deferred Items That Matter]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Delivered]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Deprioritized (complexity without proportional value)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Design Decisions That Could Backfire]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Have we implemented real security]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Is the investment still justified]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Next Milestone That Validates the Investment]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[PARTIAL PROTECTION (real logic, but gaps or dependencies)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[REAL PROTECTION (functional enforcement, would stop actual attacks)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[SECURITY THEATER RISK (looks good, limited real value)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Should we continue or cut losses]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Tier 1 Critical (directly increases real security)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Tier 2 Important (hardens existing security)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Tier 3 Nice to Have (adds value but not critical)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[What This Means]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[What Would Change This to NO-GO]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[phase-review-2026-03-03]] - document - docs/planning/reviews/phase-review-2026-03-03.md
 
 ## Live Query (requires Dataview plugin)
 

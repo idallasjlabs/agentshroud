@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_killswitch_modes.py"
 type: "code"
-community: "Test Kill Switch Monitor"
+community: "Community 1987"
 location: "1"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Test_Kill_Switch_Monitor
+  - community/Community_1987
 ---
 
 # Test Kill Switch Script Modes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Test Kill Switch Monitor]] - `semantically_similar_to` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Test_Kill_Switch_Monitor
+#graphify/code #graphify/INFERRED #community/Community_1987

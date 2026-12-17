@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-bs.agent.md"
+source_file: ".opencode/agents/i-bs.md"
 type: "document"
-community: "Community 671"
-location: "L95"
+community: "Community 565"
+location: "L91"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_671
+  - community/Community_565
 ---
 
 # Validate contrast ratio
 
 ## Connections
-- [[i-bs.agent]] - `contains` [EXTRACTED]
+- [[i-bs_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_671
+#graphify/document #graphify/EXTRACTED #community/Community_565

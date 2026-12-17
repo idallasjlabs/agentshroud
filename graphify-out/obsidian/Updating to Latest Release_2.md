@@ -1,17 +1,19 @@
 ---
-source_file: "docs/operations/macos.md"
+source_file: "docs/operations/raspberry-pi.md"
 type: "document"
-community: "Deploying AgentShroud on macOS (Apple Silicon / Intel)"
-location: "L78"
+community: "Community 597"
+location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Deploying_AgentShroud_on_macOS_Apple_Silicon_/_Intel
+  - community/Community_597
 ---
 
 # Updating to Latest Release
 
 ## Connections
-- [[Deploying AgentShroud on macOS (Apple Silicon  Intel)]] - `contains` [EXTRACTED]
+- [[Deploying AgentShroud on Raspberry Pi (aarch64)]] - `contains` [EXTRACTED]
+- [[From Git (tracking main)]] - `contains` [EXTRACTED]
+- [[From a Tagged Release]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Deploying_AgentShroud_on_macOS_Apple_Silicon_/_Intel
+#graphify/document #graphify/EXTRACTED #community/Community_597

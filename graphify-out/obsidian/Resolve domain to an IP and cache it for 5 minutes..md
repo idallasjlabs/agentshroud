@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "rationale"
-community: "deep_security_test"
+community: "Community 278"
 location: "L182"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/Community_278
 ---
 
 # Resolve domain to an IP and cache it for 5 minutes.
 
 ## Connections
-- [[dot-resolve_and_cache()]] - `rationale_for` [EXTRACTED]
+- [[.resolve_and_cache()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/deep_security_test
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

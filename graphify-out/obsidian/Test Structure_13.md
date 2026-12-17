@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec-offense.agent.md"
+source_file: "docker/config/hermes/skills/i-tdd/SKILL.md"
 type: "document"
-community: "Community 720"
-location: "L285"
+community: "Community 994"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_720
+  - community/Community_994
 ---
 
 # Test Structure
 
 ## Connections
-- [[Writing Exploit Tests_5]] - `contains` [EXTRACTED]
+- [[Skill Test-Driven Development (TDD)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_720
+#graphify/document #graphify/EXTRACTED #community/Community_994

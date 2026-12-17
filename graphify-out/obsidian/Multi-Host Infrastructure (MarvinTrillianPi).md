@@ -1,17 +1,17 @@
 ---
 source_file: "docs/runbooks/RUNBOOK.md"
 type: "concept"
-community: "AgentShroud Deployment & Troubleshooting Runbook"
+community: "Community 658"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/AgentShroud_Deployment__Troubleshooting_Runbook
+  - graphify/INFERRED
+  - community/Community_658
 ---
 
 # Multi-Host Infrastructure (Marvin/Trillian/Pi)
 
 ## Connections
-- [[RUNBOOK_1]] - `references` [EXTRACTED]
+- [[RUNBOOK]] - `references` [EXTRACTED]
 - [[raspberry-pi]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Deployment__Troubleshooting_Runbook
+#graphify/concept #graphify/INFERRED #community/Community_658

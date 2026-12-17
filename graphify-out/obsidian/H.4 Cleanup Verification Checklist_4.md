@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-qa.md"
+source_file: ".omp/agents/i-qa.md"
 type: "document"
-community: "Community 607"
-location: "L324"
+community: "Community 499"
+location: "L323"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_607
+  - community/Community_499
 ---
 
 # H.4 Cleanup Verification Checklist
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[H. Service Control for Production Testing_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_607
+#graphify/document #graphify/EXTRACTED #community/Community_499

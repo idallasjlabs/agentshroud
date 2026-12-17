@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ux/SKILL.md"
+source_file: ".omp/agents/i-ux.md"
 type: "document"
-community: "Community 297"
-location: "L113"
+community: "Community 244"
+location: "L115"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_297
+  - community/Community_244
 ---
 
 # Confirmation Patterns
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Interaction Design Patterns_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_297
+#graphify/document #graphify/EXTRACTED #community/Community_244

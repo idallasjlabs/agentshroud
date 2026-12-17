@@ -1,18 +1,20 @@
 ---
-source_file: ".pi/mcp.json"
+source_file: "opencode.json"
 type: "code"
-community: ".pi/mcp.json"
-location: "L1"
+community: "Community 143"
+location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pi/mcpjson
+  - community/Community_143
 ---
 
 # github-agentshroud
 
 ## Connections
-- [[dot-llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_4]] - `references` [EXTRACTED]
-- [[dot-pimcp.json]] - `contains` [EXTRACTED]
+- [[command]] - `contains` [EXTRACTED]
+- [[enabled_1]] - `contains` [EXTRACTED]
+- [[mcp]] - `contains` [EXTRACTED]
+- [[type_28]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pi/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_143

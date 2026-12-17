@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 488
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.test_detect_apple()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_detect_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_detect_multiple()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_detect_none()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_detect_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[AgentShroud Web Installer — Step-by-step installation wizard.]] - rationale - gateway/web/installer.py
-- [[Auto-detect which container runtimes are available on this system.]] - rationale - gateway/runtime/__init__.py
-- [[BaseModel_4]] - code
-- [[Check system prerequisites for installation.]] - rationale - gateway/web/installer.py
-- [[Get available runtimes with recommendations.]] - rationale - gateway/web/installer.py
-- [[InstallConfig]] - code - gateway/web/installer.py
-- [[PrerequisiteCheck]] - code - gateway/web/installer.py
-- [[Request_3]] - code
-- [[Serve the installer wizard HTML.]] - rationale - gateway/web/installer.py
-- [[Start the installation process. This endpoint kicks off the install and returns…]] - rationale - gateway/web/installer.py
-- [[TestDetectRuntime]] - code - gateway/tests/test_runtime_engines.py
-- [[check_prerequisites()]] - code - gateway/web/installer.py
-- [[detect_runtime()]] - code - gateway/runtime/__init__.py
-- [[get_4]] - code
-- [[get_runtimes()]] - code - gateway/web/installer.py
-- [[installer.py]] - code - gateway/web/installer.py
-- [[installer_page()]] - code - gateway/web/installer.py
-- [[post_2]] - code
-- [[start_install()]] - code - gateway/web/installer.py
+- [[.script_content()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_creates_incident_record()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_disconnect_exports_ledger()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_freeze_pauses_containers()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_has_confirmation_prompt()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_has_usage_function()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_invalid_mode_shows_usage()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_paranoid_env_has_kill_switch()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_paranoid_env_kill_switch_action()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_recommended_env_has_kill_switch()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_script_exists()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_script_is_executable()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_sets_strict_mode()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_supports_disconnect_mode()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_supports_freeze_mode()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_supports_shutdown_mode()]] - code - gateway/tests/test_killswitch_modes.py
+- [[Kill switch configuration in example configs.]] - rationale - gateway/tests/test_killswitch_modes.py
+- [[TestKillSwitchConfig]] - code - gateway/tests/test_killswitch_modes.py
+- [[TestKillSwitchScript]] - code - gateway/tests/test_killswitch_modes.py
+- [[Verify the kill switch script structure and modes.]] - rationale - gateway/tests/test_killswitch_modes.py
+- [[test_killswitch_modes.py]] - code - gateway/tests/test_killswitch_modes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,18 +36,3 @@ members: 24
 TABLE source_file, type FROM #community/Community_488
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 275]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 1319]]
-
-## Top bridge nodes
-- [[detect_runtime()]] - degree 14, connects to 4 communities
-- [[installer.py]] - degree 13, connects to 3 communities
-- [[TestDetectRuntime]] - degree 6, connects to 1 community
-- [[get_runtimes()]] - degree 5, connects to 1 community
-- [[.test_detect_apple()]] - degree 3, connects to 1 community

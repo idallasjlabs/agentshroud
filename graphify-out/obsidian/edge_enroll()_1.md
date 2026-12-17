@@ -1,23 +1,29 @@
 ---
-source_file: "gateway/cli/main.py"
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 72"
-location: "L462"
+community: "Community 8"
+location: "L2406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_8
 ---
 
 # edge_enroll()
 
 ## Connections
-- [[Open a one-time enrollment window; prints the code once.]] - `rationale_for` [EXTRACTED]
-- [[SCLClient]] - `uses` [INFERRED]
-- [[_edge_result()]] - `calls` [EXTRACTED]
-- [[climain.py]] - `contains` [EXTRACTED]
-- [[command_9]] - `references` [EXTRACTED]
-- [[option]] - `references` [EXTRACTED]
-- [[pass_context]] - `references` [EXTRACTED]
+- [[EdgeEnrollRequest]] - `references` [EXTRACTED]
+- [[HTTPException]] - `calls` [EXTRACTED]
+- [[JSONResponse_1]] - `calls` [EXTRACTED]
+- [[Open a one-time enrollment window for a vendor and return its code once.      Th]] - `rationale_for` [EXTRACTED]
+- [[SCLCaller_1]] - `references` [EXTRACTED]
+- [[_confirmation_required()]] - `calls` [EXTRACTED]
+- [[_edge_service()]] - `calls` [EXTRACTED]
+- [[_kill_present()]] - `calls` [EXTRACTED]
+- [[_log_audit()]] - `calls` [EXTRACTED]
+- [[_not_found()]] - `calls` [EXTRACTED]
+- [[_require_edge()]] - `calls` [EXTRACTED]
+- [[_require_edge_owner()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_8

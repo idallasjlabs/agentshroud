@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1039
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_6]] - document - .github/agents/i-tdd.agent.md
-- [[Core Discipline Red → Green → Refactor_2]] - document - .github/agents/i-tdd.agent.md
-- [[Glue Job Logic  →  test transformations outside Spark_2]] - document - .github/agents/i-tdd.agent.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_2]] - document - .github/agents/i-tdd.agent.md
-- [[Python  Boto3  AWS  →  `moto`_2]] - document - .github/agents/i-tdd.agent.md
-- [[Role_44]] - document - .github/agents/i-tdd.agent.md
-- [[Rules_6]] - document - .github/agents/i-tdd.agent.md
-- [[Skill Test-Driven Development (TDD)_2]] - document - .github/agents/i-tdd.agent.md
-- [[Stack-Specific Testing Patterns_2]] - document - .github/agents/i-tdd.agent.md
-- [[Step Function Input Validation_2]] - document - .github/agents/i-tdd.agent.md
-- [[Test Structure_2]] - document - .github/agents/i-tdd.agent.md
-- [[Zabbix API  →  `unittest.mock`_2]] - document - .github/agents/i-tdd.agent.md
-- [[i-tdd.agent]] - document - .github/agents/i-tdd.agent.md
+- [[1. Schema Validation]] - document - .agents/agents/i-data.md
+- [[2. Partition Coverage]] - document - .agents/agents/i-data.md
+- [[3. Data Quality Checks]] - document - .agents/agents/i-data.md
+- [[4. Cross-Site Comparison]] - document - .agents/agents/i-data.md
+- [[Critical Cost Control]] - document - .agents/agents/i-data.md
+- [[Role_13]] - document - .agents/agents/i-data.md
+- [[Skill Data Validation (DATA-VAL)]] - document - .agents/agents/i-data.md
+- [[Test Data Validation Pattern]] - document - .agents/agents/i-data.md
+- [[Validation Layers]] - document - .agents/agents/i-data.md
+- [[i-data]] - document - .agents/agents/i-data.md
 
 ## Live Query (requires Dataview plugin)
 

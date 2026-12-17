@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-cr.agent.md"
+source_file: ".cursor/agents/i-sec.md"
 type: "document"
-community: "Skill: Code Review (CR)"
-location: "L15"
+community: "Community 878"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Code_Review_CR
+  - community/Community_878
 ---
 
 # Role
 
 ## Connections
-- [[Skill Code Review (CR)_4]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Code_Review_CR
+#graphify/document #graphify/EXTRACTED #community/Community_878

@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/mac-app-discovery.md"
+source_file: ".omp/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 479"
-location: "L284"
+community: "Community 409"
+location: "L283"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_479
+  - community/Community_409
 ---
 
 # Phase 5 — Output Generation
@@ -16,4 +16,4 @@ tags:
 - [[B. `mac_app_catalog.md` — Human-readable catalog_4]] - `contains` [EXTRACTED]
 - [[Discovery Strategy_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_479
+#graphify/document #graphify/EXTRACTED #community/Community_409

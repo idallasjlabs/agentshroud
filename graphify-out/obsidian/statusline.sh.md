@@ -1,12 +1,12 @@
 ---
 source_file: ".claude/statusline.sh"
 type: "code"
-community: "statusline.sh"
+community: "Community 1962"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/statuslinesh
+  - community/Community_1962
 ---
 
 # statusline.sh
@@ -15,4 +15,4 @@ tags:
 - [[Claude Code Statusline Documentation]] - `cites` [EXTRACTED]
 - [[statusline.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/statuslinesh
+#graphify/code #graphify/EXTRACTED #community/Community_1962

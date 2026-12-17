@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sf.agent.md"
+source_file: "docker/config/openclaw/workspace/IDENTITY.md"
 type: "document"
-community: "Salesforce CLI (`sf`) Agent"
-location: "L13"
+community: "Community 1409"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce_CLI_sf_Agent
+  - community/Community_1409
 ---
 
-# Identity
+# IDENTITY.md
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent]] - `contains` [EXTRACTED]
+- [[IDENTITY.md - Who I Am_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_1409

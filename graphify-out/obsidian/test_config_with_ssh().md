@@ -1,23 +1,22 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 60"
 location: "L56"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/ingest_api/configpy
+  - graphify/EXTRACTED
+  - community/Community_60
 ---
 
 # test_config_with_ssh()
 
 ## Connections
-- [[ApprovalQueueConfig]] - `uses` [INFERRED]
-- [[GatewayConfig]] - `uses` [INFERRED]
-- [[LedgerConfig]] - `uses` [INFERRED]
-- [[PIIConfig]] - `uses` [INFERRED]
-- [[RouterConfig]] - `uses` [INFERRED]
-- [[fixture_136]] - `references` [EXTRACTED]
+- [[ApprovalQueueConfig_2]] - `calls` [EXTRACTED]
+- [[GatewayConfig_1]] - `calls` [EXTRACTED]
+- [[LedgerConfig]] - `calls` [EXTRACTED]
+- [[PIIConfig]] - `calls` [EXTRACTED]
+- [[RouterConfig]] - `calls` [EXTRACTED]
 - [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_60

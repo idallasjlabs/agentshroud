@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 396
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.__init__()_41]] - code - gateway/security/memory_lifecycle.py
-- [[.__post_init__()_6]] - code - gateway/security/memory_lifecycle.py
-- [[._cleanup_old_actions()]] - code - gateway/security/memory_lifecycle.py
-- [[._cleanup_old_threats()]] - code - gateway/security/memory_lifecycle.py
-- [[.archive_file()]] - code - gateway/security/memory_lifecycle.py
-- [[.enforce_daily_notes_retention()]] - code - gateway/security/memory_lifecycle.py
-- [[.enforce_memory_md_size_limit()]] - code - gateway/security/memory_lifecycle.py
-- [[.get_lifecycle_status()]] - code - gateway/security/memory_lifecycle.py
-- [[.get_recent_actions()]] - code - gateway/security/memory_lifecycle.py
-- [[.get_recent_threats()]] - code - gateway/security/memory_lifecycle.py
-- [[.run_lifecycle_maintenance()]] - code - gateway/security/memory_lifecycle.py
-- [[Action taken during retention policy enforcement.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Any_19]] - code
-- [[Archive a file to the archive directory.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Clean up old retention action records.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Clean up old threat records.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Enforce retention policy for daily notes.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Enforce size limit for MEMORY.md file.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Get current lifecycle management status.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Get retention actions taken in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Get threats detected in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Manages memory file lifecycle and content security.]] - rationale - gateway/security/memory_lifecycle.py
-- [[MemoryLifecycleManager]] - code - gateway/security/memory_lifecycle.py
-- [[Path_15]] - code
-- [[RetentionAction]] - code - gateway/security/memory_lifecycle.py
-- [[Run all lifecycle maintenance tasks.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Test Memory Lifecycle and Integrity]] - code - gateway/tests/test_memory_lifecycle.py
+- [[Guardrails_19]] - document - .github/agents/i-hdev.agent.md
+- [[Invocation_11]] - document - .github/agents/i-hdev.agent.md
+- [[Jira ticket — every development batch gets one_6]] - document - .github/agents/i-hdev.agent.md
+- [[Mode A — Single task_6]] - document - .github/agents/i-hdev.agent.md
+- [[Mode B — Comprehensive review sweep_8]] - document - .github/agents/i-hdev.agent.md
+- [[Reviewers and fixer available to you_6]] - document - .github/agents/i-hdev.agent.md
+- [[Role_123]] - document - .github/agents/i-hdev.agent.md
+- [[Skill Hermes Dev Workflow (HDEV)_3]] - document - .github/agents/i-hdev.agent.md
+- [[Step 1 — Sync and confirm clean state_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 10 — Notify the owner_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 11 — Merge (only on explicit owner instruction)_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 12 — Clean up_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 2 — Create a branch + worktree_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 2b — Create the Jira ticket_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 3 — Write and edit code_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 4 — Test and lint_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 5 — Multi-LLM review_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 6 — Build and validate containers_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 7 — Update documentation and website_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 8 — Update the knowledge graph_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 9 — Push and open the PR_6]] - document - .github/agents/i-hdev.agent.md
+- [[Step 9b — Update the Jira ticket with the PR link_6]] - document - .github/agents/i-hdev.agent.md
+- [[Tools you have for this workflow_6]] - document - .github/agents/i-hdev.agent.md
+- [[i-hdev.agent]] - document - .github/agents/i-hdev.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,22 +39,3 @@ members: 27
 TABLE source_file, type FROM #community/Community_396
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 1399]]
-- 5 edges to [[_COMMUNITY_Community 1161]]
-- 3 edges to [[_COMMUNITY_Community 343]]
-- 2 edges to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 714]]
-
-## Top bridge nodes
-- [[MemoryLifecycleManager]] - degree 28, connects to 10 communities
-- [[RetentionAction]] - degree 6, connects to 1 community
-- [[.get_recent_threats()]] - degree 4, connects to 1 community
-- [[.__init__()_41]] - degree 3, connects to 1 community
-- [[Path_15]] - degree 3, connects to 1 community

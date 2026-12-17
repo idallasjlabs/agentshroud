@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1805
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Owned testing types_3]] - document - .agents/skills/i-release-gate/SKILL.md
-- [[Skill Release gate (Release  post-deploy)]] - document - .agents/skills/i-release-gate/SKILL.md
-- [[Steps_3]] - document - .agents/skills/i-release-gate/SKILL.md
-- [[i-release-gateSKILL]] - document - .agents/skills/i-release-gate/SKILL.md
+- [[Skill chaos-engineering_3]] - document - .github/agents/i-chaos-engineering.agent.md
+- [[i-chaos-engineering.agent]] - document - .github/agents/i-chaos-engineering.agent.md
 
 ## Live Query (requires Dataview plugin)
 

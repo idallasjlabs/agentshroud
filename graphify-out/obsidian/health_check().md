@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/ingest_api/routes/health.py"
+source_file: "chatbot/main.py"
 type: "code"
-community: "BaseModel"
-location: "L30"
+community: "Community 63"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BaseModel
+  - community/Community_63
 ---
 
 # health_check()
 
 ## Connections
-- [[Minimal health check endpoint — no authentication required. Returns only basic…]] - `rationale_for` [EXTRACTED]
-- [[get_7]] - `references` [EXTRACTED]
-- [[health.py]] - `contains` [EXTRACTED]
+- [[Health check endpoint for Docker.      Reports degraded status when the OpenAI c]] - `rationale_for` [EXTRACTED]
+- [[TestHealthCheck]] - `calls` [EXTRACTED]
+- [[main.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BaseModel
+#graphify/code #graphify/EXTRACTED #community/Community_63

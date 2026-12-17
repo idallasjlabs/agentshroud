@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/daedalus.md"
+source_file: ".agents/agents/i-qa.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L9"
+community: "Community 496"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_496
 ---
 
 # Role
 
 ## Connections
-- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_496

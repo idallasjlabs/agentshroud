@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/smoke.d/test-edge-keygen.sh"
+source_file: "scripts/preflight-check.sh"
 type: "code"
-community: "run_sourced"
-location: "L44"
+community: "Community 630"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_sourced
+  - community/Community_630
 ---
 
 # check()
 
 ## Connections
-- [[test-edge-keygen.sh]] - `defines` [EXTRACTED]
-- [[test-edge-keygen.sh script]] - `calls` [EXTRACTED]
+- [[preflight-check.sh]] - `defines` [EXTRACTED]
+- [[preflight-check.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_sourced
+#graphify/code #graphify/EXTRACTED #community/Community_630

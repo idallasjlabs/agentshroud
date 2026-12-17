@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_group_workspace_manager.py"
+source_file: "gateway/tests/test_session_security.py"
 type: "code"
-community: "GroupWorkspaceManager"
-location: "L96"
+community: "Community 485"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/Community_485
 ---
 
 # manager()
 
 ## Connections
-- [[GroupWorkspaceManager]] - `uses` [INFERRED]
-- [[fixture_85]] - `references` [EXTRACTED]
-- [[test_group_workspace_manager.py]] - `contains` [EXTRACTED]
+- [[SessionManager]] - `calls` [EXTRACTED]
+- [[test_session_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/code #graphify/EXTRACTED #community/Community_485

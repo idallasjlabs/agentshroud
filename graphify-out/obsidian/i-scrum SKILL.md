@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-scrum/SKILL.md"
 type: "document"
-community: "i-scrum SKILL"
+community: "Community 2532"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/i-scrum_SKILL
+  - community/Community_2532
 ---
 
 # i-scrum SKILL
 
-#graphify/document #graphify/EXTRACTED #community/i-scrum_SKILL
+#graphify/document #graphify/EXTRACTED #community/Community_2532

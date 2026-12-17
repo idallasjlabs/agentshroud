@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ssh-security-review.md"
 type: "rationale"
-community: "SSH Proxy Threat Model (6 threats)"
+community: "Community 1217"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SSH_Proxy_Threat_Model_6_threats
+  - community/Community_1217
 ---
 
 # Host Spoofing/MITM Threat — TOFU model residual risk
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SSH Proxy Threat Model (6 threats)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SSH_Proxy_Threat_Model_6_threats
+#graphify/rationale #graphify/EXTRACTED #community/Community_1217

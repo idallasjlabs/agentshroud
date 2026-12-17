@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_metadata_guard.py"
 type: "rationale"
-community: "TestMetadataGuard"
+community: "Community 137"
 location: "L51"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMetadataGuard
+  - community/Community_137
 ---
 
 # Test that unicode control characters are stripped.
 
 ## Connections
-- [[dot-test_sanitize_filename_strips_control_chars()]] - `rationale_for` [EXTRACTED]
+- [[.test_sanitize_filename_strips_control_chars()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMetadataGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_137

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "test_session_manager.py"
+community: "Community 107"
 location: "L434"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_session_managerpy
+  - community/Community_107
 ---
 
 # Re-anchoring prepends a security notice to the system prompt.
 
 ## Connections
-- [[dot-test_reanchor_prepends_preamble()]] - `rationale_for` [EXTRACTED]
+- [[.test_reanchor_prepends_preamble()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_session_managerpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_107

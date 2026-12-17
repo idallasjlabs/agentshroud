@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/aws.md"
+source_file: ".github/agents/i-aws.agent.md"
 type: "document"
-community: "Community 259"
-location: "L159"
+community: "Community 204"
+location: "L162"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_204
 ---
 
 # In-Scope Departments (Cost Reduction)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FY26 Cost Reduction Context_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_259
+#graphify/document #graphify/EXTRACTED #community/Community_204

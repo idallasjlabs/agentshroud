@@ -1,25 +1,25 @@
 ---
 source_file: ".agents/skills/i-ti/SKILL.md"
 type: "document"
-community: "Technical Illustrator (i-ti)"
+community: "Community 977"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Illustrator_i-ti
+  - community/Community_977
 ---
 
 # Technical Illustrator (i-ti)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-tiREADME]] - `contains` [EXTRACTED]
 - [[Mindmap Architect (MM)]] - `references` [EXTRACTED]
-- [[Purpose_189]] - `contains` [EXTRACTED]
-- [[Purpose_190]] - `contains` [EXTRACTED]
-- [[Related Skills_128]] - `contains` [EXTRACTED]
-- [[Related Skills_129]] - `contains` [EXTRACTED]
-- [[Usage_141]] - `contains` [EXTRACTED]
-- [[Usage_142]] - `contains` [EXTRACTED]
-- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[Purpose_25]] - `contains` [EXTRACTED]
+- [[Purpose_71]] - `contains` [EXTRACTED]
+- [[README_25]] - `contains` [EXTRACTED]
+- [[README_47]] - `contains` [EXTRACTED]
+- [[Related Skills_31]] - `contains` [EXTRACTED]
+- [[Related Skills_92]] - `contains` [EXTRACTED]
+- [[SKILL_19]] - `contains` [EXTRACTED]
+- [[Usage_31]] - `contains` [EXTRACTED]
+- [[Usage_94]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_i-ti
+#graphify/document #graphify/EXTRACTED #community/Community_977

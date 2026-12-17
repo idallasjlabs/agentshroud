@@ -1,12 +1,12 @@
 ---
 source_file: "docs/requirements/README.md"
 type: "document"
-community: "Requirements Documentation"
+community: "Community 1664"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Requirements_Documentation
+  - community/Community_1664
 ---
 
 # Planned Documents
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Requirements Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Requirements_Documentation
+#graphify/document #graphify/EXTRACTED #community/Community_1664

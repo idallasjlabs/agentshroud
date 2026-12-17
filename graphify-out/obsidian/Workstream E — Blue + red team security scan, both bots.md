@@ -12,11 +12,11 @@ tags:
 # Workstream E — Blue + red team security scan, both bots
 
 ## Connections
-- [[Acceptance_1]] - `contains` [EXTRACTED]
+- [[Acceptance_4]] - `contains` [EXTRACTED]
 - [[AgentShroud v1.2.0 — Master Plan]] - `contains` [EXTRACTED]
-- [[Intent]] - `contains` [EXTRACTED]
+- [[Intent_3]] - `contains` [EXTRACTED]
 - [[Phases]] - `contains` [EXTRACTED]
-- [[Source of truth_2]] - `contains` [EXTRACTED]
-- [[Tests to add_1]] - `contains` [EXTRACTED]
+- [[Source of truth_3]] - `contains` [EXTRACTED]
+- [[Tests to add_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1624

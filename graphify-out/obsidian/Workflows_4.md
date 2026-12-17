@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/sf.md"
+source_file: ".github/agents/i-sf.agent.md"
 type: "document"
-community: "Community 1044"
-location: "L112"
+community: "Community 874"
+location: "L116"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1044
+  - community/Community_874
 ---
 
 # Workflows
@@ -17,4 +17,4 @@ tags:
 - [[Safe deploy_4]] - `contains` [EXTRACTED]
 - [[Salesforce CLI (`sf`) Agent_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1044
+#graphify/document #graphify/EXTRACTED #community/Community_874

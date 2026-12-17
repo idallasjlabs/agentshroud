@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-mc.md"
+source_file: ".opencode/agents/i-mc.md"
 type: "document"
-community: "Community 1119"
+community: "Community 954"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1119
+  - community/Community_954
 ---
 
 # Phase 4 · Code Review  → `cr/SKILL.md`
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GSDE&G Development Master Checklist_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1119
+#graphify/document #graphify/EXTRACTED #community/Community_954

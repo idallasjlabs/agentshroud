@@ -1,24 +1,24 @@
 ---
 source_file: "docs/vault/02 - Modules/Runtime/podman_engine.py.md"
 type: "document"
-community: "Function Details"
+community: "Community 715"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_715
 ---
 
 # podman_engine.py
 
 ## Connections
-- [[Configuration  Environment Variables_17]] - `contains` [EXTRACTED]
-- [[Function Details_29]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_32]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_18]] - `contains` [EXTRACTED]
+- [[Function Details_24]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_27]] - `contains` [EXTRACTED]
 - [[Key Differences from DockerEngine]] - `contains` [EXTRACTED]
-- [[Purpose_153]] - `contains` [EXTRACTED]
-- [[Related_36]] - `contains` [EXTRACTED]
-- [[Responsibilities_36]] - `contains` [EXTRACTED]
+- [[Purpose_145]] - `contains` [EXTRACTED]
+- [[Related_31]] - `contains` [EXTRACTED]
+- [[Responsibilities_29]] - `contains` [EXTRACTED]
 - [[podman_engine.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_715

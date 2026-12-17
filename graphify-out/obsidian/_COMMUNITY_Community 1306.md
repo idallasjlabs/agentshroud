@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1306
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Architecture Overview_1]] - document - docs/vault/01 - Architecture/Architecture Overview.md
-- [[Bot Container (`agentshroud-bot`)]] - document - docs/vault/01 - Architecture/Architecture Overview.md
-- [[Container Architecture_1]] - document - docs/vault/01 - Architecture/Architecture Overview.md
-- [[Full System Diagram]] - document - docs/vault/01 - Architecture/Architecture Overview.md
-- [[Gateway Container (`agentshroud-gateway`)]] - document - docs/vault/01 - Architecture/Architecture Overview.md
-- [[Gateway Internal Layer Order]] - document - docs/vault/01 - Architecture/Architecture Overview.md
-- [[Network Topology]] - document - docs/vault/01 - Architecture/Architecture Overview.md
-- [[Related Notes_32]] - document - docs/vault/01 - Architecture/Architecture Overview.md
-- [[Summary_20]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[.load_all()]] - code - gateway/approval_queue/store.py
+- [[.load_pending()]] - code - gateway/approval_queue/store.py
+- [[.save()]] - code - gateway/approval_queue/store.py
+- [[ApprovalQueueItem_2]] - code - gateway/approval_queue/store.py
+- [[Insert or replace an approval item.]] - rationale - gateway/approval_queue/store.py
+- [[Load all items (for auditdebugging).]] - rationale - gateway/approval_queue/store.py
+- [[Load all pending (non-expired, non-decided) items.          Items whose expires_]] - rationale - gateway/approval_queue/store.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 3 edges to [[_COMMUNITY_Community 1239]]
 
 ## Top bridge nodes
-- [[Architecture Overview_1]] - degree 7, connects to 1 community
+- [[.save()]] - degree 3, connects to 1 community
+- [[.load_pending()]] - degree 3, connects to 1 community
+- [[.load_all()]] - degree 3, connects to 1 community

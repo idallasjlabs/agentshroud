@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "voice_gateway/server.py"
 type: "code"
-community: "server.py"
+community: "Community 167"
+location: "L357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/serverpy
+  - community/Community_167
 ---
 
 # FastAPI
@@ -14,4 +15,4 @@ tags:
 - [[_lifespan()]] - `references` [EXTRACTED]
 - [[server.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/serverpy
+#graphify/code #graphify/EXTRACTED #community/Community_167

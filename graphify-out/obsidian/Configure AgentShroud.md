@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "1Password Integration"
+community: "Community 1513"
 location: "L458"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1Password_Integration
+  - community/Community_1513
 ---
 
 # Configure AgentShroud
 
 ## Connections
-- [[1Password Integration]] - `contains` [EXTRACTED]
+- [[1Password Integration_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1Password_Integration
+#graphify/document #graphify/EXTRACTED #community/Community_1513

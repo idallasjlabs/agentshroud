@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "ContainerSnapshot"
+community: "Community 7"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - community/Community_7
 ---
 
 # DriftAlert
 
 ## Connections
-- [[dot-check_drift()]] - `calls` [EXTRACTED]
+- [[.check_drift()]] - `references` [EXTRACTED]
 - [[drift_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/code #graphify/EXTRACTED #community/Community_7

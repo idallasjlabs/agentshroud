@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-agile.md"
+source_file: "docker/config/hermes/skills/i-agile/SKILL.md"
 type: "document"
-community: "Community 2280"
-location: "L7"
+community: "Community 1855"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2280
+  - community/Community_1855
 ---
 
 # Skill: agile
 
 ## Connections
-- [[.ompagentsi-agile]] - `contains` [EXTRACTED]
+- [[SKILL_76]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2280
+#graphify/document #graphify/EXTRACTED #community/Community_1855

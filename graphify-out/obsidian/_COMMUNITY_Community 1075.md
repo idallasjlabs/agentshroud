@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1075
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Emergency Hotfix_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[GSDE&G Development Master Checklist_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 2 · TDD  → `tddSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 3 · QA  → `qaSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 4 · Code Review  → `crSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 5 · Pull Request  → `prSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 6 · CI  → `cicdSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 7 · Deploy  → `psSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Quick Commands_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Skill Index_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[openclawskillsi-mcSKILL]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[container-net-diag.sh]] - code - docker/scripts/container-net-diag.sh
+- [[container-net-diag.sh script]] - code - docker/scripts/container-net-diag.sh
+- [[fail()]] - code - docker/scripts/container-net-diag.sh
+- [[has()]] - code - docker/scripts/container-net-diag.sh
+- [[header()]] - code - docker/scripts/container-net-diag.sh
+- [[http_test()]] - code - docker/scripts/container-net-diag.sh
+- [[info()]] - code - docker/scripts/container-net-diag.sh
+- [[pass()]] - code - docker/scripts/container-net-diag.sh
+- [[tcp_test()]] - code - docker/scripts/container-net-diag.sh
+- [[warn()]] - code - docker/scripts/container-net-diag.sh
 
 ## Live Query (requires Dataview plugin)
 

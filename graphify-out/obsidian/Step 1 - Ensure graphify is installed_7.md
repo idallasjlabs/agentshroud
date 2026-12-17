@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/graphify.md"
+source_file: "docker/config/openclaw/skills/graphify/SKILL.md"
 type: "document"
-community: "Community 595"
-location: "L64"
+community: "Community 483"
+location: "L63"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_595
+  - community/Community_483
 ---
 
 # Step 1 - Ensure graphify is installed
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What You Must Do When Invoked_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_595
+#graphify/document #graphify/EXTRACTED #community/Community_483

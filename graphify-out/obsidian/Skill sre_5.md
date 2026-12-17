@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sre.agent.md"
+source_file: ".opencode/agents/i-sre.md"
 type: "document"
-community: "Community 2276"
-location: "L11"
+community: "Community 1924"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2276
+  - community/Community_1924
 ---
 
 # Skill: sre
 
 ## Connections
-- [[i-sre.agent]] - `contains` [EXTRACTED]
+- [[i-sre_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2276
+#graphify/document #graphify/EXTRACTED #community/Community_1924

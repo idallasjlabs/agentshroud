@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/wazuh_client.py"
 type: "code"
-community: "get_wazuh_summary"
+community: "Community 580"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_wazuh_summary
+  - community/Community_580
 ---
 
 # generate_summary()
 
 ## Connections
-- [[Any_67]] - `references` [EXTRACTED]
-- [[Generate a summary dict suitable for the health report. Args alerts List of…_1]] - `rationale_for` [EXTRACTED]
+- [[Any_71]] - `references` [EXTRACTED]
+- [[Generate a summary dict suitable for the health report.      Args         alert_1]] - `rationale_for` [EXTRACTED]
 - [[get_clamav_summary()]] - `calls` [EXTRACTED]
 - [[get_falco_summary()]] - `calls` [EXTRACTED]
 - [[get_fim_events()]] - `calls` [EXTRACTED]
@@ -23,7 +23,6 @@ tags:
 - [[get_wazuh_summary()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `imports` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
-- [[wazuh_alerts()]] - `calls` [EXTRACTED]
 - [[wazuh_client.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary
+#graphify/code #graphify/EXTRACTED #community/Community_580

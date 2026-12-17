@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1407
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_exception_fails_open()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_log_action_no_patterns_returns_original()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_log_action_with_patterns_returns_original()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_no_scanner_passthrough()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_strip_action_returns_sanitized()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_warn_action_returns_sanitized()]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestScanToolResult]] - code - gateway/tests/test_middleware_coverage.py
-- [[_scan_result()]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestClient with a stubbed proxy IP that passes the network allowlist.]] - rationale - gateway/tests/test_v1_models_synthetic.py
+- [[client()_19]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_messages_still_goes_through_proxy()]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_models_get_returns_synthetic_200()]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_models_post_still_goes_through_proxy()]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_models_synthetic.py]] - code - gateway/tests/test_v1_models_synthetic.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,8 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[TestScanToolResult]] - degree 7, connects to 1 community
-- [[_scan_result()]] - degree 5, connects to 1 community
+- [[client()_19]] - degree 3, connects to 1 community

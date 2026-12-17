@@ -1,35 +1,32 @@
 ---
 type: community
-members: 22
+members: 19
 ---
 
 # Community 547
 
-**Members:** 22 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.test_agent_ids_are_unique()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_bad_mode_rejected()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_derived_hosted_local()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_derived_hosted_when_no_local_bots()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_edge_disabled_local_only_derived()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_edge_rows_carry_connection_and_support()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_explicit_mode_filters_rows()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_health_timeout_reads_unknown()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_hosted_rows_listed_from_disk_when_edge_disabled()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_local_health_from_service_manager()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_no_lockdown_module_reads_unknown()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_requires_read_system()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_suspended_client_marks_vendor_suspended()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_unhooked_hosted_agents_never_ok()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_unreadable_profiles_with_edge_off_list_no_vendor_rows()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_vendor_rows_carry_edge_counters()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_vendor_status_values_are_honest()]] - code - gateway/tests/test_soc_edge.py
-- [[TestAgentsRegistry]] - code - gateway/tests/test_soc_edge.py
-- [[_bad()]] - code - gateway/tests/test_soc_edge.py
-- [[_bot()]] - code - gateway/tests/test_soc_edge.py
-- [[_rows()]] - code - gateway/tests/test_soc_edge.py
-- [[_timeout()_1]] - code - gateway/tests/test_soc_edge.py
+- [[1. Check MCP Configuration_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[2. Test GitHub MCP Server_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[3. Test Atlassian MCP Server_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[4. Test AWS API MCP Server_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Common Issues & Fixes_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Diagnostic Capabilities_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Diagnostic Workflow_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Issue AWS credentials not found_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Issue Atlassian OAuth token expired_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Issue Docker not found_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Issue GitHub MCP authentication failed_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Issue npx not found_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Issue uvx not found_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Output Format_34]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Related Skills_45]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Role_91]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)_2]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[When to Invoke_8]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[i-mcpm-doctor_1]] - document - .cursor/agents/i-mcpm-doctor.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,14 +34,3 @@ members: 22
 TABLE source_file, type FROM #community/Community_547
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 459]]
-- 1 edge to [[_COMMUNITY_Community 1418]]
-
-## Top bridge nodes
-- [[TestAgentsRegistry]] - degree 22, connects to 4 communities
-- [[_rows()]] - degree 8, connects to 1 community
-- [[_bot()]] - degree 6, connects to 1 community

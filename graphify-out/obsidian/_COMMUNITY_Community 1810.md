@@ -9,9 +9,9 @@ members: 4
 
 ## Members
 - [[API Documentation]] - document - docs/api/README.md
-- [[Current Status]] - document - docs/api/README.md
+- [[Current Status_1]] - document - docs/api/README.md
 - [[Planned Documents]] - document - docs/api/README.md
-- [[apiREADME]] - document - docs/api/README.md
+- [[README_118]] - document - docs/api/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "docs/reference/BROWSER_FETCH_SKILL.md"
 type: "document"
-community: "0. AWS API MCP Server (Official)"
-location: "L44"
+community: "Community 1124"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/0_AWS_API_MCP_Server_Official
+  - community/Community_1124
 ---
 
 # Overview
 
 ## Connections
-- [[0. AWS API MCP Server (Official)]] - `contains` [EXTRACTED]
+- [[Browser-Fetch Skill for 1Password Share Links]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/0_AWS_API_MCP_Server_Official
+#graphify/document #graphify/EXTRACTED #community/Community_1124

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-scrum.md"
+source_file: "docker/config/hermes/skills/i-scrum/SKILL.md"
 type: "document"
-community: "Community 2293"
-location: "L7"
+community: "Community 2136"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2293
+  - community/Community_2136
 ---
 
 # Skill: scrum
 
 ## Connections
-- [[.ompagentsi-scrum]] - `contains` [EXTRACTED]
+- [[SKILL_122]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2293
+#graphify/document #graphify/EXTRACTED #community/Community_2136

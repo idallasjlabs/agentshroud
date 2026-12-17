@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-qa.md"
+source_file: "docker/config/hermes/skills/i-pr/SKILL.md"
 type: "document"
-community: "Community 601"
-location: "L12"
+community: "Community 1119"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_601
+  - community/Community_1119
 ---
 
 # Role
 
 ## Connections
-- [[Skill Quality Assurance (QA)_3]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_601
+#graphify/document #graphify/EXTRACTED #community/Community_1119

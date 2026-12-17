@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1635
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Hermes — Podcast Production Orchestrator_1]] - document - .agents/skills/hermes/README.md
-- [[Purpose_101]] - document - .agents/skills/hermes/README.md
-- [[Related Skills_31]] - document - .agents/skills/hermes/README.md
-- [[Usage_41]] - document - .agents/skills/hermes/README.md
-- [[hermesREADME]] - document - .agents/skills/hermes/README.md
+- [[maximum_1]] - code - config/inbound-edge/schema.json
+- [[minimum_1]] - code - config/inbound-edge/schema.json
+- [[per_vendor_per_minute]] - code - config/inbound-edge/schema.json
+- [[type_16]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1635
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 663]]
+
+## Top bridge nodes
+- [[per_vendor_per_minute]] - degree 4, connects to 1 community

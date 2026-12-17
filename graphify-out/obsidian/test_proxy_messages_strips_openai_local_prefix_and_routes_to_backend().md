@@ -1,23 +1,20 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "test_llm_proxy.py"
+community: "Community 30"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxypy
+  - community/Community_30
 ---
 
 # test_proxy_messages_strips_openai_local_prefix_and_routes_to_backend()
 
 ## Connections
-- [[LLMProxy]] - `uses` [INFERRED]
-- [[Regression 2026-09-16 openai-local is AgentShroud's own local-model…]] - `rationale_for` [EXTRACTED]
+- [[LLMProxy]] - `calls` [EXTRACTED]
+- [[Regression 2026-09-16 openai-local is AgentShroud's own local-model     prov]] - `rationale_for` [EXTRACTED]
 - [[_FakeSanitizer]] - `calls` [EXTRACTED]
-- [[_fake_forward()_4]] - `contains` [EXTRACTED]
-- [[_fake_forward()_2]] - `indirect_call` [INFERRED]
-- [[asyncio_47]] - `references` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_30

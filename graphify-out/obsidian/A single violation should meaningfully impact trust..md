@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TestAuth"
+community: "Community 278"
 location: "L527"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/Community_278
 ---
 
 # A single violation should meaningfully impact trust.
 
 ## Connections
-- [[dot-test_violation_drops_trust_significantly()]] - `rationale_for` [EXTRACTED]
+- [[.test_violation_drops_trust_significantly()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestAuth
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

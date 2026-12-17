@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/oracle.md"
+source_file: ".github/agents/i-hermes.agent.md"
 type: "document"
-community: "Community 1359"
-location: "L88"
+community: "Community 1176"
+location: "L76"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1359
+  - community/Community_1176
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Oracle — Feedback Analyst_1]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1359
+#graphify/document #graphify/EXTRACTED #community/Community_1176

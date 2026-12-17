@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1598
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_compliance_levels()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_iec_sl_levels()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_weighted_subscore_empty_map()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_weighted_subscore_partial()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestComplianceMaths]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[parametrize_11]] - code
+- [[Playbook_9]] - document - .cursor/agents/i-data-ai-ot.md
+- [[Testing types owned (priority order)_9]] - document - .cursor/agents/i-data-ai-ot.md
+- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_1]] - document - .cursor/agents/i-data-ai-ot.md
+- [[i-data-ai-ot_1]] - document - .cursor/agents/i-data-ai-ot.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1598
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 220]]
-
-## Top bridge nodes
-- [[TestComplianceMaths]] - degree 5, connects to 1 community

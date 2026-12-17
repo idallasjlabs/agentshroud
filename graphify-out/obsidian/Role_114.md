@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/mnemosyne.md"
+source_file: ".github/agents/i-athena.agent.md"
 type: "document"
-community: "Community 1433"
-location: "L9"
+community: "Community 937"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1433
+  - community/Community_937
 ---
 
 # Role
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_6]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1433
+#graphify/document #graphify/EXTRACTED #community/Community_937

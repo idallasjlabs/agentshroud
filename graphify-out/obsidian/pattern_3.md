@@ -1,17 +1,17 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "properties"
-location: "L9"
+community: "Community 39"
+location: "L811"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/properties
+  - community/Community_39
 ---
 
-# pattern
+# Pattern
 
 ## Connections
-- [[vendor]] - `contains` [EXTRACTED]
+- [[_tag_pattern()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/properties
+#graphify/code #graphify/EXTRACTED #community/Community_39

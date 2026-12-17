@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2265
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Skill ci_4]] - document - .github/agents/i-ci.agent.md
-- [[i-ci.agent]] - document - .github/agents/i-ci.agent.md
+- [[S13 Hermes start.sh expected-secrets banner accepts env vars in place of mounted files]] - concept - tests/startup_smoke/test_bot_boot_static.sh
 
 ## Live Query (requires Dataview plugin)
 

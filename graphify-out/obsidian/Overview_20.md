@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "docs/setup/DEVICE_PAIRING.md"
 type: "document"
-community: "4. AWS Step Functions MCP Server"
-location: "L1105"
+community: "Community 331"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/4_AWS_Step_Functions_MCP_Server
+  - community/Community_331
 ---
 
 # Overview
 
 ## Connections
-- [[4. AWS Step Functions MCP Server]] - `contains` [EXTRACTED]
+- [[AgentShroud Device Pairing Management]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/4_AWS_Step_Functions_MCP_Server
+#graphify/document #graphify/EXTRACTED #community/Community_331

@@ -1,19 +1,20 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "get_wazuh_summary"
+community: "Community 1097"
 location: "L678"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_wazuh_summary
+  - community/Community_1097
 ---
 
 # _is_wazuh_agent_running()
 
 ## Connections
+- [[Path_19]] - `calls` [EXTRACTED]
 - [[Return True if wazuh-agentd is running as a local process inside this container.]] - `rationale_for` [EXTRACTED]
 - [[get_wazuh_summary()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary
+#graphify/code #graphify/EXTRACTED #community/Community_1097

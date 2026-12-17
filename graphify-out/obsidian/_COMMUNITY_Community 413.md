@@ -1,33 +1,33 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # Community 413
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 ## Members
 - [[1. Summary]] - document - reports/upgrade-2026-08-30-20260830-2009.md
-- [[1. Summary line_8]] - document - reports/upgrade-2026-09-17.md
+- [[1. Summary line]] - document - reports/upgrade-2026-09-17.md
 - [[10. Jira — unavailable this run]] - document - reports/upgrade-2026-09-17.md
 - [[11. Verification evidence]] - document - reports/upgrade-2026-09-17.md
 - [[12. Breaking changes  manual follow-ups]] - document - reports/upgrade-2026-09-17.md
 - [[13. Rollback instructions]] - document - reports/upgrade-2026-09-17.md
 - [[14. Time spent]] - document - reports/upgrade-2026-09-17.md
-- [[2. Environment mapping_8]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[2. Environment mapping]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[2. Environment mapping (discovered, not assumed)]] - document - reports/upgrade-2026-09-17.md
 - [[3. Dev handoff check (gating decision)]] - document - reports/upgrade-2026-09-17.md
-- [[3. Upgrade table_4]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[3. Upgrade table]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[4. Preflight (prod, read-only)]] - document - reports/upgrade-2026-09-17.md
-- [[4. Security findings_6]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[4. Security findings]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[5. Inventory — wrapped agents (mandatory script, cited)]] - document - reports/upgrade-2026-09-17.md
-- [[5. Verification evidence_7]] - document - reports/upgrade-2026-08-30-20260830-2009.md
-- [[6. Breaking changes  manual follow-ups_4]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[5. Verification evidence]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[6. Breaking changes  manual follow-ups]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[6. Preflighthygiene (git)]] - document - reports/upgrade-2026-09-17.md
-- [[7. Rollback instructions_5]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[7. Rollback instructions]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[8. Security findings table]] - document - reports/upgrade-2026-09-17.md
-- [[8. Time spent_5]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[8. Time spent]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[9. Upgrade table]] - document - reports/upgrade-2026-09-17.md
 - [[AgentShroud Weekly Upgrade Report — 2026-08-30]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[Appendix first-pass abort evidence (0734–0826 ET, superseded)]] - document - reports/upgrade-2026-08-30-20260830-2009.md
@@ -35,6 +35,7 @@ members: 27
 - [[Sunday Upgrade Report — 2026-09-17 (on-demand run, prod account)]] - document - reports/upgrade-2026-09-17.md
 - [[Sunday Upgrade Report — 2026-09-17 (prod, on-demand)]] - document - reports/upgrade-2026-09-17.md
 - [[upgrade-2026-08-30-20260830-2009]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[upgrade-2026-09-17]] - document - reports/upgrade-2026-09-17.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,14 +45,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 1188]]
 - 4 edges to [[_COMMUNITY_Community 506]]
+- 4 edges to [[_COMMUNITY_Community 1188]]
 - 1 edge to [[_COMMUNITY_Community 503]]
 - 1 edge to [[_COMMUNITY_Community 681]]
 
 ## Top bridge nodes
 - [[AgentShroud Weekly Upgrade Report — 2026-08-30]] - degree 19, connects to 2 communities
 - [[11. Verification evidence]] - degree 5, connects to 2 communities
-- [[Sunday Upgrade Report — 2026-09-17 (on-demand run, prod account)]] - degree 15, connects to 1 community
+- [[Sunday Upgrade Report — 2026-09-17 (on-demand run, prod account)]] - degree 16, connects to 1 community
 - [[Sunday Upgrade Report — 2026-09-17 (prod, on-demand)]] - degree 15, connects to 1 community
-- [[13. Rollback instructions]] - degree 4, connects to 1 community
+- [[9. Upgrade table]] - degree 4, connects to 1 community

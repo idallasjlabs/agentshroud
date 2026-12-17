@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-tdd.agent.md"
+source_file: ".agents/agents/apollo.md"
 type: "document"
-community: "Skill: Test-Driven Development (TDD)"
-location: "L15"
+community: "Community 798"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Test-Driven_Development_TDD
+  - community/Community_798
 ---
 
 # Role
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD
+#graphify/document #graphify/EXTRACTED #community/Community_798

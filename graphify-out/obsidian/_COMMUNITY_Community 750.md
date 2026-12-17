@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 750
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[All Dependencies_1]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[All Dependencies]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Authentication]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Bot  Docker Container Dependencies]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Configuration_3]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Core Framework]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Data Storage]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Dependency Notes]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Gateway Python Dependencies (`gatewayrequirements.txt`)]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Installed from External Sources]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Networking]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Node.js Packages (installed globally)]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[PII Detection]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Related Notes]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[System Packages (apt)]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Testing]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Utilities]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Check A — Substantive change on the losing side_5]] - document - .opencode/agents/i-ab.md
+- [[Check B — Tied to a real ticket_5]] - document - .opencode/agents/i-ab.md
+- [[Check C — Still broken at HEAD (not self-healed)_5]] - document - .opencode/agents/i-ab.md
+- [[Guardrails_27]] - document - .opencode/agents/i-ab.md
+- [[Invocation Forms_5]] - document - .opencode/agents/i-ab.md
+- [[Jira  PR Comment Format_5]] - document - .opencode/agents/i-ab.md
+- [[Role_189]] - document - .opencode/agents/i-ab.md
+- [[Skill Audit Branch (AB) — Merge Regression Detection_5]] - document - .opencode/agents/i-ab.md
+- [[Step 1 — Verify the script exists_5]] - document - .opencode/agents/i-ab.md
+- [[Step 2 — Determine the target_5]] - document - .opencode/agents/i-ab.md
+- [[Step 3 — Run the audit script_5]] - document - .opencode/agents/i-ab.md
+- [[Step 4 — Triage each finding_5]] - document - .opencode/agents/i-ab.md
+- [[Step 5 — Classify findings_5]] - document - .opencode/agents/i-ab.md
+- [[Step 6 — Output the report_5]] - document - .opencode/agents/i-ab.md
+- [[i-ab_3]] - document - .opencode/agents/i-ab.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +30,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_750
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[All Dependencies]] - degree 2, connects to 1 community

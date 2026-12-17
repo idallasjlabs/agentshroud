@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/mnemosyne.md"
 type: "document"
-community: "Community 1996"
+community: "Community 1215"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1996
+  - community/Community_1215
 ---
 
 # mnemosyne.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mnemosyne — Retention Engineer_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1996
+#graphify/document #graphify/EXTRACTED #community/Community_1215

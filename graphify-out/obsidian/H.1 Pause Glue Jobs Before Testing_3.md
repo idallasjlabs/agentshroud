@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-qa.md"
+source_file: ".github/agents/i-qa.agent.md"
 type: "document"
-community: "Community 601"
-location: "L253"
+community: "Community 497"
+location: "L256"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_601
+  - community/Community_497
 ---
 
 # H.1 Pause Glue Jobs Before Testing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[H. Service Control for Production Testing_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_601
+#graphify/document #graphify/EXTRACTED #community/Community_497

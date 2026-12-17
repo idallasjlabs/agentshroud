@@ -1,21 +1,27 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
-type: "document"
-community: "FastAPI"
-location: "L9"
+source_file: "gateway/ingest_api/lifespan.py"
+type: "code"
+community: "Community 54"
+location: "L108"
 tags:
-  - graphify/document
-  - graphify/EXTRACTED
-  - community/FastAPI
+  - graphify/code
+  - graphify/INFERRED
+  - community/Community_54
 ---
 
 # FastAPI
 
 ## Connections
-- [[Key FastAPI Features Used]] - `contains` [EXTRACTED]
-- [[Purpose_42]] - `contains` [EXTRACTED]
-- [[Related Notes_55]] - `contains` [EXTRACTED]
-- [[Where Used_3]] - `contains` [EXTRACTED]
-- [[fastapi]] - `contains` [EXTRACTED]
+- [[AlertTelegramRelay]] - `uses` [INFERRED]
+- [[DataLedger]] - `uses` [INFERRED]
+- [[EventBus]] - `uses` [INFERRED]
+- [[GroupRegistry]] - `uses` [INFERRED]
+- [[MiddlewareManager]] - `uses` [INFERRED]
+- [[MultiAgentRouter]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
+- [[UserSessionManager]] - `uses` [INFERRED]
+- [[lifespan()_1]] - `references` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FastAPI
+#graphify/code #graphify/INFERRED #community/Community_54

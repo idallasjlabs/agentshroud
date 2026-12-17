@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1801
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Owned testing types]] - document - .agents/skills/i-code-reviewer/SKILL.md
-- [[Skill Code review and impact analysis (Pre-commit)]] - document - .agents/skills/i-code-reviewer/SKILL.md
-- [[Steps]] - document - .agents/skills/i-code-reviewer/SKILL.md
-- [[i-code-reviewerSKILL]] - document - .agents/skills/i-code-reviewer/SKILL.md
+- [[Skill architecture-review_3]] - document - .github/agents/i-architecture-review.agent.md
+- [[i-architecture-review.agent]] - document - .github/agents/i-architecture-review.agent.md
 
 ## Live Query (requires Dataview plugin)
 

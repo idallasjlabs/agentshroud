@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-pm/SKILL.md"
+source_file: ".omp/agents/i-pm.md"
 type: "document"
-community: "Community 653"
-location: "L68"
+community: "Community 564"
+location: "L70"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_653
+  - community/Community_564
 ---
 
 # Task Coordination
@@ -17,4 +17,4 @@ tags:
 - [[Skill Project Management (PM)_4]] - `contains` [EXTRACTED]
 - [[Tracking Format_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_653
+#graphify/document #graphify/EXTRACTED #community/Community_564

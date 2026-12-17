@@ -1,24 +1,22 @@
 ---
-source_file: ""
+source_file: "gateway/tools/agentshroud_manager.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 753"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_753
 ---
 
 # Any
 
 ## Connections
-- [[_deployment_state()]] - `references` [EXTRACTED]
-- [[_edge_snapshot()]] - `references` [EXTRACTED]
-- [[_hosted_edge_rows()]] - `references` [EXTRACTED]
-- [[_hosted_status()]] - `references` [EXTRACTED]
-- [[_log_audit()]] - `references` [EXTRACTED]
-- [[_profile_catalog()]] - `references` [EXTRACTED]
-- [[_run_killswitch()]] - `references` [EXTRACTED]
-- [[_unhooked_hosted_rows()]] - `references` [EXTRACTED]
-- [[auth_ws_token()]] - `references` [EXTRACTED]
+- [[check_current_version()]] - `references` [EXTRACTED]
+- [[downgrade()]] - `references` [EXTRACTED]
+- [[list_versions()]] - `references` [EXTRACTED]
+- [[rollback()]] - `references` [EXTRACTED]
+- [[security_review()]] - `references` [EXTRACTED]
+- [[upgrade()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_753

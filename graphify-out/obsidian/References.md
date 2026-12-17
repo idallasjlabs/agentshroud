@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SECURITY-ANALYSIS.md"
+source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "AgentShroud Security Analysis & Hardening"
-location: "L492"
+community: "Community 1427"
+location: "L430"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Analysis__Hardening
+  - community/Community_1427
 ---
 
 # References
 
 ## Connections
-- [[AgentShroud Security Analysis & Hardening]] - `contains` [EXTRACTED]
+- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Analysis__Hardening
+#graphify/document #graphify/EXTRACTED #community/Community_1427

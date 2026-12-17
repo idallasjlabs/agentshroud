@@ -32,9 +32,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 1473]]
+- 1 edge to [[_COMMUNITY_Community 1935]]
 - 1 edge to [[_COMMUNITY_Community 1526]]
 - 1 edge to [[_COMMUNITY_Community 1770]]
-- 1 edge to [[_COMMUNITY_Community 1935]]
 
 ## Top bridge nodes
 - [[Publish SecureBrowser to ClawHub - Step-by-Step Guide]] - degree 12, connects to 4 communities

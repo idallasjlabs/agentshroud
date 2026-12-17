@@ -1,20 +1,17 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "main.rs"
-location: "L50"
+community: "Community 59"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Community_59
 ---
 
 # OutputFormat
 
 ## Connections
-- [[Cli_1]] - `references` [EXTRACTED]
-- [[main.rs]] - `contains` [EXTRACTED]
-- [[print_output()]] - `references` [EXTRACTED]
-- [[render_output_lines()]] - `references` [EXTRACTED]
+- [[Cli]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/Community_59

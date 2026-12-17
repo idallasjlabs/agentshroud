@@ -1,27 +1,27 @@
 ---
-source_file: ".agents/agents/i-ti.md"
+source_file: ".github/agents/i-ti.agent.md"
 type: "document"
-community: "Community 530"
-location: "L8"
+community: "Community 438"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_530
+  - community/Community_438
 ---
 
 # Skill: Technical Illustrator (TI)
 
 ## Connections
-- [[.agentsagentsi-ti]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_54]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_28]] - `contains` [EXTRACTED]
 - [[Brand Theme Block (Mermaid)_3]] - `contains` [EXTRACTED]
 - [[Core Discipline Understand → Diagram → Validate → Export_3]] - `contains` [EXTRACTED]
-- [[Dependencies_40]] - `contains` [EXTRACTED]
+- [[Dependencies_20]] - `contains` [EXTRACTED]
 - [[Diagram Types and Data Lakehouse Examples_3]] - `contains` [EXTRACTED]
 - [[File and Directory Conventions_3]] - `contains` [EXTRACTED]
 - [[Rendering and Export_3]] - `contains` [EXTRACTED]
-- [[Role_229]] - `contains` [EXTRACTED]
-- [[Rules_56]] - `contains` [EXTRACTED]
-- [[Validation Checklist_19]] - `contains` [EXTRACTED]
+- [[Role_143]] - `contains` [EXTRACTED]
+- [[Rules_28]] - `contains` [EXTRACTED]
+- [[Validation Checklist_10]] - `contains` [EXTRACTED]
+- [[i-ti.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_530
+#graphify/document #graphify/EXTRACTED #community/Community_438

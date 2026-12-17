@@ -1,17 +1,17 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "AgentShroud Security Architecture"
+community: "Community 171"
 location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Architecture
+  - community/Community_171
 ---
 
 # What AgentShroud Does
 
 ## Connections
-- [[Threat Model_1]] - `contains` [EXTRACTED]
+- [[Threat Model]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/Community_171

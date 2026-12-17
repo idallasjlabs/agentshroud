@@ -1,23 +1,23 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md"
 type: "document"
-community: "Function Details"
+community: "Community 759"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_759
 ---
 
 # mcp_proxy.py
 
 ## Connections
-- [[Configuration  Environment Variables_27]] - `contains` [EXTRACTED]
-- [[Function Details_46]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_49]] - `contains` [EXTRACTED]
-- [[Purpose_183]] - `contains` [EXTRACTED]
-- [[Related_53]] - `contains` [EXTRACTED]
-- [[Responsibilities_53]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_6]] - `contains` [EXTRACTED]
+- [[Function Details_12]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_15]] - `contains` [EXTRACTED]
+- [[Purpose_133]] - `contains` [EXTRACTED]
+- [[Related_18]] - `contains` [EXTRACTED]
+- [[Responsibilities_17]] - `contains` [EXTRACTED]
 - [[mcp_proxy.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_759

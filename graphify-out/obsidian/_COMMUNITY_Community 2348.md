@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[agentshroud-blueteamreferencessteve-hay-assessment]] - document - skills/custom/agentshroud-blueteam/references/steve-hay-assessment.md
 - [[feature-priorities_2]] - document - skills/custom/agentshroud-blueteam/references/steve-hay-assessment.md
+- [[steve-hay-assessment]] - document - skills/custom/agentshroud-blueteam/references/steve-hay-assessment.md
 
 ## Live Query (requires Dataview plugin)
 

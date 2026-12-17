@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 883
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.test_applies_to_any_agent_not_just_openclaw()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_denial_is_counted_for_soc_correlation()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_non_owner_over_unverified_origin_is_unchanged()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_claim_over_unverified_origin_is_refused_elevation()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_over_verified_origin_keeps_full_authority()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_unknown_origin_defaults_to_unverified()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_unverified_origin_still_allows_public_tools()]] - code - gateway/tests/test_tool_acl.py
-- [[A non-owner gains nothing and loses nothing from origin checking.]] - rationale - gateway/tests/test_tool_acl.py
-- [[AgentShroud-side mitigation for the 'channel skips the check' CVE class.…]] - rationale - gateway/tests/test_tool_acl.py
-- [[Fail closed an origin nobody vouched for is not trusted. A caller that forgets…]] - rationale - gateway/tests/test_tool_acl.py
-- [[Refusing ELEVATION is not the same as blanket denial — an unverified origin…]] - rationale - gateway/tests/test_tool_acl.py
-- [[TestOriginAwareAuthorization]] - code - gateway/tests/test_tool_acl.py
-- [[The control is agent-agnostic by construction it takes an origin and an…]] - rationale - gateway/tests/test_tool_acl.py
-- [[The core of the CVE class a side channel claiming to be the owner.…]] - rationale - gateway/tests/test_tool_acl.py
-- [[The legitimate path must not regress.]] - rationale - gateway/tests/test_tool_acl.py
+- [[Anti-Patterns to Flag_58]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Core Principle_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Layer 1 Application Security_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Layer 2 Container Security_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Layer 3 Network Security_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Layer 4 Data Flow Security_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Output Format_108]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Review Layers_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Role_283]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[SKILL_189]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[SecureClaw-Specific Threat Model_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Skill Security Review (SEC)_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Verification Commands_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +28,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_883
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 5]]
-
-## Top bridge nodes
-- [[TestOriginAwareAuthorization]] - degree 9, connects to 1 community

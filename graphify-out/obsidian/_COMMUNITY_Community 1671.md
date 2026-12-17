@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1671
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[MCP Auth Reset (MCPM-AUTH-RESET)_1]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[Purpose_121]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[Related Skills_51]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[Usage_61]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[hermesskillsi-mcpm-auth-resetREADME]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
+- [[curl_json()]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
+- [[cve_prefetch.py]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
+- [[known_ghsa_ids()]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
+- [[main()_7]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
 
 ## Live Query (requires Dataview plugin)
 

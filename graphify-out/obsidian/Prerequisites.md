@@ -1,17 +1,19 @@
 ---
-source_file: "docs/setup-telegram.md"
+source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "Telegram Channel Setup"
-location: "L3"
+community: "Community 657"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Telegram_Channel_Setup
+  - community/Community_657
 ---
 
-# Prerequisites
+# PREREQUISITES.md
 
 ## Connections
-- [[Telegram Channel Setup]] - `contains` [EXTRACTED]
+- [[AgentShroud Prerequisites]] - `contains` [EXTRACTED]
+- [[Secrets Backend Auto-Detection]] - `references` [EXTRACTED]
+- [[Separation of Concerns  Isolated Bot Accounts]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Telegram_Channel_Setup
+#graphify/document #graphify/EXTRACTED #community/Community_657

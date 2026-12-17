@@ -12,16 +12,16 @@ members: 16
 - [[Configuration Entities]] - document - docs/data/data-dictionary.md
 - [[Configuration Setup]] - document - skills/openclaw/himalaya/SKILL.md
 - [[ConfigurationSetting]] - document - docs/data/data-dictionary.md
-- [[Debugging]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Debugging_1]] - document - skills/openclaw/himalaya/SKILL.md
 - [[Himalaya Email CLI]] - document - skills/openclaw/himalaya/SKILL.md
 - [[MML (MIME Meta Language)]] - concept - skills/openclaw/himalaya/references/message-composition.md
-- [[Multiple Accounts_1]] - document - skills/openclaw/himalaya/SKILL.md
-- [[Output Formats]] - document - skills/openclaw/himalaya/SKILL.md
-- [[Prerequisites]] - document - skills/openclaw/himalaya/SKILL.md
-- [[References]] - document - skills/openclaw/himalaya/SKILL.md
-- [[Tips_1]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Multiple Accounts]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Output Formats_1]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Prerequisites_14]] - document - skills/openclaw/himalaya/SKILL.md
+- [[References_4]] - document - skills/openclaw/himalaya/SKILL.md
+- [[SKILL_223]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Tips_2]] - document - skills/openclaw/himalaya/SKILL.md
 - [[himalaya CLI]] - concept - skills/openclaw/himalaya/SKILL.md
-- [[himalayaSKILL]] - document - skills/openclaw/himalaya/SKILL.md
 - [[message-composition]] - document - skills/openclaw/himalaya/references/message-composition.md
 - [[ssh-configuration]] - document - docs/ssh-configuration.md
 
@@ -33,8 +33,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 691]]
 - 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 691]]
 - 1 edge to [[_COMMUNITY_Community 1001]]
 - 1 edge to [[_COMMUNITY_Community 1181]]
 - 1 edge to [[_COMMUNITY_Community 629]]

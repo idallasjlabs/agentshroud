@@ -1,20 +1,18 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "test_security_integration.py"
+community: "Community 5"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/Community_5
 ---
 
 # encrypted_store()
 
 ## Connections
-- [[EncryptedStore]] - `uses` [INFERRED]
-- [[fixture_135]] - `references` [EXTRACTED]
-- [[t_encrypt()]] - `indirect_call` [INFERRED]
+- [[EncryptedStore]] - `calls` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_5

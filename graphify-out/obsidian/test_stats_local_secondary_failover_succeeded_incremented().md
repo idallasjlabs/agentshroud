@@ -1,22 +1,19 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "_make_proxy"
+community: "Community 18"
 location: "L921"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/Community_18
 ---
 
 # test_stats_local_secondary_failover_succeeded_incremented()
 
 ## Connections
-- [[_fake_forward()_25]] - `contains` [EXTRACTED]
-- [[_fake_forward()_24]] - `indirect_call` [INFERRED]
-- [[_make_proxy()_4]] - `calls` [EXTRACTED]
-- [[asyncio_61]] - `references` [EXTRACTED]
-- [[failover_local_secondary_succeeded stat increments on successful secondary…]] - `rationale_for` [EXTRACTED]
+- [[_make_proxy()]] - `calls` [EXTRACTED]
+- [[failover_local_secondary_succeeded stat increments on successful secondary dispa]] - `rationale_for` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/Community_18

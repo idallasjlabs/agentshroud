@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/07 - Errors & Troubleshooting/Container Errors.md"
+source_file: "docs/vault/03 - Configuration/ssh-config.md"
 type: "document"
-community: "Container Errors"
-location: "L119"
+community: "Community 1269"
+location: "L51"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Container_Errors
+  - community/Community_1269
 ---
 
 # Related Notes
 
 ## Connections
-- [[Container Errors_2]] - `contains` [EXTRACTED]
+- [[SSH Config]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Container_Errors
+#graphify/document #graphify/EXTRACTED #community/Community_1269

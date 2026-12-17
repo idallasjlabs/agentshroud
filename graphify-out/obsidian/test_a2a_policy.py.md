@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "Community 45"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/Community_45
 ---
 
 # test_a2a_policy.py
@@ -16,12 +16,10 @@ tags:
 - [[A2APolicyAction]] - `imports` [EXTRACTED]
 - [[A2APolicyConfig]] - `imports` [EXTRACTED]
 - [[A2APolicyDecision]] - `imports` [EXTRACTED]
-- [[A2APolicyEngine]] - `imports` [EXTRACTED]
-- [[Tests for the A2A (Agent-to-Agent) security policy engine (SCRUM-129).…]] - `rationale_for` [EXTRACTED]
+- [[A2APolicyEngine_1]] - `imports` [EXTRACTED]
 - [[_LegacyStubApprovalQueue]] - `contains` [EXTRACTED]
 - [[_StubApprovalQueue]] - `contains` [EXTRACTED]
 - [[_base_config()]] - `contains` [EXTRACTED]
-- [[a2a_policy.py]] - `imports_from` [EXTRACTED]
 - [[engine()]] - `contains` [EXTRACTED]
 - [[is_safe_a2a_callback_url()]] - `imports` [EXTRACTED]
 - [[test_allowlisted_peer_low_risk_method_is_allowed()]] - `contains` [EXTRACTED]
@@ -61,4 +59,4 @@ tags:
 - [[test_task_ownership_denial_is_not_bypassable_by_high_risk_approval_path()]] - `contains` [EXTRACTED]
 - [[test_unknown_peer_is_denied_by_default()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_45

@@ -8,33 +8,33 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[.agentsskillsi-uiSKILL]] - document - .agents/skills/i-ui/SKILL.md
-- [[Accessibility Requirements]] - document - .agents/skills/i-ui/SKILL.md
-- [[Anti-Patterns to Flag_15]] - document - .agents/skills/i-ui/SKILL.md
-- [[BEM (Block Element Modifier)]] - document - .agents/skills/i-ui/SKILL.md
-- [[Breakpoints (mobile-first)]] - document - .agents/skills/i-ui/SKILL.md
-- [[Button]] - document - .agents/skills/i-ui/SKILL.md
-- [[CSS Architecture Recommendations]] - document - .agents/skills/i-ui/SKILL.md
-- [[CSS Modules (React  Next.js)]] - document - .agents/skills/i-ui/SKILL.md
-- [[Component Patterns]] - document - .agents/skills/i-ui/SKILL.md
-- [[Component contract rules]] - document - .agents/skills/i-ui/SKILL.md
-- [[Component file structure]] - document - .agents/skills/i-ui/SKILL.md
-- [[Container Query Pattern (preferred over breakpoints for components)]] - document - .agents/skills/i-ui/SKILL.md
-- [[Core Discipline Structure → Component → Layout → Validate]] - document - .agents/skills/i-ui/SKILL.md
-- [[Dark  Light Theme Implementation]] - document - .agents/skills/i-ui/SKILL.md
-- [[Dashboard Grid]] - document - .agents/skills/i-ui/SKILL.md
-- [[Data Table]] - document - .agents/skills/i-ui/SKILL.md
-- [[Dependencies_5]] - document - .agents/skills/i-ui/SKILL.md
-- [[Form Field]] - document - .agents/skills/i-ui/SKILL.md
-- [[Modal  Dialog]] - document - .agents/skills/i-ui/SKILL.md
-- [[Navigation]] - document - .agents/skills/i-ui/SKILL.md
-- [[React  Next.js Component Architecture]] - document - .agents/skills/i-ui/SKILL.md
-- [[Responsive Layout System]] - document - .agents/skills/i-ui/SKILL.md
-- [[Role_132]] - document - .agents/skills/i-ui/SKILL.md
-- [[Rules_17]] - document - .agents/skills/i-ui/SKILL.md
-- [[Skill UI Expert (UI)]] - document - .agents/skills/i-ui/SKILL.md
-- [[UI Validation Checklist]] - document - .agents/skills/i-ui/SKILL.md
-- [[Utility-First (Tailwind  custom utilities)]] - document - .agents/skills/i-ui/SKILL.md
+- [[Accessibility Requirements_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Anti-Patterns to Flag_14]] - document - .agents/skills/i-ui/SKILL.md
+- [[BEM (Block Element Modifier)_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Breakpoints (mobile-first)_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Button_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[CSS Architecture Recommendations_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[CSS Modules (React  Next.js)_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Component Patterns_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Component contract rules_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Component file structure_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Container Query Pattern (preferred over breakpoints for components)_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Core Discipline Structure → Component → Layout → Validate_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Dark  Light Theme Implementation_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Dashboard Grid_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Data Table_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Dependencies_10]] - document - .agents/skills/i-ui/SKILL.md
+- [[Form Field_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Modal  Dialog_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Navigation_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[React  Next.js Component Architecture_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Responsive Layout System_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Role_70]] - document - .agents/skills/i-ui/SKILL.md
+- [[Rules_14]] - document - .agents/skills/i-ui/SKILL.md
+- [[SKILL_59]] - document - .agents/skills/i-ui/SKILL.md
+- [[Skill UI Expert (UI)_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[UI Validation Checklist_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Utility-First (Tailwind  custom utilities)_1]] - document - .agents/skills/i-ui/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,4 +47,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[Skill UI Expert (UI)]] - degree 14, connects to 1 community
+- [[Skill UI Expert (UI)_1]] - degree 14, connects to 1 community

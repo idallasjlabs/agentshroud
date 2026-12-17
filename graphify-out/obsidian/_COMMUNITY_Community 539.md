@@ -1,35 +1,32 @@
 ---
 type: community
-members: 22
+members: 19
 ---
 
 # Community 539
 
-**Members:** 22 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[AgentShroud Security Scripts Reference]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Alerting]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Automation Examples]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Best Practices_17]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[CICD Integration]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Daily Security Check (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Logging]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Mode 1 freeze]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Mode 2 shutdown]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Mode 3 disconnect (⚠️ DANGEROUS)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Monitoring Integration]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[PrometheusGrafana]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[SECURITY_SCRIPTS_REFERENCE]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Script Permissions]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Troubleshooting_56]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Weekly Compliance Scan (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[killswitch.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[killswitch.sh doesn't confirm]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[scan.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[scan.sh reports missing OpenSCAP]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[verify-security.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[verify-security.sh fails]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Assigning Work]] - document - .agents/agents/i-pm.md
+- [[CHANGELOG.md Updates]] - document - .agents/agents/i-pm.md
+- [[Continuity Files]] - document - .agents/agents/i-pm.md
+- [[Definition of Done (from CLAUDE.md)]] - document - .agents/agents/i-pm.md
+- [[Escalation]] - document - .agents/agents/i-pm.md
+- [[Known Risks]] - document - .agents/agents/i-pm.md
+- [[Project Roadmap]] - document - .agents/agents/i-pm.md
+- [[Quick Status (for chatTelegram)]] - document - .agents/agents/i-pm.md
+- [[README.md Updates]] - document - .agents/agents/i-pm.md
+- [[Risk Management]] - document - .agents/agents/i-pm.md
+- [[Role_23]] - document - .agents/agents/i-pm.md
+- [[Skill Project Management (PM)]] - document - .agents/agents/i-pm.md
+- [[Status Reporting]] - document - .agents/agents/i-pm.md
+- [[Task Coordination]] - document - .agents/agents/i-pm.md
+- [[Tracking Format]] - document - .agents/agents/i-pm.md
+- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)]] - document - .agents/agents/i-pm.md
+- [[`session-notesCONTINUE.md` (always current)]] - document - .agents/agents/i-pm.md
+- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)]] - document - .agents/agents/i-pm.md
+- [[i-pm]] - document - .agents/agents/i-pm.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,9 +34,3 @@ members: 22
 TABLE source_file, type FROM #community/Community_539
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 508]]
-
-## Top bridge nodes
-- [[SECURITY_SCRIPTS_REFERENCE]] - degree 2, connects to 1 community

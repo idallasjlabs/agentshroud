@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[ADR-008-progressive-trust-levels]] - `contains` [EXTRACTED]
 - [[Consequences_7]] - `contains` [EXTRACTED]
-- [[Context_10]] - `contains` [EXTRACTED]
-- [[Decision_10]] - `contains` [EXTRACTED]
-- [[Status_10]] - `contains` [EXTRACTED]
+- [[Context_8]] - `contains` [EXTRACTED]
+- [[Decision_9]] - `contains` [EXTRACTED]
+- [[Status_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1056

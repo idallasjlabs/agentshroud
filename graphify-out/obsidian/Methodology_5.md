@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/sec-defense.md"
 type: "document"
-community: "Community 897"
+community: "Community 755"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_897
+  - community/Community_755
 ---
 
 # Methodology
@@ -17,4 +17,4 @@ tags:
 - [[Loss Categories_5]] - `contains` [EXTRACTED]
 - [[Unsafe Control Actions (UCAs)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_897
+#graphify/document #graphify/EXTRACTED #community/Community_755

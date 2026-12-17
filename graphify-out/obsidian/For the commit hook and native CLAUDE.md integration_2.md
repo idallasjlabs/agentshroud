@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/graphify/SKILL.md"
+source_file: ".cursor/agents/graphify.md"
 type: "document"
-community: "Community 481"
-location: "L603"
+community: "Community 464"
+location: "L406"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_481
+  - community/Community_464
 ---
 
 # For the commit hook and native CLAUDE.md integration
 
 ## Connections
-- [[graphify_2]] - `contains` [EXTRACTED]
+- [[graphify_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_481
+#graphify/document #graphify/EXTRACTED #community/Community_464

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/SYSTEM-INSTRUCTIONS-SECURITY.md"
 type: "document"
-community: "System Instructions: Credential Security (Ultra-Conservative)"
+community: "Community 426"
 location: "L302"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/System_Instructions_Credential_Security_Ultra-Conservative
+  - community/Community_426
 ---
 
 # 💬 Example Conversations
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[System Instructions Credential Security (Ultra-Conservative)]] - `contains` [EXTRACTED]
 - [[Via Console]] - `contains` [EXTRACTED]
-- [[Via Control UI_1]] - `contains` [EXTRACTED]
-- [[Via Telegram_2]] - `contains` [EXTRACTED]
+- [[Via Control UI]] - `contains` [EXTRACTED]
+- [[Via Telegram]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/System_Instructions_Credential_Security_Ultra-Conservative
+#graphify/document #graphify/EXTRACTED #community/Community_426

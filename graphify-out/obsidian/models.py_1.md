@@ -1,26 +1,43 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/models.py.md"
-type: "document"
-community: "models.py"
-location: "L10"
+source_file: "gateway/soc/models.py"
+type: "code"
+community: "Community 90"
+location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/modelspy
+  - community/Community_90
 ---
 
 # models.py
 
 ## Connections
-- [[Config Keys Read_3]] - `contains` [EXTRACTED]
-- [[Environment Variables Used_5]] - `contains` [EXTRACTED]
-- [[Imports From  Exports To_3]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_19]] - `contains` [EXTRACTED]
-- [[Known Issues  Notes_4]] - `contains` [EXTRACTED]
-- [[Model Details]] - `contains` [EXTRACTED]
-- [[Purpose_139]] - `contains` [EXTRACTED]
-- [[Related_23]] - `contains` [EXTRACTED]
-- [[Responsibilities_23]] - `contains` [EXTRACTED]
-- [[models.py]] - `contains` [EXTRACTED]
+- [[AuditLogEntry]] - `contains` [EXTRACTED]
+- [[AuditResult]] - `contains` [EXTRACTED]
+- [[ContributorRecord_1]] - `contains` [EXTRACTED]
+- [[EgressRequest_1]] - `contains` [EXTRACTED]
+- [[EgressStatus]] - `contains` [EXTRACTED]
+- [[Enum]] - `imports_from` [EXTRACTED]
+- [[HealthStatus]] - `contains` [EXTRACTED]
+- [[Platform]] - `contains` [EXTRACTED]
+- [[ResourceUsage_1]] - `contains` [EXTRACTED]
+- [[RiskLevel_5]] - `contains` [EXTRACTED]
+- [[SCLConfirmationRequired]] - `contains` [EXTRACTED]
+- [[SCLError]] - `contains` [EXTRACTED]
+- [[SCLInterface]] - `contains` [EXTRACTED]
+- [[SecurityEvent_1]] - `contains` [EXTRACTED]
+- [[ServiceDescriptor]] - `contains` [EXTRACTED]
+- [[ServiceStatus]] - `contains` [EXTRACTED]
+- [[Severity_2]] - `contains` [EXTRACTED]
+- [[UserRole_1]] - `contains` [EXTRACTED]
+- [[WSEvent]] - `contains` [EXTRACTED]
+- [[WSEventType]] - `contains` [EXTRACTED]
+- [[_new_uuid()]] - `contains` [EXTRACTED]
+- [[_now_iso()]] - `contains` [EXTRACTED]
+- [[contributors.py]] - `imports_from` [EXTRACTED]
+- [[event_adapter.py]] - `imports_from` [EXTRACTED]
+- [[router.py_1]] - `imports_from` [EXTRACTED]
+- [[services.py]] - `imports_from` [EXTRACTED]
+- [[websocket.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_90

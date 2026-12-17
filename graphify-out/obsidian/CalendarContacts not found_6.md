@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/icloud.md"
+source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
 type: "document"
-community: "Community 409"
-location: "L151"
+community: "Community 376"
+location: "L150"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_409
+  - community/Community_376
 ---
 
 # "Calendar/Contacts not found"
 
 ## Connections
-- [[Troubleshooting_50]] - `contains` [EXTRACTED]
+- [[Troubleshooting_29]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_409
+#graphify/document #graphify/EXTRACTED #community/Community_376

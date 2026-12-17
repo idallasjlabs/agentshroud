@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "BlockingPipeline"
+community: "Community 626"
 location: "L174"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/BlockingPipeline
+  - community/Community_626
 ---
 
 # Prompt injection via getUpdates must be blocked by the pipeline.
 
 ## Connections
-- [[dot-test_prompt_injection_blocked_on_getUpdates()]] - `rationale_for` [EXTRACTED]
+- [[.test_prompt_injection_blocked_on_getUpdates()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/BlockingPipeline
+#graphify/rationale #graphify/EXTRACTED #community/Community_626

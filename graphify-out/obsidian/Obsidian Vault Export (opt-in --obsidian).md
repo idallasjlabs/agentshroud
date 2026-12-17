@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/skills/graphify/SKILL.md"
 type: "concept"
-community: "Obsidian Vault Export (opt-in --obsidian)"
+community: "Community 2560"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Obsidian_Vault_Export_opt-in_--obsidian
+  - community/Community_2560
 ---
 
 # Obsidian Vault Export (opt-in --obsidian)
 
-#graphify/concept #graphify/EXTRACTED #community/Obsidian_Vault_Export_opt-in_--obsidian
+#graphify/concept #graphify/EXTRACTED #community/Community_2560

@@ -1,24 +1,17 @@
 ---
-source_file: ".agents/skills/i-release/SKILL.md"
+source_file: ".agents/skills/i-code-reviewer/SKILL.md"
 type: "document"
-community: "Steps"
-location: "L23"
+community: "Community 1620"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Steps
+  - community/Community_1620
 ---
 
 # Steps
 
 ## Connections
-- [[1. Verify CI and update the PR]] - `contains` [EXTRACTED]
-- [[2. Merge]] - `contains` [EXTRACTED]
-- [[3. Update graphify]] - `contains` [EXTRACTED]
-- [[4. Tag and release]] - `contains` [EXTRACTED]
-- [[5. Documentation and version visibility]] - `contains` [EXTRACTED]
-- [[6. Close Jira]] - `contains` [EXTRACTED]
-- [[7. Rebuildrestart prod and dev from main]] - `contains` [EXTRACTED]
-- [[Skill Release (i-release)]] - `contains` [EXTRACTED]
+- [[Skill Code review and impact analysis (Pre-commit)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Steps
+#graphify/document #graphify/EXTRACTED #community/Community_1620

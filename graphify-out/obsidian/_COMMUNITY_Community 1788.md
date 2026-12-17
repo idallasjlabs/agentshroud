@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 1788
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[bad()]] - code - tests/startup_smoke/test_launchd_install.sh
-- [[ok()_1]] - code - tests/startup_smoke/test_launchd_install.sh
-- [[run_install()]] - code - tests/startup_smoke/test_launchd_install.sh
-- [[test_launchd_install.sh]] - code - tests/startup_smoke/test_launchd_install.sh
-- [[test_launchd_install.sh script]] - code - tests/startup_smoke/test_launchd_install.sh
+- [[Skill incident-response]] - document - .agents/agents/i-incident-response.md
+- [[i-incident-response]] - document - .agents/agents/i-incident-response.md
 
 ## Live Query (requires Dataview plugin)
 

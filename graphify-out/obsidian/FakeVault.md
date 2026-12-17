@@ -1,22 +1,23 @@
 ---
 source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "test_edge_obsidian_vault.py"
+community: "Community 74"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_obsidian_vaultpy
+  - community/Community_74
 ---
 
 # FakeVault
 
 ## Connections
-- [[dot-__call__()_16]] - `method` [EXTRACTED]
-- [[dot-__init__()_237]] - `method` [EXTRACTED]
-- [[dot-_listing()]] - `method` [EXTRACTED]
-- [[dot-_path()_1]] - `method` [EXTRACTED]
-- [[Minimal Obsidian Local REST API GETPUTDELETEMOVE vault, POST…]] - `rationale_for` [EXTRACTED]
+- [[.__call__()_9]] - `method` [EXTRACTED]
+- [[.__init__()_175]] - `method` [EXTRACTED]
+- [[._listing()]] - `method` [EXTRACTED]
+- [[._path()_1]] - `method` [EXTRACTED]
+- [[EnvelopeSigner_1]] - `uses` [INFERRED]
+- [[Minimal Obsidian Local REST API GETPUTDELETEMOVE vault, POST searchsimp]] - `rationale_for` [EXTRACTED]
 - [[test_append_conflict_fails_closed()]] - `calls` [EXTRACTED]
 - [[test_archive_limits()]] - `calls` [EXTRACTED]
 - [[test_archive_moves_every_file_but_sync()]] - `calls` [EXTRACTED]
@@ -46,4 +47,4 @@ tags:
 - [[test_upstream_error_fails_closed()]] - `calls` [EXTRACTED]
 - [[test_write_guard_blocks_a_buggy_builder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy
+#graphify/code #graphify/EXTRACTED #community/Community_74

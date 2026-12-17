@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 408
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.ompagentsi-ui]] - document - .omp/agents/i-ui.md
-- [[Accessibility Requirements_6]] - document - .omp/agents/i-ui.md
-- [[Anti-Patterns to Flag_40]] - document - .omp/agents/i-ui.md
-- [[BEM (Block Element Modifier)_6]] - document - .omp/agents/i-ui.md
-- [[Breakpoints (mobile-first)_6]] - document - .omp/agents/i-ui.md
-- [[Button_6]] - document - .omp/agents/i-ui.md
-- [[CSS Architecture Recommendations_6]] - document - .omp/agents/i-ui.md
-- [[CSS Modules (React  Next.js)_6]] - document - .omp/agents/i-ui.md
-- [[Component Patterns_6]] - document - .omp/agents/i-ui.md
-- [[Component contract rules_6]] - document - .omp/agents/i-ui.md
-- [[Component file structure_6]] - document - .omp/agents/i-ui.md
-- [[Container Query Pattern (preferred over breakpoints for components)_6]] - document - .omp/agents/i-ui.md
-- [[Core Discipline Structure → Component → Layout → Validate_6]] - document - .omp/agents/i-ui.md
-- [[Dark  Light Theme Implementation_6]] - document - .omp/agents/i-ui.md
-- [[Dashboard Grid_6]] - document - .omp/agents/i-ui.md
-- [[Data Table_6]] - document - .omp/agents/i-ui.md
-- [[Dependencies_31]] - document - .omp/agents/i-ui.md
-- [[Form Field_6]] - document - .omp/agents/i-ui.md
-- [[Modal  Dialog_6]] - document - .omp/agents/i-ui.md
-- [[Navigation_6]] - document - .omp/agents/i-ui.md
-- [[React  Next.js Component Architecture_6]] - document - .omp/agents/i-ui.md
-- [[Responsive Layout System_6]] - document - .omp/agents/i-ui.md
-- [[Role_192]] - document - .omp/agents/i-ui.md
-- [[Rules_42]] - document - .omp/agents/i-ui.md
-- [[Skill UI Expert (UI)_6]] - document - .omp/agents/i-ui.md
-- [[UI Validation Checklist_6]] - document - .omp/agents/i-ui.md
-- [[Utility-First (Tailwind  custom utilities)_6]] - document - .omp/agents/i-ui.md
+- [[Guardrails_25]] - document - .omp/agents/i-odev.md
+- [[Invocation_15]] - document - .omp/agents/i-odev.md
+- [[Jira ticket — every development batch gets one_9]] - document - .omp/agents/i-odev.md
+- [[Mode A — Single task_9]] - document - .omp/agents/i-odev.md
+- [[Mode B — Comprehensive review sweep_11]] - document - .omp/agents/i-odev.md
+- [[Reviewers and fixer available to you_9]] - document - .omp/agents/i-odev.md
+- [[Role_166]] - document - .omp/agents/i-odev.md
+- [[Skill OpenClaw Dev Workflow (ODEV)_4]] - document - .omp/agents/i-odev.md
+- [[Step 1 — Sync and confirm clean state_9]] - document - .omp/agents/i-odev.md
+- [[Step 10 — Notify the owner_9]] - document - .omp/agents/i-odev.md
+- [[Step 11 — Merge (only on explicit owner instruction)_9]] - document - .omp/agents/i-odev.md
+- [[Step 12 — Clean up_9]] - document - .omp/agents/i-odev.md
+- [[Step 2 — Create a branch + worktree_9]] - document - .omp/agents/i-odev.md
+- [[Step 2b — Create the Jira ticket_9]] - document - .omp/agents/i-odev.md
+- [[Step 3 — Write and edit code_9]] - document - .omp/agents/i-odev.md
+- [[Step 4 — Test and lint_9]] - document - .omp/agents/i-odev.md
+- [[Step 5 — Multi-LLM review_9]] - document - .omp/agents/i-odev.md
+- [[Step 6 — Build and validate containers_9]] - document - .omp/agents/i-odev.md
+- [[Step 7 — Update documentation and website_9]] - document - .omp/agents/i-odev.md
+- [[Step 8 — Update the knowledge graph_9]] - document - .omp/agents/i-odev.md
+- [[Step 9 — Push and open the PR_9]] - document - .omp/agents/i-odev.md
+- [[Step 9b — Update the Jira ticket with the PR link_9]] - document - .omp/agents/i-odev.md
+- [[Tools you have for this workflow_9]] - document - .omp/agents/i-odev.md
+- [[i-odev_2]] - document - .omp/agents/i-odev.md
 
 ## Live Query (requires Dataview plugin)
 

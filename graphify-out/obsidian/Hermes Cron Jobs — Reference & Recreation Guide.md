@@ -12,9 +12,9 @@ tags:
 # Hermes Cron Jobs — Reference & Recreation Guide
 
 ## Connections
-- [[How to recreate a job_1]] - `contains` [EXTRACTED]
+- [[How to recreate a job]] - `contains` [EXTRACTED]
+- [[JOBS-REFERENCE]] - `contains` [EXTRACTED]
 - [[Job details]] - `contains` [EXTRACTED]
-- [[Job index_1]] - `contains` [EXTRACTED]
-- [[hermescronJOBS-REFERENCE]] - `contains` [EXTRACTED]
+- [[Job index]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_185

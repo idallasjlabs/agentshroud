@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-cd.md"
 type: "document"
-community: "Community 2290"
+community: "Community 1897"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2290
+  - community/Community_1897
 ---
 
 # i-cd.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill cd_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2290
+#graphify/document #graphify/EXTRACTED #community/Community_1897

@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1484
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Container Integration]] - document - docs/vault/05 - Dependencies/playwright.md
-- [[Playwright]] - document - docs/vault/05 - Dependencies/playwright.md
-- [[Purpose_87]] - document - docs/vault/05 - Dependencies/playwright.md
-- [[Related Notes_60]] - document - docs/vault/05 - Dependencies/playwright.md
-- [[Security Controls]] - document - docs/vault/05 - Dependencies/playwright.md
-- [[Volume]] - document - docs/vault/05 - Dependencies/playwright.md
-- [[playwright_2]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[Purpose_108]] - document - docker/config/openclaw/skills/i-ti/README.md
+- [[README_113]] - document - docker/config/openclaw/skills/i-ti/README.md
+- [[Related Skills_132]] - document - docker/config/openclaw/skills/i-ti/README.md
+- [[Technical Illustrator (TI)_2]] - document - docker/config/openclaw/skills/i-ti/README.md
+- [[Usage_134]] - document - docker/config/openclaw/skills/i-ti/README.md
 
 ## Live Query (requires Dataview plugin)
 

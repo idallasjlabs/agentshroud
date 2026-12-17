@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "rationale"
-community: "._get_disk_io_stats"
+community: "Community 147"
 location: "L103"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_get_disk_io_stats
+  - community/Community_147
 ---
 
 # Add a callback function to be called when resource alerts are triggered.
 
 ## Connections
-- [[dot-add_alert_callback()_1]] - `rationale_for` [EXTRACTED]
+- [[.add_alert_callback()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_get_disk_io_stats
+#graphify/rationale #graphify/EXTRACTED #community/Community_147

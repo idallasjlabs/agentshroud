@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/mnemosyne.md"
+source_file: ".github/agents/i-qa.agent.md"
 type: "document"
-community: "Community 1368"
-location: "L27"
+community: "Community 497"
+location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1368
+  - community/Community_497
 ---
 
 # Output Format
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_2]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1368
+#graphify/document #graphify/EXTRACTED #community/Community_497

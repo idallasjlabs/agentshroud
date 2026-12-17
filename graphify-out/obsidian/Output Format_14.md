@@ -1,18 +1,18 @@
 ---
-source_file: ".opencode/agents/athena.md"
+source_file: ".agents/skills/athena/SKILL.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L27"
+community: "Community 940"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_940
 ---
 
 # Output Format
 
 ## Connections
-- [[Athena — Knowledge Distiller_7]] - `contains` [EXTRACTED]
-- [[show_notes_7]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_2]] - `contains` [EXTRACTED]
+- [[show_notes_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_940

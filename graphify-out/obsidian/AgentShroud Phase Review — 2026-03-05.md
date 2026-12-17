@@ -17,7 +17,7 @@ tags:
 - [[3. Security Analysis]] - `contains` [EXTRACTED]
 - [[4. Test Coverage Assessment]] - `contains` [EXTRACTED]
 - [[5. Errors & Warnings Summary_1]] - `contains` [EXTRACTED]
-- [[6. Verdict_1]] - `contains` [EXTRACTED]
+- [[6. Verdict_2]] - `contains` [EXTRACTED]
 - [[7. Post-Fix Verification]] - `contains` [EXTRACTED]
 - [[phase-review-2026-03-05]] - `contains` [EXTRACTED]
 

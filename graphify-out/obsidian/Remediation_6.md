@@ -1,23 +1,25 @@
 ---
-source_file: "docs/planning/redteam/04-separation-of-privilege.md"
+source_file: "docs/planning/redteam/05-credential-isolation.md"
 type: "document"
-community: "Make gateway source code, config, and security policies read-only to the agent"
-location: "L34"
+community: "Community 818"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Make_gateway_source_code_config_and_security_policies_read-only_to_the_agent
+  - community/Community_818
 ---
 
 # Remediation
 
 ## Connections
-- [[Make gateway source code, config, and security policies read-only to the agent]] - `contains` [EXTRACTED]
-- [[Step 1 Mount gateway source as read-only Docker volumes]] - `contains` [EXTRACTED]
-- [[Step 2 Add AgentShroud paths to File IO Sandboxing deny list]] - `contains` [EXTRACTED]
-- [[Step 3 Block SSH commands targeting the gateway host]] - `contains` [EXTRACTED]
-- [[Step 4 Make SOUL.md and system prompts immutable]] - `contains` [EXTRACTED]
-- [[Step 5 Add integrity checking for security-critical files]] - `contains` [EXTRACTED]
-- [[Step 6 Enforce read-only at the Docker layer]] - `contains` [EXTRACTED]
+- [[Remove secret mounts from agent container and implement transparent credential injection]] - `contains` [EXTRACTED]
+- [[Step 1 Audit current secret mounts]] - `contains` [EXTRACTED]
+- [[Step 2 Move all secrets to gateway-only Docker Secrets]] - `contains` [EXTRACTED]
+- [[Step 3 Remove credential environment variables from agent container]] - `contains` [EXTRACTED]
+- [[Step 4 Implement transparent credential injection in the gateway]] - `contains` [EXTRACTED]
+- [[Step 5 Route all outbound requests through the gateway egress proxy]] - `contains` [EXTRACTED]
+- [[Step 6 Handle 1Password specifically]] - `contains` [EXTRACTED]
+- [[Step 7 Add credential leak detection to egress filtering]] - `contains` [EXTRACTED]
+- [[Step 8 Verify no credentials remain in agent container]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Make_gateway_source_code_config_and_security_policies_read-only_to_the_agent
+#graphify/document #graphify/EXTRACTED #community/Community_818

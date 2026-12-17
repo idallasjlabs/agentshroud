@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1856
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Current Status_7]] - document - docs/project/README.md
-- [[Planned Documents_4]] - document - docs/project/README.md
-- [[Project Documentation]] - document - docs/project/README.md
-- [[projectREADME]] - document - docs/project/README.md
+- [[SKILL_78]] - document - docker/config/hermes/skills/i-architecture-review/SKILL.md
+- [[Skill architecture-review_6]] - document - docker/config/hermes/skills/i-architecture-review/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,22 +1,22 @@
 ---
 type: community
-members: 46
+members: 43
 ---
 
 # Community 121
 
-**Members:** 46 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[.__init__()_44]] - code - gateway/proxy/telegram_replay.py
+- [[.__init__()_57]] - code - gateway/proxy/telegram_replay.py
 - [[._conn_ok()]] - code - gateway/proxy/telegram_replay.py
 - [[._init_db()]] - code - gateway/proxy/telegram_replay.py
 - [[.cleanup_if_due()]] - code - gateway/proxy/telegram_replay.py
-- [[.close()_1]] - code - gateway/proxy/telegram_replay.py
+- [[.close()_10]] - code - gateway/proxy/telegram_replay.py
 - [[.mark_delivered()]] - code - gateway/proxy/telegram_replay.py
 - [[.pull_undelivered()]] - code - gateway/proxy/telegram_replay.py
 - [[.record_inbound()]] - code - gateway/proxy/telegram_replay.py
-- [[Any_20]] - code
+- [[Any_32]] - code - gateway/proxy/telegram_replay.py
 - [[Close the SQLite connection (idempotent).]] - rationale - gateway/proxy/telegram_replay.py
 - [[Exception during cleanup execute must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
 - [[Exception during execute in mark_delivered must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
@@ -27,13 +27,10 @@ members: 46
 - [[Persist inbound updates so they can be replayed after a crash.]] - rationale - gateway/proxy/telegram_replay.py
 - [[Return undelivered updates older than grace window (avoids replay storms).]] - rationale - gateway/proxy/telegram_replay.py
 - [[SQLite-backed Telegram update store, safe for concurrent asyncio callers.]] - rationale - gateway/proxy/telegram_replay.py
-- [[Telegram update replay buffer — SQLite WAL, bot-agnostic. Records every…]] - rationale - gateway/proxy/telegram_replay.py
-- [[Tests for UpdateReplayBuffer (gatewayproxytelegram_replay.py).]] - rationale - gateway/tests/test_telegram_replay.py
 - [[UpdateReplayBuffer]] - code - gateway/proxy/telegram_replay.py
 - [[_cleanup_call_count_for_next_cleanup()]] - code - gateway/tests/test_telegram_replay.py
 - [[_update()]] - code - gateway/tests/test_telegram_replay.py
 - [[buf()]] - code - gateway/tests/test_telegram_replay.py
-- [[fixture_34]] - code
 - [[telegram_replay.py]] - code - gateway/proxy/telegram_replay.py
 - [[test_cleanup_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
 - [[test_cleanup_drops_old_rows()]] - code - gateway/tests/test_telegram_replay.py
@@ -67,4 +64,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[UpdateReplayBuffer]] - degree 14, connects to 1 community
-- [[telegram_replay.py]] - degree 4, connects to 1 community
+- [[telegram_replay.py]] - degree 2, connects to 1 community

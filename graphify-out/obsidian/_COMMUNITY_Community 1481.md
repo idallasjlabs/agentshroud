@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1481
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AGENTSHROUD_CONFIG_1]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
-- [[AGENTSHROUD_CONFIG]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
-- [[Default Search Order (when NOT set)]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
-- [[Description_8]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
-- [[Related Notes_56]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
-- [[Usage_29]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
-- [[When to Set]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[Purpose_105]] - document - docker/config/openclaw/skills/i-sec/README.md
+- [[README_110]] - document - docker/config/openclaw/skills/i-sec/README.md
+- [[Related Skills_129]] - document - docker/config/openclaw/skills/i-sec/README.md
+- [[Security Review (SEC)_2]] - document - docker/config/openclaw/skills/i-sec/README.md
+- [[Usage_131]] - document - docker/config/openclaw/skills/i-sec/README.md
 
 ## Live Query (requires Dataview plugin)
 

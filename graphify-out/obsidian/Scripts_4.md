@@ -1,20 +1,18 @@
 ---
-source_file: ".llm_settings/scripts/README.md"
-type: "document"
-community: "Global Tool Deployment (opt-in)"
-location: "L1"
+source_file: "skills/custom/browser-fetch/package.json"
+type: "code"
+community: "Community 1045"
+location: "L6"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Global_Tool_Deployment_opt-in
+  - community/Community_1045
 ---
 
-# Scripts
+# scripts
 
 ## Connections
-- [[dot-llm_settingsscriptsREADME]] - `contains` [EXTRACTED]
-- [[Global Tool Deployment (opt-in)]] - `contains` [EXTRACTED]
-- [[Project-Level Deployment]] - `contains` [EXTRACTED]
-- [[Security (`security`)]] - `contains` [EXTRACTED]
+- [[package.json_4]] - `contains` [EXTRACTED]
+- [[test_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Global_Tool_Deployment_opt-in
+#graphify/code #graphify/EXTRACTED #community/Community_1045

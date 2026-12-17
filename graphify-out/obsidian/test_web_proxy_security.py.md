@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "code"
-community: "TestWebProxySecurityIntegration"
+community: "Community 714"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/Community_714
 ---
 
 # test_web_proxy_security.py
 
 ## Connections
-- [[Enum_9]] - `imports_from` [EXTRACTED]
-- [[Integration tests for web proxy security modules. Tests that DNS filter,…]] - `rationale_for` [EXTRACTED]
+- [[Enum]] - `imports_from` [EXTRACTED]
 - [[MockDNSVerdict]] - `contains` [EXTRACTED]
 - [[MockEgressChannel]] - `contains` [EXTRACTED]
 - [[MockEgressEvent]] - `contains` [EXTRACTED]
@@ -21,7 +20,7 @@ tags:
 - [[MockURLResult]] - `contains` [EXTRACTED]
 - [[ProxyAction]] - `imports` [EXTRACTED]
 - [[TestWebProxySecurityIntegration]] - `contains` [EXTRACTED]
-- [[WebProxy]] - `imports` [EXTRACTED]
+- [[WebProxy_1]] - `imports` [EXTRACTED]
 - [[WebProxyResult]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/Community_714

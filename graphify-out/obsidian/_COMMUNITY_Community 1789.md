@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 1789
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[fail()_3]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
-- [[pass()_2]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
-- [[rc_ctx()]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
-- [[test_sunday_prompt_unattended.sh]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
-- [[test_sunday_prompt_unattended.sh script]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
+- [[Skill kaizen]] - document - .agents/agents/i-kaizen.md
+- [[i-kaizen]] - document - .agents/agents/i-kaizen.md
 
 ## Live Query (requires Dataview plugin)
 

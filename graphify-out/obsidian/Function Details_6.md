@@ -1,20 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_config.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/forwarder.py.md"
 type: "document"
-community: "web_config.py"
-location: "L30"
+community: "Community 957"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/web_configpy
+  - community/Community_957
 ---
 
 # Function Details
 
 ## Connections
-- [[WebProxyConfig.get_domain_settings(domain)]] - `contains` [EXTRACTED]
-- [[WebProxyConfig.is_domain_allowed(domain)]] - `contains` [EXTRACTED]
-- [[WebProxyConfig.is_domain_denied(domain)]] - `contains` [EXTRACTED]
-- [[web_config.py_1]] - `contains` [EXTRACTED]
+- [[HTTPForwarder.forward(path, body, headers, method)]] - `contains` [EXTRACTED]
+- [[HTTPForwarder.get_stats()]] - `contains` [EXTRACTED]
+- [[HTTPForwarder.health_check()]] - `contains` [EXTRACTED]
+- [[HTTPForwarder.set_response_handler(handler)]] - `contains` [EXTRACTED]
+- [[forwarder.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/web_configpy
+#graphify/document #graphify/EXTRACTED #community/Community_957

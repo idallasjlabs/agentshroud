@@ -1,19 +1,17 @@
 ---
-source_file: "docker/QUICKSTART.md"
+source_file: "docker/README.md"
 type: "document"
-community: "AgentShroud Phase 3 - Quick Start Guide"
-location: "L286"
+community: "Community 654"
+location: "L358"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
+  - community/Community_654
 ---
 
 # Stop the Stack
 
 ## Connections
-- [[AgentShroud Phase 3 - Quick Start Guide]] - `contains` [EXTRACTED]
-- [[Graceful Shutdown_1]] - `contains` [EXTRACTED]
-- [[Nuclear Option (Reset Everything)]] - `contains` [EXTRACTED]
+- [[Usage_56]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_654

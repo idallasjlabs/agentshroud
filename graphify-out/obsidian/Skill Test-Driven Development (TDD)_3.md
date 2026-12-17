@@ -1,23 +1,23 @@
 ---
-source_file: ".omp/agents/i-tdd.md"
+source_file: ".github/agents/i-tdd.agent.md"
 type: "document"
-community: "Community 1043"
-location: "L9"
+community: "Community 875"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1043
+  - community/Community_875
 ---
 
 # Skill: Test-Driven Development (TDD)
 
 ## Connections
-- [[.ompagentsi-tdd]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_8]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_27]] - `contains` [EXTRACTED]
 - [[Core Discipline Red → Green → Refactor_3]] - `contains` [EXTRACTED]
-- [[Role_47]] - `contains` [EXTRACTED]
-- [[Rules_8]] - `contains` [EXTRACTED]
+- [[Role_142]] - `contains` [EXTRACTED]
+- [[Rules_27]] - `contains` [EXTRACTED]
 - [[Stack-Specific Testing Patterns_3]] - `contains` [EXTRACTED]
-- [[Test Structure_3]] - `contains` [EXTRACTED]
+- [[Test Structure_7]] - `contains` [EXTRACTED]
+- [[i-tdd.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1043
+#graphify/document #graphify/EXTRACTED #community/Community_875

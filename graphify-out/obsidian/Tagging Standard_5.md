@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/aws.md"
+source_file: ".opencode/agents/aws.md"
 type: "document"
-community: "Community 282"
+community: "Community 216"
 location: "L86"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_216
 ---
 
 # Tagging Standard
@@ -16,4 +16,4 @@ tags:
 - [[Required Tags (All Resources)_5]] - `contains` [EXTRACTED]
 - [[Tag Audit Process_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_282
+#graphify/document #graphify/EXTRACTED #community/Community_216

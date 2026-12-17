@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/skills/i-sec/SKILL.md"
+source_file: "docker/config/hermes/skills/i-athena/SKILL.md"
 type: "document"
-community: "Community 978"
-location: "L82"
+community: "Community 1070"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_978
+  - community/Community_1070
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Security Review (SEC)_6]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_8]] - `contains` [EXTRACTED]
+- [[show_notes_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_978
+#graphify/document #graphify/EXTRACTED #community/Community_1070

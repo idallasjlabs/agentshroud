@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-release/SKILL.md"
+source_file: ".agents/agents/athena.md"
 type: "document"
-community: "Steps"
-location: "L8"
+community: "Community 935"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Steps
+  - community/Community_935
 ---
 
 # Role
 
 ## Connections
-- [[Skill Release (i-release)]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Steps
+#graphify/document #graphify/EXTRACTED #community/Community_935

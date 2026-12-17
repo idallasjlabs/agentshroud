@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "BaseModel"
+community: "Community 131"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BaseModel
+  - community/Community_131
 ---
 
 # ForwardResponse
 
 ## Connections
-- [[BaseModel_10]] - `inherits` [EXTRACTED]
+- [[BaseModel]] - `inherits` [EXTRACTED]
 - [[Response after content is ingested, sanitized, and logged]] - `rationale_for` [EXTRACTED]
 - [[forward.py]] - `imports` [EXTRACTED]
-- [[ingest_apimodels.py]] - `contains` [EXTRACTED]
+- [[models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BaseModel
+#graphify/code #graphify/EXTRACTED #community/Community_131

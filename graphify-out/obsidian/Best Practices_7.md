@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md"
+source_file: ".github/agents/i-mcpm-aws-profile.agent.md"
 type: "document"
-community: "Community 204"
-location: "L296"
+community: "Community 165"
+location: "L302"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_165
 ---
 
 # Best Practices
 
 ## Connections
-- [[MCP-Specific_4]] - `contains` [EXTRACTED]
-- [[Organization_4]] - `contains` [EXTRACTED]
-- [[Security_17]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_4]] - `contains` [EXTRACTED]
+- [[MCP-Specific_3]] - `contains` [EXTRACTED]
+- [[Organization_3]] - `contains` [EXTRACTED]
+- [[Security_7]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_204
+#graphify/document #graphify/EXTRACTED #community/Community_165

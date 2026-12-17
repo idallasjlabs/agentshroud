@@ -1,24 +1,24 @@
 ---
 source_file: ".opencode/agents/vulcan.md"
 type: "document"
-community: "Community 1343"
+community: "Community 1137"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1343
+  - community/Community_1137
 ---
 
 # Vulcan — Subject Matter Auditor
 
 ## Connections
-- [[.opencodeagentsvulcan]] - `contains` [EXTRACTED]
-- [[Input Requirements_28]] - `contains` [EXTRACTED]
-- [[Output Format_43]] - `contains` [EXTRACTED]
-- [[Persona_22]] - `contains` [EXTRACTED]
-- [[Quality Checklist_28]] - `contains` [EXTRACTED]
-- [[Role_93]] - `contains` [EXTRACTED]
-- [[System Prompt_22]] - `contains` [EXTRACTED]
-- [[User Prompt Template_15]] - `contains` [EXTRACTED]
+- [[Input Requirements_59]] - `contains` [EXTRACTED]
+- [[Output Format_84]] - `contains` [EXTRACTED]
+- [[Persona_47]] - `contains` [EXTRACTED]
+- [[Quality Checklist_53]] - `contains` [EXTRACTED]
+- [[Role_219]] - `contains` [EXTRACTED]
+- [[System Prompt_47]] - `contains` [EXTRACTED]
+- [[User Prompt Template_23]] - `contains` [EXTRACTED]
+- [[vulcan_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1343
+#graphify/document #graphify/EXTRACTED #community/Community_1137

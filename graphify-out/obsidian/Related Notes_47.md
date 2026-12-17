@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/clamav.md"
+source_file: "docs/vault/05 - Dependencies/pydantic.md"
 type: "document"
-community: "ClamAV"
-location: "L48"
+community: "Community 1167"
+location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ClamAV
+  - community/Community_1167
 ---
 
 # Related Notes
 
 ## Connections
-- [[ClamAV_1]] - `contains` [EXTRACTED]
+- [[Pydantic]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ClamAV
+#graphify/document #graphify/EXTRACTED #community/Community_1167

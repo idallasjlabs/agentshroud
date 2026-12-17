@@ -1,50 +1,46 @@
 ---
 type: community
-members: 37
+members: 33
 ---
 
 # Community 198
 
-**Members:** 37 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[.compose()]] - code - gateway/tests/test_docker_compose.py
-- [[.compose()_1]] - code - gateway/tests/test_docker_compose.py
-- [[.compose()_2]] - code - gateway/tests/test_docker_compose.py
-- [[.test_file_exists_and_parses()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_gateway_has_healthcheck()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_gateway_has_logging_config()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_gateway_has_pids_limit()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_gateway_has_ports()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_gateway_has_resource_limits()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_gateway_has_tmpfs()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_gateway_no_new_privileges()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_gateway_ports_bound_to_localhost()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_gateway_read_only()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_has_at_least_one_service()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_has_gateway_service()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_has_gateway_service()_1]] - code - gateway/tests/test_docker_compose.py
-- [[.test_has_services_key()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_has_volume_definitions()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_has_volumes()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_healthcheck_has_interval()]] - code - gateway/tests/test_docker_compose.py
-- [[.test_valid_yaml()]] - code - gateway/tests/test_docker_compose.py
-- [[All compose files should be valid YAML.]] - rationale - gateway/tests/test_docker_compose.py
-- [[Docker Compose Validation Tests — parse and validate compose files.]] - rationale - gateway/tests/test_docker_compose.py
-- [[Load a docker-compose YAML file.]] - rationale - gateway/tests/test_docker_compose.py
-- [[Load raw text of a compose file.]] - rationale - gateway/tests/test_docker_compose.py
-- [[TestAllComposeFilesValid]] - code - gateway/tests/test_docker_compose.py
-- [[TestDockerComposeMain]] - code - gateway/tests/test_docker_compose.py
-- [[TestMinimalCompose]] - code - gateway/tests/test_docker_compose.py
-- [[TestProductionCompose]] - code - gateway/tests/test_docker_compose.py
-- [[Validate dockerdocker-compose.yml (main compose).]] - rationale - gateway/tests/test_docker_compose.py
-- [[Validate examplesdocker-compose.minimal.yml.]] - rationale - gateway/tests/test_docker_compose.py
-- [[Validate examplesdocker-compose.production.yml.]] - rationale - gateway/tests/test_docker_compose.py
-- [[_load_compose()]] - code - gateway/tests/test_docker_compose.py
-- [[_load_compose_raw()]] - code - gateway/tests/test_docker_compose.py
-- [[fixture_90]] - code
-- [[parametrize_15]] - code
-- [[test_docker_compose.py]] - code - gateway/tests/test_docker_compose.py
+- [[.denials()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_client_secret_is_sealed_at_rest()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_code_bound_to_client()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_code_is_single_use()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_consent_view_shows_vendor_not_client_supplied_text()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_dcr_off_in_profile()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_disabled_vendor_cannot_register()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_expires_in_is_the_issued_lifetime_even_when_the_clock_ticks()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_failing_hook_never_breaks_the_refusal()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_foreign_resource_rejected()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_full_flow_issues_working_tokens()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_garbage_token_is_not_reported()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_killed_access_token_is_reported_with_jti()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_killed_vendor_cannot_refresh()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_redirect_must_be_allowlisted()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_refresh_rotates_and_reuse_kills_family()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_refresh_token_survives_kill_and_works_after_unkill()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_refused_code_exchange_is_reported()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_refused_refresh_is_reported()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_requires_open_enrollment_window()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_revoke_access_token()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_revoke_refresh_token()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_vendor_without_redirects_cannot_register()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_wrong_enrollment_code_and_attempt_limit()]] - code - gateway/tests/test_edge_oauth.py
+- [[K1 rerun on prod a killed vendor whose access token had lapsed was refused at]] - rationale - gateway/tests/test_edge_oauth.py
+- [[TestAuthorizeAndConsent]] - code - gateway/tests/test_edge_oauth.py
+- [[TestKilledAuthIsAuditedAndRecoverable]] - code - gateway/tests/test_edge_oauth.py
+- [[TestRefreshAndRevoke]] - code - gateway/tests/test_edge_oauth.py
+- [[TestRegistration]] - code - gateway/tests/test_edge_oauth.py
+- [[_client_info()]] - code - gateway/tests/test_edge_oauth.py
+- [[_linked()]] - code - gateway/tests/test_edge_oauth.py
+- [[_pkce()]] - code - gateway/tests/test_edge_oauth.py
+- [[_profile()]] - code - gateway/tests/test_edge_oauth.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,3 +48,13 @@ members: 37
 TABLE source_file, type FROM #community/Community_198
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 21 edges to [[_COMMUNITY_Community 54]]
+
+## Top bridge nodes
+- [[_linked()]] - degree 16, connects to 1 community
+- [[TestKilledAuthIsAuditedAndRecoverable]] - degree 12, connects to 1 community
+- [[_client_info()]] - degree 11, connects to 1 community
+- [[TestAuthorizeAndConsent]] - degree 11, connects to 1 community
+- [[TestRegistration]] - degree 10, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
+source_file: ".opencode/agents/i-tw.md"
 type: "document"
-community: "openclaw/skills/i-tw/SKILL.md"
-location: "L201"
+community: "Community 365"
+location: "L203"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/openclaw/skills/i-tw/SKILLmd
+  - community/Community_365
 ---
 
 # Voice & Tone
 
 ## Connections
-- [[Writing Style Rules_4]] - `contains` [EXTRACTED]
+- [[Writing Style Rules_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-tw/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_365

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
+- [[SKILL_220]] - document - skills/openclaw/gog/SKILL.md
 - [[gog]] - document - skills/openclaw/gog/SKILL.md
 - [[gog CLI (Google Workspace)]] - concept - skills/openclaw/gog/SKILL.md
-- [[gogSKILL]] - document - skills/openclaw/gog/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

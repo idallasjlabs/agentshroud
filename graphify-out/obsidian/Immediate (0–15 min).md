@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-ps.md"
 type: "document"
-community: "Pre-Deployment Checklist"
+community: "Community 460"
 location: "L154"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Pre-Deployment_Checklist
+  - community/Community_460
 ---
 
 # Immediate (0–15 min)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Post-Deployment Verification]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Pre-Deployment_Checklist
+#graphify/document #graphify/EXTRACTED #community/Community_460

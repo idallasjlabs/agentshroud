@@ -11,10 +11,11 @@ members: 15
 - [[Check A — Substantive change on the losing side_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Check B — Tied to a real ticket_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Check C — Still broken at HEAD (not self-healed)_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Guardrails_28]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Guardrails_36]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Invocation Forms_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Jira  PR Comment Format_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Role_204]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Role_256]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[SKILL_138]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Skill Audit Branch (AB) — Merge Regression Detection_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Step 1 — Verify the script exists_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Step 2 — Determine the target_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
@@ -22,7 +23,6 @@ members: 15
 - [[Step 4 — Triage each finding_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Step 5 — Classify findings_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Step 6 — Output the report_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[openclawskillsi-abSKILL]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "FileSandbox"
+community: "Community 278"
 location: "L579"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/Community_278
 ---
 
 # Detect data staging patterns.
 
 ## Connections
-- [[dot-test_staging_detection()]] - `rationale_for` [EXTRACTED]
+- [[.test_staging_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

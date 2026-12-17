@@ -17,7 +17,7 @@ members: 24
 - [[CVE-2026-25253 (DNS Tunneling)]] - concept - docs/project/glossary.md
 - [[Container Runtime]] - concept - docs/project/glossary.md
 - [[DNS Tunneling]] - concept - docs/project/glossary.md
-- [[EgressFilter_1]] - concept - docker/config/hermes/SOUL.md
+- [[EgressFilter_3]] - concept - docker/config/hermes/SOUL.md
 - [[Enforce Mode]] - concept - docs/project/glossary.md
 - [[HERMES_SETUP]] - document - docs/setup/HERMES_SETUP.md
 - [[Hash Chain]] - concept - docs/project/glossary.md
@@ -42,14 +42,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 171]]
-- 1 edge to [[_COMMUNITY_Community 194]]
 - 1 edge to [[_COMMUNITY_Community 647]]
-- 1 edge to [[_COMMUNITY_Community 555]]
+- 1 edge to [[_COMMUNITY_Community 194]]
 - 1 edge to [[_COMMUNITY_Community 787]]
+- 1 edge to [[_COMMUNITY_Community 555]]
 
 ## Top bridge nodes
 - [[Prompt Injection]] - degree 5, connects to 2 communities
 - [[HERMES_SETUP]] - degree 6, connects to 1 community
 - [[colima-docker-guide]] - degree 3, connects to 1 community
-- [[EgressFilter_1]] - degree 2, connects to 1 community
+- [[EgressFilter_3]] - degree 2, connects to 1 community
 - [[CVE-2026-22708 (Prompt Injection bypass)]] - degree 2, connects to 1 community

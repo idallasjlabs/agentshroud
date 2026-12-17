@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/securebrowser/README.md"
+source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "SecureBrowser Skill"
-location: "L127"
+community: "Community 1765"
+location: "L236"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SecureBrowser_Skill
+  - community/Community_1765
 ---
 
 # URL Access Control
 
 ## Connections
-- [[Security Model]] - `contains` [EXTRACTED]
+- [[Security & Permissions]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_1765

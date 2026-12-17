@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_canary_deploy.py"
 type: "code"
-community: "_run"
+community: "Community 922"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run
+  - community/Community_922
 ---
 
 # test_help_prints_usage()
 
 ## Connections
-- [[_run()_13]] - `calls` [EXTRACTED]
+- [[_run()]] - `calls` [EXTRACTED]
 - [[test_canary_deploy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run
+#graphify/code #graphify/EXTRACTED #community/Community_922

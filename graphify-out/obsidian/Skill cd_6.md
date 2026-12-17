@@ -1,17 +1,18 @@
 ---
-source_file: ".opencode/agents/i-cd.md"
+source_file: "docker/config/hermes/skills/i-cd/SKILL.md"
 type: "document"
-community: "Community 2304"
-location: "L7"
+community: "Community 127"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2304
+  - community/Community_127
 ---
 
 # Skill: cd
 
 ## Connections
-- [[.opencodeagentsi-cd]] - `contains` [EXTRACTED]
+- [[SKILL_85]] - `contains` [EXTRACTED]
+- [[SKILL_89]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2304
+#graphify/document #graphify/EXTRACTED #community/Community_127

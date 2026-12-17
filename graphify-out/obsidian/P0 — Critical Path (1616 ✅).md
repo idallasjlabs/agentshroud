@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/enforcement-audit-v0.7.0.md"
 type: "document"
-community: "AgentShroud v0.7.0 Enforcement Audit Results"
+community: "Community 225"
 location: "L18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_v070_Enforcement_Audit_Results
+  - community/Community_225
 ---
 
 # P0 — Critical Path (16/16 ✅)
@@ -16,4 +16,4 @@ tags:
 - [[AgentShroud v0.7.0 — Enforcement Audit Results]] - `contains` [EXTRACTED]
 - [[⚠️ Warning SecurityPipeline]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_v070_Enforcement_Audit_Results
+#graphify/document #graphify/EXTRACTED #community/Community_225

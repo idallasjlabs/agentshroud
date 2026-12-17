@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 827
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.agentsagentsi-ab]] - document - .agents/agents/i-ab.md
-- [[Check A — Substantive change on the losing side]] - document - .agents/agents/i-ab.md
-- [[Check B — Tied to a real ticket]] - document - .agents/agents/i-ab.md
-- [[Check C — Still broken at HEAD (not self-healed)]] - document - .agents/agents/i-ab.md
-- [[Guardrails]] - document - .agents/agents/i-ab.md
-- [[Invocation Forms]] - document - .agents/agents/i-ab.md
-- [[Jira  PR Comment Format]] - document - .agents/agents/i-ab.md
-- [[Role_13]] - document - .agents/agents/i-ab.md
-- [[Skill Audit Branch (AB) — Merge Regression Detection]] - document - .agents/agents/i-ab.md
-- [[Step 1 — Verify the script exists]] - document - .agents/agents/i-ab.md
-- [[Step 2 — Determine the target]] - document - .agents/agents/i-ab.md
-- [[Step 3 — Run the audit script]] - document - .agents/agents/i-ab.md
-- [[Step 4 — Triage each finding]] - document - .agents/agents/i-ab.md
-- [[Step 5 — Classify findings]] - document - .agents/agents/i-ab.md
-- [[Step 6 — Output the report]] - document - .agents/agents/i-ab.md
+- [[API Call Structure_4]] - document - .omp/agents/apollo.md
+- [[Apollo — Audio Systems Producer_5]] - document - .omp/agents/apollo.md
+- [[Audio Quality Settings_4]] - document - .omp/agents/apollo.md
+- [[Error Handling_8]] - document - .omp/agents/apollo.md
+- [[Input Requirements_40]] - document - .omp/agents/apollo.md
+- [[Output_8]] - document - .omp/agents/apollo.md
+- [[Primary API Text-to-Dialogue_4]] - document - .omp/agents/apollo.md
+- [[Quality Checklist_36]] - document - .omp/agents/apollo.md
+- [[Quick Mode Create Podcast API_4]] - document - .omp/agents/apollo.md
+- [[Role_148]] - document - .omp/agents/apollo.md
+- [[Script Parsing_4]] - document - .omp/agents/apollo.md
+- [[Technical Specification_4]] - document - .omp/agents/apollo.md
+- [[Voice Configuration_4]] - document - .omp/agents/apollo.md
+- [[apollo_2]] - document - .omp/agents/apollo.md
 
 ## Live Query (requires Dataview plugin)
 

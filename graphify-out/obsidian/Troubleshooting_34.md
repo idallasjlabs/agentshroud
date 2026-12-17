@@ -1,22 +1,22 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
-location: "L281"
+community: "Community 266"
+location: "L160"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_266
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Action requires approval but none granted_4]] - `contains` [EXTRACTED]
-- [[Browser timeout_5]] - `contains` [EXTRACTED]
-- [[CAPTCHA detected_5]] - `contains` [EXTRACTED]
-- [[Rate limit exceeded_4]] - `contains` [EXTRACTED]
-- [[URL not in allowlist_5]] - `contains` [EXTRACTED]
-- [[Browser — Secure Browser Automation_6]] - `contains` [EXTRACTED]
+- [[AWS Token expired (SSO)_7]] - `contains` [EXTRACTED]
+- [[AWS Unable to locate credentials_7]] - `contains` [EXTRACTED]
+- [[Atlassian OAuth flow failed_7]] - `contains` [EXTRACTED]
+- [[GitHub Bad credentials_7]] - `contains` [EXTRACTED]
+- [[GitHub Docker image not found_7]] - `contains` [EXTRACTED]
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_266

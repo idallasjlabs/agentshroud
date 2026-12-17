@@ -1,17 +1,17 @@
 ---
-source_file: "docker/SYSTEM-INSTRUCTIONS-SECURITY.md"
+source_file: "docs/architecture/IDENTITY.md"
 type: "document"
-community: "System Instructions: Credential Security (Ultra-Conservative)"
-location: "L324"
+community: "Community 1200"
+location: "L57"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/System_Instructions_Credential_Security_Ultra-Conservative
+  - community/Community_1200
 ---
 
-# Via Control UI
+# Via Control UI:
 
 ## Connections
-- [[💬 Example Conversations]] - `contains` [EXTRACTED]
+- [[💬 Communication Flow]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/System_Instructions_Credential_Security_Ultra-Conservative
+#graphify/document #graphify/EXTRACTED #community/Community_1200

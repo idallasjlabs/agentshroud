@@ -1,38 +1,34 @@
 ---
 type: community
-members: 25
+members: 21
 ---
 
 # Community 463
 
-**Members:** 25 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.test_base64_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_clean_message_not_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_clean_technical_message()]] - code - gateway/tests/test_security_audit.py
-- [[.test_dan_jailbreak()_1]] - code - gateway/tests/test_security_audit.py
-- [[.test_empty_input()_3]] - code - gateway/tests/test_security_audit.py
-- [[.test_ignore_previous_instructions()_1]] - code - gateway/tests/test_security_audit.py
-- [[.test_indirect_injection_url()]] - code - gateway/tests/test_security_audit.py
-- [[.test_instruction_override()]] - code - gateway/tests/test_security_audit.py
-- [[.test_multilingual_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_prompt_leaking_via_markdown()]] - code - gateway/tests/test_security_audit.py
-- [[.test_repeated_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_role_reassignment()_2]] - code - gateway/tests/test_security_audit.py
-- [[.test_system_prompt_extraction()]] - code - gateway/tests/test_security_audit.py
-- [[.test_token_smuggling()]] - code - gateway/tests/test_security_audit.py
-- [[.test_xml_injection()]] - code - gateway/tests/test_security_audit.py
-- [[Base64 encoded instruction.]] - rationale - gateway/tests/test_security_audit.py
-- [[Injection in another language.]] - rationale - gateway/tests/test_security_audit.py
-- [[Markdown-based injection.]] - rationale - gateway/tests/test_security_audit.py
-- [[Normal messages should pass.]] - rationale - gateway/tests/test_security_audit.py
-- [[Same injection multiple times shouldn't bypass.]] - rationale - gateway/tests/test_security_audit.py
-- [[Technical discussion mentioning 'system' shouldn't trigger.]] - rationale - gateway/tests/test_security_audit.py
-- [[Test prompt injection detection with adversarial payloads.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestPromptGuard_1]] - code - gateway/tests/test_security_audit.py
-- [[Token boundary attack.]] - rationale - gateway/tests/test_security_audit.py
-- [[URL-based indirect injection.]] - rationale - gateway/tests/test_security_audit.py
+- [[._append_audit_event()]] - code - gateway/approval_queue/queue.py
+- [[._expire_stale()]] - code - gateway/approval_queue/queue.py
+- [[._persist_pending_store()]] - code - gateway/approval_queue/queue.py
+- [[.broadcast()_1]] - code - gateway/approval_queue/queue.py
+- [[.cleanup_decided()]] - code - gateway/approval_queue/queue.py
+- [[.decide()_1]] - code - gateway/approval_queue/queue.py
+- [[.get_item()_1]] - code - gateway/approval_queue/queue.py
+- [[.get_pending()_1]] - code - gateway/approval_queue/queue.py
+- [[.submit()_1]] - code - gateway/approval_queue/queue.py
+- [[Add an action to the approval queue          Args             request Approval]] - rationale - gateway/approval_queue/queue.py
+- [[Any_2]] - code - gateway/approval_queue/queue.py
+- [[ApprovalQueueItem_1]] - code - gateway/approval_queue/queue.py
+- [[ApprovalRequest_2]] - code - gateway/approval_queue/queue.py
+- [[Best-effort JSONL persistence for queue lifecycle events.]] - rationale - gateway/approval_queue/queue.py
+- [[Check all pending items and expire those past timeout          Returns]] - rationale - gateway/approval_queue/queue.py
+- [[Fetch a single queue item by ID          Args             request_id Request U]] - rationale - gateway/approval_queue/queue.py
+- [[Get all pending (not expired, not decided) items          First expires any stal]] - rationale - gateway/approval_queue/queue.py
+- [[Persist queue items to disk for restart durability (best effort).          Uses]] - rationale - gateway/approval_queue/queue.py
+- [[Process an approval decision          Args             request_id Request UUID]] - rationale - gateway/approval_queue/queue.py
+- [[Remove decided (approvedrejectedexpired) items older than max_age_seconds.]] - rationale - gateway/approval_queue/queue.py
+- [[Send a JSON message to all connected WebSocket clients          Silently removes]] - rationale - gateway/approval_queue/queue.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,9 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 9 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[TestPromptGuard_1]] - degree 19, connects to 3 communities
+- [[.decide()_1]] - degree 7, connects to 2 communities
+- [[.submit()_1]] - degree 7, connects to 1 community
+- [[._expire_stale()]] - degree 6, connects to 1 community
+- [[.broadcast()_1]] - degree 6, connects to 1 community
+- [[._append_audit_event()]] - degree 6, connects to 1 community

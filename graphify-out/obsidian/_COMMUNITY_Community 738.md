@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 738
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.cursoragentsi-production]] - document - .cursor/agents/i-production.md
-- [[Follow-up (within 48 hours)_7]] - document - .cursor/agents/i-production.md
-- [[Glue Job Rollback_7]] - document - .cursor/agents/i-production.md
-- [[Immediate (within 2 hours)_7]] - document - .cursor/agents/i-production.md
-- [[Incident Response Workflow_7]] - document - .cursor/agents/i-production.md
-- [[Phase 1 ASSESS (Max 5 minutes)_7]] - document - .cursor/agents/i-production.md
-- [[Phase 2 COMMUNICATE (Concurrent with assess)_7]] - document - .cursor/agents/i-production.md
-- [[Phase 3 MITIGATE (Rollback First!)_7]] - document - .cursor/agents/i-production.md
-- [[Post-Incident_7]] - document - .cursor/agents/i-production.md
-- [[Post-Mortem Template_7]] - document - .cursor/agents/i-production.md
-- [[RDS Rollback (Point-in-Time or Snapshot)_7]] - document - .cursor/agents/i-production.md
-- [[Role_289]] - document - .cursor/agents/i-production.md
-- [[S3 Data Rollback_7]] - document - .cursor/agents/i-production.md
-- [[Severity Matrix_7]] - document - .cursor/agents/i-production.md
-- [[Skill Incident Response (INCIDENT)_7]] - document - .cursor/agents/i-production.md
-- [[Step Function Rollback_7]] - document - .cursor/agents/i-production.md
-- [[Zabbix Rollback_7]] - document - .cursor/agents/i-production.md
+- [[AgentShroud Blue Team Security Auditor_2]] - document - .cursor/agents/sec-defense.md
+- [[Audit Procedure_2]] - document - .cursor/agents/sec-defense.md
+- [[Critical Rules_7]] - document - .cursor/agents/sec-defense.md
+- [[Heat Map Legend_2]] - document - .cursor/agents/sec-defense.md
+- [[Infrastructure_4]] - document - .cursor/agents/sec-defense.md
+- [[Loss Categories_2]] - document - .cursor/agents/sec-defense.md
+- [[Methodology_2]] - document - .cursor/agents/sec-defense.md
+- [[Output Format_39]] - document - .cursor/agents/sec-defense.md
+- [[Phase 1 Code-Level Module Audit_2]] - document - .cursor/agents/sec-defense.md
+- [[Phase 2 Heat Map Reconstruction_2]] - document - .cursor/agents/sec-defense.md
+- [[Phase 3 Integration Gap Analysis_2]] - document - .cursor/agents/sec-defense.md
+- [[Phase 4 Configuration Audit_2]] - document - .cursor/agents/sec-defense.md
+- [[Phase 5 Steve Hay's Specific Probes_2]] - document - .cursor/agents/sec-defense.md
+- [[Unsafe Control Actions (UCAs)_2]] - document - .cursor/agents/sec-defense.md
+- [[sec-defense_1]] - document - .cursor/agents/sec-defense.md
 
 ## Live Query (requires Dataview plugin)
 

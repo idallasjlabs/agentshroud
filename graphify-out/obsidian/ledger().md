@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
+source_file: "gateway/tests/test_audit_chain.py"
 type: "code"
-community: "TrustManager"
-location: "L51"
+community: "Community 19"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/Community_19
 ---
 
 # ledger()
 
 ## Connections
-- [[CrossBotTrustLedger]] - `uses` [INFERRED]
-- [[TrustDecayPolicy]] - `uses` [INFERRED]
-- [[fixture_2]] - `references` [EXTRACTED]
-- [[test_cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
+- [[DataLedger]] - `calls` [EXTRACTED]
+- [[LedgerConfig]] - `calls` [EXTRACTED]
+- [[test_audit_chain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/Community_19

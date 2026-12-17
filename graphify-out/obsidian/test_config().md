@@ -1,24 +1,23 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 19"
 location: "L91"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/ingest_api/configpy
+  - graphify/EXTRACTED
+  - community/Community_19
 ---
 
 # test_config()
 
 ## Connections
-- [[ApprovalQueueConfig]] - `uses` [INFERRED]
-- [[Create a test configuration Uses regex fallback for PII (no spaCy model…]] - `rationale_for` [EXTRACTED]
-- [[GatewayConfig]] - `uses` [INFERRED]
-- [[LedgerConfig]] - `uses` [INFERRED]
-- [[PIIConfig]] - `uses` [INFERRED]
-- [[RouterConfig]] - `uses` [INFERRED]
+- [[ApprovalQueueConfig_2]] - `calls` [EXTRACTED]
+- [[Create a test configuration      Uses regex fallback for PII (no spaCy model req]] - `rationale_for` [EXTRACTED]
+- [[GatewayConfig_2]] - `references` [EXTRACTED]
+- [[LedgerConfig]] - `calls` [EXTRACTED]
+- [[PIIConfig]] - `calls` [EXTRACTED]
+- [[RouterConfig]] - `calls` [EXTRACTED]
 - [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture_108]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_19

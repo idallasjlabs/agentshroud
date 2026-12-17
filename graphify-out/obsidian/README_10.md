@@ -1,18 +1,17 @@
 ---
 source_file: ".agents/skills/i-cr/README.md"
 type: "document"
-community: "Community 544"
+community: "Community 1414"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/Community_1414
 ---
 
 # README.md
 
 ## Connections
 - [[Code Review (CR)]] - `contains` [EXTRACTED]
-- [[Code Review (i-cr)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_544
+#graphify/document #graphify/EXTRACTED #community/Community_1414

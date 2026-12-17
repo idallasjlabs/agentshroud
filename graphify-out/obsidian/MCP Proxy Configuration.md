@@ -1,17 +1,17 @@
 ---
 source_file: "docs/api/integration-guide.md"
 type: "document"
-community: "Integration Guide"
+community: "Community 417"
 location: "L248"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Integration_Guide
+  - community/Community_417
 ---
 
 # MCP Proxy Configuration
 
 ## Connections
-- [[MCP Server Integration_2]] - `contains` [EXTRACTED]
+- [[MCP Server Integration_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Integration_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_417

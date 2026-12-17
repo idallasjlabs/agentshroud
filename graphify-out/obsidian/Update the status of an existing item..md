@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "rationale"
-community: "EnhancedApprovalQueue"
+community: "Community 1239"
 location: "L87"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/Community_1239
 ---
 
 # Update the status of an existing item.
 
 ## Connections
-- [[dot-update_status()]] - `rationale_for` [EXTRACTED]
+- [[.update_status()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/Community_1239

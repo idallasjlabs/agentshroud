@@ -1,19 +1,21 @@
 ---
 source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "A2AProxy"
+community: "Community 1608"
 location: "L110"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/A2AProxy
+  - graphify/INFERRED
+  - community/Community_1608
 ---
 
 # ParsedA2ARequest
 
 ## Connections
-- [[dot-parse_jsonrpc_request()]] - `calls` [EXTRACTED]
+- [[.parse_jsonrpc_request()]] - `references` [EXTRACTED]
 - [[A2AMethod]] - `uses` [INFERRED]
+- [[A2APolicyEngine_1]] - `uses` [INFERRED]
+- [[ViolationType]] - `uses` [INFERRED]
 - [[a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/INFERRED #community/Community_1608

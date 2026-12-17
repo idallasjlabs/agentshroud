@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1477
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Endpoints (Inferred)]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
-- [[Key Features_1]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
-- [[Purpose_81]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
-- [[Related Notes_52]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
-- [[When Used]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
-- [[installer.py_2]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
-- [[installer.py_1]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
+- [[Purpose_101]] - document - docker/config/openclaw/skills/i-sad/README.md
+- [[README_106]] - document - docker/config/openclaw/skills/i-sad/README.md
+- [[Related Skills_125]] - document - docker/config/openclaw/skills/i-sad/README.md
+- [[System Audit Documentation_2]] - document - docker/config/openclaw/skills/i-sad/README.md
+- [[Usage_127]] - document - docker/config/openclaw/skills/i-sad/README.md
 
 ## Live Query (requires Dataview plugin)
 

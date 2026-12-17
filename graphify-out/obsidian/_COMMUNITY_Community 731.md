@@ -19,7 +19,7 @@ members: 17
 - [[RateLimitBucket (data entity)]] - concept - docs/data/data-dictionary.md
 - [[Security Modules (30+, gateway diagram)]] - image - docs/diagrams/images/diagram-03-gateway-components.svg
 - [[TrustLevel (data entity)]] - concept - docs/data/data-dictionary.md
-- [[TrustManager_1]] - concept - docker/config/hermes/SOUL.md
+- [[TrustManager_5]] - concept - docker/config/hermes/SOUL.md
 - [[agent_trust SQLite table]] - code - docs/data/schema-documentation.md
 - [[agentshroud.yaml (main config schema)]] - code - docs/data/schema-documentation.md
 - [[approval_requests SQLite table]] - code - docs/data/schema-documentation.md
@@ -41,6 +41,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 982]]
 
 ## Top bridge nodes
-- [[TrustManager_1]] - degree 6, connects to 3 communities
+- [[TrustManager_5]] - degree 6, connects to 3 communities
 - [[Security Modules (30+, gateway diagram)]] - degree 3, connects to 1 community
 - [[Approval DB (SQLiteaiosqlite)]] - degree 2, connects to 1 community

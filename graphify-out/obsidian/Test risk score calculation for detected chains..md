@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "rationale"
-community: "TestToolChainAnalyzer"
+community: "Community 140"
 location: "L271"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestToolChainAnalyzer
+  - community/Community_140
 ---
 
 # Test risk score calculation for detected chains.
 
 ## Connections
-- [[dot-test_risk_score_calculation()]] - `rationale_for` [EXTRACTED]
+- [[.test_risk_score_calculation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestToolChainAnalyzer
+#graphify/rationale #graphify/EXTRACTED #community/Community_140

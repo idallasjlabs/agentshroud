@@ -1,21 +1,17 @@
 ---
-source_file: "docs/setup/SETUP_API_KEYS.md"
+source_file: "docs/vault/00 - START HERE/Quick Reference.md"
 type: "document"
-community: "Community 341"
-location: "L257"
+community: "Community 933"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_341
+  - community/Community_933
 ---
 
-# Quick Reference
+# Quick Reference.md
 
 ## Connections
-- [[API Keys Setup Guide]] - `contains` [EXTRACTED]
-- [[Change Default Model]] - `contains` [EXTRACTED]
-- [[Check Telegram Channel Status]] - `contains` [EXTRACTED]
-- [[List Available Models]] - `contains` [EXTRACTED]
-- [[View Configured Providers]] - `contains` [EXTRACTED]
+- [[Quick Reference — AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_341
+#graphify/document #graphify/EXTRACTED #community/Community_933

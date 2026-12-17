@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 617
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[1. Detection — What Triggers an Incident]] - document - docs/security/incident-response.md
-- [[2. Severity Classification]] - document - docs/security/incident-response.md
-- [[3. Response Procedures]] - document - docs/security/incident-response.md
-- [[4. Kill Switch Usage Guide]] - document - docs/security/incident-response.md
-- [[5. Evidence Preservation]] - document - docs/security/incident-response.md
-- [[6. Post-Incident Review Template]] - document - docs/security/incident-response.md
-- [[7. Communication Templates]] - document - docs/security/incident-response.md
-- [[8. Contacts and Escalation]] - document - docs/security/incident-response.md
-- [[Audit Ledger Export]] - document - docs/security/incident-response.md
-- [[Decision Tree]] - document - docs/security/incident-response.md
-- [[Incident Response Playbook — AgentShroud]] - document - docs/security/incident-response.md
-- [[Internal Alert (Telegram)]] - document - docs/security/incident-response.md
-- [[P1 — Critical]] - document - docs/security/incident-response.md
-- [[P2 — High]] - document - docs/security/incident-response.md
-- [[P3 — Medium]] - document - docs/security/incident-response.md
-- [[P4 — Low]] - document - docs/security/incident-response.md
-- [[Recovering from Kill Switch]] - document - docs/security/incident-response.md
-- [[Stakeholder Notification]] - document - docs/security/incident-response.md
-- [[What to Capture]] - document - docs/security/incident-response.md
-- [[securityincident-response]] - document - docs/security/incident-response.md
+- [[Configuration  Environment Variables_27]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Default Limits]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Function Details_46]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Key Classes  Functions_49]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Purpose_167]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Related_53]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.__init__(limits)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.add_alert_callback(callback)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.check_cpu_limit(agent_id)  check_memory_limit(agent_id)  check_disk_write_limit(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.check_resource(agent_id, resource_type, amount)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.cleanup_temp_files(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.get_usage_stats(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.register_temp_file(agent_id, file_path)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.start_request_tracking(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Responsibilities_51]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Threat Model_22]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[resource_guard.py_2]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[resource_guard.py_1]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
 
 ## Live Query (requires Dataview plugin)
 

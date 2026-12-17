@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "lifespan.py"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/Community_5
 ---
 
 # lifespan.py
@@ -16,9 +16,8 @@ tags:
 - [[AgentRegistry]] - `imports` [EXTRACTED]
 - [[AlertDispatcher]] - `imports` [EXTRACTED]
 - [[AlertTelegramRelay]] - `imports` [EXTRACTED]
-- [[Application lifespan management for the AgentShroud Gateway]] - `rationale_for` [EXTRACTED]
-- [[ApprovalStore]] - `imports` [EXTRACTED]
-- [[AuditStore]] - `imports` [EXTRACTED]
+- [[ApprovalStore_1]] - `imports` [EXTRACTED]
+- [[AuditStore_1]] - `imports` [EXTRACTED]
 - [[CanaryTripwire]] - `imports` [EXTRACTED]
 - [[CollaboratorActivityTracker]] - `imports` [EXTRACTED]
 - [[ConfigIntegrityMonitor]] - `imports` [EXTRACTED]
@@ -34,16 +33,16 @@ tags:
 - [[DifferentialPIIDetector]] - `imports` [EXTRACTED]
 - [[DriftDetector]] - `imports` [EXTRACTED]
 - [[EgressApprovalQueue]] - `imports` [EXTRACTED]
-- [[EgressFilter]] - `imports` [EXTRACTED]
+- [[EgressFilter_1]] - `imports` [EXTRACTED]
 - [[EgressPolicy]] - `imports` [EXTRACTED]
 - [[EgressTelegramNotifier]] - `imports` [EXTRACTED]
 - [[EncodingDetector]] - `imports` [EXTRACTED]
 - [[EncryptedStore]] - `imports` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `imports` [EXTRACTED]
-- [[EnvelopeSigner]] - `imports` [EXTRACTED]
+- [[EnvelopeSigner_1]] - `imports` [EXTRACTED]
 - [[EventBus]] - `imports` [EXTRACTED]
 - [[FalcoAlertWatcher]] - `imports` [EXTRACTED]
-- [[FastAPI_2]] - `imports_from` [EXTRACTED]
+- [[FastAPI_1]] - `imports_from` [EXTRACTED]
 - [[GroupRegistry]] - `imports` [EXTRACTED]
 - [[HTTPConnectProxy]] - `imports` [EXTRACTED]
 - [[HeuristicClassifier]] - `imports` [EXTRACTED]
@@ -73,7 +72,7 @@ tags:
 - [[ProgressiveTrustConfig]] - `imports` [EXTRACTED]
 - [[PromptGuard]] - `imports` [EXTRACTED]
 - [[PromptProtection]] - `imports` [EXTRACTED]
-- [[RBACConfig]] - `imports` [EXTRACTED]
+- [[RBACConfig_1]] - `imports` [EXTRACTED]
 - [[RateLimitConfig]] - `imports` [EXTRACTED]
 - [[RateLimitGuard]] - `imports` [EXTRACTED]
 - [[ReportStore]] - `imports` [EXTRACTED]
@@ -81,10 +80,10 @@ tags:
 - [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[ToolACLEnforcer]] - `imports` [EXTRACTED]
 - [[ToolResultInjectionScanner]] - `imports` [EXTRACTED]
-- [[TrustLevel]] - `imports` [EXTRACTED]
-- [[TrustManager]] - `imports` [EXTRACTED]
+- [[TrustLevel_1]] - `imports` [EXTRACTED]
+- [[TrustManager_1]] - `imports` [EXTRACTED]
 - [[UserSessionManager]] - `imports` [EXTRACTED]
-- [[WebProxy]] - `imports` [EXTRACTED]
+- [[WebProxy_1]] - `imports` [EXTRACTED]
 - [[WebProxyConfig]] - `imports` [EXTRACTED]
 - [[XMLLeakFilter]] - `imports` [EXTRACTED]
 - [[_DropInvalidHTTPRequestFilter]] - `contains` [EXTRACTED]
@@ -97,6 +96,7 @@ tags:
 - [[canvas_proxy_app()]] - `imports` [EXTRACTED]
 - [[check_monitor_mode_warnings()]] - `imports` [EXTRACTED]
 - [[clamav_scanner.py]] - `imports_from` [EXTRACTED]
+- [[config.py]] - `imports_from` [EXTRACTED]
 - [[config_watcher()]] - `imports` [EXTRACTED]
 - [[cve_report_scheduler()]] - `imports` [EXTRACTED]
 - [[dashboard_endpoints.py]] - `imports_from` [EXTRACTED]
@@ -112,16 +112,14 @@ tags:
 - [[get_wazuh_summary()]] - `imports` [EXTRACTED]
 - [[ghsa_ingest_scheduler()]] - `imports` [EXTRACTED]
 - [[health_report.py]] - `imports_from` [EXTRACTED]
-- [[http_proxy.py_2]] - `imports_from` [EXTRACTED]
-- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apirouter.py]] - `imports_from` [EXTRACTED]
+- [[http_proxy.py]] - `imports_from` [EXTRACTED]
 - [[install_log_handler()]] - `imports` [EXTRACTED]
 - [[killswitch_monitor.py]] - `imports_from` [EXTRACTED]
-- [[ledger.py_2]] - `imports_from` [EXTRACTED]
-- [[lifespan()]] - `contains` [EXTRACTED]
+- [[ledger.py]] - `imports_from` [EXTRACTED]
+- [[lifespan()_1]] - `contains` [EXTRACTED]
 - [[load_config()]] - `imports` [EXTRACTED]
-- [[mcp_config.py_2]] - `imports_from` [EXTRACTED]
+- [[main.py_2]] - `imports_from` [EXTRACTED]
+- [[mcp_config.py]] - `imports_from` [EXTRACTED]
 - [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
 - [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[outbound_filter.py]] - `imports_from` [EXTRACTED]
@@ -129,14 +127,12 @@ tags:
 - [[preferred_scan_binary()]] - `imports` [EXTRACTED]
 - [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[proxy.py]] - `imports_from` [EXTRACTED]
-- [[read_secret()]] - `imports` [EXTRACTED]
 - [[resolve_config_path()]] - `imports` [EXTRACTED]
 - [[resolve_enforcement_mode()]] - `imports` [EXTRACTED]
+- [[router.py]] - `imports_from` [EXTRACTED]
 - [[run_canary()]] - `imports` [EXTRACTED]
 - [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[scan_bytes()]] - `imports` [EXTRACTED]
-- [[secrets.py]] - `imports_from` [EXTRACTED]
-- [[session_manager.py]] - `imports_from` [EXTRACTED]
 - [[setup_resource_guard()]] - `imports` [EXTRACTED]
 - [[start_dns_forwarder()]] - `imports` [EXTRACTED]
 - [[start_edge_forwarder()]] - `imports` [EXTRACTED]
@@ -147,7 +143,7 @@ tags:
 - [[upstream_cve_check_scheduler()]] - `imports` [EXTRACTED]
 - [[verify_images()]] - `imports` [EXTRACTED]
 - [[wazuh_client.py]] - `imports_from` [EXTRACTED]
-- [[web_config.py_2]] - `imports_from` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[web_config.py]] - `imports_from` [EXTRACTED]
+- [[web_proxy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/Community_5

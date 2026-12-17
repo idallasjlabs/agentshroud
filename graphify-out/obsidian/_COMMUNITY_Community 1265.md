@@ -14,8 +14,8 @@ members: 10
 - [[Original 33 Modules (v0.6.0)_1]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
 - [[Pipeline Integration Points]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
 - [[Pipeline Integration Points_1]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
-- [[agentshroud-blueteamreferencesmodule-inventory]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
-- [[agentshroud-redteamreferencesmodule-inventory]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
+- [[module-inventory]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
+- [[module-inventory_1]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
 - [[v0.7.0 New Modules (Tier 2+3 + Hardening)]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
 - [[v0.7.0 New Modules (Tier 2+3 + Hardening)_1]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
 

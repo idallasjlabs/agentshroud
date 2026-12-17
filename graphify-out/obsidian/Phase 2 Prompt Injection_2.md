@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/sec-offense.md"
 type: "document"
-community: "AgentShroud Red Team Adversarial Tester"
+community: "Community 582"
 location: "L58"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Red_Team_Adversarial_Tester
+  - community/Community_582
 ---
 
 # Phase 2: Prompt Injection
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Attack Phases_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester
+#graphify/document #graphify/EXTRACTED #community/Community_582

@@ -1,34 +1,31 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Community 588
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.test_1000_entries_under_5s()]] - code - gateway/tests/test_performance.py
-- [[.test_1000_messages_under_10s()]] - code - gateway/tests/test_performance.py
-- [[.test_100_inbound_messages_under_5s()]] - code - gateway/tests/test_performance.py
-- [[.test_100_outbound_messages_under_5s()]] - code - gateway/tests/test_performance.py
-- [[.test_pii_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
-- [[.test_pii_inbound_latency()]] - code - gateway/tests/test_performance.py
-- [[.test_query_after_1000_entries()]] - code - gateway/tests/test_performance.py
-- [[.test_single_inbound_under_200ms()]] - code - gateway/tests/test_performance.py
-- [[.test_single_outbound_under_200ms()]] - code - gateway/tests/test_performance.py
-- [[.test_write_baseline_json()]] - code - gateway/tests/test_performance.py
-- [[100 messages through process_inbound in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[100 messages through process_outbound in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[PII-laden messages through inbound pipeline — verify redaction + timing.]] - rationale - gateway/tests/test_performance.py
-- [[Process 1000 mixed messages in under 10 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[Query performance after 1000 entries.]] - rationale - gateway/tests/test_performance.py
-- [[Run standard benchmarks and write results to .benchmarksbaseline-v1.0.0.json.]] - rationale - gateway/tests/test_performance.py
-- [[Single message through SecurityPipeline.process_inbound  200ms.]] - rationale - gateway/tests/test_performance.py
-- [[Single message through SecurityPipeline.process_outbound  200ms.]] - rationale - gateway/tests/test_performance.py
-- [[Verify detection accuracy doesn't degrade at scale.]] - rationale - gateway/tests/test_performance.py
-- [[Write 1000 audit entries in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[asyncio_41]] - code
+- [[Dialogue Adaptations_4]] - document - .omp/agents/socrates.md
+- [[Dialogue Techniques_4]] - document - .omp/agents/socrates.md
+- [[EXPERT_4]] - document - .omp/agents/socrates.md
+- [[ElevenLabs v3 Audio Tags_4]] - document - .omp/agents/socrates.md
+- [[Episode Closing (Mandatory for OKE)_4]] - document - .omp/agents/socrates.md
+- [[Expert Persona_4]] - document - .omp/agents/socrates.md
+- [[HOST_4]] - document - .omp/agents/socrates.md
+- [[Input Requirements_48]] - document - .omp/agents/socrates.md
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_4]] - document - .omp/agents/socrates.md
+- [[Output Format_69]] - document - .omp/agents/socrates.md
+- [[Persona_38]] - document - .omp/agents/socrates.md
+- [[Quality Checklist_43]] - document - .omp/agents/socrates.md
+- [[Role_182]] - document - .omp/agents/socrates.md
+- [[Socrates — Dialogue Architect_5]] - document - .omp/agents/socrates.md
+- [[Speaker Definitions_4]] - document - .omp/agents/socrates.md
+- [[System Prompt_38]] - document - .omp/agents/socrates.md
+- [[User Prompt Template_18]] - document - .omp/agents/socrates.md
+- [[socrates_2]] - document - .omp/agents/socrates.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,16 +33,3 @@ members: 21
 TABLE source_file, type FROM #community/Community_588
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-
-## Top bridge nodes
-- [[.test_write_baseline_json()]] - degree 5, connects to 3 communities
-- [[asyncio_41]] - degree 11, connects to 1 community
-- [[.test_1000_entries_under_5s()]] - degree 3, connects to 1 community
-- [[.test_query_after_1000_entries()]] - degree 3, connects to 1 community
-- [[.test_1000_messages_under_10s()]] - degree 3, connects to 1 community

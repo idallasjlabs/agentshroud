@@ -1,24 +1,26 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "URLAnalyzer"
+community: "Community 90"
 location: "L27"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - graphify/INFERRED
+  - community/Community_90
 ---
 
 # URLVerdict
 
 ## Connections
-- [[Enum_1]] - `inherits` [EXTRACTED]
+- [[Enum]] - `inherits` [EXTRACTED]
+- [[TestBase64Heuristic]] - `uses` [INFERRED]
 - [[TestDataExfiltration]] - `uses` [INFERRED]
 - [[TestLegitimateURLsAllowed]] - `uses` [INFERRED]
+- [[TestMalformedURLs]] - `uses` [INFERRED]
 - [[TestPIIInURLs]] - `uses` [INFERRED]
 - [[TestSSRFDetection]] - `uses` [INFERRED]
-- [[str_1]] - `inherits` [EXTRACTED]
+- [[str]] - `inherits` [EXTRACTED]
 - [[test_url_analyzer.py]] - `imports` [EXTRACTED]
 - [[url_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/INFERRED #community/Community_90

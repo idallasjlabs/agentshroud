@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/hermes.md"
 type: "document"
-community: "Community 1998"
+community: "Community 1220"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1998
+  - community/Community_1220
 ---
 
 # hermes.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Hermes — Reference Verifier_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1998
+#graphify/document #graphify/EXTRACTED #community/Community_1220

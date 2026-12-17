@@ -21,7 +21,7 @@ members: 20
 - [[OpenClaw (Bot) Management]] - document - CHEATSHEET.md
 - [[SOC API]] - concept - CHEATSHEET.md
 - [[SOC API — Common Queries]] - document - CHEATSHEET.md
-- [[Secrets_3]] - document - CHEATSHEET.md
+- [[Secrets]] - document - CHEATSHEET.md
 - [[Security Scanners]] - document - CHEATSHEET.md
 - [[Telegram Bot Commands (Owner)]] - document - CHEATSHEET.md
 - [[Tests_5]] - document - CHEATSHEET.md

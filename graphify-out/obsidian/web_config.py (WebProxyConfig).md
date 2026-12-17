@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/proxy/web_config.py"
 type: "code"
-community: "web_config.py (WebProxyConfig)"
+community: "Community 2661"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web_configpy_WebProxyConfig
+  - community/Community_2661
 ---
 
 # web_config.py (WebProxyConfig)
 
-#graphify/code #graphify/EXTRACTED #community/web_configpy_WebProxyConfig
+#graphify/code #graphify/EXTRACTED #community/Community_2661

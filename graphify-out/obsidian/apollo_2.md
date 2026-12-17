@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/apollo.md"
 type: "document"
-community: "Community 1405"
+community: "Community 827"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1405
+  - community/Community_827
 ---
 
 # apollo.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Apollo — Audio Systems Producer_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1405
+#graphify/document #graphify/EXTRACTED #community/Community_827

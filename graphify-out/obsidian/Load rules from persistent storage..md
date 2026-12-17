@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "EgressScope"
+community: "Community 14"
 location: "L278"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressScope
+  - community/Community_14
 ---
 
 # Load rules from persistent storage.
 
 ## Connections
-- [[dot-_load_rules()]] - `rationale_for` [EXTRACTED]
+- [[._load_rules()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressScope
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

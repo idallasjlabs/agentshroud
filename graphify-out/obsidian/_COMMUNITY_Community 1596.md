@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1596
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_clean_message_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_dict_message_handled()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_direct_no_session_manager_blocked()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_non_owner_blocked()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_owner_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestCrossSessionAccess]] - code - gateway/tests/test_middleware_coverage.py
+- [[Playbook_23]] - document - .github/agents/i-unit-tdd.agent.md
+- [[Testing types owned (priority order)_23]] - document - .github/agents/i-unit-tdd.agent.md
+- [[i-unit-tdd — Unit-level TDD owner (implement)_2]] - document - .github/agents/i-unit-tdd.agent.md
+- [[i-unit-tdd.agent]] - document - .github/agents/i-unit-tdd.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1596
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 249]]
-- 1 edge to [[_COMMUNITY_Community 585]]
-
-## Top bridge nodes
-- [[TestCrossSessionAccess]] - degree 6, connects to 1 community
-- [[.test_non_owner_blocked()]] - degree 2, connects to 1 community
-- [[.test_owner_allowed()]] - degree 2, connects to 1 community

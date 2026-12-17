@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "code"
-community: "FileSandbox"
+community: "Community 278"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/Community_278
 ---
 
 # test_privilege_separation.py
@@ -25,9 +25,7 @@ tags:
 - [[TestSystemPathProtection]] - `contains` [EXTRACTED]
 - [[TestWorkspaceAccessPreserved]] - `contains` [EXTRACTED]
 - [[enforce_config()]] - `contains` [EXTRACTED]
-- [[file_sandbox.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[middleware_manager()]] - `contains` [EXTRACTED]
 - [[strict_sandbox()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/Community_278

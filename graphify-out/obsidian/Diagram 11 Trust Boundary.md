@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-11-trust-boundary.svg"
 type: "image"
-community: "AgentShroud Data Flow Diagrams (doc)"
+community: "Community 1302"
 tags:
   - graphify/image
   - graphify/INFERRED
-  - community/AgentShroud_Data_Flow_Diagrams_doc
+  - community/Community_1302
 ---
 
 # Diagram 11: Trust Boundary
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Trust Manager (Level 1 security component)]] - `semantically_similar_to` [INFERRED]
 
-#graphify/image #graphify/INFERRED #community/AgentShroud_Data_Flow_Diagrams_doc
+#graphify/image #graphify/INFERRED #community/Community_1302

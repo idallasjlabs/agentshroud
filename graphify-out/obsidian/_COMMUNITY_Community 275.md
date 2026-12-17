@@ -1,45 +1,43 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 275
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[.client()]] - code - gateway/tests/test_runtime_engines.py
-- [[.client()_1]] - code - gateway/tests/test_runtime_engines.py
-- [[.client()_2]] - code - gateway/tests/test_runtime_engines.py
-- [[.client()_3]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_dashboard_page()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_get_features_apple()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_get_features_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_get_features_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_install()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_installer_page()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_missing_features()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_prerequisites()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_put_then_get()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_runtimes()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_security_comparison()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_security_options_apple()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_security_options_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_security_options_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_security_options_unknown()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_warn_missing()]] - code - gateway/tests/test_runtime_engines.py
-- [[Installer must not fake completion SCRUM-107. The endpoint has no automated…]] - rationale - gateway/tests/test_runtime_engines.py
-- [[Return features available for a given runtime.]] - rationale - gateway/runtime/security.py
-- [[Return recommended security CLI options for a runtime.]] - rationale - gateway/runtime/security.py
-- [[TestConfigRoundTrip]] - code - gateway/tests/test_runtime_engines.py
-- [[TestInstallerAPI]] - code - gateway/tests/test_runtime_engines.py
-- [[TestManagementPage]] - code - gateway/tests/test_runtime_engines.py
-- [[TestSecurityFeatures]] - code - gateway/tests/test_runtime_engines.py
-- [[Tests for multi-runtime container abstraction layer. Covers all three engines…]] - rationale - gateway/tests/test_runtime_engines.py
-- [[fixture_9]] - code
-- [[get_features_for_runtime()]] - code - gateway/runtime/security.py
-- [[get_security_options()]] - code - gateway/runtime/security.py
-- [[test_runtime_engines.py]] - code - gateway/tests/test_runtime_engines.py
+- [[Action requires approval but none granted_4]] - document - .omp/agents/browser.md
+- [[Browser timeout_4]] - document - .omp/agents/browser.md
+- [[CAPTCHA detected_4]] - document - .omp/agents/browser.md
+- [[Rate limit exceeded_4]] - document - .omp/agents/browser.md
+- [[URL not in allowlist_4]] - document - .omp/agents/browser.md
+- [[1. Always Specify Risk Level_4]] - document - .omp/agents/browser.md
+- [[2. Use Allowlisting Liberally_4]] - document - .omp/agents/browser.md
+- [[3. Take Screenshots for Audit Trail_4]] - document - .omp/agents/browser.md
+- [[4. Handle CAPTCHAs Gracefully_4]] - document - .omp/agents/browser.md
+- [[5. Never Extract Credentials_4]] - document - .omp/agents/browser.md
+- [[Approval Integration_4]] - document - .omp/agents/browser.md
+- [[Audit Logging_4]] - document - .omp/agents/browser.md
+- [[Best Practices_8]] - document - .omp/agents/browser.md
+- [[Browser — Secure Browser Automation_5]] - document - .omp/agents/browser.md
+- [[Click Element_4]] - document - .omp/agents/browser.md
+- [[Core Security Principles_4]] - document - .omp/agents/browser.md
+- [[Example Apple ID Creation (Semi-Automated)_4]] - document - .omp/agents/browser.md
+- [[Extract Data_4]] - document - .omp/agents/browser.md
+- [[Fetch JavaScript-Heavy Page (Node.js)_4]] - document - .omp/agents/browser.md
+- [[Fill Form_4]] - document - .omp/agents/browser.md
+- [[Limitations_4]] - document - .omp/agents/browser.md
+- [[Navigate to URL_4]] - document - .omp/agents/browser.md
+- [[Risk Levels_4]] - document - .omp/agents/browser.md
+- [[Security Architecture_4]] - document - .omp/agents/browser.md
+- [[Security Configuration_4]] - document - .omp/agents/browser.md
+- [[Security Guarantees_4]] - document - .omp/agents/browser.md
+- [[Take Screenshot_4]] - document - .omp/agents/browser.md
+- [[Troubleshooting_17]] - document - .omp/agents/browser.md
+- [[Usage_50]] - document - .omp/agents/browser.md
+- [[browser_2]] - document - .omp/agents/browser.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,22 +45,3 @@ members: 32
 TABLE source_file, type FROM #community/Community_275
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 102]]
-- 4 edges to [[_COMMUNITY_Community 801]]
-- 2 edges to [[_COMMUNITY_Community 488]]
-- 2 edges to [[_COMMUNITY_Community 1319]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 487]]
-- 1 edge to [[_COMMUNITY_Community 391]]
-- 1 edge to [[_COMMUNITY_Community 514]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-
-## Top bridge nodes
-- [[test_runtime_engines.py]] - degree 30, connects to 10 communities
-- [[get_features_for_runtime()]] - degree 8, connects to 1 community
-- [[get_security_options()]] - degree 8, connects to 1 community
-- [[.test_runtimes()]] - degree 2, connects to 1 community
-- [[.client()_3]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-pca.md"
+source_file: ".agents/skills/i-pca/SKILL.md"
 type: "document"
-community: "Output Sections (ALL required)"
-location: "L132"
+community: "Community 1539"
+location: "L130"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Output_Sections_ALL_required
+  - community/Community_1539
 ---
 
 # Closing Gate
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Pre-Change Analysis (PCA)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required
+#graphify/document #graphify/EXTRACTED #community/Community_1539

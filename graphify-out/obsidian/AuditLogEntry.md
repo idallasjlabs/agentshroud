@@ -1,20 +1,51 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "soc/models.py"
+community: "Community 8"
 location: "L199"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/soc/modelspy
+  - graphify/INFERRED
+  - community/Community_8
 ---
 
 # AuditLogEntry
 
 ## Connections
-- [[BaseModel_8]] - `inherits` [EXTRACTED]
+- [[AddCollaboratorRequest]] - `uses` [INFERRED]
+- [[AddGroupMemberRequest]] - `uses` [INFERRED]
+- [[Any_73]] - `uses` [INFERRED]
+- [[ApprovalDecisionRequest]] - `uses` [INFERRED]
+- [[AuditResult_1]] - `uses` [INFERRED]
+- [[BaseModel]] - `inherits` [EXTRACTED]
+- [[CreateDelegationRequest]] - `uses` [INFERRED]
+- [[CreateGroupRequest]] - `uses` [INFERRED]
+- [[DisconnectRequest]] - `uses` [INFERRED]
+- [[EdgeEnrollRequest]] - `uses` [INFERRED]
+- [[EdgeKillRequest]] - `uses` [INFERRED]
+- [[EdgeUnkillRequest]] - `uses` [INFERRED]
+- [[EgressApproveRequest]] - `uses` [INFERRED]
+- [[EgressRuleOverrideRequest]] - `uses` [INFERRED]
+- [[EgressScopeRequest]] - `uses` [INFERRED]
+- [[EmergencyBlockRequest]] - `uses` [INFERRED]
+- [[HTTPException]] - `uses` [INFERRED]
+- [[JSONResponse_1]] - `uses` [INFERRED]
+- [[LoginRequest]] - `uses` [INFERRED]
+- [[RenameGroupRequest]] - `uses` [INFERRED]
+- [[Request_7]] - `uses` [INFERRED]
+- [[SCLCaller_1]] - `uses` [INFERRED]
+- [[SCLInterface_1]] - `uses` [INFERRED]
+- [[ScanRequest_1]] - `uses` [INFERRED]
+- [[ServiceActionRequest]] - `uses` [INFERRED]
+- [[SetLogLevelRequest]] - `uses` [INFERRED]
+- [[SetModeRequest]] - `uses` [INFERRED]
+- [[SetModuleModeRequest]] - `uses` [INFERRED]
+- [[SetRoleRequest]] - `uses` [INFERRED]
+- [[SetUserModeRequest]] - `uses` [INFERRED]
+- [[UpdateDisplayNameRequest]] - `uses` [INFERRED]
+- [[WebSocket_5]] - `uses` [INFERRED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
-- [[socmodels.py]] - `contains` [EXTRACTED]
-- [[socrouter.py]] - `imports` [EXTRACTED]
+- [[models.py_1]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/INFERRED #community/Community_8

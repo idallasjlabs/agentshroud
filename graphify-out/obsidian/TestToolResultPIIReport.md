@@ -1,22 +1,23 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "DifferentialPIIDetector"
+community: "Community 34"
 location: "L391"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/DifferentialPIIDetector
+  - graphify/INFERRED
+  - community/Community_34
 ---
 
 # TestToolResultPIIReport
 
 ## Connections
-- [[dot-test_pii_hit_fields()]] - `method` [EXTRACTED]
-- [[dot-test_report_has_required_fields()]] - `method` [EXTRACTED]
+- [[.test_pii_hit_fields()]] - `method` [EXTRACTED]
+- [[.test_report_has_required_fields()]] - `method` [EXTRACTED]
+- [[DifferentialPIIConfig]] - `uses` [INFERRED]
 - [[DifferentialPIIDetector]] - `uses` [INFERRED]
 - [[PIIHit]] - `uses` [INFERRED]
 - [[PIIHitSeverity]] - `uses` [INFERRED]
 - [[test_differential_pii_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector
+#graphify/code #graphify/INFERRED #community/Community_34

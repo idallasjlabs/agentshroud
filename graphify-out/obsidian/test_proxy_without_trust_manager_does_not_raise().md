@@ -1,23 +1,21 @@
 ---
 source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
-community: "A2APolicyConfig"
+community: "Community 1608"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/Community_1608
 ---
 
 # test_proxy_without_trust_manager_does_not_raise()
 
 ## Connections
-- [[dot-from_dict()_9]] - `calls` [EXTRACTED]
-- [[A2APolicyConfig]] - `uses` [INFERRED]
-- [[A2APolicyEngine]] - `calls` [EXTRACTED]
+- [[A2APolicyEngine_1]] - `calls` [EXTRACTED]
 - [[A2AProxy]] - `calls` [EXTRACTED]
-- [[_StubForwarder_2]] - `calls` [EXTRACTED]
+- [[_StubForwarder_1]] - `calls` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
-- [[trust_manager is an optional dependency — a proxy built without one (e.g.…]] - `rationale_for` [EXTRACTED]
+- [[trust_manager is an optional dependency — a proxy built without one     (e.g. be]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/Community_1608

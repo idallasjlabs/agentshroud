@@ -1,49 +1,45 @@
 ---
 type: community
-members: 36
+members: 32
 ---
 
 # Community 214
 
-**Members:** 36 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Access Denied_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Token expired (SSO)_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Unable to locate credentials_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[AWS Profile Basics_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[AWS SSO Configuration_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Best Practices_8]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Check Current Profile_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Configuration Files_7]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Configure New Profile_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Default Profile vs Named Profiles_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Initial SSO Setup_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[List Available Profiles_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Login to SSO_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[MCP Not Using Profile_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[MCP-Specific_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Method 1 Set Environment Variable (Session)_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Method 2 Set Permanently (Shell Config)_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Method 3 Configure in .mcp.json_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Multi-Account AWS Access_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Option 1 Interactive Configuration_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Option 2 Manual Configuration_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Organization_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Quick Reference_9]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Related Skills_91]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Role_139]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Scenario Development → Production_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Security_18]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Switch AWS Profile for MCP_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Troubleshooting_24]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Use SSO Profile with MCP_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Using AssumeRole for Cross-Account Access_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[View Configured Profiles_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[What is an AWS Profile_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[When to Invoke_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[i-mcpm-aws-profile.agent]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[1. GitHub MCP Authentication Reset_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[2. Atlassian MCP Authentication Reset_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[3. AWS API MCP Authentication Reset_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[AWS Credentials_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[AWS Token expired (SSO)_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[AWS Unable to locate credentials_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Atlassian OAuth_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Atlassian OAuth flow failed_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Authentication Reset Procedures_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[GitHub PAT_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[GitHub Bad credentials_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[GitHub Docker image not found_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[If Using SSO_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Manual Re-authentication_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Option A Default AWS Profile_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Option B Named Profile_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Related Skills_49]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Role_161]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Security Best Practices_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Step 1 Generate New Personal Access Token_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Step 2 Update .env File_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Step 3 Verify Authentication_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Step 4 Restart Claude Code_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Troubleshooting_18]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Usage_52]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Verification Checklist_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Verify Authentication_8]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Verify Authentication_9]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[When Authentication Expires_4]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[When to Invoke_12]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[i-mcpm-auth-reset_2]] - document - .omp/agents/i-mcpm-auth-reset.md
 
 ## Live Query (requires Dataview plugin)
 

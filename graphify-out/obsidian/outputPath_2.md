@@ -1,12 +1,12 @@
 ---
-source_file: ".github/mcp.json"
+source_file: ".mcp.json"
 type: "code"
-community: ".github/mcp.json"
+community: "Community 522"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/github/mcpjson
+  - community/Community_522
 ---
 
 # outputPath
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[xmind_2]] - `requires_env` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/github/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_522

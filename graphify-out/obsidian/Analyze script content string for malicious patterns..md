@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "rationale"
-community: "SecurityFinding"
+community: "Community 403"
 location: "L384"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecurityFinding
+  - community/Community_403
 ---
 
 # Analyze script content string for malicious patterns.
 
 ## Connections
-- [[dot-_analyze_script_content()]] - `rationale_for` [EXTRACTED]
+- [[._analyze_script_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecurityFinding
+#graphify/rationale #graphify/EXTRACTED #community/Community_403

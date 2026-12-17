@@ -12,7 +12,7 @@ tags:
 # Skill: ci
 
 ## Connections
-- [[openclawskillsi-ciSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[SKILL_150]] - `contains` [EXTRACTED]
+- [[SKILL_152]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_151

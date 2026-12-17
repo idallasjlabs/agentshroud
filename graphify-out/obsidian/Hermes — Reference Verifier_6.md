@@ -1,23 +1,24 @@
 ---
-source_file: ".opencode/agents/hermes.md"
+source_file: "docker/config/hermes/skills/i-hermes/SKILL.md"
 type: "document"
-community: "Community 1432"
-location: "L7"
+community: "Community 1373"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1432
+  - community/Community_1373
 ---
 
 # Hermes — Reference Verifier
 
 ## Connections
-- [[.opencodeagentshermes]] - `contains` [EXTRACTED]
-- [[Input Requirements_47]] - `contains` [EXTRACTED]
-- [[Output Format_62]] - `contains` [EXTRACTED]
-- [[Persona_41]] - `contains` [EXTRACTED]
-- [[Quality Checklist_47]] - `contains` [EXTRACTED]
-- [[Role_113]] - `contains` [EXTRACTED]
-- [[System Prompt_41]] - `contains` [EXTRACTED]
+- [[Input Requirements_65]] - `contains` [EXTRACTED]
+- [[Output Format_89]] - `contains` [EXTRACTED]
+- [[Persona_51]] - `contains` [EXTRACTED]
+- [[Quality Checklist_58]] - `contains` [EXTRACTED]
+- [[Role_232]] - `contains` [EXTRACTED]
+- [[SKILL_89]] - `contains` [EXTRACTED]
+- [[SKILL_98]] - `contains` [EXTRACTED]
+- [[System Prompt_51]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1432
+#graphify/document #graphify/EXTRACTED #community/Community_1373

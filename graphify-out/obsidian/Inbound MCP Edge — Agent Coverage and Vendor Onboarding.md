@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/vendors.md"
 type: "document"
-community: "Community 356"
+community: "Community 1015"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_356
+  - community/Community_1015
 ---
 
 # Inbound MCP Edge — Agent Coverage and Vendor Onboarding
@@ -22,4 +22,4 @@ tags:
 - [[vendors]] - `contains` [EXTRACTED]
 - [[xAI Grok Bot]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_356
+#graphify/document #graphify/EXTRACTED #community/Community_1015

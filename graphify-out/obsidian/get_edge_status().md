@@ -12,14 +12,11 @@ tags:
 # get_edge_status()
 
 ## Connections
-- [[Action]] - `uses` [INFERRED]
 - [[Inbound MCP Edge state for the Command Center; ``enabled false`` when off.]] - `rationale_for` [EXTRACTED]
-- [[Resource]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
+- [[SCLCaller_1]] - `references` [EXTRACTED]
 - [[_deployment_state()]] - `calls` [EXTRACTED]
 - [[_edge_service()]] - `calls` [EXTRACTED]
 - [[_edge_snapshot()]] - `calls` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

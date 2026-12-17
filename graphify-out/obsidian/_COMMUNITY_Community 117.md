@@ -1,11 +1,11 @@
 ---
 type: community
-members: 48
+members: 47
 ---
 
 # Community 117
 
-**Members:** 48 nodes
+**Members:** 47 nodes
 
 ## Members
 - [[--verify flag causes switch_model.sh to check both bots are healthy.]] - rationale - gateway/tests/test_switch_model_idempotent.py
@@ -31,18 +31,17 @@ members: 48
 - [[.test_verify_flag_with_model_ref()]] - code - gateway/tests/test_switch_model_idempotent.py
 - [[After cloud switch, HERMES_MAIN_MODEL is written for Hermes too.]] - rationale - gateway/tests/test_switch_model_idempotent.py
 - [[After local switch, HERMES_MAIN_MODEL is written to .env.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[CompletedProcess]] - code
+- [[CompletedProcess_8]] - code - gateway/tests/test_switch_model_idempotent.py
 - [[Expected keys are present in docker.env after a switch.]] - rationale - gateway/tests/test_switch_model_idempotent.py
 - [[HERMES_MAIN_MODEL and OPENCLAW_MAIN_MODEL must reference the same model.]] - rationale - gateway/tests/test_switch_model_idempotent.py
 - [[Parse a docker.env file into a dict.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[Path_9]] - code
+- [[Path_46]] - code - gateway/tests/test_switch_model_idempotent.py
 - [[Returns (env_after_first_run, env_after_second_run).]] - rationale - gateway/tests/test_switch_model_idempotent.py
 - [[Run switch_model.sh with mocked external commands.]] - rationale - gateway/tests/test_switch_model_idempotent.py
 - [[TestSwitchModelBothBots]] - code - gateway/tests/test_switch_model_idempotent.py
 - [[TestSwitchModelEnvKeys]] - code - gateway/tests/test_switch_model_idempotent.py
 - [[TestSwitchModelIdempotent]] - code - gateway/tests/test_switch_model_idempotent.py
 - [[TestSwitchModelVerifyFlag]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[Workstream C — switch_model.sh idempotency tests. Validates that running…]] - rationale - gateway/tests/test_switch_model_idempotent.py
 - [[_read_env()]] - code - gateway/tests/test_switch_model_idempotent.py
 - [[_run_switch()]] - code - gateway/tests/test_switch_model_idempotent.py
 - [[anthropic target second run leaves env identical.]] - rationale - gateway/tests/test_switch_model_idempotent.py

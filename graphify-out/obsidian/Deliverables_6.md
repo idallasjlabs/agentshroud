@@ -1,20 +1,20 @@
 ---
-source_file: ".omp/agents/aws.md"
+source_file: "docker/config/hermes/skills/i-aws/SKILL.md"
 type: "document"
-community: "Community 282"
-location: "L192"
+community: "Community 261"
+location: "L191"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_261
 ---
 
 # Deliverables
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_5]] - `contains` [EXTRACTED]
-- [[Reports (`.reports`)_5]] - `contains` [EXTRACTED]
-- [[Script Templates_5]] - `contains` [EXTRACTED]
-- [[Scripts (`.scripts`)_5]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_6]] - `contains` [EXTRACTED]
+- [[Reports (`.reports`)_6]] - `contains` [EXTRACTED]
+- [[Script Templates_6]] - `contains` [EXTRACTED]
+- [[Scripts (`.scripts`)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_282
+#graphify/document #graphify/EXTRACTED #community/Community_261

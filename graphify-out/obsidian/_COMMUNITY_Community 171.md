@@ -9,7 +9,7 @@ members: 40
 
 ## Members
 - [[AgentShroud Security Architecture]] - document - docs/security/security-architecture.md
-- [[Architecture Diagram]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Architecture Diagram_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Audit Ledger (SQLite)]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
 - [[Audit Log Encryption]] - document - docs/security/security-architecture.md
 - [[Bot Identity Separation (Separate Accounts)]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
@@ -24,12 +24,12 @@ members: 40
 - [[Defense-in-Depth Architecture]] - document - docs/security/security-architecture.md
 - [[Deployment Security]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Detection Locations]] - document - docs/security/security-architecture.md
-- [[Detection Patterns_1]] - document - docs/security/security-architecture.md
+- [[Detection Patterns]] - document - docs/security/security-architecture.md
 - [[Docker Network Isolation (agentshroud-isolated)]] - concept - docs/security/SECURITY_ARCHITECTURE.md
 - [[Effectiveness Metrics]] - document - docs/security/security-architecture.md
-- [[Emergency Procedures]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Emergency Procedures_2]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Encryption and Cryptographic Controls]] - document - docs/security/security-architecture.md
-- [[Executive Summary_2]] - document - docs/security/security-architecture.md
+- [[Executive Summary_10]] - document - docs/security/security-architecture.md
 - [[For Open-Source Contributors]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Known Issues (Accepted Risks)]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Limitations & Residual Risks]] - document - docs/security/SECURITY_ARCHITECTURE.md
@@ -37,12 +37,12 @@ members: 40
 - [[PII Detection System]] - document - docs/security/security-architecture.md
 - [[PII Sanitization at Gateway Boundary]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
 - [[Principle You Decide What The Agent Sees]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Project Goals]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Project Goals_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Prompt Guard System (Module 25)]] - concept - docs/security/security-architecture.md
-- [[Quick Reference_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Quick Reference_11]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Recommended Production Setup]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Security Checklist]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Threat Model_15]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Threat Model]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Transport Encryption]] - document - docs/security/security-architecture.md
 - [[What AgentShroud DOES NOT Protect Against]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[What AgentShroud Does]] - document - docs/security/SECURITY_ARCHITECTURE.md
@@ -58,11 +58,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 482]]
-- 1 edge to [[_COMMUNITY_Community 844]]
+- 1 edge to [[_COMMUNITY_Community 480]]
 - 1 edge to [[_COMMUNITY_Community 787]]
-- 1 edge to [[_COMMUNITY_Community 999]]
-- 1 edge to [[_COMMUNITY_Community 1937]]
-- 1 edge to [[_COMMUNITY_Community 1782]]
+- 1 edge to [[_COMMUNITY_Community 1236]]
+- 1 edge to [[_COMMUNITY_Community 1690]]
+- 1 edge to [[_COMMUNITY_Community 1511]]
 - 1 edge to [[_COMMUNITY_Community 726]]
 - 1 edge to [[_COMMUNITY_Community 352]]
 

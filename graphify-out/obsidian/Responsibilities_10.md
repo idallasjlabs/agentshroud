@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/engine.py.md"
+source_file: "docs/vault/02 - Modules/Other/ssh_proxy.py.md"
 type: "document"
-community: "engine.py"
-location: "L15"
+community: "Community 1140"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/enginepy
+  - community/Community_1140
 ---
 
 # Responsibilities
 
 ## Connections
-- [[engine.py_2]] - `contains` [EXTRACTED]
+- [[ssh_proxy.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/enginepy
+#graphify/document #graphify/EXTRACTED #community/Community_1140

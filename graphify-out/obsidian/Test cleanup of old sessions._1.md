@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "rationale"
-community: "TestToolChainAnalyzer"
+community: "Community 140"
 location: "L384"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestToolChainAnalyzer
+  - community/Community_140
 ---
 
 # Test cleanup of old sessions.
 
 ## Connections
-- [[dot-test_session_cleanup()_1]] - `rationale_for` [EXTRACTED]
+- [[.test_session_cleanup()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestToolChainAnalyzer
+#graphify/rationale #graphify/EXTRACTED #community/Community_140

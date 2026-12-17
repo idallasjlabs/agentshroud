@@ -1,25 +1,35 @@
 ---
 source_file: "gateway/security/memory_config.py"
 type: "code"
-community: "test_memory_lifecycle.py"
+community: "Community 36"
 location: "L97"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_memory_lifecyclepy
+  - graphify/INFERRED
+  - community/Community_36
 ---
 
 # MemorySecurityConfig
 
 ## Connections
-- [[dot-from_env()_2]] - `method` [EXTRACTED]
-- [[dot-setup_method()_15]] - `calls` [EXTRACTED]
+- [[.from_env()_2]] - `method` [EXTRACTED]
+- [[.setup_method()_11]] - `calls` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Any_18]] - `uses` [INFERRED]
 - [[Combined memory security configuration.]] - `rationale_for` [EXTRACTED]
+- [[Exception_2]] - `uses` [INFERRED]
+- [[LogSanitizer]] - `uses` [INFERRED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[RBACManager]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
 - [[TestMemoryIntegrityConfig]] - `uses` [INFERRED]
+- [[TestMemoryIntegrityMonitor]] - `uses` [INFERRED]
+- [[TestMemoryLifecycleManager]] - `uses` [INFERRED]
 - [[TestMemorySecurityIntegration]] - `uses` [INFERRED]
+- [[ToolTier]] - `uses` [INFERRED]
 - [[memory_config.py]] - `contains` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy
+#graphify/code #graphify/INFERRED #community/Community_36

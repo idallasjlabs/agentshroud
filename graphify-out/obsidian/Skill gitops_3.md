@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-gitops.md"
+source_file: ".github/agents/i-gitops.agent.md"
 type: "document"
-community: "Community 2106"
-location: "L8"
+community: "Community 1808"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2106
+  - community/Community_1808
 ---
 
 # Skill: gitops
 
 ## Connections
-- [[.cursoragentsi-gitops]] - `contains` [EXTRACTED]
+- [[i-gitops.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2106
+#graphify/document #graphify/EXTRACTED #community/Community_1808

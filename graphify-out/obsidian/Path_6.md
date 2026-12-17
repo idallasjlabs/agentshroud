@@ -1,18 +1,17 @@
 ---
-source_file: ".cursor/mcp.json"
+source_file: "tests/startup_smoke/test_wire_llm_settings.js"
 type: "code"
-community: "Community 505"
-location: "L1"
+community: "Community 789"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_505
+  - community/Community_789
 ---
 
-# PATH
+# path
 
 ## Connections
-- [[safari_1]] - `requires_env` [EXTRACTED]
-- [[xmind_1]] - `requires_env` [EXTRACTED]
+- [[test_wire_llm_settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_505
+#graphify/code #graphify/EXTRACTED #community/Community_789

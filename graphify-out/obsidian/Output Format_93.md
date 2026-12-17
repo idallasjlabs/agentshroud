@@ -1,20 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-daedalus/SKILL.md"
+source_file: "docker/config/hermes/skills/i-qa/SKILL.md"
 type: "document"
-community: "Community 1146"
-location: "L25"
+community: "Community 609"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1146
+  - community/Community_609
 ---
 
 # Output Format
 
 ## Connections
-- [[Daedalus — Concept Illustrator_10]] - `contains` [EXTRACTED]
-- [[architecture.puml (PlantUML)_7]] - `contains` [EXTRACTED]
-- [[diagramsREADME_8]] - `contains` [EXTRACTED]
-- [[flow.mmd (Mermaid)_7]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1146
+#graphify/document #graphify/EXTRACTED #community/Community_609

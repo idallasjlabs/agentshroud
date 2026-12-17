@@ -1,22 +1,22 @@
 ---
-source_file: ".cursor/agents/i-ps.md"
+source_file: ".github/agents/i-ps.agent.md"
 type: "document"
-community: "Community 565"
-location: "L8"
+community: "Community 462"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_565
+  - community/Community_462
 ---
 
 # Skill: Production Safety Checklist (PROD-SAFETY)
 
 ## Connections
-- [[.cursoragentsi-ps]] - `contains` [EXTRACTED]
 - [[If Something Goes Wrong_3]] - `contains` [EXTRACTED]
 - [[Invoke Before_3]] - `contains` [EXTRACTED]
 - [[Post-Deployment Verification_3]] - `contains` [EXTRACTED]
 - [[Pre-Deployment Checklist_3]] - `contains` [EXTRACTED]
-- [[Role_236]] - `contains` [EXTRACTED]
+- [[Role_137]] - `contains` [EXTRACTED]
+- [[i-ps.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_565
+#graphify/document #graphify/EXTRACTED #community/Community_462

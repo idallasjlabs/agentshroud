@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 930
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Environment Variables_8]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[Fail-Closed Design]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[Fail-Closed Patch]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[Gateway Communication]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[Gateway Endpoints Called]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[How It Works_1]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[Key Behavior]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[Message Types Intercepted]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[Process Architecture]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[Purpose_34]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[Related Notes_8]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[Usage_7]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[mcp-proxy-wrapper.js_2]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[mcp-proxy-wrapper.js_1]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[.__init__()_186]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.__init__()_187]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.close()_19]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.close()_20]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.drain()_3]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.readline()_1]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.write()_3]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[First readline returns the request line; the next stalls.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[_CloseRaisesTargetWriter]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_DummyTargetWriter_1]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_HeaderTimeoutReader]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[start() binds a real loopback server; a client gets a parsed response;     stop(]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[test_start_serves_and_stop_closes_loopback()]] - code - gateway/tests/test_http_proxy_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 10 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 714]]
 
 ## Top bridge nodes
-- [[mcp-proxy-wrapper.js_1]] - degree 2, connects to 1 community
+- [[_DummyTargetWriter_1]] - degree 9, connects to 3 communities
+- [[_HeaderTimeoutReader]] - degree 8, connects to 3 communities
+- [[_CloseRaisesTargetWriter]] - degree 6, connects to 3 communities
+- [[test_start_serves_and_stop_closes_loopback()]] - degree 8, connects to 1 community

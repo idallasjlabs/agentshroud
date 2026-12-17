@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/i-apollo/SKILL.md"
 type: "concept"
-community: "ElevenLabs Text-to-Dialogue API"
+community: "Community 2123"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ElevenLabs_Text-to-Dialogue_API
+  - community/Community_2123
 ---
 
 # eleven_v3 model
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ElevenLabs Text-to-Dialogue API]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ElevenLabs_Text-to-Dialogue_API
+#graphify/concept #graphify/EXTRACTED #community/Community_2123

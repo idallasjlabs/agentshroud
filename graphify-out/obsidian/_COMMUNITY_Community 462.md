@@ -1,38 +1,34 @@
 ---
 type: community
-members: 25
+members: 21
 ---
 
 # Community 462
 
-**Members:** 25 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Map job name - the full '_seed_cron Name ...' call text (all lines, since…]] - rationale - gateway/tests/test_hermes_cron_seed.py
-- [[Provider names the gateway can actually inject a credential for. Derived from…]] - rationale - gateway/tests/test_hermes_cron_seed.py
-- [[SCRUM-81 weekly Jira review cron must exist in both sh and yaml, Sun 0900.]] - rationale - gateway/tests/test_hermes_cron_seed.py
-- [[Stamp-file gating (v1v2v3) caused job triplication on every version bump. The…]] - rationale - gateway/tests/test_hermes_cron_seed.py
-- [[The schedule must be '0 9   0' (Sunday 0900) in both files.]] - rationale - gateway/tests/test_hermes_cron_seed.py
-- [[These jobs must target an upstream the gateway can inject credentials for.…]] - rationale - gateway/tests/test_hermes_cron_seed.py
-- [[Validate that init-config.sh cron jobs and jobs.yaml stay in sync. Prevents…]] - rationale - gateway/tests/test_hermes_cron_seed.py
-- [[_injectable_providers()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[_parse_cron_names_from_sh()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[_parse_job_names_from_yaml()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[_parse_seed_cron_calls_from_sh()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[_seed_cron must accept optional $5 (model)  $6 (provider) and forward them as…]] - rationale - gateway/tests/test_hermes_cron_seed.py
-- [[jira-weekly-review is pure script execution (near-zero free-form generation) —…]] - rationale - gateway/tests/test_hermes_cron_seed.py
-- [[test_competitive_email_job_present()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[test_competitive_landscape_job_present()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[test_content_generating_jobs_pinned_to_injectable_upstream()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[test_cron_seed_is_stampless_and_idempotent()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[test_hermes_cron_seed.py]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[test_init_config_has_expected_cron_job_count()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[test_jira_weekly_review_job_present()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[test_jira_weekly_review_not_pinned_to_a_model()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[test_jira_weekly_review_schedule_is_sunday_9am()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[test_jobs_yaml_has_expected_job_count()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[test_seed_cron_supports_optional_model_and_provider_args()]] - code - gateway/tests/test_hermes_cron_seed.py
-- [[test_stability_report_job_present()]] - code - gateway/tests/test_hermes_cron_seed.py
+- [[1. Change Documentation_3]] - document - .github/agents/i-ps.agent.md
+- [[2. Testing Evidence_3]] - document - .github/agents/i-ps.agent.md
+- [[3. Backups & Rollback_3]] - document - .github/agents/i-ps.agent.md
+- [[4. Blast Radius_7]] - document - .github/agents/i-ps.agent.md
+- [[5. Observability_3]] - document - .github/agents/i-ps.agent.md
+- [[6. Security_3]] - document - .github/agents/i-ps.agent.md
+- [[7. Communication_3]] - document - .github/agents/i-ps.agent.md
+- [[8. Service Control Commands_3]] - document - .github/agents/i-ps.agent.md
+- [[Emergency Stop (P1 Incidents Only)_3]] - document - .github/agents/i-ps.agent.md
+- [[If Something Goes Wrong_3]] - document - .github/agents/i-ps.agent.md
+- [[Immediate (0–15 min)_3]] - document - .github/agents/i-ps.agent.md
+- [[Invoke Before_3]] - document - .github/agents/i-ps.agent.md
+- [[Pause Before Testing (Copy-Paste Ready)_3]] - document - .github/agents/i-ps.agent.md
+- [[Post-Deployment Verification_3]] - document - .github/agents/i-ps.agent.md
+- [[Pre-Deployment Checklist_3]] - document - .github/agents/i-ps.agent.md
+- [[Resume After Testing (MANDATORY)_3]] - document - .github/agents/i-ps.agent.md
+- [[Role_137]] - document - .github/agents/i-ps.agent.md
+- [[Short-Term (15 min – 24 hr)_3]] - document - .github/agents/i-ps.agent.md
+- [[Sign-Off_3]] - document - .github/agents/i-ps.agent.md
+- [[Skill Production Safety Checklist (PROD-SAFETY)_3]] - document - .github/agents/i-ps.agent.md
+- [[i-ps.agent]] - document - .github/agents/i-ps.agent.md
 
 ## Live Query (requires Dataview plugin)
 

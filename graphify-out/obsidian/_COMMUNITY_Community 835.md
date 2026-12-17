@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 835
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AgentShroud Blue Team Security Auditor_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Audit Procedure_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Critical Rules_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Heat Map Legend_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Infrastructure_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Loss Categories_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Methodology_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Output Format_5]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Phase 1 Code-Level Module Audit_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Phase 2 Heat Map Reconstruction_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Phase 3 Integration Gap Analysis_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Phase 4 Configuration Audit_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Phase 5 Steve Hay's Specific Probes_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Unsafe Control Actions (UCAs)_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[sec-defenseSKILL]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Configuration  Environment Variables_19]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Function Details_25]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Key Classes  Functions_28]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Purpose_146]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Related_32]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Responsibilities_30]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Security Feature Registry]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[_validate_runtime(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[get_features_for_runtime(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[get_missing_features(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[get_security_options(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[security.py_2]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[security.py_1]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[warn_missing_features(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
 
 ## Live Query (requires Dataview plugin)
 

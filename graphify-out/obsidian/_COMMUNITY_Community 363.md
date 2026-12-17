@@ -1,41 +1,39 @@
 ---
 type: community
-members: 28
+members: 26
 ---
 
 # Community 363
 
-**Members:** 28 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[.test_multipart_fails_closed_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_multipart_outbound_pipeline_called()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_multipart_overlength_caption_blocked_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_multipart_owner_exempt_from_fail_closed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_multipart_pipeline_block_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_multipart_sanitized_caption_applied_binary_intact()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_multipart_sanitizer_fallback_redacts_pii()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_multipart_text_field_scanned_when_no_caption()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_multipart_without_text_part_passes_through()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[A multipart 'text' field (sendMessage via multipart) is scanned too.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Build a multipartform-data body with text fields and an optional binary part.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[If the pipeline crashes on a multipart body, non-owner captions are blocked.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Multipart bodies with no captiontext part are forwarded unchanged.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Multipart captions must get the full pipeline scan, not just the XML filter.…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Over-length multipart captions to non-owners are blocked like JSONform.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Owner multipart messages still pass through on pipeline crash (parity).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Pipeline-blocked captions to non-owners are replaced with a safe notice.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Redacted caption replaces the original; binary part stays byte-identical.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestMultipartOutboundPipeline]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Without a pipeline, the sanitizer fallback still redacts caption PII.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[_make_multipart_body()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound must run on multipart caption text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_3]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_4]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_5]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_6]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_7]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_8]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[API  Function Reference_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Anti-Patterns to Flag_61]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Architecture Decision Record (ADR)_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Changelog Entry_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Core Discipline Understand → Structure → Write → Validate_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Dependencies_45]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Document Structure_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Document-Type Patterns_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Expected output_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Expected ok_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Expected INFO Re-queued 3 jobs_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Formatting_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[If not → escalate to field team via ops-alerts_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Query the control DB_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[README — Entry Point for a Repo or Service_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Role_288]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Rules_64]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Runbook — Operational Decision Tree_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[SKILL_195]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Skill Technical Writer (TW)_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Validation Checklist_23]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Voice & Tone_9]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[What Belongs Where_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Writing Style Rules_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[INFO Extracted 1,204 records → s3my-bucketlanding..._7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[→ {site site1, test_mode True, output_prefix _testsite1}_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,18 +41,3 @@ members: 28
 TABLE source_file, type FROM #community/Community_363
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 52]]
-- 9 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 323]]
-- 1 edge to [[_COMMUNITY_Community 625]]
-
-## Top bridge nodes
-- [[.test_multipart_pipeline_block_non_owner()]] - degree 7, connects to 3 communities
-- [[TestMultipartOutboundPipeline]] - degree 12, connects to 2 communities
-- [[_make_multipart_body()]] - degree 12, connects to 2 communities
-- [[.test_multipart_fails_closed_for_non_owner()]] - degree 6, connects to 2 communities
-- [[.test_multipart_outbound_pipeline_called()]] - degree 6, connects to 2 communities

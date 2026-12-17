@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/web/management.py"
 type: "code"
-community: "management.py"
+community: "Community 182"
 location: "L1001"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/Community_182
 ---
 
 # rotate_credential()
 
 ## Connections
-- [[KeyRotationConfig]] - `uses` [INFERRED]
-- [[KeyRotationManager]] - `uses` [INFERRED]
+- [[HTTPException]] - `calls` [INFERRED]
+- [[KeyRotationConfig_1]] - `calls` [EXTRACTED]
+- [[KeyRotationManager]] - `calls` [EXTRACTED]
 - [[Trigger manual rotation for a specific credential (owner only).]] - `rationale_for` [EXTRACTED]
 - [[management.py]] - `contains` [EXTRACTED]
-- [[post_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/Community_182

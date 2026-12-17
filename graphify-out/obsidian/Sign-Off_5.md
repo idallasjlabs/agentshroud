@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-ps.agent.md"
+source_file: ".opencode/agents/i-ps.md"
 type: "document"
-community: "Community 592"
-location: "L173"
+community: "Community 475"
+location: "L169"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_592
+  - community/Community_475
 ---
 
 # Sign-Off
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Post-Deployment Verification_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_592
+#graphify/document #graphify/EXTRACTED #community/Community_475

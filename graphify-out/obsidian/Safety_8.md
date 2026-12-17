@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-pr/SKILL.md"
+source_file: "skills/openclaw/oracle/SKILL.md"
 type: "document"
-community: "Community 1299"
-location: "L34"
+community: "Community 1019"
+location: "L113"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1299
+  - community/Community_1019
 ---
 
 # Safety
 
 ## Connections
-- [[Content Requirements_7]] - `contains` [EXTRACTED]
+- [[oracle — best use]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1299
+#graphify/document #graphify/EXTRACTED #community/Community_1019

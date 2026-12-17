@@ -1,16 +1,22 @@
 ---
-source_file: ""
+source_file: "gateway/skills/scan.py"
 type: "code"
-community: "Community 107"
+community: "Community 221"
+location: "L42"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_107
+  - graphify/INFERRED
+  - community/Community_221
 ---
 
 # Path
 
 ## Connections
-- [[.__init__()_87]] - `references` [EXTRACTED]
+- [[Recommendation]] - `uses` [INFERRED]
+- [[ScanResult_2]] - `uses` [INFERRED]
+- [[SkillGuard]] - `uses` [INFERRED]
+- [[SkillsManifest]] - `uses` [INFERRED]
+- [[_build_tree()]] - `references` [EXTRACTED]
+- [[main()_15]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/INFERRED #community/Community_221

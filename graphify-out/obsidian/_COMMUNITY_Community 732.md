@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 732
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.agentsagentsatlas]] - document - .agents/agents/atlas.md
-- [[Atlas — Curriculum Architect_8]] - document - .agents/agents/atlas.md
-- [[CPA Curriculum Frontmatter Addition_5]] - document - .agents/agents/atlas.md
-- [[Coverage Types_5]] - document - .agents/agents/atlas.md
-- [[Episode Closing_5]] - document - .agents/agents/atlas.md
-- [[Exam Weight Integration_5]] - document - .agents/agents/atlas.md
-- [[Gleim Unit Mapping_5]] - document - .agents/agents/atlas.md
-- [[Input Requirements_77]] - document - .agents/agents/atlas.md
-- [[Mandatory Acronym Expansion_5]] - document - .agents/agents/atlas.md
-- [[OKE Channel — CPA Exam Context_5]] - document - .agents/agents/atlas.md
-- [[Output Format_111]] - document - .agents/agents/atlas.md
-- [[Persona_61]] - document - .agents/agents/atlas.md
-- [[Quality Checklist_69]] - document - .agents/agents/atlas.md
-- [[Role_285]] - document - .agents/agents/atlas.md
-- [[System Prompt_61]] - document - .agents/agents/atlas.md
-- [[User Prompt Template_29]] - document - .agents/agents/atlas.md
-- [[User Prompt Template — OKE Channel_5]] - document - .agents/agents/atlas.md
+- [[AgentShroud Blue Team Security Auditor_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Audit Procedure_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Critical Rules_10]] - document - .github/agents/i-sec-defense.agent.md
+- [[Heat Map Legend_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Infrastructure_6]] - document - .github/agents/i-sec-defense.agent.md
+- [[Loss Categories_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Methodology_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Output Format_52]] - document - .github/agents/i-sec-defense.agent.md
+- [[Phase 1 Code-Level Module Audit_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Phase 2 Heat Map Reconstruction_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Phase 3 Integration Gap Analysis_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Phase 4 Configuration Audit_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Phase 5 Steve Hay's Specific Probes_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Unsafe Control Actions (UCAs)_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[i-sec-defense.agent]] - document - .github/agents/i-sec-defense.agent.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_multibot.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_26
 ---
 
 # test_telegram_proxy_multibot.py
@@ -19,8 +19,7 @@ tags:
 - [[TestTelegramProxyRouteMultiBot]] - `contains` [EXTRACTED]
 - [[TestTelegramTokenRegistry]] - `contains` [EXTRACTED]
 - [[TestTelegramTokenRegistryRebuildOnMiss]] - `contains` [EXTRACTED]
-- [[Tests for multi-bot Telegram token registry in the gateway route handler. Phase…]] - `rationale_for` [EXTRACTED]
 - [[telegram_api_proxy()]] - `imports` [EXTRACTED]
 - [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1893
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_17]] - document - .github/agents/i-data-ai-ot.agent.md
-- [[Testing types owned (priority order)_17]] - document - .github/agents/i-data-ai-ot.agent.md
-- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_2]] - document - .github/agents/i-data-ai-ot.agent.md
-- [[i-data-ai-ot.agent]] - document - .github/agents/i-data-ai-ot.agent.md
+- [[SKILL_232]] - document - skills/openclaw/openai-whisper/SKILL.md
+- [[Whisper (CLI)]] - document - skills/openclaw/openai-whisper/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

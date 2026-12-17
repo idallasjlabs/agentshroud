@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1798
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.agentsagentsi-system-nfr]] - document - .agents/agents/i-system-nfr.md
-- [[Playbook_5]] - document - .agents/agents/i-system-nfr.md
-- [[Testing types owned (priority order)_5]] - document - .agents/agents/i-system-nfr.md
-- [[i-system-nfr — System and non-functional tester (pre-release)]] - document - .agents/agents/i-system-nfr.md
+- [[Skill sre]] - document - .agents/agents/i-sre.md
+- [[i-sre]] - document - .agents/agents/i-sre.md
 
 ## Live Query (requires Dataview plugin)
 

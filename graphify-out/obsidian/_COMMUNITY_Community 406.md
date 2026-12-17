@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 406
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Accessibility Requirements_5]] - document - .github/agents/i-ui.agent.md
-- [[Anti-Patterns to Flag_38]] - document - .github/agents/i-ui.agent.md
-- [[BEM (Block Element Modifier)_5]] - document - .github/agents/i-ui.agent.md
-- [[Breakpoints (mobile-first)_5]] - document - .github/agents/i-ui.agent.md
-- [[Button_5]] - document - .github/agents/i-ui.agent.md
-- [[CSS Architecture Recommendations_5]] - document - .github/agents/i-ui.agent.md
-- [[CSS Modules (React  Next.js)_5]] - document - .github/agents/i-ui.agent.md
-- [[Component Patterns_5]] - document - .github/agents/i-ui.agent.md
-- [[Component contract rules_5]] - document - .github/agents/i-ui.agent.md
-- [[Component file structure_5]] - document - .github/agents/i-ui.agent.md
-- [[Container Query Pattern (preferred over breakpoints for components)_5]] - document - .github/agents/i-ui.agent.md
-- [[Core Discipline Structure → Component → Layout → Validate_5]] - document - .github/agents/i-ui.agent.md
-- [[Dark  Light Theme Implementation_5]] - document - .github/agents/i-ui.agent.md
-- [[Dashboard Grid_5]] - document - .github/agents/i-ui.agent.md
-- [[Data Table_5]] - document - .github/agents/i-ui.agent.md
-- [[Dependencies_29]] - document - .github/agents/i-ui.agent.md
-- [[Form Field_5]] - document - .github/agents/i-ui.agent.md
-- [[Modal  Dialog_5]] - document - .github/agents/i-ui.agent.md
-- [[Navigation_5]] - document - .github/agents/i-ui.agent.md
-- [[React  Next.js Component Architecture_5]] - document - .github/agents/i-ui.agent.md
-- [[Responsive Layout System_5]] - document - .github/agents/i-ui.agent.md
-- [[Role_190]] - document - .github/agents/i-ui.agent.md
-- [[Rules_40]] - document - .github/agents/i-ui.agent.md
-- [[Skill UI Expert (UI)_5]] - document - .github/agents/i-ui.agent.md
-- [[UI Validation Checklist_5]] - document - .github/agents/i-ui.agent.md
-- [[Utility-First (Tailwind  custom utilities)_5]] - document - .github/agents/i-ui.agent.md
-- [[i-ui.agent]] - document - .github/agents/i-ui.agent.md
+- [[1. System Profiler (most comprehensive single source)_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[10. Spotlight Catch-All_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[2. Applications Folders (catch drag-and-drop installs)_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[3. Homebrew (formulae + casks)_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[4. Mac App Store (via `mas` CLI)_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[5. Setapp Detection_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[6. Package Receipts (direct .pkg installs)_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[7. CLI Tools & Utilities (non-.app installs)_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[8. Launch Agents & Daemons (background services)_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[9. Browser Extensions (optional but useful)_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[A. `mac_app_catalog.json` — Machine-readable manifest_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[B. `mac_app_catalog.md` — Human-readable catalog_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[Discovery Strategy_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[Error Handling_3]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[Future Extensions (for collaborative sharing)_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[Mac App Discovery Skill_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[Performance Notes_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[Phase 1 — Raw Collection_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[Phase 2 — Deduplication & Normalization_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[Phase 3 — Categorization_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[Phase 4 — Enrichment_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[Phase 5 — Output Generation_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[SKILL_64]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[When to Use This Skill_1]] - document - .agents/skills/mac-app-discovery/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1836
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[entries_1]] - code - docker/config/openclaw/manifest.json
-- [[generated_at_1]] - code - docker/config/openclaw/manifest.json
-- [[openclawmanifest.json]] - code - docker/config/openclaw/manifest.json
-- [[version_6]] - code - docker/config/openclaw/manifest.json
+- [[Skill cd_2]] - document - .cursor/agents/i-cd.md
+- [[i-cd_1]] - document - .cursor/agents/i-cd.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1248
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_credit_card_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_email_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_phone_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ssn_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[PII detection in URLs — flagged, not blocked.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[TestPIIInURLs]] - code - gateway/tests/test_url_analyzer.py
-- [[Tests for URL Analyzer — SSRF detection, PII in URLs, data exfiltration.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[analyzer()]] - code - gateway/tests/test_url_analyzer.py
-- [[fixture_14]] - code
-- [[test_url_analyzer.py]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_255_is_unreachable()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_nonzero_is_fail()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_zero_is_pass()]] - code - gateway/tests/test_multi_host_test.py
+- [[HostStatus]] - code - gateway/tools/multi_host_test.py
+- [[Map a runner exit code to a HostStatus.]] - rationale - gateway/tools/multi_host_test.py
+- [[Outcome classification for a single host.]] - rationale - gateway/tools/multi_host_test.py
+- [[TestClassify]] - code - gateway/tests/test_multi_host_test.py
+- [[classify()]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,15 +25,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1093]]
-- 2 edges to [[_COMMUNITY_Community 1094]]
-- 2 edges to [[_COMMUNITY_Community 1396]]
-- 1 edge to [[_COMMUNITY_Community 1333]]
-- 1 edge to [[_COMMUNITY_Community 1332]]
-- 1 edge to [[_COMMUNITY_Community 1761]]
-- 1 edge to [[_COMMUNITY_Community 548]]
+- 5 edges to [[_COMMUNITY_Community 877]]
+- 4 edges to [[_COMMUNITY_Community 572]]
+- 3 edges to [[_COMMUNITY_Community 1090]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 1027]]
+- 1 edge to [[_COMMUNITY_Community 1029]]
+- 1 edge to [[_COMMUNITY_Community 1249]]
+- 1 edge to [[_COMMUNITY_Community 666]]
+- 1 edge to [[_COMMUNITY_Community 1489]]
+- 1 edge to [[_COMMUNITY_Community 1028]]
 
 ## Top bridge nodes
-- [[test_url_analyzer.py]] - degree 12, connects to 7 communities
-- [[TestPIIInURLs]] - degree 7, connects to 1 community
-- [[analyzer()]] - degree 3, connects to 1 community
+- [[HostStatus]] - degree 18, connects to 10 communities
+- [[classify()]] - degree 8, connects to 3 communities
+- [[TestClassify]] - degree 7, connects to 2 communities

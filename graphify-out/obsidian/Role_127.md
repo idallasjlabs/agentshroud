@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-cr.md"
+source_file: ".github/agents/i-mcpm-doctor.agent.md"
 type: "document"
-community: "Community 1523"
-location: "L11"
+community: "Community 543"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1523
+  - community/Community_543
 ---
 
 # Role
 
 ## Connections
-- [[Skill Code Review (CR)_6]] - `contains` [EXTRACTED]
+- [[Skill MCP Doctor (MCPM-DOCTOR)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1523
+#graphify/document #graphify/EXTRACTED #community/Community_543

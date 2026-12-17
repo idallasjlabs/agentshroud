@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ingest_api/main.py"
-location: "L534"
+community: "Community 1"
+location: "L540"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_1
 ---
 
 # proxy_status()
 
 ## Connections
 - [[AuthRequired]] - `references` [EXTRACTED]
-- [[HTTP CONNECT proxy traffic statistics. Shows allowedblocked counts and recent…]] - `rationale_for` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
-- [[ingest_apimain.py]] - `contains` [EXTRACTED]
+- [[HTTP CONNECT proxy traffic statistics.      Shows allowedblocked counts and rec]] - `rationale_for` [EXTRACTED]
+- [[main.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_1

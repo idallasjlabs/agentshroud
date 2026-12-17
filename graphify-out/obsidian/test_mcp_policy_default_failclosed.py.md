@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy_default_failclosed.py"
 type: "code"
-community: "MCPPolicyEngine"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/Community_28
 ---
 
 # test_mcp_policy_default_failclosed.py
@@ -15,12 +15,9 @@ tags:
 - [[MCPPolicyAction]] - `imports` [EXTRACTED]
 - [[MCPPolicyConfig]] - `imports` [EXTRACTED]
 - [[MCPPolicyEngine]] - `imports` [EXTRACTED]
-- [[TDD — WS-E finding RT-11 (HIGH, deploy) MCP policy engine ships DORMANT.…]] - `rationale_for` [EXTRACTED]
 - [[TestDefaultMcpPolicyIsFailClosed]] - `contains` [EXTRACTED]
 - [[TestDefaultPolicyNoMcpServers]] - `contains` [EXTRACTED]
-- [[_write()_1]] - `contains` [EXTRACTED]
-- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
+- [[_write()_2]] - `contains` [EXTRACTED]
 - [[load_config()]] - `imports` [EXTRACTED]
-- [[mcp_policy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_28

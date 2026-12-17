@@ -1,23 +1,24 @@
 ---
-source_file: "gateway/tests/test_tool_acl.py"
+source_file: "gateway/tests/test_privacy_policy.py"
 type: "code"
-community: "test_tool_acl.py"
-location: "L28"
+community: "Community 55"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tool_aclpy
+  - community/Community_55
 ---
 
 # _make_rbac()
 
 ## Connections
-- [[dot-test_group_allowlist_grants_extra_tool()]] - `calls` [EXTRACTED]
-- [[dot-test_project_allowed_tools_grant_access()]] - `calls` [EXTRACTED]
-- [[RBACConfig]] - `calls` [EXTRACTED]
-- [[Role]] - `uses` [INFERRED]
-- [[TeamsConfig]] - `uses` [INFERRED]
+- [[.test_collaborator_allowed_shared_service()]] - `calls` [EXTRACTED]
+- [[.test_group_member_allowed_group_only_service()]] - `calls` [EXTRACTED]
+- [[.test_non_group_member_blocked_from_group_only_service()]] - `calls` [EXTRACTED]
+- [[RBACConfig_1]] - `calls` [EXTRACTED]
+- [[RBACConfig_2]] - `references` [EXTRACTED]
+- [[TeamsConfig]] - `calls` [EXTRACTED]
 - [[rbac()_3]] - `calls` [EXTRACTED]
-- [[test_tool_acl.py]] - `contains` [EXTRACTED]
+- [[test_privacy_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy
+#graphify/code #graphify/EXTRACTED #community/Community_55

@@ -1,20 +1,19 @@
 ---
-source_file: ""
+source_file: "scripts/export-email-reports.py"
 type: "code"
-community: "Community 91"
+community: "Community 1186"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_1186
 ---
 
 # Path
 
 ## Connections
-- [[.from_file()]] - `references` [EXTRACTED]
-- [[.from_source()]] - `references` [EXTRACTED]
-- [[deploy_manifest()]] - `references` [EXTRACTED]
-- [[plan_deploy()]] - `references` [EXTRACTED]
-- [[validate_manifest()]] - `references` [EXTRACTED]
+- [[_report_date()]] - `calls` [EXTRACTED]
+- [[export_bot()]] - `references` [EXTRACTED]
+- [[main()_21]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_1186

@@ -1,23 +1,23 @@
 ---
-source_file: ".cursor/agents/mnemosyne.md"
+source_file: ".agents/skills/mnemosyne/SKILL.md"
 type: "document"
-community: "Mnemosyne — Retention Engineer"
-location: "L8"
+community: "Community 1206"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mnemosyne__Retention_Engineer
+  - community/Community_1206
 ---
 
 # Mnemosyne — Retention Engineer
 
 ## Connections
-- [[dot-cursoragentsmnemosyne]] - `contains` [EXTRACTED]
-- [[Input Requirements_31]] - `contains` [EXTRACTED]
-- [[Output Format_39]] - `contains` [EXTRACTED]
-- [[Persona_31]] - `contains` [EXTRACTED]
-- [[Quality Checklist_31]] - `contains` [EXTRACTED]
-- [[Role_76]] - `contains` [EXTRACTED]
-- [[System Prompt_31]] - `contains` [EXTRACTED]
+- [[Input Requirements_16]] - `contains` [EXTRACTED]
+- [[Output Format_22]] - `contains` [EXTRACTED]
+- [[Persona_12]] - `contains` [EXTRACTED]
+- [[Quality Checklist_14]] - `contains` [EXTRACTED]
+- [[Role_72]] - `contains` [EXTRACTED]
+- [[SKILL_65]] - `contains` [EXTRACTED]
+- [[System Prompt_12]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer
+#graphify/document #graphify/EXTRACTED #community/Community_1206

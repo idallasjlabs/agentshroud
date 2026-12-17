@@ -1,22 +1,21 @@
 ---
 source_file: "gateway/security/canary.py"
 type: "code"
-community: "test_e2e_proxy.py"
+community: "Community 17"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/Community_17
 ---
 
 # run_canary()
 
 ## Connections
 - [[CanaryCheck]] - `calls` [EXTRACTED]
-- [[CanaryResult]] - `calls` [EXTRACTED]
-- [[Run the canary verification system. Args pipeline SecurityPipeline instance…]] - `rationale_for` [EXTRACTED]
+- [[CanaryResult]] - `references` [EXTRACTED]
+- [[Run the canary verification system.      Args         pipeline SecurityPipelin]] - `rationale_for` [EXTRACTED]
 - [[canary.py]] - `contains` [EXTRACTED]
-- [[lifespan()]] - `indirect_call` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[test_canary.py]] - `imports` [EXTRACTED]
 - [[test_canary_fails_without_pipeline()]] - `calls` [EXTRACTED]
@@ -28,4 +27,4 @@ tags:
 - [[test_canary_with_unhealthy_forwarder()]] - `calls` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_17

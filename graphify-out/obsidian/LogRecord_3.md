@@ -1,16 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "LogSanitizer"
+community: "Community 452"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LogSanitizer
+  - community/Community_452
 ---
 
 # LogRecord
 
 ## Connections
-- [[dot-filter()_2]] - `references` [EXTRACTED]
+- [[.emit()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LogSanitizer
+#graphify/code #graphify/EXTRACTED #community/Community_452

@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 938
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_output_json()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_table_caps_columns_at_eight()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_table_dict()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_table_empty_list()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_table_list_of_dicts()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_table_list_of_scalars()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_table_scalar()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_yaml()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_yaml_falls_back_to_json_without_pyyaml()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_print_table_empty_rows_is_noop()]] - code - gateway/tests/test_cli_coverage.py
-- [[Print data in the requested format.]] - rationale - gateway/cli/main.py
-- [[TestOutputHelpers]] - code - gateway/tests/test_cli_coverage.py
-- [[_output()]] - code - gateway/cli/main.py
-- [[_print_table()]] - code - gateway/cli/main.py
+- [[Emergency Hotfix_7]] - document - .github/agents/i-mc.agent.md
+- [[GSDE&G Development Master Checklist_3]] - document - .github/agents/i-mc.agent.md
+- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
+- [[Phase 2 · TDD  → `tddSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
+- [[Phase 3 · QA  → `qaSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
+- [[Phase 4 · Code Review  → `crSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
+- [[Phase 5 · Pull Request  → `prSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
+- [[Phase 6 · CI  → `cicdSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
+- [[Phase 7 · Deploy  → `psSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
+- [[Quick Commands_3]] - document - .github/agents/i-mc.agent.md
+- [[Skill Index_3]] - document - .github/agents/i-mc.agent.md
+- [[i-mc.agent]] - document - .github/agents/i-mc.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +27,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_938
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 72]]
-- 5 edges to [[_COMMUNITY_Community 206]]
-
-## Top bridge nodes
-- [[_output()]] - degree 33, connects to 2 communities
-- [[_print_table()]] - degree 4, connects to 2 communities
-- [[TestOutputHelpers]] - degree 13, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-bs.md"
 type: "document"
-community: "Community 1047"
+community: "Community 565"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1047
+  - community/Community_565
 ---
 
 # i-bs.md
@@ -16,4 +16,4 @@ tags:
 - [[Skill Branding Specialist (BS)_5]] - `contains` [EXTRACTED]
 - [[Validate contrast ratio_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1047
+#graphify/document #graphify/EXTRACTED #community/Community_565

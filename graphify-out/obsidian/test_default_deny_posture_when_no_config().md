@@ -1,21 +1,22 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "MCPPolicyEngine"
+community: "Community 28"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/Community_28
 ---
 
 # test_default_deny_posture_when_no_config()
 
 ## Connections
 - [[An empty config denies everything — never a blanket allow.]] - `rationale_for` [EXTRACTED]
-- [[MCPPolicyAction]] - `uses` [INFERRED]
 - [[MCPPolicyConfig]] - `calls` [EXTRACTED]
+- [[MCPPolicyConfig_1]] - `calls` [EXTRACTED]
 - [[MCPPolicyEngine]] - `calls` [EXTRACTED]
+- [[MCPPolicyEngine_1]] - `calls` [EXTRACTED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_28

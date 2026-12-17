@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mac.agent.md"
+source_file: ".opencode/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 494"
-location: "L291"
+community: "Community 412"
+location: "L287"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_494
+  - community/Community_412
 ---
 
 # A. `mac_app_catalog.json` — Machine-readable manifest
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 5 — Output Generation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_494
+#graphify/document #graphify/EXTRACTED #community/Community_412

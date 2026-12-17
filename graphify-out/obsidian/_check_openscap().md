@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "ServiceManager"
+community: "Community 90"
 location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/Community_90
 ---
 
 # _check_openscap()
 
 ## Connections
 - [[Return 'running', 'stopped', or 'not_installed' for openscap (CC-01).]] - `rationale_for` [EXTRACTED]
-- [[services.py]] - `indirect_call` [INFERRED]
+- [[services.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/Community_90

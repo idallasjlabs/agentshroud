@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-mcpm.md"
+source_file: ".agents/skills/i-mcpm/SKILL.md"
 type: "document"
-community: "Available MCP Servers"
-location: "L128"
+community: "Community 333"
+location: "L126"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Community_333
 ---
 
 # MCP Troubleshooting
@@ -16,4 +16,4 @@ tags:
 - [[Common Errors_1]] - `contains` [EXTRACTED]
 - [[Skill MCP Tools Usage (MCP-TOOLS)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Community_333

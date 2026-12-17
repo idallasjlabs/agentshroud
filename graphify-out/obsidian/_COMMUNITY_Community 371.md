@@ -30,9 +30,9 @@ members: 27
 - [[8.2 Resource Footprint]] - document - docs/papers/agentshroud-whitepaper.md
 - [[8.3 Latency]] - document - docs/papers/agentshroud-whitepaper.md
 - [[AgentShroud Enterprise Governance for Autonomous AI Agents]] - document - docs/papers/agentshroud-whitepaper.md
-- [[Architecture Overview_3]] - document - docs/api/integration-guide.md
+- [[Architecture Overview]] - document - docs/api/integration-guide.md
 - [[Completed Phases]] - document - docs/papers/agentshroud-whitepaper.md
-- [[Executive Summary_7]] - document - docs/papers/agentshroud-whitepaper.md
+- [[Executive Summary]] - document - docs/papers/agentshroud-whitepaper.md
 - [[Future Phases (Planned)]] - document - docs/papers/agentshroud-whitepaper.md
 - [[agentshroud-whitepaper]] - document - docs/papers/agentshroud-whitepaper.md
 
@@ -45,15 +45,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 1184]]
-- 1 edge to [[_COMMUNITY_Community 1930]]
-- 1 edge to [[_COMMUNITY_Community 1931]]
 - 1 edge to [[_COMMUNITY_Community 417]]
 - 1 edge to [[_COMMUNITY_Community 970]]
 - 1 edge to [[_COMMUNITY_Community 642]]
+- 1 edge to [[_COMMUNITY_Community 1930]]
 - 1 edge to [[_COMMUNITY_Community 814]]
 - 1 edge to [[_COMMUNITY_Community 1344]]
+- 1 edge to [[_COMMUNITY_Community 1931]]
 - 1 edge to [[_COMMUNITY_Community 1258]]
 
 ## Top bridge nodes
 - [[AgentShroud Enterprise Governance for Autonomous AI Agents]] - degree 17, connects to 7 communities
-- [[Architecture Overview_3]] - degree 6, connects to 2 communities
+- [[Architecture Overview]] - degree 6, connects to 2 communities

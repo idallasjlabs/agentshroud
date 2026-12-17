@@ -1,22 +1,21 @@
 ---
-source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
+source_file: ".agents/agents/i-tw.md"
 type: "document"
-community: "hermes/skills/i-cr/SKILL.md"
-location: "L176"
+community: "Community 360"
+location: "L179"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-cr/SKILLmd
+  - community/Community_360
 ---
 
 # → {"site": "site1", "test_mode": True, "output_prefix": "_test/site1/"}
 
 ## Connections
 - [[Changelog Entry]] - `contains` [EXTRACTED]
-- [[Dependencies]] - `contains` [EXTRACTED]
-- [[Validation Checklist]] - `contains` [EXTRACTED]
+- [[Dependencies_3]] - `contains` [EXTRACTED]
+- [[Validation Checklist_2]] - `contains` [EXTRACTED]
 - [[Writing Style Rules]] - `contains` [EXTRACTED]
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-twSKILL]] - `contains` [EXTRACTED]
+- [[i-tw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_360

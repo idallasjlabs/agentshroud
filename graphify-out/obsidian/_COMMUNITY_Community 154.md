@@ -1,55 +1,51 @@
 ---
 type: community
-members: 42
+members: 38
 ---
 
 # Community 154
 
-**Members:** 42 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[.test_initial_when_has_criticals()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_initial_when_infected()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_initial_when_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_initial_when_not_run()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_managed_when_no_criticals_but_high()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_measured_or_higher_when_fully_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_measured_when_clean_not_fresh()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_optimizing_when_installed_clean_no_timestamp()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_optimizing_when_installed_clean_no_timestamp()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[A report that is 48h old must not score above 1.]] - rationale - gateway/tests/test_scorecard_integrity.py
-- [[Fresh clean report with zero CVEs should score 5.]] - rationale - gateway/tests/test_scorecard_integrity.py
-- [[Score domain 2 Vulnerability Management (0-5). 1=module installed but no…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 6 Malware Defense (0-5). 1=module installed or not_run, 3=clamd…]] - rationale - gateway/security/scanner_integration.py
-- [[Scorecard integrity tests — verify no stubemptystale data can inflate scores.…]] - rationale - gateway/tests/test_scorecard_integrity.py
-- [[Stale ClamAV report (48h) must not score above 1.]] - rationale - gateway/tests/test_scorecard_integrity.py
-- [[TestScoreMalwareDefense_1]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreVulnerabilityManagement_1]] - code - gateway/tests/test_scanner_integration.py
-- [[_clamav_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[_clamav_infected()]] - code - gateway/tests/test_scanner_integration.py
-- [[_clean_clamav()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[_clean_trivy()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[_not_run_clamav()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[_not_run_trivy()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[_score_malware_defense()]] - code - gateway/security/scanner_integration.py
-- [[_score_vulnerability_management()]] - code - gateway/security/scanner_integration.py
-- [[_trivy_critical()]] - code - gateway/tests/test_scanner_integration.py
-- [[test_empty_collaborator_activity_no_score()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_empty_key_rotation_log_no_score()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_host_hardening_empty_audit_log_no_bonus()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_host_hardening_nonempty_audit_log_adds_score()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_malware_fresh_clean_scores_5()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_malware_not_run_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_malware_stale_report_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_no_scan_reports_malware_defense_le_1()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_no_scan_reports_vuln_management_le_1()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_nonempty_collaborator_activity_adds_score()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_nonempty_key_rotation_log_adds_score()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_scorecard_integrity.py]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_vuln_fresh_clean_report_scores_5()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_vuln_no_report_dir_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_vuln_not_run_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_vuln_stale_report_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[.__call__()_15]] - code - gateway/tests/test_rate_limit_guard.py
+- [[.__init__()_127]] - code - gateway/security/rate_limit_guard.py
+- [[.__init__()_207]] - code - gateway/tests/test_rate_limit_guard.py
+- [[._burst_limit()]] - code - gateway/security/rate_limit_guard.py
+- [[._sustained_limit()]] - code - gateway/security/rate_limit_guard.py
+- [[.advance()_1]] - code - gateway/tests/test_rate_limit_guard.py
+- [[.check()_6]] - code - gateway/security/rate_limit_guard.py
+- [[.get_stats()_19]] - code - gateway/security/rate_limit_guard.py
+- [[Adaptive per-agent  per-tool sliding-window rate limiter with burst detection.]] - rationale - gateway/security/rate_limit_guard.py
+- [[Build a SecurityPipeline with only the guards needed to exercise the     RateLim]] - rationale - gateway/tests/test_rate_limit_guard.py
+- [[Configuration for class`RateLimitGuard`.      All windows are per (agent_id, t]] - rationale - gateway/security/rate_limit_guard.py
+- [[FakeClock_1]] - code - gateway/tests/test_rate_limit_guard.py
+- [[No injected clock the guard falls back to time.monotonic and still works.]] - rationale - gateway/tests/test_rate_limit_guard.py
+- [[RateLimitConfig]] - code - gateway/security/rate_limit_guard.py
+- [[RateLimitDecision]] - code - gateway/security/rate_limit_guard.py
+- [[RateLimitGuard]] - code - gateway/security/rate_limit_guard.py
+- [[Record one request for (agent_id, tool) and decide allowblock.          Fail-cl]] - rationale - gateway/security/rate_limit_guard.py
+- [[Structured verdict returned by meth`RateLimitGuard.check`.]] - rationale - gateway/security/rate_limit_guard.py
+- [[_make_pipeline()_3]] - code - gateway/tests/test_rate_limit_guard.py
+- [[clock()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[config-off equivalence absent guard leaves inbound behaviour identical.]] - rationale - gateway/tests/test_rate_limit_guard.py
+- [[rate_limit_guard.py]] - code - gateway/security/rate_limit_guard.py
+- [[test_burst_clears_after_burst_window()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_burst_detection_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_default_clock_is_monotonic()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_disabled_never_blocks()_1]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_fail_closed_on_internal_error()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_limits_are_per_agent()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_limits_are_per_tool()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_per_tool_override()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_pipeline_blocks_and_downstream_not_reached()_1]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_pipeline_disabled_guard_passthrough()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_pipeline_no_guard_is_unchanged()_1]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_rate_limit_guard.py]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_stats_counts_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_sustained_limit_blocks_on_overflow()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_under_limit_allows()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_window_slides_and_allows_again()]] - code - gateway/tests/test_rate_limit_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,17 +55,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 233]]
-- 4 edges to [[_COMMUNITY_Community 515]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 189]]
-- 3 edges to [[_COMMUNITY_Community 516]]
-- 2 edges to [[_COMMUNITY_Community 578]]
-- 2 edges to [[_COMMUNITY_Community 1322]]
+- 4 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[_score_vulnerability_management()]] - degree 17, connects to 5 communities
-- [[_score_malware_defense()]] - degree 15, connects to 5 communities
-- [[_clamav_clean()]] - degree 5, connects to 4 communities
-- [[_trivy_critical()]] - degree 4, connects to 3 communities
-- [[_clamav_infected()]] - degree 3, connects to 2 communities
+- [[RateLimitGuard]] - degree 25, connects to 2 communities
+- [[RateLimitConfig]] - degree 21, connects to 2 communities
+- [[_make_pipeline()_3]] - degree 6, connects to 2 communities
+- [[test_pipeline_no_guard_is_unchanged()_1]] - degree 4, connects to 2 communities
+- [[test_rate_limit_guard.py]] - degree 21, connects to 1 community

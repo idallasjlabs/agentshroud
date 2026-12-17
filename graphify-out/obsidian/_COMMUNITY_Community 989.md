@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 989
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.cursoragentsi-tdd]] - document - .cursor/agents/i-tdd.md
-- [[Anti-Patterns to Flag_3]] - document - .cursor/agents/i-tdd.md
-- [[Core Discipline Red → Green → Refactor_1]] - document - .cursor/agents/i-tdd.md
-- [[Glue Job Logic  →  test transformations outside Spark_1]] - document - .cursor/agents/i-tdd.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_1]] - document - .cursor/agents/i-tdd.md
-- [[Python  Boto3  AWS  →  `moto`_1]] - document - .cursor/agents/i-tdd.md
-- [[Role_39]] - document - .cursor/agents/i-tdd.md
-- [[Rules_3]] - document - .cursor/agents/i-tdd.md
-- [[Skill Test-Driven Development (TDD)_1]] - document - .cursor/agents/i-tdd.md
-- [[Stack-Specific Testing Patterns_1]] - document - .cursor/agents/i-tdd.md
-- [[Step Function Input Validation_1]] - document - .cursor/agents/i-tdd.md
-- [[Test Structure_1]] - document - .cursor/agents/i-tdd.md
-- [[Zabbix API  →  `unittest.mock`_1]] - document - .cursor/agents/i-tdd.md
+- [[.test_rewrite_known_runtime_errors_accepts_hyphen_delimiter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_accepts_underscore_delimiter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_handles_non_string_input()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_cannot_to_access_variant()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_healthcheck_skill_sandbox_error()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_http_status_without_body()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_memory_embedding_provider_error()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_no_response_generated_phrase()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_requires_skill_marker_for_healthcheck_branch()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_returns_none_for_unrelated_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestRuntimeRewriteHelpers]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Unit tests for deterministic runtime error rewrite helper behavior.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +27,10 @@ members: 13
 TABLE source_file, type FROM #community/Community_989
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+
+## Top bridge nodes
+- [[TestRuntimeRewriteHelpers]] - degree 16, connects to 2 communities

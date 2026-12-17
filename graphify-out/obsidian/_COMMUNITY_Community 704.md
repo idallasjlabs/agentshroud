@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 704
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Configuration_26]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[ContainerSnapshot.config_hash()]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Database Schema_1]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Drift Categories and Severity]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[DriftDetector.acknowledge_alert(alert_id)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[DriftDetector.check_drift(current)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[DriftDetector.get_alerts(container_id, unacknowledged_only, limit)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[DriftDetector.set_baseline(snapshot)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Environment Variables_15]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Function Details_47]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Key Classes  Functions_50]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Mode Enforce vs Monitor_9]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Purpose_191]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Related_54]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Responsibilities_54]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Threat Model_23]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[drift_detector.py_2]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[drift_detector.py_1]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Config Keys Read_6]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Environment Variables Used_7]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Function Details_4]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Imports From  Exports To_6]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Key Classes  Functions_6]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Known Issues  Notes_7]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Purpose_117]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Related_8]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Responsibilities_6]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[_sanitize_presidio(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[_sanitize_regex(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[block_credentials(content, source)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[filter_xml_blocks(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[sanitize(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[sanitizer.py_2]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[sanitizer.py_1]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,9 +31,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_704
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[drift_detector.py_1]] - degree 2, connects to 1 community

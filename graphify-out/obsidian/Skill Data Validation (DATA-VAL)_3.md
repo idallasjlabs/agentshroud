@@ -1,21 +1,21 @@
 ---
-source_file: ".omp/agents/i-data.md"
+source_file: ".github/agents/i-data.agent.md"
 type: "document"
-community: "Community 1254"
-location: "L7"
+community: "Community 1042"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1254
+  - community/Community_1042
 ---
 
 # Skill: Data Validation (DATA-VAL)
 
 ## Connections
-- [[.ompagentsi-data]] - `contains` [EXTRACTED]
 - [[Critical Cost Control_3]] - `contains` [EXTRACTED]
-- [[Role_72]] - `contains` [EXTRACTED]
+- [[Role_121]] - `contains` [EXTRACTED]
 - [[Test Data Validation Pattern_3]] - `contains` [EXTRACTED]
 - [[Validation Layers_3]] - `contains` [EXTRACTED]
+- [[i-data.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1254
+#graphify/document #graphify/EXTRACTED #community/Community_1042

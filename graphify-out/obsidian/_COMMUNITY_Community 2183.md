@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2183
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[AgentShroud Gateway Package]] - rationale - gateway/__init__.py
-- [[gateway__init__.py]] - code - gateway/__init__.py
+- [[__init__.py_1]] - code - gateway/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

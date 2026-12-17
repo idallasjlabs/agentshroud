@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 1118
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.ompagentsathena]] - document - .omp/agents/athena.md
-- [[description of what this does_4]] - document - .omp/agents/athena.md
-- [[Athena — Knowledge Distiller_4]] - document - .omp/agents/athena.md
-- [[Input Requirements_14]] - document - .omp/agents/athena.md
-- [[Output Format_28]] - document - .omp/agents/athena.md
-- [[Persona_8]] - document - .omp/agents/athena.md
-- [[Quality Checklist_14]] - document - .omp/agents/athena.md
-- [[Role_55]] - document - .omp/agents/athena.md
-- [[System Prompt_8]] - document - .omp/agents/athena.md
-- [[User Prompt Template_7]] - document - .omp/agents/athena.md
-- [[cheatsheet_4]] - document - .omp/agents/athena.md
-- [[show_notes_4]] - document - .omp/agents/athena.md
+- [[Input Requirements_29]] - document - .cursor/agents/vulcan.md
+- [[Output Format_42]] - document - .cursor/agents/vulcan.md
+- [[Persona_23]] - document - .cursor/agents/vulcan.md
+- [[Quality Checklist_26]] - document - .cursor/agents/vulcan.md
+- [[Role_111]] - document - .cursor/agents/vulcan.md
+- [[System Prompt_23]] - document - .cursor/agents/vulcan.md
+- [[User Prompt Template_11]] - document - .cursor/agents/vulcan.md
+- [[Vulcan — Subject Matter Auditor_3]] - document - .cursor/agents/vulcan.md
+- [[vulcan_1]] - document - .cursor/agents/vulcan.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "upgrade-2026-09-21.md"
+community: "Community 108"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/upgrade-2026-09-21md
+  - graphify/INFERRED
+  - community/Community_108
 ---
 
 # _read_running_version_str
@@ -14,4 +14,4 @@ tags:
 - [[check-version-pins-parity.sh]] - `semantically_similar_to` [INFERRED]
 - [[versions.env]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/upgrade-2026-09-21md
+#graphify/code #graphify/INFERRED #community/Community_108

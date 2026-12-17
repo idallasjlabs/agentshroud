@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1892
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_16]] - document - .github/agents/i-code-reviewer.agent.md
-- [[Testing types owned (priority order)_16]] - document - .github/agents/i-code-reviewer.agent.md
-- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_2]] - document - .github/agents/i-code-reviewer.agent.md
-- [[i-code-reviewer.agent]] - document - .github/agents/i-code-reviewer.agent.md
+- [[Skill value-stream-mapping_4]] - document - .omp/agents/i-value-stream-mapping.md
+- [[i-value-stream-mapping_2]] - document - .omp/agents/i-value-stream-mapping.md
 
 ## Live Query (requires Dataview plugin)
 

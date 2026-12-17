@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1504
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_returns_false_for_empty_dir()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_returns_false_for_missing_dir()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_returns_false_for_stale_file()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_returns_true_for_fresh_file()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_three_zero_failures_no_report_on_disk()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestIsFresh]] - code - gateway/tests/test_scorecard_scoring.py
-- [[_mock_empty_dir()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[Part A - Structural extraction for code files]] - document - .agents/skills/graphify/references/extraction.md
+- [[Part B - Semantic extraction (parallel subagents)]] - document - .agents/skills/graphify/references/extraction.md
+- [[Part C - Merge AST + semantic into final extraction]] - document - .agents/skills/graphify/references/extraction.md
+- [[extraction]] - document - .agents/skills/graphify/references/extraction.md
+- [[graphify Step 3 - Parts A, B and C]] - document - .agents/skills/graphify/references/extraction.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,15 +20,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_1504
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1243]]
-- 2 edges to [[_COMMUNITY_Community 1174]]
-- 2 edges to [[_COMMUNITY_Community 880]]
-
-## Top bridge nodes
-- [[TestIsFresh]] - degree 5, connects to 1 community
-- [[_mock_empty_dir()]] - degree 3, connects to 1 community
-- [[.test_returns_false_for_missing_dir()]] - degree 2, connects to 1 community
-- [[.test_returns_false_for_stale_file()]] - degree 2, connects to 1 community
-- [[.test_returns_true_for_fresh_file()]] - degree 2, connects to 1 community

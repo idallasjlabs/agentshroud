@@ -1,18 +1,18 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Added"
-location: "L1175"
+community: "Community 532"
+location: "L1176"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Added
+  - community/Community_532
 ---
 
 # Phase 1: Foundation
 
 ## Connections
-- [[Added_2]] - `contains` [EXTRACTED]
-- [[Added_5]] - `contains` [EXTRACTED]
+- [[Added]] - `contains` [EXTRACTED]
+- [[Added_18]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Added
+#graphify/document #graphify/EXTRACTED #community/Community_532

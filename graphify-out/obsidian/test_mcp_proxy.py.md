@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_33
 ---
 
 # test_mcp_proxy.py
 
 ## Connections
-- [[Comprehensive tests for MCP Proxy Layer.]] - `rationale_for` [EXTRACTED]
 - [[FindingType]] - `imports` [EXTRACTED]
 - [[MCPAuditTrail]] - `imports` [EXTRACTED]
 - [[MCPInspector]] - `imports` [EXTRACTED]
@@ -27,7 +26,7 @@ tags:
 - [[PermissionLevel]] - `imports` [EXTRACTED]
 - [[TestAllowDenyList]] - `contains` [EXTRACTED]
 - [[TestAuditQueries]] - `contains` [EXTRACTED]
-- [[TestAuditTrail_1]] - `contains` [EXTRACTED]
+- [[TestAuditTrail]] - `contains` [EXTRACTED]
 - [[TestAuditTrailBounded]] - `contains` [EXTRACTED]
 - [[TestChainIntegrityMultiple]] - `contains` [EXTRACTED]
 - [[TestConfigParsing]] - `contains` [EXTRACTED]
@@ -35,7 +34,7 @@ tags:
 - [[TestHashChainIntegration]] - `contains` [EXTRACTED]
 - [[TestInjectionDetection]] - `contains` [EXTRACTED]
 - [[TestInspectorEdgeCases]] - `contains` [EXTRACTED]
-- [[TestPIIDetection_2]] - `contains` [EXTRACTED]
+- [[TestPIIDetection]] - `contains` [EXTRACTED]
 - [[TestPassthroughMode]] - `contains` [EXTRACTED]
 - [[TestPrivacyPolicyEvents]] - `contains` [EXTRACTED]
 - [[TestProcessingTime]] - `contains` [EXTRACTED]
@@ -47,17 +46,12 @@ tags:
 - [[TestSensitiveOps]] - `contains` [EXTRACTED]
 - [[TestSuspiciousEncoding]] - `contains` [EXTRACTED]
 - [[TestThreatLevelCalc]] - `contains` [EXTRACTED]
-- [[ThreatLevel_2]] - `imports` [EXTRACTED]
-- [[audit()_1]] - `contains` [EXTRACTED]
-- [[config()_1]] - `contains` [EXTRACTED]
+- [[ThreatLevel]] - `imports` [EXTRACTED]
+- [[audit()]] - `contains` [EXTRACTED]
+- [[config()_3]] - `contains` [EXTRACTED]
 - [[inspector()]] - `contains` [EXTRACTED]
-- [[mcp_audit.py]] - `imports_from` [EXTRACTED]
-- [[mcp_config.py_2]] - `imports_from` [EXTRACTED]
-- [[mcp_inspector.py]] - `imports_from` [EXTRACTED]
-- [[mcp_permissions.py]] - `imports_from` [EXTRACTED]
-- [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
 - [[passthrough_proxy()]] - `contains` [EXTRACTED]
-- [[proxy()]] - `contains` [EXTRACTED]
+- [[proxy()_1]] - `contains` [EXTRACTED]
 - [[strict_inspector()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_33

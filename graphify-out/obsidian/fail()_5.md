@@ -1,18 +1,22 @@
 ---
-source_file: "docker/tests/test-get-credential.sh"
+source_file: "scripts/verify-proxy.sh"
 type: "code"
-community: "test-get-credential.sh"
-location: "L14"
+community: "Community 630"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test-get-credentialsh
+  - community/Community_630
 ---
 
 # fail()
 
 ## Connections
-- [[test-get-credential.sh]] - `defines` [EXTRACTED]
-- [[test-get-credential.sh script]] - `calls` [EXTRACTED]
+- [[run_bypass()]] - `calls` [EXTRACTED]
+- [[run_canary()_1]] - `calls` [EXTRACTED]
+- [[run_chain()]] - `calls` [EXTRACTED]
+- [[run_full()]] - `calls` [EXTRACTED]
+- [[run_quick()]] - `calls` [EXTRACTED]
+- [[verify-proxy.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test-get-credentialsh
+#graphify/code #graphify/EXTRACTED #community/Community_630

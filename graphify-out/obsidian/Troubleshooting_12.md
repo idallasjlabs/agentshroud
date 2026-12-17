@@ -1,21 +1,21 @@
 ---
-source_file: ".agents/agents/i-mcpm-aws-profile.md"
+source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
-location: "L249"
+community: "Community 1762"
+location: "L392"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
+  - community/Community_1762
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Access Denied_1]] - `contains` [EXTRACTED]
-- [[Token expired (SSO)_1]] - `contains` [EXTRACTED]
-- [[Unable to locate credentials_1]] - `contains` [EXTRACTED]
-- [[MCP Not Using Profile_1]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - `contains` [EXTRACTED]
+- [[Agent Not Found]] - `contains` [EXTRACTED]
+- [[Authentication Issues_3]] - `contains` [EXTRACTED]
+- [[Configuration Not Loading]] - `contains` [EXTRACTED]
+- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
+- [[Path Permission Denied]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
+#graphify/document #graphify/EXTRACTED #community/Community_1762

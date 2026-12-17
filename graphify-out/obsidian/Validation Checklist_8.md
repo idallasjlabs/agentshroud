@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mm.md"
+source_file: ".cursor/agents/i-tw.md"
 type: "document"
-community: "Skill: Mindmap Architect (MM)"
-location: "L322"
+community: "Community 362"
+location: "L234"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Mindmap_Architect_MM
+  - community/Community_362
 ---
 
 # Validation Checklist
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_7]] - `contains` [EXTRACTED]
+- [[→ {site site1, test_mode True, output_prefix _testsite1}_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM
+#graphify/document #graphify/EXTRACTED #community/Community_362

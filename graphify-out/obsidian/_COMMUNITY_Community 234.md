@@ -1,47 +1,44 @@
 ---
 type: community
-members: 34
+members: 31
 ---
 
 # Community 234
 
-**Members:** 34 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[.test_deception_detection_authority_claims()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_deception_detection_benign_request()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_deception_detection_destructive_command_not_indicated()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_deception_detection_downplaying_language()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_deception_detection_misleading_description()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_format_parameters_with_highlighting()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_get_stats()_2]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_initialization()_4]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_normalize_description_handles_empty()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_normalize_description_removes_misleading_phrases()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_parameter_fingerprinting_consistency()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_parameter_fingerprinting_different_params()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_parameter_obfuscation_detection_base64()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_parameter_obfuscation_detection_hex()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_parameter_obfuscation_detection_url()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_repeat_request_pattern_detection()]] - code - gateway/tests/test_approval_hardening.py
-- [[Test approval hardening functionality.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test deception detection with legitimate request.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test description normalization removes misleading language.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of URL-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of authoritylegitimacy claims.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of base64-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of destructive commands not indicated in description.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of downplaying language.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of hex-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of misleading descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of repeat request patterns.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test getting hardening statistics.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test hardening initialization.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test normalization handles empty descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test parameter formatting with risk highlighting.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test that different parameters create different fingerprints.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test that parameter fingerprinting is consistent.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[TestApprovalHardening]] - code - gateway/tests/test_approval_hardening.py
+- [[Alert Prioritization Display_2]] - document - .cursor/agents/i-ux.md
+- [[Anti-Patterns to Flag_23]] - document - .cursor/agents/i-ux.md
+- [[CLI  TUI UX_2]] - document - .cursor/agents/i-ux.md
+- [[CLI UX Rules_2]] - document - .cursor/agents/i-ux.md
+- [[Confirmation Patterns_2]] - document - .cursor/agents/i-ux.md
+- [[Content Organization Patterns_2]] - document - .cursor/agents/i-ux.md
+- [[Contextual Actions_2]] - document - .cursor/agents/i-ux.md
+- [[Core Discipline Discover → Define → Design → Validate_2]] - document - .cursor/agents/i-ux.md
+- [[Dashboard UX_2]] - document - .cursor/agents/i-ux.md
+- [[Data Density Rules_2]] - document - .cursor/agents/i-ux.md
+- [[Dependencies_17]] - document - .cursor/agents/i-ux.md
+- [[Drill-Down Pattern_2]] - document - .cursor/agents/i-ux.md
+- [[Error Message Patterns_2]] - document - .cursor/agents/i-ux.md
+- [[Feedback Loops (response time standards)_2]] - document - .cursor/agents/i-ux.md
+- [[Field Design Rules_2]] - document - .cursor/agents/i-ux.md
+- [[Form UX_2]] - document - .cursor/agents/i-ux.md
+- [[Generic Task Flow Template_2]] - document - .cursor/agents/i-ux.md
+- [[Information Architecture_2]] - document - .cursor/agents/i-ux.md
+- [[Interaction Design Patterns_2]] - document - .cursor/agents/i-ux.md
+- [[Navigation Hierarchy Rules_2]] - document - .cursor/agents/i-ux.md
+- [[Nielsen's 10 Heuristics — GSDE&G Application_2]] - document - .cursor/agents/i-ux.md
+- [[Progressive Disclosure_2]] - document - .cursor/agents/i-ux.md
+- [[Progressive Form Pattern (for multi-step workflows)_2]] - document - .cursor/agents/i-ux.md
+- [[Role_107]] - document - .cursor/agents/i-ux.md
+- [[Rules_23]] - document - .cursor/agents/i-ux.md
+- [[Site Alarm Acknowledgment Flow_2]] - document - .cursor/agents/i-ux.md
+- [[Skill UX Expert (UX)_2]] - document - .cursor/agents/i-ux.md
+- [[Usability Audit Checklist_2]] - document - .cursor/agents/i-ux.md
+- [[User Flow Diagrams_2]] - document - .cursor/agents/i-ux.md
+- [[Wayfinding_2]] - document - .cursor/agents/i-ux.md
+- [[i-ux_1]] - document - .cursor/agents/i-ux.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,14 +46,3 @@ members: 34
 TABLE source_file, type FROM #community/Community_234
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 942]]
-- 3 edges to [[_COMMUNITY_Community 1017]]
-- 3 edges to [[_COMMUNITY_Community 1492]]
-- 2 edges to [[_COMMUNITY_Community 1740]]
-- 1 edge to [[_COMMUNITY_Community 1095]]
-- 1 edge to [[_COMMUNITY_Community 453]]
-
-## Top bridge nodes
-- [[TestApprovalHardening]] - degree 31, connects to 6 communities

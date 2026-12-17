@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1829
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.cursoragentsi-test-architect]] - document - .cursor/agents/i-test-architect.md
-- [[Playbook_14]] - document - .cursor/agents/i-test-architect.md
-- [[Testing types owned (priority order)_14]] - document - .cursor/agents/i-test-architect.md
-- [[i-test-architect — Test architect (planning)_1]] - document - .cursor/agents/i-test-architect.md
+- [[ClawHub CLI]] - document - skills/openclaw/clawhub/SKILL.md
+- [[SKILL_212]] - document - skills/openclaw/clawhub/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

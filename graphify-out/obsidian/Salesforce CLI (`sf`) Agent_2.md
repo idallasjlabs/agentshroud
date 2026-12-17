@@ -1,25 +1,25 @@
 ---
-source_file: ".cursor/agents/sf.md"
+source_file: ".agents/skills/sf/SKILL.md"
 type: "document"
-community: "Community 990"
-location: "L8"
+community: "Community 919"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_990
+  - community/Community_919
 ---
 
 # Salesforce CLI (`sf`) Agent
 
 ## Connections
-- [[.cursoragentssf]] - `contains` [EXTRACTED]
-- [[Auth Preflight (run FIRST, before any other `sf` command)_2]] - `contains` [EXTRACTED]
+- [[Auth Preflight (run FIRST, before any other `sf` command)_1]] - `contains` [EXTRACTED]
 - [[Command Map_2]] - `contains` [EXTRACTED]
-- [[Identity_2]] - `contains` [EXTRACTED]
+- [[Identity_4]] - `contains` [EXTRACTED]
 - [[Operating Rules (non-negotiable)_2]] - `contains` [EXTRACTED]
-- [[Output Format_15]] - `contains` [EXTRACTED]
+- [[Output Format_26]] - `contains` [EXTRACTED]
 - [[Risks_2]] - `contains` [EXTRACTED]
+- [[SKILL_71]] - `contains` [EXTRACTED]
 - [[Verify the Environment_2]] - `contains` [EXTRACTED]
 - [[Workflows_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_990
+#graphify/document #graphify/EXTRACTED #community/Community_919

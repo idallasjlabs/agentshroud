@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "TestReadOnlyMemberGroupContext"
+community: "Community 9"
 location: "L214"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestReadOnlyMemberGroupContext
+  - community/Community_9
 ---
 
 # Read-only member IS allowed read tool in group context.
 
 ## Connections
-- [[dot-test_readonly_allowed_read_in_group()]] - `rationale_for` [EXTRACTED]
+- [[.test_readonly_allowed_read_in_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestReadOnlyMemberGroupContext
+#graphify/rationale #graphify/EXTRACTED #community/Community_9

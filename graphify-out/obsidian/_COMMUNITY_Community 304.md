@@ -1,44 +1,41 @@
 ---
 type: community
-members: 31
+members: 28
 ---
 
 # Community 304
 
-**Members:** 31 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[.ompagentsi-ux]] - document - .omp/agents/i-ux.md
-- [[Alert Prioritization Display_6]] - document - .omp/agents/i-ux.md
-- [[Anti-Patterns to Flag_26]] - document - .omp/agents/i-ux.md
-- [[CLI  TUI UX_6]] - document - .omp/agents/i-ux.md
-- [[CLI UX Rules_6]] - document - .omp/agents/i-ux.md
-- [[Confirmation Patterns_6]] - document - .omp/agents/i-ux.md
-- [[Content Organization Patterns_6]] - document - .omp/agents/i-ux.md
-- [[Contextual Actions_6]] - document - .omp/agents/i-ux.md
-- [[Core Discipline Discover → Define → Design → Validate_6]] - document - .omp/agents/i-ux.md
-- [[Dashboard UX_6]] - document - .omp/agents/i-ux.md
-- [[Data Density Rules_6]] - document - .omp/agents/i-ux.md
-- [[Dependencies_17]] - document - .omp/agents/i-ux.md
-- [[Drill-Down Pattern_6]] - document - .omp/agents/i-ux.md
-- [[Error Message Patterns_6]] - document - .omp/agents/i-ux.md
-- [[Feedback Loops (response time standards)_6]] - document - .omp/agents/i-ux.md
-- [[Field Design Rules_6]] - document - .omp/agents/i-ux.md
-- [[Form UX_6]] - document - .omp/agents/i-ux.md
-- [[Generic Task Flow Template_6]] - document - .omp/agents/i-ux.md
-- [[Information Architecture_6]] - document - .omp/agents/i-ux.md
-- [[Interaction Design Patterns_6]] - document - .omp/agents/i-ux.md
-- [[Navigation Hierarchy Rules_6]] - document - .omp/agents/i-ux.md
-- [[Nielsen's 10 Heuristics — GSDE&G Application_6]] - document - .omp/agents/i-ux.md
-- [[Progressive Disclosure_6]] - document - .omp/agents/i-ux.md
-- [[Progressive Form Pattern (for multi-step workflows)_6]] - document - .omp/agents/i-ux.md
-- [[Role_160]] - document - .omp/agents/i-ux.md
-- [[Rules_28]] - document - .omp/agents/i-ux.md
-- [[Site Alarm Acknowledgment Flow_6]] - document - .omp/agents/i-ux.md
-- [[Skill UX Expert (UX)_6]] - document - .omp/agents/i-ux.md
-- [[Usability Audit Checklist_6]] - document - .omp/agents/i-ux.md
-- [[User Flow Diagrams_6]] - document - .omp/agents/i-ux.md
-- [[Wayfinding_6]] - document - .omp/agents/i-ux.md
+- [[AgentShroud Incident Response Plan]] - document - docs/operations/incident-response.md
+- [[Audit Chain Tampering]] - document - docs/operations/incident-response.md
+- [[Configuration Drift]] - document - docs/operations/incident-response.md
+- [[Contact Information]] - document - docs/operations/incident-response.md
+- [[Container Escape Attempt]] - document - docs/operations/incident-response.md
+- [[Data Exfiltration Detected]] - document - docs/operations/incident-response.md
+- [[Emergency Contacts_2]] - document - docs/operations/incident-response.md
+- [[Escalation Chain]] - document - docs/operations/incident-response.md
+- [[Evidence Preservation]] - document - docs/operations/incident-response.md
+- [[External Contacts]] - document - docs/operations/incident-response.md
+- [[Incident Classification System]] - document - docs/operations/incident-response.md
+- [[Incident Response Team Structure]] - document - docs/operations/incident-response.md
+- [[Kill Switch Triggered]] - document - docs/operations/incident-response.md
+- [[Lessons Learned Integration]] - document - docs/operations/incident-response.md
+- [[P1 Critical Incidents]] - document - docs/operations/incident-response.md
+- [[P2 High Priority Incidents]] - document - docs/operations/incident-response.md
+- [[P3 Medium Priority Incidents]] - document - docs/operations/incident-response.md
+- [[P4 Low Priority Incidents]] - document - docs/operations/incident-response.md
+- [[PII Leak Incident]] - document - docs/operations/incident-response.md
+- [[Post-Incident Activities]] - document - docs/operations/incident-response.md
+- [[Post-Incident Review Template]] - document - docs/operations/incident-response.md
+- [[Primary Roles]] - document - docs/operations/incident-response.md
+- [[Priority Levels]] - document - docs/operations/incident-response.md
+- [[Prompt Injection Detected]] - document - docs/operations/incident-response.md
+- [[Severity Assessment Matrix]] - document - docs/operations/incident-response.md
+- [[Trust Level Anomaly]] - document - docs/operations/incident-response.md
+- [[Unauthorized SSH Access Attempt]] - document - docs/operations/incident-response.md
+- [[incident-response]] - document - docs/operations/incident-response.md
 
 ## Live Query (requires Dataview plugin)
 

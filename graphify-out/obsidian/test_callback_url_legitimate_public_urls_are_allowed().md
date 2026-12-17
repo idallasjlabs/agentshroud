@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "Community 45"
 location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/Community_45
 ---
 
 # test_callback_url_legitimate_public_urls_are_allowed()
 
 ## Connections
-- [[Hostname resolution is mocked — this test asserts the validator's own logic,…]] - `rationale_for` [EXTRACTED]
+- [[Hostname resolution is mocked — this test asserts the validator's own     logic,]] - `rationale_for` [EXTRACTED]
 - [[is_safe_a2a_callback_url()]] - `calls` [EXTRACTED]
-- [[parametrize_16]] - `references` [EXTRACTED]
 - [[test_a2a_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_45

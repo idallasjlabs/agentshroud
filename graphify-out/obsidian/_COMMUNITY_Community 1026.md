@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1026
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.test_basic_auth_invalid_base64()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_basic_auth_no_password_configured()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_basic_auth_not_basic_scheme()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_basic_auth_valid()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_basic_auth_wrong_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_build_proxy_headers_strips_hop_by_hop_and_auth()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_read_password_env_fallback()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_read_password_from_file()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_token_auth_empty_expected_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_token_auth_valid()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_token_auth_wrong_and_missing()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestCanvasAuthHelpers]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[_basic()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[Test forward endpoint rejects requests without auth]] - rationale - gateway/tests/test_integration.py
+- [[Test forward endpoint with proper authentication]] - rationale - gateway/tests/test_integration.py
+- [[Test WebSocket authentication flow]] - rationale - gateway/tests/test_integration.py
+- [[Test ledger query endpoint]] - rationale - gateway/tests/test_integration.py
+- [[Test that status endpoint works without authentication]] - rationale - gateway/tests/test_integration.py
+- [[test_forward_with_auth()]] - code - gateway/tests/test_integration.py
+- [[test_forward_without_auth()]] - code - gateway/tests/test_integration.py
+- [[test_health_check_no_auth()]] - code - gateway/tests/test_integration.py
+- [[test_integration.py]] - code - gateway/tests/test_integration.py
+- [[test_ledger_query()]] - code - gateway/tests/test_integration.py
+- [[test_websocket_auth()]] - code - gateway/tests/test_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +26,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_1026
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 345]]
-- 2 edges to [[_COMMUNITY_Community 336]]
-
-## Top bridge nodes
-- [[_basic()]] - degree 7, connects to 2 communities
-- [[TestCanvasAuthHelpers]] - degree 12, connects to 1 community

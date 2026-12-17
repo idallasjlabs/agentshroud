@@ -50,10 +50,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 999]]
-- 1 edge to [[_COMMUNITY_Community 421]]
 - 1 edge to [[_COMMUNITY_Community 338]]
 - 1 edge to [[_COMMUNITY_Community 340]]
+- 1 edge to [[_COMMUNITY_Community 421]]
+- 1 edge to [[_COMMUNITY_Community 1236]]
 
 ## Top bridge nodes
 - [[CREDENTIAL-PROTECTION-IMPLEMENTED]] - degree 21, connects to 2 communities

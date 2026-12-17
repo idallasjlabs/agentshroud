@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 676
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.ompagentsi-mcpm-doctor]] - document - .omp/agents/i-mcpm-doctor.md
-- [[1. Check MCP Configuration_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[2. Test GitHub MCP Server_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[3. Test Atlassian MCP Server_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[4. Test AWS API MCP Server_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Common Issues & Fixes_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Diagnostic Capabilities_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Diagnostic Workflow_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Issue AWS credentials not found_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Issue Atlassian OAuth token expired_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Issue Docker not found_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Issue GitHub MCP authentication failed_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Issue npx not found_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Issue uvx not found_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Output Format_101]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Related Skills_133]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Role_264]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)_6]] - document - .omp/agents/i-mcpm-doctor.md
-- [[When to Invoke_22]] - document - .omp/agents/i-mcpm-doctor.md
+- [[._cve()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_does_not_claim_registration()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_says_when_no_fix_is_published()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_shows_fixed_in_version()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_titled_for_agent_label()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_cve_id()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_severity_icon()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_total_count()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_handles_missing_optional_fields()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_no_more_indicator_when_under_item_limit()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_plural_header_for_multiple_cves()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_singular_header_for_one_cve()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_summary_under_telegram_limit_for_100_cves()]] - code - gateway/tests/test_daily_cve_report.py
+- [[Format a Telegram alert for newly detected upstream CVEs.      The alert is titl]] - rationale - gateway/security/daily_cve_report.py
+- [[TestFormatUpstreamCveAlert]] - code - gateway/tests/test_daily_cve_report.py
+- [[The gateway never writes the registry, so the alert must not say it did.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[format_upstream_cve_alert()]] - code - gateway/security/daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +32,11 @@ members: 19
 TABLE source_file, type FROM #community/Community_676
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 440]]
+
+## Top bridge nodes
+- [[format_upstream_cve_alert()]] - degree 17, connects to 2 communities
+- [[TestFormatUpstreamCveAlert]] - degree 14, connects to 1 community

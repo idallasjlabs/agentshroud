@@ -1,46 +1,44 @@
 ---
 type: community
-members: 33
+members: 31
 ---
 
 # Community 252
 
-**Members:** 33 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[Check your activity]] - document - skills/openclaw/xurl/SKILL.md
-- [[Command Details]] - document - skills/openclaw/xurl/SKILL.md
-- [[Common Workflows_2]] - document - skills/openclaw/xurl/SKILL.md
-- [[Direct Messages]] - document - skills/openclaw/xurl/SKILL.md
-- [[Engagement]] - document - skills/openclaw/xurl/SKILL.md
-- [[Error Handling_9]] - document - skills/openclaw/xurl/SKILL.md
-- [[Global Flags]] - document - skills/openclaw/xurl/SKILL.md
-- [[Go]] - document - skills/openclaw/xurl/SKILL.md
-- [[Homebrew (macOS)]] - document - skills/openclaw/xurl/SKILL.md
-- [[Installation_2]] - document - skills/openclaw/xurl/SKILL.md
-- [[Media Upload]] - document - skills/openclaw/xurl/SKILL.md
-- [[Notes_7]] - document - skills/openclaw/xurl/SKILL.md
-- [[Other auth methods]] - document - skills/openclaw/xurl/SKILL.md
-- [[Output Format_71]] - document - skills/openclaw/xurl/SKILL.md
-- [[Post with an image]] - document - skills/openclaw/xurl/SKILL.md
-- [[Posting]] - document - skills/openclaw/xurl/SKILL.md
-- [[Prerequisites_7]] - document - skills/openclaw/xurl/SKILL.md
-- [[Quick Reference_12]] - document - skills/openclaw/xurl/SKILL.md
-- [[Raw API Access]] - document - skills/openclaw/xurl/SKILL.md
-- [[Reading]] - document - skills/openclaw/xurl/SKILL.md
-- [[Register an app (recommended)]] - document - skills/openclaw/xurl/SKILL.md
-- [[Reply to a conversation]] - document - skills/openclaw/xurl/SKILL.md
-- [[Search and engage]] - document - skills/openclaw/xurl/SKILL.md
-- [[Secret Safety (Mandatory)]] - document - skills/openclaw/xurl/SKILL.md
-- [[Set up multiple apps]] - document - skills/openclaw/xurl/SKILL.md
-- [[Shell script]] - document - skills/openclaw/xurl/SKILL.md
-- [[Social Graph]] - document - skills/openclaw/xurl/SKILL.md
-- [[Streaming]] - document - skills/openclaw/xurl/SKILL.md
-- [[Timelines & Mentions]] - document - skills/openclaw/xurl/SKILL.md
-- [[User Info]] - document - skills/openclaw/xurl/SKILL.md
-- [[npm]] - document - skills/openclaw/xurl/SKILL.md
-- [[xurl — Agent Skill Reference]] - document - skills/openclaw/xurl/SKILL.md
-- [[xurlSKILL]] - document - skills/openclaw/xurl/SKILL.md
+- [[.__init__()_115]] - code - gateway/security/module_stats.py
+- [[.record()_2]] - code - gateway/security/module_stats.py
+- [[.reset()_1]] - code - gateway/security/module_stats.py
+- [[.setup_method()_13]] - code - gateway/tests/test_module_stats.py
+- [[.setup_method()_14]] - code - gateway/tests/test_module_stats.py
+- [[.snapshot()]] - code - gateway/security/module_stats.py
+- [[.test_allowed_egress_counts_as_allowed()]] - code - gateway/tests/test_module_stats.py
+- [[.test_denied_egress_counts_as_blocked()]] - code - gateway/tests/test_module_stats.py
+- [[.test_record_decision_helper()]] - code - gateway/tests/test_module_stats.py
+- [[.test_record_decision_never_raises()]] - code - gateway/tests/test_module_stats.py
+- [[.test_tool_acl_can_use_tool_records()]] - code - gateway/tests/test_module_stats.py
+- [[Ergonomic recorder for enforcement points — never raises.      ``sanitized=True`]] - rationale - gateway/security/module_stats.py
+- [[ModuleStatsCollector]] - code - gateway/security/module_stats.py
+- [[Record one enforcement decision for ``module``.          Never raises an unknow]] - rationale - gateway/security/module_stats.py
+- [[Return a per-module stats snapshot with totals and block rate.]] - rationale - gateway/security/module_stats.py
+- [[SCRUM-80 F1 regression — a DENIED egress attempt must count as blocked.      The]] - rationale - gateway/tests/test_module_stats.py
+- [[SCRUM-80 — the record helper + wrapped enforcement points feed real data.]] - rationale - gateway/tests/test_module_stats.py
+- [[TestEgressWiringEndToEnd]] - code - gateway/tests/test_module_stats.py
+- [[TestEnforcementWiring]] - code - gateway/tests/test_module_stats.py
+- [[Thread-safe per-module allowblocksanitize counters.]] - rationale - gateway/security/module_stats.py
+- [[get_collector()]] - code - gateway/security/module_stats.py
+- [[record_decision()]] - code - gateway/security/module_stats.py
+- [[test_block_rate_computed()]] - code - gateway/tests/test_module_stats.py
+- [[test_empty_module_zero_rate_not_division_error()]] - code - gateway/tests/test_module_stats.py
+- [[test_module_stats.py]] - code - gateway/tests/test_module_stats.py
+- [[test_record_and_snapshot()]] - code - gateway/tests/test_module_stats.py
+- [[test_record_ignores_invalid_decision_safely()]] - code - gateway/tests/test_module_stats.py
+- [[test_reset()]] - code - gateway/tests/test_module_stats.py
+- [[test_sanitize_decision()]] - code - gateway/tests/test_module_stats.py
+- [[test_thread_safe_under_concurrency()]] - code - gateway/tests/test_module_stats.py
+- [[test_unknown_module_created_on_demand()]] - code - gateway/tests/test_module_stats.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,3 +46,19 @@ members: 33
 TABLE source_file, type FROM #community/Community_252
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 10 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 90]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 1608]]
+- 2 edges to [[_COMMUNITY_Community 300]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+
+## Top bridge nodes
+- [[record_decision()]] - degree 17, connects to 6 communities
+- [[test_module_stats.py]] - degree 17, connects to 3 communities
+- [[TestEnforcementWiring]] - degree 11, connects to 3 communities
+- [[TestEgressWiringEndToEnd]] - degree 10, connects to 3 communities
+- [[get_collector()]] - degree 11, connects to 2 communities

@@ -1,20 +1,24 @@
 ---
-source_file: "gateway/ingest_api/routes/approval.py"
+source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "decide_approval"
-location: "L33"
+community: "Community 131"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/decide_approval
+  - community/Community_131
 ---
 
 # auth_dep()
 
 ## Connections
-- [[Auth dependency that uses the app state config._3]] - `rationale_for` [EXTRACTED]
-- [[Request_2]] - `references` [EXTRACTED]
-- [[approval.py]] - `contains` [EXTRACTED]
+- [[Auth dependency that uses the app state config._2]] - `rationale_for` [EXTRACTED]
+- [[HTTPException]] - `calls` [INFERRED]
+- [[Request_5]] - `references` [EXTRACTED]
 - [[create_auth_dependency()]] - `calls` [EXTRACTED]
+- [[forward.py]] - `contains` [EXTRACTED]
+- [[test_channel_ownership.py]] - `imports` [EXTRACTED]
+- [[test_email_owner_bypasses_pii.py]] - `imports` [EXTRACTED]
+- [[test_forward_stream.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/decide_approval
+#graphify/code #graphify/EXTRACTED #community/Community_131

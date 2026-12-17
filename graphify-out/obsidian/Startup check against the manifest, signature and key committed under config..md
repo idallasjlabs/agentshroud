@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "rationale"
-community: "Community 24"
-location: "L185"
+community: "Community 54"
+location: "L360"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_54
 ---
 
 # Startup check against the manifest, signature and key committed under config/.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[verify_shipped_descriptors()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_24
+#graphify/rationale #graphify/EXTRACTED #community/Community_54

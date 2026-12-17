@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1311
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Alert Levels]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[Integration with Gateway]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[Key OSSEC Config Sections (Inferred)]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[Purpose_75]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[Related Notes_37]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[Relationship to Other Security Modules]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[What Wazuh Monitors in AgentShroud]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[wazuh-ossec.conf]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[wazuh-ossec]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
+- [[Accessibility_2]] - document - branding/guidelines/brand-guidelines.md
+- [[Animation Guidelines]] - document - branding/guidelines/brand-guidelines.md
+- [[CSS Reference]] - document - branding/guidelines/brand-guidelines.md
+- [[Logo Animation Constraints]] - document - branding/guidelines/brand-guidelines.md
+- [[Motion Principles]] - document - branding/guidelines/brand-guidelines.md
+- [[Status & Feedback Animations]] - document - branding/guidelines/brand-guidelines.md
+- [[Timing & Easing]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +22,9 @@ members: 9
 TABLE source_file, type FROM #community/Community_1311
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1121]]
+
+## Top bridge nodes
+- [[Animation Guidelines]] - degree 7, connects to 1 community

@@ -1,39 +1,36 @@
 ---
 type: community
-members: 26
+members: 23
 ---
 
 # Community 436
 
-**Members:** 26 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[.test_cleanup_expired_requests()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_denylist_persistence()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_emergency_block_all_denies_requests()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_log_external_decision_basic()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_log_external_decision_cap()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_log_external_decision_different_agent_same_domain()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_log_external_decision_throttle_same_agent_domain()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_risk_assessment_green()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_risk_assessment_red()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_risk_assessment_yellow()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_session_rules_not_persisted()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_timeout_behavior()]] - code - gateway/tests/test_egress_approval.py
-- [[Decision log is capped at 500 entries.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Different agent_ids for the same domain each produce their own log entry.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Emergency block-all should deny all new approval requests.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Second call within 1 hour for the same (agent_id, domain) is suppressed.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test cleanup of expired pending requests.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test request timeout behavior.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test risk assessment for high-risk targets.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test risk assessment for known-safe domains.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test risk assessment for unknown domains on standard ports.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test suite for EgressApprovalQueue functionality.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test that denylist rules are persisted to disk.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test that session rules are not persisted to disk.]] - rationale - gateway/tests/test_egress_approval.py
-- [[TestEgressApprovalQueue]] - code - gateway/tests/test_egress_approval.py
-- [[log_external_decision appends an entry to the decision log.]] - rationale - gateway/tests/test_egress_approval.py
+- [[.__init__()_73]] - code - gateway/security/audit_store.py
+- [[._generate_event_id()]] - code - gateway/security/audit_store.py
+- [[.compute_content_hash()]] - code - gateway/security/audit_store.py
+- [[.compute_entry_hash()]] - code - gateway/security/audit_store.py
+- [[.log_event()]] - code - gateway/security/audit_store.py
+- [[.test_content_hash()]] - code - gateway/tests/test_audit_export.py
+- [[.test_entry_hash_chain()]] - code - gateway/tests/test_audit_export.py
+- [[.test_event_creation()]] - code - gateway/tests/test_audit_export.py
+- [[.to_dict()_4]] - code - gateway/security/audit_store.py
+- [[.verify_hash_chain()]] - code - gateway/security/audit_store.py
+- [[AuditEvent_1]] - code - gateway/security/audit_store.py
+- [[Compute SHA-256 hash of event content (excluding hashes).]] - rationale - gateway/security/audit_store.py
+- [[Compute entry hash including previous hash (chain).]] - rationale - gateway/security/audit_store.py
+- [[Convert to dictionary representation.]] - rationale - gateway/security/audit_store.py
+- [[Generate a unique event ID based on timestamp + random.]] - rationale - gateway/security/audit_store.py
+- [[Log a new audit event with hash chain integrity.          Args             bot_]] - rationale - gateway/security/audit_store.py
+- [[Represents a single audit event.      The ``bot_id`` field identifies which bot]] - rationale - gateway/security/audit_store.py
+- [[Test AuditEvent functionality.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test basic audit event creation.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test content hash computation.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test hash chain computation.]] - rationale - gateway/tests/test_audit_export.py
+- [[TestAuditEvent]] - code - gateway/tests/test_audit_export.py
+- [[Verify the integrity of the hash chain.          The first examined row's prev_h]] - rationale - gateway/security/audit_store.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,14 +40,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 397]]
-- 6 edges to [[_COMMUNITY_Community 1020]]
-- 2 edges to [[_COMMUNITY_Community 1325]]
-- 1 edge to [[_COMMUNITY_Community 359]]
+- 7 edges to [[_COMMUNITY_Community 392]]
+- 3 edges to [[_COMMUNITY_Community 1007]]
+- 3 edges to [[_COMMUNITY_Community 510]]
+- 3 edges to [[_COMMUNITY_Community 1242]]
+- 2 edges to [[_COMMUNITY_Community 459]]
+- 1 edge to [[_COMMUNITY_Community 981]]
+- 1 edge to [[_COMMUNITY_Community 986]]
+- 1 edge to [[_COMMUNITY_Community 1083]]
 
 ## Top bridge nodes
-- [[TestEgressApprovalQueue]] - degree 28, connects to 4 communities
-- [[.test_cleanup_expired_requests()]] - degree 4, connects to 2 communities
-- [[.test_denylist_persistence()]] - degree 3, connects to 1 community
-- [[.test_emergency_block_all_denies_requests()]] - degree 3, connects to 1 community
-- [[.test_session_rules_not_persisted()]] - degree 3, connects to 1 community
+- [[AuditEvent_1]] - degree 26, connects to 8 communities
+- [[TestAuditEvent]] - degree 9, connects to 4 communities
+- [[.log_event()]] - degree 5, connects to 1 community
+- [[.verify_hash_chain()]] - degree 4, connects to 1 community

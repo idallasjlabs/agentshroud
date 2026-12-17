@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/sec-offense/SKILL.md"
 type: "document"
-community: "AgentShroud Red Team Adversarial Tester"
+community: "Community 595"
 location: "L258"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Red_Team_Adversarial_Tester
+  - community/Community_595
 ---
 
 # Phase 6: Detection Validation
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Attack Phases_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester
+#graphify/document #graphify/EXTRACTED #community/Community_595

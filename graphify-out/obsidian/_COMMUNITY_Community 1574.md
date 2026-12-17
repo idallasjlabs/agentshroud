@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 1574
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[._sanitize_reason()]] - code - gateway/proxy/telegram_proxy.py
-- [[.test_sanitize_reason_preserves_simple_text()]] - code - gateway/tests/test_round2_hardening.py
-- [[.test_sanitize_reason_strips_file_paths()]] - code - gateway/tests/test_round2_hardening.py
-- [[.test_sanitize_reason_strips_module_paths()]] - code - gateway/tests/test_round2_hardening.py
-- [[Strip internal paths and module names from block reasons before user display.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[TestNotifyUserBlockedSanitization]] - code - gateway/tests/test_round2_hardening.py
+- [[Compose profile gating (voicehermesfull)]] - rationale - scripts/asb
+- [[PROJECT (compose project name)]] - code - scripts/asb
+- [[S16 asb rebuildclean-rebuild build with $_PROFILE_FLAG]] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[_PROFILE_FLAG]] - code - scripts/asb
+- [[asb clean-rebuild fullhermes]] - code - scripts/asb
+- [[asb rebuild fullhermes]] - code - scripts/asb
+- [[phase_apply build loop calls the guard every iteration]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[._sanitize_reason()]] - degree 7, connects to 2 communities
-- [[TestNotifyUserBlockedSanitization]] - degree 5, connects to 2 communities
+- [[_PROFILE_FLAG]] - degree 4, connects to 1 community
+- [[Compose profile gating (voicehermesfull)]] - degree 4, connects to 1 community
+- [[phase_apply build loop calls the guard every iteration]] - degree 3, connects to 1 community
+- [[PROJECT (compose project name)]] - degree 2, connects to 1 community

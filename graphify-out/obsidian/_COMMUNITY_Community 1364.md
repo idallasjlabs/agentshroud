@@ -15,7 +15,7 @@ members: 8
 - [[AgentShroud Primary Logo]] - image - branding/logo.png
 - [[INDEX]] - document - branding/INDEX.md
 - [[QUICK-REFERENCE]] - document - branding/QUICK-REFERENCE.md
-- [[brandingREADME]] - document - branding/README.md
+- [[README_38]] - document - branding/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 911]]
 - 1 edge to [[_COMMUNITY_Community 1062]]
 - 1 edge to [[_COMMUNITY_Community 985]]
 - 1 edge to [[_COMMUNITY_Community 782]]
+- 1 edge to [[_COMMUNITY_Community 911]]
 
 ## Top bridge nodes
 - [[INDEX]] - degree 4, connects to 2 communities
-- [[brandingREADME]] - degree 5, connects to 1 community
+- [[README_38]] - degree 5, connects to 1 community
 - [[QUICK-REFERENCE]] - degree 4, connects to 1 community

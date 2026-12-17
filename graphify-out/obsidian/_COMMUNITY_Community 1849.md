@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1849
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Current Status_4]] - document - docs/data/README.md
-- [[Data Documentation]] - document - docs/data/README.md
-- [[Planned Documents_1]] - document - docs/data/README.md
-- [[dataREADME]] - document - docs/data/README.md
+- [[Skill sre_2]] - document - .cursor/agents/i-sre.md
+- [[i-sre_1]] - document - .cursor/agents/i-sre.md
 
 ## Live Query (requires Dataview plugin)
 

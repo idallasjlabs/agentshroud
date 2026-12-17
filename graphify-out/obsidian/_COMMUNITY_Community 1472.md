@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1472
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Post-v1.0.0 Roadmap]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
-- [[Apple Platform Integration]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
-- [[Apple Watch Support]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
-- [[Control Center Widget (iPhone + macOS)]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
-- [[Implementation Notes]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
-- [[Push Notifications (iPhone + Mac + Apple Watch)]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
-- [[ROADMAP-POST-v1.0]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[Incident Response (INCIDENT)_2]] - document - docker/config/openclaw/skills/i-production/README.md
+- [[Purpose_98]] - document - docker/config/openclaw/skills/i-production/README.md
+- [[README_103]] - document - docker/config/openclaw/skills/i-production/README.md
+- [[Related Skills_122]] - document - docker/config/openclaw/skills/i-production/README.md
+- [[Usage_124]] - document - docker/config/openclaw/skills/i-production/README.md
 
 ## Live Query (requires Dataview plugin)
 

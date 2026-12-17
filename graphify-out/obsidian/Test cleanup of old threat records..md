@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "TestMemoryLifecycleManager"
+community: "Community 36"
 location: "L367"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMemoryLifecycleManager
+  - community/Community_36
 ---
 
 # Test cleanup of old threat records.
 
 ## Connections
-- [[dot-test_threat_cleanup()]] - `rationale_for` [EXTRACTED]
+- [[.test_threat_cleanup()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMemoryLifecycleManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

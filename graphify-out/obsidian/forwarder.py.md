@@ -1,17 +1,19 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/forwarder.py.md"
-type: "document"
-community: "forwarder.py"
+source_file: "gateway/proxy/forwarder.py"
+type: "code"
+community: "Community 17"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/forwarderpy
+  - community/Community_17
 ---
 
-# forwarder.py.md
+# forwarder.py
 
 ## Connections
-- [[forwarder.py_1]] - `contains` [EXTRACTED]
+- [[ForwardResult]] - `contains` [EXTRACTED]
+- [[ForwarderConfig]] - `contains` [EXTRACTED]
+- [[HTTPForwarder]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/forwarderpy
+#graphify/code #graphify/EXTRACTED #community/Community_17

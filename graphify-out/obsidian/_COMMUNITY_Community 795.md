@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 795
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[ContainerConfig Defaults]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Environment Variables_2]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Function Details_11]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Integration Notes]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[IsolationVerifier.generate_compose()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[IsolationVerifier.verify_network_isolation()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[IsolationVerifier.verify_shared_nothing()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[IsolationVerifier.verify_volume_isolation()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Key Classes  Functions_13]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Mode Enforce vs Monitor_2]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Purpose_14]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Related_13]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Responsibilities_13]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Threat Model_4]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[agent_isolation.py_1]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[agent_isolation.py]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[.test_five_optimal()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_five_sbom_and_trivy_clean()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_four_sbom_and_trivy_with_criticals()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_four_with_zero_highs()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_one_when_only_sbom_exists()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_three_sbom_has_packages_no_trivy()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_three_with_sbom_trivy_no_criticals_but_has_highs()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_two_empty_sbom()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_zero_when_nothing_present()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_zero_without_sbom()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[Return a mock Path that exists and whose glob() returns named mock files.]] - rationale - gateway/tests/test_scorecard_scoring.py
+- [[TestScoreImageIntegrity_1]] - code - gateway/tests/test_scorecard_scoring.py
+- [[TestScoreSupplyChain_1]] - code - gateway/tests/test_scorecard_scoring.py
+- [[_mock_dir_with_files()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[_mock_missing_dir()]] - code - gateway/tests/test_scorecard_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 4 edges to [[_COMMUNITY_Community 794]]
+- 3 edges to [[_COMMUNITY_Community 1156]]
+- 2 edges to [[_COMMUNITY_Community 1337]]
+- 2 edges to [[_COMMUNITY_Community 1400]]
+- 1 edge to [[_COMMUNITY_Community 1401]]
 
 ## Top bridge nodes
-- [[agent_isolation.py]] - degree 2, connects to 1 community
+- [[_mock_dir_with_files()]] - degree 13, connects to 5 communities
+- [[_mock_missing_dir()]] - degree 6, connects to 3 communities
+- [[TestScoreImageIntegrity_1]] - degree 7, connects to 2 communities
+- [[TestScoreSupplyChain_1]] - degree 6, connects to 1 community
+- [[.test_five_optimal()]] - degree 2, connects to 1 community

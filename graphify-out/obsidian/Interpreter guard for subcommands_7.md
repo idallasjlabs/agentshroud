@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/graphify.md"
+source_file: "docker/config/openclaw/skills/graphify/SKILL.md"
 type: "document"
-community: "Community 595"
-location: "L363"
+community: "Community 483"
+location: "L561"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_595
+  - community/Community_483
 ---
 
 # Interpreter guard for subcommands
 
 ## Connections
-- [[graphify_7]] - `contains` [EXTRACTED]
+- [[graphify_11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_595
+#graphify/document #graphify/EXTRACTED #community/Community_483

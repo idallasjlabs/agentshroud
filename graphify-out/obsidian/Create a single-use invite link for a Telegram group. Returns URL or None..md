@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TelegramAPIProxy"
+community: "Community 81"
 location: "L745"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/Community_81
 ---
 
 # Create a single-use invite link for a Telegram group. Returns URL or None.
 
 ## Connections
-- [[dot-_telegram_create_invite_link()]] - `rationale_for` [EXTRACTED]
+- [[._telegram_create_invite_link()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

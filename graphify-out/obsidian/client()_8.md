@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_web_api_coverage.py"
+source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "test_web_api_coverage.py"
-location: "L59"
+community: "Community 87"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_web_api_coveragepy
+  - community/Community_87
 ---
 
 # client()
 
 ## Connections
-- [[fixture_50]] - `references` [EXTRACTED]
-- [[test_web_api_coverage.py]] - `contains` [EXTRACTED]
+- [[test_intel_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_web_api_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_87

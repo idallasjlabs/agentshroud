@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Health Checks.md"
 type: "document"
-community: "Health Checks"
+community: "Community 865"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Health_Checks
+  - community/Community_865
 ---
 
 # Gateway Health Endpoints
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Basic Status (No Auth)]] - `contains` [EXTRACTED]
 - [[Full Health Report (Auth Required)]] - `contains` [EXTRACTED]
-- [[Health Checks_1]] - `contains` [EXTRACTED]
+- [[Health Checks_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Health_Checks
+#graphify/document #graphify/EXTRACTED #community/Community_865

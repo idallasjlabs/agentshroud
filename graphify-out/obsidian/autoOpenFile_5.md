@@ -1,17 +1,17 @@
 ---
-source_file: ".pi/mcp.json"
+source_file: "opencode.json"
 type: "code"
-community: ".pi/mcp.json"
-location: "L1"
+community: "Community 143"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pi/mcpjson
+  - community/Community_143
 ---
 
 # autoOpenFile
 
 ## Connections
-- [[xmind_5]] - `requires_env` [EXTRACTED]
+- [[environment]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pi/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_143

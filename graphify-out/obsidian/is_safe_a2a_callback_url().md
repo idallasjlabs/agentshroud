@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "Community 45"
 location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/Community_45
 ---
 
 # is_safe_a2a_callback_url()
 
 ## Connections
-- [[dot-_decide()]] - `calls` [EXTRACTED]
-- [[Hardened SSRF guard for A2A push-notification callback URLs. Independent…]] - `rationale_for` [EXTRACTED]
+- [[._decide()]] - `calls` [EXTRACTED]
+- [[Hardened SSRF guard for A2A push-notification callback URLs.      Independent mi]] - `rationale_for` [EXTRACTED]
 - [[_address_is_public()]] - `calls` [EXTRACTED]
 - [[_canonicalize_ip_literal()]] - `calls` [EXTRACTED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[test_callback_url_ssrf_bypass_encodings_are_rejected()]] - `calls` [EXTRACTED]
 - [[test_callback_url_unresolvable_hostname_fails_closed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_45

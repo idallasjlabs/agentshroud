@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "rationale"
-community: "test_redteam_probes.py"
+community: "Community 75"
 location: "L126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/Community_75
 ---
 
 # Probe 1.6b: EgressFilter must block direct IP exfiltration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_egress_blocks_ip_exfil()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/rationale #graphify/EXTRACTED #community/Community_75

@@ -1,19 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/proxy/telegram_replay.py"
 type: "code"
-community: "make_event"
+community: "Community 121"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Community_121
 ---
 
 # Any
 
 ## Connections
-- [[dot-get_recent()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_8]] - `references` [EXTRACTED]
-- [[dot-to_dict()_10]] - `references` [EXTRACTED]
-- [[make_event()]] - `references` [EXTRACTED]
+- [[.pull_undelivered()]] - `references` [EXTRACTED]
+- [[.record_inbound()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/Community_121

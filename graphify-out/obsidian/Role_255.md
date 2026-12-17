@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-pm.md"
+source_file: "docker/config/hermes/skills/i-vulcan/SKILL.md"
 type: "document"
-community: "Community 645"
-location: "L10"
+community: "Community 1297"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_645
+  - community/Community_1297
 ---
 
 # Role
 
 ## Connections
-- [[Skill Project Management (PM)_3]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_645
+#graphify/document #graphify/EXTRACTED #community/Community_1297

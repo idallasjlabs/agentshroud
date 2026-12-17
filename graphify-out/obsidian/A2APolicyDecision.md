@@ -1,24 +1,29 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "a2a_policy.py"
+community: "Community 45"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/a2a_policypy
+  - community/Community_45
 ---
 
 # A2APolicyDecision
 
 ## Connections
-- [[dot-_decide()]] - `calls` [EXTRACTED]
-- [[dot-allowed()_1]] - `method` [EXTRACTED]
-- [[dot-enforce()_1]] - `calls` [EXTRACTED]
-- [[dot-evaluate()_1]] - `references` [EXTRACTED]
+- [[._decide()]] - `references` [EXTRACTED]
+- [[.allowed()]] - `method` [EXTRACTED]
+- [[.enforce()]] - `references` [EXTRACTED]
+- [[.evaluate()]] - `references` [EXTRACTED]
+- [[A2AMethod_1]] - `uses` [INFERRED]
+- [[A2APolicyConfig_1]] - `uses` [INFERRED]
+- [[A2APolicyEngine_2]] - `uses` [INFERRED]
 - [[The result of evaluating a single A2A request against the policy.]] - `rationale_for` [EXTRACTED]
+- [[_LegacyStubApprovalQueue]] - `uses` [INFERRED]
+- [[_StubApprovalQueue]] - `uses` [INFERRED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
 - [[test_a2a_policy.py]] - `imports` [EXTRACTED]
 - [[test_decision_allowed_property_only_true_for_terminal_allow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/a2a_policypy
+#graphify/code #graphify/EXTRACTED #community/Community_45

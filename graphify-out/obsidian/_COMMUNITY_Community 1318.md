@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1318
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[._is_group_message()]] - code - gateway/proxy/telegram_proxy.py
-- [[.test_channel_is_not_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_group_is_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_missing_chat_is_not_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_private_is_not_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_supergroup_is_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Return True if message originates from a group or supergroup chat.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[TestIsGroupMessage]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unit tests for TelegramAPIProxy._is_group_message().]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[AgentShroud Text Interfaces]] - document - src/interfaces/README.md
+- [[Control Center]] - document - src/interfaces/README.md
+- [[Controls]] - document - src/interfaces/README.md
+- [[Future Interfaces]] - document - src/interfaces/README.md
+- [[README_132]] - document - src/interfaces/README.md
+- [[Usage_147]] - document - src/interfaces/README.md
+- [[What it Shows]] - document - src/interfaces/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +22,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_1318
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 323]]
-
-## Top bridge nodes
-- [[TestIsGroupMessage]] - degree 8, connects to 2 communities
-- [[._is_group_message()]] - degree 8, connects to 1 community

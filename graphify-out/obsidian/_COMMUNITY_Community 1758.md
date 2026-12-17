@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1758
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_delete_file_mostly_irreversible()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_read_file_fully_reversible()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_reversibility_below_threshold_has_reasoning()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_unknown_tool_defaults_low()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[TestReversibilityScoring]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_full_stack()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_missing_auth_module_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestIdentityAuth]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +20,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 712]]
-- 2 edges to [[_COMMUNITY_Community 490]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[TestReversibilityScoring]] - degree 8, connects to 2 communities
+- [[TestIdentityAuth]] - degree 3, connects to 1 community
+- [[.test_full_stack()_1]] - degree 2, connects to 1 community

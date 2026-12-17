@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-odev.md"
+source_file: "docker/config/openclaw/skills/i-odev/SKILL.md"
 type: "document"
-community: "Community 500"
-location: "L123"
+community: "Community 329"
+location: "L122"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_500
+  - community/Community_329
 ---
 
 # Mode A — Single task
@@ -28,4 +28,4 @@ tags:
 - [[Step 9 — Push and open the PR_15]] - `contains` [EXTRACTED]
 - [[Step 9b — Update the Jira ticket with the PR link_15]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_500
+#graphify/document #graphify/EXTRACTED #community/Community_329

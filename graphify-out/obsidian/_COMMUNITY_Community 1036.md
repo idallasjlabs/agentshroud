@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1036
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_5]] - document - .github/agents/i-sec.agent.md
-- [[Core Principle_3]] - document - .github/agents/i-sec.agent.md
-- [[Layer 1 Application Security_3]] - document - .github/agents/i-sec.agent.md
-- [[Layer 2 Container Security_3]] - document - .github/agents/i-sec.agent.md
-- [[Layer 3 Network Security_3]] - document - .github/agents/i-sec.agent.md
-- [[Layer 4 Data Flow Security_3]] - document - .github/agents/i-sec.agent.md
-- [[Output Format_17]] - document - .github/agents/i-sec.agent.md
-- [[Review Layers_3]] - document - .github/agents/i-sec.agent.md
-- [[Role_42]] - document - .github/agents/i-sec.agent.md
-- [[SecureClaw-Specific Threat Model_3]] - document - .github/agents/i-sec.agent.md
-- [[Skill Security Review (SEC)_3]] - document - .github/agents/i-sec.agent.md
-- [[Verification Commands_3]] - document - .github/agents/i-sec.agent.md
-- [[i-sec.agent]] - document - .github/agents/i-sec.agent.md
+- [[1Password Auth Failures]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Auth Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Auth Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Common Causes]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Diagnosis]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[HTTP 401 — Unauthorized]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Related Notes_55]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Token Reset]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Token Verification]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[`op read` Failing]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
 
 ## Live Query (requires Dataview plugin)
 

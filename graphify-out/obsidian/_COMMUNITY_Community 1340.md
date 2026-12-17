@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1340
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.ompagentsvulcan]] - document - .omp/agents/vulcan.md
-- [[Input Requirements_27]] - document - .omp/agents/vulcan.md
-- [[Output Format_42]] - document - .omp/agents/vulcan.md
-- [[Persona_21]] - document - .omp/agents/vulcan.md
-- [[Quality Checklist_27]] - document - .omp/agents/vulcan.md
-- [[Role_90]] - document - .omp/agents/vulcan.md
-- [[System Prompt_21]] - document - .omp/agents/vulcan.md
-- [[User Prompt Template_14]] - document - .omp/agents/vulcan.md
-- [[Vulcan — Subject Matter Auditor_5]] - document - .omp/agents/vulcan.md
+- [[._make_proxy()_6]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_400_retry_no_loop()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_400_retry_succeeds_when_text_strippable()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[B1 one-shot 400-retry for unbalanced HTML parse errors.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[First sendMessage returns 400 'can't parse entities'; retry with plain text succ]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Persistent 400 returns the error after exactly one retry (no infinite loop).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestTelegram400Retry]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +22,13 @@ members: 9
 TABLE source_file, type FROM #community/Community_1340
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+
+## Top bridge nodes
+- [[TestTelegram400Retry]] - degree 9, connects to 2 communities
+- [[._make_proxy()_6]] - degree 5, connects to 2 communities

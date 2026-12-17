@@ -1,42 +1,40 @@
 ---
 type: community
-members: 29
+members: 27
 ---
 
 # Community 353
 
-**Members:** 29 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[1. Least Privilege]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[2. Defense in Depth]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[3. Explicit Over Implicit]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[4. Fail Secure]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Approval Decision Criteria]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Approval Request Format]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Approval Workflows]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Audit Access]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Audit Retention]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Audit Trail Standards]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Automated Tests]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Compliance_1]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Core Security Principles_9]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Future Enhancements_1]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Incident Playbook]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Incident Response]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Manual Security Review]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Planned Features]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Risk Classification Matrix]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Risk Elevation Factors]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[SecureBrowser Security Policies]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Security Event Triggers]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Security Testing_1]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Standards Alignment_1]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Threat Model_16]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[What Gets Logged]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[What We Don't Protect Against]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[What We Protect Against]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[security-policies]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[401 Unauthorized_5]] - document - .opencode/agents/icloud.md
+- [[CalendarContacts not found_5]] - document - .opencode/agents/icloud.md
+- [[Connection timeout_5]] - document - .opencode/agents/icloud.md
+- [[Add Contact_5]] - document - .opencode/agents/icloud.md
+- [[Calendar Operations_5]] - document - .opencode/agents/icloud.md
+- [[Configuration_5]] - document - .opencode/agents/icloud.md
+- [[Contact Operations_5]] - document - .opencode/agents/icloud.md
+- [[Create Event_5]] - document - .opencode/agents/icloud.md
+- [[Create Note_5]] - document - .opencode/agents/icloud.md
+- [[Delete Event_5]] - document - .opencode/agents/icloud.md
+- [[List Contacts_5]] - document - .opencode/agents/icloud.md
+- [[List Events_5]] - document - .opencode/agents/icloud.md
+- [[List Messages_5]] - document - .opencode/agents/icloud.md
+- [[List Notes_5]] - document - .opencode/agents/icloud.md
+- [[Mail Operations_5]] - document - .opencode/agents/icloud.md
+- [[Notes Operations_5]] - document - .opencode/agents/icloud.md
+- [[Search Contacts_5]] - document - .opencode/agents/icloud.md
+- [[Search Mail_5]] - document - .opencode/agents/icloud.md
+- [[Search Notes_5]] - document - .opencode/agents/icloud.md
+- [[Security_11]] - document - .opencode/agents/icloud.md
+- [[Send Email_5]] - document - .opencode/agents/icloud.md
+- [[Setup_5]] - document - .opencode/agents/icloud.md
+- [[Troubleshooting_24]] - document - .opencode/agents/icloud.md
+- [[Update Contact_5]] - document - .opencode/agents/icloud.md
+- [[Update Event_5]] - document - .opencode/agents/icloud.md
+- [[iCloud Services_5]] - document - .opencode/agents/icloud.md
+- [[icloud_3]] - document - .opencode/agents/icloud.md
 
 ## Live Query (requires Dataview plugin)
 

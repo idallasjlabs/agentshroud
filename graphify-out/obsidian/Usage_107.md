@@ -1,23 +1,17 @@
 ---
-source_file: ".opencode/agents/browser.md"
+source_file: "docker/config/openclaw/skills/i-daedalus/README.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
-location: "L56"
+community: "Community 1692"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_1692
 ---
 
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_10]] - `contains` [EXTRACTED]
-- [[Click Element_8]] - `contains` [EXTRACTED]
-- [[Extract Data_8]] - `contains` [EXTRACTED]
-- [[Fetch JavaScript-Heavy Page (Node.js)_7]] - `contains` [EXTRACTED]
-- [[Fill Form_7]] - `contains` [EXTRACTED]
-- [[Navigate to URL_8]] - `contains` [EXTRACTED]
-- [[Take Screenshot_8]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_1692

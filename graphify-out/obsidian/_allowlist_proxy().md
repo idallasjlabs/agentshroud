@@ -1,22 +1,23 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
+community: "Community 32"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/Community_32
 ---
 
 # _allowlist_proxy()
 
 ## Connections
 - [[HTTPConnectProxy]] - `calls` [EXTRACTED]
-- [[WebProxy]] - `calls` [EXTRACTED]
+- [[HTTPConnectProxy_1]] - `references` [EXTRACTED]
+- [[WebProxy_1]] - `calls` [EXTRACTED]
 - [[WebProxyConfig]] - `calls` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 - [[test_recent_stats_trimmed_to_100_entries()]] - `calls` [EXTRACTED]
 - [[test_target_without_port_defaults_to_443()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_32

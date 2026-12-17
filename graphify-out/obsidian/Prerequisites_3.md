@@ -1,18 +1,21 @@
 ---
-source_file: ".llm_settings/docs/MCP_README.md"
+source_file: "docs/operations/deployment-procedure.md"
 type: "document"
-community: "MCP / OAuth Environment Configuration Guide"
-location: "L31"
+community: "Community 115"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MCP_/_OAuth_Environment_Configuration_Guide
+  - community/Community_115
 ---
 
 # Prerequisites
 
 ## Connections
-- [[MCP  OAuth Environment Configuration Guide]] - `contains` [EXTRACTED]
-- [[UV Package Manager (Required for AWS MCP)]] - `contains` [EXTRACTED]
+- [[1Password Integration (Optional)]] - `contains` [EXTRACTED]
+- [[AgentShroud Deployment Procedure]] - `contains` [EXTRACTED]
+- [[Network Requirements]] - `contains` [EXTRACTED]
+- [[Software Dependencies]] - `contains` [EXTRACTED]
+- [[System Requirements]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_115

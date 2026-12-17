@@ -1,29 +1,52 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 21"
 location: "L198"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - graphify/INFERRED
+  - community/Community_21
 ---
 
 # ConnectionPool
 
 ## Connections
-- [[dot-__init__()_93]] - `calls` [EXTRACTED]
-- [[dot-__init__()_91]] - `method` [EXTRACTED]
-- [[dot-get_or_create()]] - `method` [EXTRACTED]
-- [[dot-remove()]] - `method` [EXTRACTED]
-- [[dot-stop_all()]] - `method` [EXTRACTED]
-- [[dot-test_get_or_create_by_transport_and_caching()]] - `calls` [EXTRACTED]
-- [[dot-test_stop_all_clears_pool()]] - `calls` [EXTRACTED]
+- [[.__init__()_48]] - `method` [EXTRACTED]
+- [[.__init__()_49]] - `calls` [EXTRACTED]
+- [[.get_or_create()]] - `method` [EXTRACTED]
+- [[.remove()]] - `method` [EXTRACTED]
+- [[.stop_all()]] - `method` [EXTRACTED]
+- [[.test_get_or_create_by_transport_and_caching()]] - `calls` [EXTRACTED]
+- [[.test_stop_all_clears_pool()]] - `calls` [EXTRACTED]
+- [[Exception_4]] - `uses` [INFERRED]
+- [[FakeApprovalQueue]] - `uses` [INFERRED]
+- [[FakeConn]] - `uses` [INFERRED]
+- [[FakeProcess]] - `uses` [INFERRED]
+- [[InspectionResult]] - `uses` [INFERRED]
+- [[MCPAuditTrail]] - `uses` [INFERRED]
+- [[MCPInspector]] - `uses` [INFERRED]
+- [[MCPPermissionManager]] - `uses` [INFERRED]
+- [[MCPProxy_1]] - `uses` [INFERRED]
+- [[MCPProxyConfig]] - `uses` [INFERRED]
+- [[MCPProxyConfig_3]] - `uses` [INFERRED]
 - [[MCPServerConfig]] - `uses` [INFERRED]
+- [[MCPToolCall_1]] - `uses` [INFERRED]
 - [[MCPTransport]] - `uses` [INFERRED]
 - [[Pool of connections to MCP servers.]] - `rationale_for` [EXTRACTED]
+- [[TestApprovalQueue]] - `uses` [INFERRED]
 - [[TestConnectionPool]] - `uses` [INFERRED]
+- [[TestDataclasses]] - `uses` [INFERRED]
+- [[TestEgressFilterPaths]] - `uses` [INFERRED]
+- [[TestEmitPrivacyEvent]] - `uses` [INFERRED]
+- [[TestExecuteToolCall]] - `uses` [INFERRED]
+- [[TestExtractEgressTargets]] - `uses` [INFERRED]
+- [[TestHttpSseConnection]] - `uses` [INFERRED]
+- [[TestPassthrough]] - `uses` [INFERRED]
+- [[TestResultProcessingAndLifecycle]] - `uses` [INFERRED]
+- [[TestSanitizeAdminPrivateData]] - `uses` [INFERRED]
+- [[TestStdioConnection]] - `uses` [INFERRED]
 - [[mcp_proxy.py]] - `contains` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/INFERRED #community/Community_21

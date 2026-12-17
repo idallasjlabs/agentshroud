@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-pca.md"
+source_file: ".omp/agents/i-pca.md"
 type: "document"
-community: "Community 812"
+community: "Community 708"
 location: "L124"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_812
+  - community/Community_708
 ---
 
 # Output Format Rules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Pre-Change Analysis (PCA)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_812
+#graphify/document #graphify/EXTRACTED #community/Community_708

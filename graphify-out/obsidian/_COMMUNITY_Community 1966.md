@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 1966
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[_log()_1]] - code - docker/bots/hermes/heartbeat.sh
-- [[heartbeat.sh]] - code - docker/bots/hermes/heartbeat.sh
-- [[heartbeat.sh script]] - code - docker/bots/hermes/heartbeat.sh
+- [[patch-telegram-sdk.sh]] - code - docker/scripts/patch-telegram-sdk.sh
+- [[patch-telegram-sdk.sh script]] - code - docker/scripts/patch-telegram-sdk.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,23 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/egress_monitor.py.md"
 type: "document"
-community: "web_content_scanner.py"
-location: "L33"
+community: "Community 775"
+location: "L39"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/web_content_scannerpy
+  - community/Community_775
 ---
 
 # Function Details
 
 ## Connections
-- [[WebContentScanner._scan_encoded_payloads(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner._scan_hidden_content(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner._scan_pii(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner._scan_prompt_injection(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner._scan_zero_width(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner.scan(content, content_type)]] - `contains` [EXTRACTED]
-- [[web_content_scanner.py_2]] - `contains` [EXTRACTED]
+- [[EgressMonitor.check_anomalies(agent_id)]] - `contains` [EXTRACTED]
+- [[EgressMonitor.daily_summary(agent_id)]] - `contains` [EXTRACTED]
+- [[EgressMonitor.get_events(agent_id, channel)]] - `contains` [EXTRACTED]
+- [[EgressMonitor.record(event)]] - `contains` [EXTRACTED]
+- [[egress_monitor.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/web_content_scannerpy
+#graphify/document #graphify/EXTRACTED #community/Community_775

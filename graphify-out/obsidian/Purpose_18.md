@@ -1,17 +1,18 @@
 ---
-source_file: "docs/vault/03 - Configuration/pytest.ini.md"
+source_file: ".agents/skills/i-pm/README.md"
 type: "document"
-community: "pytest.ini"
-location: "L15"
+community: "Community 685"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/pytestini
+  - community/Community_685
 ---
 
 # Purpose
 
 ## Connections
-- [[pytest.ini_1]] - `contains` [EXTRACTED]
+- [[Project Management (PM)]] - `contains` [EXTRACTED]
+- [[Project Management (README)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/pytestini
+#graphify/document #graphify/EXTRACTED #community/Community_685

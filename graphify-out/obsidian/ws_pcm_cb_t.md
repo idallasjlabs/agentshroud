@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "firmware/voice-terminal/main/ws_client.c"
 type: "code"
-community: "ws_client.c"
+community: "Community 618"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ws_clientc
+  - community/Community_618
 ---
 
 # ws_pcm_cb_t
@@ -13,4 +14,4 @@ tags:
 ## Connections
 - [[ws_client_create()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ws_clientc
+#graphify/code #graphify/EXTRACTED #community/Community_618

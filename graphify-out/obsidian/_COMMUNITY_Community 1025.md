@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1025
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.test_empty_payload_returns_200()]] - code - gateway/tests/test_channel_ownership.py
-- [[.test_non_json_body_returns_200()]] - code - gateway/tests/test_channel_ownership.py
-- [[.test_passthrough_status_without_pipeline()]] - code - gateway/tests/test_channel_ownership.py
-- [[.test_requires_auth()]] - code - gateway/tests/test_channel_ownership.py
-- [[.test_response_has_status_field()]] - code - gateway/tests/test_channel_ownership.py
-- [[.test_valid_payload_returns_200()]] - code - gateway/tests/test_channel_ownership.py
-- [[Empty payload is handled gracefully (skipped, not error).]] - rationale - gateway/tests/test_channel_ownership.py
-- [[Endpoint returns 401 without auth override.]] - rationale - gateway/tests/test_channel_ownership.py
-- [[Malformed body is handled defensively (empty dict fallback).]] - rationale - gateway/tests/test_channel_ownership.py
-- [[Response always includes a 'status' field.]] - rationale - gateway/tests/test_channel_ownership.py
-- [[Standard Telegram message payload is accepted.]] - rationale - gateway/tests/test_channel_ownership.py
-- [[TestTelegramWebhook]] - code - gateway/tests/test_channel_ownership.py
-- [[Without a pipeline configured, status is passthrough (not error).]] - rationale - gateway/tests/test_channel_ownership.py
+- [[_ago()]] - code - gateway/soc/static/soc.js
+- [[_edgeLiveEvent()]] - code - gateway/soc/static/soc.js
+- [[_handleWSEvent()]] - code - gateway/soc/static/soc.js
+- [[_loadApprovals()]] - code - gateway/soc/static/soc.js
+- [[_loadOverview()]] - code - gateway/soc/static/soc.js
+- [[_loadSecurity()]] - code - gateway/soc/static/soc.js
+- [[_renderCorrelation()]] - code - gateway/soc/static/soc.js
+- [[_renderEdgeRecent()]] - code - gateway/soc/static/soc.js
+- [[_renderOverviewFeed()]] - code - gateway/soc/static/soc.js
+- [[_renderSecurityTable()]] - code - gateway/soc/static/soc.js
+- [[_setText()]] - code - gateway/soc/static/soc.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,8 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 18]]
+- 12 edges to [[_COMMUNITY_Community 180]]
+- 7 edges to [[_COMMUNITY_Community 790]]
+- 3 edges to [[_COMMUNITY_Community 1148]]
+- 1 edge to [[_COMMUNITY_Community 1545]]
 
 ## Top bridge nodes
-- [[TestTelegramWebhook]] - degree 7, connects to 1 community
-- [[.test_requires_auth()]] - degree 3, connects to 1 community
+- [[_setText()]] - degree 9, connects to 4 communities
+- [[_loadApprovals()]] - degree 4, connects to 3 communities
+- [[_loadSecurity()]] - degree 7, connects to 2 communities
+- [[_loadOverview()]] - degree 5, connects to 2 communities
+- [[_renderEdgeRecent()]] - degree 4, connects to 2 communities

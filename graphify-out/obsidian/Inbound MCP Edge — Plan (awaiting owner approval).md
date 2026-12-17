@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/01-plan.md"
 type: "document"
-community: "Community 1081"
+community: "Community 946"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1081
+  - community/Community_946
 ---
 
 # Inbound MCP Edge — Plan (awaiting owner approval)
@@ -24,4 +24,4 @@ tags:
 - [[8. System-wide impact]] - `contains` [EXTRACTED]
 - [[9. Corrections to the brief's threat IDs (verified against ATLAS 2026.10 and OWASP ASI 2026)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1081
+#graphify/document #graphify/EXTRACTED #community/Community_946

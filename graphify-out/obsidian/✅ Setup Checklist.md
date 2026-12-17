@@ -1,21 +1,21 @@
 ---
-source_file: "docs/setup/ICLOUD-SERVICES-SETUP.md"
+source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "iCloud Services Setup - Complete Guide"
-location: "L389"
+community: "Community 442"
+location: "L529"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services_Setup_-_Complete_Guide
+  - community/Community_442
 ---
 
 # ✅ Setup Checklist
 
 ## Connections
-- [[Step 1 Generate App-Specific Password]] - `contains` [EXTRACTED]
-- [[Step 2 Install Dependencies]] - `contains` [EXTRACTED]
-- [[Step 3 Test Services]] - `contains` [EXTRACTED]
-- [[Step 4 Verify All Working]] - `contains` [EXTRACTED]
-- [[iCloud Services Setup - Complete Guide]] - `contains` [EXTRACTED]
+- [[Accounts]] - `contains` [EXTRACTED]
+- [[AgentShroud Prerequisites]] - `contains` [EXTRACTED]
+- [[Configuration_13]] - `contains` [EXTRACTED]
+- [[Software]] - `contains` [EXTRACTED]
+- [[Verification_16]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services_Setup_-_Complete_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_442

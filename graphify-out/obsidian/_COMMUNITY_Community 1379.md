@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1379
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Input Requirements_40]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
-- [[Oracle — Feedback Analyst_4]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
-- [[Output Format_55]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
-- [[Persona_34]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
-- [[Quality Checklist_40]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
-- [[Role_105]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
-- [[System Prompt_34]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
-- [[openclawskillsi-oracleSKILL]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
+- [[Key Operations (Inferred)]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
+- [[Purpose_126]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
+- [[Related Notes_12]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
+- [[Relationship to Web API]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
+- [[text_control_center.py  agentshroud_manager.py]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
+- [[text_control_center.py_1]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
 
 ## Live Query (requires Dataview plugin)
 

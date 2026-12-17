@@ -1,16 +1,20 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_mcp_policy_default_failclosed.py"
 type: "code"
-community: "MCPPolicyEngine"
+community: "Community 28"
+location: "L73"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - graphify/INFERRED
+  - community/Community_28
 ---
 
 # Path
 
 ## Connections
-- [[_write()_1]] - `references` [EXTRACTED]
+- [[MCPPolicyAction]] - `uses` [INFERRED]
+- [[MCPPolicyConfig]] - `uses` [INFERRED]
+- [[MCPPolicyEngine]] - `uses` [INFERRED]
+- [[_write()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/INFERRED #community/Community_28

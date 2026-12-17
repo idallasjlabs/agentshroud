@@ -1,12 +1,12 @@
 ---
 source_file: "branding/typography/typography.md"
 type: "document"
-community: "Type Scale"
+community: "Community 1943"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Type_Scale
+  - community/Community_1943
 ---
 
 # Type Scale
@@ -17,4 +17,4 @@ tags:
 - [[CodeMonospace]] - `contains` [EXTRACTED]
 - [[Headings]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Type_Scale
+#graphify/document #graphify/EXTRACTED #community/Community_1943

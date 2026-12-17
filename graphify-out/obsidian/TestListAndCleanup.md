@@ -1,22 +1,25 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "Community 53"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/Community_53
 ---
 
 # TestListAndCleanup
 
 ## Connections
-- [[dot-test_cleanup_expired_removes_and_returns_count()]] - `method` [EXTRACTED]
-- [[dot-test_get_active_delegations_excludes_expired()]] - `method` [EXTRACTED]
-- [[dot-test_get_delegations_for_user()]] - `method` [EXTRACTED]
-- [[dot-test_no_active_delegations_initially()]] - `method` [EXTRACTED]
+- [[.test_cleanup_expired_removes_and_returns_count()]] - `method` [EXTRACTED]
+- [[.test_get_active_delegations_excludes_expired()]] - `method` [EXTRACTED]
+- [[.test_get_delegations_for_user()]] - `method` [EXTRACTED]
+- [[.test_no_active_delegations_initially()]] - `method` [EXTRACTED]
+- [[Delegation]] - `uses` [INFERRED]
+- [[DelegationError]] - `uses` [INFERRED]
+- [[DelegationManager]] - `uses` [INFERRED]
 - [[DelegationPrivilege]] - `uses` [INFERRED]
 - [[test_delegation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/Community_53

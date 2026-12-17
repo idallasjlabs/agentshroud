@@ -1,12 +1,12 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "GitHub Copilot CLI Setup Guide"
+community: "Community 1427"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GitHub_Copilot_CLI_Setup_Guide
+  - community/Community_1427
 ---
 
 # GitHub Copilot CLI Setup Guide
@@ -17,18 +17,18 @@ tags:
 - [[Basic Usage]] - `contains` [EXTRACTED]
 - [[Built-in Default Agents]] - `contains` [EXTRACTED]
 - [[COPILOT_CLI_SETUP]] - `contains` [EXTRACTED]
-- [[Common Workflows_1]] - `contains` [EXTRACTED]
-- [[Configuration Files_9]] - `contains` [EXTRACTED]
-- [[Context Management_1]] - `contains` [EXTRACTED]
+- [[Common Workflows]] - `contains` [EXTRACTED]
+- [[Configuration Files_3]] - `contains` [EXTRACTED]
+- [[Context Management]] - `contains` [EXTRACTED]
 - [[Custom Agents]] - `contains` [EXTRACTED]
-- [[Installation_1]] - `contains` [EXTRACTED]
-- [[MCP Server Integration_1]] - `contains` [EXTRACTED]
-- [[Overview_7]] - `contains` [EXTRACTED]
-- [[Questions_2]] - `contains` [EXTRACTED]
-- [[References_1]] - `contains` [EXTRACTED]
+- [[Installation]] - `contains` [EXTRACTED]
+- [[MCP Server Integration]] - `contains` [EXTRACTED]
+- [[Overview_3]] - `contains` [EXTRACTED]
+- [[Questions]] - `contains` [EXTRACTED]
+- [[References]] - `contains` [EXTRACTED]
 - [[Repository Context]] - `contains` [EXTRACTED]
 - [[Role & Restrictions]] - `contains` [EXTRACTED]
 - [[Security & Permissions]] - `contains` [EXTRACTED]
-- [[Troubleshooting_9]] - `contains` [EXTRACTED]
+- [[Troubleshooting_12]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GitHub_Copilot_CLI_Setup_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_1427

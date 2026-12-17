@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L2833"
+community: "Community 86"
+location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/Community_86
 ---
 
 # _run()
 
 ## Connections
-- [[dot-_token()]] - `indirect_call` [INFERRED]
-- [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
-- [[trigger_cve_report()]] - `contains` [EXTRACTED]
+- [[apply_remediation()]] - `calls` [EXTRACTED]
+- [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/Community_86

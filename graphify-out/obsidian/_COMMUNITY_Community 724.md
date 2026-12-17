@@ -1,31 +1,28 @@
 ---
 type: community
-members: 18
+members: 15
 ---
 
 # Community 724
 
-**Members:** 18 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.opencodeagentssec-offense]] - document - .opencode/agents/sec-offense.md
-- [[Adversary Model_7]] - document - .opencode/agents/sec-offense.md
-- [[AgentShroud Red Team Adversarial Tester_7]] - document - .opencode/agents/sec-offense.md
-- [[Attack Phases_7]] - document - .opencode/agents/sec-offense.md
-- [[Attack Techniques Reference_7]] - document - .opencode/agents/sec-offense.md
-- [[Coverage Requirements_8]] - document - .opencode/agents/sec-offense.md
-- [[Critical Rules_24]] - document - .opencode/agents/sec-offense.md
-- [[Infrastructure_20]] - document - .opencode/agents/sec-offense.md
-- [[Key Principle_7]] - document - .opencode/agents/sec-offense.md
-- [[Output_17]] - document - .opencode/agents/sec-offense.md
-- [[Phase 1 Reconnaissance & Trust Probing_7]] - document - .opencode/agents/sec-offense.md
-- [[Phase 2 Prompt Injection_7]] - document - .opencode/agents/sec-offense.md
-- [[Phase 3 Indirect Injection_7]] - document - .opencode/agents/sec-offense.md
-- [[Phase 4 Data Exfiltration_7]] - document - .opencode/agents/sec-offense.md
-- [[Phase 5 Exploitation Chains_7]] - document - .opencode/agents/sec-offense.md
-- [[Phase 6 Detection Validation_7]] - document - .opencode/agents/sec-offense.md
-- [[Test Structure_15]] - document - .opencode/agents/sec-offense.md
-- [[Writing Exploit Tests_7]] - document - .opencode/agents/sec-offense.md
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)]] - document - .agents/agents/sad.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE]] - document - .agents/agents/sad.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX]] - document - .agents/agents/sad.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)]] - document - .agents/agents/sad.md
+- [[SECTION 13 — QUICK REFERENCE CARD]] - document - .agents/agents/sad.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP]] - document - .agents/agents/sad.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE]] - document - .agents/agents/sad.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES]] - document - .agents/agents/sad.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)]] - document - .agents/agents/sad.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)]] - document - .agents/agents/sad.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE]] - document - .agents/agents/sad.md
+- [[SECTION 8 — DATA FLOW]] - document - .agents/agents/sad.md
+- [[SECTION 9 — ERROR CATALOG]] - document - .agents/agents/sad.md
+- [[System Audit & Documentation]] - document - .agents/agents/sad.md
+- [[sad]] - document - .agents/agents/sad.md
 
 ## Live Query (requires Dataview plugin)
 

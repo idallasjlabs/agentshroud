@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-devsecops.md"
+source_file: ".github/agents/i-devsecops.agent.md"
 type: "document"
-community: "Community 2105"
-location: "L8"
+community: "Community 1807"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2105
+  - community/Community_1807
 ---
 
 # Skill: devsecops
 
 ## Connections
-- [[.cursoragentsi-devsecops]] - `contains` [EXTRACTED]
+- [[i-devsecops.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2105
+#graphify/document #graphify/EXTRACTED #community/Community_1807

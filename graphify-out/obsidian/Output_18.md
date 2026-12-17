@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/agentshroud-redteam/SKILL.md"
+source_file: "skills/openclaw/openai-image-gen/SKILL.md"
 type: "document"
-community: "Community 727"
-location: "L354"
+community: "Community 1219"
+location: "L85"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_727
+  - community/Community_1219
 ---
 
 # Output
 
 ## Connections
-- [[AgentShroud Red Team Adversarial Tester_8]] - `contains` [EXTRACTED]
+- [[OpenAI Image Gen]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_727
+#graphify/document #graphify/EXTRACTED #community/Community_1219

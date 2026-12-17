@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ui.md"
+source_file: "docker/config/openclaw/skills/i-ui/SKILL.md"
 type: "document"
-community: "Community 411"
-location: "L217"
+community: "Community 330"
+location: "L215"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_411
+  - community/Community_330
 ---
 
 # Responsive Layout System
@@ -17,4 +17,4 @@ tags:
 - [[Dashboard Grid_7]] - `contains` [EXTRACTED]
 - [[Skill UI Expert (UI)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_411
+#graphify/document #graphify/EXTRACTED #community/Community_330

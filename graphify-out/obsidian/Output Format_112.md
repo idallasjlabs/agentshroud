@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/atlas/SKILL.md"
+source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
 type: "document"
-community: "Community 734"
-location: "L26"
+community: "Community 334"
+location: "L129"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_734
+  - community/Community_334
 ---
 
 # Output Format
 
 ## Connections
-- [[Atlas — Curriculum Architect_9]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_734
+#graphify/document #graphify/EXTRACTED #community/Community_334

@@ -1,46 +1,44 @@
 ---
 type: community
-members: 33
+members: 31
 ---
 
 # Community 239
 
-**Members:** 33 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[COLLABORATOR_IDS]] - code - docker/config/openclaw/apply-patches.js
-- [[COLLAB_LOCAL_INFO_ONLY]] - code - docker/config/openclaw/apply-patches.js
-- [[GROUP_CHAT_IDS]] - code - docker/config/openclaw/apply-patches.js
-- [[IMPORTANT Do NOT add explicit user IDs alongside ''. OpenClaw's…]] - rationale - docker/config/openclaw/apply-patches.js
-- [[MODEL_MODE]] - code - docker/config/openclaw/apply-patches.js
-- [[_COLLAB_TOOL_DENY]] - code - docker/config/openclaw/apply-patches.js
-- [[_COLLAB_TOOL_DENY_FULL_ACCESS]] - code - docker/config/openclaw/apply-patches.js
-- [[_GROUP_TOOL_DENY]] - code - docker/config/openclaw/apply-patches.js
-- [[_is_global_full_access]] - code - docker/config/openclaw/apply-patches.js
-- [[_rawGroupIds]] - code - docker/config/openclaw/apply-patches.js
-- [[_resolveCollabDenyList()]] - code - docker/config/openclaw/apply-patches.js
-- [[_resolveCollabToolConfig()]] - code - docker/config/openclaw/apply-patches.js
-- [[_userOverrides]] - code - docker/config/openclaw/apply-patches.js
-- [[allAllowedOrigins]] - code - docker/config/openclaw/apply-patches.js
-- [[allowedOrigins]] - code - docker/config/openclaw/apply-patches.js
-- [[apply-patches.js_2]] - code - docker/config/openclaw/apply-patches.js
-- [[cIdx]] - code - docker/config/openclaw/apply-patches.js
-- [[config]] - code - docker/config/openclaw/apply-patches.js
-- [[desiredAllowFrom]] - code - docker/config/openclaw/apply-patches.js
-- [[desiredProvider]] - code - docker/config/openclaw/apply-patches.js
-- [[extraOrigins]] - code - docker/config/openclaw/apply-patches.js
-- [[fs_6]] - code - docker/config/openclaw/apply-patches.js
-- [[gpIdx]] - code - docker/config/openclaw/apply-patches.js
-- [[hasChannelWideFallback]] - code - docker/config/openclaw/apply-patches.js
-- [[hasMain]] - code - docker/config/openclaw/apply-patches.js
-- [[hasOwnerBinding]] - code - docker/config/openclaw/apply-patches.js
-- [[missingOrigins]] - code - docker/config/openclaw/apply-patches.js
-- [[missingProxies]] - code - docker/config/openclaw/apply-patches.js
-- [[path_6]] - code - docker/config/openclaw/apply-patches.js
-- [[providerModels]] - code - docker/config/openclaw/apply-patches.js
-- [[staleGroupBindings]] - code - docker/config/openclaw/apply-patches.js
-- [[trustedProxies]] - code - docker/config/openclaw/apply-patches.js
-- [[{ profile _genericProfile, deny _genericCollabDeny }]] - code - docker/config/openclaw/apply-patches.js
+- [[Folder Structure_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[Linking_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[OBSIDIAN VAULT RULES (Follow These Exactly)_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[OUTPUT FORMAT_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[SKILL_184]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[System Audit Vault (Obsidian)_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[Tags_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[YAML Frontmatter_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`00 - START HEREHome.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`00 - START HEREQuick Reference.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`00 - START HERESystem Overview.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`01 - ArchitectureArchitecture Overview.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`01 - ArchitectureData Flow.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`01 - ArchitectureShutdown & Recovery.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`01 - ArchitectureStartup Sequence.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`05 - DependenciesAll Dependencies.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`07 - Errors & TroubleshootingError Index.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`08 - RunbooksCrash Recovery.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`08 - RunbooksFirst Time Setup.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`08 - RunbooksRestart Procedure.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`09 - DiagramsFull System Flowchart.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[`09 - DiagramsStartup Flow Diagram.md`_7]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

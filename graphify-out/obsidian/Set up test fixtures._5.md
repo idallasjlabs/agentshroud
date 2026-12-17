@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_output_canary.py"
+source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "rationale"
-community: "OutputCanary"
-location: "L21"
+community: "Community 356"
+location: "L20"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/OutputCanary
+  - community/Community_356
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()_37]] - `rationale_for` [EXTRACTED]
+- [[.setup_method()_38]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/OutputCanary
+#graphify/rationale #graphify/EXTRACTED #community/Community_356

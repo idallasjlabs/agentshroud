@@ -1,26 +1,27 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
-type: "document"
-community: "router.py"
-location: "L10"
+source_file: "gateway/ingest_api/router.py"
+type: "code"
+community: "Community 2"
+location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/routerpy
+  - community/Community_2
 ---
 
 # router.py
 
 ## Connections
-- [[Config Keys Read]] - `contains` [EXTRACTED]
-- [[Environment Variables Used]] - `contains` [EXTRACTED]
-- [[Function Details]] - `contains` [EXTRACTED]
-- [[Imports From  Exports To]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions]] - `contains` [EXTRACTED]
-- [[Known Issues  Notes]] - `contains` [EXTRACTED]
-- [[Purpose]] - `contains` [EXTRACTED]
-- [[Related]] - `contains` [EXTRACTED]
-- [[Responsibilities]] - `contains` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
+- [[AgentTarget]] - `imports` [EXTRACTED]
+- [[ForwardError]] - `contains` [EXTRACTED]
+- [[ForwardRequest]] - `imports` [EXTRACTED]
+- [[MultiAgentRouter]] - `contains` [EXTRACTED]
+- [[RouterConfig]] - `imports` [EXTRACTED]
+- [[RouterError]] - `contains` [EXTRACTED]
+- [[config.py]] - `imports_from` [EXTRACTED]
+- [[forward.py]] - `imports_from` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
+- [[models.py]] - `imports_from` [EXTRACTED]
+- [[state.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_2

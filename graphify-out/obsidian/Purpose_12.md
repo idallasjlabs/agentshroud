@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/engine.py.md"
+source_file: ".agents/skills/i-gg/README.md"
 type: "document"
-community: "engine.py"
-location: "L12"
+community: "Community 98"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/enginepy
+  - community/Community_98
 ---
 
 # Purpose
 
 ## Connections
-- [[engine.py_2]] - `contains` [EXTRACTED]
+- [[Git Workflow Guardian (GIT-GUARD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/enginepy
+#graphify/document #graphify/EXTRACTED #community/Community_98

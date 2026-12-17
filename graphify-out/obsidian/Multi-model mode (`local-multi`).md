@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/LOCAL_LLM_REVIEW.md"
 type: "document"
-community: "Local LLM Support — Implementation Review"
+community: "Community 970"
 location: "L150"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Local_LLM_Support__Implementation_Review
+  - community/Community_970
 ---
 
 # Multi-model mode (`local-multi`)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[6. Three Local Backends]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Local_LLM_Support__Implementation_Review
+#graphify/document #graphify/EXTRACTED #community/Community_970

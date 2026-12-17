@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/discord/SKILL.md"
 type: "document"
-community: "Discord (Via `message`)"
+community: "Community 1293"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Discord_Via_message
+  - community/Community_1293
 ---
 
 # Discord (Via `message`)
@@ -15,8 +15,8 @@ tags:
 - [[Common Actions (Examples)]] - `contains` [EXTRACTED]
 - [[Guidelines]] - `contains` [EXTRACTED]
 - [[Musts]] - `contains` [EXTRACTED]
-- [[Targets_1]] - `contains` [EXTRACTED]
+- [[SKILL_214]] - `contains` [EXTRACTED]
+- [[Targets]] - `contains` [EXTRACTED]
 - [[Writing Style (Discord)]] - `contains` [EXTRACTED]
-- [[discordSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Discord_Via_message
+#graphify/document #graphify/EXTRACTED #community/Community_1293

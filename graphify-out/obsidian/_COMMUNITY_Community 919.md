@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 919
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[1. Scope of Change_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[2. What Changes and Why_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[3. Scalability Gate_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[4. Blast Radius_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[5. Known Limits and Assumptions_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[6. Alternatives Considered_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[7. Open Questions_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[8. Verification Plan_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[Closing Gate_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[Output Format Rules_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[Output Sections (ALL required)_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[Role_29]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[Skill Pre-Change Analysis (PCA)_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[hermesskillsi-pcaSKILL]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[Auth Preflight (run FIRST, before any other `sf` command)_1]] - document - .agents/skills/sf/SKILL.md
+- [[Command Map_2]] - document - .agents/skills/sf/SKILL.md
+- [[Data investigation_2]] - document - .agents/skills/sf/SKILL.md
+- [[Failed deploy triage_2]] - document - .agents/skills/sf/SKILL.md
+- [[Identity_4]] - document - .agents/skills/sf/SKILL.md
+- [[Operating Rules (non-negotiable)_2]] - document - .agents/skills/sf/SKILL.md
+- [[Output Format_26]] - document - .agents/skills/sf/SKILL.md
+- [[Risks_2]] - document - .agents/skills/sf/SKILL.md
+- [[SKILL_71]] - document - .agents/skills/sf/SKILL.md
+- [[Safe deploy_2]] - document - .agents/skills/sf/SKILL.md
+- [[Salesforce CLI (`sf`) Agent_2]] - document - .agents/skills/sf/SKILL.md
+- [[Verify the Environment_2]] - document - .agents/skills/sf/SKILL.md
+- [[Workflows_2]] - document - .agents/skills/sf/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

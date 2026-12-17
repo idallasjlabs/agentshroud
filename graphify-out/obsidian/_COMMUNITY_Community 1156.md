@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1156
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Build Process]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Config Defaults (Baked In)]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Directory Structure_1]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Dockerfile — Bot (OpenClaw)]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Dockerfile.bot]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Image Labels (OCI)_1]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Pre-installed Tools_1]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Related Notes_22]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Scripts Copied to `usrlocalbin`]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Security Patches Applied at Build Time]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[TODO (from source)]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
+- [[.test_five_clean_and_fresh()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_five_zero_failures_fresh_report()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_four_zero_failures_stale_report()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_max_capped_at_five()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_two_with_failures()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_zero_when_not_run()_1]] - code - gateway/tests/test_scorecard_scoring.py
+- [[Like _mock_dir_with_files but mtime is now (fresh).]] - rationale - gateway/tests/test_scorecard_scoring.py
+- [[TestScoreComplianceAuditing_1]] - code - gateway/tests/test_scorecard_scoring.py
+- [[_mock_dir_with_fresh_files()]] - code - gateway/tests/test_scorecard_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +26,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 3 edges to [[_COMMUNITY_Community 795]]
+- 2 edges to [[_COMMUNITY_Community 794]]
+- 2 edges to [[_COMMUNITY_Community 1337]]
+- 1 edge to [[_COMMUNITY_Community 1400]]
+- 1 edge to [[_COMMUNITY_Community 1401]]
 
 ## Top bridge nodes
-- [[Dockerfile.bot]] - degree 2, connects to 1 community
+- [[_mock_dir_with_fresh_files()]] - degree 8, connects to 4 communities
+- [[TestScoreComplianceAuditing_1]] - degree 6, connects to 2 communities
+- [[.test_max_capped_at_five()]] - degree 2, connects to 1 community
+- [[.test_five_clean_and_fresh()]] - degree 2, connects to 1 community
+- [[.test_four_zero_failures_stale_report()]] - degree 2, connects to 1 community

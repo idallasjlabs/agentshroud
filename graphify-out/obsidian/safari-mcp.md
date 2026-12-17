@@ -1,17 +1,17 @@
 ---
 source_file: ".cursor/mcp.json"
 type: "code"
-community: ".cursor/mcp.json"
+community: "Community 505"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cursor/mcpjson
+  - community/Community_505
 ---
 
 # safari-mcp
 
 ## Connections
-- [[safari_1]] - `references` [EXTRACTED]
+- [[safari]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cursor/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_505

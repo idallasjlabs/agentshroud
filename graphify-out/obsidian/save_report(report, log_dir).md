@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md"
 type: "document"
-community: "clamav_scanner.py"
+community: "Community 677"
 location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/clamav_scannerpy
+  - community/Community_677
 ---
 
 # save_report(report, log_dir)
 
 ## Connections
-- [[Function Details_17]] - `contains` [EXTRACTED]
+- [[Function Details_30]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/clamav_scannerpy
+#graphify/document #graphify/EXTRACTED #community/Community_677

@@ -1,19 +1,17 @@
 ---
-source_file: "docs/vault/01 - Architecture/Shutdown & Recovery.md"
+source_file: "docker/QUICKSTART.md"
 type: "document"
-community: "Shutdown & Recovery"
-location: "L10"
+community: "Community 923"
+location: "L288"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Shutdown__Recovery
+  - community/Community_923
 ---
 
 # Graceful Shutdown
 
 ## Connections
-- [[Normal Stop]] - `contains` [EXTRACTED]
-- [[Shutdown & Recovery_1]] - `contains` [EXTRACTED]
-- [[Shutdown Sequence]] - `contains` [EXTRACTED]
+- [[Stop the Stack]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Shutdown__Recovery
+#graphify/document #graphify/EXTRACTED #community/Community_923

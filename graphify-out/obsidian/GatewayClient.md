@@ -1,27 +1,24 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "cli/src/main.rs"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L117"
+community: "Community 59"
+location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/Community_59
 ---
 
 # GatewayClient
 
 ## Connections
-- [[dot-__init__()_179]] - `references` [EXTRACTED]
-- [[dot-__init__()_180]] - `method` [EXTRACTED]
-- [[dot-aclose()]] - `method` [EXTRACTED]
-- [[dot-call()]] - `method` [EXTRACTED]
-- [[The edge's only client the gateway's edgev1rpc door.]] - `rationale_for` [EXTRACTED]
-- [[_build_server()]] - `references` [EXTRACTED]
-- [[_consent_routes()]] - `references` [EXTRACTED]
-- [[_provider()]] - `calls` [EXTRACTED]
-- [[create_app()]] - `calls` [EXTRACTED]
-- [[edge_app.py]] - `contains` [EXTRACTED]
-- [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
+- [[String]] - `references` [EXTRACTED]
+- [[T]] - `references` [EXTRACTED]
+- [[main.rs]] - `contains` [EXTRACTED]
+- [[run_approvals_decide()]] - `references` [EXTRACTED]
+- [[run_approvals_list()]] - `references` [EXTRACTED]
+- [[run_cves()]] - `references` [EXTRACTED]
+- [[run_deploy_status()]] - `references` [EXTRACTED]
+- [[run_status()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/Community_59

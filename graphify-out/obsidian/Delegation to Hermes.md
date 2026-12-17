@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/02-design.md"
 type: "document"
-community: "Community 1082"
+community: "Community 947"
 location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1082
+  - community/Community_947
 ---
 
 # Delegation to Hermes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[4. Sequences]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1082
+#graphify/document #graphify/EXTRACTED #community/Community_947

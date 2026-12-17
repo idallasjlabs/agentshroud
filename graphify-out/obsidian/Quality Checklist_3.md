@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-athena/SKILL.md"
+source_file: ".agents/agents/daedalus.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L149"
+community: "Community 1004"
+location: "L80"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1004
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[description of what this does_3]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1004

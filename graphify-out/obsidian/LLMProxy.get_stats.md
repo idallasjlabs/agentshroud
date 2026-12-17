@@ -1,17 +1,14 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "Community 2247"
 location: "L287-L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_2247
 ---
 
 # LLMProxy.get_stats
 
-## Connections
-- [[llm_proxy_stats()]] - `calls` [EXTRACTED]
-
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_2247

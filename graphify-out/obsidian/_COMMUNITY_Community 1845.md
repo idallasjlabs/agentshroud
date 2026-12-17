@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1845
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[_oc_config_set()]] - code - docker/scripts/init-openclaw-config.sh
-- [[_sha256()_1]] - code - docker/scripts/init-openclaw-config.sh
-- [[init-openclaw-config.sh]] - code - docker/scripts/init-openclaw-config.sh
-- [[init-openclaw-config.sh script]] - code - docker/scripts/init-openclaw-config.sh
+- [[Skill Production Safety (PROD-SAFETY)_2]] - document - .cursor/agents/i-prod-safety.md
+- [[i-prod-safety_1]] - document - .cursor/agents/i-prod-safety.md
 
 ## Live Query (requires Dataview plugin)
 

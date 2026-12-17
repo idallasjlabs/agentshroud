@@ -12,6 +12,7 @@ members: 16
 - [[Content-type quick reference]] - document - shortcuts/README.md
 - [[Contract verification (automated)]] - document - shortcuts/README.md
 - [[One-time setup (do this first)]] - document - shortcuts/README.md
+- [[README_129]] - document - shortcuts/README.md
 - [[Recipe A — Share Sheet text  URL]] - document - shortcuts/README.md
 - [[Recipe B — Siri voice capture (Hey Siri, send to AgentShroud)]] - document - shortcuts/README.md
 - [[Recipe C — Screenshot relay (OCR text)]] - document - shortcuts/README.md
@@ -19,11 +20,10 @@ members: 16
 - [[Recipe E — Share Sheet photo relay]] - document - shortcuts/README.md
 - [[Request body — `ForwardRequest`]] - document - shortcuts/README.md
 - [[Response body — `ForwardResponse`]] - document - shortcuts/README.md
-- [[Status_5]] - document - shortcuts/README.md
+- [[Status_11]] - document - shortcuts/README.md
 - [[The `forward` contract (authoritative)]] - document - shortcuts/README.md
-- [[Troubleshooting_51]] - document - shortcuts/README.md
+- [[Troubleshooting_55]] - document - shortcuts/README.md
 - [[iOS  macOS Shortcuts — Relay to AgentShroud]] - document - shortcuts/README.md
-- [[shortcutsREADME]] - document - shortcuts/README.md
 
 ## Live Query (requires Dataview plugin)
 

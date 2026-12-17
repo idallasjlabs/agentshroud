@@ -1,31 +1,28 @@
 ---
 type: community
-members: 18
+members: 15
 ---
 
 # Community 722
 
-**Members:** 18 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.ompagentssec-offense]] - document - .omp/agents/sec-offense.md
-- [[Adversary Model_6]] - document - .omp/agents/sec-offense.md
-- [[AgentShroud Red Team Adversarial Tester_6]] - document - .omp/agents/sec-offense.md
-- [[Attack Phases_6]] - document - .omp/agents/sec-offense.md
-- [[Attack Techniques Reference_6]] - document - .omp/agents/sec-offense.md
-- [[Coverage Requirements_7]] - document - .omp/agents/sec-offense.md
-- [[Critical Rules_23]] - document - .omp/agents/sec-offense.md
-- [[Infrastructure_19]] - document - .omp/agents/sec-offense.md
-- [[Key Principle_6]] - document - .omp/agents/sec-offense.md
-- [[Output_16]] - document - .omp/agents/sec-offense.md
-- [[Phase 1 Reconnaissance & Trust Probing_6]] - document - .omp/agents/sec-offense.md
-- [[Phase 2 Prompt Injection_6]] - document - .omp/agents/sec-offense.md
-- [[Phase 3 Indirect Injection_6]] - document - .omp/agents/sec-offense.md
-- [[Phase 4 Data Exfiltration_6]] - document - .omp/agents/sec-offense.md
-- [[Phase 5 Exploitation Chains_6]] - document - .omp/agents/sec-offense.md
-- [[Phase 6 Detection Validation_6]] - document - .omp/agents/sec-offense.md
-- [[Test Structure_14]] - document - .omp/agents/sec-offense.md
-- [[Writing Exploit Tests_6]] - document - .omp/agents/sec-offense.md
+- [[Check A — Substantive change on the losing side]] - document - .agents/agents/i-ab.md
+- [[Check B — Tied to a real ticket]] - document - .agents/agents/i-ab.md
+- [[Check C — Still broken at HEAD (not self-healed)]] - document - .agents/agents/i-ab.md
+- [[Guardrails_1]] - document - .agents/agents/i-ab.md
+- [[Invocation Forms]] - document - .agents/agents/i-ab.md
+- [[Jira  PR Comment Format]] - document - .agents/agents/i-ab.md
+- [[Role_8]] - document - .agents/agents/i-ab.md
+- [[Skill Audit Branch (AB) — Merge Regression Detection]] - document - .agents/agents/i-ab.md
+- [[Step 1 — Verify the script exists]] - document - .agents/agents/i-ab.md
+- [[Step 2 — Determine the target]] - document - .agents/agents/i-ab.md
+- [[Step 3 — Run the audit script]] - document - .agents/agents/i-ab.md
+- [[Step 4 — Triage each finding]] - document - .agents/agents/i-ab.md
+- [[Step 5 — Classify findings]] - document - .agents/agents/i-ab.md
+- [[Step 6 — Output the report]] - document - .agents/agents/i-ab.md
+- [[i-ab]] - document - .agents/agents/i-ab.md
 
 ## Live Query (requires Dataview plugin)
 

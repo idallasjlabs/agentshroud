@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_daily_cve_report.py"
+source_file: "tests/startup_smoke/test_wire_llm_settings.js"
 type: "code"
-community: "TestUpstreamAlertDedup"
-location: "L658"
+community: "Community 789"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestUpstreamAlertDedup
+  - community/Community_789
 ---
 
 # read()
 
 ## Connections
-- [[dot-test_patched_versions_carried_into_result()]] - `contains` [EXTRACTED]
+- [[readHermesMcpServers()]] - `calls` [EXTRACTED]
+- [[test_wire_llm_settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestUpstreamAlertDedup
+#graphify/code #graphify/EXTRACTED #community/Community_789

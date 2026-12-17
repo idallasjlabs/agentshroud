@@ -1,29 +1,27 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 812
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.opencodeagentsi-pca]] - document - .opencode/agents/i-pca.md
-- [[1. Scope of Change_4]] - document - .opencode/agents/i-pca.md
-- [[2. What Changes and Why_4]] - document - .opencode/agents/i-pca.md
-- [[3. Scalability Gate_4]] - document - .opencode/agents/i-pca.md
-- [[4. Blast Radius_4]] - document - .opencode/agents/i-pca.md
-- [[5. Known Limits and Assumptions_4]] - document - .opencode/agents/i-pca.md
-- [[6. Alternatives Considered_4]] - document - .opencode/agents/i-pca.md
-- [[7. Open Questions_4]] - document - .opencode/agents/i-pca.md
-- [[8. Verification Plan_4]] - document - .opencode/agents/i-pca.md
-- [[9. Current Production Status Reviewed_4]] - document - .opencode/agents/i-pca.md
-- [[Closing Gate_4]] - document - .opencode/agents/i-pca.md
-- [[Output Format Rules_4]] - document - .opencode/agents/i-pca.md
-- [[Output Sections (ALL required)_4]] - document - .opencode/agents/i-pca.md
-- [[Persisted Artifact Mode (opt-in repos only)_4]] - document - .opencode/agents/i-pca.md
-- [[Role_12]] - document - .opencode/agents/i-pca.md
-- [[Skill Pre-Change Analysis (PCA)_4]] - document - .opencode/agents/i-pca.md
+- [[additionalProperties_1]] - code - config/inbound-edge/schema.json
+- [[auth]] - code - config/inbound-edge/schema.json
+- [[dynamic_registration]] - code - config/inbound-edge/schema.json
+- [[maxItems_1]] - code - config/inbound-edge/schema.json
+- [[oauth]] - code - config/inbound-edge/schema.json
+- [[properties_1]] - code - config/inbound-edge/schema.json
+- [[redirect_uris]] - code - config/inbound-edge/schema.json
+- [[required_1]] - code - config/inbound-edge/schema.json
+- [[static_bearer]] - code - config/inbound-edge/schema.json
+- [[type_7]] - code - config/inbound-edge/schema.json
+- [[type_8]] - code - config/inbound-edge/schema.json
+- [[type_9]] - code - config/inbound-edge/schema.json
+- [[type_10]] - code - config/inbound-edge/schema.json
+- [[type_11]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +29,11 @@ members: 16
 TABLE source_file, type FROM #community/Community_812
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 707]]
+- 1 edge to [[_COMMUNITY_Community 1013]]
+
+## Top bridge nodes
+- [[auth]] - degree 5, connects to 1 community
+- [[redirect_uris]] - degree 4, connects to 1 community

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: ".config"
+community: "Community 156"
 location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/config
+  - community/Community_156
 ---
 
 # Create test configuration.
 
 ## Connections
-- [[dot-config()_3]] - `rationale_for` [EXTRACTED]
+- [[.config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/config
+#graphify/rationale #graphify/EXTRACTED #community/Community_156

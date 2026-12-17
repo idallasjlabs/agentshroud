@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_security_audit_advanced.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "ContainerSnapshot"
-location: "L239"
+community: "Community 72"
+location: "L346"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/ContainerSnapshot
+  - graphify/EXTRACTED
+  - community/Community_72
 ---
 
 # scan()
 
 ## Connections
-- [[dot-test_prompt_guard_concurrent_scans()]] - `indirect_call` [INFERRED]
+- [[Trigger a security scan.]] - `rationale_for` [EXTRACTED]
+- [[_output()]] - `calls` [EXTRACTED]
+- [[main.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ContainerSnapshot
+#graphify/code #graphify/EXTRACTED #community/Community_72

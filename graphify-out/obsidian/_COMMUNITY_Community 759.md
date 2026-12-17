@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 759
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.test_atomic_save_never_leaves_partial_registry_on_crash()]] - code - gateway/tests/test_session_manager.py
-- [[.test_concurrent_saves_do_not_lose_entries()]] - code - gateway/tests/test_session_manager.py
-- [[.test_load_tolerates_corrupt_registry()]] - code - gateway/tests/test_session_manager.py
-- [[.test_load_tolerates_empty_registry()]] - code - gateway/tests/test_session_manager.py
-- [[.test_no_temp_files_left_behind()]] - code - gateway/tests/test_session_manager.py
-- [[.test_save_uses_atomic_replace()]] - code - gateway/tests/test_session_manager.py
-- [[A corruptpartial registry file must not crash construction.]] - rationale - gateway/tests/test_session_manager.py
-- [[A successful save leaves only the final registry file, no .tmp.]] - rationale - gateway/tests/test_session_manager.py
-- [[An empty registry file must not crash construction.]] - rationale - gateway/tests/test_session_manager.py
-- [[Concurrent add_conversation_message calls (each of which saves) must not drop…]] - rationale - gateway/tests/test_session_manager.py
-- [[If the write to the temp file fails mid-flight, the existing registry on disk…]] - rationale - gateway/tests/test_session_manager.py
-- [[Registry writes must be atomic (os.replace) and serialized (lock). The session…]] - rationale - gateway/tests/test_session_manager.py
-- [[TestAtomicRegistryWrites]] - code - gateway/tests/test_session_manager.py
-- [[_save_sessions must go through os.replace(tmp, final), never a partial in-place…]] - rationale - gateway/tests/test_session_manager.py
-- [[boom()_2]] - code - gateway/tests/test_session_manager.py
-- [[spy_replace()]] - code - gateway/tests/test_session_manager.py
-- [[worker()]] - code - gateway/tests/test_session_manager.py
+- [[Configuration  Environment Variables_6]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[ConnectionPool.get_or_create(server_name, config)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Function Details_12]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Key Classes  Functions_15]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy._execute_tool_call(tool_call, sanitized_params)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy.check_approval_required(tool_call)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy.process_tool_call(tool_call, execute)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy.process_tool_result(tool_result, agent_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Purpose_133]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Related_18]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Responsibilities_17]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[StdioConnection.send_request(method, params)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[mcp_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[mcp_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,12 +30,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_759
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-
-## Top bridge nodes
-- [[TestAtomicRegistryWrites]] - degree 9, connects to 2 communities
-- [[.test_load_tolerates_corrupt_registry()]] - degree 3, connects to 1 community
-- [[.test_load_tolerates_empty_registry()]] - degree 3, connects to 1 community

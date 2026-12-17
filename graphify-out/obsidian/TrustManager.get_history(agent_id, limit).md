@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/trust_manager.py.md"
 type: "document"
-community: "trust_manager.py"
+community: "Community 619"
 location: "L66"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/trust_managerpy
+  - community/Community_619
 ---
 
 # TrustManager.get_history(agent_id, limit)
 
 ## Connections
-- [[Function Details_16]] - `contains` [EXTRACTED]
+- [[Function Details_50]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/trust_managerpy
+#graphify/document #graphify/EXTRACTED #community/Community_619

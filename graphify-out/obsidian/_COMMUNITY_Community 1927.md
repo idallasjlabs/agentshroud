@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1927
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.opencodeagentsi-system-nfr]] - document - .opencode/agents/i-system-nfr.md
-- [[Playbook_37]] - document - .opencode/agents/i-system-nfr.md
-- [[Testing types owned (priority order)_37]] - document - .opencode/agents/i-system-nfr.md
-- [[i-system-nfr — System and non-functional tester (pre-release)_4]] - document - .opencode/agents/i-system-nfr.md
+- [[check-status.sh]] - code - docker/scripts/check-status.sh
+- [[check-status.sh script]] - code - docker/scripts/check-status.sh
 
 ## Live Query (requires Dataview plugin)
 

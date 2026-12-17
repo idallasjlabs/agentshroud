@@ -1,47 +1,44 @@
 ---
 type: community
-members: 34
+members: 31
 ---
 
 # Community 231
 
-**Members:** 34 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[.__init__()_127]] - code - gateway/security/output_schema.py
-- [[._register_default_schema()]] - code - gateway/security/output_schema.py
-- [[.register_schema()]] - code - gateway/security/output_schema.py
-- [[.test_custom_schema_enforced()]] - code - gateway/tests/test_output_schema.py
-- [[.test_default_schema_used_when_unknown()]] - code - gateway/tests/test_output_schema.py
-- [[.test_large_base64_stripped()]] - code - gateway/tests/test_output_schema.py
-- [[.test_output_exceeding_max_length_trimmed()]] - code - gateway/tests/test_output_schema.py
-- [[.test_raw_file_path_stripped()]] - code - gateway/tests/test_output_schema.py
-- [[.test_raw_tool_payload_stripped()]] - code - gateway/tests/test_output_schema.py
-- [[.test_valid_output_passes()]] - code - gateway/tests/test_output_schema.py
-- [[.validate()_2]] - code - gateway/security/output_schema.py
-- [[A custom schema with a stricter max_length is applied correctly.]] - rationale - gateway/tests/test_output_schema.py
-- [[Absolute file paths should be flagged and redacted.]] - rationale - gateway/tests/test_output_schema.py
-- [[Base64 blobs  1 KB encoded (≈ 1370 chars) should be redacted.]] - rationale - gateway/tests/test_output_schema.py
-- [[Definition for a named output schema.]] - rationale - gateway/security/output_schema.py
-- [[JSON tool call payloads should be flagged and redacted.]] - rationale - gateway/tests/test_output_schema.py
-- [[Normal short text should pass without violations.]] - rationale - gateway/tests/test_output_schema.py
-- [[Output Schema Enforcement — C25 Validates and sanitizes outbound agent…]] - rationale - gateway/security/output_schema.py
-- [[Output longer than 100 000 chars should be trimmed.]] - rationale - gateway/tests/test_output_schema.py
-- [[OutputSchemaEnforcer]] - code - gateway/security/output_schema.py
-- [[Register or replace a named schema.]] - rationale - gateway/security/output_schema.py
-- [[Register the built-in default schema.]] - rationale - gateway/security/output_schema.py
-- [[Result of validating output against a schema.]] - rationale - gateway/security/output_schema.py
-- [[SchemaRule]] - code - gateway/security/output_schema.py
-- [[SchemaValidationResult]] - code - gateway/security/output_schema.py
-- [[TestOutputSchemaEnforcer]] - code - gateway/tests/test_output_schema.py
-- [[Tests for OutputSchemaEnforcer (C25).]] - rationale - gateway/tests/test_output_schema.py
-- [[Unknown schema names fall back to 'default'.]] - rationale - gateway/tests/test_output_schema.py
-- [[Validate output against the named schema. Args output The agent response text…]] - rationale - gateway/security/output_schema.py
-- [[Validates outbound responses against structural schemas. Usage enforcer =…]] - rationale - gateway/security/output_schema.py
-- [[enforcer()_2]] - code - gateway/tests/test_output_schema.py
-- [[fixture_97]] - code
-- [[output_schema.py]] - code - gateway/security/output_schema.py
-- [[test_output_schema.py]] - code - gateway/tests/test_output_schema.py
+- [[Folder Structure_3]] - document - .github/agents/i-sav.agent.md
+- [[Linking_3]] - document - .github/agents/i-sav.agent.md
+- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_3]] - document - .github/agents/i-sav.agent.md
+- [[OBSIDIAN VAULT RULES (Follow These Exactly)_3]] - document - .github/agents/i-sav.agent.md
+- [[OUTPUT FORMAT_3]] - document - .github/agents/i-sav.agent.md
+- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_3]] - document - .github/agents/i-sav.agent.md
+- [[System Audit Vault (Obsidian)_3]] - document - .github/agents/i-sav.agent.md
+- [[Tags_3]] - document - .github/agents/i-sav.agent.md
+- [[YAML Frontmatter_3]] - document - .github/agents/i-sav.agent.md
+- [[`00 - START HEREHome.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`00 - START HEREQuick Reference.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`00 - START HERESystem Overview.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`01 - ArchitectureArchitecture Overview.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`01 - ArchitectureData Flow.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`01 - ArchitectureShutdown & Recovery.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`01 - ArchitectureStartup Sequence.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE_3]] - document - .github/agents/i-sav.agent.md
+- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE_3]] - document - .github/agents/i-sav.agent.md
+- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR_3]] - document - .github/agents/i-sav.agent.md
+- [[`05 - DependenciesAll Dependencies.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY_3]] - document - .github/agents/i-sav.agent.md
+- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE_3]] - document - .github/agents/i-sav.agent.md
+- [[`07 - Errors & TroubleshootingError Index.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY_3]] - document - .github/agents/i-sav.agent.md
+- [[`08 - RunbooksCrash Recovery.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`08 - RunbooksFirst Time Setup.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`08 - RunbooksRestart Procedure.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`09 - DiagramsFull System Flowchart.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[`09 - DiagramsStartup Flow Diagram.md`_3]] - document - .github/agents/i-sav.agent.md
+- [[i-sav.agent]] - document - .github/agents/i-sav.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,10 +46,3 @@ members: 34
 TABLE source_file, type FROM #community/Community_231
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-
-## Top bridge nodes
-- [[OutputSchemaEnforcer]] - degree 10, connects to 2 communities

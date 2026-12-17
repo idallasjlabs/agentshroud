@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-atlas.agent.md"
 type: "document"
-community: "Community 761"
+community: "Community 645"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_761
+  - community/Community_645
 ---
 
 # i-atlas.agent.md
 
 ## Connections
-- [[Atlas — Curriculum Architect]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_761
+#graphify/document #graphify/EXTRACTED #community/Community_645

@@ -1,13 +1,13 @@
 ---
 source_file: ".agents/skills/i-architecture-review/SKILL.md"
 type: "document"
-community: "Architecture Review Skill (stub)"
+community: "Community 2371"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Review_Skill_stub
+  - community/Community_2371
 ---
 
 # Architecture Review Skill (stub)
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Review_Skill_stub
+#graphify/document #graphify/EXTRACTED #community/Community_2371

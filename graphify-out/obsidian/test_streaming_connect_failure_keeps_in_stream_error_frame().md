@@ -1,23 +1,20 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 36"
+community: "Community 30"
 location: "L906"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_30
 ---
 
 # test_streaming_connect_failure_keeps_in_stream_error_frame()
 
 ## Connections
-- [[Backend-down stays an in-stream SSE error frame under a 200 head (unchanged…]] - `rationale_for` [EXTRACTED]
-- [[LLMProxy]] - `uses` [INFERRED]
-- [[LLMProxy.proxy_messages_streaming]] - `calls` [EXTRACTED]
-- [[StreamHead]] - `uses` [INFERRED]
+- [[Backend-down stays an in-stream SSE error frame under a 200 head (unchanged cont]] - `rationale_for` [EXTRACTED]
+- [[LLMProxy]] - `calls` [EXTRACTED]
 - [[_FakeSanitizer]] - `calls` [EXTRACTED]
-- [[asyncio_63]] - `references` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_30

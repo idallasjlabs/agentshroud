@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/apple-notes/SKILL.md"
 type: "document"
-community: "Bear Notes"
+community: "Community 1136"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bear_Notes
+  - community/Community_1136
 ---
 
 # Apple Notes CLI
 
 ## Connections
-- [[apple-notesSKILL]] - `contains` [EXTRACTED]
+- [[SKILL_205]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Bear_Notes
+#graphify/document #graphify/EXTRACTED #community/Community_1136

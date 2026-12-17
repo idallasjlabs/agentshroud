@@ -1,25 +1,17 @@
 ---
-source_file: "cli/src/main.rs"
-type: "code"
-community: "main.rs"
-location: "L57"
+source_file: "skills/openclaw/model-usage/references/codexbar-cli.md"
+type: "document"
+community: "Community 1380"
+location: "L8"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Community_1380
 ---
 
 # Commands
 
 ## Connections
-- [[AddResource]] - `references` [EXTRACTED]
-- [[ApprovalAction]] - `references` [EXTRACTED]
-- [[Cli_1]] - `references` [EXTRACTED]
-- [[GetResource]] - `references` [EXTRACTED]
-- [[Option]] - `references` [EXTRACTED]
-- [[ServiceTarget]] - `references` [EXTRACTED]
-- [[SetTarget]] - `references` [EXTRACTED]
-- [[String]] - `references` [EXTRACTED]
-- [[main.rs]] - `contains` [EXTRACTED]
+- [[CodexBar CLI quick ref (usage + cost)]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/document #graphify/EXTRACTED #community/Community_1380

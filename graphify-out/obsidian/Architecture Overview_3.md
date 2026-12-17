@@ -1,22 +1,23 @@
 ---
-source_file: "docs/api/integration-guide.md"
+source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
 type: "document"
-community: "AgentShroud: Enterprise Governance for Autonomous AI Agents"
-location: "L14"
+community: "Community 1033"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Enterprise_Governance_for_Autonomous_AI_Agents
+  - community/Community_1033
 ---
 
 # Architecture Overview
 
 ## Connections
-- [[2.1 Design Principle Transparent Proxy]] - `contains` [EXTRACTED]
-- [[2.2 Why Transparent Proxy]] - `contains` [EXTRACTED]
-- [[2.3 Data Flow]] - `contains` [EXTRACTED]
-- [[AgentShroud Enterprise Governance for Autonomous AI Agents]] - `contains` [EXTRACTED]
-- [[Local LLM Support — Implementation Review]] - `contains` [EXTRACTED]
-- [[OpenClaw Integration (Primary Target)]] - `contains` [EXTRACTED]
+- [[Architecture Overview_2]] - `contains` [EXTRACTED]
+- [[Container Architecture_2]] - `contains` [EXTRACTED]
+- [[Full System Diagram]] - `contains` [EXTRACTED]
+- [[Gateway Internal Layer Order]] - `contains` [EXTRACTED]
+- [[Network Topology_1]] - `contains` [EXTRACTED]
+- [[Related Notes_2]] - `contains` [EXTRACTED]
+- [[Summary_44]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Enterprise_Governance_for_Autonomous_AI_Agents
+#graphify/document #graphify/EXTRACTED #community/Community_1033

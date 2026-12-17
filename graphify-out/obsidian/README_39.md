@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/README.md"
 type: "document"
-community: "Community 587"
+community: "Community 783"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_587
+  - community/Community_783
 ---
 
 # README.md
@@ -17,4 +17,4 @@ tags:
 - [[background.js]] - `references` [EXTRACTED]
 - [[browser-extension package.json (Jest test harness)]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_587
+#graphify/document #graphify/EXTRACTED #community/Community_783

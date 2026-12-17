@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1929
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.opencodeagentsi-unit-tdd]] - document - .opencode/agents/i-unit-tdd.md
-- [[Playbook_39]] - document - .opencode/agents/i-unit-tdd.md
-- [[Testing types owned (priority order)_39]] - document - .opencode/agents/i-unit-tdd.md
-- [[i-unit-tdd — Unit-level TDD owner (implement)_4]] - document - .opencode/agents/i-unit-tdd.md
+- [[devices.sh]] - code - docker/scripts/devices.sh
+- [[devices.sh script]] - code - docker/scripts/devices.sh
 
 ## Live Query (requires Dataview plugin)
 

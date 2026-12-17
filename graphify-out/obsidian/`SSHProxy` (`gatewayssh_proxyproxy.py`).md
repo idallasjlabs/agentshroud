@@ -1,17 +1,17 @@
 ---
 source_file: "docs/ssh-capability.md"
 type: "document"
-community: "SSH Capability Architecture Document"
+community: "Community 858"
 location: "L81"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SSH_Capability_Architecture_Document
+  - community/Community_858
 ---
 
 # `SSHProxy` (`gateway/ssh_proxy/proxy.py`)
 
 ## Connections
-- [[Components_2]] - `contains` [EXTRACTED]
+- [[Components_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SSH_Capability_Architecture_Document
+#graphify/document #graphify/EXTRACTED #community/Community_858

@@ -27,7 +27,7 @@ members: 26
 - [[R]] - document - docs/project/glossary.md
 - [[S]] - document - docs/project/glossary.md
 - [[Security Terms]] - document - docs/project/glossary.md
-- [[T]] - document - docs/project/glossary.md
+- [[T_1]] - document - docs/project/glossary.md
 - [[Technical Abbreviations]] - document - docs/project/glossary.md
 - [[U]] - document - docs/project/glossary.md
 - [[V]] - document - docs/project/glossary.md

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "fixture"
+community: "Community 15"
 location: "L422"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/fixture
+  - community/Community_15
 ---
 
 # Mock authentication dependency.
 
 ## Connections
-- [[dot-mock_auth()]] - `rationale_for` [EXTRACTED]
+- [[.mock_auth()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/fixture
+#graphify/rationale #graphify/EXTRACTED #community/Community_15

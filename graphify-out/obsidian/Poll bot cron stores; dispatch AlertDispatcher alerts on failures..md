@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cron_state_monitor.py"
 type: "rationale"
-community: "CronStateMonitor"
+community: "Community 84"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/Community_84
 ---
 
 # Poll bot cron stores; dispatch AlertDispatcher alerts on failures.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CronStateMonitor]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/rationale #graphify/EXTRACTED #community/Community_84

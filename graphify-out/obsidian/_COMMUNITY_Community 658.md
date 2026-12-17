@@ -20,13 +20,13 @@ members: 19
 - [[Docker says Cannot connect to Docker daemon]] - document - docs/runbooks/RUNBOOK.md
 - [[Glibc TLS Block Allocation Fix (Container Rebuild)]] - rationale - docs/runbooks/RUNBOOK.md
 - [[Glibc TLS Incompatibility (Trillian)]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[Infrastructure_14]] - document - docs/runbooks/RUNBOOK.md
+- [[Infrastructure_19]] - document - docs/runbooks/RUNBOOK.md
 - [[Multi-Host Infrastructure (MarvinTrillianPi)]] - concept - docs/runbooks/RUNBOOK.md
 - [[Quick Restart (No Rebuild)]] - document - docs/runbooks/RUNBOOK.md
 - [[RUNBOOK]] - document - docs/runbooks/RUNBOOK.md
 - [[Run Tests on Any Host]] - document - docs/runbooks/RUNBOOK.md
 - [[Tests failing after deploy]] - document - docs/runbooks/RUNBOOK.md
-- [[Troubleshooting_54]] - document - docs/runbooks/RUNBOOK.md
+- [[Troubleshooting_42]] - document - docs/runbooks/RUNBOOK.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,9 +36,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Community 568]]
 - 1 edge to [[_COMMUNITY_Community 925]]
+- 1 edge to [[_COMMUNITY_Community 241]]
 
 ## Top bridge nodes
 - [[RUNBOOK]] - degree 5, connects to 1 community

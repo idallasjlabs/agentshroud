@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2237
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_memory_error_without_error_keyword_is_not_rewritten_for_form_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form message field with embeddingprovider hints but no error keyword should…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[ota.h]] - code - firmware/voice-terminal/main/ota.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,11 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2237
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-
-## Top bridge nodes
-- [[.test_memory_error_without_error_keyword_is_not_rewritten_for_form_message_field()]] - degree 4, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "Community 3"
+community: "Community 198"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_198
 ---
 
 # _linked()
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[.test_code_bound_to_client()]] - `calls` [EXTRACTED]
 - [[.test_code_is_single_use()]] - `calls` [EXTRACTED]
+- [[.test_expires_in_is_the_issued_lifetime_even_when_the_clock_ticks()]] - `calls` [EXTRACTED]
 - [[.test_failing_hook_never_breaks_the_refusal()]] - `calls` [EXTRACTED]
 - [[.test_full_flow_issues_working_tokens()]] - `calls` [EXTRACTED]
 - [[.test_killed_access_token_is_reported_with_jti()]] - `calls` [EXTRACTED]
@@ -28,4 +29,4 @@ tags:
 - [[_pkce()]] - `calls` [EXTRACTED]
 - [[test_edge_oauth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_198

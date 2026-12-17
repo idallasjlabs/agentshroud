@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/PHASE3_REQUIREMENTS.md"
 type: "concept"
-community: "AgentShroud Security Verification (13-check driver)"
+community: "Community 1465"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Verification_13-check_driver
+  - community/Community_1465
 ---
 
 # Phase 3 Success Criteria
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Phase 3 Container Security Hardening Baseline]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Security_Verification_13-check_driver
+#graphify/concept #graphify/EXTRACTED #community/Community_1465

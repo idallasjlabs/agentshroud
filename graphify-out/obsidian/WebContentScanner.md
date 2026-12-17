@@ -1,36 +1,50 @@
 ---
 source_file: "gateway/proxy/web_content_scanner.py"
 type: "code"
-community: "WebContentScanner"
+community: "Community 70"
 location: "L196"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/WebContentScanner
+  - graphify/INFERRED
+  - community/Community_70
 ---
 
 # WebContentScanner
 
 ## Connections
-- [[dot-__init__()_232]] - `references` [EXTRACTED]
-- [[dot-__init__()_112]] - `method` [EXTRACTED]
-- [[dot-_scan_encoded_payloads()]] - `method` [EXTRACTED]
-- [[dot-_scan_hidden_content()]] - `method` [EXTRACTED]
-- [[dot-_scan_pii()]] - `method` [EXTRACTED]
-- [[dot-_scan_prompt_injection()]] - `method` [EXTRACTED]
-- [[dot-_scan_xml_dtd()]] - `method` [EXTRACTED]
-- [[dot-_scan_zero_width()]] - `method` [EXTRACTED]
-- [[dot-scan()_3]] - `method` [EXTRACTED]
-- [[dot-setUp()_1]] - `calls` [EXTRACTED]
-- [[dot-test_finding_severity_is_critical()]] - `calls` [EXTRACTED]
-- [[Scan web content for prompt injection, PII, and hidden payloads. All findings…]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_59]] - `method` [EXTRACTED]
+- [[._scan_encoded_payloads()]] - `method` [EXTRACTED]
+- [[._scan_hidden_content()]] - `method` [EXTRACTED]
+- [[._scan_pii()]] - `method` [EXTRACTED]
+- [[._scan_prompt_injection()]] - `method` [EXTRACTED]
+- [[._scan_xml_dtd()]] - `method` [EXTRACTED]
+- [[._scan_zero_width()]] - `method` [EXTRACTED]
+- [[.scan()_1]] - `method` [EXTRACTED]
+- [[.setUp()_1]] - `calls` [EXTRACTED]
+- [[.test_finding_severity_is_critical()]] - `calls` [EXTRACTED]
+- [[Any_33]] - `uses` [INFERRED]
+- [[ProxyAction]] - `uses` [INFERRED]
+- [[RateLimiter_1]] - `uses` [INFERRED]
+- [[Scan web content for prompt injection, PII, and hidden payloads.      All findin]] - `rationale_for` [EXTRACTED]
+- [[TestClassify_2]] - `uses` [INFERRED]
+- [[TestConsumeFieldEdge]] - `uses` [INFERRED]
 - [[TestDangerousXMLDetection]] - `uses` [INFERRED]
 - [[TestDangerousXMLIsBlockedNotFlagged]] - `uses` [INFERRED]
 - [[TestDefenseLayerVocabulary]] - `uses` [INFERRED]
-- [[WebProxy]] - `uses` [INFERRED]
+- [[TestDriverIsolation]] - `uses` [INFERRED]
+- [[TestMain_1]] - `uses` [INFERRED]
+- [[TestRewrite]] - `uses` [INFERRED]
+- [[TestTriageClassLevelCoverage]] - `uses` [INFERRED]
+- [[TestTriageEntry]] - `uses` [INFERRED]
+- [[TestVersion]] - `uses` [INFERRED]
+- [[URLAnalyzer_1]] - `uses` [INFERRED]
+- [[WebContentScanner_1]] - `uses` [INFERRED]
+- [[WebProxy_1]] - `uses` [INFERRED]
+- [[WebProxyConfig_1]] - `uses` [INFERRED]
+- [[WebProxyResult]] - `uses` [INFERRED]
 - [[test_triage_cve_mitigations.py]] - `imports` [EXTRACTED]
 - [[test_xml_dtd_control.py]] - `imports` [EXTRACTED]
 - [[web_content_scanner.py]] - `contains` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports` [EXTRACTED]
+- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebContentScanner
+#graphify/code #graphify/INFERRED #community/Community_70

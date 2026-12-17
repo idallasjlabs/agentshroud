@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-qa.agent.md"
+source_file: "docker/config/hermes/skills/i-sec-defense/SKILL.md"
 type: "document"
-community: "Community 626"
-location: "L35"
+community: "Community 849"
+location: "L129"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_626
+  - community/Community_849
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Quality Assurance (QA)_5]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_626
+#graphify/document #graphify/EXTRACTED #community/Community_849

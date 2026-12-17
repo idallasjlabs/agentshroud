@@ -1,19 +1,17 @@
 ---
-source_file: ".llm_settings/docs/SECURITY_GUIDE.md"
+source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "Security Guide - Fluence GSDE&G Team"
-location: "L317"
+community: "Community 821"
+location: "L92"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Guide_-_Fluence_GSDEG_Team
+  - community/Community_821
 ---
 
 # Emergency Procedures
 
 ## Connections
-- [[Pre-commit Hook Bypass]] - `contains` [EXTRACTED]
-- [[Secret Accidentally Committed]] - `contains` [EXTRACTED]
-- [[Security Guide - Fluence GSDE&G Team]] - `contains` [EXTRACTED]
+- [[Security Verification Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Guide_-_Fluence_GSDEG_Team
+#graphify/document #graphify/EXTRACTED #community/Community_821

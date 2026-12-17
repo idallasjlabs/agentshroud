@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "DifferentialPIIDetector"
+community: "Community 34"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DifferentialPIIDetector
+  - community/Community_34
 ---
 
 # test_differential_pii_detector.py
@@ -25,9 +25,8 @@ tags:
 - [[TestRedaction]] - `contains` [EXTRACTED]
 - [[TestStandardPIIAlwaysCaught]] - `contains` [EXTRACTED]
 - [[TestToolResultPIIReport]] - `contains` [EXTRACTED]
-- [[Tests for Module 28 — Differential PII Detector for Tool Results. IEC 62443 FR3…]] - `rationale_for` [EXTRACTED]
-- [[default_config()_2]] - `contains` [EXTRACTED]
+- [[_FakeRecognizerResult]] - `contains` [EXTRACTED]
+- [[default_config()]] - `contains` [EXTRACTED]
 - [[detector()]] - `contains` [EXTRACTED]
-- [[differential_pii_detector.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector
+#graphify/code #graphify/EXTRACTED #community/Community_34

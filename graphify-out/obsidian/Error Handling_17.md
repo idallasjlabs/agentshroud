@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/mac-app-discovery.md"
+source_file: "skills/openclaw/xurl/SKILL.md"
 type: "document"
-community: "Community 501"
-location: "L340"
+community: "Community 200"
+location: "L444"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_501
+  - community/Community_200
 ---
 
 # Error Handling
 
 ## Connections
-- [[Mac App Discovery Skill_7]] - `contains` [EXTRACTED]
+- [[xurl — Agent Skill Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_501
+#graphify/document #graphify/EXTRACTED #community/Community_200

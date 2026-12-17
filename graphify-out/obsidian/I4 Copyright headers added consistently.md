@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-03-05.md"
 type: "document"
-community: "2. Security Analysis"
+community: "Community 144"
 location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/2_Security_Analysis
+  - community/Community_144
 ---
 
 # I4: Copyright headers added consistently
 
 ## Connections
-- [[🟢 INFO (nice to have)]] - `contains` [EXTRACTED]
+- [[🟢 INFO (nice to have)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/2_Security_Analysis
+#graphify/document #graphify/EXTRACTED #community/Community_144

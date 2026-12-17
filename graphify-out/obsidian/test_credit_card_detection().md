@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "test_sanitizer.py"
+community: "Community 122"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_sanitizerpy
+  - community/Community_122
 ---
 
 # test_credit_card_detection()
 
 ## Connections
 - [[Test credit card redaction]] - `rationale_for` [EXTRACTED]
-- [[asyncio_12]] - `references` [EXTRACTED]
 - [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy
+#graphify/code #graphify/EXTRACTED #community/Community_122

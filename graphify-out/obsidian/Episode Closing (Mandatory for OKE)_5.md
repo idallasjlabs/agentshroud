@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-socrates.agent.md"
+source_file: ".opencode/agents/socrates.md"
 type: "document"
-community: "Community 721"
-location: "L154"
+community: "Community 592"
+location: "L150"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_721
+  - community/Community_592
 ---
 
 # Episode Closing (Mandatory for OKE)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OKE Channel — CPA Exam Prep Dialogue Guidelines_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_721
+#graphify/document #graphify/EXTRACTED #community/Community_592

@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1430
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.ompagentsmnemosyne]] - document - .omp/agents/mnemosyne.md
-- [[Input Requirements_45]] - document - .omp/agents/mnemosyne.md
-- [[Mnemosyne — Retention Engineer_5]] - document - .omp/agents/mnemosyne.md
-- [[Output Format_60]] - document - .omp/agents/mnemosyne.md
-- [[Persona_39]] - document - .omp/agents/mnemosyne.md
-- [[Quality Checklist_45]] - document - .omp/agents/mnemosyne.md
-- [[Role_111]] - document - .omp/agents/mnemosyne.md
-- [[System Prompt_39]] - document - .omp/agents/mnemosyne.md
+- [[Apollo — Audio Systems Producer_7]] - document - docker/config/hermes/skills/i-apollo/README.md
+- [[Purpose_37]] - document - docker/config/hermes/skills/i-apollo/README.md
+- [[README_42]] - document - docker/config/hermes/skills/i-apollo/README.md
+- [[Related Skills_55]] - document - docker/config/hermes/skills/i-apollo/README.md
+- [[Usage_58]] - document - docker/config/hermes/skills/i-apollo/README.md
 
 ## Live Query (requires Dataview plugin)
 

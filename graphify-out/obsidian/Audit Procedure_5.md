@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/sec-defense.md"
 type: "document"
-community: "Community 897"
+community: "Community 755"
 location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_897
+  - community/Community_755
 ---
 
 # Audit Procedure
@@ -19,4 +19,4 @@ tags:
 - [[Phase 4 Configuration Audit_5]] - `contains` [EXTRACTED]
 - [[Phase 5 Steve Hay's Specific Probes_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_897
+#graphify/document #graphify/EXTRACTED #community/Community_755

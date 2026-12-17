@@ -12,7 +12,7 @@ tags:
 # Skill: gitops
 
 ## Connections
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-gitopsSKILL]] - `contains` [EXTRACTED]
+- [[SKILL_152]] - `contains` [EXTRACTED]
+- [[SKILL_159]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_151

@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_falco_watcher.py"
 type: "code"
-community: "FalcoAlertWatcher"
+community: "Community 541"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/Community_541
 ---
 
 # test_warning_alert_not_blocked()
 
 ## Connections
-- [[FalcoAlertWatcher]] - `uses` [INFERRED]
+- [[FalcoAlertWatcher]] - `calls` [EXTRACTED]
 - [[_make_alert()]] - `calls` [EXTRACTED]
-- [[asyncio_64]] - `references` [EXTRACTED]
 - [[test_falco_watcher.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/Community_541

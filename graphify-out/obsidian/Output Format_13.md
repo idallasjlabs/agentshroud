@@ -1,18 +1,17 @@
 ---
-source_file: ".omp/agents/athena.md"
+source_file: ".agents/agents/vulcan.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L27"
+community: "Community 1109"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1109
 ---
 
 # Output Format
 
 ## Connections
-- [[Athena — Knowledge Distiller_6]] - `contains` [EXTRACTED]
-- [[show_notes_6]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1109

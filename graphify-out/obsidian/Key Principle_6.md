@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/sec-offense.md"
+source_file: "docker/config/hermes/skills/i-sec-offense/SKILL.md"
 type: "document"
-community: "Community 722"
-location: "L307"
+community: "Community 694"
+location: "L306"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_722
+  - community/Community_694
 ---
 
 # Key Principle
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Writing Exploit Tests_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_722
+#graphify/document #graphify/EXTRACTED #community/Community_694

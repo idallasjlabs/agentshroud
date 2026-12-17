@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/clamav.md"
+source_file: ".agents/skills/sad/README.md"
 type: "document"
-community: "ClamAV"
-location: "L15"
+community: "Community 1505"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ClamAV
+  - community/Community_1505
 ---
 
 # Purpose
 
 ## Connections
-- [[ClamAV_1]] - `contains` [EXTRACTED]
+- [[System Audit Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ClamAV
+#graphify/document #graphify/EXTRACTED #community/Community_1505

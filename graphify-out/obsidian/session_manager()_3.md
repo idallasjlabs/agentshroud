@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_shared_memory_write_acl.py"
+source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "RBACConfig"
-location: "L69"
+community: "Community 11"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_11
 ---
 
 # session_manager()
 
 ## Connections
-- [[UserSessionManager]] - `uses` [INFERRED]
-- [[fixture_75]] - `references` [EXTRACTED]
-- [[test_shared_memory_write_acl.py]] - `contains` [EXTRACTED]
+- [[UserSessionManager]] - `calls` [EXTRACTED]
+- [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1803
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Owned testing types_2]] - document - .agents/skills/i-integration-qa/SKILL.md
-- [[Skill Integration and regression QA (PRCI)]] - document - .agents/skills/i-integration-qa/SKILL.md
-- [[Steps_2]] - document - .agents/skills/i-integration-qa/SKILL.md
-- [[i-integration-qaSKILL]] - document - .agents/skills/i-integration-qa/SKILL.md
+- [[Skill cd_3]] - document - .github/agents/i-cd.agent.md
+- [[i-cd.agent]] - document - .github/agents/i-cd.agent.md
 
 ## Live Query (requires Dataview plugin)
 

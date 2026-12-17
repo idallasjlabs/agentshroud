@@ -1,23 +1,23 @@
 ---
 source_file: ".agents/agents/sec-offense.md"
 type: "document"
-community: "AgentShroud Red Team Adversarial Tester"
+community: "Community 576"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Red_Team_Adversarial_Tester
+  - community/Community_576
 ---
 
 # AgentShroud Red Team Adversarial Tester
 
 ## Connections
-- [[dot-agentsagentssec-offense]] - `contains` [EXTRACTED]
 - [[Adversary Model]] - `contains` [EXTRACTED]
 - [[Attack Phases]] - `contains` [EXTRACTED]
-- [[Critical Rules_9]] - `contains` [EXTRACTED]
-- [[Infrastructure_3]] - `contains` [EXTRACTED]
-- [[Output_2]] - `contains` [EXTRACTED]
+- [[Critical Rules_2]] - `contains` [EXTRACTED]
+- [[Infrastructure_1]] - `contains` [EXTRACTED]
+- [[Output_1]] - `contains` [EXTRACTED]
 - [[Writing Exploit Tests]] - `contains` [EXTRACTED]
+- [[sec-offense]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester
+#graphify/document #graphify/EXTRACTED #community/Community_576

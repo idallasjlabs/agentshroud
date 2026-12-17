@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/dashboard_bridge.py"
 type: "code"
-community: "_handle"
+community: "Community 1142"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_handle
+  - community/Community_1142
 ---
 
 # _handle()
@@ -17,7 +17,6 @@ tags:
 - [[_pipe()]] - `calls` [EXTRACTED]
 - [[_read_request_headers()]] - `calls` [EXTRACTED]
 - [[dashboard_bridge.py]] - `contains` [EXTRACTED]
-- [[main()_4]] - `indirect_call` [INFERRED]
 - [[rewrite_request_headers()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_handle
+#graphify/code #graphify/EXTRACTED #community/Community_1142

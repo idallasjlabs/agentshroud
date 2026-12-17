@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1942
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[CLI]] - document - skills/openclaw/voice-call/SKILL.md
-- [[Tool]] - document - skills/openclaw/voice-call/SKILL.md
-- [[Voice Call]] - document - skills/openclaw/voice-call/SKILL.md
-- [[voice-callSKILL]] - document - skills/openclaw/voice-call/SKILL.md
+- [[op-wrapper.sh]] - code - docker/scripts/op-wrapper.sh
+- [[op-wrapper.sh script]] - code - docker/scripts/op-wrapper.sh
 
 ## Live Query (requires Dataview plugin)
 

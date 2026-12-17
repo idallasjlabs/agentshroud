@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mc.agent.md"
+source_file: ".omp/agents/i-mc.md"
 type: "document"
-community: "Community 1116"
-location: "L50"
+community: "Community 950"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1116
+  - community/Community_950
 ---
 
 # Phase 7 · Deploy  → `ps/SKILL.md`
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GSDE&G Development Master Checklist_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1116
+#graphify/document #graphify/EXTRACTED #community/Community_950

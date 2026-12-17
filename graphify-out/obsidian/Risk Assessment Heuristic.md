@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/v0.8.0-egress-firewall.md"
 type: "document"
-community: "Feature: Global Monitor-Only Mode (\"Observatory Mode\")"
+community: "Community 825"
 location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feature_Global_Monitor-Only_Mode_Observatory_Mode
+  - community/Community_825
 ---
 
 # Risk Assessment Heuristic
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[v0.8.0 Feature Interactive Egress Firewall (Little Snitch for Agents)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feature_Global_Monitor-Only_Mode_Observatory_Mode
+#graphify/document #graphify/EXTRACTED #community/Community_825

@@ -1,16 +1,21 @@
 ---
-source_file: ""
+source_file: "gateway/security/wazuh_client.py"
 type: "code"
-community: "A2APolicyConfig"
+community: "Community 580"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/Community_580
 ---
 
 # Any
 
 ## Connections
-- [[dot-from_dict()_9]] - `references` [EXTRACTED]
+- [[generate_summary()_3]] - `references` [EXTRACTED]
+- [[get_fim_events()]] - `references` [EXTRACTED]
+- [[get_rootkit_events()]] - `references` [EXTRACTED]
+- [[parse_alert()_1]] - `references` [EXTRACTED]
+- [[read_alerts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/Community_580

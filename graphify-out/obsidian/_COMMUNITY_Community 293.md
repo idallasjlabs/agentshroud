@@ -1,44 +1,42 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 293
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[.cursoragentsi-ux]] - document - .cursor/agents/i-ux.md
-- [[Alert Prioritization Display_3]] - document - .cursor/agents/i-ux.md
-- [[Anti-Patterns to Flag_23]] - document - .cursor/agents/i-ux.md
-- [[CLI  TUI UX_3]] - document - .cursor/agents/i-ux.md
-- [[CLI UX Rules_3]] - document - .cursor/agents/i-ux.md
-- [[Confirmation Patterns_3]] - document - .cursor/agents/i-ux.md
-- [[Content Organization Patterns_3]] - document - .cursor/agents/i-ux.md
-- [[Contextual Actions_3]] - document - .cursor/agents/i-ux.md
-- [[Core Discipline Discover → Define → Design → Validate_3]] - document - .cursor/agents/i-ux.md
-- [[Dashboard UX_3]] - document - .cursor/agents/i-ux.md
-- [[Data Density Rules_3]] - document - .cursor/agents/i-ux.md
-- [[Dependencies_14]] - document - .cursor/agents/i-ux.md
-- [[Drill-Down Pattern_3]] - document - .cursor/agents/i-ux.md
-- [[Error Message Patterns_3]] - document - .cursor/agents/i-ux.md
-- [[Feedback Loops (response time standards)_3]] - document - .cursor/agents/i-ux.md
-- [[Field Design Rules_3]] - document - .cursor/agents/i-ux.md
-- [[Form UX_3]] - document - .cursor/agents/i-ux.md
-- [[Generic Task Flow Template_3]] - document - .cursor/agents/i-ux.md
-- [[Information Architecture_3]] - document - .cursor/agents/i-ux.md
-- [[Interaction Design Patterns_3]] - document - .cursor/agents/i-ux.md
-- [[Navigation Hierarchy Rules_3]] - document - .cursor/agents/i-ux.md
-- [[Nielsen's 10 Heuristics — GSDE&G Application_3]] - document - .cursor/agents/i-ux.md
-- [[Progressive Disclosure_3]] - document - .cursor/agents/i-ux.md
-- [[Progressive Form Pattern (for multi-step workflows)_3]] - document - .cursor/agents/i-ux.md
-- [[Role_157]] - document - .cursor/agents/i-ux.md
-- [[Rules_25]] - document - .cursor/agents/i-ux.md
-- [[Site Alarm Acknowledgment Flow_3]] - document - .cursor/agents/i-ux.md
-- [[Skill UX Expert (UX)_3]] - document - .cursor/agents/i-ux.md
-- [[Usability Audit Checklist_3]] - document - .cursor/agents/i-ux.md
-- [[User Flow Diagrams_3]] - document - .cursor/agents/i-ux.md
-- [[Wayfinding_3]] - document - .cursor/agents/i-ux.md
+- [[About Skills]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Anatomy of a Skill]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Assets (`assets`)]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Body]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Bundled Resources (optional)]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Concise is Key]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Core Principles]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Frontmatter]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Learn Proven Design Patterns]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Progressive Disclosure Design Principle]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Progressive Disclosure Patterns]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[References (`references`)]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[SKILL_238]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[SKILL.md (required)]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Scripts (`scripts`)]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Set Appropriate Degrees of Freedom]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Skill Creation Process]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Skill Creator]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Skill Naming]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Start with Reusable Skill Contents]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Step 1 Understanding the Skill with Concrete Examples]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Step 2 Planning the Reusable Skill Contents]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Step 3 Initializing the Skill]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Step 4 Edit the Skill]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Step 5 Packaging a Skill]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Step 6 Iterate]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Update SKILL]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[What Skills Provide]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[What to Not Include in a Skill]] - document - skills/openclaw/skill-creator/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

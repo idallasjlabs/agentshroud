@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/graphify.md"
+source_file: "docker/config/hermes/skills/graphify/SKILL.md"
 type: "document"
-community: "Community 593"
-location: "L222"
+community: "Community 404"
+location: "L420"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_593
+  - community/Community_404
 ---
 
 # Step 5 - Label communities
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What You Must Do When Invoked_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_593
+#graphify/document #graphify/EXTRACTED #community/Community_404

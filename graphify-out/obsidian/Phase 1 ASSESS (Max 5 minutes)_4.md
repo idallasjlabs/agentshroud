@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-production/SKILL.md"
+source_file: ".omp/agents/i-production.md"
 type: "document"
-community: "Community 735"
-location: "L25"
+community: "Community 668"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_735
+  - community/Community_668
 ---
 
 # Phase 1: ASSESS (Max 5 minutes)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Incident Response Workflow_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_735
+#graphify/document #graphify/EXTRACTED #community/Community_668

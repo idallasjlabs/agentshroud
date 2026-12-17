@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1381
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[cmd_buildkit()]] - code - docker/scripts/docker-cleanup.sh
-- [[cmd_diagnose()]] - code - docker/scripts/docker-cleanup.sh
-- [[cmd_nuclear()]] - code - docker/scripts/docker-cleanup.sh
-- [[cmd_restart()]] - code - docker/scripts/docker-cleanup.sh
-- [[cmd_safe_prune()]] - code - docker/scripts/docker-cleanup.sh
-- [[docker-cleanup.sh]] - code - docker/scripts/docker-cleanup.sh
-- [[docker-cleanup.sh script]] - code - docker/scripts/docker-cleanup.sh
-- [[usage()_2]] - code - docker/scripts/docker-cleanup.sh
+- [[AgentShroud Session Issue Register — 2026-03-14]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
+- [[Issue Register]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
+- [[Linked Artifacts]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
+- [[Recommended Next Closure Sequence]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
+- [[Summary_34]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
+- [[session-issue-register-2026-03-14]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,28 +1,78 @@
 ---
-source_file: "gateway/security/progressive_trust_config.py"
+source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "ToolACLEnforcer"
-location: "L34"
+community: "Community 6"
+location: "L29"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - graphify/INFERRED
+  - community/Community_6
 ---
 
 # TrustLevel
 
 ## Connections
-- [[dot-get_next_trust_level()]] - `references` [EXTRACTED]
-- [[dot-get_previous_trust_level()]] - `references` [EXTRACTED]
-- [[dot-get_trust_level_order()]] - `references` [EXTRACTED]
-- [[dot-is_tool_allowed()_1]] - `references` [EXTRACTED]
-- [[Enum_26]] - `inherits` [EXTRACTED]
+- [[.__init__()_142]] - `references` [EXTRACTED]
+- [[._force_demotion()]] - `references` [EXTRACTED]
+- [[._promotion_allowed()]] - `references` [EXTRACTED]
+- [[._score_to_level()]] - `references` [EXTRACTED]
+- [[._update_score()]] - `references` [EXTRACTED]
+- [[.get_trust()]] - `references` [EXTRACTED]
+- [[.record_failure()]] - `references` [EXTRACTED]
+- [[.record_success()]] - `references` [EXTRACTED]
+- [[.record_violation()]] - `references` [EXTRACTED]
+- [[.register_agent()]] - `references` [EXTRACTED]
+- [[IntEnum]] - `inherits` [EXTRACTED]
+- [[PIISanitizer_3]] - `uses` [INFERRED]
+- [[ProgressiveTrustConfig]] - `uses` [INFERRED]
+- [[ProgressiveTrustConfig_2]] - `uses` [INFERRED]
+- [[SecurityPipeline_1]] - `uses` [INFERRED]
+- [[TestActionGating]] - `uses` [INFERRED]
+- [[TestAgentIsolation]] - `uses` [INFERRED]
+- [[TestAgentRegistration]] - `uses` [INFERRED]
+- [[TestBackwardCompat]] - `uses` [INFERRED]
+- [[TestBotIdIsolationInSharedMemory]] - `uses` [INFERRED]
+- [[TestConfig]] - `uses` [INFERRED]
+- [[TestCrossBotTrustPivot]] - `uses` [INFERRED]
+- [[TestDriftDetector]] - `uses` [INFERRED]
+- [[TestDriftDetectorHardened]] - `uses` [INFERRED]
+- [[TestEgressFilter]] - `uses` [INFERRED]
+- [[TestEgressSSRF]] - `uses` [INFERRED]
+- [[TestEncryptedStore]] - `uses` [INFERRED]
+- [[TestEnforcementMode]] - `uses` [INFERRED]
+- [[TestEnforcementModeResolver]] - `uses` [INFERRED]
 - [[TestEnumMapping]] - `uses` [INFERRED]
+- [[TestGatedPromotion]] - `uses` [INFERRED]
+- [[TestHermesDashboardBridgeReachability]] - `uses` [INFERRED]
+- [[TestHermesDashboardForwarderBinding]] - `uses` [INFERRED]
+- [[TestHermesEgressAllowlist]] - `uses` [INFERRED]
+- [[TestHermesTrustSeeding]] - `uses` [INFERRED]
+- [[TestHistory]] - `uses` [INFERRED]
+- [[TestPersistence_2]] - `uses` [INFERRED]
 - [[TestProgressiveTrustConfigUnit]] - `uses` [INFERRED]
-- [[Trust levels from untrusted to verified.]] - `rationale_for` [EXTRACTED]
-- [[_fast_ladder()]] - `uses` [INFERRED]
-- [[progressive_trust_config.py]] - `contains` [EXTRACTED]
+- [[TestPromptGuard_1]] - `uses` [INFERRED]
+- [[TestPromptGuardEvasion]] - `uses` [INFERRED]
+- [[TestSecureZero]] - `uses` [INFERRED]
+- [[TestSessionPathSeparation]] - `uses` [INFERRED]
+- [[TestToolACLComposition]] - `uses` [INFERRED]
+- [[TestToolGating]] - `uses` [INFERRED]
+- [[TestTrustLevels_1]] - `uses` [INFERRED]
+- [[TestTrustManager]] - `uses` [INFERRED]
+- [[TestTrustManagerHardened]] - `uses` [INFERRED]
+- [[TestTrustProgression]] - `uses` [INFERRED]
+- [[TestTypedViolations]] - `uses` [INFERRED]
+- [[TrustLevel]] - `uses` [INFERRED]
+- [[TrustLevel_2]] - `uses` [INFERRED]
+- [[TrustManager_4]] - `uses` [INFERRED]
+- [[ViolationType]] - `uses` [INFERRED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_e2e.py]] - `imports` [EXTRACTED]
 - [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
-- [[trust_manager.py]] - `imports` [EXTRACTED]
+- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports` [EXTRACTED]
+- [[test_security_integration.py]] - `imports` [EXTRACTED]
+- [[test_security_regressions_v1_2.py]] - `imports` [EXTRACTED]
+- [[test_trust_manager.py]] - `imports` [EXTRACTED]
+- [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/INFERRED #community/Community_6

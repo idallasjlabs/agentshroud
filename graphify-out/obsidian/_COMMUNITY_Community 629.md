@@ -25,7 +25,7 @@ members: 20
 - [[Prefill headers from CLI]] - document - skills/openclaw/himalaya/references/message-composition.md
 - [[Reply (opens editor with quoted message)]] - document - skills/openclaw/himalaya/references/message-composition.md
 - [[Send from stdin]] - document - skills/openclaw/himalaya/references/message-composition.md
-- [[Tips_4]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Tips_3]] - document - skills/openclaw/himalaya/references/message-composition.md
 - [[`multipart`]] - document - skills/openclaw/himalaya/references/message-composition.md
 - [[`part`]] - document - skills/openclaw/himalaya/references/message-composition.md
 

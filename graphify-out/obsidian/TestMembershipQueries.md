@@ -1,21 +1,23 @@
 ---
 source_file: "gateway/tests/test_group_config.py"
 type: "code"
-community: "GroupConfig"
+community: "Community 12"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupConfig
+  - community/Community_12
 ---
 
 # TestMembershipQueries
 
 ## Connections
-- [[dot-test_get_all_member_ids()]] - `method` [EXTRACTED]
-- [[dot-test_get_user_groups_member()]] - `method` [EXTRACTED]
-- [[dot-test_get_user_groups_multi_group()]] - `method` [EXTRACTED]
-- [[dot-test_get_user_groups_non_member()]] - `method` [EXTRACTED]
+- [[.test_get_all_member_ids()]] - `method` [EXTRACTED]
+- [[.test_get_user_groups_member()]] - `method` [EXTRACTED]
+- [[.test_get_user_groups_multi_group()]] - `method` [EXTRACTED]
+- [[.test_get_user_groups_non_member()]] - `method` [EXTRACTED]
+- [[GroupConfig]] - `uses` [INFERRED]
+- [[TeamsConfig]] - `uses` [INFERRED]
 - [[test_group_config.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupConfig
+#graphify/code #graphify/EXTRACTED #community/Community_12

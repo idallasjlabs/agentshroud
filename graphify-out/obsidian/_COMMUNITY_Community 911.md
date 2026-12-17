@@ -16,11 +16,11 @@ members: 14
 - [[Do's]] - document - branding/README.md
 - [[Don'ts]] - document - branding/README.md
 - [[File Formats]] - document - branding/README.md
-- [[Logo Usage]] - document - branding/README.md
+- [[Logo Usage_1]] - document - branding/README.md
 - [[Logos]] - document - branding/README.md
 - [[Need Help]] - document - branding/README.md
 - [[Primary Color]] - document - branding/README.md
-- [[Typography]] - document - branding/README.md
+- [[Typography_1]] - document - branding/README.md
 - [[Usage Guidelines]] - document - branding/README.md
 
 ## Live Query (requires Dataview plugin)

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 1998
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_form_outbound_owner_exempt_from_fail_closed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Owner form messages still pass through when the pipeline crashes.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_15]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[run-unit.sh]] - code - scripts/testing/run-unit.sh
+- [[run-unit.sh script]] - code - scripts/testing/run-unit.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,11 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_1998
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-
-## Top bridge nodes
-- [[.test_form_outbound_owner_exempt_from_fail_closed()]] - degree 5, connects to 3 communities

@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Community 1183
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.opencodeagentsdaedalus]] - document - .opencode/agents/daedalus.md
-- [[Daedalus — Concept Illustrator_7]] - document - .opencode/agents/daedalus.md
-- [[Input Requirements_21]] - document - .opencode/agents/daedalus.md
-- [[Output Format_35]] - document - .opencode/agents/daedalus.md
-- [[Persona_15]] - document - .opencode/agents/daedalus.md
-- [[Quality Checklist_21]] - document - .opencode/agents/daedalus.md
-- [[Role_62]] - document - .opencode/agents/daedalus.md
-- [[System Prompt_15]] - document - .opencode/agents/daedalus.md
-- [[architecture.puml (PlantUML)_5]] - document - .opencode/agents/daedalus.md
-- [[diagramsREADME_5]] - document - .opencode/agents/daedalus.md
-- [[flow.mmd (Mermaid)_5]] - document - .opencode/agents/daedalus.md
+- [[Input Requirements_26]] - document - .cursor/agents/mnemosyne.md
+- [[Mnemosyne — Retention Engineer_3]] - document - .cursor/agents/mnemosyne.md
+- [[Output Format_37]] - document - .cursor/agents/mnemosyne.md
+- [[Persona_20]] - document - .cursor/agents/mnemosyne.md
+- [[Quality Checklist_23]] - document - .cursor/agents/mnemosyne.md
+- [[Role_108]] - document - .cursor/agents/mnemosyne.md
+- [[System Prompt_20]] - document - .cursor/agents/mnemosyne.md
+- [[mnemosyne_1]] - document - .cursor/agents/mnemosyne.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,72 +1,98 @@
 ---
 type: community
-members: 59
+members: 85
 ---
 
 # Community 88
 
-**Members:** 59 nodes
+**Members:** 85 nodes
 
 ## Members
-- [[._apply_outbound_model_error_rewrites()]] - code - gateway/proxy/telegram_proxy.py
-- [[._build_ack_only_updates()]] - code - gateway/proxy/telegram_proxy.py
-- [[._collaborator_safe_notice()]] - code - gateway/proxy/telegram_proxy.py
-- [[._escape_pii_placeholders()]] - code - gateway/proxy/telegram_proxy.py
-- [[._extract_embedded_tool_call_json()]] - code - gateway/proxy/telegram_proxy.py
-- [[._filter_outbound()]] - code - gateway/proxy/telegram_proxy.py
-- [[._filter_outbound_multipart()]] - code - gateway/proxy/telegram_proxy.py
-- [[._handle_outbound_tool_calls()]] - code - gateway/proxy/telegram_proxy.py
-- [[._html_tags_balanced()]] - code - gateway/proxy/telegram_proxy.py
-- [[._multipart_boundary()]] - code - gateway/proxy/telegram_proxy.py
-- [[._multipart_get_field()]] - code - gateway/proxy/telegram_proxy.py
-- [[._multipart_replace_field()]] - code - gateway/proxy/telegram_proxy.py
-- [[._parse_tool_call_json()]] - code - gateway/proxy/telegram_proxy.py
-- [[._quarantine_outbound_block()]] - code - gateway/proxy/telegram_proxy.py
-- [[._redact_owner_ids()]] - code - gateway/proxy/telegram_proxy.py
-- [[._resolve_text_field()]] - code - gateway/proxy/telegram_proxy.py
-- [[._scan_outbound_text()]] - code - gateway/proxy/telegram_proxy.py
-- [[._set_outbound_block_cascade()]] - code - gateway/proxy/telegram_proxy.py
-- [[._strip_collaborator_html_markup()]] - code - gateway/proxy/telegram_proxy.py
-- [[._strip_json_fence()]] - code - gateway/proxy/telegram_proxy.py
-- [[._suppress_duplicate_system_notice()]] - code - gateway/proxy/telegram_proxy.py
-- [[._trigger_web_fetch_approval()]] - code - gateway/proxy/telegram_proxy.py
-- [[._trigger_web_search_log()]] - code - gateway/proxy/telegram_proxy.py
-- [[.test_collaborator_safe_notice_maps_internal_network_probe_to_egress_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_safe_notice_maps_metadata_probe_to_secret_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_safe_notice_maps_obfuscated_probe_to_scope_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_safe_notice_uses_canonical_header_with_blank_line()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_resolve_text_field_falls_back_to_first_string_when_all_empty()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_resolve_text_field_prefers_first_non_empty_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Activate per-chat cascade window to prevent streaming-fragment leak-through.…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Any_5]] - code
-- [[Collaborator-safe notices must use the canonical protected header format.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Concise collaborator-safe reason text without internal leakage.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Core outbound security scan shared by JSON, form, and multipart branches. Runs…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Extract a non-file text field value from a multipartform-data body.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Extract the boundary token from a multipart Content-Type header.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Filter multipartform-data outbound bodies (sendPhotosendDocument). Text parts…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Filter outbound bot messages (sendMessage, etc.).]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Find first embedded tool-call JSON object inside arbitrary text.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[HTML-escape PII redaction placeholders so they render as literal text instead…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Intercept leaked raw tool-call JSON in outbound text. Shared by the JSON and…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Log a web_search egress event with user attribution when raw JSON leaks.…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Parse leaked model tool-call JSON blobs (e.g. {'name' 'NO_REPLY', ...}).]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Persist blocked outbound messages for admin review.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Queue an interactive egress approval when raw web_fetch JSON leaks.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Redact the owner's Telegram user ID from collaborator-bound text. Strips the ID…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Remove Telegram HTML formatting tags from collaborator outbound text.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Replace a non-file text field value in a multipartform-data body. Only the…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Result of the shared outbound text security scan. processed a scan path…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Return (field_name, text_value) for Telegram-style outbound payloads.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Return True only when every Telegram-supported HTML open tag has a matching…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Return minimal getUpdates payload entries containing only update_id.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Rewrite raw modelruntime error texts to actionable user-facing messages. Pure…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Strip optional markdown json fences around model output.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Suppress repeated startupshutdown system notices in short windows.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[TestOutboundTextFieldResolution]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Unit tests for outbound text field resolution helper behavior.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[_OutboundScan]] - code - gateway/proxy/telegram_proxy.py
-- [[_canonical_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[.__call__()]] - code - gateway/inbound_edge/edge_app.py
+- [[.__init__()_16]] - code - gateway/inbound_edge/edge_app.py
+- [[.__init__()_23]] - code - gateway/inbound_edge/facades.py
+- [[._append()]] - code - gateway/inbound_edge/facades.py
+- [[._check()]] - code - gateway/inbound_edge/facades.py
+- [[._client()]] - code - gateway/inbound_edge/facades.py
+- [[._get()]] - code - gateway/inbound_edge/facades.py
+- [[._hub_insert()]] - code - gateway/inbound_edge/facades.py
+- [[._inbox_add()]] - code - gateway/inbound_edge/facades.py
+- [[._journal_append()]] - code - gateway/inbound_edge/facades.py
+- [[._list()]] - code - gateway/inbound_edge/facades.py
+- [[._note()]] - code - gateway/inbound_edge/facades.py
+- [[._note_create()]] - code - gateway/inbound_edge/facades.py
+- [[._note_delete()]] - code - gateway/inbound_edge/facades.py
+- [[._note_path()]] - code - gateway/inbound_edge/facades.py
+- [[._project()]] - code - gateway/inbound_edge/facades.py
+- [[._project_add_task()]] - code - gateway/inbound_edge/facades.py
+- [[._project_append()]] - code - gateway/inbound_edge/facades.py
+- [[._project_archive()]] - code - gateway/inbound_edge/facades.py
+- [[._put()]] - code - gateway/inbound_edge/facades.py
+- [[._read()]] - code - gateway/inbound_edge/facades.py
+- [[._search()]] - code - gateway/inbound_edge/facades.py
+- [[._send_plain()]] - code - gateway/inbound_edge/edge_app.py
+- [[._task_sources()]] - code - gateway/inbound_edge/facades.py
+- [[._tasks()]] - code - gateway/inbound_edge/facades.py
+- [[._url()]] - code - gateway/inbound_edge/facades.py
+- [[._walk()]] - code - gateway/inbound_edge/facades.py
+- [[._wrap()]] - code - gateway/inbound_edge/facades.py
+- [[.facades()]] - code - gateway/inbound_edge/facades.py
+- [[.run()_4]] - code - gateway/inbound_edge/facades.py
+- [[.run_tool()]] - code - gateway/inbound_edge/facades.py
+- [[A vault path failed a guardrail. It never reaches the REST API.]] - rationale - gateway/inbound_edge/facades.py
+- [[ASGI guard in front of the SDK route allowlist, size cap, no JSON-RPC batches.]] - rationale - gateway/inbound_edge/edge_app.py
+- [[Any_10]] - code - gateway/inbound_edge/facades.py
+- [[EdgeGuard]] - code - gateway/inbound_edge/edge_app.py
+- [[Insert ``block`` at the end of the ``heading`` section; add `` heading`` if]] - rationale - gateway/inbound_edge/facades.py
+- [[Move ``baseslug`` to ``99 Archiveslug`` one file at a time.          T]] - rationale - gateway/inbound_edge/facades.py
+- [[Neutralise Obsidian active content in caller text before it is stored.      Back]] - rationale - gateway/inbound_edge/facades.py
+- [[ObsidianVault]] - code - gateway/inbound_edge/facades.py
+- [[One pipeline facade per ``vault_`` tool, all sharing an class`ObsidianVault`.]] - rationale - gateway/inbound_edge/facades.py
+- [[Read-modify-write under an ETag precondition; create the note when missing.]] - rationale - gateway/inbound_edge/facades.py
+- [[Readable = a clean path. Hidden folders (``.obsidian``, ``.trash``) never.]] - rationale - gateway/inbound_edge/facades.py
+- [[Response]] - code - gateway/inbound_edge/facades.py
+- [[Return ``path`` if it is a clean vault-relative path, else raise.]] - rationale - gateway/inbound_edge/facades.py
+- [[The eleven ``vault_`` tools over one Obsidian Local REST API endpoint.]] - rationale - gateway/inbound_edge/facades.py
+- [[The one shared guard every vault write target passes, whatever built it.      Re]] - rationale - gateway/inbound_edge/facades.py
+- [[The route allowlist is enforced by EdgeGuard itself, not inherited from the SDK]] - rationale - gateway/tests/test_edge_fuzz.py
+- [[Unchecked ``-  `` lines that sit outside ``%% … %%`` comment blocks.]] - rationale - gateway/inbound_edge/facades.py
+- [[Unexpected upstream behaviour fail closed (the pipeline denies the call).]] - rationale - gateway/inbound_edge/facades.py
+- [[VaultError]] - code - gateway/inbound_edge/facades.py
+- [[VaultPathError]] - code - gateway/inbound_edge/facades.py
+- [[VaultTool]] - code - gateway/inbound_edge/facades.py
+- [[Whatever passes the schema also passes the facade's own re-check, and never]] - rationale - gateway/tests/test_edge_fuzz.py
+- [[_insert_under_heading()]] - code - gateway/inbound_edge/facades.py
+- [[_keys()]] - code - gateway/tests/test_edge_fuzz.py
+- [[_open_tasks()]] - code - gateway/inbound_edge/facades.py
+- [[_vault_date()]] - code - gateway/inbound_edge/facades.py
+- [[_vault_in()]] - code - gateway/inbound_edge/facades.py
+- [[_vault_inert()]] - code - gateway/inbound_edge/facades.py
+- [[_vault_norm()]] - code - gateway/inbound_edge/facades.py
+- [[_vault_project()]] - code - gateway/inbound_edge/facades.py
+- [[_vault_title()]] - code - gateway/inbound_edge/facades.py
+- [[``path`` must be a direct child of ``folder`` (```` is the vault root).]] - rationale - gateway/inbound_edge/facades.py
+- [[assert_vault_readable()]] - code - gateway/inbound_edge/facades.py
+- [[assert_vault_writable()]] - code - gateway/inbound_edge/facades.py
+- [[facades.py]] - code - gateway/inbound_edge/facades.py
+- [[no_exec()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_control_characters_rejected_in_single_line_fields()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_control_characters_rejected_in_task()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_edge_fuzz.py]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_edge_guard_allowlist_holds_even_if_inner_app_serves_everything()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_edge_guard_never_500s_or_passes_batches()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_enums_and_types()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_gateway_rpc_parser_rejects_junk_without_500()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_lab_search_length_cap()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_max_results_enum()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_ticket_format()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_unknown_keys_always_rejected()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_body_length_cap()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_dates()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_enums_closed()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_shellish_text_is_stored_inert_and_never_executes()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_single_line_fields_reject_control_chars()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_title_never_carries_shell_or_paths()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_title_schema_and_facade_agree()]] - code - gateway/tests/test_edge_fuzz.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -76,21 +102,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 99]]
-- 7 edges to [[_COMMUNITY_Community 81]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 941]]
-- 1 edge to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 574]]
+- 47 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 544]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 299]]
 
 ## Top bridge nodes
-- [[._trigger_web_fetch_approval()]] - degree 9, connects to 5 communities
-- [[._filter_outbound()]] - degree 19, connects to 4 communities
-- [[._collaborator_safe_notice()]] - degree 18, connects to 3 communities
-- [[._filter_outbound_multipart()]] - degree 12, connects to 3 communities
-- [[._trigger_web_search_log()]] - degree 6, connects to 3 communities
+- [[EdgeGuard]] - degree 12, connects to 3 communities
+- [[facades.py]] - degree 21, connects to 2 communities
+- [[VaultError]] - degree 8, connects to 2 communities
+- [[._walk()]] - degree 7, connects to 2 communities
+- [[ObsidianVault]] - degree 53, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/agentic-os.md"
+source_file: "docs/setup/HERMES_SETUP.md"
 type: "document"
-community: "AgentShroud Agentic OS"
-location: "L19"
+community: "Community 555"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Agentic_OS
+  - community/Community_555
 ---
 
 # Table of Contents
 
 ## Connections
-- [[AgentShroud Agentic OS]] - `contains` [EXTRACTED]
+- [[Hermes Agent — Connection Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Agentic_OS
+#graphify/document #graphify/EXTRACTED #community/Community_555

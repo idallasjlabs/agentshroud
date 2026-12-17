@@ -1,16 +1,19 @@
 ---
-source_file: ""
+source_file: "gateway/approval_queue/group_router.py"
 type: "code"
-community: "DockerEngine"
+community: "Community 348"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/Community_348
 ---
 
 # Any
 
 ## Connections
-- [[dot-inspect()]] - `references` [EXTRACTED]
+- [[.__init__()_4]] - `references` [EXTRACTED]
+- [[._default_send()]] - `references` [EXTRACTED]
+- [[ApprovalRequest_3]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/DockerEngine
+#graphify/code #graphify/EXTRACTED #community/Community_348

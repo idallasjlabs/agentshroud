@@ -15,8 +15,8 @@ tags:
 - [[10. Troubleshooting]] - `contains` [EXTRACTED]
 - [[Available MCP Servers_6]] - `contains` [EXTRACTED]
 - [[MCP Troubleshooting_6]] - `contains` [EXTRACTED]
-- [[Role_106]] - `contains` [EXTRACTED]
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-mcpmSKILL]] - `contains` [EXTRACTED]
+- [[Role_236]] - `contains` [EXTRACTED]
+- [[SKILL_89]] - `contains` [EXTRACTED]
+- [[SKILL_108]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_333

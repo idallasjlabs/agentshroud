@@ -1,23 +1,23 @@
 ---
 source_file: ".agents/agents/hermes.md"
 type: "document"
-community: "Hermes — Reference Verifier"
+community: "Community 1173"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hermes__Reference_Verifier
+  - community/Community_1173
 ---
 
 # Hermes — Reference Verifier
 
 ## Connections
-- [[dot-agentsagentshermes]] - `contains` [EXTRACTED]
-- [[Input Requirements_24]] - `contains` [EXTRACTED]
-- [[Output Format_32]] - `contains` [EXTRACTED]
-- [[Persona_24]] - `contains` [EXTRACTED]
-- [[Quality Checklist_24]] - `contains` [EXTRACTED]
-- [[Role_69]] - `contains` [EXTRACTED]
-- [[System Prompt_24]] - `contains` [EXTRACTED]
+- [[Input Requirements_5]] - `contains` [EXTRACTED]
+- [[Output Format_3]] - `contains` [EXTRACTED]
+- [[Persona_3]] - `contains` [EXTRACTED]
+- [[Quality Checklist_4]] - `contains` [EXTRACTED]
+- [[Role_7]] - `contains` [EXTRACTED]
+- [[System Prompt_3]] - `contains` [EXTRACTED]
+- [[hermes]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier
+#graphify/document #graphify/EXTRACTED #community/Community_1173

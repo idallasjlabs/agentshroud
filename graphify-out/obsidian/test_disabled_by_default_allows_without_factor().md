@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_mfa_guard.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "Community 47"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/Community_47
 ---
 
 # test_disabled_by_default_allows_without_factor()
 
 ## Connections
-- [[MFAGuard]] - `calls` [EXTRACTED]
-- [[MFAResult]] - `uses` [INFERRED]
+- [[MFAGuard_2]] - `calls` [EXTRACTED]
 - [[test_mfa_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_47

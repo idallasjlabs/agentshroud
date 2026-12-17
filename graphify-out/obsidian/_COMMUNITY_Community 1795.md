@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1795
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.agentsagentsi-integration-qa]] - document - .agents/agents/i-integration-qa.md
-- [[Playbook_2]] - document - .agents/agents/i-integration-qa.md
-- [[Testing types owned (priority order)_2]] - document - .agents/agents/i-integration-qa.md
-- [[i-integration-qa — Integration and regression QA (PRCI)]] - document - .agents/agents/i-integration-qa.md
+- [[Skill scrum]] - document - .agents/agents/i-scrum.md
+- [[i-scrum]] - document - .agents/agents/i-scrum.md
 
 ## Live Query (requires Dataview plugin)
 

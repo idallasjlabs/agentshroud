@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "test_soc_edge.py"
+community: "Community 226"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/Community_226
 ---
 
 # state()
 
 ## Connections
-- [[ProgressiveLockdown]] - `uses` [INFERRED]
-- [[fixture_97]] - `references` [EXTRACTED]
+- [[ProgressiveLockdown]] - `calls` [EXTRACTED]
 - [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/Community_226

@@ -1,11 +1,11 @@
 ---
 source_file: "skills/openclaw/camsnap/SKILL.md"
 type: "concept"
-community: "camsnap/SKILL.md"
+community: "Community 1816"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/camsnap/SKILLmd
+  - community/Community_1816
 ---
 
 # ffmpeg dependency
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[camsnap CLI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/camsnap/SKILLmd
+#graphify/concept #graphify/EXTRACTED #community/Community_1816

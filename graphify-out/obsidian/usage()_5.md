@@ -1,18 +1,18 @@
 ---
-source_file: "skills/openclaw/tmux/scripts/find-sessions.sh"
+source_file: "skills/openclaw/openai-whisper-api/scripts/transcribe.sh"
 type: "code"
-community: "find-sessions.sh"
+community: "Community 1746"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/find-sessionssh
+  - community/Community_1746
 ---
 
 # usage()
 
 ## Connections
-- [[find-sessions.sh]] - `defines` [EXTRACTED]
-- [[find-sessions.sh script]] - `calls` [EXTRACTED]
+- [[transcribe.sh]] - `defines` [EXTRACTED]
+- [[transcribe.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/find-sessionssh
+#graphify/code #graphify/EXTRACTED #community/Community_1746

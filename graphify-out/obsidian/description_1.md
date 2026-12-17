@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/package.json"
-type: "code"
-community: "hermes/skills/i-browser/package.json"
-location: "L4"
+source_file: "docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md"
+type: "document"
+community: "Community 1102"
+location: "L11"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-browser/packagejson
+  - community/Community_1102
 ---
 
-# description
+# Description
 
 ## Connections
-- [[hermesskillsi-browserpackage.json]] - `contains` [EXTRACTED]
+- [[AGENTSHROUD_MODE_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-browser/packagejson
+#graphify/document #graphify/EXTRACTED #community/Community_1102

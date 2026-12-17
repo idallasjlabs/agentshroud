@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "firmware/voice-terminal/test/test_wakeword_state/stubs/bsp/esp-bsp.h"
 type: "code"
-community: "iot_button_register_cb"
+community: "Community 1611"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iot_button_register_cb
+  - community/Community_1611
 ---
 
 # button_handle_t
@@ -13,4 +14,4 @@ tags:
 ## Connections
 - [[bsp_iot_button_create()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iot_button_register_cb
+#graphify/code #graphify/EXTRACTED #community/Community_1611

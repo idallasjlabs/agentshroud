@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "AgentShroud Prerequisites"
+community: "Community 442"
 location: "L490"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Prerequisites
+  - community/Community_442
 ---
 
 # 🔐 Security Requirements
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[AgentShroud Prerequisites]] - `contains` [EXTRACTED]
 - [[Network Security]] - `contains` [EXTRACTED]
-- [[Secrets Management_1]] - `contains` [EXTRACTED]
+- [[Secrets Management]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Prerequisites
+#graphify/document #graphify/EXTRACTED #community/Community_442

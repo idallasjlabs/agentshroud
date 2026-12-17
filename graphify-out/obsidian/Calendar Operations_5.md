@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-icloud.agent.md"
+source_file: ".opencode/agents/icloud.md"
 type: "document"
-community: "Community 404"
-location: "L21"
+community: "Community 353"
+location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_404
+  - community/Community_353
 ---
 
 # Calendar Operations
@@ -16,6 +16,6 @@ tags:
 - [[Delete Event_5]] - `contains` [EXTRACTED]
 - [[List Events_5]] - `contains` [EXTRACTED]
 - [[Update Event_5]] - `contains` [EXTRACTED]
-- [[iCloud Services_6]] - `contains` [EXTRACTED]
+- [[iCloud Services_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_404
+#graphify/document #graphify/EXTRACTED #community/Community_353

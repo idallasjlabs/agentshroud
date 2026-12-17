@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 893
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.ompagentssec-defense]] - document - .omp/agents/sec-defense.md
-- [[AgentShroud Blue Team Security Auditor_4]] - document - .omp/agents/sec-defense.md
-- [[Audit Procedure_4]] - document - .omp/agents/sec-defense.md
-- [[Critical Rules_4]] - document - .omp/agents/sec-defense.md
-- [[Heat Map Legend_4]] - document - .omp/agents/sec-defense.md
-- [[Infrastructure_4]] - document - .omp/agents/sec-defense.md
-- [[Loss Categories_4]] - document - .omp/agents/sec-defense.md
-- [[Methodology_4]] - document - .omp/agents/sec-defense.md
-- [[Output Format_8]] - document - .omp/agents/sec-defense.md
-- [[Phase 1 Code-Level Module Audit_4]] - document - .omp/agents/sec-defense.md
-- [[Phase 2 Heat Map Reconstruction_4]] - document - .omp/agents/sec-defense.md
-- [[Phase 3 Integration Gap Analysis_4]] - document - .omp/agents/sec-defense.md
-- [[Phase 4 Configuration Audit_4]] - document - .omp/agents/sec-defense.md
-- [[Phase 5 Steve Hay's Specific Probes_4]] - document - .omp/agents/sec-defense.md
-- [[Unsafe Control Actions (UCAs)_4]] - document - .omp/agents/sec-defense.md
+- [[Anti-Patterns to Flag_42]] - document - .opencode/agents/i-sec.md
+- [[Core Principle_5]] - document - .opencode/agents/i-sec.md
+- [[Layer 1 Application Security_5]] - document - .opencode/agents/i-sec.md
+- [[Layer 2 Container Security_5]] - document - .opencode/agents/i-sec.md
+- [[Layer 3 Network Security_5]] - document - .opencode/agents/i-sec.md
+- [[Layer 4 Data Flow Security_5]] - document - .opencode/agents/i-sec.md
+- [[Output Format_78]] - document - .opencode/agents/i-sec.md
+- [[Review Layers_5]] - document - .opencode/agents/i-sec.md
+- [[Role_209]] - document - .opencode/agents/i-sec.md
+- [[SecureClaw-Specific Threat Model_5]] - document - .opencode/agents/i-sec.md
+- [[Skill Security Review (SEC)_5]] - document - .opencode/agents/i-sec.md
+- [[Verification Commands_5]] - document - .opencode/agents/i-sec.md
+- [[i-sec_3]] - document - .opencode/agents/i-sec.md
 
 ## Live Query (requires Dataview plugin)
 

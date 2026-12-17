@@ -1,35 +1,32 @@
 ---
 type: community
-members: 22
+members: 19
 ---
 
 # Community 550
 
-**Members:** 22 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[ASCII Art (fallback — no renderer available)_5]] - document - .github/agents/i-ti.agent.md
-- [[Anti-Patterns to Flag_56]] - document - .github/agents/i-ti.agent.md
-- [[Architecture (C4  block) — System boundaries and components_5]] - document - .github/agents/i-ti.agent.md
-- [[Brand Theme Block (Mermaid)_5]] - document - .github/agents/i-ti.agent.md
-- [[Core Discipline Understand → Diagram → Validate → Export_5]] - document - .github/agents/i-ti.agent.md
-- [[Data Flow — How data moves and transforms_5]] - document - .github/agents/i-ti.agent.md
-- [[Dependencies_42]] - document - .github/agents/i-ti.agent.md
-- [[Diagram Types and Data Lakehouse Examples_5]] - document - .github/agents/i-ti.agent.md
-- [[ER Diagram — Table relationships and control schema_5]] - document - .github/agents/i-ti.agent.md
-- [[File and Directory Conventions_5]] - document - .github/agents/i-ti.agent.md
-- [[Gantt — Daily pipeline schedule_5]] - document - .github/agents/i-ti.agent.md
-- [[Online renderer_5]] - document - .github/agents/i-ti.agent.md
-- [[Render locally with mmdc_5]] - document - .github/agents/i-ti.agent.md
-- [[Rendering and Export_5]] - document - .github/agents/i-ti.agent.md
-- [[Role_232]] - document - .github/agents/i-ti.agent.md
-- [[Rules_58]] - document - .github/agents/i-ti.agent.md
-- [[Sequence — Order of operations between systems_5]] - document - .github/agents/i-ti.agent.md
-- [[Skill Technical Illustrator (TI)_5]] - document - .github/agents/i-ti.agent.md
-- [[State Diagram — Job or process lifecycle_5]] - document - .github/agents/i-ti.agent.md
-- [[Validate syntax without exporting_5]] - document - .github/agents/i-ti.agent.md
-- [[Validation Checklist_21]] - document - .github/agents/i-ti.agent.md
-- [[i-ti.agent]] - document - .github/agents/i-ti.agent.md
+- [[1. Check MCP Configuration_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[2. Test GitHub MCP Server_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[3. Test Atlassian MCP Server_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[4. Test AWS API MCP Server_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Common Issues & Fixes_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Diagnostic Capabilities_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Diagnostic Workflow_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue AWS credentials not found_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue Atlassian OAuth token expired_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue Docker not found_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue GitHub MCP authentication failed_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue npx not found_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue uvx not found_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Output Format_90]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Related Skills_76]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Role_235]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[SKILL_107]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[When to Invoke_20]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

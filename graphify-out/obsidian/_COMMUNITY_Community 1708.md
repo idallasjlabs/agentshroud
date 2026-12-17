@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1708
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_148]] - document - docker/config/openclaw/skills/i-sav/README.md
-- [[Related Skills_78]] - document - docker/config/openclaw/skills/i-sav/README.md
-- [[System Audit Vault_1]] - document - docker/config/openclaw/skills/i-sav/README.md
-- [[Usage_88]] - document - docker/config/openclaw/skills/i-sav/README.md
-- [[openclawskillsi-savREADME]] - document - docker/config/openclaw/skills/i-sav/README.md
+- [[Current Status_11]] - document - docs/testing/README.md
+- [[Planned Documents_6]] - document - docs/testing/README.md
+- [[README_126]] - document - docs/testing/README.md
+- [[Testing Documentation]] - document - docs/testing/README.md
 
 ## Live Query (requires Dataview plugin)
 

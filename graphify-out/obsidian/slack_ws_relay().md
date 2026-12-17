@@ -1,22 +1,19 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "_FakeWSConnect"
-location: "L4763"
+community: "Community 1"
+location: "L4769"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeWSConnect
+  - community/Community_1
 ---
 
 # slack_ws_relay()
 
 ## Connections
-- [[WebSocket relay for Slack Socket Mode inbound traffic. Bot connects here…]] - `rationale_for` [EXTRACTED]
-- [[_bot_to_upstream()]] - `contains` [EXTRACTED]
-- [[_upstream_to_bot()]] - `contains` [EXTRACTED]
-- [[ingest_apimain.py]] - `contains` [EXTRACTED]
-- [[upstream()]] - `indirect_call` [INFERRED]
-- [[websocket_8]] - `references` [EXTRACTED]
+- [[WebSocket_2]] - `references` [EXTRACTED]
+- [[WebSocket relay for Slack Socket Mode inbound traffic.      Bot connects here (w]] - `rationale_for` [EXTRACTED]
+- [[main.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeWSConnect
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,28 +1,28 @@
 ---
-source_file: ".agents/agents/socrates.md"
+source_file: ".cursor/agents/socrates.md"
 type: "document"
-community: "Socrates — Dialogue Architect"
+community: "Community 583"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/Community_583
 ---
 
 # Socrates — Dialogue Architect
 
 ## Connections
-- [[dot-agentsagentssocrates]] - `contains` [EXTRACTED]
-- [[Dialogue Techniques]] - `contains` [EXTRACTED]
-- [[ElevenLabs v3 Audio Tags]] - `contains` [EXTRACTED]
-- [[Input Requirements_57]] - `contains` [EXTRACTED]
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines]] - `contains` [EXTRACTED]
-- [[Output Format_90]] - `contains` [EXTRACTED]
-- [[Persona_49]] - `contains` [EXTRACTED]
-- [[Quality Checklist_49]] - `contains` [EXTRACTED]
-- [[Role_219]] - `contains` [EXTRACTED]
-- [[Speaker Definitions]] - `contains` [EXTRACTED]
-- [[System Prompt_49]] - `contains` [EXTRACTED]
-- [[User Prompt Template_17]] - `contains` [EXTRACTED]
+- [[Dialogue Techniques_2]] - `contains` [EXTRACTED]
+- [[ElevenLabs v3 Audio Tags_2]] - `contains` [EXTRACTED]
+- [[Input Requirements_28]] - `contains` [EXTRACTED]
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_2]] - `contains` [EXTRACTED]
+- [[Output Format_41]] - `contains` [EXTRACTED]
+- [[Persona_22]] - `contains` [EXTRACTED]
+- [[Quality Checklist_25]] - `contains` [EXTRACTED]
+- [[Role_110]] - `contains` [EXTRACTED]
+- [[Speaker Definitions_2]] - `contains` [EXTRACTED]
+- [[System Prompt_22]] - `contains` [EXTRACTED]
+- [[User Prompt Template_10]] - `contains` [EXTRACTED]
+- [[socrates_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_583

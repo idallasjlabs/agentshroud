@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1399
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.setup_method()_14]] - code - gateway/tests/test_memory_lifecycle.py
-- [[Configuration for memory lifecycle management.]] - rationale - gateway/security/memory_config.py
-- [[ContentThreatType]] - code - gateway/security/memory_lifecycle.py
-- [[Enum_12]] - code
-- [[MemoryLifecycleConfig]] - code - gateway/security/memory_config.py
-- [[Set up test environment._2]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Types of content threats detected in memory files.]] - rationale - gateway/security/memory_lifecycle.py
-- [[memory_lifecycle.py]] - code - gateway/security/memory_lifecycle.py
+- [[.test_falco_no_proc_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_falco_running_detected()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_falco_zombie_only_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_wazuh_agent_absent()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_wazuh_agent_detected()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestProcScans]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,17 +23,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 343]]
-- 5 edges to [[_COMMUNITY_Community 396]]
-- 3 edges to [[_COMMUNITY_Community 714]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 1161]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[MemoryLifecycleConfig]] - degree 10, connects to 5 communities
-- [[memory_lifecycle.py]] - degree 10, connects to 5 communities
-- [[ContentThreatType]] - degree 5, connects to 2 communities
-- [[.setup_method()_14]] - degree 4, connects to 2 communities
+- [[TestProcScans]] - degree 6, connects to 1 community
+- [[.test_falco_running_detected()]] - degree 2, connects to 1 community
+- [[.test_falco_zombie_only_returns_false()]] - degree 2, connects to 1 community
+- [[.test_wazuh_agent_detected()]] - degree 2, connects to 1 community
+- [[.test_wazuh_agent_absent()]] - degree 2, connects to 1 community

@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1590
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_content_hash_is_deterministic()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_different_content_different_hash()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_report_has_content_hash()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_verify_integrity_fails_after_tampering()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_verify_integrity_passes_for_valid_report()]] - code - gateway/tests/test_intel_pipeline.py
-- [[TestIntelReportHashIntegrity]] - code - gateway/tests/test_intel_pipeline.py
+- [[Playbook_17]] - document - .github/agents/i-data-ai-ot.agent.md
+- [[Testing types owned (priority order)_17]] - document - .github/agents/i-data-ai-ot.agent.md
+- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_2]] - document - .github/agents/i-data-ai-ot.agent.md
+- [[i-data-ai-ot.agent]] - document - .github/agents/i-data-ai-ot.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1590
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 229]]
-
-## Top bridge nodes
-- [[TestIntelReportHashIntegrity]] - degree 7, connects to 1 community

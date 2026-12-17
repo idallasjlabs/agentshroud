@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "_gate_fakes"
+community: "Community 939"
 location: "L670"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_gate_fakes
+  - community/Community_939
 ---
 
 # _built_gate()
@@ -21,4 +21,4 @@ tags:
 - [[test_image_missing_from_the_baseline_is_judged_strictly()]] - `calls` [EXTRACTED]
 - [[test_without_a_baseline_every_critical_blocks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_gate_fakes
+#graphify/code #graphify/EXTRACTED #community/Community_939

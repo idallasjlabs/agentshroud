@@ -32,7 +32,7 @@ members: 44
 - [[5. Errors & Warnings Summary]] - document - docs/planning/reviews/phase-review-2026-03-04.md
 - [[5. Errors & Warnings Summary_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
 - [[6. Verdict]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[6. Verdict_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[6. Verdict_2]] - document - docs/planning/reviews/phase-review-2026-03-05.md
 - [[7. Post-Fix Verification]] - document - docs/planning/reviews/phase-review-2026-03-05.md
 - [[Action Items Before Merge]] - document - docs/planning/reviews/phase-review-2026-03-04.md
 - [[AgentShroud Phase Review — 2026-03-04]] - document - docs/planning/reviews/phase-review-2026-03-04.md
@@ -49,9 +49,9 @@ members: 44
 - [[W3 Empty test file placeholder]] - document - docs/planning/reviews/phase-review-2026-03-05.md
 - [[phase-review-2026-03-04]] - document - docs/planning/reviews/phase-review-2026-03-04.md
 - [[phase-review-2026-03-05]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[🔴 ERRORS (must fix)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[🟡 WARNINGS (should fix)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[🟢 INFO (nice to have)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[🔴 ERRORS (must fix)_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[🟡 WARNINGS (should fix)_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[🟢 INFO (nice to have)_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
 
 ## Live Query (requires Dataview plugin)
 

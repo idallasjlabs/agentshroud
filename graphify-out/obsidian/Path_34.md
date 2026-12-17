@@ -1,16 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_generate_cve_page.py"
 type: "code"
-community: "ScanResult"
+community: "Community 139"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ScanResult
+  - community/Community_139
 ---
 
 # Path
 
 ## Connections
-- [[_build_tree()]] - `references` [EXTRACTED]
+- [[._run_generate()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ScanResult
+#graphify/code #graphify/EXTRACTED #community/Community_139

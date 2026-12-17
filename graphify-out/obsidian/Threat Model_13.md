@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/prompt_guard.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/encrypted_store.py.md"
 type: "document"
-community: "prompt_guard.py"
+community: "Community 613"
 location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/Community_613
 ---
 
 # Threat Model
 
 ## Connections
-- [[prompt_guard.py_2]] - `contains` [EXTRACTED]
+- [[encrypted_store.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/document #graphify/EXTRACTED #community/Community_613

@@ -9,10 +9,10 @@ members: 5
 
 ## Members
 - [[Blue Team Security Auditor (SEC-DEFENSE)_1]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[Purpose_129]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[Related Skills_59]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[Usage_69]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[hermesskillsi-sec-defenseREADME]] - document - docker/config/hermes/skills/i-sec-defense/README.md
+- [[Purpose_66]] - document - docker/config/hermes/skills/i-sec-defense/README.md
+- [[README_71]] - document - docker/config/hermes/skills/i-sec-defense/README.md
+- [[Related Skills_87]] - document - docker/config/hermes/skills/i-sec-defense/README.md
+- [[Usage_89]] - document - docker/config/hermes/skills/i-sec-defense/README.md
 
 ## Live Query (requires Dataview plugin)
 

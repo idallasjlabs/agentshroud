@@ -1,17 +1,17 @@
 ---
 source_file: ".cursor/agents/i-bs.md"
 type: "document"
-community: "Required: ≥ 4.5 for text, ≥ 3.0 for UI elements"
+community: "Community 546"
 location: "L92"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Required__45_for_text__30_for_UI_elements
+  - community/Community_546
 ---
 
 # Validate contrast ratio
 
 ## Connections
-- [[dot-cursoragentsi-bs]] - `contains` [EXTRACTED]
+- [[i-bs_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Required__45_for_text__30_for_UI_elements
+#graphify/document #graphify/EXTRACTED #community/Community_546

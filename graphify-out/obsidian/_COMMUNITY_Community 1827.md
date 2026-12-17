@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1827
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.cursoragentsi-security-scanner]] - document - .cursor/agents/i-security-scanner.md
-- [[Playbook_12]] - document - .cursor/agents/i-security-scanner.md
-- [[Testing types owned (priority order)_12]] - document - .cursor/agents/i-security-scanner.md
-- [[i-security-scanner — Security scanner (pre-commit)_1]] - document - .cursor/agents/i-security-scanner.md
+- [[SKILL_16]] - document - .agents/skills/i-ci/SKILL.md
+- [[Skill ci_1]] - document - .agents/skills/i-ci/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

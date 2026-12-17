@@ -1,53 +1,48 @@
 ---
 type: community
-members: 40
+members: 35
 ---
 
 # Community 182
 
-**Members:** 40 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[.notifier()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_answer_callback_error()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_answer_callback_success()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_cleanup_expired_requests()_1]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_get_pending_count()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_allow_always_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_approve_1h()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_approve_4h()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_approve_permanent()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_deny()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_deny_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_invalid_format()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_missing_agent_id_safe()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_request_not_found()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_notification_recipients_owner_only_by_default()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_notify_pending_failure()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_notify_pending_success()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_risk_emoji_mapping()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[Collaborators are never added to notification_recipients — only owner gets…]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Denial result also includes agent_id so collaborator can be notified.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Missing agent_id in stored request returns empty string, not a crash.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Permanent approval also includes agent_id in result.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test Telegram egress notification system.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test answer_callback handles errors.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test answering callback query.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test callback for non-existent request.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test cleanup removes expired pending requests.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling 1-hour time-limited approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling 4-hour time-limited approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling deny callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling invalid callback data.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling permanent (allow_always) approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test notification handles API failure gracefully.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test risk level emoji display.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test successful notification sending.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[TestEgressTelegramNotify]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[asyncio_45]] - code
-- [[fixture_79]] - code
-- [[handle_callback must include agent_id so the proxy can notify the originating…]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[EgressAllowlistResponse]] - code - gateway/web/management.py
+- [[EgressAllowlistUpdate]] - code - gateway/web/management.py
+- [[Falco runtime security alerts viewer.]] - rationale - gateway/web/management.py
+- [[Get current egress allowlist configuration.]] - rationale - gateway/web/management.py
+- [[Get overall credential health score and status summary.]] - rationale - gateway/web/management.py
+- [[Get status of all managed credentials including age and rotation schedule.]] - rationale - gateway/web/management.py
+- [[Request model for updating egress allowlist.]] - rationale - gateway/web/management.py
+- [[Response model for egress allowlist.]] - rationale - gateway/web/management.py
+- [[Security tools overview — links to all tool-specific dashboards.]] - rationale - gateway/web/management.py
+- [[Serve the SSH hosts page.]] - rationale - gateway/web/management.py
+- [[Serve the approval queue page.]] - rationale - gateway/web/management.py
+- [[Serve the audit log page.]] - rationale - gateway/web/management.py
+- [[Serve the collaborators page (dynamic — fetches live activity data).]] - rationale - gateway/web/management.py
+- [[Serve the emergency kill switch page.]] - rationale - gateway/web/management.py
+- [[Serve the main dashboard page.]] - rationale - gateway/web/management.py
+- [[Serve the main management dashboard.]] - rationale - gateway/web/management.py
+- [[Serve the security modules page (dynamic — fetches live data).]] - rationale - gateway/web/management.py
+- [[Trigger manual rotation for a specific credential (owner only).]] - rationale - gateway/web/management.py
+- [[Wazuh HIDS alerts and FIM events viewer.]] - rationale - gateway/web/management.py
+- [[approvals()]] - code - gateway/web/management.py
+- [[audit()_1]] - code - gateway/web/management.py
+- [[collaborators()]] - code - gateway/web/management.py
+- [[credentials_health()]] - code - gateway/web/management.py
+- [[credentials_status()]] - code - gateway/web/management.py
+- [[dashboard()]] - code - gateway/web/management.py
+- [[dashboard_main()]] - code - gateway/web/management.py
+- [[falco_dashboard()]] - code - gateway/web/management.py
+- [[get_egress_allowlist()]] - code - gateway/web/management.py
+- [[killswitch()_1]] - code - gateway/web/management.py
+- [[management.py]] - code - gateway/web/management.py
+- [[modules()]] - code - gateway/web/management.py
+- [[rotate_credential()]] - code - gateway/web/management.py
+- [[security_overview()]] - code - gateway/web/management.py
+- [[ssh()]] - code - gateway/web/management.py
+- [[wazuh_dashboard()]] - code - gateway/web/management.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,9 +52,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 513]]
-- 1 edge to [[_COMMUNITY_Community 1317]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 444]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[TestEgressTelegramNotify]] - degree 22, connects to 2 communities
-- [[.notifier()]] - degree 3, connects to 1 community
+- [[management.py]] - degree 27, connects to 6 communities
+- [[EgressAllowlistUpdate]] - degree 6, connects to 4 communities
+- [[EgressAllowlistResponse]] - degree 6, connects to 3 communities
+- [[rotate_credential()]] - degree 5, connects to 3 communities
+- [[credentials_status()]] - degree 4, connects to 2 communities

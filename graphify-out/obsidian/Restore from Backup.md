@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/backup-restore.md"
 type: "document"
-community: "raspberry-pi.md"
+community: "Community 568"
 location: "L63"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/raspberry-pimd
+  - community/Community_568
 ---
 
 # Restore from Backup
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Restore Procedure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/raspberry-pimd
+#graphify/document #graphify/EXTRACTED #community/Community_568

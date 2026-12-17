@@ -1,20 +1,19 @@
 ---
-source_file: "scripts/export-bot-conversations.py"
+source_file: "scripts/soak_status.py"
 type: "code"
-community: "export-bot-conversations.py"
-location: "L232"
+community: "Community 1288"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-bot-conversationspy
+  - community/Community_1288
 ---
 
 # main()
 
 ## Connections
-- [[_parse_since()_1]] - `calls` [EXTRACTED]
-- [[export-bot-conversations.py]] - `contains` [EXTRACTED]
-- [[export_hermes()]] - `calls` [EXTRACTED]
-- [[export_openclaw()]] - `calls` [EXTRACTED]
+- [[check-soak-status.sh]] - `references` [EXTRACTED]
+- [[classify()_1]] - `calls` [EXTRACTED]
+- [[soak_status.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy
+#graphify/code #graphify/EXTRACTED #community/Community_1288

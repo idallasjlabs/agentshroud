@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-hermes.agent.md"
+source_file: ".omp/agents/mnemosyne.md"
 type: "document"
-community: "Community 1424"
-location: "L76"
+community: "Community 1215"
+location: "L102"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1424
+  - community/Community_1215
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Hermes — Reference Verifier_4]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1424
+#graphify/document #graphify/EXTRACTED #community/Community_1215

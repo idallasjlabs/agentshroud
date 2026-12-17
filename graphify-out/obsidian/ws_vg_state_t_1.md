@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "firmware/voice-terminal/main/ui_face.c"
 type: "code"
-community: "test_playback_state.c"
+community: "Community 164"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_playback_statec
+  - community/Community_164
 ---
 
 # ws_vg_state_t
 
 ## Connections
-- [[_on_vg_state()]] - `references` [EXTRACTED]
+- [[_state_to_emotion()]] - `references` [EXTRACTED]
+- [[ui_face_set_state()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_playback_statec
+#graphify/code #graphify/EXTRACTED #community/Community_164

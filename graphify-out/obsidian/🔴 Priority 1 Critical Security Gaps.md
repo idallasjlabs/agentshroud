@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-24-b.md"
 type: "document"
-community: "1. Accomplishments This Phase"
+community: "Community 478"
 location: "L102"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_Accomplishments_This_Phase
+  - community/Community_478
 ---
 
 # **🔴 Priority 1: Critical Security Gaps**
 
 ## Connections
-- [[3. Remaining Work — Prioritized by Value_2]] - `contains` [EXTRACTED]
+- [[3. Remaining Work — Prioritized by Value_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_Accomplishments_This_Phase
+#graphify/document #graphify/EXTRACTED #community/Community_478

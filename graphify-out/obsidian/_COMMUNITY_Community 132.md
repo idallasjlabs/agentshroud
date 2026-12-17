@@ -1,58 +1,55 @@
 ---
 type: community
-members: 45
+members: 42
 ---
 
 # Community 132
 
-**Members:** 45 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[.__call__()_13]] - code - gateway/tests/test_edge_descriptors.py
-- [[.__init__()_168]] - code - gateway/tests/test_edge_descriptors.py
-- [[._paths()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_access_class_is_read_or_write()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_added_tool_refuses()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_committed_manifest_matches_code()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_every_schema_is_closed()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_every_string_property_is_bounded()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_hash_is_stable_and_order_independent()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_initial_tool_set()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_keygen_fails_when_the_item_is_not_there_afterwards()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_keygen_refuses_to_replace_an_existing_key()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_keygen_stores_key_in_keychain_and_prints_nothing()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_keygen_then_sign_then_verify()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_keygen_trusts_no_application_to_read_the_key()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_keygen_writes_no_public_key_when_the_keychain_store_fails()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_manifest_lists_every_tool()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_mcp_tool_view_strips_internal_fields()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_missing_or_garbage_signature_refuses()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_modified_descriptor_refuses()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_no_path_or_shell_shaped_properties()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_non_ed25519_key_refuses()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_sign_reads_the_key_from_the_keychain()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_sign_refuses_a_key_that_does_not_match_the_committed_public_key()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_sign_refuses_an_empty_or_garbage_key()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_sign_without_a_keychain_item_fails_cleanly()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_tampered_manifest_refuses()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_unsafe_service_names_are_refused()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_valid_signature_verifies()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_write_tools_accept_an_approval_ticket()]] - code - gateway/tests/test_edge_descriptors.py
-- [[.test_wrong_key_refuses()]] - code - gateway/tests/test_edge_descriptors.py
-- [[FakeKeychain]] - code - gateway/tests/test_edge_descriptors.py
-- [[Owner workflow keygen  keychain; keychain  sign — key never in argv or…]] - rationale - gateway/tests/test_edge_descriptors.py
-- [[Stands in for macOS ``security`` records every argv and stdin it receives.]] - rationale - gateway/tests/test_edge_descriptors.py
-- [[TestDescriptorShape]] - code - gateway/tests/test_edge_descriptors.py
-- [[TestKeychainSigning]] - code - gateway/tests/test_edge_descriptors.py
-- [[TestManifest]] - code - gateway/tests/test_edge_descriptors.py
-- [[TestPublicView]] - code - gateway/tests/test_edge_descriptors.py
-- [[TestSigningCli]] - code - gateway/tests/test_edge_descriptors.py
-- [[The signed manifest in config must describe exactly the shipped descriptors.]] - rationale - gateway/tests/test_edge_descriptors.py
-- [[The signing key lives in the OWNER's macOS keychain, read and written through…]] - rationale - gateway/tests/test_edge_descriptors.py
-- [[_keypair()]] - code - gateway/tests/test_edge_descriptors.py
-- [[_sign()]] - code - gateway/tests/test_edge_descriptors.py
-- [[parametrize_19]] - code
-- [[test_edge_descriptors.py]] - code - gateway/tests/test_edge_descriptors.py
+- [[.__init__()_234]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._classify_risk()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._domain_matches()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._init_browser()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._load_config()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._log_action()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._log_security_event()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._requires_approval()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._take_screenshot()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._validate_url()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[.click()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[.close()_22]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[.extract()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[.fill_field()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[.get_audit_log()_7]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[.navigate()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[CLI interface for SecureBrowser_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Check if action requires approval          Security Approval queue integration_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Check if domain matches pattern (supports wildcards)_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Classify action risk level          Security Determines if approval is needed_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Clean up browser resources_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Click an element          Security Risk classification for destructive actions_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Extract data from page          Security No credential extraction allowed_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Fill a single form field          Security Risk classification, approval for se_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Initialize browser with security settings_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Load security configuration_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Log browser action to audit trail_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Log security-related events_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Navigate to URL          Security URL validation, audit logging_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Raised when security policy is violated_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Return complete audit log_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Risk classification for browser actions_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[RiskLevel_6]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[Secure browser automation with enterprise controls      Security guarantees_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[SecureBrowser_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[Security configuration for browser automation_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[SecurityConfig_4]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[SecurityError_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[Take screenshot and save to audit directory_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Validate URL against allowlistblocklist          Security This is the primary_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[browse.py_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[main()_31]] - code - skills/custom/securebrowser/scripts/browse.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,8 +59,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 
 ## Top bridge nodes
-- [[test_edge_descriptors.py]] - degree 9, connects to 1 community
-- [[_sign()]] - degree 7, connects to 1 community
+- [[SecurityError_3]] - degree 7, connects to 1 community
+- [[browse.py_3]] - degree 6, connects to 1 community
+- [[RiskLevel_6]] - degree 6, connects to 1 community

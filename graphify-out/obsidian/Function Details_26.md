@@ -1,21 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/version_routes.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/agent_isolation.py.md"
 type: "document"
-community: "version_routes.py"
-location: "L37"
+community: "Community 716"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/version_routespy
+  - community/Community_716
 ---
 
 # Function Details
 
 ## Connections
-- [[downgrade_version(request)]] - `contains` [EXTRACTED]
-- [[get_version_history()_1]] - `contains` [EXTRACTED]
-- [[rollback_version(request)]] - `contains` [EXTRACTED]
-- [[upgrade_version(request)]] - `contains` [EXTRACTED]
-- [[version_routes.py_2]] - `contains` [EXTRACTED]
+- [[IsolationVerifier.generate_compose()]] - `contains` [EXTRACTED]
+- [[IsolationVerifier.verify_network_isolation()]] - `contains` [EXTRACTED]
+- [[IsolationVerifier.verify_shared_nothing()]] - `contains` [EXTRACTED]
+- [[IsolationVerifier.verify_volume_isolation()]] - `contains` [EXTRACTED]
+- [[agent_isolation.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/version_routespy
+#graphify/document #graphify/EXTRACTED #community/Community_716

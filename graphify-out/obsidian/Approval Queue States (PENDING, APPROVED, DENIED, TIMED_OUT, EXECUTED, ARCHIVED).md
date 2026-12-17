@@ -1,11 +1,11 @@
 ---
 source_file: "docs/flows/state-diagrams.md"
 type: "concept"
-community: "AgentShroud State Diagrams (doc)"
+community: "Community 1554"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_State_Diagrams_doc
+  - community/Community_1554
 ---
 
 # Approval Queue States (PENDING, APPROVED, DENIED, TIMED_OUT, EXECUTED, ARCHIVED)
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud State Diagrams (doc)]] - `references` [EXTRACTED]
 - [[Diagram 16 State — Approval Queue]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_State_Diagrams_doc
+#graphify/concept #graphify/EXTRACTED #community/Community_1554

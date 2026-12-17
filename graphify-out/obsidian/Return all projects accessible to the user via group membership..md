@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "rationale"
-community: "RBACConfig"
+community: "Community 12"
 location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_12
 ---
 
 # Return all projects accessible to the user via group membership.
 
 ## Connections
-- [[dot-get_user_projects()]] - `rationale_for` [EXTRACTED]
+- [[.get_user_projects()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RBACConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_12

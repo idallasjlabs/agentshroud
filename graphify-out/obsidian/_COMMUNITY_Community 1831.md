@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1831
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[entries]] - code - docker/config/hermes/manifest.json
-- [[generated_at]] - code - docker/config/hermes/manifest.json
-- [[hermesmanifest.json]] - code - docker/config/hermes/manifest.json
-- [[version_5]] - code - docker/config/hermes/manifest.json
+- [[Skill architecture-review_2]] - document - .cursor/agents/i-architecture-review.md
+- [[i-architecture-review_1]] - document - .cursor/agents/i-architecture-review.md
 
 ## Live Query (requires Dataview plugin)
 

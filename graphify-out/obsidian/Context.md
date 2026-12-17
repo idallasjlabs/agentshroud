@@ -1,18 +1,19 @@
 ---
-source_file: "docs/architecture/adr/ADR-008-progressive-trust-levels.md"
+source_file: "docker/config/openclaw/workspace/memory/context.md"
 type: "document"
-community: "ADR-008-progressive-trust-levels.md"
-location: "L6"
+community: "Community 1637"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-008-progressive-trust-levelsmd
+  - community/Community_1637
 ---
 
-# Context
+# context.md
 
 ## Connections
-- [[ADR-008-progressive-trust-levels]] - `contains` [EXTRACTED]
-- [[ADR-008 Progressive Trust Levels for Agents]] - `contains` [EXTRACTED]
+- [[Active Projects]] - `contains` [EXTRACTED]
+- [[Key Facts_1]] - `contains` [EXTRACTED]
+- [[Pending Tasks]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-008-progressive-trust-levelsmd
+#graphify/document #graphify/EXTRACTED #community/Community_1637

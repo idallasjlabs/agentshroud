@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-ti.md"
+source_file: "docker/config/openclaw/skills/i-mm/SKILL.md"
 type: "document"
-community: "Community 553"
-location: "L25"
+community: "Community 328"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_553
+  - community/Community_328
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_7]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_553
+#graphify/document #graphify/EXTRACTED #community/Community_328

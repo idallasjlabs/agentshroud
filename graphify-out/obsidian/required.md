@@ -1,17 +1,17 @@
 ---
-source_file: "config/inbound-edge/schema.json"
-type: "code"
-community: "dlp"
-location: "L54"
+source_file: "docs/vault/03 - Configuration/All Environment Variables.md"
+type: "document"
+community: "Community 777"
+location: "L19"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/dlp
+  - community/Community_777
 ---
 
-# required
+# Required
 
 ## Connections
-- [[dlp]] - `contains` [EXTRACTED]
+- [[Gateway Container (`agentshroud-gateway`)_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dlp
+#graphify/document #graphify/EXTRACTED #community/Community_777

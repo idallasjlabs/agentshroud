@@ -1,20 +1,24 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "_tool_req"
+community: "Community 13"
 location: "L625"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/_tool_req
+  - graphify/INFERRED
+  - community/Community_13
 ---
 
 # TestPathIsolationStep
 
 ## Connections
-- [[dot-test_blocked_rewrite_denied()]] - `method` [EXTRACTED]
-- [[dot-test_isolation_exception_fails_closed()]] - `method` [EXTRACTED]
-- [[dot-test_unblocked_rewrite_allowed()]] - `method` [EXTRACTED]
+- [[.test_blocked_rewrite_denied()]] - `method` [EXTRACTED]
+- [[.test_isolation_exception_fails_closed()]] - `method` [EXTRACTED]
+- [[.test_unblocked_rewrite_allowed()]] - `method` [EXTRACTED]
+- [[MiddlewareManager]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_tool_req
+#graphify/code #graphify/INFERRED #community/Community_13

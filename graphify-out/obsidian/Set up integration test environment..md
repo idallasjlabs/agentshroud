@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "test_memory_lifecycle.py"
+community: "Community 36"
 location: "L395"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_memory_lifecyclepy
+  - community/Community_36
 ---
 
 # Set up integration test environment.
 
 ## Connections
-- [[dot-setup_method()_15]] - `rationale_for` [EXTRACTED]
+- [[.setup_method()_11]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_memory_lifecyclepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/tests/test_rate_limit_failover.py"
 type: "code"
-community: "Post-Retry Rate Limit Failover Tests"
+community: "Community 2741"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Post-Retry_Rate_Limit_Failover_Tests
+  - community/Community_2741
 ---
 
 # Post-Retry Rate Limit Failover Tests
 
-#graphify/code #graphify/EXTRACTED #community/Post-Retry_Rate_Limit_Failover_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_2741

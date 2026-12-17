@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
+community: "Community 32"
 location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/Community_32
 ---
 
 # test_tunnel_retries_then_succeeds()
@@ -14,10 +14,9 @@ tags:
 ## Connections
 - [[First open_connection attempt fails; retry (with patched sleep) succeeds.]] - `rationale_for` [EXTRACTED]
 - [[HTTPConnectProxy]] - `calls` [EXTRACTED]
-- [[_MockWriter]] - `calls` [EXTRACTED]
-- [[_fake_sleep()_1]] - `indirect_call` [INFERRED]
-- [[_flaky_open()]] - `indirect_call` [INFERRED]
-- [[_make_stream()]] - `calls` [EXTRACTED]
+- [[HTTPConnectProxy_1]] - `calls` [EXTRACTED]
+- [[_MockWriter_1]] - `calls` [EXTRACTED]
+- [[_make_stream()_1]] - `calls` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_32

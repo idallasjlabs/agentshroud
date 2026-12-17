@@ -1,21 +1,18 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/web/management.py"
 type: "code"
-community: "api.py"
-location: "L410"
+community: "Community 182"
+location: "L890"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Community_182
 ---
 
 # killswitch()
 
 ## Connections
-- [[Emergency kill switch freeze, shutdown, or disconnect.]] - `rationale_for` [EXTRACTED]
-- [[KillSwitchAction]] - `references` [EXTRACTED]
-- [[api.py_2]] - `contains` [EXTRACTED]
-- [[execute_killswitch()]] - `calls` [EXTRACTED]
-- [[post_4]] - `references` [EXTRACTED]
+- [[Serve the emergency kill switch page.]] - `rationale_for` [EXTRACTED]
+- [[management.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/Community_182

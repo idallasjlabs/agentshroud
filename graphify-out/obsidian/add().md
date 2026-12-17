@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/ingest_api/main.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "ingest_api/main.py"
-location: "L3115"
+community: "Community 1"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_1
 ---
 
 # add()
 
 ## Connections
-- [[run_cis_benchmark()]] - `contains` [EXTRACTED]
+- [[main.py_1]] - `contains` [EXTRACTED]
+- [[run_cis_benchmark()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_1

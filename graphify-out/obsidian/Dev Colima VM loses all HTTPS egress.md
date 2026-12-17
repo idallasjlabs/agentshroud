@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-10-11.md"
 type: "concept"
-community: "upgrade-2026-09-21.md"
+community: "Community 108"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/upgrade-2026-09-21md
+  - community/Community_108
 ---
 
 # Dev Colima VM loses all HTTPS egress
@@ -15,4 +15,4 @@ tags:
 - [[Local Trivy scan failures (DB mirror timeouts, local-image 401 fallback)]] - `conceptually_related_to` [EXTRACTED]
 - [[upgrade-2026-10-11]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/upgrade-2026-09-21md
+#graphify/concept #graphify/EXTRACTED #community/Community_108

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "._make_proxy"
+community: "Community 16"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/Community_16
 ---
 
 # test_telegram_proxy_inbound.py
@@ -36,14 +36,11 @@ tags:
 - [[TestPerBotGroupMentionFilter]] - `contains` [EXTRACTED]
 - [[TestProgressiveLockdownUX]] - `contains` [EXTRACTED]
 - [[TestStrangerRateLimit]] - `contains` [EXTRACTED]
-- [[Tests for TelegramAPIProxy inbound security pipeline integration. Proves that…]] - `rationale_for` [EXTRACTED]
 - [[_make_group_update()]] - `contains` [EXTRACTED]
-- [[_make_update()_1]] - `contains` [EXTRACTED]
+- [[_make_update()_2]] - `contains` [EXTRACTED]
 - [[_no_owner_mirror()]] - `contains` [EXTRACTED]
 - [[_no_real_telegram_network()]] - `contains` [EXTRACTED]
 - [[_wrap_response()]] - `contains` [EXTRACTED]
-- [[asyncio_55]] - `imports` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
-- [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/Community_16

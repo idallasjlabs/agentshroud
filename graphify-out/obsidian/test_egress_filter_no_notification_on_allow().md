@@ -1,23 +1,21 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "asyncio"
+community: "Community 5"
 location: "L470"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_5
 ---
 
 # test_egress_filter_no_notification_on_allow()
 
 ## Connections
-- [[EgressFilter]] - `uses` [INFERRED]
+- [[EgressFilter_2]] - `calls` [EXTRACTED]
 - [[EgressFilter must NOT notify when domain is allowed.]] - `rationale_for` [EXTRACTED]
-- [[EgressFilterConfig]] - `uses` [INFERRED]
-- [[EgressPolicy]] - `uses` [INFERRED]
-- [[asyncio_81]] - `references` [EXTRACTED]
-- [[notify_pending()]] - `contains` [EXTRACTED]
+- [[EgressFilterConfig]] - `calls` [EXTRACTED]
+- [[EgressPolicy]] - `calls` [EXTRACTED]
 - [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/Community_5

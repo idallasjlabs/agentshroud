@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt"
 type: "document"
-community: "Turbo Fieldfare (MLX inference backend)"
+community: "Community 1287"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Turbo_Fieldfare_MLX_inference_backend
+  - community/Community_1287
 ---
 
 # Turbo Fieldfare Fix Watch
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Turbo Fieldfare GitHub Issue 84 (decoder_consume bug)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Turbo_Fieldfare_MLX_inference_backend
+#graphify/document #graphify/EXTRACTED #community/Community_1287

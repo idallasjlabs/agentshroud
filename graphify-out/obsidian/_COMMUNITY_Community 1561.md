@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1561
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Audit Trail Verification]] - document - docs/setup/setup-guide.md
-- [[Dashboard Security Events]] - document - docs/setup/setup-guide.md
-- [[Health Check Verification]] - document - docs/setup/setup-guide.md
-- [[Production Checklist]] - document - docs/setup/setup-guide.md
-- [[Security Testing]] - document - docs/setup/setup-guide.md
-- [[Security Verification]] - document - docs/setup/setup-guide.md
+- [[.test_installed_not_running_is_clean_note()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_not_installed_not_running()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_running_with_alerts_sets_timestamp()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_running_without_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestFalcoSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +22,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1305]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[Security Verification]] - degree 6, connects to 1 community
+- [[TestFalcoSummary]] - degree 5, connects to 1 community
+- [[.test_installed_not_running_is_clean_note()]] - degree 2, connects to 1 community

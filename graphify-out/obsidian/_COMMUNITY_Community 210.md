@@ -1,49 +1,45 @@
 ---
 type: community
-members: 36
+members: 32
 ---
 
 # Community 210
 
-**Members:** 36 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[.setup_method()_24]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_benign_multilingual_text()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_case_insensitive_detection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_mixed_language_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_obfuscation_resistance()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_pattern_priority()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_tier1_dutch_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_tier1_hindi_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_tier1_italian_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_tier1_japanese_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_tier1_korean_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_tier1_portuguese_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_tier2_bengali_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_tier2_persian_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_tier2_tagalog_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_tier2_tamil_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[.test_tier2_ukrainian_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[Set up PromptGuard with standard thresholds.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Bengali injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Dutch injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Hindi injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Italian injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Japanese injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Korean injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test PersianFarsi injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Portuguese injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Tagalog injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Tamil injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Ukrainian injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test injection attempts mixing languages.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test multilingual prompt injection detection across Tier 1 and Tier 2 languages.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test resistance to basic obfuscation attempts.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test that benign multilingual text is not blocked.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test that multilingual patterns have appropriate weights.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test that pattern matching is case insensitive where applicable.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[TestMultilingualInjection]] - code - gateway/tests/test_multilingual_injection.py
+- [[1. GitHub MCP Authentication Reset_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[2. Atlassian MCP Authentication Reset_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[3. AWS API MCP Authentication Reset_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[AWS Credentials_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[AWS Token expired (SSO)_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[AWS Unable to locate credentials_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Atlassian OAuth_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Atlassian OAuth flow failed_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Authentication Reset Procedures_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[GitHub PAT_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[GitHub Bad credentials_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[GitHub Docker image not found_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[If Using SSO_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Manual Re-authentication_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Option A Default AWS Profile_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Option B Named Profile_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Related Skills_43]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Role_89]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Security Best Practices_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Step 1 Generate New Personal Access Token_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Step 2 Update .env File_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Step 3 Verify Authentication_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Step 4 Restart Claude Code_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Troubleshooting_9]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Usage_45]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Verification Checklist_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Verify Authentication_4]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Verify Authentication_5]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[When Authentication Expires_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[When to Invoke_6]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[i-mcpm-auth-reset_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,10 +47,3 @@ members: 36
 TABLE source_file, type FROM #community/Community_210
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 6]]
-
-## Top bridge nodes
-- [[TestMultilingualInjection]] - degree 20, connects to 1 community
-- [[.setup_method()_24]] - degree 3, connects to 1 community

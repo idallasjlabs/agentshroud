@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1840
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Core Configuration]] - document - docker/README.md
-- [[Documentation_3]] - document - docker/README.md
-- [[Files_1]] - document - docker/README.md
-- [[Secrets_2]] - document - docker/README.md
+- [[Skill gitops_2]] - document - .cursor/agents/i-gitops.md
+- [[i-gitops_1]] - document - .cursor/agents/i-gitops.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1840
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 654]]
-
-## Top bridge nodes
-- [[Files_1]] - degree 4, connects to 1 community

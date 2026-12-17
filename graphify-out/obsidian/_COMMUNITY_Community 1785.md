@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 1785
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[API key]] - document - skills/openclaw/openai-whisper-api/SKILL.md
-- [[OpenAI Whisper API (curl)]] - document - skills/openclaw/openai-whisper-api/SKILL.md
-- [[Quick start_2]] - document - skills/openclaw/openai-whisper-api/SKILL.md
-- [[Useful flags_1]] - document - skills/openclaw/openai-whisper-api/SKILL.md
-- [[openai-whisper-apiSKILL]] - document - skills/openclaw/openai-whisper-api/SKILL.md
+- [[Skill ci]] - document - .agents/agents/i-ci.md
+- [[i-ci]] - document - .agents/agents/i-ci.md
 
 ## Live Query (requires Dataview plugin)
 

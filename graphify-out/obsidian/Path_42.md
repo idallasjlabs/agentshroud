@@ -1,17 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "_run_4b"
+community: "Community 667"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_4b
+  - community/Community_667
 ---
 
 # Path
 
 ## Connections
-- [[_run()_5]] - `references` [EXTRACTED]
-- [[_run_4b()]] - `references` [EXTRACTED]
+- [[_age()_1]] - `references` [EXTRACTED]
+- [[_w()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_4b
+#graphify/code #graphify/EXTRACTED #community/Community_667

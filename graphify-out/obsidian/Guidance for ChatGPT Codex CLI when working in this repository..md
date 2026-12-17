@@ -12,6 +12,7 @@ tags:
 # Guidance for ChatGPT Codex CLI when working in this repository.
 
 ## Connections
+- [[AGENTS]] - `contains` [EXTRACTED]
 - [[AGENTS.md — Codex CLI Guidance]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1357

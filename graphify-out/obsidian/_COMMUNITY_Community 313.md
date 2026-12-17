@@ -1,43 +1,40 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 313
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Folder Structure_3]] - document - .cursor/agents/sav.md
-- [[Linking_3]] - document - .cursor/agents/sav.md
-- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_3]] - document - .cursor/agents/sav.md
-- [[OBSIDIAN VAULT RULES (Follow These Exactly)_3]] - document - .cursor/agents/sav.md
-- [[OUTPUT FORMAT_3]] - document - .cursor/agents/sav.md
-- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_3]] - document - .cursor/agents/sav.md
-- [[System Audit Vault (Obsidian)_3]] - document - .cursor/agents/sav.md
-- [[Tags_3]] - document - .cursor/agents/sav.md
-- [[YAML Frontmatter_3]] - document - .cursor/agents/sav.md
-- [[`00 - START HEREHome.md`_3]] - document - .cursor/agents/sav.md
-- [[`00 - START HEREQuick Reference.md`_3]] - document - .cursor/agents/sav.md
-- [[`00 - START HERESystem Overview.md`_3]] - document - .cursor/agents/sav.md
-- [[`01 - ArchitectureArchitecture Overview.md`_3]] - document - .cursor/agents/sav.md
-- [[`01 - ArchitectureData Flow.md`_3]] - document - .cursor/agents/sav.md
-- [[`01 - ArchitectureShutdown & Recovery.md`_3]] - document - .cursor/agents/sav.md
-- [[`01 - ArchitectureStartup Sequence.md`_3]] - document - .cursor/agents/sav.md
-- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE_3]] - document - .cursor/agents/sav.md
-- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE_3]] - document - .cursor/agents/sav.md
-- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR_3]] - document - .cursor/agents/sav.md
-- [[`05 - DependenciesAll Dependencies.md`_3]] - document - .cursor/agents/sav.md
-- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY_3]] - document - .cursor/agents/sav.md
-- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE_3]] - document - .cursor/agents/sav.md
-- [[`07 - Errors & TroubleshootingError Index.md`_3]] - document - .cursor/agents/sav.md
-- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`_3]] - document - .cursor/agents/sav.md
-- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY_3]] - document - .cursor/agents/sav.md
-- [[`08 - RunbooksCrash Recovery.md`_3]] - document - .cursor/agents/sav.md
-- [[`08 - RunbooksFirst Time Setup.md`_3]] - document - .cursor/agents/sav.md
-- [[`08 - RunbooksRestart Procedure.md`_3]] - document - .cursor/agents/sav.md
-- [[`09 - DiagramsFull System Flowchart.md`_3]] - document - .cursor/agents/sav.md
-- [[`09 - DiagramsStartup Flow Diagram.md`_3]] - document - .cursor/agents/sav.md
+- [[Accessibility Requirements]] - document - .agents/agents/i-ui.md
+- [[Anti-Patterns to Flag_6]] - document - .agents/agents/i-ui.md
+- [[BEM (Block Element Modifier)]] - document - .agents/agents/i-ui.md
+- [[Breakpoints (mobile-first)]] - document - .agents/agents/i-ui.md
+- [[Button]] - document - .agents/agents/i-ui.md
+- [[CSS Architecture Recommendations]] - document - .agents/agents/i-ui.md
+- [[CSS Modules (React  Next.js)]] - document - .agents/agents/i-ui.md
+- [[Component Patterns]] - document - .agents/agents/i-ui.md
+- [[Component contract rules]] - document - .agents/agents/i-ui.md
+- [[Component file structure]] - document - .agents/agents/i-ui.md
+- [[Container Query Pattern (preferred over breakpoints for components)]] - document - .agents/agents/i-ui.md
+- [[Core Discipline Structure → Component → Layout → Validate]] - document - .agents/agents/i-ui.md
+- [[Dark  Light Theme Implementation]] - document - .agents/agents/i-ui.md
+- [[Dashboard Grid]] - document - .agents/agents/i-ui.md
+- [[Data Table]] - document - .agents/agents/i-ui.md
+- [[Dependencies_4]] - document - .agents/agents/i-ui.md
+- [[Form Field]] - document - .agents/agents/i-ui.md
+- [[Modal  Dialog]] - document - .agents/agents/i-ui.md
+- [[Navigation]] - document - .agents/agents/i-ui.md
+- [[React  Next.js Component Architecture]] - document - .agents/agents/i-ui.md
+- [[Responsive Layout System]] - document - .agents/agents/i-ui.md
+- [[Role_33]] - document - .agents/agents/i-ui.md
+- [[Rules_6]] - document - .agents/agents/i-ui.md
+- [[Skill UI Expert (UI)]] - document - .agents/agents/i-ui.md
+- [[UI Validation Checklist]] - document - .agents/agents/i-ui.md
+- [[Utility-First (Tailwind  custom utilities)]] - document - .agents/agents/i-ui.md
+- [[i-ui]] - document - .agents/agents/i-ui.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,9 +42,3 @@ members: 30
 TABLE source_file, type FROM #community/Community_313
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[System Audit Vault (Obsidian)_3]] - degree 5, connects to 1 community

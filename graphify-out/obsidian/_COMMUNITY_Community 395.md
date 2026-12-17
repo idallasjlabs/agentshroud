@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 395
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.__init__()_107]] - code - gateway/security/group_rbac.py
-- [[.test_can_use_high_risk_member()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_can_use_high_risk_owner()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_can_use_high_risk_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_get_all_roles_empty_for_unknown_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_get_all_roles_invalid_string_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_get_all_roles_returns_all_entries()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_get_role_invalid_string_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_is_member_or_higher_false_for_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_is_member_or_higher_for_member()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_is_member_or_higher_for_owner()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_is_owner_false_for_member()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_is_owner_true()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_rank_member_middle()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_rank_owner_highest()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_rank_readonly_lowest()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_remove_role_falls_back_to_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_remove_role_noop_for_missing_user()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_set_role_creates_new_entry()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_set_role_updates_existing_entry()]] - code - gateway/tests/test_group_rbac.py
-- [[An invalid role string in the map falls back to READ_ONLY.]] - rationale - gateway/tests/test_group_rbac.py
-- [[GroupRoleResolver]] - code - gateway/security/group_rbac.py
-- [[Resolve per-group roles for Telegram group workspace members. Args…]] - rationale - gateway/security/group_rbac.py
-- [[Test GroupRole.rank, can_use_high_risk, and GroupRoleResolver helpers.]] - rationale - gateway/tests/test_group_rbac.py
-- [[TestGroupRoleProperties]] - code - gateway/tests/test_group_rbac.py
-- [[get_all_roles with an invalid role string falls back to READ_ONLY per entry.]] - rationale - gateway/tests/test_group_rbac.py
-- [[remove_role on a user not in map is a no-op (no exception).]] - rationale - gateway/tests/test_group_rbac.py
+- [[1. System Profiler (most comprehensive single source)]] - document - .agents/agents/mac-app-discovery.md
+- [[10. Spotlight Catch-All]] - document - .agents/agents/mac-app-discovery.md
+- [[2. Applications Folders (catch drag-and-drop installs)]] - document - .agents/agents/mac-app-discovery.md
+- [[3. Homebrew (formulae + casks)]] - document - .agents/agents/mac-app-discovery.md
+- [[4. Mac App Store (via `mas` CLI)]] - document - .agents/agents/mac-app-discovery.md
+- [[5. Setapp Detection]] - document - .agents/agents/mac-app-discovery.md
+- [[6. Package Receipts (direct .pkg installs)]] - document - .agents/agents/mac-app-discovery.md
+- [[7. CLI Tools & Utilities (non-.app installs)]] - document - .agents/agents/mac-app-discovery.md
+- [[8. Launch Agents & Daemons (background services)]] - document - .agents/agents/mac-app-discovery.md
+- [[9. Browser Extensions (optional but useful)]] - document - .agents/agents/mac-app-discovery.md
+- [[A. `mac_app_catalog.json` — Machine-readable manifest]] - document - .agents/agents/mac-app-discovery.md
+- [[B. `mac_app_catalog.md` — Human-readable catalog]] - document - .agents/agents/mac-app-discovery.md
+- [[Discovery Strategy]] - document - .agents/agents/mac-app-discovery.md
+- [[Error Handling_1]] - document - .agents/agents/mac-app-discovery.md
+- [[Future Extensions (for collaborative sharing)]] - document - .agents/agents/mac-app-discovery.md
+- [[Mac App Discovery Skill]] - document - .agents/agents/mac-app-discovery.md
+- [[Performance Notes]] - document - .agents/agents/mac-app-discovery.md
+- [[Phase 1 — Raw Collection]] - document - .agents/agents/mac-app-discovery.md
+- [[Phase 2 — Deduplication & Normalization]] - document - .agents/agents/mac-app-discovery.md
+- [[Phase 3 — Categorization]] - document - .agents/agents/mac-app-discovery.md
+- [[Phase 4 — Enrichment]] - document - .agents/agents/mac-app-discovery.md
+- [[Phase 5 — Output Generation]] - document - .agents/agents/mac-app-discovery.md
+- [[When to Use This Skill]] - document - .agents/agents/mac-app-discovery.md
+- [[mac-app-discovery]] - document - .agents/agents/mac-app-discovery.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,14 +39,3 @@ members: 27
 TABLE source_file, type FROM #community/Community_395
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 944]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 1576]]
-- 1 edge to [[_COMMUNITY_Community 2187]]
-- 1 edge to [[_COMMUNITY_Community 2188]]
-
-## Top bridge nodes
-- [[GroupRoleResolver]] - degree 27, connects to 5 communities
-- [[TestGroupRoleProperties]] - degree 23, connects to 2 communities

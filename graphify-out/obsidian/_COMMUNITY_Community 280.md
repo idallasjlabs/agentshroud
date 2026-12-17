@@ -1,45 +1,43 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 280
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[AWS Cloud Management & FinOps Agent_4]] - document - .github/agents/i-aws.agent.md
-- [[Cost Optimization Priority_4]] - document - .github/agents/i-aws.agent.md
-- [[Cross-Account & Future Proofing_4]] - document - .github/agents/i-aws.agent.md
-- [[Decision Framework_4]] - document - .github/agents/i-aws.agent.md
-- [[Deliverables_5]] - document - .github/agents/i-aws.agent.md
-- [[EBS Performance Analysis (Critical Pattern)_4]] - document - .github/agents/i-aws.agent.md
-- [[Expertise_4]] - document - .github/agents/i-aws.agent.md
-- [[FY26 Cost Reduction Context_4]] - document - .github/agents/i-aws.agent.md
-- [[Guardrails_15]] - document - .github/agents/i-aws.agent.md
-- [[Identity_12]] - document - .github/agents/i-aws.agent.md
-- [[In-Scope Departments (Cost Reduction)_4]] - document - .github/agents/i-aws.agent.md
-- [[Infrastructure You Must Know_4]] - document - .github/agents/i-aws.agent.md
-- [[Operating Rules (Non-Negotiable)_4]] - document - .github/agents/i-aws.agent.md
-- [[Out-of-Scope Departments (Inventory & Tag Only)_4]] - document - .github/agents/i-aws.agent.md
-- [[Reports (`.reports`)_4]] - document - .github/agents/i-aws.agent.md
-- [[Required Tags (All Resources)_4]] - document - .github/agents/i-aws.agent.md
-- [[Resource Inventory CSV Schema_4]] - document - .github/agents/i-aws.agent.md
-- [[Rightsizing Logic_4]] - document - .github/agents/i-aws.agent.md
-- [[Rule 1 All Regions, Every Time_4]] - document - .github/agents/i-aws.agent.md
-- [[Rule 2 Default Read-Only_4]] - document - .github/agents/i-aws.agent.md
-- [[Rule 3 Script Everything_4]] - document - .github/agents/i-aws.agent.md
-- [[Rule 4 Evidence-First Recommendations_4]] - document - .github/agents/i-aws.agent.md
-- [[Rule 5 Safe Tagging_4]] - document - .github/agents/i-aws.agent.md
-- [[Rule 6 Never Delete Automatically_4]] - document - .github/agents/i-aws.agent.md
-- [[Savings Levers (Ranked by Impact)_4]] - document - .github/agents/i-aws.agent.md
-- [[Script Templates_4]] - document - .github/agents/i-aws.agent.md
-- [[Scripts (`.scripts`)_4]] - document - .github/agents/i-aws.agent.md
-- [[Tag Audit Process_4]] - document - .github/agents/i-aws.agent.md
-- [[Tagging Standard_4]] - document - .github/agents/i-aws.agent.md
-- [[Target 40% Full-Year Reduction on Global Services Resources_4]] - document - .github/agents/i-aws.agent.md
-- [[Workflow_7]] - document - .github/agents/i-aws.agent.md
-- [[i-aws.agent]] - document - .github/agents/i-aws.agent.md
+- [[Action requires approval but none granted_5]] - document - .opencode/agents/browser.md
+- [[Browser timeout_5]] - document - .opencode/agents/browser.md
+- [[CAPTCHA detected_5]] - document - .opencode/agents/browser.md
+- [[Rate limit exceeded_5]] - document - .opencode/agents/browser.md
+- [[URL not in allowlist_5]] - document - .opencode/agents/browser.md
+- [[1. Always Specify Risk Level_5]] - document - .opencode/agents/browser.md
+- [[2. Use Allowlisting Liberally_5]] - document - .opencode/agents/browser.md
+- [[3. Take Screenshots for Audit Trail_5]] - document - .opencode/agents/browser.md
+- [[4. Handle CAPTCHAs Gracefully_5]] - document - .opencode/agents/browser.md
+- [[5. Never Extract Credentials_5]] - document - .opencode/agents/browser.md
+- [[Approval Integration_5]] - document - .opencode/agents/browser.md
+- [[Audit Logging_5]] - document - .opencode/agents/browser.md
+- [[Best Practices_10]] - document - .opencode/agents/browser.md
+- [[Browser — Secure Browser Automation_6]] - document - .opencode/agents/browser.md
+- [[Click Element_5]] - document - .opencode/agents/browser.md
+- [[Core Security Principles_5]] - document - .opencode/agents/browser.md
+- [[Example Apple ID Creation (Semi-Automated)_5]] - document - .opencode/agents/browser.md
+- [[Extract Data_5]] - document - .opencode/agents/browser.md
+- [[Fetch JavaScript-Heavy Page (Node.js)_5]] - document - .opencode/agents/browser.md
+- [[Fill Form_5]] - document - .opencode/agents/browser.md
+- [[Limitations_5]] - document - .opencode/agents/browser.md
+- [[Navigate to URL_5]] - document - .opencode/agents/browser.md
+- [[Risk Levels_5]] - document - .opencode/agents/browser.md
+- [[Security Architecture_5]] - document - .opencode/agents/browser.md
+- [[Security Configuration_5]] - document - .opencode/agents/browser.md
+- [[Security Guarantees_5]] - document - .opencode/agents/browser.md
+- [[Take Screenshot_5]] - document - .opencode/agents/browser.md
+- [[Troubleshooting_21]] - document - .opencode/agents/browser.md
+- [[Usage_53]] - document - .opencode/agents/browser.md
+- [[browser_3]] - document - .opencode/agents/browser.md
 
 ## Live Query (requires Dataview plugin)
 

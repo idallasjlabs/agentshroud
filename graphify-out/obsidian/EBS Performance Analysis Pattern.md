@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/skills/i-aws/SKILL.md"
 type: "concept"
-community: "CI/CD Pipeline Advisor (SKILL)"
+community: "Community 289"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CI/CD_Pipeline_Advisor_SKILL
+  - community/Community_289
 ---
 
 # EBS Performance Analysis Pattern
 
 ## Connections
-- [[dot-scripts Numbered Script Library Convention]] - `references` [EXTRACTED]
+- [[.scripts Numbered Script Library Convention]] - `references` [EXTRACTED]
 - [[AWS Cloud Management & FinOps Agent (SKILL)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_SKILL
+#graphify/concept #graphify/EXTRACTED #community/Community_289

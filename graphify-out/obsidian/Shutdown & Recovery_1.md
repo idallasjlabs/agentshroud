@@ -1,23 +1,23 @@
 ---
 source_file: "docs/vault/01 - Architecture/Shutdown & Recovery.md"
 type: "document"
-community: "Shutdown & Recovery"
+community: "Community 690"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Shutdown__Recovery
+  - community/Community_690
 ---
 
 # Shutdown & Recovery
 
 ## Connections
-- [[Crash Recovery_2]] - `contains` [EXTRACTED]
+- [[Crash Recovery]] - `contains` [EXTRACTED]
 - [[Data Integrity After Crash]] - `contains` [EXTRACTED]
-- [[Graceful Shutdown]] - `contains` [EXTRACTED]
+- [[Graceful Shutdown_1]] - `contains` [EXTRACTED]
 - [[Kill Switch (Emergency Stop)]] - `contains` [EXTRACTED]
-- [[Related Notes_70]] - `contains` [EXTRACTED]
+- [[Related Notes_4]] - `contains` [EXTRACTED]
 - [[Shutdown & Recovery]] - `contains` [EXTRACTED]
 - [[State After Recovery]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Shutdown__Recovery
+#graphify/document #graphify/EXTRACTED #community/Community_690

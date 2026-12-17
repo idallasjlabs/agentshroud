@@ -1,45 +1,84 @@
 ---
 type: community
-members: 32
+members: 71
 ---
 
 # Community 269
 
-**Members:** 32 nodes
+**Members:** 71 nodes
 
 ## Members
-- [[.__enter__()_1]] - code - gateway/tests/test_citation_verifier.py
-- [[.__enter__()_2]] - code - gateway/tests/test_intel_endpoint.py
-- [[.__exit__()_1]] - code - gateway/tests/test_citation_verifier.py
-- [[.__exit__()_2]] - code - gateway/tests/test_intel_endpoint.py
-- [[.__init__()_130]] - code - gateway/security/citation_verifier.py
-- [[.__init__()_131]] - code - gateway/tests/test_citation_verifier.py
-- [[.__init__()_132]] - code - gateway/tests/test_intel_endpoint.py
-- [[._patch_stream()]] - code - gateway/tests/test_citation_verifier.py
-- [[.iter_bytes()]] - code - gateway/tests/test_citation_verifier.py
-- [[.iter_bytes()_1]] - code - gateway/tests/test_intel_endpoint.py
-- [[.test_2xx_with_body_hashes_content()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_2xx_with_body_is_proven()]] - code - gateway/tests/test_intel_endpoint.py
-- [[.test_byte_budget_caps_reads()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_empty_body_is_not_proven()]] - code - gateway/tests/test_intel_endpoint.py
-- [[.test_empty_body_yields_no_hash()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_network_error_maps_to_599()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_network_error_maps_to_599()_1]] - code - gateway/tests/test_intel_endpoint.py
-- [[.test_non_2xx_status_passed_through()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_oversize_body_is_capped()]] - code - gateway/tests/test_intel_endpoint.py
-- [[.test_redirect_is_not_proven()]] - code - gateway/tests/test_intel_endpoint.py
-- [[.test_secure_stream_kwargs_are_pinned()]] - code - gateway/tests/test_citation_verifier.py
-- [[Fake httpx.stream context manager yielding a body in chunks.]] - rationale - gateway/tests/test_intel_endpoint.py
-- [[Fetcher]] - code
-- [[Patch httpx.stream; return a list that records the call kwargs.]] - rationale - gateway/tests/test_citation_verifier.py
-- [[Production fetcher stream the URL and hash the body as proof-of-source.…]] - rationale - gateway/security/citation_verifier.py
-- [[Stand-in for the object httpx.stream() yields as a context manager.]] - rationale - gateway/tests/test_citation_verifier.py
-- [[TestHttpxFetcher]] - code - gateway/tests/test_intel_endpoint.py
-- [[TestMakeHttpxFetcher]] - code - gateway/tests/test_citation_verifier.py
-- [[_FakeStreamResponse_1]] - code - gateway/tests/test_citation_verifier.py
-- [[_StreamResp]] - code - gateway/tests/test_intel_endpoint.py
-- [[_fake_stream()]] - code - gateway/tests/test_citation_verifier.py
-- [[make_httpx_fetcher()]] - code - gateway/security/citation_verifier.py
+- [[.__init__()_77]] - code - gateway/security/citation_verifier.py
+- [[.__init__()_103]] - code - gateway/security/intel_report.py
+- [[._compute_content_hash()]] - code - gateway/security/intel_report.py
+- [[._load_latest_file()]] - code - gateway/security/intel_report.py
+- [[._make_report()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.load_all()_1]] - code - gateway/security/intel_report.py
+- [[.load_latest()]] - code - gateway/security/intel_report.py
+- [[.report_id_not_empty()]] - code - gateway/security/intel_report.py
+- [[.save()_1]] - code - gateway/security/intel_report.py
+- [[.source_not_empty()]] - code - gateway/security/intel_report.py
+- [[.store()_2]] - code - gateway/tests/test_intel_pipeline.py
+- [[.store_dir()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_chain_hash_links_reports()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_content_hash_is_deterministic()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_different_content_different_hash()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_empty_report_id_rejected()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_empty_source_rejected()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_full_valid_report()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_integrity_check_fails_for_tampered_file()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_integrity_check_passes_for_saved_report()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_load_all_returns_all_reports()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_load_all_skips_malformed_files()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_load_latest_returns_none_when_empty()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_minimal_valid_report()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_missing_required_fields_raises()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_multiple_saves_latest_is_newest()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_negative_security_score_rejected()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_report_has_content_hash()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_report_roundtrips_via_json()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_report_serialises_to_json()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_report_with_whitespace_only_id_rejected()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_report_with_whitespace_only_source_rejected()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_save_and_load_latest()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_save_with_corrupt_previous_file_falls_back_to_genesis()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_security_score_above_max_rejected()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_store_creates_directory()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_verify_chain_empty_store_is_valid()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_verify_chain_fails_for_tampered_entry()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_verify_chain_passes_for_intact_store()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_verify_integrity_fails_after_tampering()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_verify_integrity_passes_for_valid_report()]] - code - gateway/tests/test_intel_pipeline.py
+- [[.verify_chain()_2]] - code - gateway/security/intel_report.py
+- [[.verify_integrity()]] - code - gateway/security/intel_report.py
+- [[A single competitor record in a competitive intel report.]] - rationale - gateway/security/intel_report.py
+- [[CompetitiveIntelReport_1]] - code - gateway/security/intel_report.py
+- [[CompetitiveIntelReport_2]] - code - gateway/tests/test_intel_pipeline.py
+- [[CompetitorEntry_1]] - code - gateway/security/intel_report.py
+- [[Compute SHA-256 over the canonical content fields of a report.      Fields inclu]] - rationale - gateway/security/intel_report.py
+- [[Derive content_hash from the canonical content fields.          Only computed wh]] - rationale - gateway/security/intel_report.py
+- [[Fetcher]] - code - gateway/security/citation_verifier.py
+- [[If the previous report file is corrupt, save must not raise.]] - rationale - gateway/tests/test_intel_pipeline.py
+- [[IntelReportStore_1]] - code - gateway/tests/test_intel_pipeline.py
+- [[Load all reports in chronological order (oldest first).]] - rationale - gateway/security/intel_report.py
+- [[Load the most recently saved report.          Args             verify If True,]] - rationale - gateway/security/intel_report.py
+- [[Path_16]] - code - gateway/security/intel_report.py
+- [[Path_35]] - code - gateway/tests/test_intel_pipeline.py
+- [[Persist report to the store, linking it to the previous report.          Sets]] - rationale - gateway/security/intel_report.py
+- [[Raised when a loaded report fails its hash integrity check.]] - rationale - gateway/security/intel_report.py
+- [[ReportIntegrityError]] - code - gateway/security/intel_report.py
+- [[Return True iff the stored content_hash matches recomputation.]] - rationale - gateway/security/intel_report.py
+- [[Return the most recent JSON file in the store, or None.]] - rationale - gateway/security/intel_report.py
+- [[Schema for a Hermes-generated competitive intelligence report.      The ``conten]] - rationale - gateway/security/intel_report.py
+- [[TestCompetitiveIntelReportSchema]] - code - gateway/tests/test_intel_pipeline.py
+- [[TestIntelReportHashIntegrity]] - code - gateway/tests/test_intel_pipeline.py
+- [[TestIntelReportStore]] - code - gateway/tests/test_intel_pipeline.py
+- [[Tests for Pydantic model validation.]] - rationale - gateway/tests/test_intel_pipeline.py
+- [[Walk the entire report chain and verify hash linkage.          Returns]] - rationale - gateway/security/intel_report.py
+- [[_compute_hash()]] - code - gateway/security/intel_report.py
+- [[citation_verifier.py]] - code - gateway/security/citation_verifier.py
+- [[intel_report.py]] - code - gateway/security/intel_report.py
+- [[test_intel_pipeline.py]] - code - gateway/tests/test_intel_pipeline.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,15 +88,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 246]]
-- 3 edges to [[_COMMUNITY_Community 393]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 229]]
-- 1 edge to [[_COMMUNITY_Community 1489]]
+- 36 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 
 ## Top bridge nodes
-- [[make_httpx_fetcher()]] - degree 19, connects to 5 communities
-- [[_FakeStreamResponse_1]] - degree 11, connects to 1 community
-- [[_StreamResp]] - degree 10, connects to 1 community
-- [[TestMakeHttpxFetcher]] - degree 8, connects to 1 community
-- [[TestHttpxFetcher]] - degree 6, connects to 1 community
+- [[CompetitiveIntelReport_1]] - degree 34, connects to 3 communities
+- [[CompetitorEntry_1]] - degree 22, connects to 3 communities
+- [[citation_verifier.py]] - degree 10, connects to 3 communities
+- [[Fetcher]] - degree 5, connects to 2 communities
+- [[TestIntelReportStore]] - degree 23, connects to 1 community

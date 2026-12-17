@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 924
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[command, ...commandArgs]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[auditResult()]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[child]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[dashDash]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[gatewayPost()]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[http]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[https]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[inboundRl]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[inspectCall()]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[mcp-proxy-wrapper.js]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[outboundRl]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[pendingCalls]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[readline]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[{ spawn }]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[.test_empty_payload_returns_200()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_non_json_body_returns_200()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_passthrough_status_without_pipeline()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_requires_auth()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_response_has_status_field()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_valid_payload_returns_200()]] - code - gateway/tests/test_channel_ownership.py
+- [[Empty payload is handled gracefully (skipped, not error).]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Endpoint returns 401 without auth override.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Malformed body is handled defensively (empty dict fallback).]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Response always includes a 'status' field.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Standard Telegram message payload is accepted.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[TestTelegramWebhook]] - code - gateway/tests/test_channel_ownership.py
+- [[Without a pipeline configured, status is passthrough (not error).]] - rationale - gateway/tests/test_channel_ownership.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +28,9 @@ members: 14
 TABLE source_file, type FROM #community/Community_924
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 131]]
+
+## Top bridge nodes
+- [[TestTelegramWebhook]] - degree 7, connects to 1 community

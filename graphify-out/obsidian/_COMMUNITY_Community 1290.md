@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1290
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.cursoragentsi-gg]] - document - .cursor/agents/i-gg.md
-- [[Branch Naming_1]] - document - .cursor/agents/i-gg.md
-- [[Commit Messages  (Conventional Commits)_1]] - document - .cursor/agents/i-gg.md
-- [[Emergency Hotfix_8]] - document - .cursor/agents/i-gg.md
-- [[Mandatory Workflow  (10 steps)_1]] - document - .cursor/agents/i-gg.md
-- [[Protected Branch_1]] - document - .cursor/agents/i-gg.md
-- [[REFUSE These_1]] - document - .cursor/agents/i-gg.md
-- [[Role_80]] - document - .cursor/agents/i-gg.md
-- [[Skill Git Workflow Guardian (GIT-GUARD)_1]] - document - .cursor/agents/i-gg.md
+- [[Container Integration]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[Playwright]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[Purpose_190]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[Related Notes_45]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[Security Controls_2]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[Volume]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[playwright_1]] - document - docs/vault/05 - Dependencies/playwright.md
 
 ## Live Query (requires Dataview plugin)
 

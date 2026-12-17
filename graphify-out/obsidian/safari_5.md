@@ -1,20 +1,21 @@
 ---
-source_file: ".pi/mcp.json"
+source_file: "opencode.json"
 type: "code"
-community: ".pi/mcp.json"
-location: "L1"
+community: "Community 143"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pi/mcpjson
+  - community/Community_143
 ---
 
 # safari
 
 ## Connections
-- [[dot-pimcp.json]] - `contains` [EXTRACTED]
-- [[opthomebrewbinnpx_4]] - `references` [EXTRACTED]
-- [[PATH_55]] - `requires_env` [EXTRACTED]
-- [[safari-mcp_4]] - `references` [EXTRACTED]
+- [[command_3]] - `contains` [EXTRACTED]
+- [[enabled_4]] - `contains` [EXTRACTED]
+- [[environment_1]] - `contains` [EXTRACTED]
+- [[mcp]] - `contains` [EXTRACTED]
+- [[type_31]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pi/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_143

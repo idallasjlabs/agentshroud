@@ -1,23 +1,22 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mac/SKILL.md"
+source_file: ".agents/skills/mac-app-discovery/SKILL.md"
 type: "document"
-community: "Mac App Discovery Skill"
+community: "Community 406"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mac_App_Discovery_Skill
+  - community/Community_406
 ---
 
 # Mac App Discovery Skill
 
 ## Connections
-- [[Discovery Strategy]] - `contains` [EXTRACTED]
-- [[Error Handling_1]] - `contains` [EXTRACTED]
+- [[Discovery Strategy_1]] - `contains` [EXTRACTED]
+- [[Error Handling_3]] - `contains` [EXTRACTED]
 - [[Future Extensions (for collaborative sharing)_1]] - `contains` [EXTRACTED]
 - [[Performance Notes_1]] - `contains` [EXTRACTED]
+- [[SKILL_64]] - `contains` [EXTRACTED]
 - [[When to Use This Skill_1]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-macSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mac_App_Discovery_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_406

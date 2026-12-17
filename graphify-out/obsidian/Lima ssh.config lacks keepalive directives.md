@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-23-20260923-1400.md"
 type: "concept"
-community: "upgrade-2026-09-21.md"
+community: "Community 108"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/upgrade-2026-09-21md
+  - community/Community_108
 ---
 
 # Lima ssh.config lacks keepalive directives
@@ -14,4 +14,4 @@ tags:
 - [[Colima docker-socket forward death under load]] - `conceptually_related_to` [EXTRACTED]
 - [[upgrade-2026-09-23-20260923-1400]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/upgrade-2026-09-21md
+#graphify/concept #graphify/EXTRACTED #community/Community_108

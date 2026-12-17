@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "test_middleware_coverage.py"
+community: "Community 13"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_middleware_coveragepy
+  - community/Community_13
 ---
 
 # usm()
 
 ## Connections
-- [[UserSessionManager]] - `uses` [INFERRED]
-- [[fixture_95]] - `references` [EXTRACTED]
+- [[UserSessionManager]] - `calls` [EXTRACTED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_13

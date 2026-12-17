@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 1978
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[log()_9]] - code - docker/scripts/security-report.sh
-- [[security-report.sh]] - code - docker/scripts/security-report.sh
-- [[security-report.sh script]] - code - docker/scripts/security-report.sh
+- [[scan.sh]] - code - docker/scripts/scan.sh
+- [[scan.sh script]] - code - docker/scripts/scan.sh
 
 ## Live Query (requires Dataview plugin)
 

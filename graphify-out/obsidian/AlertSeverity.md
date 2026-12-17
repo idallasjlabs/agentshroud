@@ -1,20 +1,25 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "EgressEvent"
+community: "Community 278"
 location: "L32"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/EgressEvent
+  - graphify/INFERRED
+  - community/Community_278
 ---
 
 # AlertSeverity
 
 ## Connections
-- [[IntEnum_3]] - `inherits` [EXTRACTED]
+- [[IntEnum]] - `inherits` [EXTRACTED]
+- [[TestAlertGeneration]] - `uses` [INFERRED]
 - [[TestAnomalyDetection]] - `uses` [INFERRED]
+- [[TestDailySummary]] - `uses` [INFERRED]
+- [[TestEgressMonitorConfig]] - `uses` [INFERRED]
+- [[TestEventRecording]] - `uses` [INFERRED]
+- [[TestSlowDripDetection]] - `uses` [INFERRED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/INFERRED #community/Community_278

@@ -1,21 +1,26 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 322"
-location: "L76"
+community: "Community 54"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_54
 ---
 
 # PkeStatus
 
 ## Connections
-- [[.__init__()_207]] - `method` [EXTRACTED]
+- [[.__init__()_20]] - `method` [EXTRACTED]
 - [[._age_hours()]] - `method` [EXTRACTED]
 - [[._parse()]] - `method` [EXTRACTED]
-- [[.run()_12]] - `method` [EXTRACTED]
+- [[.run()_2]] - `method` [EXTRACTED]
+- [[Any_13]] - `uses` [INFERRED]
+- [[EdgeService]] - `uses` [INFERRED]
+- [[EdgeStore_3]] - `uses` [INFERRED]
+- [[EnvelopeSigner_1]] - `uses` [INFERRED]
+- [[VendorProfile_3]] - `uses` [INFERRED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
 - [[service.py]] - `imports` [EXTRACTED]
@@ -25,4 +30,4 @@ tags:
 - [[test_pke_status_reports_freshness_the_descriptor_promises()]] - `calls` [EXTRACTED]
 - [[test_pke_status_summary_and_per_feed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_54

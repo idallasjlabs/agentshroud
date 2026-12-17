@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "rationale"
-community: "test_edge_service_routes.py"
+community: "Community 54"
 location: "L144"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/Community_54
 ---
 
 # Today' for vault_tasks in the owner's timezone (GATEWAY_TZ).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_obsidian_today()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/rationale #graphify/EXTRACTED #community/Community_54

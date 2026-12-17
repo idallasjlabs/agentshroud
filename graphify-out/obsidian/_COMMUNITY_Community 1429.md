@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1429
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.ompagentshermes]] - document - .omp/agents/hermes.md
-- [[Hermes — Reference Verifier_5]] - document - .omp/agents/hermes.md
-- [[Input Requirements_44]] - document - .omp/agents/hermes.md
-- [[Output Format_59]] - document - .omp/agents/hermes.md
-- [[Persona_38]] - document - .omp/agents/hermes.md
-- [[Quality Checklist_44]] - document - .omp/agents/hermes.md
-- [[Role_110]] - document - .omp/agents/hermes.md
-- [[System Prompt_38]] - document - .omp/agents/hermes.md
+- [[AgentShroud — Diagram Library]] - document - docs/diagrams/README.md
+- [[Diagrams Not Yet Implemented]] - document - docs/diagrams/README.md
+- [[Index]] - document - docs/diagrams/README.md
+- [[Priority Reading Order]] - document - docs/diagrams/README.md
+- [[README_120]] - document - docs/diagrams/README.md
 
 ## Live Query (requires Dataview plugin)
 

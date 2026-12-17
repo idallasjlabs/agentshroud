@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[.agentsskillsi-prREADME]] - document - .agents/skills/i-pr/README.md
 - [[Pull Request Generator (PR)]] - document - .agents/skills/i-pr/README.md
-- [[Purpose_31]] - document - .agents/skills/i-pr/README.md
-- [[Related Skills_5]] - document - .agents/skills/i-pr/README.md
-- [[Usage_5]] - document - .agents/skills/i-pr/README.md
+- [[Purpose_19]] - document - .agents/skills/i-pr/README.md
+- [[README_19]] - document - .agents/skills/i-pr/README.md
+- [[Related Skills_25]] - document - .agents/skills/i-pr/README.md
+- [[Usage_25]] - document - .agents/skills/i-pr/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,14 @@
 ---
 source_file: "docker/bots/hermes/init-config.sh"
 type: "rationale"
-community: "start.sh"
+community: "Community 2232"
 location: "L499-L687"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/startsh
+  - community/Community_2232
 ---
 
 # MCP servers reconciliation from mcp/servers.json into config.yaml
 
-## Connections
-- [[init-config.sh]] - `implements` [EXTRACTED]
-
-#graphify/rationale #graphify/EXTRACTED #community/startsh
+#graphify/rationale #graphify/EXTRACTED #community/Community_2232

@@ -1,19 +1,19 @@
 ---
-source_file: "branding/colors/palette.md"
+source_file: "branding/README.md"
 type: "document"
-community: "AgentShroud Color Palette"
-location: "L87"
+community: "Community 911"
+location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Color_Palette
+  - community/Community_911
 ---
 
 # Usage Guidelines
 
 ## Connections
-- [[Accessibility_2]] - `contains` [EXTRACTED]
-- [[AgentShroud Color Palette]] - `contains` [EXTRACTED]
-- [[Applications]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
+- [[Do's]] - `contains` [EXTRACTED]
+- [[Don'ts]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Color_Palette
+#graphify/document #graphify/EXTRACTED #community/Community_911

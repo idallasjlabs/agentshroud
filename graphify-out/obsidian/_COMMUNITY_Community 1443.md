@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1443
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[API Basics]] - document - skills/openclaw/notion/SKILL.md
-- [[Common Operations]] - document - skills/openclaw/notion/SKILL.md
-- [[Key Differences in 2025-09-03]] - document - skills/openclaw/notion/SKILL.md
-- [[Notes_2]] - document - skills/openclaw/notion/SKILL.md
-- [[Property Types]] - document - skills/openclaw/notion/SKILL.md
-- [[Setup_1]] - document - skills/openclaw/notion/SKILL.md
-- [[notion]] - document - skills/openclaw/notion/SKILL.md
-- [[notionSKILL]] - document - skills/openclaw/notion/SKILL.md
+- [[Project Management (PM)_1]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[Purpose_59]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[README_64]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[Related Skills_80]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[Usage_82]] - document - docker/config/hermes/skills/i-pm/README.md
 
 ## Live Query (requires Dataview plugin)
 

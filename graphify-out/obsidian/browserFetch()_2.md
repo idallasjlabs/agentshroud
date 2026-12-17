@@ -1,18 +1,18 @@
 ---
 source_file: "docker/config/openclaw/skills/i-browser/browse.js"
 type: "code"
-community: "openclaw/skills/i-browser/browse.js"
+community: "Community 1366"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/openclaw/skills/i-browser/browsejs
+  - community/Community_1366
 ---
 
 # browserFetch()
 
 ## Connections
 - [[appendLog()_2]] - `calls` [EXTRACTED]
-- [[openclawskillsi-browserbrowse.js]] - `indirect_call` [INFERRED]
+- [[browse.js_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/openclaw/skills/i-browser/browsejs
+#graphify/code #graphify/EXTRACTED #community/Community_1366

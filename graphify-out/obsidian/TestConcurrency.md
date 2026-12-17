@@ -1,29 +1,23 @@
 ---
-source_file: "gateway/tests/test_security_audit_advanced.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "ContainerSnapshot"
-location: "L189"
+community: "Community 226"
+location: "L555"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - graphify/INFERRED
+  - community/Community_226
 ---
 
 # TestConcurrency
 
 ## Connections
-- [[dot-test_alert_dispatcher_concurrent_dispatch()]] - `method` [EXTRACTED]
-- [[dot-test_context_guard_session_isolation_under_load()]] - `method` [EXTRACTED]
-- [[dot-test_drift_detector_concurrent_writes()]] - `method` [EXTRACTED]
-- [[dot-test_prompt_guard_concurrent_scans()]] - `method` [EXTRACTED]
-- [[dot-test_trust_manager_rapid_updates()]] - `method` [EXTRACTED]
-- [[AlertDispatcher]] - `uses` [INFERRED]
-- [[ContainerSnapshot]] - `uses` [INFERRED]
-- [[ContextGuard]] - `uses` [INFERRED]
-- [[DriftDetector]] - `uses` [INFERRED]
-- [[PromptGuard]] - `uses` [INFERRED]
-- [[Test thread safety and race conditions in security modules.]] - `rationale_for` [EXTRACTED]
-- [[TrustManager]] - `uses` [INFERRED]
-- [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
+- [[.test_async_gather_record_block_counts_exactly()]] - `method` [EXTRACTED]
+- [[.test_threaded_record_block_counts_exactly()]] - `method` [EXTRACTED]
+- [[FalcoAlertWatcher]] - `uses` [INFERRED]
+- [[LockdownLevel_1]] - `uses` [INFERRED]
+- [[ProgressiveLockdown]] - `uses` [INFERRED]
+- [[TelegramAPIProxy]] - `uses` [INFERRED]
+- [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/code #graphify/INFERRED #community/Community_226

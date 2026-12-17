@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Configuration Reference"
+community: "Community 1519"
 location: "L500"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Configuration_Reference
+  - community/Community_1519
 ---
 
 # Configuration Reference
@@ -18,4 +18,4 @@ tags:
 - [[egress-config.yml - Egress Filtering]] - `contains` [EXTRACTED]
 - [[mcp-config.yml - MCP Server Registry]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Configuration_Reference
+#graphify/document #graphify/EXTRACTED #community/Community_1519

@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 412
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[401 Unauthorized_8]] - document - .opencode/agents/icloud.md
-- [[CalendarContacts not found_7]] - document - .opencode/agents/icloud.md
-- [[Connection timeout_8]] - document - .opencode/agents/icloud.md
-- [[.opencodeagentsicloud]] - document - .opencode/agents/icloud.md
-- [[Add Contact_7]] - document - .opencode/agents/icloud.md
-- [[Calendar Operations_7]] - document - .opencode/agents/icloud.md
-- [[Configuration_19]] - document - .opencode/agents/icloud.md
-- [[Contact Operations_7]] - document - .opencode/agents/icloud.md
-- [[Create Event_7]] - document - .opencode/agents/icloud.md
-- [[Create Note_7]] - document - .opencode/agents/icloud.md
-- [[Delete Event_7]] - document - .opencode/agents/icloud.md
-- [[List Contacts_7]] - document - .opencode/agents/icloud.md
-- [[List Events_7]] - document - .opencode/agents/icloud.md
-- [[List Messages_7]] - document - .opencode/agents/icloud.md
-- [[List Notes_7]] - document - .opencode/agents/icloud.md
-- [[Mail Operations_7]] - document - .opencode/agents/icloud.md
-- [[Notes Operations_7]] - document - .opencode/agents/icloud.md
-- [[Search Contacts_7]] - document - .opencode/agents/icloud.md
-- [[Search Mail_7]] - document - .opencode/agents/icloud.md
-- [[Search Notes_7]] - document - .opencode/agents/icloud.md
-- [[Security_26]] - document - .opencode/agents/icloud.md
-- [[Send Email_7]] - document - .opencode/agents/icloud.md
-- [[Setup_9]] - document - .opencode/agents/icloud.md
-- [[Troubleshooting_52]] - document - .opencode/agents/icloud.md
-- [[Update Contact_7]] - document - .opencode/agents/icloud.md
-- [[Update Event_7]] - document - .opencode/agents/icloud.md
-- [[iCloud Services_8]] - document - .opencode/agents/icloud.md
+- [[1. System Profiler (most comprehensive single source)_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[10. Spotlight Catch-All_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[2. Applications Folders (catch drag-and-drop installs)_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[3. Homebrew (formulae + casks)_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[4. Mac App Store (via `mas` CLI)_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[5. Setapp Detection_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[6. Package Receipts (direct .pkg installs)_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[7. CLI Tools & Utilities (non-.app installs)_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[8. Launch Agents & Daemons (background services)_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[9. Browser Extensions (optional but useful)_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[A. `mac_app_catalog.json` — Machine-readable manifest_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[B. `mac_app_catalog.md` — Human-readable catalog_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[Discovery Strategy_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[Error Handling_11]] - document - .opencode/agents/mac-app-discovery.md
+- [[Future Extensions (for collaborative sharing)_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[Mac App Discovery Skill_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[Performance Notes_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[Phase 1 — Raw Collection_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[Phase 2 — Deduplication & Normalization_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[Phase 3 — Categorization_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[Phase 4 — Enrichment_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[Phase 5 — Output Generation_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[When to Use This Skill_5]] - document - .opencode/agents/mac-app-discovery.md
+- [[mac-app-discovery_3]] - document - .opencode/agents/mac-app-discovery.md
 
 ## Live Query (requires Dataview plugin)
 

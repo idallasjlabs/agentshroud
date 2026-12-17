@@ -1,19 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 532"
-location: "L952"
+community: "Community 1063"
+location: "L271"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_532
+  - community/Community_1063
 ---
 
 # Added
 
 ## Connections
-- [[P1 HTTP CONNECT Proxy (PR 24)]] - `contains` [EXTRACTED]
-- [[P2 Credential Isolation (PR 25)]] - `contains` [EXTRACTED]
-- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
+- [[1.5.0 A2A Governance (2026-08-14)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_532
+#graphify/document #graphify/EXTRACTED #community/Community_1063

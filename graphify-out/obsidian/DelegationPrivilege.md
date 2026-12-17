@@ -1,22 +1,24 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "Community 8"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/Community_8
 ---
 
 # DelegationPrivilege
 
 ## Connections
-- [[dot-_filter_inbound_updates()]] - `calls` [EXTRACTED]
-- [[dot-_revoke_by_user_privilege()]] - `references` [EXTRACTED]
-- [[dot-delegate()]] - `references` [EXTRACTED]
-- [[dot-is_delegated()]] - `references` [EXTRACTED]
-- [[dot-revoke()]] - `references` [EXTRACTED]
+- [[._filter_inbound_updates()]] - `calls` [EXTRACTED]
+- [[._revoke_by_user_privilege()]] - `references` [EXTRACTED]
+- [[.delegate()]] - `references` [EXTRACTED]
+- [[.is_delegated()]] - `references` [EXTRACTED]
+- [[.revoke()]] - `references` [EXTRACTED]
+- [[Any_31]] - `uses` [INFERRED]
+- [[DelegationManager_1]] - `uses` [INFERRED]
 - [[Enum]] - `inherits` [EXTRACTED]
 - [[Subset of privileges that can be delegated by the owner.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
@@ -27,12 +29,13 @@ tags:
 - [[TestRedelegation]] - `uses` [INFERRED]
 - [[TestRevoke]] - `uses` [INFERRED]
 - [[TestSerialization]] - `uses` [INFERRED]
-- [[create_delegation()]] - `uses` [INFERRED]
+- [[_OutboundScan]] - `uses` [INFERRED]
+- [[create_delegation()]] - `calls` [EXTRACTED]
 - [[delegation.py]] - `contains` [EXTRACTED]
-- [[revoke_delegation()]] - `uses` [INFERRED]
-- [[socrouter.py]] - `imports` [EXTRACTED]
+- [[revoke_delegation()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
 - [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_delegation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/Community_8

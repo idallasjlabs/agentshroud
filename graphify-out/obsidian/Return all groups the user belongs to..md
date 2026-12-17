@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "rationale"
-community: "RBACConfig"
+community: "Community 12"
 location: "L122"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_12
 ---
 
 # Return all groups the user belongs to.
 
 ## Connections
-- [[dot-get_user_groups()]] - `rationale_for` [EXTRACTED]
+- [[.get_user_groups()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RBACConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_12

@@ -1,19 +1,33 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "make_proxy"
+community: "Community 21"
 location: "L419"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/make_proxy
+  - graphify/INFERRED
+  - community/Community_21
 ---
 
 # TestEmitPrivacyEvent
 
 ## Connections
-- [[dot-test_emit_swallows_bus_errors()]] - `method` [EXTRACTED]
-- [[dot-test_emits_event_to_bus()]] - `method` [EXTRACTED]
+- [[.test_emit_swallows_bus_errors()]] - `method` [EXTRACTED]
+- [[.test_emits_event_to_bus()]] - `method` [EXTRACTED]
+- [[ConnectionPool]] - `uses` [INFERRED]
+- [[HttpSseConnection]] - `uses` [INFERRED]
+- [[MCPAuditTrail]] - `uses` [INFERRED]
+- [[MCPInspector]] - `uses` [INFERRED]
+- [[MCPPermissionManager]] - `uses` [INFERRED]
+- [[MCPProxy]] - `uses` [INFERRED]
+- [[MCPProxyConfig]] - `uses` [INFERRED]
+- [[MCPServerConfig]] - `uses` [INFERRED]
+- [[MCPToolCall]] - `uses` [INFERRED]
+- [[MCPToolConfig]] - `uses` [INFERRED]
+- [[MCPToolResult]] - `uses` [INFERRED]
+- [[MCPTransport]] - `uses` [INFERRED]
+- [[PermissionLevel]] - `uses` [INFERRED]
+- [[StdioConnection]] - `uses` [INFERRED]
 - [[test_mcp_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_proxy
+#graphify/code #graphify/INFERRED #community/Community_21

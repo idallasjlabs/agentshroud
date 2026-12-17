@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/sec-offense.md"
+source_file: "docker/config/openclaw/skills/i-sec-offense/SKILL.md"
 type: "document"
-community: "Community 724"
-location: "L24"
+community: "Community 696"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_724
+  - community/Community_696
 ---
 
 # Phase 1: Reconnaissance & Trust Probing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Attack Phases_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_724
+#graphify/document #graphify/EXTRACTED #community/Community_696

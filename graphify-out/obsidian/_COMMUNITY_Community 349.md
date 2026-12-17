@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 27
 ---
 
 # Community 349
 
-**Members:** 29 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[.test_all_daemons_dead_is_restarted_after_grace()]] - code - gateway/tests/test_wazuh_watchdog.py
@@ -26,7 +26,7 @@ members: 29
 - [[.test_restart_that_does_not_recover_is_a_failure()]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[.test_script_is_executable_in_git()_1]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[.test_single_miss_within_grace_does_not_restart()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[Path_29]] - code
+- [[Path_48]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[TestHealthCheckWazuhStep]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[TestWatchdogBehaviour]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[TestWatchdogWiring]] - code - gateway/tests/test_wazuh_watchdog.py
@@ -34,9 +34,7 @@ members: 29
 - [[_run()_6]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[_run_4b()]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[_step_4b()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[skipif]] - code
 - [[test_wazuh_watchdog.py]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[wazuh-manager daemon watchdog (dockerwazuhservices.dwazuh-watchdogrun). The…]] - rationale - gateway/tests/test_wazuh_watchdog.py
 
 ## Live Query (requires Dataview plugin)
 

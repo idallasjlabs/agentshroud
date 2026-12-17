@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/hermes.md"
+source_file: ".omp/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "Community 1429"
-location: "L21"
+community: "Community 386"
+location: "L39"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1429
+  - community/Community_386
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Hermes — Reference Verifier_5]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1429
+#graphify/document #graphify/EXTRACTED #community/Community_386

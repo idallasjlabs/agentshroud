@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1072
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AgentShroud™ — OpenClaw Local-Model Tool-Use Instructions]] - document - docker/config/openclaw/AGENTS.md
-- [[Approved Tools and Their Arguments]] - document - docker/config/openclaw/AGENTS.md
-- [[Critical Rules for Local Models]] - document - docker/config/openclaw/AGENTS.md
-- [[Example Multi-Step Tool Use]] - document - docker/config/openclaw/AGENTS.md
-- [[Failover Behaviour (Local Mode)]] - document - docker/config/openclaw/AGENTS.md
-- [[Tool Invocation Format]] - document - docker/config/openclaw/AGENTS.md
-- [[bash]] - document - docker/config/openclaw/AGENTS.md
-- [[file_read]] - document - docker/config/openclaw/AGENTS.md
-- [[file_write]] - document - docker/config/openclaw/AGENTS.md
-- [[openclawAGENTS]] - document - docker/config/openclaw/AGENTS.md
-- [[send_message]] - document - docker/config/openclaw/AGENTS.md
-- [[web_search]] - document - docker/config/openclaw/AGENTS.md
+- [[AI Models]] - document - docs/reference/QUICK_REFERENCE.md
+- [[API Keys_1]] - document - docs/reference/QUICK_REFERENCE.md
+- [[Access Points]] - document - docs/reference/QUICK_REFERENCE.md
+- [[Container Management_1]] - document - docs/reference/QUICK_REFERENCE.md
+- [[Files_2]] - document - docs/reference/QUICK_REFERENCE.md
+- [[Most Common Commands]] - document - docs/reference/QUICK_REFERENCE.md
+- [[QUICK_REFERENCE]] - document - docs/reference/QUICK_REFERENCE.md
+- [[Quick Reference Card]] - document - docs/reference/QUICK_REFERENCE.md
+- [[Telegram Bot]] - document - docs/reference/QUICK_REFERENCE.md
+- [[Troubleshooting_41]] - document - docs/reference/QUICK_REFERENCE.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/inbound_edge/routes.py"
 type: "code"
-community: "EdgeOAuthService"
+community: "Community 3"
+location: "L72"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - graphify/INFERRED
+  - community/Community_3
 ---
 
 # JSONResponse
 
 ## Connections
+- [[OAuthFailure]] - `uses` [INFERRED]
 - [[edge_rpc()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/INFERRED #community/Community_3

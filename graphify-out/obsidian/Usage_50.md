@@ -1,17 +1,23 @@
 ---
-source_file: "docker/config/hermes/skills/i-mnemosyne/README.md"
+source_file: ".omp/agents/browser.md"
 type: "document"
-community: "Mnemosyne — Retention Engineer"
-location: "L10"
+community: "Community 275"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mnemosyne__Retention_Engineer
+  - community/Community_275
 ---
 
 # Usage
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_9]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
+- [[Click Element_4]] - `contains` [EXTRACTED]
+- [[Extract Data_4]] - `contains` [EXTRACTED]
+- [[Fetch JavaScript-Heavy Page (Node.js)_4]] - `contains` [EXTRACTED]
+- [[Fill Form_4]] - `contains` [EXTRACTED]
+- [[Navigate to URL_4]] - `contains` [EXTRACTED]
+- [[Take Screenshot_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer
+#graphify/document #graphify/EXTRACTED #community/Community_275

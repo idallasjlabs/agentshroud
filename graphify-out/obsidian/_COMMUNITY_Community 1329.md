@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1329
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.test_nonce_expired_rejected()]] - code - gateway/tests/test_session_security.py
-- [[.test_nonce_first_use_passes()]] - code - gateway/tests/test_session_security.py
-- [[.test_nonce_generation_unique()]] - code - gateway/tests/test_session_security.py
-- [[.test_nonce_replay_blocked()]] - code - gateway/tests/test_session_security.py
-- [[A freshly generated nonce validates on first use.]] - rationale - gateway/tests/test_session_security.py
-- [[A nonce with a timestamp outside the 5-min window is rejected.]] - rationale - gateway/tests/test_session_security.py
-- [[Each call generates a distinct nonce.]] - rationale - gateway/tests/test_session_security.py
-- [[Replaying the same nonce is rejected.]] - rationale - gateway/tests/test_session_security.py
-- [[TestInstructionNonce]] - code - gateway/tests/test_session_security.py
+- [[_api()]] - code - gateway/soc/static/soc.js
+- [[_connectWS()]] - code - gateway/soc/static/soc.js
+- [[_delete()]] - code - gateway/soc/static/soc.js
+- [[_post()]] - code - gateway/soc/static/soc.js
+- [[_put()]] - code - gateway/soc/static/soc.js
+- [[_setWSStatus()]] - code - gateway/soc/static/soc.js
+- [[_showLoginModal()]] - code - gateway/soc/static/soc.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 517]]
+- 7 edges to [[_COMMUNITY_Community 180]]
+- 1 edge to [[_COMMUNITY_Community 790]]
 
 ## Top bridge nodes
-- [[TestInstructionNonce]] - degree 7, connects to 1 community
+- [[_api()]] - degree 5, connects to 2 communities
+- [[_connectWS()]] - degree 4, connects to 1 community
+- [[_post()]] - degree 3, connects to 1 community
+- [[_put()]] - degree 2, connects to 1 community
+- [[_delete()]] - degree 2, connects to 1 community

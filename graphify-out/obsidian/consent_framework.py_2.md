@@ -1,25 +1,25 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/consent_framework.py.md"
 type: "document"
-community: "consent_framework.py"
+community: "Community 904"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/consent_frameworkpy
+  - community/Community_904
 ---
 
 # consent_framework.py
 
 ## Connections
-- [[Function Details_44]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_47]] - `contains` [EXTRACTED]
-- [[Purpose_180]] - `contains` [EXTRACTED]
-- [[Related_51]] - `contains` [EXTRACTED]
-- [[Responsibilities_51]] - `contains` [EXTRACTED]
+- [[Function Details_31]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_34]] - `contains` [EXTRACTED]
+- [[Purpose_152]] - `contains` [EXTRACTED]
+- [[Related_38]] - `contains` [EXTRACTED]
+- [[Responsibilities_36]] - `contains` [EXTRACTED]
 - [[Secret Patterns in Environment Variables]] - `contains` [EXTRACTED]
 - [[Shell Injection Patterns Detected]] - `contains` [EXTRACTED]
-- [[Threat Model_26]] - `contains` [EXTRACTED]
+- [[Threat Model_7]] - `contains` [EXTRACTED]
 - [[consent_framework.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/consent_frameworkpy
+#graphify/document #graphify/EXTRACTED #community/Community_904

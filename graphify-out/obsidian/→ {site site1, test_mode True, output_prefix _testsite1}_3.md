@@ -1,21 +1,21 @@
 ---
-source_file: ".cursor/agents/i-tw.md"
+source_file: ".github/agents/i-tw.agent.md"
 type: "document"
-community: "Community 422"
-location: "L179"
+community: "Community 361"
+location: "L182"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_422
+  - community/Community_361
 ---
 
 # → {"site": "site1", "test_mode": True, "output_prefix": "_test/site1/"}
 
 ## Connections
-- [[.cursoragentsi-tw]] - `contains` [EXTRACTED]
 - [[Changelog Entry_3]] - `contains` [EXTRACTED]
-- [[Dependencies_35]] - `contains` [EXTRACTED]
-- [[Validation Checklist_14]] - `contains` [EXTRACTED]
+- [[Dependencies_21]] - `contains` [EXTRACTED]
+- [[Validation Checklist_11]] - `contains` [EXTRACTED]
 - [[Writing Style Rules_3]] - `contains` [EXTRACTED]
+- [[i-tw.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_422
+#graphify/document #graphify/EXTRACTED #community/Community_361

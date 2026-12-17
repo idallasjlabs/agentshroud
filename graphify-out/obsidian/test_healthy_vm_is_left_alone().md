@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_colima_firewall_route.py"
 type: "code"
-community: "test_colima_firewall_route.py"
+community: "Community 926"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_colima_firewall_routepy
+  - community/Community_926
 ---
 
 # test_healthy_vm_is_left_alone()
 
 ## Connections
-- [[run()_7]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 - [[test_colima_firewall_route.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_colima_firewall_routepy
+#graphify/code #graphify/EXTRACTED #community/Community_926

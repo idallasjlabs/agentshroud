@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-odev.md"
+source_file: "docker/config/openclaw/skills/i-hdev/SKILL.md"
 type: "document"
-community: "Community 500"
-location: "L364"
+community: "Community 327"
+location: "L478"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_500
+  - community/Community_327
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill OpenClaw Dev Workflow (ODEV)_7]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_500
+#graphify/document #graphify/EXTRACTED #community/Community_327

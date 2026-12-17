@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1629
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_3]] - document - .agents/skills/atlas/README.md
-- [[Purpose_96]] - document - .agents/skills/atlas/README.md
-- [[Related Skills_26]] - document - .agents/skills/atlas/README.md
-- [[Usage_35]] - document - .agents/skills/atlas/README.md
-- [[atlasREADME]] - document - .agents/skills/atlas/README.md
+- [[Owned testing types_5]] - document - .agents/skills/i-system-nfr/SKILL.md
+- [[SKILL_54]] - document - .agents/skills/i-system-nfr/SKILL.md
+- [[Skill System and non-functional testing (Pre-release)]] - document - .agents/skills/i-system-nfr/SKILL.md
+- [[Steps_6]] - document - .agents/skills/i-system-nfr/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

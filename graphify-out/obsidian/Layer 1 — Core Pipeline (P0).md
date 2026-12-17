@@ -1,17 +1,17 @@
 ---
 source_file: "SECURITY.md"
 type: "document"
-community: "Security Architecture"
+community: "Community 913"
 location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/Community_913
 ---
 
 # Layer 1 — Core Pipeline (P0)
 
 ## Connections
-- [[Security Architecture_11]] - `contains` [EXTRACTED]
+- [[Security Architecture_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/Community_913

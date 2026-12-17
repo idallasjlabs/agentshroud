@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-mcpm-aws-profile.md"
+source_file: ".github/agents/i-mcpm-aws-profile.agent.md"
 type: "document"
-community: "Community 202"
-location: "L172"
+community: "Community 165"
+location: "L175"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_165
 ---
 
 # Initial SSO Setup
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AWS SSO Configuration_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_202
+#graphify/document #graphify/EXTRACTED #community/Community_165

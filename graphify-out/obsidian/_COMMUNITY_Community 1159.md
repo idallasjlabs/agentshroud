@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1159
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.__init__()_172]] - code - gateway/security/intel_report.py
-- [[._load_latest_file()]] - code - gateway/security/intel_report.py
-- [[.load_latest()]] - code - gateway/security/intel_report.py
-- [[.save()_2]] - code - gateway/security/intel_report.py
-- [[Exception_17]] - code
-- [[Load the most recently saved report. Args verify If True, raise…]] - rationale - gateway/security/intel_report.py
-- [[Path_42]] - code
-- [[Persist report to the store, linking it to the previous report. Sets…]] - rationale - gateway/security/intel_report.py
-- [[Raised when a loaded report fails its hash integrity check.]] - rationale - gateway/security/intel_report.py
-- [[ReportIntegrityError]] - code - gateway/security/intel_report.py
-- [[Return the most recent JSON file in the store, or None.]] - rationale - gateway/security/intel_report.py
+- [[Build the per-device OTA token allowlist (SCRUM-58).      Owner-gated rollout o]] - rationale - voice_gateway/server.py
+- [[Constant-time allowlist check for an OTA ``token=`` value.      Returns True wh]] - rationale - voice_gateway/server.py
+- [[Request_10]] - code - voice_gateway/server.py
+- [[Response_2]] - code - voice_gateway/server.py
+- [[Serve the current ESP32 firmware binary for OTA (SCRUM-58).      Contract expect]] - rationale - voice_gateway/server.py
+- [[_get_firmware_etag()]] - code - voice_gateway/server.py
+- [[_load_ota_tokens()]] - code - voice_gateway/server.py
+- [[_ota_token_ok()]] - code - voice_gateway/server.py
+- [[firmware_bin()]] - code - voice_gateway/server.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 360]]
-- 4 edges to [[_COMMUNITY_Community 229]]
+- 4 edges to [[_COMMUNITY_Community 167]]
 
 ## Top bridge nodes
-- [[ReportIntegrityError]] - degree 6, connects to 2 communities
-- [[.load_latest()]] - degree 5, connects to 2 communities
-- [[.save()_2]] - degree 5, connects to 2 communities
-- [[._load_latest_file()]] - degree 5, connects to 1 community
-- [[.__init__()_172]] - degree 2, connects to 1 community
+- [[firmware_bin()]] - degree 6, connects to 1 community
+- [[_ota_token_ok()]] - degree 4, connects to 1 community
+- [[_load_ota_tokens()]] - degree 3, connects to 1 community
+- [[_get_firmware_etag()]] - degree 2, connects to 1 community

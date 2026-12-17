@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/1password/SKILL.md"
+source_file: ".github/agents/i-aws.agent.md"
 type: "document"
-community: "1Password CLI"
-location: "L34"
+community: "Community 204"
+location: "L369"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1Password_CLI
+  - community/Community_204
 ---
 
 # Workflow
 
 ## Connections
-- [[1Password CLI]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1Password_CLI
+#graphify/document #graphify/EXTRACTED #community/Community_204

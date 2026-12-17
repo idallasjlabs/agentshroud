@@ -1,75 +1,64 @@
 ---
 type: community
-members: 62
+members: 51
 ---
 
 # Community 80
 
-**Members:** 62 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[.highest_threat()]] - code - gateway/proxy/mcp_inspector.py
-- [[.test_blocked_entries()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_clean_params_no_findings()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_clean_result_passes_through()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_credit_card_detected()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_credit_card_redacted()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_deeply_nested_pii()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_email_detected_but_low_threat()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_empty_params()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_failed_entries()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_fake_system_prompt_blocked()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_filter_by_agent()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_filter_by_server()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_filter_by_tool()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_generate_report()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_heavy_url_encoding_flagged()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_highest_threat_high()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_highest_threat_none()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_identity_override_blocked()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_inspection_result_threat_level()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_large_base64_flagged()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_list_params()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_low_confidence_not_blocked()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_nested_injection_caught()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_network_request_flagged()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_no_pii_scan()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_none_values_in_params()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_normal_text_not_flagged()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_pii_in_tool_result_redacted()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_prompt_override_blocked()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_sensitive_blocked_strict_with_injection()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_sensitive_not_blocked_default()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_shell_command_flagged()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_small_base64_ok()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_special_token_injection()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_ssn_detected_in_params()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_ssn_redacted_in_params()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_tool_result_none_content()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_tool_result_string_content()]] - code - gateway/tests/test_mcp_proxy.py
-- [[Comprehensive tests for MCP Proxy Layer.]] - rationale - gateway/tests/test_mcp_proxy.py
-- [[Enum_21]] - code
-- [[FindingType]] - code - gateway/proxy/mcp_inspector.py
-- [[In strict mode, sensitive ops with injection ARE blocked.]] - rationale - gateway/tests/test_mcp_proxy.py
-- [[Return the highest threat level from all findings.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Sensitive ops are flagged but not blocked in default mode.]] - rationale - gateway/tests/test_mcp_proxy.py
-- [[TestAuditQueries]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestInjectionDetection]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestInspectorEdgeCases]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestPIIDetection_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestSensitiveOps]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestSuspiciousEncoding]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestThreatLevelCalc]] - code - gateway/tests/test_mcp_proxy.py
-- [[Threat level classification.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[ThreatLevel_1]] - code - gateway/proxy/mcp_inspector.py
-- [[Type of security finding.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[audit()]] - code - gateway/tests/test_mcp_proxy.py
-- [[fixture_39]] - code
-- [[inspector()]] - code - gateway/tests/test_mcp_proxy.py
-- [[passthrough_proxy()]] - code - gateway/tests/test_mcp_proxy.py
-- [[proxy()]] - code - gateway/tests/test_mcp_proxy.py
-- [[strict_inspector()]] - code - gateway/tests/test_mcp_proxy.py
-- [[test_mcp_proxy.py]] - code - gateway/tests/test_mcp_proxy.py
+- [[.__call__()_7]] - code - gateway/tests/test_edge_descriptors.py
+- [[.__init__()_171]] - code - gateway/tests/test_edge_descriptors.py
+- [[._paths()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_access_class_is_read_or_write()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_added_tool_refuses()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_committed_manifest_matches_code()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_committed_manifest_matches_the_code()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_committed_signature_verifies()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_every_schema_is_closed()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_every_string_property_is_bounded()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_hash_is_stable_and_order_independent()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_internal_fields_never_reach_the_mcp_view()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_keygen_fails_when_the_item_is_not_there_afterwards()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_keygen_refuses_to_replace_an_existing_key()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_keygen_stores_key_in_keychain_and_prints_nothing()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_keygen_then_sign_then_verify()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_keygen_trusts_no_application_to_read_the_key()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_keygen_writes_no_public_key_when_the_keychain_store_fails()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_manifest_lists_every_tool()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_mcp_tool_view_strips_internal_fields()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_missing_or_garbage_signature_refuses()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_modified_descriptor_refuses()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_no_path_or_shell_shaped_properties()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_non_ed25519_key_refuses()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_sign_reads_the_key_from_the_keychain()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_sign_refuses_a_key_that_does_not_match_the_committed_public_key()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_sign_refuses_an_empty_or_garbage_key()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_sign_without_a_keychain_item_fails_cleanly()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_tampered_manifest_refuses()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_tool_set()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_unsafe_service_names_are_refused()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_valid_signature_verifies()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_vault_schemas_take_no_path_url_or_command()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_write_tools_accept_an_approval_ticket()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_wrong_key_refuses()]] - code - gateway/tests/test_edge_descriptors.py
+- [[FakeKeychain]] - code - gateway/tests/test_edge_descriptors.py
+- [[Owner half of a release descriptors.manifest.sig must be re-signed with the]] - rationale - gateway/tests/test_edge_descriptors.py
+- [[Owner workflow keygen  keychain; keychain  sign — key never in argv or on]] - rationale - gateway/tests/test_edge_descriptors.py
+- [[Reproducible half of a descriptor release hashes in the committed manifest.]] - rationale - gateway/tests/test_edge_descriptors.py
+- [[Stands in for macOS ``security`` records every argv and stdin it receives.]] - rationale - gateway/tests/test_edge_descriptors.py
+- [[TestCommittedManifest]] - code - gateway/tests/test_edge_descriptors.py
+- [[TestDescriptorShape]] - code - gateway/tests/test_edge_descriptors.py
+- [[TestKeychainSigning]] - code - gateway/tests/test_edge_descriptors.py
+- [[TestManifest]] - code - gateway/tests/test_edge_descriptors.py
+- [[TestPublicView]] - code - gateway/tests/test_edge_descriptors.py
+- [[TestSigningCli]] - code - gateway/tests/test_edge_descriptors.py
+- [[The signed manifest in config must describe exactly the shipped descriptors.]] - rationale - gateway/tests/test_edge_descriptors.py
+- [[The signing key lives in the OWNER's macOS keychain, read and written through]] - rationale - gateway/tests/test_edge_descriptors.py
+- [[_keypair()]] - code - gateway/tests/test_edge_descriptors.py
+- [[_sign()]] - code - gateway/tests/test_edge_descriptors.py
+- [[test_edge_descriptors.py]] - code - gateway/tests/test_edge_descriptors.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -79,15 +68,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 21]]
-- 13 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 228]]
-- 4 edges to [[_COMMUNITY_Community 710]]
-- 1 edge to [[_COMMUNITY_Community 1240]]
+- 1 edge to [[_COMMUNITY_Community 398]]
 
 ## Top bridge nodes
-- [[test_mcp_proxy.py]] - degree 47, connects to 5 communities
-- [[proxy()]] - degree 6, connects to 3 communities
-- [[FindingType]] - degree 10, connects to 1 community
-- [[ThreatLevel_1]] - degree 9, connects to 1 community
-- [[fixture_39]] - degree 6, connects to 1 community
+- [[test_edge_descriptors.py]] - degree 10, connects to 1 community

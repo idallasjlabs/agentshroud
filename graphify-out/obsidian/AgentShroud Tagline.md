@@ -1,11 +1,11 @@
 ---
 source_file: "BRAND.md"
 type: "concept"
-community: "AgentShroud Tagline"
+community: "Community 2093"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_Tagline
+  - community/Community_2093
 ---
 
 # AgentShroud Tagline
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Taglines List]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Tagline
+#graphify/concept #graphify/EXTRACTED #community/Community_2093

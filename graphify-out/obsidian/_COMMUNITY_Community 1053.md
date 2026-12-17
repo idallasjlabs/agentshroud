@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1053
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[1. Approval Queue (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[2. PII Sanitization (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[3. Audit Ledger (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[4. Persona System (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[5. Docker Isolation]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[6. Separate Bot Accounts (iCloud, Gmail)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[7. Ultra-Conservative Credential Policy]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[8. Seccomp Profiles (Currently Disabled)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[9. Read-Only Filesystem (Currently Disabled)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Where's The REAL Value]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[⚖️ Medium-Value Features (Nice to Have)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[❓ Low-Value Features (Questionable ROI)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[🎯 High-Value Features (Justify the Effort)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[CONFIG_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[args_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[calendar.js_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[createEvent()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[getCredentials()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[https_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[listEvents()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[makeRequest()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[parseCalendarData()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[{ execSync }_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +25,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_1053
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 527]]
-
-## Top bridge nodes
-- [[Where's The REAL Value]] - degree 4, connects to 1 community

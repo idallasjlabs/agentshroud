@@ -1,22 +1,21 @@
 ---
-source_file: "skills/openclaw/apple-reminders/SKILL.md"
+source_file: "skills/openclaw/github/SKILL.md"
 type: "document"
-community: "Apple Reminders CLI (remindctl)"
-location: "L56"
+community: "Community 955"
+location: "L66"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple_Reminders_CLI_remindctl
+  - community/Community_955
 ---
 
 # Common Commands
 
 ## Connections
-- [[Apple Reminders CLI (remindctl)]] - `contains` [EXTRACTED]
-- [[CompleteDelete]] - `contains` [EXTRACTED]
-- [[Create Reminders]] - `contains` [EXTRACTED]
-- [[Manage Lists]] - `contains` [EXTRACTED]
-- [[Output Formats_1]] - `contains` [EXTRACTED]
-- [[View Reminders]] - `contains` [EXTRACTED]
+- [[API Queries]] - `contains` [EXTRACTED]
+- [[CIWorkflow Runs]] - `contains` [EXTRACTED]
+- [[GitHub Skill]] - `contains` [EXTRACTED]
+- [[Issues]] - `contains` [EXTRACTED]
+- [[Pull Requests]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple_Reminders_CLI_remindctl
+#graphify/document #graphify/EXTRACTED #community/Community_955

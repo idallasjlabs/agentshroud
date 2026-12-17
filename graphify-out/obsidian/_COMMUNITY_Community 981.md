@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 981
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Auth Preflight (run FIRST, before any other `sf` command)_1]] - document - .agents/skills/sf/SKILL.md
-- [[Command Map_1]] - document - .agents/skills/sf/SKILL.md
-- [[Data investigation_1]] - document - .agents/skills/sf/SKILL.md
-- [[Failed deploy triage_1]] - document - .agents/skills/sf/SKILL.md
-- [[Identity_1]] - document - .agents/skills/sf/SKILL.md
-- [[Operating Rules (non-negotiable)_1]] - document - .agents/skills/sf/SKILL.md
-- [[Output Format_13]] - document - .agents/skills/sf/SKILL.md
-- [[Risks_1]] - document - .agents/skills/sf/SKILL.md
-- [[Safe deploy_1]] - document - .agents/skills/sf/SKILL.md
-- [[Salesforce CLI (`sf`) Agent_1]] - document - .agents/skills/sf/SKILL.md
-- [[Verify the Environment_1]] - document - .agents/skills/sf/SKILL.md
-- [[Workflows_1]] - document - .agents/skills/sf/SKILL.md
-- [[sfSKILL]] - document - .agents/skills/sf/SKILL.md
+- [[.audit_store()]] - code - gateway/tests/test_audit_export.py
+- [[.test_hash_chain_integrity()]] - code - gateway/tests/test_audit_export.py
+- [[.test_log_event()]] - code - gateway/tests/test_audit_export.py
+- [[.test_query_events()]] - code - gateway/tests/test_audit_export.py
+- [[.test_stats()]] - code - gateway/tests/test_audit_export.py
+- [[Create in-memory audit store for testing.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test AuditStore functionality.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test audit store statistics.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test hash chain maintains integrity.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test logging audit events.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test querying events with filters.]] - rationale - gateway/tests/test_audit_export.py
+- [[TestAuditStore]] - code - gateway/tests/test_audit_export.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +27,14 @@ members: 13
 TABLE source_file, type FROM #community/Community_981
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 392]]
+- 1 edge to [[_COMMUNITY_Community 1007]]
+- 1 edge to [[_COMMUNITY_Community 510]]
+- 1 edge to [[_COMMUNITY_Community 436]]
+- 1 edge to [[_COMMUNITY_Community 1242]]
+
+## Top bridge nodes
+- [[TestAuditStore]] - degree 11, connects to 5 communities
+- [[.audit_store()]] - degree 3, connects to 1 community

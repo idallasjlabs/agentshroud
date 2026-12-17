@@ -1,18 +1,17 @@
 ---
 source_file: "skills/openclaw/notion/SKILL.md"
 type: "document"
-community: "Community 829"
+community: "Community 1210"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_829
+  - community/Community_1210
 ---
 
 # SKILL.md
 
 ## Connections
-- [[SKILL_229]] - `semantically_similar_to` [INFERRED]
 - [[notion]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_829
+#graphify/document #graphify/EXTRACTED #community/Community_1210

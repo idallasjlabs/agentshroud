@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-sre.md"
 type: "document"
-community: "Community 2285"
+community: "Community 1891"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2285
+  - community/Community_1891
 ---
 
 # i-sre.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill sre_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2285
+#graphify/document #graphify/EXTRACTED #community/Community_1891

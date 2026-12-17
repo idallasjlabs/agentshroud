@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1531
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Text Interfaces]] - document - src/interfaces/README.md
-- [[Control Center]] - document - src/interfaces/README.md
-- [[Controls]] - document - src/interfaces/README.md
-- [[Future Interfaces]] - document - src/interfaces/README.md
-- [[Usage_31]] - document - src/interfaces/README.md
-- [[What it Shows]] - document - src/interfaces/README.md
-- [[interfacesREADME]] - document - src/interfaces/README.md
+- [[check()_13]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[run_block()]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[test_hermes_edge_delegate_profile.sh]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[test_hermes_edge_delegate_profile.sh script]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[yaml_get()]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
 
 ## Live Query (requires Dataview plugin)
 

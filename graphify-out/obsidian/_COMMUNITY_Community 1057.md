@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1057
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.agentsagentsathena]] - document - .agents/agents/athena.md
-- [[description of what this does]] - document - .agents/agents/athena.md
-- [[Athena — Knowledge Distiller]] - document - .agents/agents/athena.md
-- [[Input Requirements_10]] - document - .agents/agents/athena.md
-- [[Output Format_23]] - document - .agents/agents/athena.md
-- [[Persona_4]] - document - .agents/agents/athena.md
-- [[Quality Checklist_10]] - document - .agents/agents/athena.md
-- [[Role_51]] - document - .agents/agents/athena.md
-- [[System Prompt_4]] - document - .agents/agents/athena.md
-- [[User Prompt Template_3]] - document - .agents/agents/athena.md
-- [[cheatsheet]] - document - .agents/agents/athena.md
-- [[show_notes]] - document - .agents/agents/athena.md
+- [[CONFIG_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[args_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[calendar.js_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[createEvent()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[getCredentials()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[https_3]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[listEvents()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[makeRequest()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[parseCalendarData()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[{ execSync }_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
 
 ## Live Query (requires Dataview plugin)
 

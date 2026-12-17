@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1898
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_22]] - document - .github/agents/i-test-architect.agent.md
-- [[Testing types owned (priority order)_22]] - document - .github/agents/i-test-architect.agent.md
-- [[i-test-architect — Test architect (planning)_2]] - document - .github/agents/i-test-architect.agent.md
-- [[i-test-architect.agent]] - document - .github/agents/i-test-architect.agent.md
+- [[Skill chaos-engineering_5]] - document - .opencode/agents/i-chaos-engineering.md
+- [[i-chaos-engineering_3]] - document - .opencode/agents/i-chaos-engineering.md
 
 ## Live Query (requires Dataview plugin)
 

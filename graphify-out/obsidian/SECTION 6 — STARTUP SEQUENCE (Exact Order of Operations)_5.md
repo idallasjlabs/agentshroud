@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sad.agent.md"
+source_file: ".opencode/agents/sad.md"
 type: "document"
-community: "Community 886"
-location: "L81"
+community: "Community 754"
+location: "L77"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_886
+  - community/Community_754
 ---
 
 # SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_886
+#graphify/document #graphify/EXTRACTED #community/Community_754

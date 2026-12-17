@@ -1,24 +1,24 @@
 ---
-source_file: "docker/config/openclaw/skills/i-vulcan/SKILL.md"
+source_file: ".github/agents/i-vulcan.agent.md"
 type: "document"
-community: "Vulcan — Subject Matter Auditor"
-location: "L6"
+community: "Community 1113"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Vulcan__Subject_Matter_Auditor
+  - community/Community_1113
 ---
 
 # Vulcan — Subject Matter Auditor
 
 ## Connections
-- [[Input Requirements_20]] - `contains` [EXTRACTED]
-- [[Output Format_28]] - `contains` [EXTRACTED]
-- [[Persona_20]] - `contains` [EXTRACTED]
-- [[Quality Checklist_20]] - `contains` [EXTRACTED]
-- [[Role_59]] - `contains` [EXTRACTED]
-- [[System Prompt_20]] - `contains` [EXTRACTED]
-- [[User Prompt Template_12]] - `contains` [EXTRACTED]
-- [[openclawskillsi-vulcanSKILL]] - `contains` [EXTRACTED]
+- [[Input Requirements_39]] - `contains` [EXTRACTED]
+- [[Output Format_56]] - `contains` [EXTRACTED]
+- [[Persona_31]] - `contains` [EXTRACTED]
+- [[Quality Checklist_35]] - `contains` [EXTRACTED]
+- [[Role_147]] - `contains` [EXTRACTED]
+- [[System Prompt_31]] - `contains` [EXTRACTED]
+- [[User Prompt Template_15]] - `contains` [EXTRACTED]
+- [[i-vulcan.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor
+#graphify/document #graphify/EXTRACTED #community/Community_1113

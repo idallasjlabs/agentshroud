@@ -1,124 +1,106 @@
 ---
 type: community
-members: 111
+members: 93
 ---
 
 # Community 26
 
-**Members:** 111 nodes
+**Members:** 93 nodes
 
 ## Members
-- [[NOTE gatewaysecurityegress_filter.py_is_private_ip has the same class]] - rationale - gateway/security/a2a_policy.py
-- [[.__init__()_187]] - code - gateway/tests/test_a2a_policy.py
-- [[.__init__()_225]] - code - gateway/security/a2a_policy.py
-- [[.__post_init__()_9]] - code - gateway/security/a2a_policy.py
-- [[._decide()_1]] - code - gateway/security/a2a_policy.py
-- [[._tier_for()_1]] - code - gateway/security/a2a_policy.py
-- [[.allowed()_1]] - code - gateway/security/a2a_policy.py
-- [[.enforce()_1]] - code - gateway/security/a2a_policy.py
-- [[.evaluate()_1]] - code - gateway/security/a2a_policy.py
-- [[.from_dict()_11]] - code - gateway/security/a2a_policy.py
-- [[.submit_tool_request()_4]] - code - gateway/tests/test_a2a_policy.py
-- [[.test_bare_config_denies_every_peer()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[.test_configured_allowlist_still_works_alongside_fail_closed_default()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[.test_engine_constructed_with_no_config_at_all_is_fail_closed()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[.test_from_dict_empty_dict_is_fail_closed()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[.test_from_dict_none_is_fail_closed()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[.test_invalid_default_action_string_falls_back_to_deny()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[.test_owner_bypass_is_always_false_regardless_of_input()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[.wait_for_decision()_4]] - code - gateway/tests/test_a2a_policy.py
-- [[A 10-digit decimal string (matches the decimal-IPv4 pattern) whose value…]] - rationale - gateway/tests/test_a2a_policy.py
-- [[A queue reporting requires_wait=False for a call the engine deemed high-risk…]] - rationale - gateway/tests/test_a2a_policy.py
-- [[A task_id AgentShroud never saw created (e.g. the very first GetTask against a…]] - rationale - gateway/tests/test_a2a_policy.py
-- [[A typo'd default_action (e.g. 'allow-all') must not silently open the gate —…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[A2A (Agent-to-Agent) security policy engine (SCRUM-129). Governance for Hermes…]] - rationale - gateway/security/a2a_policy.py
-- [[A2A peers are never equivalent to the human operator — unlike MCP, owner_bypass…]] - rationale - gateway/tests/test_a2a_policy.py
-- [[A2AMethod]] - code - gateway/security/a2a_policy.py
-- [[A2APolicyAction]] - code - gateway/security/a2a_policy.py
-- [[A2APolicyConfig]] - code - gateway/security/a2a_policy.py
-- [[A2APolicyConfig() with no arguments — the shape a fresh deploy gets if nothing…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[A2APolicyDecision]] - code - gateway/security/a2a_policy.py
-- [[A2APolicyEngine]] - code - gateway/security/a2a_policy.py
-- [[Accept either the enum or its string value (JSON-RPC payloads arrive as plain…]] - rationale - gateway/security/a2a_policy.py
-- [[An operator who explicitly opts into default_action=allow gets normal risk-tier…]] - rationale - gateway/tests/test_a2a_policy.py
-- [[Any_88]] - code
-- [[Canonical (v1.0 PascalCase) A2A JSON-RPC methods this engine governs.]] - rationale - gateway/security/a2a_policy.py
-- [[DNS rebinding a public-looking hostname that currently resolves to a…]] - rationale - gateway/tests/test_a2a_policy.py
-- [[Decides allow  deny  require-approval for inbound A2A requests. Usage…]] - rationale - gateway/security/a2a_policy.py
-- [[Declarative A2A security policy. Loaded from the ``a2a_policy`` section of…]] - rationale - gateway/security/a2a_policy.py
-- [[Enum_35]] - code
-- [[Evaluate a single A2A request. Pure — no IO, no side effects beyond best-…]] - rationale - gateway/security/a2a_policy.py
-- [[Evaluate and resolve the decision to a terminal ALLOWDENY. Identical fail-…]] - rationale - gateway/security/a2a_policy.py
-- [[Fail-closed-by-default must not mean impossible to allow anything — an…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[Hardened SSRF guard for A2A push-notification callback URLs. Independent…]] - rationale - gateway/security/a2a_policy.py
-- [[Hostname resolution is mocked — this test asserts the validator's own logic,…]] - rationale - gateway/tests/test_a2a_policy.py
-- [[Normalize a peer-id reference for robust, evasion-resistant matching. Same…]] - rationale - gateway/security/a2a_policy.py
-- [[Ownership is checked before the risk-tier gate — a mismatched peer must be…]] - rationale - gateway/tests/test_a2a_policy.py
-- [[Parse a policy config from a plain dict (e.g. loaded from YAML)._1]] - rationale - gateway/security/a2a_policy.py
-- [[Real JSON-RPC payloads deliver the method as a plain string — evaluate() must…]] - rationale - gateway/tests/test_a2a_policy.py
-- [[SCRUM-129 — A2A policy engine must never ship dormant or default-open. Mirrors…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[TestDefaultA2APolicyIsFailClosed]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[Tests for the A2A (Agent-to-Agent) security policy engine (SCRUM-129).…]] - rationale - gateway/tests/test_a2a_policy.py
-- [[The `engine` fixture has no approval_queue configured at all — a high-risk…]] - rationale - gateway/tests/test_a2a_policy.py
-- [[The result of evaluating a single A2A request against the policy.]] - rationale - gateway/security/a2a_policy.py
-- [[The three terminal policy outcomes for an A2A request.]] - rationale - gateway/security/a2a_policy.py
-- [[True only for a terminal ALLOW. REQUIRE_APPROVAL is not allowed on its own —…_1]] - rationale - gateway/security/a2a_policy.py
-- [[Two allowlisted peers, one denylisted peer, default-deny for everyone else.]] - rationale - gateway/tests/test_a2a_policy.py
-- [[Unlike MCP, owner_bypass is not operator-configurable for A2A at all — an…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[_StubApprovalQueue]] - code - gateway/tests/test_a2a_policy.py
-- [[_address_is_public()]] - code - gateway/security/a2a_policy.py
-- [[_base_config()_1]] - code - gateway/tests/test_a2a_policy.py
-- [[_method_of()]] - code - gateway/security/a2a_policy.py
-- [[_norm()_1]] - code - gateway/security/a2a_policy.py
-- [[`A2APolicyEngine()` with no config argument — the laziest possible call site —…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[a2a_policy.py]] - code - gateway/security/a2a_policy.py
-- [[asyncio_73]] - code
-- [[engine()_1]] - code - gateway/tests/test_a2a_policy.py
-- [[fixture_125]] - code
-- [[is_safe_a2a_callback_url()]] - code - gateway/security/a2a_policy.py
-- [[load_config-style callers pass whatever the YAML section resolved to, which is…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[parametrize_21]] - code
-- [[str_23]] - code
-- [[test_a2a_policy.py]] - code - gateway/tests/test_a2a_policy.py
-- [[test_a2a_policy_default_failclosed.py]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[test_allowlisted_peer_low_risk_method_is_allowed()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_callback_url_bare_dot_host_is_rejected()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_callback_url_hostname_resolving_to_a_private_ip_is_rejected()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_callback_url_ipv4_mapped_ipv6_loopback_is_rejected()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_callback_url_legitimate_public_urls_are_allowed()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_callback_url_malformed_url_is_rejected()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_callback_url_out_of_range_decimal_literal_is_not_treated_as_a_valid_ip()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_callback_url_rejects_non_http_schemes()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_callback_url_scheme_only_no_host_is_rejected()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_callback_url_ssrf_bypass_encodings_are_rejected()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_callback_url_unresolvable_hostname_fails_closed()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_decision_allowed_property_only_true_for_terminal_allow()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_default_action_allow_lets_unlisted_peers_through_to_risk_tier_check()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_deny_wins_over_allow_for_a_peer_on_both_lists()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_denylisted_peer_is_denied_even_if_method_safe()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_enforce_denies_when_queue_downgrades_requires_wait_to_false()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_enforce_falls_back_to_legacy_queue_signature_without_force_tier()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_enforce_high_risk_method_approved_resolves_to_allow()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_enforce_high_risk_method_rejected_resolves_to_deny()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_enforce_high_risk_method_with_no_approval_queue_fails_closed()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_enforce_low_risk_method_bypasses_approval_queue_entirely()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_enforce_task_ownership_violation_never_reaches_approval_queue()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_evaluate_accepts_a_plain_string_method_not_just_the_enum()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_high_risk_methods_require_approval()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_low_risk_methods_are_allowed()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_medium_risk_methods_are_allowed()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_owner_bypass_defaults_false_and_does_not_bypass_a2a_high_risk()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_peer_cannot_access_another_peers_task()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_peer_cannot_cancel_another_peers_task()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_peer_cannot_subscribe_to_another_peers_task()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_proxy_without_trust_manager_does_not_raise()]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[test_set_push_notification_config_with_safe_callback_still_requires_approval()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_set_push_notification_config_with_unsafe_callback_is_denied_and_severe()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_task_creator_can_access_their_own_task()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_task_ownership_check_is_a_no_op_for_an_unknown_task_id()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_task_ownership_denial_is_not_bypassable_by_high_risk_approval_path()]] - code - gateway/tests/test_a2a_policy.py
-- [[test_unknown_peer_is_denied_by_default()]] - code - gateway/tests/test_a2a_policy.py
-- [[trust_manager is an optional dependency — a proxy built without one (e.g.…]] - rationale - gateway/tests/test_a2a_trust_scoring.py
+- [[._allowed_networks()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[._make_proxy()_5]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[._mock_app_state_with_registry()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[._mock_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.base_url()]] - code - gateway/ingest_api/bot_config.py
+- [[.resolved_container_name()]] - code - gateway/ingest_api/bot_config.py
+- [[.test_active_bot_id_falls_back_to_openclaw()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_active_bot_id_returns_contextvar_when_set()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_active_send_token_returns_contextvar_inside_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_active_send_token_returns_default_outside_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_bot_config_has_telegram_token_secret_field()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_bot_config_image_field_present()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_bot_config_telegram_token_secret_set()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_both_bots_registered_distinct_ids()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_empty_registry_fails_closed()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_hermes_token_resolves_to_hermes()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_miss_debounced_within_rebuild_interval()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_miss_rebuilds_and_recovers_when_secret_becomes_available()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_miss_still_rejected_after_rebuild_if_truly_unknown()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_no_token_collision()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_openclaw_bot_config_backward_compat()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_openclaw_token_resolves_to_openclaw()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_proxy_request_contextvar_visible_inside_impl()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_proxy_request_resets_contextvar_after_return()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_registry_rejects_case_variant()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_registry_rejects_empty_string()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_registry_rejects_partial_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_send_telegram_text_falls_back_to_default_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_send_telegram_text_uses_inbound_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_unknown_token_rejected()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_unknown_token_resolves_to_none()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_valid_hermes_token_accepted()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_valid_openclaw_token_accepted()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[A genuinely-unregistered token must not be falsely accepted by the         rebui]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[A request bearing the Hermes token resolves to 'hermes' bot_id.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[A request bearing the OpenClaw token resolves to 'openclaw' bot_id.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[A token missing from a stale cached registry is picked up on retry         once]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[After proxy_request returns, _inbound_bot_token is reset to its prior value.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[An unregistered token must not be matched — fail-closed.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[BotConfig]] - code - gateway/ingest_api/bot_config.py
+- [[BotConfig.base_url computes http{hostname}{port}.]] - rationale - gateway/tests/test_config.py
+- [[Compute the bot's internal base URL from hostname and port.]] - rationale - gateway/ingest_api/bot_config.py
+- [[Declaration for a single bot encapsulated by AgentShroud.      Required bot HTTP]] - rationale - gateway/ingest_api/bot_config.py
+- [[Explicit container_name wins over the 'agentshroud-{id}' convention —     regres]] - rationale - gateway/tests/test_config.py
+- [[If no tokens are registered, any token must be rejected.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Integration tests for the telegram-api{path} route with multi-bot registry.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Load the real agentshroud.yaml when present (deployment host), else the     comm]] - rationale - gateway/tests/test_config.py
+- [[No explicit container_name — derives 'agentshroud-{id}' (openclaw's case).]] - rationale - gateway/tests/test_config.py
+- [[OpenClaw BotConfig must still work without the new fields.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Outside a proxy_request call, _active_bot_id() returns 'openclaw'.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Outside a proxy_request call, _active_send_token() returns self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Registry maps two distinct tokens to two distinct bot_ids.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Repeated misses within the debounce window must not re-read secrets         on e]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[RouterConfig must accept the Hermes Docker service hostname.]] - rationale - gateway/tests/test_config.py
+- [[RouterConfig should accept single-label Docker service hostnames.]] - rationale - gateway/tests/test_config.py
+- [[Test PII entity type mapping]] - rationale - gateway/tests/test_config.py
+- [[Test loading configuration from agentshroud.yaml (or the committed example).]] - rationale - gateway/tests/test_config.py
+- [[Test that configuration has sensible defaults]] - rationale - gateway/tests/test_config.py
+- [[Test that load_config() populates bots — from YAML or backward-compat default.]] - rationale - gateway/tests/test_config.py
+- [[TestMultiBotContextvarRouting]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[TestTelegramBotConfigTokenSecretField]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[TestTelegramProxyRouteMultiBot]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[TestTelegramTokenRegistry]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[TestTelegramTokenRegistryRebuildOnMiss]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[Tests for per-request bot token routing via contextvars.      Regression suite f]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[The contextvar set by proxy_request is visible throughout _proxy_request_impl.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[The real docker container name for this bot — see container_name field.]] - rationale - gateway/ingest_api/bot_config.py
+- [[The token registry is built lazily on the first telegram-api{path} request]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Token matching must be exact — case-sensitive.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Tokens are the registry keys — no two bots share a token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Validate the token → bot_id registry logic extracted from the route handler.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Verify BotConfig.telegram_token_secret field is present and defaults correctly.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[When _inbound_bot_id is set, _active_bot_id() returns it.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[When _inbound_bot_token is set, _active_send_token() returns it.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[When agentshroud.yaml declares hermes, load_config() populates it in bots.]] - rationale - gateway/tests/test_config.py
+- [[Without contextvar, _send_telegram_text uses self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[_bot_service_names() must use each bot's real container name, not a     hardcode]] - rationale - gateway/tests/test_config.py
+- [[_load_config()]] - code - gateway/tests/test_config.py
+- [[_send_telegram_text uses the inbound contextvar token, not self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[bot_config.py]] - code - gateway/ingest_api/bot_config.py
+- [[test_bot_config_base_url()]] - code - gateway/tests/test_config.py
+- [[test_bot_config_resolved_container_name_defaults_to_agentshroud_id()]] - code - gateway/tests/test_config.py
+- [[test_bot_config_resolved_container_name_uses_explicit_override()]] - code - gateway/tests/test_config.py
+- [[test_bot_service_names_uses_resolved_container_name()]] - code - gateway/tests/test_config.py
+- [[test_config.py]] - code - gateway/tests/test_config.py
+- [[test_config_defaults()]] - code - gateway/tests/test_config.py
+- [[test_entity_type_mapping()]] - code - gateway/tests/test_config.py
+- [[test_load_config()]] - code - gateway/tests/test_config.py
+- [[test_load_config_has_bots()]] - code - gateway/tests/test_config.py
+- [[test_load_config_registers_hermes()]] - code - gateway/tests/test_config.py
+- [[test_router_config_accepts_docker_service_hostname()]] - code - gateway/tests/test_config.py
+- [[test_router_config_accepts_hermes_hostname()]] - code - gateway/tests/test_config.py
+- [[test_telegram_proxy_multibot.py]] - code - gateway/tests/test_telegram_proxy_multibot.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -128,16 +110,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 43]]
-- 18 edges to [[_COMMUNITY_Community 430]]
-- 14 edges to [[_COMMUNITY_Community 180]]
-- 3 edges to [[_COMMUNITY_Community 1658]]
-- 2 edges to [[_COMMUNITY_Community 1739]]
-- 2 edges to [[_COMMUNITY_Community 188]]
+- 10 edges to [[_COMMUNITY_Community 585]]
+- 6 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 208]]
+- 3 edges to [[_COMMUNITY_Community 1239]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[a2a_policy.py]] - degree 21, connects to 5 communities
-- [[A2APolicyEngine]] - degree 59, connects to 3 communities
-- [[A2APolicyConfig]] - degree 29, connects to 3 communities
-- [[.from_dict()_11]] - degree 26, connects to 3 communities
-- [[test_proxy_without_trust_manager_does_not_raise()]] - degree 7, connects to 2 communities
+- [[BotConfig]] - degree 33, connects to 8 communities
+- [[test_config.py]] - degree 18, connects to 4 communities
+- [[test_telegram_proxy_multibot.py]] - degree 9, connects to 3 communities
+- [[TestMultiBotContextvarRouting]] - degree 13, connects to 1 community
+- [[TestTelegramTokenRegistry]] - degree 12, connects to 1 community

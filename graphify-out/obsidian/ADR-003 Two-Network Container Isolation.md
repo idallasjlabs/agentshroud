@@ -1,21 +1,21 @@
 ---
 source_file: "docs/architecture/adr/ADR-003-two-network-container-isolation.md"
 type: "document"
-community: "ADR-003: Two-Network Container Isolation"
+community: "Community 1038"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-003_Two-Network_Container_Isolation
+  - community/Community_1038
 ---
 
 # ADR-003: Two-Network Container Isolation
 
 ## Connections
 - [[ADR-003-two-network-container-isolation]] - `contains` [EXTRACTED]
-- [[Consequences_5]] - `contains` [EXTRACTED]
-- [[Context_6]] - `contains` [EXTRACTED]
-- [[Decision_6]] - `contains` [EXTRACTED]
-- [[Status_5]] - `contains` [EXTRACTED]
+- [[Consequences_2]] - `contains` [EXTRACTED]
+- [[Context_3]] - `contains` [EXTRACTED]
+- [[Decision_4]] - `contains` [EXTRACTED]
+- [[Status_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-003_Two-Network_Container_Isolation
+#graphify/document #graphify/EXTRACTED #community/Community_1038

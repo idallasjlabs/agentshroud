@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1361
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Input Requirements_33]] - document - .agents/skills/mnemosyne/SKILL.md
-- [[Mnemosyne — Retention Engineer_1]] - document - .agents/skills/mnemosyne/SKILL.md
-- [[Output Format_48]] - document - .agents/skills/mnemosyne/SKILL.md
-- [[Persona_27]] - document - .agents/skills/mnemosyne/SKILL.md
-- [[Quality Checklist_33]] - document - .agents/skills/mnemosyne/SKILL.md
-- [[Role_98]] - document - .agents/skills/mnemosyne/SKILL.md
-- [[System Prompt_27]] - document - .agents/skills/mnemosyne/SKILL.md
-- [[mnemosyneSKILL]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[Added_8]] - document - CHANGELOG.md
+- [[Fixed_12]] - document - CHANGELOG.md
+- [[Removed]] - document - CHANGELOG.md
+- [[Security_14]] - document - CHANGELOG.md
+- [[Summary_12]] - document - CHANGELOG.md
+- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +21,10 @@ members: 8
 TABLE source_file, type FROM #community/Community_1361
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 839]]
+- 1 edge to [[_COMMUNITY_Community 532]]
+
+## Top bridge nodes
+- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - degree 10, connects to 2 communities

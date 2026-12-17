@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "test_sanitizer.py"
+community: "Community 122"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_sanitizerpy
+  - community/Community_122
 ---
 
 # test_mixed_pii()
 
 ## Connections
 - [[Test content with multiple PII types]] - `rationale_for` [EXTRACTED]
-- [[asyncio_12]] - `references` [EXTRACTED]
 - [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy
+#graphify/code #graphify/EXTRACTED #community/Community_122

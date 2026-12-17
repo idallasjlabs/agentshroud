@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_outbound_filter.py"
+source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: ".setup_method"
-location: "L23"
+community: "Community 915"
+location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/setup_method
+  - community/Community_915
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()_18]] - `rationale_for` [EXTRACTED]
+- [[.setup_method()_37]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/setup_method
+#graphify/rationale #graphify/EXTRACTED #community/Community_915

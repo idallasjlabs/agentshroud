@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "Community 0"
 location: "L311"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/Community_0
 ---
 
 # Test middleware configuration setup
 
 ## Connections
-- [[dot-test_middleware_set_config()]] - `rationale_for` [EXTRACTED]
+- [[.test_middleware_set_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

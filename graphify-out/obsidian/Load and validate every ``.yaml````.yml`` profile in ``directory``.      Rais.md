@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "rationale"
-community: "Community 80"
-location: "L190"
+community: "Community 54"
+location: "L199"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_54
 ---
 
 # Load and validate every ``*.yaml``/``*.yml`` profile in ``directory``.      Rais
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[load_profiles()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_80
+#graphify/rationale #graphify/EXTRACTED #community/Community_54

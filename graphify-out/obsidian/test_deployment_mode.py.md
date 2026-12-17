@@ -12,7 +12,6 @@ tags:
 # test_deployment_mode.py
 
 ## Connections
-- [[Deployment mode (AGENTSHROUD_DEPLOYMENT) local agents, hosted (cloud) agents,…]] - `rationale_for` [EXTRACTED]
 - [[_asb_setup()]] - `contains` [EXTRACTED]
 - [[_bash()]] - `contains` [EXTRACTED]
 - [[test_asb_and_post_deploy_check_use_the_library()]] - `contains` [EXTRACTED]

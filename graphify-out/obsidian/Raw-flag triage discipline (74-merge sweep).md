@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-ab/SKILL.md"
 type: "rationale"
-community: "Raw-flag triage discipline (74-merge sweep)"
+community: "Community 2515"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Raw-flag_triage_discipline_74-merge_sweep
+  - community/Community_2515
 ---
 
 # Raw-flag triage discipline (74-merge sweep)
 
-#graphify/rationale #graphify/EXTRACTED #community/Raw-flag_triage_discipline_74-merge_sweep
+#graphify/rationale #graphify/EXTRACTED #community/Community_2515

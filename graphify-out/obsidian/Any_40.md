@@ -1,29 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
-community: "EdgeStore"
+community: "Community 37"
+location: "L19332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/Community_37
 ---
 
 # Any
 
 ## Connections
-- [[dot-add_client()]] - `references` [EXTRACTED]
-- [[dot-approval_for_ticket()]] - `references` [EXTRACTED]
-- [[dot-get_client()]] - `references` [EXTRACTED]
-- [[dot-list_clients()]] - `references` [EXTRACTED]
-- [[dot-list_kills()]] - `references` [EXTRACTED]
-- [[dot-peek_code()]] - `references` [EXTRACTED]
-- [[dot-peek_pending()]] - `references` [EXTRACTED]
-- [[dot-peek_refresh()]] - `references` [EXTRACTED]
-- [[dot-put_code()]] - `references` [EXTRACTED]
-- [[dot-put_pending()]] - `references` [EXTRACTED]
-- [[dot-put_refresh()]] - `references` [EXTRACTED]
-- [[dot-rotate_refresh()]] - `references` [EXTRACTED]
-- [[dot-take_code()]] - `references` [EXTRACTED]
-- [[dot-take_pending()]] - `references` [EXTRACTED]
+- [[get_agent_cve_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/Community_37

@@ -1,17 +1,25 @@
 ---
-source_file: "gateway/tests/test_discover_upstream_versions.py"
+source_file: "docker/config/hermes/workspace/jira_weekly_review.py"
 type: "code"
-community: "TestFetchDockerhubTagsUsesCurl"
-location: "L407"
+community: "Community 296"
+location: "L281"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/TestFetchDockerhubTagsUsesCurl
+  - graphify/EXTRACTED
+  - community/Community_296
 ---
 
 # run()
 
 ## Connections
-- [[dot-_fake_run()]] - `indirect_call` [INFERRED]
+- [[Fetch creds, build summary, post the comment. Returns a process exit code.]] - `rationale_for` [EXTRACTED]
+- [[_git_commits_last_week()]] - `calls` [EXTRACTED]
+- [[build_comment_payload()_1]] - `calls` [EXTRACTED]
+- [[build_weekly_summary()]] - `calls` [EXTRACTED]
+- [[extract_scrum_items()]] - `calls` [EXTRACTED]
+- [[fetch_op_secret()_1]] - `calls` [EXTRACTED]
+- [[jira_weekly_review.py]] - `contains` [EXTRACTED]
+- [[post_comment()]] - `calls` [EXTRACTED]
+- [[resolve_cloud_id()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestFetchDockerhubTagsUsesCurl
+#graphify/code #graphify/EXTRACTED #community/Community_296

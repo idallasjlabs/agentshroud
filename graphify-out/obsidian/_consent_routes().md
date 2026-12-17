@@ -1,23 +1,20 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "Community 24"
-location: "L302"
+community: "Community 54"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_54
 ---
 
 # _consent_routes()
 
 ## Connections
-- [[GatewayClient]] - `references` [EXTRACTED]
+- [[GatewayClient_1]] - `references` [EXTRACTED]
 - [[Route]] - `references` [EXTRACTED]
-- [[consent()]] - `indirect_call` [INFERRED]
 - [[create_app()]] - `calls` [EXTRACTED]
 - [[edge_app.py]] - `contains` [EXTRACTED]
-- [[healthz()]] - `indirect_call` [INFERRED]
-- [[render()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_54

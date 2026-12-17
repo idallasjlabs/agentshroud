@@ -1,18 +1,17 @@
 ---
 source_file: "skills/openclaw/gemini/SKILL.md"
 type: "document"
-community: "Community 336"
+community: "Community 1866"
 location: "L1"
 tags:
   - graphify/document
-  - graphify/INFERRED
-  - community/Community_336
+  - graphify/EXTRACTED
+  - community/Community_1866
 ---
 
 # SKILL.md
 
 ## Connections
 - [[Gemini CLI]] - `contains` [EXTRACTED]
-- [[SKILL_213]] - `semantically_similar_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_336
+#graphify/document #graphify/EXTRACTED #community/Community_1866

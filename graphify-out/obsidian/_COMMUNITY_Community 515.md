@@ -1,36 +1,33 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 515
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[._patch_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_clean_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_critical_on_critical_findings()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_not_run_when_no_report()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_overall_clean_when_all_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_overall_critical_when_any_critical()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_overall_not_configured_when_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_overall_warning_when_high_only()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_scanners_dict_has_all_tools()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_timestamp_present()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_totals_sum_across_scanners()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_warning_on_failures()]] - code - gateway/tests/test_scanner_integration.py
-- [[Aggregate results from all security scanners into a unified dict. Returns Dict…]] - rationale - gateway/security/scanner_integration.py
-- [[Any_65]] - code
-- [[Return Fluent Bit log collector status. Fluent Bit is a log shipper, not a…]] - rationale - gateway/security/scanner_integration.py
-- [[Return True if fluent-bit pidfile tmpfluent-bit.pid exists with a live PID.]] - rationale - gateway/security/scanner_integration.py
-- [[Return latest OpenSCAP compliance summary from saved reports.]] - rationale - gateway/security/scanner_integration.py
-- [[TestAggregateResults_1]] - code - gateway/tests/test_scanner_integration.py
-- [[TestGetOpenscapSummary]] - code - gateway/tests/test_scanner_integration.py
-- [[_is_fluent_bit_running()]] - code - gateway/security/scanner_integration.py
-- [[aggregate_results()]] - code - gateway/security/scanner_integration.py
-- [[get_fluent_bit_summary()]] - code - gateway/security/scanner_integration.py
-- [[get_openscap_summary()]] - code - gateway/security/scanner_integration.py
+- [[.test_approval_queue_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_container_hardening()]] - code - gateway/tests/test_config_validation.py
+- [[.test_drift_detector_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_egress_filter_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_encrypted_store_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_extensive_approval_actions()]] - code - gateway/tests/test_config_validation.py
+- [[.test_has_auth_token_placeholder()]] - code - gateway/tests/test_config_validation.py
+- [[.test_has_memory_limit()]] - code - gateway/tests/test_config_validation.py
+- [[.test_has_seccomp_profile()]] - code - gateway/tests/test_config_validation.py
+- [[.test_kill_switch_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_long_retention()]] - code - gateway/tests/test_config_validation.py
+- [[.test_pii_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_pii_engine_presidio()]] - code - gateway/tests/test_config_validation.py
+- [[.test_prompt_guard_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_rootless()]] - code - gateway/tests/test_config_validation.py
+- [[.test_ssh_requires_approval()]] - code - gateway/tests/test_config_validation.py
+- [[.test_telemetry_disabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_trust_manager_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[TestParanoidConfig]] - code - gateway/tests/test_config_validation.py
+- [[paranoid.env should enable ALL security features.]] - rationale - gateway/tests/test_config_validation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,23 +37,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 233]]
-- 8 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 154]]
-- 4 edges to [[_COMMUNITY_Community 578]]
-- 4 edges to [[_COMMUNITY_Community 803]]
-- 3 edges to [[_COMMUNITY_Community 1322]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 1400]]
-- 2 edges to [[_COMMUNITY_Community 1401]]
-- 2 edges to [[_COMMUNITY_Community 189]]
-- 1 edge to [[_COMMUNITY_Community 1097]]
-- 1 edge to [[_COMMUNITY_Community 516]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 208]]
 
 ## Top bridge nodes
-- [[Any_65]] - degree 22, connects to 12 communities
-- [[aggregate_results()]] - degree 19, connects to 6 communities
-- [[get_openscap_summary()]] - degree 11, connects to 4 communities
-- [[.test_overall_clean_when_all_clean()]] - degree 7, connects to 4 communities
-- [[._patch_all_not_run()]] - degree 10, connects to 3 communities
+- [[TestParanoidConfig]] - degree 23, connects to 1 community

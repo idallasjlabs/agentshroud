@@ -1,22 +1,20 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: ".opencode/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "Community 306"
-location: "L229"
+community: "Community 175"
+location: "L298"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/Community_175
 ---
 
 # Best Practices
 
 ## Connections
-- [[1. Always Specify Risk Level_3]] - `contains` [EXTRACTED]
-- [[2. Use Allowlisting Liberally_3]] - `contains` [EXTRACTED]
-- [[3. Take Screenshots for Audit Trail_3]] - `contains` [EXTRACTED]
-- [[4. Handle CAPTCHAs Gracefully_3]] - `contains` [EXTRACTED]
-- [[5. Never Extract Credentials_3]] - `contains` [EXTRACTED]
-- [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
+- [[MCP-Specific_5]] - `contains` [EXTRACTED]
+- [[Organization_5]] - `contains` [EXTRACTED]
+- [[Security_10]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_306
+#graphify/document #graphify/EXTRACTED #community/Community_175

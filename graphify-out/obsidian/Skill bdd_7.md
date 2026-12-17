@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-bdd.md"
+source_file: "docker/config/openclaw/skills/i-bdd/SKILL.md"
 type: "document"
-community: "Community 2303"
-location: "L7"
+community: "Community 1860"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2303
+  - community/Community_1860
 ---
 
 # Skill: bdd
 
 ## Connections
-- [[.opencodeagentsi-bdd]] - `contains` [EXTRACTED]
+- [[SKILL_145]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2303
+#graphify/document #graphify/EXTRACTED #community/Community_1860

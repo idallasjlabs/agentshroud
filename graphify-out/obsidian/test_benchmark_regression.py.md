@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_benchmark_regression.py"
 type: "code"
-community: "test_benchmark_regression.py"
+community: "Community 259"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_benchmark_regressionpy
+  - community/Community_259
 ---
 
 # test_benchmark_regression.py
 
 ## Connections
-- [[Benchmark regression tests. Verifies that key latency metrics stay within 20%…]] - `rationale_for` [EXTRACTED]
 - [[TestBenchmarkRegression]] - `contains` [EXTRACTED]
 - [[TestPercentileMath]] - `contains` [EXTRACTED]
 - [[_write_results()]] - `contains` [EXTRACTED]
@@ -22,4 +21,4 @@ tags:
 - [[record()]] - `contains` [EXTRACTED]
 - [[summarize_ms()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/Community_259

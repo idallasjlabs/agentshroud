@@ -1,18 +1,18 @@
 ---
 source_file: "opencode.json"
 type: "code"
-community: "mcp"
+community: "Community 143"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp
+  - community/Community_143
 ---
 
 # opencode.json
 
 ## Connections
-- [[$schema]] - `contains` [EXTRACTED]
+- [[$schema_1]] - `contains` [EXTRACTED]
 - [[mcp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp
+#graphify/code #graphify/EXTRACTED #community/Community_143

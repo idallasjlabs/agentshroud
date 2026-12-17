@@ -1,55 +1,51 @@
 ---
 type: community
-members: 42
+members: 38
 ---
 
 # Community 157
 
-**Members:** 42 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[.test_already_ingested_helper_swallows_read_error()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_ingest_records_even_when_disk_write_fails()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_per_agent_check_error_is_isolated_not_fatal()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_runs_ingest_records_then_skips_next_iteration()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_skips_ingest_when_marked_done_after_wake()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_skips_when_already_ingested_today()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_undelivered_new_advisory_retries_not_marked_ingested()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_undelivered_new_cves_retries_not_marked_checked()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_zero_new_cves_marks_checked_immediately()]] - code - gateway/tests/test_daily_cve_report.py
-- [[A disk-write failure on the sentinel is swallowed; in-memory guard set.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[A raised per-agent check error is ISOLATED — the ingest still completes. Per-…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[After sleeping, if the day is now marked done, the loop skips ingest.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[First iteration ingests + records; second sees dedup and skips.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[If already ingested today, the loop bumps to tomorrow and never ingests.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Nothing to deliver is a legitimate 'done', not a failure to retry.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[TestGhsaIngestScheduler]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestGhsaIngestSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestUpstreamCveCheckSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
-- [[_already_ingested_ghsa_today returns False on a malformed sentinel.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[_boom()_20]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_all_agents()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_all_agents()_1]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_all_agents()_2]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_ingest()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_ingest()_1]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_ingest()_2]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_ingest()_3]] - code - gateway/tests/test_daily_cve_report.py
-- [[_sleep()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_sleep()_1]] - code - gateway/tests/test_daily_cve_report.py
-- [[_sleep()_2]] - code - gateway/tests/test_daily_cve_report.py
-- [[_sleep()_3]] - code - gateway/tests/test_daily_cve_report.py
-- [[_sleep()_4]] - code - gateway/tests/test_daily_cve_report.py
-- [[_sleep()_5]] - code - gateway/tests/test_daily_cve_report.py
-- [[_sleep()_6]] - code - gateway/tests/test_daily_cve_report.py
-- [[_sleep_then_cancel()]] - code - gateway/tests/test_daily_cve_report.py
-- [[now()]] - code - gateway/tests/test_daily_cve_report.py
-- [[now()_1]] - code - gateway/tests/test_daily_cve_report.py
-- [[now()_2]] - code - gateway/tests/test_daily_cve_report.py
-- [[now()_3]] - code - gateway/tests/test_daily_cve_report.py
-- [[now()_4]] - code - gateway/tests/test_daily_cve_report.py
-- [[now()_5]] - code - gateway/tests/test_daily_cve_report.py
-- [[now()_6]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_claude_duet_allows_both_claude_callbacks()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_claude_duet_lists_the_vault_tools_and_stays_disabled()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_claude_profile_covers_every_claude_surface()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_connection_support_and_docs_are_exposed()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_connection_types_of_shipped_vendors()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_daily_vault_writes_defaults_to_zero()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_delegate_is_write_everywhere()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_duplicate_vendor_refuses()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_env_cannot_enable_an_unimplemented_chat_bridge()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_env_enables_a_disabled_profile()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_env_enables_shipped_claude_duet()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_env_list_tolerates_spaces_and_empty_items()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_env_never_disables_or_touches_other_vendors()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_every_shipped_vendor_is_disabled_and_enforcing()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_file_name_must_match_vendor()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_floor_follows_global_pii_config()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_invalid_profile_refuses_to_load()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_loads()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_missing_directory_refuses()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_monitor_needs_ack_and_warns_loudly()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_profile_flag_stands_when_env_unset()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_threshold_may_be_raised()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_unconfirmed_vendors_cannot_register_or_write()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_unknown_vendor_in_env_refuses()]] - code - gateway/tests/test_edge_profiles.py
+- [[.test_unparseable_yaml_refuses()]] - code - gateway/tests/test_edge_profiles.py
+- [[A vendor whose custom-MCP support is not confirmed ships with no redirect]] - rationale - gateway/tests/test_edge_profiles.py
+- [[Duet, chat and Cowork share one Claude account and client identity, so the]] - rationale - gateway/tests/test_edge_profiles.py
+- [[TestDlpFloor]] - code - gateway/tests/test_edge_profiles.py
+- [[TestEnableFromEnvironment]] - code - gateway/tests/test_edge_profiles.py
+- [[TestFailClosed]] - code - gateway/tests/test_edge_profiles.py
+- [[TestMonitorMode_1]] - code - gateway/tests/test_edge_profiles.py
+- [[TestShippedProfiles]] - code - gateway/tests/test_edge_profiles.py
+- [[TestValidProfile]] - code - gateway/tests/test_edge_profiles.py
+- [[The per-host on switch lives in docker.env, not in the tracked profile, so a]] - rationale - gateway/tests/test_edge_profiles.py
+- [[_no_enable_env()]] - code - gateway/tests/test_edge_profiles.py
+- [[_variant()]] - code - gateway/tests/test_edge_profiles.py
+- [[_write()_1]] - code - gateway/tests/test_edge_profiles.py
+- [[test_edge_profiles.py]] - code - gateway/tests/test_edge_profiles.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,14 +55,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 434]]
-- 3 edges to [[_COMMUNITY_Community 584]]
-- 1 edge to [[_COMMUNITY_Community 711]]
+- 9 edges to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[.test_runs_ingest_records_then_skips_next_iteration()]] - degree 7, connects to 2 communities
-- [[_sleep()_2]] - degree 10, connects to 1 community
-- [[.test_ingest_records_even_when_disk_write_fails()]] - degree 8, connects to 1 community
-- [[.test_skips_ingest_when_marked_done_after_wake()]] - degree 8, connects to 1 community
-- [[.test_zero_new_cves_marks_checked_immediately()]] - degree 8, connects to 1 community
+- [[test_edge_profiles.py]] - degree 11, connects to 1 community
+- [[TestShippedProfiles]] - degree 10, connects to 1 community
+- [[TestEnableFromEnvironment]] - degree 10, connects to 1 community
+- [[TestFailClosed]] - degree 6, connects to 1 community
+- [[TestValidProfile]] - degree 5, connects to 1 community

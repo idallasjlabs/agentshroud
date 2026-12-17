@@ -1,13 +1,13 @@
 ---
 source_file: "skills/custom/icloud/scripts/calendar.js"
 type: "code"
-community: "calendar.js (iCloud CalDAV skill)"
+community: "Community 2780"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/calendarjs_iCloud_CalDAV_skill
+  - community/Community_2780
 ---
 
 # calendar.js (iCloud CalDAV skill)
 
-#graphify/code #graphify/EXTRACTED #community/calendarjs_iCloud_CalDAV_skill
+#graphify/code #graphify/EXTRACTED #community/Community_2780

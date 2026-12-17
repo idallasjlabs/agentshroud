@@ -1,24 +1,25 @@
 ---
 source_file: "gateway/tests/test_gateway_email_service.py"
 type: "code"
-community: "GatewayEmailService"
+community: "Community 207"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/Community_207
 ---
 
 # _FakeSmtp
 
 ## Connections
-- [[dot-__enter__()]] - `method` [EXTRACTED]
-- [[dot-__exit__()]] - `method` [EXTRACTED]
-- [[dot-__init__()_88]] - `method` [EXTRACTED]
-- [[dot-login()_1]] - `method` [EXTRACTED]
-- [[dot-sendmail()_1]] - `method` [EXTRACTED]
+- [[.__enter__()_2]] - `method` [EXTRACTED]
+- [[.__exit__()_2]] - `method` [EXTRACTED]
+- [[.__init__()_183]] - `method` [EXTRACTED]
+- [[.login()_1]] - `method` [EXTRACTED]
+- [[.sendmail()_1]] - `method` [EXTRACTED]
+- [[GatewayEmailService]] - `uses` [INFERRED]
 - [[Records loginsendmail; usable as a context manager like SMTP_SSL.]] - `rationale_for` [EXTRACTED]
 - [[_service()]] - `calls` [EXTRACTED]
 - [[test_gateway_email_service.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/code #graphify/EXTRACTED #community/Community_207

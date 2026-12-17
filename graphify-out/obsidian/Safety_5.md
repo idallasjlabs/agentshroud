@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-pr.md"
+source_file: ".opencode/agents/i-pr.md"
 type: "document"
-community: "Community 1339"
+community: "Community 1133"
 location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1339
+  - community/Community_1133
 ---
 
 # Safety
 
 ## Connections
-- [[Content Requirements_4]] - `contains` [EXTRACTED]
+- [[Content Requirements_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1339
+#graphify/document #graphify/EXTRACTED #community/Community_1133

@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "CanaryTripwire"
+community: "Community 54"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/Community_54
 ---
 
 # CanaryResult
 
 ## Connections
-- [[dot-_check_encoded()]] - `calls` [EXTRACTED]
-- [[dot-_check_plain()]] - `calls` [EXTRACTED]
-- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[._check_encoded()]] - `references` [EXTRACTED]
+- [[._check_plain()]] - `references` [EXTRACTED]
+- [[.scan()_2]] - `references` [EXTRACTED]
 - [[canary_tripwire.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/Community_54

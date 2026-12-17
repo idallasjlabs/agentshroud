@@ -12,11 +12,12 @@ tags:
 # SSH Capability — Architecture Document
 
 ## Connections
-- [[Architecture_10]] - `contains` [EXTRACTED]
+- [[Architecture_11]] - `contains` [EXTRACTED]
 - [[Components_1]] - `contains` [EXTRACTED]
-- [[Overview_26]] - `contains` [EXTRACTED]
+- [[Overview_23]] - `contains` [EXTRACTED]
 - [[Request Flow]] - `contains` [EXTRACTED]
 - [[SSH Capability Architecture Document]] - `contains` [EXTRACTED]
 - [[Security Layers]] - `contains` [EXTRACTED]
+- [[ssh-capability]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_858

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-ux.md"
+source_file: ".agents/skills/i-ui/SKILL.md"
 type: "document"
-community: "Skill: UX Expert (UX)"
-location: "L31"
+community: "Community 369"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/Community_369
 ---
 
 # Rules
 
 ## Connections
-- [[Skill UX Expert (UX)_6]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/document #graphify/EXTRACTED #community/Community_369

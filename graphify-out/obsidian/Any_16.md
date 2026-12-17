@@ -1,24 +1,20 @@
 ---
-source_file: ""
+source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "SecurityPipeline"
+community: "Community 250"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/Community_250
 ---
 
 # Any
 
 ## Connections
-- [[dot-_process_inbound_core()]] - `references` [EXTRACTED]
-- [[dot-_process_outbound_core()]] - `references` [EXTRACTED]
-- [[dot-append()]] - `references` [EXTRACTED]
-- [[dot-append_block()]] - `references` [EXTRACTED]
-- [[dot-append_owner_bypass()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_2]] - `references` [EXTRACTED]
-- [[dot-process_inbound()_2]] - `references` [EXTRACTED]
-- [[dot-process_outbound()_1]] - `references` [EXTRACTED]
-- [[dot-to_dict()_5]] - `references` [EXTRACTED]
+- [[.get_recent()]] - `references` [EXTRACTED]
+- [[.get_stats()]] - `references` [EXTRACTED]
+- [[.to_dict()]] - `references` [EXTRACTED]
+- [[make_event()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/Community_250

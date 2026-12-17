@@ -1,16 +1,16 @@
 ---
 source_file: "docker/config/openclaw/skills/i-atlas/SKILL.md"
 type: "concept"
-community: "Atlas — Curriculum Architect"
+community: "Community 424"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Community_424
 ---
 
 # Gleim CPA Review Study Unit Mapping
 
 ## Connections
-- [[OKE Channel — CPA Exam Context]] - `implements` [EXTRACTED]
+- [[OKE Channel — CPA Exam Context_6]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/concept #graphify/EXTRACTED #community/Community_424

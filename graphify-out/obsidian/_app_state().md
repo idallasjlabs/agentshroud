@@ -1,27 +1,72 @@
 ---
-source_file: "gateway/tests/test_edge_service_routes.py"
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L62"
+community: "Community 8"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/Community_8
 ---
 
 # _app_state()
 
 ## Connections
-- [[PIIConfig]] - `calls` [EXTRACTED]
-- [[ProgressiveLockdown]] - `calls` [EXTRACTED]
-- [[_edge_facades()]] - `calls` [EXTRACTED]
-- [[emit()_2]] - `indirect_call` [INFERRED]
-- [[test_builds_with_everything_enabled()]] - `calls` [EXTRACTED]
-- [[test_disabled_by_default()]] - `calls` [EXTRACTED]
-- [[test_edge_service_routes.py]] - `contains` [EXTRACTED]
-- [[test_enabled_without_secrets_refuses()]] - `calls` [EXTRACTED]
-- [[test_http_public_url_refused()]] - `calls` [EXTRACTED]
-- [[test_no_audit_store_refuses()]] - `calls` [EXTRACTED]
-- [[test_unsigned_descriptors_refuse()]] - `calls` [EXTRACTED]
+- [[_decide_approval()]] - `calls` [EXTRACTED]
+- [[_edge_service()]] - `calls` [EXTRACTED]
+- [[_edge_snapshot()]] - `calls` [EXTRACTED]
+- [[_log_audit()]] - `calls` [EXTRACTED]
+- [[_worst_lockdown()]] - `calls` [EXTRACTED]
+- [[acknowledge_config_integrity()]] - `calls` [EXTRACTED]
+- [[add_group_member()_1]] - `calls` [EXTRACTED]
+- [[approve_egress()]] - `calls` [EXTRACTED]
+- [[clear_group_memory()]] - `calls` [EXTRACTED]
+- [[create_delegation()]] - `calls` [EXTRACTED]
+- [[create_group()]] - `calls` [EXTRACTED]
+- [[delete_group()]] - `calls` [EXTRACTED]
+- [[deny_egress()]] - `calls` [EXTRACTED]
+- [[emergency_block_egress()]] - `calls` [EXTRACTED]
+- [[export_audit()]] - `calls` [EXTRACTED]
+- [[get_collaborator_activity()]] - `calls` [EXTRACTED]
+- [[get_config()]] - `calls` [EXTRACTED]
+- [[get_egress_history()]] - `calls` [EXTRACTED]
+- [[get_egress_log()]] - `calls` [EXTRACTED]
+- [[get_egress_pending()_1]] - `calls` [EXTRACTED]
+- [[get_egress_rules()]] - `calls` [EXTRACTED]
+- [[get_group()]] - `calls` [EXTRACTED]
+- [[get_group_memory()]] - `calls` [EXTRACTED]
+- [[get_health()_1]] - `calls` [EXTRACTED]
+- [[get_llm_failover_stats()]] - `calls` [EXTRACTED]
+- [[get_modules()]] - `calls` [EXTRACTED]
+- [[get_privacy_policies()]] - `calls` [EXTRACTED]
+- [[get_risk_score()]] - `calls` [EXTRACTED]
+- [[get_risk_summary()]] - `calls` [EXTRACTED]
+- [[get_scan_results()]] - `calls` [EXTRACTED]
+- [[get_scanner_recent_events()]] - `calls` [EXTRACTED]
+- [[get_scanner_results()]] - `calls` [EXTRACTED]
+- [[get_security_alerts()]] - `calls` [EXTRACTED]
+- [[get_security_events()]] - `calls` [EXTRACTED]
+- [[get_security_scorecard()]] - `calls` [EXTRACTED]
+- [[get_soc_correlation()]] - `calls` [EXTRACTED]
+- [[get_tool_acl()]] - `calls` [EXTRACTED]
+- [[get_user()]] - `calls` [EXTRACTED]
+- [[list_agents()_1]] - `calls` [EXTRACTED]
+- [[list_bots()]] - `calls` [EXTRACTED]
+- [[list_delegations()]] - `calls` [EXTRACTED]
+- [[list_groups()]] - `calls` [EXTRACTED]
+- [[list_pending_approvals()_1]] - `calls` [EXTRACTED]
+- [[list_services()]] - `calls` [EXTRACTED]
+- [[list_users()]] - `calls` [EXTRACTED]
+- [[override_egress_rule()]] - `calls` [EXTRACTED]
+- [[remove_egress_rule()]] - `calls` [EXTRACTED]
+- [[remove_group_member()]] - `calls` [EXTRACTED]
+- [[rename_group()]] - `calls` [EXTRACTED]
+- [[revoke_delegation()]] - `calls` [EXTRACTED]
+- [[revoke_egress_history()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
+- [[set_group_mode()]] - `calls` [EXTRACTED]
+- [[set_module_mode()]] - `calls` [EXTRACTED]
+- [[set_user_collab_mode()]] - `calls` [EXTRACTED]
+- [[verify_audit_chain()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/Community_8

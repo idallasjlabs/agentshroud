@@ -1,18 +1,20 @@
 ---
-source_file: ""
+source_file: "gateway/security/health_report.py"
 type: "code"
-community: "Community 396"
+community: "Community 178"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_396
+  - community/Community_178
 ---
 
 # Path
 
 ## Connections
-- [[.__init__()_41]] - `references` [EXTRACTED]
-- [[.archive_file()]] - `references` [EXTRACTED]
-- [[.validate_memory_write()]] - `references` [EXTRACTED]
+- [[generate_report()]] - `references` [EXTRACTED]
+- [[get_trend()]] - `references` [EXTRACTED]
+- [[init_db()]] - `references` [EXTRACTED]
+- [[save_to_history()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_396
+#graphify/code #graphify/EXTRACTED #community/Community_178

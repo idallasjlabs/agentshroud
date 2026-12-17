@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/nano-banana-pro/SKILL.md"
 type: "document"
-community: "nano-banana-pro/SKILL.md"
+community: "Community 1873"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/nano-banana-pro/SKILLmd
+  - community/Community_1873
 ---
 
 # Nano Banana Pro (Gemini 3 Pro Image)
 
 ## Connections
-- [[nano-banana-proSKILL]] - `contains` [EXTRACTED]
+- [[SKILL_226]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/nano-banana-pro/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_1873

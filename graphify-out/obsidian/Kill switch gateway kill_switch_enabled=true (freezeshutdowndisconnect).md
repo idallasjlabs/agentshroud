@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-18-runbook.svg"
 type: "concept"
-community: "What is the symptom?"
+community: "Community 1469"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/What_is_the_symptom
+  - community/Community_1469
 ---
 
 # Kill switch: gateway kill_switch_enabled=true (freeze/shutdown/disconnect)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Security alert (blocked domain, HIGH MCP threat, canary token triggered)]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/What_is_the_symptom
+#graphify/concept #graphify/EXTRACTED #community/Community_1469

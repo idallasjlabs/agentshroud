@@ -1,16 +1,19 @@
 ---
-source_file: ""
+source_file: "skills/openclaw/openai-image-gen/scripts/gen.py"
 type: "code"
-community: "get_wazuh_summary"
+community: "Community 1268"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_wazuh_summary
+  - community/Community_1268
 ---
 
 # Path
 
 ## Connections
-- [[read_alerts()_1]] - `references` [EXTRACTED]
+- [[default_out_dir()]] - `references` [EXTRACTED]
+- [[main()_34]] - `calls` [EXTRACTED]
+- [[write_gallery()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary
+#graphify/code #graphify/EXTRACTED #community/Community_1268

@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-cr.md"
 type: "document"
-community: "Community 2019"
+community: "Community 1309"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2019
+  - community/Community_1309
 ---
 
 # i-cr.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Code Review (CR)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2019
+#graphify/document #graphify/EXTRACTED #community/Community_1309

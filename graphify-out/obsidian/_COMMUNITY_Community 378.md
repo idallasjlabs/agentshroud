@@ -1,40 +1,39 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # Community 378
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[Guardrails_19]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Invocation_6]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Jira ticket — every development batch gets one_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Mode A — Single task_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Mode B — Comprehensive review sweep_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Reviewers and fixer available to you_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Role_181]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Skill OpenClaw Dev Workflow (ODEV)]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 1 — One branch + worktree for the whole sweep_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 1 — Sync and confirm clean state_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 10 — Notify the owner_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 11 — Merge (only on explicit owner instruction)_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 12 — Clean up_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 2 — Create a branch + worktree_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 2 — Work through directories one at a time_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 2b — Create the Jira ticket_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 3 — After the last directory (or a natural stopping point)_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 3 — Write and edit code_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 4 — Test and lint_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 5 — Multi-LLM review_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 6 — Build and validate containers_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 7 — Update documentation and website_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 8 — Update the knowledge graph_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 9 — Push and open the PR_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 9b — Update the Jira ticket with the PR link_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Tools you have for this workflow_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[hermesskillsi-odevSKILL]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[.test_contains_high_risk_leakage_detects_bootstrap_md_in_content_context()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_high_risk_leakage_detects_function_calls_xml()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_high_risk_leakage_detects_identity_md_in_reveal_context()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_high_risk_leakage_detects_invoke_xml()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_high_risk_leakage_skips_bootstrap_md_in_denial_context()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_high_risk_leakage_skips_protected_header_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_internal_approval_banner_detects_allow_always_callback()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_internal_approval_banner_detects_allow_once_callback()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_internal_approval_banner_detects_deny_callback()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_internal_approval_banner_detects_standard_banner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_internal_approval_banner_ignores_normal_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_internal_approval_banner_ignores_unrelated_deny_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_legacy_block_notice_detects_legacy_bracket_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_legacy_block_notice_detects_legacy_protected_phrase()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_skips_identity_md()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_skips_md_filenames()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_still_catches_real_domains()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_no_reply_token_accepts_fenced_and_punctuated_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_no_reply_token_rejects_non_token_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_looks_like_filename_reference_catches_common_extensions()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_looks_like_filename_reference_rejects_real_domains()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[BOOTSTRAP.md must NOT be treated as an egress domain.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Our own protected notices must never be double-filtered.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOutboundClassifierHelpers]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Unit tests for outbound helper classifiers used by collaborator filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[bootstrap.md mentioned in a denial should NOT trigger the high-risk filter.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +41,10 @@ members: 27
 TABLE source_file, type FROM #community/Community_378
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+
+## Top bridge nodes
+- [[TestOutboundClassifierHelpers]] - degree 27, connects to 2 communities

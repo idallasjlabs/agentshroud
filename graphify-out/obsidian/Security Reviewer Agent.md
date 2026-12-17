@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/agents/i-security-reviewer.md"
 type: "document"
-community: "hermes/SOUL.md"
+community: "Community 647"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/hermes/SOULmd
+  - community/Community_647
 ---
 
 # Security Reviewer Agent
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agents Folder README]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/hermes/SOULmd
+#graphify/document #graphify/INFERRED #community/Community_647

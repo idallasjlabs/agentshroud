@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1033
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.test_both_bots_registered_distinct_ids()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_hermes_token_resolves_to_hermes()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_no_token_collision()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_openclaw_token_resolves_to_openclaw()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_registry_rejects_case_variant()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_registry_rejects_empty_string()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_registry_rejects_partial_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_unknown_token_resolves_to_none()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[Registry maps two distinct tokens to two distinct bot_ids.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[TestTelegramTokenRegistry]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[Token matching must be exact — case-sensitive.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Tokens are the registry keys — no two bots share a token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Validate the token → bot_id registry logic extracted from the route handler.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Architecture Overview_3]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Architecture Overview_2]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Bot Container (`agentshroud-bot`)]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Container Architecture_2]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Full System Diagram]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Gateway Container (`agentshroud-gateway`)]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Gateway Internal Layer Order]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Network Topology_1]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Related Notes_2]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Summary_44]] - document - docs/vault/01 - Architecture/Architecture Overview.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +25,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_1033
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 709]]
-
-## Top bridge nodes
-- [[TestTelegramTokenRegistry]] - degree 10, connects to 1 community

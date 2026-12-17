@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "Community 45"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/Community_45
 ---
 
 # test_callback_url_ssrf_bypass_encodings_are_rejected()
 
 ## Connections
 - [[is_safe_a2a_callback_url()]] - `calls` [EXTRACTED]
-- [[parametrize_16]] - `references` [EXTRACTED]
 - [[test_a2a_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_45

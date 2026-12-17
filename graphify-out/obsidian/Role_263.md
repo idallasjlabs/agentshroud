@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-bs.md"
+source_file: "docker/config/openclaw/skills/i-crpr/SKILL.md"
 type: "document"
-community: "Community 675"
-location: "L9"
+community: "Community 851"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_675
+  - community/Community_851
 ---
 
 # Role
 
 ## Connections
-- [[Skill Branding Specialist (BS)_6]] - `contains` [EXTRACTED]
+- [[Skill Create PR with Pre-Flight Audit (CRPR)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_675
+#graphify/document #graphify/EXTRACTED #community/Community_851

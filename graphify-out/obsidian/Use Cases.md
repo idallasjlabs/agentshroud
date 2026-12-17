@@ -1,17 +1,19 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "1. AWS Athena MCP Server"
-location: "L180"
+community: "Community 604"
+location: "L527"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_AWS_Athena_MCP_Server
+  - community/Community_604
 ---
 
 # Use Cases
 
 ## Connections
-- [[1. AWS Athena MCP Server]] - `contains` [EXTRACTED]
+- [[Best Use Cases for Distributed Node Approach]] - `contains` [EXTRACTED]
+- [[Distributed OpenClaw Node Architecture — Raspberry Pi 4]] - `contains` [EXTRACTED]
+- [[Not Ideal For]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_AWS_Athena_MCP_Server
+#graphify/document #graphify/EXTRACTED #community/Community_604

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1686
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_4]] - document - docker/config/openclaw/skills/i-atlas/README.md
-- [[Purpose_132]] - document - docker/config/openclaw/skills/i-atlas/README.md
-- [[Related Skills_62]] - document - docker/config/openclaw/skills/i-atlas/README.md
-- [[Usage_72]] - document - docker/config/openclaw/skills/i-atlas/README.md
-- [[openclawskillsi-atlasREADME]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[.all_statuses()]] - code - gateway/security/progressive_lockdown.py
+- [[.get_status()_2]] - code - gateway/security/progressive_lockdown.py
+- [[Return current lockdown state for a principal (for collabs or owner inspection)]] - rationale - gateway/security/progressive_lockdown.py
+- [[Return lockdown status for all tracked principals.]] - rationale - gateway/security/progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,11 @@ members: 5
 TABLE source_file, type FROM #community/Community_1686
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 226]]
+- 1 edge to [[_COMMUNITY_Community 683]]
+
+## Top bridge nodes
+- [[.get_status()_2]] - degree 4, connects to 2 communities
+- [[.all_statuses()]] - degree 3, connects to 1 community

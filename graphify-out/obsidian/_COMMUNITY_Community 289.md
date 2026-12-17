@@ -23,22 +23,22 @@ members: 31
 - [[Code Review (CR) (SKILL)]] - document - docker/config/hermes/skills/i-cr/SKILL.md
 - [[Data Validation (DATA-VAL) Skill]] - document - .agents/skills/i-data/SKILL.md
 - [[Data Validation README]] - document - .agents/skills/i-data/README.md
-- [[Deployment Matrix  (Direct to Prod)_4]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[Deployment Matrix  (Direct to Prod)_6]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
 - [[Deployment Matrix (Direct to Prod)]] - concept - docker/config/hermes/skills/i-cicd/SKILL.md
 - [[EBS Performance Analysis Pattern]] - concept - docker/config/hermes/skills/i-aws/SKILL.md
 - [[FODL — Fluence Operational Data Lakehouse]] - concept - docker/config/hermes/skills/i-aws/SKILL.md
 - [[FY26 Cost Reduction Plan (40% target)]] - concept - docker/config/hermes/skills/i-aws/SKILL.md
 - [[GSDE&G Team (Global Services Digital Enablement & Governance)]] - concept - docker/config/hermes/skills/i-aws/SKILL.md
-- [[GitHub Actions Best Practices_4]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[GitHub Actions Best Practices_6]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
 - [[Production-Specific Review Checklist (blast radius, rollback, Athena cost guard)]] - concept - docker/config/hermes/skills/i-cr/SKILL.md
-- [[Quality Gates  (execution order)_4]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[Review Flags  (block the merge)_4]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[Role_121]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[Skill CICD Pipeline Advisor (CICD)_4]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[Quality Gates  (execution order)_6]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[Review Flags  (block the merge)_6]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[Role_225]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[SKILL_88]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[Skill CICD Pipeline Advisor (CICD)_6]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
 - [[The 400-Line Rule]] - concept - docker/config/hermes/skills/i-cr/SKILL.md
 - [[WCAG AA Contrast Standard]] - concept - docker/config/hermes/skills/i-bs/SKILL.md
 - [[fluenceenergy-ops-data-lakehouse (275TB S3 Data Lake)]] - concept - .agents/skills/i-data/SKILL.md
-- [[hermesskillsi-cicdSKILL]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,5 +52,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 1546]]
 
 ## Top bridge nodes
-- [[Skill CICD Pipeline Advisor (CICD)_4]] - degree 8, connects to 1 community
+- [[Skill CICD Pipeline Advisor (CICD)_6]] - degree 8, connects to 1 community
 - [[CICD Pipeline Advisor (SKILL)]] - degree 8, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/scripts/CLAUDE.md"
+source_file: "CLAUDE.md"
 type: "document"
-community: "3) TEST-DRIVEN DEVELOPMENT (DEFAULT EXPECTATION)"
-location: "L708"
+community: "Community 276"
+location: "L330"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/3_TEST-DRIVEN_DEVELOPMENT_DEFAULT_EXPECTATION
+  - community/Community_276
 ---
 
-# Test Quality Rules
+# Test quality rules
 
 ## Connections
-- [[3) TEST-DRIVEN DEVELOPMENT (DEFAULT EXPECTATION)]] - `contains` [EXTRACTED]
+- [[4) TEST-DRIVEN DEVELOPMENT (DEFAULT)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/3_TEST-DRIVEN_DEVELOPMENT_DEFAULT_EXPECTATION
+#graphify/document #graphify/EXTRACTED #community/Community_276

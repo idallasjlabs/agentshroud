@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-tw.agent.md"
+source_file: ".opencode/agents/i-tw.md"
 type: "document"
-community: "Community 438"
-location: "L120"
+community: "Community 365"
+location: "L116"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_438
+  - community/Community_365
 ---
 
 # If not → escalate to field team via #ops-alerts
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[API  Function Reference_5]] - `contains` [EXTRACTED]
 - [[Architecture Decision Record (ADR)_5]] - `contains` [EXTRACTED]
-- [[i-tw.agent]] - `contains` [EXTRACTED]
+- [[i-tw_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_438
+#graphify/document #graphify/EXTRACTED #community/Community_365

@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1431
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.ompagentsoracle]] - document - .omp/agents/oracle.md
-- [[Input Requirements_46]] - document - .omp/agents/oracle.md
-- [[Oracle — Feedback Analyst_6]] - document - .omp/agents/oracle.md
-- [[Output Format_61]] - document - .omp/agents/oracle.md
-- [[Persona_40]] - document - .omp/agents/oracle.md
-- [[Quality Checklist_46]] - document - .omp/agents/oracle.md
-- [[Role_112]] - document - .omp/agents/oracle.md
-- [[System Prompt_40]] - document - .omp/agents/oracle.md
+- [[Athena — Knowledge Distiller_7]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[Purpose_38]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[README_43]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[Related Skills_56]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[Usage_59]] - document - docker/config/hermes/skills/i-athena/README.md
 
 ## Live Query (requires Dataview plugin)
 

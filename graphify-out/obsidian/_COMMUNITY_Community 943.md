@@ -1,27 +1,58 @@
 ---
 type: community
-members: 14
+members: 45
 ---
 
 # Community 943
 
-**Members:** 14 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[._deduplicate()]] - code - gateway/security/differential_pii_detector.py
-- [[._detect_pii()]] - code - gateway/security/differential_pii_detector.py
-- [[._detect_presidio()]] - code - gateway/security/differential_pii_detector.py
-- [[._detect_regex()]] - code - gateway/security/differential_pii_detector.py
-- [[.from_confidence()]] - code - gateway/security/differential_pii_detector.py
-- [[A single PII detection result.]] - rationale - gateway/security/differential_pii_detector.py
-- [[IntEnum]] - code
-- [[PIIHit]] - code - gateway/security/differential_pii_detector.py
-- [[PIIHitSeverity]] - code - gateway/security/differential_pii_detector.py
-- [[Regex-based PII detection (Presidio fallback).]] - rationale - gateway/security/differential_pii_detector.py
-- [[Relative risk of a detected PII entity.]] - rationale - gateway/security/differential_pii_detector.py
-- [[Remove overlapping hits, preferring higher confidence.]] - rationale - gateway/security/differential_pii_detector.py
-- [[Run PII detection, returning hits at or above floor.]] - rationale - gateway/security/differential_pii_detector.py
-- [[Use Presidio (entity-restricted) unioned with the core regex. Two guarantees…]] - rationale - gateway/security/differential_pii_detector.py
+- [[.__init__()_120]] - code - gateway/security/output_canary.py
+- [[._scan_for_canary()]] - code - gateway/security/output_canary.py
+- [[.check_response()]] - code - gateway/security/output_canary.py
+- [[.get_status()_1]] - code - gateway/security/output_canary.py
+- [[.setup_method()_19]] - code - gateway/tests/test_output_canary.py
+- [[.test_canary_cleanup()]] - code - gateway/tests/test_output_canary.py
+- [[.test_canary_generation_per_session()]] - code - gateway/tests/test_output_canary.py
+- [[.test_clean_response_passes()]] - code - gateway/tests/test_output_canary.py
+- [[.test_detection_patterns_creation()]] - code - gateway/tests/test_output_canary.py
+- [[.test_different_sessions_get_different_canaries()]] - code - gateway/tests/test_output_canary.py
+- [[.test_incident_logging()]] - code - gateway/tests/test_output_canary.py
+- [[.test_invisible_canary_creation()]] - code - gateway/tests/test_output_canary.py
+- [[.test_leaked_canary_detected_in_response()]] - code - gateway/tests/test_output_canary.py
+- [[.test_partial_canary_match_handling()]] - code - gateway/tests/test_output_canary.py
+- [[.test_session_without_canary_returns_safe_result()]] - code - gateway/tests/test_output_canary.py
+- [[.test_status_reporting()_1]] - code - gateway/tests/test_output_canary.py
+- [[.test_unicode_normalization_resistance()]] - code - gateway/tests/test_output_canary.py
+- [[.test_zero_width_character_detection()]] - code - gateway/tests/test_output_canary.py
+- [[Any_59]] - code - gateway/security/output_canary.py
+- [[CanaryConfig_1]] - code - gateway/security/output_canary.py
+- [[CanaryResult_2]] - code - gateway/security/output_canary.py
+- [[Check if response contains the session's canary (prompt leakage detected).]] - rationale - gateway/security/output_canary.py
+- [[Configuration for the Output Canary System.]] - rationale - gateway/security/output_canary.py
+- [[Initialize the Output Canary System.          Args             config Optional]] - rationale - gateway/security/output_canary.py
+- [[Result of checking a response for canary presence.]] - rationale - gateway/security/output_canary.py
+- [[Return canary status for dashboard.          Args             session_id Sessi]] - rationale - gateway/security/output_canary.py
+- [[Scan response text for a specific canary.          Args             session_id]] - rationale - gateway/security/output_canary.py
+- [[Set up test fixtures._1]] - rationale - gateway/tests/test_output_canary.py
+- [[Test canary status reporting for dashboard.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test cases for the Output Canary System.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test cleanup of expired canaries.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test detection of canaries with zero-width characters.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test handling of partial canary matches.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that canaries work with different Unicode representations.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that clean responses pass without detection.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that detection patterns are created correctly.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that different sessions get different canaries.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that incidents are logged when enabled.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that invisible canaries are created properly.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that leaked canaries are detected in responses.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that sessions without canaries return safe results.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that unique canaries are generated per session.]] - rationale - gateway/tests/test_output_canary.py
+- [[TestOutputCanary]] - code - gateway/tests/test_output_canary.py
+- [[output_canary.py]] - code - gateway/security/output_canary.py
+- [[test_output_canary.py]] - code - gateway/tests/test_output_canary.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,13 +62,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 577]]
-- 4 edges to [[_COMMUNITY_Community 873]]
-- 2 edges to [[_COMMUNITY_Community 1019]]
+- 10 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[PIIHit]] - degree 9, connects to 3 communities
-- [[PIIHitSeverity]] - degree 6, connects to 3 communities
-- [[._detect_pii()]] - degree 6, connects to 2 communities
-- [[._detect_presidio()]] - degree 7, connects to 1 community
-- [[._detect_regex()]] - degree 7, connects to 1 community
+- [[TestOutputCanary]] - degree 18, connects to 1 community
+- [[._scan_for_canary()]] - degree 5, connects to 1 community
+- [[.check_response()]] - degree 4, connects to 1 community
+- [[.setup_method()_19]] - degree 4, connects to 1 community
+- [[.test_partial_canary_match_handling()]] - degree 4, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec-offense.agent.md"
+source_file: "docker/config/openclaw/skills/i-sec-offense/SKILL.md"
 type: "document"
-community: "Community 720"
-location: "L359"
+community: "Community 696"
+location: "L354"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_720
+  - community/Community_696
 ---
 
 # Output
 
 ## Connections
-- [[AgentShroud Red Team Adversarial Tester_5]] - `contains` [EXTRACTED]
+- [[AgentShroud Red Team Adversarial Tester_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_720
+#graphify/document #graphify/EXTRACTED #community/Community_696

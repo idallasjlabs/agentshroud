@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-cr.md"
+source_file: ".github/agents/i-daedalus.agent.md"
 type: "document"
-community: "Community 1460"
-location: "L12"
+community: "Community 1005"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1460
+  - community/Community_1005
 ---
 
 # Role
 
 ## Connections
-- [[Skill Code Review (CR)_3]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1460
+#graphify/document #graphify/EXTRACTED #community/Community_1005

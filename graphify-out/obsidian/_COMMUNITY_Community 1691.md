@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Code Review (CR)_1]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[Purpose_137]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[Related Skills_67]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[Usage_77]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[openclawskillsi-crREADME]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[Code Review (CR)_2]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[Purpose_81]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[README_86]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[Related Skills_102]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[Usage_106]] - document - docker/config/openclaw/skills/i-cr/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,4 +25,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[Code Review (CR)_1]] - degree 5, connects to 1 community
+- [[Code Review (CR)_2]] - degree 5, connects to 1 community

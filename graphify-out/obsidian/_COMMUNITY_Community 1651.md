@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1651
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Blue Team Security Auditor (SEC-DEFENSE)]] - document - .agents/skills/sec-defense/README.md
-- [[Purpose_114]] - document - .agents/skills/sec-defense/README.md
-- [[Related Skills_44]] - document - .agents/skills/sec-defense/README.md
-- [[Usage_54]] - document - .agents/skills/sec-defense/README.md
-- [[sec-defenseREADME]] - document - .agents/skills/sec-defense/README.md
+- [[Playbook_34]] - document - .opencode/agents/i-integration-qa.md
+- [[Testing types owned (priority order)_34]] - document - .opencode/agents/i-integration-qa.md
+- [[i-integration-qa — Integration and regression QA (PRCI)_4]] - document - .opencode/agents/i-integration-qa.md
+- [[i-integration-qa_3]] - document - .opencode/agents/i-integration-qa.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,19 @@
 ---
-source_file: "docs/setup-telegram.md"
+source_file: "docs/setup-slack.md"
 type: "document"
-community: "Collaborators"
-location: "L76"
+community: "Community 1726"
+location: "L156"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Collaborators
+  - community/Community_1726
 ---
 
 # Collaborators
 
 ## Connections
-- [[Collaborators]] - `conceptually_related_to` [EXTRACTED]
-- [[Telegram Channel Setup]] - `contains` [EXTRACTED]
+- [[Collaborator Session Isolation (blocked functionsskills)]] - `semantically_similar_to` [INFERRED]
+- [[Collaborators_2]] - `conceptually_related_to` [EXTRACTED]
+- [[Slack Channel Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Collaborators
+#graphify/document #graphify/EXTRACTED #community/Community_1726

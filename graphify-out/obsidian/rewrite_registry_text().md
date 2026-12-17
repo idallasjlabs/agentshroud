@@ -1,21 +1,21 @@
 ---
 source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "migrate-cve-registry-ghsa.py"
+community: "Community 292"
 location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/Community_292
 ---
 
 # rewrite_registry_text()
 
 ## Connections
-- [[Any_41]] - `references` [EXTRACTED]
-- [[Rewrite every ``id old`` line and set ghsa_idcve_id right after it.…]] - `rationale_for` [EXTRACTED]
+- [[Any_84]] - `references` [EXTRACTED]
+- [[Rewrite every ``id old`` line and set ghsa_idcve_id right after it.]] - `rationale_for` [EXTRACTED]
 - [[_py_literal()]] - `calls` [EXTRACTED]
-- [[main()_23]] - `calls` [EXTRACTED]
+- [[main()_27]] - `calls` [EXTRACTED]
 - [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/code #graphify/EXTRACTED #community/Community_292

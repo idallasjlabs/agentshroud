@@ -1,162 +1,145 @@
 ---
 type: community
-members: 149
+members: 132
 ---
 
 # Community 12
 
-**Members:** 149 nodes
+**Members:** 132 nodes
 
 ## Members
-- [[._make_proxy()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[._make_proxy()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[._make_proxy()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[._make_proxy()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collab_gets_alert_notice_at_3_blocks()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collab_gets_escalation_notice_at_5_blocks()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collab_gets_suspension_notice_at_10_blocks()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collab_threshold_notices_fire_only_once_per_level()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_safe_info_response_retries_with_unavailable_notice_on_send_failure()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_cooldown_suppresses_second_ack()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_dm_hello_does_not_trigger_probe()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_filter_disabled_does_not_set_eligibility()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_grant_immunity_bypasses_suspension()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_group_command_with_bot_suffix_eligible()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_group_message_with_mention_forwarded_and_eligible()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_group_message_without_mention_forwarded_but_flagged()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_hello_in_group_sends_hermes_ack()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_hello_in_group_sends_openclaw_ack()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_hermes_mention_ignored_when_processed_as_openclaw()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_hermes_mention_sets_hermes_eligibility()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_immune_command_lists_immune_users()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_immune_command_no_immune_users()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_immune_user_lockdown_not_incremented()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_immune_user_message_passes_through_when_suspended()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_local_whoami_collaborator_uses_unavailable_fallback_on_send_failure()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_local_whoami_owner_uses_owner_fallback_on_send_failure()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_locked_no_active_lockdowns()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_locked_shows_suspended_users()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_no_bot_username_does_not_set_eligibility()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_notify_collaborator_command_blocked_retries_with_unavailable_notice_on_send_failure()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_notify_user_blocked_uses_collaborator_fallback_when_send_fails()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_notify_user_blocked_uses_owner_fallback_when_send_fails()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_openclaw_mention_does_not_affect_hermes_eligibility()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_partial_phrase_does_not_trigger_probe()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_predicate_hello_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_predicate_hi_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_predicate_partial_match_does_not_fire()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_predicate_status_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_predicate_strips_leading_bot_mention()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_predicate_trailing_punctuation_stripped()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_predicate_whos_there_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_private_message_does_not_set_eligibility_flag()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_proxy_seeds_runtime_revoked_from_persisted_paused_set()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_revoke_immunity_restores_enforcement()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_revoke_immunity_unknown_user()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_status_in_group_sends_short_ack_not_full_status()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_stranger_hello_in_group_receives_ack()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_suspended_drop_notice_fires_again_after_cooldown()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_suspended_drop_notice_respects_cooldown()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_suspended_user_receives_drop_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_two_bots_same_group_independent_eligibility()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_unlock_calls_reset_on_lockdown()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_unlock_clears_manual_pause_without_prior_lockdown_state()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_unlock_clears_suspended_drop_cooldown()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_unlock_persists_unpause_to_disk()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_unlock_unknown_user_returns_no_state_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_username_for_bot_falls_back_to_default()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_username_for_bot_returns_per_bot_username()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[command@botname marks chat as response-eligible.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[gi uid must grant immunity so the user bypasses lockdown suspension check.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[immune must list all immune user IDs.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[immune with no immune users must say so.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[locked must list users with non-normal lockdown state.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[locked with no active lockdowns must say so.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[ri uid must remove immunity and confirm to owner.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[ri for a user not in immune set must say so.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[status in a group sends only the short liveness ack (no operational details).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[unlock uid must call reset() on the lockdown module and confirm to owner.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[unlock for a user with no lockdown state must say so.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[unlock must clear the suspended-drop notice cooldown so user gets fresh notice…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[unlock must persist through unpause_collaborator() so resume survives a…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[@agentshroud_bot mention sets only openclaw eligible; hermes entry is absent.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[@agentshroud_hermes_bot hello' normalises to 'hello' → matches.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[@agentshroud_hermes_bot mention sets hermes eligibility, not openclaw.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[@agentshroud_hermes_bot message processed as openclaw yields ineligible for…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[A dropped message past the cooldown window must produce a new notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[A stranger (not owner, not collaborator) typing 'hello' in a group still gets…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[A user manually revoke'd (paused) with no ProgressiveLockdown block history…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Build a Telegram group message update.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator block notice should retry with deterministic unavailable fallback…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator must receive escalation notice at block 5.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator must receive suspension notice at block 10.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator must receive warning text when they reach 3 security blocks.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[DMs don't interact with the group eligibility map.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Group messages with @mention are forwarded and mark chat as response-eligible.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Group messages without @mention are forwarded (for context) but mark chat as…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Group presence probe bare trigger phrases make each bot reply with a short…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Immune user must not be dropped by the suspension path (stub must not appear).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Integration tests for group at-mention filtering. The bot reads ALL group…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[On construction, _runtime_revoked_collaborators must be backed by the persisted…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner block notice should retry with owner-specific fallback when first send…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Per-bot eligibility — each bot in a shared group tracks mention state…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Second 'hello' within the cooldown window must NOT send a second ack.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Second dropped message within cooldown window must NOT produce another notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Suspended user's dropped message must trigger a 'session suspended' notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[TestGroupMentionFilter]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[TestGroupPresenceProbe]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[TestPerBotGroupMentionFilter]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[TestProgressiveLockdownUX]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Tests for lockdown UX unlock fix, collaborator notifications, locked,…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[The probe is group-only; 'hello' in a DM chat must not fire the ack.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Threshold notices must not repeat on subsequent blocks at the same level.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Two bots in the same group track eligibility independently.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unknown bot_id falls back to _bot_username.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[When bot_username is unset the filter is bypassed entirely.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[When group_mention_only is disabled, eligibility map is not populated.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[_make_group_update()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_quarantine_blocked_message must NOT increment lockdown count for immune users.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[_username_for_bot returns the correct @username for each bot_id.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notice()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notice()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notice()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notice()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notice()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notice()_6]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notice()_7]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notice()_8]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notice()_9]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notice()_10]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notice()_11]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_6]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_7]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_8]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_9]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_10]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_11]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_12]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_13]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_14]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_15]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_16]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_17]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_18]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_19]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_20]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[hello!' and 'hello' should both match.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[hello' (bare) in a group triggers '✅ @agentshroud_bot online' from openclaw.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[hello' in a group triggers '✅ @agentshroud_hermes_bot online' when processed as…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[hello, can you help' must NOT match — exact-match guard.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[hello, can you help' must reach the LLM path, not be swallowed by the probe.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[noop()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[noop_owner_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[._handle_addtogroup_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_groupinfo_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_groups_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_projects_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_rmfromgroup_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_setmode_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_admin_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[.coerce_members()]] - code - gateway/security/group_config.py
+- [[.get_all_member_ids()]] - code - gateway/security/group_config.py
+- [[.get_group_safe_response_prefix()]] - code - gateway/security/group_config.py
+- [[.get_user_collab_mode()]] - code - gateway/security/group_config.py
+- [[.get_user_groups()]] - code - gateway/security/group_config.py
+- [[.get_user_projects()]] - code - gateway/security/group_config.py
+- [[.is_admin()]] - code - gateway/security/group_config.py
+- [[.is_group_admin()]] - code - gateway/security/group_config.py
+- [[.is_member()]] - code - gateway/security/group_config.py
+- [[.matches_topic()]] - code - gateway/security/group_config.py
+- [[.model_post_init()_1]] - code - gateway/security/group_config.py
+- [[.normalise_topics()]] - code - gateway/security/group_config.py
+- [[.test_addtogroup_success()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_already_member()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_apply_persisted_overrides_skips_user_overrides_key()]] - code - gateway/tests/test_group_config.py
+- [[.test_collab_outside_scope_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_collab_unavailable_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_contains_allowed_tools()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_contains_group_and_project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_empty_prefix_string_not_returned()]] - code - gateway/tests/test_group_config.py
+- [[.test_empty_teams_parses()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_all_member_ids()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_collab_mode_falls_back_to_group()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_groups_member()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_groups_multi_group()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_groups_non_member()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_projects_member()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_projects_non_member()]] - code - gateway/tests/test_group_config.py
+- [[.test_group_config_safe_response_prefix_field()]] - code - gateway/tests/test_group_config.py
+- [[.test_group_config_safe_response_prefix_set()]] - code - gateway/tests/test_group_config.py
+- [[.test_is_group_admin_correct()]] - code - gateway/tests/test_group_config.py
+- [[.test_is_group_admin_unknown_group()]] - code - gateway/tests/test_group_config.py
+- [[.test_is_group_admin_wrong_user()]] - code - gateway/tests/test_group_config.py
+- [[.test_local_only_mode()]] - code - gateway/tests/test_group_config.py
+- [[.test_member_sees_group()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_member_sees_project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_duplicate_projects()]] - code - gateway/tests/test_group_config.py
+- [[.test_no_groups_for_unknown_user()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_groups_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_permission()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_prefix_by_default()]] - code - gateway/tests/test_group_config.py
+- [[.test_no_projects_for_unknown_user()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_projects_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_not_member()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_parses_groups()]] - code - gateway/tests/test_group_config.py
+- [[.test_parses_projects()]] - code - gateway/tests/test_group_config.py
+- [[.test_persist_user_collab_mode()]] - code - gateway/tests/test_group_config.py
+- [[.test_persist_user_collab_mode_update()]] - code - gateway/tests/test_group_config.py
+- [[.test_prefix_not_returned_for_non_member()]] - code - gateway/tests/test_group_config.py
+- [[.test_prefix_returned_for_member()]] - code - gateway/tests/test_group_config.py
+- [[.test_project_scoped_mode()]] - code - gateway/tests/test_group_config.py
+- [[.test_rmfromgroup_success()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_setmode_success_group()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_setmode_success_user()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_shows_admin()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_shows_projects()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_unknown_group()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_unknown_user_returns_local_only()]] - code - gateway/tests/test_group_config.py
+- [[.test_unknown_user_returns_none()]] - code - gateway/tests/test_group_config.py
+- [[.test_user_override_takes_precedence_over_group()]] - code - gateway/tests/test_group_config.py
+- [[.validate_mode()]] - code - gateway/security/group_config.py
+- [[A project defines a scoped focus area for a team.]] - rationale - gateway/security/group_config.py
+- [[A team group with members, admin, projects, and collab mode.]] - rationale - gateway/security/group_config.py
+- [[Build the system-prompt injection for project_scoped mode.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Calling persist_user_collab_mode twice updates the stored value.]] - rationale - gateway/tests/test_group_config.py
+- [[Format a user's accessible projects for display.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Format a user's group memberships for display.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Format detailed info for a single group.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[GroupConfig]] - code - gateway/security/group_config.py
+- [[Handle addtogroup user_id group_id (owner only).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle groupinfo group_id.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle groups — list groups this user belongs to.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle projects — list accessible projects.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle rmfromgroup user_id group_id (owner or group admin).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle setmode group_iduser_id local_onlyproject_scopedfull_access (owne]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Merge group_overrides.json additions into the in-memory TeamsConfig.]] - rationale - gateway/security/group_config.py
+- [[Per-user collab_mode override persists to group_overrides.json and takes     pr]] - rationale - gateway/tests/test_group_config.py
+- [[Per-user override beats group-derived collab_mode.]] - rationale - gateway/tests/test_group_config.py
+- [[ProjectConfig]] - code - gateway/security/group_config.py
+- [[Return True if any focus_topic appears in the text (case-insensitive).]] - rationale - gateway/security/group_config.py
+- [[Return all groups the user belongs to.]] - rationale - gateway/security/group_config.py
+- [[Return all projects accessible to the user via group membership.]] - rationale - gateway/security/group_config.py
+- [[Return deduplicated list of all user IDs across all groups.]] - rationale - gateway/security/group_config.py
+- [[Return the effective collab_mode for a user.          Resolution order]] - rationale - gateway/security/group_config.py
+- [[Return the safe_response_prefix for the first group that the user belongs to]] - rationale - gateway/security/group_config.py
+- [[Send deterministic owner admin notice without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[TeamsConfig]] - code - gateway/security/group_config.py
+- [[TeamsConfig_1]] - code - gateway/tests/test_group_config.py
+- [[TestAdminChecks]] - code - gateway/tests/test_group_config.py
+- [[TestBuildProjectContextInjection]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestCollabMode]] - code - gateway/tests/test_group_config.py
+- [[TestConstantMessages]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestErrorFormatters]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestFormatGroupInfo]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestFormatGroupsList]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestFormatProjectsList]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestGroupSafeResponsePrefix]] - code - gateway/tests/test_group_config.py
+- [[TestMembershipQueries]] - code - gateway/tests/test_group_config.py
+- [[TestMutationFormatters]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestProjectQueries]] - code - gateway/tests/test_group_config.py
+- [[TestTeamsConfigParsing]] - code - gateway/tests/test_group_config.py
+- [[TestUserCollabModeOverride]] - code - gateway/tests/test_group_config.py
+- [[Top-level teams configuration parsed from agentshroud.yaml `teams` section.]] - rationale - gateway/security/group_config.py
+- [[Without a per-user override, group-derived mode is returned.]] - rationale - gateway/tests/test_group_config.py
+- [[__user_overrides__ key must not be treated as a group_id.]] - rationale - gateway/tests/test_group_config.py
+- [[_apply_persisted_overrides()]] - code - gateway/security/group_config.py
+- [[build_project_context_injection()]] - code - gateway/proxy/collaborator_responses.py
+- [[collaborator_responses.py]] - code - gateway/proxy/collaborator_responses.py
+- [[format_addtogroup_success()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_already_member()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_group_info()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_groups_list()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_no_permission()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_not_member()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_projects_list()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_rmfromgroup_success()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_setmode_success()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_unknown_group()]] - code - gateway/proxy/collaborator_responses.py
+- [[persist_user_collab_mode writes under __user_overrides__ key.]] - rationale - gateway/tests/test_group_config.py
+- [[project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[teams()]] - code - gateway/tests/test_collaborator_responses.py
+- [[teams()_1]] - code - gateway/tests/test_group_config.py
+- [[teams()_3]] - code - gateway/tests/test_group_rbac.py
+- [[test_collaborator_responses.py]] - code - gateway/tests/test_collaborator_responses.py
+- [[test_group_config.py]] - code - gateway/tests/test_group_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -166,19 +149,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 62 edges to [[_COMMUNITY_Community 4]]
-- 45 edges to [[_COMMUNITY_Community 45]]
-- 7 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 323]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 1111]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 174]]
+- 22 edges to [[_COMMUNITY_Community 31]]
+- 22 edges to [[_COMMUNITY_Community 9]]
+- 17 edges to [[_COMMUNITY_Community 81]]
+- 14 edges to [[_COMMUNITY_Community 42]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 55]]
+- 7 edges to [[_COMMUNITY_Community 199]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 585]]
+- 2 edges to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[.test_suspended_drop_notice_fires_again_after_cooldown()]] - degree 9, connects to 3 communities
-- [[.test_suspended_drop_notice_respects_cooldown()]] - degree 9, connects to 3 communities
-- [[.test_suspended_user_receives_drop_notice()]] - degree 9, connects to 3 communities
-- [[.test_notify_user_blocked_uses_owner_fallback_when_send_fails()]] - degree 6, connects to 3 communities
-- [[.test_collaborator_safe_info_response_retries_with_unavailable_notice_on_send_failure()]] - degree 5, connects to 3 communities
+- [[TeamsConfig]] - degree 98, connects to 10 communities
+- [[GroupConfig]] - degree 32, connects to 2 communities
+- [[ProjectConfig]] - degree 17, connects to 2 communities
+- [[._handle_addtogroup_command()]] - degree 7, connects to 2 communities
+- [[._handle_rmfromgroup_command()]] - degree 7, connects to 2 communities

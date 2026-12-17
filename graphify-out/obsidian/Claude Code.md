@@ -1,17 +1,18 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "skills/openclaw/coding-agent/SKILL.md"
 type: "document"
-community: "MCP Server Configuration for Additional Services"
-location: "L1657"
+community: "Community 533"
+location: "L158"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MCP_Server_Configuration_for_Additional_Services
+  - community/Community_533
 ---
 
 # Claude Code
 
 ## Connections
-- [[Configuration by AI Tool]] - `contains` [EXTRACTED]
+- [[Coding Agent (bash-first)]] - `contains` [EXTRACTED]
+- [[SKILL_213]] - `implements` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MCP_Server_Configuration_for_Additional_Services
+#graphify/document #graphify/EXTRACTED #community/Community_533

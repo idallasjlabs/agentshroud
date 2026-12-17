@@ -1,17 +1,17 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: "opencode.json"
 type: "code"
-community: "Community 1819"
-location: "L45"
+community: "Community 143"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1819
+  - community/Community_143
 ---
 
 # type
 
 ## Connections
-- [[max_concurrency]] - `contains` [EXTRACTED]
+- [[atlassian-agentshroud_5]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1819
+#graphify/code #graphify/EXTRACTED #community/Community_143

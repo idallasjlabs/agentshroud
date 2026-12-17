@@ -1,22 +1,21 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "soc.js"
+community: "Community 1025"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/socjs
+  - community/Community_1025
 ---
 
 # _handleWSEvent()
 
 ## Connections
 - [[_appendLogLine()]] - `calls` [EXTRACTED]
-- [[_connectWS()]] - `calls` [EXTRACTED]
 - [[_edgeLiveEvent()]] - `calls` [EXTRACTED]
 - [[_renderOverviewFeed()]] - `calls` [EXTRACTED]
 - [[_renderSecurityTable()]] - `calls` [EXTRACTED]
 - [[soc.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/socjs
+#graphify/code #graphify/EXTRACTED #community/Community_1025

@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1216
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[ADR-003-two-network-container-isolation]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
-- [[ADR-003 Two-Network Container Isolation]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
-- [[Consequences_1]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
-- [[Context_2]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
-- [[Decision_3]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
-- [[Mitigation]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
-- [[Negative Consequences_1]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
-- [[Network Configuration]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
-- [[Positive Consequences_1]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
-- [[Status_1]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
+- [[Input Requirements_47]] - document - .omp/agents/oracle.md
+- [[Oracle — Feedback Analyst_5]] - document - .omp/agents/oracle.md
+- [[Output Format_66]] - document - .omp/agents/oracle.md
+- [[Persona_37]] - document - .omp/agents/oracle.md
+- [[Quality Checklist_42]] - document - .omp/agents/oracle.md
+- [[Role_181]] - document - .omp/agents/oracle.md
+- [[System Prompt_37]] - document - .omp/agents/oracle.md
+- [[oracle_2]] - document - .omp/agents/oracle.md
 
 ## Live Query (requires Dataview plugin)
 

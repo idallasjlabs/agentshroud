@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 1273"
+community: "Community 2150"
 location: "L1963"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1273
+  - community/Community_2150
 ---
 
 # Missing content-type + empty text must not bypass message filtering for collabor
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_urlencoded_without_content_type_empty_text_with_message_is_still_filtered()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1273
+#graphify/rationale #graphify/EXTRACTED #community/Community_2150

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/data/README.md"
+source_file: "docs/integrations/README.md"
 type: "document"
-community: "Data Documentation"
-location: "L13"
+community: "Community 1636"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Data_Documentation
+  - community/Community_1636
 ---
 
 # Current Status
 
 ## Connections
-- [[Data Documentation]] - `contains` [EXTRACTED]
+- [[Integrations Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Data_Documentation
+#graphify/document #graphify/EXTRACTED #community/Community_1636

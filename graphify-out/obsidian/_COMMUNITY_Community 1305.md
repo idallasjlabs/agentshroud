@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1305
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AgentShroud Setup Guide]] - document - docs/setup/setup-guide.md
-- [[Environment Variables_11]] - document - docs/setup/setup-guide.md
-- [[Mac Studio Example]] - document - docs/setup/setup-guide.md
-- [[Multi-Instance Setup]] - document - docs/setup/setup-guide.md
-- [[Port Auto-Detection]] - document - docs/setup/setup-guide.md
-- [[Quick Start (5 minutes)]] - document - docs/setup/setup-guide.md
-- [[What is AgentShroud]] - document - docs/setup/setup-guide.md
-- [[What's Next]] - document - docs/setup/setup-guide.md
-- [[setup-guide]] - document - docs/setup/setup-guide.md
+- [[Deployment Matrix  (Direct to Prod)_1]] - document - .agents/skills/i-cicd/SKILL.md
+- [[GitHub Actions Best Practices_1]] - document - .agents/skills/i-cicd/SKILL.md
+- [[Quality Gates  (execution order)_1]] - document - .agents/skills/i-cicd/SKILL.md
+- [[Review Flags  (block the merge)_1]] - document - .agents/skills/i-cicd/SKILL.md
+- [[Role_46]] - document - .agents/skills/i-cicd/SKILL.md
+- [[SKILL_17]] - document - .agents/skills/i-cicd/SKILL.md
+- [[Skill CICD Pipeline Advisor (CICD)_1]] - document - .agents/skills/i-cicd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,15 +22,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_1305
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1000]]
-- 1 edge to [[_COMMUNITY_Community 1730]]
-- 1 edge to [[_COMMUNITY_Community 1731]]
-- 1 edge to [[_COMMUNITY_Community 1861]]
-- 1 edge to [[_COMMUNITY_Community 1561]]
-- 1 edge to [[_COMMUNITY_Community 1476]]
-- 1 edge to [[_COMMUNITY_Community 1732]]
-
-## Top bridge nodes
-- [[AgentShroud Setup Guide]] - degree 12, connects to 7 communities

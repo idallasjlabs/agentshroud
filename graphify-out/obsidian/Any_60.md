@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "AppleContainerEngine"
+community: "Community 85"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AppleContainerEngine
+  - community/Community_85
 ---
 
 # Any
 
 ## Connections
-- [[dot-inspect()_3]] - `references` [EXTRACTED]
+- [[.__init__()_126]] - `references` [EXTRACTED]
+- [[.get_protection_stats()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine
+#graphify/code #graphify/EXTRACTED #community/Community_85

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1659
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[About AgentShroud™]] - document - branding/guidelines/brand-guidelines.md
-- [[Approved Logo Assets for Media]] - document - branding/guidelines/brand-guidelines.md
-- [[Key Facts]] - document - branding/guidelines/brand-guidelines.md
-- [[Media Contact]] - document - branding/guidelines/brand-guidelines.md
-- [[Press Kit]] - document - branding/guidelines/brand-guidelines.md
+- [[Playbook_39]] - document - .opencode/agents/i-unit-tdd.md
+- [[Testing types owned (priority order)_39]] - document - .opencode/agents/i-unit-tdd.md
+- [[i-unit-tdd — Unit-level TDD owner (implement)_4]] - document - .opencode/agents/i-unit-tdd.md
+- [[i-unit-tdd_3]] - document - .opencode/agents/i-unit-tdd.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +19,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1659
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1284]]
-
-## Top bridge nodes
-- [[Press Kit]] - degree 5, connects to 1 community

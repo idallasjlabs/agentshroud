@@ -8,11 +8,11 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Acceptance]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Acceptance_1]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 - [[B.1 — Lock the lead 26+ modules]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 - [[B.2 — Strengthen the report pipeline itself]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 - [[Source of truth_1]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Tests to add]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Tests to add_1]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 - [[Workstream B — Security features from competitive intel]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 - [[Workstream B Security Features from Competitive Intel]] - concept - docs/planning/v1.2/v1.2.0-master-plan.md
 

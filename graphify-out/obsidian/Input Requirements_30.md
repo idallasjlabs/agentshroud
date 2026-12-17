@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/mnemosyne.md"
+source_file: ".github/agents/i-apollo.agent.md"
 type: "document"
-community: "Community 1358"
-location: "L22"
+community: "Community 799"
+location: "L132"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1358
+  - community/Community_799
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Mnemosyne — Retention Engineer]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1358
+#graphify/document #graphify/EXTRACTED #community/Community_799

@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 912
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Added_5]] - document - CHANGELOG.md
-- [[Added_9]] - document - CHANGELOG.md
-- [[Changed_6]] - document - CHANGELOG.md
-- [[Fixed]] - document - CHANGELOG.md
-- [[Security_1]] - document - CHANGELOG.md
-- [[Security_2]] - document - CHANGELOG.md
-- [[Security_3]] - document - CHANGELOG.md
-- [[Security_5]] - document - CHANGELOG.md
-- [[Summary_6]] - document - CHANGELOG.md
-- [[Summary_12]] - document - CHANGELOG.md
-- [[Summary_16]] - document - CHANGELOG.md
-- [[0.1.0 - 2026-02-16]] - document - CHANGELOG.md
-- [[0.7.0 - 2026-02-25]] - document - CHANGELOG.md
-- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - document - CHANGELOG.md
+- [[Configuration  Environment Variables_15]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Environment Variables_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Function Details_21]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Key Classes  Functions_24]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Purpose_142]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Related_28]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Responsibilities_26]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Rootless Resolution Table]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[RuntimeConfig.effective_rootless (property)]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[RuntimeConfig.from_dict(data)]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[RuntimeConfig.from_env()]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[config.py_3]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[config.py_2]] - document - docs/vault/02 - Modules/Runtime/config.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,19 +28,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_912
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 532]]
-- 3 edges to [[_COMMUNITY_Community 986]]
-- 3 edges to [[_COMMUNITY_Community 838]]
-- 2 edges to [[_COMMUNITY_Community 839]]
-- 2 edges to [[_COMMUNITY_Community 1137]]
-- 1 edge to [[_COMMUNITY_Community 1661]]
-- 1 edge to [[_COMMUNITY_Community 1543]]
-- 1 edge to [[_COMMUNITY_Community 1457]]
-
-## Top bridge nodes
-- [[Security_2]] - degree 9, connects to 6 communities
-- [[0.7.0 - 2026-02-25]] - degree 9, connects to 4 communities
-- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - degree 9, connects to 4 communities
-- [[0.1.0 - 2026-02-16]] - degree 7, connects to 3 communities

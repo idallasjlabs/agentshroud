@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1153
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Common Issues]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Configuration Files]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Environment Variables (required)]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Health Checks_2]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Key Ports]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Kill Switch_1]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Logs_2]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Quick Reference — AgentShroud]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Related Notes_20]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Security Mode Toggle]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Start  Stop]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[.__init__()_164]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.conduit_head()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.conduit_plugin_yaml()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.debian_version()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.dependabot_prs()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.github_versions()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.hub_tags()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.url_ok()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[FakeSources]] - code - gateway/tests/test_discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 2 edges to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[Quick Reference — AgentShroud]] - degree 11, connects to 1 community
+- [[FakeSources]] - degree 10, connects to 1 community

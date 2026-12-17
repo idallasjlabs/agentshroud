@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1450
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.agentsagentsi-cr]] - document - .agents/agents/i-cr.md
-- [[Feedback Guidelines_2]] - document - .agents/agents/i-cr.md
-- [[Output Format_65]] - document - .agents/agents/i-cr.md
-- [[Production-Specific Review Checks_2]] - document - .agents/agents/i-cr.md
-- [[Review Principles_2]] - document - .agents/agents/i-cr.md
-- [[Role_117]] - document - .agents/agents/i-cr.md
-- [[Skill Code Review (CR)_2]] - document - .agents/agents/i-cr.md
+- [[Atlas — Curriculum Architect_9]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[Purpose_76]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[README_81]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[Related Skills_97]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[Usage_100]] - document - docker/config/openclaw/skills/i-atlas/README.md
 
 ## Live Query (requires Dataview plugin)
 

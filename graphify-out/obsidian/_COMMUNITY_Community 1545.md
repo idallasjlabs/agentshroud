@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1545
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[appendLog()_1]] - code - docker/config/hermes/skills/i-browser/browse.js
-- [[browserFetch()_1]] - code - docker/config/hermes/skills/i-browser/browse.js
-- [[fs_3]] - code - docker/config/hermes/skills/i-browser/browse.js
-- [[hermesskillsi-browserbrowse.js]] - code - docker/config/hermes/skills/i-browser/browse.js
-- [[path_3]] - code - docker/config/hermes/skills/i-browser/browse.js
-- [[{ chromium }_1]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[_applyAndRenderSbom()]] - code - gateway/soc/static/soc.js
+- [[_loadScanners()]] - code - gateway/soc/static/soc.js
+- [[_renderSbom()]] - code - gateway/soc/static/soc.js
+- [[_renderSbomPackageTable()]] - code - gateway/soc/static/soc.js
+- [[_renderScanners()]] - code - gateway/soc/static/soc.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +20,16 @@ members: 6
 TABLE source_file, type FROM #community/Community_1545
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 180]]
+- 2 edges to [[_COMMUNITY_Community 790]]
+- 1 edge to [[_COMMUNITY_Community 1148]]
+- 1 edge to [[_COMMUNITY_Community 1025]]
+
+## Top bridge nodes
+- [[_loadScanners()]] - degree 6, connects to 3 communities
+- [[_renderSbom()]] - degree 4, connects to 2 communities
+- [[_renderSbomPackageTable()]] - degree 3, connects to 1 community
+- [[_renderScanners()]] - degree 2, connects to 1 community
+- [[_applyAndRenderSbom()]] - degree 2, connects to 1 community

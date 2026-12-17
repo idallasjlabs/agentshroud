@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "[Unreleased] — feat/v0.8.0-enforcement-hardening (session 2 — 2026-03-14)"
-location: "L915"
+community: "Community 839"
+location: "L563"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Unreleased__feat/v080-enforcement-hardening_session_2__2026-03-14
+  - community/Community_839
 ---
 
 # Summary
 
 ## Connections
-- [[Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]] - `contains` [EXTRACTED]
+- [[1.2.0 — featesp32-s3-hermes-voice (2026-06-24)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Unreleased__feat/v080-enforcement-hardening_session_2__2026-03-14
+#graphify/document #graphify/EXTRACTED #community/Community_839

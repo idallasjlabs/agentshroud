@@ -1,18 +1,17 @@
 ---
-source_file: ".agents/agents/athena.md"
+source_file: "docker/config/hermes/skills/i-sav/SKILL.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L28"
+community: "Community 294"
+location: "L396"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_294
 ---
 
-# Output Format
+# OUTPUT FORMAT
 
 ## Connections
-- [[Athena — Knowledge Distiller]] - `contains` [EXTRACTED]
-- [[show_notes]] - `contains` [EXTRACTED]
+- [[System Audit Vault (Obsidian)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_294

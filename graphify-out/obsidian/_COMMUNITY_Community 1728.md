@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1728
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AgentShroud — Diagram Library]] - document - docs/diagrams/README.md
-- [[Diagrams Not Yet Implemented]] - document - docs/diagrams/README.md
-- [[Index]] - document - docs/diagrams/README.md
-- [[Priority Reading Order]] - document - docs/diagrams/README.md
-- [[diagramsREADME_6]] - document - docs/diagrams/README.md
+- [[TickType_t_3]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/freertos/task.h
+- [[task.h_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/freertos/task.h
+- [[vTaskDelay()_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/freertos/task.h
 
 ## Live Query (requires Dataview plugin)
 

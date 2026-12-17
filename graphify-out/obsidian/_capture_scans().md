@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
+community: "Community 32"
 location: "L597"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/Community_32
 ---
 
 # _capture_scans()
 
 ## Connections
-- [[HTTPConnectProxy]] - `uses` [INFERRED]
-- [[_fake_scan()]] - `indirect_call` [INFERRED]
+- [[HTTPConnectProxy_1]] - `references` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 - [[test_relay_and_scan_idle_timeout_no_data_no_scan()]] - `calls` [EXTRACTED]
 - [[test_relay_and_scan_limit_reached_scans_once()]] - `calls` [EXTRACTED]
@@ -23,4 +22,4 @@ tags:
 - [[test_relay_and_scan_swallows_writer_close_failure()]] - `calls` [EXTRACTED]
 - [[test_relay_and_scan_tls_tunnel_skips_ciphertext_scan()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_32

@@ -1,50 +1,47 @@
 ---
 type: community
-members: 73
+members: 70
 ---
 
 # Community 59
 
-**Members:** 73 nodes
+**Members:** 70 nodes
 
 ## Members
-- [[.fmt()]] - code - cli/src/main.rs
-- [[.get()_3]] - code - cli/src/main.rs
-- [[.get()_4]] - code - cli/src/main.rs
+- [[.get()]] - code - cli/src/main.rs
+- [[.get()_1]] - code - cli/src/main.rs
+- [[.new()]] - code - cli/src/main.rs
 - [[.new()_1]] - code - cli/src/main.rs
-- [[.new()_2]] - code - cli/src/main.rs
+- [[.post()]] - code - cli/src/main.rs
 - [[.post()_1]] - code - cli/src/main.rs
-- [[.post()_2]] - code - cli/src/main.rs
-- [[.request()_2]] - code - cli/src/main.rs
-- [[.request()_3]] - code - cli/src/main.rs
-- [[.request()_4]] - code - cli/src/main.rs
+- [[.request()]] - code - cli/src/main.rs
+- [[.request()_1]] - code - cli/src/main.rs
 - [[AddResource]] - code - cli/src/main.rs
 - [[ApprovalAction]] - code - cli/src/main.rs
 - [[Cli]] - code - cli/src/main.rs
-- [[Client]] - code
-- [[CollabMode]] - code - cli/src/main.rs
-- [[Commands_3]] - code - cli/src/main.rs
-- [[Display]] - code
+- [[Client]] - code - cli/src/main.rs
+- [[Commands]] - code - cli/src/main.rs
+- [[Commands_1]] - code - cli/src/main.rs
 - [[FakeTransport]] - code - cli/src/main.rs
-- [[Formatter]] - code
-- [[GatewayClient_1]] - code - cli/src/main.rs
+- [[GatewayClient]] - code - cli/src/main.rs
 - [[GatewayClientT]] - code - cli/src/main.rs
 - [[GetResource]] - code - cli/src/main.rs
 - [[HttpResponse]] - code - cli/src/main.rs
 - [[HttpTransport]] - code - cli/src/main.rs
-- [[Method_1]] - code - cli/src/main.rs
-- [[Option]] - code
+- [[Method]] - code - cli/src/main.rs
+- [[Option]] - code - cli/src/main.rs
 - [[OutputFormat]] - code - cli/src/main.rs
-- [[RefCell]] - code
+- [[OutputFormat_1]] - code - cli/src/main.rs
+- [[RefCell]] - code - cli/src/main.rs
 - [[ReqwestTransport]] - code - cli/src/main.rs
-- [[Result]] - code
+- [[Result]] - code - cli/src/main.rs
 - [[SclClient]] - code - cli/src/main.rs
 - [[ServiceTarget]] - code - cli/src/main.rs
 - [[SetTarget]] - code - cli/src/main.rs
-- [[String]] - code
-- [[T_1]] - code
-- [[Value_5]] - code
-- [[Vec]] - code
+- [[String]] - code - cli/src/main.rs
+- [[T]] - code - cli/src/main.rs
+- [[Value]] - code - cli/src/main.rs
+- [[Vec]] - code - cli/src/main.rs
 - [[build_url()]] - code - cli/src/main.rs
 - [[build_url_trims_slashes()]] - code - cli/src/main.rs
 - [[deploy_status_formats_version_and_services()]] - code - cli/src/main.rs
@@ -55,12 +52,13 @@ members: 73
 - [[encode_path_component_passes_simple()]] - code - cli/src/main.rs
 - [[format_approvals()]] - code - cli/src/main.rs
 - [[format_approvals_single_object()]] - code - cli/src/main.rs
+- [[format_cves()]] - code - cli/src/main.rs
 - [[format_decision()]] - code - cli/src/main.rs
 - [[format_deploy_status()]] - code - cli/src/main.rs
 - [[format_status()]] - code - cli/src/main.rs
 - [[format_status_handles_missing_fields()]] - code - cli/src/main.rs
 - [[json_str()]] - code - cli/src/main.rs
-- [[main()_38]] - code - cli/src/main.rs
+- [[main()_1]] - code - cli/src/main.rs
 - [[main.rs]] - code - cli/src/main.rs
 - [[map_http_error()]] - code - cli/src/main.rs
 - [[map_http_error_401_message()]] - code - cli/src/main.rs
@@ -80,7 +78,6 @@ members: 73
 - [[run_approvals_decide()]] - code - cli/src/main.rs
 - [[run_approvals_list()]] - code - cli/src/main.rs
 - [[run_deploy_status()]] - code - cli/src/main.rs
-- [[run_status()]] - code - cli/src/main.rs
 
 ## Live Query (requires Dataview plugin)
 
@@ -90,17 +87,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 50 edges to [[_COMMUNITY_Community 447]]
+- 51 edges to [[_COMMUNITY_Community 454]]
 - 3 edges to [[_COMMUNITY_Community 164]]
-- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 1607]]
 - 2 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 1316]]
 - 1 edge to [[_COMMUNITY_Community 618]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[String]] - degree 37, connects to 7 communities
-- [[main.rs]] - degree 74, connects to 1 community
-- [[Value_5]] - degree 16, connects to 1 community
-- [[Result]] - degree 15, connects to 1 community
-- [[.get()_4]] - degree 13, connects to 1 community
+- [[String]] - degree 31, connects to 7 communities
+- [[main.rs]] - degree 74, connects to 2 communities
+- [[Result]] - degree 14, connects to 2 communities
+- [[.get()_1]] - degree 13, connects to 1 community
+- [[run_approvals_decide()]] - degree 12, connects to 1 community

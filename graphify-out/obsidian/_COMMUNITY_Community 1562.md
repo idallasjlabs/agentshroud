@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1562
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Option A macOS Keychain (Default — no software required)]] - document - docs/setup/setup-guide.md
-- [[Option B Linux (secret-tool  GNOME Keyring — Default on Linux)]] - document - docs/setup/setup-guide.md
-- [[Option C 1Password Service Account (Optional — Teams  Shared Credentials)]] - document - docs/setup/setup-guide.md
-- [[Option D Docker Secrets (Swarm Mode)]] - document - docs/setup/setup-guide.md
-- [[Option E Environment Variables (Development Only)]] - document - docs/setup/setup-guide.md
-- [[Step 3 Configure Secrets Management]] - document - docs/setup/setup-guide.md
+- [[.test_invalid_json()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_missing_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_no_files()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_valid()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestGetSbom_1]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1000]]
+- 2 edges to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[Step 3 Configure Secrets Management]] - degree 6, connects to 1 community
+- [[TestGetSbom_1]] - degree 5, connects to 1 community
+- [[.test_invalid_json()]] - degree 2, connects to 1 community
+- [[.test_valid()]] - degree 2, connects to 1 community

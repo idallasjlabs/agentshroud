@@ -9,7 +9,7 @@ members: 13
 
 ## Members
 - [[AgentShroud Sunday Upgrade — 2026-09-26 (DEV run)]] - document - reports/upgrade-2026-09-26.md
-- [[Summary line]] - document - reports/upgrade-2026-09-26.md
+- [[Summary line_5]] - document - reports/upgrade-2026-09-26.md
 - [[Wazuh advisory registry (via `scriptsdiscover_upstream_versions.py`  GHSA sync)]] - document - reports/upgrade-2026-09-26.md
 - [[§0 Preflight]] - document - reports/upgrade-2026-09-26.md
 - [[§1 Environment mapping]] - document - reports/upgrade-2026-09-26.md

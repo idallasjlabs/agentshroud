@@ -1,17 +1,17 @@
 ---
-source_file: "reports/upgrade-2026-09-27-20260927-0800.md"
+source_file: "reports/upgrade-2026-09-06-prod.md"
 type: "document"
-community: "AgentShroud Sunday Upgrade — 2026-09-27, 08:00 ET verification pass (DEV run, session #2)"
-location: "L91"
+community: "Community 681"
+location: "L354"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Sunday_Upgrade__2026-09-27_0800_ET_verification_pass_DEV_run_session_2
+  - community/Community_681
 ---
 
 # Time spent
 
 ## Connections
-- [[AgentShroud Sunday Upgrade — 2026-09-27, 0800 ET verification pass (DEV run, session 2)]] - `contains` [EXTRACTED]
+- [[AgentShroud Weekly Upgrade — 2026-09-06_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Sunday_Upgrade__2026-09-27_0800_ET_verification_pass_DEV_run_session_2
+#graphify/document #graphify/EXTRACTED #community/Community_681

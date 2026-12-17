@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
-community: "AWS Cloud Management & FinOps Agent"
+community: "Community 206"
 location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS_Cloud_Management__FinOps_Agent
+  - community/Community_206
 ---
 
 # Rule 1: All Regions, Every Time
 
 ## Connections
-- [[Operating Rules (Non-Negotiable)_5]] - `contains` [EXTRACTED]
+- [[Operating Rules (Non-Negotiable)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_206

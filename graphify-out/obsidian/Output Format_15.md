@@ -1,20 +1,17 @@
 ---
-source_file: ".agents/agents/daedalus.md"
+source_file: ".agents/skills/atlas/SKILL.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L27"
+community: "Community 653"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_653
 ---
 
 # Output Format
 
 ## Connections
-- [[Daedalus — Concept Illustrator]] - `contains` [EXTRACTED]
-- [[architecture.puml (PlantUML)]] - `contains` [EXTRACTED]
-- [[diagramsREADME]] - `contains` [EXTRACTED]
-- [[flow.mmd (Mermaid)]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_653

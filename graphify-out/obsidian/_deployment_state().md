@@ -12,10 +12,10 @@ tags:
 # _deployment_state()
 
 ## Connections
-- [[Any_1]] - `references` [EXTRACTED]
-- [[The declared AGENTSHROUD_DEPLOYMENT and whether the running edge matches it.…]] - `rationale_for` [EXTRACTED]
+- [[Any_73]] - `references` [EXTRACTED]
+- [[The declared AGENTSHROUD_DEPLOYMENT and whether the running edge matches it.]] - `rationale_for` [EXTRACTED]
 - [[get_edge_status()]] - `calls` [EXTRACTED]
-- [[list_agents()]] - `calls` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[list_agents()_1]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

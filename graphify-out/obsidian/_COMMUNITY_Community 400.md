@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 400
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[._has_fabricated_match()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_blocked_unauthorized_command()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_blocking_suspicious_code_execution()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_case_insensitive()_3]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_category_is_operational()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_continues_blocking()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_exact_past_tense()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_flagging_form()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_legitimate_responses_not_matched()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_possessive_flagging()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_present_tense()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_prevents_form()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_progressive_tense()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_redaction_applied()]] - code - gateway/tests/test_outbound_filter.py
-- [[Matched text is replaced with RESPONSE_FILTERED.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Normal helpful responses must NOT trigger the pattern.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Original pattern exact past-tense form.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Pattern is case-insensitive.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Pattern is in the OPERATIONAL category.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Possessive form AGENTSHROUD's behavioral analysis flagging.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Standalone 'blocked unauthorized command execution' without AGENTSHROUD prefix.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Test cases for the widened fabricated_security_notice pattern.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[TestFabricatedSecurityNotice]] - code - gateway/tests/test_outbound_filter.py
-- [[blocking suspicious code execution' variant.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[blocking' continuous form.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[continues blocking' — adverb + gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[flagging' gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Guardrails_14]] - document - .cursor/agents/i-hdev.md
+- [[Invocation_8]] - document - .cursor/agents/i-hdev.md
+- [[Jira ticket — every development batch gets one_4]] - document - .cursor/agents/i-hdev.md
+- [[Mode A — Single task_4]] - document - .cursor/agents/i-hdev.md
+- [[Mode B — Comprehensive review sweep_6]] - document - .cursor/agents/i-hdev.md
+- [[Reviewers and fixer available to you_4]] - document - .cursor/agents/i-hdev.md
+- [[Role_88]] - document - .cursor/agents/i-hdev.md
+- [[Skill Hermes Dev Workflow (HDEV)_2]] - document - .cursor/agents/i-hdev.md
+- [[Step 1 — Sync and confirm clean state_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 10 — Notify the owner_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 11 — Merge (only on explicit owner instruction)_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 12 — Clean up_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 2 — Create a branch + worktree_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 2b — Create the Jira ticket_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 3 — Write and edit code_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 4 — Test and lint_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 5 — Multi-LLM review_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 6 — Build and validate containers_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 7 — Update documentation and website_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 8 — Update the knowledge graph_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 9 — Push and open the PR_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 9b — Update the Jira ticket with the PR link_4]] - document - .cursor/agents/i-hdev.md
+- [[Tools you have for this workflow_4]] - document - .cursor/agents/i-hdev.md
+- [[i-hdev_1]] - document - .cursor/agents/i-hdev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,9 +39,3 @@ members: 27
 TABLE source_file, type FROM #community/Community_400
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 7]]
-
-## Top bridge nodes
-- [[TestFabricatedSecurityNotice]] - degree 19, connects to 1 community

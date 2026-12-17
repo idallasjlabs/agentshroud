@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "sunday-scan.sh"
+community: "Community 1871"
 location: "L1374"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-scansh
+  - community/Community_1871
 ---
 
 # sunday_close_leaking_lazydocker()
@@ -15,4 +15,4 @@ tags:
 - [[_sunday_pid_running()]] - `calls` [EXTRACTED]
 - [[sunday-scan.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-scansh
+#graphify/code #graphify/EXTRACTED #community/Community_1871

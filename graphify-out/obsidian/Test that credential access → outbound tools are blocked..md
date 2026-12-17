@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "rationale"
-community: "TestToolChainAnalyzer"
+community: "Community 140"
 location: "L125"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestToolChainAnalyzer
+  - community/Community_140
 ---
 
 # Test that credential access → outbound tools are blocked.
 
 ## Connections
-- [[dot-test_credential_to_outbound_blocking()]] - `rationale_for` [EXTRACTED]
+- [[.test_credential_to_outbound_blocking()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestToolChainAnalyzer
+#graphify/rationale #graphify/EXTRACTED #community/Community_140

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/integrations/README.md"
+source_file: "docs/reference/TAILSCALE_COMMANDS.md"
 type: "document"
-community: "Integrations Documentation"
-location: "L14"
+community: "Community 1022"
+location: "L71"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Integrations_Documentation
+  - community/Community_1022
 ---
 
 # Current Status
 
 ## Connections
-- [[Integrations Documentation]] - `contains` [EXTRACTED]
+- [[Tailscale Remote Access Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Integrations_Documentation
+#graphify/document #graphify/EXTRACTED #community/Community_1022

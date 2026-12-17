@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/graphify/references/add-watch.md"
+source_file: "docker/config/openclaw/skills/graphify/references/add-watch.md"
 type: "document"
-community: "graphify reference: extra exports and benchmark"
+community: "Community 339"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/graphify_reference_extra_exports_and_benchmark
+  - community/Community_339
 ---
 
 # graphify reference: add a URL and watch a folder
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[For --watch_2]] - `contains` [EXTRACTED]
 - [[For graphify add_2]] - `contains` [EXTRACTED]
-- [[hermesskillsgraphifyreferencesadd-watch]] - `contains` [EXTRACTED]
-- [[hermesskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
+- [[add-watch_2]] - `contains` [EXTRACTED]
+- [[query_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark
+#graphify/document #graphify/EXTRACTED #community/Community_339

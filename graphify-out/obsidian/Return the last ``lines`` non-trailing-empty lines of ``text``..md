@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "rationale"
-community: "tail"
+community: "Community 1249"
 location: "L108"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/tail
+  - community/Community_1249
 ---
 
 # Return the last ``lines`` non-trailing-empty lines of ``text``.
 
 ## Connections
-- [[tail()]] - `rationale_for` [EXTRACTED]
+- [[tail()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/tail
+#graphify/rationale #graphify/EXTRACTED #community/Community_1249

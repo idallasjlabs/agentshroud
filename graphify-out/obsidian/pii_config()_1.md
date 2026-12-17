@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "test_e2e_watchtower.py"
+community: "Community 54"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_watchtowerpy
+  - community/Community_54
 ---
 
 # pii_config()
 
 ## Connections
-- [[PIIConfig]] - `uses` [INFERRED]
-- [[fixture_93]] - `references` [EXTRACTED]
+- [[PIIConfig]] - `calls` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/EXTRACTED #community/Community_54

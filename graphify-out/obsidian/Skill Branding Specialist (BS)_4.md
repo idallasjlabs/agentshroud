@@ -1,23 +1,23 @@
 ---
-source_file: ".cursor/agents/i-bs.md"
+source_file: ".omp/agents/i-bs.md"
 type: "document"
-community: "Community 643"
-location: "L8"
+community: "Community 556"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_643
+  - community/Community_556
 ---
 
 # Skill: Branding Specialist (BS)
 
 ## Connections
-- [[.cursoragentsi-bs]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_60]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_32]] - `contains` [EXTRACTED]
 - [[Brand System Components_4]] - `contains` [EXTRACTED]
 - [[Core Discipline Audit → Define → Apply → Enforce_4]] - `contains` [EXTRACTED]
 - [[Patterns by Output Type_4]] - `contains` [EXTRACTED]
-- [[Role_253]] - `contains` [EXTRACTED]
-- [[Rules_63]] - `contains` [EXTRACTED]
+- [[Role_154]] - `contains` [EXTRACTED]
+- [[Rules_32]] - `contains` [EXTRACTED]
+- [[i-bs_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_643
+#graphify/document #graphify/EXTRACTED #community/Community_556

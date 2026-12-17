@@ -1,37 +1,48 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "OutputCanary"
+community: "Community 278"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputCanary
+  - community/Community_278
 ---
 
 # OutputCanary
 
 ## Connections
-- [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_234]] - `method` [EXTRACTED]
-- [[dot-_create_detection_patterns()]] - `method` [EXTRACTED]
-- [[dot-_create_invisible_canary()]] - `method` [EXTRACTED]
-- [[dot-_scan_for_canary()]] - `method` [EXTRACTED]
-- [[dot-check_response()_1]] - `method` [EXTRACTED]
-- [[dot-cleanup_expired_canaries()]] - `method` [EXTRACTED]
-- [[dot-generate_canary()]] - `method` [EXTRACTED]
-- [[dot-get_status()_2]] - `method` [EXTRACTED]
-- [[dot-setup_method()_37]] - `calls` [EXTRACTED]
-- [[dot-test_incident_logging()]] - `calls` [EXTRACTED]
-- [[dot-test_output_canary_instantiates()]] - `calls` [EXTRACTED]
-- [[dot-test_partial_canary_match_handling()]] - `calls` [EXTRACTED]
-- [[Main Output Canary System for detecting prompt leakage. This system generates…]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_32]] - `calls` [EXTRACTED]
+- [[.__init__()_120]] - `method` [EXTRACTED]
+- [[._create_detection_patterns()]] - `method` [EXTRACTED]
+- [[._create_invisible_canary()]] - `method` [EXTRACTED]
+- [[._scan_for_canary()]] - `method` [EXTRACTED]
+- [[.check_response()]] - `method` [EXTRACTED]
+- [[.cleanup_expired_canaries()]] - `method` [EXTRACTED]
+- [[.generate_canary()]] - `method` [EXTRACTED]
+- [[.get_status()_1]] - `method` [EXTRACTED]
+- [[.setup_method()_19]] - `calls` [EXTRACTED]
+- [[.test_incident_logging()]] - `calls` [EXTRACTED]
+- [[.test_output_canary_instantiates()]] - `calls` [EXTRACTED]
+- [[.test_partial_canary_match_handling()]] - `calls` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Any_18]] - `uses` [INFERRED]
+- [[Exception_2]] - `uses` [INFERRED]
+- [[LogSanitizer]] - `uses` [INFERRED]
+- [[Main Output Canary System for detecting prompt leakage.      This system generat]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[RBACManager]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
+- [[TestGetModuleModeEnforceDefault]] - `uses` [INFERRED]
+- [[TestModuleConfigDefaults]] - `uses` [INFERRED]
 - [[TestModuleInstantiationInEnforceMode]] - `uses` [INFERRED]
 - [[TestOutputCanary]] - `uses` [INFERRED]
+- [[TestSecurityConfigDefaults]] - `uses` [INFERRED]
+- [[ToolTier]] - `uses` [INFERRED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[output_canary.py]] - `contains` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_output_canary.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputCanary
+#graphify/code #graphify/EXTRACTED #community/Community_278

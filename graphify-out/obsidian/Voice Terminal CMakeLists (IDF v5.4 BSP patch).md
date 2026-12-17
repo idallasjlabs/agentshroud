@@ -1,13 +1,13 @@
 ---
 source_file: "firmware/voice-terminal/CMakeLists.txt"
 type: "code"
-community: "Voice Terminal CMakeLists (IDF v5.4 BSP patch)"
+community: "Community 2619"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Voice_Terminal_CMakeLists_IDF_v54_BSP_patch
+  - community/Community_2619
 ---
 
 # Voice Terminal CMakeLists (IDF v5.4 BSP patch)
 
-#graphify/code #graphify/EXTRACTED #community/Voice_Terminal_CMakeLists_IDF_v54_BSP_patch
+#graphify/code #graphify/EXTRACTED #community/Community_2619

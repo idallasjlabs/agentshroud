@@ -1,19 +1,17 @@
 ---
 source_file: "scripts/list_registry_ghsa_ids.py"
 type: "code"
-community: "list_cve_agents"
+community: "Community 1940"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/list_cve_agents
+  - community/Community_1940
 ---
 
 # list_registry_ghsa_ids.py
 
 ## Connections
-- [[Print every ghsa_id in the CVE registry, one per line. Exists so the daily CVE…]] - `rationale_for` [EXTRACTED]
-- [[agent_cve_registry.py]] - `imports_from` [EXTRACTED]
-- [[main()_36]] - `contains` [EXTRACTED]
+- [[main()_26]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/list_cve_agents
+#graphify/code #graphify/EXTRACTED #community/Community_1940

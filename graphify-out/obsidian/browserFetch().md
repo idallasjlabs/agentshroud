@@ -1,18 +1,18 @@
 ---
 source_file: ".agents/skills/browser/browse.js"
 type: "code"
-community: "browser/browse.js"
+community: "Community 1358"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser/browsejs
+  - community/Community_1358
 ---
 
 # browserFetch()
 
 ## Connections
 - [[appendLog()]] - `calls` [EXTRACTED]
-- [[browserbrowse.js]] - `indirect_call` [INFERRED]
+- [[browse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser/browsejs
+#graphify/code #graphify/EXTRACTED #community/Community_1358

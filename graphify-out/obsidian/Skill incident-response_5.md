@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-incident-response.agent.md"
+source_file: ".opencode/agents/i-incident-response.md"
 type: "document"
-community: "Community 2268"
-location: "L11"
+community: "Community 1914"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2268
+  - community/Community_1914
 ---
 
 # Skill: incident-response
 
 ## Connections
-- [[i-incident-response.agent]] - `contains` [EXTRACTED]
+- [[i-incident-response_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2268
+#graphify/document #graphify/EXTRACTED #community/Community_1914

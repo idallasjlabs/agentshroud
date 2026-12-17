@@ -1,44 +1,35 @@
 ---
 type: community
-members: 57
+members: 48
 ---
 
 # Community 93
 
-**Members:** 57 nodes
+**Members:** 48 nodes
 
 ## Members
-- [[.__init__()_37]] - code - gateway/tests/test_forward_stream.py
-- [[.process_inbound()]] - code - gateway/tests/test_forward_stream.py
-- [[.process_outbound()]] - code - gateway/tests/test_forward_stream.py
-- [[.process_outbound()_1]] - code - gateway/tests/test_forward_stream.py
-- [[2-sentence sliding window over `sentences` each window (previous + current,…]] - rationale - gateway/ingest_api/routes/forward.py
-- [[Buffer streamed text deltas and yield each complete sentence as soon as its…]] - rationale - gateway/ingest_api/routes/forward.py
-- [[Build a mock app_state whose router streams `sentences_out` as raw text deltas…]] - rationale - gateway/tests/test_forward_stream.py
+- [[.__init__()_182]] - code - gateway/tests/test_forward_stream.py
+- [[.process_inbound()_5]] - code - gateway/tests/test_forward_stream.py
+- [[.process_outbound()_5]] - code - gateway/tests/test_forward_stream.py
+- [[.process_outbound()_6]] - code - gateway/tests/test_forward_stream.py
+- [[2-sentence sliding window over `sentences` each window (previous +     current,]] - rationale - gateway/ingest_api/routes/forward.py
+- [[AgentTarget_2]] - code - gateway/ingest_api/routes/forward.py
+- [[Buffer streamed text deltas and yield each complete sentence as soon as     its]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Build a mock app_state whose router streams `sentences_out` as raw     text delt]] - rationale - gateway/tests/test_forward_stream.py
 - [[Mock pipeline that blocks any window containing the word 'secret'.]] - rationale - gateway/tests/test_forward_stream.py
-- [[Mock pipeline whose process_outbound returns the window text unchanged —…]] - rationale - gateway/tests/test_forward_stream.py
-- [[Resolve the outbound trust level for `request`, shared by the blocking and…]] - rationale - gateway/ingest_api/routes/forward.py
-- [[Tests for POST forwardstream — the streaming voice pipeline. Covers the…]] - rationale - gateway/tests/test_forward_stream.py
+- [[Mock pipeline whose process_outbound returns the window text unchanged     — ver]] - rationale - gateway/tests/test_forward_stream.py
+- [[Resolve the outbound trust level for `request`, shared by the blocking     and s]] - rationale - gateway/ingest_api/routes/forward.py
 - [[_BlockingPipeline]] - code - gateway/tests/test_forward_stream.py
 - [[_PassthroughPipeline]] - code - gateway/tests/test_forward_stream.py
 - [[_aiter()]] - code - gateway/tests/test_forward_stream.py
-- [[_event_stream()]] - code - gateway/ingest_api/routes/forward.py
 - [[_filtered_sentence_stream()]] - code - gateway/ingest_api/routes/forward.py
 - [[_make_stream_app_state()]] - code - gateway/tests/test_forward_stream.py
 - [[_parse_sse_events()]] - code - gateway/tests/test_forward_stream.py
 - [[_post_stream()]] - code - gateway/tests/test_forward_stream.py
-- [[_queued()]] - code - gateway/tests/test_forward_stream.py
-- [[_raise_forward_error()]] - code - gateway/tests/test_forward_stream.py
-- [[_raise_unexpected()]] - code - gateway/tests/test_forward_stream.py
 - [[_request()]] - code - gateway/tests/test_forward_stream.py
 - [[_resolve_user_trust_level()]] - code - gateway/ingest_api/routes/forward.py
 - [[_sentences_from_deltas()]] - code - gateway/ingest_api/routes/forward.py
-- [[_stream()]] - code - gateway/tests/test_forward_stream.py
 - [[_target()]] - code - gateway/tests/test_forward_stream.py
-- [[asyncio_23]] - code
-- [[parametrize_6]] - code
-- [[process_outbound()_1]] - code - gateway/tests/test_forward_stream.py
-- [[process_outbound()_2]] - code - gateway/tests/test_forward_stream.py
 - [[test_filtered_stream_blocked_final_sentence_yields_nothing()]] - code - gateway/tests/test_forward_stream.py
 - [[test_filtered_stream_blocked_window_releases_nothing_for_that_window()]] - code - gateway/tests/test_forward_stream.py
 - [[test_filtered_stream_redaction_applies_to_released_sentence()]] - code - gateway/tests/test_forward_stream.py
@@ -74,16 +65,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 131]]
+- 4 edges to [[_COMMUNITY_Community 208]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[test_forward_stream.py]] - degree 44, connects to 5 communities
-- [[_resolve_user_trust_level()]] - degree 12, connects to 3 communities
-- [[_make_stream_app_state()]] - degree 15, connects to 2 communities
+- [[test_forward_stream.py]] - degree 41, connects to 4 communities
+- [[_make_stream_app_state()]] - degree 14, connects to 2 communities
+- [[_PassthroughPipeline]] - degree 12, connects to 2 communities
+- [[_BlockingPipeline]] - degree 8, connects to 2 communities
 - [[test_forward_stream_rejects_non_openai_compat_target()]] - degree 5, connects to 2 communities
-- [[_event_stream()]] - degree 4, connects to 2 communities

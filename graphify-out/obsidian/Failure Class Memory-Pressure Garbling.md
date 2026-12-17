@@ -1,11 +1,11 @@
 ---
 source_file: "docs/dev-notes/job-quality-matrix.md"
 type: "rationale"
-community: "Local-Model Job Quality Matrix"
+community: "Community 237"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Local-Model_Job_Quality_Matrix
+  - community/Community_237
 ---
 
 # Failure Class: Memory-Pressure Garbling
@@ -15,4 +15,4 @@ tags:
 - [[Local-Model Job Quality Matrix]] - `references` [EXTRACTED]
 - [[job-quality-matrix]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Local-Model_Job_Quality_Matrix
+#graphify/rationale #graphify/EXTRACTED #community/Community_237

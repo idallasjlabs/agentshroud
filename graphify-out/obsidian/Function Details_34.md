@@ -1,23 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/egress_config.py.md"
 type: "document"
-community: "mcp_inspector.py"
-location: "L33"
+community: "Community 766"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/mcp_inspectorpy
+  - community/Community_766
 ---
 
 # Function Details
 
 ## Connections
-- [[MCPInspector._redact_pii(value)]] - `contains` [EXTRACTED]
-- [[MCPInspector._scan_text(text, path, findings, ...)]] - `contains` [EXTRACTED]
-- [[MCPInspector._scan_value(value, path, findings, ...)]] - `contains` [EXTRACTED]
-- [[MCPInspector._should_block(findings)]] - `contains` [EXTRACTED]
-- [[MCPInspector.inspect_tool_call(tool_name, params, check_injection, check_pii, check_encoding, check_sensitive)]] - `contains` [EXTRACTED]
-- [[MCPInspector.inspect_tool_result(tool_name, result_content, check_pii, check_encoding)]] - `contains` [EXTRACTED]
-- [[mcp_inspector.py_2]] - `contains` [EXTRACTED]
+- [[EgressFilterConfig._matches_any_pattern(domain, patterns)]] - `contains` [EXTRACTED]
+- [[EgressFilterConfig.from_environment()]] - `contains` [EXTRACTED]
+- [[EgressFilterConfig.get_effective_allowlist(agent_id)]] - `contains` [EXTRACTED]
+- [[EgressFilterConfig.is_denylisted(domain)]] - `contains` [EXTRACTED]
+- [[egress_config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/mcp_inspectorpy
+#graphify/document #graphify/EXTRACTED #community/Community_766

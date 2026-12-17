@@ -1,34 +1,32 @@
 ---
 type: community
-members: 21
+members: 19
 ---
 
 # Community 557
 
-**Members:** 21 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.agentsagentsi-ps]] - document - .agents/agents/i-ps.md
-- [[1. Change Documentation_2]] - document - .agents/agents/i-ps.md
-- [[2. Testing Evidence_2]] - document - .agents/agents/i-ps.md
-- [[3. Backups & Rollback_2]] - document - .agents/agents/i-ps.md
-- [[4. Blast Radius_9]] - document - .agents/agents/i-ps.md
-- [[5. Observability_2]] - document - .agents/agents/i-ps.md
-- [[6. Security_2]] - document - .agents/agents/i-ps.md
-- [[7. Communication_2]] - document - .agents/agents/i-ps.md
-- [[8. Service Control Commands_2]] - document - .agents/agents/i-ps.md
-- [[Emergency Stop (P1 Incidents Only)_2]] - document - .agents/agents/i-ps.md
-- [[If Something Goes Wrong_2]] - document - .agents/agents/i-ps.md
-- [[Immediate (0–15 min)_2]] - document - .agents/agents/i-ps.md
-- [[Invoke Before_2]] - document - .agents/agents/i-ps.md
-- [[Pause Before Testing (Copy-Paste Ready)_2]] - document - .agents/agents/i-ps.md
-- [[Post-Deployment Verification_2]] - document - .agents/agents/i-ps.md
-- [[Pre-Deployment Checklist_2]] - document - .agents/agents/i-ps.md
-- [[Resume After Testing (MANDATORY)_2]] - document - .agents/agents/i-ps.md
-- [[Role_235]] - document - .agents/agents/i-ps.md
-- [[Short-Term (15 min – 24 hr)_2]] - document - .agents/agents/i-ps.md
-- [[Sign-Off_2]] - document - .agents/agents/i-ps.md
-- [[Skill Production Safety Checklist (PROD-SAFETY)_2]] - document - .agents/agents/i-ps.md
+- [[1. Check MCP Configuration_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[2. Test GitHub MCP Server_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[3. Test Atlassian MCP Server_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[4. Test AWS API MCP Server_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Common Issues & Fixes_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Diagnostic Capabilities_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Diagnostic Workflow_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Issue AWS credentials not found_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Issue Atlassian OAuth token expired_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Issue Docker not found_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Issue GitHub MCP authentication failed_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Issue npx not found_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Issue uvx not found_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Output Format_62]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Related Skills_51]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Role_163]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)_4]] - document - .omp/agents/i-mcpm-doctor.md
+- [[When to Invoke_14]] - document - .omp/agents/i-mcpm-doctor.md
+- [[i-mcpm-doctor_2]] - document - .omp/agents/i-mcpm-doctor.md
 
 ## Live Query (requires Dataview plugin)
 

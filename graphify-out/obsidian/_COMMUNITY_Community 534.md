@@ -1,35 +1,32 @@
 ---
 type: community
-members: 22
+members: 19
 ---
 
 # Community 534
 
-**Members:** 22 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.cursoragentsi-ti]] - document - .cursor/agents/i-ti.md
-- [[ASCII Art (fallback — no renderer available)_4]] - document - .cursor/agents/i-ti.md
-- [[Anti-Patterns to Flag_55]] - document - .cursor/agents/i-ti.md
-- [[Architecture (C4  block) — System boundaries and components_4]] - document - .cursor/agents/i-ti.md
-- [[Brand Theme Block (Mermaid)_4]] - document - .cursor/agents/i-ti.md
-- [[Core Discipline Understand → Diagram → Validate → Export_4]] - document - .cursor/agents/i-ti.md
-- [[Data Flow — How data moves and transforms_4]] - document - .cursor/agents/i-ti.md
-- [[Dependencies_41]] - document - .cursor/agents/i-ti.md
-- [[Diagram Types and Data Lakehouse Examples_4]] - document - .cursor/agents/i-ti.md
-- [[ER Diagram — Table relationships and control schema_4]] - document - .cursor/agents/i-ti.md
-- [[File and Directory Conventions_4]] - document - .cursor/agents/i-ti.md
-- [[Gantt — Daily pipeline schedule_4]] - document - .cursor/agents/i-ti.md
-- [[Online renderer_4]] - document - .cursor/agents/i-ti.md
-- [[Render locally with mmdc_4]] - document - .cursor/agents/i-ti.md
-- [[Rendering and Export_4]] - document - .cursor/agents/i-ti.md
-- [[Role_230]] - document - .cursor/agents/i-ti.md
-- [[Rules_57]] - document - .cursor/agents/i-ti.md
-- [[Sequence — Order of operations between systems_4]] - document - .cursor/agents/i-ti.md
-- [[Skill Technical Illustrator (TI)_4]] - document - .cursor/agents/i-ti.md
-- [[State Diagram — Job or process lifecycle_4]] - document - .cursor/agents/i-ti.md
-- [[Validate syntax without exporting_4]] - document - .cursor/agents/i-ti.md
-- [[Validation Checklist_20]] - document - .cursor/agents/i-ti.md
+- [[1. Check MCP Configuration]] - document - .agents/agents/i-mcpm-doctor.md
+- [[2. Test GitHub MCP Server]] - document - .agents/agents/i-mcpm-doctor.md
+- [[3. Test Atlassian MCP Server]] - document - .agents/agents/i-mcpm-doctor.md
+- [[4. Test AWS API MCP Server]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Common Issues & Fixes]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Diagnostic Capabilities]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Diagnostic Workflow]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue AWS credentials not found]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue Atlassian OAuth token expired]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue Docker not found]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue GitHub MCP authentication failed]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue npx not found]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue uvx not found]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Output Format_5]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Related Skills_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Role_18]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)]] - document - .agents/agents/i-mcpm-doctor.md
+- [[When to Invoke_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[i-mcpm-doctor]] - document - .agents/agents/i-mcpm-doctor.md
 
 ## Live Query (requires Dataview plugin)
 

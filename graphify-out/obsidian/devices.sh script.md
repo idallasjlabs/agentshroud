@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/devices.sh"
 type: "code"
-community: "devices.sh"
+community: "Community 1929"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/devicessh
+  - community/Community_1929
 ---
 
 # devices.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[devices.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/devicessh
+#graphify/code #graphify/EXTRACTED #community/Community_1929

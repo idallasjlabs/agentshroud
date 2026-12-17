@@ -1,29 +1,27 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 797
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Configuration  Environment Variables_5]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Function Details_13]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Key Classes  Functions_15]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Key Rule ID Sets]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Purpose_16]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Related_15]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Responsibilities_15]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Threat Model_6]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Wazuh Level to Severity Mapping]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[generate_summary(alerts)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[get_fim_events(alerts)  get_rootkit_events(alerts)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[level_to_severity(level)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[parse_alert(raw)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[read_alerts(alert_dir, since)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[wazuh_client.py_1]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[wazuh_client.py]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[After Disconnect]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[After Freeze]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[After Shutdown]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Kill Switch Actions]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Kill Switch Monitoring]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Kill Switch Procedure_1]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Kill Switch Procedure]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Method 1 Dashboard (Recommended)]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Method 2 API]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Method 3 Script]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Method 4 Docker Direct (Last Resort)]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Post-Kill Switch Procedure]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Related Notes_68]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[When to Use]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
 
 ## Live Query (requires Dataview plugin)
 

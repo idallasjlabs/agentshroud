@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/spacy.md"
+source_file: "docs/vault/05 - Dependencies/fastapi.md"
 type: "document"
-community: "spaCy"
-location: "L27"
+community: "Community 1343"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/spaCy
+  - community/Community_1343
 ---
 
 # Where Used
 
 ## Connections
-- [[spaCy_1]] - `contains` [EXTRACTED]
+- [[FastAPI_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/spaCy
+#graphify/document #graphify/EXTRACTED #community/Community_1343

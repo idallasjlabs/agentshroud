@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encoding_detector.py"
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "Community 54"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/Community_54
 ---
 
 # encoding_detector.py
@@ -16,11 +16,5 @@ tags:
 - [[EncodingConfig]] - `contains` [EXTRACTED]
 - [[EncodingDetector]] - `contains` [EXTRACTED]
 - [[EncodingResult]] - `contains` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `imports_from` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports_from` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports_from` [EXTRACTED]
-- [[test_encoding_detector.py]] - `imports_from` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports_from` [EXTRACTED]
-- [[test_ws_e_rt2_inbound_encoding.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/Community_54

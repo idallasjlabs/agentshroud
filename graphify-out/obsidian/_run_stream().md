@@ -1,20 +1,18 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 36"
+community: "Community 30"
 location: "L837"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_30
 ---
 
 # _run_stream()
 
 ## Connections
 - [[LLMProxy]] - `calls` [EXTRACTED]
-- [[LLMProxy.proxy_messages_streaming]] - `calls` [EXTRACTED]
-- [[StreamHead]] - `uses` [INFERRED]
 - [[_FakeSanitizer]] - `calls` [EXTRACTED]
 - [[_HeadFakeResponse]] - `calls` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
@@ -23,4 +21,4 @@ tags:
 - [[test_streaming_with_head_reports_200_then_chunks()]] - `calls` [EXTRACTED]
 - [[test_streaming_with_head_reports_upstream_400_and_body()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_30

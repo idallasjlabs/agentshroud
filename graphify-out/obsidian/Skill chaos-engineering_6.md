@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-chaos-engineering.md"
+source_file: "docker/config/hermes/skills/i-chaos-engineering/SKILL.md"
 type: "document"
-community: "Community 2284"
-location: "L7"
+community: "Community 2125"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2284
+  - community/Community_2125
 ---
 
 # Skill: chaos-engineering
 
 ## Connections
-- [[.ompagentsi-chaos-engineering]] - `contains` [EXTRACTED]
+- [[SKILL_86]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2284
+#graphify/document #graphify/EXTRACTED #community/Community_2125

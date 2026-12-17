@@ -1,20 +1,22 @@
 ---
-source_file: "docker/config/openclaw/skills/i-apollo/README.md"
+source_file: ".agents/skills/apollo/SKILL.md"
 type: "document"
-community: "Apollo — Audio Systems Producer"
-location: "L1"
+community: "Community 800"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apollo__Audio_Systems_Producer
+  - community/Community_800
 ---
 
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[Purpose_88]] - `contains` [EXTRACTED]
-- [[Related Skills_52]] - `contains` [EXTRACTED]
-- [[Usage_58]] - `contains` [EXTRACTED]
-- [[openclawskillsi-apolloREADME]] - `contains` [EXTRACTED]
+- [[Input Requirements_10]] - `contains` [EXTRACTED]
+- [[Output_2]] - `contains` [EXTRACTED]
+- [[Quality Checklist_9]] - `contains` [EXTRACTED]
+- [[Role_39]] - `contains` [EXTRACTED]
+- [[SKILL]] - `contains` [EXTRACTED]
+- [[Technical Specification_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apollo__Audio_Systems_Producer
+#graphify/document #graphify/EXTRACTED #community/Community_800

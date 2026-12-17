@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1749
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_invalid_json()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_missing_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_no_files()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_valid()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestGetSbom_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[check()_9]] - code - tests/startup_smoke/test_bot_boot_static.sh
+- [[test_bot_boot_static.sh]] - code - tests/startup_smoke/test_bot_boot_static.sh
+- [[test_bot_boot_static.sh script]] - code - tests/startup_smoke/test_bot_boot_static.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +18,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1749
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 220]]
-
-## Top bridge nodes
-- [[TestGetSbom_1]] - degree 5, connects to 1 community
-- [[.test_invalid_json()]] - degree 2, connects to 1 community
-- [[.test_valid()]] - degree 2, connects to 1 community

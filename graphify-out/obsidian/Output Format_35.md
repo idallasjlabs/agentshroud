@@ -1,20 +1,17 @@
 ---
-source_file: ".opencode/agents/daedalus.md"
+source_file: ".cursor/agents/i-qa.md"
 type: "document"
-community: "Community 1183"
-location: "L26"
+community: "Community 498"
+location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1183
+  - community/Community_498
 ---
 
 # Output Format
 
 ## Connections
-- [[Daedalus — Concept Illustrator_7]] - `contains` [EXTRACTED]
-- [[architecture.puml (PlantUML)_5]] - `contains` [EXTRACTED]
-- [[diagramsREADME_5]] - `contains` [EXTRACTED]
-- [[flow.mmd (Mermaid)_5]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1183
+#graphify/document #graphify/EXTRACTED #community/Community_498

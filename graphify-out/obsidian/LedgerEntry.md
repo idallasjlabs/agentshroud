@@ -1,24 +1,22 @@
 ---
-source_file: "gateway/ingest_api/models.py"
+source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "BaseModel"
-location: "L139"
+community: "Community 301"
+location: "L114"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/BaseModel
+  - graphify/INFERRED
+  - community/Community_301
 ---
 
 # LedgerEntry
 
 ## Connections
-- [[dot-get_entry()]] - `references` [EXTRACTED]
-- [[dot-record()_2]] - `references` [EXTRACTED]
-- [[BaseModel_10]] - `inherits` [EXTRACTED]
-- [[DataLedger]] - `uses` [INFERRED]
-- [[Single entry from the data ledger]] - `rationale_for` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports` [EXTRACTED]
-- [[ingest_apimodels.py]] - `contains` [EXTRACTED]
-- [[ledger.py_2]] - `imports` [EXTRACTED]
+- [[.get_entry()]] - `references` [EXTRACTED]
+- [[.query()]] - `calls` [EXTRACTED]
+- [[.record()]] - `references` [EXTRACTED]
+- [[LedgerConfig]] - `uses` [INFERRED]
+- [[LedgerEntry_1]] - `uses` [INFERRED]
+- [[LedgerQueryResponse_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/BaseModel
+#graphify/code #graphify/INFERRED #community/Community_301

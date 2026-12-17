@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "Role"
+community: "Community 31"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Role
+  - community/Community_31
 ---
 
 # persist_group_member_remove()
 
 ## Connections
-- [[dot-_handle_rmfromgroup_command()]] - `calls` [EXTRACTED]
+- [[._handle_rmfromgroup_command()]] - `calls` [EXTRACTED]
 - [[Persist a runtime group membership removal.]] - `rationale_for` [EXTRACTED]
 - [[_load_overrides()]] - `calls` [EXTRACTED]
 - [[_save_overrides()]] - `calls` [EXTRACTED]
 - [[group_config.py]] - `contains` [EXTRACTED]
 - [[remove_group_member()]] - `calls` [EXTRACTED]
-- [[socrouter.py]] - `imports` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[telegram_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Role
+#graphify/code #graphify/EXTRACTED #community/Community_31

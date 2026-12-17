@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_wire_llm_settings.js"
 type: "code"
-community: "test_wire_llm_settings.js"
+community: "Community 789"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_wire_llm_settingsjs
+  - community/Community_789
 ---
 
 # test_wire_llm_settings.js
@@ -18,8 +18,8 @@ tags:
 - [[assert()_1]] - `contains` [EXTRACTED]
 - [[fs_6]] - `contains` [EXTRACTED]
 - [[os_1]] - `contains` [EXTRACTED]
-- [[path_77]] - `contains` [EXTRACTED]
-- [[read()_12]] - `contains` [EXTRACTED]
+- [[path_6]] - `contains` [EXTRACTED]
+- [[read()]] - `contains` [EXTRACTED]
 - [[readHermesMcpServers()]] - `contains` [EXTRACTED]
 - [[runHermesInit()]] - `contains` [EXTRACTED]
 - [[runOpenClawInit()]] - `contains` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[writeStub()]] - `contains` [EXTRACTED]
 - [[{ spawnSync }_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_wire_llm_settingsjs
+#graphify/code #graphify/EXTRACTED #community/Community_789

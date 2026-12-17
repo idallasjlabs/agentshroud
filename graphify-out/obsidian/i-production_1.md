@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-production.md"
 type: "document"
-community: "Community 1180"
+community: "Community 656"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1180
+  - community/Community_656
 ---
 
 # i-production.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Incident Response (INCIDENT)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1180
+#graphify/document #graphify/EXTRACTED #community/Community_656

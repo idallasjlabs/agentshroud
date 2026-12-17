@@ -1,31 +1,30 @@
 ---
 type: community
-members: 86
+members: 85
 ---
 
 # Community 37
 
-**Members:** 86 nodes
+**Members:** 85 nodes
 
 ## Members
-- [[7 app-level entries + 7 dependency-chain entries added 2026-07-31 after a real…]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[A real CVE always came from a GHSA advisory, so cve_id implies ghsa_id.]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[A single shared output path makes multi-agent coverage impossible.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[An agent with no version source must be refused, never verdicted. Emitting…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Any_56]] - code
+- [[ASH-HERMES-001 through 014 came from a hand audit (7 app-level, 7 found in     t]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[An agent with no version source must be refused, never verdicted.      Emitting]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[Any_40]] - code - gateway/security/agent_cve_registry.py
 - [[Backward compatibility the default openclaw run must still exit 0.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[CRITICAL GUARD no entry `id` may look like a real CVE id. This is the load-…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[CompletedProcess_5]] - code
+- [[CRITICAL GUARD no entry `id` may look like a real CVE id.      This is the load]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[CompletedProcess_1]] - code - gateway/tests/test_agent_cve_registry.py
 - [[Coverage gaps must be loud and must fail an automated caller.]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[Every `id` must be a zero-padded ASH-OCLAW-NNN  ASH-HERMES-NNN ref.]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[Every registry must be reachable, not just openclaw.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Freshly-synced advisories must never arrive pre-marked as mitigated — that…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Hermes has no NATIVE GHSA advisory feed (nousresearchhermes-agent publishes…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Import the triage script by path. It must be registered in sys.modules before…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Return a summary of the advisory registry for the specified agent. Counts are…]] - rationale - gateway/security/agent_cve_registry.py
-- [[Same integrity guard as test_no_entry_id_looks_like_a_cve, extended to the…]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[Freshly-synced advisories must never arrive pre-marked as mitigated —     that r]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[Hermes has no NATIVE GHSA advisory feed (nousresearchhermes-agent publishes]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[Import the triage script by path.      It must be registered in sys.modules befo]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[Return a summary of the advisory registry for the specified agent.      Counts a]] - rationale - gateway/security/agent_cve_registry.py
+- [[Same integrity guard as test_no_entry_id_looks_like_a_cve, extended to     the s]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[Synthetic ids are unique and numbered 1..N in list order for each agent.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Tests for gatewaysecurityagent_cve_registry.py — multi-agent advisory…]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[The first curated OpenClaw entry (Feishu media download) survives migration.]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[The migration produced a real (non-zero) verified GHSA match set.]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[_all_entries()]] - code - gateway/tests/test_agent_cve_registry.py
@@ -60,12 +59,12 @@ members: 86
 - [[test_hermes_all_required_titles_present()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_all_severities_valid()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_all_statuses_valid()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_audited_entries_are_never_dropped()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_auth_entries_use_gateway_auth_gate()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_by_severity_totals_match()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_by_status_totals_match()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_command_injection_high_severity()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_cve_registry_public_alias()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_summary_count_is_fourteen()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_summary_count_matches_registry()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_summary_cves_is_hermes_list()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_summary_keys()]] - code - gateway/tests/test_agent_cve_registry.py
@@ -104,10 +103,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 711]]
-- 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[get_agent_cve_summary()]] - degree 27, connects to 4 communities
-- [[test_agent_cve_registry.py]] - degree 68, connects to 2 communities
+- [[get_agent_cve_summary()]] - degree 26, connects to 4 communities
+- [[test_agent_cve_registry.py]] - degree 66, connects to 1 community

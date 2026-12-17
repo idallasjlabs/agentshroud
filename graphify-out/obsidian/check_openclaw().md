@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/check-vendor-compat.sh"
 type: "code"
-community: "check-vendor-compat.sh"
+community: "Community 113"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check-vendor-compatsh
+  - community/Community_113
 ---
 
 # check_openclaw()
@@ -16,9 +16,9 @@ tags:
 - [[Sunday Upgrade Report 2026-09-14 (dev account)]] - `references` [EXTRACTED]
 - [[check-vendor-compat.sh]] - `defines` [EXTRACTED]
 - [[check-vendor-compat.sh script]] - `calls` [EXTRACTED]
-- [[fail()_1]] - `calls` [EXTRACTED]
-- [[pass()]] - `calls` [EXTRACTED]
+- [[fail()_3]] - `calls` [EXTRACTED]
+- [[pass()_2]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `conceptually_related_to` [INFERRED]
-- [[warn()_1]] - `calls` [EXTRACTED]
+- [[warn()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/check-vendor-compatsh
+#graphify/code #graphify/EXTRACTED #community/Community_113

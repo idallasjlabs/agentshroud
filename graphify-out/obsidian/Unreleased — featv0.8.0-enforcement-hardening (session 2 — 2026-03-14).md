@@ -1,22 +1,22 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 838"
-location: "L913"
+community: "Community 1880"
+location: "L914"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_838
+  - community/Community_1880
 ---
 
 # [Unreleased] — feat/v0.8.0-enforcement-hardening (session 2 — 2026-03-14)
 
 ## Connections
-- [[Added_14]] - `contains` [EXTRACTED]
-- [[Changed_9]] - `contains` [EXTRACTED]
+- [[Added_10]] - `contains` [EXTRACTED]
+- [[Changed_6]] - `contains` [EXTRACTED]
 - [[Changelog — AgentShroud™]] - `contains` [EXTRACTED]
-- [[Fixed_13]] - `contains` [EXTRACTED]
-- [[Summary_30]] - `contains` [EXTRACTED]
-- [[Tests_4]] - `contains` [EXTRACTED]
+- [[Fixed_14]] - `contains` [EXTRACTED]
+- [[Summary_17]] - `contains` [EXTRACTED]
+- [[Tests_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_838
+#graphify/document #graphify/EXTRACTED #community/Community_1880

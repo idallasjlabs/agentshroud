@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/engine.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/sidecar.py.md"
 type: "document"
-community: "engine.py"
-location: "L59"
+community: "Community 1021"
+location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/enginepy
+  - community/Community_1021
 ---
 
 # Configuration / Environment Variables
 
 ## Connections
-- [[engine.py_2]] - `contains` [EXTRACTED]
+- [[sidecar.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/enginepy
+#graphify/document #graphify/EXTRACTED #community/Community_1021

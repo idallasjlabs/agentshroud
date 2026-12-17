@@ -1,16 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "KillSwitchConfig"
+community: "Community 21"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/Community_21
 ---
 
 # Any
 
 ## Connections
-- [[dot-to_dict()_8]] - `references` [EXTRACTED]
+- [[.from_dict()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/Community_21

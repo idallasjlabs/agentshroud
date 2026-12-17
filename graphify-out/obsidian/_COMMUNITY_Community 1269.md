@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Community 1269
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[PATCHES_FILE]] - code - tests/startup_smoke/test_apply_patches.js
-- [[ROSTER_ENV]] - code - tests/startup_smoke/test_apply_patches.js
-- [[assert()_1]] - code - tests/startup_smoke/test_apply_patches.js
-- [[baseConfig()]] - code - tests/startup_smoke/test_apply_patches.js
-- [[fs_1]] - code - tests/startup_smoke/test_apply_patches.js
-- [[os_1]] - code - tests/startup_smoke/test_apply_patches.js
-- [[path_1]] - code - tests/startup_smoke/test_apply_patches.js
-- [[runPatches()]] - code - tests/startup_smoke/test_apply_patches.js
-- [[test_apply_patches.js]] - code - tests/startup_smoke/test_apply_patches.js
-- [[{ spawnSync }_1]] - code - tests/startup_smoke/test_apply_patches.js
+- [[Applied By_1]] - document - docs/vault/03 - Configuration/ssh-config.md
+- [[Key Configuration]] - document - docs/vault/03 - Configuration/ssh-config.md
+- [[Purpose_182]] - document - docs/vault/03 - Configuration/ssh-config.md
+- [[Related Notes_26]] - document - docs/vault/03 - Configuration/ssh-config.md
+- [[Relationship to agentshroud.yaml]] - document - docs/vault/03 - Configuration/ssh-config.md
+- [[SSH Config]] - document - docs/vault/03 - Configuration/ssh-config.md
+- [[ssh-config]] - document - docs/vault/03 - Configuration/ssh-config.md
 
 ## Live Query (requires Dataview plugin)
 

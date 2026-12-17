@@ -1,20 +1,22 @@
 ---
-source_file: ".github/COPILOT_CLI_SETUP.md"
+source_file: "docs/architecture/WORKSPACE_USAGE.md"
 type: "document"
-community: "Common Workflows"
-location: "L298"
+community: "Community 169"
+location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Common_Workflows
+  - community/Community_169
 ---
 
 # Common Workflows
 
 ## Connections
-- [[1. Add Test Coverage]] - `contains` [EXTRACTED]
-- [[2. Run Validation Suite]] - `contains` [EXTRACTED]
-- [[3. Safe Refactor]] - `contains` [EXTRACTED]
-- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
+- [[OpenClaw Workspace Usage Guide]] - `contains` [EXTRACTED]
+- [[Workflow 1 Give Bot a File to Process]] - `contains` [EXTRACTED]
+- [[Workflow 2 Bot Creates Files for You]] - `contains` [EXTRACTED]
+- [[Workflow 3 Bot Takes Screenshots]] - `contains` [EXTRACTED]
+- [[Workflow 4 Bulk File Operations]] - `contains` [EXTRACTED]
+- [[Workflow 5 Interactive Editing]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Common_Workflows
+#graphify/document #graphify/EXTRACTED #community/Community_169

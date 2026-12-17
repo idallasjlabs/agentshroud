@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/idf_component.yml"
 type: "concept"
-community: "Voice Terminal Main IDF Component Manifest"
+community: "Community 1947"
 location: "espressif/esp-box-3"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Voice_Terminal_Main_IDF_Component_Manifest
+  - community/Community_1947
 ---
 
 # esp-box-3 BSP v3.2.0 (Board Support Package)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Voice Terminal Main IDF Component Manifest]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Voice_Terminal_Main_IDF_Component_Manifest
+#graphify/concept #graphify/EXTRACTED #community/Community_1947

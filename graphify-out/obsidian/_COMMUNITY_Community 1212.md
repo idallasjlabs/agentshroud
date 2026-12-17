@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1212
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[CONFIG_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[args_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[createEvent()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[getCredentials()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[https_4]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[listEvents()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[makeRequest()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[openclawskillsi-icloudscriptscalendar.js]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[parseCalendarData()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[{ execSync }_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[Hermes — Reference Verifier_4]] - document - .omp/agents/hermes.md
+- [[Input Requirements_45]] - document - .omp/agents/hermes.md
+- [[Output Format_60]] - document - .omp/agents/hermes.md
+- [[Persona_35]] - document - .omp/agents/hermes.md
+- [[Quality Checklist_40]] - document - .omp/agents/hermes.md
+- [[Role_152]] - document - .omp/agents/hermes.md
+- [[System Prompt_35]] - document - .omp/agents/hermes.md
+- [[hermes_2]] - document - .omp/agents/hermes.md
 
 ## Live Query (requires Dataview plugin)
 

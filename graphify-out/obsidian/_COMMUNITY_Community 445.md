@@ -1,38 +1,35 @@
 ---
 type: community
-members: 25
+members: 22
 ---
 
 # Community 445
 
-**Members:** 25 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[Agent Interaction Protocol_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[Architecture Context_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[Critical Rules_14]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[D0 — Planning & Scoping_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[D1 — Team & Expertise Identification_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[D2 — Problem Description (Data Collection & Characterization)_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[D3 — Interim Containment Assessment_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[D4 — Root Cause Analysis (Correlated Event Detection)_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[D5 — Permanent Corrective Action Definition_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[D6 — Implementation Verification_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[D7 — Systemic Prevention_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[D8 — Documentation & Recognition_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[How to Collaborate with the AWS Agent_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[How to Interact with the Human Investigator_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[Input Requirements_57]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[Learning System and XML Configuration Parsing_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[Overview_21]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[Step 1 Collect the Error Event Data_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[Step 2 Collect ALL Data in the Time Window_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[Step 3 Collect Alarms and Events_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[Step 4 Build the IS  IS NOT Matrix_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[Step 5 Establish Baseline_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[The 8D Investigation Process_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[eightd-root-cause-analysisSKILL]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[ASCII Art (fallback — no renderer available)_4]] - document - .omp/agents/i-ti.md
+- [[Anti-Patterns to Flag_36]] - document - .omp/agents/i-ti.md
+- [[Architecture (C4  block) — System boundaries and components_4]] - document - .omp/agents/i-ti.md
+- [[Brand Theme Block (Mermaid)_4]] - document - .omp/agents/i-ti.md
+- [[Core Discipline Understand → Diagram → Validate → Export_4]] - document - .omp/agents/i-ti.md
+- [[Data Flow — How data moves and transforms_4]] - document - .omp/agents/i-ti.md
+- [[Dependencies_26]] - document - .omp/agents/i-ti.md
+- [[Diagram Types and Data Lakehouse Examples_4]] - document - .omp/agents/i-ti.md
+- [[ER Diagram — Table relationships and control schema_4]] - document - .omp/agents/i-ti.md
+- [[File and Directory Conventions_4]] - document - .omp/agents/i-ti.md
+- [[Gantt — Daily pipeline schedule_4]] - document - .omp/agents/i-ti.md
+- [[Online renderer_4]] - document - .omp/agents/i-ti.md
+- [[Render locally with mmdc_4]] - document - .omp/agents/i-ti.md
+- [[Rendering and Export_4]] - document - .omp/agents/i-ti.md
+- [[Role_176]] - document - .omp/agents/i-ti.md
+- [[Rules_36]] - document - .omp/agents/i-ti.md
+- [[Sequence — Order of operations between systems_4]] - document - .omp/agents/i-ti.md
+- [[Skill Technical Illustrator (TI)_4]] - document - .omp/agents/i-ti.md
+- [[State Diagram — Job or process lifecycle_4]] - document - .omp/agents/i-ti.md
+- [[Validate syntax without exporting_4]] - document - .omp/agents/i-ti.md
+- [[Validation Checklist_13]] - document - .omp/agents/i-ti.md
+- [[i-ti_2]] - document - .omp/agents/i-ti.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1331
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.test_admin_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_collaborator_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_allowed_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_terminal_in_private_tools()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_terminal_tool_in_private_tools()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_terminal_tool_not_in_collab_allowed()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_viewer_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[TestCVE2026_9367TerminalToolDenied]] - code - gateway/tests/test_tool_acl.py
-- [[terminal_tool must be in PRIVATE_TOOLS and blocked for non-owner principals.]] - rationale - gateway/tests/test_tool_acl.py
+- [[.guard()]] - code - gateway/tests/test_context_guard.py
+- [[.test_empty_provenance_for_unknown_session()]] - code - gateway/tests/test_context_guard.py
+- [[.test_segment_hash_integrity()]] - code - gateway/tests/test_context_guard.py
+- [[.test_segment_provenance_ordering()]] - code - gateway/tests/test_context_guard.py
+- [[.test_segment_tagging_basic()]] - code - gateway/tests/test_context_guard.py
+- [[.test_separate_sessions_isolated()]] - code - gateway/tests/test_context_guard.py
+- [[TestSourceTagging]] - code - gateway/tests/test_context_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 802]]
+- 1 edge to [[_COMMUNITY_Community 914]]
 
 ## Top bridge nodes
-- [[TestCVE2026_9367TerminalToolDenied]] - degree 9, connects to 1 community
+- [[TestSourceTagging]] - degree 9, connects to 3 communities
+- [[.guard()]] - degree 2, connects to 1 community

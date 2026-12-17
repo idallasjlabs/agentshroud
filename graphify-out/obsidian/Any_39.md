@@ -1,17 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "EdgeStore"
+community: "Community 65"
+location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/Community_65
 ---
 
 # Any
 
 ## Connections
-- [[_decode()]] - `references` [EXTRACTED]
-- [[verify_signature_only()]] - `references` [EXTRACTED]
+- [[.from_dict()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/Community_65

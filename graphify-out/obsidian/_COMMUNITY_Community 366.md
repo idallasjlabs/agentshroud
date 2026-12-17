@@ -1,40 +1,39 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # Community 366
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[.agentsagentsi-ui]] - document - .agents/agents/i-ui.md
-- [[Accessibility Requirements_2]] - document - .agents/agents/i-ui.md
-- [[Anti-Patterns to Flag_32]] - document - .agents/agents/i-ui.md
-- [[BEM (Block Element Modifier)_2]] - document - .agents/agents/i-ui.md
-- [[Breakpoints (mobile-first)_2]] - document - .agents/agents/i-ui.md
-- [[Button_2]] - document - .agents/agents/i-ui.md
-- [[CSS Architecture Recommendations_2]] - document - .agents/agents/i-ui.md
-- [[CSS Modules (React  Next.js)_2]] - document - .agents/agents/i-ui.md
-- [[Component Patterns_2]] - document - .agents/agents/i-ui.md
-- [[Component contract rules_2]] - document - .agents/agents/i-ui.md
-- [[Component file structure_2]] - document - .agents/agents/i-ui.md
-- [[Container Query Pattern (preferred over breakpoints for components)_2]] - document - .agents/agents/i-ui.md
-- [[Core Discipline Structure → Component → Layout → Validate_2]] - document - .agents/agents/i-ui.md
-- [[Dark  Light Theme Implementation_2]] - document - .agents/agents/i-ui.md
-- [[Dashboard Grid_2]] - document - .agents/agents/i-ui.md
-- [[Data Table_2]] - document - .agents/agents/i-ui.md
-- [[Dependencies_23]] - document - .agents/agents/i-ui.md
-- [[Form Field_2]] - document - .agents/agents/i-ui.md
-- [[Modal  Dialog_2]] - document - .agents/agents/i-ui.md
-- [[Navigation_2]] - document - .agents/agents/i-ui.md
-- [[React  Next.js Component Architecture_2]] - document - .agents/agents/i-ui.md
-- [[Responsive Layout System_2]] - document - .agents/agents/i-ui.md
-- [[Role_178]] - document - .agents/agents/i-ui.md
-- [[Rules_34]] - document - .agents/agents/i-ui.md
-- [[Skill UI Expert (UI)_2]] - document - .agents/agents/i-ui.md
-- [[UI Validation Checklist_2]] - document - .agents/agents/i-ui.md
-- [[Utility-First (Tailwind  custom utilities)_2]] - document - .agents/agents/i-ui.md
+- [[1. Prior Review Verification]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[2. New Blue Team Changes Since Round 1]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[3. Round 2 Findings]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[4. Security Analysis]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[4a. Blue Team Fixes — ✅ EXCELLENT]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[4b. Remaining Risk Tailscale Networking (E1)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[4c. Test Coverage Improvements]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[5. Summary]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[6. Verdict_1]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[7. Fix Log]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[AgentShroud Phase Review — 2026-03-05 (Round 2)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[E1 Tailscale sidecar on internal-only network cannot reach control plane]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[I1 Missing trailing newlines in route files]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[I2 Duplicated constants between `main.py` and `routesforward.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[I3 `managednsblocklist` reads pihole password inline]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[I4 `AppState` class missing dynamically-set attributes]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[I5 Inline import on hot path in LLM proxy]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[W1 Duplicate `import time` in `dashboard.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[W2 Redundant function-level `import threading` in `lifespan.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[W3 Redundant function-level `import fnmatch` in `main.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[W4 Tailscale image not pinned to SHA256 digest]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[W5 Hardcoded owner ID fallback `'1234567890'` in `lifespan.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[phase-review-2026-03-05-r2]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[🔴 ERRORS (must fix)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[🟡 WARNINGS (should fix)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[🟢 INFO (nice to have)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
 
 ## Live Query (requires Dataview plugin)
 

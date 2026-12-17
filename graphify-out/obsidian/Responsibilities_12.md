@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Web & Dashboard/api.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md"
 type: "document"
-community: "api.py"
-location: "L20"
+community: "Community 418"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Community_418
 ---
 
 # Responsibilities
 
 ## Connections
-- [[api.py_1]] - `contains` [EXTRACTED]
+- [[http_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/apipy
+#graphify/document #graphify/EXTRACTED #community/Community_418

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-cicd.md"
+source_file: ".github/agents/i-crpr.agent.md"
 type: "document"
-community: "Community 1459"
-location: "L10"
+community: "Community 728"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1459
+  - community/Community_728
 ---
 
 # Role
 
 ## Connections
-- [[Skill CICD Pipeline Advisor (CICD)_3]] - `contains` [EXTRACTED]
+- [[Skill Create PR with Pre-Flight Audit (CRPR)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1459
+#graphify/document #graphify/EXTRACTED #community/Community_728

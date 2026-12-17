@@ -1,17 +1,20 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/models.py.md"
-type: "document"
-community: "models.py"
-location: "L43"
+source_file: "gateway/ingest_api/router.py"
+type: "code"
+community: "Community 2"
+location: "L116"
 tags:
-  - graphify/document
-  - graphify/EXTRACTED
-  - community/modelspy
+  - graphify/code
+  - graphify/INFERRED
+  - community/Community_2
 ---
 
 # ForwardRequest
 
 ## Connections
-- [[Model Details]] - `contains` [EXTRACTED]
+- [[.resolve_target()]] - `references` [EXTRACTED]
+- [[AgentTarget]] - `uses` [INFERRED]
+- [[ForwardRequest]] - `uses` [INFERRED]
+- [[RouterConfig]] - `uses` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/modelspy
+#graphify/code #graphify/INFERRED #community/Community_2

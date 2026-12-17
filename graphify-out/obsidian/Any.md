@@ -1,20 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "PIIConfig"
+community: "Community 1730"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/Community_1730
 ---
 
-# Any
+# any
 
 ## Connections
-- [[dot-__init__()]] - `references` [EXTRACTED]
-- [[dot-_extract_dict_content()]] - `references` [EXTRACTED]
-- [[dot-_extract_scannable_content()]] - `references` [EXTRACTED]
-- [[dot-_reconstruct_result()]] - `references` [EXTRACTED]
-- [[dot-sanitize_tool_result()]] - `references` [EXTRACTED]
+- [[.get_stats()_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/Community_1730

@@ -1,29 +1,27 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 811
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.ompagentsi-pca]] - document - .omp/agents/i-pca.md
-- [[1. Scope of Change_3]] - document - .omp/agents/i-pca.md
-- [[2. What Changes and Why_3]] - document - .omp/agents/i-pca.md
-- [[3. Scalability Gate_3]] - document - .omp/agents/i-pca.md
-- [[4. Blast Radius_3]] - document - .omp/agents/i-pca.md
-- [[5. Known Limits and Assumptions_3]] - document - .omp/agents/i-pca.md
-- [[6. Alternatives Considered_3]] - document - .omp/agents/i-pca.md
-- [[7. Open Questions_3]] - document - .omp/agents/i-pca.md
-- [[8. Verification Plan_3]] - document - .omp/agents/i-pca.md
-- [[9. Current Production Status Reviewed_3]] - document - .omp/agents/i-pca.md
-- [[Closing Gate_3]] - document - .omp/agents/i-pca.md
-- [[Output Format Rules_3]] - document - .omp/agents/i-pca.md
-- [[Output Sections (ALL required)_3]] - document - .omp/agents/i-pca.md
-- [[Persisted Artifact Mode (opt-in repos only)_3]] - document - .omp/agents/i-pca.md
-- [[Role_11]] - document - .omp/agents/i-pca.md
-- [[Skill Pre-Change Analysis (PCA)_3]] - document - .omp/agents/i-pca.md
+- [[additionalProperties_5]] - code - config/inbound-edge/schema.json
+- [[allowed_hours]] - code - config/inbound-edge/schema.json
+- [[end]] - code - config/inbound-edge/schema.json
+- [[maxLength_2]] - code - config/inbound-edge/schema.json
+- [[pattern_1]] - code - config/inbound-edge/schema.json
+- [[pattern_2]] - code - config/inbound-edge/schema.json
+- [[properties_4]] - code - config/inbound-edge/schema.json
+- [[required_4]] - code - config/inbound-edge/schema.json
+- [[start]] - code - config/inbound-edge/schema.json
+- [[type_24]] - code - config/inbound-edge/schema.json
+- [[type_25]] - code - config/inbound-edge/schema.json
+- [[type_26]] - code - config/inbound-edge/schema.json
+- [[type_27]] - code - config/inbound-edge/schema.json
+- [[tz]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +29,9 @@ members: 16
 TABLE source_file, type FROM #community/Community_811
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 707]]
+
+## Top bridge nodes
+- [[allowed_hours]] - degree 5, connects to 1 community

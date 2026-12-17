@@ -1,17 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "Community 60"
+location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_60
 ---
 
-# websocket
+# WebSocket
 
 ## Connections
-- [[activity_websocket()]] - `references` [EXTRACTED]
-- [[egress_websocket()]] - `references` [EXTRACTED]
+- [[.connect()_1]] - `references` [EXTRACTED]
+- [[.disconnect()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_60

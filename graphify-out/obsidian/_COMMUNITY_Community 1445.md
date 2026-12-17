@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1445
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Config]] - document - skills/openclaw/summarize/SKILL.md
-- [[Model + keys]] - document - skills/openclaw/summarize/SKILL.md
-- [[Quick start_1]] - document - skills/openclaw/summarize/SKILL.md
-- [[Summarize]] - document - skills/openclaw/summarize/SKILL.md
-- [[Useful flags]] - document - skills/openclaw/summarize/SKILL.md
-- [[When to use (trigger phrases)]] - document - skills/openclaw/summarize/SKILL.md
-- [[YouTube summary vs transcript]] - document - skills/openclaw/summarize/SKILL.md
-- [[summarizeSKILL]] - document - skills/openclaw/summarize/SKILL.md
+- [[Apollo — Audio Systems Producer_9]] - document - docker/config/openclaw/skills/i-apollo/README.md
+- [[Purpose_74]] - document - docker/config/openclaw/skills/i-apollo/README.md
+- [[README_79]] - document - docker/config/openclaw/skills/i-apollo/README.md
+- [[Related Skills_95]] - document - docker/config/openclaw/skills/i-apollo/README.md
+- [[Usage_98]] - document - docker/config/openclaw/skills/i-apollo/README.md
 
 ## Live Query (requires Dataview plugin)
 

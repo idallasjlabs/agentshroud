@@ -1,17 +1,19 @@
 ---
-source_file: "docs/vault/02 - Modules/Other/text_control_center.py.md"
-type: "document"
-community: "text_control_center.py / agentshroud_manager.py"
+source_file: "src/interfaces/text_control_center.py"
+type: "code"
+community: "Community 337"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/text_control_centerpy_/_agentshroud_managerpy
+  - community/Community_337
 ---
 
-# text_control_center.py.md
+# text_control_center.py
 
 ## Connections
-- [[text_control_center.py  agentshroud_manager.py]] - `contains` [EXTRACTED]
+- [[ANSI]] - `contains` [EXTRACTED]
+- [[ControlCenter]] - `contains` [EXTRACTED]
+- [[main()_38]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/text_control_centerpy_/_agentshroud_managerpy
+#graphify/code #graphify/EXTRACTED #community/Community_337

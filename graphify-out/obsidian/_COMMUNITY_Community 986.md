@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 986
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Added_15]] - document - CHANGELOG.md
-- [[Added_18]] - document - CHANGELOG.md
-- [[Fixed_2]] - document - CHANGELOG.md
-- [[Fixed_14]] - document - CHANGELOG.md
-- [[Fixed_18]] - document - CHANGELOG.md
-- [[Known gaps (not yet closed)]] - document - CHANGELOG.md
-- [[Summary_5]] - document - CHANGELOG.md
-- [[Summary_8]] - document - CHANGELOG.md
-- [[Summary_31]] - document - CHANGELOG.md
-- [[Testing_1]] - document - CHANGELOG.md
-- [[1.2.4 — releasev1.2.4 (2026-06-29)]] - document - CHANGELOG.md
-- [[1.5.2 (2026-08-23)]] - document - CHANGELOG.md
-- [[1.6.0 (2026-08-28)]] - document - CHANGELOG.md
+- [[.store()_1]] - code - gateway/tests/test_audit_export.py
+- [[.test_verify_after_archival_uses_explicit_anchor()]] - code - gateway/tests/test_audit_export.py
+- [[.test_verify_after_archival_without_anchor_fails_closed()]] - code - gateway/tests/test_audit_export.py
+- [[.test_verify_from_first_row_keeps_genesis_semantics()]] - code - gateway/tests/test_audit_export.py
+- [[.test_verify_from_mid_chain_detects_relinked_first_row()]] - code - gateway/tests/test_audit_export.py
+- [[.test_verify_from_mid_chain_detects_tampered_row()]] - code - gateway/tests/test_audit_export.py
+- [[.test_verify_from_mid_chain_start_id_succeeds()]] - code - gateway/tests/test_audit_export.py
+- [[.test_verify_unknown_start_id_fails_closed()]] - code - gateway/tests/test_audit_export.py
+- [[After the head is archived, the archived predecessor's entry_hash is the anchor.]] - rationale - gateway/tests/test_audit_export.py
+- [[Rewriting the first examined row's prev_hash must not be self-anchoring.]] - rationale - gateway/tests/test_audit_export.py
+- [[TestAuditStoreAnchoredVerify]] - code - gateway/tests/test_audit_export.py
+- [[verify_hash_chain(start_id=X) anchors on X's predecessor (SCRUM-204).]] - rationale - gateway/tests/test_audit_export.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,20 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 839]]
-- 4 edges to [[_COMMUNITY_Community 532]]
-- 4 edges to [[_COMMUNITY_Community 838]]
-- 3 edges to [[_COMMUNITY_Community 912]]
-- 3 edges to [[_COMMUNITY_Community 688]]
-- 2 edges to [[_COMMUNITY_Community 1063]]
-- 2 edges to [[_COMMUNITY_Community 1137]]
-- 1 edge to [[_COMMUNITY_Community 1543]]
-- 1 edge to [[_COMMUNITY_Community 1817]]
-- 1 edge to [[_COMMUNITY_Community 1661]]
-- 1 edge to [[_COMMUNITY_Community 1457]]
+- 2 edges to [[_COMMUNITY_Community 392]]
+- 1 edge to [[_COMMUNITY_Community 1007]]
+- 1 edge to [[_COMMUNITY_Community 510]]
+- 1 edge to [[_COMMUNITY_Community 436]]
+- 1 edge to [[_COMMUNITY_Community 1242]]
 
 ## Top bridge nodes
-- [[Summary_5]] - degree 23, connects to 11 communities
-- [[1.5.2 (2026-08-23)]] - degree 8, connects to 3 communities
-- [[1.6.0 (2026-08-28)]] - degree 7, connects to 3 communities
-- [[1.2.4 — releasev1.2.4 (2026-06-29)]] - degree 5, connects to 2 communities
+- [[TestAuditStoreAnchoredVerify]] - degree 14, connects to 5 communities
+- [[.store()_1]] - degree 2, connects to 1 community

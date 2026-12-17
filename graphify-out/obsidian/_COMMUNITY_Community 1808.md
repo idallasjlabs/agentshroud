@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1808
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Owned testing types_6]] - document - .agents/skills/i-test-architect/SKILL.md
-- [[Skill Test architecture (Plan stage)]] - document - .agents/skills/i-test-architect/SKILL.md
-- [[Steps_6]] - document - .agents/skills/i-test-architect/SKILL.md
-- [[i-test-architectSKILL]] - document - .agents/skills/i-test-architect/SKILL.md
+- [[Skill gitops_3]] - document - .github/agents/i-gitops.agent.md
+- [[i-gitops.agent]] - document - .github/agents/i-gitops.agent.md
 
 ## Live Query (requires Dataview plugin)
 

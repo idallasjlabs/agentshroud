@@ -1,20 +1,22 @@
 ---
-source_file: ".agents/skills/i-mcpm-auth-reset/SKILL.md"
+source_file: "docs/setup/DEVICE_PAIRING.md"
 type: "document"
-community: "Community 781"
-location: "L200"
+community: "Community 331"
+location: "L286"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_781
+  - community/Community_331
 ---
 
 # Security Best Practices
 
 ## Connections
-- [[AWS Credentials_7]] - `contains` [EXTRACTED]
-- [[Atlassian OAuth_7]] - `contains` [EXTRACTED]
-- [[GitHub PAT_7]] - `contains` [EXTRACTED]
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_7]] - `contains` [EXTRACTED]
+- [[1. Regular Audits]] - `contains` [EXTRACTED]
+- [[2. Principle of Least Privilege]] - `contains` [EXTRACTED]
+- [[3. Monitor Remote IPs]] - `contains` [EXTRACTED]
+- [[4. Document Your Devices]] - `contains` [EXTRACTED]
+- [[5. Rotate on Compromise]] - `contains` [EXTRACTED]
+- [[AgentShroud Device Pairing Management]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_781
+#graphify/document #graphify/EXTRACTED #community/Community_331

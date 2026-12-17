@@ -1,114 +1,98 @@
 ---
 type: community
-members: 101
+members: 85
 ---
 
 # Community 33
 
-**Members:** 101 nodes
+**Members:** 85 nodes
 
 ## Members
-- [[agent=direct must route to _call_llm (fast path), not forward.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[agent=hermes must route to _call_agent (gateway forward), not _call_llm.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A 'set volume' updates the tracked level so a later query reports it — proves…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A 'use Claude' override must survive a reconnect a later connection with no…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A STOP arriving outside SPEAKING (e.g. the tap landed just as TTS ended) must…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A bare 'tell Hermes' must NOT reach any agent yet it only sets the sticky…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A bare 'use Claude' must NOT reach any agent the server updates the sticky…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A bare LISTEN after a stale partial upload must NOT prepend old audio.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A device 'STOP' text frame during the TTS send phase must abort the remaining…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A resume cache older than the freshness window must not replay.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A wedged TTS synthesis (e.g. blocked voice-pack download — live incident…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Before any set, 'what is the volume' speaks the unknown-state reply and still…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Build a MagicMock WebSocket for direct voice_endpoint() tests. Frames are…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Direct-path replies must start TTS synthesis on the first sentence while the…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[If a device sends LISTEN but never sends END (crash  stuck firmware), the…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[If the socket dies during the TTS downlink, the NEXT connection must receive…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[LISTEN offset with an expired cache must behave like a fresh LISTEN (the…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Minimal S16LE silence.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Remote-diag {log...} frames arriving DURING the TTS send phase must be…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Set volume 80. What time is it' must apply the volume AND route the remaining…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Tell Hermes to check my email.' must switch the agent AND route the remaining…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Use Claude. What's on my calendar' must switch the model AND route the…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[What's the volume' must NOT reach the agent after a prior set the server…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[When split_for_speech returns multiple sentences, the pipelined TTS loop must…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_agent_must_not_be_called()]] - code - gateway/tests/test_voice_gateway.py
-- [[_agent_must_not_be_called()_1]] - code - gateway/tests/test_voice_gateway.py
-- [[_agent_must_not_be_called()_2]] - code - gateway/tests/test_voice_gateway.py
-- [[_agent_must_not_be_called()_3]] - code - gateway/tests/test_voice_gateway.py
-- [[_agent_must_not_be_called()_4]] - code - gateway/tests/test_voice_gateway.py
-- [[_agent_must_not_be_called()_5]] - code - gateway/tests/test_voice_gateway.py
-- [[_agent_must_not_be_called()_6]] - code - gateway/tests/test_voice_gateway.py
-- [[_agent_must_not_be_called()_7]] - code - gateway/tests/test_voice_gateway.py
-- [[_agent_must_not_be_called()_8]] - code - gateway/tests/test_voice_gateway.py
-- [[_agent_must_not_be_called()_9]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth()]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth()_1]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth()_2]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth()_3]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth()_4]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth()_5]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth()_6]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth()_7]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth()_8]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth()_9]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth()_10]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth()_11]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_synth2()]] - code - gateway/tests/test_voice_gateway.py
-- [[_hung_synthesize()]] - code - gateway/tests/test_voice_gateway.py
-- [[_llm_must_not_be_called()]] - code - gateway/tests/test_voice_gateway.py
-- [[_llm_must_not_be_called()_1]] - code - gateway/tests/test_voice_gateway.py
-- [[_llm_must_not_be_called()_2]] - code - gateway/tests/test_voice_gateway.py
-- [[_llm_must_not_be_called()_3]] - code - gateway/tests/test_voice_gateway.py
-- [[_llm_must_not_be_called()_4]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_agent()]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_agent()_1]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_agent()_2]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_agent()_3]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_agent()_4]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_agent()_5]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_agent()_6]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_agent()_7]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_agent()_8]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_llm()]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_llm()_1]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_llm()_2]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_llm()_3]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_llm_stream()]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_ws()]] - code - gateway/tests/test_voice_gateway.py
-- [[_pcm_bytes()]] - code - gateway/tests/test_voice_gateway.py
-- [[_push_stop_on_first_pcm()]] - code - gateway/tests/test_voice_gateway.py
-- [[_receive()]] - code - gateway/tests/test_voice_gateway.py
-- [[_send_bytes_then_die()]] - code - gateway/tests/test_voice_gateway.py
-- [[asyncio_50]] - code
-- [[set volume X%' must NOT reach the agent the server sends a…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[test_bare_listen_starts_fresh()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_listen_offset_with_stale_cache_degrades_to_fresh()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_listen_without_end_times_out()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_switch_overrides_persist_across_reconnect()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_tts_resume_after_mid_stream_disconnect()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_tts_resume_stale_cache_ignored()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_device_log_during_speaking_still_recorded()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_direct_agent_calls_call_llm()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_direct_agent_streams_tts_before_full_reply()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_hermes_agent_calls_call_agent()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_hung_tts_synthesis_still_returns_idle()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_set_then_query_reports_the_set_level()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_stale_stop_when_idle_is_ignored()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_stop_during_speaking_aborts_tts()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_tell_agent_command_intercepted()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_tell_agent_command_with_chained_instruction()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_tts_pipeline_sends_all_sentences()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_use_local_command_confirms_with_model_name()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_use_local_command_reflects_live_voice_model()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_use_model_command_intercepted()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_use_model_command_with_chained_question()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_volume_command_intercepted()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_volume_command_with_chained_question()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_volume_query_intercepted_returns_tracked_level()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_volume_query_unknown_state_intercepted()]] - code - gateway/tests/test_voice_gateway.py
-- [[use local' must confirm with and display whatever _VOICE_MODEL currently is,…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[use qwen' sets agent='direct', model='qwen3-14b', and confirms with the actual…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[.__post_init__()]] - code - gateway/proxy/mcp_proxy.py
+- [[.set_event_bus()]] - code - gateway/proxy/mcp_proxy.py
+- [[.test_audit_entry_created()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_blocked_entries()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_chain_includes_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_chain_valid_after_calls()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_clean_call_allowed()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_clean_result_passes_through()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_credit_card_detected()_1]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_credit_card_redacted()_1]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_deeply_nested_pii()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_disabled_server_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_egress_allows_non_url_tool_call()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_egress_denied_blocks_url_tool_call()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_elevated_agent_can_execute()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_email_detected_but_low_threat()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_empty_params()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_execute_none_content_result_does_not_unbind()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_execute_with_content_still_inspects()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_failed_entries()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_filter_by_agent()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_filter_by_server()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_filter_by_tool()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_from_dict_basic()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_from_dict_defaults()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_from_dict_http_transport()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_gateway_data_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_generate_report()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_heavy_url_encoding_flagged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_highest_threat_high()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_highest_threat_none()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_injection_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_inspection_result_threat_level()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_large_base64_flagged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_list_params()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_no_pii_scan()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_none_values_in_params()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_passthrough_allows_everything()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_passthrough_still_audits()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_pii_in_tool_result_redacted()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_pii_redacted_in_params()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_private_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_private_tool_violation_emits_event()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_rate_limit_enforced()_2]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_read_only_agent_can_read()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_read_only_agent_denied_execute()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_session_store_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_small_base64_ok()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_ssn_detected_in_params()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_ssn_redacted_in_params()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_stats_blocked_counted()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_stats_tracking()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_tool_result_none_content()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_tool_result_string_content()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_unknown_server_default_allow()_1]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_workspace_contributor_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
+- [[End-to-end the engine wired into MCPProxy with a REAL approval queue     must n]] - rationale - gateway/tests/test_mcp_policy.py
+- [[MCPProxy]] - code - gateway/proxy/mcp_proxy.py
+- [[MCPToolCall]] - code - gateway/proxy/mcp_proxy.py
+- [[Main MCP proxy that intercepts tool calls and routes through security.      Tran]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Regression result_inspection was possibly-unbound when the executed tool     re]] - rationale - gateway/tests/test_mcp_proxy.py
+- [[Represents an MCP tool_use request.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[TestAllowDenyList]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestAuditQueries]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestChainIntegrityMultiple]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestConfigParsing]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestExecuteResultInspectionBinding]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestHashChainIntegration]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestInspectorEdgeCases]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestPIIDetection]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestPassthroughMode]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestPrivacyPolicyEvents]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestProxyInterception]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestProxyPermissions]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestProxyRateLimiting]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestProxyStats]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestSuspiciousEncoding]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestThreatLevelCalc]] - code - gateway/tests/test_mcp_proxy.py
+- [[Threat level classification.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[ThreatLevel]] - code - gateway/proxy/mcp_inspector.py
+- [[Wire optional event bus for privacysecurity telemetry.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[passthrough_proxy()]] - code - gateway/tests/test_mcp_proxy.py
+- [[proxy()_1]] - code - gateway/tests/test_mcp_proxy.py
+- [[test_mcp_proxy.py]] - code - gateway/tests/test_mcp_proxy.py
+- [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - code - gateway/tests/test_mcp_policy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -118,17 +102,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 29]]
-- 11 edges to [[_COMMUNITY_Community 124]]
-- 5 edges to [[_COMMUNITY_Community 403]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 1611]]
-- 1 edge to [[_COMMUNITY_Community 125]]
+- 107 edges to [[_COMMUNITY_Community 21]]
+- 61 edges to [[_COMMUNITY_Community 299]]
+- 32 edges to [[_COMMUNITY_Community 305]]
+- 27 edges to [[_COMMUNITY_Community 228]]
+- 22 edges to [[_COMMUNITY_Community 79]]
+- 17 edges to [[_COMMUNITY_Community 82]]
+- 16 edges to [[_COMMUNITY_Community 28]]
+- 15 edges to [[_COMMUNITY_Community 1239]]
+- 12 edges to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 1089]]
+- 4 edges to [[_COMMUNITY_Community 1336]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 1661]]
 
 ## Top bridge nodes
-- [[asyncio_50]] - degree 42, connects to 5 communities
-- [[_mock_ws()]] - degree 26, connects to 3 communities
-- [[_pcm_bytes()]] - degree 26, connects to 2 communities
-- [[test_ws_hermes_agent_calls_call_agent()]] - degree 9, connects to 2 communities
-- [[test_ws_stop_during_speaking_aborts_tts()]] - degree 9, connects to 2 communities
+- [[MCPProxy]] - degree 88, connects to 13 communities
+- [[MCPToolCall]] - degree 102, connects to 12 communities
+- [[test_mcp_proxy.py]] - degree 41, connects to 8 communities
+- [[ThreatLevel]] - degree 28, connects to 6 communities
+- [[TestPIIDetection]] - degree 21, connects to 6 communities

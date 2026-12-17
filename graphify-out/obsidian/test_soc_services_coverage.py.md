@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "ServiceManager"
+community: "Community 41"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/Community_41
 ---
 
 # test_soc_services_coverage.py
 
 ## Connections
-- [[Coverage tests for gatewaysocservices.py — ServiceManager, socket fallbacks,…]] - `rationale_for` [EXTRACTED]
 - [[HealthStatus]] - `imports` [EXTRACTED]
 - [[ServiceManager]] - `imports` [EXTRACTED]
 - [[ServiceStatus]] - `imports` [EXTRACTED]
@@ -36,7 +35,5 @@ tags:
 - [[_patch_exists()]] - `contains` [EXTRACTED]
 - [[_patch_http_connection()]] - `contains` [EXTRACTED]
 - [[_patch_open()]] - `contains` [EXTRACTED]
-- [[services.py]] - `imports_from` [EXTRACTED]
-- [[socmodels.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/Community_41

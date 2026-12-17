@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 869
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Environment Variables_7]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[Function Details_23]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[Invisible Characters Stripped]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[Key Classes  Functions_25]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[Mode Enforce vs Monitor_5]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[Purpose_26]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[Related_25]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[Responsibilities_25]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[Threat Model_11]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[Usage Context]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[detect_base64_payloads(text)]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[input_normalizer.py_1]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[input_normalizer.py]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[normalize_input(text)]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[strip_markdown_exfil(text)]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Auth Preflight (run FIRST, before any other `sf` command)]] - document - .agents/agents/sf.md
+- [[Command Map]] - document - .agents/agents/sf.md
+- [[Data investigation]] - document - .agents/agents/sf.md
+- [[Failed deploy triage]] - document - .agents/agents/sf.md
+- [[Identity_1]] - document - .agents/agents/sf.md
+- [[Operating Rules (non-negotiable)]] - document - .agents/agents/sf.md
+- [[Output Format_11]] - document - .agents/agents/sf.md
+- [[Risks]] - document - .agents/agents/sf.md
+- [[Safe deploy]] - document - .agents/agents/sf.md
+- [[Salesforce CLI (`sf`) Agent]] - document - .agents/agents/sf.md
+- [[Verify the Environment]] - document - .agents/agents/sf.md
+- [[Workflows]] - document - .agents/agents/sf.md
+- [[sf]] - document - .agents/agents/sf.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +28,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_869
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[input_normalizer.py]] - degree 2, connects to 1 community

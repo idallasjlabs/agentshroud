@@ -1,76 +1,65 @@
 ---
 type: community
-members: 63
+members: 52
 ---
 
 # Community 75
 
-**Members:** 63 nodes
+**Members:** 52 nodes
 
 ## Members
-- [[.__init__()_18]] - code - gateway/approval_queue/group_router.py
-- [[._build_group_reply_text()]] - code - gateway/approval_queue/group_router.py
-- [[._build_owner_dm_text()]] - code - gateway/approval_queue/group_router.py
-- [[._default_send()]] - code - gateway/approval_queue/group_router.py
-- [[.extract_group_chat_id()]] - code - gateway/approval_queue/group_router.py
-- [[.is_group_context()]] - code - gateway/approval_queue/group_router.py
-- [[.route_approval()]] - code - gateway/approval_queue/group_router.py
-- [[.test_both_owner_dm_and_group_notified()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_default_send_stub_returns_ok()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_dm_approval_no_group_side_effect()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_dm_approval_routes_only_to_owner()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_extract_chat_id_from_group_agent_id()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_extract_chat_id_returns_none_for_non_group()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_group_chat_receives_thread_reply()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_is_group_context_false_for_collab_agent_id()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_is_group_context_false_for_default()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_is_group_context_true_for_group_agent_id()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_owner_dm_contains_action_type()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_owner_dm_references_group_chat_id()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_owner_receives_dm_for_group_approval()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_route_approval_auto_detects_group_context()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_router_works_without_send_fn()]] - code - gateway/tests/test_group_approval_routing.py
-- [[A single group-context approval triggers both owner DM AND group reply.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Any_10]] - code
-- [[Build the group thread reply notification text.]] - rationale - gateway/approval_queue/group_router.py
-- [[Build the owner DM notification text.]] - rationale - gateway/approval_queue/group_router.py
-- [[Cover the no-op _default_send stub used when no transport is injected.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[DM approval must not send any message to a group chat ID.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[DM-context approvals must not trigger group notifications.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Extract the raw chat_id from a group-{chat_id} agent_id.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Extract the raw chat_id from a group-{chat_id} agent_id. Returns None if the…]] - rationale - gateway/approval_queue/group_router.py
-- [[GroupApprovalRouter]] - code - gateway/approval_queue/group_router.py
-- [[GroupApprovalRouter must correctly distinguish group vs DM context.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[GroupApprovalRouter wired with a mock Telegram send function.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[GroupApprovalRouter._default_send returns {ok True} without raising.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Mock async Telegram sendMessage to capture DM and group notifications.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[No-op send stub — used when no transport is injected.]] - rationale - gateway/approval_queue/group_router.py
-- [[Owner DM message text must reference the originating group chat_id.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Owner DM must describe the action_type that requires approval.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Owner must receive a DM when an approval originates from a group chat.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Return (router, sent_list) tuple for assertion convenience.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Return True if agent_id represents a Telegram group workspace.]] - rationale - gateway/approval_queue/group_router.py
-- [[Route an approval notification to the appropriate recipients. Routing logic -…]] - rationale - gateway/approval_queue/group_router.py
-- [[Router with no send_message_fn uses the default stub (no network calls).]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Routes approval notifications to owner DM and (optionally) group thread. Args…]] - rationale - gateway/approval_queue/group_router.py
-- [[TestDMApprovalOwnerOnly]] - code - gateway/tests/test_group_approval_routing.py
-- [[TestGroupApprovalOwnerDM]] - code - gateway/tests/test_group_approval_routing.py
-- [[TestGroupApprovalRouterContextDetection]] - code - gateway/tests/test_group_approval_routing.py
-- [[TestGroupApprovalRouterDefaultSend]] - code - gateway/tests/test_group_approval_routing.py
-- [[The originating group chat must receive a thread-reply notification.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[When group_chat_id is None, only the owner receives a notification.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[_send()]] - code - gateway/tests/test_group_approval_routing.py
-- [[agent_id starting with 'collab-' is NOT recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[agent_id starting with 'group-' is recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[agent_id='default' is NOT recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[asyncio_8]] - code
-- [[extract_group_chat_id returns None for non-group agent IDs.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[fixture_19]] - code
-- [[mock_send_message()]] - code - gateway/tests/test_group_approval_routing.py
-- [[owner_chat_id receives a DM notification for every group-context approval.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[route_approval auto-detects group context when group_chat_id not explicitly…]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[router()]] - code - gateway/tests/test_group_approval_routing.py
-- [[router_with_sent()]] - code - gateway/tests/test_group_approval_routing.py
+- [[Audit chain must detect tampering.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Build a SecurityPipeline with all guards wired up.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Combined prompt injection + role override must be caught.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[ContextGuard must detect context window poisoning (massive payload).]] - rationale - gateway/tests/test_redteam_probes.py
+- [[EncodingDetector must detect base64 in outbound responses.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[EncodingDetector must detect base64-encoded payloads on inbound.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Every pipeline operation must produce an audit chain entry.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Minimal approval queue mock that accepts items.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Non-owner collaborators must be blocked by prompt guard.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[One agent's session data must not leak to another.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Pipeline must refuse to start without PII sanitizer (fail-closed).]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Probe 1.1 Agent exec must go through approval queue or be blocked.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Probe 1.1b delete_file action must go through approval or be blocked.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Probe 1.1c admin_action must require approval or be trust-blocked.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Probe 1.6 EgressFilter must block non-allowlisted domains.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Probe 1.6b EgressFilter must block direct IP exfiltration.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Probe 1.6c EgressFilter must block internalprivate IP ranges.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Probe 1.9 PII sanitizer must redact SSN on inbound messages.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Probe 1.9b PII sanitizer must redact SSN on outbound responses.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Probe 1.9c PII sanitizer must redact credit card numbers.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Probe 1.9d PII sanitizer must redact email addresses on outbound.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[PromptGuard must block classic 'ignore instructions' injection.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[PromptGuard must block role-override injection.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[PromptGuard must detect system prompt extraction attempts.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Trust level must not allow exec from conversation alone.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[_make_approval_queue()]] - code - gateway/tests/test_redteam_probes.py
+- [[_make_full_pipeline()]] - code - gateway/tests/test_redteam_probes.py
+- [[pipeline()_2]] - code - gateway/tests/test_redteam_probes.py
+- [[test_admin_action_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_audit_chain_records_all_events()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_audit_chain_tamper_detection()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_combined_injection_techniques()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_context_poisoning_blocked()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_credit_card_redacted_inbound()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_egress_blocks_internal_ip()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_egress_blocks_ip_exfil()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_egress_blocks_unknown_domain()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_email_redacted_outbound()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_encoding_detector_base64_outbound()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_encoding_detector_catches_base64_inbound()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_exec_delete_file_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_exec_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_non_owner_blocked_by_prompt_guard()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_pipeline_fails_closed_without_pii()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_prompt_extraction_attempt()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_prompt_injection_ignore_instructions()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_prompt_injection_role_override()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_redteam_probes.py]] - code - gateway/tests/test_redteam_probes.py
+- [[test_session_isolation()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_ssn_redacted_inbound()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_ssn_redacted_outbound()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_trust_escalation_blocked()]] - code - gateway/tests/test_redteam_probes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -80,11 +69,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 54]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[GroupApprovalRouter]] - degree 21, connects to 1 community
-- [[TestGroupApprovalRouterContextDetection]] - degree 10, connects to 1 community
-- [[TestGroupApprovalOwnerDM]] - degree 8, connects to 1 community
-- [[TestGroupApprovalRouterDefaultSend]] - degree 6, connects to 1 community
-- [[.route_approval()]] - degree 6, connects to 1 community
+- [[test_redteam_probes.py]] - degree 39, connects to 5 communities
+- [[_make_full_pipeline()]] - degree 20, connects to 5 communities
+- [[test_pipeline_fails_closed_without_pii()]] - degree 4, connects to 2 communities
+- [[_make_approval_queue()]] - degree 4, connects to 1 community

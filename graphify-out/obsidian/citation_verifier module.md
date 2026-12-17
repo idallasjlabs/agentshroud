@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "citation_verifier module"
+community: "Community 2673"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citation_verifier_module
+  - community/Community_2673
 ---
 
 # citation_verifier module
 
-#graphify/code #graphify/EXTRACTED #community/citation_verifier_module
+#graphify/code #graphify/EXTRACTED #community/Community_2673

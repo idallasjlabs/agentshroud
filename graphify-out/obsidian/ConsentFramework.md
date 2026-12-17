@@ -1,30 +1,42 @@
 ---
 source_file: "gateway/security/consent_framework.py"
 type: "code"
-community: "ServerConfig"
+community: "Community 278"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/Community_278
 ---
 
 # ConsentFramework
 
 ## Connections
-- [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_159]] - `method` [EXTRACTED]
-- [[dot-add_to_blacklist()]] - `method` [EXTRACTED]
-- [[dot-add_to_whitelist()]] - `method` [EXTRACTED]
-- [[dot-get_blacklist()]] - `method` [EXTRACTED]
-- [[dot-get_whitelist()]] - `method` [EXTRACTED]
-- [[dot-remove_from_blacklist()]] - `method` [EXTRACTED]
-- [[dot-remove_from_whitelist()]] - `method` [EXTRACTED]
-- [[dot-validate_config()]] - `method` [EXTRACTED]
-- [[dot-validate_configs()]] - `method` [EXTRACTED]
+- [[.__init__()_32]] - `calls` [EXTRACTED]
+- [[.__init__()_80]] - `method` [EXTRACTED]
+- [[.add_to_blacklist()]] - `method` [EXTRACTED]
+- [[.add_to_whitelist()]] - `method` [EXTRACTED]
+- [[.get_blacklist()]] - `method` [EXTRACTED]
+- [[.get_whitelist()]] - `method` [EXTRACTED]
+- [[.remove_from_blacklist()]] - `method` [EXTRACTED]
+- [[.remove_from_whitelist()]] - `method` [EXTRACTED]
+- [[.validate_config()]] - `method` [EXTRACTED]
+- [[.validate_configs()]] - `method` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Any_18]] - `uses` [INFERRED]
+- [[Exception_2]] - `uses` [INFERRED]
+- [[LogSanitizer]] - `uses` [INFERRED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[RBACManager]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
+- [[TestConsentDecision]] - `uses` [INFERRED]
+- [[TestEnvironmentValidation]] - `uses` [INFERRED]
+- [[TestServerConfigValidation]] - `uses` [INFERRED]
+- [[TestWhitelistBlacklist]] - `uses` [INFERRED]
+- [[ToolTier]] - `uses` [INFERRED]
 - [[consent_framework.py]] - `contains` [EXTRACTED]
-- [[framework()]] - `uses` [INFERRED]
+- [[framework()]] - `calls` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/Community_278

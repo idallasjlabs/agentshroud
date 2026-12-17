@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1730
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[1Password Integration_1]] - document - docs/setup/setup-guide.md
-- [[Configure AgentShroud]] - document - docs/setup/setup-guide.md
-- [[Create a Service Account]] - document - docs/setup/setup-guide.md
-- [[Important Notes_3]] - document - docs/setup/setup-guide.md
-- [[Set Up Vault Access]] - document - docs/setup/setup-guide.md
+- [[.get_stats()_18]] - code - gateway/security/path_isolation.py
+- [[Get statistics about path isolation manager.]] - rationale - gateway/security/path_isolation.py
+- [[any]] - code - gateway/security/path_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1305]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[1Password Integration_1]] - degree 5, connects to 1 community
+- [[.get_stats()_18]] - degree 3, connects to 1 community

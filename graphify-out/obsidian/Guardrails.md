@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-release/SKILL.md"
+source_file: ".agents/agents/aws.md"
 type: "document"
-community: "Steps"
-location: "L197"
+community: "Community 202"
+location: "L390"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Steps
+  - community/Community_202
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Release (i-release)]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Steps
+#graphify/document #graphify/EXTRACTED #community/Community_202

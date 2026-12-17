@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1687
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AWS Cloud Management & FinOps_1]] - document - docker/config/openclaw/skills/i-aws/README.md
-- [[Purpose_133]] - document - docker/config/openclaw/skills/i-aws/README.md
-- [[Related Skills_63]] - document - docker/config/openclaw/skills/i-aws/README.md
-- [[Usage_73]] - document - docker/config/openclaw/skills/i-aws/README.md
-- [[openclawskillsi-awsREADME]] - document - docker/config/openclaw/skills/i-aws/README.md
+- [[.is_suspended()]] - code - gateway/security/progressive_lockdown.py
+- [[.level_of()]] - code - gateway/security/progressive_lockdown.py
+- [[Return True if the principal's session is currently suspended.]] - rationale - gateway/security/progressive_lockdown.py
+- [[Return the principal's current level (decay applied); NORMAL if unknown.]] - rationale - gateway/security/progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,12 @@ members: 5
 TABLE source_file, type FROM #community/Community_1687
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 226]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 683]]
+
+## Top bridge nodes
+- [[.level_of()]] - degree 5, connects to 3 communities
+- [[.is_suspended()]] - degree 3, connects to 1 community

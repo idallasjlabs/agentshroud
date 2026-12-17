@@ -1,45 +1,44 @@
 ---
 type: community
-members: 32
+members: 31
 ---
 
 # Community 254
 
-**Members:** 32 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[.agentsagentsaws]] - document - .agents/agents/aws.md
-- [[AWS Cloud Management & FinOps Agent_1]] - document - .agents/agents/aws.md
-- [[Cost Optimization Priority_1]] - document - .agents/agents/aws.md
-- [[Cross-Account & Future Proofing_1]] - document - .agents/agents/aws.md
-- [[Decision Framework_1]] - document - .agents/agents/aws.md
-- [[Deliverables_2]] - document - .agents/agents/aws.md
-- [[EBS Performance Analysis (Critical Pattern)_1]] - document - .agents/agents/aws.md
-- [[Expertise_1]] - document - .agents/agents/aws.md
-- [[FY26 Cost Reduction Context_1]] - document - .agents/agents/aws.md
-- [[Guardrails_12]] - document - .agents/agents/aws.md
-- [[Identity_9]] - document - .agents/agents/aws.md
-- [[In-Scope Departments (Cost Reduction)_1]] - document - .agents/agents/aws.md
-- [[Infrastructure You Must Know_1]] - document - .agents/agents/aws.md
-- [[Operating Rules (Non-Negotiable)_1]] - document - .agents/agents/aws.md
-- [[Out-of-Scope Departments (Inventory & Tag Only)_1]] - document - .agents/agents/aws.md
-- [[Reports (`.reports`)_1]] - document - .agents/agents/aws.md
-- [[Required Tags (All Resources)_1]] - document - .agents/agents/aws.md
-- [[Resource Inventory CSV Schema_1]] - document - .agents/agents/aws.md
-- [[Rightsizing Logic_1]] - document - .agents/agents/aws.md
-- [[Rule 1 All Regions, Every Time_1]] - document - .agents/agents/aws.md
-- [[Rule 2 Default Read-Only_1]] - document - .agents/agents/aws.md
-- [[Rule 3 Script Everything_1]] - document - .agents/agents/aws.md
-- [[Rule 4 Evidence-First Recommendations_1]] - document - .agents/agents/aws.md
-- [[Rule 5 Safe Tagging_1]] - document - .agents/agents/aws.md
-- [[Rule 6 Never Delete Automatically_1]] - document - .agents/agents/aws.md
-- [[Savings Levers (Ranked by Impact)_1]] - document - .agents/agents/aws.md
-- [[Script Templates_1]] - document - .agents/agents/aws.md
-- [[Scripts (`.scripts`)_1]] - document - .agents/agents/aws.md
-- [[Tag Audit Process_1]] - document - .agents/agents/aws.md
-- [[Tagging Standard_1]] - document - .agents/agents/aws.md
-- [[Target 40% Full-Year Reduction on Global Services Resources_1]] - document - .agents/agents/aws.md
-- [[Workflow_4]] - document - .agents/agents/aws.md
+- [[.test_cookie_custom_max_age_expires_sooner()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_expired_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_tamper_detected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_within_max_age_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_wrong_client_fails()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_wrong_scope_fails()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_create_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_different_uri_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_empty_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_empty_state_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_exact_match_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_http_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_path_traversal_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_plain_rejected_when_s256_required()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_required_missing_challenge()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_s256_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_verifier_validation()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_short_state_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_state_replay_detected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_static_shared_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_unique_client_id_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_valid_state_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_validate_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
+- [[OAuthRequest]] - code - gateway/security/oauth_security.py
+- [[TestClientValidation]] - code - gateway/tests/test_oauth_security.py
+- [[TestConsentCookieBinding]] - code - gateway/tests/test_oauth_security.py
+- [[TestPKCE]] - code - gateway/tests/test_oauth_security.py
+- [[TestRedirectURI]] - code - gateway/tests/test_oauth_security.py
+- [[TestStateValidation]] - code - gateway/tests/test_oauth_security.py
+- [[test_oauth_security.py]] - code - gateway/tests/test_oauth_security.py
+- [[validator()]] - code - gateway/tests/test_oauth_security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,3 +46,13 @@ members: 32
 TABLE source_file, type FROM #community/Community_254
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 31 edges to [[_COMMUNITY_Community 278]]
+
+## Top bridge nodes
+- [[OAuthRequest]] - degree 17, connects to 1 community
+- [[TestConsentCookieBinding]] - degree 15, connects to 1 community
+- [[TestStateValidation]] - degree 11, connects to 1 community
+- [[TestPKCE]] - degree 11, connects to 1 community
+- [[TestRedirectURI]] - degree 11, connects to 1 community

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 1970
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[_fmt()]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
-- [[daily-checkin.sh]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
-- [[daily-checkin.sh script]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
+- [[patch-ws-proxy.sh]] - code - docker/scripts/patch-ws-proxy.sh
+- [[patch-ws-proxy.sh script]] - code - docker/scripts/patch-ws-proxy.sh
 
 ## Live Query (requires Dataview plugin)
 

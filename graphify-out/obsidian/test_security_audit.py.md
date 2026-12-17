@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "lifespan.py"
+community: "Community 278"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/Community_278
 ---
 
 # test_security_audit.py
@@ -30,7 +30,7 @@ tags:
 - [[IsolationStatus]] - `imports` [EXTRACTED]
 - [[KeyVault]] - `imports` [EXTRACTED]
 - [[KeyVaultConfig]] - `imports` [EXTRACTED]
-- [[LogSanitizer]] - `imports` [EXTRACTED]
+- [[LogSanitizer_1]] - `imports` [EXTRACTED]
 - [[MetadataGuard]] - `imports` [EXTRACTED]
 - [[NetworkValidator]] - `imports` [EXTRACTED]
 - [[PIISanitizer]] - `imports` [EXTRACTED]
@@ -42,29 +42,28 @@ tags:
 - [[Session]] - `imports` [EXTRACTED]
 - [[SubagentEvent]] - `imports` [EXTRACTED]
 - [[SubagentMonitor]] - `imports` [EXTRACTED]
-- [[TestAuditTrail]] - `contains` [EXTRACTED]
-- [[TestAuth]] - `contains` [EXTRACTED]
+- [[TestAuditTrail_1]] - `contains` [EXTRACTED]
+- [[TestAuth_1]] - `contains` [EXTRACTED]
 - [[TestContainerSecurity]] - `contains` [EXTRACTED]
 - [[TestContextGuard_1]] - `contains` [EXTRACTED]
 - [[TestCryptography]] - `contains` [EXTRACTED]
 - [[TestFileSandbox]] - `contains` [EXTRACTED]
 - [[TestLoggingSecurity]] - `contains` [EXTRACTED]
 - [[TestNetworkSecurity]] - `contains` [EXTRACTED]
-- [[TestPIIDetection]] - `contains` [EXTRACTED]
+- [[TestPIIDetection_1]] - `contains` [EXTRACTED]
 - [[TestPromptGuard]] - `contains` [EXTRACTED]
 - [[TestResourceProtection]] - `contains` [EXTRACTED]
-- [[TestSupplyChain]] - `contains` [EXTRACTED]
+- [[TestSupplyChain_1]] - `contains` [EXTRACTED]
 - [[ThreatAssessment]] - `imports` [EXTRACTED]
-- [[TokenValidator]] - `imports` [EXTRACTED]
-- [[TrustManager]] - `imports` [EXTRACTED]
+- [[TrustManager_1]] - `imports` [EXTRACTED]
 - [[clamav_scanner.py]] - `imports_from` [EXTRACTED]
 - [[falco_monitor.py]] - `imports_from` [EXTRACTED]
 - [[health_report.py]] - `imports_from` [EXTRACTED]
 - [[parse_clamscan_output()]] - `imports` [EXTRACTED]
 - [[run_canary()]] - `imports` [EXTRACTED]
-- [[run_clamscan()_1]] - `imports` [EXTRACTED]
-- [[run_trivy_scan()_2]] - `imports` [EXTRACTED]
+- [[run_clamscan()]] - `imports` [EXTRACTED]
+- [[run_trivy_scan()_1]] - `imports` [EXTRACTED]
 - [[trivy_report.py]] - `imports_from` [EXTRACTED]
 - [[wazuh_client.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/Community_278

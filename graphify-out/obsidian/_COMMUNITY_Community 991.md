@@ -17,8 +17,8 @@ members: 13
 - [[How to retrieve a credential at runtime]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[Known working credential paths]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[Known working credentials]] - document - docker/bot-capabilities.md
-- [[What NEVER to do]] - document - docker/bot-capabilities.md
-- [[What NEVER to do_1]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[What NEVER to do]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[What NEVER to do_1]] - document - docker/bot-capabilities.md
 - [[You do NOT have direct 1Password access]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[🏗️ Credential Architecture — How Secrets Are Retrieved]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 
@@ -34,5 +34,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 1067]]
 
 ## Top bridge nodes
-- [[Credential Isolation — Gateway op-proxy (ACTIVE)]] - degree 7, connects to 1 community
 - [[🏗️ Credential Architecture — How Secrets Are Retrieved]] - degree 7, connects to 1 community
+- [[Credential Isolation — Gateway op-proxy (ACTIVE)]] - degree 7, connects to 1 community

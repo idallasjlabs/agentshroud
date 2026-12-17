@@ -1,25 +1,31 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "Community 97"
 location: "L128"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - graphify/INFERRED
+  - community/Community_97
 ---
 
 # SecurityModuleConfig
 
 ## Connections
-- [[dot-test_security_module_config_default_mode()]] - `calls` [EXTRACTED]
-- [[dot-test_security_module_config_defaults()]] - `calls` [EXTRACTED]
-- [[BaseModel_1]] - `inherits` [EXTRACTED]
+- [[.test_security_module_config_default_mode()]] - `calls` [EXTRACTED]
+- [[.test_security_module_config_defaults()]] - `calls` [EXTRACTED]
+- [[BaseModel]] - `inherits` [EXTRACTED]
+- [[BotConfig]] - `uses` [INFERRED]
+- [[SSHConfig]] - `uses` [INFERRED]
 - [[Security module configuration]] - `rationale_for` [EXTRACTED]
 - [[TestEnforceDefaults]] - `uses` [INFERRED]
+- [[TestGetModuleModeEnforceDefault]] - `uses` [INFERRED]
+- [[TestModuleConfigDefaults]] - `uses` [INFERRED]
+- [[TestModuleEnforcement]] - `uses` [INFERRED]
+- [[TestModuleInstantiationInEnforceMode]] - `uses` [INFERRED]
 - [[TestSecurityConfigDefaults]] - `uses` [INFERRED]
-- [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
+- [[config.py]] - `contains` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_enforce_defaults.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/INFERRED #community/Community_97

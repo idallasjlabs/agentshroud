@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[Re-injection Command (for reference)_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Role_226]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Rules_53]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 1 — Survey the Repo_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 2 — Answer Six Questions_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 3 — Write SESSION_PROMPT_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 4 — Write the File_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 5 — Inject into All Three LLMs_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 6 — Confirm_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Trigger_8]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Workflow Survey → Draft → Inject → Confirm_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[hermesskillsi-session-promptSKILL]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Re-injection Command (for reference)_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Role_248]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Rules_52]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[SKILL_127]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Step 1 — Survey the Repo_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Step 2 — Answer Six Questions_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Step 3 — Write SESSION_PROMPT_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Step 4 — Write the File_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Step 5 — Inject into All Three LLMs_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Step 6 — Confirm_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Trigger_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Workflow Survey → Draft → Inject → Confirm_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

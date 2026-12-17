@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_hermes_cron_html_email.sh"
+source_file: "tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh"
 type: "code"
-community: "test_hermes_cron_html_email.sh"
-location: "L12"
+community: "Community 687"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_cron_html_emailsh
+  - community/Community_687
 ---
 
 # check()
 
 ## Connections
-- [[test_hermes_cron_html_email.sh]] - `defines` [EXTRACTED]
-- [[test_hermes_cron_html_email.sh script]] - `calls` [EXTRACTED]
+- [[test_colima_and_sdk_patch_fallback_resolution.sh]] - `defines` [EXTRACTED]
+- [[test_colima_and_sdk_patch_fallback_resolution.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_cron_html_emailsh
+#graphify/code #graphify/EXTRACTED #community/Community_687

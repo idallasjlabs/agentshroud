@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/graphify/SKILL.md"
 type: "document"
-community: "What You Must Do When Invoked"
+community: "Community 483"
 location: "L189"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/What_You_Must_Do_When_Invoked
+  - community/Community_483
 ---
 
 # Part B - Semantic extraction (parallel subagents)
 
 ## Connections
-- [[Step 3 - Extract entities and relationships_1]] - `contains` [EXTRACTED]
+- [[Step 3 - Extract entities and relationships_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked
+#graphify/document #graphify/EXTRACTED #community/Community_483

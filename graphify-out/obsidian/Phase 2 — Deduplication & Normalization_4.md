@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/mac-app-discovery.md"
+source_file: ".omp/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 479"
-location: "L183"
+community: "Community 409"
+location: "L182"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_479
+  - community/Community_409
 ---
 
 # Phase 2 — Deduplication & Normalization
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Discovery Strategy_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_479
+#graphify/document #graphify/EXTRACTED #community/Community_409

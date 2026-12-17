@@ -1,19 +1,19 @@
 ---
 source_file: "docker/tests/test-op-auth.sh"
 type: "code"
-community: "test-op-auth.sh"
+community: "Community 1710"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test-op-authsh
+  - community/Community_1710
 ---
 
 # test-op-auth.sh script
 
 ## Connections
-- [[fail()_4]] - `calls` [EXTRACTED]
-- [[pass()_3]] - `calls` [EXTRACTED]
+- [[fail()_1]] - `calls` [EXTRACTED]
+- [[pass()_1]] - `calls` [EXTRACTED]
 - [[test-op-auth.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test-op-authsh
+#graphify/code #graphify/EXTRACTED #community/Community_1710

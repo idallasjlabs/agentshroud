@@ -1,20 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/config.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/sanitizer.py.md"
 type: "document"
-community: "config.py"
-location: "L27"
+community: "Community 704"
+location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/configpy
+  - community/Community_704
 ---
 
 # Function Details
 
 ## Connections
-- [[RuntimeConfig.effective_rootless (property)]] - `contains` [EXTRACTED]
-- [[RuntimeConfig.from_dict(data)]] - `contains` [EXTRACTED]
-- [[RuntimeConfig.from_env()]] - `contains` [EXTRACTED]
-- [[config.py_1]] - `contains` [EXTRACTED]
+- [[_sanitize_presidio(content)]] - `contains` [EXTRACTED]
+- [[_sanitize_regex(content)]] - `contains` [EXTRACTED]
+- [[block_credentials(content, source)]] - `contains` [EXTRACTED]
+- [[filter_xml_blocks(content)]] - `contains` [EXTRACTED]
+- [[sanitize(content)]] - `contains` [EXTRACTED]
+- [[sanitizer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/configpy
+#graphify/document #graphify/EXTRACTED #community/Community_704

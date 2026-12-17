@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 873
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[._redact()]] - code - gateway/security/differential_pii_detector.py
-- [[._scan()]] - code - gateway/security/differential_pii_detector.py
-- [[.scan_prompt()]] - code - gateway/security/differential_pii_detector.py
-- [[.scan_tool_result()_1]] - code - gateway/security/differential_pii_detector.py
-- [[Core scan normalize adversarial patterns, then run PII recognition.]] - rationale - gateway/security/differential_pii_detector.py
-- [[Differential PII Detector for Tool Results — Module 28 (v1.2.0) IEC 62443 FR3…]] - rationale - gateway/security/differential_pii_detector.py
-- [[Full scan result for a tool result or prompt.]] - rationale - gateway/security/differential_pii_detector.py
-- [[Replace detected PII tokens with ENTITY_TYPE placeholders.]] - rationale - gateway/security/differential_pii_detector.py
-- [[Scan a prompt with the standard (higher) confidence floor. Args content…]] - rationale - gateway/security/differential_pii_detector.py
-- [[Scan a tool result with the lower confidence floor. Args tool_name Name of…]] - rationale - gateway/security/differential_pii_detector.py
-- [[Strip common adversarial encoding tricks, return (normalized, count_removed).]] - rationale - gateway/security/differential_pii_detector.py
-- [[ToolResultPIIReport]] - code - gateway/security/differential_pii_detector.py
-- [[_collapse_spaced()]] - code - gateway/security/differential_pii_detector.py
-- [[_normalize_adversarial()]] - code - gateway/security/differential_pii_detector.py
-- [[differential_pii_detector.py]] - code - gateway/security/differential_pii_detector.py
+- [[1. Summary line_7]] - document - reports/upgrade-2026-10-18.md
+- [[2. Environment mapping_7]] - document - reports/upgrade-2026-10-18.md
+- [[3. Upgrade table_5]] - document - reports/upgrade-2026-10-18.md
+- [[3a. Per-component change report]] - document - reports/upgrade-2026-10-18.md
+- [[3b. Not updated this run — plan for the week]] - document - reports/upgrade-2026-10-18.md
+- [[4. Security findings_7]] - document - reports/upgrade-2026-10-18.md
+- [[5. Verification evidence_8]] - document - reports/upgrade-2026-10-18.md
+- [[6. Breaking changes  needs human_1]] - document - reports/upgrade-2026-10-18.md
+- [[7. Rollback instructions_6]] - document - reports/upgrade-2026-10-18.md
+- [[8. Time spent_6]] - document - reports/upgrade-2026-10-18.md
+- [[Hermes — stays on 0.21.5, wanted v0.22.2]] - document - reports/upgrade-2026-10-18.md
+- [[Host trivy cannot reach registries]] - document - reports/upgrade-2026-10-18.md
+- [[OpenClaw — 2026.10.2 → 2026.10.4 (dev)]] - document - reports/upgrade-2026-10-18.md
+- [[Progress log (dev run, whoami=agentshroud-bot)]] - document - reports/upgrade-2026-10-18.md
+- [[Rest of the inventory — not checked against upstream]] - document - reports/upgrade-2026-10-18.md
+- [[Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)]] - document - reports/upgrade-2026-10-18.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 577]]
-- 4 edges to [[_COMMUNITY_Community 943]]
-- 2 edges to [[_COMMUNITY_Community 1019]]
+- 1 edge to [[_COMMUNITY_Community 113]]
 
 ## Top bridge nodes
-- [[differential_pii_detector.py]] - degree 8, connects to 3 communities
-- [[._scan()]] - degree 8, connects to 2 communities
-- [[._redact()]] - degree 4, connects to 2 communities
-- [[.scan_prompt()]] - degree 4, connects to 1 community
-- [[.scan_tool_result()_1]] - degree 4, connects to 1 community
+- [[Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)]] - degree 10, connects to 1 community

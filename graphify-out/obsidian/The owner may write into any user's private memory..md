@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "rationale"
-community: "TestUserMemoryWriteACL"
+community: "Community 11"
 location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestUserMemoryWriteACL
+  - community/Community_11
 ---
 
 # The owner may write into any user's private memory.
 
 ## Connections
-- [[dot-test_owner_write_into_user_memory_succeeds()]] - `rationale_for` [EXTRACTED]
+- [[.test_owner_write_into_user_memory_succeeds()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestUserMemoryWriteACL
+#graphify/rationale #graphify/EXTRACTED #community/Community_11

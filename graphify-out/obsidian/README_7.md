@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/hermes/README.md"
 type: "document"
-community: "Community 2083"
+community: "Community 1493"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2083
+  - community/Community_1493
 ---
 
 # README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Hermes — Podcast Production Orchestrator]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2083
+#graphify/document #graphify/EXTRACTED #community/Community_1493

@@ -1,28 +1,19 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 8"
-location: "L2406"
+community: "Community 72"
+location: "L462"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_72
 ---
 
 # edge_enroll()
 
 ## Connections
-- [[EdgeEnrollRequest]] - `references` [EXTRACTED]
-- [[Open a one-time enrollment window for a vendor and return its code once. The…]] - `rationale_for` [EXTRACTED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[_confirmation_required()]] - `calls` [EXTRACTED]
-- [[_edge_service()]] - `calls` [EXTRACTED]
-- [[_kill_present()]] - `calls` [EXTRACTED]
-- [[_log_audit()]] - `calls` [EXTRACTED]
-- [[_not_found()]] - `calls` [EXTRACTED]
-- [[_require_edge()]] - `calls` [EXTRACTED]
-- [[_require_edge_owner()]] - `calls` [EXTRACTED]
-- [[post]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[Open a one-time enrollment window; prints the code once.]] - `rationale_for` [EXTRACTED]
+- [[_edge_result()]] - `calls` [EXTRACTED]
+- [[main.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "Community 802"
+community: "Community 387"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_802
+  - community/Community_387
 ---
 
 # eightd-root-cause-analysis.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[8D Root Cause Analysis — Data-Driven Control System Investigation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_802
+#graphify/document #graphify/EXTRACTED #community/Community_387

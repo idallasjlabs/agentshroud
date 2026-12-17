@@ -1,13 +1,13 @@
 ---
 source_file: ".agents/skills/i-pca/SKILL.md"
 type: "document"
-community: "Pre-Change Analysis (PCA)"
+community: "Community 2377"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Pre-Change_Analysis_PCA
+  - community/Community_2377
 ---
 
 # Pre-Change Analysis (PCA)
 
-#graphify/document #graphify/EXTRACTED #community/Pre-Change_Analysis_PCA
+#graphify/document #graphify/EXTRACTED #community/Community_2377

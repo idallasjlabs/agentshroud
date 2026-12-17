@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Kill Switch Procedure.md"
 type: "document"
-community: "Kill Switch Procedure"
+community: "Community 797"
 location: "L101"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Kill_Switch_Procedure
+  - community/Community_797
 ---
 
 # Post-Kill Switch Procedure
@@ -15,6 +15,6 @@ tags:
 - [[After Disconnect]] - `contains` [EXTRACTED]
 - [[After Freeze]] - `contains` [EXTRACTED]
 - [[After Shutdown]] - `contains` [EXTRACTED]
-- [[Kill Switch Procedure]] - `contains` [EXTRACTED]
+- [[Kill Switch Procedure_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Kill_Switch_Procedure
+#graphify/document #graphify/EXTRACTED #community/Community_797

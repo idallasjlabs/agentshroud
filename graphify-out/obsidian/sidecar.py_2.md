@@ -1,20 +1,24 @@
 ---
-source_file: "gateway/proxy/sidecar.py"
-type: "code"
-community: "test_e2e_proxy.py"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Proxy Layer/sidecar.py.md"
+type: "document"
+community: "Community 1021"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/Community_1021
 ---
 
 # sidecar.py
 
 ## Connections
-- [[ScanRequest]] - `contains` [EXTRACTED]
-- [[ScanResponse]] - `contains` [EXTRACTED]
-- [[SidecarScanner]] - `contains` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports_from` [EXTRACTED]
+- [[Configuration  Environment Variables_7]] - `contains` [EXTRACTED]
+- [[Function Details_13]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_16]] - `contains` [EXTRACTED]
+- [[Purpose_134]] - `contains` [EXTRACTED]
+- [[Related_20]] - `contains` [EXTRACTED]
+- [[Responsibilities_18]] - `contains` [EXTRACTED]
+- [[Security Limitation Warning]] - `contains` [EXTRACTED]
+- [[sidecar.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/document #graphify/EXTRACTED #community/Community_1021

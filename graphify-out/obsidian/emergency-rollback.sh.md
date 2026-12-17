@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/emergency-rollback.sh"
 type: "code"
-community: "emergency-rollback.sh"
+community: "Community 2330"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/emergency-rollbacksh
+  - community/Community_2330
 ---
 
 # emergency-rollback.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[emergency-rollback.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/emergency-rollbacksh
+#graphify/code #graphify/EXTRACTED #community/Community_2330

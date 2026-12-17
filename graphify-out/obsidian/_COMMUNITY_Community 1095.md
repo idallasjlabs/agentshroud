@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1095
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[._cleanup_old_denied_requests()]] - code - gateway/security/approval_hardening.py
-- [[.record_denied_request()]] - code - gateway/security/approval_hardening.py
-- [[.test_denied_request_creation()]] - code - gateway/tests/test_approval_hardening.py
-- [[Clean up old denied requests beyond cooldown period.]] - rationale - gateway/security/approval_hardening.py
-- [[DeniedRequest]] - code - gateway/security/approval_hardening.py
-- [[Record a denied request for cooldown tracking.]] - rationale - gateway/security/approval_hardening.py
-- [[Record of a denied approval request.]] - rationale - gateway/security/approval_hardening.py
-- [[Test DeniedRequest dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test denied request creation.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[TestDeniedRequest]] - code - gateway/tests/test_approval_hardening.py
-- [[approval_hardening.py]] - code - gateway/security/approval_hardening.py
-- [[test_approval_hardening.py]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_export_config_delegates_to_get()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_get_config_reads_yaml()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_get_config_when_file_missing()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_import_config_delegates_to_update()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_update_config_rejects_unknown_keys()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_update_config_round_trips_bots_key()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_update_config_without_existing_file_skips_backup()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_update_config_writes_yaml_and_backs_up()]] - code - gateway/tests/test_web_api_coverage.py
+- [[SCRUM-107 the `bots` top-level key must be allowed through PUT         apicon]] - rationale - gateway/tests/test_web_api_coverage.py
+- [[TestConfig_1]] - code - gateway/tests/test_web_api_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 453]]
-- 3 edges to [[_COMMUNITY_Community 1017]]
-- 3 edges to [[_COMMUNITY_Community 942]]
-- 1 edge to [[_COMMUNITY_Community 234]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 1996]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[test_approval_hardening.py]] - degree 9, connects to 4 communities
-- [[approval_hardening.py]] - degree 6, connects to 4 communities
-- [[.record_denied_request()]] - degree 5, connects to 1 community
-- [[._cleanup_old_denied_requests()]] - degree 3, connects to 1 community
+- [[TestConfig_1]] - degree 12, connects to 2 communities

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2049
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[check()_9]] - code - tests/startup_smoke/test_bot_boot_static.sh
-- [[test_bot_boot_static.sh]] - code - tests/startup_smoke/test_bot_boot_static.sh
-- [[test_bot_boot_static.sh script]] - code - tests/startup_smoke/test_bot_boot_static.sh
+- [[.test_edge_cases()_1]] - code - gateway/tests/test_outbound_filter.py
+- [[Test edge cases and boundary conditions.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,9 @@ members: 3
 TABLE source_file, type FROM #community/Community_2049
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 104]]
+
+## Top bridge nodes
+- [[.test_edge_cases()_1]] - degree 2, connects to 1 community

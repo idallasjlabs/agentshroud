@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "code"
-community: "decide_approval"
+community: "Community 1"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/decide_approval
+  - community/Community_1
 ---
 
 # decide_approval()
 
 ## Connections
-- [[ApprovalDecision]] - `uses` [INFERRED]
-- [[Approve or reject a pending action Authentication required.]] - `rationale_for` [EXTRACTED]
-- [[AuthRequired_2]] - `references` [EXTRACTED]
-- [[Request_2]] - `references` [EXTRACTED]
+- [[ApprovalDecision_1]] - `references` [EXTRACTED]
+- [[Approve or reject a pending action      Authentication required.]] - `rationale_for` [EXTRACTED]
+- [[AuthRequired_1]] - `references` [EXTRACTED]
+- [[HTTPException]] - `calls` [INFERRED]
+- [[Request_3]] - `references` [EXTRACTED]
 - [[approval.py]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
-- [[post_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/decide_approval
+#graphify/code #graphify/EXTRACTED #community/Community_1

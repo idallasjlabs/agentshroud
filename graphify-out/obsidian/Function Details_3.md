@@ -1,19 +1,20 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/compose_generator.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
 type: "document"
-community: "compose_generator.py"
-location: "L33"
+community: "Community 809"
+location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/compose_generatorpy
+  - community/Community_809
 ---
 
 # Function Details
 
 ## Connections
-- [[compose_generator.py_1]] - `contains` [EXTRACTED]
-- [[generate_apple_script(services)]] - `contains` [EXTRACTED]
-- [[generate_compose(services, runtime)]] - `contains` [EXTRACTED]
+- [[forward_to_agent(target, sanitized_content, ledger_id, metadata)]] - `contains` [EXTRACTED]
+- [[health_check(target)]] - `contains` [EXTRACTED]
+- [[resolve_target(request)]] - `contains` [EXTRACTED]
+- [[router.py_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/compose_generatorpy
+#graphify/document #graphify/EXTRACTED #community/Community_809

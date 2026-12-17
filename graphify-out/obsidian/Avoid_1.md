@@ -1,12 +1,12 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 695"
+community: "Community 276"
 location: "L485"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_695
+  - community/Community_276
 ---
 
 # Avoid
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[8) OUTPUT FORMATTING CONTRACT]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_695
+#graphify/document #graphify/EXTRACTED #community/Community_276

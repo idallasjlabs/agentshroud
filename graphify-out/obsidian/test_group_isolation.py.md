@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "code"
-community: "RBACConfig"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_11
 ---
 
 # test_group_isolation.py
@@ -14,23 +14,17 @@ tags:
 ## Connections
 - [[AgentRegistry]] - `imports` [EXTRACTED]
 - [[ContainerConfig]] - `imports` [EXTRACTED]
-- [[RBACConfig]] - `imports` [EXTRACTED]
+- [[RBACConfig_1]] - `imports` [EXTRACTED]
 - [[SharedMemoryManager]] - `imports` [EXTRACTED]
-- [[TDD — Workstream A (v1.2.0) Group memory namespace isolation. Tests that -…]] - `rationale_for` [EXTRACTED]
 - [[TeamsConfig]] - `imports` [EXTRACTED]
 - [[TestAgentRegistryGroupIdentity]] - `contains` [EXTRACTED]
 - [[TestGroupMemoryInvisibleFromDM]] - `contains` [EXTRACTED]
 - [[TestGroupMemoryNamespaceIsolation]] - `contains` [EXTRACTED]
 - [[UserSessionManager]] - `imports` [EXTRACTED]
-- [[agent_isolation.py]] - `imports_from` [EXTRACTED]
-- [[group_config.py]] - `imports_from` [EXTRACTED]
 - [[rbac()]] - `contains` [EXTRACTED]
-- [[rbac_config.py]] - `imports_from` [EXTRACTED]
 - [[session_manager()_1]] - `contains` [EXTRACTED]
-- [[session_manager.py]] - `imports_from` [EXTRACTED]
 - [[shared_memory()]] - `contains` [EXTRACTED]
-- [[shared_memory.py]] - `imports_from` [EXTRACTED]
-- [[teams()_1]] - `contains` [EXTRACTED]
+- [[teams()_2]] - `contains` [EXTRACTED]
 - [[tmp_workspace()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Community_11

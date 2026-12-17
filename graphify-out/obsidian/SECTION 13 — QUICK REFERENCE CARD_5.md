@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sad.agent.md"
+source_file: ".opencode/agents/sad.md"
 type: "document"
-community: "Community 886"
-location: "L174"
+community: "Community 754"
+location: "L170"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_886
+  - community/Community_754
 ---
 
 # SECTION 13 — QUICK REFERENCE CARD
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_886
+#graphify/document #graphify/EXTRACTED #community/Community_754

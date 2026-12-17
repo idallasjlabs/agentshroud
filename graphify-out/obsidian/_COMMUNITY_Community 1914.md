@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1914
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.ompagentsi-integration-qa]] - document - .omp/agents/i-integration-qa.md
-- [[Playbook_26]] - document - .omp/agents/i-integration-qa.md
-- [[Testing types owned (priority order)_26]] - document - .omp/agents/i-integration-qa.md
-- [[i-integration-qa — Integration and regression QA (PRCI)_3]] - document - .omp/agents/i-integration-qa.md
+- [[Skill incident-response_5]] - document - .opencode/agents/i-incident-response.md
+- [[i-incident-response_3]] - document - .opencode/agents/i-incident-response.md
 
 ## Live Query (requires Dataview plugin)
 

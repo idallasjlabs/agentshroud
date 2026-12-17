@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 718
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[._fake_get_updates_urlopen()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[._fake_urlopen_factory()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[._make_proxy_with_mock_buffer()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_json_body_still_calls_mark_delivered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_long_poll_timeout_remains_60s()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_non_long_poll_timeout_is_15s()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_url_encoded_body_calls_mark_delivered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[JSON getUpdates body must still call mark_delivered (existing behaviour…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Return a urlopen mock that records the timeout kwarg and succeeds.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestForwardToTelegramTimeouts]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestReplayBufferOffsetParsing]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Tests that _forward_to_telegram uses correct urlopen timeouts. Regression guard…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[URL-encoded getUpdates body must call mark_delivered with the correct int…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Verify URL-encoded and JSON getUpdates bodies both trigger mark_delivered…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[_fake()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_fake()_1]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[getUpdates must use a 60s urlopen timeout so the long-poll is not aborted early.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[sendMessage and similar calls must use a 15s urlopen timeout.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Configuration  Environment Variables_31]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[Function Details_51]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[Key Classes  Functions_54]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[Key Rule ID Sets]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[Purpose_172]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[Related_58]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[Responsibilities_56]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[Threat Model_27]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[Wazuh Level to Severity Mapping]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[generate_summary(alerts)_1]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[get_fim_events(alerts)  get_rootkit_events(alerts)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[level_to_severity(level)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[parse_alert(raw)_1]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[read_alerts(alert_dir, since)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[wazuh_client.py_2]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[wazuh_client.py_1]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +31,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_718
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-
-## Top bridge nodes
-- [[TestReplayBufferOffsetParsing]] - degree 7, connects to 2 communities
-- [[TestForwardToTelegramTimeouts]] - degree 6, connects to 2 communities
-- [[.test_long_poll_timeout_remains_60s()]] - degree 5, connects to 2 communities
-- [[.test_non_long_poll_timeout_is_15s()]] - degree 5, connects to 2 communities
-- [[.test_json_body_still_calls_mark_delivered()]] - degree 5, connects to 1 community

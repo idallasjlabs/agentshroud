@@ -1,18 +1,24 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/ledger.py.md"
-type: "document"
-community: "ledger.py"
+source_file: "gateway/ingest_api/ledger.py"
+type: "code"
+community: "Community 301"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/ledgerpy
+  - community/Community_301
 ---
 
-# ledger.py.md
+# ledger.py
 
 ## Connections
-- [[Architecture Overview_2]] - `references` [EXTRACTED]
-- [[ledger.py_1]] - `contains` [EXTRACTED]
+- [[DataLedger]] - `contains` [EXTRACTED]
+- [[LedgerConfig]] - `imports` [EXTRACTED]
+- [[LedgerEntry_1]] - `imports` [EXTRACTED]
+- [[LedgerQueryResponse_1]] - `imports` [EXTRACTED]
+- [[config.py]] - `imports_from` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
+- [[models.py]] - `imports_from` [EXTRACTED]
+- [[state.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ledgerpy
+#graphify/code #graphify/EXTRACTED #community/Community_301

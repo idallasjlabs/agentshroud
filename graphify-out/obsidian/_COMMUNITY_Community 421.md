@@ -10,15 +10,15 @@ members: 26
 ## Members
 - [[Access Control (7)]] - document - docs/security/security-inventory.md
 - [[Access Control Matrix]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Audit Logging_3]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Audit Logging_8]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Behavior Examples]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[CREDENTIAL-SECURITY-POLICY]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Credential Security Policy]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Emergency Override]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[FAQ_1]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[FAQ]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Implementation Status]] - document - browser-extension/README.md
 - [[Implementation Steps]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Implementation Strategy]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Implementation Strategy_1]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Option 1 Gateway-Level Filtering]] - rationale - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Option 1 Gateway-Level Filtering (Recommended)]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Option 2 Approval Queue for All Credential Operations]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
@@ -31,7 +31,7 @@ members: 26
 - [[Step 2 Add Command Restrictions]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Step 3 Update agentshroud.yaml]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Step 4 Test the Protection]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Summary_34]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Summary_39]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[✅ What SHOULD Happen]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[❌ What Should NOT Happen (Blocked)]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 
@@ -43,10 +43,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 999]]
-- 1 edge to [[_COMMUNITY_Community 242]]
-- 1 edge to [[_COMMUNITY_Community 779]]
 - 1 edge to [[_COMMUNITY_Community 783]]
+- 1 edge to [[_COMMUNITY_Community 779]]
+- 1 edge to [[_COMMUNITY_Community 242]]
+- 1 edge to [[_COMMUNITY_Community 1236]]
 - 1 edge to [[_COMMUNITY_Community 599]]
 
 ## Top bridge nodes

@@ -1,21 +1,21 @@
 ---
 source_file: ".agents/skills/i-pr/README.md"
 type: "document"
-community: "Pull Request Generator (PR)"
+community: "Community 1642"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Pull_Request_Generator_PR
+  - community/Community_1642
 ---
 
 # Pull Request Generator (PR)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-prREADME]] - `contains` [EXTRACTED]
-- [[Purpose_56]] - `contains` [EXTRACTED]
-- [[Related Skills_20]] - `contains` [EXTRACTED]
-- [[Usage_26]] - `contains` [EXTRACTED]
+- [[Purpose_19]] - `contains` [EXTRACTED]
+- [[README_19]] - `contains` [EXTRACTED]
+- [[Related Skills_25]] - `contains` [EXTRACTED]
+- [[SKILL_19]] - `contains` [EXTRACTED]
+- [[Usage_25]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Pull_Request_Generator_PR
+#graphify/document #graphify/EXTRACTED #community/Community_1642

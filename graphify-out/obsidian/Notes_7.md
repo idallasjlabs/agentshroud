@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_README.md"
+source_file: "skills/openclaw/tmux/SKILL.md"
 type: "document"
-community: "1. GitHub OAuth (Device Authorization Flow)"
-location: "L125"
+community: "Community 628"
+location: "L148"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_GitHub_OAuth_Device_Authorization_Flow
+  - community/Community_628
 ---
 
 # Notes
 
 ## Connections
-- [[1. GitHub OAuth (Device Authorization Flow)]] - `contains` [EXTRACTED]
+- [[tmux Session Control]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_GitHub_OAuth_Device_Authorization_Flow
+#graphify/document #graphify/EXTRACTED #community/Community_628

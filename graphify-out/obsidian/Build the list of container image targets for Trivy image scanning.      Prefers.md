@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "rationale"
-community: "Community 1200"
+community: "Community 675"
 location: "L180"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1200
+  - community/Community_675
 ---
 
 # Build the list of container image targets for Trivy image scanning.      Prefers
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_build_image_targets()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1200
+#graphify/rationale #graphify/EXTRACTED #community/Community_675

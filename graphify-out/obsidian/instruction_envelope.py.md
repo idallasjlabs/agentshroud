@@ -1,29 +1,21 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "code"
-community: "EnvelopeSigner"
+community: "Community 54"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/Community_54
 ---
 
 # instruction_envelope.py
 
 ## Connections
-- [[EnvelopeSigner]] - `contains` [EXTRACTED]
+- [[EnvelopeSigner_1]] - `contains` [EXTRACTED]
 - [[InstructionEnvelope]] - `contains` [EXTRACTED]
-- [[Signed Instruction Envelopes — C46 Wraps instructions and tool results in HMAC-…]] - `rationale_for` [EXTRACTED]
 - [[_defang()]] - `contains` [EXTRACTED]
-- [[facades.py]] - `imports_from` [EXTRACTED]
-- [[secrets.py]] - `imports` [EXTRACTED]
-- [[service.py]] - `imports_from` [EXTRACTED]
-- [[test_edge_facades.py]] - `imports_from` [EXTRACTED]
-- [[test_edge_obsidian_vault.py]] - `imports_from` [EXTRACTED]
-- [[test_instruction_envelope.py]] - `imports_from` [EXTRACTED]
-- [[test_untrusted_envelope.py]] - `imports_from` [EXTRACTED]
 - [[unwrap_untrusted()]] - `contains` [EXTRACTED]
 - [[wrap_untrusted()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/Community_54

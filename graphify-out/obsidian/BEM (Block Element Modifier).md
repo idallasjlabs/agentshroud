@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-ui.md"
 type: "document"
-community: "Skill: UI Expert (UI)"
+community: "Community 313"
 location: "L101"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UI_Expert_UI
+  - community/Community_313
 ---
 
 # BEM (Block Element Modifier)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CSS Architecture Recommendations]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI
+#graphify/document #graphify/EXTRACTED #community/Community_313

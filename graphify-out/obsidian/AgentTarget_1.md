@@ -1,17 +1,27 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/models.py.md"
-type: "document"
-community: "models.py"
-location: "L66"
+source_file: "gateway/ingest_api/router.py"
+type: "code"
+community: "Community 2"
+location: "L116"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/modelspy
+  - community/Community_2
 ---
 
 # AgentTarget
 
 ## Connections
-- [[Model Details]] - `contains` [EXTRACTED]
+- [[.__init__()_33]] - `calls` [EXTRACTED]
+- [[._build_forward_payload()]] - `references` [EXTRACTED]
+- [[.forward_to_agent()]] - `references` [EXTRACTED]
+- [[.forward_to_agent_stream()]] - `references` [EXTRACTED]
+- [[.health_check()]] - `references` [EXTRACTED]
+- [[.list_targets()]] - `references` [EXTRACTED]
+- [[.register_bots()]] - `calls` [EXTRACTED]
+- [[.resolve_target()]] - `references` [EXTRACTED]
+- [[AgentTarget]] - `uses` [INFERRED]
+- [[ForwardRequest]] - `uses` [INFERRED]
+- [[RouterConfig]] - `uses` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-cicd.md"
 type: "document"
-community: "Community 2027"
+community: "Community 1324"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2027
+  - community/Community_1324
 ---
 
 # i-cicd.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill CICD Pipeline Advisor (CICD)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2027
+#graphify/document #graphify/EXTRACTED #community/Community_1324

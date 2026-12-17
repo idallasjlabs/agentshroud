@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/himalaya/SKILL.md"
 type: "document"
-community: "Community 818"
+community: "Community 786"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_818
+  - community/Community_786
 ---
 
 # SKILL.md
@@ -17,4 +17,4 @@ tags:
 - [[message-composition]] - `references` [EXTRACTED]
 - [[ssh-configuration]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_818
+#graphify/document #graphify/EXTRACTED #community/Community_786

@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/skills/sav/README.md"
+source_file: ".agents/skills/i-qa/README.md"
 type: "document"
-community: "System Audit Vault"
-location: "L12"
+community: "Community 641"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/System_Audit_Vault
+  - community/Community_641
 ---
 
 # Related Skills
 
 ## Connections
-- [[System Audit Vault]] - `contains` [EXTRACTED]
+- [[Quality Assurance (QA)]] - `contains` [EXTRACTED]
+- [[Quality Assurance (SKILL)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/System_Audit_Vault
+#graphify/document #graphify/EXTRACTED #community/Community_641

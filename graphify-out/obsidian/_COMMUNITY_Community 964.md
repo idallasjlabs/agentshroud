@@ -8,12 +8,12 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[1. Summary line_5]] - document - reports/upgrade-2026-09-20-dev.md
-- [[2. Environment mapping_4]] - document - reports/upgrade-2026-09-20-dev.md
+- [[1. Summary line_1]] - document - reports/upgrade-2026-09-20-dev.md
+- [[2. Environment mapping_3]] - document - reports/upgrade-2026-09-20-dev.md
 - [[3. Upgrade table_3]] - document - reports/upgrade-2026-09-20-dev.md
 - [[4. Security findings_3]] - document - reports/upgrade-2026-09-20-dev.md
 - [[5. Verification evidence_3]] - document - reports/upgrade-2026-09-20-dev.md
-- [[6. Breaking changes  manual follow-ups]] - document - reports/upgrade-2026-09-20-dev.md
+- [[6. Breaking changes  manual follow-ups_3]] - document - reports/upgrade-2026-09-20-dev.md
 - [[7. Rollback instructions_3]] - document - reports/upgrade-2026-09-20-dev.md
 - [[8. Time spent_3]] - document - reports/upgrade-2026-09-20-dev.md
 - [[AgentShroud Weekly Upgrade — 2026-09-20 (DEV run, account agentshroud-bot)]] - document - reports/upgrade-2026-09-20-dev.md
@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
 - [[AgentShroud Weekly Upgrade — 2026-09-20 (DEV run, account agentshroud-bot)]] - degree 11, connects to 1 community

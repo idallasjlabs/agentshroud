@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 1961
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Hierarchy]] - document - branding/guidelines/brand-guidelines.md
-- [[Readability]] - document - branding/guidelines/brand-guidelines.md
-- [[Typography in Practice]] - document - branding/guidelines/brand-guidelines.md
+- [[patch-slack-sdk.sh]] - code - docker/scripts/patch-slack-sdk.sh
+- [[patch-slack-sdk.sh script]] - code - docker/scripts/patch-slack-sdk.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_1961
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1284]]
-
-## Top bridge nodes
-- [[Typography in Practice]] - degree 3, connects to 1 community

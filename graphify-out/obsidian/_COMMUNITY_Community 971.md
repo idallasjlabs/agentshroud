@@ -19,7 +19,7 @@ members: 13
 - [[Goal Codex is a secondarytertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass.]] - document - AGENTS.md
 - [[Next.js  UI Standards]] - document - AGENTS.md
 - [[Python Standards]] - document - AGENTS.md
-- [[Rules_15]] - document - AGENTS.md
+- [[Rules_48]] - document - AGENTS.md
 - [[Testing Agent Workflow_1]] - document - AGENTS.md
 
 ## Live Query (requires Dataview plugin)
@@ -30,11 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1626]]
-- 1 edge to [[_COMMUNITY_Community 1792]]
+- 2 edges to [[_COMMUNITY_Community 1357]]
 - 1 edge to [[_COMMUNITY_Community 1949]]
+- 1 edge to [[_COMMUNITY_Community 1792]]
+- 1 edge to [[_COMMUNITY_Community 1626]]
 - 1 edge to [[_COMMUNITY_Community 1950]]
-- 1 edge to [[_COMMUNITY_Community 1357]]
 
 ## Top bridge nodes
-- [[Goal Codex is a secondarytertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass.]] - degree 13, connects to 5 communities
+- [[Goal Codex is a secondarytertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass.]] - degree 14, connects to 5 communities

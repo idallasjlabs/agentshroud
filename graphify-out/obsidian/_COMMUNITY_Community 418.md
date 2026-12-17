@@ -1,39 +1,37 @@
 ---
 type: community
-members: 26
+members: 24
 ---
 
 # Community 418
 
-**Members:** 26 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.agentsagentsi-tw]] - document - .agents/agents/i-tw.md
-- [[API  Function Reference_2]] - document - .agents/agents/i-tw.md
-- [[Anti-Patterns to Flag_43]] - document - .agents/agents/i-tw.md
-- [[Architecture Decision Record (ADR)_2]] - document - .agents/agents/i-tw.md
-- [[Changelog Entry_2]] - document - .agents/agents/i-tw.md
-- [[Core Discipline Understand → Structure → Write → Validate_2]] - document - .agents/agents/i-tw.md
-- [[Dependencies_34]] - document - .agents/agents/i-tw.md
-- [[Document Structure_2]] - document - .agents/agents/i-tw.md
-- [[Document-Type Patterns_2]] - document - .agents/agents/i-tw.md
-- [[Expected output_2]] - document - .agents/agents/i-tw.md
-- [[Expected ok_2]] - document - .agents/agents/i-tw.md
-- [[Expected INFO Re-queued 3 jobs_2]] - document - .agents/agents/i-tw.md
-- [[Formatting_2]] - document - .agents/agents/i-tw.md
-- [[If not → escalate to field team via ops-alerts_2]] - document - .agents/agents/i-tw.md
-- [[Query the control DB_2]] - document - .agents/agents/i-tw.md
-- [[README — Entry Point for a Repo or Service_2]] - document - .agents/agents/i-tw.md
-- [[Role_199]] - document - .agents/agents/i-tw.md
-- [[Rules_45]] - document - .agents/agents/i-tw.md
-- [[Runbook — Operational Decision Tree_2]] - document - .agents/agents/i-tw.md
-- [[Skill Technical Writer (TW)_2]] - document - .agents/agents/i-tw.md
-- [[Validation Checklist_13]] - document - .agents/agents/i-tw.md
-- [[Voice & Tone_5]] - document - .agents/agents/i-tw.md
-- [[What Belongs Where_2]] - document - .agents/agents/i-tw.md
-- [[Writing Style Rules_2]] - document - .agents/agents/i-tw.md
-- [[INFO Extracted 1,204 records → s3my-bucketlanding..._2]] - document - .agents/agents/i-tw.md
-- [[→ {site site1, test_mode True, output_prefix _testsite1}_2]] - document - .agents/agents/i-tw.md
+- [[CONNECT Retry Logic]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Configuration  Environment Variables_1]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Constructor Parameters]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Domain Policy Decision Tree]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Function Details_7]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Internal State (`_stats`)]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Key Classes]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Module-level Constants]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Purpose_128]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Related_12]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Responsibilities_12]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Security Notes_6]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[TCP Keepalive]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy._agent_id_for_peer(peer)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy._clamav_scan_bytes(data bytes, host str)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy._handle_client(reader, writer)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy._process_connect(reader, writer)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy._relay(reader, writer, idle_timeout=120.0)` (static)]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy._relay_and_scan(reader, writer, host, scan_limit=410241024)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy.get_stats()`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy.start()`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy.stop()`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[http_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[http_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
 
 ## Live Query (requires Dataview plugin)
 

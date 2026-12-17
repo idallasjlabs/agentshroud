@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 891
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.ompagentsi-crpr]] - document - .omp/agents/i-crpr.md
-- [[Guardrails_7]] - document - .omp/agents/i-crpr.md
-- [[Invocation_3]] - document - .omp/agents/i-crpr.md
-- [[Role_22]] - document - .omp/agents/i-crpr.md
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_3]] - document - .omp/agents/i-crpr.md
-- [[Step 0 — Pre-flight checks_3]] - document - .omp/agents/i-crpr.md
-- [[Step 1 — Check for an in-progress merge_3]] - document - .omp/agents/i-crpr.md
-- [[Step 2 — Merge without committing_3]] - document - .omp/agents/i-crpr.md
-- [[Step 3 — Audit the pending merge_3]] - document - .omp/agents/i-crpr.md
-- [[Step 3a — Present and resolve confirmed regressions_3]] - document - .omp/agents/i-crpr.md
-- [[Step 3b — Re-audit to confirm clean_3]] - document - .omp/agents/i-crpr.md
-- [[Step 3c — Commit the merge_3]] - document - .omp/agents/i-crpr.md
-- [[Step 4 — Push the branch_3]] - document - .omp/agents/i-crpr.md
-- [[Step 5 — Generate the PR description_3]] - document - .omp/agents/i-crpr.md
-- [[Step 6 — Create the PR_3]] - document - .omp/agents/i-crpr.md
+- [[Anti-Patterns to Flag_35]] - document - .omp/agents/i-tdd.md
+- [[Core Discipline Red → Green → Refactor_4]] - document - .omp/agents/i-tdd.md
+- [[Glue Job Logic  →  test transformations outside Spark_4]] - document - .omp/agents/i-tdd.md
+- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_4]] - document - .omp/agents/i-tdd.md
+- [[Python  Boto3  AWS  →  `moto`_4]] - document - .omp/agents/i-tdd.md
+- [[Role_175]] - document - .omp/agents/i-tdd.md
+- [[Rules_35]] - document - .omp/agents/i-tdd.md
+- [[Skill Test-Driven Development (TDD)_4]] - document - .omp/agents/i-tdd.md
+- [[Stack-Specific Testing Patterns_4]] - document - .omp/agents/i-tdd.md
+- [[Step Function Input Validation_4]] - document - .omp/agents/i-tdd.md
+- [[Test Structure_8]] - document - .omp/agents/i-tdd.md
+- [[Zabbix API  →  `unittest.mock`_4]] - document - .omp/agents/i-tdd.md
+- [[i-tdd_2]] - document - .omp/agents/i-tdd.md
 
 ## Live Query (requires Dataview plugin)
 

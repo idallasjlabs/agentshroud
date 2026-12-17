@@ -1,24 +1,25 @@
 ---
-source_file: ".agents/skills/sf/SKILL-20261003-1855.md"
+source_file: ".opencode/agents/sf.md"
 type: "document"
-community: "Community 1060"
-location: "L6"
+community: "Community 896"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1060
+  - community/Community_896
 ---
 
 # Salesforce CLI (`sf`) Agent
 
 ## Connections
+- [[Auth Preflight (run FIRST, before any other `sf` command)_5]] - `contains` [EXTRACTED]
 - [[Command Map_6]] - `contains` [EXTRACTED]
-- [[Identity_6]] - `contains` [EXTRACTED]
+- [[Identity_12]] - `contains` [EXTRACTED]
 - [[Operating Rules (non-negotiable)_6]] - `contains` [EXTRACTED]
-- [[Output Format_25]] - `contains` [EXTRACTED]
+- [[Output Format_82]] - `contains` [EXTRACTED]
 - [[Risks_6]] - `contains` [EXTRACTED]
-- [[SKILL-20261003-1855]] - `contains` [EXTRACTED]
 - [[Verify the Environment_6]] - `contains` [EXTRACTED]
 - [[Workflows_6]] - `contains` [EXTRACTED]
+- [[sf_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1060
+#graphify/document #graphify/EXTRACTED #community/Community_896

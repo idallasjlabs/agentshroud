@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-browser.agent.md"
 type: "document"
-community: "Community 325"
+community: "Community 263"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_325
+  - community/Community_263
 ---
 
 # i-browser.agent.md
 
 ## Connections
-- [[Browser — Secure Browser Automation_8]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_325
+#graphify/document #graphify/EXTRACTED #community/Community_263

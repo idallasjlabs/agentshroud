@@ -1,22 +1,21 @@
 ---
-source_file: "docker/config/openclaw/skills/i-browser/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
-location: "L281"
+community: "Community 162"
+location: "L246"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_162
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Action requires approval but none granted_5]] - `contains` [EXTRACTED]
-- [[Browser timeout_6]] - `contains` [EXTRACTED]
-- [[CAPTCHA detected_6]] - `contains` [EXTRACTED]
-- [[Rate limit exceeded_5]] - `contains` [EXTRACTED]
-- [[URL not in allowlist_6]] - `contains` [EXTRACTED]
-- [[Browser — Secure Browser Automation_7]] - `contains` [EXTRACTED]
+- [[Access Denied_7]] - `contains` [EXTRACTED]
+- [[Token expired (SSO)_7]] - `contains` [EXTRACTED]
+- [[Unable to locate credentials_7]] - `contains` [EXTRACTED]
+- [[MCP Not Using Profile_7]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_162

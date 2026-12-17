@@ -1,22 +1,23 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ingest_api/main.py"
-location: "L695"
+community: "Community 8"
+location: "L701"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_8
 ---
 
 # _resolve_effective_agent_id()
 
 ## Connections
-- [[RBACConfig]] - `calls` [EXTRACTED]
+- [[HTTPException]] - `calls` [EXTRACTED]
+- [[RBACConfig_1]] - `calls` [EXTRACTED]
 - [[Resolve trusted effective identity and prevent owner spoofing via body.]] - `rationale_for` [EXTRACTED]
 - [[_normalize_agent_identity()]] - `calls` [EXTRACTED]
-- [[ingest_apimain.py]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `contains` [EXTRACTED]
 - [[mcp_proxy_endpoint()]] - `calls` [EXTRACTED]
 - [[mcp_result_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

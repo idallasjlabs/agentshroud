@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1044
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.ompagentssf]] - document - .omp/agents/sf.md
-- [[Auth Preflight (run FIRST, before any other `sf` command)_4]] - document - .omp/agents/sf.md
-- [[Command Map_4]] - document - .omp/agents/sf.md
-- [[Data investigation_4]] - document - .omp/agents/sf.md
-- [[Failed deploy triage_4]] - document - .omp/agents/sf.md
-- [[Identity_4]] - document - .omp/agents/sf.md
-- [[Operating Rules (non-negotiable)_4]] - document - .omp/agents/sf.md
-- [[Output Format_20]] - document - .omp/agents/sf.md
-- [[Risks_4]] - document - .omp/agents/sf.md
-- [[Safe deploy_4]] - document - .omp/agents/sf.md
-- [[Salesforce CLI (`sf`) Agent_4]] - document - .omp/agents/sf.md
-- [[Verify the Environment_4]] - document - .omp/agents/sf.md
-- [[Workflows_4]] - document - .omp/agents/sf.md
+- [[CONFIG]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[args]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[calendar.js]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[createEvent()]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[getCredentials()]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[https]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[listEvents()]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[makeRequest()]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[parseCalendarData()]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[{ execSync }]] - code - .agents/skills/icloud/scripts/calendar.js
 
 ## Live Query (requires Dataview plugin)
 

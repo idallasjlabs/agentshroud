@@ -1,23 +1,24 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "soc/models.py"
+community: "Community 90"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/Community_90
 ---
 
 # Platform
 
 ## Connections
 - [[ContributorManager]] - `uses` [INFERRED]
-- [[Enum_28]] - `inherits` [EXTRACTED]
-- [[TestContributorRecord]] - `uses` [INFERRED]
+- [[ContributorRecord]] - `uses` [INFERRED]
+- [[Enum]] - `inherits` [EXTRACTED]
+- [[UserRole]] - `uses` [INFERRED]
 - [[contributors.py]] - `imports` [EXTRACTED]
-- [[socmodels.py]] - `contains` [EXTRACTED]
-- [[str_15]] - `inherits` [EXTRACTED]
+- [[models.py_1]] - `contains` [EXTRACTED]
+- [[str]] - `inherits` [EXTRACTED]
 - [[test_soc_models.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_90

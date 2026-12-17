@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-browser/browse.js"
 type: "code"
-community: "Community 1151"
+community: "Community 1366"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1151
+  - community/Community_1366
 ---
 
 # browse.js
@@ -18,4 +18,4 @@ tags:
 - [[path_3]] - `contains` [EXTRACTED]
 - [[{ chromium }_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1151
+#graphify/code #graphify/EXTRACTED #community/Community_1366

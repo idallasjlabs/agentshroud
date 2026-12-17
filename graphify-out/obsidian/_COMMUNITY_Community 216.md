@@ -1,49 +1,45 @@
 ---
 type: community
-members: 36
+members: 32
 ---
 
 # Community 216
 
-**Members:** 36 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Access Denied_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Token expired (SSO)_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Unable to locate credentials_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[.opencodeagentsi-mcpm-aws-profile]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[AWS Profile Basics_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[AWS SSO Configuration_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Best Practices_10]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Check Current Profile_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Configuration Files_9]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Configure New Profile_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Default Profile vs Named Profiles_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Initial SSO Setup_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[List Available Profiles_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Login to SSO_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[MCP Not Using Profile_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[MCP-Specific_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Method 1 Set Environment Variable (Session)_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Method 2 Set Permanently (Shell Config)_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Method 3 Configure in .mcp.json_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Multi-Account AWS Access_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Option 1 Interactive Configuration_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Option 2 Manual Configuration_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Organization_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Quick Reference_11]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Related Skills_93]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Role_143]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Scenario Development → Production_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Security_20]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Switch AWS Profile for MCP_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Troubleshooting_26]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Use SSO Profile with MCP_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Using AssumeRole for Cross-Account Access_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[View Configured Profiles_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[What is an AWS Profile_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[When to Invoke_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[AWS Cloud Management & FinOps Agent_5]] - document - .opencode/agents/aws.md
+- [[Cost Optimization Priority_5]] - document - .opencode/agents/aws.md
+- [[Cross-Account & Future Proofing_5]] - document - .opencode/agents/aws.md
+- [[Decision Framework_5]] - document - .opencode/agents/aws.md
+- [[Deliverables_5]] - document - .opencode/agents/aws.md
+- [[EBS Performance Analysis (Critical Pattern)_5]] - document - .opencode/agents/aws.md
+- [[Expertise_5]] - document - .opencode/agents/aws.md
+- [[FY26 Cost Reduction Context_5]] - document - .opencode/agents/aws.md
+- [[Guardrails_26]] - document - .opencode/agents/aws.md
+- [[Identity_11]] - document - .opencode/agents/aws.md
+- [[In-Scope Departments (Cost Reduction)_5]] - document - .opencode/agents/aws.md
+- [[Infrastructure You Must Know_5]] - document - .opencode/agents/aws.md
+- [[Operating Rules (Non-Negotiable)_5]] - document - .opencode/agents/aws.md
+- [[Out-of-Scope Departments (Inventory & Tag Only)_5]] - document - .opencode/agents/aws.md
+- [[Reports (`.reports`)_5]] - document - .opencode/agents/aws.md
+- [[Required Tags (All Resources)_5]] - document - .opencode/agents/aws.md
+- [[Resource Inventory CSV Schema_5]] - document - .opencode/agents/aws.md
+- [[Rightsizing Logic_5]] - document - .opencode/agents/aws.md
+- [[Rule 1 All Regions, Every Time_5]] - document - .opencode/agents/aws.md
+- [[Rule 2 Default Read-Only_5]] - document - .opencode/agents/aws.md
+- [[Rule 3 Script Everything_5]] - document - .opencode/agents/aws.md
+- [[Rule 4 Evidence-First Recommendations_5]] - document - .opencode/agents/aws.md
+- [[Rule 5 Safe Tagging_5]] - document - .opencode/agents/aws.md
+- [[Rule 6 Never Delete Automatically_5]] - document - .opencode/agents/aws.md
+- [[Savings Levers (Ranked by Impact)_5]] - document - .opencode/agents/aws.md
+- [[Script Templates_5]] - document - .opencode/agents/aws.md
+- [[Scripts (`.scripts`)_5]] - document - .opencode/agents/aws.md
+- [[Tag Audit Process_5]] - document - .opencode/agents/aws.md
+- [[Tagging Standard_5]] - document - .opencode/agents/aws.md
+- [[Target 40% Full-Year Reduction on Global Services Resources_5]] - document - .opencode/agents/aws.md
+- [[Workflow_5]] - document - .opencode/agents/aws.md
+- [[aws_3]] - document - .opencode/agents/aws.md
 
 ## Live Query (requires Dataview plugin)
 

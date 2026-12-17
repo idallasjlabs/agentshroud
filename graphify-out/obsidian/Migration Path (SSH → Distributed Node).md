@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Migration Path (SSH → Distributed Node)"
+community: "Community 1455"
 location: "L461"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Migration_Path_SSH__Distributed_Node
+  - community/Community_1455
 ---
 
 # Migration Path (SSH → Distributed Node)
@@ -20,4 +20,4 @@ tags:
 - [[Step 5 Migrate Workflows]] - `contains` [EXTRACTED]
 - [[Step 6 Deprecate SSH (Optional)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Migration_Path_SSH__Distributed_Node
+#graphify/document #graphify/EXTRACTED #community/Community_1455

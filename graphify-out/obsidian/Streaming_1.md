@@ -1,20 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md"
+source_file: "skills/openclaw/xurl/SKILL.md"
 type: "document"
-community: "llm_proxy.py"
-location: "L125"
+community: "Community 200"
+location: "L340"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/llm_proxypy
+  - community/Community_200
 ---
 
 # Streaming
 
 ## Connections
-- [[Buffered streaming filter (`_filter_outbound_streaming`)]] - `contains` [EXTRACTED]
-- [[True-streaming path (`proxy_messages_streaming`)]] - `contains` [EXTRACTED]
-- [[`think` tag stripping]] - `contains` [EXTRACTED]
-- [[llm_proxy.py_1]] - `contains` [EXTRACTED]
+- [[xurl — Agent Skill Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/llm_proxypy
+#graphify/document #graphify/EXTRACTED #community/Community_200

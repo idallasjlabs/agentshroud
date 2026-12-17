@@ -1,16 +1,22 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "test_deployment_mode.py"
+community: "Community 221"
+location: "L458"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_deployment_modepy
+  - graphify/INFERRED
+  - community/Community_221
 ---
 
 # CompletedProcess
 
 ## Connections
-- [[_bash()]] - `references` [EXTRACTED]
+- [[Recommendation]] - `uses` [INFERRED]
+- [[ScanResult_2]] - `uses` [INFERRED]
+- [[Severity]] - `uses` [INFERRED]
+- [[SkillGuard]] - `uses` [INFERRED]
+- [[SkillScanError]] - `uses` [INFERRED]
+- [[_run_scan_cli()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_deployment_modepy
+#graphify/code #graphify/INFERRED #community/Community_221

@@ -1,21 +1,18 @@
 ---
-source_file: "branding/guidelines/brand-guidelines.md"
+source_file: "BRAND.md"
 type: "document"
-community: "Logo Usage"
-location: "L51"
+community: "Community 910"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Logo_Usage
+  - community/Community_910
 ---
 
 # Logo Usage
 
 ## Connections
-- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
-- [[Backgrounds]] - `contains` [EXTRACTED]
-- [[Clear Space]] - `contains` [EXTRACTED]
-- [[Minimum Size]] - `contains` [EXTRACTED]
-- [[Prohibited Uses_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Transparent Logo (SVG)]] - `references` [EXTRACTED]
+- [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Logo_Usage
+#graphify/document #graphify/EXTRACTED #community/Community_910

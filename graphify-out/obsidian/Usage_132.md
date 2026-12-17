@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/graphify.md"
+source_file: "docker/config/openclaw/skills/i-socrates/README.md"
 type: "document"
-community: "Community 593"
-location: "L11"
+community: "Community 1482"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_593
+  - community/Community_1482
 ---
 
 # Usage
 
 ## Connections
-- [[graphify_6]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_593
+#graphify/document #graphify/EXTRACTED #community/Community_1482

@@ -1,45 +1,42 @@
 ---
 type: community
-members: 32
+members: 29
 ---
 
 # Community 285
 
-**Members:** 32 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[.opencodeagentsi-mcpm-auth-reset]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[1. GitHub MCP Authentication Reset_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[2. Atlassian MCP Authentication Reset_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[3. AWS API MCP Authentication Reset_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[AWS Credentials_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[AWS Token expired (SSO)_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[AWS Unable to locate credentials_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Atlassian OAuth_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Atlassian OAuth flow failed_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Authentication Reset Procedures_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[GitHub PAT_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[GitHub Bad credentials_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[GitHub Docker image not found_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[If Using SSO_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Manual Re-authentication_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Option A Default AWS Profile_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Option B Named Profile_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Related Skills_99]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Role_153]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Security Best Practices_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Step 1 Generate New Personal Access Token_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Step 2 Update .env File_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Step 3 Verify Authentication_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Step 4 Restart Claude Code_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Troubleshooting_35]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Usage_108]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Verification Checklist_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Verify Authentication_10]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Verify Authentication_11]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[When Authentication Expires_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[When to Invoke_13]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[1. Least Privilege]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[2. Defense in Depth]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[3. Explicit Over Implicit]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[4. Fail Secure]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Approval Decision Criteria]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Approval Request Format]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Approval Workflows]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Audit Access]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Audit Retention]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Audit Trail Standards]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Automated Tests]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Compliance_1]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Core Security Principles_9]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Future Enhancements_2]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Incident Playbook]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Incident Response]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Manual Security Review]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Planned Features]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Risk Classification Matrix]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Risk Elevation Factors]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[SecureBrowser Security Policies]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Security Event Triggers]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Security Testing_1]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Standards Alignment_1]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Threat Model_28]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[What Gets Logged]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[What We Don't Protect Against]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[What We Protect Against]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[security-policies]] - document - skills/custom/securebrowser/references/security-policies.md
 
 ## Live Query (requires Dataview plugin)
 

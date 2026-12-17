@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/eightd-root-cause-analysis.md"
+source_file: "docker/config/openclaw/skills/i-eightd/SKILL.md"
 type: "document"
-community: "Community 467"
-location: "L354"
+community: "Community 265"
+location: "L361"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_467
+  - community/Community_265
 ---
 
 # D6 — Implementation Verification
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[The 8D Investigation Process_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_467
+#graphify/document #graphify/EXTRACTED #community/Community_265

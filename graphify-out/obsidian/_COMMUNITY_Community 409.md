@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 409
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[401 Unauthorized_7]] - document - .omp/agents/icloud.md
-- [[CalendarContacts not found_6]] - document - .omp/agents/icloud.md
-- [[Connection timeout_7]] - document - .omp/agents/icloud.md
-- [[.ompagentsicloud]] - document - .omp/agents/icloud.md
-- [[Add Contact_6]] - document - .omp/agents/icloud.md
-- [[Calendar Operations_6]] - document - .omp/agents/icloud.md
-- [[Configuration_18]] - document - .omp/agents/icloud.md
-- [[Contact Operations_6]] - document - .omp/agents/icloud.md
-- [[Create Event_6]] - document - .omp/agents/icloud.md
-- [[Create Note_6]] - document - .omp/agents/icloud.md
-- [[Delete Event_6]] - document - .omp/agents/icloud.md
-- [[List Contacts_6]] - document - .omp/agents/icloud.md
-- [[List Events_6]] - document - .omp/agents/icloud.md
-- [[List Messages_6]] - document - .omp/agents/icloud.md
-- [[List Notes_6]] - document - .omp/agents/icloud.md
-- [[Mail Operations_6]] - document - .omp/agents/icloud.md
-- [[Notes Operations_6]] - document - .omp/agents/icloud.md
-- [[Search Contacts_6]] - document - .omp/agents/icloud.md
-- [[Search Mail_6]] - document - .omp/agents/icloud.md
-- [[Search Notes_6]] - document - .omp/agents/icloud.md
-- [[Security_25]] - document - .omp/agents/icloud.md
-- [[Send Email_6]] - document - .omp/agents/icloud.md
-- [[Setup_8]] - document - .omp/agents/icloud.md
-- [[Troubleshooting_50]] - document - .omp/agents/icloud.md
-- [[Update Contact_6]] - document - .omp/agents/icloud.md
-- [[Update Event_6]] - document - .omp/agents/icloud.md
-- [[iCloud Services_7]] - document - .omp/agents/icloud.md
+- [[1. System Profiler (most comprehensive single source)_4]] - document - .omp/agents/mac-app-discovery.md
+- [[10. Spotlight Catch-All_4]] - document - .omp/agents/mac-app-discovery.md
+- [[2. Applications Folders (catch drag-and-drop installs)_4]] - document - .omp/agents/mac-app-discovery.md
+- [[3. Homebrew (formulae + casks)_4]] - document - .omp/agents/mac-app-discovery.md
+- [[4. Mac App Store (via `mas` CLI)_4]] - document - .omp/agents/mac-app-discovery.md
+- [[5. Setapp Detection_4]] - document - .omp/agents/mac-app-discovery.md
+- [[6. Package Receipts (direct .pkg installs)_4]] - document - .omp/agents/mac-app-discovery.md
+- [[7. CLI Tools & Utilities (non-.app installs)_4]] - document - .omp/agents/mac-app-discovery.md
+- [[8. Launch Agents & Daemons (background services)_4]] - document - .omp/agents/mac-app-discovery.md
+- [[9. Browser Extensions (optional but useful)_4]] - document - .omp/agents/mac-app-discovery.md
+- [[A. `mac_app_catalog.json` — Machine-readable manifest_4]] - document - .omp/agents/mac-app-discovery.md
+- [[B. `mac_app_catalog.md` — Human-readable catalog_4]] - document - .omp/agents/mac-app-discovery.md
+- [[Discovery Strategy_4]] - document - .omp/agents/mac-app-discovery.md
+- [[Error Handling_9]] - document - .omp/agents/mac-app-discovery.md
+- [[Future Extensions (for collaborative sharing)_4]] - document - .omp/agents/mac-app-discovery.md
+- [[Mac App Discovery Skill_4]] - document - .omp/agents/mac-app-discovery.md
+- [[Performance Notes_4]] - document - .omp/agents/mac-app-discovery.md
+- [[Phase 1 — Raw Collection_4]] - document - .omp/agents/mac-app-discovery.md
+- [[Phase 2 — Deduplication & Normalization_4]] - document - .omp/agents/mac-app-discovery.md
+- [[Phase 3 — Categorization_4]] - document - .omp/agents/mac-app-discovery.md
+- [[Phase 4 — Enrichment_4]] - document - .omp/agents/mac-app-discovery.md
+- [[Phase 5 — Output Generation_4]] - document - .omp/agents/mac-app-discovery.md
+- [[When to Use This Skill_4]] - document - .omp/agents/mac-app-discovery.md
+- [[mac-app-discovery_2]] - document - .omp/agents/mac-app-discovery.md
 
 ## Live Query (requires Dataview plugin)
 

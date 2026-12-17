@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 477
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.cursoragentsi-hdev]] - document - .cursor/agents/i-hdev.md
-- [[Guardrails_32]] - document - .cursor/agents/i-hdev.md
-- [[Invocation_16]] - document - .cursor/agents/i-hdev.md
-- [[Jira ticket — every development batch gets one_8]] - document - .cursor/agents/i-hdev.md
-- [[Mode A — Single task_8]] - document - .cursor/agents/i-hdev.md
-- [[Mode B — Comprehensive review sweep_10]] - document - .cursor/agents/i-hdev.md
-- [[Reviewers and fixer available to you_8]] - document - .cursor/agents/i-hdev.md
-- [[Role_211]] - document - .cursor/agents/i-hdev.md
-- [[Skill Hermes Dev Workflow (HDEV)_4]] - document - .cursor/agents/i-hdev.md
-- [[Step 1 — Sync and confirm clean state_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 10 — Notify the owner_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 11 — Merge (only on explicit owner instruction)_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 12 — Clean up_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 2 — Create a branch + worktree_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 2b — Create the Jira ticket_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 3 — Write and edit code_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 4 — Test and lint_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 5 — Multi-LLM review_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 6 — Build and validate containers_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 7 — Update documentation and website_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 8 — Update the knowledge graph_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 9 — Push and open the PR_8]] - document - .cursor/agents/i-hdev.md
-- [[Step 9b — Update the Jira ticket with the PR link_8]] - document - .cursor/agents/i-hdev.md
-- [[Tools you have for this workflow_8]] - document - .cursor/agents/i-hdev.md
+- [[Anthropic returns the Claude.ai OAuth quota copy with HTTP 400     (wrapped as i]] - rationale - gateway/tests/test_llm_quota_detector.py
+- [[Generic 400 validation errors must NOT trigger failover.]] - rationale - gateway/tests/test_llm_quota_detector.py
+- [[Return (True, token) if the response indicates a billingquota wall.      The st]] - rationale - gateway/proxy/llm_quota_detector.py
+- [[_is_anthropic_quota()]] - code - gateway/proxy/llm_quota_detector.py
+- [[_is_google_quota()]] - code - gateway/proxy/llm_quota_detector.py
+- [[_is_openai_quota()]] - code - gateway/proxy/llm_quota_detector.py
+- [[is_quota_exhausted()]] - code - gateway/proxy/llm_quota_detector.py
+- [[llm_quota_detector.py]] - code - gateway/proxy/llm_quota_detector.py
+- [[test_200_never_triggers()]] - code - gateway/tests/test_llm_quota_detector.py
+- [[test_400_without_quota_substring_not_flagged()]] - code - gateway/tests/test_llm_quota_detector.py
+- [[test_500_never_triggers()]] - code - gateway/tests/test_llm_quota_detector.py
+- [[test_detect_anthropic_400_oauth_extra_usage()]] - code - gateway/tests/test_llm_quota_detector.py
+- [[test_detect_anthropic_credit_balance_substring()]] - code - gateway/tests/test_llm_quota_detector.py
+- [[test_detect_anthropic_extra_usage()]] - code - gateway/tests/test_llm_quota_detector.py
+- [[test_detect_anthropic_rate_limit_type_quota_message()]] - code - gateway/tests/test_llm_quota_detector.py
+- [[test_detect_anthropic_settings_url()]] - code - gateway/tests/test_llm_quota_detector.py
+- [[test_detect_google_resource_exhausted()]] - code - gateway/tests/test_llm_quota_detector.py
+- [[test_detect_openai_insufficient_quota()]] - code - gateway/tests/test_llm_quota_detector.py
+- [[test_llm_quota_detector.py]] - code - gateway/tests/test_llm_quota_detector.py
+- [[test_no_false_positive_on_anthropic_request_rate_limit()]] - code - gateway/tests/test_llm_quota_detector.py
+- [[test_non_json_body_anthropic_429_no_substring_match()]] - code - gateway/tests/test_llm_quota_detector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +36,14 @@ members: 24
 TABLE source_file, type FROM #community/Community_477
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 355]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 1226]]
+
+## Top bridge nodes
+- [[is_quota_exhausted()]] - degree 20, connects to 2 communities
+- [[llm_quota_detector.py]] - degree 6, connects to 2 communities
+- [[test_llm_quota_detector.py]] - degree 16, connects to 1 community

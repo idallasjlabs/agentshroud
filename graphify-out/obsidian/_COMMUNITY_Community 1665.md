@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1665
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Athena — Knowledge Distiller_7]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[Purpose_119]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[Related Skills_49]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[Usage_59]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[hermesskillsi-athenaREADME]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[_json_escape()]] - code - docker/scripts/agentshroud-ssh-exec.sh
+- [[_read_token_file()]] - code - docker/scripts/agentshroud-ssh-exec.sh
+- [[agentshroud-ssh-exec.sh]] - code - docker/scripts/agentshroud-ssh-exec.sh
+- [[agentshroud-ssh-exec.sh script]] - code - docker/scripts/agentshroud-ssh-exec.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_audit_chain.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 19"
 location: "L148"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_19
 ---
 
 # Deleting nonexistent entry returns False.
 
 ## Connections
-- [[dot-test_delete_nonexistent_returns_false()]] - `rationale_for` [EXTRACTED]
+- [[.test_delete_nonexistent_returns_false()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

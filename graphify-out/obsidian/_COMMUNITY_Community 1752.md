@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1752
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_installed_not_running()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_not_installed()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_running_no_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_running_with_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestWazuhSummary_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[extract_default()]] - code - tests/startup_smoke/test_openclaw_model_provider_consistency.sh
+- [[test_openclaw_model_provider_consistency.sh]] - code - tests/startup_smoke/test_openclaw_model_provider_consistency.sh
+- [[test_openclaw_model_provider_consistency.sh script]] - code - tests/startup_smoke/test_openclaw_model_provider_consistency.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +18,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1752
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 220]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-
-## Top bridge nodes
-- [[TestWazuhSummary_1]] - degree 5, connects to 1 community
-- [[.test_installed_not_running()]] - degree 2, connects to 1 community

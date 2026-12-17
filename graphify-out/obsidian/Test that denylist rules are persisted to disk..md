@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 14"
 location: "L94"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_14
 ---
 
 # Test that denylist rules are persisted to disk.
 
 ## Connections
-- [[dot-test_denylist_persistence()]] - `rationale_for` [EXTRACTED]
+- [[.test_denylist_persistence()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-devsecops/SKILL.md"
+source_file: ".agents/agents/i-devsecops.md"
 type: "document"
-community: "openclaw/skills/i-cr/SKILL.md"
-location: "L5"
+community: "Community 1786"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/openclaw/skills/i-cr/SKILLmd
+  - community/Community_1786
 ---
 
 # Skill: devsecops
 
 ## Connections
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-devsecopsSKILL]] - `contains` [EXTRACTED]
+- [[i-devsecops]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_1786

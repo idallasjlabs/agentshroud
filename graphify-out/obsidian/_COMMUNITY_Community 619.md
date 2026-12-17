@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 619
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.from_environment()]] - code - gateway/security/egress_config.py
-- [[.test_default_config()_5]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_denylist_wildcards()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_effective_allowlist_basic()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_effective_allowlist_with_denylist()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_egress_mode_override()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_from_environment_defaults_to_enforce()]] - code - gateway/tests/test_round2_hardening.py
-- [[.test_from_environment_enforce()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_from_environment_monitor()]] - code - gateway/tests/test_egress_enforce.py
-- [[Create config from environment variables and AGENTSHROUD_MODE.]] - rationale - gateway/security/egress_config.py
-- [[Test EgressFilterConfig functionality.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test allowlist with denylist in strict mode.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test basic allowlist functionality.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test config creation from environment in enforce mode.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test config creation from environment in monitor mode.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test default configuration values._3]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test denylist wildcard matching.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test specific egress mode environment variable.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[TestEgressConfigDefaultEnforce]] - code - gateway/tests/test_round2_hardening.py
-- [[TestEgressFilterConfig]] - code - gateway/tests/test_egress_enforce.py
+- [[Configuration (TrustConfig)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Database Schema_2]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Default Action Trust Requirements]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Environment Variables_16]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Function Details_50]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Key Classes  Functions_53]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Mode Enforce vs Monitor_11]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Purpose_171]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Related_57]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Responsibilities_55]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Threat Model_26]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[TrustManager._apply_decay(score, last_action_time)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[TrustManager._update_score(agent_id, delta, event_type, details)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[TrustManager.get_history(agent_id, limit)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[TrustManager.get_trust(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[TrustManager.is_action_allowed(agent_id, action)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[trust_manager.py_2]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[trust_manager.py_1]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,15 +33,3 @@ members: 20
 TABLE source_file, type FROM #community/Community_619
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-
-## Top bridge nodes
-- [[TestEgressFilterConfig]] - degree 10, connects to 2 communities
-- [[TestEgressConfigDefaultEnforce]] - degree 3, connects to 2 communities
-- [[.from_environment()]] - degree 6, connects to 1 community
-- [[.test_default_config()_5]] - degree 3, connects to 1 community
-- [[.test_denylist_wildcards()]] - degree 3, connects to 1 community

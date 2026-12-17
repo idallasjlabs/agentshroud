@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: ".cursor/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "2. Gemini CLI (SECONDARY Agent)"
-location: "L140"
+community: "Community 166"
+location: "L354"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/2_Gemini_CLI_SECONDARY_Agent
+  - community/Community_166
 ---
 
 # Configuration Files
 
 ## Connections
-- [[2. Gemini CLI (SECONDARY Agent)]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/2_Gemini_CLI_SECONDARY_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_166

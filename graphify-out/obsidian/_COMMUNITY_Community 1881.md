@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1881
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_five_openscap_all_passing()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_four_with_openscap_running_but_failures()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_three_baseline_no_openscap()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreContainerHardening]] - code - gateway/tests/test_scorecard_scoring.py
+- [[Skill devsecops_4]] - document - .omp/agents/i-devsecops.md
+- [[i-devsecops_2]] - document - .omp/agents/i-devsecops.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1881
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1174]]
-
-## Top bridge nodes
-- [[TestScoreContainerHardening]] - degree 4, connects to 1 community

@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 697
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Dialogue Adaptations_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Dialogue Techniques_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[EXPERT_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[ElevenLabs v3 Audio Tags_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Episode Closing (Mandatory for OKE)_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Expert Persona_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[HOST_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Input Requirements_72]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Output Format_106]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Persona_56]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Quality Checklist_64]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Role_274]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Socrates — Dialogue Architect_7]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Speaker Definitions_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[System Prompt_56]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[User Prompt Template_24]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[openclawskillsi-socratesSKILL]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[Container Properties]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Extra Hosts]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Health Check_1]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Key Environment Variables]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Logs_2]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Network_1]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Ports]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Related Notes_51]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Resource Limits]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Secrets_2]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Security Hardening_3]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Summary_46]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Volumes_1]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[agentshroud-bot_1]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[agentshroud-bot]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[tmpfs Mounts]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
 
 ## Live Query (requires Dataview plugin)
 

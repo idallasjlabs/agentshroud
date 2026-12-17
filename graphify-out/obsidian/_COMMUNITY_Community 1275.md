@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1275
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Confidence Scoring]] - document - .agents/skills/eightd-root-cause-analysis/references/learning-and-xml.md
-- [[Device Hierarchy]] - document - .agents/skills/eightd-root-cause-analysis/references/learning-and-xml.md
-- [[Knowledge Base Schema]] - document - .agents/skills/eightd-root-cause-analysis/references/learning-and-xml.md
-- [[Learning System (Continuous Improvement)]] - document - .agents/skills/eightd-root-cause-analysis/references/learning-and-xml.md
-- [[Pattern Matching for New Incidents]] - document - .agents/skills/eightd-root-cause-analysis/references/learning-and-xml.md
-- [[What to Extract]] - document - .agents/skills/eightd-root-cause-analysis/references/learning-and-xml.md
-- [[Why This Matters]] - document - .agents/skills/eightd-root-cause-analysis/references/learning-and-xml.md
-- [[XML Configuration File Parsing]] - document - .agents/skills/eightd-root-cause-analysis/references/learning-and-xml.md
-- [[learning-and-xml]] - document - .agents/skills/eightd-root-cause-analysis/references/learning-and-xml.md
+- [[Description_7]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
+- [[Effect]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
+- [[OPENCLAW_DISABLE_HOST_FILESYSTEM_1]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
+- [[OPENCLAW_DISABLE_HOST_FILESYSTEM]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
+- [[Related Notes_35]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
+- [[Set In_3]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
+- [[Value_4]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
 
 ## Live Query (requires Dataview plugin)
 

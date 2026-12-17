@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_tool_acl.py"
+source_file: "gateway/tests/test_output_schema.py"
 type: "code"
-community: "test_tool_acl.py"
-location: "L46"
+community: "Community 255"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tool_aclpy
+  - community/Community_255
 ---
 
 # enforcer()
 
 ## Connections
-- [[ToolACLConfig]] - `uses` [INFERRED]
-- [[ToolACLEnforcer]] - `uses` [INFERRED]
-- [[fixture_77]] - `references` [EXTRACTED]
-- [[test_tool_acl.py]] - `contains` [EXTRACTED]
+- [[OutputSchemaEnforcer]] - `calls` [EXTRACTED]
+- [[test_output_schema.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy
+#graphify/code #graphify/EXTRACTED #community/Community_255

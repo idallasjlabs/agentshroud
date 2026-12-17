@@ -1,17 +1,17 @@
 ---
 source_file: "branding/README.md"
 type: "document"
-community: "AgentShroud Brand Guidelines"
+community: "Community 911"
 location: "L62"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Brand_Guidelines
+  - community/Community_911
 ---
 
 # Don'ts
 
 ## Connections
-- [[Usage Guidelines_2]] - `contains` [EXTRACTED]
+- [[Usage Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines
+#graphify/document #graphify/EXTRACTED #community/Community_911

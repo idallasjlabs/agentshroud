@@ -1,18 +1,17 @@
 ---
 source_file: "scripts/testing/lib.sh"
 type: "code"
-community: "lib.sh"
+community: "Community 921"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/libsh
+  - community/Community_921
 ---
 
 # t_status()
 
 ## Connections
 - [[lib.sh]] - `defines` [EXTRACTED]
-- [[t_finish()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/libsh
+#graphify/code #graphify/EXTRACTED #community/Community_921

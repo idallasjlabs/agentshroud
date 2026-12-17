@@ -1,44 +1,41 @@
 ---
 type: community
-members: 31
+members: 28
 ---
 
 # Community 305
 
-**Members:** 31 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[.opencodeagentsi-ux]] - document - .opencode/agents/i-ux.md
-- [[Alert Prioritization Display_7]] - document - .opencode/agents/i-ux.md
-- [[Anti-Patterns to Flag_27]] - document - .opencode/agents/i-ux.md
-- [[CLI  TUI UX_7]] - document - .opencode/agents/i-ux.md
-- [[CLI UX Rules_7]] - document - .opencode/agents/i-ux.md
-- [[Confirmation Patterns_7]] - document - .opencode/agents/i-ux.md
-- [[Content Organization Patterns_7]] - document - .opencode/agents/i-ux.md
-- [[Contextual Actions_7]] - document - .opencode/agents/i-ux.md
-- [[Core Discipline Discover → Define → Design → Validate_7]] - document - .opencode/agents/i-ux.md
-- [[Dashboard UX_7]] - document - .opencode/agents/i-ux.md
-- [[Data Density Rules_7]] - document - .opencode/agents/i-ux.md
-- [[Dependencies_18]] - document - .opencode/agents/i-ux.md
-- [[Drill-Down Pattern_7]] - document - .opencode/agents/i-ux.md
-- [[Error Message Patterns_7]] - document - .opencode/agents/i-ux.md
-- [[Feedback Loops (response time standards)_7]] - document - .opencode/agents/i-ux.md
-- [[Field Design Rules_7]] - document - .opencode/agents/i-ux.md
-- [[Form UX_7]] - document - .opencode/agents/i-ux.md
-- [[Generic Task Flow Template_7]] - document - .opencode/agents/i-ux.md
-- [[Information Architecture_7]] - document - .opencode/agents/i-ux.md
-- [[Interaction Design Patterns_7]] - document - .opencode/agents/i-ux.md
-- [[Navigation Hierarchy Rules_7]] - document - .opencode/agents/i-ux.md
-- [[Nielsen's 10 Heuristics — GSDE&G Application_7]] - document - .opencode/agents/i-ux.md
-- [[Progressive Disclosure_7]] - document - .opencode/agents/i-ux.md
-- [[Progressive Form Pattern (for multi-step workflows)_7]] - document - .opencode/agents/i-ux.md
-- [[Role_161]] - document - .opencode/agents/i-ux.md
-- [[Rules_29]] - document - .opencode/agents/i-ux.md
-- [[Site Alarm Acknowledgment Flow_7]] - document - .opencode/agents/i-ux.md
-- [[Skill UX Expert (UX)_7]] - document - .opencode/agents/i-ux.md
-- [[Usability Audit Checklist_7]] - document - .opencode/agents/i-ux.md
-- [[User Flow Diagrams_7]] - document - .opencode/agents/i-ux.md
-- [[Wayfinding_7]] - document - .opencode/agents/i-ux.md
+- [[.__post_init__()_1]] - code - gateway/proxy/mcp_proxy.py
+- [[.test_admin_private_data_not_redacted_for_owner()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_admin_private_data_redacted_for_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_clean_params_no_findings()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_clean_result_passes()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_error_result_logged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_fake_system_prompt_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_gateway_contributor_paths_redacted_for_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_identity_override_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_low_confidence_not_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_memory_markers_redacted_for_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_mixed_allowed_blocked_chain()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_nested_injection_caught()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_normal_text_not_flagged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_pii_redacted_in_result()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_private_redaction_emits_privacy_event()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_processing_time_recorded()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_prompt_override_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_result_audit_logged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_result_processing_time()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_special_token_injection()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_tool_result_timestamp_default()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[MCPToolResult]] - code - gateway/proxy/mcp_proxy.py
+- [[Mix of allowed, blocked, and result entries all in one chain.]] - rationale - gateway/tests/test_mcp_proxy.py
+- [[Represents an MCP tool result.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[TestInjectionDetection]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestProcessingTime]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestProxyResultProcessing]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,3 +43,24 @@ members: 31
 TABLE source_file, type FROM #community/Community_305
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 32 edges to [[_COMMUNITY_Community 21]]
+- 32 edges to [[_COMMUNITY_Community 33]]
+- 12 edges to [[_COMMUNITY_Community 299]]
+- 7 edges to [[_COMMUNITY_Community 135]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 228]]
+- 4 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 1089]]
+- 1 edge to [[_COMMUNITY_Community 1336]]
+
+## Top bridge nodes
+- [[MCPToolResult]] - degree 79, connects to 11 communities
+- [[TestProxyResultProcessing]] - degree 23, connects to 6 communities
+- [[TestInjectionDetection]] - degree 22, connects to 6 communities
+- [[TestProcessingTime]] - degree 16, connects to 6 communities
+- [[.test_mixed_allowed_blocked_chain()]] - degree 4, connects to 1 community

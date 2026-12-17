@@ -1,21 +1,19 @@
 ---
 source_file: "gateway/tests/test_image_verifier.py"
 type: "code"
-community: "test_image_verifier.py"
+community: "Community 596"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_image_verifierpy
+  - community/Community_596
 ---
 
 # test_verify_images_mixed()
 
 ## Connections
-- [[_mock_verify()_1]] - `indirect_call` [INFERRED]
-- [[asyncio_65]] - `references` [EXTRACTED]
 - [[test_image_verifier.py]] - `contains` [EXTRACTED]
 - [[verify_images()]] - `calls` [EXTRACTED]
 - [[verify_images one succeeds, one fails → results keyed by ref.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_image_verifierpy
+#graphify/code #graphify/EXTRACTED #community/Community_596

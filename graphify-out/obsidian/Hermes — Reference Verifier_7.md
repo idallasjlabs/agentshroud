@@ -12,13 +12,13 @@ tags:
 # Hermes — Reference Verifier
 
 ## Connections
-- [[Input Requirements_55]] - `contains` [EXTRACTED]
-- [[Output Format_82]] - `contains` [EXTRACTED]
-- [[Persona_47]] - `contains` [EXTRACTED]
-- [[Quality Checklist_53]] - `contains` [EXTRACTED]
-- [[Role_187]] - `contains` [EXTRACTED]
-- [[System Prompt_47]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-hermesSKILL]] - `contains` [EXTRACTED]
+- [[Input Requirements_75]] - `contains` [EXTRACTED]
+- [[Output Format_102]] - `contains` [EXTRACTED]
+- [[Persona_59]] - `contains` [EXTRACTED]
+- [[Quality Checklist_67]] - `contains` [EXTRACTED]
+- [[Role_268]] - `contains` [EXTRACTED]
+- [[SKILL_152]] - `contains` [EXTRACTED]
+- [[SKILL_161]] - `contains` [EXTRACTED]
+- [[System Prompt_59]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_151

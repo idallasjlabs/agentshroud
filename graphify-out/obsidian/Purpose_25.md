@@ -1,17 +1,18 @@
 ---
-source_file: "docs/vault/05 - Dependencies/spacy.md"
+source_file: ".agents/skills/i-ti/README.md"
 type: "document"
-community: "spaCy"
-location: "L16"
+community: "Community 977"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/spaCy
+  - community/Community_977
 ---
 
 # Purpose
 
 ## Connections
-- [[spaCy_1]] - `contains` [EXTRACTED]
+- [[Technical Illustrator (TI)]] - `contains` [EXTRACTED]
+- [[Technical Illustrator (i-ti)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/spaCy
+#graphify/document #graphify/EXTRACTED #community/Community_977

@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1300
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Input Requirements_25]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Output Format_40]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Persona_19]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Quality Checklist_25]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Role_84]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[System Prompt_19]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[User Prompt Template_12]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Vulcan — Subject Matter Auditor_3]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[openclawskillsi-vulcanSKILL]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[Deployment Matrix  (Direct to Prod)_3]] - document - .github/agents/i-cicd.agent.md
+- [[GitHub Actions Best Practices_3]] - document - .github/agents/i-cicd.agent.md
+- [[Quality Gates  (execution order)_3]] - document - .github/agents/i-cicd.agent.md
+- [[Review Flags  (block the merge)_3]] - document - .github/agents/i-cicd.agent.md
+- [[Role_117]] - document - .github/agents/i-cicd.agent.md
+- [[Skill CICD Pipeline Advisor (CICD)_3]] - document - .github/agents/i-cicd.agent.md
+- [[i-cicd.agent]] - document - .github/agents/i-cicd.agent.md
 
 ## Live Query (requires Dataview plugin)
 

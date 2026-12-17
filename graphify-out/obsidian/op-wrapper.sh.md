@@ -1,18 +1,17 @@
 ---
 source_file: "docker/scripts/op-wrapper.sh"
 type: "code"
-community: "1password-skill.sh"
+community: "Community 1942"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/1password-skillsh
+  - community/Community_1942
 ---
 
 # op-wrapper.sh
 
 ## Connections
-- [[op-auth-common.sh]] - `imports_from` [INFERRED]
 - [[op-wrapper.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/1password-skillsh
+#graphify/code #graphify/EXTRACTED #community/Community_1942

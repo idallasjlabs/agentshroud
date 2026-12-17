@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1593
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_approval_decision()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_approval_queue_list()]] - code - gateway/tests/test_main_endpoints.py
-- [[Test approval queue endpoints.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[Test listing pending approvals.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[Test making approval decisions.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[TestApprovalEndpoints]] - code - gateway/tests/test_main_endpoints.py
+- [[Playbook_20]] - document - .github/agents/i-security-scanner.agent.md
+- [[Testing types owned (priority order)_20]] - document - .github/agents/i-security-scanner.agent.md
+- [[i-security-scanner — Security scanner (pre-commit)_2]] - document - .github/agents/i-security-scanner.agent.md
+- [[i-security-scanner.agent]] - document - .github/agents/i-security-scanner.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,13 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1593
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-
-## Top bridge nodes
-- [[.test_approval_decision()]] - degree 4, connects to 2 communities
-- [[.test_approval_queue_list()]] - degree 4, connects to 2 communities
-- [[TestApprovalEndpoints]] - degree 4, connects to 1 community

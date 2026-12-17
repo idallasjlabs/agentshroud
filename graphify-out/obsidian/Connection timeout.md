@@ -1,12 +1,12 @@
 ---
-source_file: "docs/archive/CONNECTION-GUIDE.md"
+source_file: ".agents/agents/icloud.md"
 type: "document"
-community: "AgentShroud Control UI Connection Guide"
-location: "L112"
+community: "Community 316"
+location: "L149"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Control_UI_Connection_Guide
+  - community/Community_316
 ---
 
 # "Connection timeout"
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Troubleshooting_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Control_UI_Connection_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_316

@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/agents/hermes-soul.md"
 type: "document"
-community: "hermes/SOUL.md"
+community: "Community 647"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/hermes/SOULmd
+  - community/Community_647
 ---
 
 # AgentShroud Hermes System Identity (agents/hermes-soul.md)
 
 ## Connections
 - [[Agents Folder README]] - `references` [INFERRED]
-- [[hermesSOUL]] - `semantically_similar_to` [INFERRED]
+- [[SOUL_2]] - `semantically_similar_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/hermes/SOULmd
+#graphify/document #graphify/INFERRED #community/Community_647

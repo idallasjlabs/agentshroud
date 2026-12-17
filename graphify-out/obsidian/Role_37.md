@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-data.agent.md"
+source_file: ".agents/agents/socrates.md"
 type: "document"
-community: "Skill: Data Validation (DATA-VAL)"
-location: "L13"
+community: "Community 577"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Data_Validation_DATA-VAL
+  - community/Community_577
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_5]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL
+#graphify/document #graphify/EXTRACTED #community/Community_577

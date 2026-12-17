@@ -1,27 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/ssh_config.py.md"
 type: "document"
-community: "ssh_config.py"
-location: "L10"
+community: "Community 945"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ssh_configpy
+  - community/Community_945
 ---
 
-# ssh_config.py
+# ssh_config.py.md
 
 ## Connections
-- [[Config Keys Read_1]] - `contains` [EXTRACTED]
-- [[Environment Variables Used_1]] - `contains` [EXTRACTED]
-- [[Imports From  Exports To_1]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_5]] - `contains` [EXTRACTED]
-- [[Known Issues  Notes_1]] - `contains` [EXTRACTED]
-- [[Purpose_6]] - `contains` [EXTRACTED]
-- [[Related_6]] - `contains` [EXTRACTED]
-- [[Responsibilities_5]] - `contains` [EXTRACTED]
-- [[SSHConfig Fields]] - `contains` [EXTRACTED]
-- [[SSHHostConfig Fields]] - `contains` [EXTRACTED]
-- [[ssh_config.py]] - `contains` [EXTRACTED]
+- [[ssh_config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ssh_configpy
+#graphify/document #graphify/EXTRACTED #community/Community_945

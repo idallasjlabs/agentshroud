@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 885
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Guardrails_5]] - document - .github/agents/i-crpr.agent.md
-- [[Invocation_2]] - document - .github/agents/i-crpr.agent.md
-- [[Role_20]] - document - .github/agents/i-crpr.agent.md
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_2]] - document - .github/agents/i-crpr.agent.md
-- [[Step 0 — Pre-flight checks_2]] - document - .github/agents/i-crpr.agent.md
-- [[Step 1 — Check for an in-progress merge_2]] - document - .github/agents/i-crpr.agent.md
-- [[Step 2 — Merge without committing_2]] - document - .github/agents/i-crpr.agent.md
-- [[Step 3 — Audit the pending merge_2]] - document - .github/agents/i-crpr.agent.md
-- [[Step 3a — Present and resolve confirmed regressions_2]] - document - .github/agents/i-crpr.agent.md
-- [[Step 3b — Re-audit to confirm clean_2]] - document - .github/agents/i-crpr.agent.md
-- [[Step 3c — Commit the merge_2]] - document - .github/agents/i-crpr.agent.md
-- [[Step 4 — Push the branch_2]] - document - .github/agents/i-crpr.agent.md
-- [[Step 5 — Generate the PR description_2]] - document - .github/agents/i-crpr.agent.md
-- [[Step 6 — Create the PR_2]] - document - .github/agents/i-crpr.agent.md
-- [[i-crpr.agent]] - document - .github/agents/i-crpr.agent.md
+- [[HERMES_HOME]] - code - docker/bots/hermes/start.sh
+- [[HOME]] - code - docker/bots/hermes/start.sh
+- [[XDG_CACHE_HOME]] - code - docker/bots/hermes/start.sh
+- [[XDG_DATA_HOME]] - code - docker/bots/hermes/start.sh
+- [[XDG_STATE_HOME]] - code - docker/bots/hermes/start.sh
+- [[_email_owner()]] - code - docker/bots/hermes/start.sh
+- [[_release_telegram_lock()]] - code - docker/bots/hermes/start.sh
+- [[_telegram_bot_token()]] - code - docker/bots/hermes/start.sh
+- [[_telegram_get_me_ready()]] - code - docker/bots/hermes/start.sh
+- [[_telegram_send()]] - code - docker/bots/hermes/start.sh
+- [[_telegram_send_photo()]] - code - docker/bots/hermes/start.sh
+- [[start.sh]] - code - docker/bots/hermes/start.sh
+- [[start.sh script]] - code - docker/bots/hermes/start.sh
 
 ## Live Query (requires Dataview plugin)
 

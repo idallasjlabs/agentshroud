@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: ".test_custom_patterns"
+community: "Community 881"
 location: "L441"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_custom_patterns
+  - community/Community_881
 ---
 
 # Test adding custom filter patterns.
 
 ## Connections
-- [[dot-test_custom_patterns()]] - `rationale_for` [EXTRACTED]
+- [[.test_custom_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_custom_patterns
+#graphify/rationale #graphify/EXTRACTED #community/Community_881

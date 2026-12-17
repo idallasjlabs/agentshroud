@@ -1,75 +1,63 @@
 ---
 type: community
-members: 62
+members: 50
 ---
 
 # Community 82
 
-**Members:** 62 nodes
+**Members:** 50 nodes
 
 ## Members
-- [[A healthy 200 message body must NOT be failed over.]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[A real production incident a stalled chunked response from a local model…]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[Failover for a qwen3 local ref must dispatch to LM Studio (not Ollama, which…]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[HTTP 200 with an overloaded_error body must trigger local failover.]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[HTTP 529 with an overloaded_error body must trigger local failover.]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[Same freeze, but on the HTTPError branch's e.read() — also moved off the event…]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[Tests for the cloud→local quota failover orchestrator in LLMProxy.]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[Updated 2026-06-15 a plain 429 that escaped the upstream retry loop NOW…]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[Without the interactive flag the 3-retry loop is unchanged (guards the hermes-…]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[_call_proxy()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[_no_sleep()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[_slow_read()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[asyncio_16]] - code
-- [[canary()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[canary()_1]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[close()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[fake_urlopen()_16]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[fake_urlopen()_17]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[fake_urlopen()_18]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[fake_urlopen()_19]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[make_proxy()_1]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_1]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_2]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_3]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_4]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_5]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_6]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_7]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_8]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_9]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_10]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_11]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_12]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_13]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_14]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_15]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_urlopen()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_urlopen()_1]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[read()_2]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_already_local_request_does_not_failover()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_failover_notification_cooldown()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_failover_notification_distinguishes_translated_vs_not()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_failover_routes_qwen3_to_lm_studio_with_normalized_model()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_forward_request_default_still_retries_429()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_forward_request_interactive_header_skips_retries()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_forward_request_slow_http_error_read_does_not_block_event_loop()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_forward_request_slow_read_does_not_block_event_loop()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_llm_proxy_failover.py]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_per_request_opt_out_header_skips_failover()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_anthropic_overloaded_529()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_anthropic_overloaded_http200()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_anthropic_quota_success()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_flag_off_returns_429()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_gemini_ollama_down_no_false_notice()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_gemini_quota_success()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_gemini_streaming_passthrough()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_gemini_tools_passthrough()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_ollama_unreachable_returns_original_429()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_openai_quota_dropin()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_normal_200_passthrough_untouched()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_post_retry_429_now_failovers()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[x-agentshroud-interactive 1 → the first 429 returns immediately (no 2s4s8s…]] - rationale - gateway/tests/test_llm_proxy_failover.py
+- [[.__ge__()]] - code - gateway/proxy/mcp_config.py
+- [[.__gt__()]] - code - gateway/proxy/mcp_config.py
+- [[.__le__()]] - code - gateway/proxy/mcp_config.py
+- [[.__lt__()]] - code - gateway/proxy/mcp_config.py
+- [[.level_value()]] - code - gateway/proxy/mcp_config.py
+- [[.test_admin_ge_read()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_all_pass()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_allowed_agent()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_clamp_high()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_clamp_low()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_combined_blocks_private_data_parameter()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_default_trust_is_1()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_default_write()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_denied_agent()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_disabled_server()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_execute_lt_admin()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_explicit_config()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_full_access()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_level_values()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_no_limit_always_allowed()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_not_in_allowlist()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_pattern_delete()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_pattern_list()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_pattern_read()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_pattern_sensitive()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_permission_denied()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_rate_limit_enforced()_1]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_rate_limit_per_agent()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_read_le_read()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_read_lt_write()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_server_denied_stops_early()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_set_and_get()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_trust_0_read_only()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_trust_1_write()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_trust_2_execute()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_trust_3_admin()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_trust_sufficient_for_server()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_trust_too_low_for_server()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_unknown_server_default_allow()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_write_lt_execute()]] - code - gateway/tests/test_mcp_permissions.py
+- [[PermissionLevel]] - code - gateway/proxy/mcp_config.py
+- [[TestCheckAll]] - code - gateway/tests/test_mcp_permissions.py
+- [[TestInferPermission]] - code - gateway/tests/test_mcp_permissions.py
+- [[TestPermissionLevel]] - code - gateway/tests/test_mcp_permissions.py
+- [[TestRateLimiting_1]] - code - gateway/tests/test_mcp_permissions.py
+- [[TestServerAccess]] - code - gateway/tests/test_mcp_permissions.py
+- [[TestTrustLevels]] - code - gateway/tests/test_mcp_permissions.py
+- [[TestTrustMapping]] - code - gateway/tests/test_mcp_permissions.py
+- [[mgr()_1]] - code - gateway/tests/test_mcp_permissions.py
+- [[test_mcp_permissions.py]] - code - gateway/tests/test_mcp_permissions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -79,9 +67,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 42 edges to [[_COMMUNITY_Community 21]]
+- 18 edges to [[_COMMUNITY_Community 79]]
+- 17 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 305]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 451]]
+- 1 edge to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 1089]]
+- 1 edge to [[_COMMUNITY_Community 228]]
+- 1 edge to [[_COMMUNITY_Community 1336]]
 
 ## Top bridge nodes
-- [[test_llm_proxy_failover.py]] - degree 27, connects to 2 communities
-- [[make_proxy()_1]] - degree 23, connects to 1 community
+- [[PermissionLevel]] - degree 71, connects to 11 communities
+- [[test_mcp_permissions.py]] - degree 15, connects to 3 communities
+- [[TestServerAccess]] - degree 13, connects to 2 communities
+- [[TestPermissionLevel]] - degree 12, connects to 2 communities
+- [[TestInferPermission]] - degree 12, connects to 2 communities

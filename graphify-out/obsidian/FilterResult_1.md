@@ -1,21 +1,23 @@
 ---
-source_file: "gateway/security/outbound_filter.py"
+source_file: "gateway/security/xml_leak_filter.py"
 type: "code"
-community: "OutboundInfoFilter"
-location: "L54"
+community: "Community 356"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutboundInfoFilter
+  - community/Community_356
 ---
 
 # FilterResult
 
 ## Connections
-- [[dot-filter_response()_2]] - `calls` [EXTRACTED]
-- [[Result of filtering agent response content.]] - `rationale_for` [EXTRACTED]
-- [[SecurityPipeline]] - `uses` [INFERRED]
-- [[outbound_filter.py]] - `contains` [EXTRACTED]
-- [[pipeline.py]] - `imports` [EXTRACTED]
+- [[.filter_response()_2]] - `references` [EXTRACTED]
+- [[.scan_command_injection()]] - `references` [EXTRACTED]
+- [[Result from XML leak filtering.]] - `rationale_for` [EXTRACTED]
+- [[TestCommandInjectionScan]] - `uses` [INFERRED]
+- [[TestXMLLeakFilter]] - `uses` [INFERRED]
+- [[test_xml_leak_filter.py]] - `imports` [EXTRACTED]
+- [[xml_leak_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutboundInfoFilter
+#graphify/code #graphify/EXTRACTED #community/Community_356

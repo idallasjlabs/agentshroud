@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-mc/SKILL.md"
+source_file: ".cursor/agents/i-mc.md"
 type: "document"
-community: "GSDE&G Development Master Checklist"
-location: "L16"
+community: "Community 942"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GSDEG_Development_Master_Checklist
+  - community/Community_942
 ---
 
 # Phase 2 · TDD  → `tdd/SKILL.md`
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GSDE&G Development Master Checklist_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist
+#graphify/document #graphify/EXTRACTED #community/Community_942

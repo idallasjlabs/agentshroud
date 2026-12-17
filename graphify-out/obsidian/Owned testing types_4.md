@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-security-scanner/SKILL.md"
 type: "document"
-community: "Community 1806"
+community: "Community 1628"
 location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1806
+  - community/Community_1628
 ---
 
 # Owned testing types
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Security scanning (Pre-commit)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1806
+#graphify/document #graphify/EXTRACTED #community/Community_1628

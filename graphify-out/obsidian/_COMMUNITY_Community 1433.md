@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1433
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.opencodeagentsmnemosyne]] - document - .opencode/agents/mnemosyne.md
-- [[Input Requirements_48]] - document - .opencode/agents/mnemosyne.md
-- [[Mnemosyne — Retention Engineer_6]] - document - .opencode/agents/mnemosyne.md
-- [[Output Format_63]] - document - .opencode/agents/mnemosyne.md
-- [[Persona_42]] - document - .opencode/agents/mnemosyne.md
-- [[Quality Checklist_48]] - document - .opencode/agents/mnemosyne.md
-- [[Role_114]] - document - .opencode/agents/mnemosyne.md
-- [[System Prompt_42]] - document - .opencode/agents/mnemosyne.md
+- [[MCP Auth Reset (MCPM-AUTH-RESET)_1]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
+- [[Purpose_53]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
+- [[README_58]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
+- [[Related Skills_71]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
+- [[Usage_75]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
 
 ## Live Query (requires Dataview plugin)
 

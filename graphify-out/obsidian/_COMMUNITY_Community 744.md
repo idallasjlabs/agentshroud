@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 744
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Config Keys Read]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Environment Variables Used]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Extended v0.8.0 Modules]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[FileSandbox Configuration (hardcoded in __init__)]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Imports From  Exports To]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Key Classes  Functions]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Known Issues  Notes]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Memory Security]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[P1 Core Guards]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Purpose]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Related]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Responsibilities]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Security Modules Initialized]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Tool Security]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[middleware.py_1]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[middleware.py]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[process_request Flow]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 13 — QUICK REFERENCE CARD_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 8 — DATA FLOW_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 9 — ERROR CATALOG_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SKILL_183]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[System Audit & Documentation_7]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +30,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_744
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[middleware.py]] - degree 2, connects to 1 community

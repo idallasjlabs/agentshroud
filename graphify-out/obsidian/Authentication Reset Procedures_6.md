@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-mcpm-auth-reset/SKILL.md"
+source_file: "docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md"
 type: "document"
-community: "Community 833"
-location: "L29"
+community: "Community 211"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_833
+  - community/Community_211
 ---
 
 # Authentication Reset Procedures
@@ -15,6 +15,6 @@ tags:
 - [[1. GitHub MCP Authentication Reset_6]] - `contains` [EXTRACTED]
 - [[2. Atlassian MCP Authentication Reset_6]] - `contains` [EXTRACTED]
 - [[3. AWS API MCP Authentication Reset_6]] - `contains` [EXTRACTED]
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_7]] - `contains` [EXTRACTED]
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_833
+#graphify/document #graphify/EXTRACTED #community/Community_211

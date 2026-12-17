@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/tests/test_chat_completions_alias.py"
+source_file: "gateway/tests/test_channel_ownership.py"
 type: "code"
-community: "app"
-location: "L27"
+community: "Community 131"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_131
 ---
 
 # client()
 
 ## Connections
-- [[AsyncMock]] - `calls` [INFERRED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_38]] - `references` [EXTRACTED]
-- [[test_chat_completions_alias.py]] - `contains` [EXTRACTED]
+- [[test_channel_ownership.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/Community_131

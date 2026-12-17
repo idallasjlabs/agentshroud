@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SECURITY-ANALYSIS.md"
+source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "AgentShroud Security Analysis & Hardening"
-location: "L367"
+community: "Community 171"
+location: "L530"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Analysis__Hardening
+  - community/Community_171
 ---
 
 # Security Checklist
 
 ## Connections
-- [[AgentShroud Security Analysis & Hardening]] - `contains` [EXTRACTED]
+- [[Quick Reference_11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Analysis__Hardening
+#graphify/document #graphify/EXTRACTED #community/Community_171

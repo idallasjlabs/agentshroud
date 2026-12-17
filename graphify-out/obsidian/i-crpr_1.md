@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-crpr.md"
 type: "document"
-community: "Community 1303"
+community: "Community 736"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1303
+  - community/Community_736
 ---
 
 # i-crpr.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1303
+#graphify/document #graphify/EXTRACTED #community/Community_736

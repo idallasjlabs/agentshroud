@@ -1,27 +1,27 @@
 ---
 source_file: ".agents/agents/i-ti.md"
 type: "document"
-community: "Skill: Technical Illustrator (TI)"
+community: "Community 437"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Technical_Illustrator_TI
+  - community/Community_437
 ---
 
 # Skill: Technical Illustrator (TI)
 
 ## Connections
-- [[dot-agentsagentsi-ti]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_38]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_4]] - `contains` [EXTRACTED]
 - [[Brand Theme Block (Mermaid)]] - `contains` [EXTRACTED]
 - [[Core Discipline Understand → Diagram → Validate → Export]] - `contains` [EXTRACTED]
-- [[Dependencies_33]] - `contains` [EXTRACTED]
+- [[Dependencies_2]] - `contains` [EXTRACTED]
 - [[Diagram Types and Data Lakehouse Examples]] - `contains` [EXTRACTED]
 - [[File and Directory Conventions]] - `contains` [EXTRACTED]
 - [[Rendering and Export]] - `contains` [EXTRACTED]
-- [[Role_171]] - `contains` [EXTRACTED]
-- [[Rules_39]] - `contains` [EXTRACTED]
-- [[Validation Checklist_16]] - `contains` [EXTRACTED]
+- [[Role_31]] - `contains` [EXTRACTED]
+- [[Rules_4]] - `contains` [EXTRACTED]
+- [[Validation Checklist_1]] - `contains` [EXTRACTED]
+- [[i-ti]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI
+#graphify/document #graphify/EXTRACTED #community/Community_437

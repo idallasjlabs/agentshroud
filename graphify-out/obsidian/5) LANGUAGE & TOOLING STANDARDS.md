@@ -1,12 +1,12 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 1657"
+community: "Community 276"
 location: "L338"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1657
+  - community/Community_276
 ---
 
 # 5) LANGUAGE & TOOLING STANDARDS
@@ -17,4 +17,4 @@ tags:
 - [[Provisioning philosophy]] - `contains` [EXTRACTED]
 - [[Python]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1657
+#graphify/document #graphify/EXTRACTED #community/Community_276

@@ -1,20 +1,23 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
+community: "Community 54"
 location: "L4712"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_telegram_proxy_outboundpy
+  - graphify/INFERRED
+  - community/Community_54
 ---
 
 # TestEgressBannerRedactionNoOwnerNotice
 
 ## Connections
-- [[dot-test_redaction_silent_no_owner_notice()]] - `method` [EXTRACTED]
-- [[Outbound filter must redact egress banners but NOT call…]] - `rationale_for` [EXTRACTED]
+- [[.test_redaction_silent_no_owner_notice()]] - `method` [EXTRACTED]
+- [[CollaboratorActivityTracker]] - `uses` [INFERRED]
+- [[Outbound filter must redact egress banners but NOT call _send_owner_admin_notice]] - `rationale_for` [EXTRACTED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/INFERRED #community/Community_54

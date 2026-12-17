@@ -1,18 +1,18 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Added"
-location: "L954"
+community: "Community 532"
+location: "L955"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Added
+  - community/Community_532
 ---
 
 # P1: HTTP CONNECT Proxy (PR #24)
 
 ## Connections
-- [[Added_2]] - `contains` [EXTRACTED]
-- [[Added_6]] - `contains` [EXTRACTED]
+- [[Added]] - `contains` [EXTRACTED]
+- [[Added_11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Added
+#graphify/document #graphify/EXTRACTED #community/Community_532

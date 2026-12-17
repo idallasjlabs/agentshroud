@@ -1,17 +1,17 @@
 ---
 source_file: "docs/security/SECURITY_SCRIPTS_REFERENCE.md"
 type: "document"
-community: "AgentShroud Security Scripts Reference"
+community: "Community 448"
 location: "L295"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Scripts_Reference
+  - community/Community_448
 ---
 
 # killswitch.sh doesn't confirm
 
 ## Connections
-- [[Troubleshooting_54]] - `contains` [EXTRACTED]
+- [[Troubleshooting_43]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Scripts_Reference
+#graphify/document #graphify/EXTRACTED #community/Community_448

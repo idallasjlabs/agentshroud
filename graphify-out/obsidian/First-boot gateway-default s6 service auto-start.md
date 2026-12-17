@@ -1,17 +1,14 @@
 ---
 source_file: "docker/bots/hermes/init-config.sh"
 type: "rationale"
-community: "start.sh"
+community: "Community 2223"
 location: "L22-L44"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/startsh
+  - community/Community_2223
 ---
 
 # First-boot gateway-default s6 service auto-start
 
-## Connections
-- [[init-config.sh]] - `implements` [EXTRACTED]
-
-#graphify/rationale #graphify/EXTRACTED #community/startsh
+#graphify/rationale #graphify/EXTRACTED #community/Community_2223

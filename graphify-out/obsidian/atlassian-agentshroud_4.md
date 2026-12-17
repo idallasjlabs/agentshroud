@@ -1,18 +1,18 @@
 ---
-source_file: ".omp/mcp.json"
+source_file: ".pi/mcp.json"
 type: "code"
-community: ".omp/mcp.json"
+community: "Community 524"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/omp/mcpjson
+  - community/Community_524
 ---
 
 # atlassian-agentshroud
 
 ## Connections
-- [[dot-llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh_3]] - `references` [EXTRACTED]
-- [[dot-ompmcp.json]] - `contains` [EXTRACTED]
+- [[.llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh_4]] - `references` [EXTRACTED]
+- [[mcp.json_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/omp/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_524

@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-ti/README.md"
+source_file: "docker/config/openclaw/skills/i-ti/README.md"
 type: "document"
-community: "Technical Illustrator (i-ti)"
+community: "Community 1484"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Illustrator_i-ti
+  - community/Community_1484
 ---
 
 # Technical Illustrator (TI)
 
 ## Connections
-- [[Purpose_190]] - `contains` [EXTRACTED]
-- [[Related Skills_129]] - `contains` [EXTRACTED]
-- [[Usage_142]] - `contains` [EXTRACTED]
-- [[hermesskillsi-tiREADME]] - `contains` [EXTRACTED]
+- [[Purpose_108]] - `contains` [EXTRACTED]
+- [[README_113]] - `contains` [EXTRACTED]
+- [[Related Skills_132]] - `contains` [EXTRACTED]
+- [[Usage_134]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_i-ti
+#graphify/document #graphify/EXTRACTED #community/Community_1484

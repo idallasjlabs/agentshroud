@@ -1,23 +1,18 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "asyncio"
+community: "Community 27"
 location: "L1466"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_27
 ---
 
 # test_call_agent_uses_structured_timeout()
 
 ## Connections
-- [[__aenter__()_7]] - `contains` [EXTRACTED]
-- [[__aexit__()_2]] - `contains` [EXTRACTED]
-- [[__init__()_9]] - `contains` [EXTRACTED]
-- [[_call_agent_stream must pass a structured httpx.Timeout to AsyncClient. The…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_45]] - `references` [EXTRACTED]
-- [[stream()]] - `contains` [EXTRACTED]
+- [[_call_agent_stream must pass a structured httpx.Timeout to AsyncClient.      The]] - `rationale_for` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/Community_27

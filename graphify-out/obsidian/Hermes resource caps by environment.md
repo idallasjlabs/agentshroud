@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/run-standalone.sh"
 type: "rationale"
-community: "AGENTSHROUD_ENV auto-detected from invoking account"
+community: "Community 2119"
 location: "docker/bots/hermes/run-standalone.sh:84"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AGENTSHROUD_ENV_auto-detected_from_invoking_account
+  - community/Community_2119
 ---
 
 # Hermes resource caps by environment
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AGENTSHROUD_ENV auto-detected from invoking account]] - `shares_data_with` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AGENTSHROUD_ENV_auto-detected_from_invoking_account
+#graphify/rationale #graphify/EXTRACTED #community/Community_2119

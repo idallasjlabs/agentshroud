@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "rationale"
-community: "Community 211"
+community: "Community 38"
 location: "L339"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_38
 ---
 
 # Unit tests for SSHProxy.validate_write_file().
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSSHProxyValidateWriteFile]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_211
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

@@ -1,18 +1,17 @@
 ---
-source_file: "docs/setup/OPENCLAW_SSH_SETUP.md"
+source_file: "docs/vault/02 - Modules/Other/ssh_proxy.py.md"
 type: "document"
-community: "OpenClaw Bot SSH Configuration"
-location: "L89"
+community: "Community 1140"
+location: "L45"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenClaw_Bot_SSH_Configuration
+  - community/Community_1140
 ---
 
 # Configured Hosts
 
 ## Connections
-- [[Raspberry Pi (pi-dev)]] - `contains` [EXTRACTED]
-- [[SSH Configuration Details]] - `contains` [EXTRACTED]
+- [[ssh_proxy.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenClaw_Bot_SSH_Configuration
+#graphify/document #graphify/EXTRACTED #community/Community_1140

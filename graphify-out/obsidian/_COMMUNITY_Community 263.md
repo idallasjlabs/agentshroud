@@ -1,45 +1,43 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 263
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[1. GitHub MCP Authentication Reset_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[2. Atlassian MCP Authentication Reset_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[3. AWS API MCP Authentication Reset_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Credentials_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Token expired (SSO)_3]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Unable to locate credentials_3]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Atlassian OAuth_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Atlassian OAuth flow failed_3]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Authentication Reset Procedures_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub PAT_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub Bad credentials_3]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub Docker image not found_3]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[If Using SSO_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Manual Re-authentication_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Option A Default AWS Profile_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Option B Named Profile_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Related Skills_96]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Role_146]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Security Best Practices_3]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 1 Generate New Personal Access Token_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 2 Update .env File_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 3 Verify Authentication_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 4 Restart Claude Code_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Troubleshooting_30]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Usage_103]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verification Checklist_3]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verify Authentication_4]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verify Authentication_5]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[When Authentication Expires_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[When to Invoke_10]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[hermesskillsi-mcpm-auth-resetSKILL]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
+- [[Action requires approval but none granted_3]] - document - .github/agents/i-browser.agent.md
+- [[Browser timeout_3]] - document - .github/agents/i-browser.agent.md
+- [[CAPTCHA detected_3]] - document - .github/agents/i-browser.agent.md
+- [[Rate limit exceeded_3]] - document - .github/agents/i-browser.agent.md
+- [[URL not in allowlist_3]] - document - .github/agents/i-browser.agent.md
+- [[1. Always Specify Risk Level_3]] - document - .github/agents/i-browser.agent.md
+- [[2. Use Allowlisting Liberally_3]] - document - .github/agents/i-browser.agent.md
+- [[3. Take Screenshots for Audit Trail_3]] - document - .github/agents/i-browser.agent.md
+- [[4. Handle CAPTCHAs Gracefully_3]] - document - .github/agents/i-browser.agent.md
+- [[5. Never Extract Credentials_3]] - document - .github/agents/i-browser.agent.md
+- [[Approval Integration_3]] - document - .github/agents/i-browser.agent.md
+- [[Audit Logging_3]] - document - .github/agents/i-browser.agent.md
+- [[Best Practices_6]] - document - .github/agents/i-browser.agent.md
+- [[Browser — Secure Browser Automation_4]] - document - .github/agents/i-browser.agent.md
+- [[Click Element_3]] - document - .github/agents/i-browser.agent.md
+- [[Core Security Principles_3]] - document - .github/agents/i-browser.agent.md
+- [[Example Apple ID Creation (Semi-Automated)_3]] - document - .github/agents/i-browser.agent.md
+- [[Extract Data_3]] - document - .github/agents/i-browser.agent.md
+- [[Fetch JavaScript-Heavy Page (Node.js)_3]] - document - .github/agents/i-browser.agent.md
+- [[Fill Form_3]] - document - .github/agents/i-browser.agent.md
+- [[Limitations_3]] - document - .github/agents/i-browser.agent.md
+- [[Navigate to URL_3]] - document - .github/agents/i-browser.agent.md
+- [[Risk Levels_3]] - document - .github/agents/i-browser.agent.md
+- [[Security Architecture_3]] - document - .github/agents/i-browser.agent.md
+- [[Security Configuration_3]] - document - .github/agents/i-browser.agent.md
+- [[Security Guarantees_3]] - document - .github/agents/i-browser.agent.md
+- [[Take Screenshot_3]] - document - .github/agents/i-browser.agent.md
+- [[Troubleshooting_13]] - document - .github/agents/i-browser.agent.md
+- [[Usage_47]] - document - .github/agents/i-browser.agent.md
+- [[i-browser.agent]] - document - .github/agents/i-browser.agent.md
 
 ## Live Query (requires Dataview plugin)
 

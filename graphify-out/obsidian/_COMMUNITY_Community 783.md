@@ -15,15 +15,15 @@ members: 16
 - [[5. Reading List Queue]] - document - browser-extension/README.md
 - [[Browser Extension]] - document - browser-extension/README.md
 - [[Browser Support]] - document - browser-extension/README.md
-- [[Features_4]] - document - browser-extension/README.md
+- [[Features]] - document - browser-extension/README.md
 - [[ForwardRequest handler (forward endpoint)]] - code - gateway/ingest_api/routes/forward.py
 - [[Gateway wiring]] - document - browser-extension/README.md
 - [[Privacy Features]] - document - browser-extension/README.md
+- [[README_39]] - document - browser-extension/README.md
 - [[Safari]] - document - browser-extension/README.md
-- [[Structure_1]] - document - browser-extension/README.md
-- [[Tests_8]] - document - browser-extension/README.md
+- [[Structure]] - document - browser-extension/README.md
+- [[Tests_6]] - document - browser-extension/README.md
 - [[browser-extension package.json (Jest test harness)]] - code - browser-extension/package.json
-- [[browser-extensionREADME]] - document - browser-extension/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,9 +33,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 421]]
 - 1 edge to [[_COMMUNITY_Community 605]]
+- 1 edge to [[_COMMUNITY_Community 421]]
 
 ## Top bridge nodes
 - [[Browser Extension]] - degree 6, connects to 1 community
-- [[browser-extensionREADME]] - degree 4, connects to 1 community
+- [[README_39]] - degree 4, connects to 1 community

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1677
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Project Management (PM)]] - document - docker/config/hermes/skills/i-pm/README.md
-- [[Purpose_127]] - document - docker/config/hermes/skills/i-pm/README.md
-- [[Related Skills_57]] - document - docker/config/hermes/skills/i-pm/README.md
-- [[Usage_67]] - document - docker/config/hermes/skills/i-pm/README.md
-- [[hermesskillsi-pmREADME]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[alert_critical()]] - code - docker/scripts/security-entrypoint.sh
+- [[log()_1]] - code - docker/scripts/security-entrypoint.sh
+- [[security-entrypoint.sh]] - code - docker/scripts/security-entrypoint.sh
+- [[security-entrypoint.sh script]] - code - docker/scripts/security-entrypoint.sh
 
 ## Live Query (requires Dataview plugin)
 

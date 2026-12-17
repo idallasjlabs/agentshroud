@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Architecture Overview"
-location: "L10"
+community: "Community 1063"
+location: "L263"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overview
+  - community/Community_1063
 ---
 
 # Summary
 
 ## Connections
-- [[Architecture Overview]] - `contains` [EXTRACTED]
+- [[1.5.0 A2A Governance (2026-08-14)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overview
+#graphify/document #graphify/EXTRACTED #community/Community_1063

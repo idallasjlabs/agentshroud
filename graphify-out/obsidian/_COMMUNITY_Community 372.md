@@ -1,40 +1,39 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # Community 372
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[.cursoragentsi-mm]] - document - .cursor/agents/i-mm.md
-- [[Anti-Patterns to Flag_33]] - document - .cursor/agents/i-mm.md
-- [[Brainstorming Session Map_3]] - document - .cursor/agents/i-mm.md
-- [[Core Discipline Frame → Structure → Generate → Validate_3]] - document - .cursor/agents/i-mm.md
-- [[Curriculum Design (with `i-atlas`)_3]] - document - .cursor/agents/i-mm.md
-- [[Decision Tree Map_3]] - document - .cursor/agents/i-mm.md
-- [[Dependencies_24]] - document - .cursor/agents/i-mm.md
-- [[Example FODL Pipeline Overview_3]] - document - .cursor/agents/i-mm.md
-- [[Export and Sharing Conventions_3]] - document - .cursor/agents/i-mm.md
-- [[Hierarchy Design — Outline First_3]] - document - .cursor/agents/i-mm.md
-- [[Invocation Pattern_3]] - document - .cursor/agents/i-mm.md
-- [[Knowledge Map (PKE  OKE integration)_3]] - document - .cursor/agents/i-mm.md
-- [[MCP Tool markmap-mcp-server_3]] - document - .cursor/agents/i-mm.md
-- [[MCP Tool xmind-generator-mcp_3]] - document - .cursor/agents/i-mm.md
-- [[Markdown-to-Mindmap Conversion_3]] - document - .cursor/agents/i-mm.md
-- [[Markmap Generation via MCP_3]] - document - .cursor/agents/i-mm.md
-- [[Markmap Invocation Pattern_3]] - document - .cursor/agents/i-mm.md
-- [[Markmap Source Format_3]] - document - .cursor/agents/i-mm.md
-- [[Outline Template_3]] - document - .cursor/agents/i-mm.md
-- [[Project Planning Map_3]] - document - .cursor/agents/i-mm.md
-- [[Role_179]] - document - .cursor/agents/i-mm.md
-- [[Rules_35]] - document - .cursor/agents/i-mm.md
-- [[Skill Mindmap Architect (MM)_3]] - document - .cursor/agents/i-mm.md
-- [[Use Case Patterns_3]] - document - .cursor/agents/i-mm.md
-- [[Validation Checklist_8]] - document - .cursor/agents/i-mm.md
-- [[When to Use Mindmaps vs Other Formats_3]] - document - .cursor/agents/i-mm.md
-- [[XMind Generation via MCP_3]] - document - .cursor/agents/i-mm.md
+- [[.age_days()]] - code - gateway/security/key_rotation.py
+- [[.is_in_grace_period()]] - code - gateway/security/key_rotation.py
+- [[.manager()]] - code - gateway/tests/test_key_rotation.py
+- [[.sample_credential()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_age_calculation()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_get_credential_status()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_get_health_score_all_healthy()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_get_health_score_mixed_states()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_grace_period_tracking()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_register_credential()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_should_warn()]] - code - gateway/tests/test_key_rotation.py
+- [[Age of credential in days.]] - rationale - gateway/security/key_rotation.py
+- [[Create a manager with test configuration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Create a sample credential for testing.]] - rationale - gateway/tests/test_key_rotation.py
+- [[CredentialInfo]] - code - gateway/security/key_rotation.py
+- [[Information about a managed credential.]] - rationale - gateway/security/key_rotation.py
+- [[Test credential age calculation.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test credential registration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test credential status reporting.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test grace period status tracking.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test health score calculation with all healthy credentials.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test health score with mixed credential states.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test key rotation manager functionality.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test warning threshold calculation.]] - rationale - gateway/tests/test_key_rotation.py
+- [[TestKeyRotationManager]] - code - gateway/tests/test_key_rotation.py
+- [[Whether credential is currently in grace period.]] - rationale - gateway/security/key_rotation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +41,18 @@ members: 27
 TABLE source_file, type FROM #community/Community_372
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 18 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 444]]
+- 5 edges to [[_COMMUNITY_Community 793]]
+- 5 edges to [[_COMMUNITY_Community 487]]
+- 3 edges to [[_COMMUNITY_Community 457]]
+- 1 edge to [[_COMMUNITY_Community 1557]]
+
+## Top bridge nodes
+- [[CredentialInfo]] - degree 35, connects to 6 communities
+- [[TestKeyRotationManager]] - degree 15, connects to 3 communities
+- [[.manager()]] - degree 4, connects to 2 communities
+- [[.test_should_warn()]] - degree 4, connects to 1 community
+- [[.test_age_calculation()]] - degree 3, connects to 1 community

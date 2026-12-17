@@ -1,19 +1,19 @@
 ---
 source_file: "docs/integrations/README.md"
 type: "document"
-community: "Integrations Documentation"
+community: "Community 1636"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Integrations_Documentation
+  - community/Community_1636
 ---
 
 # Integrations Documentation
 
 ## Connections
-- [[Current Status_6]] - `contains` [EXTRACTED]
+- [[Current Status_4]] - `contains` [EXTRACTED]
 - [[Planned Documents_3]] - `contains` [EXTRACTED]
-- [[integrationsREADME]] - `contains` [EXTRACTED]
+- [[README_122]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Integrations_Documentation
+#graphify/document #graphify/EXTRACTED #community/Community_1636

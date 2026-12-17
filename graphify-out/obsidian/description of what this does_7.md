@@ -12,10 +12,10 @@ tags:
 # <description of what this does>
 
 ## Connections
-- [[Quality Checklist_58]] - `contains` [EXTRACTED]
-- [[System Prompt_50]] - `contains` [EXTRACTED]
-- [[User Prompt Template_20]] - `contains` [EXTRACTED]
+- [[Quality Checklist_64]] - `contains` [EXTRACTED]
+- [[SKILL_142]] - `contains` [EXTRACTED]
+- [[System Prompt_56]] - `contains` [EXTRACTED]
+- [[User Prompt Template_28]] - `contains` [EXTRACTED]
 - [[cheatsheet_7]] - `contains` [EXTRACTED]
-- [[openclawskillsi-athenaSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1074

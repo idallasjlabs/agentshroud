@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "rationale"
-community: "TestKillSwitchVerification"
+community: "Community 549"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestKillSwitchVerification
+  - community/Community_549
 ---
 
 # verify_killswitch() must write a log entry for auditability.
 
 ## Connections
-- [[dot-test_verification_log_written()]] - `rationale_for` [EXTRACTED]
+- [[.test_verification_log_written()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestKillSwitchVerification
+#graphify/rationale #graphify/EXTRACTED #community/Community_549

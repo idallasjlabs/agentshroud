@@ -1,21 +1,31 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "test_e2e_watchtower.py"
+community: "Community 54"
 location: "L197"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_e2e_watchtowerpy
+  - graphify/INFERRED
+  - community/Community_54
 ---
 
 # TestE2E05CanaryTripwire
 
 ## Connections
-- [[dot-test_canary_token_triggers_block()]] - `method` [EXTRACTED]
-- [[dot-test_clean_response_not_blocked()]] - `method` [EXTRACTED]
+- [[.test_canary_token_triggers_block()]] - `method` [EXTRACTED]
+- [[.test_clean_response_not_blocked()]] - `method` [EXTRACTED]
+- [[AuditChain]] - `uses` [INFERRED]
+- [[CanaryTripwire]] - `uses` [INFERRED]
+- [[ContextGuard]] - `uses` [INFERRED]
 - [[E2E-05 Canary tokens in responses trigger full block.]] - `rationale_for` [EXTRACTED]
+- [[EncodingDetector]] - `uses` [INFERRED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
 - [[PipelineAction]] - `uses` [INFERRED]
+- [[PromptGuard]] - `uses` [INFERRED]
+- [[SecurityPipeline]] - `uses` [INFERRED]
+- [[TrustConfig]] - `uses` [INFERRED]
+- [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/INFERRED #community/Community_54

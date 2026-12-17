@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "1) PROJECT IDENTITY"
+community: "Community 2031"
 location: "L562"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_PROJECT_IDENTITY
+  - community/Community_2031
 ---
 
 # 1) PROJECT IDENTITY
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Key Files]] - `contains` [EXTRACTED]
 - [[LLM Operating Context — Isaiah Jefferson]] - `contains` [EXTRACTED]
-- [[Usage_91]] - `contains` [EXTRACTED]
+- [[Usage_49]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_PROJECT_IDENTITY
+#graphify/document #graphify/EXTRACTED #community/Community_2031

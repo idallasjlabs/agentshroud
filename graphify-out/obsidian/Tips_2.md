@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/himalaya/references/message-composition.md"
+source_file: "skills/openclaw/himalaya/SKILL.md"
 type: "document"
-community: "Message Composition with MML (MIME Meta Language)"
-location: "L194"
+community: "Community 786"
+location: "L252"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Message_Composition_with_MML_MIME_Meta_Language
+  - community/Community_786
 ---
 
 # Tips
 
 ## Connections
-- [[Message Composition with MML (MIME Meta Language)]] - `contains` [EXTRACTED]
+- [[Himalaya Email CLI]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Message_Composition_with_MML_MIME_Meta_Language
+#graphify/document #graphify/EXTRACTED #community/Community_786

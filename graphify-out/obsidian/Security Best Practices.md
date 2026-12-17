@@ -1,22 +1,20 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: ".agents/agents/i-mcpm-auth-reset.md"
 type: "document"
-community: "Security Best Practices"
-location: "L1718"
+community: "Community 203"
+location: "L202"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Best_Practices
+  - community/Community_203
 ---
 
 # Security Best Practices
 
 ## Connections
-- [[1. Never Commit Credentials]] - `contains` [EXTRACTED]
-- [[2. Use Environment Variables]] - `contains` [EXTRACTED]
-- [[3. IAM Permissions]] - `contains` [EXTRACTED]
-- [[4. Network Security]] - `contains` [EXTRACTED]
-- [[5. Audit and Monitoring]] - `contains` [EXTRACTED]
-- [[MCP Server Configuration for Additional Services]] - `contains` [EXTRACTED]
+- [[AWS Credentials]] - `contains` [EXTRACTED]
+- [[Atlassian OAuth]] - `contains` [EXTRACTED]
+- [[GitHub PAT]] - `contains` [EXTRACTED]
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Best_Practices
+#graphify/document #graphify/EXTRACTED #community/Community_203

@@ -1,21 +1,20 @@
 ---
-source_file: "gateway/tests/test_data_exfil_volume_guard.py"
+source_file: "gateway/tests/test_rate_limit_guard.py"
 type: "code"
-community: "DataExfilVolumeGuard"
-location: "L251"
+community: "Community 154"
+location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DataExfilVolumeGuard
+  - community/Community_154
 ---
 
 # test_pipeline_blocks_and_downstream_not_reached()
 
 ## Connections
-- [[DataExfilVolumeConfig]] - `uses` [INFERRED]
-- [[DataExfilVolumeGuard]] - `uses` [INFERRED]
+- [[RateLimitConfig]] - `calls` [EXTRACTED]
+- [[RateLimitGuard]] - `calls` [EXTRACTED]
 - [[_make_pipeline()_3]] - `calls` [EXTRACTED]
-- [[asyncio_27]] - `references` [EXTRACTED]
-- [[test_data_exfil_volume_guard.py]] - `contains` [EXTRACTED]
+- [[test_rate_limit_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard
+#graphify/code #graphify/EXTRACTED #community/Community_154

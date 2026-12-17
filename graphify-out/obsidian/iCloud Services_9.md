@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[Calendar Operations_8]] - `contains` [EXTRACTED]
-- [[Configuration_21]] - `contains` [EXTRACTED]
+- [[Configuration_24]] - `contains` [EXTRACTED]
 - [[Contact Operations_8]] - `contains` [EXTRACTED]
 - [[Mail Operations_8]] - `contains` [EXTRACTED]
 - [[Notes Operations_8]] - `contains` [EXTRACTED]
-- [[Security_27]] - `contains` [EXTRACTED]
-- [[Setup_12]] - `contains` [EXTRACTED]
-- [[Troubleshooting_53]] - `contains` [EXTRACTED]
-- [[customicloudSKILL]] - `contains` [EXTRACTED]
+- [[SKILL_203]] - `contains` [EXTRACTED]
+- [[Security_28]] - `contains` [EXTRACTED]
+- [[Setup_9]] - `contains` [EXTRACTED]
+- [[Troubleshooting_56]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_415

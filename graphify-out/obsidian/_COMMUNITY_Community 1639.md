@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1639
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Mode B — Comprehensive review sweep]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
-- [[Step 1 — One branch + worktree for the whole sweep]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
-- [[Step 2 — Work through directories one at a time]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
-- [[Step 3 — After the last directory (or a natural stopping point)]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
-- [[i-hdevreferencesmode-b-sweep]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
+- [[Playbook_24]] - document - .omp/agents/i-code-reviewer.md
+- [[Testing types owned (priority order)_24]] - document - .omp/agents/i-code-reviewer.md
+- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_3]] - document - .omp/agents/i-code-reviewer.md
+- [[i-code-reviewer_2]] - document - .omp/agents/i-code-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 

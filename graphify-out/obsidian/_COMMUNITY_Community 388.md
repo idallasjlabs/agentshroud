@@ -14,7 +14,7 @@ members: 27
 - [[AgentShroud User Guide]] - document - docs/user-guide.md
 - [[Commands_2]] - document - docs/user-guide.md
 - [[Dashboard Overview]] - document - docs/user-guide.md
-- [[FAQ]] - document - docs/user-guide.md
+- [[FAQ_1]] - document - docs/user-guide.md
 - [[Getting Started]] - document - docs/user-guide.md
 - [[Interacting via Telegram]] - document - docs/user-guide.md
 - [[Need Help_1]] - document - docs/user-guide.md
@@ -28,11 +28,11 @@ members: 27
 - [[Reading the Audit Trail]] - document - docs/user-guide.md
 - [[Regular Messages]] - document - docs/user-guide.md
 - [[SSH Access]] - document - docs/user-guide.md
-- [[Tips_2]] - document - docs/user-guide.md
+- [[Tips]] - document - docs/user-guide.md
 - [[Understanding Approval Requests]] - document - docs/user-guide.md
 - [[What Requires Approval]] - document - docs/user-guide.md
 - [[What You'll See]] - document - docs/user-guide.md
-- [[What is AgentShroud_2]] - document - docs/user-guide.md
+- [[What is AgentShroud_3]] - document - docs/user-guide.md
 - [[Why Approvals Exist]] - document - docs/user-guide.md
 - [[user-guide]] - document - docs/user-guide.md
 
@@ -42,3 +42,9 @@ members: 27
 TABLE source_file, type FROM #community/Community_388
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1283]]
+
+## Top bridge nodes
+- [[user-guide]] - degree 2, connects to 1 community

@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1292
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.cursoragentsvulcan]] - document - .cursor/agents/vulcan.md
-- [[Input Requirements_24]] - document - .cursor/agents/vulcan.md
-- [[Output Format_39]] - document - .cursor/agents/vulcan.md
-- [[Persona_18]] - document - .cursor/agents/vulcan.md
-- [[Quality Checklist_24]] - document - .cursor/agents/vulcan.md
-- [[Role_82]] - document - .cursor/agents/vulcan.md
-- [[System Prompt_18]] - document - .cursor/agents/vulcan.md
-- [[User Prompt Template_11]] - document - .cursor/agents/vulcan.md
-- [[Vulcan — Subject Matter Auditor_2]] - document - .cursor/agents/vulcan.md
+- [[DNS Resolution]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[Docker Networks]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[Network Architecture]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[Related Notes_53]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[agentshroud-internal]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[agentshroud-isolated]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[networks]] - document - docs/vault/06 - Containers & Services/networks.md
 
 ## Live Query (requires Dataview plugin)
 

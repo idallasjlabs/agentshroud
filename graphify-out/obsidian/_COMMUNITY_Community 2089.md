@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.agentsskillsi-scrumSKILL]] - document - .agents/skills/i-scrum/SKILL.md
-- [[Skill scrum]] - document - .agents/skills/i-scrum/SKILL.md
+- [[SKILL_48]] - document - .agents/skills/i-scrum/SKILL.md
+- [[Skill scrum_1]] - document - .agents/skills/i-scrum/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

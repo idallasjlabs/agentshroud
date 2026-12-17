@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "rationale"
-community: "TestXMLLeakFilter"
+community: "Community 356"
 location: "L24"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestXMLLeakFilter
+  - community/Community_356
 ---
 
 # Test that clean responses pass through unchanged.
 
 ## Connections
-- [[dot-test_clean_response_passes_through()]] - `rationale_for` [EXTRACTED]
+- [[.test_clean_response_passes_through()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestXMLLeakFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_356

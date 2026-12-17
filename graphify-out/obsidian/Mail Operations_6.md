@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/icloud.md"
+source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
 type: "document"
-community: "Community 409"
-location: "L81"
+community: "Community 376"
+location: "L80"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_409
+  - community/Community_376
 ---
 
 # Mail Operations
@@ -15,6 +15,6 @@ tags:
 - [[List Messages_6]] - `contains` [EXTRACTED]
 - [[Search Mail_6]] - `contains` [EXTRACTED]
 - [[Send Email_6]] - `contains` [EXTRACTED]
-- [[iCloud Services_7]] - `contains` [EXTRACTED]
+- [[iCloud Services_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_409
+#graphify/document #graphify/EXTRACTED #community/Community_376

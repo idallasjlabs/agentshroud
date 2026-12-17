@@ -1,20 +1,20 @@
 ---
-source_file: "docs/archive/CONNECTION-GUIDE.md"
+source_file: ".agents/agents/icloud.md"
 type: "document"
-community: "AgentShroud Control UI Connection Guide"
-location: "L64"
+community: "Community 316"
+location: "L144"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Control_UI_Connection_Guide
+  - community/Community_316
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Cannot connect to gateway]] - `contains` [EXTRACTED]
+- [[401 Unauthorized]] - `contains` [EXTRACTED]
+- [[CalendarContacts not found]] - `contains` [EXTRACTED]
 - [[Connection timeout]] - `contains` [EXTRACTED]
-- [[Disconnected (1006) no reason]] - `contains` [EXTRACTED]
-- [[AgentShroud Control UI Connection Guide]] - `contains` [EXTRACTED]
+- [[iCloud Services]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Control_UI_Connection_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_316

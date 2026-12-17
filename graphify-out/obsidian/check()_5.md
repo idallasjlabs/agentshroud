@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_hermes_edge_delegate_profile.sh"
+source_file: "scripts/smoke.d/test-edge-keygen.sh"
 type: "code"
-community: "test_hermes_edge_delegate_profile.sh"
-location: "L34"
+community: "Community 1237"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_edge_delegate_profilesh
+  - community/Community_1237
 ---
 
 # check()
 
 ## Connections
-- [[test_hermes_edge_delegate_profile.sh]] - `defines` [EXTRACTED]
-- [[test_hermes_edge_delegate_profile.sh script]] - `calls` [EXTRACTED]
+- [[test-edge-keygen.sh]] - `defines` [EXTRACTED]
+- [[test-edge-keygen.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_edge_delegate_profilesh
+#graphify/code #graphify/EXTRACTED #community/Community_1237

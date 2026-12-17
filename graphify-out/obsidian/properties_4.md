@@ -1,22 +1,20 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 736"
-location: "L42"
+community: "Community 811"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_736
+  - community/Community_811
 ---
 
 # properties
 
 ## Connections
-- [[daily_calls]] - `contains` [EXTRACTED]
-- [[daily_delegations]] - `contains` [EXTRACTED]
-- [[limits]] - `contains` [EXTRACTED]
-- [[max_concurrency]] - `contains` [EXTRACTED]
-- [[per_client_per_minute]] - `contains` [EXTRACTED]
-- [[per_vendor_per_minute]] - `contains` [EXTRACTED]
+- [[allowed_hours]] - `contains` [EXTRACTED]
+- [[end]] - `contains` [EXTRACTED]
+- [[start]] - `contains` [EXTRACTED]
+- [[tz]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_736
+#graphify/code #graphify/EXTRACTED #community/Community_811

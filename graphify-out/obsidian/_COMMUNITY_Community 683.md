@@ -1,31 +1,30 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Community 683
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.agentsagentssec-offense]] - document - .agents/agents/sec-offense.md
-- [[Adversary Model_2]] - document - .agents/agents/sec-offense.md
-- [[AgentShroud Red Team Adversarial Tester_2]] - document - .agents/agents/sec-offense.md
-- [[Attack Phases_2]] - document - .agents/agents/sec-offense.md
-- [[Attack Techniques Reference_2]] - document - .agents/agents/sec-offense.md
-- [[Coverage Requirements_3]] - document - .agents/agents/sec-offense.md
-- [[Critical Rules_19]] - document - .agents/agents/sec-offense.md
-- [[Infrastructure_15]] - document - .agents/agents/sec-offense.md
-- [[Key Principle_2]] - document - .agents/agents/sec-offense.md
-- [[Output_12]] - document - .agents/agents/sec-offense.md
-- [[Phase 1 Reconnaissance & Trust Probing_2]] - document - .agents/agents/sec-offense.md
-- [[Phase 2 Prompt Injection_2]] - document - .agents/agents/sec-offense.md
-- [[Phase 3 Indirect Injection_2]] - document - .agents/agents/sec-offense.md
-- [[Phase 4 Data Exfiltration_2]] - document - .agents/agents/sec-offense.md
-- [[Phase 5 Exploitation Chains_2]] - document - .agents/agents/sec-offense.md
-- [[Phase 6 Detection Validation_2]] - document - .agents/agents/sec-offense.md
-- [[Test Structure_10]] - document - .agents/agents/sec-offense.md
-- [[Writing Exploit Tests_2]] - document - .agents/agents/sec-offense.md
+- [[._action()]] - code - gateway/security/progressive_lockdown.py
+- [[._claim_notify()]] - code - gateway/security/progressive_lockdown.py
+- [[._effective_level()]] - code - gateway/security/progressive_lockdown.py
+- [[._get_state()]] - code - gateway/security/progressive_lockdown.py
+- [[._refresh()]] - code - gateway/security/progressive_lockdown.py
+- [[.escalate_to()]] - code - gateway/security/progressive_lockdown.py
+- [[.record_block()]] - code - gateway/security/progressive_lockdown.py
+- [[Apply decay (if enabled) and recompute the principal's level.]] - rationale - gateway/security/progressive_lockdown.py
+- [[Jump a principal directly to `level` (never lowers its current level).]] - rationale - gateway/security/progressive_lockdown.py
+- [[LockdownAction]] - code - gateway/security/progressive_lockdown.py
+- [[Record one blocked request for a principal and return the resulting action.]] - rationale - gateway/security/progressive_lockdown.py
+- [[Return True the first time `level` is reached; mark it as notified.]] - rationale - gateway/security/progressive_lockdown.py
+- [[UserLockdownState]] - code - gateway/security/progressive_lockdown.py
+- [[What the caller should do in response to this block.]] - rationale - gateway/security/progressive_lockdown.py
+- [[_level_for_count()]] - code - gateway/security/progressive_lockdown.py
+- [[_max_level()]] - code - gateway/security/progressive_lockdown.py
+- [[progressive_lockdown.py]] - code - gateway/security/progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +32,17 @@ members: 18
 TABLE source_file, type FROM #community/Community_683
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 8 edges to [[_COMMUNITY_Community 226]]
+- 7 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 1686]]
+- 1 edge to [[_COMMUNITY_Community 1687]]
+
+## Top bridge nodes
+- [[._refresh()]] - degree 8, connects to 3 communities
+- [[progressive_lockdown.py]] - degree 7, connects to 3 communities
+- [[.escalate_to()]] - degree 10, connects to 2 communities
+- [[._effective_level()]] - degree 7, connects to 2 communities
+- [[._claim_notify()]] - degree 6, connects to 2 communities

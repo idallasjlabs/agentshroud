@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "rationale"
-community: "ToolACLEnforcer"
+community: "Community 6"
 location: "L250"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/Community_6
 ---
 
 # Get the next trust level for promotion, or None if already at max.
 
 ## Connections
-- [[dot-get_next_trust_level()]] - `rationale_for` [EXTRACTED]
+- [[.get_next_trust_level()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # auth_login()
@@ -15,9 +15,8 @@ tags:
 - [[Exchange gateway token for a session cookie.]] - `rationale_for` [EXTRACTED]
 - [[JSONResponse_1]] - `references` [EXTRACTED]
 - [[LoginRequest]] - `references` [EXTRACTED]
-- [[RBACConfig]] - `uses` [INFERRED]
+- [[RBACConfig_1]] - `calls` [EXTRACTED]
 - [[issue_session_token()]] - `calls` [EXTRACTED]
-- [[post_9]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

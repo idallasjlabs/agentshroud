@@ -12,7 +12,7 @@ tags:
 # Sunday upgrade 2026-10-25 (DEV run, account agentshroud-bot)
 
 ## Connections
-- [[2. Environment mapping_7]] - `contains` [EXTRACTED]
+- [[2. Environment mapping_8]] - `contains` [EXTRACTED]
 - [[3. Upgrade table (in progress)]] - `contains` [EXTRACTED]
 - [[upgrade-2026-10-25]] - `contains` [EXTRACTED]
 

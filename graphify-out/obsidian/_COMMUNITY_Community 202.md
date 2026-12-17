@@ -1,49 +1,45 @@
 ---
 type: community
-members: 36
+members: 32
 ---
 
 # Community 202
 
-**Members:** 36 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Access Denied_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Token expired (SSO)_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Unable to locate credentials_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[.cursoragentsi-mcpm-aws-profile]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[AWS Profile Basics_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[AWS SSO Configuration_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Best Practices_6]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Check Current Profile_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Configuration Files_5]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Configure New Profile_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Default Profile vs Named Profiles_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Initial SSO Setup_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[List Available Profiles_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Login to SSO_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[MCP Not Using Profile_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[MCP-Specific_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Method 1 Set Environment Variable (Session)_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Method 2 Set Permanently (Shell Config)_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Method 3 Configure in .mcp.json_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Multi-Account AWS Access_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Option 1 Interactive Configuration_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Option 2 Manual Configuration_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Organization_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Quick Reference_7]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Related Skills_89]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Role_137]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Scenario Development → Production_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Security_16]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Switch AWS Profile for MCP_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Troubleshooting_22]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Use SSO Profile with MCP_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Using AssumeRole for Cross-Account Access_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[View Configured Profiles_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[What is an AWS Profile_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[When to Invoke_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
+- [[AWS Cloud Management & FinOps Agent]] - document - .agents/agents/aws.md
+- [[Cost Optimization Priority]] - document - .agents/agents/aws.md
+- [[Cross-Account & Future Proofing]] - document - .agents/agents/aws.md
+- [[Decision Framework]] - document - .agents/agents/aws.md
+- [[Deliverables]] - document - .agents/agents/aws.md
+- [[EBS Performance Analysis (Critical Pattern)]] - document - .agents/agents/aws.md
+- [[Expertise]] - document - .agents/agents/aws.md
+- [[FY26 Cost Reduction Context]] - document - .agents/agents/aws.md
+- [[Guardrails]] - document - .agents/agents/aws.md
+- [[Identity]] - document - .agents/agents/aws.md
+- [[In-Scope Departments (Cost Reduction)]] - document - .agents/agents/aws.md
+- [[Infrastructure You Must Know]] - document - .agents/agents/aws.md
+- [[Operating Rules (Non-Negotiable)]] - document - .agents/agents/aws.md
+- [[Out-of-Scope Departments (Inventory & Tag Only)]] - document - .agents/agents/aws.md
+- [[Reports (`.reports`)]] - document - .agents/agents/aws.md
+- [[Required Tags (All Resources)]] - document - .agents/agents/aws.md
+- [[Resource Inventory CSV Schema]] - document - .agents/agents/aws.md
+- [[Rightsizing Logic]] - document - .agents/agents/aws.md
+- [[Rule 1 All Regions, Every Time]] - document - .agents/agents/aws.md
+- [[Rule 2 Default Read-Only]] - document - .agents/agents/aws.md
+- [[Rule 3 Script Everything]] - document - .agents/agents/aws.md
+- [[Rule 4 Evidence-First Recommendations]] - document - .agents/agents/aws.md
+- [[Rule 5 Safe Tagging]] - document - .agents/agents/aws.md
+- [[Rule 6 Never Delete Automatically]] - document - .agents/agents/aws.md
+- [[Savings Levers (Ranked by Impact)]] - document - .agents/agents/aws.md
+- [[Script Templates]] - document - .agents/agents/aws.md
+- [[Scripts (`.scripts`)]] - document - .agents/agents/aws.md
+- [[Tag Audit Process]] - document - .agents/agents/aws.md
+- [[Tagging Standard]] - document - .agents/agents/aws.md
+- [[Target 40% Full-Year Reduction on Global Services Resources]] - document - .agents/agents/aws.md
+- [[Workflow]] - document - .agents/agents/aws.md
+- [[aws]] - document - .agents/agents/aws.md
 
 ## Live Query (requires Dataview plugin)
 

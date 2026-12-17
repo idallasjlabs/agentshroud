@@ -1,17 +1,18 @@
 ---
-source_file: "docs/planning/MASTER-FEATURE-LIST.md"
+source_file: "docs/setup-telegram.md"
 type: "document"
-community: "AgentShroud — Master Feature List (Everything Ever Mentioned)"
-location: "L388"
+community: "Community 1726"
+location: "L76"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud__Master_Feature_List_Everything_Ever_Mentioned
+  - community/Community_1726
 ---
 
 # Collaborators
 
 ## Connections
-- [[AgentShroud — Master Feature List (Everything Ever Mentioned)]] - `contains` [EXTRACTED]
+- [[Collaborators_1]] - `conceptually_related_to` [EXTRACTED]
+- [[Telegram Channel Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud__Master_Feature_List_Everything_Ever_Mentioned
+#graphify/document #graphify/EXTRACTED #community/Community_1726

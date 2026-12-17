@@ -1,16 +1,19 @@
 ---
-source_file: ""
+source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "NetworkValidator"
+community: "Community 64"
+location: "L580"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/Community_64
 ---
 
 # Path
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[main()_29]] - `calls` [EXTRACTED]
+- [[run_ghsa_sync()]] - `references` [EXTRACTED]
+- [[sync_agent_ghsa()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/Community_64

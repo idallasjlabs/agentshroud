@@ -1,11 +1,11 @@
 ---
 source_file: "docs/TEAM.md"
 type: "concept"
-community: "Claude Code — Primary development agent"
+community: "Community 1537"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code__Primary_development_agent
+  - community/Community_1537
 ---
 
 # Scrum Master / Agile Coach — AgentShroud Bot (OpenClaw)
@@ -14,4 +14,4 @@ tags:
 - [[Claude Code — Primary development agent]] - `references` [EXTRACTED]
 - [[Product Owner — Isaiah Jefferson]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code__Primary_development_agent
+#graphify/concept #graphify/EXTRACTED #community/Community_1537

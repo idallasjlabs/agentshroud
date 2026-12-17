@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-athena.agent.md"
+source_file: ".agents/agents/mnemosyne.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L154"
+community: "Community 1174"
+location: "L103"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1174
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[description of what this does_5]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1174

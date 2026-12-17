@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/sf.md"
 type: "document"
-community: "Community 1542"
+community: "Community 896"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1542
+  - community/Community_896
 ---
 
 # sf.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Salesforce CLI (`sf`) Agent_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1542
+#graphify/document #graphify/EXTRACTED #community/Community_896

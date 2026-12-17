@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/web/management.py"
 type: "code"
-community: "management.py"
+community: "Community 5"
 location: "L951"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/Community_5
 ---
 
 # update_egress_allowlist()
 
 ## Connections
 - [[EgressAllowlistUpdate]] - `references` [EXTRACTED]
-- [[EgressFilterConfig]] - `uses` [INFERRED]
+- [[EgressFilterConfig]] - `calls` [EXTRACTED]
+- [[HTTPException]] - `calls` [INFERRED]
 - [[Update egress allowlist configuration (owner only).]] - `rationale_for` [EXTRACTED]
 - [[get_egress_config()]] - `calls` [EXTRACTED]
 - [[management.py]] - `contains` [EXTRACTED]
-- [[put]] - `references` [EXTRACTED]
 - [[set_egress_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/Community_5

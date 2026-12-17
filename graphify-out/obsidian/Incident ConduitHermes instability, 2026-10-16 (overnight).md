@@ -23,7 +23,7 @@ tags:
 - [[Night of 2026-10-1617 prod Hermes unreachable behind the gateway (open)]] - `contains` [EXTRACTED]
 - [[Root cause of dev-side instability, found 0653 EDT lazydocker connection leak]] - `contains` [EXTRACTED]
 - [[Root cause of the broken chat since Sunday Nemotron + the Qwen-only `no_think` suffix (prod, 0710 EDT)]] - `contains` [EXTRACTED]
-- [[Trigger_9]] - `contains` [EXTRACTED]
+- [[Trigger_6]] - `contains` [EXTRACTED]
 - [[What prod should document separately]] - `contains` [EXTRACTED]
 - [[Why a blanket revert to Oct 10 was not done (for the record)]] - `contains` [EXTRACTED]
 

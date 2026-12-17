@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: ".test_tailscale_hostname_filtering"
+community: "Community 2050"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_tailscale_hostname_filtering
+  - community/Community_2050
 ---
 
 # Test that Tailscale hostnames are filtered.
 
 ## Connections
-- [[dot-test_tailscale_hostname_filtering()]] - `rationale_for` [EXTRACTED]
+- [[.test_tailscale_hostname_filtering()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_tailscale_hostname_filtering
+#graphify/rationale #graphify/EXTRACTED #community/Community_2050

@@ -8,17 +8,17 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[Architecture_11]] - document - docs/architecture/per-agent-isolation.md
+- [[Architecture_3]] - document - docs/architecture/per-agent-isolation.md
 - [[Container Configuration]] - document - docs/architecture/per-agent-isolation.md
 - [[Design Principles]] - document - docs/architecture/per-agent-isolation.md
 - [[Docker Compose Template]] - document - docs/architecture/per-agent-isolation.md
-- [[Future Enhancements_2]] - document - docs/architecture/per-agent-isolation.md
+- [[Future Enhancements]] - document - docs/architecture/per-agent-isolation.md
 - [[IsolationVerifier Class]] - concept - docs/architecture/per-agent-isolation.md
-- [[Overview_27]] - document - docs/architecture/per-agent-isolation.md
+- [[Overview_12]] - document - docs/architecture/per-agent-isolation.md
 - [[Per-Agent Audit Trails]] - document - docs/architecture/per-agent-isolation.md
 - [[Per-Agent Container Isolation Architecture]] - document - docs/architecture/per-agent-isolation.md
 - [[Request Routing]] - document - docs/architecture/per-agent-isolation.md
-- [[Security Verification_1]] - document - docs/architecture/per-agent-isolation.md
+- [[Security Verification]] - document - docs/architecture/per-agent-isolation.md
 - [[Shared-Nothing Isolation Design Principle]] - rationale - docs/architecture/per-agent-isolation.md
 - [[per-agent-isolation]] - document - docs/architecture/per-agent-isolation.md
 

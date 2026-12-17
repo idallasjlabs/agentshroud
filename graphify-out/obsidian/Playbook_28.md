@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-security-scanner.md"
 type: "document"
-community: "Community 1916"
+community: "Community 1644"
 location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1916
+  - community/Community_1644
 ---
 
 # Playbook
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-security-scanner — Security scanner (pre-commit)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1916
+#graphify/document #graphify/EXTRACTED #community/Community_1644

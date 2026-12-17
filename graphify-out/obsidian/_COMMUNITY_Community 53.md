@@ -1,89 +1,75 @@
 ---
 type: community
-members: 76
+members: 62
 ---
 
 # Community 53
 
-**Members:** 76 nodes
+**Members:** 62 nodes
 
 ## Members
-- [[.test_agent_failed_timeout_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_agent_failed_prefix_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_egress_approval_banner_is_redacted_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_form_empty_text_with_content_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_form_empty_text_with_draft_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_internal_tool_output_suppressed_notice_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_legacy_protected_prefix_is_normalized_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_llm_timeout_error_is_normalized_to_protected_unavailable_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_llm_timeout_error_is_normalized_to_protected_unavailable_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_not_authorized_command_text_is_normalized_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_pairing_code_leakage_is_redacted_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_embedded_tool_call_json_is_removed_from_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_content_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_form_content()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_form_draft()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_healthcheck_sessions_spawn_json_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_healthcheck_skill_error_is_rewritten_for_json_caption_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_form_message()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_healthcheck_skill_sandbox_cannot_variant_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_json_without_content_type_empty_text_with_caption_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_json_without_content_type_empty_text_with_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_long_outbound_message_blocked_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_memory_error_without_error_keyword_is_not_rewritten_for_json_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_memory_provider_error_variant_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_no_reply_tool_token_is_rewritten_to_wait_message()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_plain_no_reply_token_for_collaborator_gets_protected_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_plain_no_reply_token_in_markdown_fence_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_raw_web_fetch_json_url_with_backslashes_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_runtime_profile_memory_error_text_is_rewritten_generic()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_session_lock_error_is_sanitized_for_users()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_skill_sandbox_message_without_healthcheck_is_not_rewritten_for_form_message()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_skill_sandbox_message_without_healthcheck_is_not_rewritten_for_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_ssn_redacted_on_outbound()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_unknown_model_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_urlencoded_without_content_type_empty_text_with_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_urlencoded_without_content_type_empty_text_with_message_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Agent timeout prefix variants should also map to retry guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Backslash-containing URLs should be rejected to avoid parser confusion.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Cannot access' healthcheck SKILL.md sandbox wording should rewrite for form…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Collaborator agent-failed prefix should normalize to protected unavailable…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Collaborator plain NO_REPLY should become protected unavailable notice.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Collaborators should not receive internal egress approval banners.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Collaborators should receive protected unavailable notice for timeout rewrite…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Embedding provider wording variants should rewrite for urlencoded payloads.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form content should keep healthcheck sandbox text unchanged when SKILL.md…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form draft should keep healthcheck sandbox text unchanged when SKILL.md marker…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form message should keep healthcheck SKILL.md text unchanged when sandbox hint…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form message should keep non-healthcheck SKILL.md sandbox text unchanged.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload auth-denial command text should map to protected scope notice.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload empty text should not shadow content filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload empty text should not shadow draft filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload healthcheck SKILL text without sandbox context should keep…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload legacy 'Protected' wording should normalize to canonical protected…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload timeout rewrites should also map to protected unavailable notice…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payloads containing pairing secrets must be blocked for collaborators.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Healthcheck SKILL.md sandbox errors should rewrite when payload uses caption…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Healthcheck tool-call JSON should be rewritten to friendly status text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[If tool-call JSON is embedded in prose, strip JSON block before delivery.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Internal session lock errors should be rewritten to safe user guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[JSON content field should keep healthcheck sandbox text unchanged when SKILL.md…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[JSON message field should keep non-healthcheck SKILL.md sandbox text unchanged.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[JSON message field with embeddingprovider hints but no error keyword should…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Legacy internal tool-output suppression string should normalize to Protect…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Messages above hard size cap should be blocked to prevent split bypass.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass caption filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass draft filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass draft filtering for…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass message filtering for…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[NO_REPLY tool JSON should be converted into a user-safe wait message.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[NO_REPLY wrapped in markdown fence should still normalize.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Previously emitted runtime-profile memory text should be normalized to generic…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[SSN in outbound messages must be redacted.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Unknown model errors should be rewritten without leaking raw stack text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[asyncio_71]] - code
-- [[check_async()_61]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.__init__()_86]] - code - gateway/security/delegation.py
+- [[._load()]] - code - gateway/security/delegation.py
+- [[._require_owner()]] - code - gateway/security/delegation.py
+- [[._revoke_by_user_privilege()]] - code - gateway/security/delegation.py
+- [[._save()]] - code - gateway/security/delegation.py
+- [[.cleanup_expired()_1]] - code - gateway/security/delegation.py
+- [[.delegate()]] - code - gateway/security/delegation.py
+- [[.from_dict()_4]] - code - gateway/security/delegation.py
+- [[.get_active_delegations()]] - code - gateway/security/delegation.py
+- [[.get_delegations_for_user()]] - code - gateway/security/delegation.py
+- [[.is_active()]] - code - gateway/security/delegation.py
+- [[.is_delegated()]] - code - gateway/security/delegation.py
+- [[.revoke()]] - code - gateway/security/delegation.py
+- [[.revoke_all_for_user()]] - code - gateway/security/delegation.py
+- [[.test_cleanup_expired_removes_and_returns_count()]] - code - gateway/tests/test_delegation.py
+- [[.test_create_egress_delegation()]] - code - gateway/tests/test_delegation.py
+- [[.test_create_user_management_delegation()]] - code - gateway/tests/test_delegation.py
+- [[.test_delegation_expires_correctly()]] - code - gateway/tests/test_delegation.py
+- [[.test_delegation_has_unique_id()]] - code - gateway/tests/test_delegation.py
+- [[.test_delegation_to_dict_and_back()]] - code - gateway/tests/test_delegation.py
+- [[.test_duration_over_max_rejected()]] - code - gateway/tests/test_delegation.py
+- [[.test_duration_zero_rejected()]] - code - gateway/tests/test_delegation.py
+- [[.test_get_active_delegations_excludes_expired()]] - code - gateway/tests/test_delegation.py
+- [[.test_get_delegations_for_user()]] - code - gateway/tests/test_delegation.py
+- [[.test_is_delegated_returns_false_after_expiry()]] - code - gateway/tests/test_delegation.py
+- [[.test_is_delegated_returns_false_for_other_privilege()]] - code - gateway/tests/test_delegation.py
+- [[.test_is_delegated_returns_false_for_other_user()]] - code - gateway/tests/test_delegation.py
+- [[.test_is_delegated_returns_true_for_active()]] - code - gateway/tests/test_delegation.py
+- [[.test_no_active_delegations_initially()]] - code - gateway/tests/test_delegation.py
+- [[.test_non_owner_cannot_delegate()]] - code - gateway/tests/test_delegation.py
+- [[.test_non_owner_cannot_revoke()]] - code - gateway/tests/test_delegation.py
+- [[.test_owner_cannot_self_delegate()]] - code - gateway/tests/test_delegation.py
+- [[.test_redelegate_replaces_existing()]] - code - gateway/tests/test_delegation.py
+- [[.test_revoke_all_for_user()]] - code - gateway/tests/test_delegation.py
+- [[.test_revoke_removes_delegation()]] - code - gateway/tests/test_delegation.py
+- [[.test_revoke_returns_false_when_nothing_to_revoke()]] - code - gateway/tests/test_delegation.py
+- [[.to_dict()_6]] - code - gateway/security/delegation.py
+- [[A single time-bounded privilege delegation record.]] - rationale - gateway/security/delegation.py
+- [[Create a time-bounded delegation.          Args             owner_id Must matc]] - rationale - gateway/security/delegation.py
+- [[Delegation]] - code - gateway/security/delegation.py
+- [[DelegationError]] - code - gateway/security/delegation.py
+- [[DelegationManager]] - code - gateway/security/delegation.py
+- [[DelegationManager_1]] - code - gateway/tests/test_delegation.py
+- [[In-memory delegation manager (no disk IO).]] - rationale - gateway/tests/test_delegation.py
+- [[Manages owner-away privilege delegations.      Thread-safe via file locking for]] - rationale - gateway/security/delegation.py
+- [[Raised when a delegation operation is invalid.]] - rationale - gateway/security/delegation.py
+- [[Remove expired delegations, persist result. Returns count removed.]] - rationale - gateway/security/delegation.py
+- [[Return True if the user currently holds the delegated privilege.]] - rationale - gateway/security/delegation.py
+- [[Return all active delegations held by a specific user.]] - rationale - gateway/security/delegation.py
+- [[Return all currently active (non-expired) delegations.]] - rationale - gateway/security/delegation.py
+- [[Revoke all delegations for a specific user. Returns count removed.]] - rationale - gateway/security/delegation.py
+- [[Revoke an active delegation.          Returns True if a matching active delegati]] - rationale - gateway/security/delegation.py
+- [[TestAccessControl]] - code - gateway/tests/test_delegation.py
+- [[TestDelegateBasic]] - code - gateway/tests/test_delegation.py
+- [[TestIsDelegated]] - code - gateway/tests/test_delegation.py
+- [[TestListAndCleanup]] - code - gateway/tests/test_delegation.py
+- [[TestRedelegation]] - code - gateway/tests/test_delegation.py
+- [[TestRevoke]] - code - gateway/tests/test_delegation.py
+- [[TestSerialization]] - code - gateway/tests/test_delegation.py
+- [[delegation.py]] - code - gateway/security/delegation.py
+- [[mgr()]] - code - gateway/tests/test_delegation.py
+- [[test_delegation.py]] - code - gateway/tests/test_delegation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -93,77 +79,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 77 edges to [[_COMMUNITY_Community 35]]
-- 73 edges to [[_COMMUNITY_Community 52]]
-- 12 edges to [[_COMMUNITY_Community 212]]
-- 9 edges to [[_COMMUNITY_Community 363]]
-- 7 edges to [[_COMMUNITY_Community 625]]
-- 5 edges to [[_COMMUNITY_Community 951]]
-- 4 edges to [[_COMMUNITY_Community 1034]]
-- 4 edges to [[_COMMUNITY_Community 718]]
-- 3 edges to [[_COMMUNITY_Community 1112]]
-- 2 edges to [[_COMMUNITY_Community 1330]]
-- 2 edges to [[_COMMUNITY_Community 1608]]
-- 2 edges to [[_COMMUNITY_Community 1607]]
-- 1 edge to [[_COMMUNITY_Community 1993]]
-- 1 edge to [[_COMMUNITY_Community 1994]]
-- 1 edge to [[_COMMUNITY_Community 1995]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
-- 1 edge to [[_COMMUNITY_Community 1997]]
-- 1 edge to [[_COMMUNITY_Community 1998]]
-- 1 edge to [[_COMMUNITY_Community 1999]]
-- 1 edge to [[_COMMUNITY_Community 2000]]
-- 1 edge to [[_COMMUNITY_Community 2001]]
-- 1 edge to [[_COMMUNITY_Community 2002]]
-- 1 edge to [[_COMMUNITY_Community 2003]]
-- 1 edge to [[_COMMUNITY_Community 2004]]
-- 1 edge to [[_COMMUNITY_Community 2005]]
-- 1 edge to [[_COMMUNITY_Community 2006]]
-- 1 edge to [[_COMMUNITY_Community 2007]]
-- 1 edge to [[_COMMUNITY_Community 2008]]
-- 1 edge to [[_COMMUNITY_Community 2009]]
-- 1 edge to [[_COMMUNITY_Community 2010]]
-- 1 edge to [[_COMMUNITY_Community 2011]]
-- 1 edge to [[_COMMUNITY_Community 2012]]
-- 1 edge to [[_COMMUNITY_Community 2013]]
-- 1 edge to [[_COMMUNITY_Community 2014]]
-- 1 edge to [[_COMMUNITY_Community 2015]]
-- 1 edge to [[_COMMUNITY_Community 2016]]
-- 1 edge to [[_COMMUNITY_Community 2017]]
-- 1 edge to [[_COMMUNITY_Community 2018]]
-- 1 edge to [[_COMMUNITY_Community 2019]]
-- 1 edge to [[_COMMUNITY_Community 2020]]
-- 1 edge to [[_COMMUNITY_Community 2021]]
-- 1 edge to [[_COMMUNITY_Community 2022]]
-- 1 edge to [[_COMMUNITY_Community 2232]]
-- 1 edge to [[_COMMUNITY_Community 2233]]
-- 1 edge to [[_COMMUNITY_Community 2234]]
-- 1 edge to [[_COMMUNITY_Community 2235]]
-- 1 edge to [[_COMMUNITY_Community 2236]]
-- 1 edge to [[_COMMUNITY_Community 2237]]
-- 1 edge to [[_COMMUNITY_Community 2238]]
-- 1 edge to [[_COMMUNITY_Community 2239]]
-- 1 edge to [[_COMMUNITY_Community 2240]]
-- 1 edge to [[_COMMUNITY_Community 2241]]
-- 1 edge to [[_COMMUNITY_Community 2242]]
-- 1 edge to [[_COMMUNITY_Community 2243]]
-- 1 edge to [[_COMMUNITY_Community 2244]]
-- 1 edge to [[_COMMUNITY_Community 2245]]
-- 1 edge to [[_COMMUNITY_Community 2246]]
-- 1 edge to [[_COMMUNITY_Community 2247]]
-- 1 edge to [[_COMMUNITY_Community 2248]]
-- 1 edge to [[_COMMUNITY_Community 2249]]
-- 1 edge to [[_COMMUNITY_Community 2250]]
-- 1 edge to [[_COMMUNITY_Community 2251]]
-- 1 edge to [[_COMMUNITY_Community 2252]]
-- 1 edge to [[_COMMUNITY_Community 2253]]
-- 1 edge to [[_COMMUNITY_Community 2254]]
-- 1 edge to [[_COMMUNITY_Community 1889]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[asyncio_71]] - degree 218, connects to 67 communities
-- [[.test_raw_web_fetch_json_url_with_backslashes_does_not_queue_approval()]] - degree 5, connects to 2 communities
-- [[.test_healthcheck_sessions_spawn_json_is_rewritten()]] - degree 4, connects to 2 communities
-- [[.test_healthcheck_skill_sandbox_cannot_variant_is_rewritten_for_form_payload()]] - degree 4, connects to 2 communities
-- [[.test_agent_failed_timeout_error_is_sanitized()]] - degree 4, connects to 2 communities
+- [[DelegationManager]] - degree 25, connects to 2 communities
+- [[delegation.py]] - degree 5, connects to 2 communities
+- [[DelegationError]] - degree 14, connects to 1 community
+- [[test_delegation.py]] - degree 12, connects to 1 community
+- [[TestAccessControl]] - degree 10, connects to 1 community

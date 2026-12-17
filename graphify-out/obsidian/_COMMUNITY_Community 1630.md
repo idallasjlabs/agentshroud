@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1630
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AWS Cloud Management & FinOps]] - document - .agents/skills/aws/README.md
-- [[Purpose_97]] - document - .agents/skills/aws/README.md
-- [[Related Skills_27]] - document - .agents/skills/aws/README.md
-- [[Usage_37]] - document - .agents/skills/aws/README.md
-- [[awsREADME]] - document - .agents/skills/aws/README.md
+- [[Owned testing types_6]] - document - .agents/skills/i-test-architect/SKILL.md
+- [[SKILL_56]] - document - .agents/skills/i-test-architect/SKILL.md
+- [[Skill Test architecture (Plan stage)]] - document - .agents/skills/i-test-architect/SKILL.md
+- [[Steps_7]] - document - .agents/skills/i-test-architect/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

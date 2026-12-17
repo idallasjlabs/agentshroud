@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "Community 130"
+community: "Community 987"
 location: "L496"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_987
 ---
 
 # TestDecay
@@ -19,8 +19,10 @@ tags:
 - [[.test_realert_after_full_decay()]] - `method` [EXTRACTED]
 - [[.test_rejects_non_positive_window()]] - `method` [EXTRACTED]
 - [[.test_suspension_is_sticky_under_decay()]] - `method` [EXTRACTED]
-- [[LockdownLevel]] - `uses` [INFERRED]
+- [[FalcoAlertWatcher]] - `uses` [INFERRED]
+- [[LockdownLevel_1]] - `uses` [INFERRED]
 - [[ProgressiveLockdown]] - `uses` [INFERRED]
+- [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_987

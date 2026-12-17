@@ -1,26 +1,27 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "test_security_integration.py"
+community: "Community 54"
 location: "L208"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_security_integrationpy
+  - community/Community_54
 ---
 
 # TestFullPipelineLatency
 
 ## Connections
-- [[dot-ledger()_1]] - `method` [EXTRACTED]
-- [[dot-test_single_message_pipeline_under_100ms()]] - `method` [EXTRACTED]
+- [[.ledger()_1]] - `method` [EXTRACTED]
+- [[.test_single_message_pipeline_under_100ms()]] - `method` [EXTRACTED]
 - [[DataLedger]] - `uses` [INFERRED]
 - [[End-to-end pipeline latency for a single message.]] - `rationale_for` [EXTRACTED]
 - [[LedgerConfig]] - `uses` [INFERRED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
 - [[PromptGuard]] - `uses` [INFERRED]
-- [[TrustManager]] - `uses` [INFERRED]
+- [[SecurityPipeline]] - `uses` [INFERRED]
+- [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_performance.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_security_integrationpy
+#graphify/code #graphify/INFERRED #community/Community_54

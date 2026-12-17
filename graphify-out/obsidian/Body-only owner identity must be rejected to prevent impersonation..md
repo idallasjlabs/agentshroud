@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_result_endpoint.py"
+source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "rationale"
-community: "ProxyResult"
-location: "L253"
+community: "Community 453"
+location: "L205"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/Community_453
 ---
 
 # Body-only owner identity must be rejected to prevent impersonation.
 
 ## Connections
-- [[dot-test_owner_body_identity_rejected_without_header()]] - `rationale_for` [EXTRACTED]
+- [[.test_owner_body_identity_rejected_without_header()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProxyResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_453

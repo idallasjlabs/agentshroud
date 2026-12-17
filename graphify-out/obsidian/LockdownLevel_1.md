@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "Community 75"
+community: "Community 54"
 location: "L44"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_75
+  - community/Community_54
 ---
 
 # LockdownLevel
@@ -32,7 +32,6 @@ tags:
 - [[FakeRBAC]] - `uses` [INFERRED]
 - [[LockdownLevel]] - `uses` [INFERRED]
 - [[PassthroughPipeline]] - `uses` [INFERRED]
-- [[ProgressiveLockdown]] - `references` [EXTRACTED]
 - [[TelegramAPIProxy_1]] - `uses` [INFERRED]
 - [[TestAgentsRegistry]] - `uses` [INFERRED]
 - [[TestAuditRecord]] - `uses` [INFERRED]
@@ -50,6 +49,7 @@ tags:
 - [[TestLocalAgentHealthHelper]] - `uses` [INFERRED]
 - [[TestLockedCommand]] - `uses` [INFERRED]
 - [[TestMonitorMode]] - `uses` [INFERRED]
+- [[TestObsidianVaultWrites]] - `uses` [INFERRED]
 - [[TestPrincipalKeys]] - `uses` [INFERRED]
 - [[TestProgressiveLockdownUnit]] - `uses` [INFERRED]
 - [[TestSuspendedDropNotice]] - `uses` [INFERRED]
@@ -74,4 +74,4 @@ tags:
 - [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
 - [[test_soc_edge.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_75
+#graphify/code #graphify/INFERRED #community/Community_54

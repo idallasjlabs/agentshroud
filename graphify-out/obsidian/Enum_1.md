@@ -1,17 +1,17 @@
 ---
-source_file: ""
+source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "URLAnalyzer"
+community: "Community 707"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/Community_707
 ---
 
-# Enum
+# enum
 
 ## Connections
-- [[URLVerdict]] - `inherits` [EXTRACTED]
-- [[url_analyzer.py]] - `imports_from` [EXTRACTED]
+- [[support]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/Community_707

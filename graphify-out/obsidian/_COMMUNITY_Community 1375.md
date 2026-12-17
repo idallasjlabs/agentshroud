@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Input Requirements_3]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[Oracle — Feedback Analyst]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[Output Format_3]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[Persona_3]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[Quality Checklist_3]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[Role_6]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[System Prompt_3]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[hermesskillsi-oracleSKILL]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[Input Requirements_67]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[Oracle — Feedback Analyst_8]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[Output Format_92]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[Persona_53]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[Quality Checklist_60]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[Role_240]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[SKILL_113]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[System Prompt_53]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

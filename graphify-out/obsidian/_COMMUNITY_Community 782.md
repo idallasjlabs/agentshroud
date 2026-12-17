@@ -14,13 +14,13 @@ members: 16
 - [[Common Use Cases]] - document - branding/QUICK-REFERENCE.md
 - [[Dark Mode]] - document - branding/QUICK-REFERENCE.md
 - [[Favicon]] - document - branding/QUICK-REFERENCE.md
-- [[File Locations_2]] - document - branding/QUICK-REFERENCE.md
-- [[Logo Files_2]] - document - branding/QUICK-REFERENCE.md
+- [[File Locations]] - document - branding/QUICK-REFERENCE.md
+- [[Logo Files_1]] - document - branding/QUICK-REFERENCE.md
 - [[Logo Usage Rules]] - document - branding/QUICK-REFERENCE.md
 - [[Need More Details]] - document - branding/QUICK-REFERENCE.md
 - [[Primary Brand Color]] - document - branding/QUICK-REFERENCE.md
 - [[Quick Color Palette]] - document - branding/QUICK-REFERENCE.md
-- [[Typography_1]] - document - branding/QUICK-REFERENCE.md
+- [[Typography]] - document - branding/QUICK-REFERENCE.md
 - [[Website Header]] - document - branding/QUICK-REFERENCE.md
 - [[✅ Do]] - document - branding/QUICK-REFERENCE.md
 - [[❌ Don't]] - document - branding/QUICK-REFERENCE.md

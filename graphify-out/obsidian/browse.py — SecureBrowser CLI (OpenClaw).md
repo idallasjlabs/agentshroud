@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/i-browser/scripts/browse.py"
 type: "code"
-community: "browse.py — SecureBrowser CLI (OpenClaw)"
+community: "Community 1767"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browsepy__SecureBrowser_CLI_OpenClaw
+  - community/Community_1767
 ---
 
 # browse.py — SecureBrowser CLI (OpenClaw)
@@ -15,4 +15,4 @@ tags:
 - [[SecureBrowser Security Configuration (config.yaml, OpenClaw)]] - `references` [EXTRACTED]
 - [[browser-fetch package.json]] - `semantically_similar_to` [AMBIGUOUS]
 
-#graphify/code #graphify/EXTRACTED #community/browsepy__SecureBrowser_CLI_OpenClaw
+#graphify/code #graphify/EXTRACTED #community/Community_1767

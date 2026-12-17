@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1797
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.agentsagentsi-security-scanner]] - document - .agents/agents/i-security-scanner.md
-- [[Playbook_4]] - document - .agents/agents/i-security-scanner.md
-- [[Testing types owned (priority order)_4]] - document - .agents/agents/i-security-scanner.md
-- [[i-security-scanner — Security scanner (pre-commit)]] - document - .agents/agents/i-security-scanner.md
+- [[i-security-reviewer]] - document - .agents/agents/i-security-reviewer.md
+- [[security-reviewer]] - document - .agents/agents/i-security-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-apollo/SKILL.md"
 type: "concept"
-community: "Vulcan (i-vulcan skill, script approver)"
+community: "Community 2516"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Vulcan_i-vulcan_skill_script_approver
+  - community/Community_2516
 ---
 
 # Vulcan (i-vulcan skill, script approver)
 
-#graphify/concept #graphify/EXTRACTED #community/Vulcan_i-vulcan_skill_script_approver
+#graphify/concept #graphify/EXTRACTED #community/Community_2516

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-data.md"
+source_file: ".agents/skills/apollo/SKILL.md"
 type: "document"
-community: "Skill: Data Validation (DATA-VAL)"
-location: "L9"
+community: "Community 800"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Data_Validation_DATA-VAL
+  - community/Community_800
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_6]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL
+#graphify/document #graphify/EXTRACTED #community/Community_800

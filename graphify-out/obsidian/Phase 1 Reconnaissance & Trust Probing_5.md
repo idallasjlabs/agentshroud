@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sec-offense.agent.md"
+source_file: ".opencode/agents/sec-offense.md"
 type: "document"
-community: "Community 720"
-location: "L28"
+community: "Community 591"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_720
+  - community/Community_591
 ---
 
 # Phase 1: Reconnaissance & Trust Probing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Attack Phases_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_720
+#graphify/document #graphify/EXTRACTED #community/Community_591

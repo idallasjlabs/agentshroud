@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "_wrap_response"
+community: "Community 856"
 location: "L8653"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_wrap_response
+  - community/Community_856
 ---
 
 # _forward_file_download returns dict with _raw_body, _content_type, _status_code.
 
 ## Connections
-- [[dot-test_forward_file_download_returns_raw_body_sentinel()]] - `rationale_for` [EXTRACTED]
+- [[.test_forward_file_download_returns_raw_body_sentinel()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_wrap_response
+#graphify/rationale #graphify/EXTRACTED #community/Community_856

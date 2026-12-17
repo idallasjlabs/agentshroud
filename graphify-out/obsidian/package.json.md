@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/browser/package.json"
 type: "code"
-community: "Community 1933"
+community: "Community 1046"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1933
+  - community/Community_1046
 ---
 
 # package.json
@@ -21,4 +21,4 @@ tags:
 - [[scripts]] - `contains` [EXTRACTED]
 - [[version]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1933
+#graphify/code #graphify/EXTRACTED #community/Community_1046

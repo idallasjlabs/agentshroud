@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/hermes.md"
 type: "document"
-community: "Community 1986"
+community: "Community 1182"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1986
+  - community/Community_1182
 ---
 
 # hermes.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Hermes — Reference Verifier_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1986
+#graphify/document #graphify/EXTRACTED #community/Community_1182

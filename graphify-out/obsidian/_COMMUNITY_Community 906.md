@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 906
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.agentsagentsapollo]] - document - .agents/agents/apollo.md
-- [[API Call Structure]] - document - .agents/agents/apollo.md
-- [[Apollo — Audio Systems Producer]] - document - .agents/agents/apollo.md
-- [[Audio Quality Settings]] - document - .agents/agents/apollo.md
-- [[Error Handling_1]] - document - .agents/agents/apollo.md
-- [[Input Requirements_4]] - document - .agents/agents/apollo.md
-- [[Output]] - document - .agents/agents/apollo.md
-- [[Primary API Text-to-Dialogue]] - document - .agents/agents/apollo.md
-- [[Quality Checklist_4]] - document - .agents/agents/apollo.md
-- [[Quick Mode Create Podcast API]] - document - .agents/agents/apollo.md
-- [[Role_26]] - document - .agents/agents/apollo.md
-- [[Script Parsing]] - document - .agents/agents/apollo.md
-- [[Technical Specification]] - document - .agents/agents/apollo.md
-- [[Voice Configuration]] - document - .agents/agents/apollo.md
+- [[AgentShroud Red Team Assessment — Live Results]] - document - docs/planning/redteam/live-assessment-results.md
+- [[CIS Docker Benchmark 1212 (100%)]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Container Security Profile 1212 (100%)]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Deep Integration Test 3637 (97%)]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Expected v0.7.0 Results]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Identified Gaps (Steve Hay's Assessment)]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Module Status 3333 Active]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Sprint Status]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Test Environment]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Unit Tests 1953 passed, 0 failures]] - document - docs/planning/redteam/live-assessment-results.md
+- [[live-assessment-results]] - document - docs/planning/redteam/live-assessment-results.md
+- [[v0.6.0 Baseline Results]] - document - docs/planning/redteam/live-assessment-results.md
+- [[v0.7.0 Remediation (In Progress)]] - document - docs/planning/redteam/live-assessment-results.md
 
 ## Live Query (requires Dataview plugin)
 

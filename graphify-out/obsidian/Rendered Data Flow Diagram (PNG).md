@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-07-data-flow.png"
 type: "image"
-community: "03-data.md"
+community: "Community 535"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/03-datamd
+  - community/Community_535
 ---
 
 # Rendered Data Flow Diagram (PNG)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Data Flow Diagram]] - `implements` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/03-datamd
+#graphify/image #graphify/EXTRACTED #community/Community_535

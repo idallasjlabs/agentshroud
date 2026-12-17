@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1089
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Configuration  Environment Variables_23]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[Function Details_36]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[HTTPForwarder.forward(path, body, headers, method)]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[HTTPForwarder.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[HTTPForwarder.health_check()]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[HTTPForwarder.set_response_handler(handler)]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[Key Classes  Functions_39]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[Purpose_60]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[Related_40]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[Responsibilities_39]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[forwarder.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[forwarder.py]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[.test_blocked_entry_logged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_chain_entries_linked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_hash_chain_changes_on_append()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_hash_chain_genesis()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_hash_chain_valid()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_log_tool_call()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_log_tool_result()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_pii_redacted_flag()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_tampered_chain_detected()]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestAuditTrail]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +25,15 @@ members: 12
 TABLE source_file, type FROM #community/Community_1089
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 228]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 305]]
+
+## Top bridge nodes
+- [[TestAuditTrail]] - degree 23, connects to 7 communities

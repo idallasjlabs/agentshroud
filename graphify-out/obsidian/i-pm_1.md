@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-pm.md"
 type: "document"
-community: "Community 1041"
+community: "Community 548"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1041
+  - community/Community_548
 ---
 
 # i-pm.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Project Management (PM)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1041
+#graphify/document #graphify/EXTRACTED #community/Community_548

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-security-reviewer.md"
+source_file: "docker/config/openclaw/agents/i-security-reviewer.md"
 type: "document"
-community: "Community 2316"
-location: "L7"
+community: "Community 1278"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2316
+  - community/Community_1278
 ---
 
 # security-reviewer
 
 ## Connections
-- [[.opencodeagentsi-security-reviewer]] - `contains` [EXTRACTED]
+- [[i-security-reviewer_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2316
+#graphify/document #graphify/EXTRACTED #community/Community_1278

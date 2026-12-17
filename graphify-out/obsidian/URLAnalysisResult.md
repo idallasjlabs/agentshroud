@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "URLAnalyzer"
+community: "Community 35"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/Community_35
 ---
 
 # URLAnalysisResult
 
 ## Connections
-- [[dot-_check_base64()]] - `references` [EXTRACTED]
-- [[dot-analyze()]] - `calls` [EXTRACTED]
-- [[dot-flagged()]] - `method` [EXTRACTED]
+- [[._check_base64()]] - `references` [EXTRACTED]
+- [[.analyze()]] - `references` [EXTRACTED]
+- [[.flagged()]] - `method` [EXTRACTED]
 - [[Result of analyzing a URL.]] - `rationale_for` [EXTRACTED]
 - [[url_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/Community_35

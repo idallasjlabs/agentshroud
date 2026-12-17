@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1761
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_empty_url()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_no_scheme()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_weird_scheme()]] - code - gateway/tests/test_url_analyzer.py
-- [[Edge cases and malformed URLs.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[TestMalformedURLs]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_five_all_conditions_met()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_two_baseline_no_extras()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[TestScoreSecretsManagement_1]] - code - gateway/tests/test_scorecard_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1248]]
+- 1 edge to [[_COMMUNITY_Community 794]]
 
 ## Top bridge nodes
-- [[TestMalformedURLs]] - degree 5, connects to 1 community
+- [[TestScoreSecretsManagement_1]] - degree 3, connects to 1 community

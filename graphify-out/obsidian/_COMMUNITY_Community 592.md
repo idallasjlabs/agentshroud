@@ -1,34 +1,31 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Community 592
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[1. Change Documentation_5]] - document - .github/agents/i-ps.agent.md
-- [[2. Testing Evidence_5]] - document - .github/agents/i-ps.agent.md
-- [[3. Backups & Rollback_5]] - document - .github/agents/i-ps.agent.md
-- [[4. Blast Radius_12]] - document - .github/agents/i-ps.agent.md
-- [[5. Observability_5]] - document - .github/agents/i-ps.agent.md
-- [[6. Security_5]] - document - .github/agents/i-ps.agent.md
-- [[7. Communication_5]] - document - .github/agents/i-ps.agent.md
-- [[8. Service Control Commands_5]] - document - .github/agents/i-ps.agent.md
-- [[Emergency Stop (P1 Incidents Only)_5]] - document - .github/agents/i-ps.agent.md
-- [[If Something Goes Wrong_5]] - document - .github/agents/i-ps.agent.md
-- [[Immediate (0–15 min)_5]] - document - .github/agents/i-ps.agent.md
-- [[Invoke Before_5]] - document - .github/agents/i-ps.agent.md
-- [[Pause Before Testing (Copy-Paste Ready)_5]] - document - .github/agents/i-ps.agent.md
-- [[Post-Deployment Verification_5]] - document - .github/agents/i-ps.agent.md
-- [[Pre-Deployment Checklist_5]] - document - .github/agents/i-ps.agent.md
-- [[Resume After Testing (MANDATORY)_5]] - document - .github/agents/i-ps.agent.md
-- [[Role_240]] - document - .github/agents/i-ps.agent.md
-- [[Short-Term (15 min – 24 hr)_5]] - document - .github/agents/i-ps.agent.md
-- [[Sign-Off_5]] - document - .github/agents/i-ps.agent.md
-- [[Skill Production Safety Checklist (PROD-SAFETY)_5]] - document - .github/agents/i-ps.agent.md
-- [[i-ps.agent]] - document - .github/agents/i-ps.agent.md
+- [[Dialogue Adaptations_5]] - document - .opencode/agents/socrates.md
+- [[Dialogue Techniques_5]] - document - .opencode/agents/socrates.md
+- [[EXPERT_5]] - document - .opencode/agents/socrates.md
+- [[ElevenLabs v3 Audio Tags_5]] - document - .opencode/agents/socrates.md
+- [[Episode Closing (Mandatory for OKE)_5]] - document - .opencode/agents/socrates.md
+- [[Expert Persona_5]] - document - .opencode/agents/socrates.md
+- [[HOST_5]] - document - .opencode/agents/socrates.md
+- [[Input Requirements_58]] - document - .opencode/agents/socrates.md
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_5]] - document - .opencode/agents/socrates.md
+- [[Output Format_83]] - document - .opencode/agents/socrates.md
+- [[Persona_46]] - document - .opencode/agents/socrates.md
+- [[Quality Checklist_52]] - document - .opencode/agents/socrates.md
+- [[Role_218]] - document - .opencode/agents/socrates.md
+- [[Socrates — Dialogue Architect_6]] - document - .opencode/agents/socrates.md
+- [[Speaker Definitions_5]] - document - .opencode/agents/socrates.md
+- [[System Prompt_46]] - document - .opencode/agents/socrates.md
+- [[User Prompt Template_22]] - document - .opencode/agents/socrates.md
+- [[socrates_3]] - document - .opencode/agents/socrates.md
 
 ## Live Query (requires Dataview plugin)
 

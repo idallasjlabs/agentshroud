@@ -1,17 +1,17 @@
 ---
 source_file: "docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md"
 type: "document"
-community: "SOUL"
+community: "Community 1285"
 location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SOUL
+  - community/Community_1285
 ---
 
 # Current Focus (AgentShroud v1.7.x)
 
 ## Connections
-- [[SOUL]] - `contains` [EXTRACTED]
+- [[SOUL_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SOUL
+#graphify/document #graphify/EXTRACTED #community/Community_1285

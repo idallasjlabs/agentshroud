@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "rationale"
-community: "HTTPConnectProxy"
+community: "Community 68"
 location: "L355"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/Community_68
 ---
 
 # System bypass domains should not error when egress_filter is None.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_system_bypass_without_egress_filter()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_68

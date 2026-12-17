@@ -21,15 +21,15 @@ members: 29
 - [[Current Execution Tracker (2026-03-14)]] - document - docs/planning/RELEASE-PLAN.md
 - [[Current hard gate]] - document - docs/planning/RELEASE-PLAN.md
 - [[Current status snapshot]] - document - docs/planning/RELEASE-PLAN.md
-- [[Dependencies_9]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Features_2]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
+- [[Dependencies_48]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Features_3]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
 - [[Goal]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Live tracker files]] - document - docs/planning/RELEASE-PLAN.md
 - [[Milestones]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Prerequisites_8]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Prerequisites_7]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Risk Register]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Secure Voice Conversations (ElevenLabs + Twilio)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Status_4]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Status_9]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Success Criteria_2]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[v0.8.0-release-plan]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[v0.9.0 — Apple Messages Integration]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
@@ -47,17 +47,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 468]]
-- 1 edge to [[_COMMUNITY_Community 1533]]
-- 1 edge to [[_COMMUNITY_Community 1932]]
 - 1 edge to [[_COMMUNITY_Community 657]]
+- 1 edge to [[_COMMUNITY_Community 1932]]
 - 1 edge to [[_COMMUNITY_Community 1346]]
 - 1 edge to [[_COMMUNITY_Community 1345]]
 - 1 edge to [[_COMMUNITY_Community 959]]
 - 1 edge to [[_COMMUNITY_Community 898]]
+- 1 edge to [[_COMMUNITY_Community 1533]]
 - 1 edge to [[_COMMUNITY_Community 1184]]
 
 ## Top bridge nodes
 - [[🛡️ AgentShroud Release Plan]] - degree 18, connects to 7 communities
 - [[AgentShroud v0.8.0 — Release Plan]] - degree 7, connects to 1 community
-- [[Features_2]] - degree 6, connects to 1 community
+- [[Features_3]] - degree 6, connects to 1 community
 - [[Risk Register]] - degree 5, connects to 1 community

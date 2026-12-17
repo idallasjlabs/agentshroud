@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1254
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.ompagentsi-data]] - document - .omp/agents/i-data.md
-- [[1. Schema Validation_3]] - document - .omp/agents/i-data.md
-- [[2. Partition Coverage_3]] - document - .omp/agents/i-data.md
-- [[3. Data Quality Checks_3]] - document - .omp/agents/i-data.md
-- [[4. Cross-Site Comparison_3]] - document - .omp/agents/i-data.md
-- [[Critical Cost Control_3]] - document - .omp/agents/i-data.md
-- [[Role_72]] - document - .omp/agents/i-data.md
-- [[Skill Data Validation (DATA-VAL)_3]] - document - .omp/agents/i-data.md
-- [[Test Data Validation Pattern_3]] - document - .omp/agents/i-data.md
-- [[Validation Layers_3]] - document - .omp/agents/i-data.md
+- [[.analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_clean_params_pass()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_multiple_params_scanned()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_param_path_traversal_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_param_sql_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_param_template_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_sanitization_returns_cleaned()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[TestParamSanitization]] - code - gateway/tests/test_tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +23,12 @@ members: 10
 TABLE source_file, type FROM #community/Community_1254
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 450]]
+- 2 edges to [[_COMMUNITY_Community 876]]
+- 1 edge to [[_COMMUNITY_Community 481]]
+
+## Top bridge nodes
+- [[TestParamSanitization]] - degree 14, connects to 3 communities
+- [[.analyzer()]] - degree 2, connects to 1 community

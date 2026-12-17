@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 1323
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.test_after_upgrade()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_no_history_unknown()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_with_env_var()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[Check the currently installed OpenClaw version.]] - rationale - gateway/tools/agentshroud_manager.py
-- [[Connection_2]] - code
-- [[Get SQLite connection for version history.]] - rationale - gateway/tools/agentshroud_manager.py
-- [[TestCheckCurrentVersion]] - code - gateway/tests/test_agentshroud_manager.py
-- [[_get_db()]] - code - gateway/tools/agentshroud_manager.py
-- [[check_current_version()]] - code - gateway/tools/agentshroud_manager.py
+- [[._agent_id_for_peer()]] - code - gateway/proxy/http_proxy.py
+- [[._clamav_scan_bytes()]] - code - gateway/proxy/http_proxy.py
+- [[._handle_client()]] - code - gateway/proxy/http_proxy.py
+- [[._process_connect()]] - code - gateway/proxy/http_proxy.py
+- [[._relay()]] - code - gateway/proxy/http_proxy.py
+- [[._relay_and_scan()]] - code - gateway/proxy/http_proxy.py
+- [[Copy bytes from reader to writer until EOF.          ``idle_timeout`` (default 1]] - rationale - gateway/proxy/http_proxy.py
+- [[Copy bytes from reader to writer, sampling the first scan_limit bytes         fo]] - rationale - gateway/proxy/http_proxy.py
+- [[Handle a single incoming client connection.]] - rationale - gateway/proxy/http_proxy.py
+- [[Parse CONNECT request, check allowlist, relay or block.]] - rationale - gateway/proxy/http_proxy.py
+- [[Resolve source IP to a bot_id; lazily extends registry via DNS.          The sta]] - rationale - gateway/proxy/http_proxy.py
+- [[StreamReader_2]] - code - gateway/proxy/http_proxy.py
+- [[StreamWriter_2]] - code - gateway/proxy/http_proxy.py
+- [[Write data to a temp file and scan with ClamAV.          Runs in a thread execut]] - rationale - gateway/proxy/http_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +31,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 1024]]
-- 4 edges to [[_COMMUNITY_Community 1235]]
-- 2 edges to [[_COMMUNITY_Community 1583]]
-- 1 edge to [[_COMMUNITY_Community 753]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 1157]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 714]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 
 ## Top bridge nodes
-- [[check_current_version()]] - degree 12, connects to 5 communities
-- [[_get_db()]] - degree 8, connects to 4 communities
-- [[TestCheckCurrentVersion]] - degree 4, connects to 1 community
-- [[.test_after_upgrade()]] - degree 3, connects to 1 community
+- [[StreamReader_2]] - degree 6, connects to 2 communities
+- [[StreamWriter_2]] - degree 6, connects to 2 communities
+- [[._clamav_scan_bytes()]] - degree 4, connects to 2 communities
+- [[._process_connect()]] - degree 8, connects to 1 community
+- [[._relay_and_scan()]] - degree 7, connects to 1 community

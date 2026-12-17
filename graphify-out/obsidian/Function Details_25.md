@@ -1,22 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/sanitizer.py.md"
+source_file: "docs/vault/02 - Modules/Runtime/security.py.md"
 type: "document"
-community: "sanitizer.py"
-location: "L38"
+community: "Community 835"
+location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/sanitizerpy
+  - community/Community_835
 ---
 
 # Function Details
 
 ## Connections
-- [[_sanitize_presidio(content)]] - `contains` [EXTRACTED]
-- [[_sanitize_regex(content)]] - `contains` [EXTRACTED]
-- [[block_credentials(content, source)]] - `contains` [EXTRACTED]
-- [[filter_xml_blocks(content)]] - `contains` [EXTRACTED]
-- [[sanitize(content)]] - `contains` [EXTRACTED]
-- [[sanitizer.py_2]] - `contains` [EXTRACTED]
+- [[_validate_runtime(runtime)]] - `contains` [EXTRACTED]
+- [[get_features_for_runtime(runtime)]] - `contains` [EXTRACTED]
+- [[get_missing_features(runtime)]] - `contains` [EXTRACTED]
+- [[get_security_options(runtime)]] - `contains` [EXTRACTED]
+- [[security.py_2]] - `contains` [EXTRACTED]
+- [[warn_missing_features(runtime)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/sanitizerpy
+#graphify/document #graphify/EXTRACTED #community/Community_835

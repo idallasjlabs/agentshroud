@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1721
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[check_fail()]] - code - docker/scripts/verify-security.sh
-- [[check_pass()]] - code - docker/scripts/verify-security.sh
-- [[check_warn()]] - code - docker/scripts/verify-security.sh
-- [[verify-security.sh]] - code - docker/scripts/verify-security.sh
-- [[verify-security.sh script]] - code - docker/scripts/verify-security.sh
+- [[Notes_9]] - document - skills/openclaw/video-frames/SKILL.md
+- [[Quick start_4]] - document - skills/openclaw/video-frames/SKILL.md
+- [[SKILL_246]] - document - skills/openclaw/video-frames/SKILL.md
+- [[Video Frames (ffmpeg)]] - document - skills/openclaw/video-frames/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

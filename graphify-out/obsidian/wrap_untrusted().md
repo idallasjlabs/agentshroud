@@ -1,19 +1,21 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "code"
-community: "Community 122"
+community: "Community 54"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_54
 ---
 
 # wrap_untrusted()
 
 ## Connections
-- [[.run()_10]] - `calls` [EXTRACTED]
-- [[EnvelopeSigner]] - `references` [EXTRACTED]
+- [[._wrap()]] - `calls` [EXTRACTED]
+- [[.run()_3]] - `calls` [EXTRACTED]
+- [[.sign()]] - `calls` [EXTRACTED]
+- [[EnvelopeSigner_1]] - `references` [EXTRACTED]
 - [[Return ``content`` wrapped and signed as untrusted third-party input.]] - `rationale_for` [EXTRACTED]
 - [[_defang()]] - `calls` [EXTRACTED]
 - [[facades.py]] - `imports` [EXTRACTED]
@@ -24,4 +26,4 @@ tags:
 - [[test_untrusted_envelope.py]] - `imports` [EXTRACTED]
 - [[test_wrapped_content_is_delimited_and_labelled()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_54

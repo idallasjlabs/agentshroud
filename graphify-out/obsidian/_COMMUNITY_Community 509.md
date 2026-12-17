@@ -1,36 +1,33 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 509
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Approval Router — `gatewayingest_apiroutesapproval.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Core  Root — main.py]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Dashboard API Router — `gatewaywebdashboard_endpoints.py` (prefix `api`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Dashboard Router — `gatewayingest_apiroutesdashboard.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Endpoints_1]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Environment Variables Used_10]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Forward Router — `gatewayingest_apiroutesforward.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Health Router — `gatewayingest_apirouteshealth.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Key Dependencies — Modules Wired at Init]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Known Issues  Notes_9]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Lifespan  Startup]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Management API Router — `gatewaywebapi.py` (prefix `api`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Management Dashboard Router — `gatewaywebmanagement.py` (prefix `manage`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Middleware (applied to all requests, outermost first)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Overview_28]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[POST forward — 5-Step Security Pipeline]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Related_49]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[SOC Router — `gatewaysocrouter.py` (prefix `socv1`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Security Notes_7]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Static Mounts]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Version Router — `gatewayingest_apiversion_routes.py` (prefix `apiv1versions`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[WebSocket Endpoints]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[main.py_1]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[_container_age_seconds()]] - code - docker/scripts/start-agentshroud.sh
+- [[_dns_warmup_probe()]] - code - docker/scripts/start-agentshroud.sh
+- [[_enforce_sandbox_cap()]] - code - docker/scripts/start-agentshroud.sh
+- [[_model_runtime_ready()]] - code - docker/scripts/start-agentshroud.sh
+- [[_poll_openclaw_ready()]] - code - docker/scripts/start-agentshroud.sh
+- [[_ps_select()]] - code - docker/scripts/start-agentshroud.sh
+- [[_read_hc_secret()]] - code - docker/scripts/start-agentshroud.sh
+- [[_read_secret_file()]] - code - docker/scripts/start-agentshroud.sh
+- [[_reap_exited_sandboxes()]] - code - docker/scripts/start-agentshroud.sh
+- [[_reap_idle_sandboxes()]] - code - docker/scripts/start-agentshroud.sh
+- [[_reconcile_security_critical_cron()]] - code - docker/scripts/start-agentshroud.sh
+- [[_rename_to_meaningful()]] - code - docker/scripts/start-agentshroud.sh
+- [[_slack_send()]] - code - docker/scripts/start-agentshroud.sh
+- [[_telegram_bot_token()_1]] - code - docker/scripts/start-agentshroud.sh
+- [[_telegram_get_me_ready()_1]] - code - docker/scripts/start-agentshroud.sh
+- [[_telegram_send()_1]] - code - docker/scripts/start-agentshroud.sh
+- [[_telegram_send_photo()_1]] - code - docker/scripts/start-agentshroud.sh
+- [[op_proxy_read_with_retry()]] - code - docker/scripts/start-agentshroud.sh
+- [[start-agentshroud.sh]] - code - docker/scripts/start-agentshroud.sh
+- [[start-agentshroud.sh script]] - code - docker/scripts/start-agentshroud.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,9 +35,3 @@ members: 23
 TABLE source_file, type FROM #community/Community_509
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[main.py_1]] - degree 13, connects to 1 community

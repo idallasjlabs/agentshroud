@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2266
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Skill devsecops_4]] - document - .github/agents/i-devsecops.agent.md
-- [[i-devsecops.agent]] - document - .github/agents/i-devsecops.agent.md
+- [[__init__.py_15]] - code - gateway/tools/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

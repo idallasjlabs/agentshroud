@@ -1,21 +1,20 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "ApprovalRequest"
+community: "Community 95"
 location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_95
 ---
 
 # test_store_persists_submit_and_decision()
 
 ## Connections
-- [[ApprovalQueue]] - `uses` [INFERRED]
-- [[ApprovalRequest]] - `uses` [INFERRED]
+- [[ApprovalQueue]] - `calls` [EXTRACTED]
+- [[ApprovalRequest_3]] - `calls` [EXTRACTED]
 - [[Queue store file should persist items and status transitions.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_33]] - `references` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/Community_95

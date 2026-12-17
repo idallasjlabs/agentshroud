@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2045
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Chat voice responses]] - document - skills/openclaw/sag/SKILL.md
-- [[sag]] - document - skills/openclaw/sag/SKILL.md
-- [[sagSKILL]] - document - skills/openclaw/sag/SKILL.md
+- [[.test_telegram_user_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that Telegram user IDs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,9 @@ members: 3
 TABLE source_file, type FROM #community/Community_2045
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 104]]
+
+## Top bridge nodes
+- [[.test_telegram_user_id_filtering()]] - degree 2, connects to 1 community

@@ -1,13 +1,13 @@
 ---
 source_file: ".mcp.json"
 type: "code"
-community: "MCP Server: github-agentshroud"
+community: "Community 2394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCP_Server_github-agentshroud
+  - community/Community_2394
 ---
 
 # MCP Server: github-agentshroud
 
-#graphify/code #graphify/EXTRACTED #community/MCP_Server_github-agentshroud
+#graphify/code #graphify/EXTRACTED #community/Community_2394

@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1479
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Integration_1]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[Purpose_83]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[Related Notes_54]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[Usage_28]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[What It Checks]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[gitleaks.toml_1]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[gitleaks.toml]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
+- [[Blue Team Security Auditor (SEC-DEFENSE)_2]] - document - docker/config/openclaw/skills/i-sec-defense/README.md
+- [[Purpose_103]] - document - docker/config/openclaw/skills/i-sec-defense/README.md
+- [[README_108]] - document - docker/config/openclaw/skills/i-sec-defense/README.md
+- [[Related Skills_127]] - document - docker/config/openclaw/skills/i-sec-defense/README.md
+- [[Usage_129]] - document - docker/config/openclaw/skills/i-sec-defense/README.md
 
 ## Live Query (requires Dataview plugin)
 

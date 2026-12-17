@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2240
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_healthcheck_skill_error_is_rewritten_for_form_content_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Healthcheck sandbox SKILL.md errors should rewrite when form payload uses…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[ws_client.h]] - code - firmware/voice-terminal/main/ws_client.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,11 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2240
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-
-## Top bridge nodes
-- [[.test_healthcheck_skill_error_is_rewritten_for_form_content_field()]] - degree 4, connects to 3 communities

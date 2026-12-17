@@ -1,125 +1,56 @@
 ---
 type: community
-members: 113
+members: 44
 ---
 
 # Community 23
 
-**Members:** 113 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[.__init__()_16]] - code - gateway/security/key_rotation.py
-- [[.__init__()_126]] - code - gateway/tests/test_key_rotation.py
-- [[._read_credential_from_1password()]] - code - gateway/security/key_rotation.py
 - [[.add_custom_policy()]] - code - gateway/security/key_rotation_config.py
-- [[.age_days()]] - code - gateway/security/key_rotation.py
 - [[.get_op_reference()]] - code - gateway/security/key_rotation_config.py
-- [[.get_policy()]] - code - gateway/security/key_rotation_config.py
+- [[.get_policy()_1]] - code - gateway/security/key_rotation_config.py
 - [[.is_emergency_trigger_enabled()]] - code - gateway/security/key_rotation_config.py
-- [[.is_in_grace_period()]] - code - gateway/security/key_rotation.py
-- [[.manager()_2]] - code - gateway/tests/test_key_rotation.py
-- [[.register_credential()]] - code - gateway/security/key_rotation.py
-- [[.register_validator()]] - code - gateway/security/key_rotation.py
-- [[.sample_credential()]] - code - gateway/tests/test_key_rotation.py
-- [[.setup_manager_with_credential()]] - code - gateway/tests/test_key_rotation.py
-- [[.should_rotate()]] - code - gateway/security/key_rotation.py
-- [[.should_warn()]] - code - gateway/security/key_rotation.py
 - [[.test_add_custom_policy()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_age_calculation()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_check_and_rotate_due_credentials()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_default_config_has_common_policies()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_default_policy_values()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_emergency_rotation()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_get_credential_status()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_get_health_score_all_healthy()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_get_health_score_mixed_states()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_get_op_reference_builds_correctly()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_get_policy_returns_default_for_unknown_type()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_grace_period_cleanup()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_grace_period_tracking()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_register_credential()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_register_validator()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_rotation_with_validation_failure()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_should_rotate()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_should_warn()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_successful_rotation_workflow()]] - code - gateway/tests/test_key_rotation.py
-- [[.validate()_1]] - code - gateway/tests/test_key_rotation.py
 - [[Add or update a rotation policy for a specific credential type.]] - rationale - gateway/security/key_rotation_config.py
-- [[Age of credential in days.]] - rationale - gateway/security/key_rotation.py
 - [[Base class for credential validators.]] - rationale - gateway/security/key_rotation.py
-- [[Behavior tests for KeyRotationManager internals and guard branches. The…]] - rationale - gateway/tests/test_key_rotation_internals.py
 - [[Build a complete op reference for a credential.]] - rationale - gateway/security/key_rotation_config.py
 - [[Check if a specific emergency trigger is enabled.]] - rationale - gateway/security/key_rotation_config.py
 - [[Configuration for key rotation policies and schedules.]] - rationale - gateway/security/key_rotation_config.py
-- [[Create a manager with test configuration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Create a sample credential for testing.]] - rationale - gateway/tests/test_key_rotation.py
-- [[CredentialInfo]] - code - gateway/security/key_rotation.py
-- [[CredentialRotationPolicy]] - code - gateway/security/key_rotation_config.py
+- [[CredentialRotationPolicy_1]] - code - gateway/security/key_rotation_config.py
 - [[CredentialValidator]] - code - gateway/security/key_rotation.py
-- [[Enum_38]] - code
 - [[Get rotation policy for a credential type, falling back to api_key default.]] - rationale - gateway/security/key_rotation_config.py
-- [[Information about a managed credential.]] - rationale - gateway/security/key_rotation.py
-- [[Initialize the key rotation manager.]] - rationale - gateway/security/key_rotation.py
-- [[KeyRotationConfig]] - code - gateway/security/key_rotation_config.py
-- [[KeyRotationManager]] - code - gateway/security/key_rotation.py
-- [[Manages automated rotation of credentials with zero downtime.]] - rationale - gateway/security/key_rotation.py
-- [[Mock validation that can be controlled.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Mock validator for testing.]] - rationale - gateway/tests/test_key_rotation.py
-- [[MockValidator]] - code - gateway/tests/test_key_rotation.py
-- [[Register a credential for rotation management.]] - rationale - gateway/security/key_rotation.py
-- [[Register a validator for a credential type.]] - rationale - gateway/security/key_rotation.py
+- [[KeyRotationConfig_1]] - code - gateway/security/key_rotation_config.py
 - [[Rotation policy for a specific credential type.]] - rationale - gateway/security/key_rotation_config.py
 - [[RotationStatus]] - code - gateway/security/key_rotation.py
-- [[Safely read a credential from 1Password using op CLI.]] - rationale - gateway/security/key_rotation.py
-- [[Set up manager with a credential that needs rotation.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Status of a credential rotation.]] - rationale - gateway/security/key_rotation.py
 - [[Test adding custom policy for new credential type.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test bulk rotation check and execution.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test complete successful rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test credential age calculation.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test credential information tracking.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test credential registration.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test credential rotation policy configuration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test credential status reporting.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test default config includes policies for common credential types.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test default policy has reasonable values.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test emergency rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test get_policy falls back to api_key for unknown types.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test grace period and old credential cleanup.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test grace period status tracking.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test health score calculation with all healthy credentials.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test health score with mixed credential states.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test key rotation configuration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test key rotation manager functionality.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test op reference building.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test rotation requirement calculation.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test rotation workflow with validation failure and rollback.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test the managecredentialshealth endpoint.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test the managecredentialsstatus endpoint.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test the POST managecredentialsrotate{credential_id} endpoint.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test the complete rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test validator registration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test warning threshold calculation.]] - rationale - gateway/tests/test_key_rotation.py
 - [[TestCredentialInfo]] - code - gateway/tests/test_key_rotation.py
 - [[TestCredentialRotationPolicy]] - code - gateway/tests/test_key_rotation.py
 - [[TestKeyRotationConfig]] - code - gateway/tests/test_key_rotation.py
-- [[TestKeyRotationManager]] - code - gateway/tests/test_key_rotation.py
-- [[TestKeyRotationWorkflow]] - code - gateway/tests/test_key_rotation.py
-- [[Tests for automated key rotation (R-22)]] - rationale - gateway/tests/test_key_rotation.py
-- [[Whether credential age warrants a warning.]] - rationale - gateway/security/key_rotation.py
-- [[Whether credential is currently in grace period.]] - rationale - gateway/security/key_rotation.py
-- [[Whether credential needs rotation based on age.]] - rationale - gateway/security/key_rotation.py
-- [[asyncio_52]] - code
-- [[datetime_9]] - code
-- [[fixture_15]] - code
-- [[fixture_135]] - code
+- [[datetime_5]] - code - gateway/security/key_rotation.py
 - [[key_rotation.py]] - code - gateway/security/key_rotation.py
 - [[key_rotation_config.py]] - code - gateway/security/key_rotation_config.py
-- [[manager()]] - code - gateway/tests/test_key_rotation_internals.py
 - [[test_credentials_health_endpoint()]] - code - gateway/tests/test_key_rotation.py
 - [[test_credentials_status_endpoint()]] - code - gateway/tests/test_key_rotation.py
 - [[test_key_rotation.py]] - code - gateway/tests/test_key_rotation.py
-- [[test_key_rotation_internals.py]] - code - gateway/tests/test_key_rotation_internals.py
 - [[test_rotate_credential_endpoint()]] - code - gateway/tests/test_key_rotation.py
 
 ## Live Query (requires Dataview plugin)
@@ -130,18 +61,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 457]]
-- 13 edges to [[_COMMUNITY_Community 248]]
-- 8 edges to [[_COMMUNITY_Community 159]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 23 edges to [[_COMMUNITY_Community 444]]
+- 18 edges to [[_COMMUNITY_Community 372]]
+- 12 edges to [[_COMMUNITY_Community 487]]
+- 9 edges to [[_COMMUNITY_Community 793]]
+- 6 edges to [[_COMMUNITY_Community 457]]
+- 6 edges to [[_COMMUNITY_Community 182]]
+- 3 edges to [[_COMMUNITY_Community 1557]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[KeyRotationManager]] - degree 33, connects to 5 communities
-- [[key_rotation.py]] - degree 13, connects to 2 communities
-- [[CredentialValidator]] - degree 8, connects to 2 communities
-- [[KeyRotationConfig]] - degree 26, connects to 1 community
-- [[CredentialInfo]] - degree 25, connects to 1 community
+- [[KeyRotationConfig_1]] - degree 44, connects to 7 communities
+- [[CredentialValidator]] - degree 21, connects to 6 communities
+- [[RotationStatus]] - degree 20, connects to 6 communities
+- [[CredentialRotationPolicy_1]] - degree 24, connects to 4 communities
+- [[test_key_rotation.py]] - degree 16, connects to 4 communities

@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "code"
-community: "Community 3"
-location: "L194"
+community: "Community 54"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_54
 ---
 
 # load_profiles()
 
 ## Connections
-- [[Load and validate every ``.yaml````.yml`` profile in ``directory``. Raises…]] - `rationale_for` [EXTRACTED]
-- [[Path_39]] - `references` [EXTRACTED]
+- [[Load and validate every ``.yaml````.yml`` profile in ``directory``.      Rais]] - `rationale_for` [EXTRACTED]
+- [[Path_1]] - `references` [EXTRACTED]
 - [[ProfileError]] - `calls` [EXTRACTED]
-- [[VendorProfile]] - `references` [EXTRACTED]
+- [[VendorProfile_2]] - `references` [EXTRACTED]
 - [[_hosted_edge_rows()]] - `calls` [EXTRACTED]
 - [[_parse()]] - `calls` [EXTRACTED]
 - [[_schema_validator()]] - `calls` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[profiles.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[service.py]] - `imports` [EXTRACTED]
-- [[socrouter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_54

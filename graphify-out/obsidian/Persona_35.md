@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-hermes.agent.md"
+source_file: ".omp/agents/hermes.md"
 type: "document"
-community: "Community 1424"
-location: "L19"
+community: "Community 1212"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1424
+  - community/Community_1212
 ---
 
 # Persona
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Hermes — Reference Verifier_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1424
+#graphify/document #graphify/EXTRACTED #community/Community_1212

@@ -1,20 +1,19 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Community 711
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
 - [[Build the H2 heading block for one agent's CVE section.]] - rationale - scripts/generate-cve-page.py
-- [[Build the full paginated CVE table block for one agent's section. Args cves…]] - rationale - scripts/generate-cve-page.py
-- [[Regenerate all CVE sections in docsindex.html. Returns True if changed.]] - rationale - scripts/generate-cve-page.py
-- [[Regenerate the CVE sections of docsindex.html from…]] - rationale - scripts/generate-cve-page.py
-- [[Return a mapping of bot_id → CVE list, using the new API when available. Falls…]] - rationale - scripts/generate-cve-page.py
+- [[Build the full paginated CVE table block for one agent's section.      Args]] - rationale - scripts/generate-cve-page.py
+- [[Regenerate all CVE sections in docsindex.html.  Returns True if changed.]] - rationale - scripts/generate-cve-page.py
+- [[Return a mapping of bot_id → CVE list, using the new API when available.      Fa]] - rationale - scripts/generate-cve-page.py
 - [[Return the human-readable display name for a bot_id.]] - rationale - scripts/generate-cve-page.py
-- [[Return the list of registered agent bot IDs with CVE coverage. Returns List of…]] - rationale - gateway/security/agent_cve_registry.py
+- [[Return the list of registered agent bot IDs with CVE coverage.      Returns]] - rationale - gateway/security/agent_cve_registry.py
 - [[_agent_display_name()]] - code - scripts/generate-cve-page.py
 - [[_build_heading()]] - code - scripts/generate-cve-page.py
 - [[_build_table()]] - code - scripts/generate-cve-page.py
@@ -36,14 +35,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 342]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 434]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 440]]
+- 1 edge to [[_COMMUNITY_Community 342]]
 
 ## Top bridge nodes
 - [[list_cve_agents()]] - degree 14, connects to 5 communities
-- [[generate-cve-page.py]] - degree 10, connects to 2 communities
+- [[generate-cve-page.py]] - degree 8, connects to 1 community
 - [[_resolve_registries()]] - degree 5, connects to 1 community
-- [[test_all_registered_sources_are_wrapped_agents_plus_security_tools()]] - degree 2, connects to 1 community
+- [[test_list_cve_agents_returns_wrapped_agents_and_security_tools()]] - degree 2, connects to 1 community
 - [[test_list_cve_agents_is_list_of_str()]] - degree 2, connects to 1 community

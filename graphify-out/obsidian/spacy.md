@@ -1,17 +1,23 @@
 ---
 source_file: "docs/vault/05 - Dependencies/spacy.md"
 type: "document"
-community: "spaCy"
-location: "L1"
+community: "Community 1169"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/spaCy
+  - community/Community_1169
 ---
 
-# spacy.md
+# spaCy
 
 ## Connections
-- [[spaCy_1]] - `contains` [EXTRACTED]
+- [[Fallback Behavior]] - `contains` [EXTRACTED]
+- [[First-Boot Performance]] - `contains` [EXTRACTED]
+- [[Model]] - `contains` [EXTRACTED]
+- [[Purpose_194]] - `contains` [EXTRACTED]
+- [[Related Notes_49]] - `contains` [EXTRACTED]
+- [[Where Used_5]] - `contains` [EXTRACTED]
+- [[spacy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/spaCy
+#graphify/document #graphify/EXTRACTED #community/Community_1169

@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1339
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.ompagentsi-pr]] - document - .omp/agents/i-pr.md
-- [[Constraints_4]] - document - .omp/agents/i-pr.md
-- [[Content Requirements_4]] - document - .omp/agents/i-pr.md
-- [[Header_4]] - document - .omp/agents/i-pr.md
-- [[Objective_4]] - document - .omp/agents/i-pr.md
-- [[Role_89]] - document - .omp/agents/i-pr.md
-- [[Safety_5]] - document - .omp/agents/i-pr.md
-- [[Skill Pull Request (PR) Generator_4]] - document - .omp/agents/i-pr.md
-- [[Technical Detail_4]] - document - .omp/agents/i-pr.md
+- [[Hermes API forwarder must include an HTTP-method peek to drop non-HTTP connectio]] - rationale - gateway/tests/test_telegram_executor.py
+- [[Non-HTTP bytes (e.g. TLS ClientHello) must be dropped without proxying.]] - rationale - gateway/tests/test_telegram_executor.py
+- [[lifespan startup must install ThreadPoolExecutor(max_workers=64).]] - rationale - gateway/tests/test_telegram_executor.py
+- [[test_hermes_forwarder_drops_non_http()]] - code - gateway/tests/test_telegram_executor.py
+- [[test_lifespan_hermes_forwarder_has_http_peek()]] - code - gateway/tests/test_telegram_executor.py
+- [[test_lifespan_installs_64_worker_executor()]] - code - gateway/tests/test_telegram_executor.py
+- [[test_telegram_executor.py]] - code - gateway/tests/test_telegram_executor.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +22,9 @@ members: 9
 TABLE source_file, type FROM #community/Community_1339
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 5]]
+
+## Top bridge nodes
+- [[test_telegram_executor.py]] - degree 4, connects to 1 community

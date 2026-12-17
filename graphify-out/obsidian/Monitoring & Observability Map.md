@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/06-operations.md"
 type: "concept"
-community: "06-operations.md"
+community: "Community 1370"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/06-operationsmd
+  - community/Community_1370
 ---
 
 # Monitoring & Observability Map
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[06-operations]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/06-operationsmd
+#graphify/concept #graphify/EXTRACTED #community/Community_1370

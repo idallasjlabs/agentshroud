@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 1787
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[check()_7]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
-- [[count_key()]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
-- [[reconcile_noyaml()]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
-- [[test_hermes_mcp_reconciliation.sh]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
-- [[test_hermes_mcp_reconciliation.sh script]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
+- [[Skill gitops]] - document - .agents/agents/i-gitops.md
+- [[i-gitops]] - document - .agents/agents/i-gitops.md
 
 ## Live Query (requires Dataview plugin)
 

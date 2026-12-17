@@ -1,32 +1,31 @@
 ---
 source_file: "gateway/tests/test_scorecard_scoring.py"
 type: "code"
-community: "test_scorecard_scoring.py"
+community: "Community 794"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scorecard_scoringpy
+  - community/Community_794
 ---
 
 # test_scorecard_scoring.py
 
 ## Connections
-- [[TestAppStateHas]] - `contains` [EXTRACTED]
-- [[TestIsFresh]] - `contains` [EXTRACTED]
-- [[TestScoreComplianceAuditing]] - `contains` [EXTRACTED]
-- [[TestScoreContainerHardening]] - `contains` [EXTRACTED]
+- [[TestAppStateHas_1]] - `contains` [EXTRACTED]
+- [[TestIsFresh_1]] - `contains` [EXTRACTED]
+- [[TestScoreComplianceAuditing_1]] - `contains` [EXTRACTED]
+- [[TestScoreContainerHardening_1]] - `contains` [EXTRACTED]
 - [[TestScoreImageIntegrity_1]] - `contains` [EXTRACTED]
-- [[TestScoreIncidentResponse]] - `contains` [EXTRACTED]
-- [[TestScoreLoggingMonitoring]] - `contains` [EXTRACTED]
+- [[TestScoreIncidentResponse_1]] - `contains` [EXTRACTED]
+- [[TestScoreLoggingMonitoring_1]] - `contains` [EXTRACTED]
 - [[TestScoreMalwareDefense_1]] - `contains` [EXTRACTED]
-- [[TestScoreNetworkSegmentation]] - `contains` [EXTRACTED]
-- [[TestScoreRuntimeProtection]] - `contains` [EXTRACTED]
-- [[TestScoreSecretsManagement]] - `contains` [EXTRACTED]
+- [[TestScoreNetworkSegmentation_1]] - `contains` [EXTRACTED]
+- [[TestScoreRuntimeProtection_1]] - `contains` [EXTRACTED]
+- [[TestScoreSecretsManagement_1]] - `contains` [EXTRACTED]
 - [[TestScoreSecureDevelopment_1]] - `contains` [EXTRACTED]
 - [[TestScoreSupplyChain_1]] - `contains` [EXTRACTED]
 - [[TestScoreVulnerabilityManagement_1]] - `contains` [EXTRACTED]
-- [[Tests verifying each scorecard domain scorer can reach its maximum score (55).…]] - `rationale_for` [EXTRACTED]
 - [[_mock_dir_with_files()]] - `contains` [EXTRACTED]
 - [[_mock_dir_with_fresh_files()]] - `contains` [EXTRACTED]
 - [[_mock_empty_dir()]] - `contains` [EXTRACTED]
@@ -41,4 +40,4 @@ tags:
 - [[not_run_trivy()]] - `contains` [EXTRACTED]
 - [[scanner_integration.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scorecard_scoringpy
+#graphify/code #graphify/EXTRACTED #community/Community_794

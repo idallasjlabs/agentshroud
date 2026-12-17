@@ -1,13 +1,13 @@
 ---
 source_file: "src/interfaces/chat_console.py"
 type: "code"
-community: "Admin CLI Chat Console (OpenClaw via Gateway)"
+community: "Community 2871"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Admin_CLI_Chat_Console_OpenClaw_via_Gateway
+  - community/Community_2871
 ---
 
 # Admin CLI Chat Console (OpenClaw via Gateway)
 
-#graphify/code #graphify/EXTRACTED #community/Admin_CLI_Chat_Console_OpenClaw_via_Gateway
+#graphify/code #graphify/EXTRACTED #community/Community_2871

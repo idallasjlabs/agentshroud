@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/graphify/SKILL.md"
 type: "document"
-community: "Community 374"
+community: "Community 404"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/Community_404
 ---
 
 # /graphify
@@ -23,4 +23,4 @@ tags:
 - [[What You Must Do When Invoked_6]] - `contains` [EXTRACTED]
 - [[What graphify is for_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_374
+#graphify/document #graphify/EXTRACTED #community/Community_404

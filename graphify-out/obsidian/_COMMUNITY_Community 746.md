@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 746
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Configuration]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Environment Variables]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Error Handling]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Function Details]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Key Classes  Functions_2]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Mode Enforce vs Monitor]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Purpose_2]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Related_2]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Responsibilities_2]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Threat Model]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[clamav_scanner.py_1]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[clamav_scanner.py]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[generate_summary(report)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[parse_clamscan_output(output, returncode)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[run_clamscan(target, recursive, timeout, clamscan_bin, exclude_patterns)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[save_report(report, log_dir)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[update_virus_db(freshclam_bin, timeout)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Check A — Substantive change on the losing side_4]] - document - .omp/agents/i-ab.md
+- [[Check B — Tied to a real ticket_4]] - document - .omp/agents/i-ab.md
+- [[Check C — Still broken at HEAD (not self-healed)_4]] - document - .omp/agents/i-ab.md
+- [[Guardrails_22]] - document - .omp/agents/i-ab.md
+- [[Invocation Forms_4]] - document - .omp/agents/i-ab.md
+- [[Jira  PR Comment Format_4]] - document - .omp/agents/i-ab.md
+- [[Role_153]] - document - .omp/agents/i-ab.md
+- [[Skill Audit Branch (AB) — Merge Regression Detection_4]] - document - .omp/agents/i-ab.md
+- [[Step 1 — Verify the script exists_4]] - document - .omp/agents/i-ab.md
+- [[Step 2 — Determine the target_4]] - document - .omp/agents/i-ab.md
+- [[Step 3 — Run the audit script_4]] - document - .omp/agents/i-ab.md
+- [[Step 4 — Triage each finding_4]] - document - .omp/agents/i-ab.md
+- [[Step 5 — Classify findings_4]] - document - .omp/agents/i-ab.md
+- [[Step 6 — Output the report_4]] - document - .omp/agents/i-ab.md
+- [[i-ab_2]] - document - .omp/agents/i-ab.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +30,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_746
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[clamav_scanner.py]] - degree 2, connects to 1 community

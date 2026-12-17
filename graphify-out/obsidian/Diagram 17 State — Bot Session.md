@@ -1,13 +1,13 @@
 ---
 source_file: "docs/diagrams/images/diagram-17-state-bot-session.svg"
 type: "image"
-community: "Diagram 17: State — Bot Session"
+community: "Community 2590"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Diagram_17_State__Bot_Session
+  - community/Community_2590
 ---
 
 # Diagram 17: State — Bot Session
 
-#graphify/image #graphify/EXTRACTED #community/Diagram_17_State__Bot_Session
+#graphify/image #graphify/EXTRACTED #community/Community_2590

@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1506
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Gap coverage prove the 'content is DATA, not a shell string' design goal…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[TestSSHWriteFileShellMetacharacterContentRoundTrip]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[communicate()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[fake_create_subprocess_exec()_5]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[kill()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[wait()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Purpose_32]] - document - .agents/skills/sav/README.md
+- [[README_32]] - document - .agents/skills/sav/README.md
+- [[Related Skills_38]] - document - .agents/skills/sav/README.md
+- [[System Audit Vault]] - document - .agents/skills/sav/README.md
+- [[Usage_38]] - document - .agents/skills/sav/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,13 +20,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_1506
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 211]]
-- 1 edge to [[_COMMUNITY_Community 348]]
-
-## Top bridge nodes
-- [[.test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint()]] - degree 8, connects to 3 communities
-- [[TestSSHWriteFileShellMetacharacterContentRoundTrip]] - degree 4, connects to 2 communities

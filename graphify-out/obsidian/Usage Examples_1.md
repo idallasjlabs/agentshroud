@@ -1,17 +1,19 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "docs/setup/OPENCLAW_SSH_SETUP.md"
 type: "document"
-community: "1. AWS Athena MCP Server"
-location: "L573"
+community: "Community 195"
+location: "L202"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_AWS_Athena_MCP_Server
+  - community/Community_195
 ---
 
 # Usage Examples
 
 ## Connections
-- [[1. AWS Athena MCP Server]] - `contains` [EXTRACTED]
+- [[From Docker Command Line]] - `contains` [EXTRACTED]
+- [[From OpenClaw Bot (Natural Language)]] - `contains` [EXTRACTED]
+- [[OpenClaw Bot SSH Configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_AWS_Athena_MCP_Server
+#graphify/document #graphify/EXTRACTED #community/Community_195

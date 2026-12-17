@@ -1,12 +1,12 @@
 ---
 source_file: "INCIDENT-2026-10-16-conduit-and-stability.md"
 type: "concept"
-community: "tailscale-serve.sh"
+community: "Community 889"
 location: "99"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/tailscale-servesh
+  - community/Community_889
 ---
 
 # Gateway /hermes-dashboard/ reverse proxy 502 from host/Tailscale
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[hermes-dashboard-relay container (9119 Tailscale bypass of gateway)]] - `rationale_for` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/tailscale-servesh
+#graphify/concept #graphify/EXTRACTED #community/Community_889

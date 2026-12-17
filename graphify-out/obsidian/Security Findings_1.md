@@ -1,12 +1,12 @@
 ---
-source_file: "reports/upgrade-2026-09-06-20260906-0808.md"
+source_file: "reports/upgrade-2026-09-06-prod.md"
 type: "document"
-community: "Community 506"
-location: "L92"
+community: "Community 681"
+location: "L140"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_506
+  - community/Community_681
 ---
 
 # Security Findings
@@ -19,4 +19,4 @@ tags:
 - [[Language dependencies_1]] - `contains` [EXTRACTED]
 - [[Wazuh  SOC_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_506
+#graphify/document #graphify/EXTRACTED #community/Community_681

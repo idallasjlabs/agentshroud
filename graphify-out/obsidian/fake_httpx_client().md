@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "test_dns_canvas_coverage.py"
+community: "Community 671"
 location: "L617"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/Community_671
 ---
 
 # fake_httpx_client()
 
 ## Connections
 - [[_FakeUpstreamResponse]] - `calls` [EXTRACTED]
-- [[fixture_3]] - `references` [EXTRACTED]
 - [[test_dns_canvas_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_671

@@ -10,13 +10,13 @@ members: 9
 ## Members
 - [[Branch Naming_7]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
 - [[Commit Messages  (Conventional Commits)_7]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[Emergency Hotfix_15]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
+- [[Emergency Hotfix_14]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
 - [[Mandatory Workflow  (10 steps)_7]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
 - [[Protected Branch_7]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
 - [[REFUSE These_7]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[Role_280]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
+- [[Role_266]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
+- [[SKILL_158]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
 - [[Skill Git Workflow Guardian (GIT-GUARD)_7]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[openclawskillsi-ggSKILL]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

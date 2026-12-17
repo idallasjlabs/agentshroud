@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "UserSessionManager"
+community: "Community 752"
 location: "L392"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_752
 ---
 
 # Test that middleware requires user identification.
 
 ## Connections
-- [[dot-test_middleware_user_identification()]] - `rationale_for` [EXTRACTED]
+- [[.test_middleware_user_identification()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_752

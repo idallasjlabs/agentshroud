@@ -1,19 +1,19 @@
 ---
 source_file: ".agents/skills/icloud/scripts/calendar.js"
 type: "code"
-community: "skills/icloud/scripts/calendar.js"
+community: "Community 1044"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/skills/icloud/scripts/calendarjs
+  - community/Community_1044
 ---
 
 # listEvents()
 
 ## Connections
+- [[calendar.js]] - `contains` [EXTRACTED]
 - [[makeRequest()]] - `calls` [EXTRACTED]
 - [[parseCalendarData()]] - `calls` [EXTRACTED]
-- [[skillsicloudscriptscalendar.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/skills/icloud/scripts/calendarjs
+#graphify/code #graphify/EXTRACTED #community/Community_1044

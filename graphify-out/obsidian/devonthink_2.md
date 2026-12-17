@@ -1,18 +1,18 @@
 ---
-source_file: ".github/mcp.json"
+source_file: ".mcp.json"
 type: "code"
-community: ".github/mcp.json"
+community: "Community 522"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/github/mcpjson
+  - community/Community_522
 ---
 
 # devonthink
 
 ## Connections
-- [[dot-githubmcp.json]] - `contains` [EXTRACTED]
-- [[dot-llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_1]] - `references` [EXTRACTED]
+- [[.llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_2]] - `references` [EXTRACTED]
+- [[.mcp.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/github/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_522

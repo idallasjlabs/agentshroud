@@ -1,36 +1,33 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 514
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[.__init__()_204]] - code - gateway/runtime/apple_engine.py
-- [[._cmd()_2]] - code - gateway/runtime/apple_engine.py
-- [[.build()_3]] - code - gateway/runtime/apple_engine.py
-- [[.compose_down()_3]] - code - gateway/runtime/apple_engine.py
-- [[.compose_up()_3]] - code - gateway/runtime/apple_engine.py
-- [[.exec()_3]] - code - gateway/runtime/apple_engine.py
-- [[.health_check()_5]] - code - gateway/runtime/apple_engine.py
-- [[.inspect()_3]] - code - gateway/runtime/apple_engine.py
-- [[.logs()_3]] - code - gateway/runtime/apple_engine.py
-- [[.network_create()_3]] - code - gateway/runtime/apple_engine.py
-- [[.network_rm()_3]] - code - gateway/runtime/apple_engine.py
-- [[.pause()_3]] - code - gateway/runtime/apple_engine.py
-- [[.pull()_3]] - code - gateway/runtime/apple_engine.py
-- [[.push()_3]] - code - gateway/runtime/apple_engine.py
-- [[.rm()_3]] - code - gateway/runtime/apple_engine.py
-- [[.run()_9]] - code - gateway/runtime/apple_engine.py
-- [[.stop()_11]] - code - gateway/runtime/apple_engine.py
-- [[.unpause()_3]] - code - gateway/runtime/apple_engine.py
-- [[.volume_create()_3]] - code - gateway/runtime/apple_engine.py
-- [[.volume_rm()_3]] - code - gateway/runtime/apple_engine.py
-- [[Any_79]] - code
-- [[AppleContainerEngine]] - code - gateway/runtime/apple_engine.py
-- [[Container engine backed by Apple's `container` CLI.]] - rationale - gateway/runtime/apple_engine.py
+- [[AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Cost Estimate]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Cost Estimate_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Current System Profile]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Current System Profile_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Important Notes]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Next Steps After Setup]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 10 Validation Checklist]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 4 Project Structure]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 4 Project Structure_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 5 CICD Pipeline (GitHub Actions)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 5 CICD Pipeline (GitHub Actions)_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 6 Docker Configuration]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 6 Docker Configuration_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 7 Secret Management]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 7 Secret Management_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 8 Monitoring & Observability]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 8 Monitoring & Observability_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 9 OpenClaw Agent Configuration]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 9 OpenClaw Agent Configuration_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,10 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 1319]]
-- 1 edge to [[_COMMUNITY_Community 275]]
+- 1 edge to [[_COMMUNITY_Community 1990]]
+- 1 edge to [[_COMMUNITY_Community 1327]]
+- 1 edge to [[_COMMUNITY_Community 1389]]
+- 1 edge to [[_COMMUNITY_Community 1512]]
+- 1 edge to [[_COMMUNITY_Community 1702]]
+- 1 edge to [[_COMMUNITY_Community 1703]]
+- 1 edge to [[_COMMUNITY_Community 1387]]
+- 1 edge to [[_COMMUNITY_Community 1388]]
+- 1 edge to [[_COMMUNITY_Community 1701]]
+- 1 edge to [[_COMMUNITY_Community 1700]]
+- 1 edge to [[_COMMUNITY_Community 1390]]
 
 ## Top bridge nodes
-- [[AppleContainerEngine]] - degree 31, connects to 4 communities
+- [[AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist_1]] - degree 30, connects to 11 communities

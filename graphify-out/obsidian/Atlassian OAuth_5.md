@@ -1,17 +1,17 @@
 ---
 source_file: ".opencode/agents/i-mcpm-auth-reset.md"
 type: "document"
-community: "Community 285"
+community: "Community 218"
 location: "L210"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_285
+  - community/Community_218
 ---
 
 # Atlassian OAuth
 
 ## Connections
-- [[Security Best Practices_6]] - `contains` [EXTRACTED]
+- [[Security Best Practices_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_285
+#graphify/document #graphify/EXTRACTED #community/Community_218

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/agents/i-security-reviewer.md"
+source_file: ".agents/agents/i-security-reviewer.md"
 type: "document"
-community: "Security Review (SEC)"
-location: "L1"
+community: "Community 1797"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Review_SEC
+  - community/Community_1797
 ---
 
 # security-reviewer
 
 ## Connections
-- [[hermesagentsi-security-reviewer]] - `contains` [EXTRACTED]
+- [[i-security-reviewer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/Community_1797

@@ -1,99 +1,92 @@
 ---
 type: community
-members: 86
+members: 79
 ---
 
 # Community 40
 
-**Members:** 86 nodes
+**Members:** 79 nodes
 
 ## Members
-- [[._make_state_with_bot()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bot_dict_has_required_keys()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bot_id_augments_result_with_image_scan()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bot_id_calls_compute_bot_scorecard()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bot_id_returns_per_bot_config()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bots_backward_compat_no_bots_config()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bots_no_config_returns_synthetic_entry()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bots_returns_correct_structure()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bots_returns_default_true_on_default_bot()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_clean_image_score_100()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_config_none_returns_empty_dict()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_domains_has_vuln_and_egress()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_egress_filter_exception_defaults_denials_zero()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_filters_activity_by_bot_id_in_source()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_filters_egress_log_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_filters_events_by_exact_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_filters_history_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_filters_pending_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_filters_services_by_bot_image()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_formula_combined_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_formula_critical_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_formula_egress_denials_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_formula_high_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_formula_medium_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_known_bot_returns_cve_summary()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_missing_bot_returns_empty_image()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_calls_global_scorecard()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_defaults_to_openclaw()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_omits_bot_keys()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_returns_all_events()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_returns_all_pending()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_returns_all_services()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_returns_full_history()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_returns_global_config()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_scan_data_defaults_zeros()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_result_structure_has_required_keys()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_returns_default_when_config_is_none()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_returns_default_when_no_bots_config()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_returns_registered_bots()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_risk_level_red_below_50()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_risk_level_yellow_50_to_79()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_score_clamped_to_hundred()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_score_clamped_to_zero()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_security_events_filters_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_security_events_nonexistent_bot_returns_empty_not_404()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_single_bot_returns_list_of_one()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_unknown_bot_id_returns_error()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_unknown_bot_returns_error()]] - code - gateway/tests/test_soc_bots.py
-- [[Backward-compat config attr absent → return single OpenClaw default.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Backward-compat no bots section → return single OpenClaw default.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Bot not in config → image='', scan skipped, score based on egress only.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Bot with no image scan data should default criticalhighmedium to 0.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Build an SCLCaller with OWNER role — no FastAPI dependency resolution.]] - rationale - gateway/tests/test_soc_bots.py
-- [[If egress_filter.get_stats raises, denials defaults to 0 (no crash).]] - rationale - gateway/tests/test_soc_bots.py
-- [[Per-bot scorecard scoped to a single bot's image scan and egress stats. Scoring…]] - rationale - gateway/security/scanner_integration.py
-- [[Return the list of registered bots. Falls back to backward-compat OpenClaw…]] - rationale - gateway/soc/router.py
-- [[Return the tracked advisory registry for the wrapped AI agent. When bot_id is…]] - rationale - gateway/soc/router.py
-- [[TestAgentCvesBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestBotSelectorFrontend]] - code - gateway/tests/test_soc_bots.py
-- [[TestCollaboratorActivityBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestComputeBotScorecard_1]] - code - gateway/tests/test_soc_bots.py
-- [[TestConfigBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestEgressHistoryBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestEgressLogBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestEgressPendingBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestListBots]] - code - gateway/tests/test_soc_bots.py
-- [[TestScannersBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestScorecardBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestSecurityEventsBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestServicesBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[Tests for M5 per-bot SOC backend. Covers - GET bots list endpoint (with and…]] - rationale - gateway/tests/test_soc_bots.py
-- [[Unit tests for the M6 bot selector backend — socv1bots + bot_id filtering.]] - rationale - gateway/tests/test_soc_bots.py
-- [[When app_state.config is None, return empty dict (backward-compat).]] - rationale - gateway/tests/test_soc_bots.py
-- [[When bot_id is given, services whose image matches the bot's image are…]] - rationale - gateway/tests/test_soc_bots.py
-- [[_make_app_state()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_bot_config()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_m6_app_state()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_m6_bot_config()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_m6_caller()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_owner_caller()]] - code - gateway/tests/test_soc_bots.py
-- [[asyncio_76]] - code
-- [[compute_bot_scorecard()]] - code - gateway/security/scanner_integration.py
-- [[get_agent_cves()]] - code - gateway/soc/router.py
-- [[get_config()_1]] - code - gateway/soc/router.py
-- [[list_bots()]] - code - gateway/soc/router.py
-- [[test_soc_bots.py]] - code - gateway/tests/test_soc_bots.py
+- [[._apply_path_rewriting()]] - code - gateway/security/path_isolation.py
+- [[._check_cross_user_access()]] - code - gateway/security/path_isolation.py
+- [[._cleanup_user_directory()]] - code - gateway/security/path_isolation.py
+- [[._ensure_user_directory()]] - code - gateway/security/path_isolation.py
+- [[._get_user_temp_dir()]] - code - gateway/security/path_isolation.py
+- [[._is_base_directory_access()]] - code - gateway/security/path_isolation.py
+- [[._sanitize_user_id()]] - code - gateway/security/path_isolation.py
+- [[.cleanup_abandoned_directories()]] - code - gateway/security/path_isolation.py
+- [[.config()_4]] - code - gateway/tests/test_path_isolation.py
+- [[.end_user_session()]] - code - gateway/security/path_isolation.py
+- [[.get_user_temp_path()]] - code - gateway/security/path_isolation.py
+- [[.manager()_1]] - code - gateway/tests/test_path_isolation.py
+- [[.register_user_session()]] - code - gateway/security/path_isolation.py
+- [[.rewrite_path()]] - code - gateway/security/path_isolation.py
+- [[.temp_dir()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_allow_own_namespace_access()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_already_isolated_paths_not_rewritten()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_basic_result()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_block_base_directory_access()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_block_cross_user_access()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_blocked_result()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_cleanup_abandoned_directories()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_custom_config()_2]] - code - gateway/tests/test_path_isolation.py
+- [[.test_default_config()_5]] - code - gateway/tests/test_path_isolation.py
+- [[.test_dont_cleanup_active_user_directories()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_end_user_session()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_get_active_users()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_get_stats()_1]] - code - gateway/tests/test_path_isolation.py
+- [[.test_get_user_temp_path()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_initialization()_2]] - code - gateway/tests/test_path_isolation.py
+- [[.test_path_rewriting_nested_paths()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_path_rewriting_no_rewrite_needed()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_path_rewriting_temp_files()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_register_user_session()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_user_id_sanitization()]] - code - gateway/tests/test_path_isolation.py
+- [[Apply path rewriting rules to isolate paths per user.]] - rationale - gateway/security/path_isolation.py
+- [[Check if path is trying to access another user's isolated namespace.          Re]] - rationale - gateway/security/path_isolation.py
+- [[Check if path is trying to access the base AgentShroud directory.]] - rationale - gateway/security/path_isolation.py
+- [[Clean up a user's isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[Clean up abandoned user directories based on max age.]] - rationale - gateway/security/path_isolation.py
+- [[Create path isolation manager for testing.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Create temporary directory for testing.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Create test configuration._1]] - rationale - gateway/tests/test_path_isolation.py
+- [[End a user session and optionally clean up their isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[Ensure user's isolated directory exists.]] - rationale - gateway/security/path_isolation.py
+- [[Get a path within the user's isolated temp directory.]] - rationale - gateway/security/path_isolation.py
+- [[Get the isolated temp directory path for a user.]] - rationale - gateway/security/path_isolation.py
+- [[PathRewriteResult]] - code - gateway/security/path_isolation.py
+- [[Register a new user session and create their isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[Result of path rewriting operation.]] - rationale - gateway/security/path_isolation.py
+- [[Rewrite a path to isolate it to the user's namespace.          Args]] - rationale - gateway/security/path_isolation.py
+- [[Sanitize user ID to prevent path traversal attacks.]] - rationale - gateway/security/path_isolation.py
+- [[Test PathRewriteResult dataclass.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test allowing access to own namespace.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test basic result creation.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocked result creation.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocking cross-user namespace access.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocking direct access to base agentshroud directory.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test cleanup of abandoned user directories.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test custom configuration values._1]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test default configuration values._4]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test ending user session.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test getting active users.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test getting statistics.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test getting user temp path.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test manager initialization.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path isolation configuration.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path isolation manager.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path rewriting for tmp files.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path rewriting for nested tmp paths.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test paths that don't need rewriting.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test that active user directories are not cleaned up.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test that already isolated paths are not double-rewritten.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test user ID sanitization.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test user session registration.]] - rationale - gateway/tests/test_path_isolation.py
+- [[TestPathIsolationConfig]] - code - gateway/tests/test_path_isolation.py
+- [[TestPathIsolationManager]] - code - gateway/tests/test_path_isolation.py
+- [[TestPathRewriteResult]] - code - gateway/tests/test_path_isolation.py
+- [[test_path_isolation.py]] - code - gateway/tests/test_path_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -103,19 +96,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_Community 8]]
-- 9 edges to [[_COMMUNITY_Community 27]]
-- 9 edges to [[_COMMUNITY_Community 101]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 515]]
+- 25 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[test_soc_bots.py]] - degree 43, connects to 5 communities
-- [[compute_bot_scorecard()]] - degree 21, connects to 3 communities
-- [[.test_filters_egress_log_by_bot_id()]] - degree 7, connects to 3 communities
-- [[.test_filters_events_by_exact_bot_id()]] - degree 7, connects to 3 communities
-- [[.test_no_bot_id_returns_all_events()]] - degree 7, connects to 3 communities
+- [[TestPathIsolationManager]] - degree 24, connects to 1 community
+- [[PathRewriteResult]] - degree 9, connects to 1 community
+- [[._get_user_temp_dir()]] - degree 8, connects to 1 community
+- [[.rewrite_path()]] - degree 7, connects to 1 community
+- [[TestPathIsolationConfig]] - degree 7, connects to 1 community

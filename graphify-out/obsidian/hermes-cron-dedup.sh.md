@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/hermes-cron-dedup.sh"
 type: "code"
-community: "hermes-cron-dedup.sh"
+community: "Community 1939"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes-cron-dedupsh
+  - community/Community_1939
 ---
 
 # hermes-cron-dedup.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[hermes-cron-dedup.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes-cron-dedupsh
+#graphify/code #graphify/EXTRACTED #community/Community_1939

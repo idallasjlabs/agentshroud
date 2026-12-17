@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-security-scanner.md"
 type: "document"
-community: "Community 2128"
+community: "Community 1601"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2128
+  - community/Community_1601
 ---
 
 # i-security-scanner.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-security-scanner — Security scanner (pre-commit)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2128
+#graphify/document #graphify/EXTRACTED #community/Community_1601

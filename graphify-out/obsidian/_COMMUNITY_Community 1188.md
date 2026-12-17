@@ -17,7 +17,7 @@ members: 11
 - [[7. Time spent]] - document - reports/upgrade-2026-09-06-dev.md
 - [[8. Branch  commits]] - document - reports/upgrade-2026-09-06-dev.md
 - [[AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)]] - document - reports/upgrade-2026-09-06-dev.md
-- [[Summary line_1]] - document - reports/upgrade-2026-09-06-dev.md
+- [[Summary line]] - document - reports/upgrade-2026-09-06-dev.md
 - [[upgrade-2026-09-06-dev]] - document - reports/upgrade-2026-09-06-dev.md
 
 ## Live Query (requires Dataview plugin)

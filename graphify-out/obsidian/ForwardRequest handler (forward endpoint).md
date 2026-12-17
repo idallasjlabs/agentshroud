@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "Browser Extension"
+community: "Community 783"
 location: "gateway/ingest_api/routes/forward.py:326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Browser_Extension
+  - community/Community_783
 ---
 
 # ForwardRequest handler (/forward endpoint)
 
 ## Connections
-- [[browser-extensionREADME]] - `references` [EXTRACTED]
+- [[README_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Browser_Extension
+#graphify/code #graphify/EXTRACTED #community/Community_783
