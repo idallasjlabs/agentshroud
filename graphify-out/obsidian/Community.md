@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Resources"
+community: "Community 1812"
 location: "L646"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Resources
+  - community/Community_1812
 ---
 
 # Community
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Resources]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Resources
+#graphify/document #graphify/EXTRACTED #community/Community_1812

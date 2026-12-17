@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "Community 3"
+community: "Community 101"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_101
 ---
 
 # Clock
 
 ## Connections
-- [[.__call__()_9]] - `method` [EXTRACTED]
-- [[.__init__()_154]] - `method` [EXTRACTED]
-- [[Clock]] - `calls` [EXTRACTED]
-- [[fixture_109]] - `references` [EXTRACTED]
+- [[.__call__()_8]] - `method` [EXTRACTED]
+- [[.__init__()_174]] - `method` [EXTRACTED]
+- [[TokenRejected]] - `uses` [INFERRED]
+- [[TokenService]] - `uses` [INFERRED]
 - [[test_edge_jwt.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_101

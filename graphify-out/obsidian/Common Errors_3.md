@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-mcpm.md"
+source_file: ".github/agents/i-mcpm.agent.md"
 type: "document"
-community: "Community 1255"
-location: "L141"
+community: "Community 1043"
+location: "L145"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1255
+  - community/Community_1043
 ---
 
 # Common Errors
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MCP Troubleshooting_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1255
+#graphify/document #graphify/EXTRACTED #community/Community_1043

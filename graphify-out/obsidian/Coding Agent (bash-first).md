@@ -1,29 +1,29 @@
 ---
 source_file: "skills/openclaw/coding-agent/SKILL.md"
 type: "document"
-community: "Coding Agent (bash-first)"
+community: "Community 533"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Coding_Agent_bash-first
+  - community/Community_533
 ---
 
 # Coding Agent (bash-first)
 
 ## Connections
 - [[Auto-Notify on Completion]] - `contains` [EXTRACTED]
-- [[Claude Code_3]] - `contains` [EXTRACTED]
-- [[Codex CLI_2]] - `contains` [EXTRACTED]
+- [[Claude Code]] - `contains` [EXTRACTED]
+- [[Codex CLI]] - `contains` [EXTRACTED]
 - [[Learnings (Jan 2026)]] - `contains` [EXTRACTED]
 - [[OpenCode]] - `contains` [EXTRACTED]
 - [[Parallel Issue Fixing with git worktrees]] - `contains` [EXTRACTED]
 - [[Pi Coding Agent]] - `contains` [EXTRACTED]
 - [[Progress Updates (Critical)]] - `contains` [EXTRACTED]
 - [[Quick Start One-Shot Tasks]] - `contains` [EXTRACTED]
+- [[SKILL_213]] - `contains` [EXTRACTED]
 - [[The Pattern workdir + background + pty]] - `contains` [EXTRACTED]
-- [[coding-agentSKILL]] - `contains` [EXTRACTED]
 - [[⚠️ PTY Mode Required!]] - `contains` [EXTRACTED]
 - [[⚠️ Rules]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Coding_Agent_bash-first
+#graphify/document #graphify/EXTRACTED #community/Community_533

@@ -1,18 +1,17 @@
 ---
-source_file: "docs/planning/reviews/phase-review-p0-2026-02-23.md"
+source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "Phase Review: P0 - Core Pipeline Wiring"
-location: "L192"
+community: "Community 821"
+location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phase_Review_P0_-_Core_Pipeline_Wiring
+  - community/Community_821
 ---
 
 # Conclusion
 
 ## Connections
-- [[Phase Review P0 - Core Pipeline Wiring]] - `contains` [EXTRACTED]
-- [[Phase Review P0 — Core Pipeline Wiring]] - `contains` [EXTRACTED]
+- [[Security Verification Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phase_Review_P0_-_Core_Pipeline_Wiring
+#graphify/document #graphify/EXTRACTED #community/Community_821

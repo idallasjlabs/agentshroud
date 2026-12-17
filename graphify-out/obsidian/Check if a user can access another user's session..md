@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "UserSessionManager"
+community: "Community 107"
 location: "L428"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_107
 ---
 
 # Check if a user can access another user's session.
 
 ## Connections
-- [[dot-can_user_access_session()]] - `rationale_for` [EXTRACTED]
+- [[.can_user_access_session()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_107

@@ -1,20 +1,39 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "Community 0"
+community: "Community 54"
 location: "L53"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_0
+  - graphify/INFERRED
+  - community/Community_54
 ---
 
 # Clock
 
 ## Connections
 - [[.__call__()_10]] - `method` [EXTRACTED]
-- [[.__init__()_155]] - `method` [EXTRACTED]
-- [[edge()]] - `calls` [EXTRACTED]
+- [[.__init__()_177]] - `method` [EXTRACTED]
+- [[ApprovalQueueConfig_2]] - `uses` [INFERRED]
+- [[ApprovalStore_1]] - `uses` [INFERRED]
+- [[AuditStore_1]] - `uses` [INFERRED]
+- [[CanaryTripwire]] - `uses` [INFERRED]
+- [[EdgeApprovals]] - `uses` [INFERRED]
+- [[EdgeCallPipeline]] - `uses` [INFERRED]
+- [[EdgeDeps]] - `uses` [INFERRED]
+- [[EncodingDetector]] - `uses` [INFERRED]
+- [[EnhancedApprovalQueue]] - `uses` [INFERRED]
+- [[EnvelopeSigner_1]] - `uses` [INFERRED]
+- [[LockdownLevel_1]] - `uses` [INFERRED]
+- [[MFAGuard_2]] - `uses` [INFERRED]
+- [[ObsidianVault]] - `uses` [INFERRED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
+- [[ProgressiveLockdown]] - `uses` [INFERRED]
+- [[PromptGuard]] - `uses` [INFERRED]
+- [[TokenService]] - `uses` [INFERRED]
+- [[ToolRiskConfig_1]] - `uses` [INFERRED]
+- [[edge()_1]] - `calls` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/INFERRED #community/Community_54

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "rationale"
-community: "OutboundInfoFilter"
+community: "Community 881"
 location: "L462"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/OutboundInfoFilter
+  - community/Community_881
 ---
 
 # Classify the risk level of a response based on info disclosure density.
 
 ## Connections
-- [[dot-_classify_response_risk()]] - `rationale_for` [EXTRACTED]
+- [[._classify_response_risk()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/OutboundInfoFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_881

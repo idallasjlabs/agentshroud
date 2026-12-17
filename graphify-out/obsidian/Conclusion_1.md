@@ -1,17 +1,18 @@
 ---
-source_file: "docs/archive/SESSION-SUMMARY.md"
+source_file: "docs/planning/reviews/phase-review-p0-2026-02-23.md"
 type: "document"
-community: "Session Summary - February 14, 2026"
-location: "L545"
+community: "Community 469"
+location: "L192"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Session_Summary_-_February_14_2026
+  - community/Community_469
 ---
 
 # Conclusion
 
 ## Connections
-- [[Session Summary - February 14, 2026]] - `contains` [EXTRACTED]
+- [[Phase Review P0 - Core Pipeline Wiring]] - `contains` [EXTRACTED]
+- [[Phase Review P0 — Core Pipeline Wiring]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Session_Summary_-_February_14_2026
+#graphify/document #graphify/EXTRACTED #community/Community_469

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "run"
+community: "Community 85"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_85
 ---
 
 # Compile regex patterns for detecting disclosure attempts.
 
 ## Connections
-- [[dot-_compile_detection_patterns()_1]] - `rationale_for` [EXTRACTED]
+- [[._compile_detection_patterns()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/Community_85

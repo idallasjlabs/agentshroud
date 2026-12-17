@@ -1,13 +1,13 @@
 ---
 source_file: "docs/runbooks/colima-docker-guide.md"
 type: "document"
-community: "Colima & Docker Operations Guide"
+community: "Community 2615"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Colima__Docker_Operations_Guide
+  - community/Community_2615
 ---
 
 # Colima & Docker Operations Guide
 
-#graphify/document #graphify/EXTRACTED #community/Colima__Docker_Operations_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_2615

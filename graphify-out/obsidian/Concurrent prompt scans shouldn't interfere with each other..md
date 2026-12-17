@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "ContainerSnapshot"
+community: "Community 278"
 location: "L234"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - community/Community_278
 ---
 
 # Concurrent prompt scans shouldn't interfere with each other.
 
 ## Connections
-- [[dot-test_prompt_guard_concurrent_scans()]] - `rationale_for` [EXTRACTED]
+- [[.test_prompt_guard_concurrent_scans()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

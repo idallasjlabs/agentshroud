@@ -1,28 +1,20 @@
 ---
-source_file: "gateway/security/intel_report.py"
+source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "CompetitiveIntelReport"
-location: "L82"
+community: "Community 22"
+location: "L187"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/CompetitiveIntelReport
+  - graphify/INFERRED
+  - community/Community_22
 ---
 
 # CompetitorEntry
 
 ## Connections
-- [[dot-test_full_valid_report()]] - `calls` [EXTRACTED]
-- [[dot-test_negative_security_score_rejected()]] - `calls` [EXTRACTED]
-- [[dot-test_report_roundtrips_via_json()]] - `calls` [EXTRACTED]
-- [[dot-test_security_score_above_max_rejected()]] - `calls` [EXTRACTED]
-- [[dot-verify_entry()]] - `references` [EXTRACTED]
-- [[A single competitor record in a competitive intel report.]] - `rationale_for` [EXTRACTED]
-- [[BaseModel_6]] - `inherits` [EXTRACTED]
-- [[CitationVerifier]] - `uses` [INFERRED]
-- [[TestCompetitiveIntelReportSchema]] - `uses` [INFERRED]
-- [[citation_verifier.py]] - `imports` [EXTRACTED]
-- [[intel_report.py]] - `contains` [EXTRACTED]
-- [[test_intel_pipeline.py]] - `imports` [EXTRACTED]
+- [[.verify_entry()]] - `references` [EXTRACTED]
+- [[Citation_1]] - `uses` [INFERRED]
+- [[CompetitiveIntelReport_1]] - `uses` [INFERRED]
+- [[CompetitorEntry_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport
+#graphify/code #graphify/INFERRED #community/Community_22

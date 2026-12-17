@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-ui.md"
 type: "document"
-community: "Skill: UI Expert (UI)"
+community: "Community 313"
 location: "L135"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UI_Expert_UI
+  - community/Community_313
 ---
 
 # Component Patterns
@@ -19,4 +19,4 @@ tags:
 - [[Navigation]] - `contains` [EXTRACTED]
 - [[Skill UI Expert (UI)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI
+#graphify/document #graphify/EXTRACTED #community/Community_313

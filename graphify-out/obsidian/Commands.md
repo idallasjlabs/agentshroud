@@ -1,21 +1,17 @@
 ---
-source_file: "skills/openclaw/weather/SKILL.md"
-type: "document"
-community: "Weather Skill"
-location: "L36"
+source_file: "cli/src/main.rs"
+type: "code"
+community: "Community 59"
+location: "L46"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Weather_Skill
+  - community/Community_59
 ---
 
 # Commands
 
 ## Connections
-- [[Current Weather]] - `contains` [EXTRACTED]
-- [[Forecasts]] - `contains` [EXTRACTED]
-- [[Format Codes]] - `contains` [EXTRACTED]
-- [[Format Options]] - `contains` [EXTRACTED]
-- [[Weather Skill]] - `contains` [EXTRACTED]
+- [[Cli]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Weather_Skill
+#graphify/code #graphify/EXTRACTED #community/Community_59

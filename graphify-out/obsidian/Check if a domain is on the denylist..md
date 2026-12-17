@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/web_config.py"
 type: "rationale"
-community: "WebProxy"
+community: "Community 24"
 location: "L147"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/Community_24
 ---
 
 # Check if a domain is on the denylist.
 
 ## Connections
-- [[dot-is_domain_denied()]] - `rationale_for` [EXTRACTED]
+- [[.is_domain_denied()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/WebProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_24

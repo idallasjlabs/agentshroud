@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "rationale"
-community: "deep_security_test"
+community: "Community 1685"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/Community_1685
 ---
 
 # Check if binary data contains EXIF metadata.
 
 ## Connections
-- [[dot-check_for_exif()]] - `rationale_for` [EXTRACTED]
+- [[.check_for_exif()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/deep_security_test
+#graphify/rationale #graphify/EXTRACTED #community/Community_1685

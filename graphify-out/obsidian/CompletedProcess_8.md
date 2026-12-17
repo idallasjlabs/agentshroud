@@ -1,16 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_switch_model_idempotent.py"
 type: "code"
-community: "_bash"
+community: "Community 117"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_bash
+  - community/Community_117
 ---
 
 # CompletedProcess
 
 ## Connections
-- [[_bash()_1]] - `references` [EXTRACTED]
+- [[_run_switch()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_bash
+#graphify/code #graphify/EXTRACTED #community/Community_117

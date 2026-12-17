@@ -1,22 +1,17 @@
 ---
-source_file: "skills/openclaw/tmux/SKILL.md"
+source_file: "skills/openclaw/bear-notes/SKILL.md"
 type: "document"
-community: "tmux Session Control"
-location: "L39"
+community: "Community 1136"
+location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/tmux_Session_Control
+  - community/Community_1136
 ---
 
 # Common Commands
 
 ## Connections
-- [[Capture Output]] - `contains` [EXTRACTED]
-- [[List Sessions]] - `contains` [EXTRACTED]
-- [[Send Keys]] - `contains` [EXTRACTED]
-- [[Session Management]] - `contains` [EXTRACTED]
-- [[WindowPane Navigation]] - `contains` [EXTRACTED]
-- [[tmux Session Control]] - `contains` [EXTRACTED]
+- [[Bear Notes]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/tmux_Session_Control
+#graphify/document #graphify/EXTRACTED #community/Community_1136

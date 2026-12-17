@@ -1,17 +1,23 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: "skills/openclaw/coding-agent/SKILL.md"
 type: "document"
-community: "References"
-location: "L686"
+community: "Community 533"
+location: "L99"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/References
+  - community/Community_533
 ---
 
 # Codex CLI
 
 ## Connections
-- [[References_4]] - `contains` [EXTRACTED]
+- [[Batch PR Reviews (parallel army!)]] - `contains` [EXTRACTED]
+- [[BuildingCreating]] - `contains` [EXTRACTED]
+- [[Coding Agent (bash-first)]] - `contains` [EXTRACTED]
+- [[Flags]] - `contains` [EXTRACTED]
+- [[OpenClaw Dev Workflow (ODEV)]] - `references` [EXTRACTED]
+- [[Reviewing PRs]] - `contains` [EXTRACTED]
+- [[SKILL_213]] - `implements` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/References
+#graphify/document #graphify/EXTRACTED #community/Community_533

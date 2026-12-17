@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/mfa_guard.py"
 type: "rationale"
-community: "test_mfa_guard.py"
+community: "Community 47"
 location: "L288"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/Community_47
 ---
 
 # Compute the RFC 6238 TOTP value for a specific time-step counter.
 
 ## Connections
-- [[dot-_totp_for_counter()]] - `rationale_for` [EXTRACTED]
+- [[._totp_for_counter()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_47

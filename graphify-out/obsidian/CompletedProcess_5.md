@@ -1,16 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_gmail_credential_retrieval.py"
 type: "code"
-community: "test_agent_cve_registry.py"
+community: "Community 429"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_agent_cve_registrypy
+  - community/Community_429
 ---
 
 # CompletedProcess
 
 ## Connections
-- [[_run_triage()]] - `references` [EXTRACTED]
+- [[_completed()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_agent_cve_registrypy
+#graphify/code #graphify/EXTRACTED #community/Community_429

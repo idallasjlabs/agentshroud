@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "EgressFilter"
+community: "Community 5"
 location: "L406"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/Community_5
 ---
 
 # Check if domain matches any domain in the allowlist (supports wildcards).
 
 ## Connections
-- [[dot-_matches_allowlist_domain()]] - `rationale_for` [EXTRACTED]
+- [[._matches_allowlist_domain()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

@@ -1,16 +1,16 @@
 ---
 source_file: "skills/openclaw/apple-reminders/SKILL.md"
 type: "rationale"
-community: "Apple Reminders CLI (remindctl)"
+community: "Community 836"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Apple_Reminders_CLI_remindctl
+  - community/Community_836
 ---
 
 # Clawdbot cron tool as reminder alternative
 
 ## Connections
-- [[apple-remindersSKILL]] - `conceptually_related_to` [EXTRACTED]
+- [[SKILL_206]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Apple_Reminders_CLI_remindctl
+#graphify/rationale #graphify/EXTRACTED #community/Community_836

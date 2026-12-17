@@ -1,22 +1,20 @@
 ---
-source_file: "gateway/security/intel_report.py"
+source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "CompetitiveIntelReport"
-location: "L60"
+community: "Community 22"
+location: "L142"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/CompetitiveIntelReport
+  - graphify/INFERRED
+  - community/Community_22
 ---
 
 # Citation
 
 ## Connections
-- [[dot-_verify_url()]] - `references` [EXTRACTED]
-- [[A verified source backing a competitor claim. A Citation is only created by the…]] - `rationale_for` [EXTRACTED]
-- [[BaseModel_6]] - `inherits` [EXTRACTED]
-- [[CitationVerifier]] - `uses` [INFERRED]
-- [[citation_verifier.py]] - `imports` [EXTRACTED]
-- [[intel_report.py]] - `contains` [EXTRACTED]
+- [[._verify_url()]] - `references` [EXTRACTED]
+- [[Citation_1]] - `uses` [INFERRED]
+- [[CompetitiveIntelReport_1]] - `uses` [INFERRED]
+- [[CompetitorEntry_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport
+#graphify/code #graphify/INFERRED #community/Community_22

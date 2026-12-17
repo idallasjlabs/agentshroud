@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "rationale"
-community: "._teams_config"
+community: "Community 8"
 location: "L163"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_teams_config
+  - community/Community_8
 ---
 
 # Check group admin status via TeamsConfig if available.
 
 ## Connections
-- [[dot-is_group_admin()]] - `rationale_for` [EXTRACTED]
+- [[.is_group_admin()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_teams_config
+#graphify/rationale #graphify/EXTRACTED #community/Community_8

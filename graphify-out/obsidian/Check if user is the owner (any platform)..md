@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "TestPrivateContentDetection"
+community: "Community 9"
 location: "L170"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPrivateContentDetection
+  - community/Community_9
 ---
 
 # Check if user is the owner (any platform).
 
 ## Connections
-- [[dot-is_owner()_3]] - `rationale_for` [EXTRACTED]
+- [[.is_owner()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPrivateContentDetection
+#graphify/rationale #graphify/EXTRACTED #community/Community_9
