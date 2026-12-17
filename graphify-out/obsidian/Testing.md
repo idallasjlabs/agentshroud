@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/git-hooks/README.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Git Hooks for Secret Protection"
-location: "L51"
+community: "Community 839"
+location: "L111"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Git_Hooks_for_Secret_Protection
+  - community/Community_839
 ---
 
 # Testing
 
 ## Connections
-- [[Git Hooks for Secret Protection]] - `contains` [EXTRACTED]
+- [[1.6.0 (2026-08-28)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Git_Hooks_for_Secret_Protection
+#graphify/document #graphify/EXTRACTED #community/Community_839

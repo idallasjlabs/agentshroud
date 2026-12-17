@@ -1,16 +1,19 @@
 ---
-source_file: ""
+source_file: "gateway/security/audit_export.py"
 type: "code"
-community: "AuditExporter"
+community: "Community 459"
+location: "L69"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/AuditExporter
+  - graphify/INFERRED
+  - community/Community_459
 ---
 
 # TextIO
 
 ## Connections
-- [[dot-export_events()]] - `references` [EXTRACTED]
+- [[.export_events()]] - `references` [EXTRACTED]
+- [[AuditEvent_1]] - `uses` [INFERRED]
+- [[AuditStore_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditExporter
+#graphify/code #graphify/INFERRED #community/Community_459

@@ -1,22 +1,26 @@
 ---
-source_file: "gateway/tests/test_trust_manager.py"
+source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "TrustLevel"
-location: "L54"
+community: "Community 82"
+location: "L121"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TrustLevel
+  - graphify/INFERRED
+  - community/Community_82
 ---
 
 # TestTrustLevels
 
 ## Connections
-- [[dot-test_default_config()_4]] - `method` [EXTRACTED]
-- [[dot-test_trust_level_ordering()]] - `method` [EXTRACTED]
-- [[Test trust level hierarchy and thresholds.]] - `rationale_for` [EXTRACTED]
-- [[TrustConfig]] - `uses` [INFERRED]
-- [[TrustLevel]] - `uses` [INFERRED]
-- [[test_trust_manager.py]] - `contains` [EXTRACTED]
+- [[.test_clamp_high()]] - `method` [EXTRACTED]
+- [[.test_clamp_low()]] - `method` [EXTRACTED]
+- [[.test_default_trust_is_1()]] - `method` [EXTRACTED]
+- [[.test_set_and_get()]] - `method` [EXTRACTED]
+- [[MCPPermissionManager]] - `uses` [INFERRED]
+- [[MCPProxyConfig]] - `uses` [INFERRED]
+- [[MCPServerConfig]] - `uses` [INFERRED]
+- [[MCPToolConfig]] - `uses` [INFERRED]
+- [[PermissionLevel]] - `uses` [INFERRED]
+- [[test_mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/INFERRED #community/Community_82

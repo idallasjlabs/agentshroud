@@ -1,25 +1,20 @@
 ---
-source_file: "gateway/proxy/mcp_inspector.py"
+source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "TestInjectionDetection"
-location: "L66"
+community: "Community 90"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestInjectionDetection
+  - community/Community_90
 ---
 
 # ThreatLevel
 
 ## Connections
-- [[dot-highest_threat()]] - `references` [EXTRACTED]
-- [[Enum_36]] - `inherits` [EXTRACTED]
-- [[TestInjectionDetection]] - `uses` [INFERRED]
-- [[TestPIIDetection_2]] - `uses` [INFERRED]
-- [[TestThreatLevelCalc]] - `uses` [INFERRED]
-- [[Threat level classification.]] - `rationale_for` [EXTRACTED]
-- [[mcp_inspector.py]] - `contains` [EXTRACTED]
-- [[proxy__init__.py]] - `imports` [EXTRACTED]
-- [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
+- [[Enum]] - `inherits` [EXTRACTED]
+- [[Threat levels for detected issues.]] - `rationale_for` [EXTRACTED]
+- [[git_guard.py]] - `contains` [EXTRACTED]
+- [[str]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInjectionDetection
+#graphify/code #graphify/EXTRACTED #community/Community_90

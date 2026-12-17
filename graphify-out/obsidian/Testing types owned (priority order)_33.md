@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-data-ai-ot.md"
 type: "document"
-community: "Community 1923"
+community: "Community 1650"
 location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1923
+  - community/Community_1650
 ---
 
 # Testing types owned (priority order)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1923
+#graphify/document #graphify/EXTRACTED #community/Community_1650

@@ -1,20 +1,22 @@
 ---
 source_file: "gateway/tests/test_tool_result_injection.py"
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "Community 102"
 location: "L121"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - graphify/INFERRED
+  - community/Community_102
 ---
 
 # TestUnicodeObfuscation
 
 ## Connections
-- [[dot-test_rtl_override_detected()]] - `method` [EXTRACTED]
-- [[dot-test_zero_width_chars_dont_bypass_detection()]] - `method` [EXTRACTED]
+- [[.test_rtl_override_detected()]] - `method` [EXTRACTED]
+- [[.test_zero_width_chars_dont_bypass_detection()]] - `method` [EXTRACTED]
+- [[InjectionAction]] - `uses` [INFERRED]
 - [[InjectionSeverity]] - `uses` [INFERRED]
+- [[ToolResultInjectionScanner]] - `uses` [INFERRED]
 - [[test_tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/INFERRED #community/Community_102

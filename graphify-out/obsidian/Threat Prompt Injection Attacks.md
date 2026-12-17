@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/threat-model.md"
 type: "document"
-community: "E - Elevation of Privilege"
+community: "Community 1938"
 location: "L198"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/E_-_Elevation_of_Privilege
+  - community/Community_1938
 ---
 
 # Threat: Prompt Injection Attacks
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[E - Elevation of Privilege]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/E_-_Elevation_of_Privilege
+#graphify/document #graphify/EXTRACTED #community/Community_1938

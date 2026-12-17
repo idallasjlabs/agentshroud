@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "rationale"
-community: "Community 24"
-location: "L102"
+community: "Community 544"
+location: "L118"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_544
 ---
 
 # The edge's only client: the gateway's /edge/v1/rpc door.
 
 ## Connections
-- [[GatewayClient]] - `rationale_for` [EXTRACTED]
+- [[GatewayClient_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_24
+#graphify/rationale #graphify/EXTRACTED #community/Community_544

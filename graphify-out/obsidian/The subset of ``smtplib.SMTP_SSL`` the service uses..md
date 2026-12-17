@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/email_service.py"
 type: "rationale"
-community: "GatewayEmailService"
+community: "Community 207"
 location: "L36"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/Community_207
 ---
 
 # The subset of ``smtplib.SMTP_SSL`` the service uses.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SmtpLike]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/rationale #graphify/EXTRACTED #community/Community_207

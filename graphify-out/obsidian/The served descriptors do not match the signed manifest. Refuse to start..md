@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "rationale"
-community: "Community 24"
-location: "L121"
+community: "Community 398"
+location: "L296"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_398
 ---
 
 # The served descriptors do not match the signed manifest. Refuse to start.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DescriptorIntegrityError]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_24
+#graphify/rationale #graphify/EXTRACTED #community/Community_398

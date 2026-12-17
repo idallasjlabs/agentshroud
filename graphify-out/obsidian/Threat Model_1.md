@@ -1,19 +1,24 @@
 ---
-source_file: "docs/security/SECURITY_ARCHITECTURE.md"
+source_file: "docs/ssh-security-review.md"
 type: "document"
-community: "AgentShroud Security Architecture"
-location: "L24"
+community: "Community 1222"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Architecture
+  - community/Community_1222
 ---
 
 # Threat Model
 
 ## Connections
-- [[AgentShroud Security Architecture]] - `references` [EXTRACTED]
-- [[What AgentShroud Does]] - `contains` [EXTRACTED]
-- [[What We're Protecting Against]] - `contains` [EXTRACTED]
+- [[1. Command Injection]] - `contains` [EXTRACTED]
+- [[2. Host Spoofing  Man-in-the-Middle]] - `contains` [EXTRACTED]
+- [[3. Credential Theft]] - `contains` [EXTRACTED]
+- [[4. Privilege Escalation]] - `contains` [EXTRACTED]
+- [[5. Denial of Service]] - `contains` [EXTRACTED]
+- [[6. Audit Log Tampering  PII Leakage]] - `contains` [EXTRACTED]
+- [[D - Denial of Service]] - `contains` [EXTRACTED]
+- [[SSH Security Review]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/Community_1222

@@ -1,21 +1,22 @@
 ---
 source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "code"
-community: "ToolResultSanitizerConfig"
+community: "Community 915"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultSanitizerConfig
+  - community/Community_915
 ---
 
 # TestToolResultSanitizerConfig
 
 ## Connections
-- [[dot-test_custom_config()_1]] - `method` [EXTRACTED]
-- [[dot-test_default_config()_6]] - `method` [EXTRACTED]
+- [[.test_custom_config()_3]] - `method` [EXTRACTED]
+- [[.test_default_config()_7]] - `method` [EXTRACTED]
 - [[Test ToolResultSanitizerConfig.]] - `rationale_for` [EXTRACTED]
+- [[ToolResultSanitizer_1]] - `uses` [INFERRED]
 - [[ToolResultSanitizerConfig]] - `uses` [INFERRED]
 - [[test_tool_result_sanitizer_enhanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizerConfig
+#graphify/code #graphify/EXTRACTED #community/Community_915

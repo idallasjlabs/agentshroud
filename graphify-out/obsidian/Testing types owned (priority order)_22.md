@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-test-architect.agent.md"
 type: "document"
-community: "Community 1898"
+community: "Community 1595"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1898
+  - community/Community_1595
 ---
 
 # Testing types owned (priority order)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-test-architect — Test architect (planning)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1898
+#graphify/document #graphify/EXTRACTED #community/Community_1595

@@ -1,17 +1,17 @@
 ---
-source_file: "reports/upgrade-2026-09-25.md"
+source_file: "reports/upgrade-2026-09-06-20260906-0808.md"
 type: "document"
-community: "Final report"
-location: "L565"
+community: "Community 506"
+location: "L196"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Final_report
+  - community/Community_506
 ---
 
 # Time spent
 
 ## Connections
-- [[Final report]] - `contains` [EXTRACTED]
+- [[AgentShroud Weekly Upgrade — 2026-09-06]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Final_report
+#graphify/document #graphify/EXTRACTED #community/Community_506

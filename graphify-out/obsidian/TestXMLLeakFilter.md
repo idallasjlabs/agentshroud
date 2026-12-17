@@ -1,24 +1,25 @@
 ---
 source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "code"
-community: "TestXMLLeakFilter"
+community: "Community 356"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestXMLLeakFilter
+  - community/Community_356
 ---
 
 # TestXMLLeakFilter
 
 ## Connections
-- [[dot-setup_method()_6]] - `method` [EXTRACTED]
-- [[dot-test_clean_response_passes_through()]] - `method` [EXTRACTED]
-- [[dot-test_file_path_removal()]] - `method` [EXTRACTED]
-- [[dot-test_function_calls_xml_removal()]] - `method` [EXTRACTED]
-- [[dot-test_quick_function_calls_filter()]] - `method` [EXTRACTED]
+- [[.setup_method()_38]] - `method` [EXTRACTED]
+- [[.test_clean_response_passes_through()]] - `method` [EXTRACTED]
+- [[.test_file_path_removal()]] - `method` [EXTRACTED]
+- [[.test_function_calls_xml_removal()]] - `method` [EXTRACTED]
+- [[.test_quick_function_calls_filter()]] - `method` [EXTRACTED]
+- [[FilterResult_1]] - `uses` [INFERRED]
 - [[Test cases for XMLLeakFilter.]] - `rationale_for` [EXTRACTED]
 - [[XMLLeakFilter]] - `uses` [INFERRED]
 - [[test_xml_leak_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestXMLLeakFilter
+#graphify/code #graphify/EXTRACTED #community/Community_356

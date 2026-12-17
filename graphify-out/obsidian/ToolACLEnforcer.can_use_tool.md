@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "code"
-community: "Owner-elevation-over-unverified-origin refusal (owner directive 2026-09-15)"
+community: "Community 1098"
 location: "233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Owner-elevation-over-unverified-origin_refusal_owner_directive_2026-09-15
+  - community/Community_1098
 ---
 
 # ToolACLEnforcer.can_use_tool
@@ -16,4 +16,4 @@ tags:
 - [[ToolACLEnforcer.can_use_tool_in_group_context]] - `calls` [EXTRACTED]
 - [[can_use_tool_from_origin]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Owner-elevation-over-unverified-origin_refusal_owner_directive_2026-09-15
+#graphify/code #graphify/EXTRACTED #community/Community_1098

@@ -1,17 +1,17 @@
 ---
-source_file: "browser-extension/README.md"
+source_file: "docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md"
 type: "document"
-community: "Community 783"
-location: "L33"
+community: "Community 196"
+location: "L217"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_783
+  - community/Community_196
 ---
 
 # Tests
 
 ## Connections
-- [[Structure_1]] - `contains` [EXTRACTED]
+- [[P5 Wire SecurityPipeline to forward]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_783
+#graphify/document #graphify/EXTRACTED #community/Community_196

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "rationale"
-community: "a2a_policy.py"
+community: "Community 45"
 location: "L144"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/a2a_policypy
+  - community/Community_45
 ---
 
 # The result of evaluating a single A2A request against the policy.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[A2APolicyDecision]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/a2a_policypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_45

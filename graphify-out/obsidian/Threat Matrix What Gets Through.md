@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/prompt-injection-assessment-2026-02-25.md"
 type: "document"
-community: "Critical Findings"
+community: "Community 770"
 location: "L65"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Critical_Findings
+  - community/Community_770
 ---
 
 # Threat Matrix: What Gets Through
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Prompt Injection Assessment — AgentShroud v0.7.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Critical_Findings
+#graphify/document #graphify/EXTRACTED #community/Community_770

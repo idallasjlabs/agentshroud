@@ -1,18 +1,20 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "test_session_manager.py"
+community: "Community 107"
 location: "L148"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_session_managerpy
+  - graphify/INFERRED
+  - community/Community_107
 ---
 
 # TestTrustLevel
 
 ## Connections
-- [[dot-test_update_trust_level()]] - `method` [EXTRACTED]
+- [[.test_update_trust_level()]] - `method` [EXTRACTED]
+- [[UserSession]] - `uses` [INFERRED]
+- [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_session_managerpy
+#graphify/code #graphify/INFERRED #community/Community_107

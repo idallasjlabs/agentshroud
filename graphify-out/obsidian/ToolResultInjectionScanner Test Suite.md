@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "code"
-community: "ToolResultInjectionScanner Test Suite"
+community: "Community 2761"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner_Test_Suite
+  - community/Community_2761
 ---
 
 # ToolResultInjectionScanner Test Suite
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner_Test_Suite
+#graphify/code #graphify/EXTRACTED #community/Community_2761
