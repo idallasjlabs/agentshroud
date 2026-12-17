@@ -1,17 +1,17 @@
 ---
-source_file: "docker/bots/hermes/start.sh"
-type: "code"
-community: "Community 257"
-location: "L21"
+source_file: "docs/vault/00 - START HERE/Home.md"
+type: "document"
+community: "Community 1262"
+location: "L1"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_257
+  - community/Community_1262
 ---
 
-# HOME
+# Home.md
 
 ## Connections
-- [[start.sh]] - `defines` [EXTRACTED]
+- [[AgentShroud — Vault Home]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_257
+#graphify/document #graphify/EXTRACTED #community/Community_1262

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "hermes_dashboard_ws_proxy"
-location: "L733"
+community: "Community 44"
+location: "L827"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/hermes_dashboard_ws_proxy
+  - community/Community_44
 ---
 
 # Handler returns ok=True when called from 127.0.0.1.
 
 ## Connections
-- [[dot-test_alerts_accepted_from_localhost()]] - `rationale_for` [EXTRACTED]
+- [[.test_alerts_accepted_from_localhost()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_44

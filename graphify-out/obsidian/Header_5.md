@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-pr.md"
 type: "document"
-community: "Community 1342"
+community: "Community 1133"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1342
+  - community/Community_1133
 ---
 
 # Header
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Content Requirements_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1342
+#graphify/document #graphify/EXTRACTED #community/Community_1133

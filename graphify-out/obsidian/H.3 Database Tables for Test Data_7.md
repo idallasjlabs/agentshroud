@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-qa.md"
+source_file: "docker/config/openclaw/skills/i-qa/SKILL.md"
 type: "document"
-community: "Community 628"
-location: "L287"
+community: "Community 610"
+location: "L283"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_628
+  - community/Community_610
 ---
 
 # H.3 Database Tables for Test Data
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[H. Service Control for Production Testing_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_628
+#graphify/document #graphify/EXTRACTED #community/Community_610

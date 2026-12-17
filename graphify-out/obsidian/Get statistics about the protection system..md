@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "run"
+community: "Community 85"
 location: "L291"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_85
 ---
 
 # Get statistics about the protection system.
 
 ## Connections
-- [[dot-get_protection_stats()]] - `rationale_for` [EXTRACTED]
+- [[.get_protection_stats()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/Community_85

@@ -1,17 +1,17 @@
 ---
 source_file: "src/interfaces/text_control_center.py"
 type: "rationale"
-community: "ControlCenter"
+community: "Community 337"
 location: "L331"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ControlCenter
+  - community/Community_337
 ---
 
 # Get a single keypress (non-blocking)
 
 ## Connections
-- [[dot-get_key()_1]] - `rationale_for` [EXTRACTED]
+- [[.get_key()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ControlCenter
+#graphify/rationale #graphify/EXTRACTED #community/Community_337

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/socrates/SKILL.md"
+source_file: ".cursor/agents/socrates.md"
 type: "document"
-community: "Community 687"
-location: "L22"
+community: "Community 583"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_687
+  - community/Community_583
 ---
 
 # HOST
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Speaker Definitions_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_687
+#graphify/document #graphify/EXTRACTED #community/Community_583

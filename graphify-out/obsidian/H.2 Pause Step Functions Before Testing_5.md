@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-qa.agent.md"
+source_file: ".opencode/agents/i-qa.md"
 type: "document"
-community: "Community 626"
-location: "L272"
+community: "Community 500"
+location: "L268"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_626
+  - community/Community_500
 ---
 
 # H.2 Pause Step Functions Before Testing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[H. Service Control for Production Testing_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_626
+#graphify/document #graphify/EXTRACTED #community/Community_500

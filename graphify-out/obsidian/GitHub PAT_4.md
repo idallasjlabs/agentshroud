@@ -1,17 +1,17 @@
 ---
 source_file: ".omp/agents/i-mcpm-auth-reset.md"
 type: "document"
-community: "Community 283"
+community: "Community 214"
 location: "L203"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_283
+  - community/Community_214
 ---
 
 # GitHub PAT
 
 ## Connections
-- [[Security Best Practices_5]] - `contains` [EXTRACTED]
+- [[Security Best Practices_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_283
+#graphify/document #graphify/EXTRACTED #community/Community_214

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ab/SKILL.md"
+source_file: ".opencode/agents/i-crpr.md"
 type: "document"
-community: "Community 850"
-location: "L226"
+community: "Community 751"
+location: "L256"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_850
+  - community/Community_751
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Audit Branch (AB) — Merge Regression Detection_7]] - `contains` [EXTRACTED]
+- [[Skill Create PR with Pre-Flight Audit (CRPR)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_850
+#graphify/document #graphify/EXTRACTED #community/Community_751

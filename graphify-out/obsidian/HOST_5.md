@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-socrates.agent.md"
+source_file: ".opencode/agents/socrates.md"
 type: "document"
-community: "Community 721"
-location: "L27"
+community: "Community 592"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_721
+  - community/Community_592
 ---
 
 # HOST
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Speaker Definitions_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_721
+#graphify/document #graphify/EXTRACTED #community/Community_592

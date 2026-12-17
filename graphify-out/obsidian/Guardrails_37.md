@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-odev.md"
+source_file: "docker/config/openclaw/skills/i-aws/SKILL.md"
 type: "document"
-community: "Community 497"
-location: "L364"
+community: "Community 264"
+location: "L388"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_497
+  - community/Community_264
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill OpenClaw Dev Workflow (ODEV)_6]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_497
+#graphify/document #graphify/EXTRACTED #community/Community_264

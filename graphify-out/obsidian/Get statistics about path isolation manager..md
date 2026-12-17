@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "run"
+community: "Community 1730"
 location: "L287"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_1730
 ---
 
 # Get statistics about path isolation manager.
 
 ## Connections
-- [[dot-get_stats()_17]] - `rationale_for` [EXTRACTED]
+- [[.get_stats()_18]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/Community_1730

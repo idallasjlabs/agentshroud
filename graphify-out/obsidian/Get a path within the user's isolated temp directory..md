@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "run"
+community: "Community 40"
 location: "L276"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_40
 ---
 
 # Get a path within the user's isolated temp directory.
 
 ## Connections
-- [[dot-get_user_temp_path()]] - `rationale_for` [EXTRACTED]
+- [[.get_user_temp_path()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/Community_40

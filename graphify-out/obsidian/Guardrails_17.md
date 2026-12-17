@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/aws.md"
+source_file: ".github/agents/i-aws.agent.md"
 type: "document"
-community: "Community 284"
-location: "L389"
+community: "Community 204"
+location: "L393"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_204
 ---
 
 # Guardrails
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_6]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_284
+#graphify/document #graphify/EXTRACTED #community/Community_204

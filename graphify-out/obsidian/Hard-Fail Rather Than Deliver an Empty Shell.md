@@ -1,11 +1,11 @@
 ---
 source_file: "docs/dev-notes/job-quality-matrix.md"
 type: "rationale"
-community: "Local-Model Job Quality Matrix"
+community: "Community 237"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Local-Model_Job_Quality_Matrix
+  - community/Community_237
 ---
 
 # Hard-Fail Rather Than Deliver an Empty Shell
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Failure Class Search Backend Unreachable]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Local-Model_Job_Quality_Matrix
+#graphify/rationale #graphify/EXTRACTED #community/Community_237

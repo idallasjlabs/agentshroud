@@ -1,17 +1,20 @@
 ---
-source_file: "docs/archive/README.md"
+source_file: "docs/user-guide.md"
 type: "document"
-community: "Quick Navigation"
-location: "L7"
+community: "Community 388"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Quick_Navigation
+  - community/Community_388
 ---
 
 # Getting Started
 
 ## Connections
-- [[Quick Navigation]] - `contains` [EXTRACTED]
+- [[1. Find the Bot]] - `contains` [EXTRACTED]
+- [[2. Verify You're Authorized]] - `contains` [EXTRACTED]
+- [[3. Start Chatting]] - `contains` [EXTRACTED]
+- [[AgentShroud User Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Quick_Navigation
+#graphify/document #graphify/EXTRACTED #community/Community_388

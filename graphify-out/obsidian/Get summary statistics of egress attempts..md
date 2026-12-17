@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "._check_impl"
+community: "Community 5"
 location: "L617"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_check_impl
+  - community/Community_5
 ---
 
 # Get summary statistics of egress attempts.
 
 ## Connections
-- [[dot-get_stats()_1]] - `rationale_for` [EXTRACTED]
+- [[.get_stats()_16]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_check_impl
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

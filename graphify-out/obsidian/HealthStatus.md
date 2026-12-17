@@ -1,30 +1,28 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "ServiceManager"
+community: "Community 90"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/Community_90
 ---
 
 # HealthStatus
 
 ## Connections
-- [[Enum_28]] - `inherits` [EXTRACTED]
+- [[Any_74]] - `uses` [INFERRED]
+- [[Enum]] - `inherits` [EXTRACTED]
+- [[HealthStatus_1]] - `uses` [INFERRED]
+- [[ServiceDescriptor_1]] - `uses` [INFERRED]
 - [[ServiceManager]] - `uses` [INFERRED]
-- [[TestDescribeService]] - `uses` [INFERRED]
-- [[TestListServices]] - `uses` [INFERRED]
-- [[TestServiceDescriptor]] - `uses` [INFERRED]
-- [[TestServiceDescriptorDefaults]] - `uses` [INFERRED]
-- [[TestStatusMappings]] - `uses` [INFERRED]
-- [[_engine_health_to_health()]] - `uses` [INFERRED]
+- [[ServiceStatus_1]] - `uses` [INFERRED]
+- [[models.py_1]] - `contains` [EXTRACTED]
 - [[services.py]] - `imports` [EXTRACTED]
-- [[socmodels.py]] - `contains` [EXTRACTED]
-- [[str_15]] - `inherits` [EXTRACTED]
+- [[str]] - `inherits` [EXTRACTED]
 - [[test_soc_models.py]] - `imports` [EXTRACTED]
 - [[test_soc_services.py]] - `imports` [EXTRACTED]
 - [[test_soc_services_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/Community_90

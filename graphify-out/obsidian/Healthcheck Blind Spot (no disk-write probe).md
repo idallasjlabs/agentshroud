@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-06-prod.md"
 type: "rationale"
-community: "Local-Model Job Quality Matrix"
+community: "Community 237"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Local-Model_Job_Quality_Matrix
+  - community/Community_237
 ---
 
 # Healthcheck Blind Spot (no disk-write probe)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Docker Storage Exhaustion (silent Hermes failure)]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Local-Model_Job_Quality_Matrix
+#graphify/rationale #graphify/EXTRACTED #community/Community_237

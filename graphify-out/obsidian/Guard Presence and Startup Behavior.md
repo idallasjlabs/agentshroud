@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/pipeline.py.md"
 type: "document"
-community: "pipeline.py — Security Pipeline"
+community: "Community 422"
 location: "L225"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/pipelinepy__Security_Pipeline
+  - community/Community_422
 ---
 
 # Guard Presence and Startup Behavior
 
 ## Connections
-- [[Configuration_23]] - `contains` [EXTRACTED]
+- [[Configuration_15]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/pipelinepy__Security_Pipeline
+#graphify/document #graphify/EXTRACTED #community/Community_422

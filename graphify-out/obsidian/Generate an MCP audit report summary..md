@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_audit.py"
 type: "rationale"
-community: "MCPAuditTrail"
+community: "Community 228"
 location: "L270"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPAuditTrail
+  - community/Community_228
 ---
 
 # Generate an MCP audit report summary.
 
 ## Connections
-- [[dot-generate_report()]] - `rationale_for` [EXTRACTED]
+- [[.generate_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPAuditTrail
+#graphify/rationale #graphify/EXTRACTED #community/Community_228

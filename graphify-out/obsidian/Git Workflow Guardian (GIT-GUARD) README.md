@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-gg/README.md"
 type: "document"
-community: "Hermes Dev Workflow (HDEV) Skill"
+community: "Community 976"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Hermes_Dev_Workflow_HDEV_Skill
+  - community/Community_976
 ---
 
 # Git Workflow Guardian (GIT-GUARD) README
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GIT-GUARD Skill]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Hermes_Dev_Workflow_HDEV_Skill
+#graphify/document #graphify/INFERRED #community/Community_976

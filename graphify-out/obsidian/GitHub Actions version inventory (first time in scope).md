@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-10-12.md"
 type: "concept"
-community: "check-vendor-compat.sh"
+community: "Community 113"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/check-vendor-compatsh
+  - community/Community_113
 ---
 
 # GitHub Actions version inventory (first time in scope)
@@ -14,4 +14,4 @@ tags:
 - [[Tap-approval pipeline (PR 502)]] - `conceptually_related_to` [EXTRACTED]
 - [[upgrade-2026-10-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/check-vendor-compatsh
+#graphify/concept #graphify/EXTRACTED #community/Community_113

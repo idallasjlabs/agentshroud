@@ -1,23 +1,24 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "Community 355"
-location: "L94"
+community: "Community 544"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_355
+  - community/Community_544
 ---
 
 # GatewayError
 
 ## Connections
-- [[.__init__()_137]] - `method` [EXTRACTED]
+- [[.__init__()_13]] - `method` [EXTRACTED]
 - [[._oauth_code()]] - `references` [EXTRACTED]
 - [[.call()]] - `calls` [EXTRACTED]
-- [[Exception_13]] - `inherits` [EXTRACTED]
+- [[Exception]] - `inherits` [EXTRACTED]
+- [[Raises]] - `uses` [INFERRED]
+- [[TokenRejected]] - `uses` [INFERRED]
 - [[edge_app.py]] - `contains` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
-- [[test_gateway_client_non_json_is_error()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_355
+#graphify/code #graphify/EXTRACTED #community/Community_544

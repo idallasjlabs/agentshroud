@@ -1,17 +1,17 @@
 ---
 source_file: "browser-extension/README.md"
 type: "document"
-community: "Browser Extension"
+community: "Community 783"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser_Extension
+  - community/Community_783
 ---
 
 # Gateway wiring
 
 ## Connections
-- [[Structure_2]] - `contains` [EXTRACTED]
+- [[Structure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser_Extension
+#graphify/document #graphify/EXTRACTED #community/Community_783

@@ -1,11 +1,11 @@
 ---
 source_file: "branding/icons/modules/http-proxy-256x256.png"
 type: "image"
-community: "AgentShroud macOS App Icon (1024x1024, Rounded Squircle)"
+community: "Community 561"
 tags:
   - graphify/image
   - graphify/INFERRED
-  - community/AgentShroud_macOS_App_Icon_1024x1024_Rounded_Squircle
+  - community/Community_561
 ---
 
 # HTTP Proxy Module Badge Icon
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud macOS App Icon (1024x1024, Rounded Squircle)]] - `conceptually_related_to` [INFERRED]
 
-#graphify/image #graphify/INFERRED #community/AgentShroud_macOS_App_Icon_1024x1024_Rounded_Squircle
+#graphify/image #graphify/INFERRED #community/Community_561

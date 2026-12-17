@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/key_rotation_config.py"
 type: "rationale"
-community: "KeyRotationManager"
+community: "Community 23"
 location: "L120"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/Community_23
 ---
 
 # Get rotation policy for a credential type, falling back to api_key default.
 
 ## Connections
-- [[dot-get_policy()_1]] - `rationale_for` [EXTRACTED]
+- [[.get_policy()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_23
