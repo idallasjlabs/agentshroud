@@ -65,6 +65,9 @@ _HOP_BY_HOP = frozenset(
     }
 )
 
+# Response headers that describe the encoded upstream body, which httpx decodes.
+_DECODED_BODY_HEADERS = frozenset({"content-encoding", "content-length"})
+
 
 def _read_gateway_password() -> str:
     """Return gateway password from secret file or env var."""
@@ -111,7 +114,9 @@ def _check_basic_auth(authorization_header: str) -> bool:
 # Trusting the gateway instead would let any caller of this port pick its own
 # client address, the XFF-spoofing class OpenClaw fixed in 2026.3.22. Dropped,
 # OpenClaw sees every request as coming from the gateway, as on the WebSocket
-# path, which never sent them.
+# path, which never sent them. Every ``tailscale-*`` header is dropped by
+# prefix: Serve also sends Tailscale-Headers-Info, which OpenClaw answered with
+# the same 403 on prod (2026-12-17), and later Serve releases may add more.
 _CLIENT_FORWARDING = frozenset(
     {
         "x-forwarded-for",
@@ -137,7 +142,12 @@ def _build_proxy_headers(incoming_headers: dict[str, str]) -> dict[str, str]:
     forwarded: dict[str, str] = {}
     for key, value in incoming_headers.items():
         lower = key.lower()
-        if lower in _HOP_BY_HOP or lower == "authorization" or lower in _CLIENT_FORWARDING:
+        if (
+            lower in _HOP_BY_HOP
+            or lower == "authorization"
+            or lower in _CLIENT_FORWARDING
+            or lower.startswith("tailscale-")
+        ):
             continue
         forwarded[key] = value
     forwarded["host"] = "localhost:18789"
@@ -234,12 +244,20 @@ async def _handle_http(scope: dict[str, Any], receive: Any, send: Any) -> None:
         await send({"type": "http.response.body", "body": error_body, "more_body": False})
         return
 
-    # Forward upstream response
+    # Forward upstream response. httpx has already decoded any content-encoding
+    # (gzip/br/deflate), so the upstream content-encoding and compressed
+    # content-length no longer describe the body; relaying them made the ASGI
+    # server raise "Response content longer than Content-Length".
+    # HEAD responses carry no body, so their headers pass through unchanged.
+    body = upstream.content
+    decoded = "content-encoding" in upstream.headers and scope["method"] != "HEAD"
     response_headers = [
         [k.lower().encode("latin-1"), v.encode("latin-1")]
         for k, v in upstream.headers.items()
-        if k.lower() not in _HOP_BY_HOP
+        if k.lower() not in _HOP_BY_HOP and not (decoded and k.lower() in _DECODED_BODY_HEADERS)
     ]
+    if decoded:
+        response_headers.append([b"content-length", str(len(body)).encode()])
     await send(
         {
             "type": "http.response.start",
@@ -247,7 +265,7 @@ async def _handle_http(scope: dict[str, Any], receive: Any, send: Any) -> None:
             "headers": response_headers,
         }
     )
-    await send({"type": "http.response.body", "body": upstream.content, "more_body": False})
+    await send({"type": "http.response.body", "body": body, "more_body": False})
 
 
 async def _handle_websocket(scope: dict[str, Any], receive: Any, send: Any) -> None:
