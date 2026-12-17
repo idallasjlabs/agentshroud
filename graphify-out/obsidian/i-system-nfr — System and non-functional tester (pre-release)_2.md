@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-system-nfr.agent.md"
 type: "document"
-community: "Community 1897"
+community: "Community 1594"
 location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1897
+  - community/Community_1594
 ---
 
 # i-system-nfr — System and non-functional tester (pre-release)
@@ -16,4 +16,4 @@ tags:
 - [[Testing types owned (priority order)_21]] - `contains` [EXTRACTED]
 - [[i-system-nfr.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1897
+#graphify/document #graphify/EXTRACTED #community/Community_1594

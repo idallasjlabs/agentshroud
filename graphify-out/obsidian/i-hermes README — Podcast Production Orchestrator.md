@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-hermes/README.md"
 type: "document"
-community: "i-hermes README — Podcast Production Orchestrator"
+community: "Community 2128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/i-hermes_README__Podcast_Production_Orchestrator
+  - community/Community_2128
 ---
 
 # i-hermes README — Podcast Production Orchestrator
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[i-hermes SKILL — Reference Verifier]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/i-hermes_README__Podcast_Production_Orchestrator
+#graphify/document #graphify/EXTRACTED #community/Community_2128

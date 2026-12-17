@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-qa.agent.md"
 type: "document"
-community: "Community 626"
+community: "Community 497"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_626
+  - community/Community_497
 ---
 
 # i-qa.agent.md
 
 ## Connections
-- [[Skill Quality Assurance (QA)_5]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_626
+#graphify/document #graphify/EXTRACTED #community/Community_497

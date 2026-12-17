@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-code-reviewer.agent.md"
 type: "document"
-community: "Community 1892"
+community: "Community 1589"
 location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1892
+  - community/Community_1589
 ---
 
 # i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)
@@ -16,4 +16,4 @@ tags:
 - [[Testing types owned (priority order)_16]] - `contains` [EXTRACTED]
 - [[i-code-reviewer.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1892
+#graphify/document #graphify/EXTRACTED #community/Community_1589

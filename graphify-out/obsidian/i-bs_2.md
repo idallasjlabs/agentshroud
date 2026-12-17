@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-bs.md"
 type: "document"
-community: "Community 1043"
+community: "Community 556"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1043
+  - community/Community_556
 ---
 
 # i-bs.md
@@ -16,4 +16,4 @@ tags:
 - [[Skill Branding Specialist (BS)_4]] - `contains` [EXTRACTED]
 - [[Validate contrast ratio_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1043
+#graphify/document #graphify/EXTRACTED #community/Community_556

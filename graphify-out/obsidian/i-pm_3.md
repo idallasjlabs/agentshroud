@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-pm.md"
 type: "document"
-community: "Community 1050"
+community: "Community 569"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1050
+  - community/Community_569
 ---
 
 # i-pm.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Project Management (PM)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1050
+#graphify/document #graphify/EXTRACTED #community/Community_569

@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-ti.md"
 type: "document"
-community: "Community 895"
+community: "Community 445"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_895
+  - community/Community_445
 ---
 
 # i-ti.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Technical Illustrator (TI)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_895
+#graphify/document #graphify/EXTRACTED #community/Community_445

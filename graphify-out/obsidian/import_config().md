@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "api.py"
+community: "Community 22"
 location: "L481"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Community_22
 ---
 
 # import_config()
@@ -14,8 +14,7 @@ tags:
 ## Connections
 - [[ConfigUpdate]] - `references` [EXTRACTED]
 - [[Import configuration from uploaded data.]] - `rationale_for` [EXTRACTED]
-- [[api.py_2]] - `contains` [EXTRACTED]
-- [[post_4]] - `references` [EXTRACTED]
+- [[api.py]] - `contains` [EXTRACTED]
 - [[update_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/Community_22

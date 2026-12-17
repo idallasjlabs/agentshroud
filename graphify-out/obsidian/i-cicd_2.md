@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-cicd.md"
 type: "document"
-community: "Community 2025"
+community: "Community 1321"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2025
+  - community/Community_1321
 ---
 
 # i-cicd.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill CICD Pipeline Advisor (CICD)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2025
+#graphify/document #graphify/EXTRACTED #community/Community_1321

@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-ci.md"
 type: "document"
-community: "Community 2274"
+community: "Community 1879"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2274
+  - community/Community_1879
 ---
 
 # i-ci.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill ci_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2274
+#graphify/document #graphify/EXTRACTED #community/Community_1879

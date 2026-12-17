@@ -1,17 +1,17 @@
 ---
-source_file: "docker/scripts/mcp-proxy-wrapper.js"
+source_file: "skills/custom/icloud/scripts/calendar.js"
 type: "code"
-community: "mcp-proxy-wrapper.js"
-location: "L29"
+community: "Community 1081"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp-proxy-wrapperjs
+  - community/Community_1081
 ---
 
 # https
 
 ## Connections
-- [[mcp-proxy-wrapper.js]] - `contains` [EXTRACTED]
+- [[calendar.js_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp-proxy-wrapperjs
+#graphify/code #graphify/EXTRACTED #community/Community_1081

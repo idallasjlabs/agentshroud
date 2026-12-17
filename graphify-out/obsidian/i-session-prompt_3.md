@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-session-prompt.md"
 type: "document"
-community: "Community 1540"
+community: "Community 894"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1540
+  - community/Community_894
 ---
 
 # i-session-prompt.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Session Prompt Generator (SESSION-PROMPT)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1540
+#graphify/document #graphify/EXTRACTED #community/Community_894

@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-ux.md"
 type: "document"
-community: "Community 352"
+community: "Community 244"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_352
+  - community/Community_244
 ---
 
 # i-ux.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill UX Expert (UX)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_352
+#graphify/document #graphify/EXTRACTED #community/Community_244

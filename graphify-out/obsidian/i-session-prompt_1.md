@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-session-prompt.md"
 type: "document"
-community: "Community 1497"
+community: "Community 879"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1497
+  - community/Community_879
 ---
 
 # i-session-prompt.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Session Prompt Generator (SESSION-PROMPT)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1497
+#graphify/document #graphify/EXTRACTED #community/Community_879

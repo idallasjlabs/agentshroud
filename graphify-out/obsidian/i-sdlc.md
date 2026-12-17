@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-sdlc.md"
 type: "document"
-community: "Community 2224"
+community: "Community 1796"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2224
+  - community/Community_1796
 ---
 
 # i-sdlc.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill sdlc]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2224
+#graphify/document #graphify/EXTRACTED #community/Community_1796

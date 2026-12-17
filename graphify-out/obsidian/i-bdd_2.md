@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-bdd.md"
 type: "document"
-community: "Community 2271"
+community: "Community 1876"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2271
+  - community/Community_1876
 ---
 
 # i-bdd.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill bdd_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2271
+#graphify/document #graphify/EXTRACTED #community/Community_1876

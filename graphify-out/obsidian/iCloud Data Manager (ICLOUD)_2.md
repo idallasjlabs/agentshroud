@@ -1,20 +1,21 @@
 ---
-source_file: ".agents/skills/icloud/README.md"
+source_file: "docker/config/openclaw/skills/i-icloud/README.md"
 type: "document"
-community: "Community 1645"
+community: "Community 1697"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1645
+  - community/Community_1697
 ---
 
 # iCloud Data Manager (ICLOUD)
 
 ## Connections
-- [[Purpose_108]] - `contains` [EXTRACTED]
-- [[Related Skills_38]] - `contains` [EXTRACTED]
-- [[Usage_48]] - `contains` [EXTRACTED]
-- [[icloudREADME]] - `contains` [EXTRACTED]
+- [[Purpose_87]] - `contains` [EXTRACTED]
+- [[README_92]] - `contains` [EXTRACTED]
+- [[Related Skills_108]] - `contains` [EXTRACTED]
+- [[SKILL_152]] - `contains` [EXTRACTED]
+- [[Usage_112]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1645
+#graphify/document #graphify/EXTRACTED #community/Community_1697

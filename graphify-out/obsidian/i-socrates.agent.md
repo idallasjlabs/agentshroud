@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-socrates.agent.md"
 type: "document"
-community: "Community 721"
+community: "Community 579"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_721
+  - community/Community_579
 ---
 
 # i-socrates.agent.md
 
 ## Connections
-- [[Socrates — Dialogue Architect_8]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_721
+#graphify/document #graphify/EXTRACTED #community/Community_579

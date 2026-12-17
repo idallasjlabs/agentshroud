@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-qa.md"
 type: "document"
-community: "Community 988"
+community: "Community 499"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_988
+  - community/Community_499
 ---
 
 # i-qa.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Quality Assurance (QA)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_988
+#graphify/document #graphify/EXTRACTED #community/Community_499

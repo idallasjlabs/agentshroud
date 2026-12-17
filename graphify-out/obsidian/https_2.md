@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-icloud/scripts/calendar.js"
+source_file: "docker/config/openclaw/setup-https-proxy.js"
 type: "code"
-community: "hermes/skills/i-icloud/scripts/calendar.js"
-location: "L7"
+community: "Community 952"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes/skills/i-icloud/scripts/calendarjs
+  - community/Community_952
 ---
 
 # https
 
 ## Connections
-- [[hermesskillsi-icloudscriptscalendar.js]] - `contains` [EXTRACTED]
+- [[setup-https-proxy.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-icloud/scripts/calendarjs
+#graphify/code #graphify/EXTRACTED #community/Community_952

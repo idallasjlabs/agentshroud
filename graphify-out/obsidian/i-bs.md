@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-bs.md"
 type: "document"
-community: "Community 1009"
+community: "Community 530"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1009
+  - community/Community_530
 ---
 
 # i-bs.md
@@ -16,4 +16,4 @@ tags:
 - [[Skill Branding Specialist (BS)]] - `contains` [EXTRACTED]
 - [[Validate contrast ratio]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1009
+#graphify/document #graphify/EXTRACTED #community/Community_530

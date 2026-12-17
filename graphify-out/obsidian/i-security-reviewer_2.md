@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-security-reviewer.md"
 type: "document"
-community: "Community 2284"
+community: "Community 1890"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2284
+  - community/Community_1890
 ---
 
 # i-security-reviewer.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[security-reviewer_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2284
+#graphify/document #graphify/EXTRACTED #community/Community_1890

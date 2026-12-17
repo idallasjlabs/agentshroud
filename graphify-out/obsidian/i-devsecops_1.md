@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-devsecops.md"
 type: "document"
-community: "Community 2252"
+community: "Community 1839"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2252
+  - community/Community_1839
 ---
 
 # i-devsecops.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill devsecops_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2252
+#graphify/document #graphify/EXTRACTED #community/Community_1839

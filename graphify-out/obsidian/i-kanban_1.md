@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-kanban.md"
 type: "document"
-community: "Community 2256"
+community: "Community 1843"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2256
+  - community/Community_1843
 ---
 
 # i-kanban.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill kanban_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2256
+#graphify/document #graphify/EXTRACTED #community/Community_1843

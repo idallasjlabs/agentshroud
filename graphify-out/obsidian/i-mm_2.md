@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-mm.md"
 type: "document"
-community: "Community 662"
+community: "Community 341"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/Community_341
 ---
 
 # i-mm.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Mindmap Architect (MM)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_662
+#graphify/document #graphify/EXTRACTED #community/Community_341

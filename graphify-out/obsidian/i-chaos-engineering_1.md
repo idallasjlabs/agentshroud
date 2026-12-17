@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-chaos-engineering.md"
 type: "document"
-community: "Community 2250"
+community: "Community 1837"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2250
+  - community/Community_1837
 ---
 
 # i-chaos-engineering.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill chaos-engineering_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2250
+#graphify/document #graphify/EXTRACTED #community/Community_1837

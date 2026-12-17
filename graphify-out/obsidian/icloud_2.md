@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/icloud.md"
 type: "document"
-community: "Community 680"
+community: "Community 345"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_680
+  - community/Community_345
 ---
 
 # icloud.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[iCloud Services_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_680
+#graphify/document #graphify/EXTRACTED #community/Community_345

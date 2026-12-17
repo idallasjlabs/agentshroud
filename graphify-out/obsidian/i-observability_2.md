@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-observability.md"
 type: "document"
-community: "Community 2280"
+community: "Community 1886"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2280
+  - community/Community_1886
 ---
 
 # i-observability.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill observability_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2280
+#graphify/document #graphify/EXTRACTED #community/Community_1886

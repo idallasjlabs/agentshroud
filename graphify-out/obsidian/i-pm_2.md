@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-pm.md"
 type: "document"
-community: "Community 1046"
+community: "Community 564"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1046
+  - community/Community_564
 ---
 
 # i-pm.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Project Management (PM)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1046
+#graphify/document #graphify/EXTRACTED #community/Community_564

@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "Community 182"
+community: "Community 166"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_182
+  - community/Community_166
 ---
 
 # i-mcpm-aws-profile.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_182
+#graphify/document #graphify/EXTRACTED #community/Community_166

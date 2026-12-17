@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-ab.md"
 type: "document"
-community: "Community 1275"
+community: "Community 722"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1275
+  - community/Community_722
 ---
 
 # i-ab.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Audit Branch (AB) — Merge Regression Detection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1275
+#graphify/document #graphify/EXTRACTED #community/Community_722

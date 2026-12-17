@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 299"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_299
 ---
 
 # inspector()
 
 ## Connections
-- [[MCPInspector]] - `uses` [INFERRED]
-- [[fixture_51]] - `references` [EXTRACTED]
+- [[MCPInspector]] - `calls` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_299

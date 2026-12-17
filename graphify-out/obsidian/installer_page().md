@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/web/installer.py"
 type: "code"
-community: "detect_runtime"
+community: "Community 279"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/detect_runtime
+  - community/Community_279
 ---
 
 # installer_page()
 
 ## Connections
-- [[Request_7]] - `references` [EXTRACTED]
+- [[Request_9]] - `references` [EXTRACTED]
 - [[Serve the installer wizard HTML.]] - `rationale_for` [EXTRACTED]
-- [[get_5]] - `references` [EXTRACTED]
-- [[installer.py_2]] - `contains` [EXTRACTED]
+- [[installer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/detect_runtime
+#graphify/code #graphify/EXTRACTED #community/Community_279

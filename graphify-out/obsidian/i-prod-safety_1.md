@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-prod-safety.md"
 type: "document"
-community: "Community 2258"
+community: "Community 1845"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2258
+  - community/Community_1845
 ---
 
 # i-prod-safety.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Production Safety (PROD-SAFETY)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2258
+#graphify/document #graphify/EXTRACTED #community/Community_1845

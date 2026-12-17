@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-ps.md"
 type: "document"
-community: "Community 956"
+community: "Community 475"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_956
+  - community/Community_475
 ---
 
 # i-ps.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Production Safety Checklist (PROD-SAFETY)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_956
+#graphify/document #graphify/EXTRACTED #community/Community_475

@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-scrum.md"
 type: "document"
-community: "Community 2282"
+community: "Community 1888"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2282
+  - community/Community_1888
 ---
 
 # i-scrum.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill scrum_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2282
+#graphify/document #graphify/EXTRACTED #community/Community_1888

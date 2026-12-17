@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-devsecops/SKILL.md"
 type: "document"
-community: "i-devsecops SKILL (stub)"
+community: "Community 2525"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/i-devsecops_SKILL_stub
+  - community/Community_2525
 ---
 
 # i-devsecops SKILL (stub)
 
-#graphify/document #graphify/EXTRACTED #community/i-devsecops_SKILL_stub
+#graphify/document #graphify/EXTRACTED #community/Community_2525

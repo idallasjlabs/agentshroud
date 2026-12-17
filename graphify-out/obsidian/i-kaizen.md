@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-kaizen.md"
 type: "document"
-community: "Community 2219"
+community: "Community 1789"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2219
+  - community/Community_1789
 ---
 
 # i-kaizen.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill kaizen]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2219
+#graphify/document #graphify/EXTRACTED #community/Community_1789
