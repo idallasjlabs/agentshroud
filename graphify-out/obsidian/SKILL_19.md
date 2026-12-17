@@ -1,28 +1,23 @@
 ---
 source_file: ".agents/skills/i-cr/SKILL.md"
 type: "document"
-community: "Community 117"
+community: "Community 98"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_98
 ---
 
 # SKILL.md
 
 ## Connections
-- [[Branding Specialist (BS)]] - `contains` [EXTRACTED]
-- [[CICD Pipeline Advisor (README)]] - `contains` [EXTRACTED]
-- [[Code Review (i-cr)]] - `contains` [EXTRACTED]
 - [[Data Validation (DATA-VAL)]] - `contains` [EXTRACTED]
 - [[GSDE&G Development Master Checklist_1]] - `contains` [EXTRACTED]
-- [[GSDE&G Development Master Checklist Skill]] - `contains` [EXTRACTED]
 - [[Git Workflow Guardian (GIT-GUARD)]] - `contains` [EXTRACTED]
 - [[MCP AWS Profile Configuration README]] - `contains` [EXTRACTED]
 - [[MCP Doctor (MCPM-DOCTOR)]] - `contains` [EXTRACTED]
 - [[MCP Tools Usage (MCPM)]] - `contains` [EXTRACTED]
-- [[Production Safety Checklist (SKILL)]] - `contains` [EXTRACTED]
 - [[Project Management (README)]] - `contains` [EXTRACTED]
 - [[Pull Request Generator (PR)]] - `contains` [EXTRACTED]
 - [[Quality Assurance (SKILL)]] - `contains` [EXTRACTED]
@@ -48,7 +43,6 @@ tags:
 - [[Skill UI Expert (UI)_1]] - `contains` [EXTRACTED]
 - [[Skill UX Expert (UX)_1]] - `contains` [EXTRACTED]
 - [[Skill bdd_1]] - `contains` [EXTRACTED]
-- [[Skill ci_1]] - `contains` [EXTRACTED]
 - [[Skill gitops_1]] - `contains` [EXTRACTED]
 - [[Skill kaizen_1]] - `contains` [EXTRACTED]
 - [[Skill sdlc_1]] - `contains` [EXTRACTED]
@@ -57,6 +51,5 @@ tags:
 - [[Technical Writer (TW)]] - `contains` [EXTRACTED]
 - [[Test-Driven Development README]] - `contains` [EXTRACTED]
 - [[Validate contrast ratio_1]] - `contains` [EXTRACTED]
-- [[incident-response]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_117
+#graphify/document #graphify/EXTRACTED #community/Community_98

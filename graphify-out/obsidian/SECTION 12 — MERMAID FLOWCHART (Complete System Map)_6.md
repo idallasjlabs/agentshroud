@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/sad.md"
+source_file: "docker/config/hermes/skills/i-sad/SKILL.md"
 type: "document"
-community: "Community 892"
-location: "L151"
+community: "Community 743"
+location: "L150"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_892
+  - community/Community_743
 ---
 
 # SECTION 12 — MERMAID FLOWCHART (Complete System Map)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_892
+#graphify/document #graphify/EXTRACTED #community/Community_743

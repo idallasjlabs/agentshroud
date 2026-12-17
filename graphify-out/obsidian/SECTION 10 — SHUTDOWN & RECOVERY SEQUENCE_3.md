@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-sad/SKILL.md"
+source_file: ".github/agents/i-sad.agent.md"
 type: "document"
-community: "Community 848"
-location: "L126"
+community: "Community 729"
+location: "L131"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_848
+  - community/Community_729
 ---
 
 # SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_848
+#graphify/document #graphify/EXTRACTED #community/Community_729

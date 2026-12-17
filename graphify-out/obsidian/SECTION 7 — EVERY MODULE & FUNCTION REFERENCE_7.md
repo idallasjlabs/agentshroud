@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/sad.md"
+source_file: "docker/config/openclaw/skills/i-sad/SKILL.md"
 type: "document"
-community: "Community 896"
-location: "L90"
+community: "Community 744"
+location: "L89"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_896
+  - community/Community_744
 ---
 
 # SECTION 7 — EVERY MODULE & FUNCTION REFERENCE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_896
+#graphify/document #graphify/EXTRACTED #community/Community_744

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-bdd/SKILL.md"
 type: "document"
-community: "Community 117"
+community: "Community 98"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_98
 ---
 
 # SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill bdd_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_117
+#graphify/document #graphify/EXTRACTED #community/Community_98

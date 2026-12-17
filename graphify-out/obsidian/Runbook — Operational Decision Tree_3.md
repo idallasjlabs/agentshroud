@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-tw.md"
+source_file: ".github/agents/i-tw.agent.md"
 type: "document"
-community: "Community 422"
-location: "L83"
+community: "Community 361"
+location: "L86"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_422
+  - community/Community_361
 ---
 
 # Runbook — Operational Decision Tree
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[INFO Extracted 1,204 records → s3my-bucketlanding..._3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_422
+#graphify/document #graphify/EXTRACTED #community/Community_361

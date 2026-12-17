@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-bs.md"
+source_file: "docker/config/openclaw/skills/i-ui/SKILL.md"
 type: "document"
-community: "Community 675"
-location: "L25"
+community: "Community 330"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_675
+  - community/Community_330
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Branding Specialist (BS)_6]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_675
+#graphify/document #graphify/EXTRACTED #community/Community_330

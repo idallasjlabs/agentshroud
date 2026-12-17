@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mm/SKILL.md"
+source_file: ".omp/agents/i-tw.md"
 type: "document"
-community: "Community 382"
-location: "L27"
+community: "Community 364"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_382
+  - community/Community_364
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_4]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_382
+#graphify/document #graphify/EXTRACTED #community/Community_364

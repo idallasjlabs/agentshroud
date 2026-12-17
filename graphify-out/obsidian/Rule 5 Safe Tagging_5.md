@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/aws.md"
+source_file: ".opencode/agents/aws.md"
 type: "document"
-community: "Community 282"
+community: "Community 216"
 location: "L69"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_216
 ---
 
 # Rule 5: Safe Tagging
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Operating Rules (Non-Negotiable)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_282
+#graphify/document #graphify/EXTRACTED #community/Community_216

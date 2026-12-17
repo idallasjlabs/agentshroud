@@ -1,12 +1,12 @@
 ---
 source_file: "docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md"
 type: "document"
-community: "SECTION 5: IMPORTANT NOTES"
+community: "Community 1733"
 location: "L805"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SECTION_5_IMPORTANT_NOTES
+  - community/Community_1733
 ---
 
 # SECTION 5: IMPORTANT NOTES
@@ -18,4 +18,4 @@ tags:
 - [[What is NOT in this application (by design)]] - `contains` [EXTRACTED]
 - [[What you MUST file within 12 months]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SECTION_5_IMPORTANT_NOTES
+#graphify/document #graphify/EXTRACTED #community/Community_1733

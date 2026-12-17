@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-ti.md"
+source_file: "docker/config/openclaw/skills/i-bs/SKILL.md"
 type: "document"
-community: "Community 552"
-location: "L25"
+community: "Community 651"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_552
+  - community/Community_651
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_6]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_552
+#graphify/document #graphify/EXTRACTED #community/Community_651

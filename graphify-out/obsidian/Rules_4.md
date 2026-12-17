@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-session-prompt.md"
+source_file: ".agents/agents/i-ti.md"
 type: "document"
-community: "Workflow: Survey → Draft → Inject → Confirm"
-location: "L139"
+community: "Community 437"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workflow_Survey__Draft__Inject__Confirm
+  - community/Community_437
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_2]] - `contains` [EXTRACTED]
+- [[Skill Technical Illustrator (TI)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm
+#graphify/document #graphify/EXTRACTED #community/Community_437

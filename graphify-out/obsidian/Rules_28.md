@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-ux.md"
+source_file: ".github/agents/i-ti.agent.md"
 type: "document"
-community: "Community 304"
-location: "L31"
+community: "Community 438"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_304
+  - community/Community_438
 ---
 
 # Rules
 
 ## Connections
-- [[Skill UX Expert (UX)_6]] - `contains` [EXTRACTED]
+- [[Skill Technical Illustrator (TI)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_304
+#graphify/document #graphify/EXTRACTED #community/Community_438

@@ -1,36 +1,26 @@
 ---
 source_file: "gateway/runtime/config.py"
 type: "code"
-community: "api.py"
+community: "Community 969"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Community_969
 ---
 
 # RuntimeConfig
 
 ## Connections
-- [[dot-effective_rootless()]] - `method` [EXTRACTED]
-- [[dot-from_dict()_6]] - `method` [EXTRACTED]
-- [[dot-from_env()_1]] - `method` [EXTRACTED]
-- [[dot-test_effective_rootless_docker()]] - `calls` [EXTRACTED]
-- [[dot-test_effective_rootless_override()]] - `calls` [EXTRACTED]
-- [[dot-test_effective_rootless_podman()]] - `calls` [EXTRACTED]
-- [[Configuration for container runtime selection and behavior. Loaded from…]] - `rationale_for` [EXTRACTED]
-- [[TestRuntimeConfig]] - `uses` [INFERRED]
-- [[_get_engine()]] - `uses` [INFERRED]
-- [[api.py_2]] - `imports` [EXTRACTED]
-- [[execute_killswitch()]] - `uses` [INFERRED]
-- [[get_status()]] - `uses` [INFERRED]
-- [[rebuild()]] - `uses` [INFERRED]
-- [[restart_service()]] - `uses` [INFERRED]
-- [[rollback_agentshroud()]] - `uses` [INFERRED]
-- [[runtimeconfig.py]] - `contains` [EXTRACTED]
-- [[start_service()]] - `uses` [INFERRED]
+- [[.effective_rootless()]] - `method` [EXTRACTED]
+- [[.from_dict()_1]] - `method` [EXTRACTED]
+- [[.from_env()]] - `method` [EXTRACTED]
+- [[.test_effective_rootless_docker()]] - `calls` [EXTRACTED]
+- [[.test_effective_rootless_override()]] - `calls` [EXTRACTED]
+- [[.test_effective_rootless_podman()]] - `calls` [EXTRACTED]
+- [[Configuration for container runtime selection and behavior.      Loaded from env]] - `rationale_for` [EXTRACTED]
+- [[api.py]] - `imports` [EXTRACTED]
+- [[config.py_1]] - `contains` [EXTRACTED]
 - [[test_runtime_engines.py]] - `imports` [EXTRACTED]
-- [[upgrade_agentshroud()]] - `uses` [INFERRED]
-- [[upgrade_bot()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/Community_969

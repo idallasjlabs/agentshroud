@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "rationale"
-community: "ToolACLEnforcer"
+community: "Community 6"
 location: "L418"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/Community_6
 ---
 
 # SCRUM-78 — the env-var resolver must fail CLOSED (enforce).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestEnforcementModeResolver]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

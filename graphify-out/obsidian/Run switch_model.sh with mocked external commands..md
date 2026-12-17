@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_switch_model_idempotent.py"
 type: "rationale"
-community: "._run_and_read"
+community: "Community 117"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_run_and_read
+  - community/Community_117
 ---
 
 # Run switch_model.sh with mocked external commands.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_run_switch()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_run_and_read
+#graphify/rationale #graphify/EXTRACTED #community/Community_117
