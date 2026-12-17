@@ -12,6 +12,6 @@ tags:
 # Every other component — not inventoried
 
 ## Connections
-- [[3b. Not updated this run — plan for the week]] - `contains` [EXTRACTED]
+- [[3b. Not updated this run — plan for the week_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_965

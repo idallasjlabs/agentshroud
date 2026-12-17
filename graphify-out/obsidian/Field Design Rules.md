@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-ux.md"
 type: "document"
-community: "Skill: UX Expert (UX)"
+community: "Community 229"
 location: "L166"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/Community_229
 ---
 
 # Field Design Rules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Form UX]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/document #graphify/EXTRACTED #community/Community_229

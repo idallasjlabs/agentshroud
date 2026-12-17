@@ -1,22 +1,22 @@
 ---
-source_file: "docs/planning/v0.9/v0.9.0-release-plan.md"
+source_file: "dashboard/README.md"
 type: "document"
-community: "🛡️ AgentShroud Release Plan"
-location: "L5"
+community: "Community 480"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_AgentShroud_Release_Plan
+  - community/Community_480
 ---
 
 # Features
 
 ## Connections
-- [[1. Multi-Runtime Testing (Podman + Apple Containers)]] - `contains` [EXTRACTED]
-- [[2. Multi-Host Deployment Orchestration]] - `contains` [EXTRACTED]
-- [[3. ARM32  Low-Resource Support]] - `contains` [EXTRACTED]
-- [[4. Compliance & Standards Alignment]] - `contains` [EXTRACTED]
-- [[AgentShroud v0.9.0 — Release Plan]] - `contains` [EXTRACTED]
-- [[🛡️ AgentShroud Release Plan]] - `contains` [EXTRACTED]
+- [[Action Feed]] - `contains` [EXTRACTED]
+- [[AgentShroud Dashboard]] - `contains` [EXTRACTED]
+- [[Data Ledger Viewer]] - `contains` [EXTRACTED]
+- [[Kill Switch]] - `contains` [EXTRACTED]
+- [[Memory Browser]] - `contains` [EXTRACTED]
+- [[Network Inspector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_AgentShroud_Release_Plan
+#graphify/document #graphify/EXTRACTED #community/Community_480

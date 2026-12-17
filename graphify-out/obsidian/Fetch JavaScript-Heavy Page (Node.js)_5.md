@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-browser.agent.md"
+source_file: ".opencode/agents/browser.md"
 type: "document"
-community: "Community 325"
-location: "L99"
+community: "Community 280"
+location: "L95"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_325
+  - community/Community_280
 ---
 
 # Fetch JavaScript-Heavy Page (Node.js)
 
 ## Connections
-- [[Usage_112]] - `contains` [EXTRACTED]
+- [[Usage_53]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_325
+#graphify/document #graphify/EXTRACTED #community/Community_280

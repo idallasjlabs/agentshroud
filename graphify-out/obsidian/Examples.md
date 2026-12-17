@@ -1,17 +1,25 @@
 ---
-source_file: "skills/openclaw/trello/SKILL.md"
+source_file: "skills/openclaw/peekaboo/SKILL.md"
 type: "document"
-community: "Usage"
-location: "L84"
+community: "Community 710"
+location: "L116"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Usage
+  - community/Community_710
 ---
 
 # Examples
 
 ## Connections
-- [[Trello Skill]] - `contains` [EXTRACTED]
+- [[App + window management]] - `contains` [EXTRACTED]
+- [[Capture screenshots + analyze]] - `contains` [EXTRACTED]
+- [[Keyboard input]] - `contains` [EXTRACTED]
+- [[Live capture (motion-aware)]] - `contains` [EXTRACTED]
+- [[Menus, menubar, dock]] - `contains` [EXTRACTED]
+- [[Mouse + gesture input]] - `contains` [EXTRACTED]
+- [[Peekaboo]] - `contains` [EXTRACTED]
+- [[See - click - type (most reliable flow)]] - `contains` [EXTRACTED]
+- [[Target by window id]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Usage
+#graphify/document #graphify/EXTRACTED #community/Community_710

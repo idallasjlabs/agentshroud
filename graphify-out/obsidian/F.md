@@ -1,17 +1,17 @@
 ---
-source_file: "browser-extension/lib/forwarder.test.js"
-type: "code"
-community: "forwarder.js"
-location: "L8"
+source_file: "docs/project/glossary.md"
+type: "document"
+community: "Community 441"
+location: "L50"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/forwarderjs
+  - community/Community_441
 ---
 
 # F
 
 ## Connections
-- [[forwarder.test.js]] - `contains` [EXTRACTED]
+- [[AgentShroud Project Terminology]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/forwarderjs
+#graphify/document #graphify/EXTRACTED #community/Community_441

@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-qa.md"
+source_file: "docker/config/hermes/skills/i-qa/SKILL.md"
 type: "document"
-community: "Community 627"
-location: "L215"
+community: "Community 609"
+location: "L211"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_627
+  - community/Community_609
 ---
 
 # F. IAM Policies
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_627
+#graphify/document #graphify/EXTRACTED #community/Community_609

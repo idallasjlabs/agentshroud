@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/sf/SKILL-20261003-1855.md"
+source_file: ".opencode/agents/sf.md"
 type: "document"
-community: "Community 1060"
-location: "L87"
+community: "Community 896"
+location: "L126"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1060
+  - community/Community_896
 ---
 
 # Failed deploy triage
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Workflows_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1060
+#graphify/document #graphify/EXTRACTED #community/Community_896

@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_cli_coverage.py"
 type: "code"
-community: "ReportIntegrityError"
+community: "Community 270"
+location: "L49"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ReportIntegrityError
+  - graphify/INFERRED
+  - community/Community_270
 ---
 
 # Exception
 
 ## Connections
-- [[ReportIntegrityError]] - `inherits` [EXTRACTED]
+- [[SCLClient]] - `uses` [INFERRED]
+- [[_patch_urlopen()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportIntegrityError
+#graphify/code #graphify/INFERRED #community/Community_270

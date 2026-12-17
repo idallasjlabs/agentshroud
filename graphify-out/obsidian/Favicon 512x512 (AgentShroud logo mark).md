@@ -1,13 +1,13 @@
 ---
 source_file: "branding/favicons/favicon-512x512.png"
 type: "image"
-community: "Favicon 512x512 (AgentShroud logo mark)"
+community: "Community 2424"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Favicon_512x512_AgentShroud_logo_mark
+  - community/Community_2424
 ---
 
 # Favicon 512x512 (AgentShroud logo mark)
 
-#graphify/image #graphify/EXTRACTED #community/Favicon_512x512_AgentShroud_logo_mark
+#graphify/image #graphify/EXTRACTED #community/Community_2424

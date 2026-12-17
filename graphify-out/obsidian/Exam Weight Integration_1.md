@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/atlas.md"
+source_file: ".agents/skills/atlas/SKILL.md"
 type: "document"
-community: "Atlas — Curriculum Architect"
-location: "L135"
+community: "Community 653"
+location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Community_653
 ---
 
 # Exam Weight Integration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OKE Channel — CPA Exam Context_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_653

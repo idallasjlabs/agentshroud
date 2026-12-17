@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "rationale"
-community: "_guarded_fetch"
+community: "Community 48"
 location: "L237"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_guarded_fetch
+  - community/Community_48
 ---
 
 # Every Docker Hub failure on marvin was on IPv6; curl -4 was 100% clean.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestIPv4Only]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_guarded_fetch
+#graphify/rationale #graphify/EXTRACTED #community/Community_48

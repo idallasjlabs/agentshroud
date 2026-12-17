@@ -1,21 +1,23 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "BlockingPipeline"
+community: "Community 626"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockingPipeline
+  - community/Community_626
 ---
 
 # FakePipelineResult
 
 ## Connections
-- [[dot-process_inbound()_6]] - `calls` [EXTRACTED]
-- [[dot-process_inbound()_7]] - `calls` [EXTRACTED]
-- [[dot-process_inbound()_8]] - `calls` [EXTRACTED]
-- [[process_inbound()]] - `calls` [EXTRACTED]
+- [[.process_inbound()_7]] - `references` [EXTRACTED]
+- [[.process_inbound()_8]] - `references` [EXTRACTED]
+- [[.process_inbound()_9]] - `references` [EXTRACTED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[RateLimiter]] - `uses` [INFERRED]
+- [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockingPipeline
+#graphify/code #graphify/EXTRACTED #community/Community_626

@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ux.md"
+source_file: "docker/config/openclaw/skills/i-ux/SKILL.md"
 type: "document"
-community: "Community 305"
-location: "L173"
+community: "Community 240"
+location: "L171"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_305
+  - community/Community_240
 ---
 
 # Error Message Patterns
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Form UX_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_305
+#graphify/document #graphify/EXTRACTED #community/Community_240

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/mac-app-discovery.md"
+source_file: "docker/config/openclaw/skills/i-apollo/SKILL.md"
 type: "document"
-community: "Community 479"
-location: "L341"
+community: "Community 920"
+location: "L121"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_479
+  - community/Community_920
 ---
 
 # Error Handling
 
 ## Connections
-- [[Mac App Discovery Skill_4]] - `contains` [EXTRACTED]
+- [[Technical Specification_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_479
+#graphify/document #graphify/EXTRACTED #community/Community_920

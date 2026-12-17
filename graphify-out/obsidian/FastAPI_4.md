@@ -1,17 +1,21 @@
 ---
-source_file: ""
-type: "code"
-community: "Community 63"
+source_file: "docs/vault/05 - Dependencies/fastapi.md"
+type: "document"
+community: "Community 1343"
+location: "L9"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_1343
 ---
 
 # FastAPI
 
 ## Connections
-- [[chatbotmain.py]] - `imports_from` [EXTRACTED]
-- [[lifespan()_1]] - `references` [EXTRACTED]
+- [[Key FastAPI Features Used]] - `contains` [EXTRACTED]
+- [[Purpose_186]] - `contains` [EXTRACTED]
+- [[Related Notes_41]] - `contains` [EXTRACTED]
+- [[Where Used_1]] - `contains` [EXTRACTED]
+- [[fastapi]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/document #graphify/EXTRACTED #community/Community_1343

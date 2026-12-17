@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: ".github/agents/i-browser.agent.md"
 type: "document"
-community: "Community 306"
-location: "L72"
+community: "Community 263"
+location: "L75"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/Community_263
 ---
 
 # Extract Data
 
 ## Connections
-- [[Usage_109]] - `contains` [EXTRACTED]
+- [[Usage_47]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_306
+#graphify/document #graphify/EXTRACTED #community/Community_263

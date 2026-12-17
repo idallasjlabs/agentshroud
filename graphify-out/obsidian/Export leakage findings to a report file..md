@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "rationale"
-community: "EnvironmentGuard"
+community: "Community 67"
 location: "L398"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EnvironmentGuard
+  - community/Community_67
 ---
 
 # Export leakage findings to a report file.
 
 ## Connections
-- [[dot-export_leakage_report()]] - `rationale_for` [EXTRACTED]
+- [[.export_leakage_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EnvironmentGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_67

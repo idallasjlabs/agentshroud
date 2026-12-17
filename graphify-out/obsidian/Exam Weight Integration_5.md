@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/atlas.md"
+source_file: ".opencode/agents/atlas.md"
 type: "document"
-community: "Community 732"
-location: "L135"
+community: "Community 669"
+location: "L134"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_732
+  - community/Community_669
 ---
 
 # Exam Weight Integration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OKE Channel — CPA Exam Context_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_732
+#graphify/document #graphify/EXTRACTED #community/Community_669

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "._filter_outbound"
+community: "Community 81"
 location: "L3508"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_filter_outbound
+  - community/Community_81
 ---
 
 # Extract a non-file text field value from a multipart/form-data body.
 
 ## Connections
-- [[dot-_multipart_get_field()]] - `rationale_for` [EXTRACTED]
+- [[._multipart_get_field()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_filter_outbound
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

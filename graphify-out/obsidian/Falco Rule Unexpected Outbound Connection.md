@@ -1,12 +1,12 @@
 ---
 source_file: "docker/falco/rules.yaml"
 type: "concept"
-community: "AgentShroud Falco Rules"
+community: "Community 1975"
 location: "line:54"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_Falco_Rules
+  - community/Community_1975
 ---
 
 # Falco Rule: Unexpected Outbound Connection
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Falco Rules]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Falco_Rules
+#graphify/concept #graphify/EXTRACTED #community/Community_1975

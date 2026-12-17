@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/mac-app-discovery/SKILL.md"
+source_file: ".opencode/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 475"
-location: "L344"
+community: "Community 412"
+location: "L340"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_475
+  - community/Community_412
 ---
 
 # Error Handling
 
 ## Connections
-- [[Mac App Discovery Skill_3]] - `contains` [EXTRACTED]
+- [[Mac App Discovery Skill_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_475
+#graphify/document #graphify/EXTRACTED #community/Community_412
