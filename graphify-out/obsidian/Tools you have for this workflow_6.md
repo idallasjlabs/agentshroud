@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-hdev.md"
+source_file: ".github/agents/i-hdev.agent.md"
 type: "document"
-community: "Community 472"
-location: "L41"
+community: "Community 396"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_472
+  - community/Community_396
 ---
 
 # Tools you have for this workflow
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Hermes Dev Workflow (HDEV)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_472
+#graphify/document #graphify/EXTRACTED #community/Community_396

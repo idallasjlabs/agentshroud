@@ -1,20 +1,21 @@
 ---
-source_file: ".github/agents/i-icloud.agent.md"
+source_file: "docs/setup/OPENCLAW_SETUP.md"
 type: "document"
-community: "Community 404"
-location: "L147"
+community: "Community 179"
+location: "L356"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_404
+  - community/Community_179
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[401 Unauthorized_6]] - `contains` [EXTRACTED]
-- [[CalendarContacts not found_5]] - `contains` [EXTRACTED]
-- [[Connection timeout_6]] - `contains` [EXTRACTED]
-- [[iCloud Services_6]] - `contains` [EXTRACTED]
+- [[Control UI Not Accessible]] - `contains` [EXTRACTED]
+- [[Gateway Can't Reach OpenClaw]] - `contains` [EXTRACTED]
+- [[OpenClaw Setup Guide - agentshroud.ai Bot]] - `contains` [EXTRACTED]
+- [[OpenClaw Won't Start]] - `contains` [EXTRACTED]
+- [[SSH Not Working]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_404
+#graphify/document #graphify/EXTRACTED #community/Community_179

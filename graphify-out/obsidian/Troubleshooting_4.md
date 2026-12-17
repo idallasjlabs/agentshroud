@@ -1,17 +1,22 @@
 ---
-source_file: ".llm_settings/git-hooks/README.md"
+source_file: ".agents/skills/browser/SKILL.md"
 type: "document"
-community: "Git Hooks for Secret Protection"
-location: "L59"
+community: "Community 267"
+location: "L281"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Git_Hooks_for_Secret_Protection
+  - community/Community_267
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Git Hooks for Secret Protection]] - `contains` [EXTRACTED]
+- [[Action requires approval but none granted_1]] - `contains` [EXTRACTED]
+- [[Browser timeout_1]] - `contains` [EXTRACTED]
+- [[CAPTCHA detected_1]] - `contains` [EXTRACTED]
+- [[Rate limit exceeded_1]] - `contains` [EXTRACTED]
+- [[URL not in allowlist_1]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Git_Hooks_for_Secret_Protection
+#graphify/document #graphify/EXTRACTED #community/Community_267

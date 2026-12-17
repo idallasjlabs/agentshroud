@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-session-prompt.agent.md"
+source_file: ".agents/agents/i-session-prompt.md"
 type: "document"
-community: "Workflow: Survey → Draft → Inject → Confirm"
-location: "L19"
+community: "Community 867"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workflow_Survey__Draft__Inject__Confirm
+  - community/Community_867
 ---
 
 # Trigger
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Session Prompt Generator (SESSION-PROMPT)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm
+#graphify/document #graphify/EXTRACTED #community/Community_867

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "rationale"
-community: "MultiHostResult"
+community: "Community 572"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MultiHostResult
+  - community/Community_572
 ---
 
 # True only when the host ran the command and it exited 0.
 
 ## Connections
-- [[dot-ok()_1]] - `rationale_for` [EXTRACTED]
+- [[.ok()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MultiHostResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_572

@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/tests/test_us_ssn_regex_tightened.py"
 type: "rationale"
-community: "US_SSN regex tightened to exclude CVE IDs"
+community: "Community 2828"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/US_SSN_regex_tightened_to_exclude_CVE_IDs
+  - community/Community_2828
 ---
 
 # US_SSN regex tightened to exclude CVE IDs
 
-#graphify/rationale #graphify/EXTRACTED #community/US_SSN_regex_tightened_to_exclude_CVE_IDs
+#graphify/rationale #graphify/EXTRACTED #community/Community_2828

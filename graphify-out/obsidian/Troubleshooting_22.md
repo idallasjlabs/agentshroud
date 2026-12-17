@@ -1,21 +1,22 @@
 ---
-source_file: ".cursor/agents/i-mcpm-aws-profile.md"
+source_file: ".opencode/agents/i-mcpm-auth-reset.md"
 type: "document"
-community: "Community 202"
-location: "L249"
+community: "Community 218"
+location: "L162"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_218
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Access Denied_3]] - `contains` [EXTRACTED]
-- [[Token expired (SSO)_3]] - `contains` [EXTRACTED]
-- [[Unable to locate credentials_3]] - `contains` [EXTRACTED]
-- [[MCP Not Using Profile_3]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_3]] - `contains` [EXTRACTED]
+- [[AWS Token expired (SSO)_5]] - `contains` [EXTRACTED]
+- [[AWS Unable to locate credentials_5]] - `contains` [EXTRACTED]
+- [[Atlassian OAuth flow failed_5]] - `contains` [EXTRACTED]
+- [[GitHub Bad credentials_5]] - `contains` [EXTRACTED]
+- [[GitHub Docker image not found_5]] - `contains` [EXTRACTED]
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_202
+#graphify/document #graphify/EXTRACTED #community/Community_218

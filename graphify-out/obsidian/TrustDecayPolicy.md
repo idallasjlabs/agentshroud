@@ -1,26 +1,33 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "TrustManager"
+community: "Community 6"
 location: "L82"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TrustManager
+  - graphify/INFERRED
+  - community/Community_6
 ---
 
 # TrustDecayPolicy
 
 ## Connections
-- [[dot-__init__()_2]] - `calls` [EXTRACTED]
-- [[dot-__post_init__()]] - `method` [EXTRACTED]
-- [[dot-build_full_mesh()]] - `references` [EXTRACTED]
-- [[Configuration for how incidents decay peer trust scores. Attributes…]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_84]] - `references` [EXTRACTED]
+- [[.__post_init__()_3]] - `method` [EXTRACTED]
+- [[.build_full_mesh()]] - `references` [EXTRACTED]
+- [[Configuration for how incidents decay peer trust scores.      Attributes]] - `rationale_for` [EXTRACTED]
+- [[CrossBotTrustLedger_1]] - `uses` [INFERRED]
+- [[TestBotIncidentSeverity]] - `uses` [INFERRED]
+- [[TestBuildFullMesh]] - `uses` [INFERRED]
+- [[TestCrossBotTrustLedgerConstruction]] - `uses` [INFERRED]
+- [[TestGetIncidentsLimit]] - `uses` [INFERRED]
+- [[TestIncidentAudit]] - `uses` [INFERRED]
 - [[TestIncidentPropagation]] - `uses` [INFERRED]
 - [[TestTrustDecayPolicyValidation]] - `uses` [INFERRED]
+- [[TrustDecayPolicy_1]] - `uses` [INFERRED]
+- [[TrustManager_3]] - `uses` [INFERRED]
+- [[TrustManager_1]] - `uses` [INFERRED]
 - [[cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
-- [[ledger()]] - `uses` [INFERRED]
-- [[policy()]] - `uses` [INFERRED]
 - [[test_cross_bot_trust_ledger.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/Community_6

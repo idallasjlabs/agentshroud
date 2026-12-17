@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TestAuth"
+community: "Community 278"
 location: "L515"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/Community_278
 ---
 
 # Trust score should have an upper bound.
 
 ## Connections
-- [[dot-test_trust_cannot_exceed_max()]] - `rationale_for` [EXTRACTED]
+- [[.test_trust_cannot_exceed_max()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestAuth
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

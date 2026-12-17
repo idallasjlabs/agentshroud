@@ -1,20 +1,21 @@
 ---
-source_file: ".omp/agents/icloud.md"
+source_file: "docs/setup/OPENCLAW_SSH_SETUP.md"
 type: "document"
-community: "Community 409"
-location: "L143"
+community: "Community 195"
+location: "L242"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_409
+  - community/Community_195
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[401 Unauthorized_7]] - `contains` [EXTRACTED]
-- [[CalendarContacts not found_6]] - `contains` [EXTRACTED]
-- [[Connection timeout_7]] - `contains` [EXTRACTED]
-- [[iCloud Services_7]] - `contains` [EXTRACTED]
+- [[OpenClaw Bot SSH Configuration]] - `contains` [EXTRACTED]
+- [[Problem Bad owner or permissions on ~.sshconfig]] - `contains` [EXTRACTED]
+- [[Problem Connection timeout]] - `contains` [EXTRACTED]
+- [[Problem Host key verification failed]] - `contains` [EXTRACTED]
+- [[Problem Permission denied (publickey)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_409
+#graphify/document #graphify/EXTRACTED #community/Community_195

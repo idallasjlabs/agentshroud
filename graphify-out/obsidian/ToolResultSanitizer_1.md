@@ -1,38 +1,47 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "code"
-community: "ToolResultSanitizer"
+community: "Community 513"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/Community_513
 ---
 
 # ToolResultSanitizer
 
 ## Connections
-- [[dot-__init__()_235]] - `method` [EXTRACTED]
-- [[dot-_domain_matches_pattern()]] - `method` [EXTRACTED]
-- [[dot-_extract_code_blocks()]] - `method` [EXTRACTED]
-- [[dot-_is_domain_allowed()]] - `method` [EXTRACTED]
-- [[dot-_is_internal_link()]] - `method` [EXTRACTED]
-- [[dot-_restore_code_blocks()]] - `method` [EXTRACTED]
-- [[dot-_url_has_blocked_patterns()]] - `method` [EXTRACTED]
-- [[dot-sanitize()_4]] - `method` [EXTRACTED]
-- [[dot-sanitize_images()]] - `method` [EXTRACTED]
-- [[dot-sanitize_links()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_14]] - `calls` [EXTRACTED]
-- [[dot-test_performance_with_large_content()]] - `calls` [EXTRACTED]
-- [[dot-test_realistic_web_scraping_result()]] - `calls` [EXTRACTED]
-- [[dot-test_warn_mode()]] - `calls` [EXTRACTED]
+- [[.__init__()_141]] - `method` [EXTRACTED]
+- [[._domain_matches_pattern()]] - `method` [EXTRACTED]
+- [[._extract_code_blocks()]] - `method` [EXTRACTED]
+- [[._is_domain_allowed()]] - `method` [EXTRACTED]
+- [[._is_internal_link()]] - `method` [EXTRACTED]
+- [[._restore_code_blocks()]] - `method` [EXTRACTED]
+- [[._url_has_blocked_patterns()]] - `method` [EXTRACTED]
+- [[.sanitize()_1]] - `method` [EXTRACTED]
+- [[.sanitize_images()]] - `method` [EXTRACTED]
+- [[.sanitize_links()]] - `method` [EXTRACTED]
+- [[.setup_method()_37]] - `calls` [EXTRACTED]
+- [[.test_performance_with_large_content()]] - `calls` [EXTRACTED]
+- [[.test_realistic_web_scraping_result()]] - `calls` [EXTRACTED]
+- [[.test_warn_mode()]] - `calls` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Any_18]] - `uses` [INFERRED]
 - [[Enhanced markdown sanitizer with configurable domain allowlist.]] - `rationale_for` [EXTRACTED]
+- [[Exception_2]] - `uses` [INFERRED]
+- [[LogSanitizer]] - `uses` [INFERRED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
-- [[TestIntegration]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[RBACManager]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
+- [[TestIntegration_1]] - `uses` [INFERRED]
 - [[TestToolResultSanitizer_1]] - `uses` [INFERRED]
+- [[TestToolResultSanitizerConfig]] - `uses` [INFERRED]
+- [[ToolTier]] - `uses` [INFERRED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[sanitize_tool_result()]] - `calls` [EXTRACTED]
 - [[test_tool_result_sanitizer_enhanced.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer_enhanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/code #graphify/EXTRACTED #community/Community_513

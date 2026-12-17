@@ -1,20 +1,20 @@
 ---
-source_file: "skills/custom/icloud/SKILL.md"
+source_file: "docs/setup/TELEGRAM_SETUP.md"
 type: "document"
-community: "Community 415"
-location: "L142"
+community: "Community 720"
+location: "L115"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_415
+  - community/Community_720
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[401 Unauthorized_9]] - `contains` [EXTRACTED]
-- [[CalendarContacts not found_8]] - `contains` [EXTRACTED]
-- [[Connection timeout_9]] - `contains` [EXTRACTED]
-- [[iCloud Services_9]] - `contains` [EXTRACTED]
+- [[Bot doesn't respond]] - `contains` [EXTRACTED]
+- [[Cannot find bot]] - `contains` [EXTRACTED]
+- [[Messages delayed]] - `contains` [EXTRACTED]
+- [[Telegram Bot Setup for OpenClaw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_415
+#graphify/document #graphify/EXTRACTED #community/Community_720

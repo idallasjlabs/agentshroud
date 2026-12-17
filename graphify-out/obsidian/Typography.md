@@ -1,17 +1,20 @@
 ---
-source_file: "branding/QUICK-REFERENCE.md"
+source_file: "branding/typography/typography.md"
 type: "document"
-community: "AgentShroud Brand Quick Reference"
-location: "L42"
+community: "Community 985"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Brand_Quick_Reference
+  - community/Community_985
 ---
 
-# Typography
+# typography.md
 
 ## Connections
-- [[AgentShroud Brand Quick Reference]] - `contains` [EXTRACTED]
+- [[AgentShroud Typography Guidelines]] - `contains` [EXTRACTED]
+- [[INDEX]] - `references` [EXTRACTED]
+- [[Inter Typeface (Primary)]] - `references` [EXTRACTED]
+- [[JetBrains Mono Typeface (Monospace)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Quick_Reference
+#graphify/document #graphify/EXTRACTED #community/Community_985

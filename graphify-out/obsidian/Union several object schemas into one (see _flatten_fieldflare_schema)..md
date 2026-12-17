@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 1787"
-location: "L674"
+community: "Community 30"
+location: "L677"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1787
+  - community/Community_30
 ---
 
 # Union several object schemas into one (see _flatten_fieldflare_schema).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._merge_object_schemas()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1787
+#graphify/rationale #graphify/EXTRACTED #community/Community_30

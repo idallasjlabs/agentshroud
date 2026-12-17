@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-bs.md"
+source_file: ".github/agents/i-bs.agent.md"
 type: "document"
-community: "Community 634"
-location: "L98"
+community: "Community 542"
+location: "L101"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_634
+  - community/Community_542
 ---
 
 # Typography Scale
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_634
+#graphify/document #graphify/EXTRACTED #community/Community_542

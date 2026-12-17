@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "rationale"
-community: "test_tool_acl.py"
+community: "Community 9"
 location: "L294"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_tool_aclpy
+  - community/Community_9
 ---
 
 # Tools not in the rate-limit map should always pass.
 
 ## Connections
-- [[dot-test_unlisted_tool_always_passes()]] - `rationale_for` [EXTRACTED]
+- [[.test_unlisted_tool_always_passes()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_tool_aclpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_9

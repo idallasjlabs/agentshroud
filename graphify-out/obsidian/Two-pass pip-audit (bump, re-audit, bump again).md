@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-10-12.md"
 type: "rationale"
-community: "check-vendor-compat.sh"
+community: "Community 113"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/check-vendor-compatsh
+  - community/Community_113
 ---
 
 # Two-pass pip-audit (bump, re-audit, bump again)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[upgrade-2026-10-12]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/check-vendor-compatsh
+#graphify/rationale #graphify/EXTRACTED #community/Community_113

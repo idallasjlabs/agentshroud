@@ -1,22 +1,20 @@
 ---
-source_file: ".github/agents/i-browser.agent.md"
+source_file: "docker/scripts/README.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
-location: "L286"
+community: "Community 291"
+location: "L247"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_291
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Action requires approval but none granted_6]] - `contains` [EXTRACTED]
-- [[Browser timeout_7]] - `contains` [EXTRACTED]
-- [[CAPTCHA detected_7]] - `contains` [EXTRACTED]
-- [[Rate limit exceeded_6]] - `contains` [EXTRACTED]
-- [[URL not in allowlist_7]] - `contains` [EXTRACTED]
-- [[Browser — Secure Browser Automation_8]] - `contains` [EXTRACTED]
+- [[Missing auth for API providers]] - `contains` [EXTRACTED]
+- [[Container unhealthy]] - `contains` [EXTRACTED]
+- [[OpenClaw Management Scripts]] - `contains` [EXTRACTED]
+- [[Telegram bot not responding]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_291

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/JavaScript/apply-patches.js.md"
+source_file: ".agents/agents/graphify.md"
 type: "document"
-community: "apply-patches.js"
-location: "L61"
+community: "Community 458"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/apply-patchesjs
+  - community/Community_458
 ---
 
 # Usage
 
 ## Connections
-- [[apply-patches.js_1]] - `contains` [EXTRACTED]
+- [[graphify_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/apply-patchesjs
+#graphify/document #graphify/EXTRACTED #community/Community_458

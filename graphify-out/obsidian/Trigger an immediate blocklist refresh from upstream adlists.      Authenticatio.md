@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 978"
-location: "L4116"
+community: "Community 1"
+location: "L4122"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_978
+  - community/Community_1
 ---
 
 # Trigger an immediate blocklist refresh from upstream adlists.      Authenticatio
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[refresh_dns_blocklist()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_978
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

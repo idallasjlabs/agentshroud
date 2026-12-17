@@ -1,17 +1,17 @@
 ---
-source_file: "docs/reference/QUICK_REFERENCE.md"
+source_file: "shortcuts/README.md"
 type: "document"
-community: "Community 508"
-location: "L80"
+community: "Community 822"
+location: "L291"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_508
+  - community/Community_822
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Quick Reference Card]] - `contains` [EXTRACTED]
+- [[iOS  macOS Shortcuts — Relay to AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_508
+#graphify/document #graphify/EXTRACTED #community/Community_822

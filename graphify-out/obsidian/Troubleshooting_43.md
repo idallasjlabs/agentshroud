@@ -1,22 +1,20 @@
 ---
-source_file: ".opencode/agents/browser.md"
+source_file: "docs/security/SECURITY_SCRIPTS_REFERENCE.md"
 type: "document"
-community: "Community 329"
-location: "L282"
+community: "Community 448"
+location: "L277"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_329
+  - community/Community_448
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Action requires approval but none granted_8]] - `contains` [EXTRACTED]
-- [[Browser timeout_9]] - `contains` [EXTRACTED]
-- [[CAPTCHA detected_9]] - `contains` [EXTRACTED]
-- [[Rate limit exceeded_8]] - `contains` [EXTRACTED]
-- [[URL not in allowlist_9]] - `contains` [EXTRACTED]
-- [[Browser — Secure Browser Automation_10]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Scripts Reference]] - `contains` [EXTRACTED]
+- [[killswitch.sh doesn't confirm]] - `contains` [EXTRACTED]
+- [[scan.sh reports missing OpenSCAP]] - `contains` [EXTRACTED]
+- [[verify-security.sh fails]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_329
+#graphify/document #graphify/EXTRACTED #community/Community_448

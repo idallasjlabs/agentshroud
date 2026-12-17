@@ -1,17 +1,17 @@
 ---
-source_file: "INCIDENT_2026-10-16_conduit-outage.md"
+source_file: "skills/openclaw/session-logs/SKILL.md"
 type: "document"
-community: "Community 465"
-location: "L10"
+community: "Community 686"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_465
+  - community/Community_686
 ---
 
 # Trigger
 
 ## Connections
-- [[Incident ConduitHermes instability, 2026-10-16 (overnight)]] - `contains` [EXTRACTED]
+- [[session-logs]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_465
+#graphify/document #graphify/EXTRACTED #community/Community_686
