@@ -1,18 +1,14 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "code"
-community: "MemoryLifecycleManager"
+community: "Community 2249"
 location: "1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MemoryLifecycleManager
+  - community/Community_2249
 ---
 
 # Test Memory Lifecycle and Integrity
 
-## Connections
-- [[MemoryIntegrityMonitor]] - `references` [EXTRACTED]
-- [[MemoryLifecycleManager]] - `references` [EXTRACTED]
-
-#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleManager
+#graphify/code #graphify/EXTRACTED #community/Community_2249

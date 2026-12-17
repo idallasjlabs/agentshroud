@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/sad/SKILL.md"
 type: "document"
-community: "System Audit & Documentation"
+community: "Community 764"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/System_Audit__Documentation
+  - community/Community_764
 ---
 
 # System Audit & Documentation
@@ -25,6 +25,6 @@ tags:
 - [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_1]] - `contains` [EXTRACTED]
 - [[SECTION 8 — DATA FLOW_1]] - `contains` [EXTRACTED]
 - [[SECTION 9 — ERROR CATALOG_1]] - `contains` [EXTRACTED]
-- [[sadSKILL]] - `contains` [EXTRACTED]
+- [[SKILL_67]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation
+#graphify/document #graphify/EXTRACTED #community/Community_764

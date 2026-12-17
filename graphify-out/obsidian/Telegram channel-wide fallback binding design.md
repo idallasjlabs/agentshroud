@@ -1,14 +1,14 @@
 ---
 source_file: "docker/config/openclaw/apply-patches.js"
 type: "rationale"
-community: "Telegram channel-wide fallback binding design"
+community: "Community 2538"
 location: "lines 670-693"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Telegram_channel-wide_fallback_binding_design
+  - community/Community_2538
 ---
 
 # Telegram channel-wide fallback binding design
 
-#graphify/rationale #graphify/EXTRACTED #community/Telegram_channel-wide_fallback_binding_design
+#graphify/rationale #graphify/EXTRACTED #community/Community_2538

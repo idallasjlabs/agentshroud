@@ -1,21 +1,21 @@
 ---
-source_file: ".agents/agents/sav.md"
+source_file: ".agents/skills/sav/SKILL.md"
 type: "document"
-community: "REQUIRED NOTES — PRODUCE EVERY ONE OF THESE"
-location: "L8"
+community: "Community 249"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/REQUIRED_NOTES__PRODUCE_EVERY_ONE_OF_THESE
+  - community/Community_249
 ---
 
 # System Audit Vault (Obsidian)
 
 ## Connections
-- [[dot-agentsagentssav]] - `contains` [EXTRACTED]
 - [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_1]] - `contains` [EXTRACTED]
 - [[OBSIDIAN VAULT RULES (Follow These Exactly)_1]] - `contains` [EXTRACTED]
-- [[OUTPUT FORMAT_64]] - `contains` [EXTRACTED]
+- [[OUTPUT FORMAT_1]] - `contains` [EXTRACTED]
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_1]] - `contains` [EXTRACTED]
+- [[SKILL_68]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/REQUIRED_NOTES__PRODUCE_EVERY_ONE_OF_THESE
+#graphify/document #graphify/EXTRACTED #community/Community_249

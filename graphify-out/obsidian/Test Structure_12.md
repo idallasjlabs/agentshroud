@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/sec-offense.md"
+source_file: "docker/config/hermes/skills/i-sec-offense/SKILL.md"
 type: "document"
-community: "Community 689"
-location: "L282"
+community: "Community 694"
+location: "L280"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_689
+  - community/Community_694
 ---
 
 # Test Structure
 
 ## Connections
-- [[Writing Exploit Tests_4]] - `contains` [EXTRACTED]
+- [[Writing Exploit Tests_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_689
+#graphify/document #graphify/EXTRACTED #community/Community_694

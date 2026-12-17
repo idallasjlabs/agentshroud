@@ -1,18 +1,17 @@
 ---
 source_file: ".cursor/agents/sad.md"
 type: "document"
-community: "Community 842"
+community: "Community 737"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_842
+  - community/Community_737
 ---
 
 # System Audit & Documentation
 
 ## Connections
-- [[.cursoragentssad]] - `contains` [EXTRACTED]
 - [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_2]] - `contains` [EXTRACTED]
 - [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_2]] - `contains` [EXTRACTED]
 - [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_2]] - `contains` [EXTRACTED]
@@ -26,5 +25,6 @@ tags:
 - [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_2]] - `contains` [EXTRACTED]
 - [[SECTION 8 — DATA FLOW_2]] - `contains` [EXTRACTED]
 - [[SECTION 9 — ERROR CATALOG_2]] - `contains` [EXTRACTED]
+- [[sad_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_842
+#graphify/document #graphify/EXTRACTED #community/Community_737

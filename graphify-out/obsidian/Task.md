@@ -1,18 +1,19 @@
 ---
-source_file: ""
+source_file: "gateway/security/cron_state_monitor.py"
 type: "code"
-community: "CronStateMonitor"
+community: "Community 84"
+location: "L291"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/Community_84
 ---
 
 # Task
 
 ## Connections
-- [[dot-start()_2]] - `references` [EXTRACTED]
+- [[.start()_2]] - `references` [EXTRACTED]
 - [[app_main.c]] - `imports` [EXTRACTED]
 - [[wakeword.c]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/Community_84

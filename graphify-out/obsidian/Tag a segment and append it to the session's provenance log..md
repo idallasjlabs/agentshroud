@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "rationale"
-community: "ContextGuard"
+community: "Community 1684"
 location: "L464"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/Community_1684
 ---
 
 # Tag a segment and append it to the session's provenance log.
 
 ## Connections
-- [[dot-record_segment()]] - `rationale_for` [EXTRACTED]
+- [[.record_segment()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContextGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_1684

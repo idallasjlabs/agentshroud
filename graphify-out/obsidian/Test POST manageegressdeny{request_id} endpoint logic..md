@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "Community 397"
+community: "Community 14"
 location: "L537"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_397
+  - community/Community_14
 ---
 
 # Test POST /manage/egress/deny/{request_id} endpoint logic.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_deny_endpoint_logic()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_397
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

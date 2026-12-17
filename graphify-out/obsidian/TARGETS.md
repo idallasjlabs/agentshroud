@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/scripts/session-prompt-setup.sh"
-type: "code"
-community: "session-prompt-setup.sh"
-location: "L36"
+source_file: "skills/openclaw/discord/SKILL.md"
+type: "document"
+community: "Community 1293"
+location: "L25"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/session-prompt-setupsh
+  - community/Community_1293
 ---
 
-# TARGETS
+# Targets
 
 ## Connections
-- [[session-prompt-setup.sh]] - `defines` [EXTRACTED]
+- [[Discord (Via `message`)]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/session-prompt-setupsh
+#graphify/document #graphify/EXTRACTED #community/Community_1293

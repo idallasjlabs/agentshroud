@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/oracle.md"
+source_file: ".github/agents/i-atlas.agent.md"
 type: "document"
-community: "Community 1359"
-location: "L75"
+community: "Community 645"
+location: "L96"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1359
+  - community/Community_645
 ---
 
 # System Prompt
 
 ## Connections
-- [[Oracle — Feedback Analyst_1]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1359
+#graphify/document #graphify/EXTRACTED #community/Community_645

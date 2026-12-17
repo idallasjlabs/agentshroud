@@ -1,23 +1,29 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "PromptGuard"
+community: "Community 802"
 location: "L54"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/PromptGuard
+  - graphify/INFERRED
+  - community/Community_802
 ---
 
 # SystemPromptFingerprint
 
 ## Connections
-- [[dot-register_system_prompt()]] - `calls` [EXTRACTED]
-- [[dot-verify_system_prompt()]] - `references` [EXTRACTED]
+- [[.register_system_prompt()]] - `references` [EXTRACTED]
+- [[.verify_system_prompt()]] - `references` [EXTRACTED]
+- [[Any_45]] - `uses` [INFERRED]
+- [[ContextIntegrityScorer]] - `uses` [INFERRED]
 - [[HMAC-SHA256 fingerprint for a registered system prompt.]] - `rationale_for` [EXTRACTED]
+- [[IntegrityScore]] - `uses` [INFERRED]
+- [[TestNewPatternsV080]] - `uses` [INFERRED]
+- [[TestReanchorDelimiters]] - `uses` [INFERRED]
 - [[TestSystemPromptHMAC]] - `uses` [INFERRED]
+- [[TestToolResultScan]] - `uses` [INFERRED]
 - [[context_integrity.py]] - `imports` [EXTRACTED]
 - [[prompt_guard.py]] - `contains` [EXTRACTED]
 - [[test_prompt_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/INFERRED #community/Community_802

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_killswitch_monitor.py"
 type: "code"
-community: "Test Kill Switch Monitor"
+community: "Community 1987"
 location: "1"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Test_Kill_Switch_Monitor
+  - community/Community_1987
 ---
 
 # Test Kill Switch Monitor
@@ -15,4 +15,4 @@ tags:
 - [[Test Kill Switch Script Modes]] - `semantically_similar_to` [INFERRED]
 - [[Test Observatory Mode API and Kill Switch Verification]] - `semantically_similar_to` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Test_Kill_Switch_Monitor
+#graphify/code #graphify/INFERRED #community/Community_1987

@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-pm.md"
 type: "document"
-community: "Skill: Project Management (PM)"
+community: "Community 548"
 location: "L71"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Project_Management_PM
+  - community/Community_548
 ---
 
 # Task Coordination
@@ -17,4 +17,4 @@ tags:
 - [[Skill Project Management (PM)_2]] - `contains` [EXTRACTED]
 - [[Tracking Format_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM
+#graphify/document #graphify/EXTRACTED #community/Community_548

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/agentshroud-security-overview-v0.8.0.md"
 type: "document"
-community: "AgentShroud Security Overview v0.8.0"
+community: "Community 470"
 location: "L96"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Overview_v080
+  - community/Community_470
 ---
 
 # Test Coverage Summary (Post-Remediation)
@@ -15,4 +15,4 @@ tags:
 - [[AgentShroud Security Overview v0.8.0]] - `contains` [EXTRACTED]
 - [[AgentShroud Security Overview — v0.8.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Overview_v080
+#graphify/document #graphify/EXTRACTED #community/Community_470

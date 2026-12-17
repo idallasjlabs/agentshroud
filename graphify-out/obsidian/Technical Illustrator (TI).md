@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ti/README.md"
+source_file: ".agents/skills/i-ti/README.md"
 type: "document"
-community: "Technical Illustrator (TI)"
+community: "Community 977"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Illustrator_TI
+  - community/Community_977
 ---
 
 # Technical Illustrator (TI)
 
 ## Connections
-- [[Purpose_118]] - `contains` [EXTRACTED]
-- [[Related Skills_82]] - `contains` [EXTRACTED]
-- [[Usage_88]] - `contains` [EXTRACTED]
-- [[openclawskillsi-tiREADME]] - `contains` [EXTRACTED]
+- [[Purpose_25]] - `contains` [EXTRACTED]
+- [[README_25]] - `contains` [EXTRACTED]
+- [[Related Skills_31]] - `contains` [EXTRACTED]
+- [[Usage_31]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_TI
+#graphify/document #graphify/EXTRACTED #community/Community_977

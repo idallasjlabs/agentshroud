@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/mnemosyne.md"
+source_file: ".github/agents/i-athena.agent.md"
 type: "document"
-community: "Community 1358"
-location: "L90"
+community: "Community 937"
+location: "L123"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1358
+  - community/Community_937
 ---
 
 # System Prompt
 
 ## Connections
-- [[Mnemosyne — Retention Engineer]] - `contains` [EXTRACTED]
+- [[description of what this does_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1358
+#graphify/document #graphify/EXTRACTED #community/Community_937

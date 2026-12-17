@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sav.agent.md"
+source_file: ".opencode/agents/sav.md"
 type: "document"
-community: "Community 326"
-location: "L11"
+community: "Community 247"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_326
+  - community/Community_247
 ---
 
 # System Audit Vault (Obsidian)
@@ -16,6 +16,6 @@ tags:
 - [[OBSIDIAN VAULT RULES (Follow These Exactly)_5]] - `contains` [EXTRACTED]
 - [[OUTPUT FORMAT_5]] - `contains` [EXTRACTED]
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_5]] - `contains` [EXTRACTED]
-- [[i-sav.agent]] - `contains` [EXTRACTED]
+- [[sav_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_326
+#graphify/document #graphify/EXTRACTED #community/Community_247

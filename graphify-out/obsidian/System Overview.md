@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/00 - START HERE/System Overview.md"
 type: "document"
-community: "AgentShroud — System Overview"
+community: "Community 730"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud__System_Overview
+  - community/Community_730
 ---
 
 # System Overview.md
@@ -15,4 +15,4 @@ tags:
 - [[AgentShroud Security Perimeter]] - `references` [EXTRACTED]
 - [[AgentShroud — System Overview]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud__System_Overview
+#graphify/document #graphify/EXTRACTED #community/Community_730

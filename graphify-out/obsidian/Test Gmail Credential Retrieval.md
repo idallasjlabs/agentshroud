@@ -1,14 +1,14 @@
 ---
 source_file: "gateway/tests/test_gmail_credential_retrieval.py"
 type: "code"
-community: "Test Gmail Credential Retrieval"
+community: "Community 2733"
 location: "1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Test_Gmail_Credential_Retrieval
+  - community/Community_2733
 ---
 
 # Test Gmail Credential Retrieval
 
-#graphify/code #graphify/EXTRACTED #community/Test_Gmail_Credential_Retrieval
+#graphify/code #graphify/EXTRACTED #community/Community_2733
