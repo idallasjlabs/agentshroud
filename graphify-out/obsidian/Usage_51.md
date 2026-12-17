@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-oracle/README.md"
+source_file: ".omp/agents/graphify.md"
 type: "document"
-community: "Oracle — Feedback Analyst"
-location: "L10"
+community: "Community 472"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Oracle__Feedback_Analyst
+  - community/Community_472
 ---
 
 # Usage
 
 ## Connections
-- [[Oracle — Feedback Analyst_9]] - `contains` [EXTRACTED]
+- [[graphify_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst
+#graphify/document #graphify/EXTRACTED #community/Community_472

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md"
+source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "SOUL"
-location: "L19"
+community: "Community 1618"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SOUL
+  - community/Community_1618
 ---
 
 # Values
 
 ## Connections
-- [[SOUL]] - `contains` [EXTRACTED]
+- [[Brand Identity_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SOUL
+#graphify/document #graphify/EXTRACTED #community/Community_1618

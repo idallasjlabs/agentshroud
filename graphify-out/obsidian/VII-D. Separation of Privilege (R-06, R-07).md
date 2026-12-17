@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "VII. v0.8.0 Remediation"
+community: "Community 1524"
 location: "L217"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/VII_v080_Remediation
+  - community/Community_1524
 ---
 
 # VII-D. Separation of Privilege (R-06, R-07)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[VII. v0.8.0 Remediation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/VII_v080_Remediation
+#graphify/document #graphify/EXTRACTED #community/Community_1524

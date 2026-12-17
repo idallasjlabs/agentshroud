@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mm.agent.md"
+source_file: ".github/agents/i-ti.agent.md"
 type: "document"
-community: "Community 405"
-location: "L326"
+community: "Community 438"
+location: "L292"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_405
+  - community/Community_438
 ---
 
 # Validation Checklist
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_5]] - `contains` [EXTRACTED]
+- [[Skill Technical Illustrator (TI)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_405
+#graphify/document #graphify/EXTRACTED #community/Community_438

@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "skills/custom/browser-fetch/SKILL.md"
 type: "document"
-community: "2. AWS RDS MCP Server"
-location: "L596"
+community: "Community 1360"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/2_AWS_RDS_MCP_Server
+  - community/Community_1360
 ---
 
 # Use Cases
 
 ## Connections
-- [[2. AWS RDS MCP Server]] - `contains` [EXTRACTED]
+- [[Browser Fetch Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/2_AWS_RDS_MCP_Server
+#graphify/document #graphify/EXTRACTED #community/Community_1360

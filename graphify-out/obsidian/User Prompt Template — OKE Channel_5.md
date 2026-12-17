@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/atlas.md"
+source_file: ".opencode/agents/atlas.md"
 type: "document"
-community: "Community 732"
-location: "L175"
+community: "Community 669"
+location: "L174"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_732
+  - community/Community_669
 ---
 
 # User Prompt Template — OKE Channel
 
 ## Connections
-- [[Atlas — Curriculum Architect_8]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_732
+#graphify/document #graphify/EXTRACTED #community/Community_669

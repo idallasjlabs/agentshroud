@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-mcpm-aws-profile.md"
+source_file: "docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "Community 215"
-location: "L224"
+community: "Community 172"
+location: "L222"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_172
 ---
 
 # Using AssumeRole for Cross-Account Access
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Multi-Account AWS Access_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_215
+#graphify/document #graphify/EXTRACTED #community/Community_172

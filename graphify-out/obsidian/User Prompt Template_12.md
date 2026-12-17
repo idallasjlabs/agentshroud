@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-vulcan/SKILL.md"
+source_file: ".github/agents/i-athena.agent.md"
 type: "document"
-community: "Community 1300"
-location: "L108"
+community: "Community 937"
+location: "L136"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1300
+  - community/Community_937
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_3]] - `contains` [EXTRACTED]
+- [[description of what this does_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1300
+#graphify/document #graphify/EXTRACTED #community/Community_937

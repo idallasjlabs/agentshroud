@@ -1,23 +1,17 @@
 ---
-source_file: ".opencode/agents/browser.md"
+source_file: "docker/config/openclaw/skills/i-mc/README.md"
 type: "document"
-community: "Community 329"
-location: "L56"
+community: "Community 151"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_329
+  - community/Community_151
 ---
 
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_10]] - `contains` [EXTRACTED]
-- [[Click Element_8]] - `contains` [EXTRACTED]
-- [[Extract Data_8]] - `contains` [EXTRACTED]
-- [[Fetch JavaScript-Heavy Page (Node.js)_7]] - `contains` [EXTRACTED]
-- [[Fill Form_7]] - `contains` [EXTRACTED]
-- [[Navigate to URL_8]] - `contains` [EXTRACTED]
-- [[Take Screenshot_8]] - `contains` [EXTRACTED]
+- [[GSDE&G Development Master Checklist (MC)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_329
+#graphify/document #graphify/EXTRACTED #community/Community_151

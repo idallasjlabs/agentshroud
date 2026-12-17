@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "code"
-community: "Community 2048"
-location: "L47"
+community: "Community 54"
+location: "L52"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2048
+  - community/Community_54
 ---
 
 # VendorProfile
@@ -44,4 +44,4 @@ tags:
 - [[profiles.py]] - `contains` [EXTRACTED]
 - [[service.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_2048
+#graphify/code #graphify/INFERRED #community/Community_54

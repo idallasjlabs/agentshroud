@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mcpm-aws-profile.agent.md"
+source_file: ".opencode/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "Community 214"
-location: "L228"
+community: "Community 175"
+location: "L224"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_175
 ---
 
 # Using AssumeRole for Cross-Account Access
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Multi-Account AWS Access_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_214
+#graphify/document #graphify/EXTRACTED #community/Community_175

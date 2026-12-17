@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/graphify.md"
+source_file: "docker/config/openclaw/skills/i-tdd/README.md"
 type: "document"
-community: "Community 595"
-location: "L11"
+community: "Community 1483"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_595
+  - community/Community_1483
 ---
 
 # Usage
 
 ## Connections
-- [[graphify_7]] - `contains` [EXTRACTED]
+- [[Test-Driven Development (TDD)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_595
+#graphify/document #graphify/EXTRACTED #community/Community_1483

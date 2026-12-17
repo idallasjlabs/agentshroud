@@ -1,17 +1,17 @@
 ---
-source_file: "docs/governance/BRANCH_PROTECTION.md"
+source_file: "docs/planning/redteam/01-enforce-by-default.md"
 type: "document"
-community: "GitHub Branch Protection — `main`"
-location: "L39"
+community: "Community 961"
+location: "L130"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GitHub_Branch_Protection__main
+  - community/Community_961
 ---
 
 # Verification
 
 ## Connections
-- [[GitHub Branch Protection — `main`]] - `contains` [EXTRACTED]
+- [[Flip core security modules from monitor to enforce mode]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GitHub_Branch_Protection__main
+#graphify/document #graphify/EXTRACTED #community/Community_961

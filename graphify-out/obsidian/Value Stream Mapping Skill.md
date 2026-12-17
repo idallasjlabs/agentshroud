@@ -1,13 +1,13 @@
 ---
 source_file: ".agents/skills/i-value-stream-mapping/SKILL.md"
 type: "document"
-community: "Value Stream Mapping Skill"
+community: "Community 2380"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Value_Stream_Mapping_Skill
+  - community/Community_2380
 ---
 
 # Value Stream Mapping Skill
 
-#graphify/document #graphify/EXTRACTED #community/Value_Stream_Mapping_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_2380

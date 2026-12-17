@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "Community 92"
 location: "L68"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/Community_92
 ---
 
 # Verify each module listed in README has actual implementation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestReadmeModulesMatchCode]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_92

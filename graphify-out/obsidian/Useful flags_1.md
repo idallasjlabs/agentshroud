@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/openai-whisper-api/SKILL.md"
+source_file: "skills/openclaw/summarize/SKILL.md"
 type: "document"
-community: "OpenAI Whisper API (curl)"
-location: "L31"
+community: "Community 1238"
+location: "L67"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenAI_Whisper_API_curl
+  - community/Community_1238
 ---
 
 # Useful flags
 
 ## Connections
-- [[OpenAI Whisper API (curl)]] - `contains` [EXTRACTED]
+- [[Summarize]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenAI_Whisper_API_curl
+#graphify/document #graphify/EXTRACTED #community/Community_1238

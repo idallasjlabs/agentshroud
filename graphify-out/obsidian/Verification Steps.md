@@ -1,21 +1,17 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: "docs/security/ws-e-audit-v1.2.md"
 type: "document"
-community: "Verification Steps"
-location: "L546"
+community: "Community 787"
+location: "L169"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Verification_Steps
+  - community/Community_787
 ---
 
 # Verification Steps
 
 ## Connections
-- [[AI Tools Configuration Guide]] - `contains` [EXTRACTED]
-- [[Test Claude Code (PRIMARY)]] - `contains` [EXTRACTED]
-- [[Test Codex CLI (TERTIARY)]] - `contains` [EXTRACTED]
-- [[Test Gemini CLI (SECONDARY)]] - `contains` [EXTRACTED]
-- [[Test GitHub Copilot CLI (QUATERNARY)]] - `contains` [EXTRACTED]
+- [[WS-E Security Audit — AgentShroud v1.2 (Gateway + OpenClaw + Hermes)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Verification_Steps
+#graphify/document #graphify/EXTRACTED #community/Community_787

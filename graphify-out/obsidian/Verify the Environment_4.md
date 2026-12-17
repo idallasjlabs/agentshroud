@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/sf.md"
+source_file: ".github/agents/i-sf.agent.md"
 type: "document"
-community: "Community 1044"
-location: "L64"
+community: "Community 874"
+location: "L68"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1044
+  - community/Community_874
 ---
 
 # Verify the Environment
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Salesforce CLI (`sf`) Agent_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1044
+#graphify/document #graphify/EXTRACTED #community/Community_874

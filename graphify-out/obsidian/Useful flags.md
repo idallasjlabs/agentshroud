@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/summarize/SKILL.md"
+source_file: "skills/openclaw/openai-whisper-api/SKILL.md"
 type: "document"
-community: "Summarize"
-location: "L67"
+community: "Community 1502"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Summarize
+  - community/Community_1502
 ---
 
 # Useful flags
 
 ## Connections
-- [[Summarize]] - `contains` [EXTRACTED]
+- [[OpenAI Whisper API (curl)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Summarize
+#graphify/document #graphify/EXTRACTED #community/Community_1502

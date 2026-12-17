@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/graphify.agent.md"
+source_file: "docker/config/openclaw/skills/i-sec/README.md"
 type: "document"
-community: "Community 591"
-location: "L15"
+community: "Community 1481"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_591
+  - community/Community_1481
 ---
 
 # Usage
 
 ## Connections
-- [[graphify_5]] - `contains` [EXTRACTED]
+- [[Security Review (SEC)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_591
+#graphify/document #graphify/EXTRACTED #community/Community_1481

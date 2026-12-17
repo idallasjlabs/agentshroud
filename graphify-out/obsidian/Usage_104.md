@@ -1,23 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-browser/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-bs/README.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
-location: "L55"
+community: "Community 1689"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_1689
 ---
 
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_7]] - `contains` [EXTRACTED]
-- [[Click Element_5]] - `contains` [EXTRACTED]
-- [[Extract Data_5]] - `contains` [EXTRACTED]
-- [[Fetch JavaScript-Heavy Page (Node.js)_4]] - `contains` [EXTRACTED]
-- [[Fill Form_4]] - `contains` [EXTRACTED]
-- [[Navigate to URL_5]] - `contains` [EXTRACTED]
-- [[Take Screenshot_5]] - `contains` [EXTRACTED]
+- [[Branding Specialist (BS)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_1689

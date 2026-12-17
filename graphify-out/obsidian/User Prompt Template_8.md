@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/athena.md"
+source_file: ".cursor/agents/athena.md"
 type: "document"
-community: "Community 1120"
-location: "L132"
+community: "Community 941"
+location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1120
+  - community/Community_941
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[description of what this does_5]] - `contains` [EXTRACTED]
+- [[description of what this does_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1120
+#graphify/document #graphify/EXTRACTED #community/Community_941

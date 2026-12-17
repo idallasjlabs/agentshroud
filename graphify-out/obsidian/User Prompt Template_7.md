@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/athena.md"
+source_file: ".agents/skills/vulcan/SKILL.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L132"
+community: "Community 1160"
+location: "L108"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1160
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[description of what this does_7]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1160

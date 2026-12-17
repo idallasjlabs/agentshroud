@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "Community 2048"
+community: "Community 54"
 location: "L67"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2048
+  - community/Community_54
 ---
 
 # VendorProfile
 
 ## Connections
-- [[.__init__()_22]] - `references` [EXTRACTED]
+- [[.__init__()_25]] - `references` [EXTRACTED]
 - [[._profile()]] - `references` [EXTRACTED]
 - [[TokenRejected]] - `uses` [INFERRED]
 - [[TokenService]] - `uses` [INFERRED]
 - [[VendorProfile_2]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_2048
+#graphify/code #graphify/INFERRED #community/Community_54

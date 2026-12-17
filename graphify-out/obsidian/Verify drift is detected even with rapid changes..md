@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "rationale"
-community: "ContainerSnapshot"
+community: "Community 7"
 location: "L923"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - community/Community_7
 ---
 
 # Verify drift is detected even with rapid changes.
 
 ## Connections
-- [[dot-test_simultaneous_baseline_and_config_change()]] - `rationale_for` [EXTRACTED]
+- [[.test_simultaneous_baseline_and_config_change()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

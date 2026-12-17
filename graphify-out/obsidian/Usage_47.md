@@ -1,17 +1,23 @@
 ---
-source_file: "docker/config/hermes/skills/i-mcpm-aws-profile/README.md"
+source_file: ".github/agents/i-browser.agent.md"
 type: "document"
-community: "MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
-location: "L10"
+community: "Community 263"
+location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
+  - community/Community_263
 ---
 
 # Usage
 
 ## Connections
-- [[MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_2]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_4]] - `contains` [EXTRACTED]
+- [[Click Element_3]] - `contains` [EXTRACTED]
+- [[Extract Data_3]] - `contains` [EXTRACTED]
+- [[Fetch JavaScript-Heavy Page (Node.js)_3]] - `contains` [EXTRACTED]
+- [[Fill Form_3]] - `contains` [EXTRACTED]
+- [[Navigate to URL_3]] - `contains` [EXTRACTED]
+- [[Take Screenshot_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
+#graphify/document #graphify/EXTRACTED #community/Community_263
