@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 1787"
-location: "L715"
+community: "Community 20"
+location: "L718"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1787
+  - community/Community_20
 ---
 
 # Inject per-backend auth for local backends that require it.          Unlike LM S
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._local_backend_headers()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1787
+#graphify/rationale #graphify/EXTRACTED #community/Community_20

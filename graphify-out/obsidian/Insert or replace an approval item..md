@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "rationale"
-community: "EnhancedApprovalQueue"
+community: "Community 1306"
 location: "L64"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/Community_1306
 ---
 
 # Insert or replace an approval item.
 
 ## Connections
-- [[dot-save()_1]] - `rationale_for` [EXTRACTED]
+- [[.save()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/Community_1306

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/python-jose.md"
+source_file: "docs/vault/02 - Modules/Web & Dashboard/installer.py.md"
 type: "document"
-community: "python-jose"
-location: "L23"
+community: "Community 1342"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/python-jose
+  - community/Community_1342
 ---
 
 # Key Features
 
 ## Connections
-- [[python-jose_1]] - `contains` [EXTRACTED]
+- [[installer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/python-jose
+#graphify/document #graphify/EXTRACTED #community/Community_1342

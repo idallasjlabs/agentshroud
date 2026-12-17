@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "rationale"
-community: "Community 647"
+community: "Community 70"
 location: "L158"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_647
+  - community/Community_70
 ---
 
 # It calls itself DoS; the generic DOS profile is containment-only.          Left
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_libxml2_dtd_uaf_classifies_as_xxe_not_dos()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_647
+#graphify/rationale #graphify/EXTRACTED #community/Community_70

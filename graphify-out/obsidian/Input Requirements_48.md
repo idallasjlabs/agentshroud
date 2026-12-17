@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/mnemosyne.md"
+source_file: ".omp/agents/socrates.md"
 type: "document"
-community: "Community 1433"
-location: "L21"
+community: "Community 588"
+location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1433
+  - community/Community_588
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_6]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1433
+#graphify/document #graphify/EXTRACTED #community/Community_588

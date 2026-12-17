@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/sec-offense/SKILL.md"
+source_file: ".github/agents/i-sec-offense.agent.md"
 type: "document"
-community: "Community 686"
-location: "L306"
+community: "Community 578"
+location: "L311"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_686
+  - community/Community_578
 ---
 
 # Key Principle
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Writing Exploit Tests_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_686
+#graphify/document #graphify/EXTRACTED #community/Community_578

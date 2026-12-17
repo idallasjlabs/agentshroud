@@ -1,21 +1,17 @@
 ---
-source_file: "skills/openclaw/xurl/SKILL.md"
+source_file: "docs/vault/05 - Dependencies/clamav.md"
 type: "document"
-community: "xurl — Agent Skill Reference"
-location: "L37"
+community: "Community 1284"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/xurl__Agent_Skill_Reference
+  - community/Community_1284
 ---
 
 # Installation
 
 ## Connections
-- [[Go]] - `contains` [EXTRACTED]
-- [[Homebrew (macOS)]] - `contains` [EXTRACTED]
-- [[Shell script]] - `contains` [EXTRACTED]
-- [[npm]] - `contains` [EXTRACTED]
-- [[xurl — Agent Skill Reference]] - `contains` [EXTRACTED]
+- [[ClamAV]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference
+#graphify/document #graphify/EXTRACTED #community/Community_1284

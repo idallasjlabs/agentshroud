@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-hermes.agent.md"
+source_file: ".omp/agents/athena.md"
 type: "document"
-community: "Community 1424"
-location: "L25"
+community: "Community 949"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1424
+  - community/Community_949
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Hermes — Reference Verifier_4]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1424
+#graphify/document #graphify/EXTRACTED #community/Community_949

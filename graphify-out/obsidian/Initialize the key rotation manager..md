@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "rationale"
-community: "KeyRotationManager"
+community: "Community 444"
 location: "L123"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/Community_444
 ---
 
 # Initialize the key rotation manager.
 
 ## Connections
-- [[dot-__init__()_98]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_104]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_444

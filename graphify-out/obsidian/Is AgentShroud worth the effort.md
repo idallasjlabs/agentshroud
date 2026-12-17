@@ -1,17 +1,17 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION.md"
 type: "document"
-community: "AgentShroud Security Value Proposition"
+community: "Community 527"
 location: "L291"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Value_Proposition
+  - community/Community_527
 ---
 
 # Is AgentShroud worth the effort?
 
 ## Connections
-- [[The Bottom Line_1]] - `contains` [EXTRACTED]
+- [[The Bottom Line]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Value_Proposition
+#graphify/document #graphify/EXTRACTED #community/Community_527

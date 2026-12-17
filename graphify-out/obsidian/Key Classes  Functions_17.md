@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/trust_manager.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md"
 type: "document"
-community: "trust_manager.py"
-location: "L28"
+community: "Community 760"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/trust_managerpy
+  - community/Community_760
 ---
 
 # Key Classes / Functions
 
 ## Connections
-- [[trust_manager.py_2]] - `contains` [EXTRACTED]
+- [[telegram_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/trust_managerpy
+#graphify/document #graphify/EXTRACTED #community/Community_760

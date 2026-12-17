@@ -1,21 +1,22 @@
 ---
-source_file: ".github/COPILOT_CLI_SETUP.md"
+source_file: "docs/integrations/voice-terminal-esp32-s3.md"
 type: "document"
-community: "Installation"
-location: "L11"
+community: "Community 551"
+location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Installation
+  - community/Community_551
 ---
 
 # Installation
 
 ## Connections
-- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
-- [[Install Script]] - `contains` [EXTRACTED]
-- [[Windows]] - `contains` [EXTRACTED]
-- [[macOS  Linux]] - `contains` [EXTRACTED]
-- [[npm (Cross-platform)]] - `contains` [EXTRACTED]
+- [[1. Generate the voice gateway token]] - `contains` [EXTRACTED]
+- [[2. Create `wifi_credentials.h`]] - `contains` [EXTRACTED]
+- [[3. Start the voice gateway]] - `contains` [EXTRACTED]
+- [[4. Enable Tailscale Funnel]] - `contains` [EXTRACTED]
+- [[5. Build and flash the firmware]] - `contains` [EXTRACTED]
+- [[Voice Terminal — ESP32-S3-BOX-3 (Optional AgentShroud Add-On)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Installation
+#graphify/document #graphify/EXTRACTED #community/Community_551

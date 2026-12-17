@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/sec-offense.md"
+source_file: "docker/config/openclaw/skills/i-sec-offense/SKILL.md"
 type: "document"
-community: "Community 724"
-location: "L307"
+community: "Community 696"
+location: "L306"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_724
+  - community/Community_696
 ---
 
 # Key Principle
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Writing Exploit Tests_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_724
+#graphify/document #graphify/EXTRACTED #community/Community_696
