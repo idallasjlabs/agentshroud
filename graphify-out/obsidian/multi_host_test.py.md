@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "multi_host_test.py"
+community: "Community 1090"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - community/Community_1090
 ---
 
 # multi_host_test.py
 
 ## Connections
-- [[Enum_38]] - `imports_from` [EXTRACTED]
+- [[Enum]] - `imports_from` [EXTRACTED]
 - [[HostResult]] - `contains` [EXTRACTED]
 - [[HostStatus]] - `contains` [EXTRACTED]
 - [[MultiHostResult]] - `contains` [EXTRACTED]
@@ -20,12 +20,11 @@ tags:
 - [[_resolve_command()]] - `contains` [EXTRACTED]
 - [[build_parser()]] - `contains` [EXTRACTED]
 - [[build_ssh_argv()]] - `contains` [EXTRACTED]
-- [[classify()_1]] - `contains` [EXTRACTED]
-- [[main()_35]] - `contains` [EXTRACTED]
+- [[classify()]] - `contains` [EXTRACTED]
+- [[main()_16]] - `contains` [EXTRACTED]
 - [[parse_hosts()]] - `contains` [EXTRACTED]
 - [[run_multi_host()]] - `contains` [EXTRACTED]
 - [[ssh_runner()]] - `contains` [EXTRACTED]
-- [[tail()]] - `contains` [EXTRACTED]
-- [[test_multi_host_test.py]] - `imports_from` [EXTRACTED]
+- [[tail()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/Community_1090

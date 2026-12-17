@@ -1,19 +1,20 @@
 ---
-source_file: "skills/custom/securebrowser/scripts/browse.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "SecureBrowser"
-location: "L409"
+community: "Community 54"
+location: "L532"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/Community_54
 ---
 
 # main()
 
 ## Connections
-- [[CLI interface for SecureBrowser_3]] - `rationale_for` [EXTRACTED]
-- [[SecureBrowser_3]] - `calls` [EXTRACTED]
-- [[securebrowserscriptsbrowse.py]] - `contains` [EXTRACTED]
+- [[create_app()]] - `calls` [EXTRACTED]
+- [[edge_app.py]] - `contains` [EXTRACTED]
+- [[settings_from_env()]] - `calls` [EXTRACTED]
+- [[verify_shipped_descriptors()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/Community_54

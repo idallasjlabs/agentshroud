@@ -1,20 +1,17 @@
 ---
-source_file: "browser-extension/background.js"
+source_file: "scripts/smoke.d/test-sunday-upgrade-scan.sh"
 type: "code"
-community: "background.js"
-location: "L45"
+community: "Community 119"
+location: "L559"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/backgroundjs
+  - community/Community_119
 ---
 
 # notify()
 
 ## Connections
-- [[background.js]] - `contains` [EXTRACTED]
-- [[clipPage()]] - `calls` [EXTRACTED]
-- [[forwardUrl()]] - `calls` [EXTRACTED]
-- [[reportResult()]] - `calls` [EXTRACTED]
+- [[test-sunday-upgrade-scan.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/backgroundjs
+#graphify/code #graphify/EXTRACTED #community/Community_119

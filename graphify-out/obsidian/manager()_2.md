@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_file_sandbox_message_gate.py"
+source_file: "gateway/tests/test_key_rotation_internals.py"
 type: "code"
-community: "test_file_sandbox_message_gate.py"
-location: "L51"
+community: "Community 444"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandbox_message_gatepy
+  - community/Community_444
 ---
 
 # manager()
 
 ## Connections
-- [[MiddlewareManager]] - `uses` [INFERRED]
-- [[MiddlewareManager with real session_manager, all other deps mocked. Uses…]] - `rationale_for` [EXTRACTED]
-- [[fixture_71]] - `references` [EXTRACTED]
-- [[test_file_sandbox_message_gate.py]] - `contains` [EXTRACTED]
+- [[KeyRotationConfig_1]] - `calls` [EXTRACTED]
+- [[KeyRotationManager]] - `calls` [EXTRACTED]
+- [[test_key_rotation_internals.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy
+#graphify/code #graphify/EXTRACTED #community/Community_444

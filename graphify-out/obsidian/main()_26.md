@@ -1,19 +1,17 @@
 ---
-source_file: "scripts/discover_upstream_versions.py"
+source_file: "scripts/list_registry_ghsa_ids.py"
 type: "code"
-community: "discover_upstream_versions.py"
-location: "L1348"
+community: "Community 1940"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/Community_1940
 ---
 
 # main()
 
 ## Connections
-- [[discover()]] - `calls` [EXTRACTED]
-- [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
-- [[run_inventory()]] - `calls` [EXTRACTED]
+- [[list_registry_ghsa_ids.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/Community_1940

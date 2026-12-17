@@ -1,19 +1,20 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "test_dashboard_endpoints.py"
+community: "Community 452"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/Community_452
 ---
 
 # logs_recent()
 
 ## Connections
-- [[Recent securityaudit log entries. Optional ``bot=`` query parameter restricts…]] - `rationale_for` [EXTRACTED]
+- [[.append()_1]] - `calls` [EXTRACTED]
+- [[.tail()]] - `calls` [EXTRACTED]
+- [[Recent securityaudit log entries.      Optional ``bot=`` query parameter restr]] - `rationale_for` [EXTRACTED]
 - [[dashboard_endpoints.py]] - `contains` [EXTRACTED]
-- [[get_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/EXTRACTED #community/Community_452

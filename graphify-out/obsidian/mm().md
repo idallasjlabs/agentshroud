@@ -1,20 +1,18 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "test_middleware_coverage.py"
+community: "Community 13"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_middleware_coveragepy
+  - community/Community_13
 ---
 
 # mm()
 
 ## Connections
-- [[MiddlewareManager]] - `uses` [INFERRED]
-- [[MiddlewareManager built via __new__ — every module attr explicitly None so each…]] - `rationale_for` [EXTRACTED]
-- [[fixture_95]] - `references` [EXTRACTED]
+- [[MiddlewareManager built via __new__ — every module attr explicitly None     so e]] - `rationale_for` [EXTRACTED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_13

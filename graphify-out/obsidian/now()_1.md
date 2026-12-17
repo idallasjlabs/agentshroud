@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_daily_cve_report.py"
+source_file: "gateway/tests/test_mfa_guard.py"
 type: "code"
-community: "_sleep"
-location: "L1703"
+community: "Community 47"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_sleep
+  - community/Community_47
 ---
 
 # now()
 
 ## Connections
-- [[dot-test_ingest_records_even_when_disk_write_fails()]] - `contains` [EXTRACTED]
+- [[test_mfa_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_sleep
+#graphify/code #graphify/EXTRACTED #community/Community_47

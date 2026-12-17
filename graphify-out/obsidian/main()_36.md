@@ -1,17 +1,18 @@
 ---
-source_file: "scripts/list_registry_ghsa_ids.py"
+source_file: "skills/openclaw/skill-creator/scripts/package_skill.py"
 type: "code"
-community: "list_cve_agents"
-location: "L32"
+community: "Community 632"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/list_cve_agents
+  - community/Community_632
 ---
 
 # main()
 
 ## Connections
-- [[list_registry_ghsa_ids.py]] - `contains` [EXTRACTED]
+- [[package_skill()]] - `calls` [EXTRACTED]
+- [[package_skill.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/list_cve_agents
+#graphify/code #graphify/EXTRACTED #community/Community_632

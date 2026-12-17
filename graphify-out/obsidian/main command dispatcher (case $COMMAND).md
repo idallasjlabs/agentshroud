@@ -1,14 +1,14 @@
 ---
 source_file: "docker/scripts/workspace.sh"
 type: "code"
-community: "main command dispatcher (case $COMMAND)"
+community: "Community 2580"
 location: "125-181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/main_command_dispatcher_case_COMMAND
+  - community/Community_2580
 ---
 
 # main command dispatcher (case $COMMAND)
 
-#graphify/code #graphify/EXTRACTED #community/main_command_dispatcher_case_COMMAND
+#graphify/code #graphify/EXTRACTED #community/Community_2580

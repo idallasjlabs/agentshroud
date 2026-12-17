@@ -1,17 +1,17 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 1819"
-location: "L45"
+community: "Community 1634"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1819
+  - community/Community_1634
 ---
 
 # minimum
 
 ## Connections
-- [[max_concurrency]] - `contains` [EXTRACTED]
+- [[per_client_per_minute]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1819
+#graphify/code #graphify/EXTRACTED #community/Community_1634

@@ -1,21 +1,20 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mac/README.md"
+source_file: ".agents/skills/mac-app-discovery/README.md"
 type: "document"
-community: "openclaw/skills/i-cr/SKILL.md"
+community: "Community 1500"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/openclaw/skills/i-cr/SKILLmd
+  - community/Community_1500
 ---
 
 # macOS System Administrator (MAC)
 
 ## Connections
-- [[Purpose_34]] - `contains` [EXTRACTED]
-- [[Related Skills_2]] - `contains` [EXTRACTED]
-- [[Usage_7]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-macREADME]] - `contains` [EXTRACTED]
+- [[Purpose_28]] - `contains` [EXTRACTED]
+- [[README_28]] - `contains` [EXTRACTED]
+- [[Related Skills_34]] - `contains` [EXTRACTED]
+- [[Usage_34]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_1500

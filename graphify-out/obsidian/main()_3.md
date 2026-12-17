@@ -1,21 +1,17 @@
 ---
-source_file: "src/interfaces/chat_console.py"
+source_file: "docker/bots/hermes/docker_proxy_relay.py"
 type: "code"
-community: "chat_console.py"
-location: "L120"
+community: "Community 1462"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chat_consolepy
+  - community/Community_1462
 ---
 
 # main()
 
 ## Connections
-- [[chat_console.py]] - `contains` [EXTRACTED]
-- [[check_status()]] - `calls` [EXTRACTED]
-- [[print_banner()]] - `calls` [EXTRACTED]
-- [[print_help()]] - `calls` [EXTRACTED]
-- [[send_message()]] - `calls` [EXTRACTED]
+- [[docker_proxy_relay.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chat_consolepy
+#graphify/code #graphify/EXTRACTED #community/Community_1462

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_SCRIPTS_REFERENCE.md"
 type: "document"
-community: "Community 539"
+community: "Community 448"
 location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_539
+  - community/Community_448
 ---
 
 # killswitch.sh
@@ -17,4 +17,4 @@ tags:
 - [[Mode 2 shutdown]] - `contains` [EXTRACTED]
 - [[Mode 3 disconnect (⚠️ DANGEROUS)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_539
+#graphify/document #graphify/EXTRACTED #community/Community_448

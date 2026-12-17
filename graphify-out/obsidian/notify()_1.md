@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/service.py"
+source_file: "docker/scripts/colima-health-check.sh"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L202"
+community: "Community 673"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/Community_673
 ---
 
 # notify()
 
 ## Connections
-- [[_telegram_send()]] - `calls` [EXTRACTED]
-- [[build_edge_service()]] - `indirect_call` [INFERRED]
+- [[colima-health-check.sh]] - `defines` [EXTRACTED]
+- [[colima-health-check.sh script]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/Community_673

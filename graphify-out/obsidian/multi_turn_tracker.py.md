@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "code"
-community: "multi_turn_tracker.py"
+community: "Community 90"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_turn_trackerpy
+  - community/Community_90
 ---
 
 # multi_turn_tracker.py
@@ -16,13 +16,9 @@ tags:
 - [[ConsistencyScore]] - `contains` [EXTRACTED]
 - [[DisclosureCategory]] - `contains` [EXTRACTED]
 - [[DisclosureEvent]] - `contains` [EXTRACTED]
-- [[Enum_10]] - `imports_from` [EXTRACTED]
-- [[Multi-Turn Context Tracker for AgentShroud Gateway Tracks cumulative…]] - `rationale_for` [EXTRACTED]
+- [[Enum]] - `imports_from` [EXTRACTED]
 - [[MultiTurnTracker]] - `contains` [EXTRACTED]
-- [[SessionContext]] - `contains` [EXTRACTED]
+- [[SessionContext_1]] - `contains` [EXTRACTED]
 - [[ThresholdConfig]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
-- [[test_multi_turn_tracker.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_turn_trackerpy
+#graphify/code #graphify/EXTRACTED #community/Community_90

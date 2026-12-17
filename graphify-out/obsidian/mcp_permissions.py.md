@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 79"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_79
 ---
 
 # mcp_permissions.py
@@ -19,14 +19,10 @@ tags:
 - [[PermissionLevel]] - `imports` [EXTRACTED]
 - [[PrivateAccessAttempt]] - `contains` [EXTRACTED]
 - [[PrivateRedactionEvent]] - `contains` [EXTRACTED]
-- [[RBACConfig]] - `imports` [EXTRACTED]
+- [[RBACConfig_1]] - `imports` [EXTRACTED]
 - [[RateLimitEntry]] - `contains` [EXTRACTED]
-- [[mcp_config.py_2]] - `imports_from` [EXTRACTED]
+- [[__init__.py_8]] - `re_exports` [EXTRACTED]
+- [[mcp_config.py]] - `imports_from` [EXTRACTED]
 - [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
-- [[proxy__init__.py]] - `re_exports` [EXTRACTED]
-- [[rbac_config.py]] - `imports_from` [EXTRACTED]
-- [[test_mcp_permissions.py]] - `imports_from` [EXTRACTED]
-- [[test_mcp_proxy.py]] - `imports_from` [EXTRACTED]
-- [[test_mcp_proxy_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_79

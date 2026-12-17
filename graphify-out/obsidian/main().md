@@ -1,18 +1,25 @@
 ---
-source_file: "gateway/proxy/dns_forwarder.py"
+source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
-community: "test_dns_canvas_coverage.py"
-location: "L309"
+community: "Community 125"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/Community_125
 ---
 
 # main()
 
 ## Connections
-- [[dns_forwarder.py]] - `contains` [EXTRACTED]
-- [[start_dns_forwarder()]] - `calls` [EXTRACTED]
+- [[._take_screenshot()]] - `calls` [EXTRACTED]
+- [[.click()]] - `calls` [EXTRACTED]
+- [[.close()]] - `calls` [EXTRACTED]
+- [[.extract()]] - `calls` [EXTRACTED]
+- [[.fill_field()]] - `calls` [EXTRACTED]
+- [[.navigate()]] - `calls` [EXTRACTED]
+- [[CLI interface for SecureBrowser]] - `rationale_for` [EXTRACTED]
+- [[SecureBrowser]] - `calls` [EXTRACTED]
+- [[browse.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_125

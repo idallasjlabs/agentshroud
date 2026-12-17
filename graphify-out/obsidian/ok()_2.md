@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/tailscale-check.sh"
+source_file: "tests/startup_smoke/test_launchd_install.sh"
 type: "code"
-community: "verify-proxy.sh"
-location: "L16"
+community: "Community 1541"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/verify-proxysh
+  - community/Community_1541
 ---
 
 # ok()
 
 ## Connections
-- [[tailscale-check.sh]] - `defines` [EXTRACTED]
-- [[tailscale-check.sh script]] - `calls` [EXTRACTED]
+- [[test_launchd_install.sh]] - `defines` [EXTRACTED]
+- [[test_launchd_install.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/verify-proxysh
+#graphify/code #graphify/EXTRACTED #community/Community_1541

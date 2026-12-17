@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-odev/SKILL.md"
 type: "concept"
-community: "Hermes Dev Workflow (HDEV) Skill"
+community: "Community 976"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hermes_Dev_Workflow_HDEV_Skill
+  - community/Community_976
 ---
 
 # omlx DeepSeek-R1-Qwen3-8B (local model)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OpenClaw Dev Workflow (ODEV)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hermes_Dev_Workflow_HDEV_Skill
+#graphify/concept #graphify/EXTRACTED #community/Community_976

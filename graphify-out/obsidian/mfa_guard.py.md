@@ -1,26 +1,20 @@
 ---
 source_file: "gateway/security/mfa_guard.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "Community 47"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/Community_47
 ---
 
 # mfa_guard.py
 
 ## Connections
-- [[MFAGuard]] - `contains` [EXTRACTED]
-- [[MFAGuard — second factor for high-risk owner operations. SCRUM-93 · IEC 62443…]] - `rationale_for` [EXTRACTED]
+- [[MFAGuard_2]] - `contains` [EXTRACTED]
 - [[MFAResult]] - `contains` [EXTRACTED]
 - [[_truthy()]] - `contains` [EXTRACTED]
-- [[enhanced_queue.py]] - `imports_from` [EXTRACTED]
 - [[queue.py]] - `imports_from` [EXTRACTED]
-- [[test_edge_approvals.py]] - `imports_from` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports_from` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports_from` [EXTRACTED]
-- [[test_mfa_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_47

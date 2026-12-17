@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 873"
+community: "Community 409"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_873
+  - community/Community_409
 ---
 
 # mac-app-discovery.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mac App Discovery Skill_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_873
+#graphify/document #graphify/EXTRACTED #community/Community_409

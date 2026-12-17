@@ -1,18 +1,21 @@
 ---
-source_file: "scripts/gemini-review.py"
+source_file: "gateway/skills/scan.py"
 type: "code"
-community: "gemini-review.py"
-location: "L83"
+community: "Community 221"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gemini-reviewpy
+  - community/Community_221
 ---
 
 # main()
 
 ## Connections
-- [[call_gemini()]] - `calls` [EXTRACTED]
-- [[gemini-review.py]] - `contains` [EXTRACTED]
+- [[Path_24]] - `calls` [EXTRACTED]
+- [[SkillGuard]] - `calls` [EXTRACTED]
+- [[_build_tree()]] - `calls` [EXTRACTED]
+- [[_print_findings()]] - `calls` [EXTRACTED]
+- [[scan.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gemini-reviewpy
+#graphify/code #graphify/EXTRACTED #community/Community_221

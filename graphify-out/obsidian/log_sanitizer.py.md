@@ -1,21 +1,18 @@
 ---
 source_file: "gateway/security/log_sanitizer.py"
 type: "code"
-community: "LogSanitizer"
+community: "Community 512"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LogSanitizer
+  - community/Community_512
 ---
 
 # log_sanitizer.py
 
 ## Connections
-- [[Log Sanitizer - Security Hardening Module Scrubs PII, credentials, and…]] - `rationale_for` [EXTRACTED]
-- [[LogSanitizer]] - `contains` [EXTRACTED]
+- [[LogSanitizer_1]] - `contains` [EXTRACTED]
 - [[install_log_sanitizer()]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
-- [[test_log_sanitizer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LogSanitizer
+#graphify/code #graphify/EXTRACTED #community/Community_512

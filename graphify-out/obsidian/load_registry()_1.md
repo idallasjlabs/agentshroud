@@ -1,20 +1,20 @@
 ---
-source_file: "scripts/auto_remediate_cves.py"
+source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "plan_remediation"
-location: "L220"
+community: "Community 292"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/Community_292
 ---
 
 # load_registry()
 
 ## Connections
-- [[Any_86]] - `references` [EXTRACTED]
-- [[Import the committed OpenClaw registry.]] - `rationale_for` [EXTRACTED]
-- [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
-- [[main()_37]] - `calls` [EXTRACTED]
+- [[Any_84]] - `references` [EXTRACTED]
+- [[Import the current OpenClaw + Hermes registry lists (in file order).]] - `rationale_for` [EXTRACTED]
+- [[main()_27]] - `calls` [EXTRACTED]
+- [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/plan_remediation
+#graphify/code #graphify/EXTRACTED #community/Community_292

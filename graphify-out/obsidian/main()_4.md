@@ -1,18 +1,18 @@
 ---
-source_file: "docker/bots/hermes/dashboard_bridge.py"
+source_file: "docker/bots/hermes/render_md_email.py"
 type: "code"
-community: "_handle"
-location: "L134"
+community: "Community 1313"
+location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_handle
+  - community/Community_1313
 ---
 
 # main()
 
 ## Connections
-- [[_handle()]] - `indirect_call` [INFERRED]
-- [[dashboard_bridge.py]] - `contains` [EXTRACTED]
+- [[render()]] - `calls` [EXTRACTED]
+- [[render_md_email.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_handle
+#graphify/code #graphify/EXTRACTED #community/Community_1313

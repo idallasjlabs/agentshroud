@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/security/key_rotation_config.py"
 type: "code"
-community: "key_rotation_config.py (KeyRotationConfig)"
+community: "Community 2687"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/key_rotation_configpy_KeyRotationConfig
+  - community/Community_2687
 ---
 
 # key_rotation_config.py (KeyRotationConfig)
 
-#graphify/code #graphify/EXTRACTED #community/key_rotation_configpy_KeyRotationConfig
+#graphify/code #graphify/EXTRACTED #community/Community_2687

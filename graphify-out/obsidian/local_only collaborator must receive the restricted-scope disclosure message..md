@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "MiddlewareResult"
+community: "Community 627"
 location: "L9735"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareResult
+  - community/Community_627
 ---
 
 # local_only collaborator must receive the restricted-scope disclosure message.
 
 ## Connections
-- [[dot-test_default_disclosure_text()]] - `rationale_for` [EXTRACTED]
+- [[.test_default_disclosure_text()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_627

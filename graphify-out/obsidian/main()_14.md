@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/check_benchmark_regression.py"
+source_file: "gateway/proxy/dns_forwarder.py"
 type: "code"
-community: "check_benchmark_regression.py"
-location: "L141"
+community: "Community 1012"
+location: "L309"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check_benchmark_regressionpy
+  - community/Community_1012
 ---
 
 # main()
 
 ## Connections
-- [[check()]] - `calls` [EXTRACTED]
-- [[check_benchmark_regression.py]] - `contains` [EXTRACTED]
+- [[dns_forwarder.py]] - `contains` [EXTRACTED]
+- [[start_dns_forwarder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/check_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/Community_1012

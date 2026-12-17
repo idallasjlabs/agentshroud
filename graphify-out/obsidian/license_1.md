@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/package.json"
-type: "code"
-community: "hermes/skills/i-browser/package.json"
-location: "L11"
+source_file: "docker/config/openclaw/workspace/BRAND.md"
+type: "document"
+community: "Community 859"
+location: "L77"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-browser/packagejson
+  - community/Community_859
 ---
 
-# license
+# License
 
 ## Connections
-- [[hermesskillsi-browserpackage.json]] - `contains` [EXTRACTED]
+- [[AgentShroud™ Brand Guidelines_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-browser/packagejson
+#graphify/document #graphify/EXTRACTED #community/Community_859
