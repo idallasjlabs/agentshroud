@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1566
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Expected Behavior]] - document - docs/vault/02 - Modules/JavaScript/browser-fetch.js.md
-- [[Purpose_90]] - document - docs/vault/02 - Modules/JavaScript/browser-fetch.js.md
-- [[Related Notes_63]] - document - docs/vault/02 - Modules/JavaScript/browser-fetch.js.md
-- [[Security Controls_1]] - document - docs/vault/02 - Modules/JavaScript/browser-fetch.js.md
-- [[browser-fetch.js_1]] - document - docs/vault/02 - Modules/JavaScript/browser-fetch.js.md
-- [[browser-fetch.js]] - document - docs/vault/02 - Modules/JavaScript/browser-fetch.js.md
+- [[.test_compact_timestamp_normalised_to_iso()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_critical_and_warning_statuses()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_garbage_timestamp_falls_back_to_mtime()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_not_run()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestOpenscapSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +20,13 @@ members: 6
 TABLE source_file, type FROM #community/Community_1566
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+
+## Top bridge nodes
+- [[TestOpenscapSummary]] - degree 5, connects to 1 community
+- [[.test_critical_and_warning_statuses()]] - degree 2, connects to 1 community
+- [[.test_compact_timestamp_normalised_to_iso()]] - degree 2, connects to 1 community
+- [[.test_garbage_timestamp_falls_back_to_mtime()]] - degree 2, connects to 1 community

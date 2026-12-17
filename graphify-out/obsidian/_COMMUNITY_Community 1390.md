@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1390
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Config Location]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[Key Intercepted Paths]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[OpenClaw]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[Purpose_78]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[Related Notes_46]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[Role in AgentShroud]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[Version Note]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[openclaw]] - document - docs/vault/05 - Dependencies/openclaw.md
+- [[Docker Permission Denied]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[High Temperature]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Out of Memory]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[SSH Connection Refused]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Slow Builds_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Troubleshooting_46]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +21,9 @@ members: 8
 TABLE source_file, type FROM #community/Community_1390
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 514]]
+
+## Top bridge nodes
+- [[Troubleshooting_46]] - degree 6, connects to 1 community

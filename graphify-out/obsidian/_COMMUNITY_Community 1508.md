@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1508
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_clean_params_pass()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_multiple_params_scanned()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_param_path_traversal_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_param_sql_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_param_template_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_sanitization_returns_cleaned()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[TestParamSanitization]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[check_fail()_1]] - code - docker/scripts/verify-security.sh
+- [[check_pass()_1]] - code - docker/scripts/verify-security.sh
+- [[check_warn()]] - code - docker/scripts/verify-security.sh
+- [[verify-security.sh]] - code - docker/scripts/verify-security.sh
+- [[verify-security.sh script]] - code - docker/scripts/verify-security.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +20,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_1508
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 712]]
-- 2 edges to [[_COMMUNITY_Community 490]]
-
-## Top bridge nodes
-- [[TestParamSanitization]] - degree 10, connects to 2 communities

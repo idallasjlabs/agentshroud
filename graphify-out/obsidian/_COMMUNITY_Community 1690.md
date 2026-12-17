@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1690
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[CICD Pipeline Advisor (CICD)_2]] - document - docker/config/openclaw/skills/i-cicd/README.md
-- [[Purpose_136]] - document - docker/config/openclaw/skills/i-cicd/README.md
-- [[Related Skills_66]] - document - docker/config/openclaw/skills/i-cicd/README.md
-- [[Usage_76]] - document - docker/config/openclaw/skills/i-cicd/README.md
-- [[openclawskillsi-cicdREADME]] - document - docker/config/openclaw/skills/i-cicd/README.md
+- [[API Key Security]] - document - docs/security/security-architecture.md
+- [[Approval Queue Workflow]] - document - docs/security/security-architecture.md
+- [[Authentication and Authorization Framework]] - document - docs/security/security-architecture.md
+- [[Trust Level Progression]] - document - docs/security/security-architecture.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1690
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 171]]
+
+## Top bridge nodes
+- [[Authentication and Authorization Framework]] - degree 4, connects to 1 community

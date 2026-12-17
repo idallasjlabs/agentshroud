@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1428
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Contributing Factors]] - document - .github/ISSUE_TEMPLATE/postmortem.md
-- [[Follow-Up Actions]] - document - .github/ISSUE_TEMPLATE/postmortem.md
-- [[Incident Summary]] - document - .github/ISSUE_TEMPLATE/postmortem.md
-- [[Remediation]] - document - .github/ISSUE_TEMPLATE/postmortem.md
-- [[Root Cause_1]] - document - .github/ISSUE_TEMPLATE/postmortem.md
-- [[Test Added to Prevent Recurrence (MANDATORY)]] - document - .github/ISSUE_TEMPLATE/postmortem.md
-- [[Timeline]] - document - .github/ISSUE_TEMPLATE/postmortem.md
-- [[postmortem]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Daedalus — Concept Illustrator_1]] - document - .agents/skills/daedalus/README.md
+- [[Purpose_5]] - document - .agents/skills/daedalus/README.md
+- [[README_5]] - document - .agents/skills/daedalus/README.md
+- [[Related Skills_8]] - document - .agents/skills/daedalus/README.md
+- [[Usage_9]] - document - .agents/skills/daedalus/README.md
 
 ## Live Query (requires Dataview plugin)
 

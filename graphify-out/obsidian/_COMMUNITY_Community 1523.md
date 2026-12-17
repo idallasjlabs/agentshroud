@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1523
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.opencodeagentsi-cr]] - document - .opencode/agents/i-cr.md
-- [[Feedback Guidelines_6]] - document - .opencode/agents/i-cr.md
-- [[Output Format_69]] - document - .opencode/agents/i-cr.md
-- [[Production-Specific Review Checks_6]] - document - .opencode/agents/i-cr.md
-- [[Review Principles_6]] - document - .opencode/agents/i-cr.md
-- [[Role_127]] - document - .opencode/agents/i-cr.md
-- [[Skill Code Review (CR)_6]] - document - .opencode/agents/i-cr.md
+- [[PYTHONPATH]] - code - scripts/smoke.d/test-skills-sync.sh
+- [[SKILLGUARD_TEST_DEST_ROOT]] - code - scripts/smoke.d/test-skills-sync.sh
+- [[check()_6]] - code - scripts/smoke.d/test-skills-sync.sh
+- [[test-skills-sync.sh]] - code - scripts/smoke.d/test-skills-sync.sh
+- [[test-skills-sync.sh script]] - code - scripts/smoke.d/test-skills-sync.sh
 
 ## Live Query (requires Dataview plugin)
 

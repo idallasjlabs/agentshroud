@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1703
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Pull Request Generator (PR)_2]] - document - docker/config/openclaw/skills/i-pr/README.md
-- [[Purpose_143]] - document - docker/config/openclaw/skills/i-pr/README.md
-- [[Related Skills_73]] - document - docker/config/openclaw/skills/i-pr/README.md
-- [[Usage_83]] - document - docker/config/openclaw/skills/i-pr/README.md
-- [[openclawskillsi-prREADME]] - document - docker/config/openclaw/skills/i-pr/README.md
+- [[Phase 1 OS Hardening & Cleanup_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[SSH Hardening_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Snap Cleanup (Free Resources)_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[System Updates_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1703
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 514]]
+
+## Top bridge nodes
+- [[Phase 1 OS Hardening & Cleanup_1]] - degree 4, connects to 1 community

@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1497
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[._fake_run()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[.test_curl_failure_raises_instead_of_returning_no_tags()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[.test_fetches_through_curl_with_a_bounded_time()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[.test_ipv4_retry_attempts_pass_dash_4_to_curl()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[2026-10-23 on marvin every Python HTTPS read to hub.docker.com hung (Homebrew…]] - rationale - gateway/tests/test_discover_upstream_versions.py
-- [[TestFetchDockerhubTagsUsesCurl]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[run()_1]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[sunday_docker_conns()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_ensure_vm_network()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_prepare_dev_branch()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_timeout()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_vm_http_code()]] - code - scripts/lib/sunday-scan.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 5 edges to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 664]]
+- 1 edge to [[_COMMUNITY_Community 1498]]
 
 ## Top bridge nodes
-- [[TestFetchDockerhubTagsUsesCurl]] - degree 6, connects to 1 community
+- [[sunday_timeout()]] - degree 7, connects to 3 communities
+- [[sunday_docker_conns()]] - degree 2, connects to 1 community
+- [[sunday_prepare_dev_branch()]] - degree 2, connects to 1 community
+- [[sunday_vm_http_code()]] - degree 2, connects to 1 community
+- [[sunday_ensure_vm_network()]] - degree 2, connects to 1 community

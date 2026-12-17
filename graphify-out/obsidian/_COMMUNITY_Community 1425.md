@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1425
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Input Requirements_42]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Mnemosyne — Retention Engineer_4]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Output Format_57]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Persona_36]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Quality Checklist_42]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Role_108]] - document - .github/agents/i-mnemosyne.agent.md
-- [[System Prompt_36]] - document - .github/agents/i-mnemosyne.agent.md
-- [[i-mnemosyne.agent]] - document - .github/agents/i-mnemosyne.agent.md
+- [[AWS Cloud Management & FinOps]] - document - .agents/skills/aws/README.md
+- [[Purpose_3]] - document - .agents/skills/aws/README.md
+- [[README_3]] - document - .agents/skills/aws/README.md
+- [[Related Skills_6]] - document - .agents/skills/aws/README.md
+- [[Usage_6]] - document - .agents/skills/aws/README.md
 
 ## Live Query (requires Dataview plugin)
 

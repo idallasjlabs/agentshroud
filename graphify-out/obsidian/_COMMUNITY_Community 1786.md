@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 1786
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[check()_6]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
-- [[run_block()]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
-- [[test_hermes_edge_delegate_profile.sh]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
-- [[test_hermes_edge_delegate_profile.sh script]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
-- [[yaml_get()]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[Skill devsecops]] - document - .agents/agents/i-devsecops.md
+- [[i-devsecops]] - document - .agents/agents/i-devsecops.md
 
 ## Live Query (requires Dataview plugin)
 

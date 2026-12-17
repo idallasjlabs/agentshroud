@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1661
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Added_8]] - document - CHANGELOG.md
-- [[Changed_2]] - document - CHANGELOG.md
-- [[Fixed_5]] - document - CHANGELOG.md
-- [[Summary_13]] - document - CHANGELOG.md
-- [[1.3.0 Reliability (2026-07-21)]] - document - CHANGELOG.md
+- [[.shutdown()]] - code - gateway/proxy/mcp_proxy.py
+- [[.stop()_3]] - code - gateway/proxy/mcp_proxy.py
+- [[.stop_all()]] - code - gateway/proxy/mcp_proxy.py
+- [[Clean shutdown — close all connections.]] - rationale - gateway/proxy/mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,12 +21,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 532]]
-- 1 edge to [[_COMMUNITY_Community 986]]
-- 1 edge to [[_COMMUNITY_Community 838]]
-- 1 edge to [[_COMMUNITY_Community 1137]]
-- 1 edge to [[_COMMUNITY_Community 839]]
-- 1 edge to [[_COMMUNITY_Community 912]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[1.3.0 Reliability (2026-07-21)]] - degree 10, connects to 6 communities
+- [[.stop_all()]] - degree 3, connects to 1 community
+- [[.shutdown()]] - degree 3, connects to 1 community
+- [[.stop()_3]] - degree 2, connects to 1 community

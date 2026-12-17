@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1503
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_llm_stats_endpoint_is_defined()]] - code - gateway/tests/test_round2_hardening.py
-- [[.test_v1_endpoint_handles_non_json_upstream_bodies()]] - code - gateway/tests/test_round2_hardening.py
-- [[.test_v1_endpoint_is_defined()]] - code - gateway/tests/test_round2_hardening.py
-- [[Proxy endpoint must not crash if upstream returns non-JSON body.]] - rationale - gateway/tests/test_round2_hardening.py
-- [[TestLLMProxyEndpoints]] - code - gateway/tests/test_round2_hardening.py
-- [[The llm-proxystats endpoint must exist.]] - rationale - gateway/tests/test_round2_hardening.py
-- [[The v1{path} endpoint must exist (enabled in v0.9.0).]] - rationale - gateway/tests/test_round2_hardening.py
+- [[Oracle — Feedback Analyst_1]] - document - .agents/skills/oracle/README.md
+- [[Purpose_30]] - document - .agents/skills/oracle/README.md
+- [[README_30]] - document - .agents/skills/oracle/README.md
+- [[Related Skills_36]] - document - .agents/skills/oracle/README.md
+- [[Usage_36]] - document - .agents/skills/oracle/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +20,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_1503
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 30]]
-
-## Top bridge nodes
-- [[TestLLMProxyEndpoints]] - degree 4, connects to 1 community

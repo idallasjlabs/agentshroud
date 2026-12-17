@@ -1,11 +1,11 @@
 ---
 type: community
-members: 40
+members: 38
 ---
 
 # Community 173
 
-**Members:** 40 nodes
+**Members:** 38 nodes
 
 ## Members
 - [[_agent_btn_pressed()]] - code - firmware/voice-terminal/main/wakeword.c
@@ -17,8 +17,8 @@ members: 40
 - [[_touch_pressed()]] - code - firmware/voice-terminal/main/ui_face.c
 - [[_touch_start_only()]] - code - firmware/voice-terminal/main/ui_face.c
 - [[do_tap()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
-- [[lv_event_t]] - code
-- [[main()_20]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[lv_event_t]] - code - firmware/voice-terminal/main/ui_face.c
+- [[main()_10]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[test_clear_allows_fresh_tap()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[test_ptt_finish_ends_listening()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[test_ptt_finish_noop_when_idle()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
@@ -27,10 +27,8 @@ members: 40
 - [[test_tap_in_idle_starts_listen()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[test_vad_timeout_fires_without_audio()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[voice_task()]] - code - firmware/voice-terminal/main/app_main.c
-- [[vt_agent_count()]] - code - firmware/voice-terminal/main/app_main.c
-- [[vt_agent_count()_1]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
-- [[vt_remote_log()]] - code - firmware/voice-terminal/main/app_main.c
-- [[vt_remote_log()_1]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[vt_agent_count()_2]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[vt_remote_log()_2]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[wakeword.c]] - code - firmware/voice-terminal/main/wakeword.c
 - [[wakeword_agent_index()]] - code - firmware/voice-terminal/main/wakeword.c
 - [[wakeword_agent_switch_ack()]] - code - firmware/voice-terminal/main/wakeword.c
@@ -47,7 +45,7 @@ members: 40
 - [[wakeword_tick()]] - code - firmware/voice-terminal/main/wakeword.c
 - [[wakeword_triggered()]] - code - firmware/voice-terminal/main/wakeword.c
 - [[wakeword_tts_stop_request()]] - code - firmware/voice-terminal/main/wakeword.c
-- [[ws_client_handle_t]] - code
+- [[ws_client_handle_t]] - code - firmware/voice-terminal/main/app_main.c
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,15 +55,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 164]]
-- 12 edges to [[_COMMUNITY_Community 320]]
-- 9 edges to [[_COMMUNITY_Community 618]]
+- 12 edges to [[_COMMUNITY_Community 164]]
+- 11 edges to [[_COMMUNITY_Community 320]]
+- 7 edges to [[_COMMUNITY_Community 618]]
 - 2 edges to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
 - [[wakeword.c]] - degree 30, connects to 4 communities
 - [[voice_task()]] - degree 25, connects to 3 communities
-- [[vt_remote_log()]] - degree 14, connects to 2 communities
+- [[wakeword_triggered()]] - degree 15, connects to 2 communities
 - [[_send_status_beacon()]] - degree 5, connects to 2 communities
-- [[wakeword_triggered()]] - degree 15, connects to 1 community
+- [[test_ptt_state.c]] - degree 11, connects to 1 community

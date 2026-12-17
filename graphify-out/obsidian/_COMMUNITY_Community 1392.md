@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1392
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Fallback Behavior]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[First-Boot Performance]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[Model]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[Purpose_80]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[Related Notes_48]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[Where Used_2]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[spaCy]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[spacy]] - document - docs/vault/05 - Dependencies/spacy.md
+- [[Audit Trail Verification]] - document - docs/setup/setup-guide.md
+- [[Dashboard Security Events]] - document - docs/setup/setup-guide.md
+- [[Health Check Verification]] - document - docs/setup/setup-guide.md
+- [[Production Checklist]] - document - docs/setup/setup-guide.md
+- [[Security Testing]] - document - docs/setup/setup-guide.md
+- [[Security Verification_1]] - document - docs/setup/setup-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +21,9 @@ members: 8
 TABLE source_file, type FROM #community/Community_1392
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1147]]
+
+## Top bridge nodes
+- [[Security Verification_1]] - degree 6, connects to 1 community

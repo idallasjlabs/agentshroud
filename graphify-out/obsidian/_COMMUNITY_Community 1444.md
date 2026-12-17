@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1444
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Model-Specific Parameters]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[OpenAI Image Gen]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[Other Notable Differences]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[Output_7]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[Quality]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[Run]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[Size]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[openai-image-genSKILL]] - document - skills/openclaw/openai-image-gen/SKILL.md
+- [[Pull Request Generator (PR)_1]] - document - docker/config/hermes/skills/i-pr/README.md
+- [[Purpose_60]] - document - docker/config/hermes/skills/i-pr/README.md
+- [[README_65]] - document - docker/config/hermes/skills/i-pr/README.md
+- [[Related Skills_81]] - document - docker/config/hermes/skills/i-pr/README.md
+- [[Usage_83]] - document - docker/config/hermes/skills/i-pr/README.md
 
 ## Live Query (requires Dataview plugin)
 

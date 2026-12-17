@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1851
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Current Status_5]] - document - docs/flows/README.md
-- [[Flows Documentation]] - document - docs/flows/README.md
-- [[Planned Documents_2]] - document - docs/flows/README.md
-- [[flowsREADME]] - document - docs/flows/README.md
+- [[Skill value-stream-mapping_2]] - document - .cursor/agents/i-value-stream-mapping.md
+- [[i-value-stream-mapping_1]] - document - .cursor/agents/i-value-stream-mapping.md
 
 ## Live Query (requires Dataview plugin)
 

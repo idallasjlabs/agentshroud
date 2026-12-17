@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1823
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.cursoragentsi-code-reviewer]] - document - .cursor/agents/i-code-reviewer.md
-- [[Playbook_8]] - document - .cursor/agents/i-code-reviewer.md
-- [[Testing types owned (priority order)_8]] - document - .cursor/agents/i-code-reviewer.md
-- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_1]] - document - .cursor/agents/i-code-reviewer.md
+- [[i-security-reviewer.agent]] - document - .github/agents/i-security-reviewer.agent.md
+- [[security-reviewer_2]] - document - .github/agents/i-security-reviewer.agent.md
 
 ## Live Query (requires Dataview plugin)
 

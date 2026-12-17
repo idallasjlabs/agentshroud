@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1424
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Hermes — Reference Verifier_4]] - document - .github/agents/i-hermes.agent.md
-- [[Input Requirements_41]] - document - .github/agents/i-hermes.agent.md
-- [[Output Format_56]] - document - .github/agents/i-hermes.agent.md
-- [[Persona_35]] - document - .github/agents/i-hermes.agent.md
-- [[Quality Checklist_41]] - document - .github/agents/i-hermes.agent.md
-- [[Role_107]] - document - .github/agents/i-hermes.agent.md
-- [[System Prompt_35]] - document - .github/agents/i-hermes.agent.md
-- [[i-hermes.agent]] - document - .github/agents/i-hermes.agent.md
+- [[Atlas — Curriculum Architect_1]] - document - .agents/skills/atlas/README.md
+- [[Purpose_2]] - document - .agents/skills/atlas/README.md
+- [[README_2]] - document - .agents/skills/atlas/README.md
+- [[Related Skills_5]] - document - .agents/skills/atlas/README.md
+- [[Usage_5]] - document - .agents/skills/atlas/README.md
 
 ## Live Query (requires Dataview plugin)
 

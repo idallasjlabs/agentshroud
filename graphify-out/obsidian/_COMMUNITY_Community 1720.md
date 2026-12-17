@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1720
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[_stamp_read()]] - code - docker/scripts/security-scheduler.sh
-- [[_stamp_write()]] - code - docker/scripts/security-scheduler.sh
-- [[log()_5]] - code - docker/scripts/security-scheduler.sh
-- [[security-scheduler.sh]] - code - docker/scripts/security-scheduler.sh
-- [[security-scheduler.sh script]] - code - docker/scripts/security-scheduler.sh
+- [[Notes_1]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
+- [[POST_FABLE5_TASK_DELEGATION]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
+- [[Post-fable-5 Task Delegation]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
+- [[Task list]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
 
 ## Live Query (requires Dataview plugin)
 

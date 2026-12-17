@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1828
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.cursoragentsi-system-nfr]] - document - .cursor/agents/i-system-nfr.md
-- [[Playbook_13]] - document - .cursor/agents/i-system-nfr.md
-- [[Testing types owned (priority order)_13]] - document - .cursor/agents/i-system-nfr.md
-- [[i-system-nfr — System and non-functional tester (pre-release)_1]] - document - .cursor/agents/i-system-nfr.md
+- [[run-as-root.sh]] - code - skills/custom/browser-fetch/run-as-root.sh
+- [[run-as-root.sh script]] - code - skills/custom/browser-fetch/run-as-root.sh
 
 ## Live Query (requires Dataview plugin)
 

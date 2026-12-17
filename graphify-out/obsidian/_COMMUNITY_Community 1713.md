@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1713
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_153]] - document - docker/config/openclaw/skills/i-tdd/README.md
-- [[Related Skills_83]] - document - docker/config/openclaw/skills/i-tdd/README.md
-- [[Test-Driven Development (TDD)]] - document - docker/config/openclaw/skills/i-tdd/README.md
-- [[Usage_93]] - document - docker/config/openclaw/skills/i-tdd/README.md
-- [[openclawskillsi-tddREADME]] - document - docker/config/openclaw/skills/i-tdd/README.md
+- [[.test_full_compose()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_no_compose_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_unreadable_first_path_falls_through()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestResourceAvailability]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,12 @@ members: 5
 TABLE source_file, type FROM #community/Community_1713
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+
+## Top bridge nodes
+- [[TestResourceAvailability]] - degree 4, connects to 1 community
+- [[.test_full_compose()]] - degree 2, connects to 1 community
+- [[.test_unreadable_first_path_falls_through()]] - degree 2, connects to 1 community

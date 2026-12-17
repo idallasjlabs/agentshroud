@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1660
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Backgrounds]] - document - branding/guidelines/brand-guidelines.md
-- [[Clear Space]] - document - branding/guidelines/brand-guidelines.md
-- [[Logo Usage_3]] - document - branding/guidelines/brand-guidelines.md
-- [[Minimum Size]] - document - branding/guidelines/brand-guidelines.md
-- [[Prohibited Uses_1]] - document - branding/guidelines/brand-guidelines.md
+- [[Current Status_5]] - document - docs/project/README.md
+- [[Planned Documents_4]] - document - docs/project/README.md
+- [[Project Documentation]] - document - docs/project/README.md
+- [[README_124]] - document - docs/project/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +19,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1660
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1284]]
-
-## Top bridge nodes
-- [[Logo Usage_3]] - degree 5, connects to 1 community

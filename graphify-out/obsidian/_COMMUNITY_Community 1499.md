@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Community 1499
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[._gen()]] - code - gateway/tests/test_main_endpoints.py
-- [[._patches()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_upstream_200_streams_sse_as_before()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_upstream_400_returns_400_with_body()]] - code - gateway/tests/test_main_endpoints.py
-- [[2026-10-16 a streaming request whose upstream answers 4xx must get that status…]] - rationale - gateway/tests/test_main_endpoints.py
-- [[TestStreamingProxyStatusPropagation]] - code - gateway/tests/test_main_endpoints.py
-- [[_g()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_empty_returns_none()_1]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_handles_four_component_tags()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_picks_newest_date_tag()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_real_hermes_tail_picks_latest_date()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_rejects_floating_tags()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[Hermes publishes date-based image tags (vYYYY.M.D).]] - rationale - gateway/tests/test_discover_upstream_versions.py
+- [[Newest ``vYYYY.M.D`` Docker tag, ignoring floating tags.      'latest' and 'main]] - rationale - scripts/discover_upstream_versions.py
+- [[TestPickLatestHermesTag]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[latest''main' float and would defeat the whole point of pinning.]] - rationale - gateway/tests/test_discover_upstream_versions.py
+- [[pick_latest_hermes_tag()]] - code - scripts/discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 589]]
 
 ## Top bridge nodes
-- [[.test_upstream_200_streams_sse_as_before()]] - degree 6, connects to 3 communities
-- [[.test_upstream_400_returns_400_with_body()]] - degree 6, connects to 3 communities
-- [[TestStreamingProxyStatusPropagation]] - degree 7, connects to 2 communities
+- [[pick_latest_hermes_tag()]] - degree 8, connects to 2 communities
+- [[TestPickLatestHermesTag]] - degree 7, connects to 1 community

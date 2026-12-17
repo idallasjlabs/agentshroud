@@ -16,8 +16,9 @@ members: 39
 - [[Distributed Mac Inference Topic (exo, MLX Thunderbolt, prima.cpp, llama.cpp RPC)]] - concept - docker/config/hermes/cron/prompts/newsletter-mac-clustering.txt
 - [[Hermes Cron Jobs Reference & Recreation Guide]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
 - [[Hermes Cron Jobs — Reference & Recreation Guide]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
-- [[How to recreate a job_1]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
-- [[Job index_1]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[How to recreate a job]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[JOBS-REFERENCE]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[Job index]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
 - [[Minimal GitHub API Polling (2 calls, last 1-2 comments only)]] - rationale - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
 - [[MoE Expert SSD Offload  Streaming Technique]] - concept - docker/config/hermes/cron/prompts/newsletter-moe-streaming-ssd-offload.txt
 - [[Pre-Written Dated Report Header (agent must not compute the date)]] - rationale - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
@@ -44,7 +45,6 @@ members: 39
 - [[Turbo Fieldfare Issue 84 (decoder_consume malformed tool-call bug)]] - concept - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
 - [[append_finding.py Finding-Append Script]] - concept - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
 - [[append_trend_log.py Trend-Log Append Script]] - concept - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
-- [[hermescronJOBS-REFERENCE]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
 - [[oMLX Chat Completions Endpoint (host.docker.internal8000v1)]] - concept - docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt
 - [[trend-log.md Rolling One-Line Summary Log]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
 

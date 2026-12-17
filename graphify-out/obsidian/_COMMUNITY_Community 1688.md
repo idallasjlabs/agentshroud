@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Browser — Secure Browser Automation_2]] - document - docker/config/openclaw/skills/i-browser/README.md
-- [[Purpose_134]] - document - docker/config/openclaw/skills/i-browser/README.md
-- [[Related Skills_64]] - document - docker/config/openclaw/skills/i-browser/README.md
-- [[Usage_74]] - document - docker/config/openclaw/skills/i-browser/README.md
-- [[openclawskillsi-browserREADME]] - document - docker/config/openclaw/skills/i-browser/README.md
+- [[Browser — Secure Browser Automation_9]] - document - docker/config/openclaw/skills/i-browser/README.md
+- [[Purpose_78]] - document - docker/config/openclaw/skills/i-browser/README.md
+- [[README_83]] - document - docker/config/openclaw/skills/i-browser/README.md
+- [[Related Skills_99]] - document - docker/config/openclaw/skills/i-browser/README.md
+- [[Usage_102]] - document - docker/config/openclaw/skills/i-browser/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,4 +25,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[Browser — Secure Browser Automation_2]] - degree 5, connects to 1 community
+- [[Browser — Secure Browser Automation_9]] - degree 5, connects to 1 community

@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1568
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Key Output]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
-- [[Purpose_92]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
-- [[Related Notes_65]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
-- [[Responsibilities_46]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
-- [[proxy_status.py_1]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
-- [[proxy_status.py]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[.test_bot_filter_matches_normalised_image()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_missing_dir_returns_empty()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_plain_name_and_mtime_timestamp()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_timestamp_suffix_strip_branch()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestTrivyImageSummaries]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +20,13 @@ members: 6
 TABLE source_file, type FROM #community/Community_1568
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+
+## Top bridge nodes
+- [[TestTrivyImageSummaries]] - degree 5, connects to 1 community
+- [[.test_plain_name_and_mtime_timestamp()]] - degree 2, connects to 1 community
+- [[.test_timestamp_suffix_strip_branch()]] - degree 2, connects to 1 community
+- [[.test_bot_filter_matches_normalised_image()]] - degree 2, connects to 1 community

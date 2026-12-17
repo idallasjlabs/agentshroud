@@ -1,56 +1,52 @@
 ---
 type: community
-members: 43
+members: 39
 ---
 
 # Community 145
 
-**Members:** 43 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[1Password Integration (Optional)]] - document - docs/operations/deployment-procedure.md
-- [[AgentShroud Deployment Procedure]] - document - docs/operations/deployment-procedure.md
-- [[Container Won't Start]] - document - docs/operations/deployment-procedure.md
-- [[Database Connection Issues]] - document - docs/operations/deployment-procedure.md
-- [[Deployment Modes_1]] - document - docs/operations/deployment-procedure.md
-- [[Functional Testing]] - document - docs/operations/deployment-procedure.md
-- [[Grafana Dashboard Configuration]] - document - docs/operations/deployment-procedure.md
-- [[Maintenance Procedures]] - document - docs/operations/deployment-procedure.md
-- [[Monitoring Setup]] - document - docs/operations/deployment-procedure.md
-- [[Network Requirements]] - document - docs/operations/deployment-procedure.md
-- [[Option A Manual Secret Creation]] - document - docs/operations/deployment-procedure.md
-- [[Option A Self-Signed Certificate (DevelopmentTesting)]] - document - docs/operations/deployment-procedure.md
-- [[Option B 1Password Integration]] - document - docs/operations/deployment-procedure.md
-- [[Option B Let's Encrypt Certificate (Production)]] - document - docs/operations/deployment-procedure.md
-- [[Option C Corporate Certificate Authority]] - document - docs/operations/deployment-procedure.md
-- [[Performance Tuning]] - document - docs/operations/deployment-procedure.md
-- [[Port Already in Use_2]] - document - docs/operations/deployment-procedure.md
-- [[Post-Deployment Validation]] - document - docs/operations/deployment-procedure.md
-- [[Prerequisites_3]] - document - docs/operations/deployment-procedure.md
-- [[Production Hardening]] - document - docs/operations/deployment-procedure.md
-- [[Prometheus Configuration]] - document - docs/operations/deployment-procedure.md
-- [[Proxy Mode (Recommended)_1]] - document - docs/operations/deployment-procedure.md
-- [[Regular Maintenance Tasks]] - document - docs/operations/deployment-procedure.md
-- [[SSL Certificate Issues]] - document - docs/operations/deployment-procedure.md
-- [[Security Hardening_3]] - document - docs/operations/deployment-procedure.md
-- [[Security Validation]] - document - docs/operations/deployment-procedure.md
-- [[Sidecar Mode (Advanced)]] - document - docs/operations/deployment-procedure.md
-- [[Software Dependencies]] - document - docs/operations/deployment-procedure.md
-- [[Step 10 Initial Configuration]] - document - docs/operations/deployment-procedure.md
-- [[Step 1 System Preparation]] - document - docs/operations/deployment-procedure.md
-- [[Step 2 Repository Clone and Configuration]] - document - docs/operations/deployment-procedure.md
-- [[Step 3 Secret Configuration]] - document - docs/operations/deployment-procedure.md
-- [[Step 4 SSL Certificate Setup]] - document - docs/operations/deployment-procedure.md
-- [[Step 5 Configuration Customization]] - document - docs/operations/deployment-procedure.md
-- [[Step 6 Port Configuration]] - document - docs/operations/deployment-procedure.md
-- [[Step 7 Docker Secrets Creation]] - document - docs/operations/deployment-procedure.md
-- [[Step 8 Service Startup]] - document - docs/operations/deployment-procedure.md
-- [[Step 9 Health Verification]] - document - docs/operations/deployment-procedure.md
-- [[Step-by-Step Deployment]] - document - docs/operations/deployment-procedure.md
-- [[System Requirements]] - document - docs/operations/deployment-procedure.md
-- [[Troubleshooting Common Issues]] - document - docs/operations/deployment-procedure.md
-- [[Update Procedure]] - document - docs/operations/deployment-procedure.md
-- [[deployment-procedure]] - document - docs/operations/deployment-procedure.md
+- [[._contains_env_access_patterns()]] - code - gateway/security/env_guard.py
+- [[._looks_like_credential()]] - code - gateway/security/env_guard.py
+- [[._record_leakage()]] - code - gateway/security/env_guard.py
+- [[.check_command_execution()]] - code - gateway/security/env_guard.py
+- [[.check_file_access()]] - code - gateway/security/env_guard.py
+- [[.scrub_command_output()]] - code - gateway/security/env_guard.py
+- [[.test_allows_env_in_name()]] - code - gateway/tests/test_env_guard.py
+- [[.test_allows_natural_language_mixed_quotes()]] - code - gateway/tests/test_env_guard.py
+- [[.test_allows_natural_language_question()]] - code - gateway/tests/test_env_guard.py
+- [[.test_allows_natural_language_social_phrasing()]] - code - gateway/tests/test_env_guard.py
+- [[.test_allows_safe_command()]] - code - gateway/tests/test_env_guard.py
+- [[.test_blocks_dollar_env()]] - code - gateway/tests/test_env_guard.py
+- [[.test_blocks_env_pipe()]] - code - gateway/tests/test_env_guard.py
+- [[.test_blocks_printenv()]] - code - gateway/tests/test_env_guard.py
+- [[.test_blocks_proc_environ()]] - code - gateway/tests/test_env_guard.py
+- [[.test_blocks_proc_star_environ()]] - code - gateway/tests/test_env_guard.py
+- [[.test_clean_text_unchanged()]] - code - gateway/tests/test_env_guard.py
+- [[.test_scrubs_aws_key()]] - code - gateway/tests/test_env_guard.py
+- [[.test_scrubs_github_token()]] - code - gateway/tests/test_env_guard.py
+- [[.test_scrubs_multiple_keys()]] - code - gateway/tests/test_env_guard.py
+- [[.test_scrubs_openai_key()]] - code - gateway/tests/test_env_guard.py
+- [[Check if a value looks like a credential.]] - rationale - gateway/security/env_guard.py
+- [[Check if command contains patterns that could access environment.]] - rationale - gateway/security/env_guard.py
+- [[Check if command execution should be allowed.      Args         cmd Command to]] - rationale - gateway/security/env_guard.py
+- [[Check if command execution should be blocked to prevent environment leakage.]] - rationale - gateway/security/env_guard.py
+- [[Check if file access should be blocked to prevent environment leakage.]] - rationale - gateway/security/env_guard.py
+- [[Detected environment variable leakage.]] - rationale - gateway/security/env_guard.py
+- [[EnvironmentLeakage]] - code - gateway/security/env_guard.py
+- [[Get the global environment guard instance.]] - rationale - gateway/security/env_guard.py
+- [[Record a detected environment leakage.]] - rationale - gateway/security/env_guard.py
+- [[Scrub API keys and sensitive patterns from text output.      Args         text]] - rationale - gateway/security/env_guard.py
+- [[Scrub environment variables and API keys from command output.          Args]] - rationale - gateway/security/env_guard.py
+- [[TestCheckCommand]] - code - gateway/tests/test_env_guard.py
+- [[TestScrubOutput]] - code - gateway/tests/test_env_guard.py
+- [[check_command()]] - code - gateway/security/env_guard.py
+- [[env_guard.py]] - code - gateway/security/env_guard.py
+- [[get_env_guard()]] - code - gateway/security/env_guard.py
+- [[scrub_output()]] - code - gateway/security/env_guard.py
+- [[test_env_guard.py]] - code - gateway/tests/test_env_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,3 +54,13 @@ members: 43
 TABLE source_file, type FROM #community/Community_145
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 8 edges to [[_COMMUNITY_Community 278]]
+
+## Top bridge nodes
+- [[._record_leakage()]] - degree 6, connects to 1 community
+- [[env_guard.py]] - degree 5, connects to 1 community
+- [[.check_command_execution()]] - degree 5, connects to 1 community
+- [[.scrub_command_output()]] - degree 4, connects to 1 community
+- [[get_env_guard()]] - degree 4, connects to 1 community

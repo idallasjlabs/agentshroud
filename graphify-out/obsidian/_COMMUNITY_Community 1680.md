@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_184]] - document - docker/config/hermes/skills/i-sad/README.md
-- [[Related Skills_126]] - document - docker/config/hermes/skills/i-sad/README.md
-- [[System Audit Documentation_2]] - document - docker/config/hermes/skills/i-sad/README.md
-- [[Usage_142]] - document - docker/config/hermes/skills/i-sad/README.md
-- [[hermesskillsi-sadREADME]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[Purpose_64]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[README_69]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[Related Skills_85]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[System Audit Documentation_1]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[Usage_87]] - document - docker/config/hermes/skills/i-sad/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,4 +25,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[System Audit Documentation_2]] - degree 5, connects to 1 community
+- [[System Audit Documentation_1]] - degree 5, connects to 1 community

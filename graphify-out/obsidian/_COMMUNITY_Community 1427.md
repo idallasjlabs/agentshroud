@@ -13,9 +13,9 @@ members: 8
 - [[COPILOT_CLI_SETUP]] - document - .github/COPILOT_CLI_SETUP.md
 - [[GitHub Copilot CLI Setup Guide]] - document - .github/COPILOT_CLI_SETUP.md
 - [[MCP Server Integration]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Overview_5]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Overview_3]] - document - .github/COPILOT_CLI_SETUP.md
 - [[Questions]] - document - .github/COPILOT_CLI_SETUP.md
-- [[References_1]] - document - .github/COPILOT_CLI_SETUP.md
+- [[References]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1408
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_default_deny()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_exception_fails_secure()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_no_session_manager_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_other_user_under_users_base_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_own_workspace_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_owner_bypass()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_users_heuristic_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestIsPathAllowedForUser]] - code - gateway/tests/test_middleware_coverage.py
+- [[Key Output]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[Purpose_175]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[Related Notes_15]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[Responsibilities_58]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[proxy_status.py_2]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[proxy_status.py_1]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +21,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1408
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 585]]
-
-## Top bridge nodes
-- [[TestIsPathAllowedForUser]] - degree 8, connects to 1 community

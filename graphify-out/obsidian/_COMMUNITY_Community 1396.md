@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1396
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_actual_base64()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_all_lowercase_not_base64()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_non_base64_chars()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_short_string_not_base64()]] - code - gateway/tests/test_url_analyzer.py
-- [[Heuristic does this string look like base64-encoded data]] - rationale - gateway/proxy/url_analyzer.py
-- [[Test the _looks_like_base64 helper.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[TestBase64Heuristic]] - code - gateway/tests/test_url_analyzer.py
-- [[_looks_like_base64()]] - code - gateway/proxy/url_analyzer.py
+- [[._fake_run()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_curl_failure_raises_instead_of_returning_no_tags()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_fetches_through_curl_with_a_bounded_time()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_ipv4_retry_attempts_pass_dash_4_to_curl()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[2026-10-23 on marvin every Python HTTPS read to hub.docker.com hung     (Homebr]] - rationale - gateway/tests/test_discover_upstream_versions.py
+- [[TestFetchDockerhubTagsUsesCurl]] - code - gateway/tests/test_discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1248]]
-- 2 edges to [[_COMMUNITY_Community 1093]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[_looks_like_base64()]] - degree 8, connects to 2 communities
-- [[TestBase64Heuristic]] - degree 6, connects to 1 community
+- [[TestFetchDockerhubTagsUsesCurl]] - degree 6, connects to 1 community

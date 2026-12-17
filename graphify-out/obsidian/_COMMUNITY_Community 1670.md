@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1670
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[GSDE&G Development Master Checklist (MC)_1]] - document - docker/config/hermes/skills/i-mc/README.md
-- [[Purpose_120]] - document - docker/config/hermes/skills/i-mc/README.md
-- [[Related Skills_50]] - document - docker/config/hermes/skills/i-mc/README.md
-- [[Usage_60]] - document - docker/config/hermes/skills/i-mc/README.md
-- [[hermesskillsi-mcREADME]] - document - docker/config/hermes/skills/i-mc/README.md
+- [[_json_escape()_1]] - code - docker/scripts/agentshroud-ssh-write-file.sh
+- [[_read_token_file()_1]] - code - docker/scripts/agentshroud-ssh-write-file.sh
+- [[agentshroud-ssh-write-file.sh]] - code - docker/scripts/agentshroud-ssh-write-file.sh
+- [[agentshroud-ssh-write-file.sh script]] - code - docker/scripts/agentshroud-ssh-write-file.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Community 1569
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Database Files]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Purpose_67]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Related Notes_31]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[WAL Mode]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Where Used]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[aiosqlite_1]] - document - docs/vault/05 - Dependencies/aiosqlite.md
+- [[PATH_11]] - code - scripts/sunday-upgrade.sh
+- [[SUNDAY_SESSION_ID]] - code - scripts/sunday-upgrade.sh
+- [[_check_dialog()]] - code - scripts/sunday-upgrade.sh
+- [[_notify_on_exit()]] - code - scripts/sunday-upgrade.sh
+- [[_other_run_live()]] - code - scripts/sunday-upgrade.sh
+- [[_return_to_main()]] - code - scripts/sunday-upgrade.sh
+- [[_session_guard()]] - code - scripts/sunday-upgrade.sh
+- [[_switch_to_main()]] - code - scripts/sunday-upgrade.sh
+- [[sunday-upgrade.sh]] - code - scripts/sunday-upgrade.sh
+- [[sunday-upgrade.sh script]] - code - scripts/sunday-upgrade.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +25,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1569
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 3]]
-
-## Top bridge nodes
-- [[aiosqlite_1]] - degree 6, connects to 1 community

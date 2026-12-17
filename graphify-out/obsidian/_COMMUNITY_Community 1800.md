@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1800
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.agentsagentsi-unit-tdd]] - document - .agents/agents/i-unit-tdd.md
-- [[Playbook_7]] - document - .agents/agents/i-unit-tdd.md
-- [[Testing types owned (priority order)_7]] - document - .agents/agents/i-unit-tdd.md
-- [[i-unit-tdd — Unit-level TDD owner (implement)]] - document - .agents/agents/i-unit-tdd.md
+- [[Skill agile_3]] - document - .github/agents/i-agile.agent.md
+- [[i-agile.agent]] - document - .github/agents/i-agile.agent.md
 
 ## Live Query (requires Dataview plugin)
 

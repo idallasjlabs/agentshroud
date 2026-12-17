@@ -57,10 +57,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1363]]
 - 1 edge to [[_COMMUNITY_Community 1656]]
-- 1 edge to [[_COMMUNITY_Community 1811]]
 - 1 edge to [[_COMMUNITY_Community 682]]
+- 1 edge to [[_COMMUNITY_Community 1811]]
+- 1 edge to [[_COMMUNITY_Community 1363]]
 
 ## Top bridge nodes
 - [[AgentShroud Agentic OS]] - degree 18, connects to 4 communities

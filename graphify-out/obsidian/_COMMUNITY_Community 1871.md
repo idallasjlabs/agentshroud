@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1871
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_cross_context_injection_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[E2E-04 ContextGuard detects session-level injection in multi-turn context.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Injecting a system-level override via a follow-up message is blocked.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E04ContextGuardBlocking]] - code - gateway/tests/test_e2e_watchtower.py
+- [[_sunday_pid_running()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_close_leaking_lazydocker()]] - code - scripts/lib/sunday-scan.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 519]]
+- 2 edges to [[_COMMUNITY_Community 129]]
 
 ## Top bridge nodes
-- [[TestE2E04ContextGuardBlocking]] - degree 3, connects to 1 community
-- [[.test_cross_context_injection_blocked()]] - degree 3, connects to 1 community
+- [[_sunday_pid_running()]] - degree 2, connects to 1 community
+- [[sunday_close_leaking_lazydocker()]] - degree 2, connects to 1 community

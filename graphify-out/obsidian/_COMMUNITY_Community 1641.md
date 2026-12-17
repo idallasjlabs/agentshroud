@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1641
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Mode B — Comprehensive review sweep_1]] - document - .agents/skills/i-odev/references/mode-b-sweep.md
-- [[Step 1 — One branch + worktree for the whole sweep_1]] - document - .agents/skills/i-odev/references/mode-b-sweep.md
-- [[Step 2 — Work through directories one at a time_1]] - document - .agents/skills/i-odev/references/mode-b-sweep.md
-- [[Step 3 — After the last directory (or a natural stopping point)_1]] - document - .agents/skills/i-odev/references/mode-b-sweep.md
-- [[i-odevreferencesmode-b-sweep]] - document - .agents/skills/i-odev/references/mode-b-sweep.md
+- [[Playbook_26]] - document - .omp/agents/i-integration-qa.md
+- [[Testing types owned (priority order)_26]] - document - .omp/agents/i-integration-qa.md
+- [[i-integration-qa — Integration and regression QA (PRCI)_3]] - document - .omp/agents/i-integration-qa.md
+- [[i-integration-qa_2]] - document - .omp/agents/i-integration-qa.md
 
 ## Live Query (requires Dataview plugin)
 

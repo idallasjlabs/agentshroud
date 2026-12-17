@@ -1,11 +1,11 @@
 ---
 type: community
-members: 44
+members: 38
 ---
 
 # Community 139
 
-**Members:** 44 nodes
+**Members:** 38 nodes
 
 ## Members
 - [[._call()]] - code - gateway/tests/test_generate_cve_page.py
@@ -32,24 +32,18 @@ members: 44
 - [[.test_under_review_in_heading_not_all_mitigated()]] - code - gateway/tests/test_generate_cve_page.py
 - [[.test_under_review_none_cvss_renders_dash()]] - code - gateway/tests/test_generate_cve_page.py
 - [[.test_zero_cves()]] - code - gateway/tests/test_generate_cve_page.py
-- [[Path_19]] - code
+- [[Path_34]] - code - gateway/tests/test_generate_cve_page.py
 - [[Return the generate-cve-page module (already loaded above).]] - rationale - gateway/tests/test_generate_cve_page.py
 - [[TestBuildHeading]] - code - gateway/tests/test_generate_cve_page.py
 - [[TestBuildTable]] - code - gateway/tests/test_generate_cve_page.py
 - [[TestGenerate]] - code - gateway/tests/test_generate_cve_page.py
-- [[Tests for scriptsgenerate-cve-page.py — M7 Hermes CVE section. Covers -…]] - rationale - gateway/tests/test_generate_cve_page.py
 - [[When list_cve_agents is not available, OpenClaw section is still generated.]] - rationale - gateway/tests/test_generate_cve_page.py
-- [[When some advisories are under_review the heading is honest, NOT 'all…]] - rationale - gateway/tests/test_generate_cve_page.py
+- [[When some advisories are under_review the heading is honest, NOT 'all mitigated']] - rationale - gateway/tests/test_generate_cve_page.py
 - [[Write a fake index.html, invoke generate(), return updated HTML.]] - rationale - gateway/tests/test_generate_cve_page.py
 - [[_build_heading returns correct H2 text and sentinel markers.]] - rationale - gateway/tests/test_generate_cve_page.py
 - [[_build_table returns correct sentinel markers and unique element ids.]] - rationale - gateway/tests/test_generate_cve_page.py
 - [[_get_mod()]] - code - gateway/tests/test_generate_cve_page.py
 - [[_make_cve()]] - code - gateway/tests/test_generate_cve_page.py
-- [[fake_get_summary()]] - code - gateway/tests/test_generate_cve_page.py
-- [[fake_list_cve_agents()]] - code - gateway/tests/test_generate_cve_page.py
-- [[fake_resolve()]] - code - gateway/tests/test_generate_cve_page.py
-- [[fake_resolve()_1]] - code - gateway/tests/test_generate_cve_page.py
-- [[fake_resolve_registries()]] - code - gateway/tests/test_generate_cve_page.py
 - [[generate() rewrites index.html with correct sections for both agents.]] - rationale - gateway/tests/test_generate_cve_page.py
 - [[test_generate_cve_page.py]] - code - gateway/tests/test_generate_cve_page.py
 

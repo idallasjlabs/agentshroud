@@ -1,53 +1,47 @@
 ---
 type: community
-members: 40
+members: 34
 ---
 
 # Community 183
 
-**Members:** 40 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[.test_compact_timestamp_normalised_to_iso()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_containerized_compose_equivalents()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_containerized_compose_internal_network()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_containerized_no_compose_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_containerized_no_cosign_no_pipeline_evidence()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_containerized_pipeline_evidence_full()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_cosign_with_runtime_verification()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_cosign_with_wired_verifier_module()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_critical_and_warning_statuses()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_empty_sbom_scores_two()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_falco_no_proc_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_falco_running_detected()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_falco_zombie_only_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_full_daemon_json()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_full_stack_scores_five()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_garbage_timestamp_falls_back_to_mtime()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_gates_pass_with_full_evidence()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_gates_zero_affected_domains()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_icc_disabled_with_validator()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_icc_only()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_invalid_json_returns_empty()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_no_cosign_outside_container_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_not_containerized_no_config_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_not_run()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_reads_daemon_json()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_sbom_with_packages_trivy_branches()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_secrets_path_is_file_iterdir_error()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_wazuh_agent_absent()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_wazuh_agent_detected()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestDaemonConfigReader]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestDockerDaemonConfig]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestImageSigningProvenance]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestMandatoryGates]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestNetworkSegmentation]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestOpenscapSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestProcScans]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestSecretsManagement]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestSupplyChain_1]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[Write a file under the sandbox root, creating parents.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[_w()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_advisory_without_a_fixed_in_is_not_claimed_remediable()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[.test_downstream_build_suffix_on_the_pin_is_ignored()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[.test_empty_registry_is_a_no_op_plan()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[.test_max_target_caps_the_bump()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[.test_no_upgrade_needed_yields_no_target()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[.test_only_under_review_entries_are_considered()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[.test_picks_minimum_version_clearing_every_remediable_advisory()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[.test_plan_is_serialisable_for_the_unattended_audit_trail()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[.test_real_registry_plan_is_internally_consistent()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[.test_separates_advisories_already_fixed_at_the_current_pin()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[.test_unparseable_fixed_in_is_treated_as_not_remediable()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[2026.7.1-2' is AgentShroud's own rebuild counter, not upstream semver.]] - rationale - gateway/tests/test_auto_remediate_cves.py
+- [[Already-triaged entries are somebody's assessed verdict — a version         bump]] - rationale - gateway/tests/test_auto_remediate_cves.py
+- [[An operator may cap how far forward an unattended job may jump.]] - rationale - gateway/tests/test_auto_remediate_cves.py
+- [[Minimal registry entry shaped like agent_cve_registry.py's dicts.]] - rationale - gateway/tests/test_auto_remediate_cves.py
+- [[No upstream fix means no version bump can honestly clear it.]] - rationale - gateway/tests/test_auto_remediate_cves.py
+- [[Parse a dotted numeric version to a comparable tuple.      A trailing ``-N`` on]] - rationale - scripts/auto_remediate_cves.py
+- [[Sanity-check the planner against the real committed registry.]] - rationale - gateway/tests/test_auto_remediate_cves.py
+- [[TestPlanAgainstRealRegistry]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[TestPlanRemediation]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[Tests for scriptsauto_remediate_cves.py — automated CVE remediation planning.]] - rationale - gateway/tests/test_auto_remediate_cves.py
+- [[The planner decides WHAT bump remediates WHICH advisories.]] - rationale - gateway/tests/test_auto_remediate_cves.py
+- [[Work out the minimum version bump that remediates the most advisories.      Only]] - rationale - scripts/auto_remediate_cves.py
+- [[_AGENT_CVE_REGISTRIES]] - code - gateway/security/agent_cve_registry.py
+- [[_HERMES_CVE_REGISTRY]] - code - gateway/security/agent_cve_registry.py
+- [[_OPENCLAW_CVE_REGISTRY]] - code - gateway/security/agent_cve_registry.py
+- [[_entry()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[fixed_in = pin means the vulnerable code is not present at all.          These]] - rationale - gateway/tests/test_auto_remediate_cves.py
+- [[parse_version()]] - code - scripts/auto_remediate_cves.py
+- [[plan_remediation()]] - code - scripts/auto_remediate_cves.py
+- [[test_auto_remediate_cves.py]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[test_auto_remediate_cves.py (CVE remediation planner tests)]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[test_no_entry_id_looks_like_a_cve]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_real_registry_plan_is_internally_consistent]] - code - gateway/tests/test_auto_remediate_cves.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,26 +51,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 220]]
-- 7 edges to [[_COMMUNITY_Community 667]]
-- 5 edges to [[_COMMUNITY_Community 1416]]
-- 4 edges to [[_COMMUNITY_Community 1600]]
-- 3 edges to [[_COMMUNITY_Community 1750]]
-- 3 edges to [[_COMMUNITY_Community 1751]]
-- 2 edges to [[_COMMUNITY_Community 1106]]
-- 2 edges to [[_COMMUNITY_Community 1749]]
-- 2 edges to [[_COMMUNITY_Community 1877]]
-- 2 edges to [[_COMMUNITY_Community 1878]]
-- 1 edge to [[_COMMUNITY_Community 1748]]
-- 1 edge to [[_COMMUNITY_Community 1752]]
-- 1 edge to [[_COMMUNITY_Community 1875]]
-- 1 edge to [[_COMMUNITY_Community 1876]]
-- 1 edge to [[_COMMUNITY_Community 1879]]
-- 1 edge to [[_COMMUNITY_Community 1880]]
+- 7 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[_w()]] - degree 73, connects to 16 communities
-- [[TestDockerDaemonConfig]] - degree 6, connects to 1 community
-- [[TestImageSigningProvenance]] - degree 6, connects to 1 community
-- [[TestProcScans]] - degree 6, connects to 1 community
-- [[TestOpenscapSummary]] - degree 5, connects to 1 community
+- [[plan_remediation()]] - degree 19, connects to 1 community
+- [[test_auto_remediate_cves.py]] - degree 5, connects to 1 community
+- [[.test_real_registry_plan_is_internally_consistent()]] - degree 3, connects to 1 community
+- [[parse_version()]] - degree 3, connects to 1 community
+- [[_AGENT_CVE_REGISTRIES]] - degree 3, connects to 1 community

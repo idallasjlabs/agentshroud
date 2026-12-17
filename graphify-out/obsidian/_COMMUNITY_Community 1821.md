@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1821
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[maximum_3]] - code - config/inbound-edge/schema.json
-- [[minimum_2]] - code - config/inbound-edge/schema.json
-- [[per_vendor_per_minute]] - code - config/inbound-edge/schema.json
-- [[type_31]] - code - config/inbound-edge/schema.json
+- [[Skill sdlc_3]] - document - .github/agents/i-sdlc.agent.md
+- [[i-sdlc.agent]] - document - .github/agents/i-sdlc.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1821
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 736]]
-
-## Top bridge nodes
-- [[per_vendor_per_minute]] - degree 4, connects to 1 community

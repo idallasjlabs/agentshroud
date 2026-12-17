@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1403
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_aws_key_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_clean_content_passes()_1]] - code - gateway/tests/test_credential_injector.py
-- [[.test_github_token_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_jwt_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_leak_detection_disabled()_1]] - code - gateway/tests/test_credential_injector.py
-- [[.test_openai_key_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_slack_token_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[TestLeakDetection]] - code - gateway/tests/test_credential_injector.py
+- [[._json_resp()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_403_without_token_still_raises()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_other_http_errors_are_not_retried()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_token_refused_retries_public_endpoint_without_token()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[TestFetch]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[aquasecuritytrivy 403s the Actions token but serves the public feed.]] - rationale - gateway/tests/test_sync_cve_registry_ghsa.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +23,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1494]]
+- 4 edges to [[_COMMUNITY_Community 455]]
+- 1 edge to [[_COMMUNITY_Community 988]]
+- 1 edge to [[_COMMUNITY_Community 519]]
 
 ## Top bridge nodes
-- [[TestLeakDetection]] - degree 8, connects to 1 community
+- [[TestFetch]] - degree 6, connects to 2 communities
+- [[.test_token_refused_retries_public_endpoint_without_token()]] - degree 3, connects to 1 community
+- [[._json_resp()]] - degree 2, connects to 1 community
+- [[.test_403_without_token_still_raises()]] - degree 2, connects to 1 community
+- [[.test_other_http_errors_are_not_retried()]] - degree 2, connects to 1 community

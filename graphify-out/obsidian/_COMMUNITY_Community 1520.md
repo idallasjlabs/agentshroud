@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1520
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.ompagentsi-cr]] - document - .omp/agents/i-cr.md
-- [[Feedback Guidelines_5]] - document - .omp/agents/i-cr.md
-- [[Output Format_68]] - document - .omp/agents/i-cr.md
-- [[Production-Specific Review Checks_5]] - document - .omp/agents/i-cr.md
-- [[Review Principles_5]] - document - .omp/agents/i-cr.md
-- [[Role_125]] - document - .omp/agents/i-cr.md
-- [[Skill Code Review (CR)_5]] - document - .omp/agents/i-cr.md
+- [[Manual Update Process]] - document - docs/setup/setup-guide.md
+- [[Rollback If Needed]] - document - docs/setup/setup-guide.md
+- [[Update AgentShroud]] - document - docs/setup/setup-guide.md
+- [[Update OpenClaw]] - document - docs/setup/setup-guide.md
+- [[Updating]] - document - docs/setup/setup-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +20,9 @@ members: 7
 TABLE source_file, type FROM #community/Community_1520
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1147]]
+
+## Top bridge nodes
+- [[Updating]] - degree 5, connects to 1 community

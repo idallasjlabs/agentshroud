@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1701
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Oracle — Feedback Analyst_10]] - document - docker/config/openclaw/skills/i-oracle/README.md
-- [[Purpose_141]] - document - docker/config/openclaw/skills/i-oracle/README.md
-- [[Related Skills_71]] - document - docker/config/openclaw/skills/i-oracle/README.md
-- [[Usage_81]] - document - docker/config/openclaw/skills/i-oracle/README.md
-- [[openclawskillsi-oracleREADME]] - document - docker/config/openclaw/skills/i-oracle/README.md
+- [[Bot Account (You Do This Manually)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Clone Repo on Pi]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 3 GitHub Setup]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Repo Access]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1701
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 514]]
+
+## Top bridge nodes
+- [[Phase 3 GitHub Setup]] - degree 4, connects to 1 community

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1678
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Pull Request Generator (PR)_1]] - document - docker/config/hermes/skills/i-pr/README.md
-- [[Purpose_128]] - document - docker/config/hermes/skills/i-pr/README.md
-- [[Related Skills_58]] - document - docker/config/hermes/skills/i-pr/README.md
-- [[Usage_68]] - document - docker/config/hermes/skills/i-pr/README.md
-- [[hermesskillsi-prREADME]] - document - docker/config/hermes/skills/i-pr/README.md
+- [[._cleanup_old_denied_requests()]] - code - gateway/security/approval_hardening.py
+- [[.record_denied_request()]] - code - gateway/security/approval_hardening.py
+- [[Clean up old denied requests beyond cooldown period.]] - rationale - gateway/security/approval_hardening.py
+- [[Record a denied request for cooldown tracking.]] - rationale - gateway/security/approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,12 @@ members: 5
 TABLE source_file, type FROM #community/Community_1678
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 367]]
+- 1 edge to [[_COMMUNITY_Community 272]]
+
+## Top bridge nodes
+- [[.record_denied_request()]] - degree 5, connects to 3 communities
+- [[._cleanup_old_denied_requests()]] - degree 3, connects to 1 community

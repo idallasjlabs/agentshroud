@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1704
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Incident Response (INCIDENT)_2]] - document - docker/config/openclaw/skills/i-production/README.md
-- [[Purpose_144]] - document - docker/config/openclaw/skills/i-production/README.md
-- [[Related Skills_74]] - document - docker/config/openclaw/skills/i-production/README.md
-- [[Usage_84]] - document - docker/config/openclaw/skills/i-production/README.md
-- [[openclawskillsi-productionREADME]] - document - docker/config/openclaw/skills/i-production/README.md
+- [[Auto-Detection]] - document - docs/setup/setup-guide.md
+- [[Default Configuration]] - document - docs/setup/setup-guide.md
+- [[Multi-Instance Setup]] - document - docs/setup/setup-guide.md
+- [[Step 5 Configure Ports]] - document - docs/setup/setup-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1704
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 917]]
+
+## Top bridge nodes
+- [[Step 5 Configure Ports]] - degree 4, connects to 1 community

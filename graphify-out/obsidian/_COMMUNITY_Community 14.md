@@ -1,152 +1,135 @@
 ---
 type: community
-members: 139
+members: 122
 ---
 
 # Community 14
 
-**Members:** 139 nodes
+**Members:** 122 nodes
 
 ## Members
-- [[.body_not_empty()]] - code - gateway/ingest_api/models.py
-- [[.content_not_empty()]] - code - gateway/ingest_api/models.py
-- [[.filter()]] - code - gateway/ingest_api/lifespan.py
-- [[.path_not_empty()]] - code - gateway/ingest_api/models.py
-- [[.subject_not_empty()]] - code - gateway/ingest_api/models.py
-- [[.test_chat_console_script_uses_repo_relative_exec()]] - code - gateway/tests/test_config_validation.py
-- [[.test_compose_sets_nemotron_local_model_overrides()]] - code - gateway/tests/test_config_validation.py
-- [[.test_empty_content_rejected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_file_exists()]] - code - gateway/tests/test_config_validation.py
-- [[.test_gateway_yaml_ssh_hosts_cover_all_lab_hosts()]] - code - gateway/tests/test_config_validation.py
-- [[.test_hermes_dashboard_insecure_optin_is_loopback_bounded()]] - code - gateway/tests/test_config_validation.py
-- [[.test_hermes_dockerfile_installs_xxd()]] - code - gateway/tests/test_config_validation.py
-- [[.test_hermes_openai_api_key_wired_via_secret()]] - code - gateway/tests/test_config_validation.py
-- [[.test_hermes_soul_documents_ssh_hosts()]] - code - gateway/tests/test_config_validation.py
-- [[.test_hermes_soul_has_no_refuse_directive()]] - code - gateway/tests/test_config_validation.py
-- [[.test_hermes_startup_telegram_calls_use_system_header()]] - code - gateway/tests/test_config_validation.py
-- [[.test_init_config_skips_anthropic_auth_seed_for_local_model()]] - code - gateway/tests/test_config_validation.py
-- [[.test_invalid_router_url_rejected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_invalid_source_rejected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_invalid_target_url_rejected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_lifespan_op_prewarm_guarded_against_pytest()]] - code - gateway/tests/test_config_validation.py
-- [[.test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise()]] - code - gateway/tests/test_config_validation.py
-- [[.test_main_compose_sets_openclaw_bind_lan_default()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_defaults_to_qwen_local_model()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_script_emits_per_chat_group_agents()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_script_recovers_corrupt_json()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_script_removes_legacy_gateway_model_key()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_script_seeds_group_allowlist()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_script_sets_control_ui_allowed_origins()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_script_uses_multi_group_allowlist_var()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_soul_has_no_refuse_directive()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_ssh_config_allows_all_lab_hosts()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_version_pin_is_consistent_across_bot_images()]] - code - gateway/tests/test_config_validation.py
-- [[.test_patch_slack_sdk_pong_patch_is_idempotent()]] - code - gateway/tests/test_config_validation.py
-- [[.test_proxy_allowed_network_default_includes_current_subnets()]] - code - gateway/tests/test_config_validation.py
-- [[.test_router_url_must_be_localhost_or_openclaw()]] - code - gateway/tests/test_config_validation.py
-- [[.test_start_control_center_script_uses_repo_relative_exec()]] - code - gateway/tests/test_config_validation.py
-- [[.test_startup_notifications_use_minimal_message_format()]] - code - gateway/tests/test_config_validation.py
-- [[.test_startup_notifications_wait_for_runtime_readiness()]] - code - gateway/tests/test_config_validation.py
-- [[.test_startup_online_notice_sent_only_after_readiness_gate()]] - code - gateway/tests/test_config_validation.py
-- [[.test_startup_script_skips_anthropic_when_local_model_selected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_startup_telegram_calls_use_system_header()]] - code - gateway/tests/test_config_validation.py
-- [[.test_startup_wrapper_defaults_openclaw_bind_to_loopback()]] - code - gateway/tests/test_config_validation.py
-- [[.test_switch_model_script_exists_with_supported_targets()]] - code - gateway/tests/test_config_validation.py
-- [[.test_switch_model_script_uses_current_target_syntax()]] - code - gateway/tests/test_config_validation.py
-- [[.test_valid_forward_request()]] - code - gateway/tests/test_config_validation.py
-- [[.test_valid_router_url_accepted()]] - code - gateway/tests/test_config_validation.py
-- [[.validate_base64()]] - code - gateway/ingest_api/models.py
-- [[.validate_source()]] - code - gateway/ingest_api/models.py
-- [[An empty share-sheet payload is rejected before it reaches the pipeline.]] - rationale - gateway/tests/test_security.py
-- [[Auth dependency that uses the app state config._2]] - rationale - gateway/ingest_api/routes/forward.py
-- [[AuthRequired_3]] - code
-- [[BaseModel_9]] - code
-- [[Bot startup should not load Anthropic secrets when Ollama local model is…]] - rationale - gateway/tests/test_config_validation.py
-- [[Chat console launcher should be robust to current working directory.]] - rationale - gateway/tests/test_config_validation.py
-- [[Control center launcher should be robust to current working directory.]] - rationale - gateway/tests/test_config_validation.py
-- [[Email send gateway (P3 channel ownership). The bot submits email send requests…]] - rationale - gateway/ingest_api/routes/forward.py
-- [[EmailSendRequest]] - code - gateway/ingest_api/models.py
-- [[Every content_type an iOS Shortcut can emit is accepted with source=shortcut. -…]] - rationale - gateway/tests/test_security.py
-- [[Everything the post-routing forwarding steps (blocking or streaming) need, once…]] - rationale - gateway/ingest_api/routes/forward.py
-- [[ForwardRequest]] - code - gateway/ingest_api/models.py
-- [[GatewayConfig validation behavior.]] - rationale - gateway/tests/test_config_validation.py
-- [[HERMES_DASHBOARD_INSECURE may only be enabled with a loopback-only host…]] - rationale - gateway/tests/test_config_validation.py
-- [[Hermes Dockerfile must install xxd — terminal_tool hex dumps fail without it.]] - rationale - gateway/tests/test_config_validation.py
-- [[Hermes SOUL.md must document all three lab hosts and the gateway sshexec…]] - rationale - gateway/tests/test_config_validation.py
-- [[Hermes SOUL.md must instruct the agent never to issue a blanket 'cannot…]] - rationale - gateway/tests/test_config_validation.py
-- [[Hermes must receive OPENAI_API_KEY from the shared openai_api_key Docker…]] - rationale - gateway/tests/test_config_validation.py
-- [[Hermes startup notifications must use X-AgentShroud-System 1 (bypasses content…]] - rationale - gateway/tests/test_config_validation.py
-- [[Init config should seed auth profiles for cloud providers and Ollama in local…]] - rationale - gateway/tests/test_config_validation.py
-- [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Lifespan filter should suppress repeated malformed HTTP warning noise.]] - rationale - gateway/tests/test_config_validation.py
-- [[LogRecord]] - code
-- [[Main compose stack should expose a single model-mode switch with localcloud…]] - rationale - gateway/tests/test_config_validation.py
-- [[Main ingest endpoint Receives data from iOS Shortcuts, browser extension, or…]] - rationale - gateway/ingest_api/routes/forward.py
-- [[Model switch helper should support local and major cloud providers.]] - rationale - gateway/tests/test_config_validation.py
-- [[Online notice must appear after readiness probes to avoid premature status…]] - rationale - gateway/tests/test_config_validation.py
-- [[OpenClaw SOUL.md must carry the same 'never blanket-refuse cannot connect'…]] - rationale - gateway/tests/test_config_validation.py
-- [[OpenClaw patch script should default to local Ollama but keep API adapter…]] - rationale - gateway/tests/test_config_validation.py
-- [[OpenClaw's SSH client config must have Host blocks for all three lab hosts.…]] - rationale - gateway/tests/test_config_validation.py
-- [[OpenClaw's bot Dockerfile must pin via the shared ARG OPENCLAW_VERSION (backed…]] - rationale - gateway/tests/test_config_validation.py
-- [[Operator guidance should use valid switch_model target syntax (no legacy cloud…]] - rationale - gateway/tests/test_config_validation.py
-- [[OwnerEmailRequest]] - code - gateway/ingest_api/routes/forward.py
-- [[Primary compose stack should bind OpenClaw gateway to lan by default for host…]] - rationale - gateway/tests/test_config_validation.py
-- [[Proxy CIDR fallback should include current 10.254 ranges plus legacy…]] - rationale - gateway/tests/test_config_validation.py
-- [[Request_7]] - code
-- [[Request to forward content through the gateway Received from iOS Shortcuts,…]] - rationale - gateway/ingest_api/models.py
-- [[Request to send an email through the gateway (P3 channel ownership). The bot…]] - rationale - gateway/ingest_api/models.py
-- [[Request to write file content to an allowlisted SSH host. Unlike…]] - rationale - gateway/ingest_api/models.py
-- [[Return True if the email address is on the pre-approved recipient list.]] - rationale - gateway/ingest_api/routes/forward.py
-- [[SSHWriteFileRequest]] - code - gateway/ingest_api/models.py
-- [[Send an email to the owner without exposing the recipient address in the…]] - rationale - gateway/ingest_api/routes/forward.py
-- [[Startup notification Telegram calls should be marked as system-originated.]] - rationale - gateway/tests/test_config_validation.py
-- [[Startup script should verify Telegrammodel readiness before sending online…]] - rationale - gateway/tests/test_config_validation.py
-- [[Startup wrapper should default OpenClaw bind to loopback unless explicitly…]] - rationale - gateway/tests/test_config_validation.py
-- [[Startupshutdown notifications should use minimal, non-identifying text.]] - rationale - gateway/tests/test_config_validation.py
-- [[Streaming variant of forward for OpenAI-compat agents (Hermes). Same inbound…]] - rationale - gateway/ingest_api/routes/forward.py
-- [[Suppress noisy uvicorn warning spam for malformed probe traffic.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Target resolution + P1 middleware + inbound security pipeline — shared by the…]] - rationale - gateway/ingest_api/routes/forward.py
-- [[Telegram inbound webhook (P3 channel ownership). All Telegram messages…]] - rationale - gateway/ingest_api/routes/forward.py
-- [[Test all valid sources are accepted]] - rationale - gateway/tests/test_security.py
-- [[Test that empty content is rejected]] - rationale - gateway/tests/test_security.py
-- [[Test that invalid source is rejected]] - rationale - gateway/tests/test_security.py
-- [[TestAllExampleConfigsExist]] - code - gateway/tests/test_config_validation.py
-- [[TestConfigValidation]] - code - gateway/tests/test_config_validation.py
-- [[The 1Password prewarm thread must never spawn real op subprocesses under pytest.]] - rationale - gateway/tests/test_config_validation.py
-- [[The iOSmacOS Shortcuts source value ('shortcut') is on the allowlist.]] - rationale - gateway/tests/test_security.py
-- [[Verify all referenced example configs exist.]] - rationale - gateway/tests/test_config_validation.py
-- [[_DropInvalidHTTPRequestFilter]] - code - gateway/ingest_api/lifespan.py
-- [[_InboundResult]] - code - gateway/ingest_api/routes/forward.py
-- [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
-- [[_is_email_recipient_allowed()]] - code - gateway/ingest_api/routes/forward.py
-- [[_process_inbound()]] - code - gateway/ingest_api/routes/forward.py
-- [[agentshroud.yaml must define all three lab hosts in ssh.hosts as agentshroud-…]] - rationale - gateway/tests/test_config_validation.py
-- [[apply-patches.js must create per-chat group-{chatId} agents for the approval…]] - rationale - gateway/tests/test_config_validation.py
-- [[apply-patches.js must reference AGENTSHROUD_GROUP_CHAT_IDS (multi-group).…]] - rationale - gateway/tests/test_config_validation.py
-- [[auth_dep()_2]] - code - gateway/ingest_api/routes/forward.py
-- [[content_type is a closed Literal set; a shortcut cannot invent new types.]] - rationale - gateway/tests/test_security.py
-- [[email_send()]] - code - gateway/ingest_api/routes/forward.py
-- [[email_send_owner()]] - code - gateway/ingest_api/routes/forward.py
-- [[field_validator_2]] - code
-- [[forward_content()]] - code - gateway/ingest_api/routes/forward.py
-- [[forward_content_stream()]] - code - gateway/ingest_api/routes/forward.py
-- [[openclaw init patch script must quarantine malformed JSON instead of exiting.]] - rationale - gateway/tests/test_config_validation.py
-- [[openclaw init patch script must remove unsupported gateway.model key.]] - rationale - gateway/tests/test_config_validation.py
-- [[openclaw init patch script must seed Telegram group allowlist when policy is…]] - rationale - gateway/tests/test_config_validation.py
-- [[openclaw init patch script must seed control UI origins for non-loopback bind.]] - rationale - gateway/tests/test_config_validation.py
-- [[parametrize_3]] - code
-- [[parametrize_22]] - code
-- [[patch-slack-sdk.sh must stay quiet when the pong patch is already applied. The…]] - rationale - gateway/tests/test_config_validation.py
-- [[post_6]] - code
-- [[telegram_webhook()]] - code - gateway/ingest_api/routes/forward.py
-- [[test_config_validation.py]] - code - gateway/tests/test_config_validation.py
-- [[test_empty_content_rejection()]] - code - gateway/tests/test_security.py
-- [[test_invalid_source_rejection()]] - code - gateway/tests/test_security.py
-- [[test_shortcut_content_types_accepted()]] - code - gateway/tests/test_security.py
-- [[test_shortcut_empty_content_rejected()]] - code - gateway/tests/test_security.py
-- [[test_shortcut_rejects_unknown_content_type()]] - code - gateway/tests/test_security.py
-- [[test_shortcut_source_accepted()]] - code - gateway/tests/test_security.py
-- [[test_valid_sources()]] - code - gateway/tests/test_security.py
+- [[.__init__()_90]] - code - gateway/security/egress_approval.py
+- [[._append_decision()]] - code - gateway/security/egress_approval.py
+- [[._assess_risk()]] - code - gateway/security/egress_approval.py
+- [[._check_existing_rule()]] - code - gateway/security/egress_approval.py
+- [[._load_rules()]] - code - gateway/security/egress_approval.py
+- [[._rule_to_dict()]] - code - gateway/security/egress_approval.py
+- [[._save_rules()]] - code - gateway/security/egress_approval.py
+- [[.add_rule()]] - code - gateway/security/egress_approval.py
+- [[.approval_queue()]] - code - gateway/tests/test_egress_approval.py
+- [[.approve()]] - code - gateway/security/egress_approval.py
+- [[.cleanup_expired()_2]] - code - gateway/security/egress_approval.py
+- [[.deny()]] - code - gateway/security/egress_approval.py
+- [[.from_dict()_6]] - code - gateway/security/egress_approval.py
+- [[.get_all_rules()]] - code - gateway/security/egress_approval.py
+- [[.get_decision_log()]] - code - gateway/security/egress_approval.py
+- [[.get_emergency_status()]] - code - gateway/security/egress_approval.py
+- [[.get_pending_requests()]] - code - gateway/security/egress_approval.py
+- [[.log_external_decision()]] - code - gateway/security/egress_approval.py
+- [[.matches()]] - code - gateway/security/egress_approval.py
+- [[.mock_app_state()]] - code - gateway/tests/test_egress_approval.py
+- [[.preload_permanent_rules()]] - code - gateway/security/egress_approval.py
+- [[.remove_rule()]] - code - gateway/security/egress_approval.py
+- [[.request_approval()]] - code - gateway/security/egress_approval.py
+- [[.revoke_decision()]] - code - gateway/security/egress_approval.py
+- [[.set_emergency_block_all()]] - code - gateway/security/egress_approval.py
+- [[.set_event_bus()_1]] - code - gateway/security/egress_approval.py
+- [[.temp_rules_file()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_add_egress_rule_endpoint()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_allowlist_persistence()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_approval_flow_once()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_approval_flow_permanent()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_approval_flow_session()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_approve_endpoint_logic()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_cleanup_expired_requests()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_denial_flow()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_deny_endpoint_logic()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_denylist_persistence()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_emergency_block_all_denies_requests()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_existing_rule_bypass()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_get_egress_rules_endpoint()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_log_external_decision_basic()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_log_external_decision_cap()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_log_external_decision_different_agent_same_domain()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_log_external_decision_throttle_same_agent_domain()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_pending_requests_endpoint()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_remove_egress_rule_endpoint()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_risk_assessment_green()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_risk_assessment_red()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_risk_assessment_yellow()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_rule_management()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_session_rules_not_persisted()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_timeout_behavior()]] - code - gateway/tests/test_egress_approval.py
+- [[.to_dict()_8]] - code - gateway/security/egress_approval.py
+- [[Add or modify an egress rule.          Args             domain Target domain]] - rationale - gateway/security/egress_approval.py
+- [[Append an entry to the capped decision audit log (CC-40).]] - rationale - gateway/security/egress_approval.py
+- [[Approval modes for rules.]] - rationale - gateway/security/egress_approval.py
+- [[ApprovalMode]] - code - gateway/security/egress_approval.py
+- [[Approve a pending egress request.          Args             request_id ID of r]] - rationale - gateway/security/egress_approval.py
+- [[Assess risk level for a domainport combination.          Returns             R]] - rationale - gateway/security/egress_approval.py
+- [[Check if domain matches an existing rule.]] - rationale - gateway/security/egress_approval.py
+- [[Create EgressApprovalQueue instance for testing.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Create temporary rules file for testing.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Decision log is capped at 500 entries.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Defines who an egress rule applies to.      kind values       all   — applies]] - rationale - gateway/security/egress_approval.py
+- [[Deny a pending egress request.          Args             request_id ID of requ]] - rationale - gateway/security/egress_approval.py
+- [[Different agent_ids for the same domain each produce their own log entry.]] - rationale - gateway/tests/test_egress_approval.py
+- [[EgressApprovalQueue]] - code - gateway/security/egress_approval.py
+- [[EgressRequest]] - code - gateway/security/egress_approval.py
+- [[EgressRule]] - code - gateway/security/egress_approval.py
+- [[EgressScope]] - code - gateway/security/egress_approval.py
+- [[Emergency block-all should deny all new approval requests.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Enabledisable emergency global egress deny.]] - rationale - gateway/security/egress_approval.py
+- [[Get all rules (permanent and session) with scope information.]] - rationale - gateway/security/egress_approval.py
+- [[Get emergency block-all state.]] - rationale - gateway/security/egress_approval.py
+- [[Get list of pending approval requests.]] - rationale - gateway/security/egress_approval.py
+- [[Initialize the approval queue.          Args             rules_file Path to pe]] - rationale - gateway/security/egress_approval.py
+- [[Load rules from persistent storage.]] - rationale - gateway/security/egress_approval.py
+- [[Log an automatic allowdeny from EgressFilter.check() (non-interactive).]] - rationale - gateway/security/egress_approval.py
+- [[Mock app_state with egress approval queue.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Pre-approve known service domains at startup without interactive prompts.]] - rationale - gateway/security/egress_approval.py
+- [[Public risk assessment helper for managementAPI surfaces.]] - rationale - gateway/security/egress_approval.py
+- [[Remove an egress rule.          Args             domain Domain to remove rule]] - rationale - gateway/security/egress_approval.py
+- [[Remove expired session rules and timed-out requests.]] - rationale - gateway/security/egress_approval.py
+- [[Represents a pending egress approval request.]] - rationale - gateway/security/egress_approval.py
+- [[Represents an egress allowdeny rule.]] - rationale - gateway/security/egress_approval.py
+- [[Request approval for egress to a domainport.          Args             domain]] - rationale - gateway/security/egress_approval.py
+- [[Return True if this scope applies to the given user context.]] - rationale - gateway/security/egress_approval.py
+- [[Return recent approvaldenial decisions (CC-40).]] - rationale - gateway/security/egress_approval.py
+- [[Revoke an active rule associated with a decision log entry (CC-40).]] - rationale - gateway/security/egress_approval.py
+- [[Risk assessment levels for egress requests.]] - rationale - gateway/security/egress_approval.py
+- [[RiskLevel_3]] - code - gateway/security/egress_approval.py
+- [[Save rules to persistent storage.]] - rationale - gateway/security/egress_approval.py
+- [[Second call within 1 hour for the same (agent_id, domain) is suppressed.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Set optional event bus for approval telemetry.]] - rationale - gateway/security/egress_approval.py
+- [[Test DELETE manageegressrules{domain} endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test GET manageegresspending endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test GET manageegressrules endpoint.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test POST manageegressapprove{request_id} endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test POST manageegressdeny{request_id} endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test POST manageegressrules endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test adding and removing rules.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test approval flow with one-time approval.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test approval flow with permanent rule creation.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test approval flow with session rule creation.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test cleanup of expired pending requests.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test denial flow with rule creation.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test request timeout behavior.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test risk assessment for high-risk targets.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test risk assessment for known-safe domains.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test risk assessment for unknown domains on standard ports.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test suite for EgressApprovalQueue functionality.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test suite for egress approval API endpoints.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test that allowlist rules are persisted to disk.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test that denylist rules are persisted to disk.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test that existing rules bypass the approval queue.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test that session rules are not persisted to disk.]] - rationale - gateway/tests/test_egress_approval.py
+- [[TestEgressApprovalAPI]] - code - gateway/tests/test_egress_approval.py
+- [[TestEgressApprovalQueue]] - code - gateway/tests/test_egress_approval.py
+- [[Thread-safe asyncio queue for managing egress approval requests.      Features]] - rationale - gateway/security/egress_approval.py
+- [[egress_approval.py]] - code - gateway/security/egress_approval.py
+- [[log_external_decision appends an entry to the decision log.]] - rationale - gateway/tests/test_egress_approval.py
+- [[test_egress_approval.py]] - code - gateway/tests/test_egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -156,20 +139,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 1]]
-- 18 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 93]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 181]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 432]]
-- 1 edge to [[_COMMUNITY_Community 429]]
-- 1 edge to [[_COMMUNITY_Community 359]]
+- 8 edges to [[_COMMUNITY_Community 301]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[ForwardRequest]] - degree 42, connects to 5 communities
-- [[email_send()]] - degree 11, connects to 3 communities
-- [[forward_content()]] - degree 10, connects to 3 communities
-- [[forward_content_stream()]] - degree 10, connects to 3 communities
-- [[_process_inbound()]] - degree 9, connects to 3 communities
+- [[ApprovalMode]] - degree 31, connects to 7 communities
+- [[egress_approval.py]] - degree 10, connects to 3 communities
+- [[EgressApprovalQueue]] - degree 31, connects to 2 communities
+- [[TestEgressApprovalAPI]] - degree 15, connects to 2 communities
+- [[.request_approval()]] - degree 7, connects to 2 communities

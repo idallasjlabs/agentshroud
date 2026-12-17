@@ -1,55 +1,52 @@
 ---
 type: community
-members: 42
+members: 39
 ---
 
 # Community 152
 
-**Members:** 42 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[1. What Needs to WRITE]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[2. What Needs to PERSIST]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[3. What's System-Level]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Current Configuration Status]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Current Features Write Requirements]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Current Recommendation]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Currently Documented]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[DEVELOPMENT_WORKFLOW_READ_ONLY]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Development Mode Script]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Development Workflow]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Development Workflow Read-Only Filesystem Strategy]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Emergency Rollback]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature 1Password Integration]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature Gateway (FastAPI)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature Kill Switch (Phase 3B)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature OpenSCAP Scanning (Phase 3A)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature SSH Proxy (Phase 4)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature SecureBrowser (Playwright)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature iCloudGmail Services]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[For Each New Feature, Document]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Functional Testing (Read-Only Mode)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[If Any Test Fails]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Lockdown Procedure]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Phase A Development Mode (Current)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Phase B Compatibility Testing]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Phase C Production Lockdown]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Planned Features Write Requirements]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Potentially Needed (Discovered During Testing)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Pre-Lockdown Checklist]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Read-Only Compatibility Checklist]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Step 1 Add Feature (read_only false)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Step 2 Document Write Paths]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Step 3 Test Read-Only Compatibility]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Step 4 Add Missing Mounts]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Step 5 Verify OS Immutability]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Step 6 Revert to Development if Needed]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Summary_29]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Testing Procedure Read-Only Lockdown]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[The Challenge]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Three-Phase Approach]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[What's Currently Writable (Development Mode)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Write Paths Inventory]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[.__call__()_12]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[.__init__()_191]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[Records requests; serves op-proxy secrets then a scripted Jira response.]] - rationale - gateway/tests/test_jira_dev_ticket.py
+- [[_MockTransport]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[_load_module()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_basic_auth_header_is_base64_email_colon_token()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_basic_auth_header_rejects_empty()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_comment_payload_is_valid_adf_doc()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_comment_payload_never_empty()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_comment_url_rejects_empty_issue_key()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_comment_url_targets_arbitrary_issue()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_create_issue_payload_full()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_create_issue_payload_minimal()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_create_issue_payload_rejects_missing_project()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_create_issue_payload_rejects_missing_summary()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_find_transition_id_matches_destination_status_name()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_find_transition_id_matches_transition_name()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_find_transition_id_returns_none_when_no_match()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_issue_url_rejects_empty_cloud_id()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_issue_url_targets_cloud_id_gateway()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_jira_dev_ticket.py]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_op_proxy_request_has_bearer_and_system_header()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_op_refs_target_the_atlassian_item()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_resolve_cloud_id_parses_response()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_resolve_cloud_id_raises_on_non_200()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_resolve_cloud_id_raises_when_field_missing()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_run_aborts_without_gateway_token()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_run_comment_posts_to_correct_issue()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_run_create_posts_issue_with_basic_auth()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_run_create_with_labels_and_parent()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_run_returns_1_on_jira_rejection()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_run_returns_1_when_op_proxy_denies()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_run_transition_applies_matching_transition()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_run_transition_fails_when_no_matching_transition()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_tenant_info_url_accepts_full_https_domain()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_tenant_info_url_rejects_empty_domain()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_tenant_info_url_targets_edge_endpoint()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_transitions_url_rejects_empty_issue_key()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[test_transitions_url_targets_arbitrary_issue()]] - code - gateway/tests/test_jira_dev_ticket.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,9 +54,3 @@ members: 42
 TABLE source_file, type FROM #community/Community_152
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 508]]
-
-## Top bridge nodes
-- [[DEVELOPMENT_WORKFLOW_READ_ONLY]] - degree 2, connects to 1 community

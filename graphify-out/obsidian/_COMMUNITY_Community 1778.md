@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 1778
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[PYTHONPATH]] - code - scripts/smoke.d/test-skills-sync.sh
-- [[SKILLGUARD_TEST_DEST_ROOT]] - code - scripts/smoke.d/test-skills-sync.sh
-- [[check()_5]] - code - scripts/smoke.d/test-skills-sync.sh
-- [[test-skills-sync.sh]] - code - scripts/smoke.d/test-skills-sync.sh
-- [[test-skills-sync.sh script]] - code - scripts/smoke.d/test-skills-sync.sh
+- [[Skill bdd]] - document - .agents/agents/i-bdd.md
+- [[i-bdd]] - document - .agents/agents/i-bdd.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1846
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[confirm()]] - code - docker/scripts/killswitch.sh
-- [[killswitch.sh]] - code - docker/scripts/killswitch.sh
-- [[killswitch.sh script]] - code - docker/scripts/killswitch.sh
-- [[usage()_3]] - code - docker/scripts/killswitch.sh
+- [[Skill scrum_2]] - document - .cursor/agents/i-scrum.md
+- [[i-scrum_1]] - document - .cursor/agents/i-scrum.md
 
 ## Live Query (requires Dataview plugin)
 

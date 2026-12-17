@@ -10,8 +10,8 @@ members: 5
 ## Members
 - [[Advisory Collaborators (Brett, Chris, Gabriel, TJ)]] - concept - docs/TEAM.md
 - [[Collaborator Session Isolation (blocked functionsskills)]] - concept - docs/claude-security-audit-prompt.md
-- [[Collaborators]] - document - docs/setup-slack.md
-- [[Collaborators_1]] - document - docs/setup-telegram.md
+- [[Collaborators_1]] - document - docs/setup-slack.md
+- [[Collaborators_2]] - document - docs/setup-telegram.md
 - [[Steve Hay — Collaborator (Telegram ID 8279589982)]] - concept - docs/TEAM.md
 
 ## Live Query (requires Dataview plugin)
@@ -27,6 +27,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 1383]]
 
 ## Top bridge nodes
-- [[Collaborators]] - degree 3, connects to 1 community
-- [[Collaborators_1]] - degree 2, connects to 1 community
+- [[Collaborators_1]] - degree 3, connects to 1 community
+- [[Collaborators_2]] - degree 2, connects to 1 community
 - [[Steve Hay — Collaborator (Telegram ID 8279589982)]] - degree 2, connects to 1 community

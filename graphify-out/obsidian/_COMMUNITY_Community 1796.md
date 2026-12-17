@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1796
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.agentsagentsi-release-gate]] - document - .agents/agents/i-release-gate.md
-- [[Playbook_3]] - document - .agents/agents/i-release-gate.md
-- [[Testing types owned (priority order)_3]] - document - .agents/agents/i-release-gate.md
-- [[i-release-gate — Release gate and operational readiness (release  post-deploy)]] - document - .agents/agents/i-release-gate.md
+- [[Skill sdlc]] - document - .agents/agents/i-sdlc.md
+- [[i-sdlc]] - document - .agents/agents/i-sdlc.md
 
 ## Live Query (requires Dataview plugin)
 

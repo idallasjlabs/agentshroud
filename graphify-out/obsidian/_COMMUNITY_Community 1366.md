@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1366
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Development Scripts]] - document - scripts/README.md
-- [[Development Setup]] - document - CONTRIBUTING.md
-- [[Implementation Status_2]] - document - scripts/README.md
-- [[Maintenance Scripts]] - document - scripts/README.md
-- [[Scripts (to be implemented throughout development)]] - document - scripts/README.md
-- [[Security Scripts]] - document - scripts/README.md
-- [[Utility Scripts]] - document - scripts/README.md
-- [[scriptsREADME]] - document - scripts/README.md
+- [[appendLog()_2]] - code - docker/config/openclaw/skills/i-browser/browse.js
+- [[browse.js_2]] - code - docker/config/openclaw/skills/i-browser/browse.js
+- [[browserFetch()_2]] - code - docker/config/openclaw/skills/i-browser/browse.js
+- [[fs_3]] - code - docker/config/openclaw/skills/i-browser/browse.js
+- [[path_3]] - code - docker/config/openclaw/skills/i-browser/browse.js
+- [[{ chromium }_2]] - code - docker/config/openclaw/skills/i-browser/browse.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +21,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1366
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1289]]
-
-## Top bridge nodes
-- [[Development Setup]] - degree 2, connects to 1 community

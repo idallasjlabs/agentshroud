@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1663
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[additionalProperties_4]] - code - config/inbound-edge/schema.json
-- [[enum_3]] - code - config/inbound-edge/schema.json
-- [[maxProperties]] - code - config/inbound-edge/schema.json
-- [[tools_1]] - code - config/inbound-edge/schema.json
-- [[type_28]] - code - config/inbound-edge/schema.json
+- [[.send_request()]] - code - gateway/proxy/mcp_proxy.py
+- [[.start()_1]] - code - gateway/proxy/mcp_proxy.py
+- [[Send a JSON-RPC request and read the response.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Start the MCP server process.]] - rationale - gateway/proxy/mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 784]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 299]]
 
 ## Top bridge nodes
-- [[tools_1]] - degree 4, connects to 1 community
+- [[.send_request()]] - degree 4, connects to 2 communities
+- [[.start()_1]] - degree 3, connects to 1 community

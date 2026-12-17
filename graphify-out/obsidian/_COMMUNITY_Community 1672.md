@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1672
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
-- [[Purpose_122]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
-- [[Related Skills_52]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
-- [[Usage_62]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
-- [[hermesskillsi-mcpm-aws-profileREADME]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
+- [[find-sessions.sh]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
+- [[find-sessions.sh script]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
+- [[list_sessions()]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
+- [[usage()_6]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
 
 ## Live Query (requires Dataview plugin)
 

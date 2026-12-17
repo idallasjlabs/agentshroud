@@ -9,8 +9,8 @@ members: 4
 
 ## Members
 - [[Brand Color]] - document - branding/INDEX.md
-- [[Documentation_4]] - document - branding/INDEX.md
-- [[Logo Files_1]] - document - branding/INDEX.md
+- [[Documentation_2]] - document - branding/INDEX.md
+- [[Logo Files]] - document - branding/INDEX.md
 - [[🎨 Quick Access]] - document - branding/INDEX.md
 
 ## Live Query (requires Dataview plugin)

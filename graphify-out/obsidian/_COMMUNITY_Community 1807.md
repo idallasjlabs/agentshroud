@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1807
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Owned testing types_5]] - document - .agents/skills/i-system-nfr/SKILL.md
-- [[Skill System and non-functional testing (Pre-release)]] - document - .agents/skills/i-system-nfr/SKILL.md
-- [[Steps_5]] - document - .agents/skills/i-system-nfr/SKILL.md
-- [[i-system-nfrSKILL]] - document - .agents/skills/i-system-nfr/SKILL.md
+- [[Skill devsecops_3]] - document - .github/agents/i-devsecops.agent.md
+- [[i-devsecops.agent]] - document - .github/agents/i-devsecops.agent.md
 
 ## Live Query (requires Dataview plugin)
 

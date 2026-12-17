@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1833
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[For git commit hook]] - document - docker/config/hermes/skills/graphify/references/hooks.md
-- [[For native CLAUDE.md integration]] - document - docker/config/hermes/skills/graphify/references/hooks.md
-- [[graphify reference commit hook and native CLAUDE.md integration]] - document - docker/config/hermes/skills/graphify/references/hooks.md
-- [[hermesskillsgraphifyreferenceshooks]] - document - docker/config/hermes/skills/graphify/references/hooks.md
+- [[Skill bdd_2]] - document - .cursor/agents/i-bdd.md
+- [[i-bdd_1]] - document - .cursor/agents/i-bdd.md
 
 ## Live Query (requires Dataview plugin)
 

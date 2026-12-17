@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1738
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.to_dict()_7]] - code - gateway/security/soc_correlation.py
-- [[Any_28]] - code
-- [[CorrelationSummary]] - code - gateway/security/soc_correlation.py
-- [[SOC correlation helpers. Builds a compact cross-signal security view by…]] - rationale - gateway/security/soc_correlation.py
-- [[soc_correlation.py]] - code - gateway/security/soc_correlation.py
+- [[Quick start_1]] - document - skills/openclaw/nano-pdf/SKILL.md
+- [[SKILL_227]] - document - skills/openclaw/nano-pdf/SKILL.md
+- [[nano-pdf]] - document - skills/openclaw/nano-pdf/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +18,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1738
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 8]]
-
-## Top bridge nodes
-- [[CorrelationSummary]] - degree 3, connects to 1 community
-- [[soc_correlation.py]] - degree 3, connects to 1 community

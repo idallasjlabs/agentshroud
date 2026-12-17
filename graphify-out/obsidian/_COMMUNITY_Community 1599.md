@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1599
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[._state()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_findings_and_denials_penalised()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_heavy_findings_clamp_to_red_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_stats_exception_defaults_to_zero_denials()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_unknown_bot_clean_score()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestComputeBotScorecard]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[Playbook_10]] - document - .cursor/agents/i-integration-qa.md
+- [[Testing types owned (priority order)_10]] - document - .cursor/agents/i-integration-qa.md
+- [[i-integration-qa — Integration and regression QA (PRCI)_1]] - document - .cursor/agents/i-integration-qa.md
+- [[i-integration-qa_1]] - document - .cursor/agents/i-integration-qa.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1599
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 220]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-
-## Top bridge nodes
-- [[TestComputeBotScorecard]] - degree 6, connects to 1 community
-- [[._state()]] - degree 5, connects to 1 community

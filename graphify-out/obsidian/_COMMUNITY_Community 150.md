@@ -1,56 +1,52 @@
 ---
 type: community
-members: 43
+members: 39
 ---
 
 # Community 150
 
-**Members:** 43 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[Approval required but none granted]] - document - skills/custom/securebrowser/README.md
-- [[Browser timeout_1]] - document - skills/custom/securebrowser/README.md
-- [[CAPTCHA detected_1]] - document - skills/custom/securebrowser/README.md
-- [[Credential extraction blocked]] - document - skills/custom/securebrowser/README.md
-- [[URL not in allowlist_1]] - document - skills/custom/securebrowser/README.md
-- [[1. Verify Installation]] - document - skills/custom/securebrowser/README.md
-- [[2. Configure Allowlist]] - document - skills/custom/securebrowser/README.md
-- [[3. Test Navigation]] - document - skills/custom/securebrowser/README.md
-- [[Approval Workflow]] - document - skills/custom/securebrowser/README.md
-- [[Audit Trail]] - document - skills/custom/securebrowser/README.md
-- [[CLI Reference]] - document - skills/custom/securebrowser/README.md
-- [[Click]] - document - skills/custom/securebrowser/README.md
-- [[Configuration_8]] - document - skills/custom/securebrowser/README.md
-- [[Example 1 Simple Navigation]] - document - skills/custom/securebrowser/README.md
-- [[Example 2 Fill Form (Non-Sensitive)]] - document - skills/custom/securebrowser/README.md
-- [[Example 3 Fill Password (Sensitive)]] - document - skills/custom/securebrowser/README.md
-- [[Example 4 Handle CAPTCHA]] - document - skills/custom/securebrowser/README.md
-- [[Extract]] - document - skills/custom/securebrowser/README.md
-- [[Fill Field]] - document - skills/custom/securebrowser/README.md
-- [[Full Configuration Example]] - document - skills/custom/securebrowser/README.md
-- [[Integration_2]] - document - skills/custom/securebrowser/README.md
-- [[Key Features_2]] - document - skills/custom/securebrowser/README.md
-- [[License_2]] - document - skills/custom/securebrowser/README.md
-- [[Limitations_1]] - document - skills/custom/securebrowser/README.md
-- [[Navigate]] - document - skills/custom/securebrowser/README.md
-- [[Overview_7]] - document - skills/custom/securebrowser/README.md
-- [[Publishing to ClawHub]] - document - skills/custom/securebrowser/README.md
-- [[Quick Start_1]] - document - skills/custom/securebrowser/README.md
-- [[Risk Classification]] - document - skills/custom/securebrowser/README.md
-- [[Screenshot]] - document - skills/custom/securebrowser/README.md
-- [[SecureBrowser Skill]] - document - skills/custom/securebrowser/README.md
-- [[Security Guarantees_1]] - document - skills/custom/securebrowser/README.md
-- [[Security Model]] - document - skills/custom/securebrowser/README.md
-- [[Step 1 Package Skill]] - document - skills/custom/securebrowser/README.md
-- [[Step 2 Test Locally]] - document - skills/custom/securebrowser/README.md
-- [[Step 3 Publish]] - document - skills/custom/securebrowser/README.md
-- [[Support]] - document - skills/custom/securebrowser/README.md
-- [[Troubleshooting_11]] - document - skills/custom/securebrowser/README.md
-- [[URL Access Control_1]] - document - skills/custom/securebrowser/README.md
-- [[Usage Examples_1]] - document - skills/custom/securebrowser/README.md
-- [[With 1Password]] - document - skills/custom/securebrowser/README.md
-- [[With AgentShroud Gateway]] - document - skills/custom/securebrowser/README.md
-- [[securebrowserREADME]] - document - skills/custom/securebrowser/README.md
+- [[608 follow-up the vault key reaches the gateway only as a Docker secret.]] - rationale - gateway/tests/test_docker_compose.py
+- [[.compose()]] - code - gateway/tests/test_docker_compose.py
+- [[.compose()_1]] - code - gateway/tests/test_docker_compose.py
+- [[.compose()_2]] - code - gateway/tests/test_docker_compose.py
+- [[.test_asb_seeds_and_overrides_the_secret()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_file_exists_and_parses()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_has_healthcheck()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_has_logging_config()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_has_pids_limit()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_has_ports()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_has_resource_limits()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_has_tmpfs()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_mounts_the_secret_and_has_no_key_env()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_no_new_privileges()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_ports_bound_to_localhost()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_read_only()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_has_at_least_one_service()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_has_gateway_service()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_has_gateway_service()_1]] - code - gateway/tests/test_docker_compose.py
+- [[.test_has_services_key()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_has_volume_definitions()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_has_volumes()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_healthcheck_has_interval()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_setup_secrets_defines_the_secret()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_valid_yaml()]] - code - gateway/tests/test_docker_compose.py
+- [[All compose files should be valid YAML.]] - rationale - gateway/tests/test_docker_compose.py
+- [[Load a docker-compose YAML file.]] - rationale - gateway/tests/test_docker_compose.py
+- [[Load raw text of a compose file.]] - rationale - gateway/tests/test_docker_compose.py
+- [[TestAllComposeFilesValid]] - code - gateway/tests/test_docker_compose.py
+- [[TestDockerComposeMain]] - code - gateway/tests/test_docker_compose.py
+- [[TestMinimalCompose]] - code - gateway/tests/test_docker_compose.py
+- [[TestObsidianKeySecret]] - code - gateway/tests/test_docker_compose.py
+- [[TestProductionCompose]] - code - gateway/tests/test_docker_compose.py
+- [[Validate dockerdocker-compose.yml (main compose).]] - rationale - gateway/tests/test_docker_compose.py
+- [[Validate examplesdocker-compose.minimal.yml.]] - rationale - gateway/tests/test_docker_compose.py
+- [[Validate examplesdocker-compose.production.yml.]] - rationale - gateway/tests/test_docker_compose.py
+- [[_load_compose()]] - code - gateway/tests/test_docker_compose.py
+- [[_load_compose_raw()]] - code - gateway/tests/test_docker_compose.py
+- [[test_docker_compose.py]] - code - gateway/tests/test_docker_compose.py
 
 ## Live Query (requires Dataview plugin)
 

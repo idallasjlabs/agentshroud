@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 1777
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[check()_4]] - code - scripts/smoke.d/test-container-runtime.sh
-- [[make_fake_bin()]] - code - scripts/smoke.d/test-container-runtime.sh
-- [[run_detect()]] - code - scripts/smoke.d/test-container-runtime.sh
-- [[test-container-runtime.sh]] - code - scripts/smoke.d/test-container-runtime.sh
-- [[test-container-runtime.sh script]] - code - scripts/smoke.d/test-container-runtime.sh
+- [[Skill architecture-review]] - document - .agents/agents/i-architecture-review.md
+- [[i-architecture-review]] - document - .agents/agents/i-architecture-review.md
 
 ## Live Query (requires Dataview plugin)
 

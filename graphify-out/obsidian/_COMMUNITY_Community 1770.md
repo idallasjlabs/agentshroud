@@ -12,7 +12,7 @@ members: 5
 - [[Permission denied]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
 - [[Skill validation failed]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
 - [[clawhub command not found]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[🆘 Troubleshooting]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[🆘 Troubleshooting_1]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,4 +25,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 962]]
 
 ## Top bridge nodes
-- [[🆘 Troubleshooting]] - degree 5, connects to 1 community
+- [[🆘 Troubleshooting_1]] - degree 5, connects to 1 community

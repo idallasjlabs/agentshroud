@@ -8,11 +8,11 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Acceptance_1]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Intent]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Acceptance_4]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Intent_3]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 - [[Phases]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Source of truth_2]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Tests to add_1]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Source of truth_3]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Tests to add_4]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 - [[Workstream E — Blue + red team security scan, both bots]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 
 ## Live Query (requires Dataview plugin)

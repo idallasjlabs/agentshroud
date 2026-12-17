@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_50]] - document - docker/config/openclaw/skills/i-icloud/README.md
-- [[Related Skills_16]] - document - docker/config/openclaw/skills/i-icloud/README.md
-- [[Usage_17]] - document - docker/config/openclaw/skills/i-icloud/README.md
-- [[iCloud Data Manager (ICLOUD)_1]] - document - docker/config/openclaw/skills/i-icloud/README.md
-- [[openclawskillsi-icloudREADME]] - document - docker/config/openclaw/skills/i-icloud/README.md
+- [[Purpose_87]] - document - docker/config/openclaw/skills/i-icloud/README.md
+- [[README_92]] - document - docker/config/openclaw/skills/i-icloud/README.md
+- [[Related Skills_108]] - document - docker/config/openclaw/skills/i-icloud/README.md
+- [[Usage_112]] - document - docker/config/openclaw/skills/i-icloud/README.md
+- [[iCloud Data Manager (ICLOUD)_2]] - document - docker/config/openclaw/skills/i-icloud/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,4 +25,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[iCloud Data Manager (ICLOUD)_1]] - degree 5, connects to 1 community
+- [[iCloud Data Manager (ICLOUD)_2]] - degree 5, connects to 1 community

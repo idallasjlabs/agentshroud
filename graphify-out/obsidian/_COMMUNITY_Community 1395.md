@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1395
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Globally Denied Command]] - document - docs/vault/07 - Errors & Troubleshooting/SSH Proxy Errors.md
-- [[HTTP 403 — SSH Host Not Allowed]] - document - docs/vault/07 - Errors & Troubleshooting/SSH Proxy Errors.md
-- [[Related Notes_51]] - document - docs/vault/07 - Errors & Troubleshooting/SSH Proxy Errors.md
-- [[SSH Connection Timeout]] - document - docs/vault/07 - Errors & Troubleshooting/SSH Proxy Errors.md
-- [[SSH Key Not Found]] - document - docs/vault/07 - Errors & Troubleshooting/SSH Proxy Errors.md
-- [[SSH Proxy Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/SSH Proxy Errors.md
-- [[SSH Proxy Errors]] - document - docs/vault/07 - Errors & Troubleshooting/SSH Proxy Errors.md
-- [[Session Duration Exceeded]] - document - docs/vault/07 - Errors & Troubleshooting/SSH Proxy Errors.md
+- [[.test_prefers_running_image_over_configured_tag()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_running_image_parses_docker_inspect_stdout()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_running_image_returns_none_on_inspect_failure()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_running_image_returns_none_when_docker_missing()]] - code - gateway/tests/test_daily_cve_report.py
+- [[Regression guard (2026-08-30) the report scanned latest tags         while dep]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[TestRunningImageResolution]] - code - gateway/tests/test_daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +21,12 @@ members: 8
 TABLE source_file, type FROM #community/Community_1395
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+
+## Top bridge nodes
+- [[TestRunningImageResolution]] - degree 5, connects to 1 community
+- [[.test_running_image_parses_docker_inspect_stdout()]] - degree 2, connects to 1 community
+- [[.test_running_image_returns_none_on_inspect_failure()]] - degree 2, connects to 1 community

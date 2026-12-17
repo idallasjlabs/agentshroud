@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1621
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Browser Fetch Skill]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Features_1]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Security_11]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Usage_32]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Use Cases_1]] - document - skills/custom/browser-fetch/SKILL.md
-- [[browser-fetchSKILL]] - document - skills/custom/browser-fetch/SKILL.md
+- [[Owned testing types_1]] - document - .agents/skills/i-data-ai-ot/SKILL.md
+- [[SKILL_21]] - document - .agents/skills/i-data-ai-ot/SKILL.md
+- [[Skill Data, AILLM and OTBESS testing (any stage)]] - document - .agents/skills/i-data-ai-ot/SKILL.md
+- [[Steps_1]] - document - .agents/skills/i-data-ai-ot/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

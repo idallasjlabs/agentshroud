@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1538
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[appendLog()]] - code - .agents/skills/browser/browse.js
-- [[browserbrowse.js]] - code - .agents/skills/browser/browse.js
-- [[browserFetch()]] - code - .agents/skills/browser/browse.js
-- [[fs_2]] - code - .agents/skills/browser/browse.js
-- [[path_2]] - code - .agents/skills/browser/browse.js
-- [[{ chromium }]] - code - .agents/skills/browser/browse.js
+- [[check()_14]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
+- [[count_key()]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
+- [[reconcile_noyaml()]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
+- [[test_hermes_mcp_reconciliation.sh]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
+- [[test_hermes_mcp_reconciliation.sh script]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1611
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[A drop mid-upload must not force a full resend the next connection sends…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_capture_transcribe()]] - code - gateway/tests/test_voice_gateway.py
-- [[_capture_transcribe()_1]] - code - gateway/tests/test_voice_gateway.py
-- [[pcm_chunks must stop growing once _PCM_MAX_BYTES is reached. A device that…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[test_listen_offset_resumes_partial_upload()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_pcm_buffer_bounded()]] - code - gateway/tests/test_voice_gateway.py
+- [[bsp_iot_button_create()_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/bsp/esp-bsp.h
+- [[button_handle_t_2]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/bsp/esp-bsp.h
+- [[esp-bsp.h_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/bsp/esp-bsp.h
+- [[esp_err_t_5]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/bsp/esp-bsp.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1611
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-
-## Top bridge nodes
-- [[test_pcm_buffer_bounded()]] - degree 5, connects to 3 communities
-- [[test_listen_offset_resumes_partial_upload()]] - degree 6, connects to 2 communities

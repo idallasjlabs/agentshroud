@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1842
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[_json_escape()]] - code - docker/scripts/agentshroud-ssh-exec.sh
-- [[_read_token_file()]] - code - docker/scripts/agentshroud-ssh-exec.sh
-- [[agentshroud-ssh-exec.sh]] - code - docker/scripts/agentshroud-ssh-exec.sh
-- [[agentshroud-ssh-exec.sh script]] - code - docker/scripts/agentshroud-ssh-exec.sh
+- [[Skill kaizen_2]] - document - .cursor/agents/i-kaizen.md
+- [[i-kaizen_1]] - document - .cursor/agents/i-kaizen.md
 
 ## Live Query (requires Dataview plugin)
 

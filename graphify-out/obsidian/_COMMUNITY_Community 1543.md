@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1543
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Added_13]] - document - CHANGELOG.md
-- [[Fixed_12]] - document - CHANGELOG.md
-- [[Removed]] - document - CHANGELOG.md
-- [[Security_10]] - document - CHANGELOG.md
-- [[Summary_27]] - document - CHANGELOG.md
-- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - document - CHANGELOG.md
+- [[cleanup()]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[err()_2]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[log()_10]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[test_sunday_upgrade_head_guard.sh]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[test_sunday_upgrade_head_guard.sh script]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,13 +20,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1543
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 532]]
-- 1 edge to [[_COMMUNITY_Community 986]]
-- 1 edge to [[_COMMUNITY_Community 838]]
-- 1 edge to [[_COMMUNITY_Community 912]]
-- 1 edge to [[_COMMUNITY_Community 839]]
-
-## Top bridge nodes
-- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - degree 10, connects to 5 communities

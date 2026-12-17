@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1877
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_empty_files_skipped()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_invalid_then_valid()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_missing_dir_returns_none()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestLoadLatestJson]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[Skill cd_4]] - document - .omp/agents/i-cd.md
+- [[i-cd_2]] - document - .omp/agents/i-cd.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,12 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1877
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 220]]
-
-## Top bridge nodes
-- [[TestLoadLatestJson]] - degree 4, connects to 1 community
-- [[.test_empty_files_skipped()]] - degree 2, connects to 1 community
-- [[.test_invalid_then_valid()]] - degree 2, connects to 1 community

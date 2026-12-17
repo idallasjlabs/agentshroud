@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1519
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.ompagentsi-cicd]] - document - .omp/agents/i-cicd.md
-- [[Deployment Matrix  (Direct to Prod)_6]] - document - .omp/agents/i-cicd.md
-- [[GitHub Actions Best Practices_6]] - document - .omp/agents/i-cicd.md
-- [[Quality Gates  (execution order)_6]] - document - .omp/agents/i-cicd.md
-- [[Review Flags  (block the merge)_6]] - document - .omp/agents/i-cicd.md
-- [[Role_124]] - document - .omp/agents/i-cicd.md
-- [[Skill CICD Pipeline Advisor (CICD)_6]] - document - .omp/agents/i-cicd.md
+- [[Configuration Reference]] - document - docs/setup/setup-guide.md
+- [[Example Configurations_1]] - document - docs/setup/setup-guide.md
+- [[agentshroud.yaml - Main Configuration]] - document - docs/setup/setup-guide.md
+- [[egress-config.yml - Egress Filtering]] - document - docs/setup/setup-guide.md
+- [[mcp-config.yml - MCP Server Registry]] - document - docs/setup/setup-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +20,9 @@ members: 7
 TABLE source_file, type FROM #community/Community_1519
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1147]]
+
+## Top bridge nodes
+- [[Configuration Reference]] - degree 5, connects to 1 community

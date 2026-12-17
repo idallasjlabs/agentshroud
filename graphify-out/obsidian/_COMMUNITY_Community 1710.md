@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1710
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_150]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
-- [[Red Team Adversarial Tester (SEC-OFFENSE)_1]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
-- [[Related Skills_80]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
-- [[Usage_90]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
-- [[openclawskillsi-sec-offenseREADME]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
+- [[fail()_1]] - code - docker/tests/test-op-auth.sh
+- [[pass()_1]] - code - docker/tests/test-op-auth.sh
+- [[test-op-auth.sh]] - code - docker/tests/test-op-auth.sh
+- [[test-op-auth.sh script]] - code - docker/tests/test-op-auth.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1369
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.cursoragentsoracle]] - document - .cursor/agents/oracle.md
-- [[Input Requirements_38]] - document - .cursor/agents/oracle.md
-- [[Oracle — Feedback Analyst_3]] - document - .cursor/agents/oracle.md
-- [[Output Format_53]] - document - .cursor/agents/oracle.md
-- [[Persona_32]] - document - .cursor/agents/oracle.md
-- [[Quality Checklist_38]] - document - .cursor/agents/oracle.md
-- [[Role_103]] - document - .cursor/agents/oracle.md
-- [[System Prompt_32]] - document - .cursor/agents/oracle.md
+- [[Approval Required By]] - document - .github/ISSUE_TEMPLATE/gsd.md
+- [[Blast Radius]] - document - .github/ISSUE_TEMPLATE/gsd.md
+- [[Effort]] - document - .github/ISSUE_TEMPLATE/gsd.md
+- [[Outcome]] - document - .github/ISSUE_TEMPLATE/gsd.md
+- [[Problem]] - document - .github/ISSUE_TEMPLATE/gsd.md
+- [[gsd]] - document - .github/ISSUE_TEMPLATE/gsd.md
 
 ## Live Query (requires Dataview plugin)
 

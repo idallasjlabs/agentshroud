@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1528
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[act()]] - code - scripts/launchd/install.sh
-- [[install.sh script]] - code - scripts/launchd/install.sh
-- [[install_agent()]] - code - scripts/launchd/install.sh
-- [[install_dev_crontab()]] - code - scripts/launchd/install.sh
-- [[launchdinstall.sh]] - code - scripts/launchd/install.sh
-- [[plist_label()]] - code - scripts/launchd/install.sh
-- [[say()]] - code - scripts/launchd/install.sh
+- [[Purpose_35]] - document - .agents/skills/socrates/README.md
+- [[README_35]] - document - .agents/skills/socrates/README.md
+- [[Related Skills_41]] - document - .agents/skills/socrates/README.md
+- [[Socrates — Dialogue Architect_1]] - document - .agents/skills/socrates/README.md
+- [[Usage_41]] - document - .agents/skills/socrates/README.md
 
 ## Live Query (requires Dataview plugin)
 

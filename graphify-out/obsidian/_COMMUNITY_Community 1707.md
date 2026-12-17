@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1707
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_147]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[Related Skills_77]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[System Audit Documentation_1]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[Usage_87]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[openclawskillsi-sadREADME]] - document - docker/config/openclaw/skills/i-sad/README.md
+- [[impact-map.sh]] - code - scripts/testing/impact-map.sh
+- [[impact-map.sh script]] - code - scripts/testing/impact-map.sh
+- [[jarr()]] - code - scripts/testing/impact-map.sh
+- [[list()]] - code - scripts/testing/impact-map.sh
 
 ## Live Query (requires Dataview plugin)
 

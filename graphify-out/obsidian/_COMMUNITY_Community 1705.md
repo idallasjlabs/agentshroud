@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1705
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Production Safety Checklist (PROD-SAFETY)_2]] - document - docker/config/openclaw/skills/i-ps/README.md
-- [[Purpose_145]] - document - docker/config/openclaw/skills/i-ps/README.md
-- [[Related Skills_75]] - document - docker/config/openclaw/skills/i-ps/README.md
-- [[Usage_85]] - document - docker/config/openclaw/skills/i-ps/README.md
-- [[openclawskillsi-psREADME]] - document - docker/config/openclaw/skills/i-ps/README.md
+- [[Option A Docker (Most Common)]] - document - docs/setup/setup-guide.md
+- [[Option B Podman (Red HatEnterprise)]] - document - docs/setup/setup-guide.md
+- [[Option C Apple Containers (macOS 26+)]] - document - docs/setup/setup-guide.md
+- [[Step 2 Choose Your Container Runtime]] - document - docs/setup/setup-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1705
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 917]]
+
+## Top bridge nodes
+- [[Step 2 Choose Your Container Runtime]] - degree 4, connects to 1 community

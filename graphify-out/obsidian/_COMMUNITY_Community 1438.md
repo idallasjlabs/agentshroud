@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1438
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[_assert_blocked()]] - code - scripts/smoke.d/test-edge-isolation.sh
-- [[_connect_probe()]] - code - scripts/smoke.d/test-edge-isolation.sh
-- [[_container_ips()]] - code - scripts/smoke.d/test-edge-isolation.sh
-- [[_http_probe()]] - code - scripts/smoke.d/test-edge-isolation.sh
-- [[_tcp_probe()]] - code - scripts/smoke.d/test-edge-isolation.sh
-- [[check()_2]] - code - scripts/smoke.d/test-edge-isolation.sh
-- [[test-edge-isolation.sh]] - code - scripts/smoke.d/test-edge-isolation.sh
-- [[test-edge-isolation.sh script]] - code - scripts/smoke.d/test-edge-isolation.sh
+- [[MCP Doctor (MCPM-DOCTOR)_1]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
+- [[Purpose_55]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
+- [[README_60]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
+- [[Related Skills_75]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
+- [[Usage_78]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
 
 ## Live Query (requires Dataview plugin)
 

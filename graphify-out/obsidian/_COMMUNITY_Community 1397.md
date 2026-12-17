@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1397
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.__init__()_60]] - code - gateway/security/audit_export.py
-- [[.__init__()_61]] - code - gateway/security/audit_export.py
-- [[._default_jsonld_context()]] - code - gateway/security/audit_export.py
-- [[.export_config()]] - code - gateway/tests/test_audit_export.py
-- [[AuditExportConfig_1]] - code - gateway/security/audit_export.py
-- [[Configuration for audit export functionality.]] - rationale - gateway/security/audit_export.py
-- [[Create test export configuration.]] - rationale - gateway/tests/test_audit_export.py
-- [[Default JSON-LD context for security ontology.]] - rationale - gateway/security/audit_export.py
+- [[.__aenter__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__aexit__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__init__()_166]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.request()_3]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[Stands in for httpx.AsyncClient; records request kwargs.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
+- [[_FakeAsyncClient]] - code - gateway/tests/test_dns_canvas_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +23,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 433]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 541]]
-- 2 edges to [[_COMMUNITY_Community 392]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 1012]]
+- 1 edge to [[_COMMUNITY_Community 671]]
 
 ## Top bridge nodes
-- [[AuditExportConfig_1]] - degree 10, connects to 3 communities
-- [[.export_config()]] - degree 4, connects to 2 communities
-- [[.__init__()_61]] - degree 3, connects to 2 communities
+- [[_FakeAsyncClient]] - degree 8, connects to 3 communities

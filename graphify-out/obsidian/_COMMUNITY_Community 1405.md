@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1405
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_forward_middleware_allowed()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_forward_middleware_blocking()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_forward_middleware_error_handling()]] - code - gateway/tests/test_main_endpoints.py
-- [[Test forward endpoint with middleware integration.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[Test that middleware allows requests when they pass checks.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[Test that middleware can block requests with HTTP 403.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[Test that middleware errors cause requests to be blocked.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[TestForwardEndpoint]] - code - gateway/tests/test_main_endpoints.py
+- [[._fake_urlopen_factory()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_long_poll_timeout_remains_60s()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_non_long_poll_timeout_is_15s()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Return a urlopen mock that records the timeout kwarg and succeeds.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[getUpdates must use a 60s urlopen timeout so the long-poll is not aborted early.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[sendMessage and similar calls must use a 15s urlopen timeout.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +23,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[.test_forward_middleware_blocking()]] - degree 5, connects to 3 communities
-- [[TestForwardEndpoint]] - degree 6, connects to 2 communities
-- [[.test_forward_middleware_error_handling()]] - degree 4, connects to 2 communities
+- [[.test_non_long_poll_timeout_is_15s()]] - degree 5, connects to 3 communities
+- [[.test_long_poll_timeout_remains_60s()]] - degree 5, connects to 3 communities
+- [[._fake_urlopen_factory()]] - degree 4, connects to 1 community

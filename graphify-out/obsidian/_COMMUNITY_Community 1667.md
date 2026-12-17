@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Browser — Secure Browser Automation]] - document - docker/config/hermes/skills/i-browser/README.md
+- [[Browser — Secure Browser Automation_7]] - document - docker/config/hermes/skills/i-browser/README.md
 - [[Purpose_41]] - document - docker/config/hermes/skills/i-browser/README.md
-- [[Related Skills_7]] - document - docker/config/hermes/skills/i-browser/README.md
-- [[Usage_8]] - document - docker/config/hermes/skills/i-browser/README.md
-- [[hermesskillsi-browserREADME]] - document - docker/config/hermes/skills/i-browser/README.md
+- [[README_46]] - document - docker/config/hermes/skills/i-browser/README.md
+- [[Related Skills_59]] - document - docker/config/hermes/skills/i-browser/README.md
+- [[Usage_62]] - document - docker/config/hermes/skills/i-browser/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1584
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_has_timestamp()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_invalid_version_format()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_valid_version()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[Perform a security review before version change. Checks - Known CVEs for the…]] - rationale - gateway/tools/agentshroud_manager.py
-- [[TestSecurityReview]] - code - gateway/tests/test_agentshroud_manager.py
-- [[security_review()]] - code - gateway/tools/agentshroud_manager.py
+- [[Playbook_3]] - document - .agents/agents/i-release-gate.md
+- [[Testing types owned (priority order)_3]] - document - .agents/agents/i-release-gate.md
+- [[i-release-gate — Release gate and operational readiness (release  post-deploy)]] - document - .agents/agents/i-release-gate.md
+- [[i-release-gate]] - document - .agents/agents/i-release-gate.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,14 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1584
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1235]]
-- 2 edges to [[_COMMUNITY_Community 1024]]
-- 1 edge to [[_COMMUNITY_Community 753]]
-- 1 edge to [[_COMMUNITY_Community 1583]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-
-## Top bridge nodes
-- [[security_review()]] - degree 11, connects to 5 communities
-- [[TestSecurityReview]] - degree 4, connects to 1 community

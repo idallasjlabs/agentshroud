@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1606
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_egress_callback_applies_queue_decision()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Telegram egress inline callback should update egress approval queue.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[answer_callback()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[approve()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[deny()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[handle_callback()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Current Status_2]] - document - docs/data/README.md
+- [[Data Documentation]] - document - docs/data/README.md
+- [[Planned Documents_1]] - document - docs/data/README.md
+- [[README_119]] - document - docs/data/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1606
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-
-## Top bridge nodes
-- [[.test_egress_callback_applies_queue_decision()]] - degree 8, connects to 3 communities

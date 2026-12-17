@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1866
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[._teams_config()]] - code - gateway/proxy/telegram_proxy.py
-- [[.is_group_admin()_2]] - code - gateway/soc/auth.py
-- [[Check group admin status via TeamsConfig if available.]] - rationale - gateway/soc/auth.py
-- [[Return TeamsConfig from app_state if available.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Gemini CLI]] - document - skills/openclaw/gemini/SKILL.md
+- [[SKILL_216]] - document - skills/openclaw/gemini/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,11 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1866
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-
-## Top bridge nodes
-- [[._teams_config()]] - degree 3, connects to 1 community
-- [[.is_group_admin()_2]] - degree 3, connects to 1 community

@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1406
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_allowed_agent()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_denied_agent()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_disabled_server()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_not_in_allowlist()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_trust_sufficient_for_server()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_trust_too_low_for_server()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_unknown_server_default_allow()_1]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestServerAccess]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_performance_with_large_content()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_realistic_web_scraping_result()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Integration tests for the sanitizer.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test performance with large content.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test sanitizing a realistic web scraping result.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[TestIntegration_1]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 513]]
+- 3 edges to [[_COMMUNITY_Community 915]]
 
 ## Top bridge nodes
-- [[TestServerAccess]] - degree 8, connects to 1 community
+- [[TestIntegration_1]] - degree 6, connects to 2 communities
+- [[.test_realistic_web_scraping_result()]] - degree 4, connects to 2 communities
+- [[.test_performance_with_large_content()]] - degree 4, connects to 2 communities

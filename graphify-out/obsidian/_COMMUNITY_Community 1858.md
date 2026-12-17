@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1858
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Competitive Analysis Reports Archive]] - document - docs/security/competitive-analysis-reports-archive.md
-- [[Default Selection Notes]] - document - docs/security/competitive-analysis-reports-archive.md
-- [[Reports]] - document - docs/security/competitive-analysis-reports-archive.md
-- [[competitive-analysis-reports-archive]] - document - docs/security/competitive-analysis-reports-archive.md
+- [[SKILL_139]] - document - docker/config/openclaw/skills/i-agile/SKILL.md
+- [[Skill agile_7]] - document - docker/config/openclaw/skills/i-agile/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

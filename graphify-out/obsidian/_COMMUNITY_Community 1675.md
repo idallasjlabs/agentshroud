@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1675
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Mnemosyne — Retention Engineer_8]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Purpose_125]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Related Skills_55]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Usage_65]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[hermesskillsi-mnemosyneREADME]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
+- [[_oc_config_set()]] - code - docker/scripts/init-openclaw-config.sh
+- [[_sha256()]] - code - docker/scripts/init-openclaw-config.sh
+- [[init-openclaw-config.sh]] - code - docker/scripts/init-openclaw-config.sh
+- [[init-openclaw-config.sh script]] - code - docker/scripts/init-openclaw-config.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1716
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_156]] - document - docker/config/openclaw/skills/i-vulcan/README.md
-- [[Related Skills_86]] - document - docker/config/openclaw/skills/i-vulcan/README.md
-- [[Usage_96]] - document - docker/config/openclaw/skills/i-vulcan/README.md
-- [[Vulcan — Subject Matter Auditor_8]] - document - docker/config/openclaw/skills/i-vulcan/README.md
-- [[openclawskillsi-vulcanREADME]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[.test_five_openscap_all_passing()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_four_with_openscap_running_but_failures()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_three_baseline_no_openscap()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[TestScoreContainerHardening_1]] - code - gateway/tests/test_scorecard_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1716
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 794]]
+
+## Top bridge nodes
+- [[TestScoreContainerHardening_1]] - degree 4, connects to 1 community

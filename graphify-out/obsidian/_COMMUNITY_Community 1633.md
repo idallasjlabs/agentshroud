@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1633
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[8D Root Cause Analysis_1]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[Purpose_100]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[Related Skills_30]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[Usage_40]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[eightd-root-cause-analysisREADME]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[display_name]] - code - config/inbound-edge/schema.json
+- [[maxLength]] - code - config/inbound-edge/schema.json
+- [[minLength]] - code - config/inbound-edge/schema.json
+- [[type_2]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1633
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 707]]
+
+## Top bridge nodes
+- [[display_name]] - degree 4, connects to 1 community

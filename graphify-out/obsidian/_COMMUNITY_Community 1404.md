@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1404
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_prefers_running_image_over_configured_tag()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_running_image_parses_docker_inspect_stdout()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_running_image_returns_none_on_inspect_failure()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_running_image_returns_none_when_docker_missing()]] - code - gateway/tests/test_daily_cve_report.py
-- [[Regression guard (2026-08-30) the report scanned latest tags while deploys…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[TestRunningImageResolution]] - code - gateway/tests/test_daily_cve_report.py
-- [[_raise()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_raise()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_hermes_snapshot_zero_new()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_live_registry_is_idempotent_no_new_backlog()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_openclaw_snapshot_registers_backlog_as_under_review()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[Re-running against the LIVE registry adds nothing (backlog already synced).]] - rationale - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[TestSnapshotSmoke]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[The committed snapshot yields a real backlog, all honest under_review.]] - rationale - gateway/tests/test_sync_cve_registry_ghsa.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +23,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 434]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 455]]
+- 1 edge to [[_COMMUNITY_Community 988]]
 
 ## Top bridge nodes
-- [[TestRunningImageResolution]] - degree 5, connects to 1 community
-- [[_raise()]] - degree 2, connects to 1 community
+- [[TestSnapshotSmoke]] - degree 4, connects to 1 community
+- [[.test_openclaw_snapshot_registers_backlog_as_under_review()]] - degree 3, connects to 1 community
+- [[.test_live_registry_is_idempotent_no_new_backlog()]] - degree 3, connects to 1 community
+- [[.test_hermes_snapshot_zero_new()]] - degree 2, connects to 1 community

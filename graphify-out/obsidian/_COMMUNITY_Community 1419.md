@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1419
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_confirm_required()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_disabled_edge_is_503()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_killed_vendor_cannot_enroll()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_owner_only()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_returns_working_code_once_and_never_logs_it()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_ttl_capped_at_900()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_vendor_must_exist_and_be_enabled()]] - code - gateway/tests/test_soc_edge.py
-- [[TestEdgeEnroll]] - code - gateway/tests/test_soc_edge.py
+- [[.client()_7]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_reload_requires_auth()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_reload_returns_200_with_skills_list()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_reload_returns_500_on_source_missing()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[TestClient_1]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[TestSkillsReloadEndpoint]] - code - gateway/tests/test_skills_manifest_sync.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1418]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 11 edges to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[TestEdgeEnroll]] - degree 8, connects to 1 community
-- [[.test_owner_only()]] - degree 2, connects to 1 community
+- [[TestSkillsReloadEndpoint]] - degree 8, connects to 1 community
+- [[TestClient_1]] - degree 7, connects to 1 community
+- [[.test_reload_returns_200_with_skills_list()]] - degree 5, connects to 1 community
+- [[.client()_7]] - degree 3, connects to 1 community

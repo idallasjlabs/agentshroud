@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1674
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[MCP Tools Usage (MCPM)_1]] - document - docker/config/hermes/skills/i-mcpm/README.md
-- [[Purpose_124]] - document - docker/config/hermes/skills/i-mcpm/README.md
-- [[Related Skills_54]] - document - docker/config/hermes/skills/i-mcpm/README.md
-- [[Usage_64]] - document - docker/config/hermes/skills/i-mcpm/README.md
-- [[hermesskillsi-mcpmREADME]] - document - docker/config/hermes/skills/i-mcpm/README.md
+- [[check_fail()]] - code - docker/scripts/health-check.sh
+- [[check_pass()]] - code - docker/scripts/health-check.sh
+- [[health-check.sh]] - code - docker/scripts/health-check.sh
+- [[health-check.sh script]] - code - docker/scripts/health-check.sh
 
 ## Live Query (requires Dataview plugin)
 

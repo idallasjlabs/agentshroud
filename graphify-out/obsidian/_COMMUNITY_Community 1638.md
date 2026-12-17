@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1638
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.agentsskillsi-crREADME]] - document - .agents/skills/i-cr/README.md
-- [[Code Review (CR)]] - document - .agents/skills/i-cr/README.md
-- [[Purpose_104]] - document - .agents/skills/i-cr/README.md
-- [[Related Skills_34]] - document - .agents/skills/i-cr/README.md
-- [[Usage_44]] - document - .agents/skills/i-cr/README.md
+- [[Find the active vault(s)]] - document - skills/openclaw/obsidian/SKILL.md
+- [[Obsidian]] - document - skills/openclaw/obsidian/SKILL.md
+- [[SKILL_229]] - document - skills/openclaw/obsidian/SKILL.md
+- [[obsidian-cli quick start]] - document - skills/openclaw/obsidian/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1653
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_116]] - document - .agents/skills/socrates/README.md
-- [[Related Skills_46]] - document - .agents/skills/socrates/README.md
-- [[Socrates — Dialogue Architect_1]] - document - .agents/skills/socrates/README.md
-- [[Usage_56]] - document - .agents/skills/socrates/README.md
-- [[socratesREADME]] - document - .agents/skills/socrates/README.md
+- [[Playbook_36]] - document - .opencode/agents/i-security-scanner.md
+- [[Testing types owned (priority order)_36]] - document - .opencode/agents/i-security-scanner.md
+- [[i-security-scanner — Security scanner (pre-commit)_4]] - document - .opencode/agents/i-security-scanner.md
+- [[i-security-scanner_3]] - document - .opencode/agents/i-security-scanner.md
 
 ## Live Query (requires Dataview plugin)
 

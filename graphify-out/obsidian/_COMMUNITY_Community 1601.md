@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1601
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_four_clean_but_stale()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_one_when_not_run()_1]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_one_with_criticals()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_three_with_mediums_only()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_two_with_highs_no_criticals()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreVulnerabilityManagement]] - code - gateway/tests/test_scorecard_scoring.py
+- [[Playbook_12]] - document - .cursor/agents/i-security-scanner.md
+- [[Testing types owned (priority order)_12]] - document - .cursor/agents/i-security-scanner.md
+- [[i-security-scanner — Security scanner (pre-commit)_1]] - document - .cursor/agents/i-security-scanner.md
+- [[i-security-scanner_1]] - document - .cursor/agents/i-security-scanner.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1601
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1174]]
-- 1 edge to [[_COMMUNITY_Community 1243]]
-- 1 edge to [[_COMMUNITY_Community 880]]
-
-## Top bridge nodes
-- [[TestScoreVulnerabilityManagement]] - degree 7, connects to 2 communities
-- [[.test_four_clean_but_stale()]] - degree 2, connects to 1 community

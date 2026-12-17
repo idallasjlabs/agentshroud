@@ -1,54 +1,49 @@
 ---
 type: community
-members: 41
+members: 36
 ---
 
 # Community 165
 
-**Members:** 41 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[.test_allowed_cidr()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowed_domain_passes()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowed_domain_still_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowed_ip()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_attempt_fields()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_bare_hostname()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_denied_domain_overrides_allow()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_deny_has_details()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_full_url()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_host_port_format()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_ipv4_mapped_ipv6_blocked()_1]] - code - gateway/tests/test_egress_filter.py
-- [[.test_localhost_hostname_blocked()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_log_filters_by_agent()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_log_records_attempts()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_log_size_limit()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_port_not_allowed()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_private_ip_allowed_if_in_policy_allowlist()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_private_ip_blocked_ssrf()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_stats_counts()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_unlisted_domain_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_unlisted_domain_blocked()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_wildcard_does_not_match_deep_subdomain()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_wildcard_matches_base_domain()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_wildcard_one_level()]] - code - gateway/tests/test_egress_filter.py
-- [[CIDR in policy allowlist should match.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Create an EgressFilter with a simple config.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressAttempt stores the right fields.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter correctly parses URLs, hostport, and bare hostnames.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter in enforce mode should block unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter in monitor mode should allow but log unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter records attempts and provides stats.]] - rationale - gateway/tests/test_egress_filter.py
-- [[IP allowlist and private-IP SSRF protection.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Private IPs are blocked by default to prevent SSRF.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Private IPs pass if explicitly in the EgressPolicy allowlist (SSRF check).]] - rationale - gateway/tests/test_egress_filter.py
-- [[TestEgressAttempt]] - code - gateway/tests/test_egress_filter.py
-- [[TestEnforceMode]] - code - gateway/tests/test_egress_filter.py
-- [[TestIPRules]] - code - gateway/tests/test_egress_filter.py
-- [[TestLogging]] - code - gateway/tests/test_egress_filter.py
-- [[TestMonitorMode_1]] - code - gateway/tests/test_egress_filter.py
-- [[TestURLParsing]] - code - gateway/tests/test_egress_filter.py
-- [[_make_filter()]] - code - gateway/tests/test_egress_filter.py
+- [[Access Denied_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Token expired (SSO)_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Unable to locate credentials_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[AWS Profile Basics_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[AWS SSO Configuration_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Best Practices_7]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Check Current Profile_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Configuration Files_4]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Configure New Profile_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Default Profile vs Named Profiles_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Initial SSO Setup_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[List Available Profiles_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Login to SSO_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[MCP Not Using Profile_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[MCP-Specific_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Method 1 Set Environment Variable (Session)_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Method 2 Set Permanently (Shell Config)_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Method 3 Configure in .mcp.json_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Multi-Account AWS Access_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Option 1 Interactive Configuration_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Option 2 Manual Configuration_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Organization_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Quick Reference_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Related Skills_47]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Role_126]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Scenario Development → Production_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Security_7]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Switch AWS Profile for MCP_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Troubleshooting_16]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Use SSO Profile with MCP_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Using AssumeRole for Cross-Account Access_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[View Configured Profiles_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[What is an AWS Profile_3]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[When to Invoke_10]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[i-mcpm-aws-profile.agent]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,16 +51,3 @@ members: 41
 TABLE source_file, type FROM #community/Community_165
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 137]]
-- 6 edges to [[_COMMUNITY_Community 110]]
-- 5 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 398]]
-
-## Top bridge nodes
-- [[_make_filter()]] - degree 32, connects to 4 communities
-- [[TestEnforceMode]] - degree 12, connects to 3 communities
-- [[TestIPRules]] - degree 11, connects to 3 communities
-- [[TestEgressAttempt]] - degree 6, connects to 2 communities
-- [[TestLogging]] - degree 7, connects to 1 community

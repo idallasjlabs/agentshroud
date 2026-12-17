@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[10. Infrastructure & Runtime]] - document - docs/architecture/agentic-os.md
-- [[Container Architecture]] - document - docs/architecture/agentic-os.md
+- [[Container Architecture_1]] - document - docs/architecture/agentic-os.md
 - [[Container Hardening Summary]] - document - docs/architecture/agentic-os.md
 - [[Multi-Runtime Support]] - document - docs/architecture/agentic-os.md
 - [[`asb` CLI — Deployment Tool]] - document - docs/architecture/agentic-os.md

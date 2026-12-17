@@ -1,57 +1,53 @@
 ---
 type: community
-members: 44
+members: 40
 ---
 
 # Community 140
 
-**Members:** 44 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[.test_agent_response_analysis()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_alert_callbacks()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_basic_message_tracking()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_blocked_session_behavior()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_credential_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_cumulative_scoring()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_edge_cases()_2]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_file_reference_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_global_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_infrastructure_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_initialization()_1]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_pii_fragment_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_repeated_query_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_sequential_extraction_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_blocking()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_cleanup()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_reset()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_system_info_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_threshold_warnings()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_tool_name_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[Test alert callback functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test analysis of agent responses for potential leaks.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test basic message tracking functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test behavior of blocked sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test cases for MultiTurnTracker class.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test cleanup of old sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of PII fragment patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of credential-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of file reference patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of infrastructure-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of repeated queries with different phrasing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of sequential extraction patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of system information queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of tool inventory queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test edge cases and error conditions._1]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test getting global statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test getting session statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test proper initialization of MultiTurnTracker.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test session reset functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that scores accumulate across turns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that sessions get blocked at high scores.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test threshold-based warning system.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[TestMultiTurnTracker]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_alert_callbacks()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_approval_system()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_basic_tool_call_tracking()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_chain_length_limits()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_config_file_to_outbound()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_credential_to_outbound_blocking()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_edge_cases()_3]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_exec_to_network_pattern()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_global_stats()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_initialization()_4]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_normal_tool_sequences_allowed()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_pattern_configuration()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_rapid_file_enumeration()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_read_to_http_exfiltration()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_read_to_message_exfiltration()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_risk_score_calculation()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_session_cleanup()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_session_stats()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_time_window_expiry()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[Test alert callback functionality._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test approval system interface.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test basic tool call tracking functionality.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test cases for ToolChainAnalyzer class.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test cleanup of old sessions._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of config file access → outbound pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of exec → network communication pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of rapid file enumeration.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of read → HTTP exfiltration pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of read → message exfiltration pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test edge cases and error conditions._2]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test getting global statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test getting session statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test proper initialization of ToolChainAnalyzer.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test risk score calculation for detected chains.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that chain length limits are respected.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that credential access → outbound tools are blocked.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that normal tool sequences pass through.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that patterns are properly configured.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that patterns don't match outside time windows.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[TestToolChainAnalyzer_1]] - code - gateway/tests/test_tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,8 +57,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1233]]
-- 2 edges to [[_COMMUNITY_Community 544]]
+- 5 edges to [[_COMMUNITY_Community 450]]
+- 3 edges to [[_COMMUNITY_Community 876]]
+- 1 edge to [[_COMMUNITY_Community 481]]
 
 ## Top bridge nodes
-- [[TestMultiTurnTracker]] - degree 27, connects to 2 communities
+- [[TestToolChainAnalyzer_1]] - degree 29, connects to 3 communities

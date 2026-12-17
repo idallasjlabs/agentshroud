@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1432
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.opencodeagentshermes]] - document - .opencode/agents/hermes.md
-- [[Hermes — Reference Verifier_6]] - document - .opencode/agents/hermes.md
-- [[Input Requirements_47]] - document - .opencode/agents/hermes.md
-- [[Output Format_62]] - document - .opencode/agents/hermes.md
-- [[Persona_41]] - document - .opencode/agents/hermes.md
-- [[Quality Checklist_47]] - document - .opencode/agents/hermes.md
-- [[Role_113]] - document - .opencode/agents/hermes.md
-- [[System Prompt_41]] - document - .opencode/agents/hermes.md
+- [[GSDE&G Development Master Checklist (MC)_1]] - document - docker/config/hermes/skills/i-mc/README.md
+- [[Purpose_52]] - document - docker/config/hermes/skills/i-mc/README.md
+- [[README_57]] - document - docker/config/hermes/skills/i-mc/README.md
+- [[Related Skills_70]] - document - docker/config/hermes/skills/i-mc/README.md
+- [[Usage_74]] - document - docker/config/hermes/skills/i-mc/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1634
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Part A - Structural extraction for code files]] - document - .agents/skills/graphify/references/extraction.md
-- [[Part B - Semantic extraction (parallel subagents)]] - document - .agents/skills/graphify/references/extraction.md
-- [[Part C - Merge AST + semantic into final extraction]] - document - .agents/skills/graphify/references/extraction.md
-- [[extraction]] - document - .agents/skills/graphify/references/extraction.md
-- [[graphify Step 3 - Parts A, B and C]] - document - .agents/skills/graphify/references/extraction.md
+- [[maximum]] - code - config/inbound-edge/schema.json
+- [[minimum]] - code - config/inbound-edge/schema.json
+- [[per_client_per_minute]] - code - config/inbound-edge/schema.json
+- [[type_15]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1634
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 663]]
+
+## Top bridge nodes
+- [[per_client_per_minute]] - degree 4, connects to 1 community

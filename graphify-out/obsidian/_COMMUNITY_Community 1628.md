@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1628
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Athena — Knowledge Distiller_6]] - document - .agents/skills/athena/README.md
-- [[Purpose_95]] - document - .agents/skills/athena/README.md
-- [[Related Skills_25]] - document - .agents/skills/athena/README.md
-- [[Usage_34]] - document - .agents/skills/athena/README.md
-- [[athenaREADME]] - document - .agents/skills/athena/README.md
+- [[Owned testing types_4]] - document - .agents/skills/i-security-scanner/SKILL.md
+- [[SKILL_51]] - document - .agents/skills/i-security-scanner/SKILL.md
+- [[Skill Security scanning (Pre-commit)]] - document - .agents/skills/i-security-scanner/SKILL.md
+- [[Steps_5]] - document - .agents/skills/i-security-scanner/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

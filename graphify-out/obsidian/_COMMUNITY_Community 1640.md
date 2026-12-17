@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1640
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.agentsskillsi-mcREADME]] - document - .agents/skills/i-mc/README.md
-- [[GSDE&G Development Master Checklist (MC)]] - document - .agents/skills/i-mc/README.md
-- [[Purpose_105]] - document - .agents/skills/i-mc/README.md
-- [[Related Skills_35]] - document - .agents/skills/i-mc/README.md
-- [[Usage_45]] - document - .agents/skills/i-mc/README.md
+- [[Playbook_25]] - document - .omp/agents/i-data-ai-ot.md
+- [[Testing types owned (priority order)_25]] - document - .omp/agents/i-data-ai-ot.md
+- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_3]] - document - .omp/agents/i-data-ai-ot.md
+- [[i-data-ai-ot_2]] - document - .omp/agents/i-data-ai-ot.md
 
 ## Live Query (requires Dataview plugin)
 

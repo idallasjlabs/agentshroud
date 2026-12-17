@@ -1,55 +1,51 @@
 ---
 type: community
-members: 42
+members: 38
 ---
 
 # Community 155
 
-**Members:** 42 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[.test_1000_entries_all_recorded()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_50_concurrent_writes()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_concurrent_write_and_read()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_content_hashes_are_unique()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_delete_entry_removes_it()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_delete_nonexistent_returns_false()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_enforce_retention_deletes_expired()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_entry_retrieval_by_id()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_hash_is_sha256()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_hash_matches_content()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_nonexistent_entry_returns_none()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_query_filter_by_source()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_query_pagination()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_stats_correct()]] - code - gateway/tests/test_audit_chain.py
-- [[50 concurrent write operations should all succeed.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Can retrieve specific entry by ID for verification.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Chain with many entries — verify integrity.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Concurrent writes and reads don't conflict.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Concurrent writes to chain.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Content hash should be a valid SHA-256 hex digest.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Deleted entry is gone (right to erasure).]] - rationale - gateway/tests/test_audit_chain.py
-- [[Deleting nonexistent entry returns False.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Different content should produce different hashes.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Export chain and re-verify.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Filter entries by source.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Looking up nonexistent entry returns None.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Paginated queries return correct subsets.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Retention enforcement removes expired entries.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Retention enforcement.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Stats reflect actual data.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Tamper detection at various chain positions.]] - rationale - gateway/tests/test_audit_chain.py
-- [[TestAuditChainIntegrity]] - code - gateway/tests/test_audit_chain.py
-- [[TestChainExportAndVerification]] - code - gateway/tests/test_audit_chain.py
-- [[TestConcurrentWrites]] - code - gateway/tests/test_audit_chain.py
-- [[TestRetention]] - code - gateway/tests/test_audit_chain.py
-- [[TestTamperDetection]] - code - gateway/tests/test_audit_chain.py
-- [[Verify hash matches SHA-256 of the content.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Write 1000 entries and verify they're all there.]] - rationale - gateway/tests/test_audit_chain.py
-- [[asyncio_36]] - code
-- [[read()_5]] - code - gateway/tests/test_audit_chain.py
-- [[write()]] - code - gateway/tests/test_audit_chain.py
-- [[write_entry()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_initial_when_has_criticals()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_initial_when_infected()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_initial_when_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_initial_when_not_run()_2]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_managed_when_no_criticals_but_high()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_measured_or_higher_when_fully_clean()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_measured_when_clean_not_fresh()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_optimizing_when_installed_clean_no_timestamp()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_optimizing_when_installed_clean_no_timestamp()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[A report that is 48h old must not score above 1.]] - rationale - gateway/tests/test_scorecard_integrity.py
+- [[Fresh clean report with zero CVEs should score 5.]] - rationale - gateway/tests/test_scorecard_integrity.py
+- [[Score domain 2 Vulnerability Management (0-5).      1=module installed but no r]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 6 Malware Defense (0-5).      1=module installed or not_run, 3=cla]] - rationale - gateway/security/scanner_integration.py
+- [[Stale ClamAV report (48h) must not score above 1.]] - rationale - gateway/tests/test_scorecard_integrity.py
+- [[TestScoreMalwareDefense]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreVulnerabilityManagement]] - code - gateway/tests/test_scanner_integration.py
+- [[_clean_clamav()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[_clean_trivy()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[_not_run_clamav()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[_not_run_trivy()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[_score_malware_defense()]] - code - gateway/security/scanner_integration.py
+- [[_score_vulnerability_management()]] - code - gateway/security/scanner_integration.py
+- [[test_empty_collaborator_activity_no_score()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_empty_key_rotation_log_no_score()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_host_hardening_empty_audit_log_no_bonus()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_host_hardening_nonempty_audit_log_adds_score()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_malware_fresh_clean_scores_5()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_malware_not_run_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_malware_stale_report_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_no_scan_reports_malware_defense_le_1()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_no_scan_reports_vuln_management_le_1()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_nonempty_collaborator_activity_adds_score()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_nonempty_key_rotation_log_adds_score()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_scorecard_integrity.py]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_vuln_fresh_clean_report_scores_5()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_vuln_no_report_dir_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_vuln_not_run_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[test_vuln_stale_report_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,11 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 233]]
+- 4 edges to [[_COMMUNITY_Community 1097]]
+- 2 edges to [[_COMMUNITY_Community 176]]
 
 ## Top bridge nodes
-- [[asyncio_36]] - degree 15, connects to 1 community
-- [[TestAuditChainIntegrity]] - degree 6, connects to 1 community
-- [[TestTamperDetection]] - degree 6, connects to 1 community
-- [[TestChainExportAndVerification]] - degree 5, connects to 1 community
-- [[TestConcurrentWrites]] - degree 4, connects to 1 community
+- [[_score_vulnerability_management()]] - degree 17, connects to 3 communities
+- [[_score_malware_defense()]] - degree 15, connects to 3 communities
+- [[TestScoreVulnerabilityManagement]] - degree 6, connects to 1 community
+- [[TestScoreMalwareDefense]] - degree 5, connects to 1 community
+- [[.test_initial_when_not_run()]] - degree 3, connects to 1 community

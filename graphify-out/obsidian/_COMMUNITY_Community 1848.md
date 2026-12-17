@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1848
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[fail()_4]] - code - docker/tests/test-op-auth.sh
-- [[pass()_3]] - code - docker/tests/test-op-auth.sh
-- [[test-op-auth.sh]] - code - docker/tests/test-op-auth.sh
-- [[test-op-auth.sh script]] - code - docker/tests/test-op-auth.sh
+- [[i-security-reviewer_1]] - document - .cursor/agents/i-security-reviewer.md
+- [[security-reviewer_1]] - document - .cursor/agents/i-security-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 

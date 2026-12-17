@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1570
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Key Features Used]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[Purpose_157]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[Related Notes_68]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[Security Note_2]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[Where Used_5]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[httpx_1]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[.test_installed_not_running()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_not_installed()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_running_no_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_running_with_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestWazuhSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +22,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[httpx_1]] - degree 6, connects to 1 community
+- [[TestWazuhSummary]] - degree 5, connects to 1 community
+- [[.test_installed_not_running()]] - degree 2, connects to 1 community

@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1478
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[CI Workflows]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[Coverage Threshold]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[Expected Pipeline (Inferred)]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[Key Test Command]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[Purpose_82]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[Related Notes_53]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[ci-workflows]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Purpose_102]] - document - docker/config/openclaw/skills/i-sav/README.md
+- [[README_107]] - document - docker/config/openclaw/skills/i-sav/README.md
+- [[Related Skills_126]] - document - docker/config/openclaw/skills/i-sav/README.md
+- [[System Audit Vault_2]] - document - docker/config/openclaw/skills/i-sav/README.md
+- [[Usage_128]] - document - docker/config/openclaw/skills/i-sav/README.md
 
 ## Live Query (requires Dataview plugin)
 

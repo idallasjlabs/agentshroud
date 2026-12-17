@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1471
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[03-threat-model]] - document - docs/inbound-mcp-edge/03-threat-model.md
-- [[1. Trust boundaries]] - document - docs/inbound-mcp-edge/03-threat-model.md
-- [[2. Threats, controls, tests and residual risk]] - document - docs/inbound-mcp-edge/03-threat-model.md
-- [[3. Taxonomy corrections versus the brief]] - document - docs/inbound-mcp-edge/03-threat-model.md
-- [[4. Mutation evidence (2026-11-09)]] - document - docs/inbound-mcp-edge/03-threat-model.md
-- [[5. Defects found while building]] - document - docs/inbound-mcp-edge/03-threat-model.md
-- [[Inbound MCP Edge — Threat Model]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[Pull Request Generator (PR)_2]] - document - docker/config/openclaw/skills/i-pr/README.md
+- [[Purpose_97]] - document - docker/config/openclaw/skills/i-pr/README.md
+- [[README_102]] - document - docker/config/openclaw/skills/i-pr/README.md
+- [[Related Skills_121]] - document - docker/config/openclaw/skills/i-pr/README.md
+- [[Usage_123]] - document - docker/config/openclaw/skills/i-pr/README.md
 
 ## Live Query (requires Dataview plugin)
 

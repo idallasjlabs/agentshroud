@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1685
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Athena — Knowledge Distiller_8]] - document - docker/config/openclaw/skills/i-athena/README.md
-- [[Purpose_131]] - document - docker/config/openclaw/skills/i-athena/README.md
-- [[Related Skills_61]] - document - docker/config/openclaw/skills/i-athena/README.md
-- [[Usage_71]] - document - docker/config/openclaw/skills/i-athena/README.md
-- [[openclawskillsi-athenaREADME]] - document - docker/config/openclaw/skills/i-athena/README.md
+- [[.check_for_exif()]] - code - gateway/security/metadata_guard.py
+- [[.sanitize_image_metadata()]] - code - gateway/security/metadata_guard.py
+- [[Check if binary data contains EXIF metadata.]] - rationale - gateway/security/metadata_guard.py
+- [[Remove EXIF metadata from image data if present.]] - rationale - gateway/security/metadata_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,10 @@ members: 5
 TABLE source_file, type FROM #community/Community_1685
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 278]]
+
+## Top bridge nodes
+- [[.check_for_exif()]] - degree 3, connects to 1 community
+- [[.sanitize_image_metadata()]] - degree 3, connects to 1 community

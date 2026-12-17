@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1386
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Default Ports]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[Environment Variables_12]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[Key Class `PortManager`]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[Purpose_77]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[Related Notes_42]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[`resolve_ports(desired dictstr, int) → dictstr, int`]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[port_manager.py_1]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[port_manager.py]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[._get_hmac_key()]] - code - gateway/security/prompt_guard.py
+- [[.register_system_prompt()]] - code - gateway/security/prompt_guard.py
+- [[.verify_system_prompt()]] - code - gateway/security/prompt_guard.py
+- [[Compute and return an HMAC-SHA256 fingerprint for the system prompt.]] - rationale - gateway/security/prompt_guard.py
+- [[Return HMAC key env var preferred, session-scoped random fallback.]] - rationale - gateway/security/prompt_guard.py
+- [[Return True if prompt_text matches the stored HMAC fingerprint.]] - rationale - gateway/security/prompt_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 802]]
 
 ## Top bridge nodes
-- [[port_manager.py]] - degree 2, connects to 1 community
+- [[.register_system_prompt()]] - degree 4, connects to 2 communities
+- [[.verify_system_prompt()]] - degree 4, connects to 2 communities
+- [[._get_hmac_key()]] - degree 4, connects to 1 community

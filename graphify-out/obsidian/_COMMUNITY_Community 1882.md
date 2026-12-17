@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1882
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_five_all_pillars()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_one_baseline()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_two_with_wazuh()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreLoggingMonitoring]] - code - gateway/tests/test_scorecard_scoring.py
+- [[Skill gitops_4]] - document - .omp/agents/i-gitops.md
+- [[i-gitops_2]] - document - .omp/agents/i-gitops.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1882
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1174]]
-
-## Top bridge nodes
-- [[TestScoreLoggingMonitoring]] - degree 4, connects to 1 community

@@ -1,57 +1,53 @@
 ---
 type: community
-members: 44
+members: 40
 ---
 
 # Community 137
 
-**Members:** 44 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[.test_config_roundtrip()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_domains_in_default_allowlist()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_domains_not_denylisted()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_egress_filter_allows_in_enforce_mode()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_invalid_mode_handling()]] - code - gateway/tests/test_egress_enforce.py
-- [[A domain with an active timed approval should be allowed.]] - rationale - gateway/tests/test_egress_filter.py
-- [[All four domains must be in EgressFilterConfig's default allowlist.]] - rationale - gateway/tests/test_egress_filter.py
-- [[An expired timed approval should be evicted and the domain denied.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressAction]] - code - gateway/security/egress_filter.py
-- [[EgressFilter in enforce mode allows all four domains for openclaw.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Enum_32]] - code
-- [[Even if trust allows an action, egress filter blocks unauthorized destinations.]] - rationale - gateway/tests/test_security_integration.py
-- [[GENERATED FILE — do not hand-edit. Feed-source hostnames derived from…]] - rationale - gateway/security/feed_hosts.py
-- [[Get the global egress filter configuration.]] - rationale - gateway/security/egress_config.py
-- [[Interactive egress approval flow (allow once  deny).]] - rationale - gateway/tests/test_egress_filter.py
-- [[None of the four domains should match the default denylist.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Return True if domain matches any pattern (exact or ``.`` wildcard). Single…]] - rationale - gateway/security/egress_config.py
-- [[Set the global egress filter configuration.]] - rationale - gateway/security/egress_config.py
-- [[Test handling of invalid modes.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test that config can be saved and retrieved.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test the management API endpoints (would need FastAPI test client).]] - rationale - gateway/tests/test_egress_enforce.py
-- [[TestEgressManagementAPI]] - code - gateway/tests/test_egress_enforce.py
-- [[TestInteractiveApproval]] - code - gateway/tests/test_egress_filter.py
-- [[TestOpenClawResearchDomainsAllowlisted]] - code - gateway/tests/test_egress_filter.py
-- [[Timed approval for one domain must not allow other domains.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Verify that OpenClaw's web_searchresearch destinations are pre-approved. These…]] - rationale - gateway/tests/test_egress_filter.py
-- [[_make_deny_all_filter()]] - code - gateway/tests/test_egress_filter.py
-- [[domain_matches()]] - code - gateway/security/egress_config.py
-- [[egress_config.py_2]] - code - gateway/security/egress_config.py
-- [[egress_filter.py_2]] - code - gateway/security/egress_filter.py
-- [[feed_hosts.py]] - code - gateway/security/feed_hosts.py
-- [[get_egress_config()]] - code - gateway/security/egress_config.py
-- [[grant_timed_approval should purge expired entries on each call.]] - rationale - gateway/tests/test_egress_filter.py
-- [[grant_timed_approval with a malformed date should not raise or store anything.]] - rationale - gateway/tests/test_egress_filter.py
-- [[set_egress_config()]] - code - gateway/security/egress_config.py
-- [[str_20]] - code
-- [[test_egress_blocks_unauthorized_after_trust_check()]] - code - gateway/tests/test_security_integration.py
-- [[test_egress_enforce.py]] - code - gateway/tests/test_egress_enforce.py
-- [[test_egress_filter.py]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_allows_domain()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_cleans_stale_entries()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_does_not_affect_other_domains()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_expired_falls_back_to_deny()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_invalid_iso_is_ignored()]] - code - gateway/tests/test_egress_filter.py
+- [[.get_document_tag()]] - code - gateway/security/metadata_guard.py
+- [[.guard()_1]] - code - gateway/tests/test_metadata_guard.py
+- [[.setup_method()_12]] - code - gateway/tests/test_metadata_guard.py
+- [[.tag_document()]] - code - gateway/security/metadata_guard.py
+- [[.test_all_unicode_control_chars_stripped()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_check_for_exif_detects_magic_bytes()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_check_oversized_headers_flags_large_headers()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_check_oversized_headers_passes_normal_headers()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_document_tag_creation()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_document_tag_lookup_by_hash()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_document_tag_untrusted_source()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_get_document_tag_unknown_hash_returns_none()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_internal_ip_patterns_comprehensive()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_filename_normalizes_unicode()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_filename_strips_control_chars()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_headers_redacts_internal_ips()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_headers_strips_sensitive()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_headers_truncates_on_size_limit()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_image_metadata_preserves_non_exif()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_image_metadata_removes_exif()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_tag_document_different_content_different_hash()]] - code - gateway/tests/test_metadata_guard.py
+- [[Create and store a provenance tag for a document.]] - rationale - gateway/security/metadata_guard.py
+- [[DocumentTag]] - code - gateway/security/metadata_guard.py
+- [[Look up a document tag by its SHA-256 content hash.]] - rationale - gateway/security/metadata_guard.py
+- [[Provenance record for a document ingested into the agent context.]] - rationale - gateway/security/metadata_guard.py
+- [[Test comprehensive internal IP pattern matching.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that EXIF metadata is removed from image data.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that all specified unicode control characters are stripped.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that header sanitization stops at size limit.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that internal IPs are redacted from headers.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that non-EXIF data is preserved.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that normal-sized headers pass.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that oversized headers are flagged.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that sensitive headers are stripped.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that unicode control characters are stripped.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that unicode is normalized with NFKC.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[TestDocumentTagging]] - code - gateway/tests/test_metadata_guard.py
+- [[TestMetadataGuard]] - code - gateway/tests/test_metadata_guard.py
+- [[metadata_guard.py]] - code - gateway/security/metadata_guard.py
+- [[test_metadata_guard.py]] - code - gateway/tests/test_metadata_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,32 +57,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 39]]
-- 13 edges to [[_COMMUNITY_Community 165]]
-- 10 edges to [[_COMMUNITY_Community 110]]
-- 7 edges to [[_COMMUNITY_Community 398]]
-- 6 edges to [[_COMMUNITY_Community 159]]
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Community 276]]
-- 3 edges to [[_COMMUNITY_Community 1020]]
-- 3 edges to [[_COMMUNITY_Community 188]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 229]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 619]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 1489]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[egress_filter.py_2]] - degree 22, connects to 13 communities
-- [[EgressAction]] - degree 36, connects to 10 communities
-- [[egress_config.py_2]] - degree 16, connects to 9 communities
-- [[test_egress_filter.py]] - degree 30, connects to 5 communities
-- [[domain_matches()]] - degree 8, connects to 4 communities
+- [[TestMetadataGuard]] - degree 16, connects to 1 community
+- [[TestDocumentTagging]] - degree 9, connects to 1 community
+- [[test_metadata_guard.py]] - degree 4, connects to 1 community
+- [[.tag_document()]] - degree 3, connects to 1 community
+- [[.get_document_tag()]] - degree 3, connects to 1 community

@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Deployment Matrix  (Direct to Prod)]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[GitHub Actions Best Practices]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[Quality Gates  (execution order)]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[Review Flags  (block the merge)]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[Role_18]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[Skill CICD Pipeline Advisor (CICD)]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[openclawskillsi-cicdSKILL]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[Deployment Matrix  (Direct to Prod)_7]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[GitHub Actions Best Practices_7]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[Quality Gates  (execution order)_7]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[Review Flags  (block the merge)_7]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[Role_261]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[SKILL_151]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[Skill CICD Pipeline Advisor (CICD)_7]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,4 +27,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[Skill CICD Pipeline Advisor (CICD)]] - degree 7, connects to 1 community
+- [[Skill CICD Pipeline Advisor (CICD)_7]] - degree 7, connects to 1 community

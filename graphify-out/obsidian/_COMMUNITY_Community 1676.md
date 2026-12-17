@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1676
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Oracle — Feedback Analyst_9]] - document - docker/config/hermes/skills/i-oracle/README.md
-- [[Purpose_126]] - document - docker/config/hermes/skills/i-oracle/README.md
-- [[Related Skills_56]] - document - docker/config/hermes/skills/i-oracle/README.md
-- [[Usage_66]] - document - docker/config/hermes/skills/i-oracle/README.md
-- [[hermesskillsi-oracleREADME]] - document - docker/config/hermes/skills/i-oracle/README.md
+- [[confirm()]] - code - docker/scripts/killswitch.sh
+- [[killswitch.sh]] - code - docker/scripts/killswitch.sh
+- [[killswitch.sh script]] - code - docker/scripts/killswitch.sh
+- [[usage()_1]] - code - docker/scripts/killswitch.sh
 
 ## Live Query (requires Dataview plugin)
 

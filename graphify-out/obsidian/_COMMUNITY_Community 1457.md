@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 1457
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Added_12]] - document - CHANGELOG.md
-- [[Changed_8]] - document - CHANGELOG.md
-- [[Fixed_11]] - document - CHANGELOG.md
-- [[Security_9]] - document - CHANGELOG.md
-- [[Summary_26]] - document - CHANGELOG.md
-- [[Tests_3]] - document - CHANGELOG.md
-- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - document - CHANGELOG.md
+- [[._run()_4]] - code - scripts/discover_upstream_versions.py
+- [[.conduit_head()_1]] - code - scripts/discover_upstream_versions.py
+- [[.conduit_plugin_yaml()_1]] - code - scripts/discover_upstream_versions.py
+- [[.debian_version()_1]] - code - scripts/discover_upstream_versions.py
+- [[.dependabot_prs()_1]] - code - scripts/discover_upstream_versions.py
+- [[.url_ok()_1]] - code - scripts/discover_upstream_versions.py
+- [[LiveSources]] - code - scripts/discover_upstream_versions.py
+- [[Network lookups for build_inventory(). Every call is retried and     hard-deadli]] - rationale - scripts/discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +25,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 532]]
-- 1 edge to [[_COMMUNITY_Community 986]]
-- 1 edge to [[_COMMUNITY_Community 838]]
-- 1 edge to [[_COMMUNITY_Community 912]]
-- 1 edge to [[_COMMUNITY_Community 1137]]
-- 1 edge to [[_COMMUNITY_Community 688]]
-- 1 edge to [[_COMMUNITY_Community 839]]
+- 13 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 1233]]
 
 ## Top bridge nodes
-- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - degree 14, connects to 7 communities
+- [[._run()_4]] - degree 11, connects to 3 communities
+- [[LiveSources]] - degree 11, connects to 1 community
+- [[.dependabot_prs()_1]] - degree 5, connects to 1 community
+- [[.conduit_plugin_yaml()_1]] - degree 4, connects to 1 community
+- [[.conduit_head()_1]] - degree 4, connects to 1 community

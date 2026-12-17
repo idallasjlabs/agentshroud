@@ -1,55 +1,51 @@
 ---
 type: community
-members: 42
+members: 38
 ---
 
 # Community 156
 
-**Members:** 42 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[._time_fn()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.setup_method()_18]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_100_inbound_requests()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_baseline_file_exists()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_baseline_values_are_reasonable()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_percentile_empty_raises()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_percentile_nearest_rank()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_percentile_unsorted_and_single()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_single_inbound_latency()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_single_outbound_latency()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_summarize_p99_reflects_tail()]] - code - gateway/tests/test_benchmark_regression.py
-- [[100 sequential inbound requests should stay within baseline. Baseline key is…]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Assert measured value is within THRESHOLD of baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Baseline file must exist and contain expected keys.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Baseline values should be positive and within expected ranges.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Benchmark regression tests — ensure latency stays within 20% of baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Benchmark regression tests. Verifies that key latency metrics stay within 20%…]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Nearest-rank percentile (pct in 0..100) of a non-empty sample list.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Return meanp50p99 of per-iteration latencies (milliseconds).]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Single inbound request processing should stay within baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Single outbound request processing should stay within baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[TestBenchmarkRegression]] - code - gateway/tests/test_benchmark_regression.py
-- [[TestPercentileMath]] - code - gateway/tests/test_benchmark_regression.py
-- [[The P50P99 the gate consumes must be computed correctly.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Time each of N iterations; return meanp50p99 in ms.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[__init__()_13]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_fake_contributor_manager()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_one_run()]] - code - gateway/tests/test_benchmark_regression.py
-- [[_write_results()]] - code - gateway/tests/test_benchmark_regression.py
-- [[assert_within_threshold()]] - code - gateway/tests/test_benchmark_regression.py
-- [[fixture_71]] - code
-- [[get_contributor()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[list_contributors()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[load_baseline()]] - code - gateway/tests/test_benchmark_regression.py
-- [[percentile()]] - code - gateway/tests/test_benchmark_regression.py
-- [[record()]] - code - gateway/tests/test_benchmark_regression.py
-- [[simulate_inbound()]] - code - gateway/tests/test_benchmark_regression.py
-- [[simulate_outbound()]] - code - gateway/tests/test_benchmark_regression.py
-- [[summarize_ms()]] - code - gateway/tests/test_benchmark_regression.py
-- [[test_benchmark_regression.py]] - code - gateway/tests/test_benchmark_regression.py
-- [[test_get_user_found_and_missing()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_list_users()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.config()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_cleanup_old_denied_requests()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_cooldown_period_enforcement()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_authority_claims()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_benign_request()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_destructive_command_not_indicated()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_downplaying_language()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_different_requests_not_in_cooldown()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_parameters_with_highlighting()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_get_stats()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_initialization()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_normalize_description_handles_empty()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_normalize_description_removes_misleading_phrases()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_fingerprinting_different_params()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_obfuscation_detection_base64()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_obfuscation_detection_hex()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_obfuscation_detection_url()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_repeat_request_pattern_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[Create test configuration.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test approval hardening functionality.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test cleanup of old denied requests.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test cooldown period enforcement for denied requests.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test deception detection with legitimate request.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test description normalization removes misleading language.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of URL-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of authoritylegitimacy claims.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of base64-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of destructive commands not indicated in description.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of downplaying language.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of hex-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of repeat request patterns.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test getting hardening statistics.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test hardening initialization.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test normalization handles empty descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test parameter formatting with risk highlighting.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that different parameters create different fingerprints.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that different requests are not affected by cooldown.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[TestApprovalHardening]] - code - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,9 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 367]]
+- 5 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 2007]]
+- 1 edge to [[_COMMUNITY_Community 2008]]
+- 1 edge to [[_COMMUNITY_Community 2005]]
+- 1 edge to [[_COMMUNITY_Community 2006]]
 
 ## Top bridge nodes
-- [[_fake_contributor_manager()]] - degree 6, connects to 1 community
-- [[test_get_user_found_and_missing()]] - degree 2, connects to 1 community
-- [[test_list_users()]] - degree 2, connects to 1 community
+- [[TestApprovalHardening]] - degree 32, connects to 6 communities
+- [[.config()]] - degree 3, connects to 1 community

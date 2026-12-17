@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1442
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Current model logic]] - document - skills/openclaw/model-usage/SKILL.md
-- [[Inputs]] - document - skills/openclaw/model-usage/SKILL.md
-- [[Model usage]] - document - skills/openclaw/model-usage/SKILL.md
-- [[Output_6]] - document - skills/openclaw/model-usage/SKILL.md
-- [[Overview_6]] - document - skills/openclaw/model-usage/SKILL.md
-- [[Quick start]] - document - skills/openclaw/model-usage/SKILL.md
-- [[References_2]] - document - skills/openclaw/model-usage/SKILL.md
-- [[model-usageSKILL]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Oracle — Feedback Analyst_7]] - document - docker/config/hermes/skills/i-oracle/README.md
+- [[Purpose_58]] - document - docker/config/hermes/skills/i-oracle/README.md
+- [[README_63]] - document - docker/config/hermes/skills/i-oracle/README.md
+- [[Related Skills_79]] - document - docker/config/hermes/skills/i-oracle/README.md
+- [[Usage_81]] - document - docker/config/hermes/skills/i-oracle/README.md
 
 ## Live Query (requires Dataview plugin)
 

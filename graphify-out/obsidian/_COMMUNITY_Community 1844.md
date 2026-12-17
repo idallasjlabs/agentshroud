@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1844
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[check_fail()_1]] - code - docker/scripts/health-check.sh
-- [[check_pass()_1]] - code - docker/scripts/health-check.sh
-- [[health-check.sh]] - code - docker/scripts/health-check.sh
-- [[health-check.sh script]] - code - docker/scripts/health-check.sh
+- [[Skill observability_2]] - document - .cursor/agents/i-observability.md
+- [[i-observability_1]] - document - .cursor/agents/i-observability.md
 
 ## Live Query (requires Dataview plugin)
 

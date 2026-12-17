@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1550
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Competitive Intelligence Protocol]] - document - docker/config/openclaw/workspace/IDENTITY.md
-- [[IDENTITY.md - Who I Am]] - document - docker/config/openclaw/workspace/IDENTITY.md
-- [[My Owner]] - document - docker/config/openclaw/workspace/IDENTITY.md
-- [[My Responsibilities]] - document - docker/config/openclaw/workspace/IDENTITY.md
-- [[My Role]] - document - docker/config/openclaw/workspace/IDENTITY.md
-- [[workspaceIDENTITY]] - document - docker/config/openclaw/workspace/IDENTITY.md
+- [[.test_daily_fs_scan_skips_security_log_tree()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_no_skip_dirs_flag_when_omitted()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_skip_dirs_added_to_command()]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestTrivySkipDirs]] - code - gateway/tests/test_daily_cve_report.py
+- [[The daily fs scan of  must exclude varlogsecurity (trivy's own         cache]] - rationale - gateway/tests/test_daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +20,9 @@ members: 6
 TABLE source_file, type FROM #community/Community_1550
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 66]]
+
+## Top bridge nodes
+- [[TestTrivySkipDirs]] - degree 4, connects to 1 community

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1826
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.cursoragentsi-release-gate]] - document - .cursor/agents/i-release-gate.md
-- [[Playbook_11]] - document - .cursor/agents/i-release-gate.md
-- [[Testing types owned (priority order)_11]] - document - .cursor/agents/i-release-gate.md
-- [[i-release-gate — Release gate and operational readiness (release  post-deploy)_1]] - document - .cursor/agents/i-release-gate.md
+- [[SKILL_14]] - document - .agents/skills/i-cd/SKILL.md
+- [[Skill cd_1]] - document - .agents/skills/i-cd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Community 1602
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_json_api_has_cache_control()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_status_has_security_headers()]] - code - gateway/tests/test_security_fixes.py
-- [[All API responses should include basic security headers.]] - rationale - gateway/tests/test_security_fixes.py
-- [[GET status should include security headers]] - rationale - gateway/tests/test_security_fixes.py
-- [[JSON API responses should have Cache-Control no-store]] - rationale - gateway/tests/test_security_fixes.py
-- [[TestGlobalSecurityHeaders]] - code - gateway/tests/test_security_fixes.py
+- [[.test_beta_rc_alpha_are_not_stable()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_downstream_rebuild_counter_is_stable()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_empty_is_not_stable()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_plain_releases_are_stable()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[2026.7.1-2' is a real published OpenClaw release, not a prerelease         marke]] - rationale - gateway/tests/test_discover_upstream_versions.py
+- [[Pre-release builds must never be shipped to production automatically.]] - rationale - gateway/tests/test_discover_upstream_versions.py
+- [[TestIsStable]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[True when ``version`` is a shippable release rather than a pre-release.]] - rationale - scripts/discover_upstream_versions.py
+- [[is_stable()]] - code - scripts/discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 589]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 435]]
 
 ## Top bridge nodes
-- [[TestGlobalSecurityHeaders]] - degree 4, connects to 1 community
-- [[.test_json_api_has_cache_control()]] - degree 3, connects to 1 community
-- [[.test_status_has_security_headers()]] - degree 3, connects to 1 community
+- [[is_stable()]] - degree 8, connects to 2 communities
+- [[TestIsStable]] - degree 6, connects to 1 community

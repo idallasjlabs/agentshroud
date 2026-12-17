@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 1775
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[_cr_plugin_works()]] - code - scripts/lib/container-runtime.sh
-- [[container-runtime.sh]] - code - scripts/lib/container-runtime.sh
-- [[container-runtime.sh script]] - code - scripts/lib/container-runtime.sh
-- [[container_runtime_engine()]] - code - scripts/lib/container-runtime.sh
-- [[detect_container_runtime()]] - code - scripts/lib/container-runtime.sh
+- [[Skill agile]] - document - .agents/agents/i-agile.md
+- [[i-agile]] - document - .agents/agents/i-agile.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1775
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 77]]
-
-## Top bridge nodes
-- [[container-runtime.sh]] - degree 5, connects to 1 community
-- [[detect_container_runtime()]] - degree 3, connects to 1 community

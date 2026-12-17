@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1511
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_audit_chain_valid()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_blocked_request_audited()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_no_audit_chain_no_crash()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_request_audited()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_response_audited()]] - code - gateway/tests/test_web_proxy.py
-- [[Proxy works without an audit chain.]] - rationale - gateway/tests/test_web_proxy.py
-- [[TestAuditChain]] - code - gateway/tests/test_web_proxy.py
+- [[Layer 1 Pattern Matching]] - document - docs/security/security-architecture.md
+- [[Layer 2 Unicode Normalization]] - document - docs/security/security-architecture.md
+- [[Layer 3 Multi-Layer Decoding]] - document - docs/security/security-architecture.md
+- [[Multi-Layer Detection Strategy]] - document - docs/security/security-architecture.md
+- [[Prompt Injection Defense]] - document - docs/security/security-architecture.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 171]]
 
 ## Top bridge nodes
-- [[TestAuditChain]] - degree 7, connects to 2 communities
-- [[.test_no_audit_chain_no_crash()]] - degree 3, connects to 1 community
+- [[Prompt Injection Defense]] - degree 2, connects to 1 community

@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1451
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.agentsskillsi-cicdSKILL]] - document - .agents/skills/i-cicd/SKILL.md
-- [[Deployment Matrix  (Direct to Prod)_2]] - document - .agents/skills/i-cicd/SKILL.md
-- [[GitHub Actions Best Practices_2]] - document - .agents/skills/i-cicd/SKILL.md
-- [[Quality Gates  (execution order)_2]] - document - .agents/skills/i-cicd/SKILL.md
-- [[Review Flags  (block the merge)_2]] - document - .agents/skills/i-cicd/SKILL.md
-- [[Role_118]] - document - .agents/skills/i-cicd/SKILL.md
-- [[Skill CICD Pipeline Advisor (CICD)_2]] - document - .agents/skills/i-cicd/SKILL.md
+- [[AWS Cloud Management & FinOps_2]] - document - docker/config/openclaw/skills/i-aws/README.md
+- [[Purpose_77]] - document - docker/config/openclaw/skills/i-aws/README.md
+- [[README_82]] - document - docker/config/openclaw/skills/i-aws/README.md
+- [[Related Skills_98]] - document - docker/config/openclaw/skills/i-aws/README.md
+- [[Usage_101]] - document - docker/config/openclaw/skills/i-aws/README.md
 
 ## Live Query (requires Dataview plugin)
 

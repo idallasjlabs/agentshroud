@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1483
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ClamAV]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[First Boot]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Gateway Usage]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Installation_1]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Purpose_86]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Related Notes_59]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[clamav]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[Purpose_107]] - document - docker/config/openclaw/skills/i-tdd/README.md
+- [[README_112]] - document - docker/config/openclaw/skills/i-tdd/README.md
+- [[Related Skills_131]] - document - docker/config/openclaw/skills/i-tdd/README.md
+- [[Test-Driven Development (TDD)_2]] - document - docker/config/openclaw/skills/i-tdd/README.md
+- [[Usage_133]] - document - docker/config/openclaw/skills/i-tdd/README.md
 
 ## Live Query (requires Dataview plugin)
 

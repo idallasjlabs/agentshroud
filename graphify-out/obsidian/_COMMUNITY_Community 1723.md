@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1723
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[ADR-001-proxy-layer-inversion]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
-- [[ADR-001 Proxy-layer inversion model]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
-- [[Alternatives rejected]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
-- [[Decision_4]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
-- [[Rationale]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
+- [[TickType_t_1]] - code - firmware/voice-terminal/test/test_playback_state/stubs/freertos/task.h
+- [[task.h]] - code - firmware/voice-terminal/test/test_playback_state/stubs/freertos/task.h
+- [[vTaskDelay()]] - code - firmware/voice-terminal/test/test_playback_state/stubs/freertos/task.h
 
 ## Live Query (requires Dataview plugin)
 

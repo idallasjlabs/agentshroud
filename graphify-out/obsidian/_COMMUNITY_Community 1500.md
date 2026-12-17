@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 1500
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_default_write()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_explicit_config()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_pattern_delete()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_pattern_list()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_pattern_read()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_pattern_sensitive()]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestInferPermission]] - code - gateway/tests/test_mcp_permissions.py
+- [[Purpose_28]] - document - .agents/skills/mac-app-discovery/README.md
+- [[README_28]] - document - .agents/skills/mac-app-discovery/README.md
+- [[Related Skills_34]] - document - .agents/skills/mac-app-discovery/README.md
+- [[Usage_34]] - document - .agents/skills/mac-app-discovery/README.md
+- [[macOS System Administrator (MAC)]] - document - .agents/skills/mac-app-discovery/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +20,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_1500
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 21]]
-
-## Top bridge nodes
-- [[TestInferPermission]] - degree 8, connects to 1 community

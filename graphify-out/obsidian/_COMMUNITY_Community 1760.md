@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 1760
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_basic_can_read()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_unregistered_denied()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_untrusted_limited()]] - code - gateway/tests/test_trust_manager.py
-- [[Test that actions are gated by trust level.]] - rationale - gateway/tests/test_trust_manager.py
-- [[TestActionGating]] - code - gateway/tests/test_trust_manager.py
+- [[.test_full_stack_scores_five()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_secrets_path_is_file_iterdir_error()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestSecretsManagement]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +20,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[TestActionGating]] - degree 6, connects to 2 communities
+- [[TestSecretsManagement]] - degree 3, connects to 1 community
+- [[.test_full_stack_scores_five()]] - degree 2, connects to 1 community
+- [[.test_secrets_path_is_file_iterdir_error()]] - degree 2, connects to 1 community

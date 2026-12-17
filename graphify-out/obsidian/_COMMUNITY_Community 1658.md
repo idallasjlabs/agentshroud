@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1658
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Best-effort canonicalization of alternate IPv4 encodings that…]] - rationale - gateway/security/a2a_policy.py
-- [[IPv4Address]] - code
-- [[_BaseAddress]] - code
-- [[_canonicalize_ip_literal()]] - code - gateway/security/a2a_policy.py
-- [[_int_to_ipv4()]] - code - gateway/security/a2a_policy.py
+- [[Playbook_38]] - document - .opencode/agents/i-test-architect.md
+- [[Testing types owned (priority order)_38]] - document - .opencode/agents/i-test-architect.md
+- [[i-test-architect — Test architect (planning)_4]] - document - .opencode/agents/i-test-architect.md
+- [[i-test-architect_3]] - document - .opencode/agents/i-test-architect.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +19,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1658
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 26]]
-
-## Top bridge nodes
-- [[_canonicalize_ip_literal()]] - degree 5, connects to 1 community
-- [[_int_to_ipv4()]] - degree 3, connects to 1 community

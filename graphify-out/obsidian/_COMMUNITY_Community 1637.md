@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1637
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.agentsskillsi-cicdREADME]] - document - .agents/skills/i-cicd/README.md
-- [[CICD Pipeline Advisor (CICD)_1]] - document - .agents/skills/i-cicd/README.md
-- [[Purpose_103]] - document - .agents/skills/i-cicd/README.md
-- [[Related Skills_33]] - document - .agents/skills/i-cicd/README.md
-- [[Usage_43]] - document - .agents/skills/i-cicd/README.md
+- [[Active Projects]] - document - docker/config/openclaw/workspace/memory/context.md
+- [[Key Facts_1]] - document - docker/config/openclaw/workspace/memory/context.md
+- [[Pending Tasks]] - document - docker/config/openclaw/workspace/memory/context.md
+- [[context]] - document - docker/config/openclaw/workspace/memory/context.md
 
 ## Live Query (requires Dataview plugin)
 

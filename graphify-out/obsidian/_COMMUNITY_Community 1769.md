@@ -12,7 +12,7 @@ members: 5
 - [[Problem Browser binaries not found]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 - [[Problem Permission denied executing browser]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 - [[Problem Skill not auto-discovered by bot]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Troubleshooting_2]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Troubleshooting_40]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,4 +25,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 1124]]
 
 ## Top bridge nodes
-- [[Troubleshooting_2]] - degree 5, connects to 1 community
+- [[Troubleshooting_40]] - degree 5, connects to 1 community

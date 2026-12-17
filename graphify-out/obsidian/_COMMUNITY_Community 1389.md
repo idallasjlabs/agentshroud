@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1389
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Description_7]] - document - docs/vault/04 - Environment Variables/TELEGRAM_API_BASE_URL.md
-- [[Effect_1]] - document - docs/vault/04 - Environment Variables/TELEGRAM_API_BASE_URL.md
-- [[Related Notes_45]] - document - docs/vault/04 - Environment Variables/TELEGRAM_API_BASE_URL.md
-- [[SDK Patch_1]] - document - docs/vault/04 - Environment Variables/TELEGRAM_API_BASE_URL.md
-- [[Set In_4]] - document - docs/vault/04 - Environment Variables/TELEGRAM_API_BASE_URL.md
-- [[TELEGRAM_API_BASE_URL_1]] - document - docs/vault/04 - Environment Variables/TELEGRAM_API_BASE_URL.md
-- [[TELEGRAM_API_BASE_URL]] - document - docs/vault/04 - Environment Variables/TELEGRAM_API_BASE_URL.md
-- [[Value_4]] - document - docs/vault/04 - Environment Variables/TELEGRAM_API_BASE_URL.md
+- [[CPU Throttling]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Disk IO]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Memory Management]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Network]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Performance Considerations]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Temperature Management]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +21,9 @@ members: 8
 TABLE source_file, type FROM #community/Community_1389
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 514]]
+
+## Top bridge nodes
+- [[Performance Considerations]] - degree 6, connects to 1 community

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1837
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Active Projects]] - document - docker/config/openclaw/workspace/memory/context.md
-- [[Key Facts_1]] - document - docker/config/openclaw/workspace/memory/context.md
-- [[Pending Tasks]] - document - docker/config/openclaw/workspace/memory/context.md
-- [[context]] - document - docker/config/openclaw/workspace/memory/context.md
+- [[Skill chaos-engineering_2]] - document - .cursor/agents/i-chaos-engineering.md
+- [[i-chaos-engineering_1]] - document - .cursor/agents/i-chaos-engineering.md
 
 ## Live Query (requires Dataview plugin)
 

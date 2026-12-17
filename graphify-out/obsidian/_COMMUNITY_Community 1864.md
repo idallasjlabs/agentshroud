@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1864
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.get_private_redaction_events()]] - code - gateway/proxy/mcp_permissions.py
-- [[.get_private_redaction_summary()]] - code - gateway/proxy/mcp_permissions.py
-- [[Aggregate recent private-data redaction events.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Return recent private-data redaction events.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[SKILL_192]] - document - docker/config/openclaw/skills/i-sre/SKILL.md
+- [[Skill sre_7]] - document - docker/config/openclaw/skills/i-sre/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,10 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1864
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 21]]
-
-## Top bridge nodes
-- [[.get_private_redaction_events()]] - degree 3, connects to 1 community
-- [[.get_private_redaction_summary()]] - degree 3, connects to 1 community

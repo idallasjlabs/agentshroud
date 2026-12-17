@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1649
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Purpose_112]] - document - .agents/skills/sad/README.md
-- [[Related Skills_42]] - document - .agents/skills/sad/README.md
-- [[System Audit Documentation]] - document - .agents/skills/sad/README.md
-- [[Usage_52]] - document - .agents/skills/sad/README.md
-- [[sadREADME]] - document - .agents/skills/sad/README.md
+- [[Playbook_32]] - document - .opencode/agents/i-code-reviewer.md
+- [[Testing types owned (priority order)_32]] - document - .opencode/agents/i-code-reviewer.md
+- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_4]] - document - .opencode/agents/i-code-reviewer.md
+- [[i-code-reviewer_3]] - document - .opencode/agents/i-code-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 

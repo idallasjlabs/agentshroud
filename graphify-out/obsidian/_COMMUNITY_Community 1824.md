@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1824
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.cursoragentsi-data-ai-ot]] - document - .cursor/agents/i-data-ai-ot.md
-- [[Playbook_9]] - document - .cursor/agents/i-data-ai-ot.md
-- [[Testing types owned (priority order)_9]] - document - .cursor/agents/i-data-ai-ot.md
-- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_1]] - document - .cursor/agents/i-data-ai-ot.md
+- [[Skill sre_3]] - document - .github/agents/i-sre.agent.md
+- [[i-sre.agent]] - document - .github/agents/i-sre.agent.md
 
 ## Live Query (requires Dataview plugin)
 

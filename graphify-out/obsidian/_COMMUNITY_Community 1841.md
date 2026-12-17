@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1841
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Development]] - document - docker/README.md
-- [[Exec into Container]] - document - docker/README.md
-- [[Rebuild Containers]] - document - docker/README.md
-- [[Verify Security]] - document - docker/README.md
+- [[Skill incident-response_2]] - document - .cursor/agents/i-incident-response.md
+- [[i-incident-response_1]] - document - .cursor/agents/i-incident-response.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1841
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 654]]
-
-## Top bridge nodes
-- [[Development]] - degree 4, connects to 1 community

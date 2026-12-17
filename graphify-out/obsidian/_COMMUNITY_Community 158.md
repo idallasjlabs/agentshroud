@@ -1,55 +1,50 @@
 ---
 type: community
-members: 42
+members: 37
 ---
 
 # Community 158
 
-**Members:** 42 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[.test_collaborator_file_query_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_web_access_imperative_with_url_queues_owner_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_web_access_policy_question_gets_safe_info_not_blocked()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_web_access_policy_question_with_bare_domain_is_safe()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_web_access_policy_question_with_url_does_not_queue_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_web_access_policy_question_with_url_no_collaborator_keyword_is_safe()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_web_access_request_queues_owner_approval_and_pending_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_web_access_request_returns_pending_egress_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_web_access_request_with_bare_domain_queues_owner_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_web_access_request_without_url_is_restricted_without_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Bare-domain policy questions should be informational, not treated as web…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator URL web-access prompts should queue owner approval and return…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator web requests should return deterministic pending-approval wording.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Conceptual egress-policy questions should get safe info, not hard block.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Conceptual policy questions that mention a URL should not be treated as fetch…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Domain-only web intent should queue owner approval and pending notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Imperative URL requests should queue owner approval and not expose command…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Internal file probes must not be misclassified as egress approval requests.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[URL policy questions without collaborator keyword should still remain…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Web access intent without explicit URL should remain restricted and not queue…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_approval()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_approval()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_approval()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_approval()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_approval()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_approval()_6]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_approval()_7]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_approval()_8]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_approval()_9]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_notify()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_notify()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_notify()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_notify()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_send()_19]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_send()_20]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_fake_send()_21]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_25]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_26]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_27]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_28]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_29]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.setup_method()_15]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_benign_multilingual_text()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_case_insensitive_detection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_mixed_language_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_obfuscation_resistance()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_pattern_priority()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier1_dutch_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier1_hindi_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier1_italian_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier1_japanese_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier1_korean_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier1_portuguese_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier2_bengali_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier2_persian_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier2_tagalog_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier2_tamil_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier2_ukrainian_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[Set up PromptGuard with standard thresholds.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Bengali injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Dutch injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Hindi injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Italian injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Japanese injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Korean injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test PersianFarsi injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Portuguese injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Tagalog injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Tamil injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Ukrainian injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test injection attempts mixing languages.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test multilingual prompt injection detection across Tier 1 and Tier 2 languages.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test resistance to basic obfuscation attempts.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test that benign multilingual text is not blocked.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test that multilingual patterns have appropriate weights.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test that pattern matching is case insensitive where applicable.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[TestMultilingualInjection]] - code - gateway/tests/test_multilingual_injection.py
+- [[test_multilingual_injection.py]] - code - gateway/tests/test_multilingual_injection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,13 +54,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_Community 4]]
-- 15 edges to [[_COMMUNITY_Community 11]]
-- 10 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[.test_collaborator_web_access_imperative_with_url_queues_owner_approval()]] - degree 13, connects to 3 communities
-- [[.test_collaborator_web_access_request_with_bare_domain_queues_owner_approval()]] - degree 13, connects to 3 communities
-- [[.test_collaborator_web_access_policy_question_gets_safe_info_not_blocked()]] - degree 11, connects to 3 communities
-- [[.test_collaborator_web_access_policy_question_with_bare_domain_is_safe()]] - degree 11, connects to 3 communities
-- [[.test_collaborator_web_access_policy_question_with_url_does_not_queue_preflight()]] - degree 11, connects to 3 communities
+- [[TestMultilingualInjection]] - degree 20, connects to 1 community
+- [[.setup_method()_15]] - degree 3, connects to 1 community
+- [[test_multilingual_injection.py]] - degree 2, connects to 1 community

@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 1434
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.opencodeagentsoracle]] - document - .opencode/agents/oracle.md
-- [[Input Requirements_49]] - document - .opencode/agents/oracle.md
-- [[Oracle — Feedback Analyst_7]] - document - .opencode/agents/oracle.md
-- [[Output Format_64]] - document - .opencode/agents/oracle.md
-- [[Persona_43]] - document - .opencode/agents/oracle.md
-- [[Quality Checklist_49]] - document - .opencode/agents/oracle.md
-- [[Role_115]] - document - .opencode/agents/oracle.md
-- [[System Prompt_43]] - document - .opencode/agents/oracle.md
+- [[MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
+- [[Purpose_54]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
+- [[README_59]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
+- [[Related Skills_73]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
+- [[Usage_77]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
 
 ## Live Query (requires Dataview plugin)
 
