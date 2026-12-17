@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "Community 1"
 location: "L197"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_1
 ---
 
 # Build compact egress dashboard snapshot for websocket/API clients.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_build_egress_live_snapshot()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

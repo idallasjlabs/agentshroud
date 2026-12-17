@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 1457"
-location: "L976"
+community: "Community 532"
+location: "L1128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1457
+  - community/Community_532
 ---
 
 # Changed
 
 ## Connections
-- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
+- [[0.4.0 - 2026-02-19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1457
+#graphify/document #graphify/EXTRACTED #community/Community_532

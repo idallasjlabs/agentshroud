@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/icloud/scripts/calendar.js"
-type: "code"
-community: "skills/icloud/scripts/calendar.js"
-location: "L10"
+source_file: "skills/openclaw/summarize/SKILL.md"
+type: "document"
+community: "Community 1238"
+location: "L76"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/skills/icloud/scripts/calendarjs
+  - community/Community_1238
 ---
 
-# CONFIG
+# Config
 
 ## Connections
-- [[skillsicloudscriptscalendar.js]] - `contains` [EXTRACTED]
+- [[Summarize]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/skills/icloud/scripts/calendarjs
+#graphify/document #graphify/EXTRACTED #community/Community_1238

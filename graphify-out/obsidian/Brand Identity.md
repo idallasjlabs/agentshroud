@@ -1,20 +1,17 @@
 ---
-source_file: "branding/guidelines/brand-guidelines.md"
+source_file: "BRAND.md"
 type: "document"
-community: "Brand Identity"
+community: "Community 910"
 location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Brand_Identity
+  - community/Community_910
 ---
 
 # Brand Identity
 
 ## Connections
-- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
-- [[Mission_1]] - `contains` [EXTRACTED]
-- [[Values_3]] - `contains` [EXTRACTED]
-- [[Vision]] - `contains` [EXTRACTED]
+- [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Brand_Identity
+#graphify/document #graphify/EXTRACTED #community/Community_910

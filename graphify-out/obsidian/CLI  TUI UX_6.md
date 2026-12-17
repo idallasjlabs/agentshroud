@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-ux.md"
+source_file: "docker/config/hermes/skills/i-ux/SKILL.md"
 type: "document"
-community: "Community 304"
-location: "L195"
+community: "Community 295"
+location: "L193"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_304
+  - community/Community_295
 ---
 
 # CLI / TUI UX
@@ -15,4 +15,4 @@ tags:
 - [[CLI UX Rules_6]] - `contains` [EXTRACTED]
 - [[Skill UX Expert (UX)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_304
+#graphify/document #graphify/EXTRACTED #community/Community_295

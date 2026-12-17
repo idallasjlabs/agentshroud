@@ -1,29 +1,20 @@
 ---
-source_file: ".cursor/agents/browser.md"
+source_file: "docker/config/hermes/skills/i-browser/README.md"
 type: "document"
-community: "Community 312"
-location: "L8"
+community: "Community 1667"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_312
+  - community/Community_1667
 ---
 
 # Browser — Secure Browser Automation
 
 ## Connections
-- [[.cursoragentsbrowser]] - `contains` [EXTRACTED]
-- [[Approval Integration_5]] - `contains` [EXTRACTED]
-- [[Audit Logging_6]] - `contains` [EXTRACTED]
-- [[Best Practices_13]] - `contains` [EXTRACTED]
-- [[Core Security Principles_5]] - `contains` [EXTRACTED]
-- [[Example Apple ID Creation (Semi-Automated)_5]] - `contains` [EXTRACTED]
-- [[Limitations_6]] - `contains` [EXTRACTED]
-- [[Risk Levels_5]] - `contains` [EXTRACTED]
-- [[Security Architecture_7]] - `contains` [EXTRACTED]
-- [[Security Configuration_5]] - `contains` [EXTRACTED]
-- [[Security Guarantees_6]] - `contains` [EXTRACTED]
-- [[Troubleshooting_40]] - `contains` [EXTRACTED]
-- [[Usage_111]] - `contains` [EXTRACTED]
+- [[Purpose_41]] - `contains` [EXTRACTED]
+- [[README_46]] - `contains` [EXTRACTED]
+- [[Related Skills_59]] - `contains` [EXTRACTED]
+- [[Usage_62]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_312
+#graphify/document #graphify/EXTRACTED #community/Community_1667

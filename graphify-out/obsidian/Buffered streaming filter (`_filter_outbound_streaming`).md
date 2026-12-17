@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md"
 type: "document"
-community: "llm_proxy.py"
+community: "Community 433"
 location: "L136"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/llm_proxypy
+  - community/Community_433
 ---
 
 # Buffered streaming filter (`_filter_outbound_streaming`)
 
 ## Connections
-- [[Streaming_1]] - `contains` [EXTRACTED]
+- [[Streaming]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/llm_proxypy
+#graphify/document #graphify/EXTRACTED #community/Community_433

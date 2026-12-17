@@ -1,20 +1,27 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 3"
-location: "L81"
+community: "Community 148"
+location: "L88"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_3
+  - graphify/INFERRED
+  - community/Community_148
 ---
 
 # CallContext
 
 ## Connections
 - [[.call_tool()]] - `calls` [EXTRACTED]
-- [[EdgePrincipal]] - `uses` [INFERRED]
-- [[VendorProfile]] - `uses` [INFERRED]
+- [[ApprovalContext]] - `uses` [INFERRED]
+- [[ApprovalDenied]] - `uses` [INFERRED]
+- [[ApprovalPending]] - `uses` [INFERRED]
+- [[EdgeApprovals]] - `uses` [INFERRED]
+- [[EdgePrincipal_1]] - `uses` [INFERRED]
+- [[LockdownLevel_1]] - `uses` [INFERRED]
+- [[TokenRejected]] - `uses` [INFERRED]
+- [[TokenService]] - `uses` [INFERRED]
+- [[VendorProfile_2]] - `uses` [INFERRED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/INFERRED #community/Community_148

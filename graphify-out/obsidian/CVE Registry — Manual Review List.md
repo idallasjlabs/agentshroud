@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Hermes — 7 entries]] - `contains` [EXTRACTED]
 - [[Openclaw — 168 entries]] - `contains` [EXTRACTED]
-- [[Summary_11]] - `contains` [EXTRACTED]
+- [[Summary_50]] - `contains` [EXTRACTED]
 - [[cve-registry-manual-review]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1773

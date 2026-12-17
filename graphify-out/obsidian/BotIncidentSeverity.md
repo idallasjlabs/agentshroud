@@ -1,22 +1,28 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "TrustManager"
+community: "Community 149"
 location: "L51"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TrustManager
+  - graphify/INFERRED
+  - community/Community_149
 ---
 
 # BotIncidentSeverity
 
 ## Connections
-- [[dot-_missing_()]] - `method` [EXTRACTED]
-- [[dot-record_incident()]] - `references` [EXTRACTED]
-- [[dot-test_from_string()]] - `calls` [EXTRACTED]
+- [[._missing_()]] - `method` [EXTRACTED]
+- [[.record_incident()]] - `references` [EXTRACTED]
+- [[.test_from_string()]] - `calls` [EXTRACTED]
+- [[Any_29]] - `uses` [INFERRED]
+- [[AuditChain]] - `uses` [INFERRED]
+- [[AuditChainEntry]] - `uses` [INFERRED]
+- [[CrossBotTrustLedger_1]] - `uses` [INFERRED]
 - [[IntEnum]] - `inherits` [EXTRACTED]
-- [[Ordered severity levels for cross-bot incidents. Values map to IEC 62443 SLIR…]] - `rationale_for` [EXTRACTED]
+- [[Ordered severity levels for cross-bot incidents.      Values map to IEC 62443 SL]] - `rationale_for` [EXTRACTED]
+- [[PipelineAction]] - `uses` [INFERRED]
+- [[PipelineResult]] - `uses` [INFERRED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[TestBotIncidentSeverity]] - `uses` [INFERRED]
 - [[TestBuildFullMesh]] - `uses` [INFERRED]
@@ -24,9 +30,12 @@ tags:
 - [[TestGetIncidentsLimit]] - `uses` [INFERRED]
 - [[TestIncidentAudit]] - `uses` [INFERRED]
 - [[TestIncidentPropagation]] - `uses` [INFERRED]
+- [[TestTrustDecayPolicyValidation]] - `uses` [INFERRED]
+- [[TrustDecayPolicy_1]] - `uses` [INFERRED]
+- [[TrustManager_3]] - `uses` [INFERRED]
+- [[TrustManager_1]] - `uses` [INFERRED]
 - [[cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
 - [[pipeline.py]] - `imports` [EXTRACTED]
-- [[policy()]] - `uses` [INFERRED]
 - [[test_cross_bot_trust_ledger.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/Community_149

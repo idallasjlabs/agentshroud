@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/TELEGRAM_SETUP.md"
 type: "document"
-community: "Telegram Bot Setup for OpenClaw"
+community: "Community 720"
 location: "L136"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Telegram_Bot_Setup_for_OpenClaw
+  - community/Community_720
 ---
 
 # Cannot find bot
 
 ## Connections
-- [[Troubleshooting_62]] - `contains` [EXTRACTED]
+- [[Troubleshooting_53]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Telegram_Bot_Setup_for_OpenClaw
+#graphify/document #graphify/EXTRACTED #community/Community_720

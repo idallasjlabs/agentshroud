@@ -1,29 +1,29 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: ".cursor/agents/browser.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
+community: "Community 274"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_274
 ---
 
 # Browser — Secure Browser Automation
 
 ## Connections
-- [[dot-agentsagentsbrowser]] - `contains` [EXTRACTED]
-- [[Approval Integration_1]] - `contains` [EXTRACTED]
-- [[Audit Logging_1]] - `contains` [EXTRACTED]
-- [[Best Practices_9]] - `contains` [EXTRACTED]
-- [[Core Security Principles_1]] - `contains` [EXTRACTED]
-- [[Example Apple ID Creation (Semi-Automated)_1]] - `contains` [EXTRACTED]
+- [[Approval Integration_2]] - `contains` [EXTRACTED]
+- [[Audit Logging_2]] - `contains` [EXTRACTED]
+- [[Best Practices_4]] - `contains` [EXTRACTED]
+- [[Core Security Principles_2]] - `contains` [EXTRACTED]
+- [[Example Apple ID Creation (Semi-Automated)_2]] - `contains` [EXTRACTED]
 - [[Limitations_2]] - `contains` [EXTRACTED]
-- [[Risk Levels_1]] - `contains` [EXTRACTED]
-- [[Security Architecture_1]] - `contains` [EXTRACTED]
-- [[Security Configuration_1]] - `contains` [EXTRACTED]
+- [[Risk Levels_2]] - `contains` [EXTRACTED]
+- [[Security Architecture_2]] - `contains` [EXTRACTED]
+- [[Security Configuration_2]] - `contains` [EXTRACTED]
 - [[Security Guarantees_2]] - `contains` [EXTRACTED]
-- [[Troubleshooting_31]] - `contains` [EXTRACTED]
-- [[Usage_100]] - `contains` [EXTRACTED]
+- [[Troubleshooting_8]] - `contains` [EXTRACTED]
+- [[Usage_43]] - `contains` [EXTRACTED]
+- [[browser_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_274

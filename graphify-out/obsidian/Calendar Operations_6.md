@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/icloud.md"
+source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
 type: "document"
-community: "Community 409"
-location: "L17"
+community: "Community 376"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_409
+  - community/Community_376
 ---
 
 # Calendar Operations
@@ -16,6 +16,6 @@ tags:
 - [[Delete Event_6]] - `contains` [EXTRACTED]
 - [[List Events_6]] - `contains` [EXTRACTED]
 - [[Update Event_6]] - `contains` [EXTRACTED]
-- [[iCloud Services_7]] - `contains` [EXTRACTED]
+- [[iCloud Services_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_409
+#graphify/document #graphify/EXTRACTED #community/Community_376

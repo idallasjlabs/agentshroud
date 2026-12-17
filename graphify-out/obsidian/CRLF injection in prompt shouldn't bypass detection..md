@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 278"
 location: "L111"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_278
 ---
 
 # CRLF injection in prompt shouldn't bypass detection.
 
 ## Connections
-- [[dot-test_crlf_in_prompt_guard()]] - `rationale_for` [EXTRACTED]
+- [[.test_crlf_in_prompt_guard()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

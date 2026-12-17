@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/SKILL.md"
+source_file: ".opencode/agents/browser.md"
 type: "document"
-community: "Community 309"
-location: "L295"
+community: "Community 280"
+location: "L296"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_280
 ---
 
 # "CAPTCHA detected"
 
 ## Connections
-- [[Troubleshooting_39]] - `contains` [EXTRACTED]
+- [[Troubleshooting_21]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_309
+#graphify/document #graphify/EXTRACTED #community/Community_280

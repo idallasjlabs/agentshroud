@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/contributors.py"
 type: "rationale"
-community: "ContributorManager"
+community: "Community 8"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/Community_8
 ---
 
 # Builds ContributorRecord instances from RBACConfig + TeamsConfig.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ContributorManager]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContributorManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_8
