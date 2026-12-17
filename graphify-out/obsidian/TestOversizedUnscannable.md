@@ -1,21 +1,24 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "SkillGuard"
+community: "Community 221"
 location: "L329"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/SkillGuard
+  - graphify/INFERRED
+  - community/Community_221
 ---
 
 # TestOversizedUnscannable
 
 ## Connections
-- [[dot-test_at_limit_file_scans_normally()]] - `method` [EXTRACTED]
-- [[dot-test_oversized_file_blocks()]] - `method` [EXTRACTED]
+- [[.test_at_limit_file_scans_normally()]] - `method` [EXTRACTED]
+- [[.test_oversized_file_blocks()]] - `method` [EXTRACTED]
+- [[Recommendation]] - `uses` [INFERRED]
+- [[ScanResult_2]] - `uses` [INFERRED]
 - [[Severity]] - `uses` [INFERRED]
 - [[SkillGuard]] - `uses` [INFERRED]
+- [[SkillScanError]] - `uses` [INFERRED]
 - [[test_skill_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkillGuard
+#graphify/code #graphify/INFERRED #community/Community_221

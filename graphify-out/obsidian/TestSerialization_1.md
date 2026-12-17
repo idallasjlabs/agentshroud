@@ -1,19 +1,20 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "test_session_manager.py"
+community: "Community 107"
 location: "L178"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_session_managerpy
+  - graphify/INFERRED
+  - community/Community_107
 ---
 
 # TestSerialization
 
 ## Connections
-- [[dot-test_session_to_dict_and_back()]] - `method` [EXTRACTED]
+- [[.test_session_to_dict_and_back()]] - `method` [EXTRACTED]
 - [[UserSession]] - `uses` [INFERRED]
+- [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_session_managerpy
+#graphify/code #graphify/INFERRED #community/Community_107

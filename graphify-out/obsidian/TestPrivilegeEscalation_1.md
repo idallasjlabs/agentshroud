@@ -1,28 +1,25 @@
 ---
-source_file: "gateway/tests/test_security_audit_advanced.py"
+source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "TestAuth"
-location: "L511"
+community: "Community 221"
+location: "L245"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestAuth
+  - graphify/INFERRED
+  - community/Community_221
 ---
 
 # TestPrivilegeEscalation
 
 ## Connections
-- [[dot-test_consent_required_for_sensitive_ops()]] - `method` [EXTRACTED]
-- [[dot-test_session_cannot_impersonate()]] - `method` [EXTRACTED]
-- [[dot-test_subagent_monitor_tracks_events()]] - `method` [EXTRACTED]
-- [[dot-test_trust_cannot_exceed_max()]] - `method` [EXTRACTED]
-- [[dot-test_unregistered_agent_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_violation_drops_trust_significantly()]] - `method` [EXTRACTED]
-- [[ConsentDecision]] - `uses` [INFERRED]
-- [[Session]] - `uses` [INFERRED]
-- [[SubagentEventType]] - `uses` [INFERRED]
-- [[Test trust boundaries and privilege escalation prevention.]] - `rationale_for` [EXTRACTED]
-- [[TrustManager]] - `uses` [INFERRED]
-- [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
+- [[.test_manifest_all_tools_wildcard_flags()]] - `method` [EXTRACTED]
+- [[.test_manifest_disable_approval_flags()]] - `method` [EXTRACTED]
+- [[.test_manifest_sudo_command_flags()]] - `method` [EXTRACTED]
+- [[Recommendation]] - `uses` [INFERRED]
+- [[ScanResult_2]] - `uses` [INFERRED]
+- [[Severity]] - `uses` [INFERRED]
+- [[SkillGuard]] - `uses` [INFERRED]
+- [[SkillScanError]] - `uses` [INFERRED]
+- [[test_skill_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/INFERRED #community/Community_221

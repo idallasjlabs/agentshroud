@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "Community 3"
+community: "Community 198"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_198
 ---
 
 # TestRegistration
@@ -18,7 +18,9 @@ tags:
 - [[.test_redirect_must_be_allowlisted()]] - `method` [EXTRACTED]
 - [[.test_requires_open_enrollment_window()]] - `method` [EXTRACTED]
 - [[.test_vendor_without_redirects_cannot_register()]] - `method` [EXTRACTED]
+- [[EdgeOAuthService]] - `uses` [INFERRED]
 - [[OAuthFailure]] - `uses` [INFERRED]
+- [[TokenService]] - `uses` [INFERRED]
 - [[test_edge_oauth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_198

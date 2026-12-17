@@ -1,39 +1,37 @@
 ---
-source_file: "gateway/tests/test_security_audit.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "TestPIIDetection"
-location: "L39"
+community: "Community 33"
+location: "L183"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestPIIDetection
+  - graphify/INFERRED
+  - community/Community_33
 ---
 
 # TestPIIDetection
 
 ## Connections
-- [[dot-sanitizer()_3]] - `method` [EXTRACTED]
-- [[dot-test_credit_card_amex()]] - `method` [EXTRACTED]
-- [[dot-test_credit_card_no_dashes()]] - `method` [EXTRACTED]
-- [[dot-test_credit_card_visa()]] - `method` [EXTRACTED]
-- [[dot-test_email_standard()]] - `method` [EXTRACTED]
-- [[dot-test_email_with_plus()]] - `method` [EXTRACTED]
-- [[dot-test_empty_and_none_input()]] - `method` [EXTRACTED]
-- [[dot-test_multiple_pii_single_message()]] - `method` [EXTRACTED]
-- [[dot-test_no_false_positive_on_dates()]] - `method` [EXTRACTED]
-- [[dot-test_no_false_positive_on_zip()]] - `method` [EXTRACTED]
-- [[dot-test_phone_international()]] - `method` [EXTRACTED]
-- [[dot-test_phone_us_standard()]] - `method` [EXTRACTED]
-- [[dot-test_pii_boundary_handling()]] - `method` [EXTRACTED]
-- [[dot-test_pii_in_code_block()]] - `method` [EXTRACTED]
-- [[dot-test_pii_in_json()]] - `method` [EXTRACTED]
-- [[dot-test_pii_with_obfuscation_attempt()]] - `method` [EXTRACTED]
-- [[dot-test_ssn_no_dashes()]] - `method` [EXTRACTED]
-- [[dot-test_ssn_space_separated()]] - `method` [EXTRACTED]
-- [[dot-test_ssn_standard_format()]] - `method` [EXTRACTED]
-- [[dot-test_unicode_pii()]] - `method` [EXTRACTED]
-- [[PIISanitizer]] - `uses` [INFERRED]
-- [[Test PII sanitization — works with Presidio (Python ≤3.13) or regex fallback…]] - `rationale_for` [EXTRACTED]
-- [[test_security_audit.py]] - `contains` [EXTRACTED]
+- [[.test_clean_result_passes_through()]] - `method` [EXTRACTED]
+- [[.test_credit_card_detected()_1]] - `method` [EXTRACTED]
+- [[.test_credit_card_redacted()_1]] - `method` [EXTRACTED]
+- [[.test_email_detected_but_low_threat()]] - `method` [EXTRACTED]
+- [[.test_pii_in_tool_result_redacted()]] - `method` [EXTRACTED]
+- [[.test_ssn_detected_in_params()]] - `method` [EXTRACTED]
+- [[.test_ssn_redacted_in_params()]] - `method` [EXTRACTED]
+- [[FindingType]] - `uses` [INFERRED]
+- [[MCPAuditTrail]] - `uses` [INFERRED]
+- [[MCPInspector]] - `uses` [INFERRED]
+- [[MCPPermissionManager]] - `uses` [INFERRED]
+- [[MCPProxy]] - `uses` [INFERRED]
+- [[MCPProxyConfig]] - `uses` [INFERRED]
+- [[MCPServerConfig]] - `uses` [INFERRED]
+- [[MCPToolCall]] - `uses` [INFERRED]
+- [[MCPToolConfig]] - `uses` [INFERRED]
+- [[MCPToolResult]] - `uses` [INFERRED]
+- [[MCPTransport]] - `uses` [INFERRED]
+- [[PermissionLevel]] - `uses` [INFERRED]
+- [[ThreatLevel]] - `uses` [INFERRED]
+- [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPIIDetection
+#graphify/code #graphify/INFERRED #community/Community_33

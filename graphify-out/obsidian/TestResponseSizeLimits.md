@@ -1,23 +1,26 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "WebProxy"
+community: "Community 24"
 location: "L298"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/WebProxy
+  - graphify/INFERRED
+  - community/Community_24
 ---
 
 # TestResponseSizeLimits
 
 ## Connections
-- [[dot-test_custom_domain_size_limit()]] - `method` [EXTRACTED]
-- [[dot-test_large_response_flagged()]] - `method` [EXTRACTED]
-- [[dot-test_normal_response_not_flagged_for_size()]] - `method` [EXTRACTED]
+- [[.test_custom_domain_size_limit()]] - `method` [EXTRACTED]
+- [[.test_large_response_flagged()]] - `method` [EXTRACTED]
+- [[.test_normal_response_not_flagged_for_size()]] - `method` [EXTRACTED]
+- [[AuditChain]] - `uses` [INFERRED]
 - [[DomainSettings]] - `uses` [INFERRED]
-- [[WebProxy]] - `uses` [INFERRED]
+- [[ProxyAction]] - `uses` [INFERRED]
+- [[RateLimiter_1]] - `uses` [INFERRED]
+- [[WebProxy_1]] - `uses` [INFERRED]
 - [[WebProxyConfig]] - `uses` [INFERRED]
 - [[test_web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/INFERRED #community/Community_24

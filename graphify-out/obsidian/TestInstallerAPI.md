@@ -1,22 +1,27 @@
 ---
 source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "test_runtime_engines.py"
+community: "Community 106"
 location: "L779"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_runtime_enginespy
+  - community/Community_106
 ---
 
 # TestInstallerAPI
 
 ## Connections
-- [[dot-client()_4]] - `method` [EXTRACTED]
-- [[dot-test_install()]] - `method` [EXTRACTED]
-- [[dot-test_installer_page()]] - `method` [EXTRACTED]
-- [[dot-test_prerequisites()]] - `method` [EXTRACTED]
-- [[dot-test_runtimes()]] - `method` [EXTRACTED]
+- [[.client()_3]] - `method` [EXTRACTED]
+- [[.test_install()]] - `method` [EXTRACTED]
+- [[.test_installer_page()]] - `method` [EXTRACTED]
+- [[.test_prerequisites()]] - `method` [EXTRACTED]
+- [[.test_runtimes()]] - `method` [EXTRACTED]
+- [[AppleContainerEngine]] - `uses` [INFERRED]
+- [[ContainerInfo_2]] - `uses` [INFERRED]
+- [[DockerEngine]] - `uses` [INFERRED]
+- [[PodmanEngine]] - `uses` [INFERRED]
+- [[ServiceDef]] - `uses` [INFERRED]
 - [[test_runtime_engines.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_runtime_enginespy
+#graphify/code #graphify/EXTRACTED #community/Community_106

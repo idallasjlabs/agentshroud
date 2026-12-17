@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "Community 132"
-location: "L153"
+community: "Community 80"
+location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_80
 ---
 
 # TestSigningCli
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[.test_keygen_then_sign_then_verify()]] - `method` [EXTRACTED]
 - [[.test_sign_refuses_a_key_that_does_not_match_the_committed_public_key()]] - `method` [EXTRACTED]
-- [[Owner workflow keygen  keychain; keychain  sign — key never in argv or…]] - `rationale_for` [EXTRACTED]
+- [[Owner workflow keygen  keychain; keychain  sign — key never in argv or on]] - `rationale_for` [EXTRACTED]
 - [[test_edge_descriptors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_80
