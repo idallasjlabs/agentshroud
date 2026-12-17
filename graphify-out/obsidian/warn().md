@@ -1,18 +1,18 @@
 ---
-source_file: "docs/planning/reviews/enforcement-audit-script.py"
+source_file: "docker/scripts/container-net-diag.sh"
 type: "code"
-community: "run"
-location: "L9"
+community: "Community 1075"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_1075
 ---
 
 # warn()
 
 ## Connections
-- [[enforcement-audit-script.py]] - `contains` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[container-net-diag.sh]] - `defines` [EXTRACTED]
+- [[container-net-diag.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/Community_1075

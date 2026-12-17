@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/manifest.json"
 type: "code"
-community: "openclaw/manifest.json"
+community: "Community 1648"
 location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/openclaw/manifestjson
+  - community/Community_1648
 ---
 
 # version
 
 ## Connections
-- [[openclawmanifest.json]] - `contains` [EXTRACTED]
+- [[manifest.json_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/openclaw/manifestjson
+#graphify/code #graphify/EXTRACTED #community/Community_1648

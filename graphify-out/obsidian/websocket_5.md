@@ -1,17 +1,24 @@
 ---
-source_file: ""
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "api.py"
+community: "Community 8"
+location: "L3235"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/apipy
+  - graphify/INFERRED
+  - community/Community_8
 ---
 
-# websocket
+# WebSocket
 
 ## Connections
-- [[ws_logs()]] - `references` [EXTRACTED]
-- [[ws_updates()]] - `references` [EXTRACTED]
+- [[AuditLogEntry]] - `uses` [INFERRED]
+- [[AuditResult]] - `uses` [INFERRED]
+- [[ContributorManager]] - `uses` [INFERRED]
+- [[SCLCaller]] - `uses` [INFERRED]
+- [[SCLConfirmationRequired]] - `uses` [INFERRED]
+- [[SCLInterface]] - `uses` [INFERRED]
+- [[ServiceManager]] - `uses` [INFERRED]
+- [[soc_websocket()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/INFERRED #community/Community_8

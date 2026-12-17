@@ -1,24 +1,19 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L2813"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # trigger_cve_report()
 
 ## Connections
-- [[Action]] - `uses` [INFERRED]
-- [[RBACConfig]] - `uses` [INFERRED]
-- [[Resource]] - `uses` [INFERRED]
-- [[Run a Trivy CVE scan immediately and send the report via Telegram. Requires…]] - `rationale_for` [EXTRACTED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[_run()_7]] - `contains` [EXTRACTED]
-- [[post_9]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[Run a Trivy CVE scan immediately and send the report via Telegram.      Requires]] - `rationale_for` [EXTRACTED]
+- [[SCLCaller_1]] - `references` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

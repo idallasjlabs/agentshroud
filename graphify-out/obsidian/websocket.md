@@ -1,16 +1,25 @@
 ---
-source_file: ""
+source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "Community 1239"
+location: "L498"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - graphify/INFERRED
+  - community/Community_1239
 ---
 
-# websocket
+# WebSocket
 
 ## Connections
-- [[approval_websocket()]] - `references` [EXTRACTED]
+- [[.connect()]] - `references` [EXTRACTED]
+- [[.disconnect()]] - `references` [EXTRACTED]
+- [[ApprovalQueueConfig_2]] - `uses` [INFERRED]
+- [[ApprovalQueueItem_3]] - `uses` [INFERRED]
+- [[ApprovalRequest_3]] - `uses` [INFERRED]
+- [[ApprovalStore_1]] - `uses` [INFERRED]
+- [[MFAGuard_2]] - `uses` [INFERRED]
+- [[ToolRiskConfig_1]] - `uses` [INFERRED]
+- [[ToolRiskPolicy_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/INFERRED #community/Community_1239

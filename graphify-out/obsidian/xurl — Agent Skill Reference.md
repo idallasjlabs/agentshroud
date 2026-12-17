@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/xurl/SKILL.md"
 type: "document"
-community: "xurl — Agent Skill Reference"
+community: "Community 200"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/xurl__Agent_Skill_Reference
+  - community/Community_200
 ---
 
 # xurl — Agent Skill Reference
@@ -14,15 +14,15 @@ tags:
 ## Connections
 - [[Command Details]] - `contains` [EXTRACTED]
 - [[Common Workflows_2]] - `contains` [EXTRACTED]
-- [[Error Handling_2]] - `contains` [EXTRACTED]
+- [[Error Handling_17]] - `contains` [EXTRACTED]
 - [[Global Flags]] - `contains` [EXTRACTED]
-- [[Installation_2]] - `contains` [EXTRACTED]
-- [[Notes_8]] - `contains` [EXTRACTED]
-- [[Output Format_62]] - `contains` [EXTRACTED]
-- [[Prerequisites_8]] - `contains` [EXTRACTED]
-- [[Quick Reference_12]] - `contains` [EXTRACTED]
+- [[Installation_3]] - `contains` [EXTRACTED]
+- [[Notes_11]] - `contains` [EXTRACTED]
+- [[Output Format_113]] - `contains` [EXTRACTED]
+- [[Prerequisites_15]] - `contains` [EXTRACTED]
+- [[Quick Reference_15]] - `contains` [EXTRACTED]
 - [[Raw API Access]] - `contains` [EXTRACTED]
-- [[Streaming]] - `contains` [EXTRACTED]
-- [[xurlSKILL]] - `contains` [EXTRACTED]
+- [[SKILL_250]] - `contains` [EXTRACTED]
+- [[Streaming_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference
+#graphify/document #graphify/EXTRACTED #community/Community_200

@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/wakeword.c"
 type: "code"
-community: "wakeword.c"
+community: "Community 173"
 location: "L295"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/wakewordc
+  - community/Community_173
 ---
 
 # wakeword_push_frame()
@@ -14,7 +14,6 @@ tags:
 ## Connections
 - [[test_push_frame_suppressed_while_triggered()]] - `calls` [INFERRED]
 - [[voice_task()]] - `calls` [INFERRED]
-- [[vt_remote_log()]] - `calls` [INFERRED]
 - [[wakeword.c]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/wakewordc
+#graphify/code #graphify/INFERRED #community/Community_173

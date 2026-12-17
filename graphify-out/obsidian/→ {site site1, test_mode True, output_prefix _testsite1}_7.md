@@ -1,21 +1,21 @@
 ---
-source_file: ".opencode/agents/i-tw.md"
+source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 440"
-location: "L178"
+community: "Community 363"
+location: "L176"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_440
+  - community/Community_363
 ---
 
 # → {"site": "site1", "test_mode": True, "output_prefix": "_test/site1/"}
 
 ## Connections
-- [[.opencodeagentsi-tw]] - `contains` [EXTRACTED]
 - [[Changelog Entry_7]] - `contains` [EXTRACTED]
-- [[Dependencies_39]] - `contains` [EXTRACTED]
-- [[Validation Checklist_18]] - `contains` [EXTRACTED]
+- [[Dependencies_45]] - `contains` [EXTRACTED]
+- [[SKILL_195]] - `contains` [EXTRACTED]
+- [[Validation Checklist_23]] - `contains` [EXTRACTED]
 - [[Writing Style Rules_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_440
+#graphify/document #graphify/EXTRACTED #community/Community_363

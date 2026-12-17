@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/web/management.py"
 type: "code"
-community: "management.py"
+community: "Community 182"
 location: "L537"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/Community_182
 ---
 
 # wazuh_dashboard()
 
 ## Connections
 - [[Wazuh HIDS alerts and FIM events viewer.]] - `rationale_for` [EXTRACTED]
-- [[get_3]] - `references` [EXTRACTED]
 - [[management.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/Community_182

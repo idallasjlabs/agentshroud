@@ -1,13 +1,13 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "triage_entry"
+community: "Community 2857"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage_entry
+  - community/Community_2857
 ---
 
 # triage_entry
 
-#graphify/code #graphify/EXTRACTED #community/triage_entry
+#graphify/code #graphify/EXTRACTED #community/Community_2857

@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/wakeword.c"
 type: "code"
-community: "wakeword.c"
+community: "Community 173"
 location: "L448"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/wakewordc
+  - community/Community_173
 ---
 
 # wakeword_ptt_finish()
@@ -17,7 +17,6 @@ tags:
 - [[test_ptt_finish_ends_listening()]] - `calls` [INFERRED]
 - [[test_ptt_finish_noop_when_idle()]] - `calls` [INFERRED]
 - [[voice_task()]] - `calls` [INFERRED]
-- [[vt_remote_log()]] - `calls` [INFERRED]
 - [[wakeword.c]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/wakewordc
+#graphify/code #graphify/INFERRED #community/Community_173

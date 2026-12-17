@@ -1,24 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md"
 type: "document"
-community: "web_proxy.py"
-location: "L10"
+community: "Community 905"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/Community_905
 ---
 
-# web_proxy.py
+# web_proxy.py.md
 
 ## Connections
-- [[Configuration  Environment Variables_1]] - `contains` [EXTRACTED]
-- [[Function Details_2]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_2]] - `contains` [EXTRACTED]
-- [[Purpose_2]] - `contains` [EXTRACTED]
-- [[Related_2]] - `contains` [EXTRACTED]
-- [[Responsibilities_2]] - `contains` [EXTRACTED]
-- [[Security Check Order (check_request)]] - `contains` [EXTRACTED]
-- [[web_proxy.py]] - `contains` [EXTRACTED]
+- [[web_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/web_proxypy
+#graphify/document #graphify/EXTRACTED #community/Community_905

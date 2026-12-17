@@ -1,18 +1,18 @@
 ---
-source_file: "docker/scripts/workspace.sh"
+source_file: "docker/scripts/docker-cleanup.sh"
 type: "code"
-community: "workspace.sh"
-location: "L13"
+community: "Community 1227"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workspacesh
+  - community/Community_1227
 ---
 
 # usage()
 
 ## Connections
-- [[workspace.sh]] - `defines` [EXTRACTED]
-- [[workspace.sh script]] - `calls` [EXTRACTED]
+- [[docker-cleanup.sh]] - `defines` [EXTRACTED]
+- [[docker-cleanup.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workspacesh
+#graphify/code #graphify/EXTRACTED #community/Community_1227

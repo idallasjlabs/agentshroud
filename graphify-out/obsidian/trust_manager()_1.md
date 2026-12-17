@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_security_regressions_v1_2.py"
+source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
-community: "RBACConfig"
-location: "L56"
+community: "Community 1608"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_1608
 ---
 
 # trust_manager()
 
 ## Connections
-- [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_73]] - `references` [EXTRACTED]
-- [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
+- [[ProgressiveTrustConfig]] - `calls` [EXTRACTED]
+- [[TrustManager_2]] - `calls` [EXTRACTED]
+- [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Community_1608

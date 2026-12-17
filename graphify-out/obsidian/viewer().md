@@ -1,20 +1,18 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "_bash"
+community: "Community 939"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_bash
+  - community/Community_939
 ---
 
 # viewer()
 
 ## Connections
 - [[A live stand-in for lazydocker, with a chosen number of open sockets.]] - `rationale_for` [EXTRACTED]
-- [[_start()]] - `contains` [EXTRACTED]
-- [[fixture_53]] - `references` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 - [[test_dry_run_reports_without_closing()]] - `calls` [EXTRACTED]
 - [[test_healthy_lazydocker_is_left_open()]] - `calls` [EXTRACTED]
@@ -22,4 +20,4 @@ tags:
 - [[test_leaking_lazydocker_is_closed()]] - `calls` [EXTRACTED]
 - [[test_only_this_accounts_lazydocker_is_considered()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_bash
+#graphify/code #graphify/EXTRACTED #community/Community_939

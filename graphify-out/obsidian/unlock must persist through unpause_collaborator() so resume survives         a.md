@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 12"
+community: "Community 16"
 location: "L8055"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_16
 ---
 
 # /unlock must persist through unpause_collaborator() so resume survives         a
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_unlock_persists_unpause_to_disk()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_12
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

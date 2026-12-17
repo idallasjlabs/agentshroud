@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "tool_chain_analyzer.py"
+community: "Community 481"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tool_chain_analyzerpy
+  - community/Community_481
 ---
 
 # tool_chain_analyzer.py
@@ -15,16 +15,12 @@ tags:
 - [[ChainAction]] - `contains` [EXTRACTED]
 - [[ChainMatch]] - `contains` [EXTRACTED]
 - [[ChainPattern]] - `contains` [EXTRACTED]
-- [[Enum_3]] - `imports_from` [EXTRACTED]
+- [[Enum]] - `imports_from` [EXTRACTED]
 - [[ParamScanResult]] - `contains` [EXTRACTED]
 - [[ReversibilityScore]] - `contains` [EXTRACTED]
-- [[RiskLevel]] - `contains` [EXTRACTED]
+- [[RiskLevel_4]] - `contains` [EXTRACTED]
 - [[SessionChainContext]] - `contains` [EXTRACTED]
-- [[Tool Chain Analysis for AgentShroud Gateway Analyzes sequences of tool calls to…]] - `rationale_for` [EXTRACTED]
 - [[ToolCall]] - `contains` [EXTRACTED]
 - [[ToolChainAnalyzer]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
-- [[test_tool_chain_analyzer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/Community_481

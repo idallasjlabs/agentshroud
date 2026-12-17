@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/manifest.json"
+source_file: "docker/config/hermes/skills/i-browser/package.json"
 type: "code"
-community: "hermes/manifest.json"
-location: "L2"
+community: "Community 1051"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes/manifestjson
+  - community/Community_1051
 ---
 
 # version
 
 ## Connections
-- [[hermesmanifest.json]] - `contains` [EXTRACTED]
+- [[package.json_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes/manifestjson
+#graphify/code #graphify/EXTRACTED #community/Community_1051

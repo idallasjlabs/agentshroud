@@ -1,20 +1,20 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "triage-cve-mitigations.py"
+community: "Community 90"
 location: "L835"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/Community_90
 ---
 
 # triage_entry()
 
 ## Connections
-- [[Any_90]] - `references` [EXTRACTED]
-- [[Produce an honest mitigation verdict for a single advisory entry. Combines the…]] - `rationale_for` [EXTRACTED]
-- [[TriageResult]] - `calls` [EXTRACTED]
+- [[Any_87]] - `references` [EXTRACTED]
+- [[Produce an honest mitigation verdict for a single advisory entry.      Combines]] - `rationale_for` [EXTRACTED]
+- [[TriageResult]] - `references` [EXTRACTED]
 - [[_AGENT_CVE_REGISTRIES]] - `references` [EXTRACTED]
 - [[classify()_2]] - `calls` [EXTRACTED]
 - [[is_source_fixed()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[triage_agent()]] - `calls` [EXTRACTED]
 - [[triage_agent_full()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/code #graphify/EXTRACTED #community/Community_90

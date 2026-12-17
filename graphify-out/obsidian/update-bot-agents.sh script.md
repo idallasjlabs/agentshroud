@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/update-bot-agents.sh"
 type: "code"
-community: "update-bot-agents.sh"
+community: "Community 1780"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update-bot-agentssh
+  - community/Community_1780
 ---
 
 # update-bot-agents.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[update-bot-agents.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update-bot-agentssh
+#graphify/code #graphify/EXTRACTED #community/Community_1780

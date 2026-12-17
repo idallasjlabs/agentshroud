@@ -1,24 +1,24 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md"
 type: "document"
-community: "web_content_scanner.py"
+community: "Community 761"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/web_content_scannerpy
+  - community/Community_761
 ---
 
 # web_content_scanner.py
 
 ## Connections
-- [[Configuration  Environment Variables_22]] - `contains` [EXTRACTED]
-- [[Function Details_36]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_11]] - `contains` [EXTRACTED]
+- [[Function Details_17]] - `contains` [EXTRACTED]
 - [[Injection Pattern Weights]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_39]] - `contains` [EXTRACTED]
-- [[Purpose_172]] - `contains` [EXTRACTED]
-- [[Related_43]] - `contains` [EXTRACTED]
-- [[Responsibilities_43]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_20]] - `contains` [EXTRACTED]
+- [[Purpose_138]] - `contains` [EXTRACTED]
+- [[Related_24]] - `contains` [EXTRACTED]
+- [[Responsibilities_22]] - `contains` [EXTRACTED]
 - [[web_content_scanner.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/web_content_scannerpy
+#graphify/document #graphify/EXTRACTED #community/Community_761
