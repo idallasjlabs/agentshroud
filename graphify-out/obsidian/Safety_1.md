@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-pr.md"
+source_file: ".agents/skills/i-pr/SKILL.md"
 type: "document"
-community: "Skill: Pull Request (PR) Generator"
-location: "L37"
+community: "Community 1277"
+location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Pull_Request_PR_Generator
+  - community/Community_1277
 ---
 
 # Safety
 
 ## Connections
-- [[Content Requirements]] - `contains` [EXTRACTED]
+- [[Content Requirements_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator
+#graphify/document #graphify/EXTRACTED #community/Community_1277

@@ -1,21 +1,31 @@
 ---
-source_file: "gateway/ingest_api/models.py"
+source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "BaseModel"
-location: "L236"
+community: "Community 301"
+location: "L986"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/BaseModel
+  - graphify/INFERRED
+  - community/Community_301
 ---
 
 # SSHExecRequest
 
 ## Connections
-- [[BaseModel_10]] - `inherits` [EXTRACTED]
-- [[Request to execute an SSH command]] - `rationale_for` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports` [EXTRACTED]
-- [[ingest_apimodels.py]] - `contains` [EXTRACTED]
-- [[ssh_exec()]] - `uses` [INFERRED]
+- [[Action_1]] - `uses` [INFERRED]
+- [[ApprovalMode]] - `uses` [INFERRED]
+- [[ApprovalRequest_3]] - `uses` [INFERRED]
+- [[AuditExportConfig_1]] - `uses` [INFERRED]
+- [[AuditExporter]] - `uses` [INFERRED]
+- [[LedgerEntry_1]] - `uses` [INFERRED]
+- [[LedgerQueryResponse_1]] - `uses` [INFERRED]
+- [[MiddlewareManager]] - `uses` [INFERRED]
+- [[Resource_1]] - `uses` [INFERRED]
+- [[Role_1]] - `uses` [INFERRED]
+- [[SSHExecRequest_1]] - `uses` [INFERRED]
+- [[SSHExecResponse]] - `uses` [INFERRED]
+- [[SSHWriteFileRequest_1]] - `uses` [INFERRED]
+- [[SSHWriteFileResponse]] - `uses` [INFERRED]
+- [[ssh_exec()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BaseModel
+#graphify/code #graphify/INFERRED #community/Community_301

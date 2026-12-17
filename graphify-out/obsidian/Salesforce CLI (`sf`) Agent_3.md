@@ -1,25 +1,25 @@
 ---
-source_file: ".github/agents/i-sf.agent.md"
+source_file: ".cursor/agents/sf.md"
 type: "document"
-community: "Community 1038"
-location: "L11"
+community: "Community 882"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1038
+  - community/Community_882
 ---
 
 # Salesforce CLI (`sf`) Agent
 
 ## Connections
-- [[Auth Preflight (run FIRST, before any other `sf` command)_3]] - `contains` [EXTRACTED]
+- [[Auth Preflight (run FIRST, before any other `sf` command)_2]] - `contains` [EXTRACTED]
 - [[Command Map_3]] - `contains` [EXTRACTED]
-- [[Identity_3]] - `contains` [EXTRACTED]
+- [[Identity_6]] - `contains` [EXTRACTED]
 - [[Operating Rules (non-negotiable)_3]] - `contains` [EXTRACTED]
-- [[Output Format_18]] - `contains` [EXTRACTED]
+- [[Output Format_40]] - `contains` [EXTRACTED]
 - [[Risks_3]] - `contains` [EXTRACTED]
 - [[Verify the Environment_3]] - `contains` [EXTRACTED]
 - [[Workflows_3]] - `contains` [EXTRACTED]
-- [[i-sf.agent]] - `contains` [EXTRACTED]
+- [[sf_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1038
+#graphify/document #graphify/EXTRACTED #community/Community_882

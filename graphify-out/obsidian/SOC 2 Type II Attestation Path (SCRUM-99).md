@@ -1,11 +1,11 @@
 ---
 source_file: "docs/compliance/soc2-attestation-path.md"
 type: "document"
-community: "EU AI Act & NIST Alignment Matrix"
+community: "Community 1963"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/EU_AI_Act__NIST_Alignment_Matrix
+  - community/Community_1963
 ---
 
 # SOC 2 Type II Attestation Path (SCRUM-99)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EU AI Act & NIST Alignment Matrix]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/EU_AI_Act__NIST_Alignment_Matrix
+#graphify/document #graphify/EXTRACTED #community/Community_1963

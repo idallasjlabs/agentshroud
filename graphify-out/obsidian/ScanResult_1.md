@@ -1,30 +1,34 @@
 ---
-source_file: "gateway/security/skill_guard.py"
+source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "ScanResult"
-location: "L107"
+community: "Community 149"
+location: "L36"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ScanResult
+  - graphify/INFERRED
+  - community/Community_149
 ---
 
 # ScanResult
 
 ## Connections
-- [[dot-_scan_opaque_blobs()]] - `references` [EXTRACTED]
-- [[dot-blocked()]] - `method` [EXTRACTED]
-- [[dot-extend()]] - `method` [EXTRACTED]
-- [[dot-recommendation()]] - `method` [EXTRACTED]
-- [[dot-scan_file()]] - `calls` [EXTRACTED]
-- [[dot-scan_skill_tree()]] - `calls` [EXTRACTED]
-- [[dot-severity()]] - `method` [EXTRACTED]
-- [[Aggregated result of scanning a skill file or an entire skill tree.]] - `rationale_for` [EXTRACTED]
-- [[TestAggregation]] - `uses` [INFERRED]
-- [[_finding_categories()]] - `uses` [INFERRED]
-- [[_print_findings()]] - `uses` [INFERRED]
-- [[scan.py]] - `imports` [EXTRACTED]
-- [[skill_guard.py]] - `contains` [EXTRACTED]
-- [[test_skill_guard.py]] - `imports` [EXTRACTED]
+- [[._blocking_prompt_guard()]] - `calls` [EXTRACTED]
+- [[.scan()_4]] - `references` [EXTRACTED]
+- [[.scan_tool_result()_2]] - `references` [EXTRACTED]
+- [[TestAuditChain]] - `uses` [INFERRED]
+- [[TestAuditChainBounded]] - `uses` [INFERRED]
+- [[TestContextGuardInPipeline]] - `uses` [INFERRED]
+- [[TestContextIntegrityInPipeline]] - `uses` [INFERRED]
+- [[TestEnvelopeSignerInPipeline]] - `uses` [INFERRED]
+- [[TestInboundPIIOwnerExemption]] - `uses` [INFERRED]
+- [[TestKeyLeakDetection_1]] - `uses` [INFERRED]
+- [[TestOutboundFilterResultBinding]] - `uses` [INFERRED]
+- [[TestPIIBlockModeInPipeline]] - `uses` [INFERRED]
+- [[TestPromptGuardToolResultTrustGate]] - `uses` [INFERRED]
+- [[TestTrustViolationRecording]] - `uses` [INFERRED]
+- [[_FakeAttack]] - `uses` [INFERRED]
+- [[_FakeIntegrityScore]] - `uses` [INFERRED]
+- [[prompt_guard.py]] - `contains` [EXTRACTED]
+- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ScanResult
+#graphify/code #graphify/INFERRED #community/Community_149

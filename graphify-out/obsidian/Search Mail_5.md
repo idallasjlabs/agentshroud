@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-icloud.agent.md"
+source_file: ".opencode/agents/icloud.md"
 type: "document"
-community: "Community 404"
-location: "L102"
+community: "Community 353"
+location: "L98"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_404
+  - community/Community_353
 ---
 
 # Search Mail
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mail Operations_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_404
+#graphify/document #graphify/EXTRACTED #community/Community_353

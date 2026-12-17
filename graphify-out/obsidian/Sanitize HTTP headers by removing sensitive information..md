@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "rationale"
-community: "deep_security_test"
+community: "Community 278"
 location: "L75"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/Community_278
 ---
 
 # Sanitize HTTP headers by removing sensitive information.
 
 ## Connections
-- [[dot-sanitize_headers()]] - `rationale_for` [EXTRACTED]
+- [[.sanitize_headers()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/deep_security_test
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

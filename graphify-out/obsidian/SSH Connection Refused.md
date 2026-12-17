@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist"
+community: "Community 1390"
 location: "L1685"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Dev_Environment__Raspberry_Pi_4_8GB_Setup_Checklist
+  - community/Community_1390
 ---
 
 # SSH Connection Refused
 
 ## Connections
-- [[Troubleshooting_2]] - `contains` [EXTRACTED]
+- [[Troubleshooting_46]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Dev_Environment__Raspberry_Pi_4_8GB_Setup_Checklist
+#graphify/document #graphify/EXTRACTED #community/Community_1390

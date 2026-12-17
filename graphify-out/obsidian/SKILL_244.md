@@ -1,20 +1,17 @@
 ---
 source_file: "skills/openclaw/tmux/SKILL.md"
 type: "document"
-community: "Community 1064"
+community: "Community 628"
 location: "L1"
 tags:
   - graphify/document
-  - graphify/INFERRED
-  - community/Community_1064
+  - graphify/EXTRACTED
+  - community/Community_628
 ---
 
 # SKILL.md
 
 ## Connections
-- [[OpenClaw Skill Metadata Schema (frontmatter convention)]] - `conceptually_related_to` [INFERRED]
-- [[find-sessions.sh]] - `conceptually_related_to` [INFERRED]
 - [[tmux Session Control]] - `contains` [EXTRACTED]
-- [[wait-for-text.sh]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_1064
+#graphify/document #graphify/EXTRACTED #community/Community_628

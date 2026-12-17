@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-system-nfr/SKILL.md"
 type: "document"
-community: "Community 2151"
+community: "Community 1629"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2151
+  - community/Community_1629
 ---
 
 # SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill System and non-functional testing (Pre-release)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2151
+#graphify/document #graphify/EXTRACTED #community/Community_1629

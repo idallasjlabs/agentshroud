@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-pr.md"
+source_file: "docker/config/hermes/skills/i-pr/SKILL.md"
 type: "document"
-community: "Community 1342"
-location: "L36"
+community: "Community 1119"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1342
+  - community/Community_1119
 ---
 
 # Safety
 
 ## Connections
-- [[Content Requirements_5]] - `contains` [EXTRACTED]
+- [[Content Requirements_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1342
+#graphify/document #graphify/EXTRACTED #community/Community_1119

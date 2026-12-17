@@ -1,21 +1,23 @@
 ---
 source_file: "gateway/proxy/sidecar.py"
 type: "code"
-community: "test_e2e_proxy.py"
+community: "Community 17"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/Community_17
 ---
 
 # ScanRequest
 
 ## Connections
-- [[dot-scan()]] - `references` [EXTRACTED]
+- [[.scan()]] - `references` [EXTRACTED]
 - [[Request to scan a message.]] - `rationale_for` [EXTRACTED]
-- [[sidecar.py_2]] - `contains` [EXTRACTED]
+- [[_PassInboundPipeline]] - `uses` [INFERRED]
+- [[_StubForwarder_2]] - `uses` [INFERRED]
+- [[sidecar.py]] - `contains` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
-- [[test_sidecar_scanner()]] - `uses` [INFERRED]
+- [[test_sidecar_scanner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_17

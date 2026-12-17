@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/discord/SKILL.md"
 type: "document"
-community: "Community 959"
+community: "Community 1293"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_959
+  - community/Community_1293
 ---
 
 # SKILL.md
@@ -15,4 +15,4 @@ tags:
 - [[Discord (Via `message`)]] - `contains` [EXTRACTED]
 - [[message tool (channel=discord)]] - `implements` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_959
+#graphify/document #graphify/EXTRACTED #community/Community_1293

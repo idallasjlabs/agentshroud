@@ -1,26 +1,48 @@
 ---
-source_file: "gateway/proxy/web_content_scanner.py"
+source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "ScanResult"
-location: "L45"
+community: "Community 221"
+location: "L107"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ScanResult
+  - graphify/INFERRED
+  - community/Community_221
 ---
 
 # ScanResult
 
 ## Connections
-- [[dot-_scan_encoded_payloads()]] - `references` [EXTRACTED]
-- [[dot-_scan_hidden_content()]] - `references` [EXTRACTED]
-- [[dot-_scan_pii()]] - `references` [EXTRACTED]
-- [[dot-_scan_prompt_injection()]] - `references` [EXTRACTED]
-- [[dot-_scan_xml_dtd()]] - `references` [EXTRACTED]
-- [[dot-_scan_zero_width()]] - `references` [EXTRACTED]
-- [[dot-flagged()_1]] - `method` [EXTRACTED]
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[Result of scanning web content.]] - `rationale_for` [EXTRACTED]
-- [[web_content_scanner.py]] - `contains` [EXTRACTED]
+- [[._scan_opaque_blobs()]] - `references` [EXTRACTED]
+- [[.blocked()]] - `method` [EXTRACTED]
+- [[.extend()]] - `method` [EXTRACTED]
+- [[.recommendation()]] - `method` [EXTRACTED]
+- [[.scan_file()_1]] - `references` [EXTRACTED]
+- [[.scan_skill_tree()]] - `references` [EXTRACTED]
+- [[.severity()]] - `method` [EXTRACTED]
+- [[Aggregated result of scanning a skill file or an entire skill tree.]] - `rationale_for` [EXTRACTED]
+- [[CompletedProcess_7]] - `uses` [INFERRED]
+- [[Path_24]] - `uses` [INFERRED]
+- [[Path_44]] - `uses` [INFERRED]
+- [[ScanResult_3]] - `uses` [INFERRED]
+- [[ScanResult_4]] - `uses` [INFERRED]
+- [[SkillGuard_1]] - `uses` [INFERRED]
+- [[TestAggregation]] - `uses` [INFERRED]
+- [[TestCleanSkill]] - `uses` [INFERRED]
+- [[TestClient]] - `uses` [INFERRED]
+- [[TestExecOfDownload]] - `uses` [INFERRED]
+- [[TestExfiltration]] - `uses` [INFERRED]
+- [[TestKnownMalicious]] - `uses` [INFERRED]
+- [[TestObfuscation]] - `uses` [INFERRED]
+- [[TestOversizedUnscannable]] - `uses` [INFERRED]
+- [[TestPathTraversal]] - `uses` [INFERRED]
+- [[TestPrivilegeEscalation_1]] - `uses` [INFERRED]
+- [[TestReloadIntegration]] - `uses` [INFERRED]
+- [[TestScanEntrypoint]] - `uses` [INFERRED]
+- [[TestScanEntrypointInProcess]] - `uses` [INFERRED]
+- [[TestSecretAccess]] - `uses` [INFERRED]
+- [[TestSyncScriptPreflight]] - `uses` [INFERRED]
+- [[scan.py]] - `imports` [EXTRACTED]
+- [[skill_guard.py]] - `contains` [EXTRACTED]
+- [[test_skill_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ScanResult
+#graphify/code #graphify/INFERRED #community/Community_221

@@ -9,16 +9,9 @@ tags:
   - community/Community_1285
 ---
 
-# SOUL
+# SOUL.md
 
 ## Connections
-- [[Current Focus (AgentShroud v1.7.x)]] - `contains` [EXTRACTED]
-- [[Decision-Making Style]] - `contains` [EXTRACTED]
-- [[How to Represent Isaiah]] - `contains` [EXTRACTED]
-- [[Identity_7]] - `contains` [EXTRACTED]
-- [[Long-Term Goals]] - `contains` [EXTRACTED]
-- [[Thinking Style]] - `contains` [EXTRACTED]
-- [[Values_2]] - `contains` [EXTRACTED]
-- [[collaborator-workspaceSOUL]] - `contains` [EXTRACTED]
+- [[SOUL_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1285

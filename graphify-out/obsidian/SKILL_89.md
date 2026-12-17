@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-cr/SKILL.md"
 type: "document"
-community: "Community 174"
+community: "Community 127"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/Community_127
 ---
 
 # SKILL.md
@@ -31,13 +31,10 @@ tags:
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_6]] - `contains` [EXTRACTED]
 - [[Skill Data Validation (DATA-VAL)_6]] - `contains` [EXTRACTED]
 - [[Skill Git Workflow Guardian (GIT-GUARD)_6]] - `contains` [EXTRACTED]
-- [[Skill MCP Doctor (MCPM-DOCTOR)_6]] - `contains` [EXTRACTED]
 - [[Skill MCP Tools Usage (MCP-TOOLS)_6]] - `contains` [EXTRACTED]
 - [[Skill Mindmap Architect (MM)_6]] - `contains` [EXTRACTED]
-- [[Skill Pre-Change Analysis (PCA)_6]] - `contains` [EXTRACTED]
 - [[Skill Production Safety Checklist (PROD-SAFETY)_6]] - `contains` [EXTRACTED]
 - [[Skill Project Management (PM)_6]] - `contains` [EXTRACTED]
-- [[Skill Pull Request (PR) Generator_6]] - `contains` [EXTRACTED]
 - [[Skill Quality Assurance (QA)_6]] - `contains` [EXTRACTED]
 - [[Skill Security Review (SEC)_6]] - `contains` [EXTRACTED]
 - [[Skill Technical Illustrator (TI)_6]] - `contains` [EXTRACTED]
@@ -45,14 +42,12 @@ tags:
 - [[Skill Test-Driven Development (TDD)_6]] - `contains` [EXTRACTED]
 - [[Skill UI Expert (UI)_6]] - `contains` [EXTRACTED]
 - [[Skill UX Expert (UX)_6]] - `contains` [EXTRACTED]
-- [[Skill agile_6]] - `contains` [EXTRACTED]
 - [[Skill bdd_6]] - `contains` [EXTRACTED]
 - [[Skill cd_6]] - `contains` [EXTRACTED]
 - [[Skill ci_6]] - `contains` [EXTRACTED]
 - [[Skill gitops_6]] - `contains` [EXTRACTED]
 - [[Skill sdlc_6]] - `contains` [EXTRACTED]
 - [[Skill sre_6]] - `contains` [EXTRACTED]
-- [[System Audit & Documentation_6]] - `contains` [EXTRACTED]
 - [[System Audit Vault (Obsidian)_6]] - `contains` [EXTRACTED]
 - [[Validate contrast ratio_6]] - `contains` [EXTRACTED]
 - [[Vulcan — Subject Matter Auditor_8]] - `contains` [EXTRACTED]
@@ -60,4 +55,4 @@ tags:
 - [[iCloud Services_6]] - `contains` [EXTRACTED]
 - [[→ {site site1, test_mode True, output_prefix _testsite1}_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_174
+#graphify/document #graphify/EXTRACTED #community/Community_127

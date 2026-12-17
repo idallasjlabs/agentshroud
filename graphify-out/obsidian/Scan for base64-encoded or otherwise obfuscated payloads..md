@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/web_content_scanner.py"
 type: "rationale"
-community: "ScanResult"
+community: "Community 70"
 location: "L353"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ScanResult
+  - community/Community_70
 ---
 
 # Scan for base64-encoded or otherwise obfuscated payloads.
 
 ## Connections
-- [[dot-_scan_encoded_payloads()]] - `rationale_for` [EXTRACTED]
+- [[._scan_encoded_payloads()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ScanResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_70

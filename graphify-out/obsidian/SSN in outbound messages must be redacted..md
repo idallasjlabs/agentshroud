@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "TestOutboundPipelineIntegration"
+community: "Community 50"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundPipelineIntegration
+  - community/Community_50
 ---
 
 # SSN in outbound messages must be redacted.
 
 ## Connections
-- [[dot-test_ssn_redacted_on_outbound()]] - `rationale_for` [EXTRACTED]
+- [[.test_ssn_redacted_on_outbound()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundPipelineIntegration
+#graphify/rationale #graphify/EXTRACTED #community/Community_50

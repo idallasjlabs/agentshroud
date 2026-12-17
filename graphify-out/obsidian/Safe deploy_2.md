@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/sf.md"
+source_file: ".agents/skills/sf/SKILL.md"
 type: "document"
-community: "Community 990"
-location: "L115"
+community: "Community 919"
+location: "L113"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_990
+  - community/Community_919
 ---
 
 # Safe deploy
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Workflows_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_990
+#graphify/document #graphify/EXTRACTED #community/Community_919
