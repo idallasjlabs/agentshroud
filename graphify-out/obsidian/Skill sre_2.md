@@ -1,17 +1,17 @@
 ---
 source_file: ".cursor/agents/i-sre.md"
 type: "document"
-community: ".cursor/agents/i-sre.md"
+community: "Community 1849"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/cursor/agents/i-sremd
+  - community/Community_1849
 ---
 
 # Skill: sre
 
 ## Connections
-- [[dot-cursoragentsi-sre]] - `contains` [EXTRACTED]
+- [[i-sre_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/cursor/agents/i-sremd
+#graphify/document #graphify/EXTRACTED #community/Community_1849

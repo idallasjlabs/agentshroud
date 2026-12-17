@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-agile/SKILL.md"
+source_file: ".github/agents/i-agile.agent.md"
 type: "document"
-community: "Community 2122"
-location: "L5"
+community: "Community 1800"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2122
+  - community/Community_1800
 ---
 
 # Skill: agile
 
 ## Connections
-- [[hermesskillsi-agileSKILL]] - `contains` [EXTRACTED]
+- [[i-agile.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2122
+#graphify/document #graphify/EXTRACTED #community/Community_1800

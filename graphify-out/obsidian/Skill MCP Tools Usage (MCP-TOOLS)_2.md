@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mcpm/SKILL.md"
+source_file: ".cursor/agents/i-mcpm.md"
 type: "document"
-community: "Skill: MCP Tools Usage (MCP-TOOLS)"
-location: "L5"
+community: "Community 1048"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_Tools_Usage_MCP-TOOLS
+  - community/Community_1048
 ---
 
 # Skill: MCP Tools Usage (MCP-TOOLS)
@@ -14,8 +14,7 @@ tags:
 ## Connections
 - [[Available MCP Servers_2]] - `contains` [EXTRACTED]
 - [[MCP Troubleshooting_2]] - `contains` [EXTRACTED]
-- [[Role_36]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-mcpmSKILL]] - `contains` [EXTRACTED]
+- [[Role_92]] - `contains` [EXTRACTED]
+- [[i-mcpm_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Tools_Usage_MCP-TOOLS
+#graphify/document #graphify/EXTRACTED #community/Community_1048

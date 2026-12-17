@@ -1,17 +1,18 @@
 ---
-source_file: ".omp/agents/i-sdlc.md"
+source_file: "docker/config/hermes/skills/i-sdlc/SKILL.md"
 type: "document"
-community: "Community 2294"
-location: "L7"
+community: "Community 127"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2294
+  - community/Community_127
 ---
 
 # Skill: sdlc
 
 ## Connections
-- [[.ompagentsi-sdlc]] - `contains` [EXTRACTED]
+- [[SKILL_89]] - `contains` [EXTRACTED]
+- [[SKILL_123]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2294
+#graphify/document #graphify/EXTRACTED #community/Community_127

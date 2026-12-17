@@ -1,24 +1,22 @@
 ---
-source_file: "docker/config/hermes/skills/i-cicd/SKILL.md"
+source_file: ".omp/agents/i-cicd.md"
 type: "document"
-community: "Community 289"
-location: "L5"
+community: "Community 1321"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_289
+  - community/Community_1321
 ---
 
 # Skill: CI/CD Pipeline Advisor (CICD)
 
 ## Connections
 - [[Deployment Matrix  (Direct to Prod)_4]] - `contains` [EXTRACTED]
-- [[Deployment Matrix (Direct to Prod)]] - `contains` [EXTRACTED]
 - [[GitHub Actions Best Practices_4]] - `contains` [EXTRACTED]
 - [[Quality Gates  (execution order)_4]] - `contains` [EXTRACTED]
 - [[Review Flags  (block the merge)_4]] - `contains` [EXTRACTED]
-- [[Role_121]] - `contains` [EXTRACTED]
-- [[hermesskillsi-cicdSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[Role_155]] - `contains` [EXTRACTED]
+- [[i-cicd_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_289
+#graphify/document #graphify/EXTRACTED #community/Community_1321

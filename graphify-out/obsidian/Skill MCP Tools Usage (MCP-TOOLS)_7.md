@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Available MCP Servers_7]] - `contains` [EXTRACTED]
 - [[MCP Troubleshooting_7]] - `contains` [EXTRACTED]
-- [[Role_267]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-mcpmSKILL]] - `contains` [EXTRACTED]
+- [[Role_272]] - `contains` [EXTRACTED]
+- [[SKILL_152]] - `contains` [EXTRACTED]
+- [[SKILL_171]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1213

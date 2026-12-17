@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sdlc.agent.md"
+source_file: ".opencode/agents/i-sdlc.md"
 type: "document"
-community: "Community 2274"
-location: "L11"
+community: "Community 1922"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2274
+  - community/Community_1922
 ---
 
 # Skill: sdlc
 
 ## Connections
-- [[i-sdlc.agent]] - `contains` [EXTRACTED]
+- [[i-sdlc_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2274
+#graphify/document #graphify/EXTRACTED #community/Community_1922

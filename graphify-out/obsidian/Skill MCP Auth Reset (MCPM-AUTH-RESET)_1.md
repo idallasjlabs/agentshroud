@@ -1,25 +1,26 @@
 ---
-source_file: ".cursor/agents/i-mcpm-auth-reset.md"
+source_file: ".agents/skills/i-mcpm-auth-reset/SKILL.md"
 type: "document"
-community: "Skill: MCP Auth Reset (MCPM-AUTH-RESET)"
-location: "L8"
+community: "Community 781"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
+  - community/Community_781
 ---
 
 # Skill: MCP Auth Reset (MCPM-AUTH-RESET)
 
 ## Connections
-- [[dot-cursoragentsi-mcpm-auth-reset]] - `contains` [EXTRACTED]
+- [[10. Troubleshooting]] - `contains` [EXTRACTED]
 - [[Authentication Reset Procedures_1]] - `contains` [EXTRACTED]
-- [[Related Skills_93]] - `contains` [EXTRACTED]
-- [[Role_118]] - `contains` [EXTRACTED]
-- [[Security Best Practices_2]] - `contains` [EXTRACTED]
-- [[Troubleshooting_23]] - `contains` [EXTRACTED]
-- [[Usage_93]] - `contains` [EXTRACTED]
-- [[Verification Checklist_2]] - `contains` [EXTRACTED]
-- [[When to Invoke_9]] - `contains` [EXTRACTED]
+- [[Related Skills_18]] - `contains` [EXTRACTED]
+- [[Role_52]] - `contains` [EXTRACTED]
+- [[SKILL_32]] - `contains` [EXTRACTED]
+- [[Security Best Practices_1]] - `contains` [EXTRACTED]
+- [[Troubleshooting_5]] - `contains` [EXTRACTED]
+- [[Usage_20]] - `contains` [EXTRACTED]
+- [[Verification Checklist_1]] - `contains` [EXTRACTED]
+- [[When to Invoke_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
+#graphify/document #graphify/EXTRACTED #community/Community_781

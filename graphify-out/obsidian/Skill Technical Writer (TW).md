@@ -1,24 +1,23 @@
 ---
-source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
+source_file: ".agents/agents/i-tw.md"
 type: "document"
-community: "hermes/skills/i-cr/SKILL.md"
-location: "L5"
+community: "Community 360"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-cr/SKILLmd
+  - community/Community_360
 ---
 
 # Skill: Technical Writer (TW)
 
 ## Connections
-- [[Anti-Patterns to Flag_6]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_5]] - `contains` [EXTRACTED]
 - [[Core Discipline Understand → Structure → Write → Validate]] - `contains` [EXTRACTED]
 - [[Document Structure]] - `contains` [EXTRACTED]
 - [[Document-Type Patterns]] - `contains` [EXTRACTED]
-- [[Role_44]] - `contains` [EXTRACTED]
-- [[Rules_7]] - `contains` [EXTRACTED]
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-twSKILL]] - `contains` [EXTRACTED]
+- [[Role_32]] - `contains` [EXTRACTED]
+- [[Rules_5]] - `contains` [EXTRACTED]
+- [[i-tw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_360

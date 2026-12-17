@@ -1,21 +1,21 @@
 ---
-source_file: ".agents/skills/i-production/SKILL.md"
+source_file: ".omp/agents/i-production.md"
 type: "document"
-community: "Community 735"
-location: "L6"
+community: "Community 668"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_735
+  - community/Community_668
 ---
 
 # Skill: Incident Response (INCIDENT)
 
 ## Connections
-- [[.agentsskillsi-productionSKILL]] - `contains` [EXTRACTED]
 - [[Incident Response Workflow_4]] - `contains` [EXTRACTED]
 - [[Post-Incident_4]] - `contains` [EXTRACTED]
-- [[Role_173]] - `contains` [EXTRACTED]
+- [[Role_170]] - `contains` [EXTRACTED]
 - [[Severity Matrix_4]] - `contains` [EXTRACTED]
+- [[i-production_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_735
+#graphify/document #graphify/EXTRACTED #community/Community_668

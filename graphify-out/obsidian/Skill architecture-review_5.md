@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-architecture-review.agent.md"
+source_file: ".opencode/agents/i-architecture-review.md"
 type: "document"
-community: "Community 2261"
-location: "L11"
+community: "Community 1895"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2261
+  - community/Community_1895
 ---
 
 # Skill: architecture-review
 
 ## Connections
-- [[i-architecture-review.agent]] - `contains` [EXTRACTED]
+- [[i-architecture-review_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2261
+#graphify/document #graphify/EXTRACTED #community/Community_1895

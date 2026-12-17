@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-devsecops.agent.md"
+source_file: ".omp/agents/i-devsecops.md"
 type: "document"
-community: "Community 2266"
-location: "L11"
+community: "Community 1881"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2266
+  - community/Community_1881
 ---
 
 # Skill: devsecops
 
 ## Connections
-- [[i-devsecops.agent]] - `contains` [EXTRACTED]
+- [[i-devsecops_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2266
+#graphify/document #graphify/EXTRACTED #community/Community_1881

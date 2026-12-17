@@ -1,24 +1,24 @@
 ---
 source_file: ".cursor/agents/i-mcpm-doctor.md"
 type: "document"
-community: "Skill: MCP Doctor (MCPM-DOCTOR)"
+community: "Community 547"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_Doctor_MCPM-DOCTOR
+  - community/Community_547
 ---
 
 # Skill: MCP Doctor (MCPM-DOCTOR)
 
 ## Connections
-- [[dot-cursoragentsi-mcpm-doctor]] - `contains` [EXTRACTED]
 - [[Common Issues & Fixes_2]] - `contains` [EXTRACTED]
 - [[Diagnostic Capabilities_2]] - `contains` [EXTRACTED]
 - [[Diagnostic Workflow_2]] - `contains` [EXTRACTED]
-- [[Output Format_84]] - `contains` [EXTRACTED]
-- [[Related Skills_106]] - `contains` [EXTRACTED]
-- [[Role_202]] - `contains` [EXTRACTED]
-- [[When to Invoke_17]] - `contains` [EXTRACTED]
+- [[Output Format_34]] - `contains` [EXTRACTED]
+- [[Related Skills_45]] - `contains` [EXTRACTED]
+- [[Role_91]] - `contains` [EXTRACTED]
+- [[When to Invoke_8]] - `contains` [EXTRACTED]
+- [[i-mcpm-doctor_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR
+#graphify/document #graphify/EXTRACTED #community/Community_547

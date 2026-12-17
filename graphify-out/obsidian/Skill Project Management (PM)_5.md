@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-pm.agent.md"
+source_file: ".opencode/agents/i-pm.md"
 type: "document"
-community: "Community 673"
-location: "L11"
+community: "Community 569"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_673
+  - community/Community_569
 ---
 
 # Skill: Project Management (PM)
@@ -15,9 +15,9 @@ tags:
 - [[Continuity Files_5]] - `contains` [EXTRACTED]
 - [[Project Roadmap_5]] - `contains` [EXTRACTED]
 - [[Risk Management_5]] - `contains` [EXTRACTED]
-- [[Role_261]] - `contains` [EXTRACTED]
+- [[Role_204]] - `contains` [EXTRACTED]
 - [[Status Reporting_5]] - `contains` [EXTRACTED]
 - [[Task Coordination_5]] - `contains` [EXTRACTED]
-- [[i-pm.agent]] - `contains` [EXTRACTED]
+- [[i-pm_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_673
+#graphify/document #graphify/EXTRACTED #community/Community_569

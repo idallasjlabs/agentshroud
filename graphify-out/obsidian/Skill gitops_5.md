@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-gitops.md"
+source_file: ".opencode/agents/i-gitops.md"
 type: "document"
-community: "Community 2287"
+community: "Community 1913"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2287
+  - community/Community_1913
 ---
 
 # Skill: gitops
 
 ## Connections
-- [[.ompagentsi-gitops]] - `contains` [EXTRACTED]
+- [[i-gitops_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2287
+#graphify/document #graphify/EXTRACTED #community/Community_1913

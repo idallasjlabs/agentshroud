@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[Critical Cost Control_6]] - `contains` [EXTRACTED]
-- [[Role_262]] - `contains` [EXTRACTED]
+- [[Role_229]] - `contains` [EXTRACTED]
+- [[SKILL_89]] - `contains` [EXTRACTED]
+- [[SKILL_92]] - `contains` [EXTRACTED]
 - [[Test Data Validation Pattern_6]] - `contains` [EXTRACTED]
 - [[Validation Layers_6]] - `contains` [EXTRACTED]
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-dataSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1207

@@ -1,13 +1,13 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "rationale"
-community: "Stale Repository-Context Description in COPILOT_CLI_SETUP.md"
+community: "Community 2467"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Stale_Repository-Context_Description_in_COPILOT_CLI_SETUPmd
+  - community/Community_2467
 ---
 
 # Stale Repository-Context Description in COPILOT_CLI_SETUP.md
 
-#graphify/rationale #graphify/EXTRACTED #community/Stale_Repository-Context_Description_in_COPILOT_CLI_SETUPmd
+#graphify/rationale #graphify/EXTRACTED #community/Community_2467

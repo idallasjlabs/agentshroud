@@ -12,7 +12,7 @@ tags:
 # Skill: kaizen
 
 ## Connections
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-kaizenSKILL]] - `contains` [EXTRACTED]
+- [[SKILL_152]] - `contains` [EXTRACTED]
+- [[SKILL_164]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_151

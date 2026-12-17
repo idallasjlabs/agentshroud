@@ -1,19 +1,19 @@
 ---
 source_file: ".agents/skills/i-code-reviewer/SKILL.md"
 type: "document"
-community: "Community 1801"
+community: "Community 1620"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1801
+  - community/Community_1620
 ---
 
 # Skill: Code review and impact analysis (Pre-commit)
 
 ## Connections
 - [[Owned testing types]] - `contains` [EXTRACTED]
+- [[SKILL_18]] - `contains` [EXTRACTED]
 - [[Steps]] - `contains` [EXTRACTED]
-- [[i-code-reviewerSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1801
+#graphify/document #graphify/EXTRACTED #community/Community_1620

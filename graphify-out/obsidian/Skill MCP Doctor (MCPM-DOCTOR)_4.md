@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-mcpm-doctor/SKILL.md"
+source_file: ".omp/agents/i-mcpm-doctor.md"
 type: "document"
-community: "Community 649"
-location: "L5"
+community: "Community 557"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_649
+  - community/Community_557
 ---
 
 # Skill: MCP Doctor (MCPM-DOCTOR)
@@ -15,10 +15,10 @@ tags:
 - [[Common Issues & Fixes_4]] - `contains` [EXTRACTED]
 - [[Diagnostic Capabilities_4]] - `contains` [EXTRACTED]
 - [[Diagnostic Workflow_4]] - `contains` [EXTRACTED]
-- [[Output Format_99]] - `contains` [EXTRACTED]
-- [[Related Skills_117]] - `contains` [EXTRACTED]
-- [[Role_256]] - `contains` [EXTRACTED]
-- [[When to Invoke_20]] - `contains` [EXTRACTED]
-- [[hermesskillsi-mcpm-doctorSKILL]] - `contains` [EXTRACTED]
+- [[Output Format_62]] - `contains` [EXTRACTED]
+- [[Related Skills_51]] - `contains` [EXTRACTED]
+- [[Role_163]] - `contains` [EXTRACTED]
+- [[When to Invoke_14]] - `contains` [EXTRACTED]
+- [[i-mcpm-doctor_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_649
+#graphify/document #graphify/EXTRACTED #community/Community_557

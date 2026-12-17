@@ -12,11 +12,11 @@ tags:
 # Skill: Pull Request (PR) Generator
 
 ## Connections
-- [[Constraints_14]] - `contains` [EXTRACTED]
+- [[Constraints_7]] - `contains` [EXTRACTED]
 - [[Content Requirements_7]] - `contains` [EXTRACTED]
-- [[Objective_15]] - `contains` [EXTRACTED]
-- [[Role_281]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-prSKILL]] - `contains` [EXTRACTED]
+- [[Objective_14]] - `contains` [EXTRACTED]
+- [[Role_279]] - `contains` [EXTRACTED]
+- [[SKILL_152]] - `contains` [EXTRACTED]
+- [[SKILL_179]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1299

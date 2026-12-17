@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-scrum.md"
+source_file: "docker/config/openclaw/skills/i-scrum/SKILL.md"
 type: "document"
-community: "Community 2314"
-location: "L7"
+community: "Community 1862"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2314
+  - community/Community_1862
 ---
 
 # Skill: scrum
 
 ## Connections
-- [[.opencodeagentsi-scrum]] - `contains` [EXTRACTED]
+- [[SKILL_185]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2314
+#graphify/document #graphify/EXTRACTED #community/Community_1862

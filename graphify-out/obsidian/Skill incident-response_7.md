@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-incident-response.md"
+source_file: "docker/config/openclaw/skills/i-incident-response/SKILL.md"
 type: "document"
-community: "Community 2309"
-location: "L7"
+community: "Community 2148"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2309
+  - community/Community_2148
 ---
 
 # Skill: incident-response
 
 ## Connections
-- [[.opencodeagentsi-incident-response]] - `contains` [EXTRACTED]
+- [[SKILL_163]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2309
+#graphify/document #graphify/EXTRACTED #community/Community_2148

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-bdd.agent.md"
+source_file: ".opencode/agents/i-bdd.md"
 type: "document"
-community: "Community 2262"
-location: "L11"
+community: "Community 1896"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2262
+  - community/Community_1896
 ---
 
 # Skill: bdd
 
 ## Connections
-- [[i-bdd.agent]] - `contains` [EXTRACTED]
+- [[i-bdd_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2262
+#graphify/document #graphify/EXTRACTED #community/Community_1896

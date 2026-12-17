@@ -1,22 +1,22 @@
 ---
-source_file: ".omp/agents/i-pca.md"
+source_file: ".github/agents/i-pca.agent.md"
 type: "document"
-community: "Community 811"
-location: "L7"
+community: "Community 700"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_811
+  - community/Community_700
 ---
 
 # Skill: Pre-Change Analysis (PCA)
 
 ## Connections
-- [[.ompagentsi-pca]] - `contains` [EXTRACTED]
 - [[Closing Gate_3]] - `contains` [EXTRACTED]
 - [[Output Format Rules_3]] - `contains` [EXTRACTED]
 - [[Output Sections (ALL required)_3]] - `contains` [EXTRACTED]
 - [[Persisted Artifact Mode (opt-in repos only)_3]] - `contains` [EXTRACTED]
-- [[Role_11]] - `contains` [EXTRACTED]
+- [[Role_133]] - `contains` [EXTRACTED]
+- [[i-pca.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_811
+#graphify/document #graphify/EXTRACTED #community/Community_700

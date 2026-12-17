@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-ci.md"
+source_file: ".cursor/agents/i-ci.md"
 type: "document"
-community: ".agents/agents/i-ci.md"
+community: "Community 1838"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-cimd
+  - community/Community_1838
 ---
 
 # Skill: ci
 
 ## Connections
-- [[dot-agentsagentsi-ci]] - `contains` [EXTRACTED]
+- [[i-ci_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-cimd
+#graphify/document #graphify/EXTRACTED #community/Community_1838

@@ -1,22 +1,22 @@
 ---
-source_file: ".agents/agents/i-cr.md"
+source_file: ".agents/skills/i-cr/SKILL.md"
 type: "document"
-community: "Skill: Code Review (CR)"
-location: "L10"
+community: "Community 98"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Code_Review_CR
+  - community/Community_98
 ---
 
 # Skill: Code Review (CR)
 
 ## Connections
-- [[dot-agentsagentsi-cr]] - `contains` [EXTRACTED]
 - [[Feedback Guidelines_1]] - `contains` [EXTRACTED]
-- [[Output Format_55]] - `contains` [EXTRACTED]
+- [[Output Format_18]] - `contains` [EXTRACTED]
 - [[Production-Specific Review Checks_1]] - `contains` [EXTRACTED]
 - [[Review Principles_1]] - `contains` [EXTRACTED]
-- [[Role_93]] - `contains` [EXTRACTED]
+- [[Role_47]] - `contains` [EXTRACTED]
+- [[SKILL_19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Code_Review_CR
+#graphify/document #graphify/EXTRACTED #community/Community_98

@@ -1,21 +1,21 @@
 ---
 source_file: ".cursor/agents/i-data.md"
 type: "document"
-community: "Skill: Data Validation (DATA-VAL)"
+community: "Community 1047"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Data_Validation_DATA-VAL
+  - community/Community_1047
 ---
 
 # Skill: Data Validation (DATA-VAL)
 
 ## Connections
-- [[dot-cursoragentsi-data]] - `contains` [EXTRACTED]
 - [[Critical Cost Control_2]] - `contains` [EXTRACTED]
-- [[Role_32]] - `contains` [EXTRACTED]
+- [[Role_86]] - `contains` [EXTRACTED]
 - [[Test Data Validation Pattern_2]] - `contains` [EXTRACTED]
 - [[Validation Layers_2]] - `contains` [EXTRACTED]
+- [[i-data_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL
+#graphify/document #graphify/EXTRACTED #community/Community_1047

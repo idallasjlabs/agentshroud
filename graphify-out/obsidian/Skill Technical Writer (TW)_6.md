@@ -1,23 +1,24 @@
 ---
-source_file: ".omp/agents/i-tw.md"
+source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 439"
-location: "L7"
+community: "Community 127"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_439
+  - community/Community_127
 ---
 
 # Skill: Technical Writer (TW)
 
 ## Connections
-- [[.ompagentsi-tw]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_47]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_53]] - `contains` [EXTRACTED]
 - [[Core Discipline Understand → Structure → Write → Validate_6]] - `contains` [EXTRACTED]
 - [[Document Structure_6]] - `contains` [EXTRACTED]
 - [[Document-Type Patterns_6]] - `contains` [EXTRACTED]
-- [[Role_207]] - `contains` [EXTRACTED]
-- [[Rules_49]] - `contains` [EXTRACTED]
+- [[Role_252]] - `contains` [EXTRACTED]
+- [[Rules_55]] - `contains` [EXTRACTED]
+- [[SKILL_89]] - `contains` [EXTRACTED]
+- [[SKILL_132]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_439
+#graphify/document #graphify/EXTRACTED #community/Community_127

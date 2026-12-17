@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-cd.agent.md"
+source_file: ".omp/agents/i-cd.md"
 type: "document"
-community: "Community 2263"
-location: "L11"
+community: "Community 1877"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2263
+  - community/Community_1877
 ---
 
 # Skill: cd
 
 ## Connections
-- [[i-cd.agent]] - `contains` [EXTRACTED]
+- [[i-cd_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2263
+#graphify/document #graphify/EXTRACTED #community/Community_1877

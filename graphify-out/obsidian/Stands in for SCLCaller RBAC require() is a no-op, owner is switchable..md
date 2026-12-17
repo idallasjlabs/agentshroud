@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "rationale"
-community: "test_soc_router_coverage.py"
+community: "Community 10"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_10
 ---
 
 # Stands in for SCLCaller: RBAC require() is a no-op, owner is switchable.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FakeCaller_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_10

@@ -1,22 +1,22 @@
 ---
-source_file: ".github/agents/i-qa.agent.md"
+source_file: ".opencode/agents/i-qa.md"
 type: "document"
-community: "Community 626"
-location: "L13"
+community: "Community 500"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_626
+  - community/Community_500
 ---
 
 # Skill: Quality Assurance (QA)
 
 ## Connections
 - [[Objective_11]] - `contains` [EXTRACTED]
-- [[Output Format_94]] - `contains` [EXTRACTED]
+- [[Output Format_77]] - `contains` [EXTRACTED]
 - [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_5]] - `contains` [EXTRACTED]
-- [[Role_247]] - `contains` [EXTRACTED]
+- [[Role_208]] - `contains` [EXTRACTED]
 - [[Testing Hierarchy_5]] - `contains` [EXTRACTED]
-- [[i-qa.agent]] - `contains` [EXTRACTED]
+- [[i-qa_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_626
+#graphify/document #graphify/EXTRACTED #community/Community_500

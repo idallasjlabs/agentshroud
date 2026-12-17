@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-pca/SKILL.md"
+source_file: ".opencode/agents/i-pca.md"
 type: "document"
-community: "Community 919"
-location: "L5"
+community: "Community 709"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_919
+  - community/Community_709
 ---
 
 # Skill: Pre-Change Analysis (PCA)
@@ -15,7 +15,8 @@ tags:
 - [[Closing Gate_5]] - `contains` [EXTRACTED]
 - [[Output Format Rules_5]] - `contains` [EXTRACTED]
 - [[Output Sections (ALL required)_5]] - `contains` [EXTRACTED]
-- [[Role_29]] - `contains` [EXTRACTED]
-- [[hermesskillsi-pcaSKILL]] - `contains` [EXTRACTED]
+- [[Persisted Artifact Mode (opt-in repos only)_5]] - `contains` [EXTRACTED]
+- [[Role_203]] - `contains` [EXTRACTED]
+- [[i-pca_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_919
+#graphify/document #graphify/EXTRACTED #community/Community_709

@@ -1,29 +1,30 @@
 ---
-source_file: ".omp/agents/i-ui.md"
+source_file: "docker/config/hermes/skills/i-ui/SKILL.md"
 type: "document"
-community: "Community 408"
-location: "L7"
+community: "Community 379"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_408
+  - community/Community_379
 ---
 
 # Skill: UI Expert (UI)
 
 ## Connections
-- [[.ompagentsi-ui]] - `contains` [EXTRACTED]
 - [[Accessibility Requirements_6]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_40]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_54]] - `contains` [EXTRACTED]
 - [[CSS Architecture Recommendations_6]] - `contains` [EXTRACTED]
 - [[Component Patterns_6]] - `contains` [EXTRACTED]
 - [[Core Discipline Structure → Component → Layout → Validate_6]] - `contains` [EXTRACTED]
 - [[Dark  Light Theme Implementation_6]] - `contains` [EXTRACTED]
-- [[Dependencies_31]] - `contains` [EXTRACTED]
+- [[Dependencies_40]] - `contains` [EXTRACTED]
 - [[React  Next.js Component Architecture_6]] - `contains` [EXTRACTED]
 - [[Responsive Layout System_6]] - `contains` [EXTRACTED]
-- [[Role_192]] - `contains` [EXTRACTED]
-- [[Rules_42]] - `contains` [EXTRACTED]
+- [[Role_253]] - `contains` [EXTRACTED]
+- [[Rules_56]] - `contains` [EXTRACTED]
+- [[SKILL_89]] - `contains` [EXTRACTED]
+- [[SKILL_133]] - `contains` [EXTRACTED]
 - [[UI Validation Checklist_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_408
+#graphify/document #graphify/EXTRACTED #community/Community_379

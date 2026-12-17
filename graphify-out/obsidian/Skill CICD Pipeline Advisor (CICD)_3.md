@@ -1,22 +1,22 @@
 ---
-source_file: ".cursor/agents/i-cicd.md"
+source_file: ".github/agents/i-cicd.agent.md"
 type: "document"
-community: "Community 1459"
-location: "L8"
+community: "Community 1300"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1459
+  - community/Community_1300
 ---
 
 # Skill: CI/CD Pipeline Advisor (CICD)
 
 ## Connections
-- [[.cursoragentsi-cicd]] - `contains` [EXTRACTED]
 - [[Deployment Matrix  (Direct to Prod)_3]] - `contains` [EXTRACTED]
 - [[GitHub Actions Best Practices_3]] - `contains` [EXTRACTED]
 - [[Quality Gates  (execution order)_3]] - `contains` [EXTRACTED]
 - [[Review Flags  (block the merge)_3]] - `contains` [EXTRACTED]
-- [[Role_119]] - `contains` [EXTRACTED]
+- [[Role_117]] - `contains` [EXTRACTED]
+- [[i-cicd.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1459
+#graphify/document #graphify/EXTRACTED #community/Community_1300

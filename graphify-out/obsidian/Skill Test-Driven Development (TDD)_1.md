@@ -1,23 +1,24 @@
 ---
-source_file: ".omp/agents/i-tdd.md"
+source_file: ".agents/skills/i-tdd/SKILL.md"
 type: "document"
-community: "Skill: Test-Driven Development (TDD)"
-location: "L9"
+community: "Community 980"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Test-Driven_Development_TDD
+  - community/Community_980
 ---
 
 # Skill: Test-Driven Development (TDD)
 
 ## Connections
-- [[dot-ompagentsi-tdd]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_3]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_11]] - `contains` [EXTRACTED]
 - [[Core Discipline Red → Green → Refactor_1]] - `contains` [EXTRACTED]
-- [[Role_7]] - `contains` [EXTRACTED]
-- [[Rules_3]] - `contains` [EXTRACTED]
+- [[Role_67]] - `contains` [EXTRACTED]
+- [[Rules_11]] - `contains` [EXTRACTED]
+- [[SKILL_19]] - `contains` [EXTRACTED]
+- [[SKILL_55]] - `contains` [EXTRACTED]
 - [[Stack-Specific Testing Patterns_1]] - `contains` [EXTRACTED]
-- [[Test Structure_1]] - `contains` [EXTRACTED]
+- [[Test Structure_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD
+#graphify/document #graphify/EXTRACTED #community/Community_980

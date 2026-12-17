@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-kaizen.md"
+source_file: ".opencode/agents/i-kaizen.md"
 type: "document"
-community: "Community 2289"
+community: "Community 1915"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2289
+  - community/Community_1915
 ---
 
 # Skill: kaizen
 
 ## Connections
-- [[.ompagentsi-kaizen]] - `contains` [EXTRACTED]
+- [[i-kaizen_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2289
+#graphify/document #graphify/EXTRACTED #community/Community_1915

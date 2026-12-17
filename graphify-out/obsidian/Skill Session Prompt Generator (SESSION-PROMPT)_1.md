@@ -1,22 +1,22 @@
 ---
-source_file: ".omp/agents/i-session-prompt.md"
+source_file: ".agents/skills/i-session-prompt/SKILL.md"
 type: "document"
-community: "Workflow: Survey → Draft → Inject → Confirm"
-location: "L7"
+community: "Community 979"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workflow_Survey__Draft__Inject__Confirm
+  - community/Community_979
 ---
 
 # Skill: Session Prompt Generator (SESSION-PROMPT)
 
 ## Connections
-- [[dot-ompagentsi-session-prompt]] - `contains` [EXTRACTED]
 - [[Re-injection Command (for reference)_1]] - `contains` [EXTRACTED]
-- [[Role_6]] - `contains` [EXTRACTED]
-- [[Rules_2]] - `contains` [EXTRACTED]
+- [[Role_66]] - `contains` [EXTRACTED]
+- [[Rules_10]] - `contains` [EXTRACTED]
+- [[SKILL_52]] - `contains` [EXTRACTED]
 - [[Trigger_1]] - `contains` [EXTRACTED]
 - [[Workflow Survey → Draft → Inject → Confirm_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm
+#graphify/document #graphify/EXTRACTED #community/Community_979

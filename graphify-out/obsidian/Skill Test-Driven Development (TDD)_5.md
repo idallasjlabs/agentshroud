@@ -1,24 +1,23 @@
 ---
-source_file: ".agents/skills/i-tdd/SKILL.md"
+source_file: ".opencode/agents/i-tdd.md"
 type: "document"
-community: "Community 980"
-location: "L8"
+community: "Community 895"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_980
+  - community/Community_895
 ---
 
 # Skill: Test-Driven Development (TDD)
 
 ## Connections
-- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[.agentsskillsi-tddSKILL]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_50]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_43]] - `contains` [EXTRACTED]
 - [[Core Discipline Red → Green → Refactor_5]] - `contains` [EXTRACTED]
-- [[Role_223]] - `contains` [EXTRACTED]
-- [[Rules_52]] - `contains` [EXTRACTED]
+- [[Role_211]] - `contains` [EXTRACTED]
+- [[Rules_43]] - `contains` [EXTRACTED]
 - [[Stack-Specific Testing Patterns_5]] - `contains` [EXTRACTED]
-- [[Test Structure_7]] - `contains` [EXTRACTED]
+- [[Test Structure_10]] - `contains` [EXTRACTED]
+- [[i-tdd_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_980
+#graphify/document #graphify/EXTRACTED #community/Community_895

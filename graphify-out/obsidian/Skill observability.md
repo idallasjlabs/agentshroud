@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/agents/i-observability.md"
 type: "document"
-community: ".agents/agents/i-observability.md"
+community: "Community 1793"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-observabilitymd
+  - community/Community_1793
 ---
 
 # Skill: observability
 
 ## Connections
-- [[dot-agentsagentsi-observability]] - `contains` [EXTRACTED]
+- [[i-observability]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-observabilitymd
+#graphify/document #graphify/EXTRACTED #community/Community_1793

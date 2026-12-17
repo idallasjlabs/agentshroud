@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-cd/SKILL.md"
+source_file: ".agents/agents/i-cd.md"
 type: "document"
-community: "hermes/skills/i-cr/SKILL.md"
-location: "L5"
+community: "Community 1782"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-cr/SKILLmd
+  - community/Community_1782
 ---
 
 # Skill: cd
 
 ## Connections
-- [[hermesskillsi-cdSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[i-cd]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_1782

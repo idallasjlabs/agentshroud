@@ -1,24 +1,24 @@
 ---
 source_file: ".omp/agents/i-sec.md"
 type: "document"
-community: "Community 1041"
+community: "Community 887"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1041
+  - community/Community_887
 ---
 
 # Skill: Security Review (SEC)
 
 ## Connections
-- [[.ompagentsi-sec]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_7]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_34]] - `contains` [EXTRACTED]
 - [[Core Principle_4]] - `contains` [EXTRACTED]
-- [[Output Format_19]] - `contains` [EXTRACTED]
+- [[Output Format_64]] - `contains` [EXTRACTED]
 - [[Review Layers_4]] - `contains` [EXTRACTED]
-- [[Role_45]] - `contains` [EXTRACTED]
+- [[Role_173]] - `contains` [EXTRACTED]
 - [[SecureClaw-Specific Threat Model_4]] - `contains` [EXTRACTED]
 - [[Verification Commands_4]] - `contains` [EXTRACTED]
+- [[i-sec_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1041
+#graphify/document #graphify/EXTRACTED #community/Community_887

@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-pm/SKILL.md"
+source_file: ".omp/agents/i-pm.md"
 type: "document"
-community: "Community 653"
-location: "L5"
+community: "Community 564"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_653
+  - community/Community_564
 ---
 
 # Skill: Project Management (PM)
@@ -15,9 +15,9 @@ tags:
 - [[Continuity Files_4]] - `contains` [EXTRACTED]
 - [[Project Roadmap_4]] - `contains` [EXTRACTED]
 - [[Risk Management_4]] - `contains` [EXTRACTED]
-- [[Role_257]] - `contains` [EXTRACTED]
+- [[Role_168]] - `contains` [EXTRACTED]
 - [[Status Reporting_4]] - `contains` [EXTRACTED]
 - [[Task Coordination_4]] - `contains` [EXTRACTED]
-- [[openclawskillsi-pmSKILL]] - `contains` [EXTRACTED]
+- [[i-pm_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_653
+#graphify/document #graphify/EXTRACTED #community/Community_564

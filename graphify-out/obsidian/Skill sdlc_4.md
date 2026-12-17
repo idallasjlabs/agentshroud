@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sdlc/SKILL.md"
+source_file: ".omp/agents/i-sdlc.md"
 type: "document"
-community: "Community 2151"
-location: "L5"
+community: "Community 1889"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2151
+  - community/Community_1889
 ---
 
 # Skill: sdlc
 
 ## Connections
-- [[openclawskillsi-sdlcSKILL]] - `contains` [EXTRACTED]
+- [[i-sdlc_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2151
+#graphify/document #graphify/EXTRACTED #community/Community_1889

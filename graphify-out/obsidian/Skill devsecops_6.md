@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-devsecops.md"
+source_file: "docker/config/hermes/skills/i-devsecops/SKILL.md"
 type: "document"
-community: "Community 2307"
-location: "L7"
+community: "Community 2127"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2307
+  - community/Community_2127
 ---
 
 # Skill: devsecops
 
 ## Connections
-- [[.opencodeagentsi-devsecops]] - `contains` [EXTRACTED]
+- [[SKILL_93]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2307
+#graphify/document #graphify/EXTRACTED #community/Community_2127

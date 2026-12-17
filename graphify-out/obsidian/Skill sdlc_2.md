@@ -1,17 +1,17 @@
 ---
 source_file: ".cursor/agents/i-sdlc.md"
 type: "document"
-community: ".cursor/agents/i-sdlc.md"
+community: "Community 1847"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/cursor/agents/i-sdlcmd
+  - community/Community_1847
 ---
 
 # Skill: sdlc
 
 ## Connections
-- [[dot-cursoragentsi-sdlc]] - `contains` [EXTRACTED]
+- [[i-sdlc_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/cursor/agents/i-sdlcmd
+#graphify/document #graphify/EXTRACTED #community/Community_1847

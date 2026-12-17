@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[Critical Cost Control_7]] - `contains` [EXTRACTED]
 - [[Role_265]] - `contains` [EXTRACTED]
+- [[SKILL_152]] - `contains` [EXTRACTED]
+- [[SKILL_155]] - `contains` [EXTRACTED]
 - [[Test Data Validation Pattern_7]] - `contains` [EXTRACTED]
 - [[Validation Layers_7]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-dataSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1211

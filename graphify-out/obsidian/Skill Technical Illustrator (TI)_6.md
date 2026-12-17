@@ -1,27 +1,28 @@
 ---
-source_file: ".omp/agents/i-ti.md"
+source_file: "docker/config/hermes/skills/i-ti/SKILL.md"
 type: "document"
-community: "Community 552"
-location: "L7"
+community: "Community 537"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_552
+  - community/Community_537
 ---
 
 # Skill: Technical Illustrator (TI)
 
 ## Connections
-- [[.ompagentsi-ti]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_57]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_52]] - `contains` [EXTRACTED]
 - [[Brand Theme Block (Mermaid)_6]] - `contains` [EXTRACTED]
 - [[Core Discipline Understand → Diagram → Validate → Export_6]] - `contains` [EXTRACTED]
-- [[Dependencies_43]] - `contains` [EXTRACTED]
+- [[Dependencies_38]] - `contains` [EXTRACTED]
 - [[Diagram Types and Data Lakehouse Examples_6]] - `contains` [EXTRACTED]
 - [[File and Directory Conventions_6]] - `contains` [EXTRACTED]
 - [[Rendering and Export_6]] - `contains` [EXTRACTED]
-- [[Role_233]] - `contains` [EXTRACTED]
-- [[Rules_59]] - `contains` [EXTRACTED]
-- [[Validation Checklist_22]] - `contains` [EXTRACTED]
+- [[Role_251]] - `contains` [EXTRACTED]
+- [[Rules_54]] - `contains` [EXTRACTED]
+- [[SKILL_89]] - `contains` [EXTRACTED]
+- [[SKILL_131]] - `contains` [EXTRACTED]
+- [[Validation Checklist_19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_552
+#graphify/document #graphify/EXTRACTED #community/Community_537

@@ -1,25 +1,24 @@
 ---
-source_file: ".agents/skills/i-gg/SKILL.md"
+source_file: ".opencode/agents/i-gg.md"
 type: "document"
-community: "Community 1276"
-location: "L6"
+community: "Community 1132"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1276
+  - community/Community_1132
 ---
 
 # Skill: Git Workflow Guardian (GIT-GUARD)
 
 ## Connections
-- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[.agentsskillsi-ggSKILL]] - `contains` [EXTRACTED]
 - [[Branch Naming_5]] - `contains` [EXTRACTED]
 - [[Commit Messages  (Conventional Commits)_5]] - `contains` [EXTRACTED]
-- [[Emergency Hotfix_13]] - `contains` [EXTRACTED]
+- [[Emergency Hotfix_10]] - `contains` [EXTRACTED]
 - [[Mandatory Workflow  (10 steps)_5]] - `contains` [EXTRACTED]
 - [[Protected Branch_5]] - `contains` [EXTRACTED]
 - [[REFUSE These_5]] - `contains` [EXTRACTED]
-- [[Role_275]] - `contains` [EXTRACTED]
+- [[Role_195]] - `contains` [EXTRACTED]
+- [[i-gg_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1276
+#graphify/document #graphify/EXTRACTED #community/Community_1132

@@ -12,7 +12,7 @@ tags:
 # Skill: cd
 
 ## Connections
-- [[openclawskillsi-cdSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[SKILL_148]] - `contains` [EXTRACTED]
+- [[SKILL_152]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_151

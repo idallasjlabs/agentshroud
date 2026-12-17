@@ -1,17 +1,17 @@
 ---
 source_file: ".cursor/agents/i-architecture-review.md"
 type: "document"
-community: ".cursor/agents/i-architecture-review.md"
+community: "Community 1831"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/cursor/agents/i-architecture-reviewmd
+  - community/Community_1831
 ---
 
 # Skill: architecture-review
 
 ## Connections
-- [[dot-cursoragentsi-architecture-review]] - `contains` [EXTRACTED]
+- [[i-architecture-review_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/cursor/agents/i-architecture-reviewmd
+#graphify/document #graphify/EXTRACTED #community/Community_1831

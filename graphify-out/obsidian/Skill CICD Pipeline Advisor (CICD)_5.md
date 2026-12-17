@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-cicd.agent.md"
+source_file: ".opencode/agents/i-cicd.md"
 type: "document"
-community: "Community 1512"
-location: "L11"
+community: "Community 1324"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1512
+  - community/Community_1324
 ---
 
 # Skill: CI/CD Pipeline Advisor (CICD)
@@ -16,7 +16,7 @@ tags:
 - [[GitHub Actions Best Practices_5]] - `contains` [EXTRACTED]
 - [[Quality Gates  (execution order)_5]] - `contains` [EXTRACTED]
 - [[Review Flags  (block the merge)_5]] - `contains` [EXTRACTED]
-- [[Role_122]] - `contains` [EXTRACTED]
-- [[i-cicd.agent]] - `contains` [EXTRACTED]
+- [[Role_191]] - `contains` [EXTRACTED]
+- [[i-cicd_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1512
+#graphify/document #graphify/EXTRACTED #community/Community_1324

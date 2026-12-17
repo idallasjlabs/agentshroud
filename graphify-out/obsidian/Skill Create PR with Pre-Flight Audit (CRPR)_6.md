@@ -12,9 +12,11 @@ tags:
 # Skill: Create PR with Pre-Flight Audit (CRPR)
 
 ## Connections
-- [[Guardrails_27]] - `contains` [EXTRACTED]
-- [[Invocation_12]] - `contains` [EXTRACTED]
-- [[Role_202]] - `contains` [EXTRACTED]
+- [[Guardrails_33]] - `contains` [EXTRACTED]
+- [[Invocation_19]] - `contains` [EXTRACTED]
+- [[Role_227]] - `contains` [EXTRACTED]
+- [[SKILL_89]] - `contains` [EXTRACTED]
+- [[SKILL_90]] - `contains` [EXTRACTED]
 - [[Step 0 — Pre-flight checks_6]] - `contains` [EXTRACTED]
 - [[Step 1 — Check for an in-progress merge_6]] - `contains` [EXTRACTED]
 - [[Step 2 — Merge without committing_6]] - `contains` [EXTRACTED]
@@ -25,7 +27,5 @@ tags:
 - [[Step 4 — Push the branch_6]] - `contains` [EXTRACTED]
 - [[Step 5 — Generate the PR description_6]] - `contains` [EXTRACTED]
 - [[Step 6 — Create the PR_6]] - `contains` [EXTRACTED]
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-crprSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_847

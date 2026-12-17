@@ -1,20 +1,28 @@
 ---
-source_file: ".agents/skills/socrates/README.md"
+source_file: ".agents/agents/socrates.md"
 type: "document"
-community: "Socrates — Dialogue Architect"
-location: "L1"
+community: "Community 577"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/Community_577
 ---
 
 # Socrates — Dialogue Architect
 
 ## Connections
-- [[Purpose_67]] - `contains` [EXTRACTED]
-- [[Related Skills_31]] - `contains` [EXTRACTED]
-- [[Usage_37]] - `contains` [EXTRACTED]
-- [[socratesREADME]] - `contains` [EXTRACTED]
+- [[Dialogue Techniques]] - `contains` [EXTRACTED]
+- [[ElevenLabs v3 Audio Tags]] - `contains` [EXTRACTED]
+- [[Input Requirements_8]] - `contains` [EXTRACTED]
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines]] - `contains` [EXTRACTED]
+- [[Output Format_12]] - `contains` [EXTRACTED]
+- [[Persona_6]] - `contains` [EXTRACTED]
+- [[Quality Checklist_7]] - `contains` [EXTRACTED]
+- [[Role_37]] - `contains` [EXTRACTED]
+- [[Speaker Definitions]] - `contains` [EXTRACTED]
+- [[System Prompt_6]] - `contains` [EXTRACTED]
+- [[User Prompt Template_2]] - `contains` [EXTRACTED]
+- [[socrates]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_577

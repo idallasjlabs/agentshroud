@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md"
 type: "document"
-community: "Skills by Category"
+community: "Community 338"
 location: "L176"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skills_by_Category
+  - community/Community_338
 ---
 
 # Skills by Category
@@ -20,9 +20,9 @@ tags:
 - [[Investigation]] - `contains` [EXTRACTED]
 - [[MCP Tools]] - `contains` [EXTRACTED]
 - [[Production Safety]] - `contains` [EXTRACTED]
-- [[Reference]] - `contains` [EXTRACTED]
+- [[Reference_1]] - `contains` [EXTRACTED]
 - [[SecureClaw (Project-Specific)]] - `contains` [EXTRACTED]
 - [[System Utilities]] - `contains` [EXTRACTED]
-- [[Workflow]] - `contains` [EXTRACTED]
+- [[Workflow_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skills_by_Category
+#graphify/document #graphify/EXTRACTED #community/Community_338

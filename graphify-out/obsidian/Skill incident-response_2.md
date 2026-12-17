@@ -1,17 +1,17 @@
 ---
 source_file: ".cursor/agents/i-incident-response.md"
 type: "document"
-community: ".cursor/agents/i-incident-response.md"
+community: "Community 1841"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/cursor/agents/i-incident-responsemd
+  - community/Community_1841
 ---
 
 # Skill: incident-response
 
 ## Connections
-- [[dot-cursoragentsi-incident-response]] - `contains` [EXTRACTED]
+- [[i-incident-response_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/cursor/agents/i-incident-responsemd
+#graphify/document #graphify/EXTRACTED #community/Community_1841

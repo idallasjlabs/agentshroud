@@ -1,23 +1,23 @@
 ---
-source_file: ".agents/agents/i-tw.md"
+source_file: ".agents/skills/i-tw/SKILL.md"
 type: "document"
-community: ".agents/agents/i-tw.md"
-location: "L8"
+community: "Community 420"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-twmd
+  - community/Community_420
 ---
 
 # Skill: Technical Writer (TW)
 
 ## Connections
-- [[dot-agentsagentsi-tw]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_31]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_13]] - `contains` [EXTRACTED]
 - [[Core Discipline Understand → Structure → Write → Validate_1]] - `contains` [EXTRACTED]
 - [[Document Structure_1]] - `contains` [EXTRACTED]
 - [[Document-Type Patterns_1]] - `contains` [EXTRACTED]
-- [[Role_153]] - `contains` [EXTRACTED]
-- [[Rules_32]] - `contains` [EXTRACTED]
+- [[Role_69]] - `contains` [EXTRACTED]
+- [[Rules_13]] - `contains` [EXTRACTED]
+- [[SKILL_58]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-twmd
+#graphify/document #graphify/EXTRACTED #community/Community_420

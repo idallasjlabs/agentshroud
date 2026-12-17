@@ -1,23 +1,23 @@
 ---
-source_file: ".opencode/agents/i-pm.md"
+source_file: "docker/config/openclaw/skills/i-pm/SKILL.md"
 type: "document"
-community: "Community 680"
-location: "L7"
+community: "Community 552"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_680
+  - community/Community_552
 ---
 
 # Skill: Project Management (PM)
 
 ## Connections
-- [[.opencodeagentsi-pm]] - `contains` [EXTRACTED]
 - [[Continuity Files_7]] - `contains` [EXTRACTED]
 - [[Project Roadmap_7]] - `contains` [EXTRACTED]
 - [[Risk Management_7]] - `contains` [EXTRACTED]
-- [[Role_270]] - `contains` [EXTRACTED]
+- [[Role_278]] - `contains` [EXTRACTED]
+- [[SKILL_178]] - `contains` [EXTRACTED]
 - [[Status Reporting_7]] - `contains` [EXTRACTED]
 - [[Task Coordination_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_680
+#graphify/document #graphify/EXTRACTED #community/Community_552

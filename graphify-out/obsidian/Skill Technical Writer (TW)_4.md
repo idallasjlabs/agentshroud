@@ -1,23 +1,23 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
+source_file: ".omp/agents/i-tw.md"
 type: "document"
-community: "Community 425"
-location: "L5"
+community: "Community 364"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_425
+  - community/Community_364
 ---
 
 # Skill: Technical Writer (TW)
 
 ## Connections
-- [[Anti-Patterns to Flag_45]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_37]] - `contains` [EXTRACTED]
 - [[Core Discipline Understand → Structure → Write → Validate_4]] - `contains` [EXTRACTED]
 - [[Document Structure_4]] - `contains` [EXTRACTED]
 - [[Document-Type Patterns_4]] - `contains` [EXTRACTED]
-- [[Role_203]] - `contains` [EXTRACTED]
-- [[Rules_47]] - `contains` [EXTRACTED]
-- [[openclawskillsi-twSKILL]] - `contains` [EXTRACTED]
+- [[Role_177]] - `contains` [EXTRACTED]
+- [[Rules_37]] - `contains` [EXTRACTED]
+- [[i-tw_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_425
+#graphify/document #graphify/EXTRACTED #community/Community_364

@@ -1,13 +1,13 @@
 ---
 source_file: "reports/upgrade-2026-09-14.md"
 type: "rationale"
-community: "Stale Baseline Turns Rollback Into Unintended Revert"
+community: "Community 2833"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Stale_Baseline_Turns_Rollback_Into_Unintended_Revert
+  - community/Community_2833
 ---
 
 # Stale Baseline Turns Rollback Into Unintended Revert
 
-#graphify/rationale #graphify/EXTRACTED #community/Stale_Baseline_Turns_Rollback_Into_Unintended_Revert
+#graphify/rationale #graphify/EXTRACTED #community/Community_2833

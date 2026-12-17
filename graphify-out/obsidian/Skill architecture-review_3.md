@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-architecture-review/SKILL.md"
+source_file: ".github/agents/i-architecture-review.agent.md"
 type: "document"
-community: "Community 2124"
-location: "L5"
+community: "Community 1801"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2124
+  - community/Community_1801
 ---
 
 # Skill: architecture-review
 
 ## Connections
-- [[hermesskillsi-architecture-reviewSKILL]] - `contains` [EXTRACTED]
+- [[i-architecture-review.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2124
+#graphify/document #graphify/EXTRACTED #community/Community_1801

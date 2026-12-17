@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-observability/SKILL.md"
+source_file: ".omp/agents/i-observability.md"
 type: "document"
-community: "Community 2149"
-location: "L5"
+community: "Community 1886"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2149
+  - community/Community_1886
 ---
 
 # Skill: observability
 
 ## Connections
-- [[openclawskillsi-observabilitySKILL]] - `contains` [EXTRACTED]
+- [[i-observability_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2149
+#graphify/document #graphify/EXTRACTED #community/Community_1886
