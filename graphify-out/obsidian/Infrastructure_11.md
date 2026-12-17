@@ -1,17 +1,17 @@
 ---
-source_file: "docs/project/SYSTEM_STATUS.md"
+source_file: ".opencode/agents/sec-offense.md"
 type: "document"
-community: "Community 815"
-location: "L6"
+community: "Community 591"
+location: "L368"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_815
+  - community/Community_591
 ---
 
 # Infrastructure
 
 ## Connections
-- [[✅ What's WORKING]] - `contains` [EXTRACTED]
+- [[AgentShroud Red Team Adversarial Tester_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_815
+#graphify/document #graphify/EXTRACTED #community/Community_591

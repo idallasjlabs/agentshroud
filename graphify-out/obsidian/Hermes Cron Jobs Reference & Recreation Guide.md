@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/cron/JOBS-REFERENCE.md"
 type: "document"
-community: "Hermes Cron Jobs Reference & Recreation Guide"
+community: "Community 185"
 location: "L1-L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hermes_Cron_Jobs_Reference__Recreation_Guide
+  - community/Community_185
 ---
 
 # Hermes Cron Jobs Reference & Recreation Guide
@@ -15,6 +15,7 @@ tags:
 - [[Cron Daily Competitive Landscape Update]] - `references` [EXTRACTED]
 - [[Hermes Bot]] - `references` [EXTRACTED]
 - [[How to recreate a job]] - `contains` [EXTRACTED]
+- [[JOBS-REFERENCE]] - `contains` [EXTRACTED]
 - [[Job details]] - `contains` [EXTRACTED]
 - [[Job index]] - `contains` [EXTRACTED]
 - [[OpenClaw cron AgentShroud Weekly Summary]] - `references` [EXTRACTED]
@@ -32,6 +33,5 @@ tags:
 - [[Prompt OMLX MoE Streaming Health Check]] - `references` [EXTRACTED]
 - [[Prompt jira-weekly-review]] - `references` [EXTRACTED]
 - [[Provider-Must-Be-Custom Rule]] - `references` [EXTRACTED]
-- [[hermescronJOBS-REFERENCE]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hermes_Cron_Jobs_Reference__Recreation_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_185

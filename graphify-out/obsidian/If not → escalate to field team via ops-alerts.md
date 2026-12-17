@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
+source_file: ".agents/agents/i-tw.md"
 type: "document"
-community: "hermes/skills/i-cr/SKILL.md"
-location: "L114"
+community: "Community 360"
+location: "L117"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-cr/SKILLmd
+  - community/Community_360
 ---
 
 # If not → escalate to field team via #ops-alerts
@@ -14,7 +14,6 @@ tags:
 ## Connections
 - [[API  Function Reference]] - `contains` [EXTRACTED]
 - [[Architecture Decision Record (ADR)]] - `contains` [EXTRACTED]
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-twSKILL]] - `contains` [EXTRACTED]
+- [[i-tw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_360

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/vendors.md"
 type: "document"
-community: "Community 356"
+community: "Community 1015"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_356
+  - community/Community_1015
 ---
 
 # How each personal agent is covered
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Inbound MCP Edge — Agent Coverage and Vendor Onboarding]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_356
+#graphify/document #graphify/EXTRACTED #community/Community_1015

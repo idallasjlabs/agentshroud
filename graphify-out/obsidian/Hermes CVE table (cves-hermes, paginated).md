@@ -1,13 +1,13 @@
 ---
 source_file: "docs/index.html"
 type: "concept"
-community: "Hermes CVE table (#cves-hermes, paginated)"
+community: "Community 2594"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hermes_CVE_table_cves-hermes_paginated
+  - community/Community_2594
 ---
 
 # Hermes CVE table (#cves-hermes, paginated)
 
-#graphify/concept #graphify/EXTRACTED #community/Hermes_CVE_table_cves-hermes_paginated
+#graphify/concept #graphify/EXTRACTED #community/Community_2594

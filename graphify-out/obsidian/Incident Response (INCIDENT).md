@@ -1,20 +1,20 @@
 ---
 source_file: ".agents/skills/i-production/README.md"
 type: "document"
-community: "Incident Response (INCIDENT)"
+community: "Community 1420"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Incident_Response_INCIDENT
+  - community/Community_1420
 ---
 
 # Incident Response (INCIDENT)
 
 ## Connections
-- [[dot-agentsskillsi-productionREADME]] - `contains` [EXTRACTED]
-- [[Purpose_57]] - `contains` [EXTRACTED]
-- [[Related Skills_21]] - `contains` [EXTRACTED]
-- [[Usage_27]] - `contains` [EXTRACTED]
+- [[Purpose_20]] - `contains` [EXTRACTED]
+- [[README_20]] - `contains` [EXTRACTED]
+- [[Related Skills_26]] - `contains` [EXTRACTED]
+- [[Usage_26]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Incident_Response_INCIDENT
+#graphify/document #graphify/EXTRACTED #community/Community_1420

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "_make_sanitizer"
+community: "Community 43"
 location: "L237"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_make_sanitizer
+  - community/Community_43
 ---
 
 # If the pipeline crashes on a form payload, non-owner messages must be blocked.
 
 ## Connections
-- [[dot-test_form_outbound_fails_closed_for_non_owner()]] - `rationale_for` [EXTRACTED]
+- [[.test_form_outbound_fails_closed_for_non_owner()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_make_sanitizer
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: ".test_outbound_fails_closed_for_non_owner"
+community: "Community 2064"
 location: "L109"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_outbound_fails_closed_for_non_owner
+  - community/Community_2064
 ---
 
 # If pipeline crashes, non-owner messages must be blocked.
 
 ## Connections
-- [[dot-test_outbound_fails_closed_for_non_owner()]] - `rationale_for` [EXTRACTED]
+- [[.test_outbound_fails_closed_for_non_owner()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_outbound_fails_closed_for_non_owner
+#graphify/rationale #graphify/EXTRACTED #community/Community_2064

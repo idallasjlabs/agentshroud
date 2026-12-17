@@ -1,23 +1,23 @@
 ---
-source_file: ".omp/agents/hermes.md"
+source_file: ".opencode/agents/hermes.md"
 type: "document"
-community: "Community 1429"
+community: "Community 1220"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1429
+  - community/Community_1220
 ---
 
 # Hermes — Reference Verifier
 
 ## Connections
-- [[.ompagentshermes]] - `contains` [EXTRACTED]
-- [[Input Requirements_44]] - `contains` [EXTRACTED]
-- [[Output Format_59]] - `contains` [EXTRACTED]
-- [[Persona_38]] - `contains` [EXTRACTED]
-- [[Quality Checklist_44]] - `contains` [EXTRACTED]
-- [[Role_110]] - `contains` [EXTRACTED]
-- [[System Prompt_38]] - `contains` [EXTRACTED]
+- [[Input Requirements_55]] - `contains` [EXTRACTED]
+- [[Output Format_74]] - `contains` [EXTRACTED]
+- [[Persona_43]] - `contains` [EXTRACTED]
+- [[Quality Checklist_49]] - `contains` [EXTRACTED]
+- [[Role_188]] - `contains` [EXTRACTED]
+- [[System Prompt_43]] - `contains` [EXTRACTED]
+- [[hermes_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1429
+#graphify/document #graphify/EXTRACTED #community/Community_1220

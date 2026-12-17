@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/sec-offense.md"
+source_file: "docs/runbooks/RUNBOOK.md"
 type: "document"
-community: "Community 722"
-location: "L368"
+community: "Community 658"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_722
+  - community/Community_658
 ---
 
 # Infrastructure
 
 ## Connections
-- [[AgentShroud Red Team Adversarial Tester_6]] - `contains` [EXTRACTED]
+- [[AgentShroud Deployment & Troubleshooting Runbook]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_722
+#graphify/document #graphify/EXTRACTED #community/Community_658

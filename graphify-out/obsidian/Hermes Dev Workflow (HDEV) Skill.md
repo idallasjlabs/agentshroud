@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-hdev/SKILL.md"
 type: "document"
-community: "Hermes Dev Workflow (HDEV) Skill"
+community: "Community 976"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hermes_Dev_Workflow_HDEV_Skill
+  - community/Community_976
 ---
 
 # Hermes Dev Workflow (HDEV) Skill
@@ -20,4 +20,4 @@ tags:
 - [[agentshroud-ssh-write-file.sh (gateway SSH wrapper)]] - `references` [EXTRACTED]
 - [[omlx local model (DeepSeek-R1-0528-Qwen3-8B)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hermes_Dev_Workflow_HDEV_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_976

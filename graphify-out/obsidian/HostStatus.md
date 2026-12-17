@@ -1,26 +1,34 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "multi_host_test.py"
+community: "Community 1248"
 location: "L60"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - graphify/INFERRED
+  - community/Community_1248
 ---
 
 # HostStatus
 
 ## Connections
-- [[Enum_38]] - `inherits` [EXTRACTED]
+- [[Enum]] - `inherits` [EXTRACTED]
 - [[Outcome classification for a single host.]] - `rationale_for` [EXTRACTED]
-- [[TestClassify_1]] - `uses` [INFERRED]
+- [[Path_38]] - `uses` [INFERRED]
+- [[TestBuildSshArgv]] - `uses` [INFERRED]
+- [[TestClassify]] - `uses` [INFERRED]
 - [[TestHostResult]] - `uses` [INFERRED]
+- [[TestMain]] - `uses` [INFERRED]
 - [[TestMultiHostResultProperties]] - `uses` [INFERRED]
+- [[TestParseHosts]] - `uses` [INFERRED]
+- [[TestParserAndCommandResolution]] - `uses` [INFERRED]
 - [[TestRunMultiHost]] - `uses` [INFERRED]
-- [[classify()_1]] - `references` [EXTRACTED]
+- [[TestSshRunner]] - `uses` [INFERRED]
+- [[TestTail]] - `uses` [INFERRED]
+- [[TestWrapperSubprocess]] - `uses` [INFERRED]
+- [[classify()]] - `references` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
-- [[str_23]] - `inherits` [EXTRACTED]
+- [[str]] - `inherits` [EXTRACTED]
 - [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/code #graphify/INFERRED #community/Community_1248

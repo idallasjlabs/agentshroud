@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/03-session-isolation.md"
 type: "document"
-community: "Implement per-user session isolation using Telegram user ID"
+community: "Community 817"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Implement_per-user_session_isolation_using_Telegram_user_ID
+  - community/Community_817
 ---
 
 # Implement per-user session isolation using Telegram user ID
@@ -18,7 +18,7 @@ tags:
 - [[Problem_6]] - `contains` [EXTRACTED]
 - [[Remediation_4]] - `contains` [EXTRACTED]
 - [[Root Cause_5]] - `contains` [EXTRACTED]
-- [[Severity_5]] - `contains` [EXTRACTED]
-- [[Verification_16]] - `contains` [EXTRACTED]
+- [[Severity_6]] - `contains` [EXTRACTED]
+- [[Verification_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Implement_per-user_session_isolation_using_Telegram_user_ID
+#graphify/document #graphify/EXTRACTED #community/Community_817

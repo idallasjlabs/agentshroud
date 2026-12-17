@@ -1,19 +1,20 @@
 ---
-source_file: ".omp/agents/i-tw.md"
+source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 439"
-location: "L116"
+community: "Community 127"
+location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_439
+  - community/Community_127
 ---
 
 # If not → escalate to field team via #ops-alerts
 
 ## Connections
-- [[.ompagentsi-tw]] - `contains` [EXTRACTED]
 - [[API  Function Reference_6]] - `contains` [EXTRACTED]
 - [[Architecture Decision Record (ADR)_6]] - `contains` [EXTRACTED]
+- [[SKILL_89]] - `contains` [EXTRACTED]
+- [[SKILL_132]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_439
+#graphify/document #graphify/EXTRACTED #community/Community_127

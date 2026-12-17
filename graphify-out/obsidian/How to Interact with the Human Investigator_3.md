@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/eightd-root-cause-analysis/SKILL.md"
+source_file: ".github/agents/i-eightd.agent.md"
 type: "document"
-community: "Community 445"
-location: "L467"
+community: "Community 382"
+location: "L464"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_445
+  - community/Community_382
 ---
 
 # How to Interact with the Human Investigator
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Agent Interaction Protocol_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_445
+#graphify/document #graphify/EXTRACTED #community/Community_382

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/sf.md"
+source_file: "docs/architecture/IDENTITY.md"
 type: "document"
-community: "Salesforce CLI (`sf`) Agent"
-location: "L9"
+community: "Community 1200"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce_CLI_sf_Agent
+  - community/Community_1200
 ---
 
-# Identity
+# IDENTITY.md
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_1]] - `contains` [EXTRACTED]
+- [[Identity Reference - AgentShroud System]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_1200
