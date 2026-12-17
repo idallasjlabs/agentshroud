@@ -127,6 +127,12 @@ _ALLOWED_OP_PATHS: list[str] = [
     # SCRUM-81: Atlassian API token for Hermes' weekly Jira review cron
     # (jira_weekly_review.py fetches token/email/domain to keep the account non-idle).
     "op://Agent Shroud Bot Credentials/AgentShroud -Atlassian API Token/*",
+    # PodcastIndex (item "Podcastindex", verified by the owner 2026-12-17),
+    # addressed by id because its labels contain spaces. Exact fields only:
+    # the item also holds the account's username and password, which no bot
+    # needs, so no /* here.
+    "op://Agent Shroud Bot Credentials/j3rv3dwwbtro7zsov4wplipe7a/api key",
+    "op://Agent Shroud Bot Credentials/j3rv3dwwbtro7zsov4wplipe7a/api secret",
 ]
 
 
