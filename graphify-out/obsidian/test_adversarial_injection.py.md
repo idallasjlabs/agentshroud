@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "HeuristicClassifier"
+community: "Community 81"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HeuristicClassifier
+  - community/Community_81
 ---
 
 # test_adversarial_injection.py
 
 ## Connections
-- [[Adversarial Prompt Injection Test Suite — v0.9.0 Tests AgentShroud defenses…]] - `rationale_for` [EXTRACTED]
 - [[HeuristicClassifier]] - `imports` [EXTRACTED]
 - [[PromptGuard]] - `imports` [EXTRACTED]
 - [[TestClassicOverride]] - `contains` [EXTRACTED]
@@ -28,9 +27,6 @@ tags:
 - [[_heuristic_detects()]] - `contains` [EXTRACTED]
 - [[_normalizer_transforms()]] - `contains` [EXTRACTED]
 - [[_prompt_guard_detects()]] - `contains` [EXTRACTED]
-- [[heuristic_classifier.py]] - `imports_from` [EXTRACTED]
-- [[input_normalizer.py]] - `imports_from` [EXTRACTED]
 - [[normalize_input()]] - `imports` [EXTRACTED]
-- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier
+#graphify/code #graphify/EXTRACTED #community/Community_81

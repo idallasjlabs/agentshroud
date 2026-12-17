@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "A2AProxy"
+community: "Community 58"
 location: "L383"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/Community_58
 ---
 
 # test_agent_card_discovery_is_still_audited()
 
 ## Connections
-- [[A2AProxy]] - `uses` [INFERRED]
-- [[_StubForwarder_1]] - `references` [EXTRACTED]
-- [[asyncio_51]] - `references` [EXTRACTED]
+- [[A2AProxy_1]] - `references` [EXTRACTED]
+- [[_StubForwarder]] - `references` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/Community_58

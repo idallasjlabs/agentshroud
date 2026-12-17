@@ -1,27 +1,26 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "test_docker_overload_guards.py"
+community: "Community 939"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docker_overload_guardspy
+  - community/Community_939
 ---
 
 # test_docker_overload_guards.py
 
 ## Connections
-- [[Guards that keep an overloaded Docker from ruining an unattended run.…]] - `rationale_for` [EXTRACTED]
 - [[_age()]] - `contains` [EXTRACTED]
 - [[_baseline()]] - `contains` [EXTRACTED]
 - [[_bash()_1]] - `contains` [EXTRACTED]
-- [[_block()]] - `contains` [EXTRACTED]
+- [[_block()_1]] - `contains` [EXTRACTED]
 - [[_built_gate()]] - `contains` [EXTRACTED]
 - [[_colima()]] - `contains` [EXTRACTED]
 - [[_dev_launcher()]] - `contains` [EXTRACTED]
 - [[_exited()]] - `contains` [EXTRACTED]
-- [[_g()_1]] - `contains` [EXTRACTED]
+- [[_g()]] - `contains` [EXTRACTED]
 - [[_gate_fakes()]] - `contains` [EXTRACTED]
 - [[_lock_script()]] - `contains` [EXTRACTED]
 - [[_prepare()]] - `contains` [EXTRACTED]
@@ -89,4 +88,4 @@ tags:
 - [[test_without_a_baseline_every_critical_blocks()]] - `contains` [EXTRACTED]
 - [[viewer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docker_overload_guardspy
+#graphify/code #graphify/EXTRACTED #community/Community_939

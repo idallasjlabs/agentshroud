@@ -1,21 +1,19 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 19"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_19
 ---
 
 # test_client()
 
 ## Connections
-- [[Create a FastAPI TestClient with test configuration Note This doesn't…]] - `rationale_for` [EXTRACTED]
-- [[GatewayConfig]] - `uses` [INFERRED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[Create a FastAPI TestClient with test configuration      Note This doesn't init]] - `rationale_for` [EXTRACTED]
+- [[GatewayConfig_2]] - `references` [EXTRACTED]
 - [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture_108]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_19

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "Community 3"
+community: "Community 101"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_101
 ---
 
 # test_edge_jwt.py
 
 ## Connections
 - [[Clock]] - `contains` [EXTRACTED]
-- [[EdgeStore]] - `imports` [EXTRACTED]
+- [[EdgeStore_4]] - `imports` [EXTRACTED]
 - [[TestEnrollment]] - `contains` [EXTRACTED]
 - [[TestRejected]] - `contains` [EXTRACTED]
 - [[TestRevocationAndKill]] - `contains` [EXTRACTED]
@@ -22,12 +22,10 @@ tags:
 - [[TokenRejected]] - `imports` [EXTRACTED]
 - [[TokenService]] - `imports` [EXTRACTED]
 - [[_forge()]] - `contains` [EXTRACTED]
-- [[_token()_1]] - `contains` [EXTRACTED]
-- [[edge_jwt.py]] - `imports_from` [EXTRACTED]
+- [[_token()]] - `contains` [EXTRACTED]
 - [[generate_signing_key_pem()]] - `imports` [EXTRACTED]
-- [[inbound_edgestore.py]] - `imports_from` [EXTRACTED]
 - [[store()_2]] - `contains` [EXTRACTED]
 - [[svc()]] - `contains` [EXTRACTED]
 - [[verify_signature_only()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_101

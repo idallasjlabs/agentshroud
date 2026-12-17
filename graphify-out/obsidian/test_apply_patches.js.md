@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_apply_patches.js"
 type: "code"
-community: "test_apply_patches.js"
+community: "Community 1082"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_apply_patchesjs
+  - community/Community_1082
 ---
 
 # test_apply_patches.js
@@ -16,10 +16,10 @@ tags:
 - [[ROSTER_ENV]] - `contains` [EXTRACTED]
 - [[assert()]] - `contains` [EXTRACTED]
 - [[baseConfig()]] - `contains` [EXTRACTED]
-- [[fs]] - `contains` [EXTRACTED]
+- [[fs_5]] - `contains` [EXTRACTED]
 - [[os]] - `contains` [EXTRACTED]
-- [[path_16]] - `contains` [EXTRACTED]
+- [[path_5]] - `contains` [EXTRACTED]
 - [[runPatches()]] - `contains` [EXTRACTED]
 - [[{ spawnSync }]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_apply_patchesjs
+#graphify/code #graphify/EXTRACTED #community/Community_1082

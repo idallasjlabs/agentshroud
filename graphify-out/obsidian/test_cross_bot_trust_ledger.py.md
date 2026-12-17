@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "code"
-community: "TrustManager"
+community: "Community 6"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/Community_6
 ---
 
 # test_cross_bot_trust_ledger.py
@@ -22,15 +22,12 @@ tags:
 - [[TestIncidentAudit]] - `contains` [EXTRACTED]
 - [[TestIncidentPropagation]] - `contains` [EXTRACTED]
 - [[TestTrustDecayPolicyValidation]] - `contains` [EXTRACTED]
-- [[Tests for Module 27 — Cross-Bot Trust Ledger. IEC 62443 FR6 (Audit Log …]] - `rationale_for` [EXTRACTED]
 - [[TrustConfig]] - `imports` [EXTRACTED]
 - [[TrustDecayPolicy]] - `imports` [EXTRACTED]
-- [[TrustManager]] - `imports` [EXTRACTED]
-- [[cross_bot_trust_ledger.py]] - `imports_from` [EXTRACTED]
+- [[TrustManager_1]] - `imports` [EXTRACTED]
 - [[hermes_tm()]] - `contains` [EXTRACTED]
-- [[ledger()]] - `contains` [EXTRACTED]
+- [[ledger()_1]] - `contains` [EXTRACTED]
 - [[openclaw_tm()]] - `contains` [EXTRACTED]
 - [[policy()]] - `contains` [EXTRACTED]
-- [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_a2a_integration.py"
 type: "code"
-community: "A2APolicyConfig"
+community: "Community 1608"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/Community_1608
 ---
 
 # test_double_peer()
 
 ## Connections
 - [[A2APeerTestDouble]] - `calls` [EXTRACTED]
-- [[fixture_117]] - `references` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/Community_1608

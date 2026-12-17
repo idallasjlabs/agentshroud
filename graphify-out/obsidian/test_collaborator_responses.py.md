@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "test_collaborator_responses.py"
+community: "Community 12"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_responsespy
+  - community/Community_12
 ---
 
 # test_collaborator_responses.py
@@ -22,9 +22,7 @@ tags:
 - [[TestFormatGroupsList]] - `contains` [EXTRACTED]
 - [[TestFormatProjectsList]] - `contains` [EXTRACTED]
 - [[TestMutationFormatters]] - `contains` [EXTRACTED]
-- [[Tests for gatewayproxycollaborator_responses.py — response template…]] - `rationale_for` [EXTRACTED]
 - [[build_project_context_injection()]] - `imports` [EXTRACTED]
-- [[collaborator_responses.py]] - `imports_from` [EXTRACTED]
 - [[format_addtogroup_success()]] - `imports` [EXTRACTED]
 - [[format_already_member()]] - `imports` [EXTRACTED]
 - [[format_group_info()]] - `imports` [EXTRACTED]
@@ -35,8 +33,7 @@ tags:
 - [[format_rmfromgroup_success()]] - `imports` [EXTRACTED]
 - [[format_setmode_success()]] - `imports` [EXTRACTED]
 - [[format_unknown_group()]] - `imports` [EXTRACTED]
-- [[group_config.py]] - `imports_from` [EXTRACTED]
 - [[project()]] - `contains` [EXTRACTED]
-- [[teams()_4]] - `contains` [EXTRACTED]
+- [[teams()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_responsespy
+#graphify/code #graphify/EXTRACTED #community/Community_12

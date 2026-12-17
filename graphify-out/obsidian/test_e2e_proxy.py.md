@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "test_e2e_proxy.py"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/Community_17
 ---
 
 # test_e2e_proxy.py
 
 ## Connections
 - [[AuditChain]] - `imports` [EXTRACTED]
-- [[E2E Proxy Pipeline Tests — verify security pipeline actually works. These tests…]] - `rationale_for` [EXTRACTED]
-- [[EgressFilter]] - `imports` [EXTRACTED]
+- [[EgressFilter_1]] - `imports` [EXTRACTED]
 - [[EgressFilterConfig]] - `imports` [EXTRACTED]
 - [[EgressPolicy]] - `imports` [EXTRACTED]
 - [[ForwarderConfig]] - `imports` [EXTRACTED]
@@ -27,24 +26,16 @@ tags:
 - [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[SidecarScanner]] - `imports` [EXTRACTED]
 - [[TrustConfig]] - `imports` [EXTRACTED]
-- [[TrustManager]] - `imports` [EXTRACTED]
+- [[TrustManager_1]] - `imports` [EXTRACTED]
 - [[WebhookReceiver]] - `imports` [EXTRACTED]
 - [[_PassInboundPipeline]] - `contains` [EXTRACTED]
-- [[_StubForwarder]] - `contains` [EXTRACTED]
-- [[egress_config.py]] - `imports_from` [EXTRACTED]
+- [[_StubForwarder_2]] - `contains` [EXTRACTED]
 - [[egress_filter()]] - `contains` [EXTRACTED]
-- [[egress_filter.py]] - `imports_from` [EXTRACTED]
-- [[forwarder()]] - `contains` [EXTRACTED]
-- [[forwarder.py_2]] - `imports_from` [EXTRACTED]
-- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
+- [[forwarder()_1]] - `contains` [EXTRACTED]
 - [[pii_config()]] - `contains` [EXTRACTED]
 - [[pipeline()]] - `contains` [EXTRACTED]
-- [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[prompt_guard()]] - `contains` [EXTRACTED]
-- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[sanitizer()_1]] - `contains` [EXTRACTED]
-- [[sanitizer.py]] - `imports_from` [EXTRACTED]
-- [[sidecar.py_2]] - `imports_from` [EXTRACTED]
 - [[test_approval_queue_enforced()]] - `contains` [EXTRACTED]
 - [[test_audit_chain_empty_valid()]] - `contains` [EXTRACTED]
 - [[test_audit_chain_integrity()]] - `contains` [EXTRACTED]
@@ -72,8 +63,6 @@ tags:
 - [[test_webhook_outbound_pipeline_crash_fails_closed()]] - `contains` [EXTRACTED]
 - [[test_webhook_receiver_processes()]] - `contains` [EXTRACTED]
 - [[test_webhook_strips_pii()]] - `contains` [EXTRACTED]
-- [[trust_manager()]] - `contains` [EXTRACTED]
-- [[trust_manager.py]] - `imports_from` [EXTRACTED]
-- [[webhook_receiver.py]] - `imports_from` [EXTRACTED]
+- [[trust_manager()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_17

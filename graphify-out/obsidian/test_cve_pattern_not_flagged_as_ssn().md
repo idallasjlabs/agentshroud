@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_us_ssn_regex_tightened.py"
 type: "code"
-community: "test_us_ssn_regex_tightened.py"
+community: "Community 1032"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_us_ssn_regex_tightenedpy
+  - community/Community_1032
 ---
 
 # test_cve_pattern_not_flagged_as_ssn()
 
 ## Connections
 - [[CVE identifiers must NOT be treated as US_SSN.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_4]] - `references` [EXTRACTED]
 - [[test_us_ssn_regex_tightened.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_us_ssn_regex_tightenedpy
+#graphify/code #graphify/EXTRACTED #community/Community_1032

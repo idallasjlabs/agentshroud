@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "Community 132"
+community: "Community 80"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_80
 ---
 
 # test_edge_descriptors.py
 
 ## Connections
 - [[FakeKeychain]] - `contains` [EXTRACTED]
+- [[TestCommittedManifest]] - `contains` [EXTRACTED]
 - [[TestDescriptorShape]] - `contains` [EXTRACTED]
 - [[TestKeychainSigning]] - `contains` [EXTRACTED]
 - [[TestManifest]] - `contains` [EXTRACTED]
@@ -22,4 +23,4 @@ tags:
 - [[_sign()]] - `contains` [EXTRACTED]
 - [[descriptors.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_80

@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "ApprovalRequest"
+community: "Community 95"
 location: "L261"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_95
 ---
 
 # test_decide_expired_request()
 
 ## Connections
-- [[ApprovalRequest]] - `uses` [INFERRED]
+- [[ApprovalRequest_3]] - `calls` [EXTRACTED]
 - [[Test deciding on an expired request raises ValueError]] - `rationale_for` [EXTRACTED]
-- [[asyncio_33]] - `references` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/Community_95

@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "Community 119"
+community: "Community 54"
 location: "L241"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_119
+  - graphify/EXTRACTED
+  - community/Community_54
 ---
 
 # test_disabled_config_not_blocked()
 
 ## Connections
-- [[PIIConfig]] - `uses` [INFERRED]
-- [[PIISanitizer]] - `uses` [INFERRED]
-- [[asyncio_24]] - `references` [EXTRACTED]
+- [[PIIConfig]] - `calls` [EXTRACTED]
+- [[PIISanitizer]] - `calls` [EXTRACTED]
 - [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_54

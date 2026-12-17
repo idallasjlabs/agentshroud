@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_canvas_proxy.py"
 type: "code"
-community: "canvas_proxy.py"
+community: "Community 1549"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/canvas_proxypy
+  - community/Community_1549
 ---
 
 # test_canvas_proxy.py
 
 ## Connections
-- [[Canvas reverse-proxy upstream wiring regression tests. The v1.1.0 container…]] - `rationale_for` [EXTRACTED]
-- [[canvas_proxy.py]] - `imports` [EXTRACTED]
+- [[test_client_forwarding_headers_are_never_forwarded()]] - `contains` [EXTRACTED]
 - [[test_default_upstream_is_current_container_name()]] - `contains` [EXTRACTED]
 - [[test_env_override_takes_precedence()]] - `contains` [EXTRACTED]
+- [[test_forwarding_headers_dropped_in_any_case()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/canvas_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_1549
