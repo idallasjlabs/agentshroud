@@ -12,7 +12,7 @@ tags:
 # AgentShroud v0.9.0 — Release Plan
 
 ## Connections
-- [[Features_2]] - `contains` [EXTRACTED]
+- [[Features_3]] - `contains` [EXTRACTED]
 - [[v0.9.0-release-plan]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_350

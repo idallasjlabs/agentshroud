@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-ui.md"
+source_file: ".opencode/agents/i-sec.md"
 type: "document"
-community: "Community 411"
-location: "L44"
+community: "Community 893"
+location: "L99"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_411
+  - community/Community_893
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill UI Expert (UI)_7]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_411
+#graphify/document #graphify/EXTRACTED #community/Community_893

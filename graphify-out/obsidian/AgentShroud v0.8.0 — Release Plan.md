@@ -12,8 +12,8 @@ tags:
 # AgentShroud v0.8.0 — Release Plan
 
 ## Connections
-- [[Dependencies_9]] - `contains` [EXTRACTED]
-- [[Features_3]] - `contains` [EXTRACTED]
+- [[Dependencies_48]] - `contains` [EXTRACTED]
+- [[Features_2]] - `contains` [EXTRACTED]
 - [[Milestones]] - `contains` [EXTRACTED]
 - [[Risk Register]] - `contains` [EXTRACTED]
 - [[Success Criteria_2]] - `contains` [EXTRACTED]

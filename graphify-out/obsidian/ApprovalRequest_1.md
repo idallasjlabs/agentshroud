@@ -1,17 +1,20 @@
 ---
-source_file: "docs/data/data-dictionary.md"
-type: "document"
-community: "AgentShroud Data Dictionary"
-location: "L57"
+source_file: "gateway/approval_queue/group_router.py"
+type: "code"
+community: "Community 348"
+location: "L63"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_Data_Dictionary
+  - community/Community_348
 ---
 
 # ApprovalRequest
 
 ## Connections
-- [[Security Management Entities]] - `contains` [EXTRACTED]
+- [[._build_group_reply_text()]] - `references` [EXTRACTED]
+- [[._build_owner_dm_text()]] - `references` [EXTRACTED]
+- [[.route_approval()]] - `references` [EXTRACTED]
+- [[ApprovalRequest_3]] - `uses` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Data_Dictionary
+#graphify/code #graphify/EXTRACTED #community/Community_348

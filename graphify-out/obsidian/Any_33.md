@@ -1,20 +1,22 @@
 ---
-source_file: ""
+source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "SCLClient"
+community: "Community 714"
+location: "L75"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/SCLClient
+  - graphify/INFERRED
+  - community/Community_714
 ---
 
 # Any
 
 ## Connections
-- [[dot-_request()]] - `references` [EXTRACTED]
-- [[dot-delete()_1]] - `references` [EXTRACTED]
-- [[dot-get()_1]] - `references` [EXTRACTED]
-- [[dot-post()]] - `references` [EXTRACTED]
-- [[dot-put()]] - `references` [EXTRACTED]
+- [[._audit()_1]] - `references` [EXTRACTED]
+- [[.get_stats()_10]] - `references` [EXTRACTED]
+- [[.to_dict()_2]] - `references` [EXTRACTED]
+- [[URLAnalyzer]] - `uses` [INFERRED]
+- [[WebContentScanner]] - `uses` [INFERRED]
+- [[WebProxyConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/SCLClient
+#graphify/code #graphify/INFERRED #community/Community_714

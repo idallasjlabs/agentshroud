@@ -1,22 +1,22 @@
 ---
-source_file: ".agents/skills/apollo/SKILL.md"
+source_file: ".github/agents/i-apollo.agent.md"
 type: "document"
-community: "Technical Specification"
-location: "L6"
+community: "Community 799"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/Community_799
 ---
 
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[Input Requirements_73]] - `contains` [EXTRACTED]
-- [[Output_12]] - `contains` [EXTRACTED]
-- [[Quality Checklist_65]] - `contains` [EXTRACTED]
-- [[Role_265]] - `contains` [EXTRACTED]
-- [[Technical Specification_1]] - `contains` [EXTRACTED]
-- [[apolloSKILL]] - `contains` [EXTRACTED]
+- [[Input Requirements_30]] - `contains` [EXTRACTED]
+- [[Output_6]] - `contains` [EXTRACTED]
+- [[Quality Checklist_27]] - `contains` [EXTRACTED]
+- [[Role_113]] - `contains` [EXTRACTED]
+- [[Technical Specification_3]] - `contains` [EXTRACTED]
+- [[i-apollo.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/Community_799

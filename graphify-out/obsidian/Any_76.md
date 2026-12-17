@@ -1,22 +1,19 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_resource_guard_wiring.py"
 type: "code"
-community: ".process_webhook"
+community: "Community 147"
+location: "L62"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/process_webhook
+  - graphify/INFERRED
+  - community/Community_147
 ---
 
 # Any
 
 ## Connections
-- [[dot-_extract_message()]] - `references` [EXTRACTED]
-- [[dot-_extract_user_id()_1]] - `references` [EXTRACTED]
-- [[dot-_extract_username()]] - `references` [EXTRACTED]
-- [[dot-_prepare_session_payload()]] - `references` [EXTRACTED]
-- [[dot-_replace_message()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_16]] - `references` [EXTRACTED]
-- [[dot-process_webhook()]] - `references` [EXTRACTED]
+- [[._build_bridge()]] - `references` [EXTRACTED]
+- [[ResourceGuard]] - `uses` [INFERRED]
+- [[ResourceLimits]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/process_webhook
+#graphify/code #graphify/INFERRED #community/Community_147

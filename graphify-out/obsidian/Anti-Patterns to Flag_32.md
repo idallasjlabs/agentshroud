@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-ui.md"
+source_file: ".omp/agents/i-bs.md"
 type: "document"
-community: "Community 366"
-location: "L45"
+community: "Community 556"
+location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_366
+  - community/Community_556
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill UI Expert (UI)_2]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_366
+#graphify/document #graphify/EXTRACTED #community/Community_556

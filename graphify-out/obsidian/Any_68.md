@@ -1,17 +1,22 @@
 ---
-source_file: ""
+source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "Community 876"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/Community_876
 ---
 
 # Any
 
 ## Connections
-- [[dot-_append_audit_event()]] - `references` [EXTRACTED]
-- [[dot-broadcast()_1]] - `references` [EXTRACTED]
+- [[.__init__()_137]] - `references` [EXTRACTED]
+- [[.analyze_tool_call()]] - `references` [EXTRACTED]
+- [[.get_global_stats()_1]] - `references` [EXTRACTED]
+- [[.get_session_stats()_1]] - `references` [EXTRACTED]
+- [[.sanitize_tool_params()]] - `references` [EXTRACTED]
+- [[.score_reversibility()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_876

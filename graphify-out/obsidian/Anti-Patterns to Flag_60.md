@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-bs.md"
+source_file: "docker/config/openclaw/skills/i-ti/SKILL.md"
 type: "document"
-community: "Community 643"
-location: "L33"
+community: "Community 538"
+location: "L221"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_643
+  - community/Community_538
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Branding Specialist (BS)_4]] - `contains` [EXTRACTED]
+- [[Skill Technical Illustrator (TI)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_643
+#graphify/document #graphify/EXTRACTED #community/Community_538

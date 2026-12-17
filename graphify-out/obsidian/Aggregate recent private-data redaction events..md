@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "test_mcp_proxy.py"
+community: "Community 79"
 location: "L346"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_79
 ---
 
 # Aggregate recent private-data redaction events.
 
 ## Connections
-- [[dot-get_private_redaction_summary()]] - `rationale_for` [EXTRACTED]
+- [[.get_private_redaction_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_79

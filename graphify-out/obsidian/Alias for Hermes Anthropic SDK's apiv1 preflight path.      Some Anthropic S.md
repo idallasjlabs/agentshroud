@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 978"
-location: "L4302"
+community: "Community 1"
+location: "L4308"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_978
+  - community/Community_1
 ---
 
 # Alias for Hermes Anthropic SDK's /api/v1/* preflight path.      Some Anthropic S
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[llm_api_v1_prefix_alias()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_978
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

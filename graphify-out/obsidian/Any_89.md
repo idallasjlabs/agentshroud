@@ -1,17 +1,17 @@
 ---
-source_file: ""
+source_file: "voice_gateway/tts.py"
 type: "code"
-community: "Community 1234"
+community: "Community 844"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1234
+  - community/Community_844
 ---
 
 # Any
 
 ## Connections
-- [[.get()_2]] - `references` [EXTRACTED]
-- [[.list()]] - `references` [EXTRACTED]
+- [[_get_pipeline()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1234
+#graphify/code #graphify/EXTRACTED #community/Community_844

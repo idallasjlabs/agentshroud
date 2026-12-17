@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-tw.agent.md"
+source_file: ".opencode/agents/i-ui.md"
 type: "document"
-community: "Community 438"
-location: "L46"
+community: "Community 347"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_438
+  - community/Community_347
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Technical Writer (TW)_5]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_438
+#graphify/document #graphify/EXTRACTED #community/Community_347

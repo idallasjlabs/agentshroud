@@ -1,22 +1,19 @@
 ---
-source_file: ""
+source_file: "gateway/runtime/docker_engine.py"
 type: "code"
-community: "Community 101"
+community: "Community 106"
+location: "L139"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_101
+  - graphify/INFERRED
+  - community/Community_106
 ---
 
 # Any
 
 ## Connections
-- [[_map_severity()]] - `references` [EXTRACTED]
-- [[collect_recent_events()]] - `references` [EXTRACTED]
-- [[from_anomaly_alert()]] - `references` [EXTRACTED]
-- [[from_audit_chain_entry()]] - `references` [EXTRACTED]
-- [[from_dict()]] - `references` [EXTRACTED]
-- [[from_egress_attempt()]] - `references` [EXTRACTED]
-- [[from_pipeline_result()]] - `references` [EXTRACTED]
+- [[.inspect()_1]] - `references` [EXTRACTED]
+- [[ContainerEngine_2]] - `uses` [INFERRED]
+- [[ContainerInfo_2]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/INFERRED #community/Community_106

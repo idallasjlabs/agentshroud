@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "EgressEvent"
+community: "Community 278"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/Community_278
 ---
 
 # AnomalyAlert
 
 ## Connections
-- [[dot-check_anomalies()]] - `calls` [EXTRACTED]
+- [[.check_anomalies()]] - `references` [EXTRACTED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/Community_278

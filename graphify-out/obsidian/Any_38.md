@@ -1,18 +1,19 @@
 ---
-source_file: ""
+source_file: "gateway/runtime/podman_engine.py"
 type: "code"
-community: "MCPPolicyEngine"
+community: "Community 106"
+location: "L159"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - graphify/INFERRED
+  - community/Community_106
 ---
 
 # Any
 
 ## Connections
-- [[dot-enforce()]] - `references` [EXTRACTED]
-- [[dot-evaluate()]] - `references` [EXTRACTED]
-- [[dot-from_dict()_7]] - `references` [EXTRACTED]
+- [[.inspect()_3]] - `references` [EXTRACTED]
+- [[ContainerEngine_2]] - `uses` [INFERRED]
+- [[ContainerInfo_2]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/INFERRED #community/Community_106

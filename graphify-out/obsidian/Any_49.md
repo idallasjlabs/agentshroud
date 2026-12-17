@@ -1,34 +1,22 @@
 ---
-source_file: ""
+source_file: "gateway/security/health_report.py"
 type: "code"
-community: "discover_upstream_versions.py"
+community: "Community 178"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/Community_178
 ---
 
 # Any
 
 ## Connections
-- [[dot-dependabot_prs()]] - `references` [EXTRACTED]
-- [[dot-hub_tags()]] - `references` [EXTRACTED]
-- [[_agent_rows()]] - `references` [EXTRACTED]
-- [[_apply_row()]] - `references` [EXTRACTED]
-- [[_arg_rows()]] - `references` [EXTRACTED]
-- [[_conduit_row()]] - `references` [EXTRACTED]
-- [[_digest_for_tag()]] - `references` [EXTRACTED]
-- [[_image_rows()]] - `references` [EXTRACTED]
-- [[_report_rows()]] - `references` [EXTRACTED]
-- [[_retry()]] - `references` [EXTRACTED]
-- [[_row()]] - `references` [EXTRACTED]
-- [[_wazuh_row()]] - `references` [EXTRACTED]
-- [[apply_and_commit()]] - `references` [EXTRACTED]
-- [[apply_inventory()]] - `references` [EXTRACTED]
-- [[build_inventory()]] - `references` [EXTRACTED]
-- [[discover()]] - `references` [EXTRACTED]
-- [[fetch_dockerhub_tags()]] - `references` [EXTRACTED]
-- [[merge_green_dependabot()]] - `references` [EXTRACTED]
-- [[render_markdown()]] - `references` [EXTRACTED]
+- [[calculate_overall_score()]] - `references` [EXTRACTED]
+- [[calculate_tool_score()]] - `references` [EXTRACTED]
+- [[format_report()]] - `references` [EXTRACTED]
+- [[generate_report()]] - `references` [EXTRACTED]
+- [[get_trend()]] - `references` [EXTRACTED]
+- [[save_to_history()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/Community_178

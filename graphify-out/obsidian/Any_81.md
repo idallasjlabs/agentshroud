@@ -1,16 +1,19 @@
 ---
-source_file: ""
+source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "ContextGuard"
+community: "Community 452"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/Community_452
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_214]] - `references` [EXTRACTED]
+- [[.recent()]] - `references` [EXTRACTED]
+- [[.tail()]] - `references` [EXTRACTED]
+- [[_check_host()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/Community_452

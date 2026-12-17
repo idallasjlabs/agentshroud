@@ -1,12 +1,12 @@
 ---
 source_file: "prompts/sunday-upgrade.md"
 type: "document"
-community: "Community 1196"
+community: "Community 1134"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1196
+  - community/Community_1134
 ---
 
 # AgentShroud Weekly Upgrade — Sunday Maintenance Run
@@ -20,4 +20,4 @@ tags:
 - [[USE THE DETERMINISTIC SCRIPT — do not improvise these steps]] - `contains` [EXTRACTED]
 - [[sunday-upgrade]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1196
+#graphify/document #graphify/EXTRACTED #community/Community_1134

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "EgressFilter"
+community: "Community 5"
 location: "L673"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/Community_5
 ---
 
 # All four domains must be in EgressFilterConfig's default allowlist.
 
 ## Connections
-- [[dot-test_domains_in_default_allowlist()]] - `rationale_for` [EXTRACTED]
+- [[.test_domains_in_default_allowlist()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

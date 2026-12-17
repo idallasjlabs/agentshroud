@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/v0.7.0-remediation-plan.md"
 type: "document"
-community: "AgentShroud v0.7.0 — Red Team Remediation Plan"
+community: "Community 594"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_v070__Red_Team_Remediation_Plan
+  - community/Community_594
 ---
 
 # AgentShroud v0.7.0 — Red Team Remediation Plan
@@ -14,14 +14,14 @@ tags:
 ## Connections
 - [[4 Architectural Gaps (No Existing Module)]] - `contains` [EXTRACTED]
 - [[Critical Finding]] - `contains` [EXTRACTED]
-- [[Implementation Notes_1]] - `contains` [EXTRACTED]
-- [[Loss Categories_1]] - `contains` [EXTRACTED]
+- [[Implementation Notes]] - `contains` [EXTRACTED]
+- [[Loss Categories_8]] - `contains` [EXTRACTED]
 - [[Red Team Engagement Plan (Pending)]] - `contains` [EXTRACTED]
-- [[Source_1]] - `contains` [EXTRACTED]
+- [[Source]] - `contains` [EXTRACTED]
 - [[Tier 1 Must-Have (Deployment Blockers) — v0.7.0 Scope]] - `contains` [EXTRACTED]
 - [[Tier 2 Should-Have (Compliance Enablers) — v0.7.x or v0.8.0]] - `contains` [EXTRACTED]
 - [[Tier 3 Nice-to-Have — v0.9.0+]] - `contains` [EXTRACTED]
 - [[v0.6.0 → v0.7.0 Delta]] - `contains` [EXTRACTED]
 - [[v0.7.0-remediation-plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_v070__Red_Team_Remediation_Plan
+#graphify/document #graphify/EXTRACTED #community/Community_594

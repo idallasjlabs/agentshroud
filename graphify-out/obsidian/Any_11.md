@@ -1,21 +1,30 @@
 ---
-source_file: ""
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "Any"
+community: "Community 54"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/Community_54
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_50]] - `references` [EXTRACTED]
-- [[dot-analyze_tool_call()]] - `references` [EXTRACTED]
-- [[dot-get_global_stats()_1]] - `references` [EXTRACTED]
-- [[dot-get_session_stats()_1]] - `references` [EXTRACTED]
-- [[dot-sanitize_tool_params()]] - `references` [EXTRACTED]
-- [[dot-score_reversibility()]] - `references` [EXTRACTED]
+- [[.__init__()_25]] - `references` [EXTRACTED]
+- [[._issue()]] - `references` [EXTRACTED]
+- [[.authorize()_1]] - `references` [EXTRACTED]
+- [[.consent_view()]] - `references` [EXTRACTED]
+- [[.exchange_authorization_code()_1]] - `references` [EXTRACTED]
+- [[.exchange_refresh_token()_1]] - `references` [EXTRACTED]
+- [[.get_client()_1]] - `references` [EXTRACTED]
+- [[.load_access_token()_1]] - `references` [EXTRACTED]
+- [[.load_authorization_code()_1]] - `references` [EXTRACTED]
+- [[.load_refresh_token()_1]] - `references` [EXTRACTED]
+- [[.register_client()_1]] - `references` [EXTRACTED]
+- [[TokenRejected]] - `uses` [INFERRED]
+- [[TokenService]] - `uses` [INFERRED]
+- [[VendorProfile_2]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/Community_54

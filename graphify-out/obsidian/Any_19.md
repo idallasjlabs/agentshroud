@@ -1,20 +1,23 @@
 ---
-source_file: ""
+source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "test_session_manager.py"
+community: "Community 2"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_session_managerpy
+  - community/Community_2
 ---
 
 # Any
 
 ## Connections
-- [[dot-add_conversation_message()]] - `references` [EXTRACTED]
-- [[dot-from_dict()_4]] - `references` [EXTRACTED]
-- [[dot-get_session_context()]] - `references` [EXTRACTED]
-- [[dot-reanchor_system_prompt()]] - `references` [EXTRACTED]
-- [[dot-to_dict()_6]] - `references` [EXTRACTED]
+- [[._build_forward_payload()]] - `references` [EXTRACTED]
+- [[.forward_to_agent()]] - `references` [EXTRACTED]
+- [[.forward_to_agent_stream()]] - `references` [EXTRACTED]
+- [[.health_check()]] - `references` [EXTRACTED]
+- [[AgentTarget]] - `uses` [INFERRED]
+- [[ForwardRequest]] - `uses` [INFERRED]
+- [[RouterConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_session_managerpy
+#graphify/code #graphify/EXTRACTED #community/Community_2

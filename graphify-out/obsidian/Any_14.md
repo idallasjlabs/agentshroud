@@ -1,19 +1,30 @@
 ---
-source_file: ""
+source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "._get_disk_io_stats"
+community: "Community 2909"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_get_disk_io_stats
+  - community/Community_2909
 ---
 
 # Any
 
 ## Connections
-- [[dot-_alert_high_usage()]] - `references` [EXTRACTED]
-- [[dot-_get_disk_io_stats()]] - `references` [EXTRACTED]
-- [[dot-add_alert_callback()_1]] - `references` [EXTRACTED]
-- [[dot-get_usage_stats()]] - `references` [EXTRACTED]
+- [[.add_client()]] - `references` [EXTRACTED]
+- [[.approval_for_ticket()]] - `references` [EXTRACTED]
+- [[.get_client()_2]] - `references` [EXTRACTED]
+- [[.list_clients()]] - `references` [EXTRACTED]
+- [[.list_kills()]] - `references` [EXTRACTED]
+- [[.peek_code()]] - `references` [EXTRACTED]
+- [[.peek_pending()]] - `references` [EXTRACTED]
+- [[.peek_refresh()]] - `references` [EXTRACTED]
+- [[.put_code()]] - `references` [EXTRACTED]
+- [[.put_pending()]] - `references` [EXTRACTED]
+- [[.put_refresh()]] - `references` [EXTRACTED]
+- [[.rotate_refresh()]] - `references` [EXTRACTED]
+- [[.take_code()]] - `references` [EXTRACTED]
+- [[.take_pending()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_get_disk_io_stats
+#graphify/code #graphify/EXTRACTED #community/Community_2909

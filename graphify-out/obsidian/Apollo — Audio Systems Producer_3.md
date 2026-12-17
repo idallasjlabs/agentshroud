@@ -1,22 +1,22 @@
 ---
-source_file: ".agents/agents/apollo.md"
+source_file: ".cursor/agents/apollo.md"
 type: "document"
-community: "Technical Specification"
+community: "Community 803"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/Community_803
 ---
 
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[dot-agentsagentsapollo]] - `contains` [EXTRACTED]
-- [[Input Requirements_72]] - `contains` [EXTRACTED]
-- [[Output_11]] - `contains` [EXTRACTED]
-- [[Quality Checklist_64]] - `contains` [EXTRACTED]
-- [[Role_264]] - `contains` [EXTRACTED]
-- [[Technical Specification]] - `contains` [EXTRACTED]
+- [[Input Requirements_20]] - `contains` [EXTRACTED]
+- [[Output_4]] - `contains` [EXTRACTED]
+- [[Quality Checklist_18]] - `contains` [EXTRACTED]
+- [[Role_76]] - `contains` [EXTRACTED]
+- [[Technical Specification_2]] - `contains` [EXTRACTED]
+- [[apollo_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/Community_803

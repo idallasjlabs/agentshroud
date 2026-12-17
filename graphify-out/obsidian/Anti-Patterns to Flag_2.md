@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-sec.md"
+source_file: ".agents/agents/i-sec.md"
 type: "document"
-community: "Skill: Security Review (SEC)"
-location: "L99"
+community: "Community 866"
+location: "L100"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Security_Review_SEC
+  - community/Community_866
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Security Review (SEC)_1]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/Community_866

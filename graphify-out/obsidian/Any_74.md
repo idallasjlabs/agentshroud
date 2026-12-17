@@ -1,18 +1,23 @@
 ---
-source_file: ""
+source_file: "gateway/soc/services.py"
 type: "code"
-community: "WebProxyResult"
+community: "Community 90"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxyResult
+  - community/Community_90
 ---
 
 # Any
 
 ## Connections
-- [[dot-_audit()_1]] - `references` [EXTRACTED]
-- [[dot-get_stats()_15]] - `references` [EXTRACTED]
-- [[dot-to_dict()_13]] - `references` [EXTRACTED]
+- [[.__init__()_146]] - `references` [EXTRACTED]
+- [[._describe_service()]] - `references` [EXTRACTED]
+- [[._get_engine()]] - `references` [EXTRACTED]
+- [[HealthStatus]] - `uses` [INFERRED]
+- [[ServiceDescriptor]] - `uses` [INFERRED]
+- [[ServiceStatus]] - `uses` [INFERRED]
+- [[_inspect_via_socket()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxyResult
+#graphify/code #graphify/EXTRACTED #community/Community_90

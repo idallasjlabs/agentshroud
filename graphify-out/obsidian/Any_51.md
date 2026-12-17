@@ -1,22 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/security/killswitch_config.py"
 type: "code"
-community: "descriptors.py"
+community: "Community 423"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/descriptorspy
+  - community/Community_423
 ---
 
 # Any
 
 ## Connections
-- [[_text()]] - `references` [EXTRACTED]
-- [[_vault_read()]] - `references` [EXTRACTED]
-- [[_vault_write()]] - `references` [EXTRACTED]
-- [[build_manifest()]] - `references` [EXTRACTED]
-- [[canonical_bytes()]] - `references` [EXTRACTED]
-- [[descriptor_hash()]] - `references` [EXTRACTED]
-- [[verify_descriptors()]] - `references` [EXTRACTED]
+- [[.to_dict()_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/descriptorspy
+#graphify/code #graphify/EXTRACTED #community/Community_423

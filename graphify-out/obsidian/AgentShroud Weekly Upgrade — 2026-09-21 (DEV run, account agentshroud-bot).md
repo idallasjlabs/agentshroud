@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[0. Identity, timeline, and environment reality (discovered, not assumed)]] - `contains` [EXTRACTED]
-- [[1. Summary line_2]] - `contains` [EXTRACTED]
+- [[1. Summary line_3]] - `contains` [EXTRACTED]
 - [[10. Verification evidence]] - `contains` [EXTRACTED]
 - [[11. Rollback instructions]] - `contains` [EXTRACTED]
 - [[12. Time spent]] - `contains` [EXTRACTED]

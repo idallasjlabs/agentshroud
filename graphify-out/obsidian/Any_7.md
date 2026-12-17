@@ -1,16 +1,23 @@
 ---
-source_file: ""
+source_file: "gateway/inbound_edge/descriptors.py"
 type: "code"
-community: "TestResourceGuardAlertBridge"
+community: "Community 398"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestResourceGuardAlertBridge
+  - community/Community_398
 ---
 
 # Any
 
 ## Connections
-- [[dot-_build_bridge()]] - `references` [EXTRACTED]
+- [[_text()]] - `references` [EXTRACTED]
+- [[_vault_read()]] - `references` [EXTRACTED]
+- [[_vault_write()]] - `references` [EXTRACTED]
+- [[build_manifest()]] - `references` [EXTRACTED]
+- [[canonical_bytes()]] - `references` [EXTRACTED]
+- [[descriptor_hash()]] - `references` [EXTRACTED]
+- [[verify_descriptors()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestResourceGuardAlertBridge
+#graphify/code #graphify/EXTRACTED #community/Community_398

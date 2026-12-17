@@ -1,17 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/inbound_edge/routes.py"
 type: "code"
-community: "classify"
+community: "Community 3"
+location: "L43"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/classify
+  - graphify/INFERRED
+  - community/Community_3
 ---
 
 # Any
 
 ## Connections
-- [[_is_benign_skip()]] - `references` [EXTRACTED]
-- [[classify()]] - `references` [EXTRACTED]
+- [[OAuthFailure]] - `uses` [INFERRED]
+- [[_methods()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/classify
+#graphify/code #graphify/INFERRED #community/Community_3

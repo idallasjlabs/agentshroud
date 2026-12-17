@@ -1,18 +1,21 @@
 ---
-source_file: ""
+source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "test_dashboard_endpoints.py"
+community: "Community 344"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/Community_344
 ---
 
 # Any
 
 ## Connections
-- [[dot-recent()]] - `references` [EXTRACTED]
-- [[dot-tail()]] - `references` [EXTRACTED]
-- [[_check_host()]] - `references` [EXTRACTED]
+- [[.from_dict()_8]] - `references` [EXTRACTED]
+- [[.get_integrity_status()]] - `references` [EXTRACTED]
+- [[.get_recent_alerts()]] - `references` [EXTRACTED]
+- [[.to_dict()_10]] - `references` [EXTRACTED]
+- [[MemoryIntegrityConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/EXTRACTED #community/Community_344

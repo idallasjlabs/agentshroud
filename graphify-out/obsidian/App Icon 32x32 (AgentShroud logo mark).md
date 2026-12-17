@@ -1,13 +1,13 @@
 ---
 source_file: "branding/icons/app/icon-32x32.png"
 type: "image"
-community: "App Icon 32x32 (AgentShroud logo mark)"
+community: "Community 2430"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/App_Icon_32x32_AgentShroud_logo_mark
+  - community/Community_2430
 ---
 
 # App Icon 32x32 (AgentShroud logo mark)
 
-#graphify/image #graphify/EXTRACTED #community/App_Icon_32x32_AgentShroud_logo_mark
+#graphify/image #graphify/EXTRACTED #community/Community_2430

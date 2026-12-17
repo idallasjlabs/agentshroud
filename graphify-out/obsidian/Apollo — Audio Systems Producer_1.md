@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-apollo/README.md"
+source_file: ".agents/skills/apollo/README.md"
 type: "document"
-community: "Apollo — Audio Systems Producer"
+community: "Community 1422"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apollo__Audio_Systems_Producer
+  - community/Community_1422
 ---
 
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[Purpose_69]] - `contains` [EXTRACTED]
-- [[Related Skills_33]] - `contains` [EXTRACTED]
-- [[Usage_39]] - `contains` [EXTRACTED]
-- [[hermesskillsi-apolloREADME]] - `contains` [EXTRACTED]
+- [[Purpose]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
+- [[Related Skills_3]] - `contains` [EXTRACTED]
+- [[Usage_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apollo__Audio_Systems_Producer
+#graphify/document #graphify/EXTRACTED #community/Community_1422

@@ -1,13 +1,13 @@
 ---
 source_file: "branding/favicons/apple-touch-icon.png"
 type: "image"
-community: "Apple Touch Icon (AgentShroud logo mark)"
+community: "Community 2419"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Apple_Touch_Icon_AgentShroud_logo_mark
+  - community/Community_2419
 ---
 
 # Apple Touch Icon (AgentShroud logo mark)
 
-#graphify/image #graphify/EXTRACTED #community/Apple_Touch_Icon_AgentShroud_logo_mark
+#graphify/image #graphify/EXTRACTED #community/Community_2419
