@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-mm.md"
+source_file: ".github/agents/i-mm.agent.md"
 type: "document"
-community: "Community 372"
-location: "L158"
+community: "Community 318"
+location: "L161"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_372
+  - community/Community_318
 ---
 
 # Markmap Source Format
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Markmap Generation via MCP_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_372
+#graphify/document #graphify/EXTRACTED #community/Community_318

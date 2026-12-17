@@ -1,12 +1,12 @@
 ---
 source_file: "prompts/sunday-upgrade.md"
 type: "document"
-community: "Community 1196"
+community: "Community 1134"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1196
+  - community/Community_1134
 ---
 
 # Mission
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Weekly Upgrade — Sunday Maintenance Run]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1196
+#graphify/document #graphify/EXTRACTED #community/Community_1134

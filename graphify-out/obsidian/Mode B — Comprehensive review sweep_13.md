@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-odev.agent.md"
+source_file: ".opencode/agents/i-odev.md"
 type: "document"
-community: "Community 495"
-location: "L359"
+community: "Community 411"
+location: "L355"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_495
+  - community/Community_411
 ---
 
 # Mode B — Comprehensive review sweep
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill OpenClaw Dev Workflow (ODEV)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_495
+#graphify/document #graphify/EXTRACTED #community/Community_411

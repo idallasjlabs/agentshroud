@@ -1,23 +1,23 @@
 ---
 source_file: ".agents/agents/mnemosyne.md"
 type: "document"
-community: "Mnemosyne — Retention Engineer"
+community: "Community 1174"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mnemosyne__Retention_Engineer
+  - community/Community_1174
 ---
 
 # Mnemosyne — Retention Engineer
 
 ## Connections
-- [[dot-agentsagentsmnemosyne]] - `contains` [EXTRACTED]
-- [[Input Requirements_25]] - `contains` [EXTRACTED]
-- [[Output Format_33]] - `contains` [EXTRACTED]
-- [[Persona_25]] - `contains` [EXTRACTED]
-- [[Quality Checklist_25]] - `contains` [EXTRACTED]
-- [[Role_70]] - `contains` [EXTRACTED]
-- [[System Prompt_25]] - `contains` [EXTRACTED]
+- [[Input Requirements_6]] - `contains` [EXTRACTED]
+- [[Output Format_8]] - `contains` [EXTRACTED]
+- [[Persona_4]] - `contains` [EXTRACTED]
+- [[Quality Checklist_5]] - `contains` [EXTRACTED]
+- [[Role_35]] - `contains` [EXTRACTED]
+- [[System Prompt_4]] - `contains` [EXTRACTED]
+- [[mnemosyne]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer
+#graphify/document #graphify/EXTRACTED #community/Community_1174

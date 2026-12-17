@@ -1,20 +1,17 @@
 ---
-source_file: ".agents/skills/i-hdev/references/mode-b-sweep.md"
+source_file: ".agents/skills/i-hdev/SKILL.md"
 type: "document"
-community: "Mode B — Comprehensive review sweep"
-location: "L1"
+community: "Community 114"
+location: "L354"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mode_B__Comprehensive_review_sweep
+  - community/Community_114
 ---
 
 # Mode B — Comprehensive review sweep
 
 ## Connections
-- [[Step 1 — One branch + worktree for the whole sweep]] - `contains` [EXTRACTED]
-- [[Step 2 — Work through directories one at a time]] - `contains` [EXTRACTED]
-- [[Step 3 — After the last directory (or a natural stopping point)]] - `contains` [EXTRACTED]
-- [[i-hdevreferencesmode-b-sweep]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mode_B__Comprehensive_review_sweep
+#graphify/document #graphify/EXTRACTED #community/Community_114

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/client.py"
 type: "rationale"
-community: "SCLClient"
+community: "Community 270"
 location: "L15"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SCLClient
+  - community/Community_270
 ---
 
 # Minimal synchronous httpx-free client for the SCL API.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SCLClient]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SCLClient
+#graphify/rationale #graphify/EXTRACTED #community/Community_270

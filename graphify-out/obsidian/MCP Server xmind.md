@@ -1,13 +1,13 @@
 ---
 source_file: ".mcp.json"
 type: "code"
-community: "MCP Server: xmind"
+community: "Community 2399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCP_Server_xmind
+  - community/Community_2399
 ---
 
 # MCP Server: xmind
 
-#graphify/code #graphify/EXTRACTED #community/MCP_Server_xmind
+#graphify/code #graphify/EXTRACTED #community/Community_2399

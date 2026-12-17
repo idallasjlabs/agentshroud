@@ -1,32 +1,22 @@
 ---
-source_file: "docker/config/hermes/skills/i-mac/SKILL.md"
+source_file: ".agents/agents/mac-app-discovery.md"
 type: "document"
-community: "Mac App Discovery Skill"
-location: "L11"
+community: "Community 395"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mac_App_Discovery_Skill
+  - community/Community_395
 ---
 
 # Mac App Discovery Skill
 
 ## Connections
-- [[Discovery Strategy_7]] - `contains` [EXTRACTED]
 - [[Discovery Strategy]] - `contains` [EXTRACTED]
-- [[Error Handling]] - `contains` [EXTRACTED]
 - [[Error Handling_1]] - `contains` [EXTRACTED]
 - [[Future Extensions (for collaborative sharing)]] - `contains` [EXTRACTED]
-- [[Future Extensions (for collaborative sharing)_1]] - `contains` [EXTRACTED]
 - [[Performance Notes]] - `contains` [EXTRACTED]
-- [[Performance Notes_1]] - `contains` [EXTRACTED]
 - [[When to Use This Skill]] - `contains` [EXTRACTED]
-- [[When to Use This Skill_1]] - `contains` [EXTRACTED]
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-macSKILL]] - `contains` [EXTRACTED]
-- [[i-mac README (macOS System Administrator)]] - `references` [EXTRACTED]
-- [[mac_app_catalog.json output artifact]] - `references` [EXTRACTED]
-- [[mac_app_catalog.md output artifact]] - `references` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[mac-app-discovery]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mac_App_Discovery_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_395

@@ -1,45 +1,53 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "MemoryIntegrityMonitor"
+community: "Community 36"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MemoryIntegrityMonitor
+  - community/Community_36
 ---
 
 # MemoryIntegrityMonitor
 
 ## Connections
-- [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_135]] - `method` [EXTRACTED]
-- [[dot-_compute_file_hash()]] - `method` [EXTRACTED]
-- [[dot-_detect_modification_source()]] - `method` [EXTRACTED]
-- [[dot-_is_in_write_window()]] - `method` [EXTRACTED]
-- [[dot-_load_integrity_database()]] - `method` [EXTRACTED]
-- [[dot-_load_write_windows()]] - `method` [EXTRACTED]
-- [[dot-_save_integrity_database()]] - `method` [EXTRACTED]
-- [[dot-_save_write_windows()]] - `method` [EXTRACTED]
-- [[dot-get_integrity_status()]] - `method` [EXTRACTED]
-- [[dot-get_recent_alerts()]] - `method` [EXTRACTED]
-- [[dot-register_expected_write()]] - `method` [EXTRACTED]
-- [[dot-scan_all_monitored_files()]] - `method` [EXTRACTED]
-- [[dot-scan_file()_1]] - `method` [EXTRACTED]
-- [[dot-setup_method()_33]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_15]] - `calls` [EXTRACTED]
-- [[dot-test_integrity_database_persistence()]] - `calls` [EXTRACTED]
+- [[.__init__()_32]] - `calls` [EXTRACTED]
+- [[.__init__()_111]] - `method` [EXTRACTED]
+- [[._compute_file_hash()]] - `method` [EXTRACTED]
+- [[._detect_modification_source()]] - `method` [EXTRACTED]
+- [[._is_in_write_window()]] - `method` [EXTRACTED]
+- [[._load_integrity_database()]] - `method` [EXTRACTED]
+- [[._load_write_windows()]] - `method` [EXTRACTED]
+- [[._save_integrity_database()]] - `method` [EXTRACTED]
+- [[._save_write_windows()]] - `method` [EXTRACTED]
+- [[.get_integrity_status()]] - `method` [EXTRACTED]
+- [[.get_recent_alerts()]] - `method` [EXTRACTED]
+- [[.register_expected_write()]] - `method` [EXTRACTED]
+- [[.scan_all_monitored_files()]] - `method` [EXTRACTED]
+- [[.scan_file()]] - `method` [EXTRACTED]
+- [[.setup_method()_9]] - `calls` [EXTRACTED]
+- [[.setup_method()_11]] - `calls` [EXTRACTED]
+- [[.test_integrity_database_persistence()]] - `calls` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Any_18]] - `uses` [INFERRED]
+- [[Exception_2]] - `uses` [INFERRED]
+- [[LogSanitizer]] - `uses` [INFERRED]
 - [[MemoryIntegrityConfig]] - `uses` [INFERRED]
-- [[MemoryLifecycleManager]] - `shares_data_with` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
 - [[Monitors integrity of critical memory files.]] - `rationale_for` [EXTRACTED]
-- [[Test Memory Lifecycle and Integrity]] - `references` [EXTRACTED]
+- [[RBACManager]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
+- [[TestMemoryIntegrityConfig]] - `uses` [INFERRED]
 - [[TestMemoryIntegrityMonitor]] - `uses` [INFERRED]
+- [[TestMemoryLifecycleManager]] - `uses` [INFERRED]
 - [[TestMemorySecurityIntegration]] - `uses` [INFERRED]
-- [[lifespan()]] - `uses` [INFERRED]
+- [[ToolTier]] - `uses` [INFERRED]
+- [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[memory_integrity.py]] - `contains` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MemoryIntegrityMonitor
+#graphify/code #graphify/EXTRACTED #community/Community_36

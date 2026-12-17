@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/icloud.md"
+source_file: ".omp/agents/icloud.md"
 type: "document"
-community: "Community 374"
-location: "L82"
+community: "Community 345"
+location: "L81"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/Community_345
 ---
 
 # Mail Operations
@@ -17,4 +17,4 @@ tags:
 - [[Send Email_4]] - `contains` [EXTRACTED]
 - [[iCloud Services_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_374
+#graphify/document #graphify/EXTRACTED #community/Community_345

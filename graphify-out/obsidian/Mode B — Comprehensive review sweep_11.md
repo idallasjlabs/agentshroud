@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-odev.md"
+source_file: ".omp/agents/i-odev.md"
 type: "document"
-community: "Community 478"
-location: "L356"
+community: "Community 408"
+location: "L355"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_478
+  - community/Community_408
 ---
 
 # Mode B — Comprehensive review sweep
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill OpenClaw Dev Workflow (ODEV)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_478
+#graphify/document #graphify/EXTRACTED #community/Community_408

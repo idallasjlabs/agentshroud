@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "._rewrite_known_runtime_errors"
+community: "Community 81"
 location: "L965"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_rewrite_known_runtime_errors
+  - community/Community_81
 ---
 
 # Map recurring runtime/provider failures to deterministic operator guidance.
 
 ## Connections
-- [[dot-_rewrite_known_runtime_errors()]] - `rationale_for` [EXTRACTED]
+- [[._rewrite_known_runtime_errors()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_rewrite_known_runtime_errors
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

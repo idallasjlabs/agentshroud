@@ -1,22 +1,22 @@
 ---
-source_file: ".github/agents/i-mac.agent.md"
+source_file: ".opencode/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 494"
-location: "L11"
+community: "Community 412"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_494
+  - community/Community_412
 ---
 
 # Mac App Discovery Skill
 
 ## Connections
 - [[Discovery Strategy_5]] - `contains` [EXTRACTED]
-- [[Error Handling_15]] - `contains` [EXTRACTED]
+- [[Error Handling_11]] - `contains` [EXTRACTED]
 - [[Future Extensions (for collaborative sharing)_5]] - `contains` [EXTRACTED]
 - [[Performance Notes_5]] - `contains` [EXTRACTED]
 - [[When to Use This Skill_5]] - `contains` [EXTRACTED]
-- [[i-mac.agent]] - `contains` [EXTRACTED]
+- [[mac-app-discovery_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_494
+#graphify/document #graphify/EXTRACTED #community/Community_412

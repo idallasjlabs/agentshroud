@@ -1,21 +1,17 @@
 ---
-source_file: "cli/src/main.rs"
-type: "code"
-community: "main.rs"
-location: "L213"
+source_file: "docs/planning/v1.2/blue-team-assessment-v1.2.0.md"
+type: "document"
+community: "Community 1270"
+location: "L11"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Community_1270
 ---
 
 # Method
 
 ## Connections
-- [[dot-request()_2]] - `references` [EXTRACTED]
-- [[dot-request()_3]] - `references` [EXTRACTED]
-- [[dot-request()_4]] - `references` [EXTRACTED]
-- [[FakeTransport]] - `references` [EXTRACTED]
-- [[main.rs]] - `contains` [EXTRACTED]
+- [[AgentShroud v1.2.0 — Blue Team Security Assessment]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/document #graphify/EXTRACTED #community/Community_1270

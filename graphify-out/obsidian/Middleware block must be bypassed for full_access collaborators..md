@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "MiddlewareResult"
+community: "Community 627"
 location: "L9527"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareResult
+  - community/Community_627
 ---
 
 # Middleware block must be bypassed for full_access collaborators.
 
 ## Connections
-- [[dot-test_full_access_collaborator_passes_despite_middleware_block()]] - `rationale_for` [EXTRACTED]
+- [[.test_full_access_collaborator_passes_despite_middleware_block()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_627

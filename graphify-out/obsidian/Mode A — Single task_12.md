@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-hdev.md"
+source_file: "docker/config/hermes/skills/i-hdev/SKILL.md"
 type: "document"
-community: "Community 496"
-location: "L123"
+community: "Community 375"
+location: "L122"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_496
+  - community/Community_375
 ---
 
 # Mode A — Single task
@@ -28,4 +28,4 @@ tags:
 - [[Step 9 — Push and open the PR_12]] - `contains` [EXTRACTED]
 - [[Step 9b — Update the Jira ticket with the PR link_12]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_496
+#graphify/document #graphify/EXTRACTED #community/Community_375

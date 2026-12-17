@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/web/templates/management.html"
 type: "code"
-community: "Management Dashboard"
+community: "Community 1280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Management_Dashboard
+  - community/Community_1280
 ---
 
 # Management Dashboard
@@ -20,4 +20,4 @@ tags:
 - [[apistatus]] - `calls` [EXTRACTED]
 - [[apiupdatesbotopenclaw]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Management_Dashboard
+#graphify/code #graphify/EXTRACTED #community/Community_1280

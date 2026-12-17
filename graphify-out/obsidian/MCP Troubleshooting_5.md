@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-mcpm/SKILL.md"
+source_file: ".opencode/agents/i-mcpm.md"
 type: "document"
-community: "Community 333"
-location: "L126"
+community: "Community 1066"
+location: "L127"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_333
+  - community/Community_1066
 ---
 
 # MCP Troubleshooting
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Authentication Issues_6]] - `contains` [EXTRACTED]
 - [[Common Errors_5]] - `contains` [EXTRACTED]
-- [[Skill MCP Tools Usage (MCP-TOOLS)]] - `contains` [EXTRACTED]
+- [[Skill MCP Tools Usage (MCP-TOOLS)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_333
+#graphify/document #graphify/EXTRACTED #community/Community_1066

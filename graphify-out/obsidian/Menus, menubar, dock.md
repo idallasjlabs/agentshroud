@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/peekaboo/SKILL.md"
 type: "document"
-community: "Examples"
+community: "Community 710"
 location: "L160"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Examples
+  - community/Community_710
 ---
 
 # Menus, menubar, dock
 
 ## Connections
-- [[Examples_2]] - `contains` [EXTRACTED]
+- [[Examples]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Examples
+#graphify/document #graphify/EXTRACTED #community/Community_710

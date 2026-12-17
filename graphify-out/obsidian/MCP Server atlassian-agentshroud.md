@@ -1,13 +1,13 @@
 ---
 source_file: ".mcp.json"
 type: "code"
-community: "MCP Server: atlassian-agentshroud"
+community: "Community 2388"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCP_Server_atlassian-agentshroud
+  - community/Community_2388
 ---
 
 # MCP Server: atlassian-agentshroud
 
-#graphify/code #graphify/EXTRACTED #community/MCP_Server_atlassian-agentshroud
+#graphify/code #graphify/EXTRACTED #community/Community_2388
