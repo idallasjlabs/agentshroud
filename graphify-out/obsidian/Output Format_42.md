@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/vulcan.md"
+source_file: ".cursor/agents/vulcan.md"
 type: "document"
-community: "Community 1340"
-location: "L27"
+community: "Community 1118"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1340
+  - community/Community_1118
 ---
 
 # Output Format
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_5]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1340
+#graphify/document #graphify/EXTRACTED #community/Community_1118

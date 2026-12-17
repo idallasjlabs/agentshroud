@@ -1,20 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-daedalus/SKILL.md"
+source_file: ".agents/skills/i-mcpm-doctor/SKILL.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L25"
+community: "Community 639"
+location: "L155"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_639
 ---
 
 # Output Format
 
 ## Connections
-- [[Daedalus — Concept Illustrator_4]] - `contains` [EXTRACTED]
-- [[architecture.puml (PlantUML)_4]] - `contains` [EXTRACTED]
-- [[diagramsREADME_4]] - `contains` [EXTRACTED]
-- [[flow.mmd (Mermaid)_4]] - `contains` [EXTRACTED]
+- [[Skill MCP Doctor (MCPM-DOCTOR)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_639

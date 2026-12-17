@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/sf.md"
+source_file: ".opencode/agents/sav.md"
 type: "document"
-community: "Salesforce CLI (`sf`) Agent"
-location: "L130"
+community: "Community 247"
+location: "L397"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce_CLI_sf_Agent
+  - community/Community_247
 ---
 
-# Output Format
+# OUTPUT FORMAT
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_2]] - `contains` [EXTRACTED]
+- [[System Audit Vault (Obsidian)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_247

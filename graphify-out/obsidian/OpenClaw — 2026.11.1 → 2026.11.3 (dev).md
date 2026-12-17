@@ -12,6 +12,6 @@ tags:
 # OpenClaw — 2026.11.1 → 2026.11.3 (dev)
 
 ## Connections
-- [[3a. Per-component change report_3]] - `contains` [EXTRACTED]
+- [[3a. Per-component change report_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_251

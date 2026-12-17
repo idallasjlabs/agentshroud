@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sf.agent.md"
+source_file: ".agents/agents/sf.md"
 type: "document"
-community: "Salesforce CLI (`sf`) Agent"
-location: "L56"
+community: "Community 869"
+location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce_CLI_sf_Agent
+  - community/Community_869
 ---
 
 # Operating Rules (non-negotiable)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Salesforce CLI (`sf`) Agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_869

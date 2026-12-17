@@ -1,20 +1,17 @@
 ---
-source_file: ".github/agents/i-daedalus.agent.md"
+source_file: ".agents/skills/i-qa/SKILL.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
+community: "Community 603"
 location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_603
 ---
 
 # Output Format
 
 ## Connections
-- [[Daedalus — Concept Illustrator_5]] - `contains` [EXTRACTED]
-- [[architecture.puml (PlantUML)_5]] - `contains` [EXTRACTED]
-- [[diagramsREADME_5]] - `contains` [EXTRACTED]
-- [[flow.mmd (Mermaid)_5]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_603

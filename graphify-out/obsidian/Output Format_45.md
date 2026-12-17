@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/mnemosyne.md"
+source_file: ".github/agents/i-cr.agent.md"
 type: "document"
-community: "Community 1358"
-location: "L27"
+community: "Community 1304"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1358
+  - community/Community_1304
 ---
 
 # Output Format
 
 ## Connections
-- [[Mnemosyne — Retention Engineer]] - `contains` [EXTRACTED]
+- [[Skill Code Review (CR)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1358
+#graphify/document #graphify/EXTRACTED #community/Community_1304

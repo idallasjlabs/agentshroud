@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/09 - Diagrams/Security Pipeline Flow.md"
+source_file: "docs/api/api-reference.md"
 type: "document"
-community: "Security Pipeline Flow"
-location: "L11"
+community: "Community 1006"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Pipeline_Flow
+  - community/Community_1006
 ---
 
 # Overview
 
 ## Connections
-- [[Security Pipeline Flow_1]] - `contains` [EXTRACTED]
+- [[AgentShroud v1.3.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Pipeline_Flow
+#graphify/document #graphify/EXTRACTED #community/Community_1006

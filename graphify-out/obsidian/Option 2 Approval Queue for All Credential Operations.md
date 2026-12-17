@@ -12,6 +12,6 @@ tags:
 # Option 2: Approval Queue for All Credential Operations
 
 ## Connections
-- [[Implementation Strategy]] - `contains` [EXTRACTED]
+- [[Implementation Strategy_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_421

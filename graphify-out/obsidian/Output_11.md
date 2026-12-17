@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-apollo/SKILL.md"
+source_file: ".opencode/agents/sec-offense.md"
 type: "document"
-community: "Community 920"
-location: "L132"
+community: "Community 591"
+location: "L355"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_920
+  - community/Community_591
 ---
 
 # Output
 
 ## Connections
-- [[Apollo — Audio Systems Producer_10]] - `contains` [EXTRACTED]
+- [[AgentShroud Red Team Adversarial Tester_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_920
+#graphify/document #graphify/EXTRACTED #community/Community_591

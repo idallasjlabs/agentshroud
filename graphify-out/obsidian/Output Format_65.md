@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-cr.md"
+source_file: ".omp/agents/mnemosyne.md"
 type: "document"
-community: "Community 1450"
-location: "L41"
+community: "Community 1215"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1450
+  - community/Community_1215
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Code Review (CR)_2]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1450
+#graphify/document #graphify/EXTRACTED #community/Community_1215

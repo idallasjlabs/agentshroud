@@ -12,6 +12,6 @@ tags:
 # Open a one-time enrollment window; prints the code once.
 
 ## Connections
-- [[edge_enroll()_1]] - `rationale_for` [EXTRACTED]
+- [[edge_enroll()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/Community_72

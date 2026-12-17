@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/atlas.md"
+source_file: "skills/openclaw/xurl/SKILL.md"
 type: "document"
-community: "Community 737"
-location: "L28"
+community: "Community 200"
+location: "L356"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_737
+  - community/Community_200
 ---
 
 # Output Format
 
 ## Connections
-- [[Atlas — Curriculum Architect_10]] - `contains` [EXTRACTED]
+- [[xurl — Agent Skill Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_737
+#graphify/document #graphify/EXTRACTED #community/Community_200

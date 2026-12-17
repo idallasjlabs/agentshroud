@@ -1,17 +1,18 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: "docs/api/integration-guide.md"
 type: "document"
-community: "2. Gemini CLI (SECONDARY Agent)"
-location: "L137"
+community: "Community 1006"
+location: "L4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/2_Gemini_CLI_SECONDARY_Agent
+  - community/Community_1006
 ---
 
 # Overview
 
 ## Connections
-- [[2. Gemini CLI (SECONDARY Agent)]] - `contains` [EXTRACTED]
+- [[AgentShroud v0.9.0]] - `contains` [EXTRACTED]
+- [[AgentShroud v1.3.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/2_Gemini_CLI_SECONDARY_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_1006

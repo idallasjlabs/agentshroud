@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/model-usage/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-eightd/SKILL.md"
 type: "document"
-community: "Model usage"
-location: "L27"
+community: "Community 265"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_usage
+  - community/Community_265
 ---
 
 # Overview
 
 ## Connections
-- [[Model usage]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_usage
+#graphify/document #graphify/EXTRACTED #community/Community_265

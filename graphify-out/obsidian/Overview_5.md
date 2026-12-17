@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: ".omp/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "1. AWS Athena MCP Server"
-location: "L177"
+community: "Community 386"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_AWS_Athena_MCP_Server
+  - community/Community_386
 ---
 
 # Overview
 
 ## Connections
-- [[1. AWS Athena MCP Server]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_AWS_Athena_MCP_Server
+#graphify/document #graphify/EXTRACTED #community/Community_386

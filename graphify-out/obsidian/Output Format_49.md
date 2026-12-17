@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/oracle/SKILL.md"
+source_file: ".github/agents/i-mnemosyne.agent.md"
 type: "document"
-community: "Community 1362"
-location: "L26"
+community: "Community 1177"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1362
+  - community/Community_1177
 ---
 
 # Output Format
 
 ## Connections
-- [[Oracle — Feedback Analyst_2]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1362
+#graphify/document #graphify/EXTRACTED #community/Community_1177

@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "docs/security/audit-specification.md"
 type: "document"
-community: "2. AWS RDS MCP Server"
-location: "L593"
+community: "Community 134"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/2_AWS_RDS_MCP_Server
+  - community/Community_134
 ---
 
 # Overview
 
 ## Connections
-- [[2. AWS RDS MCP Server]] - `contains` [EXTRACTED]
+- [[AgentShroud Audit Specification]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/2_AWS_RDS_MCP_Server
+#graphify/document #graphify/EXTRACTED #community/Community_134

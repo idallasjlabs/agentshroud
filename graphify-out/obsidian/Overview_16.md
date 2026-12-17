@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: "docs/requirements/use-cases.md"
 type: "document"
-community: "1. Claude Code (PRIMARY Developer)"
-location: "L37"
+community: "Community 834"
+location: "L4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_Claude_Code_PRIMARY_Developer
+  - community/Community_834
 ---
 
 # Overview
 
 ## Connections
-- [[1. Claude Code (PRIMARY Developer)]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Proxy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_Claude_Code_PRIMARY_Developer
+#graphify/document #graphify/EXTRACTED #community/Community_834

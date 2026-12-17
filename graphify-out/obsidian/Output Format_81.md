@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-cr/SKILL.md"
+source_file: ".opencode/agents/sec-defense.md"
 type: "document"
-community: "Community 151"
-location: "L36"
+community: "Community 755"
+location: "L130"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_755
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Code Review (CR)_7]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_151
+#graphify/document #graphify/EXTRACTED #community/Community_755

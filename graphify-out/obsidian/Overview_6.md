@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_README.md"
+source_file: ".opencode/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "MCP / OAuth Environment Configuration Guide"
-location: "L17"
+community: "Community 387"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MCP_/_OAuth_Environment_Configuration_Guide
+  - community/Community_387
 ---
 
 # Overview
 
 ## Connections
-- [[MCP  OAuth Environment Configuration Guide]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_387

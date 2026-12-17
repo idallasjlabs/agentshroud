@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-qa.md"
+source_file: "docker/config/hermes/skills/i-sec/SKILL.md"
 type: "document"
-community: "Community 627"
-location: "L31"
+community: "Community 992"
+location: "L81"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_627
+  - community/Community_992
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Quality Assurance (QA)_6]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_627
+#graphify/document #graphify/EXTRACTED #community/Community_992

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sf.agent.md"
+source_file: ".agents/skills/sav/SKILL.md"
 type: "document"
-community: "Salesforce CLI (`sf`) Agent"
-location: "L134"
+community: "Community 249"
+location: "L396"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce_CLI_sf_Agent
+  - community/Community_249
 ---
 
-# Output Format
+# OUTPUT FORMAT
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent]] - `contains` [EXTRACTED]
+- [[System Audit Vault (Obsidian)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_249

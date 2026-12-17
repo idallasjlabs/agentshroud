@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SECURITY-ANALYSIS.md"
+source_file: ".agents/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "AgentShroud Security Analysis & Hardening"
-location: "L3"
+community: "Community 380"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Analysis__Hardening
+  - community/Community_380
 ---
 
 # Overview
 
 ## Connections
-- [[AgentShroud Security Analysis & Hardening]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Analysis__Hardening
+#graphify/document #graphify/EXTRACTED #community/Community_380

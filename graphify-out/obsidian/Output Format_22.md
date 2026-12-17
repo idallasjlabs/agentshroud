@@ -1,20 +1,17 @@
 ---
-source_file: ".opencode/agents/daedalus.md"
+source_file: ".agents/skills/mnemosyne/SKILL.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L26"
+community: "Community 1206"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_1206
 ---
 
 # Output Format
 
 ## Connections
-- [[Daedalus — Concept Illustrator_7]] - `contains` [EXTRACTED]
-- [[architecture.puml (PlantUML)_7]] - `contains` [EXTRACTED]
-- [[diagramsREADME_7]] - `contains` [EXTRACTED]
-- [[flow.mmd (Mermaid)_7]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_1206

@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/openai-image-gen/SKILL.md"
+source_file: ".agents/agents/sec-offense.md"
 type: "document"
-community: "Model-Specific Parameters"
-location: "L85"
+community: "Community 576"
+location: "L356"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model-Specific_Parameters
+  - community/Community_576
 ---
 
 # Output
 
 ## Connections
-- [[OpenAI Image Gen]] - `contains` [EXTRACTED]
+- [[AgentShroud Red Team Adversarial Tester]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model-Specific_Parameters
+#graphify/document #graphify/EXTRACTED #community/Community_576

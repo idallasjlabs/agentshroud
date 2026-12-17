@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SESSION-SUMMARY.md"
+source_file: ".agents/skills/eightd-root-cause-analysis/SKILL.md"
 type: "document"
-community: "Session Summary - February 14, 2026"
-location: "L3"
+community: "Community 384"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Session_Summary_-_February_14_2026
+  - community/Community_384
 ---
 
 # Overview
 
 ## Connections
-- [[Session Summary - February 14, 2026]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Session_Summary_-_February_14_2026
+#graphify/document #graphify/EXTRACTED #community/Community_384

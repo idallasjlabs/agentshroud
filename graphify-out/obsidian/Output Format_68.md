@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-cr.md"
+source_file: ".omp/agents/sf.md"
 type: "document"
-community: "Community 1520"
-location: "L40"
+community: "Community 892"
+location: "L130"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1520
+  - community/Community_892
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Code Review (CR)_5]] - `contains` [EXTRACTED]
+- [[Salesforce CLI (`sf`) Agent_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1520
+#graphify/document #graphify/EXTRACTED #community/Community_892

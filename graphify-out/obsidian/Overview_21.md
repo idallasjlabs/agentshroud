@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "docs/setup/HERMES_SETUP.md"
 type: "document"
-community: "5. Zabbix MCP Server"
-location: "L1360"
+community: "Community 555"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/5_Zabbix_MCP_Server
+  - community/Community_555
 ---
 
 # Overview
 
 ## Connections
-- [[5. Zabbix MCP Server]] - `contains` [EXTRACTED]
+- [[Hermes Agent — Connection Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/5_Zabbix_MCP_Server
+#graphify/document #graphify/EXTRACTED #community/Community_555

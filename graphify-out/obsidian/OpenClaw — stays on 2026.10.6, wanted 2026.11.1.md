@@ -12,6 +12,6 @@ tags:
 # OpenClaw — stays on 2026.10.6, wanted 2026.11.1
 
 ## Connections
-- [[3b. Not updated this run — plan for the week_4]] - `contains` [EXTRACTED]
+- [[3b. Not updated this run — plan for the week_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_525

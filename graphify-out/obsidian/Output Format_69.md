@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-cr.md"
+source_file: ".omp/agents/socrates.md"
 type: "document"
-community: "Community 1523"
-location: "L40"
+community: "Community 588"
+location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1523
+  - community/Community_588
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Code Review (CR)_6]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1523
+#graphify/document #graphify/EXTRACTED #community/Community_588
