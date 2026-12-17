@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mm.agent.md"
+source_file: ".github/agents/i-ti.agent.md"
 type: "document"
-community: "Skill: Mindmap Architect (MM)"
-location: "L342"
+community: "Community 438"
+location: "L307"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Mindmap_Architect_MM
+  - community/Community_438
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_5]] - `contains` [EXTRACTED]
+- [[Skill Technical Illustrator (TI)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM
+#graphify/document #graphify/EXTRACTED #community/Community_438

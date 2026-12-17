@@ -1,17 +1,19 @@
 ---
-source_file: "docs/adr/ADR-001-proxy-layer-inversion.md"
+source_file: "docs/architecture/adr/ADR-007-zero-config-security.md"
 type: "document"
-community: "ADR-001: Proxy-layer inversion model"
-location: "L8"
+community: "Community 1131"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-001_Proxy-layer_inversion_model
+  - community/Community_1131
 ---
 
 # Decision
 
 ## Connections
-- [[ADR-001 Proxy-layer inversion model]] - `contains` [EXTRACTED]
+- [[ADR-007 Zero-Config Security (docker-compose up = fully secured)]] - `contains` [EXTRACTED]
+- [[Auto-Configuration Features]] - `contains` [EXTRACTED]
+- [[Configuration Hierarchy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-001_Proxy-layer_inversion_model
+#graphify/document #graphify/EXTRACTED #community/Community_1131

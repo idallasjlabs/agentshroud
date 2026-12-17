@@ -1,19 +1,21 @@
 ---
-source_file: "docs/architecture/adr/ADR-006-multi-runtime-support.md"
+source_file: "docs/architecture/adr/ADR-008-progressive-trust-levels.md"
 type: "document"
-community: "ADR-006: Multi-Runtime Container Support"
-location: "L17"
+community: "Community 1056"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-006_Multi-Runtime_Container_Support
+  - community/Community_1056
 ---
 
 # Decision
 
 ## Connections
-- [[ADR-006 Multi-Runtime Container Support]] - `contains` [EXTRACTED]
-- [[Cisco AnyConnect VPN Networking Fix (col0 vmnet route)]] - `references` [EXTRACTED]
-- [[Runtime Abstraction Layer]] - `references` [EXTRACTED]
+- [[ADR-008-progressive-trust-levels]] - `contains` [EXTRACTED]
+- [[ADR-008 Progressive Trust Levels for Agents]] - `contains` [EXTRACTED]
+- [[Progressive Controls]] - `contains` [EXTRACTED]
+- [[Trust Calculation]] - `contains` [EXTRACTED]
+- [[Trust Levels (0-4)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support
+#graphify/document #graphify/EXTRACTED #community/Community_1056

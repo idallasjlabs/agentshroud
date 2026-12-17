@@ -1,28 +1,23 @@
 ---
 source_file: "gateway/security/module_stats.py"
 type: "code"
-community: "test_module_stats.py"
+community: "Community 90"
 location: "L29"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_module_statspy
+  - graphify/EXTRACTED
+  - community/Community_90
 ---
 
 # Decision
 
 ## Connections
-- [[dot-record()]] - `calls` [EXTRACTED]
-- [[Enum_15]] - `inherits` [EXTRACTED]
+- [[.record()_2]] - `references` [EXTRACTED]
+- [[Enum]] - `inherits` [EXTRACTED]
+- [[TestEgressWiringEndToEnd]] - `uses` [INFERRED]
+- [[TestEnforcementWiring]] - `uses` [INFERRED]
 - [[module_stats.py]] - `contains` [EXTRACTED]
-- [[str_7]] - `inherits` [EXTRACTED]
-- [[test_block_rate_computed()]] - `uses` [INFERRED]
-- [[test_empty_module_zero_rate_not_division_error()]] - `uses` [INFERRED]
+- [[str]] - `inherits` [EXTRACTED]
 - [[test_module_stats.py]] - `imports` [EXTRACTED]
-- [[test_record_and_snapshot()]] - `uses` [INFERRED]
-- [[test_reset()]] - `uses` [INFERRED]
-- [[test_sanitize_decision()]] - `uses` [INFERRED]
-- [[test_thread_safe_under_concurrency()]] - `uses` [INFERRED]
-- [[test_unknown_module_created_on_demand()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_module_statspy
+#graphify/code #graphify/EXTRACTED #community/Community_90

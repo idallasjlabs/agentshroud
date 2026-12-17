@@ -1,23 +1,23 @@
 ---
 source_file: "docs/runbooks/deployment.md"
 type: "document"
-community: "Deployment Runbook — AgentShroud"
+community: "Community 762"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Deployment_Runbook__AgentShroud
+  - community/Community_762
 ---
 
 # Deployment Runbook — AgentShroud
 
 ## Connections
-- [[Environment Variables_14]] - `contains` [EXTRACTED]
+- [[Environment Variables]] - `contains` [EXTRACTED]
 - [[First-Time Setup]] - `contains` [EXTRACTED]
-- [[Prerequisites_17]] - `contains` [EXTRACTED]
+- [[Prerequisites_8]] - `contains` [EXTRACTED]
 - [[Rolling Back]] - `contains` [EXTRACTED]
 - [[Standard Deployment]] - `contains` [EXTRACTED]
 - [[Version Tagging]] - `contains` [EXTRACTED]
 - [[deployment]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Deployment_Runbook__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_762

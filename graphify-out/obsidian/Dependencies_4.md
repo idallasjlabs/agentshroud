@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-ux/SKILL.md"
+source_file: ".agents/agents/i-ui.md"
 type: "document"
-community: "Skill: UX Expert (UX)"
-location: "L279"
+community: "Community 313"
+location: "L393"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/Community_313
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill UX Expert (UX)_3]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/document #graphify/EXTRACTED #community/Community_313

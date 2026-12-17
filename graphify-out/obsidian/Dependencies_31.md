@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-ui.md"
+source_file: ".opencode/agents/i-mm.md"
 type: "document"
-community: "Community 408"
-location: "L392"
+community: "Community 346"
+location: "L338"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_408
+  - community/Community_346
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill UI Expert (UI)_6]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_408
+#graphify/document #graphify/EXTRACTED #community/Community_346

@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/icloud.md"
+source_file: ".omp/agents/icloud.md"
 type: "document"
-community: "Community 374"
-location: "L45"
+community: "Community 345"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/Community_345
 ---
 
 # Delete Event
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Calendar Operations_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_374
+#graphify/document #graphify/EXTRACTED #community/Community_345

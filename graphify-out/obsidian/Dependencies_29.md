@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-ui.agent.md"
+source_file: ".omp/agents/i-ux.md"
 type: "document"
-community: "Community 406"
-location: "L396"
+community: "Community 244"
+location: "L281"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_406
+  - community/Community_244
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill UI Expert (UI)_5]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_406
+#graphify/document #graphify/EXTRACTED #community/Community_244

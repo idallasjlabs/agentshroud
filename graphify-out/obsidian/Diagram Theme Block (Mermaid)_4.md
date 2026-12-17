@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-bs.md"
+source_file: ".omp/agents/i-bs.md"
 type: "document"
-community: "Community 643"
-location: "L127"
+community: "Community 556"
+location: "L126"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_643
+  - community/Community_556
 ---
 
 # Diagram Theme Block (Mermaid)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_643
+#graphify/document #graphify/EXTRACTED #community/Community_556

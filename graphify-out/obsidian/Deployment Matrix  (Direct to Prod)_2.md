@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-cicd/SKILL.md"
+source_file: ".cursor/agents/i-cicd.md"
 type: "document"
-community: "Community 1451"
-location: "L31"
+community: "Community 1308"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1451
+  - community/Community_1308
 ---
 
 # Deployment Matrix  (Direct to Prod)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill CICD Pipeline Advisor (CICD)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1451
+#graphify/document #graphify/EXTRACTED #community/Community_1308

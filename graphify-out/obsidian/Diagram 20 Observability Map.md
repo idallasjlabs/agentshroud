@@ -1,13 +1,13 @@
 ---
 source_file: "docs/diagrams/images/diagram-20-observability-map.svg"
 type: "image"
-community: "Diagram 20: Observability Map"
+community: "Community 2591"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Diagram_20_Observability_Map
+  - community/Community_2591
 ---
 
 # Diagram 20: Observability Map
 
-#graphify/image #graphify/EXTRACTED #community/Diagram_20_Observability_Map
+#graphify/image #graphify/EXTRACTED #community/Community_2591

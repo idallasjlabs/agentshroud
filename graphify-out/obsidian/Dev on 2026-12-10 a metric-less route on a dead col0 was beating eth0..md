@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_colima_firewall_route.py"
 type: "rationale"
-community: "test_colima_firewall_route.py"
+community: "Community 926"
 location: "L142"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_colima_firewall_routepy
+  - community/Community_926
 ---
 
 # Dev on 2026-12-10: a metric-less route on a dead col0 was beating eth0.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_recovers_from_stray_col0_route()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_colima_firewall_routepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_926

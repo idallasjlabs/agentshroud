@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/mac-app-discovery/SKILL.md"
+source_file: ".github/agents/i-mac.agent.md"
 type: "document"
-community: "Community 475"
+community: "Community 397"
 location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_475
+  - community/Community_397
 ---
 
 # Discovery Strategy
@@ -19,4 +19,4 @@ tags:
 - [[Phase 4 — Enrichment_3]] - `contains` [EXTRACTED]
 - [[Phase 5 — Output Generation_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_475
+#graphify/document #graphify/EXTRACTED #community/Community_397

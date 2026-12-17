@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/colima-docker-guide.md"
 type: "document"
-community: "7. Build Troubleshooting"
+community: "Community 194"
 location: "L231"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/7_Build_Troubleshooting
+  - community/Community_194
 ---
 
 # Diagnose first: real disk full vs. phantom "no space"
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[7. Build Troubleshooting]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/7_Build_Troubleshooting
+#graphify/document #graphify/EXTRACTED #community/Community_194

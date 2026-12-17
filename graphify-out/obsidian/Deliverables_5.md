@@ -1,20 +1,20 @@
 ---
-source_file: ".github/agents/i-aws.agent.md"
+source_file: ".opencode/agents/aws.md"
 type: "document"
-community: "Community 280"
-location: "L196"
+community: "Community 216"
+location: "L192"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_216
 ---
 
 # Deliverables
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_4]] - `contains` [EXTRACTED]
-- [[Reports (`.reports`)_4]] - `contains` [EXTRACTED]
-- [[Script Templates_4]] - `contains` [EXTRACTED]
-- [[Scripts (`.scripts`)_4]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_5]] - `contains` [EXTRACTED]
+- [[Reports (`.reports`)_5]] - `contains` [EXTRACTED]
+- [[Script Templates_5]] - `contains` [EXTRACTED]
+- [[Scripts (`.scripts`)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_280
+#graphify/document #graphify/EXTRACTED #community/Community_216

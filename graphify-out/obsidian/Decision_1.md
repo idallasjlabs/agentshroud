@@ -1,21 +1,17 @@
 ---
-source_file: "docs/architecture/adr/ADR-008-progressive-trust-levels.md"
+source_file: "docs/adr/ADR-001-proxy-layer-inversion.md"
 type: "document"
-community: "ADR-008-progressive-trust-levels.md"
-location: "L10"
+community: "Community 1411"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-008-progressive-trust-levelsmd
+  - community/Community_1411
 ---
 
 # Decision
 
 ## Connections
-- [[ADR-008-progressive-trust-levels]] - `contains` [EXTRACTED]
-- [[ADR-008 Progressive Trust Levels for Agents]] - `contains` [EXTRACTED]
-- [[Progressive Controls]] - `contains` [EXTRACTED]
-- [[Trust Calculation]] - `contains` [EXTRACTED]
-- [[Trust Levels (0-4)]] - `contains` [EXTRACTED]
+- [[ADR-001 Proxy-layer inversion model]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-008-progressive-trust-levelsmd
+#graphify/document #graphify/EXTRACTED #community/Community_1411

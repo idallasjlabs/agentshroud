@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-13-network-security-egress.svg"
 type: "image"
-community: "AgentShroud Data Flow Diagrams (doc)"
+community: "Community 1302"
 tags:
   - graphify/image
   - graphify/INFERRED
-  - community/AgentShroud_Data_Flow_Diagrams_doc
+  - community/Community_1302
 ---
 
 # Diagram 13: Network Security Egress
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Data Flow Diagrams (doc)]] - `semantically_similar_to` [INFERRED]
 
-#graphify/image #graphify/INFERRED #community/AgentShroud_Data_Flow_Diagrams_doc
+#graphify/image #graphify/INFERRED #community/Community_1302

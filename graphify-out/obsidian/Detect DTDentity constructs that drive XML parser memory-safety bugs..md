@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_content_scanner.py"
 type: "rationale"
-community: "Community 93"
+community: "Community 70"
 location: "L418"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_70
 ---
 
 # Detect DTD/entity constructs that drive XML parser memory-safety bugs.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._scan_xml_dtd()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_93
+#graphify/rationale #graphify/EXTRACTED #community/Community_70
