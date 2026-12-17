@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md"
+source_file: "skills/openclaw/model-usage/references/codexbar-cli.md"
 type: "document"
-community: "Post-fable-5 Task Delegation"
-location: "L27"
+community: "Community 1380"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Post-fable-5_Task_Delegation
+  - community/Community_1380
 ---
 
 # Notes
 
 ## Connections
-- [[Post-fable-5 Task Delegation]] - `contains` [EXTRACTED]
+- [[CodexBar CLI quick ref (usage + cost)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Post-fable-5_Task_Delegation
+#graphify/document #graphify/EXTRACTED #community/Community_1380

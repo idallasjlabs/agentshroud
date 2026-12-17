@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "rationale"
-community: "test_security_integration.py"
+community: "Community 60"
 location: "L216"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/Community_60
 ---
 
 # Omitting cwd passes cwd=None to proxy.execute().
 
 ## Connections
-- [[dot-test_ssh_exec_cwd_none_forwards_none()]] - `rationale_for` [EXTRACTED]
+- [[.test_ssh_exec_cwd_none_forwards_none()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_60

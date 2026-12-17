@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "rationale"
-community: "a2a_policy.py"
+community: "Community 300"
 location: "L235"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/a2a_policypy
+  - community/Community_300
 ---
 
 # # NOTE: gateway/security/egress_filter.py::_is_private_ip has the same class
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[a2a_policy.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/a2a_policypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_300

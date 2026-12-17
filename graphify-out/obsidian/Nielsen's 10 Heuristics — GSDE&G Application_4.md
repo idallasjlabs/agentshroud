@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ux/SKILL.md"
+source_file: ".omp/agents/i-ux.md"
 type: "document"
-community: "Community 297"
-location: "L242"
+community: "Community 244"
+location: "L244"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_297
+  - community/Community_244
 ---
 
 # Nielsen's 10 Heuristics — GSDE&G Application
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill UX Expert (UX)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_297
+#graphify/document #graphify/EXTRACTED #community/Community_244

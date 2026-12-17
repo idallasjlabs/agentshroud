@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "Community 585"
 location: "L690"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_585
 ---
 
 # # NOTE: This branch ships hot-reload of the config FILE only. The web config
 
 ## Connections
-- [[ingest_apiconfig.py]] - `rationale_for` [EXTRACTED]
+- [[config.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_585

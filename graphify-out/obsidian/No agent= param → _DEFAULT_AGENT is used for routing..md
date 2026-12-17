@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "test_voice_gateway.py"
+community: "Community 27"
 location: "L1634"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_voice_gatewaypy
+  - community/Community_27
 ---
 
 # No ?agent= param → _DEFAULT_AGENT is used for routing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_agent_query_param_absent_uses_default()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_voice_gatewaypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_27

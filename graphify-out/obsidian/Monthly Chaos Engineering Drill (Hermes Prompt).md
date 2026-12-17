@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/monthly-chaos-engineering-drill.txt"
 type: "document"
-community: "Monthly Chaos Engineering Drill (Hermes Prompt)"
+community: "Community 2498"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Monthly_Chaos_Engineering_Drill_Hermes_Prompt
+  - community/Community_2498
 ---
 
 # Monthly Chaos Engineering Drill (Hermes Prompt)
 
-#graphify/document #graphify/EXTRACTED #community/Monthly_Chaos_Engineering_Drill_Hermes_Prompt
+#graphify/document #graphify/EXTRACTED #community/Community_2498

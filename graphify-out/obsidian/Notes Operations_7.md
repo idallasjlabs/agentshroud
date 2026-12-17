@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: "docker/config/openclaw/skills/i-icloud/SKILL.md"
 type: "document"
-community: "Community 412"
-location: "L104"
+community: "Community 381"
+location: "L103"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_412
+  - community/Community_381
 ---
 
 # Notes Operations
@@ -15,6 +15,6 @@ tags:
 - [[Create Note_7]] - `contains` [EXTRACTED]
 - [[List Notes_7]] - `contains` [EXTRACTED]
 - [[Search Notes_7]] - `contains` [EXTRACTED]
-- [[iCloud Services_8]] - `contains` [EXTRACTED]
+- [[iCloud Services_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_412
+#graphify/document #graphify/EXTRACTED #community/Community_381

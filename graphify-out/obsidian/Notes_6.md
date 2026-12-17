@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/video-frames/SKILL.md"
+source_file: "skills/openclaw/notion/SKILL.md"
 type: "document"
-community: "Video Frames (ffmpeg)"
-location: "L43"
+community: "Community 1210"
+location: "L167"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Video_Frames_ffmpeg
+  - community/Community_1210
 ---
 
 # Notes
 
 ## Connections
-- [[Video Frames (ffmpeg)]] - `contains` [EXTRACTED]
+- [[notion]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Video_Frames_ffmpeg
+#graphify/document #graphify/EXTRACTED #community/Community_1210

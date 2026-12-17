@@ -1,13 +1,13 @@
 ---
 source_file: ".agents/skills/i-observability/SKILL.md"
 type: "document"
-community: "Observability Skill"
+community: "Community 2376"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Observability_Skill
+  - community/Community_2376
 ---
 
 # Observability Skill
 
-#graphify/document #graphify/EXTRACTED #community/Observability_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_2376

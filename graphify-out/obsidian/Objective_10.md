@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-qa.md"
+source_file: ".opencode/agents/i-pr.md"
 type: "document"
-community: "Community 607"
-location: "L16"
+community: "Community 1133"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_607
+  - community/Community_1133
 ---
 
 # Objective
 
 ## Connections
-- [[Skill Quality Assurance (QA)_4]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_607
+#graphify/document #graphify/EXTRACTED #community/Community_1133

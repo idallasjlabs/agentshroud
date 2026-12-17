@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/trello/SKILL.md"
+source_file: "docs/architecture/PHASE3_REQUIREMENTS.md"
 type: "document"
-community: "Usage"
-location: "L78"
+community: "Community 476"
+location: "L364"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Usage
+  - community/Community_476
 ---
 
 # Notes
 
 ## Connections
-- [[Trello Skill]] - `contains` [EXTRACTED]
+- [[Phase 3 Requirements Working Chat Container]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Usage
+#graphify/document #graphify/EXTRACTED #community/Community_476

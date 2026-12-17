@@ -1,18 +1,18 @@
 ---
 source_file: "docker/README.md"
 type: "document"
-community: "AgentShroud Docker Configuration"
+community: "Community 654"
 location: "L516"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Docker_Configuration
+  - community/Community_654
 ---
 
 # Multi-Bot Shared Report Store (SCRUM-79)
 
 ## Connections
 - [[AgentShroud Docker Configuration]] - `contains` [EXTRACTED]
-- [[dockerREADME]] - `references` [EXTRACTED]
+- [[README_41]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration
+#graphify/document #graphify/EXTRACTED #community/Community_654

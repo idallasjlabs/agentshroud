@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/daily-memory-journal.txt"
 type: "concept"
-community: "OpenClaw Cron Jobs Reference & Recreation Guide"
+community: "Community 916"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/OpenClaw_Cron_Jobs_Reference__Recreation_Guide
+  - community/Community_916
 ---
 
 # Monthly Journal File (/opt/data/memories/journal-YYYY-MM.md)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Prompt Daily Memory Journal]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/OpenClaw_Cron_Jobs_Reference__Recreation_Guide
+#graphify/concept #graphify/EXTRACTED #community/Community_916

@@ -12,6 +12,6 @@ tags:
 # Not inventoried this run (failed-run gap, not "already latest")
 
 ## Connections
-- [[3b. Not updated this run — plan for the week_4]] - `contains` [EXTRACTED]
+- [[3b. Not updated this run — plan for the week_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_525

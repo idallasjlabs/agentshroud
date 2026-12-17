@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-ux.md"
+source_file: ".github/agents/i-ux.agent.md"
 type: "document"
-community: "Community 293"
-location: "L245"
+community: "Community 232"
+location: "L248"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_232
 ---
 
 # Nielsen's 10 Heuristics — GSDE&G Application
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill UX Expert (UX)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_293
+#graphify/document #graphify/EXTRACTED #community/Community_232

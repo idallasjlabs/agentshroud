@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-qa.md"
+source_file: "docker/config/hermes/skills/i-pr/SKILL.md"
 type: "document"
-community: "Community 627"
-location: "L15"
+community: "Community 1119"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_627
+  - community/Community_1119
 ---
 
 # Objective
 
 ## Connections
-- [[Skill Quality Assurance (QA)_6]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_627
+#graphify/document #graphify/EXTRACTED #community/Community_1119

@@ -1,49 +1,69 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "code"
-community: "NetworkValidator"
+community: "Community 278"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/Community_278
 ---
 
 # NetworkValidator
 
 ## Connections
-- [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_232]] - `calls` [EXTRACTED]
-- [[dot-__init__()_189]] - `method` [EXTRACTED]
-- [[dot-_parse_service_network_config()]] - `method` [EXTRACTED]
-- [[dot-_validate_container_runtime_config()]] - `method` [EXTRACTED]
-- [[dot-_validate_dns_configuration()]] - `method` [EXTRACTED]
-- [[dot-_validate_network_definitions()]] - `method` [EXTRACTED]
-- [[dot-_validate_network_modes()]] - `method` [EXTRACTED]
-- [[dot-_validate_port_exposure()]] - `method` [EXTRACTED]
-- [[dot-_validate_privileged_containers()]] - `method` [EXTRACTED]
-- [[dot-_validate_service_network_isolation()]] - `method` [EXTRACTED]
-- [[dot-get_security_report()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_23]] - `calls` [EXTRACTED]
-- [[dot-test_network_validator_init()]] - `calls` [EXTRACTED]
-- [[dot-test_validator_knows_the_two_real_networks()]] - `calls` [EXTRACTED]
-- [[dot-validate_docker_compose_config()]] - `method` [EXTRACTED]
-- [[dot-validate_runtime_configuration()]] - `method` [EXTRACTED]
+- [[.__init__()_32]] - `calls` [EXTRACTED]
+- [[.__init__()_61]] - `calls` [EXTRACTED]
+- [[.__init__()_117]] - `method` [EXTRACTED]
+- [[._parse_service_network_config()]] - `method` [EXTRACTED]
+- [[._validate_container_runtime_config()]] - `method` [EXTRACTED]
+- [[._validate_dns_configuration()]] - `method` [EXTRACTED]
+- [[._validate_network_definitions()]] - `method` [EXTRACTED]
+- [[._validate_network_modes()]] - `method` [EXTRACTED]
+- [[._validate_port_exposure()]] - `method` [EXTRACTED]
+- [[._validate_privileged_containers()]] - `method` [EXTRACTED]
+- [[._validate_service_network_isolation()]] - `method` [EXTRACTED]
+- [[.get_security_report()]] - `method` [EXTRACTED]
+- [[.setup_method()_16]] - `calls` [EXTRACTED]
+- [[.test_network_validator_init()]] - `calls` [EXTRACTED]
+- [[.test_validator_knows_the_two_real_networks()]] - `calls` [EXTRACTED]
+- [[.validate_docker_compose_config()]] - `method` [EXTRACTED]
+- [[.validate_runtime_configuration()]] - `method` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Any_18]] - `uses` [INFERRED]
+- [[Exception_2]] - `uses` [INFERRED]
+- [[LogSanitizer]] - `uses` [INFERRED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[Path_39]] - `uses` [INFERRED]
+- [[RBACManager]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
+- [[TestAuditTrail_1]] - `uses` [INFERRED]
+- [[TestAuth_1]] - `uses` [INFERRED]
 - [[TestContainerSecurity]] - `uses` [INFERRED]
+- [[TestContextGuard_1]] - `uses` [INFERRED]
+- [[TestCryptography]] - `uses` [INFERRED]
 - [[TestExpectedNetworksAllowlist]] - `uses` [INFERRED]
+- [[TestFileSandbox]] - `uses` [INFERRED]
+- [[TestGateScope]] - `uses` [INFERRED]
+- [[TestLoggingSecurity]] - `uses` [INFERRED]
 - [[TestNetworkSecurity]] - `uses` [INFERRED]
 - [[TestNetworkValidator]] - `uses` [INFERRED]
+- [[TestPIIDetection_1]] - `uses` [INFERRED]
+- [[TestPromptGuard]] - `uses` [INFERRED]
+- [[TestResourceProtection]] - `uses` [INFERRED]
+- [[TestSupplyChain_1]] - `uses` [INFERRED]
+- [[TestValidatorAPI]] - `uses` [INFERRED]
+- [[ToolTier]] - `uses` [INFERRED]
 - [[Validate container network isolation and security.]] - `rationale_for` [EXTRACTED]
-- [[WebProxy]] - `uses` [INFERRED]
-- [[lifespan()]] - `uses` [INFERRED]
+- [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[network_validator.py]] - `contains` [EXTRACTED]
 - [[test_network_validator.py]] - `imports` [EXTRACTED]
 - [[test_network_validator_gate.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[validate_network_security()]] - `calls` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports` [EXTRACTED]
+- [[validate_network_security()]] - `references` [EXTRACTED]
+- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/Community_278

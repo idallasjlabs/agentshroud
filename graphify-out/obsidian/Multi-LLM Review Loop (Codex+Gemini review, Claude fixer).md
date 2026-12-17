@@ -1,14 +1,14 @@
 ---
 source_file: "docker/config/hermes/skills/i-hdev/SKILL.md"
 type: "concept"
-community: "Multi-LLM Review Loop (Codex+Gemini review, Claude fixer)"
+community: "Community 2528"
 location: "Step 5 / Mode B Step 2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Multi-LLM_Review_Loop_CodexGemini_review_Claude_fixer
+  - community/Community_2528
 ---
 
 # Multi-LLM Review Loop (Codex+Gemini review, Claude fixer)
 
-#graphify/concept #graphify/EXTRACTED #community/Multi-LLM_Review_Loop_CodexGemini_review_Claude_fixer
+#graphify/concept #graphify/EXTRACTED #community/Community_2528

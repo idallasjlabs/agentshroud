@@ -1,20 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-hdev/SKILL.md"
+source_file: ".agents/skills/i-odev/SKILL.md"
 type: "document"
-community: "Mode A — Single task"
+community: "Community 114"
 location: "L354"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mode_A__Single_task
+  - community/Community_114
 ---
 
 # Mode B — Comprehensive review sweep
 
 ## Connections
-- [[Skill Hermes Dev Workflow (HDEV)_1]] - `contains` [EXTRACTED]
-- [[Step 1 — One branch + worktree for the whole sweep_2]] - `contains` [EXTRACTED]
-- [[Step 2 — Work through directories one at a time_2]] - `contains` [EXTRACTED]
-- [[Step 3 — After the last directory (or a natural stopping point)_2]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task
+#graphify/document #graphify/EXTRACTED #community/Community_114

@@ -1,37 +1,47 @@
 ---
 source_file: "gateway/security/oauth_security.py"
 type: "code"
-community: "OAuthSecurityValidator"
+community: "Community 278"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OAuthSecurityValidator
+  - community/Community_278
 ---
 
 # OAuthSecurityValidator
 
 ## Connections
-- [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_232]] - `calls` [EXTRACTED]
-- [[dot-__init__()_8]] - `method` [EXTRACTED]
-- [[dot-check_state_reuse()]] - `method` [EXTRACTED]
-- [[dot-create_consent_cookie()]] - `method` [EXTRACTED]
-- [[dot-record_state_used()]] - `method` [EXTRACTED]
-- [[dot-register_known_shared_ids()]] - `method` [EXTRACTED]
-- [[dot-test_cookie_custom_max_age_expires_sooner()]] - `calls` [INFERRED]
-- [[dot-test_http_rejected()]] - `calls` [INFERRED]
-- [[dot-validate_consent_cookie()]] - `method` [EXTRACTED]
-- [[dot-validate_redirect_uri()]] - `method` [EXTRACTED]
-- [[dot-validate_request()]] - `method` [EXTRACTED]
-- [[dot-verify_pkce()]] - `method` [EXTRACTED]
+- [[.__init__()_32]] - `calls` [EXTRACTED]
+- [[.__init__()_61]] - `calls` [EXTRACTED]
+- [[.__init__()_118]] - `method` [EXTRACTED]
+- [[.check_state_reuse()]] - `method` [EXTRACTED]
+- [[.create_consent_cookie()]] - `method` [EXTRACTED]
+- [[.record_state_used()]] - `method` [EXTRACTED]
+- [[.register_known_shared_ids()]] - `method` [EXTRACTED]
+- [[.test_cookie_custom_max_age_expires_sooner()]] - `calls` [EXTRACTED]
+- [[.test_http_rejected()]] - `calls` [EXTRACTED]
+- [[.validate_consent_cookie()]] - `method` [EXTRACTED]
+- [[.validate_redirect_uri()]] - `method` [EXTRACTED]
+- [[.validate_request()]] - `method` [EXTRACTED]
+- [[.verify_pkce()]] - `method` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Any_18]] - `uses` [INFERRED]
+- [[Exception_2]] - `uses` [INFERRED]
+- [[LogSanitizer]] - `uses` [INFERRED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[RBACManager]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
+- [[TestClientValidation]] - `uses` [INFERRED]
 - [[TestConsentCookieBinding]] - `uses` [INFERRED]
+- [[TestPKCE]] - `uses` [INFERRED]
 - [[TestRedirectURI]] - `uses` [INFERRED]
-- [[WebProxy]] - `uses` [INFERRED]
+- [[TestStateValidation]] - `uses` [INFERRED]
+- [[ToolTier]] - `uses` [INFERRED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[oauth_security.py]] - `contains` [EXTRACTED]
-- [[validator()]] - `uses` [INFERRED]
-- [[web_proxy.py_2]] - `imports` [EXTRACTED]
+- [[validator()]] - `calls` [EXTRACTED]
+- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator
+#graphify/code #graphify/EXTRACTED #community/Community_278

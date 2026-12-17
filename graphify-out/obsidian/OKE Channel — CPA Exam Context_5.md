@@ -1,18 +1,18 @@
 ---
-source_file: ".agents/agents/atlas.md"
+source_file: ".opencode/agents/atlas.md"
 type: "document"
-community: "Community 732"
-location: "L114"
+community: "Community 669"
+location: "L113"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_732
+  - community/Community_669
 ---
 
 # OKE Channel — CPA Exam Context
 
 ## Connections
-- [[Atlas — Curriculum Architect_8]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_6]] - `contains` [EXTRACTED]
 - [[CPA Curriculum Frontmatter Addition_5]] - `contains` [EXTRACTED]
 - [[Coverage Types_5]] - `contains` [EXTRACTED]
 - [[Episode Closing_5]] - `contains` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[Gleim Unit Mapping_5]] - `contains` [EXTRACTED]
 - [[Mandatory Acronym Expansion_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_732
+#graphify/document #graphify/EXTRACTED #community/Community_669

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-qa.md"
+source_file: "docker/config/hermes/skills/i-qa/SKILL.md"
 type: "document"
-community: "Community 628"
-location: "L15"
+community: "Community 609"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_628
+  - community/Community_609
 ---
 
 # Objective
 
 ## Connections
-- [[Skill Quality Assurance (QA)_7]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_628
+#graphify/document #graphify/EXTRACTED #community/Community_609

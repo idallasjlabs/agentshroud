@@ -1,26 +1,23 @@
 ---
-source_file: "docker/config/hermes/skills/i-atlas/SKILL.md"
+source_file: ".github/agents/i-atlas.agent.md"
 type: "document"
-community: "Community 424"
-location: "L112"
+community: "Community 645"
+location: "L117"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_424
+  - community/Community_645
 ---
 
 # OKE Channel — CPA Exam Context
 
 ## Connections
-- [[Atlas — Curriculum Architect_5]] - `contains` [EXTRACTED]
-- [[Atlas — Curriculum Architect (SKILL)]] - `references` [EXTRACTED]
+- [[Atlas — Curriculum Architect_4]] - `contains` [EXTRACTED]
 - [[CPA Curriculum Frontmatter Addition_3]] - `contains` [EXTRACTED]
 - [[Coverage Types_3]] - `contains` [EXTRACTED]
 - [[Episode Closing_3]] - `contains` [EXTRACTED]
 - [[Exam Weight Integration_3]] - `contains` [EXTRACTED]
-- [[Gleim CPA Review Study Unit Mapping]] - `references` [EXTRACTED]
-- [[Gleim CPA Review Study Unit Mapping_1]] - `implements` [EXTRACTED]
 - [[Gleim Unit Mapping_3]] - `contains` [EXTRACTED]
 - [[Mandatory Acronym Expansion_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_424
+#graphify/document #graphify/EXTRACTED #community/Community_645
