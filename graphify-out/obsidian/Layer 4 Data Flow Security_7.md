@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-sec/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-sec/SKILL.md"
 type: "document"
-community: "Community 992"
+community: "Community 883"
 location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_992
+  - community/Community_883
 ---
 
 # Layer 4: Data Flow Security
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Review Layers_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_992
+#graphify/document #graphify/EXTRACTED #community/Community_883

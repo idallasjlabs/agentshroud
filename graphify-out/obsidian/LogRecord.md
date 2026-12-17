@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "_DropInvalidHTTPRequestFilter"
+community: "Community 148"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_DropInvalidHTTPRequestFilter
+  - community/Community_148
 ---
 
 # LogRecord
 
 ## Connections
-- [[dot-filter()]] - `references` [EXTRACTED]
+- [[.filter()]] - `references` [EXTRACTED]
+- [[TokenRejected]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_DropInvalidHTTPRequestFilter
+#graphify/code #graphify/EXTRACTED #community/Community_148

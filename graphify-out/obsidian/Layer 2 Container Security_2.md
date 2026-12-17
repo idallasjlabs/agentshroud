@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-sec.md"
+source_file: ".cursor/agents/i-sec.md"
 type: "document"
-community: "Skill: Security Review (SEC)"
-location: "L30"
+community: "Community 878"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Security_Review_SEC
+  - community/Community_878
 ---
 
 # Layer 2: Container Security
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Review Layers_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/Community_878

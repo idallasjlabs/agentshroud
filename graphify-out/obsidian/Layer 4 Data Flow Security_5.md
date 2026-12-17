@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-sec.md"
 type: "document"
-community: "Community 1045"
+community: "Community 893"
 location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1045
+  - community/Community_893
 ---
 
 # Layer 4: Data Flow Security
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Review Layers_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1045
+#graphify/document #graphify/EXTRACTED #community/Community_893

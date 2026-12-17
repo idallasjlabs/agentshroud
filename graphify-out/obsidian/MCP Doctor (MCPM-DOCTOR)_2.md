@@ -1,21 +1,20 @@
 ---
-source_file: ".agents/skills/i-mcpm-doctor/README.md"
+source_file: "docker/config/openclaw/skills/i-mcpm-doctor/README.md"
 type: "document"
-community: ".agents/skills/i-cr/SKILL.md"
+community: "Community 1458"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/skills/i-cr/SKILLmd
+  - community/Community_1458
 ---
 
 # MCP Doctor (MCPM-DOCTOR)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-mcpm-doctorREADME]] - `contains` [EXTRACTED]
-- [[Purpose_193]] - `contains` [EXTRACTED]
-- [[Related Skills_132]] - `contains` [EXTRACTED]
-- [[Usage_145]] - `contains` [EXTRACTED]
+- [[Purpose_92]] - `contains` [EXTRACTED]
+- [[README_97]] - `contains` [EXTRACTED]
+- [[Related Skills_115]] - `contains` [EXTRACTED]
+- [[Usage_118]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_1458

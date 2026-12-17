@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "LLMProxy.proxy_messages (non-streaming)"
+community: "Community 271"
 location: "L1202-L1590"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LLMProxyproxy_messages_non-streaming
+  - community/Community_271
 ---
 
 # LLMProxy.proxy_messages_streaming
@@ -26,8 +26,5 @@ tags:
 - [[LLMProxy.proxy_messages (non-streaming)]] - `semantically_similar_to` [EXTRACTED]
 - [[LOCAL_MODEL_ROUTES]] - `references` [EXTRACTED]
 - [[_LOCAL_BACKEND_HINTS]] - `references` [EXTRACTED]
-- [[_run_stream()]] - `calls` [EXTRACTED]
-- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - `calls` [EXTRACTED]
-- [[test_streaming_connect_failure_keeps_in_stream_error_frame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LLMProxyproxy_messages_non-streaming
+#graphify/code #graphify/EXTRACTED #community/Community_271

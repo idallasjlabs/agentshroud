@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sav.agent.md"
+source_file: ".opencode/agents/sav.md"
 type: "document"
-community: "Community 326"
-location: "L21"
+community: "Community 247"
+location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_326
+  - community/Community_247
 ---
 
 # Linking
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OBSIDIAN VAULT RULES (Follow These Exactly)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_326
+#graphify/document #graphify/EXTRACTED #community/Community_247

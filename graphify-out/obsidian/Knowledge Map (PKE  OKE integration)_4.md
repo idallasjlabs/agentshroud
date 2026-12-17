@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mm/SKILL.md"
+source_file: ".omp/agents/i-mm.md"
 type: "document"
-community: "Community 382"
-location: "L214"
+community: "Community 341"
+location: "L216"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_382
+  - community/Community_341
 ---
 
 # Knowledge Map (PKE / OKE integration)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Use Case Patterns_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_382
+#graphify/document #graphify/EXTRACTED #community/Community_341

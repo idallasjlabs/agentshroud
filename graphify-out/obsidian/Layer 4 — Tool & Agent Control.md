@@ -1,17 +1,17 @@
 ---
 source_file: "SECURITY.md"
 type: "document"
-community: "Security Architecture"
+community: "Community 913"
 location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/Community_913
 ---
 
 # Layer 4 — Tool & Agent Control
 
 ## Connections
-- [[Security Architecture_11]] - `contains` [EXTRACTED]
+- [[Security Architecture_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/Community_913

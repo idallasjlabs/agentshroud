@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/browser.md"
+source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 327"
-location: "L268"
+community: "Community 118"
+location: "L341"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_327
+  - community/Community_118
 ---
 
 # Limitations
 
 ## Connections
-- [[Browser — Secure Browser Automation_9]] - `contains` [EXTRACTED]
+- [[SecureBrowser Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_327
+#graphify/document #graphify/EXTRACTED #community/Community_118

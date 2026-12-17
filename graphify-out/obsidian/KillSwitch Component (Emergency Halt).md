@@ -1,16 +1,16 @@
 ---
 source_file: "dashboard/README.md"
 type: "concept"
-community: "dashboard/README.md"
+community: "Community 1235"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/dashboard/READMEmd
+  - community/Community_1235
 ---
 
 # KillSwitch Component (Emergency Halt)
 
 ## Connections
-- [[dashboardREADME]] - `references` [EXTRACTED]
+- [[README_40]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/dashboard/READMEmd
+#graphify/concept #graphify/EXTRACTED #community/Community_1235

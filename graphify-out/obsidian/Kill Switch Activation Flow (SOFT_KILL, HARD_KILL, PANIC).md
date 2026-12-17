@@ -1,11 +1,11 @@
 ---
 source_file: "docs/flows/sequence-diagrams.md"
 type: "concept"
-community: "AgentShroud Sequence Diagrams (doc)"
+community: "Community 1553"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_Sequence_Diagrams_doc
+  - community/Community_1553
 ---
 
 # Kill Switch Activation Flow (SOFT_KILL, HARD_KILL, PANIC)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Sequence Diagrams (doc)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Sequence_Diagrams_doc
+#graphify/concept #graphify/EXTRACTED #community/Community_1553

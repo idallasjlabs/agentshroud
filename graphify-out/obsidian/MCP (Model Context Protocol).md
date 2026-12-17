@@ -1,13 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "MCP (Model Context Protocol)"
+community: "Community 2603"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MCP_Model_Context_Protocol
+  - community/Community_2603
 ---
 
 # MCP (Model Context Protocol)
 
-#graphify/concept #graphify/EXTRACTED #community/MCP_Model_Context_Protocol
+#graphify/concept #graphify/EXTRACTED #community/Community_2603

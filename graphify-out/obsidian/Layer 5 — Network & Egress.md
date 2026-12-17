@@ -1,17 +1,17 @@
 ---
 source_file: "SECURITY.md"
 type: "document"
-community: "Security Architecture"
+community: "Community 913"
 location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/Community_913
 ---
 
 # Layer 5 — Network & Egress
 
 ## Connections
-- [[Security Architecture_11]] - `contains` [EXTRACTED]
+- [[Security Architecture_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/Community_913

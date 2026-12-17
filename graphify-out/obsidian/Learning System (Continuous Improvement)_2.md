@@ -12,7 +12,7 @@ tags:
 # Learning System (Continuous Improvement)
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_1]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_7]] - `contains` [EXTRACTED]
 - [[Confidence Scoring_2]] - `contains` [EXTRACTED]
 - [[Knowledge Base Schema_2]] - `contains` [EXTRACTED]
 - [[Pattern Matching for New Incidents_2]] - `contains` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "branding/INDEX.md"
+source_file: "branding/QUICK-REFERENCE.md"
 type: "document"
-community: "🎨 Quick Access"
-location: "L67"
+community: "Community 782"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_Quick_Access
+  - community/Community_782
 ---
 
 # Logo Files
 
 ## Connections
-- [[🎨 Quick Access]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Quick Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_Quick_Access
+#graphify/document #graphify/EXTRACTED #community/Community_782
