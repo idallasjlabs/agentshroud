@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/popup.js"
 type: "code"
-community: "background.js"
+community: "Community 605"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/backgroundjs
+  - community/Community_605
 ---
 
 # popup.js
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[background.js]] - `references` [EXTRACTED]
 - [[popup.html (toolbar popup UI)]] - `references` [EXTRACTED]
-- [[send()_3]] - `contains` [EXTRACTED]
+- [[send()]] - `contains` [EXTRACTED]
 - [[setStatus()]] - `contains` [EXTRACTED]
 - [[statusEl]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/backgroundjs
+#graphify/code #graphify/EXTRACTED #community/Community_605

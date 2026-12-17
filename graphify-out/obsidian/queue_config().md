@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "ApprovalRequest"
+community: "Community 95"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_95
 ---
 
 # queue_config()
 
 ## Connections
-- [[ApprovalQueueConfig]] - `uses` [INFERRED]
+- [[ApprovalQueueConfig_2]] - `calls` [EXTRACTED]
 - [[Create approval queue configuration for testing]] - `rationale_for` [EXTRACTED]
-- [[fixture_52]] - `references` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/Community_95

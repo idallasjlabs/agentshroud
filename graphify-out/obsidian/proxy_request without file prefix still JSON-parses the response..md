@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 856"
 location: "L8805"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_856
 ---
 
 # proxy_request without file/ prefix still JSON-parses the response.
 
 ## Connections
-- [[dot-test_proxy_request_api_path_still_json_parsed()]] - `rationale_for` [EXTRACTED]
+- [[.test_proxy_request_api_path_still_json_parsed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_856

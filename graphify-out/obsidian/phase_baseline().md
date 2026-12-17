@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "sunday-upgrade-apply.sh"
+community: "Community 77"
 location: "L621"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-upgrade-applysh
+  - community/Community_77
 ---
 
 # phase_baseline()
@@ -18,14 +18,12 @@ tags:
 - [[_attempt_rollback()]] - `shares_data_with` [EXTRACTED]
 - [[_mutating()]] - `calls` [EXTRACTED]
 - [[asb up fullhermes]] - `references` [EXTRACTED]
-- [[die()_3]] - `calls` [EXTRACTED]
-- [[err()_2]] - `calls` [EXTRACTED]
-- [[log()_11]] - `calls` [EXTRACTED]
+- [[die()_2]] - `calls` [EXTRACTED]
+- [[err()_1]] - `calls` [EXTRACTED]
+- [[log()_9]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply main sequence]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
 - [[sunday-upgrade-apply.sh script]] - `calls` [EXTRACTED]
-- [[sunday_anchor_action()]] - `calls` [EXTRACTED]
-- [[sunday_prune_rollback_anchors()]] - `calls` [EXTRACTED]
-- [[warn()_6]] - `calls` [EXTRACTED]
+- [[warn()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh
+#graphify/code #graphify/EXTRACTED #community/Community_77

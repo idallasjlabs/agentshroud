@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "code"
-community: "GroupApprovalRouter"
+community: "Community 348"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupApprovalRouter
+  - community/Community_348
 ---
 
 # router()
 
 ## Connections
-- [[GroupApprovalRouter]] - `uses` [INFERRED]
+- [[GroupApprovalRouter]] - `calls` [EXTRACTED]
 - [[GroupApprovalRouter wired with a mock Telegram send function.]] - `rationale_for` [EXTRACTED]
-- [[fixture_78]] - `references` [EXTRACTED]
 - [[test_group_approval_routing.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter
+#graphify/code #graphify/EXTRACTED #community/Community_348

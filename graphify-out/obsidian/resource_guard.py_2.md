@@ -1,25 +1,25 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/resource_guard.py.md"
 type: "document"
-community: "Function Details"
+community: "Community 617"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_617
 ---
 
 # resource_guard.py
 
 ## Connections
-- [[Configuration  Environment Variables_10]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_27]] - `contains` [EXTRACTED]
 - [[Default Limits]] - `contains` [EXTRACTED]
-- [[Function Details_15]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_16]] - `contains` [EXTRACTED]
-- [[Purpose_136]] - `contains` [EXTRACTED]
-- [[Related_20]] - `contains` [EXTRACTED]
-- [[Responsibilities_20]] - `contains` [EXTRACTED]
-- [[Threat Model_9]] - `contains` [EXTRACTED]
+- [[Function Details_46]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_49]] - `contains` [EXTRACTED]
+- [[Purpose_167]] - `contains` [EXTRACTED]
+- [[Related_53]] - `contains` [EXTRACTED]
+- [[Responsibilities_51]] - `contains` [EXTRACTED]
+- [[Threat Model_22]] - `contains` [EXTRACTED]
 - [[resource_guard.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_617

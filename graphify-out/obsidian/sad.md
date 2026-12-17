@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/sad.md"
 type: "document"
-community: "Community 1277"
+community: "Community 724"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1277
+  - community/Community_724
 ---
 
 # sad.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1277
+#graphify/document #graphify/EXTRACTED #community/Community_724

@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/oracle/SKILL.md"
 type: "document"
-community: "oracle — best use"
+community: "Community 1019"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/oracle__best_use
+  - community/Community_1019
 ---
 
 # oracle — best use
@@ -18,9 +18,9 @@ tags:
 - [[Golden path]] - `contains` [EXTRACTED]
 - [[Main use case (browser, GPT‑5.2 Pro)]] - `contains` [EXTRACTED]
 - [[Prompt template (high signal)]] - `contains` [EXTRACTED]
-- [[Safety]] - `contains` [EXTRACTED]
+- [[SKILL_233]] - `contains` [EXTRACTED]
+- [[Safety_8]] - `contains` [EXTRACTED]
 - [[Sessions + slugs]] - `contains` [EXTRACTED]
-- [[openclaworacleSKILL]] - `contains` [EXTRACTED]
 - [[“Exhaustive prompt” restoration pattern]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/oracle__best_use
+#graphify/document #graphify/EXTRACTED #community/Community_1019

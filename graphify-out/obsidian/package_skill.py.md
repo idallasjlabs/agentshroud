@@ -1,22 +1,18 @@
 ---
 source_file: "skills/openclaw/skill-creator/scripts/package_skill.py"
 type: "code"
-community: "package_skill"
+community: "Community 632"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/package_skill
+  - community/Community_632
 ---
 
 # package_skill.py
 
 ## Connections
-- [[Skill Packager - Creates a distributable .skill file of a skill folder Usage…]] - `rationale_for` [EXTRACTED]
-- [[main()_33]] - `contains` [EXTRACTED]
+- [[main()_36]] - `contains` [EXTRACTED]
 - [[package_skill()]] - `contains` [EXTRACTED]
-- [[quick_validate.py]] - `imports_from` [EXTRACTED]
-- [[test_package_skill.py]] - `imports_from` [EXTRACTED]
-- [[validate_skill()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/package_skill
+#graphify/code #graphify/EXTRACTED #community/Community_632

@@ -1,21 +1,17 @@
 ---
-source_file: "opencode.json"
-type: "code"
-community: "mcp"
-location: "L32"
+source_file: "browser-extension/README.md"
+type: "document"
+community: "Community 783"
+location: "L42"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/mcp
+  - community/Community_783
 ---
 
-# safari
+# Safari
 
 ## Connections
-- [[command_4]] - `contains` [EXTRACTED]
-- [[enabled_4]] - `contains` [EXTRACTED]
-- [[environment]] - `contains` [EXTRACTED]
-- [[mcp]] - `contains` [EXTRACTED]
-- [[type_9]] - `contains` [EXTRACTED]
+- [[Structure]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp
+#graphify/document #graphify/EXTRACTED #community/Community_783

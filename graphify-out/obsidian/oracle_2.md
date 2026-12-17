@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/oracle.md"
 type: "document"
-community: "Community 1997"
+community: "Community 1216"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1997
+  - community/Community_1216
 ---
 
 # oracle.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Oracle — Feedback Analyst_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1997
+#graphify/document #graphify/EXTRACTED #community/Community_1216

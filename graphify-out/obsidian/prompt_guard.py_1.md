@@ -1,18 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/prompt_guard.py.md"
 type: "document"
-community: "prompt_guard.py"
+community: "Community 679"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/Community_679
 ---
 
 # prompt_guard.py.md
 
 ## Connections
-- [[Data Flow]] - `references` [EXTRACTED]
 - [[prompt_guard.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/document #graphify/EXTRACTED #community/Community_679

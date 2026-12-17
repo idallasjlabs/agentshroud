@@ -1,27 +1,26 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "FalcoAlertWatcher"
+community: "Community 580"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/Community_580
 ---
 
 # read_alerts()
 
 ## Connections
-- [[dot-test_read_alerts_missing_dir()]] - `calls` [EXTRACTED]
-- [[Any_63]] - `references` [EXTRACTED]
-- [[Path_57]] - `references` [EXTRACTED]
-- [[Read Falco alerts from the alert directory. Args alert_dir Directory…]] - `rationale_for` [EXTRACTED]
-- [[datetime_8]] - `references` [EXTRACTED]
-- [[falco_alerts()]] - `calls` [EXTRACTED]
+- [[.test_read_alerts_missing_dir()]] - `calls` [EXTRACTED]
+- [[Any_48]] - `references` [EXTRACTED]
+- [[Path_13]] - `references` [EXTRACTED]
+- [[Read Falco alerts from the alert directory.      Args         alert_dir Direct]] - `rationale_for` [EXTRACTED]
+- [[datetime_4]] - `references` [EXTRACTED]
 - [[falco_monitor.py]] - `contains` [EXTRACTED]
 - [[is_agentshroud_rule()]] - `calls` [EXTRACTED]
 - [[parse_alert()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `imports` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/Community_580

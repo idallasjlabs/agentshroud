@@ -1,17 +1,21 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/browse.js"
+source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "hermes/skills/i-browser/browse.js"
-location: "L8"
+community: "Community 1662"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes/skills/i-browser/browsejs
+  - community/Community_1662
 ---
 
-# path
+# Path
 
 ## Connections
-- [[hermesskillsi-browserbrowse.js]] - `contains` [EXTRACTED]
+- [[.from_file()]] - `references` [EXTRACTED]
+- [[.from_source()]] - `references` [EXTRACTED]
+- [[deploy_manifest()]] - `references` [EXTRACTED]
+- [[plan_deploy()]] - `references` [EXTRACTED]
+- [[validate_manifest()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-browser/browsejs
+#graphify/code #graphify/EXTRACTED #community/Community_1662

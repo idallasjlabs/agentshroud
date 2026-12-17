@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_multibot.py"
+source_file: "scripts/canary-deploy.sh"
 type: "code"
-community: "TestMultiBotContextvarRouting"
-location: "L302"
+community: "Community 1527"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultiBotContextvarRouting
+  - community/Community_1527
 ---
 
 # run()
 
 ## Connections
-- [[dot-test_proxy_request_contextvar_visible_inside_impl()]] - `contains` [EXTRACTED]
-- [[impl_capture()]] - `indirect_call` [INFERRED]
+- [[canary-deploy.sh]] - `defines` [EXTRACTED]
+- [[canary-deploy.sh script]] - `calls` [EXTRACTED]
+- [[deploy_ref()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiBotContextvarRouting
+#graphify/code #graphify/EXTRACTED #community/Community_1527

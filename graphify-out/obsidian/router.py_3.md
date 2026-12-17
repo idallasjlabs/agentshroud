@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
 type: "document"
-community: "Community 705"
+community: "Community 809"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_705
+  - community/Community_809
 ---
 
 # router.py
@@ -23,4 +23,4 @@ tags:
 - [[Responsibilities_5]] - `contains` [EXTRACTED]
 - [[router.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_705
+#graphify/document #graphify/EXTRACTED #community/Community_809

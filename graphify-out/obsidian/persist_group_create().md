@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "Role"
+community: "Community 31"
 location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Role
+  - community/Community_31
 ---
 
 # persist_group_create()
@@ -17,6 +17,6 @@ tags:
 - [[_save_overrides()]] - `calls` [EXTRACTED]
 - [[create_group()]] - `calls` [EXTRACTED]
 - [[group_config.py]] - `contains` [EXTRACTED]
-- [[socrouter.py]] - `imports` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Role
+#graphify/code #graphify/EXTRACTED #community/Community_31

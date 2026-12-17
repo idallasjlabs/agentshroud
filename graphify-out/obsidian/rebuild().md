@@ -1,23 +1,21 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "api.py"
+community: "Community 22"
 location: "L511"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Community_22
 ---
 
 # rebuild()
 
 ## Connections
-- [[dot-from_env()_1]] - `calls` [EXTRACTED]
+- [[HTTPException]] - `calls` [INFERRED]
 - [[Rebuild containers with latest images.]] - `rationale_for` [EXTRACTED]
-- [[RuntimeConfig]] - `uses` [INFERRED]
 - [[_get_engine()]] - `calls` [EXTRACTED]
-- [[api.py_2]] - `contains` [EXTRACTED]
+- [[api.py]] - `contains` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
-- [[post_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/Community_22

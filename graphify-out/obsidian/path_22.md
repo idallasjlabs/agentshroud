@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/browse.js"
+source_file: "gateway/security/wazuh_client.py"
 type: "code"
-community: "browser/browse.js"
-location: "L8"
+community: "Community 580"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser/browsejs
+  - community/Community_580
 ---
 
-# path
+# Path
 
 ## Connections
-- [[browserbrowse.js]] - `contains` [EXTRACTED]
+- [[read_alerts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser/browsejs
+#graphify/code #graphify/EXTRACTED #community/Community_580

@@ -1,24 +1,25 @@
 ---
-source_file: "docker/config/hermes/workspace/jira_weekly_review.py"
+source_file: "gateway/tests/test_colima_firewall_route.py"
 type: "code"
-community: "jira_weekly_review.py"
-location: "L281"
+community: "Community 926"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/jira_weekly_reviewpy
+  - community/Community_926
 ---
 
 # run()
 
 ## Connections
-- [[Fetch creds, build summary, post the comment. Returns a process exit code.]] - `rationale_for` [EXTRACTED]
-- [[build_comment_payload()_1]] - `calls` [EXTRACTED]
-- [[build_weekly_summary()]] - `calls` [EXTRACTED]
-- [[extract_scrum_items()]] - `calls` [EXTRACTED]
-- [[fetch_op_secret()_1]] - `calls` [EXTRACTED]
-- [[jira_weekly_review.py]] - `contains` [EXTRACTED]
-- [[post_comment()]] - `calls` [EXTRACTED]
-- [[resolve_cloud_id()_1]] - `calls` [EXTRACTED]
+- [[test_colima_firewall_route.py]] - `contains` [EXTRACTED]
+- [[test_healthy_vm_is_left_alone()]] - `calls` [EXTRACTED]
+- [[test_one_failed_request_does_not_move_the_route()]] - `calls` [EXTRACTED]
+- [[test_probe_route_is_removed_when_col0_does_not_work()]] - `calls` [EXTRACTED]
+- [[test_probes_col0_even_without_a_default_route_on_it()]] - `calls` [EXTRACTED]
+- [[test_recovers_from_stray_col0_route()]] - `calls` [EXTRACTED]
+- [[test_switches_to_col0_when_only_col0_works()]] - `calls` [EXTRACTED]
+- [[test_total_outage_changes_nothing_and_says_so()]] - `calls` [EXTRACTED]
+- [[test_vm_without_col0_keeps_its_route()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/jira_weekly_reviewpy
+#graphify/code #graphify/EXTRACTED #community/Community_926

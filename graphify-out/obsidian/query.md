@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/graphify/references/query.md"
 type: "document"
-community: "Community 335"
+community: "Community 419"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_335
+  - community/Community_419
 ---
 
 # query.md
@@ -18,4 +18,4 @@ tags:
 - [[graphify reference incremental update and cluster-only]] - `contains` [EXTRACTED]
 - [[graphify reference query, path, explain]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_335
+#graphify/document #graphify/EXTRACTED #community/Community_419

@@ -1,18 +1,18 @@
 ---
-source_file: "docker/tests/test-get-credential.sh"
+source_file: "tests/startup_smoke/test_sunday_prompt_unattended.sh"
 type: "code"
-community: "test-get-credential.sh"
-location: "L13"
+community: "Community 1542"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test-get-credentialsh
+  - community/Community_1542
 ---
 
 # pass()
 
 ## Connections
-- [[test-get-credential.sh]] - `defines` [EXTRACTED]
-- [[test-get-credential.sh script]] - `calls` [EXTRACTED]
+- [[test_sunday_prompt_unattended.sh]] - `defines` [EXTRACTED]
+- [[test_sunday_prompt_unattended.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test-get-credentialsh
+#graphify/code #graphify/EXTRACTED #community/Community_1542

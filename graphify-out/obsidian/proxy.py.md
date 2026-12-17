@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "code"
-community: "test_security_integration.py"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/Community_60
 ---
 
 # proxy.py
@@ -16,13 +16,9 @@ tags:
 - [[SSHProxy]] - `contains` [EXTRACTED]
 - [[SSHResult]] - `contains` [EXTRACTED]
 - [[SSHWriteResult]] - `contains` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
+- [[__init__.py_13]] - `re_exports` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[ssh_config.py_2]] - `imports_from` [EXTRACTED]
-- [[ssh_proxy__init__.py]] - `re_exports` [EXTRACTED]
+- [[main.py_2]] - `imports_from` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `imports_from` [EXTRACTED]
-- [[test_ssh_proxy.py]] - `imports_from` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_60
