@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-oracle.agent.md"
+source_file: ".cursor/agents/i-crpr.md"
 type: "document"
-community: "Oracle — Feedback Analyst"
-location: "L13"
+community: "Community 736"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Oracle__Feedback_Analyst
+  - community/Community_736
 ---
 
 # Role
 
 ## Connections
-- [[Oracle — Feedback Analyst_5]] - `contains` [EXTRACTED]
+- [[Skill Create PR with Pre-Flight Audit (CRPR)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst
+#graphify/document #graphify/EXTRACTED #community/Community_736

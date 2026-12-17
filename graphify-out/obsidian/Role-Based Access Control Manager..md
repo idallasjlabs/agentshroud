@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "rationale"
-community: "Role"
+community: "Community 301"
 location: "L62"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Role
+  - community/Community_301
 ---
 
 # Role-Based Access Control Manager.
 
 ## Connections
-- [[RBACManager]] - `rationale_for` [EXTRACTED]
+- [[RBACManager_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Role
+#graphify/rationale #graphify/EXTRACTED #community/Community_301

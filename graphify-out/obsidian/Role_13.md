@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/athena.md"
+source_file: ".agents/agents/i-data.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
+community: "Community 1039"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1039
 ---
 
 # Role
 
 ## Connections
-- [[Athena — Knowledge Distiller_2]] - `contains` [EXTRACTED]
+- [[Skill Data Validation (DATA-VAL)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1039

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-mm.md"
+source_file: ".omp/agents/i-ux.md"
 type: "document"
-community: "Community 372"
-location: "L10"
+community: "Community 244"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_372
+  - community/Community_244
 ---
 
 # Role
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_3]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_372
+#graphify/document #graphify/EXTRACTED #community/Community_244

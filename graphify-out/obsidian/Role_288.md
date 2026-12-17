@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/atlas.md"
+source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 737"
-location: "L10"
+community: "Community 363"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_737
+  - community/Community_363
 ---
 
 # Role
 
 ## Connections
-- [[Atlas — Curriculum Architect_10]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_737
+#graphify/document #graphify/EXTRACTED #community/Community_363

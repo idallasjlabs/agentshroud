@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/oracle.md"
+source_file: ".cursor/agents/athena.md"
 type: "document"
-community: "Oracle — Feedback Analyst"
+community: "Community 941"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Oracle__Feedback_Analyst
+  - community/Community_941
 ---
 
 # Role
 
 ## Connections
-- [[Oracle — Feedback Analyst_2]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst
+#graphify/document #graphify/EXTRACTED #community/Community_941

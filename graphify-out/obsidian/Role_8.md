@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-sec.md"
+source_file: ".agents/agents/i-ab.md"
 type: "document"
-community: "Skill: Security Review (SEC)"
-location: "L9"
+community: "Community 722"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Security_Review_SEC
+  - community/Community_722
 ---
 
 # Role
 
 ## Connections
-- [[Skill Security Review (SEC)_2]] - `contains` [EXTRACTED]
+- [[Skill Audit Branch (AB) — Merge Regression Detection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/Community_722

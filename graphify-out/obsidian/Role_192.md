@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-ui.md"
+source_file: ".opencode/agents/i-cr.md"
 type: "document"
-community: "Community 408"
-location: "L9"
+community: "Community 1326"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_408
+  - community/Community_1326
 ---
 
 # Role
 
 ## Connections
-- [[Skill UI Expert (UI)_6]] - `contains` [EXTRACTED]
+- [[Skill Code Review (CR)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_408
+#graphify/document #graphify/EXTRACTED #community/Community_1326

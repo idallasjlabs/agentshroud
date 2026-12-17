@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-ux.md"
+source_file: ".omp/agents/i-hdev.md"
 type: "document"
-community: "Community 304"
+community: "Community 407"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_304
+  - community/Community_407
 ---
 
 # Role
 
 ## Connections
-- [[Skill UX Expert (UX)_6]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_304
+#graphify/document #graphify/EXTRACTED #community/Community_407

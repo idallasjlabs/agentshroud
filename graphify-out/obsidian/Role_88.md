@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/oracle.md"
+source_file: ".cursor/agents/i-hdev.md"
 type: "document"
-community: "Oracle — Feedback Analyst"
-location: "L9"
+community: "Community 400"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Oracle__Feedback_Analyst
+  - community/Community_400
 ---
 
 # Role
 
 ## Connections
-- [[Oracle — Feedback Analyst_6]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst
+#graphify/document #graphify/EXTRACTED #community/Community_400

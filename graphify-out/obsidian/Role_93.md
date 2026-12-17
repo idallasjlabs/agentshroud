@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-cr.md"
+source_file: ".cursor/agents/i-mm.md"
 type: "document"
-community: "Skill: Code Review (CR)"
-location: "L12"
+community: "Community 323"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Code_Review_CR
+  - community/Community_323
 ---
 
 # Role
 
 ## Connections
-- [[Skill Code Review (CR)_1]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Code_Review_CR
+#graphify/document #graphify/EXTRACTED #community/Community_323

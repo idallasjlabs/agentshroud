@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/updating.md"
 type: "document"
-community: "Updating AgentShroud"
+community: "Community 956"
 location: "L57"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Updating_AgentShroud
+  - community/Community_956
 ---
 
 # Rollback Procedure
@@ -16,4 +16,4 @@ tags:
 - [[With Git]] - `contains` [EXTRACTED]
 - [[Without Git]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Updating_AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_956

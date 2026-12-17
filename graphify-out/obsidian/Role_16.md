@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-athena.agent.md"
+source_file: ".agents/agents/i-mcpm-auth-reset.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L13"
+community: "Community 203"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_203
 ---
 
 # Role
 
 ## Connections
-- [[Athena — Knowledge Distiller_5]] - `contains` [EXTRACTED]
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_203

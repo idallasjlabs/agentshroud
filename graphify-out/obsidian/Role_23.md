@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/daedalus.md"
+source_file: ".agents/agents/i-pm.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
+community: "Community 539"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_539
 ---
 
 # Role
 
 ## Connections
-- [[Daedalus — Concept Illustrator_2]] - `contains` [EXTRACTED]
+- [[Skill Project Management (PM)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_539

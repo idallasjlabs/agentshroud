@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-hdev.md"
+source_file: ".omp/agents/i-hdev.md"
 type: "document"
-community: "Community 477"
-location: "L107"
+community: "Community 407"
+location: "L106"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_477
+  - community/Community_407
 ---
 
 # Reviewers and fixer available to you
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Hermes Dev Workflow (HDEV)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_477
+#graphify/document #graphify/EXTRACTED #community/Community_407

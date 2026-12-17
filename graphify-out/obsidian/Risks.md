@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/sf.md"
 type: "document"
-community: "Community 975"
+community: "Community 869"
 location: "L135"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_975
+  - community/Community_869
 ---
 
 # Risks
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Salesforce CLI (`sf`) Agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_975
+#graphify/document #graphify/EXTRACTED #community/Community_869

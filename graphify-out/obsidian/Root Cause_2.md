@@ -1,17 +1,17 @@
 ---
-source_file: ".github/ISSUE_TEMPLATE/postmortem.md"
+source_file: "docs/planning/redteam/00-information-disclosure.md"
 type: "document"
-community: "postmortem.md"
-location: "L25"
+community: "Community 1123"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/postmortemmd
+  - community/Community_1123
 ---
 
 # Root Cause
 
 ## Connections
-- [[postmortem]] - `contains` [EXTRACTED]
+- [[Add information filtering to prevent agent self-disclosure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/postmortemmd
+#graphify/document #graphify/EXTRACTED #community/Community_1123

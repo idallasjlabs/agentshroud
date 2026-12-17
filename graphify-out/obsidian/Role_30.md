@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-mcpm.md"
+source_file: ".agents/agents/i-tdd.md"
 type: "document"
-community: "Available MCP Servers"
-location: "L10"
+community: "Community 868"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Community_868
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)]] - `contains` [EXTRACTED]
+- [[Skill Test-Driven Development (TDD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Community_868

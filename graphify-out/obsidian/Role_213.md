@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-apollo/SKILL.md"
+source_file: ".opencode/agents/i-tw.md"
 type: "document"
-community: "Community 920"
-location: "L8"
+community: "Community 365"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_920
+  - community/Community_365
 ---
 
 # Role
 
 ## Connections
-- [[Apollo — Audio Systems Producer_10]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_920
+#graphify/document #graphify/EXTRACTED #community/Community_365

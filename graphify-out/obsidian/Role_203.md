@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
+source_file: ".opencode/agents/i-pca.md"
 type: "document"
-community: "Community 425"
-location: "L7"
+community: "Community 709"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_425
+  - community/Community_709
 ---
 
 # Role
 
 ## Connections
-- [[Skill Technical Writer (TW)_4]] - `contains` [EXTRACTED]
+- [[Skill Pre-Change Analysis (PCA)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_425
+#graphify/document #graphify/EXTRACTED #community/Community_709

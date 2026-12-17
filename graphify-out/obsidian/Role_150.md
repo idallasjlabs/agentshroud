@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-production/SKILL.md"
+source_file: ".omp/agents/atlas.md"
 type: "document"
-community: "Community 742"
-location: "L7"
+community: "Community 665"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_742
+  - community/Community_665
 ---
 
 # Role
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_3]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_742
+#graphify/document #graphify/EXTRACTED #community/Community_665

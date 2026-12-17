@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-session-prompt.md"
+source_file: ".agents/agents/i-bs.md"
 type: "document"
-community: "Workflow: Survey → Draft → Inject → Confirm"
-location: "L9"
+community: "Community 530"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workflow_Survey__Draft__Inject__Confirm
+  - community/Community_530
 ---
 
 # Role
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_2]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm
+#graphify/document #graphify/EXTRACTED #community/Community_530

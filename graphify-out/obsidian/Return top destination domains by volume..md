@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "._check_impl"
+community: "Community 5"
 location: "L639"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_check_impl
+  - community/Community_5
 ---
 
 # Return top destination domains by volume.
 
 ## Connections
-- [[dot-get_top_destinations()]] - `rationale_for` [EXTRACTED]
+- [[.get_top_destinations()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_check_impl
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-cicd.agent.md"
+source_file: ".cursor/agents/i-qa.md"
 type: "document"
-community: "Skill: CI/CD Pipeline Advisor (CICD)"
-location: "L13"
+community: "Community 498"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_CI/CD_Pipeline_Advisor_CICD
+  - community/Community_498
 ---
 
 # Role
 
 ## Connections
-- [[Skill CICD Pipeline Advisor (CICD)_4]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_CI/CD_Pipeline_Advisor_CICD
+#graphify/document #graphify/EXTRACTED #community/Community_498

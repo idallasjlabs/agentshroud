@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_benchmark_regression.py"
 type: "rationale"
-community: "Community 156"
+community: "Community 259"
 location: "L53"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_259
 ---
 
 # Return mean/p50/p99 of per-iteration latencies (milliseconds).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[summarize_ms()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_156
+#graphify/rationale #graphify/EXTRACTED #community/Community_259

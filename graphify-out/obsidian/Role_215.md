@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-hdev.agent.md"
+source_file: ".opencode/agents/i-ux.md"
 type: "document"
-community: "Community 493"
-location: "L13"
+community: "Community 246"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_493
+  - community/Community_246
 ---
 
 # Role
 
 ## Connections
-- [[Skill Hermes Dev Workflow (HDEV)_5]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_493
+#graphify/document #graphify/EXTRACTED #community/Community_246

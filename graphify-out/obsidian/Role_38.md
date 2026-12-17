@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mcpm.agent.md"
+source_file: ".agents/agents/vulcan.md"
 type: "document"
-community: "Available MCP Servers"
-location: "L13"
+community: "Community 1109"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Community_1109
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)_3]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Community_1109

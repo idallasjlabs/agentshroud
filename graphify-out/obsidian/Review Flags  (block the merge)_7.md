@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-cicd.md"
+source_file: "docker/config/openclaw/skills/i-cicd/SKILL.md"
 type: "document"
-community: "Community 1522"
-location: "L42"
+community: "Community 1464"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1522
+  - community/Community_1464
 ---
 
 # Review Flags  (block the merge)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill CICD Pipeline Advisor (CICD)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1522
+#graphify/document #graphify/EXTRACTED #community/Community_1464

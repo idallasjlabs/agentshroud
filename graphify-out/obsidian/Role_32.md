@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-data.md"
+source_file: ".agents/agents/i-tw.md"
 type: "document"
-community: "Skill: Data Validation (DATA-VAL)"
+community: "Community 360"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Data_Validation_DATA-VAL
+  - community/Community_360
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_2]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL
+#graphify/document #graphify/EXTRACTED #community/Community_360
