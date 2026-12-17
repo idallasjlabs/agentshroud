@@ -104,12 +104,40 @@ def _check_basic_auth(authorization_header: str) -> bool:
         return False
 
 
+# Client-supplied forwarding and identity headers are never relayed. Tailscale
+# Serve adds X-Forwarded-For; OpenClaw answers a forwarded header from a proxy
+# outside gateway.trustedProxies (the gateway's isolated-network address is
+# not in it) with 403 "Proxy client attribution is required" (2026-12-17).
+# Trusting the gateway instead would let any caller of this port pick its own
+# client address, the XFF-spoofing class OpenClaw fixed in 2026.3.22. Dropped,
+# OpenClaw sees every request as coming from the gateway, as on the WebSocket
+# path, which never sent them.
+_CLIENT_FORWARDING = frozenset(
+    {
+        "x-forwarded-for",
+        "x-forwarded-host",
+        "x-forwarded-proto",
+        "x-forwarded-port",
+        "x-forwarded-prefix",
+        "x-real-ip",
+        "forwarded",
+        "x-client-ip",
+        "true-client-ip",
+        "cf-connecting-ip",
+        "tailscale-user-login",
+        "tailscale-user-name",
+        "tailscale-user-profile-pic",
+    }
+)
+
+
 def _build_proxy_headers(incoming_headers: dict[str, str]) -> dict[str, str]:
-    """Build headers to forward upstream, stripping hop-by-hop and Authorization."""
+    """Build headers to forward upstream, stripping hop-by-hop, Authorization
+    and every client-supplied forwarding/identity header."""
     forwarded: dict[str, str] = {}
     for key, value in incoming_headers.items():
         lower = key.lower()
-        if lower in _HOP_BY_HOP or lower == "authorization":
+        if lower in _HOP_BY_HOP or lower == "authorization" or lower in _CLIENT_FORWARDING:
             continue
         forwarded[key] = value
     forwarded["host"] = "localhost:18789"

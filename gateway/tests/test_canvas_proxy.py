@@ -34,3 +34,38 @@ def test_env_override_takes_precedence(monkeypatch):
     # Restore module state for other tests
     monkeypatch.delenv("CANVAS_BOT_URL", raising=False)
     importlib.reload(canvas_proxy)
+
+
+# Found 2026-12-17 (Tailscale Serve route test): Serve adds X-Forwarded-For
+# with the tailnet client's address. The canvas proxy passed it through, and
+# OpenClaw answers a forwarded header from a proxy it does not trust (the
+# gateway's isolated-network address) with 403 "Proxy client attribution is
+# required". A client-supplied forwarding header is also spoofable. The
+# proxy drops every one of them; OpenClaw then sees each request as coming
+# from the gateway, the same as the WebSocket path, which sends none.
+_FORWARDING = {
+    "X-Forwarded-For": "100.64.1.2",
+    "X-Real-IP": "127.0.0.1",
+    "Forwarded": "for=127.0.0.1",
+    "X-Forwarded-Host": "evil.example",
+    "X-Forwarded-Proto": "https",
+    "X-Forwarded-Port": "443",
+    "X-Client-IP": "127.0.0.1",
+    "True-Client-IP": "127.0.0.1",
+    "CF-Connecting-IP": "127.0.0.1",
+    "Tailscale-User-Login": "someone@example.com",
+}
+
+
+def test_client_forwarding_headers_are_never_forwarded():
+    out = canvas_proxy._build_proxy_headers({**_FORWARDING, "Accept": "text/html"})
+    lowered = {k.lower() for k in out}
+    for name in _FORWARDING:
+        assert name.lower() not in lowered, f"{name} must not reach OpenClaw"
+    assert out["Accept"] == "text/html"
+    assert out["host"] == "localhost:18789"
+
+
+def test_forwarding_headers_dropped_in_any_case():
+    out = canvas_proxy._build_proxy_headers({"x-forwarded-for": "1.2.3.4", "X-REAL-IP": "5.6.7.8"})
+    assert {k.lower() for k in out} == {"host"}
