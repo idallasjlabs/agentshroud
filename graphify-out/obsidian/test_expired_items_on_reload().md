@@ -1,22 +1,21 @@
 ---
 source_file: "gateway/tests/test_approval_store.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "Community 706"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/Community_706
 ---
 
 # test_expired_items_on_reload()
 
 ## Connections
-- [[ApprovalStore]] - `uses` [INFERRED]
+- [[ApprovalStore_1]] - `calls` [EXTRACTED]
 - [[Expired items are marked expired during load_pending.]] - `rationale_for` [EXTRACTED]
-- [[Path_14]] - `references` [EXTRACTED]
+- [[Path_26]] - `references` [EXTRACTED]
 - [[_make_item()]] - `calls` [EXTRACTED]
-- [[asyncio_13]] - `references` [EXTRACTED]
 - [[test_approval_store.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/Community_706

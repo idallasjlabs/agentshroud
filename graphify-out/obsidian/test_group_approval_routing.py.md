@@ -1,28 +1,25 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "code"
-community: "GroupApprovalRouter"
+community: "Community 348"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupApprovalRouter
+  - community/Community_348
 ---
 
 # test_group_approval_routing.py
 
 ## Connections
-- [[ApprovalRequest]] - `imports` [EXTRACTED]
+- [[ApprovalRequest_3]] - `imports` [EXTRACTED]
 - [[GroupApprovalRouter]] - `imports` [EXTRACTED]
-- [[TDD — Workstream A (v1.2.0) Group approval routing. Tests that - When an…]] - `rationale_for` [EXTRACTED]
 - [[TestDMApprovalOwnerOnly]] - `contains` [EXTRACTED]
 - [[TestGroupApprovalOwnerDM]] - `contains` [EXTRACTED]
 - [[TestGroupApprovalRouterContextDetection]] - `contains` [EXTRACTED]
 - [[TestGroupApprovalRouterDefaultSend]] - `contains` [EXTRACTED]
-- [[group_router.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
 - [[mock_send_message()]] - `contains` [EXTRACTED]
 - [[router()]] - `contains` [EXTRACTED]
 - [[router_with_sent()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter
+#graphify/code #graphify/EXTRACTED #community/Community_348

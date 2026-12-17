@@ -1,26 +1,23 @@
 ---
 source_file: "gateway/tests/test_intel_pipeline.py"
 type: "code"
-community: "CompetitiveIntelReport"
+community: "Community 269"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CompetitiveIntelReport
+  - community/Community_269
 ---
 
 # test_intel_pipeline.py
 
 ## Connections
-- [[CompetitiveIntelReport]] - `imports` [EXTRACTED]
-- [[CompetitorEntry]] - `imports` [EXTRACTED]
+- [[CompetitiveIntelReport_1]] - `imports` [EXTRACTED]
+- [[CompetitorEntry_1]] - `imports` [EXTRACTED]
 - [[IntelReportStore]] - `imports` [EXTRACTED]
 - [[ReportIntegrityError]] - `imports` [EXTRACTED]
 - [[TestCompetitiveIntelReportSchema]] - `contains` [EXTRACTED]
 - [[TestIntelReportHashIntegrity]] - `contains` [EXTRACTED]
 - [[TestIntelReportStore]] - `contains` [EXTRACTED]
-- [[Tests for B.2 — Competitive Intel Pipeline (schema validation + hash…]] - `rationale_for` [EXTRACTED]
-- [[intel_report.py]] - `imports_from` [EXTRACTED]
-- [[pydantic]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport
+#graphify/code #graphify/EXTRACTED #community/Community_269

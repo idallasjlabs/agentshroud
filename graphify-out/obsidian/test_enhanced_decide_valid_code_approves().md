@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mfa_guard.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "Community 47"
 location: "L423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/Community_47
 ---
 
 # test_enhanced_decide_valid_code_approves()
@@ -14,7 +14,6 @@ tags:
 ## Connections
 - [[_ref_totp()]] - `calls` [EXTRACTED]
 - [[_submit_enhanced_high_risk()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
 - [[test_mfa_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_47

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_event_bus.py"
 type: "code"
-community: "make_event"
+community: "Community 250"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Community_250
 ---
 
 # test_event_bus.py
@@ -14,7 +14,6 @@ tags:
 ## Connections
 - [[EventBus]] - `imports` [EXTRACTED]
 - [[bus()]] - `contains` [EXTRACTED]
-- [[event_bus.py]] - `imports_from` [EXTRACTED]
 - [[make_event()]] - `imports` [EXTRACTED]
 - [[test_async_subscriber()]] - `contains` [EXTRACTED]
 - [[test_auth_failure_escalation()]] - `contains` [EXTRACTED]
@@ -26,4 +25,4 @@ tags:
 - [[test_subscribe_receive_events()]] - `contains` [EXTRACTED]
 - [[test_unsubscribe_stops_events()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/Community_250

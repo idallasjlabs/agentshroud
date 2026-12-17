@@ -1,22 +1,20 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "MCPPolicyEngine"
+community: "Community 28"
 location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/Community_28
 ---
 
 # test_keyword_heuristic_auto_classifies_unlisted_destructive_tool()
 
 ## Connections
-- [[dot-from_dict()_7]] - `calls` [EXTRACTED]
-- [[A destructive tool the operator forgot to classify is still caught as high-risk…]] - `rationale_for` [EXTRACTED]
-- [[MCPPolicyAction]] - `uses` [INFERRED]
-- [[MCPPolicyConfig]] - `uses` [INFERRED]
+- [[A destructive tool the operator forgot to classify is still caught as     high-r]] - `rationale_for` [EXTRACTED]
 - [[MCPPolicyEngine]] - `calls` [EXTRACTED]
+- [[MCPPolicyEngine_1]] - `calls` [EXTRACTED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_28

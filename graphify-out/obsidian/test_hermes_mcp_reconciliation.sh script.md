@@ -1,19 +1,19 @@
 ---
 source_file: "tests/startup_smoke/test_hermes_mcp_reconciliation.sh"
 type: "code"
-community: "test_hermes_mcp_reconciliation.sh"
+community: "Community 1538"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_mcp_reconciliationsh
+  - community/Community_1538
 ---
 
 # test_hermes_mcp_reconciliation.sh script
 
 ## Connections
-- [[check()_6]] - `calls` [EXTRACTED]
+- [[check()_14]] - `calls` [EXTRACTED]
 - [[reconcile_noyaml()]] - `calls` [EXTRACTED]
 - [[test_hermes_mcp_reconciliation.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_mcp_reconciliationsh
+#graphify/code #graphify/EXTRACTED #community/Community_1538

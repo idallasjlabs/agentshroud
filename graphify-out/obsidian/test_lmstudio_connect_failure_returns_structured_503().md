@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "test_llm_proxy.py"
+community: "Community 30"
 location: "L672"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxypy
+  - community/Community_30
 ---
 
 # test_lmstudio_connect_failure_returns_structured_503()
@@ -14,7 +14,6 @@ tags:
 ## Connections
 - [[LM Studio down → 503 backend_unavailable with LM Studio hint.]] - `rationale_for` [EXTRACTED]
 - [[_proxy_with_connect_refused()]] - `calls` [EXTRACTED]
-- [[asyncio_47]] - `references` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_30

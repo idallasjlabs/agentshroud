@@ -1,33 +1,31 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
+community: "Community 32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/Community_32
 ---
 
 # test_http_proxy_coverage.py
 
 ## Connections
-- [[Coverage tests for HTTPConnectProxy — server lifecycle, timeout paths, tunnel…]] - `rationale_for` [EXTRACTED]
 - [[HTTPConnectProxy]] - `imports` [EXTRACTED]
-- [[WebProxy]] - `imports` [EXTRACTED]
+- [[WebProxy_1]] - `imports` [EXTRACTED]
 - [[WebProxyConfig]] - `imports` [EXTRACTED]
 - [[_CloseRaisesTargetWriter]] - `contains` [EXTRACTED]
 - [[_CloseRaisesWriter]] - `contains` [EXTRACTED]
-- [[_DummyTargetWriter]] - `contains` [EXTRACTED]
+- [[_DummyTargetWriter_1]] - `contains` [EXTRACTED]
 - [[_HeaderTimeoutReader]] - `contains` [EXTRACTED]
-- [[_MockWriter]] - `contains` [EXTRACTED]
+- [[_MockWriter_1]] - `contains` [EXTRACTED]
 - [[_SocketTransportWriter]] - `contains` [EXTRACTED]
 - [[_TimeoutReader]] - `contains` [EXTRACTED]
 - [[_allowlist_proxy()]] - `contains` [EXTRACTED]
 - [[_capture_scans()]] - `contains` [EXTRACTED]
 - [[_eof_target_connection()]] - `contains` [EXTRACTED]
-- [[_make_stream()]] - `contains` [EXTRACTED]
-- [[http_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[_make_stream()_1]] - `contains` [EXTRACTED]
 - [[test_bypass_logging_failure_does_not_block_tunnel()]] - `contains` [EXTRACTED]
 - [[test_bypass_with_egress_filter_lacking_approval_queue()]] - `contains` [EXTRACTED]
 - [[test_clamav_scan_clean_records_nothing()]] - `contains` [EXTRACTED]
@@ -65,7 +63,5 @@ tags:
 - [[test_tunnel_connect_uses_happy_eyeballs()]] - `contains` [EXTRACTED]
 - [[test_tunnel_retries_then_succeeds()]] - `contains` [EXTRACTED]
 - [[test_tunnel_target_writer_close_failure_swallowed()]] - `contains` [EXTRACTED]
-- [[web_config.py_2]] - `imports_from` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_32

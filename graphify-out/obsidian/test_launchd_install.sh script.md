@@ -1,20 +1,20 @@
 ---
 source_file: "tests/startup_smoke/test_launchd_install.sh"
 type: "code"
-community: "test_launchd_install.sh"
+community: "Community 1541"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_launchd_installsh
+  - community/Community_1541
 ---
 
 # test_launchd_install.sh script
 
 ## Connections
 - [[bad()]] - `calls` [EXTRACTED]
-- [[ok()_1]] - `calls` [EXTRACTED]
+- [[ok()_2]] - `calls` [EXTRACTED]
 - [[run_install()]] - `calls` [EXTRACTED]
 - [[test_launchd_install.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_launchd_installsh
+#graphify/code #graphify/EXTRACTED #community/Community_1541

@@ -1,22 +1,19 @@
 ---
 source_file: "gateway/tests/test_router_openai_translation.py"
 type: "code"
-community: "AgentTarget"
+community: "Community 2"
 location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_2
 ---
 
 # test_generic_target_returns_json_as_is()
 
 ## Connections
-- [[AgentTarget]] - `uses` [INFERRED]
-- [[asyncio_31]] - `references` [EXTRACTED]
+- [[AgentTarget]] - `calls` [EXTRACTED]
 - [[forward_to_agent passes response.json() through unchanged for chat targets.]] - `rationale_for` [EXTRACTED]
-- [[mock_post()]] - `contains` [EXTRACTED]
-- [[mock_post()_6]] - `indirect_call` [INFERRED]
 - [[test_router_openai_translation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "code"
-community: "GroupRoleResolver"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/Community_9
 ---
 
 # test_group_rbac.py
@@ -14,8 +14,7 @@ tags:
 ## Connections
 - [[GroupRole]] - `imports` [EXTRACTED]
 - [[GroupRoleResolver]] - `imports` [EXTRACTED]
-- [[RBACConfig]] - `imports` [EXTRACTED]
-- [[TDD — Workstream A (v1.2.0) Per-member RBAC in group context. Tests that -…]] - `rationale_for` [EXTRACTED]
+- [[RBACConfig_1]] - `imports` [EXTRACTED]
 - [[TeamsConfig]] - `imports` [EXTRACTED]
 - [[TestGroupRoleProperties]] - `contains` [EXTRACTED]
 - [[TestGroupRoleResolver]] - `contains` [EXTRACTED]
@@ -25,13 +24,9 @@ tags:
 - [[ToolACLConfig]] - `imports` [EXTRACTED]
 - [[ToolACLEnforcer]] - `imports` [EXTRACTED]
 - [[acl_config()]] - `contains` [EXTRACTED]
-- [[enforcer()_2]] - `contains` [EXTRACTED]
-- [[group_config.py]] - `imports_from` [EXTRACTED]
-- [[group_rbac.py]] - `imports_from` [EXTRACTED]
+- [[enforcer()]] - `contains` [EXTRACTED]
 - [[group_role_resolver()]] - `contains` [EXTRACTED]
-- [[rbac()_4]] - `contains` [EXTRACTED]
-- [[rbac_config.py]] - `imports_from` [EXTRACTED]
-- [[teams()_2]] - `contains` [EXTRACTED]
-- [[tool_acl.py]] - `imports_from` [EXTRACTED]
+- [[rbac()_1]] - `contains` [EXTRACTED]
+- [[teams()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/Community_9

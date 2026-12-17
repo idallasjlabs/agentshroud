@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox_message_gate.py"
 type: "code"
-community: "test_file_sandbox_message_gate.py"
+community: "Community 308"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandbox_message_gatepy
+  - community/Community_308
 ---
 
 # test_file_sandbox_message_gate.py
@@ -14,7 +14,6 @@ tags:
 ## Connections
 - [[MiddlewareManager]] - `imports` [EXTRACTED]
 - [[MiddlewareResult]] - `imports` [EXTRACTED]
-- [[TDD — FileSandbox message-gating and owner bypass. Root cause of the BLOCKED BY…]] - `rationale_for` [EXTRACTED]
 - [[TestFileSandboxSkippedForPlainMessages]] - `contains` [EXTRACTED]
 - [[TestIsToolCallRequest]] - `contains` [EXTRACTED]
 - [[TestOwnerBypassContentPatternChecks]] - `contains` [EXTRACTED]
@@ -22,10 +21,8 @@ tags:
 - [[_plain_msg()]] - `contains` [EXTRACTED]
 - [[_tool_call_msg()]] - `contains` [EXTRACTED]
 - [[_tool_result_msg()]] - `contains` [EXTRACTED]
-- [[manager()_2]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[manager()]] - `contains` [EXTRACTED]
 - [[session_manager()]] - `contains` [EXTRACTED]
-- [[session_manager.py]] - `imports_from` [EXTRACTED]
 - [[temp_workspace()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy
+#graphify/code #graphify/EXTRACTED #community/Community_308

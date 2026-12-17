@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "asyncio"
+community: "Community 27"
 location: "L2139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_27
 ---
 
 # test_listen_without_end_times_out()
 
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
-- [[If a device sends LISTEN but never sends END (crash  stuck firmware), the…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_45]] - `references` [EXTRACTED]
+- [[If a device sends LISTEN but never sends END (crash  stuck firmware), the     s]] - `rationale_for` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/Community_27

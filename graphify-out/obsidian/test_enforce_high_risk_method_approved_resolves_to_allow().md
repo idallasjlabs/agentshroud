@@ -1,23 +1,20 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "Community 45"
 location: "L345"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/Community_45
 ---
 
 # test_enforce_high_risk_method_approved_resolves_to_allow()
 
 ## Connections
-- [[A2AMethod]] - `uses` [INFERRED]
-- [[A2APolicyAction]] - `uses` [INFERRED]
-- [[A2APolicyEngine]] - `uses` [INFERRED]
+- [[A2APolicyEngine_2]] - `calls` [EXTRACTED]
 - [[_StubApprovalQueue]] - `calls` [EXTRACTED]
 - [[_base_config()]] - `calls` [EXTRACTED]
-- [[asyncio_40]] - `references` [EXTRACTED]
 - [[test_a2a_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_45

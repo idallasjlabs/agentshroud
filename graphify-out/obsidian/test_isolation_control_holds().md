@@ -12,7 +12,6 @@ tags:
 # test_isolation_control_holds()
 
 ## Connections
-- [[parametrize_1]] - `references` [EXTRACTED]
 - [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_76

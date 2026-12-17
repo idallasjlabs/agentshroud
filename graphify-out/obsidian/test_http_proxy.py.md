@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "HTTPConnectProxy"
+community: "Community 68"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/Community_68
 ---
 
 # test_http_proxy.py
@@ -14,15 +14,11 @@ tags:
 ## Connections
 - [[EgressAction]] - `imports` [EXTRACTED]
 - [[HTTPConnectProxy]] - `imports` [EXTRACTED]
-- [[Tests for HTTPConnectProxy — CONNECT tunnel server on port 8181.]] - `rationale_for` [EXTRACTED]
-- [[WebProxy]] - `imports` [EXTRACTED]
+- [[WebProxy_1]] - `imports` [EXTRACTED]
 - [[WebProxyConfig]] - `imports` [EXTRACTED]
-- [[_DummyTargetWriter_1]] - `contains` [EXTRACTED]
-- [[_MockWriter_1]] - `contains` [EXTRACTED]
-- [[_make_stream()_1]] - `contains` [EXTRACTED]
-- [[asyncio_78]] - `imports` [EXTRACTED]
-- [[egress_filter.py]] - `imports_from` [EXTRACTED]
-- [[http_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[_DummyTargetWriter]] - `contains` [EXTRACTED]
+- [[_MockWriter]] - `contains` [EXTRACTED]
+- [[_make_stream()]] - `contains` [EXTRACTED]
 - [[test_agent_id_for_peer_cached_after_first_lookup()]] - `contains` [EXTRACTED]
 - [[test_agent_id_for_peer_forward_dns_hit()]] - `contains` [EXTRACTED]
 - [[test_agent_id_for_peer_forward_dns_no_ip_match()]] - `contains` [EXTRACTED]
@@ -51,7 +47,5 @@ tags:
 - [[test_system_bypass_without_egress_filter()]] - `contains` [EXTRACTED]
 - [[test_telegram_api_blocked_in_connect_proxy()]] - `contains` [EXTRACTED]
 - [[test_telegram_is_force_blocked_not_bypass()]] - `contains` [EXTRACTED]
-- [[web_config.py_2]] - `imports_from` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/Community_68

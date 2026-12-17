@@ -15,8 +15,7 @@ tags:
 - [[_compose()]] - `calls` [EXTRACTED]
 - [[_environment()]] - `calls` [EXTRACTED]
 - [[_svc()]] - `calls` [EXTRACTED]
-- [[parametrize_1]] - `references` [EXTRACTED]
-- [[service.py reads AGENTSHROUD_EDGE_PKE_FEEDS; without the passthrough the…]] - `rationale_for` [EXTRACTED]
+- [[service.py reads AGENTSHROUD_EDGE_PKE_FEEDS; without the passthrough the     pke]] - `rationale_for` [EXTRACTED]
 - [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_76

@@ -1,24 +1,19 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 2"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_2
 ---
 
 # test_forward_to_agent_http_error()
 
 ## Connections
-- [[AgentTarget]] - `uses` [INFERRED]
-- [[ForwardError]] - `uses` [INFERRED]
+- [[AgentTarget]] - `calls` [EXTRACTED]
 - [[Test forwarding handles HTTP error responses]] - `rationale_for` [EXTRACTED]
-- [[asyncio_68]] - `references` [EXTRACTED]
-- [[mock_post()_7]] - `contains` [EXTRACTED]
-- [[mock_post()_8]] - `indirect_call` [INFERRED]
-- [[raise_for_status()]] - `contains` [EXTRACTED]
 - [[test_router.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_2
