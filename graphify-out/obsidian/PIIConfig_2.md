@@ -1,0 +1,21 @@
+---
+source_file: "gateway/security/tool_result_sanitizer.py"
+type: "code"
+community: "Community 54"
+location: "L28"
+tags:
+  - graphify/code
+  - graphify/INFERRED
+  - community/Community_54
+---
+
+# PIIConfig
+
+## Connections
+- [[.__init__()_139]] - `references` [EXTRACTED]
+- [[.get_config_for_tool()]] - `references` [EXTRACTED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
+- [[RedactionResult]] - `uses` [INFERRED]
+
+#graphify/code #graphify/INFERRED #community/Community_54
