@@ -1,19 +1,19 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Applies to: Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)"
+community: "Community 276"
 location: "L520"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Applies_to_Claude_Code_primary__Gemini_CLI_secondary__Codex_CLI_tertiary
+  - community/Community_276
 ---
 
 # 10) CLAUDE CODE OPERATIONAL RULES
 
 ## Connections
 - [[Applies to Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)]] - `contains` [EXTRACTED]
-- [[MCP tools available_1]] - `contains` [EXTRACTED]
+- [[MCP tools available]] - `contains` [EXTRACTED]
 - [[Network-looking failures on marvin are NOT DNS until proven (owner rule, 2026-10-24)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Applies_to_Claude_Code_primary__Gemini_CLI_secondary__Codex_CLI_tertiary
+#graphify/document #graphify/EXTRACTED #community/Community_276
