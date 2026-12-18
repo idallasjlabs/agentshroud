@@ -1,0 +1,549 @@
+{
+ "version": "1.0",
+ "title": "AgentShroud project map",
+ "note": "Presentation only. Facts live in inventory.json. Hiding here never deletes a fact.",
+ "hide": [],
+ "rename": {
+  "telegram-app": "Telegram chats",
+  "gw-app": "Gateway web app",
+  "sec:1password_service_account": "1password_service_account"
+ },
+ "icons": {
+  "owner": "person",
+  "telegram-app": "telegram",
+  "shortcuts": "phone",
+  "browser-ext": "googlechrome",
+  "esp32": "mic",
+  "hosted-agents": "claude",
+  "conduit": "chat",
+  "slack-ws": "slack",
+  "rust-cli": "terminal",
+  "chatbot": "chat",
+  "tui-dashboard": "doc",
+  "tailscale": "tailscale",
+  "funnel-443": "globe",
+  "edge-funnel": "tailscale",
+  "mcp-edge": "plug",
+  "voice-gw": "mic",
+  "gateway": "shield",
+  "gw-app": "gateway",
+  "forward": "route",
+  "router": "route",
+  "pipeline": "scan",
+  "tg-proxy": "telegram",
+  "slack-proxy": "slack",
+  "llm-proxy": "brain",
+  "mcp-proxy": "plug",
+  "egress": "wall",
+  "dns-filter": "network",
+  "ssh-proxy": "terminal",
+  "approvals": "queue",
+  "edge-svc": "plug",
+  "edge-auth": "key",
+  "soc": "eye",
+  "hermes-dash": "agent",
+  "canvas": "app",
+  "falco": "eye",
+  "clamav": "scan",
+  "fluentbit": "flow",
+  "wazuh-mgr": "shield",
+  "wazuh-agent": "eye",
+  "openclaw": "claw",
+  "hermes": "agent",
+  "sock-proxy": "docker",
+  "gh-mcp": "github",
+  "oc-config": "gear",
+  "hm-config": "gear",
+  "bot-scripts": "script",
+  "bot-skills": "spark",
+  "ledger": "db",
+  "approvals-db": "db",
+  "audit-db": "db",
+  "drift-db": "db",
+  "replay-db": "db",
+  "edge-store": "db",
+  "reports": "doc",
+  "obsidian": "obsidian",
+  "anthropic": "anthropic",
+  "openai": "openai",
+  "gemini": "googlegemini",
+  "tg-api": "telegram",
+  "slack-api": "slack",
+  "github": "github",
+  "onepassword": "onepassword",
+  "brave": "brave",
+  "healthchecks": "clock",
+  "nous": "cloud",
+  "searxng": "searxng",
+  "pke-feeds": "globe",
+  "registries": "docker",
+  "ollama": "ollama",
+  "lmstudio": "lmstudio",
+  "mlxlm": "chip",
+  "fieldfare": "bolt",
+  "rapidmlx": "bolt",
+  "omlx": "chip",
+  "marvin": "apple",
+  "colima": "server",
+  "prod-stack": "docker",
+  "dev-stack": "docker",
+  "lab-hosts": "device",
+  "compose": "docker",
+  "yaml-config": "gear",
+  "versions-env": "tag",
+  "launchd": "clock",
+  "alt-compose": "doc",
+  "wf-ci": "check",
+  "wf-security-scan": "scan",
+  "wf-release": "rocket",
+  "wf-pages": "globe",
+  "wf-update-cve-page": "clock",
+  "wf-block-destructive-branch": "wall",
+  "sunday-launcher": "claude",
+  "sunday-prompt": "doc",
+  "sunday-apply": "check",
+  "discover": "scan",
+  "cve-triage": "shield",
+  "asb": "terminal",
+  "deploy-scripts": "rocket",
+  "rollback-tags": "tag",
+  "release-tags": "tag",
+  "smoke-tests": "check",
+  "scan-rules": "lock",
+  "build-files": "box",
+  "graphify": "mind",
+  "claude-md": "claude",
+  "agent-skills": "spark",
+  "llm-settings": "gear",
+  "claude-hooks": "hook",
+  "mcp-config": "plug",
+  "readme": "books",
+  "changelog": "doc",
+  "branding": "app"
+ },
+ "type_icons": {
+  "route": "route",
+  "module": "shield",
+  "script": "script",
+  "skill": "spark",
+  "doc": "doc",
+  "store": "db",
+  "library": "box",
+  "job": "clock",
+  "secret": "key",
+  "external": "globe",
+  "config": "gear",
+  "tool": "terminal",
+  "container": "docker",
+  "network": "network",
+  "instructions": "doc",
+  "model": "chip",
+  "workflow": "flow",
+  "app": "app",
+  "service": "server",
+  "test": "check",
+  "agent": "agent",
+  "extension": "plug",
+  "vm": "server",
+  "device": "device",
+  "endpoint": "globe",
+  "machine": "device",
+  "person": "person",
+  "prompt": "chat"
+ },
+ "tile_line": {
+  "gateway": "1.7.0 · the checkpoint",
+  "forward": "POST /forward",
+  "llm-proxy": "/v1 to Claude or local",
+  "approvals": "waits for your yes",
+  "router": "OpenClaw or Hermes",
+  "pipeline": "scan, redact, audit",
+  "tg-proxy": "/telegram-api",
+  "egress": "allowed sites only",
+  "mcp-edge": "1.7.0 · hosted agents",
+  "edge-funnel": "public, edge only",
+  "funnel-443": "/hermes, /voice",
+  "edge-svc": "POST /rpc",
+  "ssh-proxy": "lab commands",
+  "soc": "/manage, /soc",
+  "owner": "Isaiah and invitees",
+  "openclaw": "OpenClaw 2026.12.12",
+  "hermes": "Hermes 1.0.4",
+  "sunday-apply": "exit code = verdict",
+  "sunday-launcher": "Sundays 06:00",
+  "dev-stack": "agentshroud-bot account",
+  "prod-stack": "1.7.0 · owner account",
+  "gh-mcp": "latest (floating tag)",
+  "tailscale": "Serve and Funnel",
+  "graphify": "graphify-out",
+  "mcp-config": ".mcp.json",
+  "yaml-config": "agentshroud.yaml",
+  "healthchecks": "healthchecks.io"
+ },
+ "groups": [
+  {
+   "id": "ways",
+   "title": "Ways in",
+   "sub": "How people and other AI reach it",
+   "row": 1,
+   "cols": 1,
+   "items": [
+    "owner",
+    "telegram-app",
+    "shortcuts",
+    "browser-ext",
+    "esp32",
+    "conduit",
+    "hosted-agents",
+    "slack-ws",
+    {
+     "folder": "clients",
+     "title": "Other clients",
+     "icon": "app",
+     "ids": [
+      "rust-cli",
+      "chatbot",
+      "tui-dashboard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edge",
+   "title": "Front door",
+   "sub": "Tailscale and the public edge",
+   "row": 1,
+   "cols": 1,
+   "items": [
+    "tailscale",
+    "funnel-443",
+    "edge-funnel",
+    "mcp-edge",
+    "voice-gw"
+   ]
+  },
+  {
+   "id": "core",
+   "title": "Gateway and security",
+   "sub": "Every request is checked here",
+   "row": 1,
+   "cols": 4,
+   "items": [
+    "gateway",
+    "forward",
+    "router",
+    "pipeline",
+    "tg-proxy",
+    "llm-proxy",
+    "mcp-proxy",
+    "egress",
+    "approvals",
+    "edge-svc",
+    "edge-auth",
+    "ssh-proxy",
+    "slack-proxy",
+    "dns-filter",
+    "soc",
+    "hermes-dash",
+    "gw-app",
+    "canvas",
+    "falco",
+    "clamav",
+    "fluentbit",
+    "wazuh-mgr",
+    "wazuh-agent",
+    {
+     "folder": "security",
+     "title": "Security modules",
+     "icon": "shield",
+     "tags": [
+      "security"
+     ]
+    },
+    {
+     "folder": "proxy",
+     "title": "Proxy helpers",
+     "icon": "route",
+     "tags": [
+      "proxy"
+     ]
+    },
+    {
+     "folder": "routes",
+     "title": "Web addresses",
+     "icon": "route",
+     "tags": [
+      "route"
+     ]
+    },
+    {
+     "folder": "scanners",
+     "title": "Scanners and tools",
+     "icon": "scan",
+     "tags": [
+      "scanner"
+     ]
+    },
+    {
+     "folder": "libs",
+     "title": "Python packages",
+     "icon": "box",
+     "tags": [
+      "lib"
+     ]
+    },
+    {
+     "folder": "gwcode",
+     "title": "Other gateway code",
+     "icon": "app",
+     "tags": [
+      "gwcode"
+     ],
+     "ids": [
+      "gw-tests",
+      "gw-openapi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "title": "AI agents",
+   "sub": "Fenced in; they reach out only through the gateway",
+   "row": 1,
+   "cols": 2,
+   "items": [
+    "openclaw",
+    "hermes",
+    "sock-proxy",
+    "gh-mcp",
+    "oc-config",
+    "hm-config",
+    "bot-scripts",
+    "bot-skills",
+    {
+     "folder": "skills",
+     "title": "OpenClaw skills",
+     "icon": "spark",
+     "tags": [
+      "skill"
+     ]
+    },
+    {
+     "folder": "oc-jobs",
+     "title": "OpenClaw jobs",
+     "icon": "clock",
+     "tags": [
+      "job-openclaw"
+     ]
+    },
+    {
+     "folder": "hm-jobs",
+     "title": "Hermes jobs",
+     "icon": "clock",
+     "tags": [
+      "job-hermes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data",
+   "title": "Data",
+   "sub": "What is stored and where",
+   "row": 1,
+   "cols": 2,
+   "below": "agents",
+   "items": [
+    "ledger",
+    "audit-db",
+    "approvals-db",
+    "drift-db",
+    "replay-db",
+    "edge-store",
+    "reports",
+    {
+     "folder": "volumes",
+     "title": "Storage volumes",
+     "icon": "db",
+     "tags": [
+      "volume"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "title": "Outside services",
+   "sub": "Online services it needs",
+   "row": 1,
+   "cols": 2,
+   "items": [
+    "anthropic",
+    "openai",
+    "gemini",
+    "tg-api",
+    "slack-api",
+    "github",
+    "onepassword",
+    "brave",
+    "healthchecks",
+    "nous",
+    "searxng",
+    "obsidian",
+    "pke-feeds",
+    "registries"
+   ]
+  },
+  {
+   "id": "models",
+   "title": "AI models on marvin",
+   "sub": "Local fallback when the cloud is out",
+   "row": 1,
+   "cols": 2,
+   "below": "cloud",
+   "items": [
+    "rapidmlx",
+    "omlx",
+    "ollama",
+    "lmstudio",
+    "fieldfare",
+    "mlxlm"
+   ]
+  },
+  {
+   "id": "runs",
+   "title": "Where it runs",
+   "sub": "Machines, stacks, config and secrets",
+   "row": 2,
+   "cols": 3,
+   "items": [
+    "marvin",
+    "colima",
+    "prod-stack",
+    "dev-stack",
+    "lab-hosts",
+    "launchd",
+    "compose",
+    "yaml-config",
+    "versions-env",
+    "alt-compose",
+    {
+     "folder": "nets",
+     "title": "Docker networks",
+     "icon": "network",
+     "tags": [
+      "dnet"
+     ]
+    },
+    {
+     "folder": "secrets",
+     "title": "Secret names",
+     "icon": "key",
+     "tags": [
+      "secret"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "title": "Build, test and release",
+   "sub": "From a commit to production, and the Sunday upgrade",
+   "row": 2,
+   "cols": 4,
+   "items": [
+    "wf-ci",
+    "wf-security-scan",
+    "wf-release",
+    "wf-update-cve-page",
+    "sunday-launcher",
+    "sunday-prompt",
+    "sunday-apply",
+    "discover",
+    "asb",
+    "deploy-scripts",
+    "rollback-tags",
+    "release-tags",
+    "cve-triage",
+    "smoke-tests",
+    "scan-rules",
+    "graphify",
+    "wf-pages",
+    "wf-block-destructive-branch",
+    "build-files",
+    {
+     "folder": "scripts",
+     "title": "Other scripts",
+     "icon": "script",
+     "tags": [
+      "script"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "docs",
+   "title": "AI tooling and docs",
+   "sub": "Rules for coding agents, skills, documents",
+   "row": 2,
+   "cols": 3,
+   "items": [
+    "claude-md",
+    "agent-skills",
+    "llm-settings",
+    "claude-hooks",
+    "mcp-config",
+    "readme",
+    "changelog",
+    "branding",
+    {
+     "folder": "agentdefs",
+     "title": "Agent role copies",
+     "icon": "agent",
+     "tags": [
+      "agentdefs"
+     ]
+    },
+    {
+     "folder": "adrs",
+     "title": "Decision records",
+     "icon": "doc",
+     "tags": [
+      "adr"
+     ]
+    },
+    {
+     "folder": "docs",
+     "title": "Docs folders",
+     "icon": "books",
+     "tags": [
+      "docs"
+     ]
+    }
+   ]
+  }
+ ],
+ "tile_name": {
+  "tailscale": "Tailscale",
+  "forward": "Forward endpoint",
+  "soc": "Control center",
+  "hermes-dash": "Hermes dashboard",
+  "gh-mcp": "GitHub MCP servers",
+  "bot-skills": "Bot skill sets",
+  "reports": "Upgrade reports",
+  "nous": "Nous Research",
+  "registries": "Image registries",
+  "dev-stack": "Dev stack",
+  "launchd": "launchd jobs",
+  "wf-update-cve-page": "Daily CVE sync",
+  "sunday-launcher": "Sunday launcher",
+  "sunday-prompt": "Sunday instructions",
+  "deploy-scripts": "Deploy scripts",
+  "graphify": "Knowledge graph",
+  "wf-block-destructive-branch": "Branch guard",
+  "mcp-config": "MCP servers (dev tools)",
+  "yaml-config": "Settings file",
+  "healthchecks": "Healthchecks"
+ }
+}
