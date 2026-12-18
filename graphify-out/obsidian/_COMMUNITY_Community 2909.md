@@ -65,11 +65,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 1239]]
+- 10 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_Community 1239]]
+- 3 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[EdgeStore_4]] - degree 52, connects to 5 communities
+- [[EdgeStore_4]] - degree 52, connects to 4 communities

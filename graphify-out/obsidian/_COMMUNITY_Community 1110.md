@@ -10,7 +10,7 @@ members: 22
 ## Members
 - [[CompletedProcess_6]] - code - gateway/tests/test_setup_store_one_cli.py
 - [[Only an EXACT ref may override the Keychain. The fuzzy per-host item     lookup]] - rationale - gateway/tests/test_setup_store_one_cli.py
-- [[Path_43]] - code - gateway/tests/test_setup_store_one_cli.py
+- [[Path_44]] - code - gateway/tests/test_setup_store_one_cli.py
 - [[The CLI's flag parser rejects unknown arguments, so the name must be taken     b]] - rationale - gateway/tests/test_setup_store_one_cli.py
 - [[_cascade()]] - code - gateway/tests/test_setup_store_one_cli.py
 - [[_ref()]] - code - gateway/tests/test_setup_store_one_cli.py

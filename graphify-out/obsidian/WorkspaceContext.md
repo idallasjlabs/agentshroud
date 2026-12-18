@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_workspace.py"
 type: "code"
-community: "Community 42"
+community: "Community 11"
 location: "L63"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_42
+  - community/Community_11
 ---
 
 # WorkspaceContext
@@ -19,4 +19,4 @@ tags:
 - [[TeamsConfig]] - `uses` [INFERRED]
 - [[group_workspace.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_42
+#graphify/code #graphify/INFERRED #community/Community_11

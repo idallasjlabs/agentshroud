@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Healthcheck SKILL messages without sandbox context should not trigger sandbox re]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_self_diagnostic_command_is_handled_locally_for_owner()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner self-diagnostic should be handled locally by gateway.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[.test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten()]] - degree 4, connects to 3 communities
+- [[.test_self_diagnostic_command_is_handled_locally_for_owner()]] - degree 7, connects to 2 communities

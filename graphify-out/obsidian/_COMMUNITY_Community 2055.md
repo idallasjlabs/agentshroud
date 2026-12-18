@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_self_diagnose_plain_word_with_punctuation_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Plain-word self-diagnose punctuation variant should still route locally.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.remove_role()]] - code - gateway/security/group_rbac.py
+- [[Remove a user's role entry from a group (falls back to READ_ONLY).]] - rationale - gateway/security/group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 662]]
 
 ## Top bridge nodes
-- [[.test_self_diagnose_plain_word_with_punctuation_is_handled_locally()]] - degree 7, connects to 2 communities
+- [[.remove_role()]] - degree 2, connects to 1 community

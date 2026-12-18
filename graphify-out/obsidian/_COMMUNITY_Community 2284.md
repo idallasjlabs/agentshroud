@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.ompagentsi-chaos-engineering]] - document - .omp/agents/i-chaos-engineering.md
-- [[Skill chaos-engineering_6]] - document - .omp/agents/i-chaos-engineering.md
+- [[.test_collaborator_llm_timeout_error_is_normalized_to_protected_unavailable_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborators should receive protected unavailable notice for timeout rewrite va]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,11 @@ members: 2
 TABLE source_file, type FROM #community/Community_2284
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+
+## Top bridge nodes
+- [[.test_collaborator_llm_timeout_error_is_normalized_to_protected_unavailable_json()]] - degree 4, connects to 3 communities

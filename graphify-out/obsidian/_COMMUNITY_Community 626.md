@@ -42,7 +42,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 81]]
 - 1 edge to [[_COMMUNITY_Community 456]]
 - 1 edge to [[_COMMUNITY_Community 2152]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
 - [[BlockingPipeline]] - degree 13, connects to 7 communities

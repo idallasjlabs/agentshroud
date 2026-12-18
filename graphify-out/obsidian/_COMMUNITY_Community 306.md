@@ -1,14 +1,20 @@
 ---
 type: community
-members: 28
+members: 36
 ---
 
 # Community 306
 
-**Members:** 28 nodes
+**Members:** 36 nodes
 
 ## Members
 - [[.__init__()_76]] - code - gateway/security/canary_tripwire.py
+- [[._check_encoded()]] - code - gateway/security/canary_tripwire.py
+- [[._check_plain()]] - code - gateway/security/canary_tripwire.py
+- [[._normalize()]] - code - gateway/security/canary_tripwire.py
+- [[._record()_1]] - code - gateway/security/canary_tripwire.py
+- [[.scan()_2]] - code - gateway/security/canary_tripwire.py
+- [[.scan_response()_1]] - code - gateway/security/canary_tripwire.py
 - [[.setup_method()_1]] - code - gateway/tests/test_canary_tripwire.py
 - [[.test_api_key_canary()]] - code - gateway/tests/test_canary_tripwire.py
 - [[.test_base64_canary()]] - code - gateway/tests/test_canary_tripwire.py
@@ -32,6 +38,8 @@ members: 28
 - [[.test_zero_width_bypass()]] - code - gateway/tests/test_canary_tripwire.py
 - [[Bridge result returned by scan_response() for pipeline compatibility.]] - rationale - gateway/security/canary_tripwire.py
 - [[CanaryConfig]] - code - gateway/security/canary_tripwire.py
+- [[CanaryResult_1]] - code - gateway/security/canary_tripwire.py
+- [[Pipeline-compatible bridge scan response text and return TripwireResponse.]] - rationale - gateway/security/canary_tripwire.py
 - [[TestCanaryTripwire]] - code - gateway/tests/test_canary_tripwire.py
 - [[TripwireResponse]] - code - gateway/security/canary_tripwire.py
 - [[canary_tripwire.py]] - code - gateway/security/canary_tripwire.py
@@ -45,11 +53,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 54]]
+- 14 edges to [[_COMMUNITY_Community 148]]
 
 ## Top bridge nodes
 - [[TestCanaryTripwire]] - degree 25, connects to 1 community
-- [[TripwireResponse]] - degree 5, connects to 1 community
+- [[.scan()_2]] - degree 6, connects to 1 community
 - [[canary_tripwire.py]] - degree 4, connects to 1 community
-- [[test_canary_tripwire.py]] - degree 4, connects to 1 community
-- [[.test_custom_config()_1]] - degree 3, connects to 1 community
+- [[._check_plain()]] - degree 4, connects to 1 community
+- [[._check_encoded()]] - degree 4, connects to 1 community

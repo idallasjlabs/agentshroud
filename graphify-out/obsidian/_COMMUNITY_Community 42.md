@@ -1,90 +1,88 @@
 ---
 type: community
-members: 77
+members: 75
 ---
 
 # Community 42
 
-**Members:** 77 nodes
+**Members:** 75 nodes
 
 ## Members
-- [[.__init__()_100]] - code - gateway/security/group_workspace.py
-- [[._is_owner()_1]] - code - gateway/security/group_workspace.py
-- [[._require_memory()]] - code - gateway/security/group_workspace.py
-- [[.append_dm_memory()]] - code - gateway/security/group_workspace.py
-- [[.append_group_memory()]] - code - gateway/security/group_workspace.py
-- [[.can_access()]] - code - gateway/security/group_workspace.py
-- [[.dm_workspace_id()]] - code - gateway/security/group_workspace.py
-- [[.group_workspace_id()]] - code - gateway/security/group_workspace.py
-- [[.proxy()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.read_dm_memory()]] - code - gateway/security/group_workspace.py
-- [[.read_group_memory()]] - code - gateway/security/group_workspace.py
-- [[.resolve_workspace()]] - code - gateway/security/group_workspace.py
-- [[.test_cross_group_member_blocked()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_disabled_gate_returns_none_manager()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_disabled_manager_denies_group_resolve()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_disabled_manager_still_allows_dm()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_dm_context_needs_no_membership()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_dm_context_resolves_to_user_namespace()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_dm_workspace_id_differs_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_dm_write_invisible_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_enabled_default_true()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_group_a_write_invisible_from_group_b()_1]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_group_keyed_by_raw_chat_id()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_group_write_invisible_from_dm()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_manager_is_wired()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_allowed_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_can_access_group_workspace()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_contextvar_preserved()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_of_a_cannot_read_group_b_memory()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_of_a_denied_group_b()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_resolves_to_shared_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_members_share_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_memory_helpers_require_shared_memory()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_no_rbac_owner_check_is_false()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_no_teams_config_fails_closed()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_non_member_blocked_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_non_member_contextvar_isolated_to_none()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_owner_allowed_in_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_rbac_without_is_owner_callable()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_stranger_cannot_access()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_stranger_cannot_read_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_stranger_cannot_write_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_stranger_resolve_raises()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_system_owner_can_access_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_two_members_of_same_group_share_one_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_unknown_group_denied()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_workspace_ids_are_distinct_per_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[Append to a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
-- [[Append to a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
-- [[Canonical workspace id for a direct-message context ``dm-{user_id}``.]] - rationale - gateway/security/group_workspace.py
-- [[Canonical workspace id for a group chat_id ``group-{chat_id}``.]] - rationale - gateway/security/group_workspace.py
-- [[GroupAccessDenied]] - code - gateway/security/group_workspace.py
-- [[GroupWorkspaceManager]] - code - gateway/security/group_workspace.py
-- [[Raised when a user is not permitted to access a group workspace.      Subclasses]] - rationale - gateway/security/group_workspace.py
-- [[Read a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
-- [[Read a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
-- [[Resolve and access-control shared group workspaces.      Args         teams_con]] - rationale - gateway/security/group_workspace.py
-- [[Resolve the workspacecontext for an inbound message, fail-closed.          Retu]] - rationale - gateway/security/group_workspace.py
-- [[Resolved workspacecontext identity for a single inbound message.      Attribute]] - rationale - gateway/security/group_workspace.py
-- [[Return True if user_id is the system owner (oversight override).]] - rationale - gateway/security/group_workspace.py
-- [[Return True if user_id may access the workspace for ``group_chat_id``.]] - rationale - gateway/security/group_workspace.py
-- [[Simulate the chokepoint a non-member's active group id is cleared.]] - rationale - gateway/tests/test_group_workspace_manager.py
-- [[TestConfigGate]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestCrossGroupIsolation]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestDefensiveGuards]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestDmIsolation]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestInboundChokepointWiring]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestMembersShareGroupWorkspace]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestNonMemberDenied]] - code - gateway/tests/test_group_workspace_manager.py
-- [[WorkspaceContext]] - code - gateway/security/group_workspace.py
-- [[group_workspace.py]] - code - gateway/security/group_workspace.py
-- [[manager()_1]] - code - gateway/tests/test_group_workspace_manager.py
-- [[rbac()_2]] - code - gateway/tests/test_group_workspace_manager.py
-- [[session_manager()_2]] - code - gateway/tests/test_group_workspace_manager.py
-- [[shared_memory()_1]] - code - gateway/tests/test_group_workspace_manager.py
-- [[teams()_4]] - code - gateway/tests/test_group_workspace_manager.py
-- [[test_group_workspace_manager.py]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.__init__()_179]] - code - gateway/tests/test_egress_filter.py
+- [[.log_event()_2]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allow_is_not_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_cidr()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_domain_passes()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_domain_still_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_ip()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_attempt_fields()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_bare_hostname()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_denied_domain_overrides_allow()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_deny_has_details()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_deny_is_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_emits_egress_event_to_event_bus()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_full_url()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_host_port_format()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_ipv4_mapped_ipv6_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_localhost_hostname_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_filters_by_agent()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_records_attempts()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_size_limit()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_port_not_allowed()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_private_ip_allowed_if_in_policy_allowlist()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_private_ip_blocked_ssrf()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_stats_counts()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unknown_domain_allowed_when_approved()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unknown_domain_denied_when_denied()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unlisted_domain_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unlisted_domain_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_does_not_match_deep_subdomain()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_matches_base_domain()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_one_level()]] - code - gateway/tests/test_egress_filter.py
+- [[A domain with an active timed approval should be allowed.]] - rationale - gateway/tests/test_egress_filter.py
+- [[An expired timed approval should be evicted and the domain denied.]] - rationale - gateway/tests/test_egress_filter.py
+- [[ApprovalResult]] - code - gateway/security/egress_approval.py
+- [[CIDR in policy allowlist should match.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Create an EgressFilter with a simple config.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressAttempt stores the right fields.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter_2]] - code - gateway/tests/test_egress_filter.py
+- [[EgressFilter correctly parses URLs, hostport, and bare hostnames.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in enforce mode should block unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in monitor mode should allow but log unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter must NOT notify when domain is allowed.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter must call notifier when blocking an unknown domain.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter records attempts and provides stats.]] - rationale - gateway/tests/test_egress_filter.py
+- [[FakeAuditStore]] - code - gateway/tests/test_egress_filter.py
+- [[IP allowlist and private-IP SSRF protection.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Interactive egress approval flow (allow once  deny).]] - rationale - gateway/tests/test_egress_filter.py
+- [[Only DENY decisions are persisted to the tamper-evident audit store.      ALLOW]] - rationale - gateway/tests/test_egress_filter.py
+- [[Private IPs are blocked by default to prevent SSRF.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Private IPs pass if explicitly in the EgressPolicy allowlist (SSRF check).]] - rationale - gateway/tests/test_egress_filter.py
+- [[Result of an approval request.]] - rationale - gateway/security/egress_approval.py
+- [[TestAuditStorePersistence]] - code - gateway/tests/test_egress_filter.py
+- [[TestEgressAttempt]] - code - gateway/tests/test_egress_filter.py
+- [[TestEnforceMode]] - code - gateway/tests/test_egress_filter.py
+- [[TestIPRules]] - code - gateway/tests/test_egress_filter.py
+- [[TestInteractiveApproval]] - code - gateway/tests/test_egress_filter.py
+- [[TestLogging]] - code - gateway/tests/test_egress_filter.py
+- [[TestMonitorMode_2]] - code - gateway/tests/test_egress_filter.py
+- [[TestURLParsing]] - code - gateway/tests/test_egress_filter.py
+- [[Timed approval for one domain must not allow other domains.]] - rationale - gateway/tests/test_egress_filter.py
+- [[_make_deny_all_filter()]] - code - gateway/tests/test_egress_filter.py
+- [[_make_filter()]] - code - gateway/tests/test_egress_filter.py
+- [[flush_notifications with no notifier set should not crash.]] - rationale - gateway/tests/test_egress_filter.py
+- [[grant_timed_approval should purge expired entries on each call.]] - rationale - gateway/tests/test_egress_filter.py
+- [[grant_timed_approval with a malformed date should not raise or store anything.]] - rationale - gateway/tests/test_egress_filter.py
+- [[test_egress_filter.py]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_flush_without_notifier()]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_no_notification_on_allow()]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_notifies_on_deny()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_allows_domain()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_cleans_stale_entries()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_does_not_affect_other_domains()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_expired_falls_back_to_deny()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_invalid_iso_is_ignored()]] - code - gateway/tests/test_egress_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -94,17 +92,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 12]]
-- 13 edges to [[_COMMUNITY_Community 9]]
-- 13 edges to [[_COMMUNITY_Community 11]]
-- 12 edges to [[_COMMUNITY_Community 81]]
-- 9 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 43 edges to [[_COMMUNITY_Community 5]]
+- 28 edges to [[_COMMUNITY_Community 243]]
+- 11 edges to [[_COMMUNITY_Community 308]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 2007]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[GroupWorkspaceManager]] - degree 38, connects to 5 communities
-- [[test_group_workspace_manager.py]] - degree 19, connects to 5 communities
-- [[TestInboundChokepointWiring]] - degree 17, connects to 5 communities
-- [[TestNonMemberDenied]] - degree 14, connects to 5 communities
-- [[TestMembersShareGroupWorkspace]] - degree 13, connects to 5 communities
+- [[test_egress_filter.py]] - degree 29, connects to 4 communities
+- [[ApprovalResult]] - degree 22, connects to 4 communities
+- [[EgressFilter_2]] - degree 21, connects to 4 communities
+- [[TestEnforceMode]] - degree 15, connects to 3 communities
+- [[TestIPRules]] - degree 14, connects to 3 communities

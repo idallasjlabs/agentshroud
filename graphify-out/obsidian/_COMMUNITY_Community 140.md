@@ -1,53 +1,60 @@
 ---
 type: community
-members: 40
+members: 47
 ---
 
 # Community 140
 
-**Members:** 40 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[.test_alert_callbacks()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_approval_system()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_basic_tool_call_tracking()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_chain_length_limits()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_config_file_to_outbound()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_credential_to_outbound_blocking()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_edge_cases()_3]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_exec_to_network_pattern()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_global_stats()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_initialization()_4]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_normal_tool_sequences_allowed()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_pattern_configuration()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_rapid_file_enumeration()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_read_to_http_exfiltration()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_read_to_message_exfiltration()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_risk_score_calculation()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_session_cleanup()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_session_stats()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_time_window_expiry()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[Test alert callback functionality._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test approval system interface.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test basic tool call tracking functionality.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test cases for ToolChainAnalyzer class.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test cleanup of old sessions._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test detection of config file access → outbound pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test detection of exec → network communication pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test detection of rapid file enumeration.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test detection of read → HTTP exfiltration pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test detection of read → message exfiltration pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test edge cases and error conditions._2]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test getting global statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test getting session statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test proper initialization of ToolChainAnalyzer.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test risk score calculation for detected chains.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that chain length limits are respected.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that credential access → outbound tools are blocked.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that normal tool sequences pass through.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that patterns are properly configured.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that patterns don't match outside time windows.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[TestToolChainAnalyzer_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.__init__()_40]] - code - gateway/proxy/forwarder.py
+- [[.forward()_1]] - code - gateway/proxy/forwarder.py
+- [[.get_stats()_2]] - code - gateway/proxy/forwarder.py
+- [[.health_check()_1]] - code - gateway/proxy/forwarder.py
+- [[.set_response_handler()]] - code - gateway/proxy/forwarder.py
+- [[.to_dict()_5]] - code - gateway/security/canary.py
+- [[Any_23]] - code - gateway/proxy/forwarder.py
+- [[Any_43]] - code - gateway/security/canary.py
+- [[Canary result should serialize to dict properly.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should detect that fake PII was stripped.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should fail proxy check with unhealthy forwarder.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should fail when no pipeline configured.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should pass proxy check with healthy forwarder.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should pass when pipeline is properly configured.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should verify audit chain integrity.]] - rationale - gateway/tests/test_canary.py
+- [[CanaryCheck]] - code - gateway/security/canary.py
+- [[CanaryResult]] - code - gateway/security/canary.py
+- [[Check if the OpenClaw backend is healthy.]] - rationale - gateway/proxy/forwarder.py
+- [[Configuration for the HTTP forwarder.]] - rationale - gateway/proxy/forwarder.py
+- [[Forward a request to the OpenClaw backend.]] - rationale - gateway/proxy/forwarder.py
+- [[ForwardResult]] - code - gateway/proxy/forwarder.py
+- [[ForwarderConfig]] - code - gateway/proxy/forwarder.py
+- [[Forwards sanitized requests to the OpenClaw backend.      In production, uses ai]] - rationale - gateway/proxy/forwarder.py
+- [[HTTPForwarder]] - code - gateway/proxy/forwarder.py
+- [[Individual canary check result.]] - rationale - gateway/security/canary.py
+- [[Result of forwarding a request.]] - rationale - gateway/proxy/forwarder.py
+- [[Result of running the canary system.]] - rationale - gateway/security/canary.py
+- [[Run the canary verification system.      Args         pipeline SecurityPipelin]] - rationale - gateway/security/canary.py
+- [[Set a mock response handler for testing.]] - rationale - gateway/proxy/forwarder.py
+- [[Verify canary message contains the expected fake PII.]] - rationale - gateway/tests/test_canary.py
+- [[Verify forwarder handles errors gracefully.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[canary.py]] - code - gateway/security/canary.py
+- [[forwarder()_1]] - code - gateway/tests/test_e2e_proxy.py
+- [[forwarder.py]] - code - gateway/proxy/forwarder.py
+- [[healthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[run_canary()]] - code - gateway/security/canary.py
+- [[test_canary.py]] - code - gateway/tests/test_canary.py
+- [[test_canary_fails_without_pipeline()]] - code - gateway/tests/test_canary.py
+- [[test_canary_message_contains_fake_pii()]] - code - gateway/tests/test_canary.py
+- [[test_canary_passes_with_pipeline()]] - code - gateway/tests/test_canary.py
+- [[test_canary_result_serialization()]] - code - gateway/tests/test_canary.py
+- [[test_canary_verifies_audit_chain()]] - code - gateway/tests/test_canary.py
+- [[test_canary_verifies_pii_stripping()]] - code - gateway/tests/test_canary.py
+- [[test_canary_with_healthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[test_canary_with_unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[test_forwarder_error_handling()]] - code - gateway/tests/test_e2e_proxy.py
+- [[unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,9 +64,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 450]]
-- 3 edges to [[_COMMUNITY_Community 876]]
-- 1 edge to [[_COMMUNITY_Community 481]]
+- 9 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[TestToolChainAnalyzer_1]] - degree 29, connects to 3 communities
+- [[test_canary.py]] - degree 19, connects to 2 communities
+- [[run_canary()]] - degree 14, connects to 2 communities
+- [[HTTPForwarder]] - degree 15, connects to 1 community
+- [[ForwarderConfig]] - degree 11, connects to 1 community
+- [[test_forwarder_error_handling()]] - degree 5, connects to 1 community

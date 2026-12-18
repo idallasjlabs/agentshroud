@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 2007
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.hardening()]] - code - gateway/tests/test_approval_hardening.py
-- [[Create approval hardening instance for testing.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[.test_domains_in_default_allowlist()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_domains_not_denylisted()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_egress_filter_allows_in_enforce_mode()]] - code - gateway/tests/test_egress_filter.py
+- [[All four domains must be in EgressFilterConfig's default allowlist.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in enforce mode allows all four domains for openclaw.]] - rationale - gateway/tests/test_egress_filter.py
+- [[None of the four domains should match the default denylist.]] - rationale - gateway/tests/test_egress_filter.py
+- [[TestOpenClawResearchDomainsAllowlisted]] - code - gateway/tests/test_egress_filter.py
+- [[Verify that OpenClaw's web_searchresearch destinations are pre-approved.      T]] - rationale - gateway/tests/test_egress_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +25,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 156]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 308]]
+- 1 edge to [[_COMMUNITY_Community 243]]
 
 ## Top bridge nodes
-- [[.hardening()]] - degree 3, connects to 2 communities
+- [[TestOpenClawResearchDomainsAllowlisted]] - degree 11, connects to 4 communities
+- [[.test_egress_filter_allows_in_enforce_mode()]] - degree 4, connects to 2 communities
+- [[.test_domains_in_default_allowlist()]] - degree 3, connects to 1 community
+- [[.test_domains_not_denylisted()]] - degree 3, connects to 1 community

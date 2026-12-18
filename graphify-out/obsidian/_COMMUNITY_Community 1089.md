@@ -1,23 +1,31 @@
 ---
 type: community
-members: 10
+members: 18
 ---
 
 # Community 1089
 
-**Members:** 10 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.test_blocked_entry_logged()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_chain_entries_linked()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_hash_chain_changes_on_append()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_hash_chain_genesis()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_hash_chain_valid()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_log_tool_call()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_log_tool_result()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_pii_redacted_flag()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_tampered_chain_detected()]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestAuditTrail]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_conversation_histories_are_bot_scoped()]] - code - gateway/tests/test_session_manager.py
+- [[.test_default_bot_id_is_openclaw()]] - code - gateway/tests/test_session_manager.py
+- [[.test_different_bots_get_different_memory_files()]] - code - gateway/tests/test_session_manager.py
+- [[.test_different_bots_get_different_workspace_dirs()]] - code - gateway/tests/test_session_manager.py
+- [[.test_invalid_bot_id_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[.test_lazy_migration_copies_legacy_memory()]] - code - gateway/tests/test_session_manager.py
+- [[.test_legacy_session_promoted_on_load()]] - code - gateway/tests/test_session_manager.py
+- [[.test_long_bot_id_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[.test_same_bot_same_user_returns_same_session()]] - code - gateway/tests/test_session_manager.py
+- [[.test_session_bot_id_stored_correctly()]] - code - gateway/tests/test_session_manager.py
+- [[.test_session_context_includes_bot_id()]] - code - gateway/tests/test_session_manager.py
+- [[.test_session_registry_uses_compound_key()]] - code - gateway/tests/test_session_manager.py
+- [[.test_workspace_paths_under_bot_namespace()]] - code - gateway/tests/test_session_manager.py
+- [[Existing plain user_id keys (no separator) are promoted to useropenclaw.]] - rationale - gateway/tests/test_session_manager.py
+- [[If legacy users{uid}MEMORY.md exists, first openclaw session copies it.]] - rationale - gateway/tests/test_session_manager.py
+- [[TestMultiBotIsolation]] - code - gateway/tests/test_session_manager.py
+- [[Verify that different bots get independent workspaces per user.]] - rationale - gateway/tests/test_session_manager.py
+- [[openclaw and hermes sessions for the same user must not share a directory.]] - rationale - gateway/tests/test_session_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +35,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 299]]
-- 1 edge to [[_COMMUNITY_Community 228]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 305]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 541]]
 
 ## Top bridge nodes
-- [[TestAuditTrail]] - degree 23, connects to 7 communities
+- [[TestMultiBotIsolation]] - degree 17, connects to 2 communities
+- [[.test_legacy_session_promoted_on_load()]] - degree 3, connects to 1 community
+- [[.test_lazy_migration_copies_legacy_memory()]] - degree 3, connects to 1 community

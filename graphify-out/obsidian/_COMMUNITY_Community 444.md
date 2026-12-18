@@ -1,35 +1,37 @@
 ---
 type: community
-members: 22
+members: 24
 ---
 
 # Community 444
 
-**Members:** 22 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.__init__()_104]] - code - gateway/security/key_rotation.py
-- [[._read_credential_from_1password()]] - code - gateway/security/key_rotation.py
-- [[.register_validator()]] - code - gateway/security/key_rotation.py
-- [[.test_generate_returns_typed_token()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_scheduled_rotation_disabled_short_circuits()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_store_nonzero_returncode_is_false()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_store_rejects_malformed_reference()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_store_success()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_store_timeout_is_false()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_validate_with_validator_that_raises_fails_closed()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_validate_without_registered_validator_passes()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[Initialize the key rotation manager.]] - rationale - gateway/security/key_rotation.py
-- [[KeyRotationConfig]] - code - gateway/security/key_rotation.py
-- [[KeyRotationManager]] - code - gateway/security/key_rotation.py
-- [[Manages automated rotation of credentials with zero downtime.]] - rationale - gateway/security/key_rotation.py
-- [[Register a validator for a credential type.]] - rationale - gateway/security/key_rotation.py
-- [[Safely read a credential from 1Password using op CLI.]] - rationale - gateway/security/key_rotation.py
-- [[TestCheckAndRotateDisabled]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestGenerateAndValidate]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestStoreIn1Password]] - code - gateway/tests/test_key_rotation_internals.py
-- [[manager()_2]] - code - gateway/tests/test_key_rotation_internals.py
-- [[test_key_rotation_internals.py]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.setup_method()_16]] - code - gateway/tests/test_network_validator.py
+- [[.test_gateway_network_bridging_validation()]] - code - gateway/tests/test_network_validator.py
+- [[.test_network_security_finding_structure()]] - code - gateway/tests/test_network_validator.py
+- [[.test_network_validation_comprehensive_rules()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_empty_config()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_host_network_flagged()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_invalid_file()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_missing_internal_network()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_multiple_violations()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_openclaw_isolation()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_privileged_flagged()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_valid_config_passes()]] - code - gateway/tests/test_network_validator.py
+- [[Test NetworkSecurityFinding dataclass structure.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test comprehensive network validation rules.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test detection of multiple configuration violations.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test handling of empty configuration.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test handling of invalidnon-existent files.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that OpenClaw container isolation is validated.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that a valid docker-compose configuration passes.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that gateway service network bridging is validated.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that host network mode is flagged.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that missing internal network is flagged.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that privileged containers are flagged.]] - rationale - gateway/tests/test_network_validator.py
+- [[TestNetworkValidator]] - code - gateway/tests/test_network_validator.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,18 +41,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 23]]
-- 12 edges to [[_COMMUNITY_Community 457]]
-- 11 edges to [[_COMMUNITY_Community 278]]
-- 7 edges to [[_COMMUNITY_Community 793]]
-- 6 edges to [[_COMMUNITY_Community 372]]
-- 6 edges to [[_COMMUNITY_Community 182]]
-- 4 edges to [[_COMMUNITY_Community 487]]
-- 2 edges to [[_COMMUNITY_Community 1557]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[KeyRotationManager]] - degree 55, connects to 8 communities
-- [[test_key_rotation_internals.py]] - degree 14, connects to 4 communities
-- [[TestStoreIn1Password]] - degree 10, connects to 2 communities
-- [[TestGenerateAndValidate]] - degree 9, connects to 2 communities
-- [[TestCheckAndRotateDisabled]] - degree 7, connects to 2 communities
+- [[TestNetworkValidator]] - degree 15, connects to 2 communities
+- [[.test_network_security_finding_structure()]] - degree 3, connects to 1 community
+- [[.setup_method()_16]] - degree 2, connects to 1 community

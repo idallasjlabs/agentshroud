@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_non_owner_consecutive_dot_domain_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Consecutive-dot domains in URLs should not queue preflight approvals.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_remove_role_noop_for_missing_user()]] - code - gateway/tests/test_group_rbac.py
+- [[remove_role on a user not in map is a no-op (no exception).]] - rationale - gateway/tests/test_group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 662]]
 
 ## Top bridge nodes
-- [[.test_non_owner_consecutive_dot_domain_does_not_queue_egress_preflight()]] - degree 7, connects to 2 communities
+- [[.test_remove_role_noop_for_missing_user()]] - degree 3, connects to 1 community

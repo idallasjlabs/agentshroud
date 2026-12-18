@@ -139,21 +139,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 301]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 1]]
 - 6 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 90]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 9]]
 - 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 278]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 1335]]
 
 ## Top bridge nodes
-- [[ApprovalMode]] - degree 31, connects to 7 communities
-- [[egress_approval.py]] - degree 10, connects to 3 communities
-- [[EgressApprovalQueue]] - degree 31, connects to 2 communities
+- [[ApprovalMode]] - degree 31, connects to 8 communities
+- [[egress_approval.py]] - degree 10, connects to 4 communities
 - [[TestEgressApprovalAPI]] - degree 15, connects to 2 communities
 - [[.request_approval()]] - degree 7, connects to 2 communities
+- [[EgressApprovalQueue]] - degree 31, connects to 1 community

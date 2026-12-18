@@ -37,7 +37,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 208]]
+- 2 edges to [[_COMMUNITY_Community 208]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 
 ## Top bridge nodes
-- [[TestParanoidConfig]] - degree 23, connects to 1 community
+- [[TestParanoidConfig]] - degree 23, connects to 3 communities

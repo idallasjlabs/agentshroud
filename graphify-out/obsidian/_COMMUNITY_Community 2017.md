@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 2017
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Short numeric UIDs ( 7 digits) must be silently dropped before any write.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_fixture_uid_writes_blocked()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[.connect()_1]] - code - gateway/approval_queue/queue.py
+- [[.disconnect()_1]] - code - gateway/approval_queue/queue.py
+- [[Accept a WebSocket connection and add to connected set          Args]] - rationale - gateway/approval_queue/queue.py
+- [[Remove a WebSocket connection from connected set          Args             webs]] - rationale - gateway/approval_queue/queue.py
+- [[WebSocket_1]] - code - gateway/approval_queue/queue.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 2 edges to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[test_fixture_uid_writes_blocked()]] - degree 3, connects to 2 communities
+- [[.connect()_1]] - degree 3, connects to 1 community
+- [[.disconnect()_1]] - degree 3, connects to 1 community

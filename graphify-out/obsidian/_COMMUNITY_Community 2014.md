@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # Community 2014
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[process_webhook passes agent_id as bot_id to record_activity.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_webhook_receiver_passes_agent_id_as_bot_id()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[.get_role()]] - code - gateway/security/group_rbac.py
+- [[.is_member_or_higher()]] - code - gateway/security/group_rbac.py
+- [[.is_owner()]] - code - gateway/security/group_rbac.py
+- [[Return True if user_id is at least a member (member or owner).]] - rationale - gateway/security/group_rbac.py
+- [[Return True if user_id is the owner in group_chat_id.]] - rationale - gateway/security/group_rbac.py
+- [[Return the GroupRole for user_id in group_chat_id.          Returns GroupRole.RE]] - rationale - gateway/security/group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 752]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 3 edges to [[_COMMUNITY_Community 662]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[test_webhook_receiver_passes_agent_id_as_bot_id()]] - degree 3, connects to 2 communities
+- [[.get_role()]] - degree 5, connects to 2 communities
+- [[.is_owner()]] - degree 3, connects to 1 community
+- [[.is_member_or_higher()]] - degree 3, connects to 1 community

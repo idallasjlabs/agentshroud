@@ -15,7 +15,7 @@ members: 41
 - [[Apply each BEHIND row and commit it on its own (pathspec-scoped), so a     bump]] - rationale - scripts/discover_upstream_versions.py
 - [[Merge each Dependabot PR whose CI is green into the run's branch, so its     bum]] - rationale - scripts/discover_upstream_versions.py
 - [[One row per pinned component in ``root``. Never omits a pin.]] - rationale - scripts/discover_upstream_versions.py
-- [[Path_52]] - code - scripts/discover_upstream_versions.py
+- [[Path_53]] - code - scripts/discover_upstream_versions.py
 - [[Pattern_3]] - code - scripts/discover_upstream_versions.py
 - [[Tag records for a Docker Hub repository, newest first (via curl).      curl, not]] - rationale - scripts/discover_upstream_versions.py
 - [[The report's upgrade table — one line per row, nothing dropped.]] - rationale - scripts/discover_upstream_versions.py

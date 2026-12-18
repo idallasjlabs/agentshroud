@@ -1,30 +1,35 @@
 ---
 type: community
-members: 17
+members: 22
 ---
 
 # Community 683
 
-**Members:** 17 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[._action()]] - code - gateway/security/progressive_lockdown.py
-- [[._claim_notify()]] - code - gateway/security/progressive_lockdown.py
-- [[._effective_level()]] - code - gateway/security/progressive_lockdown.py
-- [[._get_state()]] - code - gateway/security/progressive_lockdown.py
-- [[._refresh()]] - code - gateway/security/progressive_lockdown.py
-- [[.escalate_to()]] - code - gateway/security/progressive_lockdown.py
-- [[.record_block()]] - code - gateway/security/progressive_lockdown.py
-- [[Apply decay (if enabled) and recompute the principal's level.]] - rationale - gateway/security/progressive_lockdown.py
-- [[Jump a principal directly to `level` (never lowers its current level).]] - rationale - gateway/security/progressive_lockdown.py
-- [[LockdownAction]] - code - gateway/security/progressive_lockdown.py
-- [[Record one blocked request for a principal and return the resulting action.]] - rationale - gateway/security/progressive_lockdown.py
-- [[Return True the first time `level` is reached; mark it as notified.]] - rationale - gateway/security/progressive_lockdown.py
-- [[UserLockdownState]] - code - gateway/security/progressive_lockdown.py
-- [[What the caller should do in response to this block.]] - rationale - gateway/security/progressive_lockdown.py
-- [[_level_for_count()]] - code - gateway/security/progressive_lockdown.py
-- [[_max_level()]] - code - gateway/security/progressive_lockdown.py
-- [[progressive_lockdown.py]] - code - gateway/security/progressive_lockdown.py
+- [[.test_0_0_0_0_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_10_255_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_10_x_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_127_0_0_1_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_127_x_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_169_254_link_local_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_172_16_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_172_31_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_192_168_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_decimal_ip_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_hex_ip_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ip6_localhost_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ipv4_mapped_ipv6_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ipv4_mapped_ipv6_private_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ipv6_link_local_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ipv6_loopback_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ipv6_ula_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_localhost_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[0x7f000001 = 127.0.0.1 in hex.]] - rationale - gateway/tests/test_url_analyzer.py
+- [[2130706433 = 127.0.0.1 in decimal.]] - rationale - gateway/tests/test_url_analyzer.py
+- [[SSRF blocking — the one hard block.]] - rationale - gateway/tests/test_url_analyzer.py
+- [[TestSSRFDetection]] - code - gateway/tests/test_url_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,15 +39,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 226]]
-- 7 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 1686]]
-- 1 edge to [[_COMMUNITY_Community 1687]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[._refresh()]] - degree 8, connects to 3 communities
-- [[progressive_lockdown.py]] - degree 7, connects to 3 communities
-- [[.escalate_to()]] - degree 10, connects to 2 communities
-- [[._effective_level()]] - degree 7, connects to 2 communities
-- [[._claim_notify()]] - degree 6, connects to 2 communities
+- [[TestSSRFDetection]] - degree 22, connects to 2 communities

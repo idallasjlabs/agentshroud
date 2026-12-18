@@ -40,7 +40,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1236]]
+- 1 edge to [[_COMMUNITY_Community 821]]
 
 ## Top bridge nodes
 - [[Security Implementation Verification]] - degree 10, connects to 1 community

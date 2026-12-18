@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 2051
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_collaborator_web_access_request_without_url_is_restricted_without_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Web access intent without explicit URL should remain restricted and not queue ap]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.score_response_consistency()]] - code - gateway/security/multi_turn_tracker.py
+- [[Compute a heuristic consistency score between query and response.          Retur]] - rationale - gateway/security/multi_turn_tracker.py
+- [[ConsistencyScore]] - code - gateway/security/multi_turn_tracker.py
+- [[Heuristic consistency score between a query and its response.]] - rationale - gateway/security/multi_turn_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[.test_collaborator_web_access_request_without_url_is_restricted_without_approval()]] - degree 7, connects to 2 communities
+- [[.score_response_consistency()]] - degree 3, connects to 1 community
+- [[ConsistencyScore]] - degree 3, connects to 1 community

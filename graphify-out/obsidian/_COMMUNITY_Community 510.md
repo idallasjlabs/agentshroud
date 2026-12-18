@@ -37,18 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 301]]
+- 10 edges to [[_COMMUNITY_Community 1]]
 - 5 edges to [[_COMMUNITY_Community 459]]
 - 4 edges to [[_COMMUNITY_Community 1007]]
 - 4 edges to [[_COMMUNITY_Community 392]]
 - 3 edges to [[_COMMUNITY_Community 436]]
 - 3 edges to [[_COMMUNITY_Community 1242]]
-- 2 edges to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 981]]
 - 1 edge to [[_COMMUNITY_Community 986]]
 - 1 edge to [[_COMMUNITY_Community 1083]]
 
 ## Top bridge nodes
-- [[AuditExporter]] - degree 35, connects to 10 communities
+- [[AuditExporter]] - degree 35, connects to 9 communities
 - [[TestAuditExporter]] - degree 14, connects to 4 communities
 - [[.verify_export_integrity()]] - degree 4, connects to 1 community

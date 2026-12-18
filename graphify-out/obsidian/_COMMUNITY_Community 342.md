@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 52
 ---
 
 # Community 342
 
-**Members:** 34 nodes
+**Members:** 52 nodes
 
 ## Members
 - [[.test_already_ingested_helper_swallows_read_error()]] - code - gateway/tests/test_daily_cve_report.py
@@ -17,7 +17,6 @@ members: 34
 - [[.test_skips_ingest_when_marked_done_after_wake()]] - code - gateway/tests/test_daily_cve_report.py
 - [[.test_skips_when_already_ingested_today()]] - code - gateway/tests/test_daily_cve_report.py
 - [[.test_successful_send_marks_sent_immediately_no_retry()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_undelivered_new_advisory_retries_not_marked_ingested()]] - code - gateway/tests/test_daily_cve_report.py
 - [[.test_undelivered_new_cves_retries_not_marked_checked()]] - code - gateway/tests/test_daily_cve_report.py
 - [[.test_zero_new_cves_marks_checked_immediately()]] - code - gateway/tests/test_daily_cve_report.py
 - [[A disk-write failure on the sentinel is swallowed; in-memory guard set.]] - rationale - gateway/tests/test_daily_cve_report.py
@@ -25,22 +24,41 @@ members: 34
 - [[A raised per-agent check error is ISOLATED — the ingest still completes.]] - rationale - gateway/tests/test_daily_cve_report.py
 - [[After sleeping, if the day is now marked done, the loop skips ingest.]] - rationale - gateway/tests/test_daily_cve_report.py
 - [[After the retry cap, the day IS marked done so the loop moves on.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Any_46]] - code - gateway/security/daily_cve_report.py
+- [[Any_70]] - code - gateway/security/trivy_report.py
 - [[Background loop checks for new upstream agent CVEs once per day at report_hour]] - rationale - gateway/security/daily_cve_report.py
 - [[Background loop pull the GHSA feed as source of truth once per day.      This i]] - rationale - gateway/security/daily_cve_report.py
+- [[Background loop sends one CVE report per day at ``report_hour`` UTC.      Runs]] - rationale - gateway/security/daily_cve_report.py
+- [[Check if a Trivy report was already sent today (disk-based, secondary to _sent_d]] - rationale - gateway/security/daily_cve_report.py
 - [[Check if the GHSA ingest already ran today (disk-based, secondary guard).]] - rationale - gateway/security/daily_cve_report.py
 - [[Check if the upstream CVE watch already ran today (disk-based).]] - rationale - gateway/security/daily_cve_report.py
+- [[Fetch one agent's upstream CVEs, alert via Telegram, honestly.      Runs a singl]] - rationale - gateway/security/daily_cve_report.py
 - [[First iteration ingests + records; second sees dedup and skips.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Generate a summary dict suitable for the health report.      Args         repor_1]] - rationale - gateway/security/trivy_report.py
 - [[If already ingested today, the loop bumps to tomorrow and never ingests.]] - rationale - gateway/tests/test_daily_cve_report.py
 - [[Nothing to deliver is a legitimate 'done', not a failure to retry.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Per-agent GHSA ids already alerted. Unreadable state means alert again, never si]] - rationale - gateway/security/daily_cve_report.py
+- [[Run a Trivy scan, format the report, and send via Telegram.      Args         b]] - rationale - gateway/security/daily_cve_report.py
+- [[Run the upstream CVE check for EVERY registered agent, independently.      Itera]] - rationale - gateway/security/daily_cve_report.py
+- [[Send a message via Telegram Bot API. Returns True on success.      ``text`` is d]] - rationale - gateway/security/daily_cve_report.py
 - [[TestCveReportSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
 - [[TestGhsaIngestScheduler]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestGhsaIngestSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
 - [[TestUpstreamCveCheckSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
 - [[_already_checked_upstream_today()]] - code - gateway/security/daily_cve_report.py
 - [[_already_ingested_ghsa_today returns False on a malformed sentinel.]] - rationale - gateway/tests/test_daily_cve_report.py
 - [[_already_ingested_ghsa_today()]] - code - gateway/security/daily_cve_report.py
+- [[_already_sent_today()]] - code - gateway/security/daily_cve_report.py
+- [[_load_alerted_ghsa()]] - code - gateway/security/daily_cve_report.py
+- [[_save_alerted_ghsa()]] - code - gateway/security/daily_cve_report.py
+- [[_send_telegram()]] - code - gateway/security/daily_cve_report.py
+- [[cve_report_scheduler()]] - code - gateway/security/daily_cve_report.py
+- [[daily_cve_report.py]] - code - gateway/security/daily_cve_report.py
 - [[datetime_3]] - code - gateway/security/daily_cve_report.py
+- [[generate_summary()_2]] - code - gateway/security/trivy_report.py
 - [[ghsa_ingest_scheduler()]] - code - gateway/security/daily_cve_report.py
+- [[run_and_send_cve_report()]] - code - gateway/security/daily_cve_report.py
+- [[run_upstream_cve_check()]] - code - gateway/security/daily_cve_report.py
+- [[run_upstream_cve_check_all_agents()]] - code - gateway/security/daily_cve_report.py
 - [[upstream_cve_check_scheduler()]] - code - gateway/security/daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
@@ -51,14 +69,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 440]]
-- 1 edge to [[_COMMUNITY_Community 711]]
+- 11 edges to [[_COMMUNITY_Community 66]]
+- 8 edges to [[_COMMUNITY_Community 513]]
+- 4 edges to [[_COMMUNITY_Community 277]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 711]]
+- 3 edges to [[_COMMUNITY_Community 675]]
+- 3 edges to [[_COMMUNITY_Community 676]]
+- 3 edges to [[_COMMUNITY_Community 784]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 1097]]
+- 1 edge to [[_COMMUNITY_Community 580]]
 
 ## Top bridge nodes
-- [[upstream_cve_check_scheduler()]] - degree 5, connects to 3 communities
-- [[ghsa_ingest_scheduler()]] - degree 5, connects to 3 communities
-- [[datetime_3]] - degree 14, connects to 1 community
-- [[TestGhsaIngestScheduler]] - degree 7, connects to 1 community
-- [[_already_checked_upstream_today()]] - degree 4, connects to 1 community
+- [[daily_cve_report.py]] - degree 27, connects to 10 communities
+- [[run_and_send_cve_report()]] - degree 16, connects to 6 communities
+- [[generate_summary()_2]] - degree 8, connects to 4 communities
+- [[run_upstream_cve_check()]] - degree 10, connects to 3 communities
+- [[Any_46]] - degree 6, connects to 3 communities

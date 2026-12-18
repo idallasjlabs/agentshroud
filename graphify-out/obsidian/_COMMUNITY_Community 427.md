@@ -42,7 +42,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 278]]
-- 4 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
 - [[._add_disclosure_event()]] - degree 8, connects to 2 communities

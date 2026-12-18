@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 2019
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[UIDs matching test_user prefix must be silently dropped.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_test_user_prefix_blocked()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[.to_dict()_12]] - code - gateway/security/soc_correlation.py
+- [[Any_67]] - code - gateway/security/soc_correlation.py
+- [[CorrelationSummary]] - code - gateway/security/soc_correlation.py
+- [[soc_correlation.py]] - code - gateway/security/soc_correlation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 2 edges to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[test_test_user_prefix_blocked()]] - degree 3, connects to 2 communities
+- [[CorrelationSummary]] - degree 3, connects to 1 community
+- [[soc_correlation.py]] - degree 2, connects to 1 community

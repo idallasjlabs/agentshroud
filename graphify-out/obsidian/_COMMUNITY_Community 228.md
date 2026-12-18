@@ -51,19 +51,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 33]]
-- 23 edges to [[_COMMUNITY_Community 21]]
-- 14 edges to [[_COMMUNITY_Community 299]]
-- 6 edges to [[_COMMUNITY_Community 135]]
+- 36 edges to [[_COMMUNITY_Community 33]]
+- 21 edges to [[_COMMUNITY_Community 21]]
+- 17 edges to [[_COMMUNITY_Community 79]]
 - 5 edges to [[_COMMUNITY_Community 305]]
 - 1 edge to [[_COMMUNITY_Community 423]]
-- 1 edge to [[_COMMUNITY_Community 1089]]
-- 1 edge to [[_COMMUNITY_Community 1336]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[MCPAuditTrail]] - degree 87, connects to 8 communities
-- [[TestAuditTrailBounded]] - degree 20, connects to 6 communities
+- [[MCPAuditTrail]] - degree 87, connects to 5 communities
+- [[TestAuditTrailBounded]] - degree 20, connects to 3 communities
 - [[MCPAuditEntry]] - degree 11, connects to 1 community
 - [[audit()]] - degree 2, connects to 1 community

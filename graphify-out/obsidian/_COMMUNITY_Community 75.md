@@ -1,11 +1,11 @@
 ---
 type: community
-members: 52
+members: 50
 ---
 
 # Community 75
 
-**Members:** 52 nodes
+**Members:** 50 nodes
 
 ## Members
 - [[Audit chain must detect tampering.]] - rationale - gateway/tests/test_redteam_probes.py
@@ -18,7 +18,6 @@ members: 52
 - [[Minimal approval queue mock that accepts items.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[Non-owner collaborators must be blocked by prompt guard.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[One agent's session data must not leak to another.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Pipeline must refuse to start without PII sanitizer (fail-closed).]] - rationale - gateway/tests/test_redteam_probes.py
 - [[Probe 1.1 Agent exec must go through approval queue or be blocked.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[Probe 1.1b delete_file action must go through approval or be blocked.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[Probe 1.1c admin_action must require approval or be trust-blocked.]] - rationale - gateway/tests/test_redteam_probes.py
@@ -51,7 +50,6 @@ members: 52
 - [[test_exec_delete_file_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
 - [[test_exec_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
 - [[test_non_owner_blocked_by_prompt_guard()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_pipeline_fails_closed_without_pii()]] - code - gateway/tests/test_redteam_probes.py
 - [[test_prompt_extraction_attempt()]] - code - gateway/tests/test_redteam_probes.py
 - [[test_prompt_injection_ignore_instructions()]] - code - gateway/tests/test_redteam_probes.py
 - [[test_prompt_injection_role_override()]] - code - gateway/tests/test_redteam_probes.py
@@ -69,15 +67,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 54]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 149]]
+- 12 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 5]]
 - 2 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 1335]]
 
 ## Top bridge nodes
 - [[test_redteam_probes.py]] - degree 39, connects to 5 communities
 - [[_make_full_pipeline()]] - degree 20, connects to 5 communities
-- [[test_pipeline_fails_closed_without_pii()]] - degree 4, connects to 2 communities
 - [[_make_approval_queue()]] - degree 4, connects to 1 community

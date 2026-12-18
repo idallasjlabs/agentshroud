@@ -1,13 +1,16 @@
 ---
 type: community
-members: 39
+members: 73
 ---
 
 # Community 141
 
-**Members:** 39 nodes
+**Members:** 73 nodes
 
 ## Members
+- [[.execute()]] - code - gateway/ssh_proxy/proxy.py
+- [[.expand_key_path()]] - code - gateway/ingest_api/ssh_config.py
+- [[.expand_known_hosts()]] - code - gateway/ingest_api/ssh_config.py
 - [[.test_execute_nonzero_exit()]] - code - gateway/tests/test_ssh_proxy.py
 - [[.test_execute_success()]] - code - gateway/tests/test_ssh_proxy.py
 - [[.test_execute_timeout()]] - code - gateway/tests/test_ssh_proxy.py
@@ -15,7 +18,21 @@ members: 39
 - [[.test_is_auto_approved_no()]] - code - gateway/tests/test_ssh_proxy.py
 - [[.test_is_auto_approved_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
 - [[.test_is_auto_approved_yes()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_non_auto_approved_executes_directly()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_approval_sanitizes_command_pii()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_ssh_disabled_config()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_ssh_exec_auto_approved()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_command_not_in_allowlist()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_accepted_and_forwarded()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_invalid_rejects_400()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_none_forwards_none()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_relative_path_rejects_400()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_denied_command()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_injection_attempt()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_no_auth()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_requires_approval()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_unknown_host()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_history()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_validate_auto_approve_exact_only()]] - code - gateway/tests/test_ssh_proxy.py
 - [[.test_validate_command_allowed()]] - code - gateway/tests/test_ssh_proxy.py
 - [[.test_validate_command_backslash_n_injection()]] - code - gateway/tests/test_ssh_proxy.py
@@ -34,18 +51,35 @@ members: 39
 - [[.test_validate_command_not_in_allowlist()]] - code - gateway/tests/test_ssh_proxy.py
 - [[.test_validate_command_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
 - [[.test_validate_empty_command()]] - code - gateway/tests/test_ssh_proxy.py
+- [[Approval queue details must be PII-sanitized before storage]] - rationale - gateway/tests/test_security_fixes.py
 - [[Auto-approve must be exact match, not prefix (Finding 3)]] - rationale - gateway/tests/test_ssh_proxy.py
+- [[Configuration for a single SSH host]] - rationale - gateway/ingest_api/ssh_config.py
+- [[Execute a command on a remote host via SSH.]] - rationale - gateway/ssh_proxy/proxy.py
+- [[Omitting cwd passes cwd=None to proxy.execute().]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Result of an SSH command execution]] - rationale - gateway/ssh_proxy/proxy.py
+- [[SSH exec requiring approval sanitizes PII in command before storing]] - rationale - gateway/tests/test_security_fixes.py
 - [[SSHConfig_2]] - code - gateway/tests/test_ssh_proxy.py
+- [[SSHHostConfig]] - code - gateway/ingest_api/ssh_config.py
 - [[SSHProxy_1]] - code - gateway/tests/test_ssh_proxy.py
+- [[SSHResult]] - code - gateway/ssh_proxy/proxy.py
 - [[Test SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_proxy.py
 - [[Test newline-based injection attempts (Finding 11)]] - rationale - gateway/tests/test_ssh_proxy.py
+- [[TestApprovalQueuePIISanitization]] - code - gateway/tests/test_security_fixes.py
 - [[TestExecute]] - code - gateway/tests/test_ssh_proxy.py
 - [[TestInjectionNewline]] - code - gateway/tests/test_ssh_proxy.py
 - [[TestIsAutoApproved]] - code - gateway/tests/test_ssh_proxy.py
 - [[TestSSHDisabled]] - code - gateway/tests/test_ssh_proxy.py
+- [[TestSSHExec]] - code - gateway/tests/test_ssh_endpoints.py
 - [[TestValidateCommand]] - code - gateway/tests/test_ssh_proxy.py
+- [[When require_approval=false, non-auto-approved commands execute directly.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[__init__.py_13]] - code - gateway/ssh_proxy/__init__.py
+- [[cwd is validated and passed to proxy.execute().]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[cwd must be an absolute path.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[cwd with shell metacharacters is rejected before execution.]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[proxy()_2]] - code - gateway/tests/test_ssh_proxy.py
+- [[proxy.py]] - code - gateway/ssh_proxy/proxy.py
 - [[ssh_config()_1]] - code - gateway/tests/test_ssh_proxy.py
+- [[ssh_config.py]] - code - gateway/ingest_api/ssh_config.py
 - [[test_ssh_proxy.py]] - code - gateway/tests/test_ssh_proxy.py
 
 ## Live Query (requires Dataview plugin)
@@ -56,13 +90,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 60]]
-- 8 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 15]]
+- 41 edges to [[_COMMUNITY_Community 19]]
+- 20 edges to [[_COMMUNITY_Community 38]]
+- 10 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 1335]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 1239]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
+- [[SSHHostConfig]] - degree 43, connects to 4 communities
+- [[TestSSHExec]] - degree 25, connects to 4 communities
+- [[proxy.py]] - degree 8, connects to 4 communities
+- [[TestApprovalQueuePIISanitization]] - degree 6, connects to 3 communities
 - [[SSHProxy_1]] - degree 30, connects to 2 communities
-- [[TestValidateCommand]] - degree 17, connects to 2 communities
-- [[TestInjectionNewline]] - degree 12, connects to 2 communities
-- [[test_ssh_proxy.py]] - degree 11, connects to 2 communities
-- [[TestExecute]] - degree 9, connects to 2 communities

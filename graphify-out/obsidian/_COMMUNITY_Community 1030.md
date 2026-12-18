@@ -1,24 +1,31 @@
 ---
 type: community
-members: 11
+members: 18
 ---
 
 # Community 1030
 
-**Members:** 11 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[._setup_proxy_with_capture()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_collab_notified_at_alert_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_collab_notified_at_escalated_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_collab_notified_at_suspended_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_collab_notified_only_once_per_level()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_no_collab_notice_below_alert()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_owner_also_notified_on_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[Owner should receive an escalation notice on the 3rd block.]] - rationale - gateway/tests/test_progressive_lockdown.py
-- [[TestCollabLockdownNotifications]] - code - gateway/tests/test_progressive_lockdown.py
-- [[The 4th block stays at ALERT but must NOT fire a second notification.]] - rationale - gateway/tests/test_progressive_lockdown.py
-- [[Verify _quarantine_blocked_message sends threshold warnings to the collaborator.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[.test_body_agent_id_used_without_header()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_clean_result_accepted()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_header_user_id_overrides_body_agent_id()_1]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_invalid_header_identity_rejected()_1]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_owner_body_identity_rejected_without_header()_1]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_result_missing_server_name_rejected()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_result_requires_auth()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_result_returns_processing_time()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_result_with_null_content()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_result_with_pii_is_audited_not_blocked()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[A result containing PII is audited and redacted — never blocked (results are nev]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[A result with no threats should be accepted and audited (200).]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[Body-only owner identity must be rejected to prevent impersonation._1]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[Null content is handled gracefully.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[Request missing required server_name is rejected with 422.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[Response includes processing_time_ms.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[TestMCPResultEndpoint]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[Unauthenticated request is rejected.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +35,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 358]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 541]]
+- 4 edges to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 226]]
+- 1 edge to [[_COMMUNITY_Community 1239]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[TestCollabLockdownNotifications]] - degree 13, connects to 5 communities
-- [[._setup_proxy_with_capture()]] - degree 8, connects to 1 community
+- [[TestMCPResultEndpoint]] - degree 17, connects to 4 communities

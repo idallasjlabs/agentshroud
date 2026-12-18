@@ -1,32 +1,36 @@
 ---
 type: community
-members: 19
+members: 23
 ---
 
 # Community 541
 
-**Members:** 19 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[.__init__()_96]] - code - gateway/security/falco_monitor.py
-- [[._handle_critical()]] - code - gateway/security/falco_monitor.py
-- [[._process_new_alerts()]] - code - gateway/security/falco_monitor.py
-- [[.run()_9]] - code - gateway/security/falco_monitor.py
-- [[.stop()_10]] - code - gateway/security/falco_monitor.py
-- [[FalcoAlertWatcher]] - code - gateway/security/falco_monitor.py
-- [[Path_13]] - code - gateway/security/falco_monitor.py
-- [[Poll Falco alert files until stopped.]] - rationale - gateway/security/falco_monitor.py
-- [[Tail Falco alert files and trigger progressive lockdown on CRITICAL alerts.]] - rationale - gateway/security/falco_monitor.py
-- [[Watcher works without a lockdown module — only logs.]] - rationale - gateway/tests/test_falco_watcher.py
-- [[_make_alert()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_critical_alert_triggers_lockdown()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_deduplication_same_alert_twice()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_falco_watcher.py]] - code - gateway/tests/test_falco_watcher.py
-- [[test_missing_alert_dir_noop()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_multiple_critical_alerts()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_no_progressive_lockdown_configured()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_stop_halts_run_loop()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_warning_alert_not_blocked()]] - code - gateway/tests/test_falco_watcher.py
+- [[.test_add_message()]] - code - gateway/tests/test_session_manager.py
+- [[.test_conversation_history_limit()]] - code - gateway/tests/test_session_manager.py
+- [[.test_get_session_context_contains_user_id()]] - code - gateway/tests/test_session_manager.py
+- [[.test_prompt_addition_mentions_isolation()]] - code - gateway/tests/test_session_manager.py
+- [[.test_reanchor_contains_security_notice()]] - code - gateway/tests/test_session_manager.py
+- [[.test_reanchor_prepends_preamble()]] - code - gateway/tests/test_session_manager.py
+- [[.test_reanchor_preserves_original_content()]] - code - gateway/tests/test_session_manager.py
+- [[.test_session_to_dict_and_back()]] - code - gateway/tests/test_session_manager.py
+- [[.test_update_trust_level()]] - code - gateway/tests/test_session_manager.py
+- [[Create a UserSessionManager with a temp base workspace and an owner.]] - rationale - gateway/tests/test_session_manager.py
+- [[History should be capped at 1000 messages.]] - rationale - gateway/tests/test_session_manager.py
+- [[Original system prompt content is always preserved in the output.]] - rationale - gateway/tests/test_session_manager.py
+- [[Preamble contains a security notice keyword.]] - rationale - gateway/tests/test_session_manager.py
+- [[Re-anchoring prepends a security notice to the system prompt.]] - rationale - gateway/tests/test_session_manager.py
+- [[Represents an isolated session for a user within a specific bot workspace.]] - rationale - gateway/security/session_manager.py
+- [[TestConversationHistory]] - code - gateway/tests/test_session_manager.py
+- [[TestSerialization_1]] - code - gateway/tests/test_session_manager.py
+- [[TestSessionContext]] - code - gateway/tests/test_session_manager.py
+- [[TestSystemPromptReanchoring]] - code - gateway/tests/test_session_manager.py
+- [[TestTrustLevel]] - code - gateway/tests/test_session_manager.py
+- [[UserSession]] - code - gateway/security/session_manager.py
+- [[mgr()_2]] - code - gateway/tests/test_session_manager.py
+- [[test_session_manager.py]] - code - gateway/tests/test_session_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,18 +40,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 1010]]
-- 5 edges to [[_COMMUNITY_Community 358]]
-- 4 edges to [[_COMMUNITY_Community 580]]
-- 4 edges to [[_COMMUNITY_Community 226]]
-- 2 edges to [[_COMMUNITY_Community 987]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 1030]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 2011]]
+- 2 edges to [[_COMMUNITY_Community 1252]]
+- 2 edges to [[_COMMUNITY_Community 2018]]
+- 2 edges to [[_COMMUNITY_Community 1089]]
+- 2 edges to [[_COMMUNITY_Community 2015]]
+- 1 edge to [[_COMMUNITY_Community 2009]]
+- 1 edge to [[_COMMUNITY_Community 1557]]
 
 ## Top bridge nodes
-- [[FalcoAlertWatcher]] - degree 34, connects to 7 communities
-- [[._process_new_alerts()]] - degree 4, connects to 1 community
-- [[test_critical_alert_triggers_lockdown()]] - degree 4, connects to 1 community
-- [[._handle_critical()]] - degree 3, connects to 1 community
-- [[Path_13]] - degree 2, connects to 1 community
+- [[UserSession]] - degree 17, connects to 8 communities
+- [[test_session_manager.py]] - degree 13, connects to 6 communities
+- [[TestSystemPromptReanchoring]] - degree 6, connects to 1 community
+- [[TestConversationHistory]] - degree 5, connects to 1 community
+- [[TestSessionContext]] - degree 5, connects to 1 community

@@ -1,17 +1,24 @@
 ---
 type: community
-members: 4
+members: 11
 ---
 
 # Community 1663
 
-**Members:** 4 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.send_request()]] - code - gateway/proxy/mcp_proxy.py
-- [[.start()_1]] - code - gateway/proxy/mcp_proxy.py
-- [[Send a JSON-RPC request and read the response.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Start the MCP server process.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[.test_below_alert_threshold_logs_warning()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_duplicate_hashes_detected()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_injected_untrusted_segment_lowers_score()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_pristine_context_scores_high()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_tampered_system_prompt_lowers_score()]] - code - gateway/tests/test_context_integrity.py
+- [[A well-formed context with valid HMAC should score close to 1.0.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Duplicate content hashes reduce score.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Mismatched HMAC should reduce score by at least 0.15.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Score below 0.6 should produce a warning log.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Untrusted segment injected after system segment reduces score.]] - rationale - gateway/tests/test_context_integrity.py
+- [[_make_segment()]] - code - gateway/tests/test_context_integrity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +28,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 299]]
+- 7 edges to [[_COMMUNITY_Community 802]]
 
 ## Top bridge nodes
-- [[.send_request()]] - degree 4, connects to 2 communities
-- [[.start()_1]] - degree 3, connects to 1 community
+- [[_make_segment()]] - degree 7, connects to 1 community
+- [[.test_pristine_context_scores_high()]] - degree 3, connects to 1 community
+- [[.test_tampered_system_prompt_lowers_score()]] - degree 3, connects to 1 community
+- [[.test_injected_untrusted_segment_lowers_score()]] - degree 3, connects to 1 community
+- [[.test_below_alert_threshold_logs_warning()]] - degree 3, connects to 1 community

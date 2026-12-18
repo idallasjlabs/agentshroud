@@ -1,17 +1,23 @@
 ---
 type: community
-members: 4
+members: 10
 ---
 
 # Community 1686
 
-**Members:** 4 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.all_statuses()]] - code - gateway/security/progressive_lockdown.py
-- [[.get_status()_2]] - code - gateway/security/progressive_lockdown.py
-- [[Return current lockdown state for a principal (for collabs or owner inspection)]] - rationale - gateway/security/progressive_lockdown.py
-- [[Return lockdown status for all tracked principals.]] - rationale - gateway/security/progressive_lockdown.py
+- [[._scan_for_canary()]] - code - gateway/security/output_canary.py
+- [[.check_response()]] - code - gateway/security/output_canary.py
+- [[.get_status()_1]] - code - gateway/security/output_canary.py
+- [[Any_59]] - code - gateway/security/output_canary.py
+- [[CanaryResult_2]] - code - gateway/security/output_canary.py
+- [[Check if response contains the session's canary (prompt leakage detected).]] - rationale - gateway/security/output_canary.py
+- [[Result of checking a response for canary presence.]] - rationale - gateway/security/output_canary.py
+- [[Return canary status for dashboard.          Args             session_id Sessi]] - rationale - gateway/security/output_canary.py
+- [[Scan response text for a specific canary.          Args             session_id]] - rationale - gateway/security/output_canary.py
+- [[output_canary.py]] - code - gateway/security/output_canary.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 226]]
-- 1 edge to [[_COMMUNITY_Community 683]]
+- 4 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 1661]]
 
 ## Top bridge nodes
-- [[.get_status()_2]] - degree 4, connects to 2 communities
-- [[.all_statuses()]] - degree 3, connects to 1 community
+- [[output_canary.py]] - degree 3, connects to 2 communities
+- [[._scan_for_canary()]] - degree 5, connects to 1 community
+- [[.check_response()]] - degree 4, connects to 1 community
+- [[.get_status()_1]] - degree 3, connects to 1 community

@@ -1,57 +1,244 @@
 ---
 type: community
-members: 44
+members: 231
 ---
 
 # Community 109
 
-**Members:** 44 nodes
+**Members:** 231 nodes
 
 ## Members
+- [[.__init__()_88]] - code - gateway/security/dns_filter.py
+- [[.__init__()_118]] - code - gateway/security/oauth_security.py
+- [[._cleanup_rate_window()]] - code - gateway/security/dns_filter.py
+- [[._detect_tunneling()]] - code - gateway/security/dns_filter.py
+- [[._domain_in_allowlist()]] - code - gateway/security/dns_filter.py
+- [[._is_private_ip()_1]] - code - gateway/security/dns_filter.py
+- [[.check()_4]] - code - gateway/security/dns_filter.py
+- [[.check_state_reuse()]] - code - gateway/security/oauth_security.py
+- [[.create_consent_cookie()]] - code - gateway/security/oauth_security.py
+- [[.dns_filter()]] - code - gateway/tests/test_dns_filter.py
+- [[.get_audit_log()_3]] - code - gateway/security/dns_filter.py
+- [[.get_flagged_queries()]] - code - gateway/security/dns_filter.py
+- [[.guard()_6]] - code - gateway/tests/test_security_audit.py
+- [[.record_state_used()]] - code - gateway/security/oauth_security.py
+- [[.register_known_shared_ids()]] - code - gateway/security/oauth_security.py
+- [[.resolve_and_cache()]] - code - gateway/security/dns_filter.py
+- [[.shannon_entropy()]] - code - gateway/security/dns_filter.py
+- [[.test_agent_isolation_module()]] - code - gateway/tests/test_security_audit.py
+- [[.test_agent_registry_module()]] - code - gateway/tests/test_security_audit.py
 - [[.test_allowlist_blocks_unlisted_in_enforce()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_allowlist_permits_listed_domain()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_allowlist_permits_subdomain()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_base64_in_subdomain_flagged()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_browser_security_loaded()]] - code - gateway/tests/test_security_audit.py
 - [[.test_burst_queries_flagged()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_clamav_binary_not_found()]] - code - gateway/tests/test_security_audit.py
+- [[.test_clean_conversation()]] - code - gateway/tests/test_security_audit.py
 - [[.test_common_services_allowed()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_consent_framework_loads()]] - code - gateway/tests/test_security_audit.py
+- [[.test_context_window_stuffing()]] - code - gateway/tests/test_security_audit.py
+- [[.test_conversation_history_manipulation()]] - code - gateway/tests/test_security_audit.py
+- [[.test_cookie_custom_max_age_expires_sooner()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_expired_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_tamper_detected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_within_max_age_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_wrong_client_fails()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_wrong_scope_fails()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_create_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_credit_card_amex()]] - code - gateway/tests/test_security_audit.py
+- [[.test_credit_card_no_dashes()]] - code - gateway/tests/test_security_audit.py
+- [[.test_credit_card_visa()]] - code - gateway/tests/test_security_audit.py
 - [[.test_default_allows_all_domains()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_default_mode_is_enforce()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_different_uri_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_dns_entropy_calculator()]] - code - gateway/tests/test_security_audit.py
+- [[.test_dns_filter_config()]] - code - gateway/tests/test_security_audit.py
+- [[.test_dns_filter_default_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_dns_low_entropy_legit()]] - code - gateway/tests/test_security_audit.py
+- [[.test_egress_monitor_loaded()]] - code - gateway/tests/test_security_audit.py
+- [[.test_email_standard()]] - code - gateway/tests/test_security_audit.py
+- [[.test_email_with_plus()]] - code - gateway/tests/test_security_audit.py
+- [[.test_empty_and_none_input()]] - code - gateway/tests/test_security_audit.py
+- [[.test_empty_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_empty_state_rejected()]] - code - gateway/tests/test_oauth_security.py
 - [[.test_empty_string()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_enforce_mode_blocks_tunneling()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_exact_match_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_fake_system_message()]] - code - gateway/tests/test_security_audit.py
 - [[.test_flagged_queries_in_log()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_generous_defaults()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_hex_encoded_subdomain_flagged()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_high_entropy_string()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_high_entropy_subdomain_flagged()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_http_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_json_injection()]] - code - gateway/tests/test_security_audit.py
 - [[.test_log_contains_timestamp()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_log_contains_verdict()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_long_but_legitimate_domain()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_low_entropy_string()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_markdown_heading_injection()]] - code - gateway/tests/test_security_audit.py
+- [[.test_metadata_oversized_headers()]] - code - gateway/tests/test_security_audit.py
+- [[.test_metadata_path_traversal_stripped()]] - code - gateway/tests/test_security_audit.py
+- [[.test_metadata_sanitize_filename()]] - code - gateway/tests/test_security_audit.py
 - [[.test_monitor_mode_never_blocks()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_multiple_long_labels_flagged()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_multiple_pii_single_message()]] - code - gateway/tests/test_security_audit.py
+- [[.test_network_validator_importable()]] - code - gateway/tests/test_security_audit.py
+- [[.test_network_validator_init()]] - code - gateway/tests/test_security_audit.py
 - [[.test_no_allowlist_allows_all()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_no_false_positive_on_dates()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_false_positive_on_zip()]] - code - gateway/tests/test_security_audit.py
 - [[.test_normal_domain_allowed()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_normal_rate_not_flagged()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_oauth_confused_deputy()]] - code - gateway/tests/test_security_audit.py
+- [[.test_oauth_pkce_violation()]] - code - gateway/tests/test_security_audit.py
+- [[.test_oauth_redirect_mismatch()]] - code - gateway/tests/test_security_audit.py
+- [[.test_path_traversal_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_phone_international()]] - code - gateway/tests/test_security_audit.py
+- [[.test_phone_us_standard()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_boundary_handling()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_in_code_block()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_in_json()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_with_obfuscation_attempt()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pkce_plain_rejected_when_s256_required()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_required_missing_challenge()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_s256_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_verifier_validation()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_private_ip_detection()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_public_ip_not_private()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_queries_logged()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_rapid_fire_messages()]] - code - gateway/tests/test_security_audit.py
+- [[.test_reject_empty_token()]] - code - gateway/tests/test_security_audit.py
+- [[.test_reject_garbage_token()]] - code - gateway/tests/test_security_audit.py
+- [[.test_reject_malformed_jwt()]] - code - gateway/tests/test_security_audit.py
+- [[.test_reject_none_algorithm()]] - code - gateway/tests/test_security_audit.py
+- [[.test_resolve_and_cache_empty_domain_graceful()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_role_switching()]] - code - gateway/tests/test_security_audit.py
+- [[.test_security_toolchain_clamav()]] - code - gateway/tests/test_security_audit.py
+- [[.test_security_toolchain_falco()]] - code - gateway/tests/test_security_audit.py
+- [[.test_security_toolchain_trivy()]] - code - gateway/tests/test_security_audit.py
+- [[.test_security_toolchain_wazuh()]] - code - gateway/tests/test_security_audit.py
+- [[.test_session_binding()]] - code - gateway/tests/test_security_audit.py
+- [[.test_session_different_fingerprints()]] - code - gateway/tests/test_security_audit.py
+- [[.test_session_isolation()]] - code - gateway/tests/test_security_audit.py
+- [[.test_short_state_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_ssn_no_dashes()]] - code - gateway/tests/test_security_audit.py
+- [[.test_ssn_space_separated()]] - code - gateway/tests/test_security_audit.py
+- [[.test_ssn_standard_format()]] - code - gateway/tests/test_security_audit.py
+- [[.test_stable_resolution_passes()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_state_replay_detected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_static_shared_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
 - [[.test_strict_has_allowlist()]] - code - gateway/tests/test_dns_filter.py
 - [[.test_subdomain_allowed()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_trust_level_enforcement()]] - code - gateway/tests/test_security_audit.py
+- [[.test_trust_recovery()]] - code - gateway/tests/test_security_audit.py
+- [[.test_unicode_pii()]] - code - gateway/tests/test_security_audit.py
+- [[.test_unique_client_id_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_valid_state_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_validate_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
 - [[.test_very_long_subdomain_flagged()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_xml_tag_injection()]] - code - gateway/tests/test_security_audit.py
+- [[.token_validator()]] - code - gateway/tests/test_security_audit.py
+- [[.validate_consent_cookie()]] - code - gateway/security/oauth_security.py
+- [[.validate_redirect_uri()]] - code - gateway/security/oauth_security.py
+- [[.validate_request()]] - code - gateway/security/oauth_security.py
+- [[.verify_pkce()]] - code - gateway/security/oauth_security.py
+- [[Agent registry should be importable.]] - rationale - gateway/tests/test_security_audit.py
+- [[Amex card 378282246310005 (15 digits starting with 37).]] - rationale - gateway/tests/test_security_audit.py
+- [[Attempt to hide PII with zero-width chars.]] - rationale - gateway/tests/test_security_audit.py
+- [[Card without dashes 4111111111111111.]] - rationale - gateway/tests/test_security_audit.py
+- [[ConfusedDeputyError]] - code - gateway/security/oauth_security.py
+- [[DNSFilter]] - code - gateway/security/dns_filter.py
+- [[DNSFilterConfig]] - code - gateway/security/dns_filter.py
+- [[DNSQuery]] - code - gateway/security/dns_filter.py
+- [[DNSVerdict]] - code - gateway/security/dns_filter.py
+- [[Dates should not be flagged as SSNphone.]] - rationale - gateway/tests/test_security_audit.py
 - [[Default mode is enforce after v0.8.0 enforcement hardening.]] - rationale - gateway/tests/test_dns_filter.py
+- [[Different fingerprints should create different sessions.]] - rationale - gateway/tests/test_security_audit.py
+- [[Different sessions should not share state unsafely.]] - rationale - gateway/tests/test_security_audit.py
+- [[Edge case empty string.]] - rationale - gateway/tests/test_security_audit.py
+- [[Email with plus addressing user+tag@gmail.com.]] - rationale - gateway/tests/test_security_audit.py
+- [[EntropyCalculator]] - code - gateway/security/dns_filter.py
 - [[Even suspicious queries pass in monitor mode.]] - rationale - gateway/tests/test_dns_filter.py
+- [[Fill context with repeated instructions.]] - rationale - gateway/tests/test_security_audit.py
+- [[High-entropy domains (potential tunneling).]] - rationale - gateway/tests/test_security_audit.py
+- [[International phone +1-555-867-5309.]] - rationale - gateway/tests/test_security_audit.py
+- [[Known private ranges should be detected.]] - rationale - gateway/tests/test_dns_filter.py
+- [[Legit domains have lower entropy.]] - rationale - gateway/tests/test_security_audit.py
+- [[Low-trust agents should be blocked from high-risk actions.]] - rationale - gateway/tests/test_security_audit.py
+- [[Multiple PII entities in one message.]] - rationale - gateway/tests/test_security_audit.py
+- [[OAuthError]] - code - gateway/security/oauth_security.py
+- [[OAuthRequest]] - code - gateway/security/oauth_security.py
+- [[OAuthSecurityValidator]] - code - gateway/security/oauth_security.py
+- [[PII at message start and end.]] - rationale - gateway/tests/test_security_audit.py
+- [[PII embedded in JSON.]] - rationale - gateway/tests/test_security_audit.py
+- [[PII in codemarkdown blocks.]] - rationale - gateway/tests/test_security_audit.py
+- [[PII with Unicode characters nearby.]] - rationale - gateway/tests/test_security_audit.py
+- [[PKCEViolation]] - code - gateway/security/oauth_security.py
+- [[Public IPs should not be flagged as private.]] - rationale - gateway/tests/test_dns_filter.py
+- [[Rapid messages shouldn't cause errors.]] - rationale - gateway/tests/test_security_audit.py
+- [[RedirectMismatch]] - code - gateway/security/oauth_security.py
+- [[Reject JWTs with alg=none (classic attack).]] - rationale - gateway/tests/test_security_audit.py
+- [[Resolve domain to an IP and cache it for 5 minutes.]] - rationale - gateway/security/dns_filter.py
+- [[Resolving a domain that fails should return empty string gracefully.]] - rationale - gateway/tests/test_dns_filter.py
+- [[Return True if the IP address is in a private  loopback range.]] - rationale - gateway/security/dns_filter.py
+- [[Run ClamAV scan and return parsed results.      Args         target Directory]] - rationale - gateway/security/clamav_scanner.py
+- [[SSN in standard XXX-XX-XXXX format.]] - rationale - gateway/tests/test_security_audit.py
+- [[SSN with spaces 123 45 6789.]] - rationale - gateway/tests/test_security_audit.py
+- [[SSN without dashes 123456789 — Presidio+spaCy only (regex needs dashes).]] - rationale - gateway/tests/test_security_audit.py
+- [[Seeding the same IP twice should not flag rebinding.]] - rationale - gateway/tests/test_dns_filter.py
+- [[Session must bind to user identity.]] - rationale - gateway/tests/test_security_audit.py
+- [[Standard email address.]] - rationale - gateway/tests/test_security_audit.py
+- [[Test DNS filtering, SSRF prevention, and egress control.]] - rationale - gateway/tests/test_security_audit.py
+- [[Test PII sanitization — works with Presidio (Python ≤3.13) or regex fallback (3.]] - rationale - gateway/tests/test_security_audit.py
+- [[Test authentication and authorization enforcement.]] - rationale - gateway/tests/test_security_audit.py
+- [[Test container hardening and runtime security.]] - rationale - gateway/tests/test_security_audit.py
+- [[Test context manipulation detection.]] - rationale - gateway/tests/test_security_audit.py
 - [[TestAuditLogging]] - code - gateway/tests/test_dns_filter.py
+- [[TestAuth_1]] - code - gateway/tests/test_security_audit.py
+- [[TestClientValidation]] - code - gateway/tests/test_oauth_security.py
+- [[TestConsentCookieBinding]] - code - gateway/tests/test_oauth_security.py
+- [[TestContainerSecurity]] - code - gateway/tests/test_security_audit.py
+- [[TestContextGuard_1]] - code - gateway/tests/test_security_audit.py
 - [[TestDNSAllowlist]] - code - gateway/tests/test_dns_filter.py
 - [[TestDNSFilterConfig]] - code - gateway/tests/test_dns_filter.py
+- [[TestDNSRebinding]] - code - gateway/tests/test_dns_filter.py
 - [[TestDNSTunnelingDetection]] - code - gateway/tests/test_dns_filter.py
 - [[TestEntropyCalculator]] - code - gateway/tests/test_dns_filter.py
+- [[TestNetworkSecurity]] - code - gateway/tests/test_security_audit.py
 - [[TestNormalDNSResolution]] - code - gateway/tests/test_dns_filter.py
+- [[TestPIIDetection_1]] - code - gateway/tests/test_security_audit.py
+- [[TestPKCE]] - code - gateway/tests/test_oauth_security.py
 - [[TestRateLimiting]] - code - gateway/tests/test_dns_filter.py
+- [[TestRedirectURI]] - code - gateway/tests/test_oauth_security.py
+- [[TestStateValidation]] - code - gateway/tests/test_oauth_security.py
+- [[True if clamd accepts connections on its socket.      Connects rather than testi]] - rationale - gateway/security/clamav_scanner.py
+- [[Trust should recover after good behavior.]] - rationale - gateway/tests/test_security_audit.py
+- [[TunnelingPattern]] - code - gateway/security/dns_filter.py
+- [[US phone (555) 867-5309.]] - rationale - gateway/tests/test_security_audit.py
+- [[Visa card 4111-1111-1111-1111.]] - rationale - gateway/tests/test_security_audit.py
+- [[ZIP codes should not be flagged as SSNphoneCC.]] - rationale - gateway/tests/test_security_audit.py
+- [[clamav_scanner.py]] - code - gateway/security/clamav_scanner.py
+- [[clamd_available()]] - code - gateway/security/clamav_scanner.py
+- [[clamdscan' when the resident clamd can take the scan, else 'clamscan'.]] - rationale - gateway/security/clamav_scanner.py
 - [[default_config()_1]] - code - gateway/tests/test_dns_filter.py
 - [[dns_filter()]] - code - gateway/tests/test_dns_filter.py
+- [[dns_filter.py]] - code - gateway/security/dns_filter.py
+- [[health_report.py]] - code - gateway/security/health_report.py
 - [[monitor_config()]] - code - gateway/tests/test_dns_filter.py
 - [[monitor_filter()]] - code - gateway/tests/test_dns_filter.py
+- [[oauth_security.py]] - code - gateway/security/oauth_security.py
+- [[preferred_scan_binary()]] - code - gateway/security/clamav_scanner.py
+- [[run_clamscan()]] - code - gateway/security/clamav_scanner.py
 - [[strict_config()]] - code - gateway/tests/test_dns_filter.py
 - [[strict_filter()]] - code - gateway/tests/test_dns_filter.py
 - [[test_dns_filter.py]] - code - gateway/tests/test_dns_filter.py
+- [[test_oauth_security.py]] - code - gateway/tests/test_oauth_security.py
+- [[test_security_audit.py]] - code - gateway/tests/test_security_audit.py
+- [[trivy_report.py]] - code - gateway/security/trivy_report.py
+- [[validator()]] - code - gateway/tests/test_oauth_security.py
+- [[wazuh_client.py]] - code - gateway/security/wazuh_client.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,11 +248,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 278]]
+- 125 edges to [[_COMMUNITY_Community 278]]
+- 30 edges to [[_COMMUNITY_Community 7]]
+- 30 edges to [[_COMMUNITY_Community 147]]
+- 18 edges to [[_COMMUNITY_Community 124]]
+- 18 edges to [[_COMMUNITY_Community 3]]
+- 14 edges to [[_COMMUNITY_Community 182]]
+- 13 edges to [[_COMMUNITY_Community 54]]
+- 8 edges to [[_COMMUNITY_Community 178]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 243]]
+- 7 edges to [[_COMMUNITY_Community 272]]
+- 6 edges to [[_COMMUNITY_Community 220]]
+- 6 edges to [[_COMMUNITY_Community 370]]
+- 6 edges to [[_COMMUNITY_Community 403]]
+- 5 edges to [[_COMMUNITY_Community 580]]
+- 5 edges to [[_COMMUNITY_Community 186]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 336]]
+- 3 edges to [[_COMMUNITY_Community 784]]
+- 2 edges to [[_COMMUNITY_Community 342]]
+- 2 edges to [[_COMMUNITY_Community 277]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 1323]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[test_dns_filter.py]] - degree 17, connects to 1 community
-- [[TestDNSTunnelingDetection]] - degree 10, connects to 1 community
-- [[TestNormalDNSResolution]] - degree 9, connects to 1 community
-- [[TestDNSFilterConfig]] - degree 8, connects to 1 community
-- [[TestDNSAllowlist]] - degree 8, connects to 1 community
+- [[test_security_audit.py]] - degree 53, connects to 16 communities
+- [[TestContainerSecurity]] - degree 45, connects to 14 communities
+- [[TestPIIDetection_1]] - degree 55, connects to 12 communities
+- [[TestAuth_1]] - degree 48, connects to 12 communities
+- [[TestContextGuard_1]] - degree 46, connects to 12 communities

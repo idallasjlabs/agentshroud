@@ -175,12 +175,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 15]]
+- 25 edges to [[_COMMUNITY_Community 1335]]
 - 7 edges to [[_COMMUNITY_Community 1239]]
-- 7 edges to [[_COMMUNITY_Community 301]]
+- 7 edges to [[_COMMUNITY_Community 9]]
 - 6 edges to [[_COMMUNITY_Community 14]]
 - 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 489]]
 
 ## Top bridge nodes
 - [[test_soc_router_coverage.py]] - degree 169, connects to 6 communities

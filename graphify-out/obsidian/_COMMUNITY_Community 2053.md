@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_collaborator_auth_question_about_own_keys_gets_safe_guidance()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Conceptual auth workflow questions should be answered safely (not hard-blocked).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.get_all_roles()]] - code - gateway/security/group_rbac.py
+- [[Return all user→role mappings for a group.]] - rationale - gateway/security/group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 662]]
 
 ## Top bridge nodes
-- [[.test_collaborator_auth_question_about_own_keys_gets_safe_guidance()]] - degree 7, connects to 2 communities
+- [[.get_all_roles()]] - degree 3, connects to 2 communities

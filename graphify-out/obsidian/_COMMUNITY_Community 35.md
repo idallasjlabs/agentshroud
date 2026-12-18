@@ -1,11 +1,11 @@
 ---
 type: community
-members: 83
+members: 61
 ---
 
 # Community 35
 
-**Members:** 83 nodes
+**Members:** 61 nodes
 
 ## Members
 - [[.__init__()_58]] - code - gateway/proxy/url_analyzer.py
@@ -15,35 +15,17 @@ members: 83
 - [[._resolve_host()]] - code - gateway/proxy/url_analyzer.py
 - [[.analyze()]] - code - gateway/proxy/url_analyzer.py
 - [[.flagged()]] - code - gateway/proxy/url_analyzer.py
-- [[.test_0_0_0_0_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_10_255_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_10_x_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_127_0_0_1_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_127_x_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_169_254_link_local_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_172_16_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_172_31_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_192_168_blocked()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_actual_base64()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_all_lowercase_not_base64()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_api_endpoint_allowed()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_base64_in_path_flagged()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_base64_in_query_flagged()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_credit_card_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_decimal_ip_blocked()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_docs_allowed()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_email_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_empty_url()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_github_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_hex_ip_blocked()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_https_allowed()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ip6_localhost_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv4_mapped_ipv6_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv4_mapped_ipv6_private_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv6_link_local_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv6_loopback_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv6_ula_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_localhost_blocked()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_long_query_string_flagged()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_many_params_flagged()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_news_site_allowed()]] - code - gateway/tests/test_url_analyzer.py
@@ -57,8 +39,6 @@ members: 83
 - [[.test_ssn_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_stackoverflow_allowed()]] - code - gateway/tests/test_url_analyzer.py
 - [[.test_weird_scheme()]] - code - gateway/tests/test_url_analyzer.py
-- [[0x7f000001 = 127.0.0.1 in hex.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[2130706433 = 127.0.0.1 in decimal.]] - rationale - gateway/tests/test_url_analyzer.py
 - [[A single finding from URL analysis.]] - rationale - gateway/proxy/url_analyzer.py
 - [[Analyze URLs for SSRF, data exfiltration, and suspicious patterns.]] - rationale - gateway/proxy/url_analyzer.py
 - [[Analyze a URL for security issues.          Returns URLAnalysisResult with verdi]] - rationale - gateway/proxy/url_analyzer.py
@@ -73,7 +53,6 @@ members: 83
 - [[PII detection in URLs — flagged, not blocked.]] - rationale - gateway/tests/test_url_analyzer.py
 - [[Resolve hostname to IP. Returns None on failure.          NOTE DNS rebinding at]] - rationale - gateway/proxy/url_analyzer.py
 - [[Result of analyzing a URL.]] - rationale - gateway/proxy/url_analyzer.py
-- [[SSRF blocking — the one hard block.]] - rationale - gateway/tests/test_url_analyzer.py
 - [[Short base64 strings are normal (e.g., API tokens in URLs).]] - rationale - gateway/tests/test_url_analyzer.py
 - [[Test the _looks_like_base64 helper.]] - rationale - gateway/tests/test_url_analyzer.py
 - [[TestBase64Heuristic]] - code - gateway/tests/test_url_analyzer.py
@@ -81,7 +60,6 @@ members: 83
 - [[TestLegitimateURLsAllowed]] - code - gateway/tests/test_url_analyzer.py
 - [[TestMalformedURLs]] - code - gateway/tests/test_url_analyzer.py
 - [[TestPIIInURLs]] - code - gateway/tests/test_url_analyzer.py
-- [[TestSSRFDetection]] - code - gateway/tests/test_url_analyzer.py
 - [[URLAnalysisResult]] - code - gateway/proxy/url_analyzer.py
 - [[URLAnalyzer]] - code - gateway/proxy/url_analyzer.py
 - [[URLAnalyzer_1]] - code - gateway/proxy/web_proxy.py
@@ -100,15 +78,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 714]]
-- 4 edges to [[_COMMUNITY_Community 278]]
+- 10 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 182]]
 - 4 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 714]]
 - 3 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 683]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[URLAnalyzer]] - degree 25, connects to 4 communities
+- [[URLAnalyzer]] - degree 25, connects to 6 communities
 - [[WebProxyConfig_1]] - degree 4, connects to 3 communities
 - [[URLAnalyzer_1]] - degree 4, connects to 3 communities
 - [[WebContentScanner_1]] - degree 4, connects to 3 communities
-- [[TestSSRFDetection]] - degree 22, connects to 1 community
+- [[test_url_analyzer.py]] - degree 10, connects to 2 communities

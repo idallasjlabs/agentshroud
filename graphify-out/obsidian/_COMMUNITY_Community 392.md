@@ -37,22 +37,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 54]]
+- 13 edges to [[_COMMUNITY_Community 148]]
 - 7 edges to [[_COMMUNITY_Community 436]]
+- 6 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 278]]
 - 4 edges to [[_COMMUNITY_Community 510]]
+- 4 edges to [[_COMMUNITY_Community 1239]]
 - 4 edges to [[_COMMUNITY_Community 1242]]
 - 3 edges to [[_COMMUNITY_Community 1007]]
-- 3 edges to [[_COMMUNITY_Community 706]]
 - 3 edges to [[_COMMUNITY_Community 1083]]
-- 2 edges to [[_COMMUNITY_Community 278]]
 - 2 edges to [[_COMMUNITY_Community 459]]
 - 2 edges to [[_COMMUNITY_Community 981]]
 - 2 edges to [[_COMMUNITY_Community 986]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 1239]]
 
 ## Top bridge nodes
-- [[AuditStore_1]] - degree 58, connects to 13 communities
+- [[AuditStore_1]] - degree 58, connects to 12 communities
 - [[audit_export.py]] - degree 5, connects to 3 communities
 - [[.query_events()]] - degree 4, connects to 1 community
 - [[audit_store.py]] - degree 3, connects to 1 community

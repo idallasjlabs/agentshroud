@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 457
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[._generate_new_credential()]] - code - gateway/security/key_rotation.py
@@ -18,7 +18,6 @@ members: 32
 - [[.get_all_credentials_status()]] - code - gateway/security/key_rotation.py
 - [[.get_credential_status()]] - code - gateway/security/key_rotation.py
 - [[.get_health_score()]] - code - gateway/security/key_rotation.py
-- [[.register_credential()]] - code - gateway/security/key_rotation.py
 - [[.rotate_credential()]] - code - gateway/security/key_rotation.py
 - [[.should_rotate()]] - code - gateway/security/key_rotation.py
 - [[.should_warn()]] - code - gateway/security/key_rotation.py
@@ -31,7 +30,6 @@ members: 32
 - [[Get detailed status for a credential.]] - rationale - gateway/security/key_rotation.py
 - [[Get status for all managed credentials.]] - rationale - gateway/security/key_rotation.py
 - [[Perform emergency rotation of a credential.]] - rationale - gateway/security/key_rotation.py
-- [[Register a credential for rotation management.]] - rationale - gateway/security/key_rotation.py
 - [[Retire old credential after grace period ends.]] - rationale - gateway/security/key_rotation.py
 - [[Rotate a single credential with zero downtime.          Workflow generate new →]] - rationale - gateway/security/key_rotation.py
 - [[Store a new credential in 1Password.]] - rationale - gateway/security/key_rotation.py
@@ -49,13 +47,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 444]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 372]]
+- 19 edges to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[.register_credential()]] - degree 5, connects to 3 communities
 - [[Any_50]] - degree 13, connects to 1 community
 - [[.rotate_credential()]] - degree 10, connects to 1 community
 - [[.should_rotate()]] - degree 7, connects to 1 community
 - [[.should_warn()]] - degree 6, connects to 1 community
+- [[.get_credential_status()]] - degree 6, connects to 1 community

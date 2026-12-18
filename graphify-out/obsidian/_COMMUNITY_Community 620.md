@@ -1,31 +1,35 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # Community 620
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[.test_clean_when_installed_but_no_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_not_run_when_no_report_dir()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_generate_summary_output()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_latest_sbom()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_none_for_empty_dir()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_none_when_no_dir()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_two_when_sbom_present()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_zero_when_empty_sbom_dir()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_zero_when_no_sbom_dir()]] - code - gateway/tests/test_scanner_integration.py
-- [[Return latest Trivy scan summary from saved reports.      When Trivy is installe]] - rationale - gateway/security/scanner_integration.py
-- [[Return the latest SBOM (Software Bill of Materials) as parsed JSON.]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 3 Supply Chain (0-5).      0=no SBOM, 2=SBOM exists, 3=SBOM has pa]] - rationale - gateway/security/scanner_integration.py
-- [[TestGetSbom]] - code - gateway/tests/test_scanner_integration.py
-- [[TestGetTrivySummary]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreSupplyChain]] - code - gateway/tests/test_scanner_integration.py
-- [[_score_supply_chain()]] - code - gateway/security/scanner_integration.py
-- [[get_sbom()]] - code - gateway/security/scanner_integration.py
-- [[get_trivy_summary()]] - code - gateway/security/scanner_integration.py
+- [[._active_send_token()]] - code - gateway/proxy/telegram_proxy.py
+- [[._answer_callback_query()]] - code - gateway/proxy/telegram_proxy.py
+- [[._collaborator_rate_limit_retry_after_seconds()]] - code - gateway/proxy/telegram_proxy.py
+- [[._edit_telegram_message()]] - code - gateway/proxy/telegram_proxy.py
+- [[._forward_to_telegram()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_healthcheck_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_status_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_rate_limit_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_stranger_rate_limit_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._telegram_create_invite_link()]] - code - gateway/proxy/telegram_proxy.py
+- [[._telegram_kick_member()]] - code - gateway/proxy/telegram_proxy.py
+- [[Create a single-use invite link for a Telegram group. Returns URL or None.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Dismiss the Telegram inline button spinner with a brief toast.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Edit an existing Telegram message in-place (removes inline keyboard too).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Estimate seconds until collaborator rate limit window opens again.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Forward request to real Telegram API and return parsed response.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Kick (ban + unban) a user from a Telegram group. Returns True on success.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Notify a collaborator they have exceeded the hourly rate limit.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Notify an unknownunapproved user they have exceeded the access request rate lim]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Per-request bot token for gateway-originated Telegram sends.          Returns th]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic status summary without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic gateway health status without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,18 +39,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 233]]
-- 4 edges to [[_COMMUNITY_Community 1097]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 490]]
-- 2 edges to [[_COMMUNITY_Community 176]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 684]]
-- 1 edge to [[_COMMUNITY_Community 580]]
+- 16 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 1010]]
+- 1 edge to [[_COMMUNITY_Community 996]]
+- 1 edge to [[_COMMUNITY_Community 793]]
+- 1 edge to [[_COMMUNITY_Community 131]]
 
 ## Top bridge nodes
-- [[get_trivy_summary()]] - degree 16, connects to 7 communities
-- [[get_sbom()]] - degree 9, connects to 3 communities
-- [[_score_supply_chain()]] - degree 9, connects to 3 communities
-- [[TestGetTrivySummary]] - degree 4, connects to 1 community
-- [[TestGetSbom]] - degree 4, connects to 1 community
+- [[._active_send_token()]] - degree 13, connects to 3 communities
+- [[._forward_to_telegram()]] - degree 5, connects to 2 communities
+- [[._send_local_healthcheck_notice()]] - degree 4, connects to 2 communities
+- [[._send_local_status_notice()]] - degree 4, connects to 2 communities
+- [[._send_rate_limit_notice()]] - degree 5, connects to 1 community

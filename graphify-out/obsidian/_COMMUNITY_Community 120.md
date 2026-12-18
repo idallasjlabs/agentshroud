@@ -60,7 +60,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 85]]
+- 5 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
 - [[TestPromptProtection]] - degree 21, connects to 1 community

@@ -1,18 +1,22 @@
 ---
 type: community
-members: 73
+members: 100
 ---
 
 # Community 544
 
-**Members:** 73 nodes
+**Members:** 100 nodes
 
 ## Members
+- [[.__call__()]] - code - gateway/inbound_edge/edge_app.py
 - [[.__getattr__()]] - code - gateway/tests/test_edge_service_routes.py
 - [[.__init__()_13]] - code - gateway/inbound_edge/edge_app.py
+- [[.__init__()_14]] - code - gateway/inbound_edge/edge_app.py
 - [[.__init__()_15]] - code - gateway/inbound_edge/edge_app.py
+- [[.__init__()_16]] - code - gateway/inbound_edge/edge_app.py
 - [[.__init__()_178]] - code - gateway/tests/test_edge_service_routes.py
 - [[._oauth_code()]] - code - gateway/inbound_edge/edge_app.py
+- [[._send_plain()]] - code - gateway/inbound_edge/edge_app.py
 - [[._token()]] - code - gateway/inbound_edge/edge_app.py
 - [[.aclose()]] - code - gateway/inbound_edge/edge_app.py
 - [[.authorize()]] - code - gateway/inbound_edge/edge_app.py
@@ -26,37 +30,60 @@ members: 73
 - [[.load_authorization_code()]] - code - gateway/inbound_edge/edge_app.py
 - [[.load_refresh_token()]] - code - gateway/inbound_edge/edge_app.py
 - [[.register_client()]] - code - gateway/inbound_edge/edge_app.py
+- [[.resource()]] - code - gateway/inbound_edge/edge_app.py
 - [[.revoke_token()]] - code - gateway/inbound_edge/edge_app.py
+- [[.test_create_app_installs_the_filter()]] - code - gateway/tests/test_edge_e2e_sdk.py
 - [[A correctly signed manifest in a temp dir, wired in place of the committed one.]] - rationale - gateway/tests/test_edge_service_routes.py
+- [[ASGI guard in front of the SDK route allowlist, size cap, no JSON-RPC batches.]] - rationale - gateway/inbound_edge/edge_app.py
 - [[AccessToken]] - code - gateway/inbound_edge/edge_app.py
 - [[Any_8]] - code - gateway/inbound_edge/edge_app.py
+- [[Any_12]] - code - gateway/inbound_edge/routes.py
+- [[AsyncBaseTransport]] - code - gateway/inbound_edge/edge_app.py
 - [[AuthorizationCode]] - code - gateway/inbound_edge/edge_app.py
 - [[AuthorizationParams]] - code - gateway/inbound_edge/edge_app.py
 - [[Cheap local pre-screen; the gateway re-verifies on every tools call.]] - rationale - gateway/inbound_edge/edge_app.py
+- [[EdgeGuard]] - code - gateway/inbound_edge/edge_app.py
+- [[EdgeSettings]] - code - gateway/inbound_edge/edge_app.py
 - [[GatewayBackedProvider]] - code - gateway/inbound_edge/edge_app.py
 - [[GatewayClient_1]] - code - gateway/inbound_edge/edge_app.py
 - [[GatewayError]] - code - gateway/inbound_edge/edge_app.py
+- [[JSONResponse]] - code - gateway/inbound_edge/routes.py
 - [[OAuthClientInformationFull]] - code - gateway/inbound_edge/edge_app.py
 - [[OAuthToken]] - code - gateway/inbound_edge/edge_app.py
 - [[Raises]] - code - gateway/tests/test_edge_service_routes.py
 - [[Raw TCP forwarder host 127.0.0.1port (published by compose) → edge container]] - rationale - gateway/inbound_edge/routes.py
 - [[RefreshToken]] - code - gateway/inbound_edge/edge_app.py
+- [[Request_1]] - code - gateway/inbound_edge/routes.py
+- [[Route]] - code - gateway/inbound_edge/edge_app.py
+- [[Server]] - code - gateway/inbound_edge/edge_app.py
 - [[The bearer token the SDK's auth middleware accepted for this request.      State]] - rationale - gateway/inbound_edge/edge_app.py
 - [[The edge's only client the gateway's edgev1rpc door.]] - rationale - gateway/inbound_edge/edge_app.py
 - [[_app_state()_1]] - code - gateway/tests/test_edge_service_routes.py
+- [[_build_server()]] - code - gateway/inbound_edge/edge_app.py
+- [[_consent_routes()]] - code - gateway/inbound_edge/edge_app.py
+- [[_edge()]] - code - gateway/inbound_edge/routes.py
 - [[_edge_facades()]] - code - gateway/tests/test_edge_service_routes.py
 - [[_err()]] - code - gateway/tests/test_edge_service_routes.py
+- [[_methods()]] - code - gateway/inbound_edge/routes.py
 - [[_post()_1]] - code - gateway/tests/test_edge_service_routes.py
 - [[_provider()]] - code - gateway/tests/test_edge_service_routes.py
 - [[_request_token()]] - code - gateway/inbound_edge/edge_app.py
 - [[_rpc_app()]] - code - gateway/tests/test_edge_service_routes.py
 - [[``OAuthAuthorizationServerProvider`` whose every decision is made by the gateway]] - rationale - gateway/inbound_edge/edge_app.py
+- [[create_app()]] - code - gateway/inbound_edge/edge_app.py
+- [[edge_app.py]] - code - gateway/inbound_edge/edge_app.py
+- [[edge_rpc()]] - code - gateway/inbound_edge/routes.py
+- [[main()_13]] - code - gateway/inbound_edge/edge_app.py
+- [[routes.py]] - code - gateway/inbound_edge/routes.py
 - [[secrets_dir()_1]] - code - gateway/tests/test_edge_service_routes.py
+- [[settings_from_env()]] - code - gateway/inbound_edge/edge_app.py
 - [[signed_descriptors()]] - code - gateway/tests/test_edge_service_routes.py
 - [[start_edge_forwarder()]] - code - gateway/inbound_edge/routes.py
 - [[test_builds_with_everything_enabled()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_cli_verify_ok_and_bad_stdin()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_consent_route_error_paths()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_disabled_by_default()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_edge_guard_never_500s_or_passes_batches()]] - code - gateway/tests/test_edge_fuzz.py
 - [[test_edge_service_routes.py]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_enabled_without_secrets_refuses()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_forwarder_answers_502_when_edge_down()]] - code - gateway/tests/test_edge_service_routes.py
@@ -90,19 +117,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 54]]
-- 11 edges to [[_COMMUNITY_Community 148]]
-- 3 edges to [[_COMMUNITY_Community 88]]
+- 36 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_Community 398]]
+- 3 edges to [[_COMMUNITY_Community 792]]
+- 3 edges to [[_COMMUNITY_Community 54]]
 - 3 edges to [[_COMMUNITY_Community 226]]
-- 1 edge to [[_COMMUNITY_Community 398]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 278]]
 - 1 edge to [[_COMMUNITY_Community 273]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
 - [[test_edge_service_routes.py]] - degree 50, connects to 4 communities
+- [[edge_app.py]] - degree 15, connects to 3 communities
 - [[Raises]] - degree 12, connects to 3 communities
-- [[start_edge_forwarder()]] - degree 7, connects to 3 communities
-- [[GatewayBackedProvider]] - degree 21, connects to 2 communities
-- [[GatewayClient_1]] - degree 13, connects to 2 communities
+- [[EdgeGuard]] - degree 12, connects to 2 communities
+- [[_app_state()_1]] - degree 10, connects to 2 communities

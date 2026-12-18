@@ -1,11 +1,11 @@
 ---
 type: community
-members: 64
+members: 59
 ---
 
 # Community 52
 
-**Members:** 64 nodes
+**Members:** 59 nodes
 
 ## Members
 - [[._check()_1]] - code - gateway/security/file_sandbox.py
@@ -21,7 +21,6 @@ members: 64
 - [[.get_security_violations()]] - code - gateway/security/file_sandbox.py
 - [[.scan()_3]] - code - gateway/security/file_sandbox.py
 - [[.test_api_key_pattern_detected()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_audit_has_path()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_credential_file_flagged()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_credit_card_detected()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_default_blocks_sensitive_paths()]] - code - gateway/tests/test_file_sandbox.py
@@ -38,16 +37,13 @@ members: 64
 - [[.test_no_pii_clean()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_pii_in_write_flagged()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_project_files_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_read_logged()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_small_writes_not_flagged()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_ssh_private_key_flagged()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_ssn_detected()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_temp_file_tracking()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_tmp_read_allowed()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_tmp_write_allowed()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_workspace_read_allowed()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_workspace_write_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_write_logged()]] - code - gateway/tests/test_file_sandbox.py
 - [[Check if path is within any allowed pattern.]] - rationale - gateway/security/file_sandbox.py
 - [[Check if path matches any blocked pattern.]] - rationale - gateway/security/file_sandbox.py
 - [[Check if this is an immutable security file by name.]] - rationale - gateway/security/file_sandbox.py
@@ -60,7 +56,6 @@ members: 64
 - [[PIIScanResult]] - code - gateway/security/file_sandbox.py
 - [[PIIScanner]] - code - gateway/security/file_sandbox.py
 - [[StagingPattern]] - code - gateway/security/file_sandbox.py
-- [[TestFileAudit]] - code - gateway/tests/test_file_sandbox.py
 - [[TestFileSandboxConfig]] - code - gateway/tests/test_file_sandbox.py
 - [[TestNormalFileOperations]] - code - gateway/tests/test_file_sandbox.py
 - [[TestPIIScanning]] - code - gateway/tests/test_file_sandbox.py

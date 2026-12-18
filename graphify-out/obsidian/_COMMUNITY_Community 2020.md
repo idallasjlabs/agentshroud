@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 2020
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Owner's Telegram first_name with pipe chars is replaced by owner_display_name.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_owner_display_name_overrides_pipe()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[.require()]] - code - gateway/soc/auth.py
+- [[Action_2]] - code - gateway/soc/auth.py
+- [[Raise 403 if the caller lacks the required permission.]] - rationale - gateway/soc/auth.py
+- [[Resource_2]] - code - gateway/soc/auth.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 1 edge to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[test_owner_display_name_overrides_pipe()]] - degree 3, connects to 2 communities
+- [[.require()]] - degree 5, connects to 2 communities

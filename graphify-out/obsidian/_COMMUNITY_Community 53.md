@@ -1,11 +1,11 @@
 ---
 type: community
-members: 62
+members: 65
 ---
 
 # Community 53
 
-**Members:** 62 nodes
+**Members:** 65 nodes
 
 ## Members
 - [[.__init__()_86]] - code - gateway/security/delegation.py
@@ -51,6 +51,7 @@ members: 62
 - [[DelegationError]] - code - gateway/security/delegation.py
 - [[DelegationManager]] - code - gateway/security/delegation.py
 - [[DelegationManager_1]] - code - gateway/tests/test_delegation.py
+- [[DelegationPrivilege]] - code - gateway/security/delegation.py
 - [[In-memory delegation manager (no disk IO).]] - rationale - gateway/tests/test_delegation.py
 - [[Manages owner-away privilege delegations.      Thread-safe via file locking for]] - rationale - gateway/security/delegation.py
 - [[Raised when a delegation operation is invalid.]] - rationale - gateway/security/delegation.py
@@ -60,6 +61,7 @@ members: 62
 - [[Return all currently active (non-expired) delegations.]] - rationale - gateway/security/delegation.py
 - [[Revoke all delegations for a specific user. Returns count removed.]] - rationale - gateway/security/delegation.py
 - [[Revoke an active delegation.          Returns True if a matching active delegati]] - rationale - gateway/security/delegation.py
+- [[Subset of privileges that can be delegated by the owner.]] - rationale - gateway/security/delegation.py
 - [[TestAccessControl]] - code - gateway/tests/test_delegation.py
 - [[TestDelegateBasic]] - code - gateway/tests/test_delegation.py
 - [[TestIsDelegated]] - code - gateway/tests/test_delegation.py
@@ -67,6 +69,7 @@ members: 62
 - [[TestRedelegation]] - code - gateway/tests/test_delegation.py
 - [[TestRevoke]] - code - gateway/tests/test_delegation.py
 - [[TestSerialization]] - code - gateway/tests/test_delegation.py
+- [[ValueError]] - code
 - [[delegation.py]] - code - gateway/security/delegation.py
 - [[mgr()]] - code - gateway/tests/test_delegation.py
 - [[test_delegation.py]] - code - gateway/tests/test_delegation.py
@@ -79,15 +82,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 81]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 131]]
 
 ## Top bridge nodes
-- [[DelegationManager]] - degree 25, connects to 2 communities
-- [[delegation.py]] - degree 5, connects to 2 communities
-- [[DelegationError]] - degree 14, connects to 1 community
-- [[test_delegation.py]] - degree 12, connects to 1 community
-- [[TestAccessControl]] - degree 10, connects to 1 community
+- [[DelegationPrivilege]] - degree 25, connects to 6 communities
+- [[ValueError]] - degree 4, connects to 3 communities
+- [[DelegationManager]] - degree 25, connects to 1 community
+- [[delegation.py]] - degree 5, connects to 1 community
+- [[.from_dict()_4]] - degree 3, connects to 1 community

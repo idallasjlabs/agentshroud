@@ -1,17 +1,14 @@
 ---
 type: community
-members: 79
+members: 72
 ---
 
 # Community 1097
 
-**Members:** 79 nodes
+**Members:** 72 nodes
 
 ## Members
-- [[.test_at_least_one()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_baseline_at_least_two()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_baseline_three_without_daemon_config()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_three_when_semgrep_and_precommit_present()]] - code - gateway/tests/test_scanner_integration.py
 - [[Apply mandatory gate overrides to domain scores.      Returns updated scores dic]] - rationale - gateway/security/scanner_integration.py
 - [[Path_19]] - code - gateway/security/scanner_integration.py
 - [[Read and return the Docker daemon config from daemon.json, or {} if unavailable.]] - rationale - gateway/security/scanner_integration.py
@@ -24,7 +21,6 @@ members: 79
 - [[Return True if wazuh-agentd is running as a local process inside this container.]] - rationale - gateway/security/scanner_integration.py
 - [[Return docker-compose.yml text for containerized-deployment evidence checks.]] - rationale - gateway/security/scanner_integration.py
 - [[Return scriptssecurity-scan.sh text, or empty string.]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 11 Secure Development (0-5).      1=Trivy in build, 2=semgrep conf]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 13 Identity & Authentication (0-5). IEC 62443 FR1.      1=API toke]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 14 Access Control & Authorization (0-5). IEC 62443 FR2.      1=rol]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 15 Data Confidentiality & Encryption (0-5). IEC 62443 FR4.      1=]] - rationale - gateway/security/scanner_integration.py
@@ -48,9 +44,7 @@ members: 79
 - [[Score domain 33 Data Exfiltration Prevention (0-5). OWASP ASI-06, MITRE ATLAS,]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 7 Network Segmentation (0-5).      3=Docker network architecture b]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 8 Secrets Management (0-5).      2=Docker secrets + key_vault base]] - rationale - gateway/security/scanner_integration.py
-- [[TestScoreNetworkSegmentation]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreSecretsManagement]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreSecureDevelopment]] - code - gateway/tests/test_scanner_integration.py
 - [[_app_state_has()]] - code - gateway/security/scanner_integration.py
 - [[_evaluate_mandatory_gates()]] - code - gateway/security/scanner_integration.py
 - [[_is_container_running()]] - code - gateway/security/scanner_integration.py
@@ -83,7 +77,6 @@ members: 79
 - [[_score_resource_availability()]] - code - gateway/security/scanner_integration.py
 - [[_score_rogue_agent_containment()]] - code - gateway/security/scanner_integration.py
 - [[_score_secrets_management()]] - code - gateway/security/scanner_integration.py
-- [[_score_secure_development()]] - code - gateway/security/scanner_integration.py
 - [[_score_tool_use_safety()]] - code - gateway/security/scanner_integration.py
 - [[_security_scan_sh_text()]] - code - gateway/security/scanner_integration.py
 - [[scanner_integration.py]] - code - gateway/security/scanner_integration.py
@@ -96,21 +89,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 176]]
-- 24 edges to [[_COMMUNITY_Community 233]]
-- 10 edges to [[_COMMUNITY_Community 580]]
+- 28 edges to [[_COMMUNITY_Community 176]]
+- 20 edges to [[_COMMUNITY_Community 233]]
+- 10 edges to [[_COMMUNITY_Community 354]]
+- 5 edges to [[_COMMUNITY_Community 272]]
 - 4 edges to [[_COMMUNITY_Community 490]]
-- 4 edges to [[_COMMUNITY_Community 620]]
+- 4 edges to [[_COMMUNITY_Community 684]]
 - 4 edges to [[_COMMUNITY_Community 155]]
-- 3 edges to [[_COMMUNITY_Community 684]]
-- 1 edge to [[_COMMUNITY_Community 186]]
+- 3 edges to [[_COMMUNITY_Community 580]]
 - 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 342]]
 - 1 edge to [[_COMMUNITY_Community 794]]
 
 ## Top bridge nodes
 - [[scanner_integration.py]] - degree 67, connects to 11 communities
-- [[Path_19]] - degree 34, connects to 4 communities
+- [[Path_19]] - degree 34, connects to 5 communities
 - [[_score_network_segmentation()]] - degree 9, connects to 2 communities
 - [[_is_fresh()]] - degree 8, connects to 2 communities
 - [[_score_secrets_management()]] - degree 7, connects to 2 communities

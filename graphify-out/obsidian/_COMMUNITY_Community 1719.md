@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1719
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_second_message_after_window_sends_again()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_two_messages_within_window_send_only_one_mirror()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestOwnerMirrorCoalescing]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mirror_to_owner_if_collaborator must coalesce within the window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_connection_reset_before_send_is_retried()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_http_error_from_telegram_is_not_retried()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_non_network_reason_is_not_retried()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_second_failure_is_raised_not_retried_again()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_ssl_eof_before_send_is_retried_once()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestForwardRetriesUndeliveredRequest]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_eof()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_proxy_for_forward()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_run_forward()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 
 ## Top bridge nodes
-- [[TestOwnerMirrorCoalescing]] - degree 8, connects to 2 communities
-- [[.test_two_messages_within_window_send_only_one_mirror()]] - degree 3, connects to 2 communities
-- [[.test_second_message_after_window_sends_again()]] - degree 3, connects to 2 communities
+- [[TestForwardRetriesUndeliveredRequest]] - degree 10, connects to 3 communities
+- [[_run_forward()]] - degree 7, connects to 1 community
+- [[_eof()]] - degree 3, connects to 1 community
+- [[_proxy_for_forward()]] - degree 2, connects to 1 community

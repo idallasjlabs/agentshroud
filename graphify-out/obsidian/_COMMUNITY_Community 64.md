@@ -22,7 +22,7 @@ members: 58
 - [[Insert ``render(indent)`` just before the closing ```` of var_name's last lis]] - rationale - scripts/sync-cve-registry.py
 - [[Name of agent_id's list, read from the ``_AGENT_CVE_REGISTRIES`` dict literal.]] - rationale - scripts/sync-cve-registry.py
 - [[Namespace_1]] - code - scripts/sync-cve-registry.py
-- [[Path_58]] - code - scripts/sync-cve-registry.py
+- [[Path_59]] - code - scripts/sync-cve-registry.py
 - [[Print a human-readable breakdown of new entries by severitystatus.]] - rationale - scripts/sync-cve-registry.py
 - [[RegistryLayoutError]] - code - scripts/sync-cve-registry.py
 - [[Report the NVD keyword backlog for OpenClaw + Hermes. Writes NOTHING.      The N]] - rationale - scripts/sync-cve-registry.py
@@ -76,18 +76,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 711]]
-- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 342]]
 - 3 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 440]]
+- 2 edges to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 1313]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 37]]
 - 1 edge to [[_COMMUNITY_Community 351]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
 - [[sync-cve-registry.py]] - degree 33, connects to 3 communities
 - [[agent_cve_registry.py]] - degree 5, connects to 3 communities
-- [[get_agent_cve_source()]] - degree 6, connects to 2 communities
 - [[get_agent_ghsa_repo()]] - degree 6, connects to 2 communities
 - [[process_ghsa_advisories()]] - degree 8, connects to 1 community
+- [[get_agent_cve_source()]] - degree 6, connects to 1 community

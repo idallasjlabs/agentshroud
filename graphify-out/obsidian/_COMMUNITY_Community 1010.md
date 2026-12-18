@@ -1,24 +1,31 @@
 ---
 type: community
-members: 11
+members: 18
 ---
 
 # Community 1010
 
-**Members:** 11 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.process_inbound()_6]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_attach_lockdown_replaces_instance()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_falco_critical_escalates_instance_shared_with_telegram()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_proxy_falls_back_to_private_instance_when_standalone()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_proxy_uses_injected_instance()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[FakePipelineResult]] - code - gateway/tests/test_progressive_lockdown.py
-- [[PassthroughPipeline]] - code - gateway/tests/test_progressive_lockdown.py
-- [[TelegramAPIProxy_1]] - code - gateway/tests/test_progressive_lockdown.py
-- [[TestLifespanWiring]] - code - gateway/tests/test_progressive_lockdown.py
-- [[TestTelegramProxyInjection]] - code - gateway/tests/test_progressive_lockdown.py
+- [[._resolve_display_name()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_help_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_model_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_notice_with_fallback()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_start_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_whoami_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_activity_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_collabs_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_pending_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[Resolve a readable label for user id when available.          Priority user sel]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic help command list without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic start notice without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic identityrole notice to simplify approval workflows.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic model status without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic owner pending-approval snapshot.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send local command response with deterministic fallback text.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send owner a summary of recent collaborator activity (last hour).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send owner-friendly collaborator roster with known labels.]] - rationale - gateway/proxy/telegram_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,15 +35,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 226]]
-- 8 edges to [[_COMMUNITY_Community 358]]
-- 6 edges to [[_COMMUNITY_Community 541]]
-- 5 edges to [[_COMMUNITY_Community 81]]
-- 5 edges to [[_COMMUNITY_Community 54]]
+- 11 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 620]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 996]]
+- 1 edge to [[_COMMUNITY_Community 793]]
 
 ## Top bridge nodes
-- [[PassthroughPipeline]] - degree 11, connects to 5 communities
-- [[TelegramAPIProxy_1]] - degree 11, connects to 5 communities
-- [[TestTelegramProxyInjection]] - degree 8, connects to 5 communities
-- [[TestLifespanWiring]] - degree 7, connects to 5 communities
-- [[FakePipelineResult]] - degree 6, connects to 5 communities
+- [[._send_local_notice_with_fallback()]] - degree 13, connects to 4 communities
+- [[._resolve_display_name()]] - degree 6, connects to 2 communities
+- [[._send_local_model_notice()]] - degree 4, connects to 1 community
+- [[._send_owner_pending_notice()]] - degree 4, connects to 1 community
+- [[._send_owner_collabs_notice()]] - degree 4, connects to 1 community

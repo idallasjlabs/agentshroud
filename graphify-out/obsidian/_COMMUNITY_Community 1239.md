@@ -1,19 +1,26 @@
 ---
 type: community
-members: 163
+members: 238
 ---
 
 # Community 1239
 
-**Members:** 163 nodes
+**Members:** 238 nodes
 
 ## Members
+- [[NOTE Called within _lock context]] - rationale - gateway/approval_queue/queue.py
 - [[.__init__()_3]] - code - gateway/approval_queue/enhanced_queue.py
 - [[.__init__()_6]] - code - gateway/approval_queue/store.py
 - [[.__init__()_9]] - code - gateway/inbound_edge/approvals.py
+- [[._card()]] - code - gateway/tests/test_edge_approvals.py
+- [[._idem_key()]] - code - gateway/inbound_edge/approvals.py
 - [[._notify_telegram()]] - code - gateway/approval_queue/enhanced_queue.py
+- [[._proxy()]] - code - gateway/tests/test_edge_approvals.py
+- [[._run()_2]] - code - gateway/tests/test_edge_approvals.py
 - [[._schedule_timeout()]] - code - gateway/approval_queue/enhanced_queue.py
+- [[._status()]] - code - gateway/inbound_edge/approvals.py
 - [[._timeout_request()]] - code - gateway/approval_queue/enhanced_queue.py
+- [[._update()]] - code - gateway/tests/test_edge_approvals.py
 - [[.broadcast()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[.close()_3]] - code - gateway/approval_queue/enhanced_queue.py
 - [[.close()_4]] - code - gateway/approval_queue/store.py
@@ -26,24 +33,44 @@ members: 163
 - [[.get_tool_risk_tier()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[.initialize()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[.initialize()_1]] - code - gateway/approval_queue/store.py
-- [[.mcp_proxy_with_approval()]] - code - gateway/tests/test_enhanced_approval.py
+- [[.principal_id()]] - code - gateway/inbound_edge/edge_jwt.py
+- [[.redeem()]] - code - gateway/inbound_edge/approvals.py
+- [[.request()_2]] - code - gateway/inbound_edge/approvals.py
 - [[.requires_approval()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[.send_json()_1]] - code - gateway/tests/test_enhanced_approval.py
 - [[.submit()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[.submit_tool_request()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[.test_100_concurrent_submissions()]] - code - gateway/tests/test_approval_stress.py
+- [[.test_after_use_a_new_request_needs_a_new_approval()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_approved_executes_exactly_once()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_card_has_no_field_for_agent_prose()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_card_snapshot()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_changed_args_are_denied()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_concurrent_redeem_executes_once()]] - code - gateway/tests/test_edge_approvals.py
 - [[.test_concurrent_submit_and_decide()]] - code - gateway/tests/test_approval_stress.py
 - [[.test_critical_tool_approval_flow()]] - code - gateway/tests/test_enhanced_approval.py
 - [[.test_critical_tool_denial_flow()]] - code - gateway/tests/test_enhanced_approval.py
 - [[.test_critical_tool_requires_approval()]] - code - gateway/tests/test_enhanced_approval.py
 - [[.test_double_decide_raises()]] - code - gateway/tests/test_approval_stress.py
 - [[.test_enforce_mode_disabled()]] - code - gateway/tests/test_enhanced_approval.py
+- [[.test_expired_is_denied()]] - code - gateway/tests/test_edge_approvals.py
 - [[.test_expired_request_cannot_be_decided()]] - code - gateway/tests/test_approval_stress.py
+- [[.test_first_call_returns_pending_ticket_and_notifies()]] - code - gateway/tests/test_edge_approvals.py
 - [[.test_get_pending_expires_stale()]] - code - gateway/tests/test_approval_stress.py
 - [[.test_get_tool_risk_tier()]] - code - gateway/tests/test_enhanced_approval.py
-- [[.test_low_risk_tool_allowed()]] - code - gateway/tests/test_enhanced_approval.py
+- [[.test_large_args_truncated_with_full_hash()]] - code - gateway/tests/test_edge_approvals.py
 - [[.test_low_risk_tool_no_approval()]] - code - gateway/tests/test_enhanced_approval.py
-- [[.test_owner_bypass()]] - code - gateway/tests/test_enhanced_approval.py
+- [[.test_markup_cannot_break_out_of_the_card()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_non_owner_button_ignored()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_non_owner_tap_is_flagged_not_owner()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_one_approval_cannot_run_twice_via_two_tickets()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_other_client_cannot_use_ticket()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_other_tool_cannot_use_ticket()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_owner_button_approves()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_owner_tap_reaches_edge_and_is_not_forwarded()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_queue_timeout_is_deny()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_rejected_is_denied()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_repeat_request_reuses_the_pending_approval()]] - code - gateway/tests/test_edge_approvals.py
 - [[.test_requires_approval()]] - code - gateway/tests/test_enhanced_approval.py
 - [[.test_restart_recovery_preserves_timeout_action()]] - code - gateway/tests/test_enhanced_approval.py
 - [[.test_restore_pending_items()]] - code - gateway/tests/test_enhanced_approval.py
@@ -51,7 +78,11 @@ members: 163
 - [[.test_store_persists_across_reopen()]] - code - gateway/tests/test_approval_stress.py
 - [[.test_store_save_and_load()]] - code - gateway/tests/test_approval_stress.py
 - [[.test_store_update_status()]] - code - gateway/tests/test_approval_stress.py
+- [[.test_ticket_is_excluded_from_args_hash()]] - code - gateway/tests/test_edge_approvals.py
 - [[.test_timeout_auto_deny()]] - code - gateway/tests/test_enhanced_approval.py
+- [[.test_unapproved_ticket_is_pending_not_executed()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_unknown_request_and_garbage()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_unknown_ticket()]] - code - gateway/tests/test_edge_approvals.py
 - [[.test_wait_for_decision()]] - code - gateway/tests/test_enhanced_approval.py
 - [[.update_status()]] - code - gateway/approval_queue/store.py
 - [[.wait_for_decision()]] - code - gateway/approval_queue/enhanced_queue.py
@@ -61,7 +92,11 @@ members: 163
 - [[Accept a WebSocket connection and add to connected set.]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Add an action to the approval queue with policy-based timeout.]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Any]] - code - gateway/approval_queue/enhanced_queue.py
+- [[Any_5]] - code - gateway/inbound_edge/approvals.py
 - [[Approval queue configuration]] - rationale - gateway/ingest_api/config.py
+- [[ApprovalContext]] - code - gateway/inbound_edge/approvals.py
+- [[ApprovalDenied]] - code - gateway/inbound_edge/approvals.py
+- [[ApprovalPending]] - code - gateway/inbound_edge/approvals.py
 - [[ApprovalQueue_1]] - code - gateway/tests/test_mfa_guard.py
 - [[ApprovalQueueConfig]] - code - gateway/approval_queue/enhanced_queue.py
 - [[ApprovalQueueConfig_2]] - code - gateway/ingest_api/config.py
@@ -72,6 +107,8 @@ members: 163
 - [[ApprovalRequest_3]] - code - gateway/ingest_api/models.py
 - [[ApprovalStore]] - code - gateway/approval_queue/enhanced_queue.py
 - [[ApprovalStore_1]] - code - gateway/approval_queue/store.py
+- [[AuditStore same idempotency contract as ApprovalStore.]] - rationale - gateway/tests/test_approval_store.py
+- [[Authorise exactly one execution, or raise. Never returns on a bad ticket.]] - rationale - gateway/inbound_edge/approvals.py
 - [[Auto-expire old requests.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Build a REAL EnhancedApprovalQueue with a default ToolRiskConfig.      The defau]] - rationale - gateway/tests/test_mcp_policy.py
 - [[Check if a tool requires approval based on risk tier and policy.]] - rationale - gateway/approval_queue/enhanced_queue.py
@@ -79,30 +116,41 @@ members: 163
 - [[Close the store and cancel timeout tasks.]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Create a temporary SQLite store for testing.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Create a test tool risk configuration.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Create an MCP proxy with approval queue.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Create an enhanced approval queue for testing.]] - rationale - gateway/tests/test_enhanced_approval.py
+- [[Deciding an item persists the new status.]] - rationale - gateway/tests/test_approval_store.py
 - [[Deciding on already-decided request raises ValueError.]] - rationale - gateway/tests/test_approval_stress.py
+- [[EdgePrincipal_1]] - code - gateway/inbound_edge/edge_jwt.py
 - [[EdgeStore]] - code - gateway/inbound_edge/approvals.py
 - [[Enhanced approval queue with enforce mode and tool risk tiers.      Features]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[EnhancedApprovalQueue]] - code - gateway/approval_queue/enhanced_queue.py
 - [[EnhancedApprovalQueue_1]] - code - gateway/inbound_edge/approvals.py
 - [[EnhancedApprovalQueue_3]] - code - gateway/tests/test_mfa_guard.py
+- [[Expired items are marked expired during load_pending.]] - rationale - gateway/tests/test_approval_store.py
 - [[Expired request raises ValueError on decide.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Fetch a single queue item by ID.]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Get all pending approval items.]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Get the policy for a risk tier.]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Get the risk tier for a tool.]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Handle timeout for a pending request.]] - rationale - gateway/approval_queue/enhanced_queue.py
+- [[Hash of the canonical arguments, excluding the ticket itself.]] - rationale - gateway/inbound_edge/approvals.py
 - [[Initialize enhanced approval queue.          Args             config Basic app]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Initialize the store and restore pending items.]] - rationale - gateway/approval_queue/enhanced_queue.py
+- [[Items saved by one store instance are visible to another.]] - rationale - gateway/tests/test_approval_store.py
 - [[Items saved to store can be reloaded.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Items survive store closereopen cycle.]] - rationale - gateway/tests/test_approval_stress.py
 - [[MFAGuard]] - code - gateway/approval_queue/enhanced_queue.py
+- [[MonkeyPatch]] - code - gateway/tests/test_mcp_policy.py
+- [[Namespaced identity used by every downstream module. Never an owner ID.]] - rationale - gateway/inbound_edge/edge_jwt.py
 - [[Notifier]] - code - gateway/inbound_edge/approvals.py
 - [[Open the database and create the schema. Idempotent a second call         must]] - rationale - gateway/approval_queue/store.py
 - [[Path]] - code - gateway/approval_queue/store.py
+- [[Path_26]] - code - gateway/tests/test_approval_store.py
+- [[PendingApproval]] - code - gateway/inbound_edge/approvals.py
+- [[Plain-text card (no parse mode, so nothing in the args can format it).]] - rationale - gateway/inbound_edge/approvals.py
 - [[Process an approval decision.          IEC 62443 FR1 approving a high-risk acti]] - rationale - gateway/approval_queue/enhanced_queue.py
+- [[Queue (or re-use) the approval for this exact call and issue a ticket.]] - rationale - gateway/inbound_edge/approvals.py
 - [[Queue persistence across restart.]] - rationale - gateway/tests/test_approval_stress.py
+- [[Re-initializing must not orphan the first aiosqlite connection.      aiosqlite c]] - rationale - gateway/tests/test_approval_store.py
 - [[Remove a WebSocket connection from connected set.]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Request for human approval of a sensitive action      Submitted by an agent when]] - rationale - gateway/ingest_api/models.py
 - [[Risk policy configuration for a tool tier]] - rationale - gateway/ingest_api/config.py
@@ -112,37 +160,47 @@ members: 163
 - [[Schedule a timeout task for a request.]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Send Telegram notification for approval requests.          Sends a formatted mes]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Send a JSON message to all connected WebSocket clients.          SCRUM-154 boun]] - rationale - gateway/approval_queue/enhanced_queue.py
+- [[Simulates a full restart cycle save, close, reopen, verify.]] - rationale - gateway/tests/test_approval_store.py
 - [[Status updates persist.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Store marks expired items on load.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Submit 100 requests concurrently — all should succeed.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Submit a tool call request for approval.          Args             tool_name T]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Submit and decide requests concurrently.]] - rationale - gateway/tests/test_approval_stress.py
+- [[T5 the owner sees raw arguments and their hash — never agent-written prose.]] - rationale - gateway/tests/test_edge_approvals.py
 - [[Test ApprovalRequest with valid data]] - rationale - gateway/tests/test_main_simple.py
 - [[Test MCP proxy integration with approval queue.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test SQLite persistence across restarts.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test approval requirement logic.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test denial flow for critical tool.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test full approval flow for critical tool.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test owner bypass for high-tier tools.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test risk tier lookup.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test that approval events are generated for WebSocket notification.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test that approval is bypassed when enforce mode is disabled.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test that critical tools are identified as requiring approval.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test that low-risk tools are allowed without approval.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test that low-risk tools don't require approval.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test that pending items are restored after restart.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test the complete approval workflow.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test timeout with auto-deny.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test tool risk tier classification.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test waiting for approval decision.]] - rationale - gateway/tests/test_enhanced_approval.py
+- [[TestApprovalCard]] - code - gateway/tests/test_edge_approvals.py
 - [[TestApprovalStorePersistence]] - code - gateway/tests/test_approval_stress.py
 - [[TestApprovalTimeout]] - code - gateway/tests/test_approval_stress.py
 - [[TestApprovalWorkflow]] - code - gateway/tests/test_enhanced_approval.py
 - [[TestAutoExpire]] - code - gateway/tests/test_approval_stress.py
+- [[TestCallback]] - code - gateway/tests/test_edge_approvals.py
 - [[TestConcurrentApprovalRequests]] - code - gateway/tests/test_approval_stress.py
+- [[TestIdempotency]] - code - gateway/tests/test_edge_approvals.py
 - [[TestMCPProxyIntegration]] - code - gateway/tests/test_enhanced_approval.py
+- [[TestNoApprovalNoExecution]] - code - gateway/tests/test_edge_approvals.py
 - [[TestPersistence]] - code - gateway/tests/test_enhanced_approval.py
+- [[TestTelegramDispatch]] - code - gateway/tests/test_edge_approvals.py
+- [[TestTicketBinding]] - code - gateway/tests/test_edge_approvals.py
 - [[TestToolRiskClassification]] - code - gateway/tests/test_enhanced_approval.py
+- [[The owner has not decided yet. Not an error for the caller — try again later.]] - rationale - gateway/inbound_edge/approvals.py
+- [[The proxy routes edge_appr buttons to the edge with the owner check.]] - rationale - gateway/tests/test_edge_approvals.py
+- [[The ticket cannot authorise this call. ``str(exc)`` is safe to return.]] - rationale - gateway/inbound_edge/approvals.py
+- [[There is no summaryjustification input to render_card at all.]] - rationale - gateway/tests/test_edge_approvals.py
 - [[Timeout handling for approval requests.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Tool risk tier configuration]] - rationale - gateway/ingest_api/config.py
 - [[ToolRiskConfig]] - code - gateway/approval_queue/enhanced_queue.py
@@ -153,7 +211,13 @@ members: 163
 - [[Wait for an approval decision.          Returns             True if approved, F]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[WebSocket]] - code - gateway/approval_queue/enhanced_queue.py
 - [[_HangingWebSocket_1]] - code - gateway/tests/test_enhanced_approval.py
+- [[_ctx()]] - code - gateway/tests/test_edge_approvals.py
+- [[_iso()]] - code - gateway/inbound_edge/approvals.py
+- [[_make_item()]] - code - gateway/tests/test_approval_store.py
+- [[_principal()]] - code - gateway/tests/test_edge_approvals.py
 - [[_real_queue()]] - code - gateway/tests/test_mcp_policy.py
+- [[approvals.py]] - code - gateway/inbound_edge/approvals.py
+- [[args_sha256()]] - code - gateway/inbound_edge/approvals.py
 - [[broadcast() itself must bound its wait per-client, not just rely on     callers]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[enhanced_mfa_queue()]] - code - gateway/tests/test_mfa_guard.py
 - [[enhanced_queue()]] - code - gateway/tests/test_enhanced_approval.py
@@ -161,13 +225,24 @@ members: 163
 - [[env()]] - code - gateway/tests/test_edge_approvals.py
 - [[get_pending should expire stale items.]] - rationale - gateway/tests/test_approval_stress.py
 - [[queue()]] - code - gateway/tests/test_approval_stress.py
+- [[queue.py]] - code - gateway/approval_queue/queue.py
+- [[render_card()]] - code - gateway/inbound_edge/approvals.py
+- [[store()]] - code - gateway/tests/test_approval_store.py
 - [[store()_1]] - code - gateway/tests/test_approval_stress.py
 - [[store.py]] - code - gateway/approval_queue/store.py
 - [[temp_store()]] - code - gateway/tests/test_enhanced_approval.py
 - [[test_approval_request_valid()]] - code - gateway/tests/test_main_simple.py
+- [[test_approval_store.py]] - code - gateway/tests/test_approval_store.py
 - [[test_approval_stress.py]] - code - gateway/tests/test_approval_stress.py
+- [[test_audit_store_initialize_is_idempotent()]] - code - gateway/tests/test_approval_store.py
 - [[test_broadcast_does_not_hang_forever_on_dead_client()_1]] - code - gateway/tests/test_enhanced_approval.py
+- [[test_decide_persists()]] - code - gateway/tests/test_approval_store.py
+- [[test_edge_approvals.py]] - code - gateway/tests/test_edge_approvals.py
 - [[test_enhanced_approval.py]] - code - gateway/tests/test_enhanced_approval.py
+- [[test_expired_items_on_reload()]] - code - gateway/tests/test_approval_store.py
+- [[test_initialize_is_idempotent()]] - code - gateway/tests/test_approval_store.py
+- [[test_persist_and_reload()]] - code - gateway/tests/test_approval_store.py
+- [[test_store_survives_restart()]] - code - gateway/tests/test_approval_store.py
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - code - gateway/tests/test_enhanced_approval.py
 - [[test_websocket_notifications()]] - code - gateway/tests/test_enhanced_approval.py
 - [[tool_risk_config()]] - code - gateway/tests/test_enhanced_approval.py
@@ -180,35 +255,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 83 edges to [[_COMMUNITY_Community 54]]
-- 52 edges to [[_COMMUNITY_Community 148]]
-- 34 edges to [[_COMMUNITY_Community 47]]
-- 22 edges to [[_COMMUNITY_Community 60]]
+- 122 edges to [[_COMMUNITY_Community 148]]
+- 40 edges to [[_COMMUNITY_Community 47]]
+- 34 edges to [[_COMMUNITY_Community 19]]
+- 24 edges to [[_COMMUNITY_Community 1]]
+- 24 edges to [[_COMMUNITY_Community 67]]
+- 22 edges to [[_COMMUNITY_Community 28]]
 - 22 edges to [[_COMMUNITY_Community 95]]
-- 21 edges to [[_COMMUNITY_Community 28]]
 - 18 edges to [[_COMMUNITY_Community 348]]
-- 15 edges to [[_COMMUNITY_Community 33]]
-- 12 edges to [[_COMMUNITY_Community 706]]
-- 11 edges to [[_COMMUNITY_Community 301]]
-- 10 edges to [[_COMMUNITY_Community 19]]
-- 8 edges to [[_COMMUNITY_Community 585]]
+- 17 edges to [[_COMMUNITY_Community 33]]
+- 9 edges to [[_COMMUNITY_Community 585]]
+- 8 edges to [[_COMMUNITY_Community 81]]
 - 7 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 489]]
+- 5 edges to [[_COMMUNITY_Community 278]]
+- 4 edges to [[_COMMUNITY_Community 392]]
 - 3 edges to [[_COMMUNITY_Community 1306]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 299]]
-- 2 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 243]]
+- 3 edges to [[_COMMUNITY_Community 2909]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 398]]
+- 2 edges to [[_COMMUNITY_Community 450]]
+- 2 edges to [[_COMMUNITY_Community 1335]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 2909]]
-- 1 edge to [[_COMMUNITY_Community 392]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 1030]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 305]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
 - [[ApprovalQueueConfig_2]] - degree 107, connects to 12 communities
-- [[ApprovalRequest_3]] - degree 102, connects to 10 communities
-- [[ToolRiskConfig_1]] - degree 65, connects to 8 communities
-- [[ApprovalStore_1]] - degree 87, connects to 7 communities
-- [[EnhancedApprovalQueue]] - degree 90, connects to 6 communities
+- [[EnhancedApprovalQueue]] - degree 90, connects to 7 communities
+- [[ToolRiskConfig_1]] - degree 65, connects to 7 communities
+- [[ApprovalRequest_3]] - degree 102, connects to 6 communities
+- [[ApprovalStore_1]] - degree 87, connects to 6 communities

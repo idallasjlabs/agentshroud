@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 1254
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_clean_params_pass()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_multiple_params_scanned()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_param_path_traversal_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_param_sql_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_param_template_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_sanitization_returns_cleaned()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[TestParamSanitization]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[._redact_pii()]] - code - gateway/proxy/mcp_inspector.py
+- [[._scan_text()]] - code - gateway/proxy/mcp_inspector.py
+- [[._scan_value()]] - code - gateway/proxy/mcp_inspector.py
+- [[._should_block()]] - code - gateway/proxy/mcp_inspector.py
+- [[.inspect_tool_call()]] - code - gateway/proxy/mcp_inspector.py
+- [[.inspect_tool_result()]] - code - gateway/proxy/mcp_inspector.py
+- [[Any_27]] - code - gateway/proxy/mcp_inspector.py
+- [[Decide whether to block based on findings and mode.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Inspect a tool result for PII and encoding issues.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Inspect an outgoing tool call for security threats.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Recursively redact HIGH-severity PII from a value.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Recursively scan a value, appending findings in-place.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Scan a single string for all threat types.]] - rationale - gateway/proxy/mcp_inspector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 450]]
-- 2 edges to [[_COMMUNITY_Community 876]]
-- 1 edge to [[_COMMUNITY_Community 481]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[TestParamSanitization]] - degree 14, connects to 3 communities
-- [[.analyzer()]] - degree 2, connects to 1 community
+- [[.inspect_tool_call()]] - degree 7, connects to 2 communities
+- [[._scan_value()]] - degree 7, connects to 2 communities
+- [[.inspect_tool_result()]] - degree 6, connects to 2 communities
+- [[._scan_text()]] - degree 4, connects to 2 communities
+- [[._should_block()]] - degree 4, connects to 2 communities

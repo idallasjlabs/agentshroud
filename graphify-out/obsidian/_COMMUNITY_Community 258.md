@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 26
 ---
 
 # Community 258
 
-**Members:** 32 nodes
+**Members:** 26 nodes
 
 ## Members
 - [[04-security]] - document - docs/diagrams/04-security.md
@@ -28,17 +28,11 @@ members: 32
 - [[FR4 Data Confidentiality]] - concept - docs/compliance/iec-62443-matrix.md
 - [[FR5 Restricted Data Flow]] - concept - docs/compliance/iec-62443-matrix.md
 - [[FR6 Timely Response to Events]] - concept - docs/compliance/iec-62443-matrix.md
-- [[FR7 Resource Availability]] - concept - docs/compliance/iec-62443-matrix.md
 - [[IEC 62443 Compliance Matrix — AgentShroud]] - document - docs/compliance/iec-62443-matrix.md
 - [[Key Components Referenced (v1.0.0)]] - document - docs/compliance/iec-62443-matrix.md
 - [[Network Security Diagram — Egress Controls]] - concept - docs/diagrams/04-security.md
 - [[Overview_13]] - document - docs/compliance/iec-62443-matrix.md
 - [[Summary_26]] - document - docs/compliance/iec-62443-matrix.md
-- [[agentshroud-openclaw bot container]] - concept - scripts/backup-bot-memory.sh
-- [[backup-bot-memory.sh]] - code - scripts/backup-bot-memory.sh
-- [[backup-bot-memory.sh script]] - code - scripts/backup-bot-memory.sh
-- [[disaster-recovery-backup.sh]] - code - scripts/disaster-recovery-backup.sh
-- [[disaster-recovery-backup.sh script]] - code - scripts/disaster-recovery-backup.sh
 - [[iec-62443-matrix]] - document - docs/compliance/iec-62443-matrix.md
 
 ## Live Query (requires Dataview plugin)
@@ -58,6 +52,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[FR2 Use Control]] - degree 3, connects to 2 communities
 - [[FR3 System Integrity]] - degree 3, connects to 2 communities
+- [[iec-62443-matrix]] - degree 8, connects to 1 community
 - [[04-security]] - degree 4, connects to 1 community
 - [[FR4 Data Confidentiality]] - degree 4, connects to 1 community
-- [[agentshroud-openclaw bot container]] - degree 3, connects to 1 community

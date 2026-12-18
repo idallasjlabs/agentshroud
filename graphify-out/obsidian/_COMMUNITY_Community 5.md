@@ -1,198 +1,73 @@
 ---
 type: community
-members: 281
+members: 111
 ---
 
 # Community 5
 
-**Members:** 281 nodes
+**Members:** 111 nodes
 
 ## Members
-- [[NOTE Gateway-side Slack Socket Mode listener removed.]] - rationale - gateway/ingest_api/lifespan.py
 - [[NOTE api.telegram.org is intentionally NOT listed here.  The bot is]] - rationale - gateway/proxy/http_proxy.py
 - [[.__init__()_91]] - code - gateway/security/egress_filter.py
-- [[.__init__()_179]] - code - gateway/tests/test_egress_filter.py
-- [[._check_impl()]] - code - gateway/security/egress_filter.py
-- [[._is_ipv6()]] - code - gateway/security/egress_filter.py
-- [[._is_private_ip()_2]] - code - gateway/security/egress_filter.py
 - [[._matches_allowlist_domain()]] - code - gateway/security/egress_filter.py
 - [[._matches_any_pattern()]] - code - gateway/security/egress_config.py
-- [[._matches_ip_list()]] - code - gateway/security/egress_filter.py
-- [[._record()_2]] - code - gateway/security/egress_filter.py
-- [[.check()_5]] - code - gateway/security/egress_filter.py
-- [[.check_async()]] - code - gateway/security/egress_filter.py
 - [[.flush_notifications()]] - code - gateway/security/egress_filter.py
 - [[.get_effective_allowlist()]] - code - gateway/security/egress_config.py
-- [[.get_log()]] - code - gateway/security/egress_filter.py
-- [[.get_policy()]] - code - gateway/security/egress_filter.py
-- [[.get_stats()_16]] - code - gateway/security/egress_filter.py
-- [[.get_top_destinations()]] - code - gateway/security/egress_filter.py
 - [[.grant_timed_approval()]] - code - gateway/security/egress_filter.py
 - [[.is_denylisted()]] - code - gateway/security/egress_config.py
-- [[.log_event()_2]] - code - gateway/tests/test_egress_filter.py
-- [[.matches_domain()]] - code - gateway/security/egress_filter.py
-- [[.matches_ip()]] - code - gateway/security/egress_filter.py
-- [[.matches_port()]] - code - gateway/security/egress_filter.py
-- [[.set_agent_policy()]] - code - gateway/security/egress_filter.py
 - [[.set_approval_queue()]] - code - gateway/security/egress_filter.py
 - [[.set_event_bus()_2]] - code - gateway/security/egress_filter.py
 - [[.set_notifier()]] - code - gateway/security/egress_filter.py
 - [[.setup_method()_29]] - code - gateway/tests/test_security_hardening.py
-- [[.setup_method()_33]] - code - gateway/tests/test_security_hardening.py
-- [[.test_agent_specific_policy()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allow_is_not_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowed_cidr()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowed_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_allowed_domain_passes()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowed_domain_still_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowed_ip()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowed_ip()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_allowed_specific_ip()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_attempt_fields()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_bare_hostname()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_config_roundtrip()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_connect_proxy_policy_allows_smtp_gmail_465()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_connect_proxy_policy_allows_smtp_mail_me_587()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_default_config()_1]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_default_policy_allows_imaps()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_default_policy_allows_smtp_submission()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_default_policy_allows_smtps()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_denied_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_denied_domain_overrides_allow()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_denied_ip()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_denied_port()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_deny_all_false()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_deny_has_details()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_deny_is_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_denylist_monitor_mode()]] - code - gateway/tests/test_egress_enforce.py
 - [[.test_denylist_overrides_allowlist()]] - code - gateway/tests/test_egress_enforce.py
 - [[.test_denylist_wildcards()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_domains_in_default_allowlist()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_domains_not_denylisted()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_effective_allowlist_basic()]] - code - gateway/tests/test_egress_enforce.py
 - [[.test_effective_allowlist_with_denylist()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_egress_filter_allows_in_enforce_mode()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_egress_filter_blocks_mcp_exfil()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_egress_filter_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_egress_filter_loaded()]] - code - gateway/tests/test_security_audit.py
 - [[.test_egress_mode_override()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_emits_egress_event_to_event_bus()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_empty_ports_allows_all()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_enforce_mode_blocks_unknown_domains()]] - code - gateway/tests/test_egress_enforce.py
 - [[.test_from_environment_enforce()]] - code - gateway/tests/test_egress_enforce.py
 - [[.test_from_environment_monitor()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_full_url()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_host_port_format()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_invalid_mode_handling()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_ipv4_mapped_ipv6_blocked()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_localhost_hostname_blocked()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_log()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_log_filters_by_agent()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_log_records_attempts()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_log_size_limit()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_logging_differences_by_mode()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_matches_domain_exact()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_domain_wildcard()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_ip_cidr()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_ip_invalid()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_ip_single()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_port()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_port_empty_allows_all()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_monitor_mode_allows_unknown_domains()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_non_email_port_still_denied_for_unlisted_domain()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_per_agent_policy()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_port_filtering()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_port_not_allowed()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_private_ip_allowed_if_in_policy_allowlist()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_private_ip_blocked_ssrf()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_private_ip_blocking()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_stats()_2]] - code - gateway/tests/test_security_hardening.py
-- [[.test_stats_counts()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_unknown_domain_allowed_when_approved()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_unknown_domain_denied_when_denied()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_unlisted_domain_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_unlisted_domain_blocked()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_url_parsing()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_url_parsing()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_url_port_extraction()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_wildcard_allowlist_matching()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_wildcard_base_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_wildcard_does_not_match_deep_subdomain()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_wildcard_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_wildcard_matches_base_domain()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_wildcard_one_level()]] - code - gateway/tests/test_egress_filter.py
-- [[A domain with an active timed approval should be allowed.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Agent with low trust cannot perform elevated actions.]] - rationale - gateway/tests/test_security_integration.py
-- [[All four domains must be in EgressFilterConfig's default allowlist.]] - rationale - gateway/tests/test_egress_filter.py
-- [[An expired timed approval should be evicted and the domain denied.]] - rationale - gateway/tests/test_egress_filter.py
-- [[ApprovalResult]] - code - gateway/security/egress_approval.py
-- [[Async egress check with interactive approval for unknown domains.]] - rationale - gateway/security/egress_filter.py
-- [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[CIDR in policy allowlist should match.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Check if IP matches any IPCIDR in the list.]] - rationale - gateway/security/egress_filter.py
-- [[Check if IP matches any allowed IPCIDR.]] - rationale - gateway/security/egress_filter.py
 - [[Check if a domain matches the denylist.]] - rationale - gateway/security/egress_config.py
-- [[Check if an outbound connection is allowed.          Args             agent_id]] - rationale - gateway/security/egress_filter.py
-- [[Check if domain matches any allowed domain (supports wildcards).          Wildca]] - rationale - gateway/security/egress_filter.py
 - [[Check if domain matches any domain in the allowlist (supports wildcards).]] - rationale - gateway/security/egress_filter.py
 - [[Check if domain matches any pattern in the list (supports wildcards).]] - rationale - gateway/security/egress_config.py
-- [[Check if host is a private, loopback, link-local, or reserved IP.          Cover]] - rationale - gateway/security/egress_filter.py
-- [[Check if host looks like an IPv6 address.]] - rationale - gateway/security/egress_filter.py
-- [[Check if port is allowed.]] - rationale - gateway/security/egress_filter.py
-- [[Clean message flows through entire pipeline without issues.]] - rationale - gateway/tests/test_security_integration.py
 - [[Configuration for egress filtering enforcement.]] - rationale - gateway/security/egress_config.py
-- [[Create an EgressFilter with a simple config.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Egress filter should be available for MCP network calls.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Egress policy for an agent or global default.]] - rationale - gateway/security/egress_filter.py
 - [[EgressAction]] - code - gateway/security/egress_filter.py
-- [[EgressAttempt]] - code - gateway/security/egress_filter.py
-- [[EgressAttempt stores the right fields.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressAllowlistResponse]] - code - gateway/web/management.py
+- [[EgressAllowlistUpdate]] - code - gateway/web/management.py
 - [[EgressFilter_1]] - code - gateway/security/egress_filter.py
-- [[EgressFilter_2]] - code - gateway/tests/test_egress_filter.py
-- [[EgressFilter correctly parses URLs, hostport, and bare hostnames.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter in enforce mode allows all four domains for openclaw.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter in enforce mode should block unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter in monitor mode should allow but log unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter must NOT notify when domain is allowed.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter must call notifier when blocking an unknown domain.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter records attempts and provides stats.]] - rationale - gateway/tests/test_egress_filter.py
 - [[EgressFilterConfig]] - code - gateway/security/egress_config.py
 - [[EgressFilterConfig_1]] - code - gateway/security/egress_filter.py
-- [[EgressPolicy]] - code - gateway/security/egress_filter.py
-- [[EgressPolicy default allows port 465 (SMTPS).]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressPolicy default allows port 587 (SMTP submissionSTARTTLS).]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressPolicy default allows port 993 (IMAPS).]] - rationale - gateway/tests/test_egress_filter.py
-- [[Even if trust allows an action, egress filter blocks unauthorized destinations.]] - rationale - gateway/tests/test_security_integration.py
-- [[FakeAuditStore]] - code - gateway/tests/test_egress_filter.py
+- [[Falco runtime security alerts viewer.]] - rationale - gateway/web/management.py
 - [[Filter outbound connections based on allowlists with enforcemonitor modes.]] - rationale - gateway/security/egress_filter.py
-- [[Get effective policy for an agent.]] - rationale - gateway/security/egress_filter.py
-- [[Get egress attempt log, optionally filtered by agent.]] - rationale - gateway/security/egress_filter.py
-- [[Get summary statistics of egress attempts.]] - rationale - gateway/security/egress_filter.py
+- [[Get current egress allowlist configuration.]] - rationale - gateway/web/management.py
 - [[Get the effective allowlist for a specific agent.]] - rationale - gateway/security/egress_config.py
 - [[Get the global egress filter configuration.]] - rationale - gateway/security/egress_config.py
-- [[IP allowlist and private-IP SSRF protection.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Interactive egress approval flow (allow once  deny).]] - rationale - gateway/tests/test_egress_filter.py
-- [[Message with PII gets sanitized and logged correctly.]] - rationale - gateway/tests/test_security_integration.py
-- [[Multiple messages through pipeline concurrently — thread safety.]] - rationale - gateway/tests/test_security_integration.py
-- [[None of the four domains should match the default denylist.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Only DENY decisions are persisted to the tamper-evident audit store.      ALLOW]] - rationale - gateway/tests/test_egress_filter.py
-- [[Outbound responses have credentials blocked for untrusted sources.]] - rationale - gateway/tests/test_security_integration.py
-- [[Per-agent policies override the default.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Port 465 on an un-allowlisted domain is still denied in enforce mode.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Ports 465 (SMTPS), 587 (SMTP submission), 993 (IMAPS) must be allowed     by the]] - rationale - gateway/tests/test_egress_filter.py
-- [[Private IPs are blocked by default to prevent SSRF.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Private IPs pass if explicitly in the EgressPolicy allowlist (SSRF check).]] - rationale - gateway/tests/test_egress_filter.py
-- [[Public entry — records the decision for the SOC heat-map (SCRUM-80),         the]] - rationale - gateway/security/egress_filter.py
 - [[Record a time-limited interactive approval for a domain.          Called by the]] - rationale - gateway/security/egress_filter.py
-- [[Resolve each configured bot's OWN Telegram token, distinct from the default.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Result of an approval request.]] - rationale - gateway/security/egress_approval.py
+- [[Request model for updating egress allowlist.]] - rationale - gateway/web/management.py
+- [[Response model for egress allowlist.]] - rationale - gateway/web/management.py
 - [[Return True if domain matches any pattern (exact or ``.`` wildcard).      Sin]] - rationale - gateway/security/egress_config.py
-- [[Return top destination domains by volume.]] - rationale - gateway/security/egress_filter.py
+- [[Security tools overview — links to all tool-specific dashboards.]] - rationale - gateway/web/management.py
 - [[Send pending egress notifications via Telegram. Called from request handler.]] - rationale - gateway/security/egress_filter.py
-- [[Sensitive audit data can be encrypted at rest.]] - rationale - gateway/tests/test_security_integration.py
-- [[Set a per-agent egress policy.]] - rationale - gateway/security/egress_filter.py
+- [[Serve the SSH hosts page.]] - rationale - gateway/web/management.py
+- [[Serve the approval queue page.]] - rationale - gateway/web/management.py
+- [[Serve the audit log page.]] - rationale - gateway/web/management.py
+- [[Serve the collaborators page (dynamic — fetches live activity data).]] - rationale - gateway/web/management.py
+- [[Serve the emergency kill switch page.]] - rationale - gateway/web/management.py
+- [[Serve the security modules page (dynamic — fetches live data).]] - rationale - gateway/web/management.py
 - [[Set interactive egress approval queue.]] - rationale - gateway/security/egress_filter.py
 - [[Set optional event bus for real-time egress telemetry.]] - rationale - gateway/security/egress_filter.py
 - [[Set the Telegram notifier for egress approval requests.]] - rationale - gateway/security/egress_filter.py
@@ -218,77 +93,32 @@ members: 281
 - [[Test that private IPs are blocked regardless of mode.]] - rationale - gateway/tests/test_egress_enforce.py
 - [[Test the management API endpoints (would need FastAPI test client).]] - rationale - gateway/tests/test_egress_enforce.py
 - [[Test wildcard matching in allowlist.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[TestAuditStorePersistence]] - code - gateway/tests/test_egress_filter.py
-- [[TestEgressAttempt]] - code - gateway/tests/test_egress_filter.py
-- [[TestEgressFilter]] - code - gateway/tests/test_security_hardening.py
 - [[TestEgressFilterConfig]] - code - gateway/tests/test_egress_enforce.py
 - [[TestEgressFilterEnforcement]] - code - gateway/tests/test_egress_enforce.py
 - [[TestEgressManagementAPI]] - code - gateway/tests/test_egress_enforce.py
-- [[TestEgressPolicy]] - code - gateway/tests/test_egress_filter.py
-- [[TestEnforceMode]] - code - gateway/tests/test_egress_filter.py
-- [[TestIPRules]] - code - gateway/tests/test_egress_filter.py
-- [[TestInteractiveApproval]] - code - gateway/tests/test_egress_filter.py
-- [[TestLogging]] - code - gateway/tests/test_egress_filter.py
-- [[TestMonitorMode_2]] - code - gateway/tests/test_egress_filter.py
-- [[TestOpenClawResearchDomainsAllowlisted]] - code - gateway/tests/test_egress_filter.py
-- [[TestPerAgentPolicy]] - code - gateway/tests/test_egress_filter.py
-- [[TestSMTPIMAPPorts]] - code - gateway/tests/test_egress_filter.py
-- [[TestURLParsing]] - code - gateway/tests/test_egress_filter.py
-- [[Timed approval for one domain must not allow other domains.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Unit tests for EgressPolicy matching methods.]] - rationale - gateway/tests/test_egress_filter.py
 - [[Update egress allowlist configuration (owner only).]] - rationale - gateway/web/management.py
-- [[Verify that OpenClaw's web_searchresearch destinations are pre-approved.      T]] - rationale - gateway/tests/test_egress_filter.py
-- [[When both PII sanitizer and prompt guard detect issues.]] - rationale - gateway/tests/test_security_integration.py
-- [[_build_per_bot_telegram_tokens()]] - code - gateway/ingest_api/lifespan.py
-- [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
-- [[_make_deny_all_filter()]] - code - gateway/tests/test_egress_filter.py
-- [[_make_filter()]] - code - gateway/tests/test_egress_filter.py
+- [[Wazuh HIDS alerts and FIM events viewer.]] - rationale - gateway/web/management.py
+- [[approvals()]] - code - gateway/web/management.py
+- [[audit()_1]] - code - gateway/web/management.py
+- [[collaborators()]] - code - gateway/web/management.py
 - [[domain_matches()]] - code - gateway/security/egress_config.py
 - [[egress_config.py]] - code - gateway/security/egress_config.py
 - [[egress_filter()]] - code - gateway/tests/test_e2e_proxy.py
 - [[egress_filter()_1]] - code - gateway/tests/test_security_integration.py
 - [[egress_filter.py]] - code - gateway/security/egress_filter.py
-- [[encrypted_store()]] - code - gateway/tests/test_security_integration.py
-- [[flush_notifications with no notifier set should not crash.]] - rationale - gateway/tests/test_egress_filter.py
+- [[falco_dashboard()]] - code - gateway/web/management.py
+- [[get_egress_allowlist()]] - code - gateway/web/management.py
 - [[get_egress_config()]] - code - gateway/security/egress_config.py
-- [[grant_timed_approval should purge expired entries on each call.]] - rationale - gateway/tests/test_egress_filter.py
-- [[grant_timed_approval with a malformed date should not raise or store anything.]] - rationale - gateway/tests/test_egress_filter.py
-- [[health_report.py]] - code - gateway/security/health_report.py
-- [[http_connect_proxy policy allows CONNECT smtp.gmail.com465.]] - rationale - gateway/tests/test_egress_filter.py
-- [[http_connect_proxy policy allows CONNECT smtp.mail.me.com587.]] - rationale - gateway/tests/test_egress_filter.py
 - [[http_proxy.py]] - code - gateway/proxy/http_proxy.py
-- [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
-- [[lifespan.py]] - code - gateway/ingest_api/lifespan.py
-- [[prompt_guard()_2]] - code - gateway/tests/test_security_integration.py
-- [[prompt_guard.py]] - code - gateway/security/prompt_guard.py
-- [[sanitizer()_4]] - code - gateway/tests/test_security_integration.py
-- [[sanitizer.py]] - code - gateway/ingest_api/sanitizer.py
+- [[killswitch()_1]] - code - gateway/web/management.py
+- [[management.py]] - code - gateway/web/management.py
+- [[modules()]] - code - gateway/web/management.py
+- [[security_overview()]] - code - gateway/web/management.py
 - [[set_egress_config()]] - code - gateway/security/egress_config.py
-- [[sk- key families with hyphensunderscores were missed by a-zA-Z0-9{20,}.]] - rationale - gateway/tests/test_security_integration.py
-- [[state.py]] - code - gateway/ingest_api/state.py
-- [[test_egress_blocks_unauthorized_after_trust_check()]] - code - gateway/tests/test_security_integration.py
+- [[ssh()]] - code - gateway/web/management.py
 - [[test_egress_enforce.py]] - code - gateway/tests/test_egress_enforce.py
-- [[test_egress_filter.py]] - code - gateway/tests/test_egress_filter.py
-- [[test_egress_filter_flush_without_notifier()]] - code - gateway/tests/test_egress_filter.py
-- [[test_egress_filter_no_notification_on_allow()]] - code - gateway/tests/test_egress_filter.py
-- [[test_egress_filter_notifies_on_deny()]] - code - gateway/tests/test_egress_filter.py
-- [[test_encrypted_store_in_pipeline()]] - code - gateway/tests/test_security_integration.py
-- [[test_full_pipeline_clean_message()]] - code - gateway/tests/test_security_integration.py
-- [[test_full_pipeline_pii_message()]] - code - gateway/tests/test_security_integration.py
-- [[test_grant_timed_approval_allows_domain()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_cleans_stale_entries()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_does_not_affect_other_domains()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_expired_falls_back_to_deny()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_invalid_iso_is_ignored()]] - code - gateway/tests/test_egress_filter.py
-- [[test_hyphenated_sk_keys_are_blocked()]] - code - gateway/tests/test_security_integration.py
-- [[test_pii_and_prompt_guard_both_trigger()]] - code - gateway/tests/test_security_integration.py
-- [[test_pipeline_concurrent_messages()]] - code - gateway/tests/test_security_integration.py
-- [[test_response_credential_blocking()]] - code - gateway/tests/test_security_integration.py
-- [[test_security_integration.py]] - code - gateway/tests/test_security_integration.py
-- [[test_trust_insufficient_action_blocked()]] - code - gateway/tests/test_security_integration.py
-- [[trust_manager()_4]] - code - gateway/tests/test_security_integration.py
 - [[update_egress_allowlist()]] - code - gateway/web/management.py
-- [[web_config.py]] - code - gateway/proxy/web_config.py
+- [[wazuh_dashboard()]] - code - gateway/web/management.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -298,90 +128,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 59 edges to [[_COMMUNITY_Community 7]]
-- 57 edges to [[_COMMUNITY_Community 278]]
-- 31 edges to [[_COMMUNITY_Community 54]]
-- 20 edges to [[_COMMUNITY_Community 6]]
-- 13 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 149]]
-- 11 edges to [[_COMMUNITY_Community 17]]
-- 10 edges to [[_COMMUNITY_Community 252]]
-- 9 edges to [[_COMMUNITY_Community 60]]
-- 8 edges to [[_COMMUNITY_Community 178]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 7 edges to [[_COMMUNITY_Community 182]]
-- 6 edges to [[_COMMUNITY_Community 1239]]
-- 6 edges to [[_COMMUNITY_Community 585]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 75]]
-- 5 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 208]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 301]]
-- 3 edges to [[_COMMUNITY_Community 1012]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 186]]
-- 3 edges to [[_COMMUNITY_Community 580]]
-- 3 edges to [[_COMMUNITY_Community 452]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 250]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 299]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 714]]
-- 2 edges to [[_COMMUNITY_Community 802]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 342]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 423]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 881]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 0]]
+- 43 edges to [[_COMMUNITY_Community 42]]
+- 21 edges to [[_COMMUNITY_Community 7]]
+- 20 edges to [[_COMMUNITY_Community 243]]
+- 16 edges to [[_COMMUNITY_Community 308]]
+- 15 edges to [[_COMMUNITY_Community 278]]
+- 10 edges to [[_COMMUNITY_Community 147]]
+- 9 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 252]]
+- 7 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 1236]]
+- 6 edges to [[_COMMUNITY_Community 2007]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 75]]
+- 4 edges to [[_COMMUNITY_Community 1678]]
+- 4 edges to [[_COMMUNITY_Community 450]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 706]]
+- 3 edges to [[_COMMUNITY_Community 586]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 489]]
+- 2 edges to [[_COMMUNITY_Community 24]]
 - 2 edges to [[_COMMUNITY_Community 269]]
-- 1 edge to [[_COMMUNITY_Community 544]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 540]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 425]]
-- 1 edge to [[_COMMUNITY_Community 392]]
-- 1 edge to [[_COMMUNITY_Community 336]]
-- 1 edge to [[_COMMUNITY_Community 662]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 541]]
-- 1 edge to [[_COMMUNITY_Community 596]]
-- 1 edge to [[_COMMUNITY_Community 255]]
-- 1 edge to [[_COMMUNITY_Community 226]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 1234]]
-- 1 edge to [[_COMMUNITY_Community 620]]
-- 1 edge to [[_COMMUNITY_Community 1339]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 182]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 292]]
-- 1 edge to [[_COMMUNITY_Community 1076]]
+- 1 edge to [[_COMMUNITY_Community 227]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[lifespan.py]] - degree 133, connects to 64 communities
-- [[state.py]] - degree 36, connects to 18 communities
-- [[EgressFilterConfig]] - degree 99, connects to 9 communities
-- [[EgressFilter_1]] - degree 96, connects to 8 communities
-- [[test_security_integration.py]] - degree 38, connects to 8 communities
+- [[EgressFilter_1]] - degree 96, connects to 18 communities
+- [[EgressFilterConfig]] - degree 99, connects to 16 communities
+- [[EgressAction]] - degree 45, connects to 15 communities
+- [[http_proxy.py]] - degree 13, connects to 7 communities
+- [[egress_filter.py]] - degree 14, connects to 6 communities

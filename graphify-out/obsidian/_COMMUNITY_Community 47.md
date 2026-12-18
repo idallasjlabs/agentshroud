@@ -1,14 +1,13 @@
 ---
 type: community
-members: 70
+members: 68
 ---
 
 # Community 47
 
-**Members:** 70 nodes
+**Members:** 68 nodes
 
 ## Members
-- [[NOTE Called within _lock context]] - rationale - gateway/approval_queue/queue.py
 - [[.__init__()_114]] - code - gateway/security/mfa_guard.py
 - [[._decode_secret()]] - code - gateway/security/mfa_guard.py
 - [[._prune_used()]] - code - gateway/security/mfa_guard.py
@@ -35,7 +34,6 @@ members: 70
 - [[_truthy()]] - code - gateway/security/mfa_guard.py
 - [[mfa_guard.py]] - code - gateway/security/mfa_guard.py
 - [[now()_1]] - code - gateway/tests/test_mfa_guard.py
-- [[queue.py]] - code - gateway/approval_queue/queue.py
 - [[test_counter_below_zero_skipped()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_custom_high_risk_action_types()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_decide_mfa_disabled_approves_without_code()]] - code - gateway/tests/test_mfa_guard.py
@@ -87,17 +85,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 1239]]
-- 19 edges to [[_COMMUNITY_Community 54]]
-- 7 edges to [[_COMMUNITY_Community 148]]
-- 3 edges to [[_COMMUNITY_Community 60]]
+- 40 edges to [[_COMMUNITY_Community 1239]]
+- 13 edges to [[_COMMUNITY_Community 148]]
+- 6 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 585]]
-- 1 edge to [[_COMMUNITY_Community 301]]
 
 ## Top bridge nodes
-- [[queue.py]] - degree 9, connects to 4 communities
 - [[MFAGuard_2]] - degree 73, connects to 3 communities
 - [[test_mfa_guard.py]] - degree 56, connects to 2 communities
 - [[_queue()]] - degree 11, connects to 2 communities
 - [[_submit_high_risk()]] - degree 9, connects to 1 community
+- [[_submit_tool_call()]] - degree 8, connects to 1 community

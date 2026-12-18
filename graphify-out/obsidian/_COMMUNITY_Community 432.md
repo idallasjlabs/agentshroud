@@ -41,10 +41,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 752]]
-- 2 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
 - [[TestUserSessionManager]] - degree 17, connects to 4 communities

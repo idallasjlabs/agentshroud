@@ -1,19 +1,21 @@
 ---
 type: community
-members: 40
+members: 43
 ---
 
 # Community 336
 
-**Members:** 40 nodes
+**Members:** 43 nodes
 
 ## Members
+- [[Any_44]] - code - gateway/security/clamav_scanner.py
 - [[Build a minimal SecurityPipeline with passthrough PII + optional clamav.]] - rationale - gateway/tests/test_clamav_pipeline.py
 - [[ClamAV scan_bytes returns error → fail-open CRITICAL log, FORWARD.]] - rationale - gateway/tests/test_clamav_pipeline.py
 - [[Clean base64 payload → FORWARD.]] - rationale - gateway/tests/test_clamav_pipeline.py
 - [[Malware-infected base64 payload → BLOCK with signature in block_reason.]] - rationale - gateway/tests/test_clamav_pipeline.py
 - [[No clamav_scanner configured → step skipped, no error.]] - rationale - gateway/tests/test_clamav_pipeline.py
 - [[Path_10]] - code - gateway/security/clamav_scanner.py
+- [[Save a ClamAV report to the log directory.]] - rationale - gateway/security/clamav_scanner.py
 - [[Short base64 (64 groups of 4) skips ClamAV scan.]] - rationale - gateway/tests/test_clamav_pipeline.py
 - [[Stream bytes to clamdscan for inline malware scanning.      Uses ``clamdscan --s]] - rationale - gateway/security/clamav_scanner.py
 - [[Test replacement for asyncio.wait_for — awaits coroutine directly.]] - rationale - gateway/tests/test_clamav_pipeline.py
@@ -25,6 +27,7 @@ members: 40
 - [[_run_capture()]] - code - gateway/tests/test_clamav_pipeline.py
 - [[_timeout_wait_for()]] - code - gateway/tests/test_clamav_pipeline.py
 - [[clamd_sock_path()]] - code - gateway/tests/test_clamav_pipeline.py
+- [[save_report()]] - code - gateway/security/clamav_scanner.py
 - [[scan_bytes()]] - code - gateway/security/clamav_scanner.py
 - [[test_apt_repo_signatures_are_verified()]] - code - gateway/tests/test_clamav_pipeline.py
 - [[test_clamav_comes_from_forky_and_nothing_else_does()]] - code - gateway/tests/test_clamav_pipeline.py
@@ -57,14 +60,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 186]]
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 1335]]
+- 4 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 580]]
+- 2 edges to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 
 ## Top bridge nodes
-- [[test_clamav_pipeline.py]] - degree 31, connects to 2 communities
-- [[scan_bytes()]] - degree 11, connects to 2 communities
+- [[test_clamav_pipeline.py]] - degree 31, connects to 3 communities
+- [[scan_bytes()]] - degree 11, connects to 3 communities
+- [[Any_44]] - degree 6, connects to 3 communities
 - [[_make_pipeline()]] - degree 8, connects to 1 community
-- [[Path_10]] - degree 5, connects to 1 community
 - [[test_pipeline_clamav_clean_payload()]] - degree 5, connects to 1 community

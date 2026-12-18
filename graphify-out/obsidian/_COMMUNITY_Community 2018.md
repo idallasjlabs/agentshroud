@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 2018
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[10-digit real UID must still be written to JSONL and markdown.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_real_uid_writes_unblocked()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[.test_empty_user_id_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[.test_long_user_id_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[.test_path_traversal_rejected()_1]] - code - gateway/tests/test_session_manager.py
+- [[.test_special_chars_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[TestInputValidation]] - code - gateway/tests/test_session_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 2 edges to [[_COMMUNITY_Community 541]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[test_real_uid_writes_unblocked()]] - degree 3, connects to 2 communities
+- [[TestInputValidation]] - degree 7, connects to 2 communities

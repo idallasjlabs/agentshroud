@@ -1,52 +1,34 @@
 ---
 type: community
-members: 100
+members: 95
 ---
 
 # Community 2
 
-**Members:** 100 nodes
+**Members:** 95 nodes
 
 ## Members
-- [[.__init__()_33]] - code - gateway/ingest_api/router.py
-- [[._build_forward_payload()]] - code - gateway/ingest_api/router.py
-- [[.forward_to_agent()]] - code - gateway/ingest_api/router.py
-- [[.forward_to_agent_stream()]] - code - gateway/ingest_api/router.py
-- [[.health_check()]] - code - gateway/ingest_api/router.py
-- [[.list_targets()]] - code - gateway/ingest_api/router.py
 - [[.process_inbound()_3]] - code - gateway/tests/test_forward_routing.py
 - [[.process_outbound()_3]] - code - gateway/tests/test_forward_routing.py
-- [[.register_bots()]] - code - gateway/ingest_api/router.py
 - [[.resolve_target()]] - code - gateway/ingest_api/router.py
 - [[.test_blocked_outbound_replaced_with_policy_notice()]] - code - gateway/tests/test_forward_routing.py
 - [[AgentTarget]] - code - gateway/ingest_api/models.py
-- [[AgentTarget_1]] - code - gateway/ingest_api/router.py
 - [[AgentTarget accepts custom chat_path and health_path.]] - rationale - gateway/tests/test_router.py
 - [[AgentTarget defaults chat_path and health_path correctly.]] - rationale - gateway/tests/test_router.py
-- [[Any_19]] - code - gateway/ingest_api/router.py
 - [[Build a fake httpx.Response whose .json() returns body.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Build the outbound payload for `target`, shared by the blocking and         stre]] - rationale - gateway/ingest_api/router.py
-- [[Check health of one or all agent targets          Args             target Spec]] - rationale - gateway/ingest_api/router.py
 - [[Create a router configuration for testing]] - rationale - gateway/tests/test_router.py
 - [[Create a router instance for testing]] - rationale - gateway/tests/test_router.py
 - [[Determine which agent should receive this content          Args             req]] - rationale - gateway/ingest_api/router.py
 - [[Downstream agent target]] - rationale - gateway/ingest_api/models.py
 - [[Empty choices list raises ForwardError.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Forward sanitized content to agent via HTTP POST          Args             targ]] - rationale - gateway/ingest_api/router.py
-- [[ForwardError]] - code - gateway/ingest_api/router.py
 - [[ForwardRequest_1]] - code - gateway/ingest_api/router.py
 - [[Inbound passes; outbound returns blocked=True with the original text intact.]] - rationale - gateway/tests/test_forward_routing.py
-- [[Initialize router          Args             config Router configuration]] - rationale - gateway/ingest_api/router.py
 - [[Live regression 2026-08-07 Hermes's own internal LLM failover     (Anthropic cr]] - rationale - gateway/tests/test_router_streaming.py
 - [[Malformed OpenAI response (missing choices) raises ForwardError, not KeyError.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Populate routing targets from the bots registry.          Iterates all BotConfig]] - rationale - gateway/ingest_api/router.py
-- [[Raised when forwarding to agent fails]] - rationale - gateway/ingest_api/router.py
+- [[Path_41]] - code - gateway/tests/test_openclaw_chat_api.py
 - [[Raised when no valid routing target found]] - rationale - gateway/ingest_api/router.py
 - [[Regression forward returned out_result.sanitized_message without checking]] - rationale - gateway/tests/test_forward_routing.py
-- [[Return all configured agent targets          Returns             List of AgentT]] - rationale - gateway/ingest_api/router.py
-- [[RouterConfig_1]] - code - gateway/ingest_api/router.py
 - [[RouterError]] - code - gateway/ingest_api/router.py
-- [[Stream sanitized content to an OpenAI-compatible agent, yielding text         de]] - rationale - gateway/ingest_api/router.py
 - [[Test forwarding handles HTTP error responses]] - rationale - gateway/tests/test_router.py
 - [[Test forwarding handles timeout exception]] - rationale - gateway/tests/test_router.py
 - [[Test forwarding handles unexpected exceptions]] - rationale - gateway/tests/test_router.py
@@ -61,8 +43,10 @@ members: 100
 - [[TestOutboundBlockedNotDelivered]] - code - gateway/tests/test_forward_routing.py
 - [[The OpenAI payload must include a non-empty model field.]] - rationale - gateway/tests/test_router_openai_translation.py
 - [[_BlockedOutboundPipeline]] - code - gateway/tests/test_forward_routing.py
+- [[_bot()_1]] - code - gateway/tests/test_openclaw_chat_api.py
 - [[_mock_response()]] - code - gateway/tests/test_router_openai_translation.py
 - [[_mock_stream_response()]] - code - gateway/tests/test_router_streaming.py
+- [[_run_patch()]] - code - gateway/tests/test_openclaw_chat_api.py
 - [[_sse_lines()]] - code - gateway/tests/test_router_streaming.py
 - [[forward_to_agent builds URL from target.chat_path.]] - rationale - gateway/tests/test_router.py
 - [[forward_to_agent extracts choices0.message.content and returns a string.]] - rationale - gateway/tests/test_router_openai_translation.py
@@ -76,7 +60,11 @@ members: 100
 - [[router_config()]] - code - gateway/tests/test_router.py
 - [[test_agent_target_custom_paths()]] - code - gateway/tests/test_router.py
 - [[test_agent_target_default_paths()]] - code - gateway/tests/test_router.py
+- [[test_api_key_secret_rejects_non_secret_names()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_canvas_proxy_refuses_openai_surface()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_chat_model_names_the_owner_agent_the_patch_seeds()]] - code - gateway/tests/test_openclaw_chat_api.py
 - [[test_cors_origins_include_configured_port()]] - code - gateway/tests/test_router.py
+- [[test_example_config_routes_openclaw_to_chat_completions()]] - code - gateway/tests/test_openclaw_chat_api.py
 - [[test_forward_to_agent_http_error()]] - code - gateway/tests/test_router.py
 - [[test_forward_to_agent_offline()]] - code - gateway/tests/test_router.py
 - [[test_forward_to_agent_timeout()]] - code - gateway/tests/test_router.py
@@ -94,6 +82,13 @@ members: 100
 - [[test_openai_payload_includes_model()]] - code - gateway/tests/test_router_openai_translation.py
 - [[test_openai_target_returns_content_string()]] - code - gateway/tests/test_router_openai_translation.py
 - [[test_openai_target_sends_messages_body()]] - code - gateway/tests/test_router_openai_translation.py
+- [[test_openclaw_chat_api.py]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_patch_enables_chat_completions_only()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_patch_is_idempotent()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_patch_kill_switch_disables_endpoint()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_payload_uses_target_chat_model()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_register_bots_default_secret_name_unchanged()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_register_bots_reads_named_secret()]] - code - gateway/tests/test_openclaw_chat_api.py
 - [[test_resolve_target_default()]] - code - gateway/tests/test_router.py
 - [[test_resolve_target_explicit()]] - code - gateway/tests/test_router.py
 - [[test_resolve_target_invalid_explicit()]] - code - gateway/tests/test_router.py
@@ -117,21 +112,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Community 208]]
-- 16 edges to [[_COMMUNITY_Community 60]]
+- 20 edges to [[_COMMUNITY_Community 19]]
 - 13 edges to [[_COMMUNITY_Community 96]]
-- 10 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 301]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 585]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 11 edges to [[_COMMUNITY_Community 93]]
+- 9 edges to [[_COMMUNITY_Community 123]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 585]]
+- 4 edges to [[_COMMUNITY_Community 1091]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 1335]]
 
 ## Top bridge nodes
-- [[AgentTarget]] - degree 58, connects to 6 communities
-- [[router.py]] - degree 11, connects to 6 communities
-- [[ForwardError]] - degree 16, connects to 4 communities
-- [[test_router.py]] - degree 26, connects to 2 communities
+- [[AgentTarget]] - degree 61, connects to 6 communities
+- [[router.py]] - degree 12, connects to 6 communities
+- [[test_router.py]] - degree 26, connects to 3 communities
+- [[RouterError]] - degree 7, connects to 3 communities
 - [[test_router_streaming.py]] - degree 15, connects to 2 communities

@@ -1,17 +1,23 @@
 ---
 type: community
-members: 4
+members: 10
 ---
 
 # Community 1687
 
-**Members:** 4 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.is_suspended()]] - code - gateway/security/progressive_lockdown.py
-- [[.level_of()]] - code - gateway/security/progressive_lockdown.py
-- [[Return True if the principal's session is currently suspended.]] - rationale - gateway/security/progressive_lockdown.py
-- [[Return the principal's current level (decay applied); NORMAL if unknown.]] - rationale - gateway/security/progressive_lockdown.py
+- [[._scan()]] - code - gateway/security/differential_pii_detector.py
+- [[.scan_prompt()]] - code - gateway/security/differential_pii_detector.py
+- [[.scan_tool_result()_1]] - code - gateway/security/differential_pii_detector.py
+- [[Core scan normalize adversarial patterns, then run PII recognition.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Full scan result for a tool result or prompt.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Scan a prompt with the standard (higher) confidence floor.          Args]] - rationale - gateway/security/differential_pii_detector.py
+- [[Scan a tool result with the lower confidence floor.          Args             t]] - rationale - gateway/security/differential_pii_detector.py
+- [[Strip common adversarial encoding tricks, return (normalized, count_removed).]] - rationale - gateway/security/differential_pii_detector.py
+- [[ToolResultPIIReport]] - code - gateway/security/differential_pii_detector.py
+- [[_normalize_adversarial()]] - code - gateway/security/differential_pii_detector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 226]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 683]]
+- 7 edges to [[_COMMUNITY_Community 34]]
 
 ## Top bridge nodes
-- [[.level_of()]] - degree 5, connects to 3 communities
-- [[.is_suspended()]] - degree 3, connects to 1 community
+- [[._scan()]] - degree 8, connects to 1 community
+- [[ToolResultPIIReport]] - degree 5, connects to 1 community
+- [[.scan_tool_result()_1]] - degree 4, connects to 1 community
+- [[.scan_prompt()]] - degree 4, connects to 1 community
+- [[_normalize_adversarial()]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 45
+members: 47
 ---
 
 # Community 101
 
-**Members:** 45 nodes
+**Members:** 47 nodes
 
 ## Members
 - [[.__call__()_8]] - code - gateway/tests/test_edge_jwt.py
@@ -48,8 +48,10 @@ members: 45
 - [[TestRevocationAndKill]] - code - gateway/tests/test_edge_jwt.py
 - [[TestSingleUseGrants]] - code - gateway/tests/test_edge_jwt.py
 - [[TestValidToken]] - code - gateway/tests/test_edge_jwt.py
+- [[_decode()]] - code - gateway/inbound_edge/edge_jwt.py
 - [[_forge()]] - code - gateway/tests/test_edge_jwt.py
 - [[_token()]] - code - gateway/tests/test_edge_jwt.py
+- [[edge_jwt.py]] - code - gateway/inbound_edge/edge_jwt.py
 - [[store()_2]] - code - gateway/tests/test_edge_jwt.py
 - [[test_edge_jwt.py]] - code - gateway/tests/test_edge_jwt.py
 - [[verify_signature_only()]] - code - gateway/inbound_edge/edge_jwt.py
@@ -62,14 +64,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 54]]
-- 10 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 2909]]
-- 1 edge to [[_COMMUNITY_Community 544]]
+- 26 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_Community 2909]]
+- 2 edges to [[_COMMUNITY_Community 544]]
+- 1 edge to [[_COMMUNITY_Community 1239]]
 
 ## Top bridge nodes
-- [[test_edge_jwt.py]] - degree 15, connects to 3 communities
-- [[verify_signature_only()]] - degree 9, connects to 3 communities
-- [[TestRejected]] - degree 16, connects to 2 communities
-- [[TestRevocationAndKill]] - degree 9, connects to 2 communities
-- [[TestSingleUseGrants]] - degree 7, connects to 2 communities
+- [[edge_jwt.py]] - degree 7, connects to 3 communities
+- [[test_edge_jwt.py]] - degree 15, connects to 2 communities
+- [[TestRejected]] - degree 16, connects to 1 community
+- [[_token()]] - degree 12, connects to 1 community
+- [[verify_signature_only()]] - degree 9, connects to 1 community

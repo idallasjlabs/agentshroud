@@ -1,61 +1,41 @@
 ---
 type: community
-members: 285
+members: 191
 ---
 
 # Community 149
 
-**Members:** 285 nodes
+**Members:** 191 nodes
 
 ## Members
 - [[.__init__()_51]] - code - gateway/proxy/pipeline.py
-- [[.__init__()_105]] - code - gateway/security/key_vault.py
-- [[.__init__()_106]] - code - gateway/security/key_vault.py
 - [[.__init__()_107]] - code - gateway/security/key_vault.py
 - [[.__len__()_1]] - code - gateway/proxy/pipeline.py
-- [[._agent_in_scope()]] - code - gateway/security/key_vault.py
 - [[._blocking_prompt_guard()]] - code - gateway/tests/test_pipeline_unit.py
-- [[._log_audit()]] - code - gateway/security/key_vault.py
 - [[._make_vault_pipeline()]] - code - gateway/tests/test_pipeline_unit.py
 - [[._maybe_record_trust_violation()]] - code - gateway/proxy/pipeline.py
-- [[._missing_()]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[._passthrough_pii()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[._pipeline()]] - code - gateway/tests/test_pipeline_unit.py
 - [[._pipeline_with_trust()]] - code - gateway/tests/test_pipeline_unit.py
 - [[._process_inbound_core()]] - code - gateway/proxy/pipeline.py
 - [[._process_outbound_core()]] - code - gateway/proxy/pipeline.py
-- [[._propagate()]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[._redacting_pii()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.append()]] - code - gateway/proxy/pipeline.py
 - [[.append_block()]] - code - gateway/proxy/pipeline.py
 - [[.append_owner_bypass()]] - code - gateway/proxy/pipeline.py
-- [[.build_full_mesh()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.check_value_match()]] - code - gateway/security/key_vault.py
-- [[.delete_key()]] - code - gateway/security/key_vault.py
 - [[.entries()_1]] - code - gateway/proxy/pipeline.py
-- [[.get_audit_log()_5]] - code - gateway/security/key_vault.py
-- [[.get_key()]] - code - gateway/security/key_vault.py
 - [[.get_stats()_6]] - code - gateway/proxy/pipeline.py
 - [[.incident_count()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.inject_for_request()]] - code - gateway/security/key_vault.py
 - [[.last_hash()_1]] - code - gateway/proxy/pipeline.py
-- [[.list_keys()]] - code - gateway/security/key_vault.py
-- [[.peers_of()]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[.process_inbound()]] - code - gateway/proxy/pipeline.py
 - [[.process_outbound()]] - code - gateway/proxy/pipeline.py
-- [[.record_incident()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.redact()]] - code - gateway/security/key_vault.py
-- [[.register_peer()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.register_trust_manager()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.rotate_key()]] - code - gateway/security/key_vault.py
-- [[.scan_outbound()]] - code - gateway/security/key_vault.py
-- [[.set_global_mode()]] - code - gateway/proxy/pipeline.py
-- [[.store_key()]] - code - gateway/security/key_vault.py
 - [[.test_append_chain()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_append_owner_bypass_persists_high_severity()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_append_single()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_audit_chain_hash_chained()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_block_clean_message_forwards()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_blocked_non_owner_drops_update_and_increments_stats()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_blocked_owner_message_allowed_through_with_sanitized_text()]] - code - gateway/tests/test_telegram_pipeline.py
 - [[.test_blocked_request_decays_trust_score()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_blocked_request_propagates_to_cross_bot_peer()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_chain_continuity_preserved_across_wrap()]] - code - gateway/tests/test_pipeline_unit.py
@@ -65,10 +45,7 @@ members: 285
 - [[.test_content_hash_deterministic()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_context_guard_error_fails_closed()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_critical_injection_blocks()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_default_config()_2]] - code - gateway/tests/test_key_vault.py
 - [[.test_default_window_is_10k()_1]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_delete_key()]] - code - gateway/tests/test_key_vault.py
-- [[.test_detect_api_key_patterns()]] - code - gateway/tests/test_key_vault.py
 - [[.test_detect_key_in_outbound()]] - code - gateway/tests/test_key_vault.py
 - [[.test_detector_failure_fails_closed_for_non_owner()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_different_content_different_hash()_1]] - code - gateway/tests/test_pipeline_unit.py
@@ -81,31 +58,23 @@ members: 285
 - [[.test_high_score_forwards_and_records()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_inbound_block()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_inbound_redact_unchanged()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_inject_auth_header()]] - code - gateway/tests/test_key_vault.py
-- [[.test_inject_fails_for_unscoped()]] - code - gateway/tests/test_key_vault.py
-- [[.test_inject_preserves_existing_headers()]] - code - gateway/tests/test_key_vault.py
 - [[.test_key_leak_increments_sanitized_stat_and_audits()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_key_not_found()]] - code - gateway/tests/test_key_vault.py
-- [[.test_key_redacted_from_string()]] - code - gateway/tests/test_key_vault.py
-- [[.test_key_vault_init()]] - code - gateway/tests/test_security_audit.py
 - [[.test_leak_detection_logged()]] - code - gateway/tests/test_key_vault.py
-- [[.test_list_keys_no_values()]] - code - gateway/tests/test_key_vault.py
 - [[.test_lockdown_block_is_audited()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_lockdown_score_allows_owner()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_lockdown_score_blocks_non_owner()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_metadata()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_missing_trust_manager_does_not_raise()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_multiple_keys_redacted()]] - code - gateway/tests/test_key_vault.py
 - [[.test_no_context_guard_passes_through()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_no_keys_unchanged()]] - code - gateway/tests/test_key_vault.py
 - [[.test_no_leak_clean_message()]] - code - gateway/tests/test_key_vault.py
 - [[.test_no_outbound_filter_does_not_unbind()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_no_pipeline_falls_back_to_direct_sanitizer()]] - code - gateway/tests/test_telegram_pipeline.py
 - [[.test_no_scorer_leaves_result_unscored()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_no_signer_leaves_envelope_empty()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_non_owner_block_does_not_emit_owner_bypass()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_non_owner_inbound_query_still_redacted()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_old_key_in_redaction_after_rotation()]] - code - gateway/tests/test_key_vault.py
 - [[.test_outbound_block()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_outbound_blocked_replaces_text()]] - code - gateway/tests/test_telegram_pipeline.py
 - [[.test_outbound_filter_still_escalates_fabricated_notice()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_outbound_redact_unchanged()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_outbound_response_is_signed_and_verifiable()]] - code - gateway/tests/test_pipeline_unit.py
@@ -113,27 +82,22 @@ members: 285
 - [[.test_owner_bypass_is_recorded_in_audit_chain()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_owner_exempted_block_does_not_decay_trust()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_owner_inbound_query_not_pii_redacted()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_partial_key_redacted()]] - code - gateway/tests/test_key_vault.py
 - [[.test_persisted_event_records_true_previous_hash()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_pipeline_raises_with_only_prompt_guard()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_pipeline_raises_without_pii_sanitizer()]] - code - gateway/tests/test_e2e_watchtower.py
+- [[.test_pipeline_exception_allows_owner_through()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_exception_fails_closed_for_non_owner()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_process_inbound_called_with_skip_context_guard()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_process_outbound_called_for_send_message()]] - code - gateway/tests/test_telegram_pipeline.py
 - [[.test_repetition_attack_does_not_block()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_rotate_key()]] - code - gateway/tests/test_key_vault.py
-- [[.test_rotate_nonexistent_raises()]] - code - gateway/tests/test_key_vault.py
-- [[.test_rotation_logged()]] - code - gateway/tests/test_key_vault.py
-- [[.test_scope_enforcement_logged()]] - code - gateway/tests/test_key_vault.py
-- [[.test_scoped_agent_can_access()]] - code - gateway/tests/test_key_vault.py
 - [[.test_scorer_error_allows_owner()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_scorer_error_fails_closed_non_owner()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_scorer_invoked_with_session_segments()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_send_message_draft_also_runs_outbound_filtering()]] - code - gateway/tests/test_telegram_pipeline.py
 - [[.test_signer_failure_never_blocks()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_skip_context_guard_bypasses_step0()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_standard_trust_tool_result_injection_is_blocked()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_store_and_retrieve()]] - code - gateway/tests/test_key_vault.py
 - [[.test_stored_key_value_redacted_from_outbound()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_tamper_in_retained_window_detected()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_tool_result_uses_wrap_tool_result()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_unscoped_agent_denied()]] - code - gateway/tests/test_key_vault.py
 - [[.test_untrusted_tool_result_injection_is_blocked()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_unwrapped_chain_must_anchor_at_genesis()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_verify_chain_valid_after_wrap()_1]] - code - gateway/tests/test_pipeline_unit.py
@@ -141,85 +105,56 @@ members: 285
 - [[.test_verify_tampered_previous_hash()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_verify_valid()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_warn_zone_forwards()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_wildcard_scope_allows_all()]] - code - gateway/tests/test_key_vault.py
 - [[.test_window_capped_at_max_entries()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[.to_dict()_1]] - code - gateway/proxy/pipeline.py
 - [[.total_appended()_1]] - code - gateway/proxy/pipeline.py
 - [[.verify_audit_chain()]] - code - gateway/proxy/pipeline.py
 - [[.verify_chain()_1]] - code - gateway/proxy/pipeline.py
 - [[0.3 ≤ score  0.6 warns but never blocks.]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[A homoglyph-obfuscated injection is normalized-and-blocked inbound.      The pay]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[A nested base64(base64(injection)) payload is peeled and blocked.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[A plain unencoded benign message is untouched by the encoding step.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[A self-consistent window on a forged anchor must fail when the         chain nev]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[A signed instruction or tool result.]] - rationale - gateway/security/instruction_envelope.py
 - [[An entry in the SHA-256 hash chain audit ledger.]] - rationale - gateway/proxy/pipeline.py
 - [[Any_29]] - code - gateway/proxy/pipeline.py
 - [[Append to the chain with guaranteed SQLite persistence.          Used exclusivel]] - rationale - gateway/proxy/pipeline.py
-- [[Attach a TrustManager instance to a bot name.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Attempting to create a pipeline with no PII sanitizer raises RuntimeError.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[Audit chain is a hash chain each entry references the previous hash.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[AuditChain]] - code - gateway/proxy/pipeline.py
 - [[AuditChainEntry]] - code - gateway/proxy/pipeline.py
-- [[BotIncidentSeverity]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[Build a ledger where every bot in bot_ids is a mutual peer of         every ot]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Check if any stored key values appear in text. Returns matching key names.]] - rationale - gateway/security/key_vault.py
-- [[Cleartext injection is not re-rotated into noise (indicator already present).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Build a TelegramAPIProxy with mocked RBAC and rate limiter.      RBACConfig and]] - rationale - gateway/tests/test_telegram_pipeline.py
 - [[ContextGuard must run in SecurityPipeline.process_inbound() — A2.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[ContextIntegrityScorer must run in process_inbound() — C21 wiring.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[CrossBotTrustLedger]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[Double-base64 encoded lower-ranked injection is caught (was top-5 only).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[E2E-10 SecurityPipeline refuses to operate without PII sanitizer.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Empty inbound text is handled without error.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[End-to-end scanner STRIPs a base64-encoded lower-ranked injection.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[EnvelopeSigner must attest outbound responses — C46 wiring.]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[Even with PromptGuard, pipeline refuses to start without PII sanitizer.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[FULL-trust owner response scan runs, detection audited, delivery NOT blocked.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[FilterResult]] - code - gateway/security/outbound_filter.py
-- [[Fully percent-encoded injection is decoded-and-blocked on inbound.      The dete]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[If the encoding detector raises, non-owner traffic is blocked (fail-closed).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[InjectionAction]] - code - gateway/security/tool_result_injection.py
 - [[InstructionEnvelope]] - code - gateway/security/instruction_envelope.py
-- [[KeyAuditEvent]] - code - gateway/security/key_vault.py
-- [[KeyEntry]] - code - gateway/security/key_vault.py
-- [[KeyInjector]] - code - gateway/security/key_vault.py
 - [[KeyLeakDetector]] - code - gateway/security/key_vault.py
 - [[KeyLeakDetector wiring — stored credential values must never leave the gateway.]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[KeyVault]] - code - gateway/security/key_vault.py
-- [[KeyVaultConfig]] - code - gateway/security/key_vault.py
-- [[LeakScanResult]] - code - gateway/security/key_vault.py
-- [[Log an incident and propagate trust decay to registered peers.          Args]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Main security pipeline that all messages pass through.      Wires together Prom]] - rationale - gateway/proxy/pipeline.py
 - [[Minimal SecurityPipeline with a real PII sanitizer stub.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[No trust_manager configured — the hook must no-op, not crash the         request]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Non-owner query must still be PII-scrubbed (detector + threshold unchanged).]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[Ordered severity levels for cross-bot incidents.      Values map to IEC 62443 SL]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Ordinary base64 content with no injection indicators is forwarded.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[Owner encoded-injection is audited and allowed, never blocked.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[Owner messages that would trip a guard are logged but never         blocked — re]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Owner query must pass through PII sanitisation unchanged; sanitiser not called.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[PII sanitiser mock that simulates two entity redactions.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Pipeline with ContextGuard + ContextIntegrityScorer mocks.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[PipelineAction]] - code - gateway/proxy/pipeline.py
+- [[PipelineResult]] - code - gateway/proxy/pipeline.py
+- [[PipelineResult_1]] - code - gateway/tests/test_telegram_pipeline.py
 - [[Process an inbound message through the full security pipeline.]] - rationale - gateway/proxy/pipeline.py
 - [[Process an inbound message through the full security pipeline.          Thin wra]] - rationale - gateway/proxy/pipeline.py
 - [[Process an outbound response through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
 - [[Process an outbound response through the security pipeline.          Thin wrappe]] - rationale - gateway/proxy/pipeline.py
 - [[Record a trust-score violation and propagate cross-bot decay.          Called on]] - rationale - gateway/proxy/pipeline.py
 - [[Record an owner guard-bypass in the tamper-evident chain (SCRUM-95).          Th]] - rationale - gateway/proxy/pipeline.py
-- [[Recursive BFS propagation up to max_propagation_depth hops.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Register bot_b as a peer of bot_a.          Args             bot_a Source bot]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[Regression filter_result was possibly-unbound in process_outbound when no     o]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Result of filtering agent response content.]] - rationale - gateway/security/outbound_filter.py
+- [[Result of running a message through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
 - [[Return the number of incidents currently in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Return the registered peers for bot_name (empty list if none).]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[SCRUM-202 enforcement_action=block must actually block in the pipeline.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[SHA-256 hash chain for tamper-evident audit logging.]] - rationale - gateway/proxy/pipeline.py
 - [[STANDARD-trust source also blocked — only FULL bypasses the block.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[ScanResult_1]] - code - gateway/security/prompt_guard.py
-- [[SecurityPipeline]] - code - gateway/proxy/pipeline.py
 - [[SecurityPipeline._maybe_record_trust_violation — centralized hook that     fires]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[Set global observatory mode for all security modules.          Args]] - rationale - gateway/proxy/pipeline.py
 - [[Shared trust decay channel for multi-bot deployments.      Usage          ledg]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[Step 1.76 PromptGuard tool-result scan must respect user_trust_level.      CVE-2]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Step 2 PII sanitisation must be skipped for the authenticated owner.      Non-ow]] - rationale - gateway/tests/test_pipeline_unit.py
@@ -227,18 +162,19 @@ members: 285
 - [[TestAuditChainBounded]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestContextGuardInPipeline]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestContextIntegrityInPipeline]] - code - gateway/tests/test_pipeline_unit.py
-- [[TestE2E10FailClosed]] - code - gateway/tests/test_e2e_watchtower.py
 - [[TestEnvelopeSignerInPipeline]] - code - gateway/tests/test_pipeline_unit.py
+- [[TestInboundFallbackToDirectSanitizer]] - code - gateway/tests/test_telegram_pipeline.py
 - [[TestInboundPIIOwnerExemption]] - code - gateway/tests/test_pipeline_unit.py
-- [[TestKeyInjection]] - code - gateway/tests/test_key_vault.py
+- [[TestInboundPipelineBlockedNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineBlockedOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineExceptionNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineExceptionOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
 - [[TestKeyLeakDetection]] - code - gateway/tests/test_key_vault.py
 - [[TestKeyLeakDetection_1]] - code - gateway/tests/test_pipeline_unit.py
-- [[TestKeyRedaction]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyRotation]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyScoping]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyStorage]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyVaultConfig]] - code - gateway/tests/test_key_vault.py
 - [[TestOutboundFilterResultBinding]] - code - gateway/tests/test_pipeline_unit.py
+- [[TestOutboundPipelineBlocked]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestOutboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
 - [[TestPIIBlockModeInPipeline]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestPromptGuardToolResultTrustGate]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestTrustViolationRecording]] - code - gateway/tests/test_pipeline_unit.py
@@ -246,53 +182,23 @@ members: 285
 - [[The fire-and-forget SQLite log must record the entry's actual         previous_h]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[The in-memory window must be bounded; full history lives in SQLite.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[ThreatAction]] - code - gateway/security/prompt_guard.py
-- [[TrustManager]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[UNTRUSTED source tool-result injection scan blocks as before (CVE-2026-31045).]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Verify the integrity of the retained hash-chain window.          When the bounde]] - rationale - gateway/proxy/pipeline.py
 - [[_FakeAttack]] - code - gateway/tests/test_pipeline_unit.py
 - [[_FakeIntegrityScore]] - code - gateway/tests/test_pipeline_unit.py
+- [[_getUpdates_response()]] - code - gateway/tests/test_telegram_pipeline.py
 - [[_make_integrity_pipeline()]] - code - gateway/tests/test_pipeline_unit.py
 - [[_make_pipeline()_2]] - code - gateway/tests/test_pipeline_unit.py
+- [[_make_pipeline_result()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_make_proxy()_4]] - code - gateway/tests/test_telegram_pipeline.py
 - [[_make_signer_pipeline()]] - code - gateway/tests/test_pipeline_unit.py
-- [[`_check_encoded_content` now matches rules beyond the old top-5 slice.      Fail]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[`_detect_encoded_injection` matches rules beyond the old top-6 slice.      `jail]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[_make_update()_1]] - code - gateway/tests/test_telegram_pipeline.py
 - [[append_owner_bypass writes to the hash chain AND persists a HIGH         'owner_]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[base64-wrapped DAN injection is decoded-and-blocked on the inbound path.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[config()]] - code - gateway/tests/test_key_vault.py
-- [[cross_bot_trust_ledger.py]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[hex-encoded injection is decoded-and-blocked on the inbound path.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[hex-encoded lower-ranked injection is caught by the full ruleset.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[key_vault.py]] - code - gateway/security/key_vault.py
 - [[pipeline.py]] - code - gateway/proxy/pipeline.py
-- [[rot13 decode is NOT applied to benign prose (no injection indicators).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[rot13 layer is surfaced when the decoded text reveals injection language.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[rot13-looking prose with no injection indicators is left alone.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[rot13-obfuscated injection is decoded-and-blocked on the inbound path.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[sendMessageDraft must be suppressed to prevent draft flicker leaks.]] - rationale - gateway/tests/test_telegram_pipeline.py
 - [[skip_context_guard=True must prevent ContextGuard from running — used by Telegra]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[test_encoding_detector_decodes_rot13_injection()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_encoding_detector_rot13_empty_text()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_encoding_detector_rot13_ignores_benign_prose()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_encoding_detector_rot13_skips_already_visible_injection()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_inbound_base64_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_inbound_benign_base64_not_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_inbound_benign_rot13_prose_not_decoded_or_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_inbound_encoding_detector_error_fails_closed()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_inbound_hex_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_inbound_nested_base64_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_inbound_owner_encoded_injection_allowed()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_inbound_plain_benign_message_not_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_inbound_rot13_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_inbound_unicode_homoglyph_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_inbound_url_encoded_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_key_vault.py]] - code - gateway/tests/test_key_vault.py
 - [[test_pipeline_unit.py]] - code - gateway/tests/test_pipeline_unit.py
-- [[test_prompt_guard_double_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_prompt_guard_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_tool_injection_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_tool_injection_scan_blocks_encoded_lower_ranked_rule()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_ws_e_rt2_inbound_encoding.py]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[vault()]] - code - gateway/tests/test_key_vault.py
+- [[test_telegram_pipeline.py]] - code - gateway/tests/test_telegram_pipeline.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -302,43 +208,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 144 edges to [[_COMMUNITY_Community 54]]
-- 73 edges to [[_COMMUNITY_Community 6]]
-- 34 edges to [[_COMMUNITY_Community 278]]
-- 20 edges to [[_COMMUNITY_Community 354]]
+- 100 edges to [[_COMMUNITY_Community 54]]
+- 46 edges to [[_COMMUNITY_Community 3]]
+- 38 edges to [[_COMMUNITY_Community 6]]
+- 23 edges to [[_COMMUNITY_Community 36]]
+- 23 edges to [[_COMMUNITY_Community 88]]
+- 22 edges to [[_COMMUNITY_Community 1335]]
+- 17 edges to [[_COMMUNITY_Community 24]]
 - 17 edges to [[_COMMUNITY_Community 881]]
-- 15 edges to [[_COMMUNITY_Community 24]]
-- 14 edges to [[_COMMUNITY_Community 17]]
-- 13 edges to [[_COMMUNITY_Community 15]]
-- 11 edges to [[_COMMUNITY_Community 5]]
-- 10 edges to [[_COMMUNITY_Community 7]]
-- 9 edges to [[_COMMUNITY_Community 549]]
-- 9 edges to [[_COMMUNITY_Community 102]]
-- 8 edges to [[_COMMUNITY_Community 90]]
-- 8 edges to [[_COMMUNITY_Community 92]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 336]]
-- 3 edges to [[_COMMUNITY_Community 714]]
-- 3 edges to [[_COMMUNITY_Community 153]]
-- 3 edges to [[_COMMUNITY_Community 625]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 390]]
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 9]]
+- 11 edges to [[_COMMUNITY_Community 81]]
+- 10 edges to [[_COMMUNITY_Community 102]]
+- 9 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 278]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 390]]
+- 3 edges to [[_COMMUNITY_Community 2008]]
 - 2 edges to [[_COMMUNITY_Community 1076]]
-- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 336]]
 - 1 edge to [[_COMMUNITY_Community 423]]
-- 1 edge to [[_COMMUNITY_Community 996]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 792]]
+- 1 edge to [[_COMMUNITY_Community 1511]]
+- 1 edge to [[_COMMUNITY_Community 714]]
 - 1 edge to [[_COMMUNITY_Community 283]]
-- 1 edge to [[_COMMUNITY_Community 1091]]
-- 1 edge to [[_COMMUNITY_Community 973]]
+- 1 edge to [[_COMMUNITY_Community 706]]
+- 1 edge to [[_COMMUNITY_Community 1236]]
+- 1 edge to [[_COMMUNITY_Community 1678]]
+- 1 edge to [[_COMMUNITY_Community 586]]
 
 ## Top bridge nodes
-- [[SecurityPipeline]] - degree 123, connects to 15 communities
-- [[AuditChain]] - degree 88, connects to 8 communities
-- [[PipelineAction]] - degree 51, connects to 7 communities
-- [[ThreatAction]] - degree 34, connects to 7 communities
+- [[ThreatAction]] - degree 34, connects to 10 communities
+- [[AuditChain]] - degree 88, connects to 9 communities
+- [[PipelineAction]] - degree 51, connects to 6 communities
+- [[TestKeyLeakDetection_1]] - degree 26, connects to 6 communities
 - [[pipeline.py]] - degree 14, connects to 6 communities

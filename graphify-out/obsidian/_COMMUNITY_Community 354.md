@@ -8,33 +8,33 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[.test_blocked_non_owner_drops_update_and_increments_stats()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_blocked_owner_message_allowed_through_with_sanitized_text()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_no_pipeline_falls_back_to_direct_sanitizer()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_outbound_blocked_replaces_text()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_pipeline_exception_allows_owner_through()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_pipeline_exception_fails_closed_for_non_owner()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_pipeline_process_inbound_called_with_skip_context_guard()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_pipeline_process_outbound_called_for_send_message()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_send_message_draft_also_runs_outbound_filtering()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[Build a TelegramAPIProxy with mocked RBAC and rate limiter.      RBACConfig and]] - rationale - gateway/tests/test_telegram_pipeline.py
-- [[PipelineResult]] - code - gateway/proxy/pipeline.py
-- [[PipelineResult_1]] - code - gateway/tests/test_telegram_pipeline.py
-- [[Result of running a message through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
-- [[TestInboundFallbackToDirectSanitizer]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestInboundPipelineBlockedNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestInboundPipelineBlockedOwner]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestInboundPipelineExceptionNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestInboundPipelineExceptionOwner]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestInboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestOutboundPipelineBlocked]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestOutboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
-- [[_getUpdates_response()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[_make_pipeline_result()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[_make_proxy()_4]] - code - gateway/tests/test_telegram_pipeline.py
-- [[_make_update()_1]] - code - gateway/tests/test_telegram_pipeline.py
-- [[sendMessageDraft must be suppressed to prevent draft flicker leaks.]] - rationale - gateway/tests/test_telegram_pipeline.py
-- [[test_telegram_pipeline.py]] - code - gateway/tests/test_telegram_pipeline.py
+- [[._patch_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_clean_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_clean_when_installed_not_running()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_critical_on_critical_findings()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_not_run_when_no_alert_dir()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_not_run_when_no_report()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_overall_clean_when_all_clean()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_overall_critical_when_any_critical()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_overall_not_configured_when_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_overall_warning_when_high_only()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_summary_for_empty_dir()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_scanners_dict_has_all_tools()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_timestamp_present()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_totals_sum_across_scanners()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_warning_on_failures()]] - code - gateway/tests/test_scanner_integration.py
+- [[Aggregate results from all security scanners into a unified dict.      Returns]] - rationale - gateway/security/scanner_integration.py
+- [[Any_64]] - code - gateway/security/scanner_integration.py
+- [[Return Fluent Bit log collector status.      Fluent Bit is a log shipper, not a]] - rationale - gateway/security/scanner_integration.py
+- [[Return latest OpenSCAP compliance summary from saved reports.]] - rationale - gateway/security/scanner_integration.py
+- [[Return latest Wazuh alert summary from the shared alert volume.      wazuh-agent]] - rationale - gateway/security/scanner_integration.py
+- [[TestAggregateResults]] - code - gateway/tests/test_scanner_integration.py
+- [[TestGetOpenscapSummary]] - code - gateway/tests/test_scanner_integration.py
+- [[TestGetWazuhSummary]] - code - gateway/tests/test_scanner_integration.py
+- [[aggregate_results()]] - code - gateway/security/scanner_integration.py
+- [[get_fluent_bit_summary()]] - code - gateway/security/scanner_integration.py
+- [[get_openscap_summary()]] - code - gateway/security/scanner_integration.py
+- [[get_wazuh_summary()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,15 +44,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 149]]
-- 11 edges to [[_COMMUNITY_Community 81]]
-- 9 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 23 edges to [[_COMMUNITY_Community 233]]
+- 10 edges to [[_COMMUNITY_Community 1097]]
+- 5 edges to [[_COMMUNITY_Community 490]]
+- 4 edges to [[_COMMUNITY_Community 684]]
+- 4 edges to [[_COMMUNITY_Community 272]]
+- 3 edges to [[_COMMUNITY_Community 176]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[PipelineResult]] - degree 24, connects to 3 communities
-- [[test_telegram_pipeline.py]] - degree 15, connects to 2 communities
-- [[TestOutboundPipelineWired]] - degree 6, connects to 2 communities
-- [[TestInboundPipelineWired]] - degree 5, connects to 2 communities
-- [[TestInboundPipelineBlockedNonOwner]] - degree 5, connects to 2 communities
+- [[Any_64]] - degree 22, connects to 8 communities
+- [[aggregate_results()]] - degree 19, connects to 7 communities
+- [[get_wazuh_summary()]] - degree 14, connects to 5 communities
+- [[get_openscap_summary()]] - degree 11, connects to 4 communities
+- [[._patch_all_not_run()]] - degree 10, connects to 1 community
