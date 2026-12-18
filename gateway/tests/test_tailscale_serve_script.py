@@ -48,7 +48,9 @@ def test_start_forwards_tailnet_ip_port_as_raw_tcp_to_gateway():
 
 def test_stop_removes_tailnet_ip_forward():
     lines = _code_lines(_function_body("cmd_stop"))
-    assert any(ln.startswith("tailscale serve --tcp=${GATEWAY_TAILNET_IP_PORT} off") for ln in lines)
+    assert any(
+        ln.startswith("tailscale serve --tcp=${GATEWAY_TAILNET_IP_PORT} off") for ln in lines
+    )
 
 
 def test_tailnet_ip_port_is_never_funneled():
