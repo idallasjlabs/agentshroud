@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "Community 278"
+community: "Community 147"
 location: "L61"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/Community_147
 ---
 
 # TestGitGuardDefaultEnforce
@@ -22,4 +22,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/Community_147

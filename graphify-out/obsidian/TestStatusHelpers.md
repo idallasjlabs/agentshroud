@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation_internals.py"
 type: "code"
-community: "Community 793"
+community: "Community 23"
 location: "L184"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_793
+  - community/Community_23
 ---
 
 # TestStatusHelpers
@@ -22,4 +22,4 @@ tags:
 - [[RotationStatus]] - `uses` [INFERRED]
 - [[test_key_rotation_internals.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_793
+#graphify/code #graphify/INFERRED #community/Community_23

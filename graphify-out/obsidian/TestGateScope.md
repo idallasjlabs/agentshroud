@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_network_validator_gate.py"
 type: "code"
-community: "Community 586"
+community: "Community 57"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_586
+  - community/Community_57
 ---
 
 # TestGateScope
@@ -18,4 +18,4 @@ tags:
 - [[post-deploy-check.sh fails ONLY on critical. These tests pin that contract.]] - `rationale_for` [EXTRACTED]
 - [[test_network_validator_gate.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_586
+#graphify/code #graphify/EXTRACTED #community/Community_57

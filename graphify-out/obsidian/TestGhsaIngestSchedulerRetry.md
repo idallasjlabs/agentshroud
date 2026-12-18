@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 342"
+community: "Community 66"
 location: "L2006"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/Community_66
 ---
 
 # TestGhsaIngestSchedulerRetry
@@ -15,4 +15,4 @@ tags:
 - [[.test_undelivered_new_advisory_retries_not_marked_ingested()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_342
+#graphify/code #graphify/EXTRACTED #community/Community_66

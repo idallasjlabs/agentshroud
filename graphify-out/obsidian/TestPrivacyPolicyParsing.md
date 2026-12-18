@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privacy_policy.py"
 type: "code"
-community: "Community 55"
+community: "Community 440"
 location: "L65"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_55
+  - community/Community_440
 ---
 
 # TestPrivacyPolicyParsing
@@ -25,4 +25,4 @@ tags:
 - [[TeamsConfig]] - `uses` [INFERRED]
 - [[test_privacy_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_55
+#graphify/code #graphify/INFERRED #community/Community_440

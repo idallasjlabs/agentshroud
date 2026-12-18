@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 66"
+community: "Community 513"
 location: "L1741"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_513
 ---
 
 # TestRunAndSendCveReportFailedDeliveryNotMarkedSent
@@ -15,4 +15,4 @@ tags:
 - [[.test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_513

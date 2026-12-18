@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "Community 305"
+community: "Community 33"
 location: "L1193"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_305
+  - community/Community_33
 ---
 
 # TestProcessingTime
@@ -29,4 +29,4 @@ tags:
 - [[ThreatLevel]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_305
+#graphify/code #graphify/INFERRED #community/Community_33

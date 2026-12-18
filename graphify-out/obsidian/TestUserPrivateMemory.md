@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory.py"
 type: "code"
-community: "Community 199"
+community: "Community 11"
 location: "L107"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_199
+  - community/Community_11
 ---
 
 # TestUserPrivateMemory
@@ -21,4 +21,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_shared_memory.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_199
+#graphify/code #graphify/INFERRED #community/Community_11
