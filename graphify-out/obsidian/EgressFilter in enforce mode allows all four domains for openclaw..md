@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "Community 2007"
+community: "Community 5"
 location: "L689"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2007
+  - community/Community_5
 ---
 
 # EgressFilter in enforce mode allows all four domains for openclaw.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_egress_filter_allows_in_enforce_mode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2007
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

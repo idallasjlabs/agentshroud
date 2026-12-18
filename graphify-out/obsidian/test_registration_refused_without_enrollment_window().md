@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "Community 148"
+community: "Community 544"
 location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_544
 ---
 
 # test_registration_refused_without_enrollment_window()
@@ -16,4 +16,4 @@ tags:
 - [[stack()]] - `calls` [EXTRACTED]
 - [[test_edge_e2e_sdk.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_544

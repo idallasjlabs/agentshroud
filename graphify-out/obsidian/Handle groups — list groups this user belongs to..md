@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 793"
+community: "Community 81"
 location: "L7957"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_793
+  - community/Community_81
 ---
 
 # Handle /groups — list groups this user belongs to.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._handle_groups_command()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_793
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

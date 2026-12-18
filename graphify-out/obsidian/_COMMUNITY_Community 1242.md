@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Community 1242
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.test_concurrent_log_event_single_store_keeps_linear_chain()]] - code - gateway/tests/test_audit_export.py
-- [[.test_concurrent_log_event_two_connections_keeps_linear_chain()]] - code - gateway/tests/test_audit_export.py
-- [[Concurrent log_event calls must not fork the SHA-256 chain (SCRUM-204).]] - rationale - gateway/tests/test_audit_export.py
-- [[TestAuditStoreConcurrentAppend]] - code - gateway/tests/test_audit_export.py
-- [[Two stores sharing one SQLite file (e.g. two workers) must not fork the chain.]] - rationale - gateway/tests/test_audit_export.py
-- [[_assert_linear_chain()]] - code - gateway/tests/test_audit_export.py
-- [[_chain_rows()]] - code - gateway/tests/test_audit_export.py
-- [[test_audit_export.py]] - code - gateway/tests/test_audit_export.py
+- [[._make_proxy()_6]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_400_retry_no_loop()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_400_retry_succeeds_when_text_strippable()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[B1 one-shot 400-retry for unbalanced HTML parse errors.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[First sendMessage returns 400 'can't parse entities'; retry with plain text succ]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Persistent 400 returns the error after exactly one retry (no infinite loop).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestTelegram400Retry]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 392]]
-- 3 edges to [[_COMMUNITY_Community 510]]
-- 3 edges to [[_COMMUNITY_Community 436]]
-- 2 edges to [[_COMMUNITY_Community 1007]]
-- 1 edge to [[_COMMUNITY_Community 981]]
-- 1 edge to [[_COMMUNITY_Community 986]]
-- 1 edge to [[_COMMUNITY_Community 1083]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[test_audit_export.py]] - degree 12, connects to 7 communities
-- [[TestAuditStoreConcurrentAppend]] - degree 8, connects to 4 communities
-- [[.test_concurrent_log_event_two_connections_keeps_linear_chain()]] - degree 5, connects to 1 community
-- [[.test_concurrent_log_event_single_store_keeps_linear_chain()]] - degree 4, connects to 1 community
+- [[TestTelegram400Retry]] - degree 9, connects to 3 communities
+- [[._make_proxy()_6]] - degree 5, connects to 2 communities

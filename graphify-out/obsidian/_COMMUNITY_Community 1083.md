@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1083
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.store()]] - code - gateway/tests/test_audit_export.py
-- [[.test_event_to_dict_includes_bot_id()]] - code - gateway/tests/test_audit_export.py
-- [[.test_log_event_default_bot_id_is_openclaw()]] - code - gateway/tests/test_audit_export.py
-- [[.test_log_event_stores_bot_id()]] - code - gateway/tests/test_audit_export.py
-- [[.test_migration_adds_bot_id_column()]] - code - gateway/tests/test_audit_export.py
-- [[.test_query_events_bot_filter()]] - code - gateway/tests/test_audit_export.py
-- [[.test_query_events_bot_filter_combined_with_severity()]] - code - gateway/tests/test_audit_export.py
-- [[Opening a pre-migration DB (no bot_id column) should auto-migrate.]] - rationale - gateway/tests/test_audit_export.py
-- [[TestAuditStoreBotId]] - code - gateway/tests/test_audit_export.py
-- [[Verify per-bot filtering in AuditStore (v1.1.0 multi-bot support).]] - rationale - gateway/tests/test_audit_export.py
+- [[Email goes through the gateway (emailsend-owner or emailsend), never SMTP fr]] - rationale - gateway/tests/test_compose_mount_refs.py
+- [[_env_lines()]] - code - gateway/tests/test_compose_mount_refs.py
+- [[_mounted()]] - code - gateway/tests/test_compose_mount_refs.py
+- [[_services()]] - code - gateway/tests/test_compose_mount_refs.py
+- [[test_compose_mount_refs.py]] - code - gateway/tests/test_compose_mount_refs.py
+- [[test_every_env_secret_path_is_mounted_in_its_service()]] - code - gateway/tests/test_compose_mount_refs.py
+- [[test_openclaw_cron_jobs_only_read_secrets_openclaw_mounts()]] - code - gateway/tests/test_compose_mount_refs.py
+- [[test_openclaw_cron_jobs_send_email_only_through_the_gateway()]] - code - gateway/tests/test_compose_mount_refs.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +23,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_1083
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 392]]
-- 1 edge to [[_COMMUNITY_Community 1007]]
-- 1 edge to [[_COMMUNITY_Community 510]]
-- 1 edge to [[_COMMUNITY_Community 436]]
-- 1 edge to [[_COMMUNITY_Community 1242]]
-
-## Top bridge nodes
-- [[TestAuditStoreBotId]] - degree 13, connects to 5 communities
-- [[.test_migration_adds_bot_id_column()]] - degree 3, connects to 1 community
-- [[.store()]] - degree 2, connects to 1 community

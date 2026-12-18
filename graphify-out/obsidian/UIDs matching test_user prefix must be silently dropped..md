@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_tracker.py"
 type: "rationale"
-community: "Community 373"
+community: "Community 2012"
 location: "L433"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_373
+  - community/Community_2012
 ---
 
 # UIDs matching test_user* prefix must be silently dropped.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_test_user_prefix_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_373
+#graphify/rationale #graphify/EXTRACTED #community/Community_2012

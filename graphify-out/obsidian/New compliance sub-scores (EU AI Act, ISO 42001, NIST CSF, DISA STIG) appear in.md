@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "rationale"
-community: "Community 176"
+community: "Community 1097"
 location: "L934"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_1097
 ---
 
 # New compliance sub-scores (EU AI Act, ISO 42001, NIST CSF, DISA STIG) appear in
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_compliance_new_keys_present()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_176
+#graphify/rationale #graphify/EXTRACTED #community/Community_1097

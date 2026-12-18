@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/compose_generator.py"
 type: "rationale"
-community: "Community 248"
+community: "Community 191"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_191
 ---
 
 # Definition of a single service for compose generation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ServiceDef]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_248
+#graphify/rationale #graphify/EXTRACTED #community/Community_191

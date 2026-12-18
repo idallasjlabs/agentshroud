@@ -1,25 +1,16 @@
 ---
 type: community
-members: 98
+members: 75
 ---
 
 # Community 208
 
-**Members:** 98 nodes
+**Members:** 75 nodes
 
 ## Members
-- [[.config()_1]] - code - gateway/tests/test_config_validation.py
-- [[.config()_2]] - code - gateway/tests/test_config_validation.py
-- [[.config()_3]] - code - gateway/tests/test_config_validation.py
-- [[.test_approval_queue_enabled()_1]] - code - gateway/tests/test_config_validation.py
 - [[.test_chat_console_script_uses_repo_relative_exec()]] - code - gateway/tests/test_config_validation.py
 - [[.test_compose_sets_nemotron_local_model_overrides()]] - code - gateway/tests/test_config_validation.py
-- [[.test_file_exists()]] - code - gateway/tests/test_config_validation.py
 - [[.test_gateway_yaml_ssh_hosts_cover_all_lab_hosts()]] - code - gateway/tests/test_config_validation.py
-- [[.test_has_auth_token()]] - code - gateway/tests/test_config_validation.py
-- [[.test_has_gateway_bind()]] - code - gateway/tests/test_config_validation.py
-- [[.test_has_gateway_port()]] - code - gateway/tests/test_config_validation.py
-- [[.test_has_log_level()]] - code - gateway/tests/test_config_validation.py
 - [[.test_hermes_dashboard_insecure_optin_is_loopback_bounded()]] - code - gateway/tests/test_config_validation.py
 - [[.test_hermes_dockerfile_installs_xxd()]] - code - gateway/tests/test_config_validation.py
 - [[.test_hermes_openai_api_key_wired_via_secret()]] - code - gateway/tests/test_config_validation.py
@@ -29,7 +20,6 @@ members: 98
 - [[.test_init_config_skips_anthropic_auth_seed_for_local_model()]] - code - gateway/tests/test_config_validation.py
 - [[.test_invalid_router_url_rejected()]] - code - gateway/tests/test_config_validation.py
 - [[.test_invalid_target_url_rejected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_kill_switch_enabled()_1]] - code - gateway/tests/test_config_validation.py
 - [[.test_lifespan_op_prewarm_guarded_against_pytest()]] - code - gateway/tests/test_config_validation.py
 - [[.test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise()]] - code - gateway/tests/test_config_validation.py
 - [[.test_main_compose_sets_openclaw_bind_lan_default()]] - code - gateway/tests/test_config_validation.py
@@ -44,10 +34,8 @@ members: 98
 - [[.test_openclaw_ssh_config_allows_all_lab_hosts()]] - code - gateway/tests/test_config_validation.py
 - [[.test_openclaw_version_pin_is_consistent_across_bot_images()]] - code - gateway/tests/test_config_validation.py
 - [[.test_patch_slack_sdk_pong_patch_is_idempotent()]] - code - gateway/tests/test_config_validation.py
-- [[.test_pii_enabled()_1]] - code - gateway/tests/test_config_validation.py
 - [[.test_proxy_allowed_network_default_includes_current_subnets()]] - code - gateway/tests/test_config_validation.py
 - [[.test_router_url_must_be_localhost_or_openclaw()]] - code - gateway/tests/test_config_validation.py
-- [[.test_ssh_requires_approval()_1]] - code - gateway/tests/test_config_validation.py
 - [[.test_start_control_center_script_uses_repo_relative_exec()]] - code - gateway/tests/test_config_validation.py
 - [[.test_startup_notifications_use_minimal_message_format()]] - code - gateway/tests/test_config_validation.py
 - [[.test_startup_notifications_wait_for_runtime_readiness()]] - code - gateway/tests/test_config_validation.py
@@ -57,7 +45,6 @@ members: 98
 - [[.test_startup_wrapper_defaults_openclaw_bind_to_loopback()]] - code - gateway/tests/test_config_validation.py
 - [[.test_switch_model_script_exists_with_supported_targets()]] - code - gateway/tests/test_config_validation.py
 - [[.test_switch_model_script_uses_current_target_syntax()]] - code - gateway/tests/test_config_validation.py
-- [[.test_tailscale_enabled()]] - code - gateway/tests/test_config_validation.py
 - [[.test_valid_forward_request()]] - code - gateway/tests/test_config_validation.py
 - [[.test_valid_router_url_accepted()]] - code - gateway/tests/test_config_validation.py
 - [[Bot startup should not load Anthropic secrets when Ollama local model is configu]] - rationale - gateway/tests/test_config_validation.py
@@ -80,32 +67,22 @@ members: 98
 - [[OpenClaw's SSH client config must have Host blocks for all three lab hosts.]] - rationale - gateway/tests/test_config_validation.py
 - [[OpenClaw's bot Dockerfile must pin via the shared ARG OPENCLAW_VERSION         (]] - rationale - gateway/tests/test_config_validation.py
 - [[Operator guidance should use valid switch_model target syntax (no legacy cloud p]] - rationale - gateway/tests/test_config_validation.py
-- [[Parse a .env file into a dict (ignoring comments and blanks).]] - rationale - gateway/tests/test_config_validation.py
-- [[Path_28]] - code - gateway/tests/test_config_validation.py
 - [[Primary compose stack should bind OpenClaw gateway to lan by default for host Co]] - rationale - gateway/tests/test_config_validation.py
 - [[Proxy CIDR fallback should include current 10.254 ranges plus legacy compatibili]] - rationale - gateway/tests/test_config_validation.py
 - [[Startup notification Telegram calls should be marked as system-originated.]] - rationale - gateway/tests/test_config_validation.py
 - [[Startup script should verify Telegrammodel readiness before sending online noti]] - rationale - gateway/tests/test_config_validation.py
 - [[Startup wrapper should default OpenClaw bind to loopback unless explicitly overr]] - rationale - gateway/tests/test_config_validation.py
 - [[Startupshutdown notifications should use minimal, non-identifying text.]] - rationale - gateway/tests/test_config_validation.py
-- [[TestAllExampleConfigsExist]] - code - gateway/tests/test_config_validation.py
 - [[TestConfigValidation]] - code - gateway/tests/test_config_validation.py
-- [[TestMinimalConfig]] - code - gateway/tests/test_config_validation.py
-- [[TestRecommendedConfig]] - code - gateway/tests/test_config_validation.py
 - [[The 1Password prewarm thread must never spawn real op subprocesses under pytest.]] - rationale - gateway/tests/test_config_validation.py
-- [[Verify all referenced example configs exist.]] - rationale - gateway/tests/test_config_validation.py
-- [[_parse_env_file()]] - code - gateway/tests/test_config_validation.py
 - [[agentshroud.yaml must define all three lab hosts in ssh.hosts as agentshroud-bot]] - rationale - gateway/tests/test_config_validation.py
 - [[apply-patches.js must create per-chat group-{chatId} agents for the approval rou]] - rationale - gateway/tests/test_config_validation.py
 - [[apply-patches.js must reference AGENTSHROUD_GROUP_CHAT_IDS (multi-group).]] - rationale - gateway/tests/test_config_validation.py
-- [[minimal.env should have reasonable defaults.]] - rationale - gateway/tests/test_config_validation.py
 - [[openclaw init patch script must quarantine malformed JSON instead of exiting.]] - rationale - gateway/tests/test_config_validation.py
 - [[openclaw init patch script must remove unsupported gateway.model key.]] - rationale - gateway/tests/test_config_validation.py
 - [[openclaw init patch script must seed Telegram group allowlist when policy is all]] - rationale - gateway/tests/test_config_validation.py
 - [[openclaw init patch script must seed control UI origins for non-loopback bind.]] - rationale - gateway/tests/test_config_validation.py
 - [[patch-slack-sdk.sh must stay quiet when the pong patch is already applied.]] - rationale - gateway/tests/test_config_validation.py
-- [[recommended.env should balance security and usability.]] - rationale - gateway/tests/test_config_validation.py
-- [[test_config_validation.py]] - code - gateway/tests/test_config_validation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -115,14 +92,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 19]]
-- 9 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 515]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 515]]
 
 ## Top bridge nodes
-- [[test_config_validation.py]] - degree 9, connects to 4 communities
-- [[TestConfigValidation]] - degree 45, connects to 2 communities
-- [[TestRecommendedConfig]] - degree 10, connects to 2 communities
-- [[TestMinimalConfig]] - degree 9, connects to 2 communities
-- [[TestAllExampleConfigsExist]] - degree 5, connects to 2 communities
+- [[TestConfigValidation]] - degree 45, connects to 3 communities
+- [[.test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise()]] - degree 3, connects to 1 community
+- [[.test_invalid_router_url_rejected()]] - degree 2, connects to 1 community
+- [[.test_router_url_must_be_localhost_or_openclaw()]] - degree 2, connects to 1 community
+- [[.test_valid_router_url_accepted()]] - degree 2, connects to 1 community

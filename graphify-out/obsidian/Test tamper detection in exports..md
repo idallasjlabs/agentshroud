@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "Community 510"
+community: "Community 436"
 location: "L277"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_510
+  - community/Community_436
 ---
 
 # Test tamper detection in exports.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_tamper_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_510
+#graphify/rationale #graphify/EXTRACTED #community/Community_436

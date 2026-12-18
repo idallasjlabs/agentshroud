@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "Community 148"
+community: "Community 544"
 location: "L56"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_148
+  - community/Community_544
 ---
 
 # Facade
@@ -37,4 +37,4 @@ tags:
 - [[stack()]] - `calls` [EXTRACTED]
 - [[test_edge_e2e_sdk.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_148
+#graphify/code #graphify/INFERRED #community/Community_544

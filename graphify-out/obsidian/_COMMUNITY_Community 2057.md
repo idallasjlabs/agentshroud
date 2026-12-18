@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[WebSocket wsactivity receives emitted events]] - rationale - gateway/tests/test_dashboard.py
-- [[test_ws_activity_receives_events()]] - code - gateway/tests/test_dashboard.py
+- [[.test_collaborator_form_high_risk_leakage_text_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator form payload with raw toolfile leakage markers should be blocked.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 830]]
-- 1 edge to [[_COMMUNITY_Community 848]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[test_ws_activity_receives_events()]] - degree 4, connects to 3 communities
+- [[.test_collaborator_form_high_risk_leakage_text_is_normalized()]] - degree 4, connects to 3 communities

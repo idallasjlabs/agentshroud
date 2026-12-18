@@ -2,7 +2,7 @@
 source_file: "CLAUDE.md"
 type: "document"
 community: "Community 276"
-location: "L512"
+location: "L514"
 tags:
   - graphify/document
   - graphify/EXTRACTED

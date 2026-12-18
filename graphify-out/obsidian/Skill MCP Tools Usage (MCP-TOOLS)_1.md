@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-mcpm/SKILL.md"
 type: "document"
-community: "Community 333"
+community: "Community 1804"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_333
+  - community/Community_1804
 ---
 
 # Skill: MCP Tools Usage (MCP-TOOLS)
@@ -19,4 +19,4 @@ tags:
 - [[SKILL_19]] - `contains` [EXTRACTED]
 - [[SKILL_35]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_333
+#graphify/document #graphify/EXTRACTED #community/Community_1804

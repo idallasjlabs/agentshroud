@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "Community 107"
+community: "Community 11"
 location: "L362"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_11
 ---
 
 # Add a message to the user's conversation history for a specific bot.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.add_conversation_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_107
+#graphify/rationale #graphify/EXTRACTED #community/Community_11

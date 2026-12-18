@@ -1,11 +1,11 @@
 ---
 type: community
-members: 118
+members: 126
 ---
 
 # Community 1996
 
-**Members:** 118 nodes
+**Members:** 126 nodes
 
 ## Members
 - [[.test_check_bot_updates_npm_failure_and_exec_failure()]] - code - gateway/tests/test_web_api_coverage.py
@@ -51,6 +51,8 @@ members: 118
 - [[.test_report_with_healthy_runtime()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_report_with_unhealthy_runtime_falls_back_to_docker()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_requires_confirmation()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_resolves_hermes_to_the_real_renamed_container()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_resolves_openclaw_to_the_convention_default()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_restart_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_restart_service_success()_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_rollback_agentshroud_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
@@ -71,6 +73,7 @@ members: 118
 - [[.test_stop_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_stop_service_success()_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_streams_logs_then_cleans_up_on_disconnect()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_unknown_bot_id_falls_back_to_the_naive_guess()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_update_config_rejects_unknown_keys()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_update_config_round_trips_bots_key()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_update_config_without_existing_file_skips_backup()]] - code - gateway/tests/test_web_api_coverage.py
@@ -92,10 +95,10 @@ members: 118
 - [[.test_validate_rejects_expired_token()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_validate_rejects_unknown_token()]] - code - gateway/tests/test_web_api_coverage.py
 - [[Build a subprocess.run double that simulates the upgrade git flow.]] - rationale - gateway/tests/test_web_api_coverage.py
-- [[HTTPAuthorizationCredentials_1]] - code - gateway/web/api.py
 - [[KillSwitchAction]] - code - gateway/web/api.py
 - [[ModeRequest]] - code - gateway/web/api.py
 - [[Require valid Bearer token for all management endpoints.]] - rationale - gateway/web/api.py
+- [[Resolve the real Docker container name for a given bot_id — from     BotConfig.r]] - rationale - gateway/web/api.py
 - [[Restore AGENTSHROUD_MODE, revert task, and WS token registry per test.]] - rationale - gateway/tests/test_web_api_coverage.py
 - [[SCRUM-107 the `bots` top-level key must be allowed through PUT         apicon]] - rationale - gateway/tests/test_web_api_coverage.py
 - [[SimpleNamespace_1]] - code - gateway/tests/test_web_api_coverage.py
@@ -112,20 +115,25 @@ members: 118
 - [[TestOpenclawAliases]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestRebuild]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestRequireAuth]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestResolveBotContainer]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestSecurityReport]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestServiceControl]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestStatus_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestWsLogs]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestWsUpdates]] - code - gateway/tests/test_web_api_coverage.py
 - [[UpdateRequest]] - code - gateway/web/api.py
+- [[Verify token using constant-time comparison      Uses hmac.compare_digest to pre]] - rationale - gateway/ingest_api/auth.py
 - [[_container()]] - code - gateway/tests/test_web_api_coverage.py
 - [[_engine()]] - code - gateway/tests/test_web_api_coverage.py
 - [[_fake_ws()]] - code - gateway/tests/test_web_api_coverage.py
 - [[_gitless_run()]] - code - gateway/tests/test_web_api_coverage.py
 - [[_module_state_guard()]] - code - gateway/tests/test_web_api_coverage.py
+- [[_resolve_bot_container must use BotConfig.resolved_container_name, not     a har]] - rationale - gateway/tests/test_web_api_coverage.py
+- [[_resolve_bot_container()]] - code - gateway/web/api.py
 - [[client()_21]] - code - gateway/tests/test_web_api_coverage.py
 - [[require_auth()_1]] - code - gateway/web/api.py
 - [[test_web_api_coverage.py]] - code - gateway/tests/test_web_api_coverage.py
+- [[verify_token()]] - code - gateway/ingest_api/auth.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -135,30 +143,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 22]]
-- 12 edges to [[_COMMUNITY_Community 549]]
-- 8 edges to [[_COMMUNITY_Community 135]]
-- 5 edges to [[_COMMUNITY_Community 1335]]
-- 4 edges to [[_COMMUNITY_Community 269]]
-- 4 edges to [[_COMMUNITY_Community 423]]
+- 22 edges to [[_COMMUNITY_Community 22]]
+- 14 edges to [[_COMMUNITY_Community 549]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 61]]
 - 3 edges to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 585]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 585]]
+- 2 edges to [[_COMMUNITY_Community 423]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 876]]
 - 1 edge to [[_COMMUNITY_Community 1406]]
 - 1 edge to [[_COMMUNITY_Community 625]]
-- 1 edge to [[_COMMUNITY_Community 254]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 1419]]
-- 1 edge to [[_COMMUNITY_Community 2016]]
+- 1 edge to [[_COMMUNITY_Community 191]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[require_auth()_1]] - degree 17, connects to 12 communities
-- [[ModeRequest]] - degree 47, connects to 8 communities
-- [[UpdateRequest]] - degree 29, connects to 4 communities
-- [[KillSwitchAction]] - degree 27, connects to 4 communities
+- [[require_auth()_1]] - degree 17, connects to 11 communities
+- [[ModeRequest]] - degree 47, connects to 5 communities
+- [[verify_token()]] - degree 11, connects to 4 communities
 - [[TestModeRequestModel]] - degree 8, connects to 3 communities
+- [[UpdateRequest]] - degree 29, connects to 2 communities

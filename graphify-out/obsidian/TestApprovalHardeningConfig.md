@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "code"
-community: "Community 278"
+community: "Community 212"
 location: "L18"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/Community_212
 ---
 
 # TestApprovalHardeningConfig
@@ -21,4 +21,4 @@ tags:
 - [[Test approval hardening configuration.]] - `rationale_for` [EXTRACTED]
 - [[test_approval_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/Community_212

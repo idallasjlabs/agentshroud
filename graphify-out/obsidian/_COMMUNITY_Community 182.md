@@ -1,59 +1,40 @@
 ---
 type: community
-members: 46
+members: 27
 ---
 
 # Community 182
 
-**Members:** 46 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.__init__()_61]] - code - gateway/proxy/web_proxy.py
-- [[.__init__()_92]] - code - gateway/security/egress_monitor.py
-- [[.check_anomalies()]] - code - gateway/security/egress_monitor.py
-- [[.daily_summary()]] - code - gateway/security/egress_monitor.py
-- [[.get_events()_1]] - code - gateway/security/egress_monitor.py
-- [[.record()_1]] - code - gateway/security/egress_monitor.py
-- [[.test_alert_has_description()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_alert_has_severity()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_alert_monitor_mode_no_block()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_default_mode_is_enforce()_1]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_egress_monitor_default_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_empty_summary()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_generous_baselines()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_high_volume_triggers_alert()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_normal_multi_channel_not_flagged()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_normal_volume_no_alert()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_record_dns_event()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_record_file_event()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_record_http_event()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_record_mcp_event()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_slow_drip_across_channels()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_summary_report()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_unusual_destination_flagged()]] - code - gateway/tests/test_egress_monitor.py
-- [[AlertSeverity]] - code - gateway/security/egress_monitor.py
-- [[Alerts in monitor mode should never block.]] - rationale - gateway/tests/test_egress_monitor.py
-- [[AnomalyAlert]] - code - gateway/security/egress_monitor.py
-- [[Default mode is enforce after v0.8.0 enforcement hardening._1]] - rationale - gateway/tests/test_egress_monitor.py
-- [[EgressChannel]] - code - gateway/security/egress_monitor.py
-- [[EgressEvent]] - code - gateway/security/egress_monitor.py
-- [[EgressMonitor]] - code - gateway/security/egress_monitor.py
-- [[EgressMonitorConfig]] - code - gateway/security/egress_monitor.py
-- [[EgressSummary]] - code - gateway/security/egress_monitor.py
-- [[Normal usage across channels should not trigger drip detection.]] - rationale - gateway/tests/test_egress_monitor.py
-- [[Small amounts across multiple channels should be detected.]] - rationale - gateway/tests/test_egress_monitor.py
-- [[TestAlertGeneration]] - code - gateway/tests/test_egress_monitor.py
-- [[TestAnomalyDetection]] - code - gateway/tests/test_egress_monitor.py
-- [[TestDailySummary]] - code - gateway/tests/test_egress_monitor.py
-- [[TestEgressMonitorConfig]] - code - gateway/tests/test_egress_monitor.py
-- [[TestEventRecording]] - code - gateway/tests/test_egress_monitor.py
-- [[TestSlowDripDetection]] - code - gateway/tests/test_egress_monitor.py
-- [[default_config()_2]] - code - gateway/tests/test_egress_monitor.py
-- [[egress_monitor.py]] - code - gateway/security/egress_monitor.py
-- [[monitor()]] - code - gateway/tests/test_egress_monitor.py
-- [[monitor_config()_1]] - code - gateway/tests/test_egress_monitor.py
-- [[test_egress_monitor.py]] - code - gateway/tests/test_egress_monitor.py
-- [[web_proxy.py]] - code - gateway/proxy/web_proxy.py
+- [[.add_custom_policy()]] - code - gateway/security/key_rotation_config.py
+- [[.get_op_reference()]] - code - gateway/security/key_rotation_config.py
+- [[.get_policy()_1]] - code - gateway/security/key_rotation_config.py
+- [[.is_emergency_trigger_enabled()]] - code - gateway/security/key_rotation_config.py
+- [[.test_add_custom_policy()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_default_config_has_common_policies()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_get_op_reference_builds_correctly()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_get_policy_returns_default_for_unknown_type()]] - code - gateway/tests/test_key_rotation.py
+- [[Add or update a rotation policy for a specific credential type.]] - rationale - gateway/security/key_rotation_config.py
+- [[Build a complete op reference for a credential.]] - rationale - gateway/security/key_rotation_config.py
+- [[Check if a specific emergency trigger is enabled.]] - rationale - gateway/security/key_rotation_config.py
+- [[Configuration for key rotation policies and schedules.]] - rationale - gateway/security/key_rotation_config.py
+- [[CredentialRotationPolicy]] - code - gateway/security/key_rotation.py
+- [[CredentialRotationPolicy_1]] - code - gateway/security/key_rotation_config.py
+- [[Get rotation policy for a credential type, falling back to api_key default.]] - rationale - gateway/security/key_rotation_config.py
+- [[KeyRotationConfig]] - code - gateway/security/key_rotation.py
+- [[KeyRotationConfig_1]] - code - gateway/security/key_rotation_config.py
+- [[Rotation policy for a specific credential type.]] - rationale - gateway/security/key_rotation_config.py
+- [[Test adding custom policy for new credential type.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test default config includes policies for common credential types.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test get_policy falls back to api_key for unknown types.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test key rotation configuration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test op reference building.]] - rationale - gateway/tests/test_key_rotation.py
+- [[TestKeyRotationConfig]] - code - gateway/tests/test_key_rotation.py
+- [[datetime_5]] - code - gateway/security/key_rotation.py
+- [[key_rotation.py]] - code - gateway/security/key_rotation.py
+- [[key_rotation_config.py]] - code - gateway/security/key_rotation_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,27 +44,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 53 edges to [[_COMMUNITY_Community 278]]
-- 14 edges to [[_COMMUNITY_Community 109]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 714]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 220]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 14 edges to [[_COMMUNITY_Community 23]]
+- 14 edges to [[_COMMUNITY_Community 457]]
+- 6 edges to [[_COMMUNITY_Community 481]]
+- 6 edges to [[_COMMUNITY_Community 876]]
+- 6 edges to [[_COMMUNITY_Community 299]]
+- 4 edges to [[_COMMUNITY_Community 981]]
+- 3 edges to [[_COMMUNITY_Community 620]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
-- [[web_proxy.py]] - degree 27, connects to 11 communities
-- [[EgressEvent]] - degree 48, connects to 7 communities
-- [[.__init__()_61]] - degree 12, connects to 5 communities
-- [[EgressMonitorConfig]] - degree 30, connects to 2 communities
-- [[EgressChannel]] - degree 22, connects to 2 communities
+- [[KeyRotationConfig_1]] - degree 44, connects to 8 communities
+- [[CredentialRotationPolicy_1]] - degree 24, connects to 7 communities
+- [[key_rotation.py]] - degree 10, connects to 5 communities
+- [[TestKeyRotationConfig]] - degree 12, connects to 4 communities
+- [[CredentialRotationPolicy]] - degree 4, connects to 1 community

@@ -1,24 +1,81 @@
 ---
 type: community
-members: 49
+members: 242
 ---
 
 # Community 97
 
-**Members:** 49 nodes
+**Members:** 242 nodes
 
 ## Members
+- [[NOTE Gateway-side Slack Socket Mode listener removed.]] - rationale - gateway/ingest_api/lifespan.py
+- [[.__init__()_30]] - code - gateway/ingest_api/event_bus.py
+- [[.__init__()_34]] - code - gateway/ingest_api/sanitizer.py
+- [[.__init__()_78]] - code - gateway/security/collaborator_tracker.py
+- [[.__init__()_126]] - code - gateway/security/prompt_protection.py
+- [[.__init__()_225]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[._append_contributor_log()]] - code - gateway/security/collaborator_tracker.py
+- [[._apply_enforcement()]] - code - gateway/ingest_api/sanitizer.py
+- [[._calculate_similarity()]] - code - gateway/security/prompt_protection.py
+- [[._coerce_timestamp()]] - code - gateway/security/collaborator_tracker.py
+- [[._compile_detection_patterns()_1]] - code - gateway/security/prompt_protection.py
+- [[._init_presidio()]] - code - gateway/ingest_api/sanitizer.py
+- [[._load_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[._normalize_preview()]] - code - gateway/security/collaborator_tracker.py
+- [[._normalize_username()]] - code - gateway/security/collaborator_tracker.py
+- [[._redact_fuzzy_match()]] - code - gateway/security/prompt_protection.py
+- [[._resolve_threshold()]] - code - gateway/ingest_api/sanitizer.py
+- [[._sanitize_presidio()]] - code - gateway/ingest_api/sanitizer.py
+- [[._sanitize_regex()]] - code - gateway/ingest_api/sanitizer.py
+- [[.add_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[.block_credentials()]] - code - gateway/ingest_api/sanitizer.py
+- [[.filter()_1]] - code - gateway/ingest_api/lifespan.py
+- [[.filter_xml_blocks()]] - code - gateway/ingest_api/sanitizer.py
+- [[.get_activity()]] - code - gateway/security/collaborator_tracker.py
+- [[.get_activity_summary()]] - code - gateway/security/collaborator_tracker.py
+- [[.get_health()_1]] - code - gateway/security/collaborator_tracker.py
+- [[.get_mode()]] - code - gateway/ingest_api/sanitizer.py
+- [[.get_protection_stats()]] - code - gateway/security/prompt_protection.py
+- [[.read()_3]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.record_activity()]] - code - gateway/security/collaborator_tracker.py
+- [[.register_bot_hostnames()]] - code - gateway/security/prompt_protection.py
+- [[.sanitize()]] - code - gateway/ingest_api/sanitizer.py
+- [[.sanitizer()_1]] - code - gateway/tests/test_security_audit.py
+- [[.scan_response()_2]] - code - gateway/security/prompt_protection.py
+- [[.subscribe()]] - code - gateway/ingest_api/event_bus.py
+- [[.test_connection_reset_before_send_is_retried()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_failed_write_makes_unhealthy()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_false_on_empty_string()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_false_on_non_string()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_get_module_mode_enforce_override()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_get_module_mode_no_env_override()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[.test_get_module_mode_no_override()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_get_module_mode_with_override()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_global_monitor_override_downgrades_all()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_http_error_from_telegram_is_not_retried()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_initial_state_healthy()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_monitor_mode_warning_message_format()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_monitor_mode_warnings_all_modules()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_monitor_mode_warnings_no_warnings_in_enforce()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_no_false_positive_on_domain_mention()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_no_false_positive_on_generic_llm_response()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_non_network_reason_is_not_retried()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_pii_sanitizer_default_action()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_pii_sanitizer_default_enforcement()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_pii_sanitizer_mode_param()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_resolve_text_field_falls_back_to_first_string_when_all_empty()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_resolve_text_field_prefers_first_non_empty_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_accepts_hyphen_delimiter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_accepts_underscore_delimiter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_handles_non_string_input()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_cannot_to_access_variant()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_healthcheck_skill_sandbox_error()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_http_status_without_body()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_memory_embedding_provider_error()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_no_response_generated_phrase()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_requires_skill_marker_for_healthcheck_branch()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_returns_none_for_unrelated_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_second_failure_is_raised_not_retried_again()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_security_config_all_defaults_enforce()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_security_config_dns_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[.test_security_config_egress_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
@@ -30,13 +87,87 @@ members: 49
 - [[.test_security_config_subagent_monitor_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[.test_security_module_config_default_mode()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[.test_security_module_config_defaults()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_ssl_eof_before_send_is_retried_once()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_true_on_callback_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_true_on_deny_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_true_on_real_egress_banner_header()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.unsubscribe()]] - code - gateway/ingest_api/event_bus.py
+- [[A piece of content that should be protected from disclosure.]] - rationale - gateway/security/prompt_protection.py
 - [[AGENTSHROUD_MODE=monitor must downgrade ALL modules to monitor.]] - rationale - gateway/tests/test_all_modules_enforce.py
+- [[Add bot container hostnames to the infrastructure detection patterns.          C]] - rationale - gateway/security/prompt_protection.py
+- [[Add content to the protected registry.          Args             name Identifi]] - rationale - gateway/security/prompt_protection.py
+- [[Any_60]] - code - gateway/security/prompt_protection.py
+- [[AppState]] - code - gateway/ingest_api/state.py
+- [[Append one activity entry for any tracked collaborator or the owner.          Ar]] - rationale - gateway/security/collaborator_tracker.py
+- [[Apply monitorenforce + redactblock semantics to a redaction result.]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Best-effort float timestamp coercion for resilient log reads.]] - rationale - gateway/security/collaborator_tracker.py
+- [[Block credential display via untrusted sources (e.g., Telegram)          Args]] - rationale - gateway/ingest_api/sanitizer.py
+- [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
+- [[Calculate similarity between text and protected content.]] - rationale - gateway/security/prompt_protection.py
+- [[CollaboratorActivityTracker]] - code - gateway/security/collaborator_tracker.py
+- [[CollaboratorActivityTracker_1]] - code - gateway/tests/test_lifespan_prune.py
+- [[CollaboratorActivityTracker.get_health() must return accurate counters.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Common LLM prose with 'risk', 'tool', 'id' must NOT trigger the matcher.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Compile regex patterns for detecting disclosure attempts.]] - rationale - gateway/security/prompt_protection.py
 - [[Complete security configuration]] - rationale - gateway/ingest_api/config.py
+- [[Container for application-wide state]] - rationale - gateway/ingest_api/state.py
+- [[Create a fake contributor markdown file for the given uid.]] - rationale - gateway/tests/test_lifespan_prune.py
+- [[Detect PII in content and apply the enforcement action          Args]] - rationale - gateway/ingest_api/sanitizer.py
+- [[EventBus]] - code - gateway/ingest_api/event_bus.py
+- [[FastAPI_1]] - code - gateway/ingest_api/lifespan.py
+- [[FastAPI lifespan - startup and shutdown]] - rationale - gateway/ingest_api/lifespan.py
+- [[Generic 'domain' mention without the egress emoji must not trigger.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Get statistics about the protection system.]] - rationale - gateway/security/prompt_protection.py
+- [[Initialize Microsoft Presidio engines          Falls back to regex if Presidios]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Initialize prompt protection system.          Args             config Configur]] - rationale - gateway/security/prompt_protection.py
+- [[Initialize sanitizer          Args             config PII configuration from a]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Inline-keyboard callback tokens must always match (egress_allow_always_uuid).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
+- [[Load protected content from configured sources.]] - rationale - gateway/security/prompt_protection.py
 - [[Log warnings for any core modules running in monitor mode.]] - rationale - gateway/ingest_api/config.py
+- [[LogRecord_1]] - code - gateway/ingest_api/lifespan.py
+- [[Logging handler that pushes records into the LogBuffer.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Main system prompt protection engine.      Maintains fingerprints of sensitive c]] - rationale - gateway/security/prompt_protection.py
+- [[Mirror activity into workspace contributor logs used by daily digests.]] - rationale - gateway/security/collaborator_tracker.py
+- [[Multipart captions must get the full pipeline scan, not just the XML filter.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Normalize previews to single-line safe text for JSONL + markdown mirrors.]] - rationale - gateway/security/collaborator_tracker.py
+- [[Normalize username for safe contributor-log tokenization.]] - rationale - gateway/security/collaborator_tracker.py
+- [[Outbound filter must redact egress banners but NOT call _send_owner_admin_notice]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[PII detection and redaction engine      Attempts to use Microsoft Presidio with]] - rationale - gateway/ingest_api/sanitizer.py
+- [[PIISanitizer]] - code - gateway/ingest_api/sanitizer.py
+- [[Path_11]] - code - gateway/security/collaborator_tracker.py
+- [[Path_36]] - code - gateway/tests/test_lifespan_prune.py
+- [[PromptProtection]] - code - gateway/security/prompt_protection.py
+- [[ProtectedContent]] - code - gateway/security/prompt_protection.py
+- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Real-UID markdown files must never be deleted by the prune pass.]] - rationale - gateway/tests/test_lifespan_prune.py
+- [[Redact text that fuzzy matches protected content.]] - rationale - gateway/security/prompt_protection.py
+- [[RedactionResult_1]] - code - gateway/ingest_api/sanitizer.py
+- [[RedactionResult_2]] - code - gateway/security/prompt_protection.py
+- [[Regression tests for Telegram HTML parse error caused by PII placeholders.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Regression tests for the JSONformmultipart scan unification.      Each test pi]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Remove Claude XML function call blocks from responses          Strips out intern]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Resolve each configured bot's OWN Telegram token, distinct from the default.]] - rationale - gateway/ingest_api/lifespan.py
+- [[Result of scanning and redacting content.]] - rationale - gateway/security/prompt_protection.py
+- [[Return True when uid looks like a test fixture that should be silently dropped.]] - rationale - gateway/security/collaborator_tracker.py
+- [[Return a health snapshot suitable for statusdetail.]] - rationale - gateway/security/collaborator_tracker.py
+- [[Return activity entries sorted newest-first.          Args             since U]] - rationale - gateway/security/collaborator_tracker.py
+- [[Return aggregated statistics over all recorded activity.          Returns]] - rationale - gateway/security/collaborator_tracker.py
+- [[Return current enforcement mode          Returns             enforce or moni]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Return module mode, respecting the global permissive override.]] - rationale - gateway/ingest_api/config.py
+- [[Return the effective confidence threshold for one call (raise-only).          Th]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Run the same markdown-prune logic as lifespan.py and return pruned count.]] - rationale - gateway/tests/test_lifespan_prune.py
+- [[Sanitize using Microsoft Presidio          Wraps synchronous Presidio calls in a]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Sanitize using regex patterns (fallback mode)          Detects         - US_SSN]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Scan text for protected content and return redacted version.          Args]] - rationale - gateway/security/prompt_protection.py
 - [[Security module configuration]] - rationale - gateway/ingest_api/config.py
 - [[SecurityConfig_3]] - code - gateway/ingest_api/config.py
 - [[SecurityModuleConfig]] - code - gateway/ingest_api/config.py
+- [[Simple in-process event bus with async support]] - rationale - gateway/ingest_api/event_bus.py
+- [[Startup prune must remove fixture markdown files from every contributor dir.]] - rationale - gateway/tests/test_lifespan_prune.py
+- [[Subscribe to all events]] - rationale - gateway/ingest_api/event_bus.py
+- [[Suppress noisy uvicorn warning spam for malformed probe traffic.]] - rationale - gateway/ingest_api/lifespan.py
 - [[Test PIISanitizer accepts and stores mode parameter.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test PIISanitizer defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test get_module_mode returns enforce when explicitly set.]] - rationale - gateway/tests/test_enforce_defaults.py
@@ -50,13 +181,75 @@ members: 49
 - [[Test that monitor mode warnings contain required information.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test that no warnings are logged when all modules are in enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test that warnings are logged for all core modules in monitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[TestEgressBannerRedactionNoOwnerNotice]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[TestEnforceDefaults]] - code - gateway/tests/test_enforce_defaults.py
+- [[TestForwardRetriesUndeliveredRequest]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestForwardToTelegramTimeouts]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestInternalBannerMatcher]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[TestModuleEnforcement]] - code - gateway/tests/test_enforce_defaults.py
+- [[TestMultipartOutboundPipeline]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOutboundScanUnification]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOutboundTextFieldResolution]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOwnerActivityNotice]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestParseModeStrippedAfterPIIRedaction]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestPendingNoticeIncludesEgressSection]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestRuntimeRewriteHelpers]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[TestSecurityConfigDefaults]] - code - gateway/tests/test_all_modules_enforce.py
+- [[TestTrackerGetHealth]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestWebSearchLog]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Tests for TelegramAPIProxy outbound security pipeline integration.  Proves that]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Tests for _trigger_web_search_log and raw web_search JSON outbound handling.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Tests that _forward_to_telegram uses correct urlopen timeouts.      Regression g]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[The canonical 🌐 Egress Request header from TelegramEgressNotifier must match.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Tracks collaborator messages at the gateway level.      Records every inbound me]] - rationale - gateway/security/collaborator_tracker.py
+- [[True if clamd accepts connections on its socket.      Connects rather than testi]] - rationale - gateway/security/clamav_scanner.py
+- [[Unit tests for deterministic runtime error rewrite helper behavior.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Unit tests for outbound text field resolution helper behavior.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Unsubscribe from events]] - rationale - gateway/ingest_api/event_bus.py
 - [[Verify SecurityConfig and SecurityModuleConfig default to enforce.]] - rationale - gateway/tests/test_all_modules_enforce.py
+- [[_DropInvalidHTTPRequestFilter]] - code - gateway/ingest_api/lifespan.py
+- [[_FakeResp_1]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_build_per_bot_telegram_tokens()]] - code - gateway/ingest_api/lifespan.py
+- [[_contains_internal_approval_banner must only fire on real egress banners.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_eof()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
+- [[_is_fixture_uid()]] - code - gateway/security/collaborator_tracker.py
+- [[_make_md()]] - code - gateway/tests/test_lifespan_prune.py
+- [[_proxy_for_forward()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_prune_fixture_markdown()]] - code - gateway/tests/test_lifespan_prune.py
+- [[_run_forward()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_send_owner_activity_notice must render tracker entries or honest error.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_send_owner_pending_notice must append Pending Egress Requests when queue non-em]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
 - [[check_monitor_mode_warnings()]] - code - gateway/ingest_api/config.py
+- [[clamav_scanner.py]] - code - gateway/security/clamav_scanner.py
+- [[clamd_available()]] - code - gateway/security/clamav_scanner.py
+- [[clamdscan' when the resident clamd can take the scan, else 'clamscan'.]] - rationale - gateway/security/clamav_scanner.py
+- [[collaborator_tracker.py]] - code - gateway/security/collaborator_tracker.py
+- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
+- [[egress_deny_ callback token must match.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[event_bus.py]] - code - gateway/ingest_api/event_bus.py
 - [[get_module_mode()]] - code - gateway/ingest_api/config.py
+- [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
+- [[lifespan()_1]] - code - gateway/ingest_api/lifespan.py
+- [[lifespan.py]] - code - gateway/ingest_api/lifespan.py
+- [[preferred_scan_binary()]] - code - gateway/security/clamav_scanner.py
+- [[prompt_guard.py]] - code - gateway/security/prompt_guard.py
+- [[prompt_protection.py]] - code - gateway/security/prompt_protection.py
+- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[sanitizer()_2]] - code - gateway/tests/test_e2e_watchtower.py
+- [[sanitizer.py]] - code - gateway/ingest_api/sanitizer.py
+- [[state.py]] - code - gateway/ingest_api/state.py
+- [[test_disabled_config_not_blocked()]] - code - gateway/tests/test_sanitizer.py
 - [[test_enforce_defaults.py]] - code - gateway/tests/test_enforce_defaults.py
+- [[test_is_fixture_uid_blocks_short_numeric()]] - code - gateway/tests/test_lifespan_prune.py
+- [[test_is_fixture_uid_blocks_test_user_prefix()]] - code - gateway/tests/test_lifespan_prune.py
+- [[test_is_fixture_uid_passes_real_uids()]] - code - gateway/tests/test_lifespan_prune.py
+- [[test_lifespan_prune.py]] - code - gateway/tests/test_lifespan_prune.py
+- [[test_prune_keeps_real_uid_markdown()]] - code - gateway/tests/test_lifespan_prune.py
+- [[test_prune_walks_all_contributor_dirs()]] - code - gateway/tests/test_lifespan_prune.py
+- [[test_telegram_proxy_outbound.py]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[trivy_report.py]] - code - gateway/security/trivy_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,22 +259,119 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 278]]
-- 11 edges to [[_COMMUNITY_Community 54]]
-- 7 edges to [[_COMMUNITY_Community 585]]
-- 5 edges to [[_COMMUNITY_Community 19]]
+- 56 edges to [[_COMMUNITY_Community 278]]
+- 50 edges to [[_COMMUNITY_Community 0]]
+- 42 edges to [[_COMMUNITY_Community 149]]
+- 41 edges to [[_COMMUNITY_Community 109]]
+- 37 edges to [[_COMMUNITY_Community 19]]
+- 16 edges to [[_COMMUNITY_Community 81]]
+- 14 edges to [[_COMMUNITY_Community 585]]
+- 14 edges to [[_COMMUNITY_Community 1]]
+- 13 edges to [[_COMMUNITY_Community 67]]
+- 12 edges to [[_COMMUNITY_Community 50]]
+- 11 edges to [[_COMMUNITY_Community 148]]
+- 11 edges to [[_COMMUNITY_Community 456]]
+- 10 edges to [[_COMMUNITY_Community 51]]
+- 9 edges to [[_COMMUNITY_Community 46]]
+- 8 edges to [[_COMMUNITY_Community 250]]
+- 8 edges to [[_COMMUNITY_Community 367]]
+- 8 edges to [[_COMMUNITY_Community 344]]
+- 8 edges to [[_COMMUNITY_Community 452]]
+- 7 edges to [[_COMMUNITY_Community 1239]]
+- 7 edges to [[_COMMUNITY_Community 544]]
+- 7 edges to [[_COMMUNITY_Community 298]]
+- 7 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 6 edges to [[_COMMUNITY_Community 122]]
+- 5 edges to [[_COMMUNITY_Community 79]]
+- 5 edges to [[_COMMUNITY_Community 120]]
+- 5 edges to [[_COMMUNITY_Community 1094]]
+- 4 edges to [[_COMMUNITY_Community 1012]]
+- 4 edges to [[_COMMUNITY_Community 336]]
+- 4 edges to [[_COMMUNITY_Community 342]]
+- 4 edges to [[_COMMUNITY_Community 153]]
+- 4 edges to [[_COMMUNITY_Community 308]]
+- 4 edges to [[_COMMUNITY_Community 423]]
+- 4 edges to [[_COMMUNITY_Community 154]]
+- 4 edges to [[_COMMUNITY_Community 277]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 436]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 802]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 580]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 881]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 141]]
+- 3 edges to [[_COMMUNITY_Community 519]]
+- 3 edges to [[_COMMUNITY_Community 574]]
+- 3 edges to [[_COMMUNITY_Community 492]]
+- 3 edges to [[_COMMUNITY_Community 518]]
+- 3 edges to [[_COMMUNITY_Community 378]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 1678]]
+- 3 edges to [[_COMMUNITY_Community 1091]]
+- 3 edges to [[_COMMUNITY_Community 1242]]
+- 3 edges to [[_COMMUNITY_Community 373]]
+- 3 edges to [[_COMMUNITY_Community 1405]]
 - 2 edges to [[_COMMUNITY_Community 489]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 425]]
+- 2 edges to [[_COMMUNITY_Community 306]]
+- 2 edges to [[_COMMUNITY_Community 187]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 392]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 226]]
+- 2 edges to [[_COMMUNITY_Community 434]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 255]]
+- 2 edges to [[_COMMUNITY_Community 1234]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 272]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 549]]
 - 1 edge to [[_COMMUNITY_Community 625]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 182]]
-- 1 edge to [[_COMMUNITY_Community 403]]
-- 1 edge to [[_COMMUNITY_Community 423]]
+- 1 edge to [[_COMMUNITY_Community 1157]]
+- 1 edge to [[_COMMUNITY_Community 540]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 596]]
+- 1 edge to [[_COMMUNITY_Community 254]]
+- 1 edge to [[_COMMUNITY_Community 1339]]
+- 1 edge to [[_COMMUNITY_Community 515]]
+- 1 edge to [[_COMMUNITY_Community 208]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 1323]]
+- 1 edge to [[_COMMUNITY_Community 2010]]
+- 1 edge to [[_COMMUNITY_Community 2013]]
+- 1 edge to [[_COMMUNITY_Community 2011]]
+- 1 edge to [[_COMMUNITY_Community 2012]]
+- 1 edge to [[_COMMUNITY_Community 1076]]
+- 1 edge to [[_COMMUNITY_Community 586]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[TestSecurityConfigDefaults]] - degree 30, connects to 8 communities
-- [[SecurityConfig_3]] - degree 30, connects to 4 communities
-- [[SecurityModuleConfig]] - degree 15, connects to 4 communities
-- [[get_module_mode()]] - degree 14, connects to 4 communities
-- [[check_monitor_mode_warnings()]] - degree 9, connects to 2 communities
+- [[lifespan.py]] - degree 133, connects to 62 communities
+- [[lifespan()_1]] - degree 83, connects to 46 communities
+- [[PIISanitizer]] - degree 199, connects to 25 communities
+- [[state.py]] - degree 36, connects to 20 communities
+- [[CollaboratorActivityTracker]] - degree 53, connects to 15 communities

@@ -1,29 +1,36 @@
 ---
 type: community
-members: 16
+members: 23
 ---
 
 # Community 248
 
-**Members:** 16 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[.test_apple_script_custom_services()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_compose_depends_on()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_compose_has_security_opts()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_compose_healthcheck()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_generate_apple_script()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_generate_custom_services()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_generate_docker_compose()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_generate_podman_compose()]] - code - gateway/tests/test_runtime_engines.py
-- [[Definition of a single service for compose generation.]] - rationale - gateway/runtime/compose_generator.py
-- [[Generate a compose YAML file for Docker or Podman.      Args         services]] - rationale - gateway/runtime/compose_generator.py
-- [[Generate a shell script to start services with Apple Containers.      Apple Cont]] - rationale - gateway/runtime/compose_generator.py
-- [[ServiceDef]] - code - gateway/runtime/compose_generator.py
-- [[TestComposeGenerator]] - code - gateway/tests/test_runtime_engines.py
-- [[compose_generator.py]] - code - gateway/runtime/compose_generator.py
-- [[generate_apple_script()]] - code - gateway/runtime/compose_generator.py
-- [[generate_compose()]] - code - gateway/runtime/compose_generator.py
+- [[.__init__()_215]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[._handler()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.subscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_command_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_command_message_updates_subscription()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_fan_out_filters_and_forwards()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_fan_out_survives_coerce_exception()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_initial_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_initial_subscribe_message_sets_filter()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_initial_timeout_subscribes_to_all()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_inner_timeout_continues_loop()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_keepalive_breaks_on_construction_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_keepalive_sends_pings()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_none_bus_returns_immediately()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_send_event_serializes()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_send_event_swallows_transport_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.unsubscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[SOCWebSocketHandler_1]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestEventFanOut]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestHandlerRun]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestSendEventAndKeepalive]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[_FakeBus]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[_spin()]] - code - gateway/tests/test_soc_realtime_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,21 +40,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 254]]
-- 3 edges to [[_COMMUNITY_Community 1550]]
-- 2 edges to [[_COMMUNITY_Community 191]]
-- 1 edge to [[_COMMUNITY_Community 372]]
-- 1 edge to [[_COMMUNITY_Community 1709]]
-- 1 edge to [[_COMMUNITY_Community 279]]
-- 1 edge to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 1685]]
-- 1 edge to [[_COMMUNITY_Community 2010]]
-- 1 edge to [[_COMMUNITY_Community 969]]
-- 1 edge to [[_COMMUNITY_Community 1186]]
-- 1 edge to [[_COMMUNITY_Community 358]]
+- 16 edges to [[_COMMUNITY_Community 9]]
+- 12 edges to [[_COMMUNITY_Community 71]]
+- 10 edges to [[_COMMUNITY_Community 109]]
+- 7 edges to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[ServiceDef]] - degree 20, connects to 10 communities
-- [[TestComposeGenerator]] - degree 14, connects to 5 communities
-- [[generate_compose()]] - degree 10, connects to 1 community
-- [[generate_apple_script()]] - degree 6, connects to 1 community
+- [[TestHandlerRun]] - degree 14, connects to 3 communities
+- [[SOCWebSocketHandler_1]] - degree 14, connects to 3 communities
+- [[_FakeBus]] - degree 12, connects to 3 communities
+- [[TestSendEventAndKeepalive]] - degree 11, connects to 3 communities
+- [[TestEventFanOut]] - degree 10, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "Community 9"
+community: "Community 90"
 location: "L1254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_90
 ---
 
 # main()
@@ -23,4 +23,4 @@ tags:
 - [[triage_agent_full()]] - `calls` [EXTRACTED]
 - [[untriageable_reason()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_90

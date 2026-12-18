@@ -52,7 +52,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 113]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
 - [[auto_remediate_cves.py]] - degree 14, connects to 5 communities

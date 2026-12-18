@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "rationale"
-community: "Community 221"
+community: "Community 107"
 location: "L322"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/Community_107
 ---
 
 # Scan one skill artefact (``name`` = relative path, ``content`` = text).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.scan_file()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_221
+#graphify/rationale #graphify/EXTRACTED #community/Community_107

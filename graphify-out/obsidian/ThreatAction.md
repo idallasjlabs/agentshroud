@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "Community 149"
+community: "Community 367"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/Community_367
 ---
 
 # ThreatAction
@@ -47,4 +47,4 @@ tags:
 - [[test_prompt_guard.py]] - `imports` [EXTRACTED]
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/Community_367

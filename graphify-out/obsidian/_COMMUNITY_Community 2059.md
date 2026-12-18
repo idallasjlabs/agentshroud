@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GET dashboardstats returns JSON stats]] - rationale - gateway/tests/test_dashboard.py
-- [[test_dashboard_stats_endpoint()]] - code - gateway/tests/test_dashboard.py
+- [[.test_collaborator_form_empty_text_with_draft_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload empty text should not shadow draft filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 848]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[test_dashboard_stats_endpoint()]] - degree 2, connects to 1 community
+- [[.test_collaborator_form_empty_text_with_draft_payload_is_normalized()]] - degree 4, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "rationale"
-community: "Community 1690"
+community: "Community 11"
 location: "L158"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1690
+  - community/Community_11
 ---
 
 # Content written to a user DM must not appear in any group memory.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_user_dm_write_invisible_from_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1690
+#graphify/rationale #graphify/EXTRACTED #community/Community_11

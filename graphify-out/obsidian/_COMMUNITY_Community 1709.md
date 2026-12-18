@@ -1,22 +1,15 @@
 ---
 type: community
-members: 9
+members: 2
 ---
 
 # Community 1709
 
-**Members:** 9 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.setup_method()_25]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_compose_not_supported()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_health_check()_1]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_inspect_non_json()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_network_graceful_fail()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_pause_fallback()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_ps_text_parse()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_run_ignores_seccomp()]] - code - gateway/tests/test_runtime_engines.py
-- [[TestAppleContainerEngine]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_deception_detection_misleading_description()]] - code - gateway/tests/test_approval_hardening.py
+- [[Test detection of misleading descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 372]]
-- 1 edge to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 358]]
-- 1 edge to [[_COMMUNITY_Community 1550]]
-- 1 edge to [[_COMMUNITY_Community 191]]
-- 1 edge to [[_COMMUNITY_Community 254]]
+- 1 edge to [[_COMMUNITY_Community 156]]
 
 ## Top bridge nodes
-- [[TestAppleContainerEngine]] - degree 14, connects to 6 communities
-- [[.setup_method()_25]] - degree 2, connects to 1 community
+- [[.test_deception_detection_misleading_description()]] - degree 2, connects to 1 community

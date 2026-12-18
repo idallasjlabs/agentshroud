@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "Community 135"
+community: "Community 22"
 location: "L48"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_135
+  - community/Community_22
 ---
 
 # TestFetchOutcome
@@ -22,4 +22,4 @@ tags:
 - [[IntelReportStore]] - `uses` [INFERRED]
 - [[test_citation_verifier.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_135
+#graphify/code #graphify/INFERRED #community/Community_22

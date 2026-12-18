@@ -1,11 +1,11 @@
 ---
 type: community
-members: 60
+members: 55
 ---
 
 # Community 68
 
-**Members:** 60 nodes
+**Members:** 55 nodes
 
 ## Members
 - [[.__init__()_184]] - code - gateway/tests/test_http_proxy.py
@@ -17,9 +17,7 @@ members: 60
 - [[.write()]] - code - gateway/tests/test_http_proxy.py
 - [[.write()_1]] - code - gateway/tests/test_http_proxy.py
 - [[CONNECT to a private IP is blocked by SSRF protection.]] - rationale - gateway/tests/test_http_proxy.py
-- [[CONNECT tunnel must NOT allow api.telegram.org — forces traffic through reverse]] - rationale - gateway/tests/test_http_proxy.py
 - [[Create a StreamReader loaded with data and a mock StreamWriter.]] - rationale - gateway/tests/test_http_proxy.py
-- [[HTTP web traffic proxy for OpenClaw.      Intercepts all outbound web requests,]] - rationale - gateway/proxy/web_proxy.py
 - [[HTTPConnectProxy ships with a populated default allowlist.]] - rationale - gateway/tests/test_http_proxy.py
 - [[Minimal asyncio.StreamWriter mock that captures written bytes.]] - rationale - gateway/tests/test_http_proxy.py
 - [[None peer falls back to generic label without error.]] - rationale - gateway/tests/test_http_proxy.py
@@ -30,7 +28,6 @@ members: 60
 - [[Unknown IP resolved via reverse-DNS to a known bot hostname → correct bot_id cac]] - rationale - gateway/tests/test_http_proxy.py
 - [[Unknown IP whose rDNS doesn't match any bot, and fDNS fails → generic label, cac]] - rationale - gateway/tests/test_http_proxy.py
 - [[Unknown IP with no bot_hostnames registered → generic label, cached.]] - rationale - gateway/tests/test_http_proxy.py
-- [[WebProxy_1]] - code - gateway/proxy/web_proxy.py
 - [[_DummyTargetWriter]] - code - gateway/tests/test_http_proxy.py
 - [[_MockWriter]] - code - gateway/tests/test_http_proxy.py
 - [[_make_stream()]] - code - gateway/tests/test_http_proxy.py
@@ -59,14 +56,12 @@ members: 60
 - [[test_initial_stats_are_zero()]] - code - gateway/tests/test_http_proxy.py
 - [[test_malformed_request_line_returns_400()]] - code - gateway/tests/test_http_proxy.py
 - [[test_non_connect_method_returns_405()]] - code - gateway/tests/test_http_proxy.py
-- [[test_proxy_created_with_custom_web_proxy()]] - code - gateway/tests/test_http_proxy.py
 - [[test_proxy_created_with_default_web_proxy()]] - code - gateway/tests/test_http_proxy.py
 - [[test_proxy_created_with_egress_filter()]] - code - gateway/tests/test_http_proxy.py
 - [[test_ssrf_attempt_returns_403()]] - code - gateway/tests/test_http_proxy.py
 - [[test_stats_structure()]] - code - gateway/tests/test_http_proxy.py
 - [[test_system_bypass_domain_logs_external_decision()]] - code - gateway/tests/test_http_proxy.py
 - [[test_system_bypass_without_egress_filter()]] - code - gateway/tests/test_http_proxy.py
-- [[test_telegram_api_blocked_in_connect_proxy()]] - code - gateway/tests/test_http_proxy.py
 - [[test_telegram_is_force_blocked_not_bypass()]] - code - gateway/tests/test_http_proxy.py
 
 ## Live Query (requires Dataview plugin)
@@ -77,21 +72,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 37 edges to [[_COMMUNITY_Community 32]]
-- 36 edges to [[_COMMUNITY_Community 24]]
-- 13 edges to [[_COMMUNITY_Community 714]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 930]]
-- 2 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 1323]]
-- 2 edges to [[_COMMUNITY_Community 182]]
-- 2 edges to [[_COMMUNITY_Community 1511]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 27 edges to [[_COMMUNITY_Community 32]]
+- 18 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[WebProxy_1]] - degree 73, connects to 11 communities
 - [[test_http_proxy.py]] - degree 35, connects to 3 communities
 - [[_MockWriter]] - degree 21, connects to 3 communities
 - [[_DummyTargetWriter]] - degree 8, connects to 3 communities
 - [[test_connect_blocked_domain_returns_403()]] - degree 6, connects to 2 communities
+- [[test_blocked_domain_is_tracked_in_recent()]] - degree 6, connects to 2 communities

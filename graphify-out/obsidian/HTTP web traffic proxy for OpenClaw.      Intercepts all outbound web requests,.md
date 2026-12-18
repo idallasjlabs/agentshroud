@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "rationale"
-community: "Community 68"
+community: "Community 24"
 location: "L141"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_24
 ---
 
 # HTTP web traffic proxy for OpenClaw.      Intercepts all outbound web requests,
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[WebProxy_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_68
+#graphify/rationale #graphify/EXTRACTED #community/Community_24

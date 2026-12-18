@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "rationale"
-community: "Community 1"
+community: "Community 93"
 location: "L864"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_93
 ---
 
 # Streaming variant of /forward for OpenAI-compat agents (Hermes).      Same inbou
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[forward_content_stream()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1
+#graphify/rationale #graphify/EXTRACTED #community/Community_93

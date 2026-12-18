@@ -58,8 +58,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1335]]
-- 2 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 131]]
 
 ## Top bridge nodes
 - [[SlackSocketClient]] - degree 13, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_monitor.py"
 type: "code"
-community: "Community 182"
+community: "Community 109"
 location: "L206"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_182
+  - community/Community_109
 ---
 
 # TestDailySummary
@@ -21,4 +21,4 @@ tags:
 - [[EgressMonitorConfig]] - `uses` [INFERRED]
 - [[test_egress_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_182
+#graphify/code #graphify/INFERRED #community/Community_109

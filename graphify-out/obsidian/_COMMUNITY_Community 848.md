@@ -1,32 +1,25 @@
 ---
 type: community
-members: 19
+members: 12
 ---
 
 # Community 848
 
-**Members:** 19 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Fallback activity entries when tracker data is unavailableempty.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[GET dashboard includes Content-Security-Policy header]] - rationale - gateway/tests/test_dashboard.py
-- [[GET dashboard with valid cookie serves HTML]] - rationale - gateway/tests/test_dashboard.py
-- [[GET dashboard without auth returns 403]] - rationale - gateway/tests/test_dashboard.py
-- [[GET dashboardstats without auth returns 401]] - rationale - gateway/tests/test_dashboard.py
-- [[Sync TestClient for WebSocket tests]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsactivity rejects bad auth during handshake]] - rationale - gateway/tests/test_dashboard.py
-- [[_build_activity_entries_from_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[client()_4]] - code - gateway/tests/test_dashboard.py
-- [[sync_client()]] - code - gateway/tests/test_dashboard.py
-- [[test_build_activity_entries_from_contributor_logs()]] - code - gateway/tests/test_dashboard.py
-- [[test_build_activity_entries_from_contributor_logs_accepts_non_bullet_and_zulu_time()]] - code - gateway/tests/test_dashboard.py
-- [[test_collaborators_endpoint_reads_configured_contributor_sources()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard.py]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_has_csp_header()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_requires_auth()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_serves_html()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_stats_requires_auth()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_activity_requires_auth()]] - code - gateway/tests/test_dashboard.py
+- [[._append_decision()]] - code - gateway/security/egress_approval.py
+- [[._check_existing_rule()]] - code - gateway/security/egress_approval.py
+- [[.approve()]] - code - gateway/security/egress_approval.py
+- [[.deny()]] - code - gateway/security/egress_approval.py
+- [[.preload_permanent_rules()]] - code - gateway/security/egress_approval.py
+- [[Append an entry to the capped decision audit log (CC-40).]] - rationale - gateway/security/egress_approval.py
+- [[Approve a pending egress request.          Args             request_id ID of r]] - rationale - gateway/security/egress_approval.py
+- [[Check if domain matches an existing rule.]] - rationale - gateway/security/egress_approval.py
+- [[Deny a pending egress request.          Args             request_id ID of requ]] - rationale - gateway/security/egress_approval.py
+- [[EgressRule]] - code - gateway/security/egress_approval.py
+- [[Pre-approve known service domains at startup without interactive prompts.]] - rationale - gateway/security/egress_approval.py
+- [[Represents an egress allowdeny rule.]] - rationale - gateway/security/egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,14 +29,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 830]]
-- 5 edges to [[_COMMUNITY_Community 1095]]
-- 3 edges to [[_COMMUNITY_Community 2043]]
-- 1 edge to [[_COMMUNITY_Community 2059]]
-- 1 edge to [[_COMMUNITY_Community 2058]]
-- 1 edge to [[_COMMUNITY_Community 2057]]
+- 5 edges to [[_COMMUNITY_Community 392]]
+- 3 edges to [[_COMMUNITY_Community 398]]
+- 2 edges to [[_COMMUNITY_Community 298]]
+- 2 edges to [[_COMMUNITY_Community 436]]
+- 1 edge to [[_COMMUNITY_Community 1335]]
+- 1 edge to [[_COMMUNITY_Community 1382]]
+- 1 edge to [[_COMMUNITY_Community 1340]]
 
 ## Top bridge nodes
-- [[test_dashboard.py]] - degree 30, connects to 7 communities
-- [[_build_activity_entries_from_contributor_logs()]] - degree 8, connects to 2 communities
+- [[.approve()]] - degree 7, connects to 4 communities
+- [[.deny()]] - degree 7, connects to 4 communities
+- [[EgressRule]] - degree 8, connects to 3 communities
+- [[._check_existing_rule()]] - degree 5, connects to 2 communities
+- [[.preload_permanent_rules()]] - degree 4, connects to 1 community

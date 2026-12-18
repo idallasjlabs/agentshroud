@@ -1,59 +1,62 @@
 ---
 type: community
-members: 46
+members: 49
 ---
 
 # Community 100
 
-**Members:** 46 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[.test_agent_response_analysis()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_alert_callbacks()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_basic_message_tracking()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_blocked_session_behavior()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_credential_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_cumulative_scoring()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_disabled_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_edge_cases()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_file_reference_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_global_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_infrastructure_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_initialization()_1]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_pii_fragment_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_repeated_query_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_sequential_extraction_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_blocking()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_cleanup()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_reset()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_system_info_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_threshold_warnings()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_tool_name_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[Test alert callback functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test analysis of agent responses for potential leaks.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test basic message tracking functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test behavior of blocked sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test cases for MultiTurnTracker class.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test cleanup of old sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of PII fragment patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of credential-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of file reference patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of infrastructure-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of repeated queries with different phrasing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of sequential extraction patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of system information queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of tool inventory queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test edge cases and error conditions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test getting global statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test getting session statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test proper initialization of MultiTurnTracker.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test session reset functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that disabled tracker doesn't track or score.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that scores accumulate across turns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that sessions get blocked at high scores.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test threshold-based warning system.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[TestMultiTurnTracker_1]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[._maybe_record_trust_violation()]] - code - gateway/proxy/pipeline.py
+- [[._process_inbound_core()]] - code - gateway/proxy/pipeline.py
+- [[._process_outbound_core()]] - code - gateway/proxy/pipeline.py
+- [[.append()]] - code - gateway/proxy/pipeline.py
+- [[.append_block()]] - code - gateway/proxy/pipeline.py
+- [[.append_owner_bypass()]] - code - gateway/proxy/pipeline.py
+- [[.entries()_1]] - code - gateway/proxy/pipeline.py
+- [[.process_inbound()]] - code - gateway/proxy/pipeline.py
+- [[.process_outbound()]] - code - gateway/proxy/pipeline.py
+- [[.test_blocked_non_owner_drops_update_and_increments_stats()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_blocked_owner_message_allowed_through_with_sanitized_text()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_no_pipeline_falls_back_to_direct_sanitizer()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_outbound_blocked_replaces_text()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_exception_allows_owner_through()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_exception_fails_closed_for_non_owner()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_process_inbound_called_with_skip_context_guard()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_process_outbound_called_for_send_message()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_send_message_draft_also_runs_outbound_filtering()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.to_dict()_1]] - code - gateway/proxy/pipeline.py
+- [[An entry in the SHA-256 hash chain audit ledger.]] - rationale - gateway/proxy/pipeline.py
+- [[Any_29]] - code - gateway/proxy/pipeline.py
+- [[Append to the chain with guaranteed SQLite persistence.          Used exclusivel]] - rationale - gateway/proxy/pipeline.py
+- [[AuditChainEntry]] - code - gateway/proxy/pipeline.py
+- [[Build a TelegramAPIProxy with mocked RBAC and rate limiter.      RBACConfig and]] - rationale - gateway/tests/test_telegram_pipeline.py
+- [[FilterResult]] - code - gateway/security/outbound_filter.py
+- [[PipelineResult]] - code - gateway/proxy/pipeline.py
+- [[PipelineResult_1]] - code - gateway/tests/test_telegram_pipeline.py
+- [[Process an inbound message through the full security pipeline.]] - rationale - gateway/proxy/pipeline.py
+- [[Process an inbound message through the full security pipeline.          Thin wra]] - rationale - gateway/proxy/pipeline.py
+- [[Process an outbound response through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
+- [[Process an outbound response through the security pipeline.          Thin wrappe]] - rationale - gateway/proxy/pipeline.py
+- [[Record a trust-score violation and propagate cross-bot decay.          Called on]] - rationale - gateway/proxy/pipeline.py
+- [[Record an owner guard-bypass in the tamper-evident chain (SCRUM-95).          Th]] - rationale - gateway/proxy/pipeline.py
+- [[Result of filtering agent response content.]] - rationale - gateway/security/outbound_filter.py
+- [[Result of running a message through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
+- [[TestInboundFallbackToDirectSanitizer]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineBlockedNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineBlockedOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineExceptionNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineExceptionOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestOutboundPipelineBlocked]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestOutboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_getUpdates_response()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_make_pipeline_result()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_make_proxy()_4]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_make_update()_1]] - code - gateway/tests/test_telegram_pipeline.py
+- [[sendMessageDraft must be suppressed to prevent draft flicker leaks.]] - rationale - gateway/tests/test_telegram_pipeline.py
+- [[test_telegram_pipeline.py]] - code - gateway/tests/test_telegram_pipeline.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,9 +66,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 29 edges to [[_COMMUNITY_Community 149]]
+- 11 edges to [[_COMMUNITY_Community 81]]
+- 9 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 6]]
 - 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 881]]
 
 ## Top bridge nodes
-- [[TestMultiTurnTracker_1]] - degree 27, connects to 2 communities
-- [[.test_disabled_tracker()]] - degree 3, connects to 1 community
+- [[PipelineResult]] - degree 24, connects to 4 communities
+- [[Any_29]] - degree 14, connects to 4 communities
+- [[AuditChainEntry]] - degree 11, connects to 4 communities
+- [[test_telegram_pipeline.py]] - degree 15, connects to 2 communities
+- [[FilterResult]] - degree 10, connects to 2 communities

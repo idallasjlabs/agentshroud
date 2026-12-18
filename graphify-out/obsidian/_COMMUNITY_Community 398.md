@@ -1,36 +1,31 @@
 ---
 type: community
-members: 23
+members: 18
 ---
 
 # Community 398
 
-**Members:** 23 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Any_7]] - code - gateway/inbound_edge/descriptors.py
-- [[Canonical JSON sorted keys, no insignificant whitespace, UTF-8.]] - rationale - gateway/inbound_edge/descriptors.py
-- [[DescriptorIntegrityError]] - code - gateway/inbound_edge/descriptors.py
-- [[Ed25519PublicKey]] - code - gateway/inbound_edge/descriptors.py
-- [[Startup check against the manifest, signature and key committed under config.]] - rationale - gateway/inbound_edge/descriptors.py
-- [[The MCP ``Tool`` view of a descriptor (internal fields stripped).]] - rationale - gateway/inbound_edge/descriptors.py
-- [[The served descriptors do not match the signed manifest. Refuse to start.]] - rationale - gateway/inbound_edge/descriptors.py
-- [[Verify the manifest signature, then that ``descriptors`` match it exactly.]] - rationale - gateway/inbound_edge/descriptors.py
-- [[_keychain_has()]] - code - gateway/inbound_edge/descriptors.py
-- [[_keychain_read()]] - code - gateway/inbound_edge/descriptors.py
-- [[_keychain_store()]] - code - gateway/inbound_edge/descriptors.py
-- [[_load_public_key()]] - code - gateway/inbound_edge/descriptors.py
-- [[_text()]] - code - gateway/inbound_edge/descriptors.py
-- [[_vault_read()]] - code - gateway/inbound_edge/descriptors.py
-- [[_vault_write()]] - code - gateway/inbound_edge/descriptors.py
-- [[build_manifest()]] - code - gateway/inbound_edge/descriptors.py
-- [[canonical_bytes()]] - code - gateway/inbound_edge/descriptors.py
-- [[descriptor_hash()]] - code - gateway/inbound_edge/descriptors.py
-- [[descriptors.py]] - code - gateway/inbound_edge/descriptors.py
-- [[main()_12]] - code - gateway/inbound_edge/descriptors.py
-- [[mcp_tool()]] - code - gateway/inbound_edge/descriptors.py
-- [[verify_descriptors()]] - code - gateway/inbound_edge/descriptors.py
-- [[verify_shipped_descriptors()]] - code - gateway/inbound_edge/descriptors.py
+- [[._rule_to_dict()]] - code - gateway/security/egress_approval.py
+- [[._save_rules()]] - code - gateway/security/egress_approval.py
+- [[.add_rule()]] - code - gateway/security/egress_approval.py
+- [[.cleanup_expired()_2]] - code - gateway/security/egress_approval.py
+- [[.get_all_rules()]] - code - gateway/security/egress_approval.py
+- [[.matches()]] - code - gateway/security/egress_approval.py
+- [[.remove_rule()]] - code - gateway/security/egress_approval.py
+- [[.revoke_decision()]] - code - gateway/security/egress_approval.py
+- [[.to_dict()_8]] - code - gateway/security/egress_approval.py
+- [[Add or modify an egress rule.          Args             domain Target domain]] - rationale - gateway/security/egress_approval.py
+- [[Defines who an egress rule applies to.      kind values       all   — applies]] - rationale - gateway/security/egress_approval.py
+- [[EgressScope]] - code - gateway/security/egress_approval.py
+- [[Get all rules (permanent and session) with scope information.]] - rationale - gateway/security/egress_approval.py
+- [[Remove an egress rule.          Args             domain Domain to remove rule]] - rationale - gateway/security/egress_approval.py
+- [[Remove expired session rules and timed-out requests.]] - rationale - gateway/security/egress_approval.py
+- [[Return True if this scope applies to the given user context.]] - rationale - gateway/security/egress_approval.py
+- [[Revoke an active rule associated with a decision log entry (CC-40).]] - rationale - gateway/security/egress_approval.py
+- [[Save rules to persistent storage.]] - rationale - gateway/security/egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,15 +35,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 148]]
-- 3 edges to [[_COMMUNITY_Community 544]]
-- 2 edges to [[_COMMUNITY_Community 1239]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 392]]
+- 3 edges to [[_COMMUNITY_Community 848]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 1335]]
+- 1 edge to [[_COMMUNITY_Community 436]]
+- 1 edge to [[_COMMUNITY_Community 1382]]
 
 ## Top bridge nodes
-- [[descriptors.py]] - degree 17, connects to 2 communities
-- [[canonical_bytes()]] - degree 10, connects to 2 communities
-- [[verify_shipped_descriptors()]] - degree 8, connects to 2 communities
-- [[DescriptorIntegrityError]] - degree 6, connects to 1 community
-- [[mcp_tool()]] - degree 4, connects to 1 community
+- [[EgressScope]] - degree 10, connects to 3 communities
+- [[.add_rule()]] - degree 6, connects to 3 communities
+- [[._save_rules()]] - degree 10, connects to 2 communities
+- [[._rule_to_dict()]] - degree 4, connects to 1 community
+- [[.get_all_rules()]] - degree 3, connects to 1 community

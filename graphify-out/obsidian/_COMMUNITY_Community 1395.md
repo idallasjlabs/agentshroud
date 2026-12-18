@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 1395
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
 - [[.test_prefers_running_image_over_configured_tag()]] - code - gateway/tests/test_daily_cve_report.py
@@ -14,7 +14,6 @@ members: 7
 - [[.test_running_image_returns_none_when_docker_missing()]] - code - gateway/tests/test_daily_cve_report.py
 - [[Regression guard (2026-08-30) the report scanned latest tags         while dep]] - rationale - gateway/tests/test_daily_cve_report.py
 - [[TestRunningImageResolution]] - code - gateway/tests/test_daily_cve_report.py
-- [[_result()]] - code - gateway/inbound_edge/call_pipeline.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[_result()]] - degree 5, connects to 1 community
 - [[TestRunningImageResolution]] - degree 5, connects to 1 community
+- [[.test_running_image_parses_docker_inspect_stdout()]] - degree 2, connects to 1 community
+- [[.test_running_image_returns_none_on_inspect_failure()]] - degree 2, connects to 1 community

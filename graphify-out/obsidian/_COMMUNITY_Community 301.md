@@ -8,25 +8,25 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[.__init__()_128]] - code - gateway/security/rbac.py
-- [[._build_permission_matrix()]] - code - gateway/security/rbac.py
-- [[.audit_privilege_change()]] - code - gateway/security/rbac.py
-- [[.can_user_manage_user()]] - code - gateway/security/rbac.py
-- [[.get_role_hierarchy()]] - code - gateway/security/rbac.py
-- [[.get_user_permissions_summary()]] - code - gateway/security/rbac.py
-- [[.get_user_role()]] - code - gateway/security/rbac.py
-- [[.is_privilege_escalation()]] - code - gateway/security/rbac.py
-- [[.set_user_role()]] - code - gateway/security/rbac.py
-- [[Build the permission matrix for all roles.]] - rationale - gateway/security/rbac.py
-- [[Check if one user can manage another user.]] - rationale - gateway/security/rbac.py
-- [[Get a summary of permissions for a user.]] - rationale - gateway/security/rbac.py
-- [[Get role hierarchy levels (higher number = more privileges).]] - rationale - gateway/security/rbac.py
-- [[Get the role for a user.]] - rationale - gateway/security/rbac.py
-- [[Initialize RBAC manager with configuration.]] - rationale - gateway/security/rbac.py
-- [[Log privilege changes; emit WARNING for escalations (unusual patterns).]] - rationale - gateway/security/rbac.py
-- [[Return True if changing from_role → to_role represents an escalation.]] - rationale - gateway/security/rbac.py
-- [[Role]] - code - gateway/security/rbac.py
-- [[Set a user's role (owner-only operation).]] - rationale - gateway/security/rbac.py
+- [[.add_member()]] - code - gateway/security/rbac_config.py
+- [[.create_group()]] - code - gateway/security/rbac_config.py
+- [[.delete_group()]] - code - gateway/security/rbac_config.py
+- [[.get_group()]] - code - gateway/security/rbac_config.py
+- [[.init_auto_groups()]] - code - gateway/security/rbac_config.py
+- [[.list_groups()]] - code - gateway/security/rbac_config.py
+- [[.remove_member()]] - code - gateway/security/rbac_config.py
+- [[A named group of users.]] - rationale - gateway/security/rbac_config.py
+- [[Add a user to a group (auto-groups are updated in-memory only).]] - rationale - gateway/security/rbac_config.py
+- [[Create or replace a custom group and persist it.]] - rationale - gateway/security/rbac_config.py
+- [[Delete a custom group. Returns True if deleted, False if not found.]] - rationale - gateway/security/rbac_config.py
+- [[Derive and reset auto-groups from current RBAC user list, then load custom group]] - rationale - gateway/security/rbac_config.py
+- [[Group]] - code - gateway/security/rbac_config.py
+- [[Read custom groups from disk.]] - rationale - gateway/security/rbac_config.py
+- [[Remove a user from a group (auto-groups are updated in-memory only).]] - rationale - gateway/security/rbac_config.py
+- [[Return group by ID, or None.]] - rationale - gateway/security/rbac_config.py
+- [[Write only custom groups to disk (auto-groups are derived at runtime).]] - rationale - gateway/security/rbac_config.py
+- [[_load_persisted_groups()]] - code - gateway/security/rbac_config.py
+- [[_persist_groups()]] - code - gateway/security/rbac_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,12 +36,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 278]]
-- 10 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[Role]] - degree 9, connects to 2 communities
-- [[.get_user_role()]] - degree 8, connects to 2 communities
-- [[.set_user_role()]] - degree 7, connects to 2 communities
-- [[._build_permission_matrix()]] - degree 6, connects to 2 communities
-- [[.__init__()_128]] - degree 5, connects to 2 communities
+- [[Group]] - degree 9, connects to 2 communities
+- [[_persist_groups()]] - degree 8, connects to 2 communities
+- [[.init_auto_groups()]] - degree 4, connects to 1 community
+- [[.create_group()]] - degree 4, connects to 1 community
+- [[_load_persisted_groups()]] - degree 4, connects to 1 community

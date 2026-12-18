@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "rationale"
-community: "Community 147"
+community: "Community 278"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_278
 ---
 
 # Tests for Round 2 hardening — 9 fixes.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_round2_hardening.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_147
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

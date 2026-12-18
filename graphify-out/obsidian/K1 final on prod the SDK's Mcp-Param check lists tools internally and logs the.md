@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "rationale"
-community: "Community 148"
+community: "Community 544"
 location: "L334"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_544
 ---
 
 # K1 final on prod: the SDK's Mcp-Param check lists tools internally and logs the
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestExpectedDenialLogging]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_148
+#graphify/rationale #graphify/EXTRACTED #community/Community_544

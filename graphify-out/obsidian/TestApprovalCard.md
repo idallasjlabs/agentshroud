@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_approvals.py"
 type: "code"
-community: "Community 1239"
+community: "Community 148"
 location: "L189"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1239
+  - community/Community_148
 ---
 
 # TestApprovalCard
@@ -31,4 +31,4 @@ tags:
 - [[ToolRiskConfig_1]] - `uses` [INFERRED]
 - [[test_edge_approvals.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/Community_148

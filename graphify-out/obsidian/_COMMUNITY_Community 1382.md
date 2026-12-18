@@ -1,25 +1,18 @@
 ---
 type: community
-members: 12
+members: 5
 ---
 
 # Community 1382
 
-**Members:** 12 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Cloud & FinOps]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Content & Communication]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Core Development]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Data Operations]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Investigation]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[MCP Tools]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Production Safety]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Reference_1]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[SecureClaw (Project-Specific)]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Skills by Category]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[System Utilities]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Workflow_7]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[.__init__()_90]] - code - gateway/security/egress_approval.py
+- [[._load_rules()]] - code - gateway/security/egress_approval.py
+- [[.from_dict()_6]] - code - gateway/security/egress_approval.py
+- [[Initialize the approval queue.          Args             rules_file Path to pe]] - rationale - gateway/security/egress_approval.py
+- [[Load rules from persistent storage.]] - rationale - gateway/security/egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 338]]
+- 2 edges to [[_COMMUNITY_Community 392]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 436]]
+- 1 edge to [[_COMMUNITY_Community 398]]
+- 1 edge to [[_COMMUNITY_Community 848]]
 
 ## Top bridge nodes
-- [[Skills by Category]] - degree 12, connects to 1 community
+- [[._load_rules()]] - degree 6, connects to 3 communities
+- [[.from_dict()_6]] - degree 3, connects to 2 communities
+- [[.__init__()_90]] - degree 3, connects to 1 community

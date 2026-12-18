@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md"
 type: "document"
-community: "Community 1382"
+community: "Community 338"
 location: "L188"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1382
+  - community/Community_338
 ---
 
 # Production Safety
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skills by Category]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1382
+#graphify/document #graphify/EXTRACTED #community/Community_338

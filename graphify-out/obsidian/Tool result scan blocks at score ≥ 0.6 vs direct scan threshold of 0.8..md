@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "rationale"
-community: "Community 390"
+community: "Community 1007"
 location: "L261"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_390
+  - community/Community_1007
 ---
 
 # Tool result scan blocks at score ≥ 0.6 vs direct scan threshold of 0.8.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_lower_threshold_than_direct_scan()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_390
+#graphify/rationale #graphify/EXTRACTED #community/Community_1007

@@ -1,28 +1,20 @@
 ---
 type: community
-members: 15
+members: 7
 ---
 
 # Community 1186
 
-**Members:** 15 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.client()_2]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_check_agentshroud_updates()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_check_openclaw_updates()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_export_config()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_get_config()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_get_logs()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_killswitch_freeze()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_killswitch_invalid_mode()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_killswitch_no_confirm()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_security_report()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_status()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_stop_service()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_update_history()]] - code - gateway/tests/test_runtime_engines.py
-- [[Test the management API endpoints with mocked runtime.]] - rationale - gateway/tests/test_runtime_engines.py
-- [[TestWebAPI]] - code - gateway/tests/test_runtime_engines.py
+- [[.export_leakage_report()]] - code - gateway/security/env_guard.py
+- [[.get_leakage_summary()]] - code - gateway/security/env_guard.py
+- [[.monitor_environment_access()]] - code - gateway/security/env_guard.py
+- [[Any_47]] - code - gateway/security/env_guard.py
+- [[Export leakage findings to a report file.]] - rationale - gateway/security/env_guard.py
+- [[Get summary of all detected leakages.]] - rationale - gateway/security/env_guard.py
+- [[Monitor an agent's environment access attempts.          Args             agent]] - rationale - gateway/security/env_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,12 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 372]]
-- 1 edge to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 358]]
-- 1 edge to [[_COMMUNITY_Community 1550]]
-- 1 edge to [[_COMMUNITY_Community 191]]
-- 1 edge to [[_COMMUNITY_Community 254]]
+- 3 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[TestWebAPI]] - degree 20, connects to 6 communities
+- [[.get_leakage_summary()]] - degree 4, connects to 1 community
+- [[.monitor_environment_access()]] - degree 3, connects to 1 community
+- [[.export_leakage_report()]] - degree 3, connects to 1 community

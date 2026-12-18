@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "Community 182"
+community: "Community 278"
 location: "L25"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_182
+  - community/Community_278
 ---
 
 # EgressChannel
@@ -35,4 +35,4 @@ tags:
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_182
+#graphify/code #graphify/INFERRED #community/Community_278

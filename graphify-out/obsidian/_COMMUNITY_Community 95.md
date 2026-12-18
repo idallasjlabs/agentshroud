@@ -1,65 +1,85 @@
 ---
 type: community
-members: 52
+members: 72
 ---
 
 # Community 95
 
-**Members:** 52 nodes
+**Members:** 72 nodes
 
 ## Members
-- [[.send_json()]] - code - gateway/tests/test_approval_queue.py
-- [[A WebSocket stand-in whose send_json never returns — models a dead     client (c]] - rationale - gateway/tests/test_approval_queue.py
-- [[Create approval queue configuration for testing]] - rationale - gateway/tests/test_approval_queue.py
-- [[Create approval queue instance for testing]] - rationale - gateway/tests/test_approval_queue.py
-- [[Queue should restore persisted items from store file on startup.]] - rationale - gateway/tests/test_approval_queue.py
-- [[Queue store file should persist items and status transitions.]] - rationale - gateway/tests/test_approval_queue.py
-- [[SCRUM-110 cleanup_decided() must persist the removal, not just mutate     the i]] - rationale - gateway/tests/test_approval_queue.py
-- [[SCRUM-110 writes go through a temp file + os.replace so a crash     mid-write c]] - rationale - gateway/tests/test_approval_queue.py
-- [[SCRUM-154 a dead WebSocket client must never wedge the approval lock.      subm]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test WebSocket client disconnection]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test approving a pending request]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test deciding on already-decided request raises ValueError]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test deciding on an expired request raises ValueError]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test deciding on nonexistent request raises KeyError]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test getting a specific item by ID]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test getting all pending requests]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test getting nonexistent item returns None]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test rejecting a pending request]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test submitting an approval request]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test that concurrent decision attempts are handled correctly]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test that get_pending excludes decided requests]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test that requests expire after timeout]] - rationale - gateway/tests/test_approval_queue.py
-- [[_HangingWebSocket]] - code - gateway/tests/test_approval_queue.py
-- [[approval_queue()]] - code - gateway/tests/test_approval_queue.py
-- [[broadcast() bounds each client's send with a timeout — defense in     depth so a]] - rationale - gateway/tests/test_approval_queue.py
-- [[cleanup_decided() must not remove pending items regardless of age.]] - rationale - gateway/tests/test_approval_queue.py
-- [[cleanup_decided() should not remove decided items newer than threshold.]] - rationale - gateway/tests/test_approval_queue.py
-- [[cleanup_decided() should remove approvedrejected items older than threshold.]] - rationale - gateway/tests/test_approval_queue.py
-- [[queue_config()]] - code - gateway/tests/test_approval_queue.py
-- [[test_approval_queue.py]] - code - gateway/tests/test_approval_queue.py
-- [[test_broadcast_does_not_hang_forever_on_dead_client()]] - code - gateway/tests/test_approval_queue.py
-- [[test_cleanup_decided_keeps_pending_items()]] - code - gateway/tests/test_approval_queue.py
-- [[test_cleanup_decided_keeps_recent_decided_items()]] - code - gateway/tests/test_approval_queue.py
-- [[test_cleanup_decided_persists_removal_to_disk()]] - code - gateway/tests/test_approval_queue.py
-- [[test_cleanup_decided_removes_old_decided_items()]] - code - gateway/tests/test_approval_queue.py
-- [[test_concurrent_decisions()]] - code - gateway/tests/test_approval_queue.py
-- [[test_decide_already_decided()]] - code - gateway/tests/test_approval_queue.py
-- [[test_decide_approval_approve()]] - code - gateway/tests/test_approval_queue.py
-- [[test_decide_approval_reject()]] - code - gateway/tests/test_approval_queue.py
-- [[test_decide_expired_request()]] - code - gateway/tests/test_approval_queue.py
-- [[test_decide_nonexistent_request()]] - code - gateway/tests/test_approval_queue.py
-- [[test_get_item()]] - code - gateway/tests/test_approval_queue.py
-- [[test_get_item_nonexistent()]] - code - gateway/tests/test_approval_queue.py
-- [[test_get_pending()]] - code - gateway/tests/test_approval_queue.py
-- [[test_get_pending_excludes_decided()]] - code - gateway/tests/test_approval_queue.py
-- [[test_persist_pending_store_writes_atomically()]] - code - gateway/tests/test_approval_queue.py
-- [[test_request_expiration()]] - code - gateway/tests/test_approval_queue.py
-- [[test_store_persists_submit_and_decision()]] - code - gateway/tests/test_approval_queue.py
-- [[test_store_restores_items_on_init()]] - code - gateway/tests/test_approval_queue.py
-- [[test_submit_approval_request()]] - code - gateway/tests/test_approval_queue.py
-- [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - code - gateway/tests/test_approval_queue.py
-- [[test_websocket_disconnect()]] - code - gateway/tests/test_approval_queue.py
+- [[.__init__()_100]] - code - gateway/security/group_workspace.py
+- [[._is_owner()_1]] - code - gateway/security/group_workspace.py
+- [[._require_memory()]] - code - gateway/security/group_workspace.py
+- [[.append_dm_memory()]] - code - gateway/security/group_workspace.py
+- [[.append_group_memory()]] - code - gateway/security/group_workspace.py
+- [[.can_access()]] - code - gateway/security/group_workspace.py
+- [[.dm_workspace_id()]] - code - gateway/security/group_workspace.py
+- [[.group_workspace_id()]] - code - gateway/security/group_workspace.py
+- [[.proxy()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.read_dm_memory()]] - code - gateway/security/group_workspace.py
+- [[.read_group_memory()]] - code - gateway/security/group_workspace.py
+- [[.resolve_workspace()]] - code - gateway/security/group_workspace.py
+- [[.test_cross_group_member_blocked()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_disabled_gate_returns_none_manager()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_disabled_manager_denies_group_resolve()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_disabled_manager_still_allows_dm()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_context_needs_no_membership()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_context_resolves_to_user_namespace()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_workspace_id_differs_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_write_invisible_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_enabled_default_true()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_group_a_write_invisible_from_group_b()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_group_keyed_by_raw_chat_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_group_write_invisible_from_dm()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_manager_is_wired()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_allowed_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_can_access_group_workspace()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_contextvar_preserved()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_of_a_cannot_read_group_b_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_of_a_denied_group_b()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_resolves_to_shared_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_members_share_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_memory_helpers_require_shared_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_no_rbac_owner_check_is_false()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_no_teams_config_fails_closed()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_non_member_blocked_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_non_member_contextvar_isolated_to_none()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_owner_allowed_in_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_rbac_without_is_owner_callable()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_cannot_access()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_cannot_read_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_cannot_write_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_resolve_raises()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_system_owner_can_access_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_two_members_of_same_group_share_one_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_unknown_group_denied()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_workspace_ids_are_distinct_per_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[Append to a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
+- [[Append to a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
+- [[Canonical workspace id for a direct-message context ``dm-{user_id}``.]] - rationale - gateway/security/group_workspace.py
+- [[Canonical workspace id for a group chat_id ``group-{chat_id}``.]] - rationale - gateway/security/group_workspace.py
+- [[GroupWorkspaceManager]] - code - gateway/security/group_workspace.py
+- [[Read a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
+- [[Read a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
+- [[Resolve and access-control shared group workspaces.      Args         teams_con]] - rationale - gateway/security/group_workspace.py
+- [[Resolve the workspacecontext for an inbound message, fail-closed.          Retu]] - rationale - gateway/security/group_workspace.py
+- [[Return True if user_id is the system owner (oversight override).]] - rationale - gateway/security/group_workspace.py
+- [[Return True if user_id may access the workspace for ``group_chat_id``.]] - rationale - gateway/security/group_workspace.py
+- [[Simulate the chokepoint a non-member's active group id is cleared.]] - rationale - gateway/tests/test_group_workspace_manager.py
+- [[TestConfigGate]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestCrossGroupIsolation]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestDefensiveGuards]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestDmIsolation]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestInboundChokepointWiring]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestMembersShareGroupWorkspace]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestNonMemberDenied]] - code - gateway/tests/test_group_workspace_manager.py
+- [[manager()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[rbac()_2]] - code - gateway/tests/test_group_workspace_manager.py
+- [[session_manager()_2]] - code - gateway/tests/test_group_workspace_manager.py
+- [[shared_memory()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[teams()_4]] - code - gateway/tests/test_group_workspace_manager.py
+- [[test_group_workspace_manager.py]] - code - gateway/tests/test_group_workspace_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,13 +89,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 1239]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 1335]]
+- 32 edges to [[_COMMUNITY_Community 9]]
+- 19 edges to [[_COMMUNITY_Community 11]]
+- 12 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[test_approval_queue.py]] - degree 30, connects to 3 communities
-- [[_HangingWebSocket]] - degree 8, connects to 2 communities
-- [[test_store_persists_submit_and_decision()]] - degree 4, connects to 2 communities
-- [[test_cleanup_decided_persists_removal_to_disk()]] - degree 4, connects to 2 communities
-- [[test_persist_pending_store_writes_atomically()]] - degree 4, connects to 2 communities
+- [[GroupWorkspaceManager]] - degree 38, connects to 4 communities
+- [[test_group_workspace_manager.py]] - degree 19, connects to 3 communities
+- [[TestInboundChokepointWiring]] - degree 17, connects to 3 communities
+- [[TestNonMemberDenied]] - degree 14, connects to 3 communities
+- [[TestMembersShareGroupWorkspace]] - degree 13, connects to 3 communities

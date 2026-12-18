@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 131"
+community: "Community 81"
 location: "L3802"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_81
 ---
 
 # Intercept leaked raw tool-call JSON in outbound text.          Shared by the JSO
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._handle_outbound_tool_calls()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_131
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

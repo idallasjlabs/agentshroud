@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_network_validator.py"
 type: "rationale"
-community: "Community 444"
+community: "Community 57"
 location: "L206"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_444
+  - community/Community_57
 ---
 
 # Test NetworkSecurityFinding dataclass structure.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_network_security_finding_structure()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_444
+#graphify/rationale #graphify/EXTRACTED #community/Community_57

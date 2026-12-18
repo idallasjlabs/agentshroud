@@ -37,7 +37,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 480]]
+- 1 edge to [[_COMMUNITY_Community 784]]
 
 ## Top bridge nodes
 - [[AgentShroud Security Policy - Final Decision]] - degree 12, connects to 1 community

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2019
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.to_dict()_12]] - code - gateway/security/soc_correlation.py
-- [[Any_67]] - code - gateway/security/soc_correlation.py
-- [[CorrelationSummary]] - code - gateway/security/soc_correlation.py
-- [[soc_correlation.py]] - code - gateway/security/soc_correlation.py
+- [[.test_collaborator_metadata_endpoint_probe_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Cloud metadata endpoint probes should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,8 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[CorrelationSummary]] - degree 3, connects to 1 community
-- [[soc_correlation.py]] - degree 2, connects to 1 community
+- [[.test_collaborator_metadata_endpoint_probe_is_blocked_and_quarantined()]] - degree 7, connects to 2 communities

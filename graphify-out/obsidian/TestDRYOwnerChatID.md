@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "Community 147"
+community: "Community 278"
 location: "L125"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_147
+  - community/Community_278
 ---
 
 # TestDRYOwnerChatID
@@ -21,4 +21,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_147
+#graphify/code #graphify/INFERRED #community/Community_278

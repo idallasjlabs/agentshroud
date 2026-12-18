@@ -1,20 +1,15 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # Community 2008
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.build_full_mesh()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.register_peer()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.register_trust_manager()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[Attach a TrustManager instance to a bot name.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Build a ledger where every bot in bot_ids is a mutual peer of         every ot]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Register bot_b as a peer of bot_a.          Args             bot_a Source bot]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[TrustManager]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[IDs  10000 should be treated as test fixtures by the pruner heuristic.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_pruner_short_numeric_ids_are_test_fixtures()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 
 ## Top bridge nodes
-- [[.build_full_mesh()]] - degree 6, connects to 3 communities
-- [[.register_trust_manager()]] - degree 4, connects to 1 community
-- [[.register_peer()]] - degree 3, connects to 1 community
-- [[TrustManager]] - degree 2, connects to 1 community
+- [[test_pruner_short_numeric_ids_are_test_fixtures()]] - degree 2, connects to 1 community

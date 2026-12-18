@@ -60,17 +60,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 1335]]
-- 4 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 54]]
+- 7 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 149]]
 - 2 edges to [[_COMMUNITY_Community 580]]
 - 2 edges to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 1323]]
 
 ## Top bridge nodes
-- [[test_clamav_pipeline.py]] - degree 31, connects to 3 communities
-- [[scan_bytes()]] - degree 11, connects to 3 communities
 - [[Any_44]] - degree 6, connects to 3 communities
+- [[test_clamav_pipeline.py]] - degree 31, connects to 2 communities
+- [[scan_bytes()]] - degree 11, connects to 2 communities
 - [[_make_pipeline()]] - degree 8, connects to 1 community
 - [[test_pipeline_clamav_clean_payload()]] - degree 5, connects to 1 community

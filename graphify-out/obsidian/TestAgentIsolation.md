@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "Community 706"
+community: "Community 367"
 location: "L646"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_706
+  - community/Community_367
 ---
 
 # TestAgentIsolation
@@ -44,4 +44,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_706
+#graphify/code #graphify/INFERRED #community/Community_367

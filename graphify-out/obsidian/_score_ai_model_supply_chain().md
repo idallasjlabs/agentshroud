@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 1097"
+community: "Community 254"
 location: "L1933"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1097
+  - community/Community_254
 ---
 
 # _score_ai_model_supply_chain()
@@ -19,4 +19,4 @@ tags:
 - [[get_trivy_summary()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1097
+#graphify/code #graphify/EXTRACTED #community/Community_254

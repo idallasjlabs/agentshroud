@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trivy_report.py"
 type: "rationale"
-community: "Community 342"
+community: "Community 277"
 location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/Community_277
 ---
 
 # Generate a summary dict suitable for the health report.      Args:         repor
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[generate_summary()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_342
+#graphify/rationale #graphify/EXTRACTED #community/Community_277

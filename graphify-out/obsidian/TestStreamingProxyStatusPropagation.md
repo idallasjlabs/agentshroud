@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "Community 1335"
+community: "Community 44"
 location: "L890"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1335
+  - community/Community_44
 ---
 
 # TestStreamingProxyStatusPropagation
@@ -21,4 +21,4 @@ tags:
 - [[StreamHead]] - `uses` [INFERRED]
 - [[test_main_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1335
+#graphify/code #graphify/EXTRACTED #community/Community_44

@@ -55,8 +55,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 93]]
 - 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
 - [[GatewayEmailService]] - degree 15, connects to 1 community

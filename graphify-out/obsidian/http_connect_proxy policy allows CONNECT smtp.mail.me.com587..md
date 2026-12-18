@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "Community 243"
+community: "Community 42"
 location: "L619"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Community_42
 ---
 
 # http_connect_proxy policy allows CONNECT smtp.mail.me.com:587.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_connect_proxy_policy_allows_smtp_mail_me_587()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_243
+#graphify/rationale #graphify/EXTRACTED #community/Community_42

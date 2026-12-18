@@ -39,9 +39,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 432]]
+- 2 edges to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes

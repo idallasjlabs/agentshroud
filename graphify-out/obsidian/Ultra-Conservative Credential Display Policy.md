@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/SECURITY-POLICY-FINAL.md"
 type: "rationale"
-community: "Community 480"
+community: "Community 784"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_480
+  - community/Community_784
 ---
 
 # Ultra-Conservative Credential Display Policy
@@ -16,4 +16,4 @@ tags:
 - [[SECURITY-POLICY-FINAL]] - `references` [EXTRACTED]
 - [[SECURITY_VALUE_PROPOSITION]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_480
+#graphify/rationale #graphify/EXTRACTED #community/Community_784

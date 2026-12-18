@@ -1,11 +1,11 @@
 ---
 type: community
-members: 151
+members: 165
 ---
 
 # Community 19
 
-**Members:** 151 nodes
+**Members:** 165 nodes
 
 ## Members
 - [[NOTE `timeout or host.max_session_seconds` treats 0 as falsy (same]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
@@ -15,6 +15,8 @@ members: 151
 - [[.delete_entry()]] - code - gateway/ingest_api/ledger.py
 - [[.disabled_client()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.enforce_retention()]] - code - gateway/ingest_api/ledger.py
+- [[.expand_key_path()]] - code - gateway/ingest_api/ssh_config.py
+- [[.expand_known_hosts()]] - code - gateway/ingest_api/ssh_config.py
 - [[.get_entry()]] - code - gateway/ingest_api/ledger.py
 - [[.get_stats()_1]] - code - gateway/ingest_api/ledger.py
 - [[.initialize()_2]] - code - gateway/ingest_api/ledger.py
@@ -24,6 +26,7 @@ members: 151
 - [[.record()]] - code - gateway/ingest_api/ledger.py
 - [[.test_1000_entries_all_recorded()]] - code - gateway/tests/test_audit_chain.py
 - [[.test_50_concurrent_writes()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_all_production_tool_overrides_meet_floor()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_concurrent_write_and_read()]] - code - gateway/tests/test_audit_chain.py
 - [[.test_config_with_tool_result_pii()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_content_hashes_are_unique()]] - code - gateway/tests/test_audit_chain.py
@@ -36,9 +39,12 @@ members: 151
 - [[.test_nonexistent_entry_returns_none()]] - code - gateway/tests/test_audit_chain.py
 - [[.test_query_filter_by_source()]] - code - gateway/tests/test_audit_chain.py
 - [[.test_query_pagination()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_ssh_approval_sanitizes_command_pii()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ssh_command_uses_strict_checking()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_ssh_exec_disabled_returns_503()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_ssh_hosts_list()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_stats_correct()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_strict_host_key_checking_in_source()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_write_file_invalid_base64_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_write_file_remote_failure_returns_200_with_success_false()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_write_file_success_and_denial_both_create_distinct_ledger_entries()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
@@ -47,7 +53,7 @@ members: 151
 - [[.validate_default_url()]] - code - gateway/ingest_api/config.py
 - [[.validate_targets()]] - code - gateway/ingest_api/config.py
 - [[50 concurrent write operations should all succeed.]] - rationale - gateway/tests/test_audit_chain.py
-- [[AppState]] - code - gateway/ingest_api/state.py
+- [[Approval queue details must be PII-sanitized before storage]] - rationale - gateway/tests/test_security_fixes.py
 - [[ApprovalQueue]] - code - gateway/approval_queue/queue.py
 - [[Async SQLite-backed data ledger      Records all content forwarded through the g]] - rationale - gateway/ingest_api/ledger.py
 - [[Both bots must be reachable via the same router without conflict.]] - rationale - gateway/tests/test_router.py
@@ -59,7 +65,7 @@ members: 151
 - [[Concurrent writes and reads don't conflict.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Concurrent writes to chain.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Config with all security modules enabled.]] - rationale - gateway/tests/test_security_integration.py
-- [[Container for application-wide state]] - rationale - gateway/ingest_api/state.py
+- [[Configuration for a single SSH host]] - rationale - gateway/ingest_api/ssh_config.py
 - [[Content hash should be a valid SHA-256 hex digest.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Create a FastAPI TestClient with test configuration      Note This doesn't init]] - rationale - gateway/tests/conftest.py
 - [[Create a PIISanitizer instance for testing]] - rationale - gateway/tests/conftest.py
@@ -100,16 +106,21 @@ members: 151
 - [[RouterConfig]] - code - gateway/ingest_api/config.py
 - [[Routes content to appropriate agent containers      Routing priority     1. Exp]] - rationale - gateway/ingest_api/router.py
 - [[SHA-256 hash of content string          Args             content Text to hash]] - rationale - gateway/ingest_api/ledger.py
+- [[SSH exec requiring approval sanitizes PII in command before storing]] - rationale - gateway/tests/test_security_fixes.py
+- [[SSH execute builds command with StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
 - [[SSHConfig]] - code - gateway/ingest_api/ssh_config.py
+- [[SSHHostConfig]] - code - gateway/ingest_api/ssh_config.py
 - [[SSHWriteResult]] - code - gateway/ssh_proxy/proxy.py
 - [[Set up app state and provide TestClient.]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[Set up app state and provide TestClient._1]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Source code uses StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
 - [[Stats reflect actual data.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Store configuration          Actual database connection created in initialize().]] - rationale - gateway/ingest_api/ledger.py
 - [[Tamper detection at various chain positions.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Test require_approval=false executes directly (Finding 5)]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[Test that SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[Test that configuration includes tool result PII settings]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[TestApprovalQueuePIISanitization]] - code - gateway/tests/test_security_fixes.py
 - [[TestAuditChainIntegrity]] - code - gateway/tests/test_audit_chain.py
 - [[TestChainExportAndVerification]] - code - gateway/tests/test_audit_chain.py
 - [[TestConcurrentWrites]] - code - gateway/tests/test_audit_chain.py
@@ -119,6 +130,7 @@ members: 151
 - [[TestSSHHistory]] - code - gateway/tests/test_ssh_endpoints.py
 - [[TestSSHHosts]] - code - gateway/tests/test_ssh_endpoints.py
 - [[TestSSHRequireApprovalFalse]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHStrictHostKeyChecking]] - code - gateway/tests/test_security_fixes.py
 - [[TestSSHWriteFileEndpoint]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[TestSSHWriteFileLedgerAudit]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[TestSSHWriteFileShellMetacharacterContentRoundTrip]] - code - gateway/tests/test_ssh_write_file_endpoint.py
@@ -127,6 +139,7 @@ members: 151
 - [[Valid request SSHProxy.write_file() is invoked with decoded pathcontent]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Validate that default_url uses httphttps and targets an internal Docker host.]] - rationale - gateway/ingest_api/config.py
 - [[Validate that each target URL uses httphttps and targets an internal Docker hos]] - rationale - gateway/ingest_api/config.py
+- [[Verify SSH proxy uses StrictHostKeyChecking=yes, not accept-new]] - rationale - gateway/tests/test_security_fixes.py
 - [[Verify hash matches SHA-256 of the content.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Write 1000 entries and verify they're all there.]] - rationale - gateway/tests/test_audit_chain.py
 - [[auth_headers()]] - code - gateway/tests/conftest.py
@@ -146,6 +159,7 @@ members: 151
 - [[sanitizer()]] - code - gateway/tests/conftest.py
 - [[ssh_config()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[ssh_config()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[ssh_config.py]] - code - gateway/ingest_api/ssh_config.py
 - [[test_audit_chain.py]] - code - gateway/tests/test_audit_chain.py
 - [[test_client()]] - code - gateway/tests/conftest.py
 - [[test_config()]] - code - gateway/tests/conftest.py
@@ -168,39 +182,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 58 edges to [[_COMMUNITY_Community 38]]
-- 58 edges to [[_COMMUNITY_Community 54]]
-- 41 edges to [[_COMMUNITY_Community 141]]
-- 34 edges to [[_COMMUNITY_Community 1239]]
-- 32 edges to [[_COMMUNITY_Community 585]]
-- 20 edges to [[_COMMUNITY_Community 2]]
-- 19 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 278]]
-- 10 edges to [[_COMMUNITY_Community 1091]]
-- 10 edges to [[_COMMUNITY_Community 208]]
+- 63 edges to [[_COMMUNITY_Community 38]]
+- 48 edges to [[_COMMUNITY_Community 0]]
+- 42 edges to [[_COMMUNITY_Community 1239]]
+- 37 edges to [[_COMMUNITY_Community 97]]
+- 36 edges to [[_COMMUNITY_Community 141]]
+- 30 edges to [[_COMMUNITY_Community 585]]
+- 20 edges to [[_COMMUNITY_Community 60]]
+- 18 edges to [[_COMMUNITY_Community 123]]
+- 15 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 436]]
 - 9 edges to [[_COMMUNITY_Community 463]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 60]]
-- 8 edges to [[_COMMUNITY_Community 450]]
-- 7 edges to [[_COMMUNITY_Community 95]]
-- 5 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 489]]
+- 9 edges to [[_COMMUNITY_Community 278]]
+- 6 edges to [[_COMMUNITY_Community 515]]
+- 5 edges to [[_COMMUNITY_Community 489]]
+- 5 edges to [[_COMMUNITY_Community 208]]
 - 4 edges to [[_COMMUNITY_Community 1030]]
+- 4 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 26]]
 - 3 edges to [[_COMMUNITY_Community 915]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 123]]
 - 3 edges to [[_COMMUNITY_Community 79]]
 - 2 edges to [[_COMMUNITY_Community 2017]]
 - 2 edges to [[_COMMUNITY_Community 1356]]
 - 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 515]]
-- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[GatewayConfig_1]] - degree 63, connects to 12 communities
-- [[RouterConfig]] - degree 66, connects to 11 communities
-- [[LedgerConfig]] - degree 61, connects to 9 communities
-- [[ApprovalQueue]] - degree 51, connects to 9 communities
-- [[DataLedger]] - degree 64, connects to 8 communities
+- [[GatewayConfig_1]] - degree 63, connects to 13 communities
+- [[RouterConfig]] - degree 66, connects to 12 communities
+- [[LedgerConfig]] - degree 61, connects to 10 communities
+- [[SSHConfig]] - degree 60, connects to 8 communities
+- [[ApprovalQueue]] - degree 51, connects to 8 communities

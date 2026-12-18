@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "Community 1335"
+community: "Community 44"
 location: "L110"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1335
+  - community/Community_44
 ---
 
 # Test basic status endpoint functionality.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_status_endpoint()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1335
+#graphify/rationale #graphify/EXTRACTED #community/Community_44

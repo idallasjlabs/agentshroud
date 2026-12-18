@@ -36,9 +36,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 585]]
+- 2 edges to [[_COMMUNITY_Community 26]]
 - 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[TestMultiBotContextvarRouting]] - degree 13, connects to 3 communities
+- [[TestMultiBotContextvarRouting]] - degree 13, connects to 2 communities

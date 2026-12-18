@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2018
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_empty_user_id_rejected()]] - code - gateway/tests/test_session_manager.py
-- [[.test_long_user_id_rejected()]] - code - gateway/tests/test_session_manager.py
-- [[.test_path_traversal_rejected()_1]] - code - gateway/tests/test_session_manager.py
-- [[.test_special_chars_rejected()]] - code - gateway/tests/test_session_manager.py
-- [[TestInputValidation]] - code - gateway/tests/test_session_manager.py
+- [[.test_collaborator_direct_file_query_returns_protect_file_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Blocked file queries should return a deterministic Protect notice without intern]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 541]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[TestInputValidation]] - degree 7, connects to 2 communities
+- [[.test_collaborator_direct_file_query_returns_protect_file_notice()]] - degree 7, connects to 2 communities

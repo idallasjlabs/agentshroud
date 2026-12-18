@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 373"
+community: "Community 1091"
 location: "L4610"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_373
+  - community/Community_1091
 ---
 
 # Verify URL-encoded and JSON getUpdates bodies both trigger mark_delivered correc
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestReplayBufferOffsetParsing]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_373
+#graphify/rationale #graphify/EXTRACTED #community/Community_1091

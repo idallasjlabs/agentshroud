@@ -1,13 +1,14 @@
 ---
 type: community
-members: 121
+members: 128
 ---
 
 # Community 88
 
-**Members:** 121 nodes
+**Members:** 128 nodes
 
 ## Members
+- [[.__init__()_19]] - code - gateway/inbound_edge/facades.py
 - [[.__init__()_20]] - code - gateway/inbound_edge/facades.py
 - [[.__init__()_21]] - code - gateway/inbound_edge/facades.py
 - [[.__init__()_22]] - code - gateway/inbound_edge/facades.py
@@ -62,10 +63,12 @@ members: 121
 - [[AsyncClient]] - code - gateway/inbound_edge/facades.py
 - [[Convenience sign a system prompt as issuer='system'.]] - rationale - gateway/security/instruction_envelope.py
 - [[Convenience sign a tool result as issuer='tooltool_name'.]] - rationale - gateway/security/instruction_envelope.py
+- [[End-to-end through the real wiring with the default URL, lab_search must not]] - rationale - gateway/tests/test_edge_facades.py
 - [[EnvelopeSigner]] - code - gateway/inbound_edge/facades.py
 - [[EnvelopeSigner_1]] - code - gateway/security/instruction_envelope.py
 - [[Envelopes signed with one key should not verify with a different key.]] - rationale - gateway/tests/test_instruction_envelope.py
 - [[Insert ``block`` at the end of the ``heading`` section; add `` heading`` if]] - rationale - gateway/inbound_edge/facades.py
+- [[LabSearch]] - code - gateway/inbound_edge/facades.py
 - [[Modifying content after signing should fail verification.]] - rationale - gateway/tests/test_instruction_envelope.py
 - [[Modifying the signature directly should fail verification.]] - rationale - gateway/tests/test_instruction_envelope.py
 - [[Move ``baseslug`` to ``99 Archiveslug`` one file at a time.          T]] - rationale - gateway/inbound_edge/facades.py
@@ -73,6 +76,7 @@ members: 121
 - [[ObsidianVault]] - code - gateway/inbound_edge/facades.py
 - [[One pipeline facade per ``vault_`` tool, all sharing an class`ObsidianVault`.]] - rationale - gateway/inbound_edge/facades.py
 - [[PkeStatus]] - code - gateway/inbound_edge/facades.py
+- [[Proxy for lab_search's call to SearXNG.      The egress proxy controls internet]] - rationale - gateway/inbound_edge/service.py
 - [[Read-modify-write under an ETag precondition; create the note when missing.]] - rationale - gateway/inbound_edge/facades.py
 - [[Readable = a clean path. Hidden folders (``.obsidian``, ``.trash``) never.]] - rationale - gateway/inbound_edge/facades.py
 - [[Response]] - code - gateway/inbound_edge/facades.py
@@ -96,6 +100,7 @@ members: 121
 - [[_id()]] - code - gateway/tests/test_untrusted_envelope.py
 - [[_insert_under_heading()]] - code - gateway/inbound_edge/facades.py
 - [[_open_tasks()]] - code - gateway/inbound_edge/facades.py
+- [[_searxng_proxy()]] - code - gateway/inbound_edge/service.py
 - [[_vault_date()]] - code - gateway/inbound_edge/facades.py
 - [[_vault_in()]] - code - gateway/inbound_edge/facades.py
 - [[_vault_inert()]] - code - gateway/inbound_edge/facades.py
@@ -116,11 +121,13 @@ members: 121
 - [[test_embedded_delimiters_are_neutralised()]] - code - gateway/tests/test_untrusted_envelope.py
 - [[test_instruction_envelope.py]] - code - gateway/tests/test_instruction_envelope.py
 - [[test_lab_search_queries_fixed_endpoint_and_trims()]] - code - gateway/tests/test_edge_facades.py
+- [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - code - gateway/tests/test_edge_facades.py
 - [[test_pke_status_freshness_is_none_without_dated_episodes()]] - code - gateway/tests/test_edge_facades.py
 - [[test_pke_status_reports_broken_feed_without_raising()]] - code - gateway/tests/test_edge_facades.py
 - [[test_pke_status_reports_freshness_the_descriptor_promises()]] - code - gateway/tests/test_edge_facades.py
 - [[test_pke_status_summary_and_per_feed()]] - code - gateway/tests/test_edge_facades.py
 - [[test_searxng_proxy_direct_only_for_internal_container_names()]] - code - gateway/tests/test_edge_facades.py
+- [[test_shellish_input_never_executes()]] - code - gateway/tests/test_edge_fuzz.py
 - [[test_signature_verifies_and_detects_tampering()]] - code - gateway/tests/test_untrusted_envelope.py
 - [[test_source_is_sanitised()]] - code - gateway/tests/test_untrusted_envelope.py
 - [[test_untrusted_envelope.py]] - code - gateway/tests/test_untrusted_envelope.py
@@ -138,20 +145,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_Community 148]]
+- 37 edges to [[_COMMUNITY_Community 148]]
+- 24 edges to [[_COMMUNITY_Community 67]]
 - 23 edges to [[_COMMUNITY_Community 149]]
-- 14 edges to [[_COMMUNITY_Community 67]]
+- 6 edges to [[_COMMUNITY_Community 792]]
 - 5 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 792]]
-- 2 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
 - [[EnvelopeSigner_1]] - degree 78, connects to 6 communities
 - [[ObsidianVault]] - degree 53, connects to 3 communities
 - [[facades.py]] - degree 21, connects to 2 communities
+- [[LabSearch]] - degree 15, connects to 2 communities
 - [[unwrap_untrusted()]] - degree 11, connects to 2 communities
-- [[._walk()]] - degree 7, connects to 2 communities

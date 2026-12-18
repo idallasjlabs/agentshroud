@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 48
 ---
 
 # Community 358
 
-**Members:** 26 nodes
+**Members:** 48 nodes
 
 ## Members
 - [[.__init__()_64]] - code - gateway/runtime/docker_engine.py
@@ -25,15 +25,37 @@ members: 26
 - [[.push()_1]] - code - gateway/runtime/docker_engine.py
 - [[.rm()_1]] - code - gateway/runtime/docker_engine.py
 - [[.run()_7]] - code - gateway/runtime/docker_engine.py
+- [[.setup_method()_23]] - code - gateway/tests/test_runtime_engines.py
 - [[.stop()_6]] - code - gateway/runtime/docker_engine.py
+- [[.test_build()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_build_with_args()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_compose_down()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_compose_up()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_exec()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_health_check_fail()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_health_check_ok()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_inspect()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_logs()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_network_create()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_network_create_internal()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_pause_unpause()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_ps()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_ps_empty()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_pull()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_push()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_rm()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_rm_force()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_run_basic()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_run_with_options()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_stop()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_volume_create()]] - code - gateway/tests/test_runtime_engines.py
 - [[.unpause()_1]] - code - gateway/runtime/docker_engine.py
 - [[.volume_create()_1]] - code - gateway/runtime/docker_engine.py
 - [[.volume_rm()_1]] - code - gateway/runtime/docker_engine.py
-- [[Any_36]] - code - gateway/runtime/docker_engine.py
 - [[Container engine backed by the Docker CLI.]] - rationale - gateway/runtime/docker_engine.py
 - [[ContainerEngine_1]] - code
-- [[ContainerInfo_1]] - code - gateway/runtime/docker_engine.py
 - [[DockerEngine]] - code - gateway/runtime/docker_engine.py
+- [[TestDockerEngine]] - code - gateway/tests/test_runtime_engines.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,22 +65,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 5 edges to [[_COMMUNITY_Community 1550]]
-- 3 edges to [[_COMMUNITY_Community 254]]
-- 2 edges to [[_COMMUNITY_Community 1685]]
-- 2 edges to [[_COMMUNITY_Community 191]]
-- 2 edges to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 372]]
-- 1 edge to [[_COMMUNITY_Community 1709]]
-- 1 edge to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 279]]
-- 1 edge to [[_COMMUNITY_Community 2010]]
-- 1 edge to [[_COMMUNITY_Community 969]]
-- 1 edge to [[_COMMUNITY_Community 1186]]
+- 12 edges to [[_COMMUNITY_Community 191]]
+- 11 edges to [[_COMMUNITY_Community 106]]
+- 4 edges to [[_COMMUNITY_Community 279]]
 
 ## Top bridge nodes
-- [[DockerEngine]] - degree 43, connects to 12 communities
+- [[DockerEngine]] - degree 43, connects to 3 communities
+- [[TestDockerEngine]] - degree 29, connects to 2 communities
 - [[ContainerEngine_1]] - degree 3, connects to 2 communities
-- [[ContainerInfo_1]] - degree 3, connects to 2 communities
-- [[Any_36]] - degree 3, connects to 2 communities
+- [[.inspect()_1]] - degree 3, connects to 1 community
+- [[.ps()_1]] - degree 2, connects to 1 community

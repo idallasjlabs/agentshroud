@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "rationale"
-community: "Community 544"
+community: "Community 792"
 location: "L421"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/Community_792
 ---
 
 # ASGI guard in front of the SDK: route allowlist, size cap, no JSON-RPC batches.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[EdgeGuard]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_544
+#graphify/rationale #graphify/EXTRACTED #community/Community_792

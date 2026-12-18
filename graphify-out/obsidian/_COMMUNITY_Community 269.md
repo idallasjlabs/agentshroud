@@ -1,13 +1,14 @@
 ---
 type: community
-members: 77
+members: 76
 ---
 
 # Community 269
 
-**Members:** 77 nodes
+**Members:** 76 nodes
 
 ## Members
+- [[.__init__()_77]] - code - gateway/security/citation_verifier.py
 - [[.__init__()_103]] - code - gateway/security/intel_report.py
 - [[._compute_content_hash()]] - code - gateway/security/intel_report.py
 - [[._load_latest_file()]] - code - gateway/security/intel_report.py
@@ -63,14 +64,12 @@ members: 77
 - [[Derive content_hash from the canonical content fields.          Only computed wh]] - rationale - gateway/security/intel_report.py
 - [[Fetcher]] - code - gateway/security/citation_verifier.py
 - [[If the previous report file is corrupt, save must not raise.]] - rationale - gateway/tests/test_intel_pipeline.py
-- [[IntelReportStore]] - code - gateway/security/intel_report.py
 - [[IntelReportStore_1]] - code - gateway/tests/test_intel_pipeline.py
 - [[Load all reports in chronological order (oldest first).]] - rationale - gateway/security/intel_report.py
 - [[Load the most recently saved report.          Args             verify If True,]] - rationale - gateway/security/intel_report.py
 - [[Path_16]] - code - gateway/security/intel_report.py
 - [[Path_35]] - code - gateway/tests/test_intel_pipeline.py
 - [[Persist report to the store, linking it to the previous report.          Sets]] - rationale - gateway/security/intel_report.py
-- [[Persistent store for competitive intelligence reports.      Each report is saved]] - rationale - gateway/security/intel_report.py
 - [[Raised when a loaded report fails its hash integrity check.]] - rationale - gateway/security/intel_report.py
 - [[ReportIntegrityError]] - code - gateway/security/intel_report.py
 - [[Return True iff the stored content_hash matches recomputation.]] - rationale - gateway/security/intel_report.py
@@ -94,17 +93,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 135]]
-- 10 edges to [[_COMMUNITY_Community 87]]
-- 7 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 1996]]
+- 32 edges to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 489]]
 - 2 edges to [[_COMMUNITY_Community 5]]
 - 1 edge to [[_COMMUNITY_Community 148]]
 
 ## Top bridge nodes
-- [[IntelReportStore]] - degree 37, connects to 4 communities
 - [[CompetitiveIntelReport_1]] - degree 34, connects to 3 communities
 - [[CompetitorEntry_1]] - degree 22, connects to 3 communities
 - [[Citation_1]] - degree 11, connects to 3 communities
 - [[citation_verifier.py]] - degree 10, connects to 3 communities
+- [[TestIntelReportStore]] - degree 23, connects to 1 community

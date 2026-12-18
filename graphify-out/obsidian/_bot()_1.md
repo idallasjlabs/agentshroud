@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_openclaw_chat_api.py"
 type: "code"
-community: "Community 2"
+community: "Community 26"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_26
 ---
 
 # _bot()
@@ -18,4 +18,4 @@ tags:
 - [[test_register_bots_default_secret_name_unchanged()]] - `calls` [EXTRACTED]
 - [[test_register_bots_reads_named_secret()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -52,7 +52,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 147]]
+- 8 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
 - [[TestCheckCommandExecution]] - degree 9, connects to 1 community

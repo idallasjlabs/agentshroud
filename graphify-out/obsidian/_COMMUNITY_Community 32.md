@@ -98,17 +98,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 37 edges to [[_COMMUNITY_Community 68]]
-- 10 edges to [[_COMMUNITY_Community 24]]
+- 27 edges to [[_COMMUNITY_Community 68]]
+- 21 edges to [[_COMMUNITY_Community 24]]
 - 10 edges to [[_COMMUNITY_Community 930]]
 - 6 edges to [[_COMMUNITY_Community 1323]]
-- 2 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[HTTPConnectProxy]] - degree 87, connects to 7 communities
-- [[test_http_proxy_coverage.py]] - degree 51, connects to 3 communities
-- [[HTTPConnectProxy_1]] - degree 36, connects to 3 communities
-- [[_MockWriter_1]] - degree 36, connects to 2 communities
-- [[StreamReader_3]] - degree 15, connects to 2 communities
+- [[HTTPConnectProxy]] - degree 87, connects to 5 communities
+- [[test_http_proxy_coverage.py]] - degree 51, connects to 2 communities
+- [[HTTPConnectProxy_1]] - degree 36, connects to 2 communities
+- [[_MockWriter_1]] - degree 36, connects to 1 community
+- [[StreamReader_3]] - degree 15, connects to 1 community

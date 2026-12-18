@@ -1,30 +1,21 @@
 ---
 type: community
-members: 17
+members: 8
 ---
 
 # Community 1095
 
-**Members:** 17 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AuthRequired_2]] - code - gateway/ingest_api/routes/dashboard.py
-- [[JSON stats for dashboard]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Load contributor logs from multiple directories with de-dup by filename.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Path_4]] - code - gateway/ingest_api/routes/dashboard.py
-- [[Request_4]] - code - gateway/ingest_api/routes/dashboard.py
-- [[Resolve contributor log directories (ordered, de-duplicated).]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Return a short-lived WS-only auth token for cookie-authenticated sessions.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Return collaborator data from the shared bot workspace volume.      Reads COLLAB]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Serve the dashboard HTML (requires auth via query param or cookie)      On first]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[_load_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_parse_collaborator_log_dirs()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[dashboard_stats()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[dashboard_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[get_collaborators()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[serve_dashboard()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[test_load_contributor_logs_reads_multiple_dirs_and_dedupes()]] - code - gateway/tests/test_dashboard.py
-- [[test_parse_collaborator_log_dirs_dedupes_and_preserves_order()]] - code - gateway/tests/test_dashboard.py
+- [[.test_clean_content_no_injection()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_data_exfil_instruction_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ignore_instructions_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_adds_security_headers()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_role_override_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_system_delimiter_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_tool_invocation_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[TestPromptInjectionDetection]] - code - gateway/tests/test_web_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,14 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 848]]
-- 1 edge to [[_COMMUNITY_Community 830]]
-- 1 edge to [[_COMMUNITY_Community 2043]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 
 ## Top bridge nodes
-- [[get_collaborators()]] - degree 9, connects to 3 communities
-- [[_parse_collaborator_log_dirs()]] - degree 8, connects to 2 communities
-- [[_load_contributor_logs()]] - degree 8, connects to 2 communities
-- [[dashboard_ws_token()]] - degree 4, connects to 2 communities
-- [[Request_4]] - degree 5, connects to 1 community
+- [[TestPromptInjectionDetection]] - degree 14, connects to 2 communities

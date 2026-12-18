@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "Community 299"
+community: "Community 33"
 location: "L761"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_33
 ---
 
 # Process a tool result coming back (for cases where execution happens externally)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.process_tool_result()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_299
+#graphify/rationale #graphify/EXTRACTED #community/Community_33

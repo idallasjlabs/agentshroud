@@ -1,40 +1,32 @@
 ---
 type: community
-members: 27
+members: 19
 ---
 
 # Community 354
 
-**Members:** 27 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[._patch_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_clean_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_clean_when_installed_not_running()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_critical_on_critical_findings()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_not_run_when_no_alert_dir()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_not_run_when_no_report()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_overall_clean_when_all_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_overall_critical_when_any_critical()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_overall_not_configured_when_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_overall_warning_when_high_only()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_summary_for_empty_dir()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_scanners_dict_has_all_tools()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_timestamp_present()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_totals_sum_across_scanners()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_warning_on_failures()]] - code - gateway/tests/test_scanner_integration.py
-- [[Aggregate results from all security scanners into a unified dict.      Returns]] - rationale - gateway/security/scanner_integration.py
-- [[Any_64]] - code - gateway/security/scanner_integration.py
-- [[Return Fluent Bit log collector status.      Fluent Bit is a log shipper, not a]] - rationale - gateway/security/scanner_integration.py
-- [[Return latest OpenSCAP compliance summary from saved reports.]] - rationale - gateway/security/scanner_integration.py
-- [[Return latest Wazuh alert summary from the shared alert volume.      wazuh-agent]] - rationale - gateway/security/scanner_integration.py
-- [[TestAggregateResults]] - code - gateway/tests/test_scanner_integration.py
-- [[TestGetOpenscapSummary]] - code - gateway/tests/test_scanner_integration.py
-- [[TestGetWazuhSummary]] - code - gateway/tests/test_scanner_integration.py
-- [[aggregate_results()]] - code - gateway/security/scanner_integration.py
-- [[get_fluent_bit_summary()]] - code - gateway/security/scanner_integration.py
-- [[get_openscap_summary()]] - code - gateway/security/scanner_integration.py
-- [[get_wazuh_summary()]] - code - gateway/security/scanner_integration.py
+- [[.setup_method()_28]] - code - gateway/tests/test_security_hardening.py
+- [[.teardown_method()_6]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_allowed_basic()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_denied_high_trust()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_unknown_agent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_failure_decreases_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_trust()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_trust_unknown()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_history()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_agent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_idempotent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_score_never_negative()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_sqlite_persistence()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_success_increases_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_trust_escalation_attack()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_trust_level_progression()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_violation_large_decrease()]] - code - gateway/tests/test_security_hardening.py
+- [[TestTrustManager]] - code - gateway/tests/test_security_hardening.py
+- [[Verify you can't jump from UNTRUSTED to FULL in one step.]] - rationale - gateway/tests/test_security_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,20 +36,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 233]]
-- 10 edges to [[_COMMUNITY_Community 1097]]
-- 5 edges to [[_COMMUNITY_Community 490]]
-- 4 edges to [[_COMMUNITY_Community 684]]
-- 4 edges to [[_COMMUNITY_Community 272]]
-- 3 edges to [[_COMMUNITY_Community 176]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 155]]
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 11 edges to [[_COMMUNITY_Community 278]]
+- 5 edges to [[_COMMUNITY_Community 367]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 308]]
+- 1 edge to [[_COMMUNITY_Community 586]]
 
 ## Top bridge nodes
-- [[Any_64]] - degree 22, connects to 8 communities
-- [[aggregate_results()]] - degree 19, connects to 7 communities
-- [[get_wazuh_summary()]] - degree 14, connects to 5 communities
-- [[get_openscap_summary()]] - degree 11, connects to 4 communities
-- [[._patch_all_not_run()]] - degree 10, connects to 1 community
+- [[TestTrustManager]] - degree 35, connects to 6 communities
+- [[.test_trust_escalation_attack()]] - degree 4, connects to 2 communities
+- [[.test_trust_level_progression()]] - degree 3, connects to 2 communities
+- [[.setup_method()_28]] - degree 2, connects to 1 community
+- [[.test_sqlite_persistence()]] - degree 2, connects to 1 community

@@ -1,23 +1,39 @@
 ---
 type: community
-members: 10
+members: 26
 ---
 
 # Community 212
 
-**Members:** 10 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[._make_handler()]] - code - gateway/tests/test_soc_websocket.py
-- [[._matches()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_multi_subscription()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_no_subscription_accepts_log_event()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_no_subscription_accepts_security_event()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_subscription_filters_correctly()]] - code - gateway/tests/test_soc_websocket.py
-- [[Replicate the filter logic from _event_fan_out.]] - rationale - gateway/tests/test_soc_websocket.py
-- [[SOCWebSocketHandler_2]] - code - gateway/tests/test_soc_websocket.py
-- [[Test event filtering via the subscriptions set (mirrors _event_fan_out logic).]] - rationale - gateway/tests/test_soc_websocket.py
-- [[TestSubscriptionFilter]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_basic_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_custom_config()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_default_config()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_default_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_denied_request_creation()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_basic()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_with_security_concerns()]] - code - gateway/tests/test_approval_hardening.py
+- [[DeceptionDetection]] - code - gateway/security/approval_hardening.py
+- [[DeniedRequest]] - code - gateway/security/approval_hardening.py
+- [[Record of a denied approval request.]] - rationale - gateway/security/approval_hardening.py
+- [[Result of deception detection analysis.]] - rationale - gateway/security/approval_hardening.py
+- [[Test DeceptionDetection dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test DeniedRequest dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test approval hardening configuration.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test basic detection result creation.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test basic hardened message formatting.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test custom configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test default configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test denied request creation.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection with default values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test hardened message formatting with security concerns.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[TestApprovalHardeningConfig]] - code - gateway/tests/test_approval_hardening.py
+- [[TestDeceptionDetection]] - code - gateway/tests/test_approval_hardening.py
+- [[TestDeniedRequest]] - code - gateway/tests/test_approval_hardening.py
+- [[approval_hardening.py]] - code - gateway/security/approval_hardening.py
+- [[test_approval_hardening.py]] - code - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 9]]
+- 12 edges to [[_COMMUNITY_Community 109]]
+- 6 edges to [[_COMMUNITY_Community 243]]
+- 5 edges to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 1686]]
+- 1 edge to [[_COMMUNITY_Community 1661]]
 
 ## Top bridge nodes
-- [[TestSubscriptionFilter]] - degree 9, connects to 1 community
-- [[._matches()]] - degree 8, connects to 1 community
-- [[SOCWebSocketHandler_2]] - degree 4, connects to 1 community
+- [[DeceptionDetection]] - degree 18, connects to 3 communities
+- [[DeniedRequest]] - degree 9, connects to 2 communities
+- [[test_approval_hardening.py]] - degree 8, connects to 2 communities
+- [[TestApprovalHardeningConfig]] - degree 8, connects to 1 community
+- [[TestDeceptionDetection]] - degree 8, connects to 1 community

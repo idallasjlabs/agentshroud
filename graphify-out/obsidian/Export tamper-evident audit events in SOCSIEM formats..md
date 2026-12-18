@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 1007"
+community: "Community 436"
 location: "L2523"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1007
+  - community/Community_436
 ---
 
 # Export tamper-evident audit events in SOC/SIEM formats.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[soc_export()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1007
+#graphify/rationale #graphify/EXTRACTED #community/Community_436

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ws_e_rt2_inbound_encoding.py"
 type: "rationale"
-community: "Community 54"
+community: "Community 149"
 location: "L278"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_149
 ---
 
 # hex-encoded lower-ranked injection is caught by the full ruleset.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_54
+#graphify/rationale #graphify/EXTRACTED #community/Community_149

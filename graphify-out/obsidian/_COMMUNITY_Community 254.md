@@ -1,42 +1,35 @@
 ---
 type: community
-members: 29
+members: 22
 ---
 
 # Community 254
 
-**Members:** 29 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[.client()_4]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_dashboard_page()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_get_features_apple()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_get_features_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_get_features_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_missing_features()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_security_options_apple()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_security_options_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_security_options_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_security_options_unknown()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_warn_missing()]] - code - gateway/tests/test_runtime_engines.py
-- [[A security feature with runtime support info.]] - rationale - gateway/runtime/security.py
-- [[Aggregate security report.]] - rationale - gateway/web/api.py
-- [[Return features NOT available for a given runtime.]] - rationale - gateway/runtime/security.py
-- [[Return features available for a given runtime.]] - rationale - gateway/runtime/security.py
-- [[Return recommended security CLI options for a runtime.]] - rationale - gateway/runtime/security.py
-- [[Return warning messages for missing security features.]] - rationale - gateway/runtime/security.py
-- [[SecurityFeature]] - code - gateway/runtime/security.py
-- [[TestManagementPage]] - code - gateway/tests/test_runtime_engines.py
-- [[TestSecurityFeatures]] - code - gateway/tests/test_runtime_engines.py
-- [[Validate runtime name to prevent attribute access injection.]] - rationale - gateway/runtime/security.py
-- [[_validate_runtime()]] - code - gateway/runtime/security.py
-- [[get_features_for_runtime()]] - code - gateway/runtime/security.py
-- [[get_missing_features()]] - code - gateway/runtime/security.py
-- [[get_security_options()]] - code - gateway/runtime/security.py
-- [[security.py]] - code - gateway/runtime/security.py
-- [[security_report()]] - code - gateway/web/api.py
-- [[test_runtime_engines.py]] - code - gateway/tests/test_runtime_engines.py
-- [[warn_missing_features()]] - code - gateway/runtime/security.py
+- [[.test_clean_when_installed_but_no_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_not_run_when_no_report_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_generate_summary_output()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_latest_sbom()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_none_for_empty_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_none_when_no_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_two_when_sbom_present()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_zero_when_empty_sbom_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_zero_when_no_sbom_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[Return True if the most recent report file was written within max_age_hours.]] - rationale - gateway/security/scanner_integration.py
+- [[Return latest Trivy scan summary from saved reports.      When Trivy is installe]] - rationale - gateway/security/scanner_integration.py
+- [[Return the latest SBOM (Software Bill of Materials) as parsed JSON.]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 29 AI Model & Supply Chain Integrity (0-5). MITRE ATLAS, OWASP LLM]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 3 Supply Chain (0-5).      0=no SBOM, 2=SBOM exists, 3=SBOM has pa]] - rationale - gateway/security/scanner_integration.py
+- [[TestGetSbom]] - code - gateway/tests/test_scanner_integration.py
+- [[TestGetTrivySummary]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreSupplyChain]] - code - gateway/tests/test_scanner_integration.py
+- [[_is_fresh()]] - code - gateway/security/scanner_integration.py
+- [[_score_ai_model_supply_chain()]] - code - gateway/security/scanner_integration.py
+- [[_score_supply_chain()]] - code - gateway/security/scanner_integration.py
+- [[get_sbom()]] - code - gateway/security/scanner_integration.py
+- [[get_trivy_summary()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,24 +39,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 279]]
-- 6 edges to [[_COMMUNITY_Community 248]]
-- 5 edges to [[_COMMUNITY_Community 1550]]
-- 4 edges to [[_COMMUNITY_Community 191]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 372]]
-- 3 edges to [[_COMMUNITY_Community 358]]
-- 2 edges to [[_COMMUNITY_Community 1685]]
-- 2 edges to [[_COMMUNITY_Community 969]]
-- 1 edge to [[_COMMUNITY_Community 1709]]
-- 1 edge to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 2010]]
-- 1 edge to [[_COMMUNITY_Community 1186]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
+- 11 edges to [[_COMMUNITY_Community 233]]
+- 10 edges to [[_COMMUNITY_Community 1097]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 490]]
+- 2 edges to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 684]]
+- 1 edge to [[_COMMUNITY_Community 272]]
 
 ## Top bridge nodes
-- [[test_runtime_engines.py]] - degree 29, connects to 13 communities
-- [[TestSecurityFeatures]] - degree 16, connects to 6 communities
-- [[TestManagementPage]] - degree 8, connects to 5 communities
-- [[security.py]] - degree 9, connects to 2 communities
-- [[warn_missing_features()]] - degree 9, connects to 2 communities
+- [[get_trivy_summary()]] - degree 16, connects to 6 communities
+- [[get_sbom()]] - degree 9, connects to 3 communities
+- [[_is_fresh()]] - degree 8, connects to 3 communities
+- [[_score_supply_chain()]] - degree 9, connects to 2 communities
+- [[_score_ai_model_supply_chain()]] - degree 6, connects to 1 community

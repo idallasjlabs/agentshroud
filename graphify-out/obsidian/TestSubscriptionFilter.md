@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_websocket.py"
 type: "code"
-community: "Community 212"
+community: "Community 71"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/Community_71
 ---
 
 # TestSubscriptionFilter
@@ -22,4 +22,4 @@ tags:
 - [[Test event filtering via the subscriptions set (mirrors _event_fan_out logic).]] - `rationale_for` [EXTRACTED]
 - [[test_soc_websocket.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/Community_71

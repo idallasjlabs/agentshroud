@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "Community 243"
+community: "Community 42"
 location: "L157"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_243
+  - community/Community_42
 ---
 
 # TestPerAgentPolicy
@@ -22,4 +22,4 @@ tags:
 - [[Per-agent policies override the default.]] - `rationale_for` [EXTRACTED]
 - [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_243
+#graphify/code #graphify/INFERRED #community/Community_42

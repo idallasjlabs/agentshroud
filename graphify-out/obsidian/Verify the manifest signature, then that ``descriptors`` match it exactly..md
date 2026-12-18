@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "rationale"
-community: "Community 398"
+community: "Community 544"
 location: "L334"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_398
+  - community/Community_544
 ---
 
 # Verify the manifest signature, then that ``descriptors`` match it exactly.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[verify_descriptors()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_398
+#graphify/rationale #graphify/EXTRACTED #community/Community_544

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "Community 390"
+community: "Community 802"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_390
+  - community/Community_802
 ---
 
 # SystemPromptFingerprint
@@ -26,4 +26,4 @@ tags:
 - [[prompt_guard.py]] - `contains` [EXTRACTED]
 - [[test_prompt_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_390
+#graphify/code #graphify/INFERRED #community/Community_802

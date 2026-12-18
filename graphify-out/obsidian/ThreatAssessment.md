@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "Community 220"
+community: "Community 278"
 location: "L36"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_220
+  - community/Community_278
 ---
 
 # ThreatAssessment
@@ -35,4 +35,4 @@ tags:
 - [[browser_security.py]] - `contains` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_220
+#graphify/code #graphify/INFERRED #community/Community_278

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 627"
+community: "Community 706"
 location: "L8644"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_627
+  - community/Community_706
 ---
 
 # TestFileDownload
@@ -25,4 +25,4 @@ tags:
 - [[Tests for _forward_file_download() and proxy_request() binary path.      Regress]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_627
+#graphify/code #graphify/EXTRACTED #community/Community_706

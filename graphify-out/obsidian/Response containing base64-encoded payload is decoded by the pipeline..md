@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "rationale"
-community: "Community 54"
+community: "Community 149"
 location: "L237"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_149
 ---
 
 # Response containing base64-encoded payload is decoded by the pipeline.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_base64_content_decoded()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_54
+#graphify/rationale #graphify/EXTRACTED #community/Community_149

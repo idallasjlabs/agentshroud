@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "Community 392"
+community: "Community 67"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_392
+  - community/Community_67
 ---
 
 # Return the most recent audit entries (alias for query_events with limit).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_recent_entries()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_392
+#graphify/rationale #graphify/EXTRACTED #community/Community_67

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 71
+members: 65
 ---
 
 # Community 61
 
-**Members:** 71 nodes
+**Members:** 65 nodes
 
 ## Members
 - [[.__init__()_28]] - code - gateway/ingest_api/auth.py
@@ -61,24 +61,18 @@ members: 71
 - [[TestIsGroupMessage]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[Unit tests for TelegramAPIProxy._is_group_message().]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Unit tests for command token normalization used by local inbound handlers.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Verify authentication doesn't leak timing information]] - rationale - gateway/tests/test_security.py
-- [[Verify token comparison is constant-time]] - rationale - gateway/tests/test_security.py
-- [[Verify token using constant-time comparison      Uses hmac.compare_digest to pre]] - rationale - gateway/ingest_api/auth.py
 - [[test_auth.py]] - code - gateway/tests/test_auth.py
 - [[test_auth_dependency_invalid_scheme()]] - code - gateway/tests/test_auth.py
 - [[test_auth_dependency_invalid_token()]] - code - gateway/tests/test_auth.py
 - [[test_auth_dependency_missing_header()]] - code - gateway/tests/test_auth.py
 - [[test_auth_dependency_valid_token()]] - code - gateway/tests/test_auth.py
-- [[test_constant_time_comparison()]] - code - gateway/tests/test_security.py
 - [[test_rate_limiter_allows_requests()]] - code - gateway/tests/test_auth.py
 - [[test_rate_limiter_blocks_excess_requests()]] - code - gateway/tests/test_auth.py
 - [[test_rate_limiter_separate_clients()]] - code - gateway/tests/test_auth.py
 - [[test_rate_limiter_window_cleanup()]] - code - gateway/tests/test_auth.py
-- [[test_timing_attack_resistance()]] - code - gateway/tests/test_security.py
 - [[test_verify_token_constant_time()]] - code - gateway/tests/test_auth.py
 - [[test_verify_token_invalid()]] - code - gateway/tests/test_auth.py
 - [[test_verify_token_valid()]] - code - gateway/tests/test_auth.py
-- [[verify_token()]] - code - gateway/ingest_api/auth.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -90,28 +84,26 @@ SORT file.name ASC
 ## Connections to other communities
 - 37 edges to [[_COMMUNITY_Community 4]]
 - 15 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 123]]
-- 4 edges to [[_COMMUNITY_Community 81]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 1996]]
 - 3 edges to [[_COMMUNITY_Community 626]]
-- 3 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 123]]
 - 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 627]]
-- 1 edge to [[_COMMUNITY_Community 131]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 1335]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 1031]]
+- 1 edge to [[_COMMUNITY_Community 706]]
+- 1 edge to [[_COMMUNITY_Community 627]]
 - 1 edge to [[_COMMUNITY_Community 1251]]
 - 1 edge to [[_COMMUNITY_Community 1093]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[RateLimiter]] - degree 47, connects to 17 communities
-- [[verify_token()]] - degree 11, connects to 4 communities
+- [[RateLimiter]] - degree 47, connects to 16 communities
 - [[TestCommandTokenNormalization]] - degree 15, connects to 3 communities
 - [[TestIsGroupMessage]] - degree 10, connects to 3 communities
 - [[TestCollaboratorRateLimitRecovery]] - degree 7, connects to 3 communities
+- [[test_auth.py]] - degree 14, connects to 2 communities

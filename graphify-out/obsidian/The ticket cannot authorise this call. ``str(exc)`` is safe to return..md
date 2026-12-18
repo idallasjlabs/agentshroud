@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "rationale"
-community: "Community 1239"
+community: "Community 148"
 location: "L59"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/Community_148
 ---
 
 # The ticket cannot authorise this call. ``str(exc)`` is safe to return.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ApprovalDenied]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1239
+#graphify/rationale #graphify/EXTRACTED #community/Community_148

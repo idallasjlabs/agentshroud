@@ -1,33 +1,27 @@
 ---
 type: community
-members: 20
+members: 14
 ---
 
 # Community 510
 
-**Members:** 20 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[._parse_cef_for_verification()]] - code - gateway/security/audit_export.py
-- [[.test_export_cef()]] - code - gateway/tests/test_audit_export.py
-- [[.test_export_filtering()]] - code - gateway/tests/test_audit_export.py
-- [[.test_export_json()]] - code - gateway/tests/test_audit_export.py
-- [[.test_export_json_ld()]] - code - gateway/tests/test_audit_export.py
-- [[.test_tamper_detection()]] - code - gateway/tests/test_audit_export.py
-- [[.test_verify_export_integrity()]] - code - gateway/tests/test_audit_export.py
-- [[.verify_export_integrity()]] - code - gateway/security/audit_export.py
-- [[AuditExporter]] - code - gateway/security/audit_export.py
-- [[Exports audit events in various compliance formats.]] - rationale - gateway/security/audit_export.py
-- [[Parse CEF lines and extract entryHashpreviousHash for chain verification.]] - rationale - gateway/security/audit_export.py
-- [[Test AuditExporter functionality.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test CEF export format.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test JSON export format.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test JSON-LD export format.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test export integrity verification.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test export with filters.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test tamper detection in exports.]] - rationale - gateway/tests/test_audit_export.py
-- [[TestAuditExporter]] - code - gateway/tests/test_audit_export.py
-- [[Verify the integrity of an exported audit log.          Args             export]] - rationale - gateway/security/audit_export.py
+- [[.test_benign_text_low_score()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_clear_injection_high_score()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_cyrillic_homoglyph()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_empty_text()_1]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_encoding_evasion()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_exfiltration_attempt()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_long_benign_text()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_model_not_loaded_by_default()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_multi_signal_increases_confidence()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_roleplay_attack()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_separator_injection()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_unicode_anomaly()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[Test the heuristic injection classifier.]] - rationale - gateway/tests/test_heuristic_classifier.py
+- [[TestHeuristicClassifier]] - code - gateway/tests/test_heuristic_classifier.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 459]]
-- 4 edges to [[_COMMUNITY_Community 1007]]
-- 4 edges to [[_COMMUNITY_Community 392]]
-- 3 edges to [[_COMMUNITY_Community 436]]
-- 3 edges to [[_COMMUNITY_Community 1242]]
-- 1 edge to [[_COMMUNITY_Community 981]]
-- 1 edge to [[_COMMUNITY_Community 986]]
-- 1 edge to [[_COMMUNITY_Community 1083]]
+- 5 edges to [[_COMMUNITY_Community 434]]
 
 ## Top bridge nodes
-- [[AuditExporter]] - degree 35, connects to 9 communities
-- [[TestAuditExporter]] - degree 14, connects to 4 communities
-- [[.verify_export_integrity()]] - degree 4, connects to 1 community
+- [[TestHeuristicClassifier]] - degree 18, connects to 1 community

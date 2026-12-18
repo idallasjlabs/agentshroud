@@ -52,7 +52,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
 - [[plan_remediation()]] - degree 19, connects to 1 community

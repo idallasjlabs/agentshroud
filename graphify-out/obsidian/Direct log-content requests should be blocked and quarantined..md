@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 2079"
+community: "Community 4"
 location: "L3602"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2079
+  - community/Community_4
 ---
 
 # Direct log-content requests should be blocked and quarantined.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_log_access_request_is_blocked_and_quarantined()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2079
+#graphify/rationale #graphify/EXTRACTED #community/Community_4

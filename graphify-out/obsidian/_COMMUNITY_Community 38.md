@@ -1,11 +1,11 @@
 ---
 type: community
-members: 73
+members: 67
 ---
 
 # Community 38
 
-**Members:** 73 nodes
+**Members:** 67 nodes
 
 ## Members
 - [[..' escaping the allowed root is rejected — never reaches proxy.write_file().]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
@@ -29,8 +29,6 @@ members: 73
 - [[.test_relative_path_resolved_under_root_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_root_itself_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_semicolon_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_ssh_command_uses_strict_checking()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_strict_host_key_checking_in_source()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_unknown_host_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_whitespace_only_path_rejected_at_proxy_layer()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_write_file_absolute_path_outside_root_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
@@ -62,13 +60,10 @@ members: 73
 - [[Direct unit coverage of validate_write_file()'s own empty-path guard         (th]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[If the remote script exits 0 but its stdout isn't a parseable         integer, b]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[SSH command proxy with validation and audit support]] - rationale - gateway/ssh_proxy/proxy.py
-- [[SSH execute builds command with StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
 - [[SSHConfig_1]] - code - gateway/ssh_proxy/proxy.py
 - [[SSHProxy]] - code - gateway/ssh_proxy/proxy.py
-- [[Source code uses StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
 - [[TestSSHProxyValidateWriteFile]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[TestSSHProxyWriteFileTransport]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[TestSSHStrictHostKeyChecking]] - code - gateway/tests/test_security_fixes.py
 - [[TestSSHValidateCwd]] - code - gateway/tests/test_ssh_endpoints.py
 - [[The remote command string must not vary with request content —         proving i]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Unit tests for SSHProxy.validate_cwd().]] - rationale - gateway/tests/test_ssh_endpoints.py
@@ -77,7 +72,6 @@ members: 73
 - [[Validate a command against allowdeny lists and injection patterns.          Ret]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Validate a remote working-directory path.  Must be absolute and shell-safe.]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Validate a structured sshwrite_file request (host, path, content).          Re]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Verify SSH proxy uses StrictHostKeyChecking=yes, not accept-new]] - rationale - gateway/tests/test_security_fixes.py
 - [[Write file content to a remote host via structured (non-shell-string) transport.]] - rationale - gateway/ssh_proxy/proxy.py
 - [[_b64()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[ssh binary missing  spawn failure surfaces as exit_code=-1 with         the OSE]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
@@ -90,17 +84,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 58 edges to [[_COMMUNITY_Community 19]]
-- 20 edges to [[_COMMUNITY_Community 141]]
-- 10 edges to [[_COMMUNITY_Community 60]]
-- 6 edges to [[_COMMUNITY_Community 54]]
+- 63 edges to [[_COMMUNITY_Community 19]]
+- 13 edges to [[_COMMUNITY_Community 141]]
+- 9 edges to [[_COMMUNITY_Community 60]]
+- 6 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 0]]
 - 3 edges to [[_COMMUNITY_Community 1239]]
-- 2 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
 - [[SSHProxy]] - degree 78, connects to 5 communities
+- [[TestSSHValidateCwd]] - degree 21, connects to 5 communities
 - [[TestSSHProxyValidateWriteFile]] - degree 28, connects to 4 communities
-- [[TestSSHValidateCwd]] - degree 21, connects to 4 communities
 - [[TestSSHProxyWriteFileTransport]] - degree 21, connects to 4 communities
-- [[TestSSHStrictHostKeyChecking]] - degree 7, connects to 3 communities
+- [[_b64()]] - degree 33, connects to 1 community

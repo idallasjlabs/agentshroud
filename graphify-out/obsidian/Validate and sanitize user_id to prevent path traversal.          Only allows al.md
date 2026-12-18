@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "Community 2009"
+community: "Community 11"
 location: "L244"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2009
+  - community/Community_11
 ---
 
 # Validate and sanitize user_id to prevent path traversal.          Only allows al
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._validate_user_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2009
+#graphify/rationale #graphify/EXTRACTED #community/Community_11

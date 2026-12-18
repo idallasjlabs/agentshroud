@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 969
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.effective_rootless()]] - code - gateway/runtime/config.py
-- [[.test_effective_rootless_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_effective_rootless_override()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_effective_rootless_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_from_dict()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_from_env_defaults()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_from_env_set()]] - code - gateway/tests/test_runtime_engines.py
-- [[Configuration for container runtime selection and behavior.      Loaded from env]] - rationale - gateway/runtime/config.py
-- [[Resolve rootless setting based on runtime.]] - rationale - gateway/runtime/config.py
-- [[RuntimeConfig]] - code - gateway/runtime/config.py
-- [[TestRuntimeConfig]] - code - gateway/tests/test_runtime_engines.py
-- [[config.py_1]] - code - gateway/runtime/config.py
+- [[.test_demotion_on_violations()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_failure_decreases_score()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_promotion_on_threshold()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_score_floor_at_zero()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_success_increases_score()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_violation_severe_penalty()]] - code - gateway/tests/test_trust_manager.py
+- [[Agent should be demoted on violations.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Agent should be promoted when score crosses threshold.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Score should not go below 0.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test earning and losing trust.]] - rationale - gateway/tests/test_trust_manager.py
+- [[TestTrustProgression]] - code - gateway/tests/test_trust_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 1662]]
-- 2 edges to [[_COMMUNITY_Community 254]]
-- 1 edge to [[_COMMUNITY_Community 372]]
-- 1 edge to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 358]]
-- 1 edge to [[_COMMUNITY_Community 1550]]
-- 1 edge to [[_COMMUNITY_Community 191]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[TestRuntimeConfig]] - degree 12, connects to 6 communities
-- [[RuntimeConfig]] - degree 10, connects to 3 communities
-- [[config.py_1]] - degree 2, connects to 1 community
+- [[TestTrustProgression]] - degree 11, connects to 2 communities

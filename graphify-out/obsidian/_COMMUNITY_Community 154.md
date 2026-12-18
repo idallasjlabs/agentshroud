@@ -55,9 +55,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 278]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 1335]]
+- 4 edges to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
 - [[_make_pipeline()_3]] - degree 6, connects to 2 communities

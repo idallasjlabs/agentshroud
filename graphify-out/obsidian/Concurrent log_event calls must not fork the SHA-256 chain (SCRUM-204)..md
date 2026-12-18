@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "Community 1242"
+community: "Community 436"
 location: "L408"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1242
+  - community/Community_436
 ---
 
 # Concurrent log_event calls must not fork the SHA-256 chain (SCRUM-204).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAuditStoreConcurrentAppend]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1242
+#graphify/rationale #graphify/EXTRACTED #community/Community_436

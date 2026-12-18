@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "Community 1239"
+community: "Community 148"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/Community_148
 ---
 
 # render_card()
@@ -20,4 +20,4 @@ tags:
 - [[approvals.py]] - `contains` [EXTRACTED]
 - [[test_edge_approvals.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1239
+#graphify/code #graphify/EXTRACTED #community/Community_148

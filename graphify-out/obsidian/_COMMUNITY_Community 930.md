@@ -31,11 +31,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 68]]
+- 6 edges to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[_DummyTargetWriter_1]] - degree 9, connects to 3 communities
-- [[_HeaderTimeoutReader]] - degree 8, connects to 3 communities
-- [[_CloseRaisesTargetWriter]] - degree 6, connects to 3 communities
+- [[_DummyTargetWriter_1]] - degree 9, connects to 2 communities
+- [[_HeaderTimeoutReader]] - degree 8, connects to 2 communities
+- [[_CloseRaisesTargetWriter]] - degree 6, connects to 2 communities
 - [[test_start_serves_and_stop_closes_loopback()]] - degree 8, connects to 1 community

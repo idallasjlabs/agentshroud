@@ -44,7 +44,7 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 1154]]
 - 3 edges to [[_COMMUNITY_Community 1317]]
 - 3 edges to [[_COMMUNITY_Community 189]]
-- 2 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
 - [[EgressTelegramNotifier]] - degree 24, connects to 4 communities

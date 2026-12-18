@@ -1,11 +1,11 @@
 ---
 type: community
-members: 39
+members: 38
 ---
 
 # Community 193
 
-**Members:** 39 nodes
+**Members:** 38 nodes
 
 ## Members
 - [[1. Security Module Analysis]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
@@ -44,7 +44,6 @@ members: 39
 - [[9.2 Threat Model Coverage]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[9.3 GONO-GO Decision]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[AgentShroud v0.7.0 - Blue Team Security Audit Report]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[Executive Summary_1]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[blue-team-audit-v0.7.0]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 
@@ -56,7 +55,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 225]]
+- 11 edges to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - degree 18, connects to 1 community
+- [[7. Recommendations by Severity]] - degree 6, connects to 1 community
+- [[2. Steve Hay Heat Map Assessment]] - degree 5, connects to 1 community
+- [[3. Critical Findings & Risks]] - degree 5, connects to 1 community
+- [[4. Configuration Security Assessment]] - degree 5, connects to 1 community
+- [[8. Red Team Readiness Assessment]] - degree 5, connects to 1 community

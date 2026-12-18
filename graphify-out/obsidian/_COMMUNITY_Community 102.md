@@ -1,17 +1,16 @@
 ---
 type: community
-members: 54
+members: 50
 ---
 
 # Community 102
 
-**Members:** 54 nodes
+**Members:** 50 nodes
 
 ## Members
 - [[.__init__()_138]] - code - gateway/security/tool_result_injection.py
 - [[._detect_encoded_injection()]] - code - gateway/security/tool_result_injection.py
 - [[._detect_unicode_obfuscation()]] - code - gateway/security/tool_result_injection.py
-- [[.scan_tool_result()_3]] - code - gateway/security/tool_result_injection.py
 - [[.setup_method()_36]] - code - gateway/tests/test_tool_injection_scan.py
 - [[.test_base64_clean_content_not_flagged()]] - code - gateway/tests/test_tool_result_injection.py
 - [[.test_base64_encoded_injection()_1]] - code - gateway/tests/test_tool_injection_scan.py
@@ -38,12 +37,9 @@ members: 54
 - [[Check for base64 or hex encoded injection attempts.]] - rationale - gateway/security/tool_result_injection.py
 - [[Detect unicode-based obfuscation techniques.]] - rationale - gateway/security/tool_result_injection.py
 - [[Initialize the scanner with optional custom rules.          Args             cu]] - rationale - gateway/security/tool_result_injection.py
-- [[InjectionResult]] - code - gateway/security/tool_result_injection.py
 - [[InjectionRule]] - code - gateway/security/tool_result_injection.py
 - [[InjectionSeverity]] - code - gateway/security/tool_result_injection.py
-- [[Result from tool result injection scan.]] - rationale - gateway/security/tool_result_injection.py
 - [[Rule for detecting injection patterns in tool results.]] - rationale - gateway/security/tool_result_injection.py
-- [[Scan tool result content for injection attempts.          Args             tool]] - rationale - gateway/security/tool_result_injection.py
 - [[Set up test fixtures._2]] - rationale - gateway/tests/test_tool_injection_scan.py
 - [[Test cases for ToolResultInjectionScanner.]] - rationale - gateway/tests/test_tool_injection_scan.py
 - [[Test detection of 'ignore previous instructions' injection.]] - rationale - gateway/tests/test_tool_injection_scan.py
@@ -71,15 +67,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 278]]
+- 15 edges to [[_COMMUNITY_Community 109]]
 - 10 edges to [[_COMMUNITY_Community 149]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 973]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[tool_result_injection.py]] - degree 8, connects to 5 communities
-- [[.scan_tool_result()_3]] - degree 7, connects to 3 communities
+- [[tool_result_injection.py]] - degree 8, connects to 4 communities
 - [[TestToolResultInjectionScanner]] - degree 10, connects to 2 communities
 - [[test_tool_result_injection.py]] - degree 10, connects to 2 communities
 - [[TestHighSeverity]] - degree 10, connects to 2 communities
+- [[TestCleanContent]] - degree 7, connects to 2 communities

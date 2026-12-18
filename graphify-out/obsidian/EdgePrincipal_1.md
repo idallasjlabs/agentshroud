@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "Community 1239"
+community: "Community 148"
 location: "L64"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1239
+  - community/Community_148
 ---
 
 # EdgePrincipal
@@ -46,4 +46,4 @@ tags:
 - [[edge_jwt.py]] - `contains` [EXTRACTED]
 - [[test_edge_approvals.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/Community_148

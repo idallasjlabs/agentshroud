@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 1306
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.load_all()]] - code - gateway/approval_queue/store.py
-- [[.load_pending()]] - code - gateway/approval_queue/store.py
-- [[.save()]] - code - gateway/approval_queue/store.py
-- [[ApprovalQueueItem_2]] - code - gateway/approval_queue/store.py
-- [[Insert or replace an approval item.]] - rationale - gateway/approval_queue/store.py
-- [[Load all items (for auditdebugging).]] - rationale - gateway/approval_queue/store.py
-- [[Load all pending (non-expired, non-decided) items.          Items whose expires_]] - rationale - gateway/approval_queue/store.py
+- [[._results()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_is_idempotent()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_never_touches_hermes()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_sets_status_and_layers()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_untargeted_id_unchanged()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestRewrite]] - code - gateway/tests/test_triage_cve_mitigations.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +23,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1239]]
+- 5 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 459]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[.save()]] - degree 3, connects to 1 community
-- [[.load_pending()]] - degree 3, connects to 1 community
-- [[.load_all()]] - degree 3, connects to 1 community
+- [[._results()]] - degree 8, connects to 2 communities
+- [[TestRewrite]] - degree 7, connects to 2 communities
+- [[.test_rewrite_sets_status_and_layers()]] - degree 3, connects to 1 community
+- [[.test_rewrite_is_idempotent()]] - degree 3, connects to 1 community
+- [[.test_rewrite_never_touches_hermes()]] - degree 3, connects to 1 community
