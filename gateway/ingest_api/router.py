@@ -27,6 +27,10 @@ from .models import AgentTarget, ForwardRequest
 logger = logging.getLogger("agentshroud.gateway.router")
 
 
+# Docker secrets mount; a module constant so tests can point it at a temp dir.
+_SECRETS_DIR = "/run/secrets"
+
+
 class RouterError(Exception):
     """Raised when no valid routing target found"""
 
@@ -86,9 +90,11 @@ class MultiAgentRouter:
             bots: Mapping of bot_id → BotConfig from GatewayConfig.bots.
         """
         for bot_id, bot in bots.items():
-            # Read bot-specific API key from Docker secret (e.g. hermes_api_key).
-            # The secret file name is <bot_id>_api_key; absent or empty → None.
-            secret_path = f"/run/secrets/{bot_id}_api_key"
+            # Read the bot's bearer token from a Docker secret: api_key_secret
+            # when set (validated to a bare secret name), else <bot_id>_api_key.
+            # Absent or empty → None.
+            secret_name = getattr(bot, "api_key_secret", None) or f"{bot_id}_api_key"
+            secret_path = os.path.join(_SECRETS_DIR, secret_name)
             api_key: str | None = None
             if os.path.isfile(secret_path):
                 with open(secret_path) as _f:
@@ -102,6 +108,7 @@ class MultiAgentRouter:
                 chat_path=bot.chat_path,
                 health_path=bot.health_path,
                 api_key=api_key,
+                chat_model=getattr(bot, "chat_model", None),
             )
             self.targets[bot_id] = target
             logger.info(
@@ -174,7 +181,11 @@ class MultiAgentRouter:
             # Use a fast model for gateway-routed chat (voice terminal).  Opus takes
             # 30-60 s which is unusable for voice; Haiku responds in 3-8 s.
             # GATEWAY_CHAT_MODEL overrides the default without a code change.
-            _chat_model = os.environ.get("GATEWAY_CHAT_MODEL", "claude-haiku-4-5-20251001")
+            # A target's own chat_model wins: OpenClaw reads "model" as an agent
+            # target ("openclaw/main"), not a provider model id.
+            _chat_model = target.chat_model or os.environ.get(
+                "GATEWAY_CHAT_MODEL", "claude-haiku-4-5-20251001"
+            )
             payload: dict[str, Any] = {
                 "model": _chat_model,
                 "messages": [

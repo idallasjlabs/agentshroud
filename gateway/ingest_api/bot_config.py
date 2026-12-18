@@ -12,8 +12,14 @@ ports, workspace paths, etc.) from this config rather than from hardcoded
 OpenClaw-specific constants.
 """
 
+import re
+from typing import Optional
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
+
+# Docker secret names only: no paths, so a config value can never point the
+# router at an arbitrary file.
+_SECRET_NAME_RE = re.compile(r"^[a-z0-9][a-z0-9_]{0,63}$")
 
 
 class BotConfig(BaseModel):
@@ -71,6 +77,25 @@ class BotConfig(BaseModel):
         "that convention (e.g. hermes's container is 'agentshroud-hermes-v2', not "
         "'agentshroud-hermes', after the 2026-07-18 rename).",
     )
+
+    api_key_secret: Optional[str] = Field(
+        default=None,
+        description="Docker secret (under /run/secrets) holding the bearer token the gateway "
+        "sends on chat_path. Default: '<id>_api_key'. OpenClaw's chat API uses its gateway "
+        "token, so its config sets 'gateway_password'.",
+    )
+    chat_model: Optional[str] = Field(
+        default=None,
+        description="'model' value for OpenAI-compatible chat_path payloads. OpenClaw treats it "
+        "as an agent target ('openclaw/<agentId>', e.g. 'openclaw/main'). Default: GATEWAY_CHAT_MODEL.",
+    )
+
+    @field_validator("api_key_secret")
+    @classmethod
+    def _secret_name_only(cls, v: Optional[str]) -> Optional[str]:
+        if v is not None and not _SECRET_NAME_RE.match(v):
+            raise ValueError(f"api_key_secret must be a Docker secret name, got {v!r}")
+        return v
 
     @property
     def base_url(self) -> str:

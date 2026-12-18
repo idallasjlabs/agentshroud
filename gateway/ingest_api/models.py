@@ -228,6 +228,7 @@ class AgentTarget(BaseModel):
     chat_path: str = "/chat"
     health_path: str = "/health"
     api_key: Optional[str] = Field(default=None, exclude=True)
+    chat_model: Optional[str] = None
 
 
 # === SSH Models ===

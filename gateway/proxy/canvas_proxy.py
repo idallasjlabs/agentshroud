@@ -201,6 +201,25 @@ async def _handle_http(scope: dict[str, Any], receive: Any, send: Any) -> None:
         await send({"type": "http.response.body", "body": body, "more_body": False})
         return
 
+    # OpenClaw's OpenAI-compatible surface (/v1/chat/completions, /v1/models,
+    # /v1/embeddings) runs as operator/owner with the gateway token. Only the
+    # gateway's router may call it, over agentshroud-isolated; never through
+    # this Serve-facing port, even though Authorization is stripped below.
+    if scope.get("path", "/").lower().startswith("/v1/"):
+        body = b"Not found"
+        await send(
+            {
+                "type": "http.response.start",
+                "status": 404,
+                "headers": [
+                    [b"content-type", b"text/plain; charset=utf-8"],
+                    [b"content-length", str(len(body)).encode()],
+                ],
+            }
+        )
+        await send({"type": "http.response.body", "body": body, "more_body": False})
+        return
+
     # Collect request body
     body_chunks: list[bytes] = []
     while True:

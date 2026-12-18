@@ -823,6 +823,29 @@ if (missingProxies.length > 0) {
   changed = true;
 }
 
+// Patch 2c-chat: OpenAI-compatible /v1/chat/completions for gateway /forward
+// (owner decision 2026-12-17). OpenClaw 2026.12.12 serves no HTTP message
+// endpoint by default, so "Ask OpenClaw" could never deliver. The gateway
+// calls it over agentshroud-isolated with the gateway token, which OpenClaw
+// treats as operator/owner authority, so the canvas proxy refuses /v1/* on
+// the Serve port. /v1/responses stays off and URL-sourced images stay off
+// (no prompt-driven fetches). AGENTSHROUD_OPENCLAW_CHAT_API=0 turns it off.
+{
+  const want = process.env.AGENTSHROUD_OPENCLAW_CHAT_API !== '0';
+  config.gateway.http = config.gateway.http || {};
+  const eps = (config.gateway.http.endpoints = config.gateway.http.endpoints || {});
+  const cc = (eps.chatCompletions = eps.chatCompletions || {});
+  cc.images = cc.images || {};
+  const rs = (eps.responses = eps.responses || {});
+  if (cc.enabled !== want || cc.images.allowUrl !== false || rs.enabled !== false) {
+    cc.enabled = want;
+    cc.images.allowUrl = false;
+    rs.enabled = false;
+    console.log(`[init-patch] gateway.http.endpoints.chatCompletions.enabled=${want} (responses off, image URLs off)`);
+    changed = true;
+  }
+}
+
 // Patch 2d-cleanup: Remove stale config.interfaces key written by a previous
 // broken patch. OpenClaw's config validator rejects any unrecognized top-level
 // key, so if this key exists the bot crash-loops. Safe to delete unconditionally.
