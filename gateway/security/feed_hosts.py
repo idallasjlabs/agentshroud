@@ -55,6 +55,7 @@ FEED_HOSTS: list[str] = [
     "huggingface.co",
     "iceberg.apache.org",
     "idallasj.github.io",
+    "idallasjlabs.github.io",
     "importai.substack.com",
     "inessential.com",
     "insideevs.com",
