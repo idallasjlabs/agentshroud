@@ -28,6 +28,13 @@
 #
 # Services exposed:
 #   :8080/      → Gateway API (port 8080)          https://<host>:8080/
+#   :8081       → Gateway API, raw TCP (tailnet only) http://<tailnet-ip>:8081/
+#                 2026-12-18 (owner decision): for devices on networks that can't use
+#                 Tailscale DNS (corporate). There <host>.ts.net resolves publicly to
+#                 the Funnel ingress, which only carries :443, so :8080 hangs; the
+#                 tailnet IP still routes over WireGuard. A Serve --http handler
+#                 matches the Host header and 404s an IP URL, so this is --tcp.
+#                 NEVER Funnel this port: it carries /forward.
 #   :18789/     → Control UI (port 18789)           https://<host>:18789/
 #   :9119/      → Hermes dashboard (direct forwarder) https://<host>:9119/
 #                 2026-10-16: RESTORED to proxy 127.0.0.1:9119 (the gateway container's
@@ -251,6 +258,7 @@ if [ "$(id -u)" -ne 0 ]; then
 fi
 
 GATEWAY_PORT=8080
+GATEWAY_TAILNET_IP_PORT=8081
 CONTROL_UI_PORT=18789
 HERMES_DASH_PORT=9119
 HERMES_API_PORT=8642
@@ -261,6 +269,9 @@ cmd_start() {
 
     echo "  → Gateway API :${GATEWAY_PORT} → http://127.0.0.1:${GATEWAY_PORT}"
     tailscale serve --bg --https=${GATEWAY_PORT} http://127.0.0.1:${GATEWAY_PORT}
+
+    echo "  → Gateway API by tailnet IP :${GATEWAY_TAILNET_IP_PORT} → tcp://127.0.0.1:${GATEWAY_PORT} (tailnet only, see header note)"
+    tailscale serve --bg --tcp=${GATEWAY_TAILNET_IP_PORT} tcp://127.0.0.1:${GATEWAY_PORT}
 
     echo "  → Control UI :${CONTROL_UI_PORT} → http://127.0.0.1:${CONTROL_UI_PORT}"
     tailscale serve --bg --https=${CONTROL_UI_PORT} http://127.0.0.1:${CONTROL_UI_PORT}
@@ -301,6 +312,8 @@ cmd_start() {
     echo "==> Done. Services are now available at:"
     HOSTNAME=$(tailscale status --self --json | python3 -c "import sys,json; print(json.load(sys.stdin)['Self']['DNSName'].rstrip('.'))" 2>/dev/null || echo "<your-tailscale-hostname>")  # python3 OK here: runs on host, not in conda env
     echo "  Gateway:         https://${HOSTNAME}:${GATEWAY_PORT}/"
+    TAILNET_IP=$(tailscale ip -4 2>/dev/null | head -1)
+    echo "  Gateway by IP:   http://${TAILNET_IP:-<tailnet-ip>}:${GATEWAY_TAILNET_IP_PORT}/  (tailnet only, no Tailscale DNS needed)"
     echo "  Control:         https://${HOSTNAME}:${CONTROL_UI_PORT}/"
     echo "  Hermes dashboard:https://${HOSTNAME}:${HERMES_DASH_PORT}/  (tailnet)"
     echo "  Hermes dashboard:https://${HOSTNAME}/hermes  (public Funnel — Conduit iOS)"
@@ -315,6 +328,7 @@ cmd_start() {
 cmd_stop() {
     echo "==> Disabling Tailscale serves..."
     tailscale serve --https=${GATEWAY_PORT}      off 2>/dev/null || true
+    tailscale serve --tcp=${GATEWAY_TAILNET_IP_PORT} off 2>/dev/null || true
     tailscale serve --https=${CONTROL_UI_PORT}   off 2>/dev/null || true
     tailscale serve --https=${HERMES_DASH_PORT}  off 2>/dev/null || true
     tailscale serve --https=${HERMES_API_PORT}   off 2>/dev/null || true
