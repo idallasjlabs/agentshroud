@@ -1,18 +1,24 @@
 ---
 type: community
-members: 5
+members: 11
 ---
 
 # Community 1557
 
-**Members:** 5 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.test_read_generic_exception_yields_none()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_read_nonzero_returncode_yields_none()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_read_success_strips_whitespace()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_read_timeout_yields_none()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestReadFrom1Password]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.__init__()_131]] - code - gateway/security/session_manager.py
+- [[._load_sessions()]] - code - gateway/security/session_manager.py
+- [[._session_key()]] - code - gateway/security/session_manager.py
+- [[.from_dict()_11]] - code - gateway/security/session_manager.py
+- [[.list_sessions_for_user()]] - code - gateway/security/session_manager.py
+- [[Create session from dictionary.]] - rationale - gateway/security/session_manager.py
+- [[Initialize session manager.          Args             base_workspace Base dire]] - rationale - gateway/security/session_manager.py
+- [[List session keys that the requesting user is allowed to see.          Returns t]] - rationale - gateway/security/session_manager.py
+- [[Load existing sessions from metadata file.          Handles both the new ``{use]] - rationale - gateway/security/session_manager.py
+- [[Path_20]] - code - gateway/security/session_manager.py
+- [[Return the cache key string for a (user_id, bot_id) pair.]] - rationale - gateway/security/session_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 444]]
-- 1 edge to [[_COMMUNITY_Community 372]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 541]]
 
 ## Top bridge nodes
-- [[TestReadFrom1Password]] - degree 10, connects to 3 communities
+- [[.from_dict()_11]] - degree 7, connects to 3 communities
+- [[._session_key()]] - degree 5, connects to 2 communities
+- [[._load_sessions()]] - degree 5, connects to 1 community
+- [[.__init__()_131]] - degree 4, connects to 1 community
+- [[.list_sessions_for_user()]] - degree 3, connects to 1 community

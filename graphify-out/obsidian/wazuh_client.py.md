@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/wazuh_client.py"
 type: "code"
-community: "Community 580"
+community: "Community 109"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_580
+  - community/Community_109
 ---
 
 # wazuh_client.py
@@ -23,4 +23,4 @@ tags:
 - [[read_alerts()_1]] - `contains` [EXTRACTED]
 - [[test_security_audit.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_580
+#graphify/code #graphify/EXTRACTED #community/Community_109

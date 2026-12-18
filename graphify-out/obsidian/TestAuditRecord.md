@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "Community 54"
+community: "Community 148"
 location: "L498"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_54
+  - community/Community_148
 ---
 
 # TestAuditRecord
@@ -34,4 +34,4 @@ tags:
 - [[ToolRiskConfig_1]] - `uses` [INFERRED]
 - [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_54
+#graphify/code #graphify/INFERRED #community/Community_148

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "Community 54"
+community: "Community 88"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_88
 ---
 
 # test_edge_facades.py
@@ -27,4 +27,4 @@ tags:
 - [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `contains` [EXTRACTED]
 - [[unwrap_untrusted()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_88

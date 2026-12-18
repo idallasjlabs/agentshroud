@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_self_diagnostic_with_fullwidth_chars_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unicode fullwidth self-diagnostic command should still be local-handled.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.set_role()]] - code - gateway/security/group_rbac.py
+- [[Set or update the role for a user in a specific group.]] - rationale - gateway/security/group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 662]]
 
 ## Top bridge nodes
-- [[.test_self_diagnostic_with_fullwidth_chars_is_handled_locally()]] - degree 7, connects to 2 communities
+- [[.set_role()]] - degree 3, connects to 2 communities

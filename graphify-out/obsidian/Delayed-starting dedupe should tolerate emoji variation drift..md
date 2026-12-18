@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2158"
+community: "Community 51"
 location: "L2436"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2158
+  - community/Community_51
 ---
 
 # Delayed-starting dedupe should tolerate emoji variation drift.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_proxy_request_suppresses_delayed_starting_notice_emoji_variants()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2158
+#graphify/rationale #graphify/EXTRACTED #community/Community_51

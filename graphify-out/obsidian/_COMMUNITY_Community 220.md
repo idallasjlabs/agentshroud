@@ -1,13 +1,15 @@
 ---
 type: community
-members: 32
+members: 36
 ---
 
 # Community 220
 
-**Members:** 32 nodes
+**Members:** 36 nodes
 
 ## Members
+- [[.analyze_content()]] - code - gateway/security/browser_security.py
+- [[.analyze_screenshot()]] - code - gateway/security/browser_security.py
 - [[.can_enter_credentials()]] - code - gateway/security/browser_security.py
 - [[.check_url_reputation()]] - code - gateway/security/browser_security.py
 - [[.test_data_uri_blocked()]] - code - gateway/tests/test_browser_security.py
@@ -37,7 +39,9 @@ members: 32
 - [[TestScreenshotAnalysis]] - code - gateway/tests/test_browser_security.py
 - [[TestSocialEngineeringDetection]] - code - gateway/tests/test_browser_security.py
 - [[TestURLReputation]] - code - gateway/tests/test_browser_security.py
+- [[ThreatAssessment]] - code - gateway/security/browser_security.py
 - [[ThreatLevel_1]] - code - gateway/security/browser_security.py
+- [[browser_security.py]] - code - gateway/security/browser_security.py
 - [[guard()]] - code - gateway/tests/test_browser_security.py
 - [[test_browser_security.py]] - code - gateway/tests/test_browser_security.py
 
@@ -49,13 +53,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 278]]
+- 11 edges to [[_COMMUNITY_Community 278]]
+- 6 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 182]]
 - 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[ThreatLevel_1]] - degree 7, connects to 2 communities
-- [[CredentialEntryBlocked]] - degree 7, connects to 2 communities
+- [[ThreatAssessment]] - degree 22, connects to 6 communities
+- [[browser_security.py]] - degree 7, connects to 3 communities
 - [[TestSocialEngineeringDetection]] - degree 12, connects to 1 community
 - [[TestURLReputation]] - degree 12, connects to 1 community
 - [[TestCredentialProtection]] - degree 10, connects to 1 community

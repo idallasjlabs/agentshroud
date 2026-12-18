@@ -1,34 +1,36 @@
 ---
 type: community
-members: 21
+members: 23
 ---
 
 # Community 487
 
-**Members:** 21 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[.__init__()_193]] - code - gateway/tests/test_key_rotation.py
-- [[.setup_manager_with_credential()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_check_and_rotate_due_credentials()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_emergency_rotation()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_grace_period_cleanup()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_register_validator()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_rotation_with_validation_failure()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_successful_rotation_workflow()]] - code - gateway/tests/test_key_rotation.py
-- [[.validate()_2]] - code - gateway/tests/test_key_rotation.py
-- [[Mock validation that can be controlled.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Mock validator for testing.]] - rationale - gateway/tests/test_key_rotation.py
-- [[MockValidator]] - code - gateway/tests/test_key_rotation.py
-- [[Set up manager with a credential that needs rotation.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test bulk rotation check and execution.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test complete successful rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test emergency rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test grace period and old credential cleanup.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test rotation workflow with validation failure and rollback.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test the complete rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test validator registration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[TestKeyRotationWorkflow]] - code - gateway/tests/test_key_rotation.py
+- [[.test_minimal_construction()]] - code - gateway/tests/test_soc_models.py
+- [[.test_optional_fields_default_none()]] - code - gateway/tests/test_soc_models.py
+- [[.test_severity_ordering()_1]] - code - gateway/tests/test_soc_models.py
+- [[Any_72]] - code - gateway/soc/event_adapter.py
+- [[Best-effort conversion of arbitrary event dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
+- [[Best-effort mapping of arbitrary severity strings to Severity enum.]] - rationale - gateway/soc/event_adapter.py
+- [[Collect recent SecurityEvents from AuditStore (async-safe read).]] - rationale - gateway/soc/event_adapter.py
+- [[Convert AuditEvent (from AuditStore) to SecurityEvent.      AuditEvent fields e]] - rationale - gateway/soc/event_adapter.py
+- [[Convert a PipelineResult to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
+- [[Convert an AnomalyAlert (from EgressMonitorSOCCorrelation) to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
+- [[Convert an EgressAttempt or egress dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
+- [[SecurityEvent]] - code - gateway/soc/event_adapter.py
+- [[SecurityEvent_1]] - code - gateway/soc/models.py
+- [[Severity_1]] - code - gateway/soc/event_adapter.py
+- [[TestSecurityEvent]] - code - gateway/tests/test_soc_models.py
+- [[_map_severity()]] - code - gateway/soc/event_adapter.py
+- [[collect_recent_events()]] - code - gateway/soc/event_adapter.py
+- [[event_adapter.py]] - code - gateway/soc/event_adapter.py
+- [[from_anomaly_alert()]] - code - gateway/soc/event_adapter.py
+- [[from_audit_chain_entry()]] - code - gateway/soc/event_adapter.py
+- [[from_dict()]] - code - gateway/soc/event_adapter.py
+- [[from_egress_attempt()]] - code - gateway/soc/event_adapter.py
+- [[from_pipeline_result()]] - code - gateway/soc/event_adapter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,13 +40,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 372]]
-- 4 edges to [[_COMMUNITY_Community 444]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 489]]
 
 ## Top bridge nodes
-- [[MockValidator]] - degree 14, connects to 3 communities
-- [[TestKeyRotationWorkflow]] - degree 14, connects to 3 communities
-- [[.setup_manager_with_credential()]] - degree 6, connects to 3 communities
-- [[.test_check_and_rotate_due_credentials()]] - degree 6, connects to 3 communities
-- [[.test_register_validator()]] - degree 3, connects to 1 community
+- [[SecurityEvent_1]] - degree 19, connects to 4 communities
+- [[event_adapter.py]] - degree 11, connects to 2 communities
+- [[collect_recent_events()]] - degree 9, connects to 2 communities
+- [[Any_72]] - degree 9, connects to 1 community
+- [[SecurityEvent]] - degree 8, connects to 1 community

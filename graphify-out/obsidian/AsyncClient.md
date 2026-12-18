@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 54"
+community: "Community 88"
 location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_88
 ---
 
 # AsyncClient
@@ -18,4 +18,4 @@ tags:
 - [[.run()_3]] - `calls` [EXTRACTED]
 - [[EnvelopeSigner_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_88

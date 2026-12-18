@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 301"
+community: "Community 1"
 location: "L4769"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_301
+  - community/Community_1
 ---
 
 # WebSocket
@@ -29,4 +29,4 @@ tags:
 - [[hermes_dashboard_ws_proxy()]] - `references` [EXTRACTED]
 - [[slack_ws_relay()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_301
+#graphify/code #graphify/INFERRED #community/Community_1

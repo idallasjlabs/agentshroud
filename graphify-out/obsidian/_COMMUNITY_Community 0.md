@@ -1,11 +1,11 @@
 ---
 type: community
-members: 101
+members: 104
 ---
 
 # Community 0
 
-**Members:** 101 nodes
+**Members:** 104 nodes
 
 ## Members
 - [[.__init__()_139]] - code - gateway/security/tool_result_sanitizer.py
@@ -26,6 +26,7 @@ members: 101
 - [[.sanitize()]] - code - gateway/ingest_api/sanitizer.py
 - [[.sanitize_tool_result()]] - code - gateway/security/tool_result_sanitizer.py
 - [[.sanitizer()_3]] - code - gateway/tests/test_tool_result_pii.py
+- [[.set_config()]] - code - gateway/ingest_api/middleware.py
 - [[.test_all_production_tool_overrides_meet_floor()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_default_config()_6]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_default_pii_config_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
@@ -61,6 +62,7 @@ members: 101
 - [[Log PII redaction for audit trail without logging actual PII]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Mock configuration for middleware tests]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[PII configuration with per-tool overrides]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[PIIConfig_2]] - code - gateway/security/tool_result_sanitizer.py
 - [[Reconstruct the tool result with sanitized content]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Recursively extract string content from dictionary]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[RedactionDetail]] - code - gateway/ingest_api/models.py
@@ -71,6 +73,7 @@ members: 101
 - [[Sanitize a tool result for PII before it reaches the agent          Args]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Sanitize using Microsoft Presidio          Wraps synchronous Presidio calls in a]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Sanitize using regex patterns (fallback mode)          Detects         - US_SSN]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Set configuration and initialize tool result sanitizer]] - rationale - gateway/ingest_api/middleware.py
 - [[Test configuration loading and validation]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test content extraction from dictionary results]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test content extraction from list results]] - rationale - gateway/tests/test_tool_result_pii.py
@@ -120,15 +123,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 38 edges to [[_COMMUNITY_Community 54]]
 - 36 edges to [[_COMMUNITY_Community 278]]
-- 9 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 301]]
-- 2 edges to [[_COMMUNITY_Community 5]]
+- 9 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 1335]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 489]]
 
 ## Top bridge nodes
-- [[RedactionResult]] - degree 27, connects to 5 communities
-- [[RedactionDetail]] - degree 20, connects to 5 communities
+- [[RedactionResult]] - degree 27, connects to 4 communities
+- [[RedactionDetail]] - degree 20, connects to 4 communities
 - [[TestToolResultSanitizer]] - degree 21, connects to 3 communities
 - [[TestMiddlewareIntegration]] - degree 17, connects to 3 communities
 - [[test_tool_result_pii.py]] - degree 13, connects to 3 communities

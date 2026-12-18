@@ -1,17 +1,18 @@
 ---
 source_file: "gateway/ingest_api/bot_config.py"
 type: "code"
-community: "Community 26"
-location: "L19"
+community: "Community 585"
+location: "L25"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_26
+  - graphify/EXTRACTED
+  - community/Community_585
 ---
 
 # BotConfig
 
 ## Connections
+- [[._secret_name_only()]] - `method` [EXTRACTED]
 - [[.base_url()]] - `method` [EXTRACTED]
 - [[.resolved_container_name()]] - `method` [EXTRACTED]
 - [[.test_bot_config_has_telegram_token_secret_field()]] - `calls` [EXTRACTED]
@@ -27,6 +28,7 @@ tags:
 - [[LedgerConfig]] - `uses` [INFERRED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[Path_3]] - `uses` [INFERRED]
+- [[Path_41]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
 - [[SecurityConfig_3]] - `uses` [INFERRED]
 - [[SecurityModuleConfig]] - `uses` [INFERRED]
@@ -37,6 +39,7 @@ tags:
 - [[TestTelegramTokenRegistryRebuildOnMiss]] - `uses` [INFERRED]
 - [[ToolRiskConfig_1]] - `uses` [INFERRED]
 - [[ToolRiskPolicy_1]] - `uses` [INFERRED]
+- [[_bot()_1]] - `calls` [EXTRACTED]
 - [[bot_config.py]] - `contains` [EXTRACTED]
 - [[config.py]] - `imports` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
@@ -44,6 +47,7 @@ tags:
 - [[test_bot_config_resolved_container_name_defaults_to_agentshroud_id()]] - `calls` [EXTRACTED]
 - [[test_bot_config_resolved_container_name_uses_explicit_override()]] - `calls` [EXTRACTED]
 - [[test_config.py]] - `imports` [EXTRACTED]
+- [[test_openclaw_chat_api.py]] - `imports` [EXTRACTED]
 - [[test_telegram_proxy_multibot.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_585

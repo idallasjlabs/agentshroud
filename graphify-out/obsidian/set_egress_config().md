@@ -2,7 +2,7 @@
 source_file: "gateway/security/egress_config.py"
 type: "code"
 community: "Community 5"
-location: "L363"
+location: "L364"
 tags:
   - graphify/code
   - graphify/EXTRACTED

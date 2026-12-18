@@ -1,11 +1,11 @@
 ---
 type: community
-members: 48
+members: 53
 ---
 
 # Community 93
 
-**Members:** 48 nodes
+**Members:** 53 nodes
 
 ## Members
 - [[.__init__()_182]] - code - gateway/tests/test_forward_stream.py
@@ -16,8 +16,10 @@ members: 48
 - [[AgentTarget_2]] - code - gateway/ingest_api/routes/forward.py
 - [[Buffer streamed text deltas and yield each complete sentence as soon as     its]] - rationale - gateway/ingest_api/routes/forward.py
 - [[Build a mock app_state whose router streams `sentences_out` as raw     text delt]] - rationale - gateway/tests/test_forward_stream.py
+- [[ForwardError]] - code - gateway/ingest_api/router.py
 - [[Mock pipeline that blocks any window containing the word 'secret'.]] - rationale - gateway/tests/test_forward_stream.py
 - [[Mock pipeline whose process_outbound returns the window text unchanged     — ver]] - rationale - gateway/tests/test_forward_stream.py
+- [[Raised when forwarding to agent fails]] - rationale - gateway/ingest_api/router.py
 - [[Resolve the outbound trust level for `request`, shared by the blocking     and s]] - rationale - gateway/ingest_api/routes/forward.py
 - [[_BlockingPipeline]] - code - gateway/tests/test_forward_stream.py
 - [[_PassthroughPipeline]] - code - gateway/tests/test_forward_stream.py
@@ -25,6 +27,7 @@ members: 48
 - [[_filtered_sentence_stream()]] - code - gateway/ingest_api/routes/forward.py
 - [[_make_stream_app_state()]] - code - gateway/tests/test_forward_stream.py
 - [[_parse_sse_events()]] - code - gateway/tests/test_forward_stream.py
+- [[_post_forward()]] - code - gateway/tests/test_forward_stream.py
 - [[_post_stream()]] - code - gateway/tests/test_forward_stream.py
 - [[_request()]] - code - gateway/tests/test_forward_stream.py
 - [[_resolve_user_trust_level()]] - code - gateway/ingest_api/routes/forward.py
@@ -37,6 +40,7 @@ members: 48
 - [[test_filtered_stream_sentinel_stripped_fails_safe_by_releasing_all()]] - code - gateway/tests/test_forward_stream.py
 - [[test_filtered_stream_single_sentence_flushed_alone()]] - code - gateway/tests/test_forward_stream.py
 - [[test_filtered_stream_windows_are_pairs_joined_by_sentinel()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_delivered_returns_201()]] - code - gateway/tests/test_forward_stream.py
 - [[test_forward_stream.py]] - code - gateway/tests/test_forward_stream.py
 - [[test_forward_stream_503_when_no_pipeline_configured()]] - code - gateway/tests/test_forward_stream.py
 - [[test_forward_stream_drops_credential_bearing_sentence()]] - code - gateway/tests/test_forward_stream.py
@@ -47,6 +51,7 @@ members: 48
 - [[test_forward_stream_rejects_non_openai_compat_target()]] - code - gateway/tests/test_forward_stream.py
 - [[test_forward_stream_returns_early_response_when_queued_for_approval()]] - code - gateway/tests/test_forward_stream.py
 - [[test_forward_stream_unexpected_error_still_emits_done_event()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_undelivered_returns_502_and_still_records_ledger()]] - code - gateway/tests/test_forward_stream.py
 - [[test_resolve_trust_level_maps_trust_score_to_tier()]] - code - gateway/tests/test_forward_stream.py
 - [[test_resolve_trust_level_no_trust_info_for_target_defaults_untrusted()]] - code - gateway/tests/test_forward_stream.py
 - [[test_resolve_trust_level_no_trust_manager_defaults_untrusted()]] - code - gateway/tests/test_forward_stream.py
@@ -65,16 +70,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 131]]
-- 4 edges to [[_COMMUNITY_Community 208]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 1335]]
+- 5 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 1091]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[test_forward_stream.py]] - degree 41, connects to 4 communities
-- [[_make_stream_app_state()]] - degree 14, connects to 2 communities
+- [[ForwardError]] - degree 17, connects to 6 communities
+- [[test_forward_stream.py]] - degree 44, connects to 3 communities
+- [[_make_stream_app_state()]] - degree 16, connects to 2 communities
 - [[_PassthroughPipeline]] - degree 12, connects to 2 communities
 - [[_BlockingPipeline]] - degree 8, connects to 2 communities
-- [[test_forward_stream_rejects_non_openai_compat_target()]] - degree 5, connects to 2 communities

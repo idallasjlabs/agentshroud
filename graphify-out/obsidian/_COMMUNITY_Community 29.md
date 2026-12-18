@@ -1,11 +1,11 @@
 ---
 type: community
-members: 91
+members: 95
 ---
 
 # Community 29
 
-**Members:** 91 nodes
+**Members:** 95 nodes
 
 ## Members
 - [[._make_state_with_bot()]] - code - gateway/tests/test_soc_bots.py
@@ -65,9 +65,9 @@ members: 91
 - [[If egress_filter.get_stats raises, denials defaults to 0 (no crash).]] - rationale - gateway/tests/test_soc_bots.py
 - [[Per-bot scorecard scoped to a single bot's image scan and egress stats.      Sco]] - rationale - gateway/security/scanner_integration.py
 - [[Return egress decision history (approvedenytimeout) (CC-40).]] - rationale - gateway/soc/router.py
+- [[Return full collaborator activity log. limit=0 returns all entries.      Returns]] - rationale - gateway/soc/router.py
 - [[Return the list of registered bots. Falls back to backward-compat OpenClaw defau]] - rationale - gateway/soc/router.py
 - [[Return the tracked advisory registry for the wrapped AI agent.      When bot_id]] - rationale - gateway/soc/router.py
-- [[SCLCaller_2]] - code - gateway/tests/test_soc_bots.py
 - [[TestAgentCvesBotId]] - code - gateway/tests/test_soc_bots.py
 - [[TestBotSelectorFrontend]] - code - gateway/tests/test_soc_bots.py
 - [[TestCollaboratorActivityBotFilter]] - code - gateway/tests/test_soc_bots.py
@@ -81,6 +81,7 @@ members: 91
 - [[TestScorecardBotId]] - code - gateway/tests/test_soc_bots.py
 - [[TestSecurityEventsBotFilter]] - code - gateway/tests/test_soc_bots.py
 - [[TestServicesBotFilter]] - code - gateway/tests/test_soc_bots.py
+- [[Unified scanner aggregation Trivy, Falco, ClamAV, Wazuh, OpenSCAP.      Returns]] - rationale - gateway/soc/router.py
 - [[Unit tests for the M6 bot selector backend — socv1bots + bot_id filtering.]] - rationale - gateway/tests/test_soc_bots.py
 - [[When app_state.config is None, return empty dict (backward-compat).]] - rationale - gateway/tests/test_soc_bots.py
 - [[When bot_id is given, services whose image matches the bot's image are returned.]] - rationale - gateway/tests/test_soc_bots.py
@@ -92,12 +93,15 @@ members: 91
 - [[_make_owner_caller()]] - code - gateway/tests/test_soc_bots.py
 - [[compute_bot_scorecard()]] - code - gateway/security/scanner_integration.py
 - [[get_agent_cves()]] - code - gateway/soc/router.py
+- [[get_collaborator_activity()]] - code - gateway/soc/router.py
 - [[get_config()]] - code - gateway/soc/router.py
 - [[get_egress_history()]] - code - gateway/soc/router.py
 - [[get_egress_pending()_1]] - code - gateway/soc/router.py
+- [[get_scanner_results()]] - code - gateway/soc/router.py
 - [[get_security_events()]] - code - gateway/soc/router.py
 - [[get_security_scorecard()]] - code - gateway/soc/router.py
 - [[list_bots()]] - code - gateway/soc/router.py
+- [[list_services()]] - code - gateway/soc/router.py
 - [[test_soc_bots.py]] - code - gateway/tests/test_soc_bots.py
 
 ## Live Query (requires Dataview plugin)
@@ -108,19 +112,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_Community 8]]
-- 15 edges to [[_COMMUNITY_Community 301]]
-- 15 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 90]]
-- 9 edges to [[_COMMUNITY_Community 15]]
+- 34 edges to [[_COMMUNITY_Community 8]]
+- 31 edges to [[_COMMUNITY_Community 9]]
+- 9 edges to [[_COMMUNITY_Community 1335]]
+- 5 edges to [[_COMMUNITY_Community 487]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 354]]
+- 2 edges to [[_COMMUNITY_Community 489]]
+- 2 edges to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 37]]
 - 1 edge to [[_COMMUNITY_Community 1097]]
-- 1 edge to [[_COMMUNITY_Community 233]]
 - 1 edge to [[_COMMUNITY_Community 176]]
 
 ## Top bridge nodes
-- [[test_soc_bots.py]] - degree 38, connects to 4 communities
+- [[test_soc_bots.py]] - degree 38, connects to 5 communities
 - [[compute_bot_scorecard()]] - degree 21, connects to 3 communities
 - [[.test_filters_egress_log_by_bot_id()]] - degree 6, connects to 3 communities
-- [[TestComputeBotScorecard_1]] - degree 19, connects to 2 communities
-- [[TestBotSelectorFrontend]] - degree 11, connects to 2 communities
+- [[_make_owner_caller()]] - degree 29, connects to 2 communities
+- [[get_security_events()]] - degree 9, connects to 2 communities

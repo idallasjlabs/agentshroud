@@ -19,7 +19,7 @@ members: 30
 - [[Any_82]] - code - scripts/auto_remediate_cves.py
 - [[Bump the pin, run the gated upgrade, revert the pin if it does not hold.      Re]] - rationale - scripts/auto_remediate_cves.py
 - [[Import the committed OpenClaw registry.]] - rationale - scripts/auto_remediate_cves.py
-- [[Path_50]] - code - scripts/auto_remediate_cves.py
+- [[Path_51]] - code - scripts/auto_remediate_cves.py
 - [[Read one ``KEY=value`` pin from a versions.env-style file.]] - rationale - scripts/auto_remediate_cves.py
 - [[Reading and rewriting dockerversions.env.]] - rationale - gateway/tests/test_auto_remediate_cves.py
 - [[RemediationPlan]] - code - scripts/auto_remediate_cves.py
@@ -52,7 +52,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 113]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
 - [[auto_remediate_cves.py]] - degree 14, connects to 5 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "Community 987"
+community: "Community 226"
 location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_987
+  - community/Community_226
 ---
 
 # FakeClock
@@ -27,4 +27,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_987
+#graphify/code #graphify/EXTRACTED #community/Community_226

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "code"
-community: "Community 586"
+community: "Community 57"
 location: "L557"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_586
+  - community/Community_57
 ---
 
 # validate_network_security()
@@ -22,4 +22,4 @@ tags:
 - [[network_validator.py]] - `contains` [EXTRACTED]
 - [[test_network_validator_gate.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_586
+#graphify/code #graphify/EXTRACTED #community/Community_57

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "rationale"
-community: "Community 278"
+community: "Community 109"
 location: "L196"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Community_109
 ---
 
 # Return True if the IP address is in a private / loopback range.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._is_private_ip()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/Community_109

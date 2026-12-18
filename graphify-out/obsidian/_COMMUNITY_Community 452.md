@@ -1,11 +1,11 @@
 ---
 type: community
-members: 50
+members: 44
 ---
 
 # Community 452
 
-**Members:** 50 nodes
+**Members:** 44 nodes
 
 ## Members
 - [[.__init__()_231]] - code - gateway/web/dashboard_endpoints.py
@@ -20,11 +20,8 @@ members: 50
 - [[Alert counts by severity.]] - rationale - gateway/web/dashboard_endpoints.py
 - [[AlertStore]] - code - gateway/web/dashboard_endpoints.py
 - [[Any_81]] - code - gateway/web/dashboard_endpoints.py
-- [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
 - [[LogBuffer]] - code - gateway/web/dashboard_endpoints.py
 - [[LogRecord_3]] - code - gateway/web/dashboard_endpoints.py
-- [[Logging handler that pushes records into the LogBuffer.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
 - [[Recent securityaudit log entries.      Optional ``bot=`` query parameter restr]] - rationale - gateway/web/dashboard_endpoints.py
 - [[Ring buffer for recent logaudit entries.]] - rationale - gateway/web/dashboard_endpoints.py
 - [[SSH host connectivity status.]] - rationale - gateway/web/dashboard_endpoints.py
@@ -32,13 +29,10 @@ members: 50
 - [[TCP connect to port 22 to check if host is reachable.]] - rationale - gateway/web/dashboard_endpoints.py
 - [[When pipeline exists, stats should reflect its data.]] - rationale - gateway/tests/test_dashboard_endpoints.py
 - [[_check_host()]] - code - gateway/web/dashboard_endpoints.py
-- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
 - [[alerts_summary()]] - code - gateway/web/dashboard_endpoints.py
 - [[auth_headers()_1]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[client()_5]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
 - [[logs_recent()]] - code - gateway/web/dashboard_endpoints.py
-- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
 - [[ssh_hosts()_1]] - code - gateway/web/dashboard_endpoints.py
 - [[tail parameter is clamped to 1-100.]] - rationale - gateway/tests/test_dashboard_endpoints.py
 - [[test_alert_store_push_and_summary()]] - code - gateway/tests/test_dashboard_endpoints.py
@@ -67,11 +61,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
+- 8 edges to [[_COMMUNITY_Community 2016]]
 
 ## Top bridge nodes
-- [[dashboard_endpoints.py]] - degree 15, connects to 4 communities
-- [[BufferHandler]] - degree 4, connects to 1 community
+- [[AlertStore]] - degree 8, connects to 1 community
+- [[LogBuffer]] - degree 8, connects to 1 community
+- [[_check_host()]] - degree 4, connects to 1 community
+- [[ssh_hosts()_1]] - degree 4, connects to 1 community
+- [[logs_recent()]] - degree 4, connects to 1 community

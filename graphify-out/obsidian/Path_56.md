@@ -1,19 +1,18 @@
 ---
-source_file: "scripts/generate_branding_assets.py"
+source_file: "scripts/export-telegram-history.py"
 type: "code"
-community: "Community 573"
-location: "L55"
+community: "Community 502"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_573
+  - community/Community_502
 ---
 
 # Path
 
 ## Connections
-- [[ensure()]] - `references` [EXTRACTED]
-- [[get_font()]] - `calls` [EXTRACTED]
-- [[save()_1]] - `references` [EXTRACTED]
+- [[export()]] - `references` [EXTRACTED]
+- [[main()_22]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_573
+#graphify/code #graphify/EXTRACTED #community/Community_502

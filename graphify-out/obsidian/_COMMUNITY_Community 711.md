@@ -36,12 +36,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 37]]
 - 3 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 440]]
-- 1 edge to [[_COMMUNITY_Community 342]]
+- 3 edges to [[_COMMUNITY_Community 342]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[list_cve_agents()]] - degree 14, connects to 5 communities
+- [[list_cve_agents()]] - degree 14, connects to 4 communities
 - [[generate-cve-page.py]] - degree 8, connects to 1 community
 - [[_resolve_registries()]] - degree 5, connects to 1 community
 - [[test_list_cve_agents_returns_wrapped_agents_and_security_tools()]] - degree 2, connects to 1 community

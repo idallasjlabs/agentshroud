@@ -1,25 +1,30 @@
 ---
 type: community
-members: 15
+members: 20
 ---
 
 # Community 480
 
-**Members:** 15 nodes
+**Members:** 20 nodes
 
 ## Members
 - [[Action Feed]] - document - dashboard/README.md
-- [[AgentShroud Dashboard]] - document - dashboard/README.md
-- [[Components (to be implemented in Week 2)]] - document - dashboard/README.md
+- [[Approval Queue Control]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
+- [[Approval Queue — Core Security Value]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[DEVICE_PAIRING]] - document - docs/setup/DEVICE_PAIRING.md
 - [[Data Ledger Viewer]] - document - dashboard/README.md
 - [[Features_1]] - document - dashboard/README.md
-- [[Implementation Status_1]] - document - dashboard/README.md
+- [[Four-Layer Access Security Model (Password  Pairing  Allowlist  Approval)]] - rationale - docs/setup/DEVICE_PAIRING.md
 - [[Kill Switch]] - document - dashboard/README.md
+- [[MVP Recommendation (Option A)]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION.md
 - [[Memory Browser]] - document - dashboard/README.md
+- [[Multi-UserMulti-Tenant Threat Model (Reversal Driver)]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
 - [[Network Inspector]] - document - dashboard/README.md
 - [[Read-Only Filesystem (Planned)]] - concept - docs/security/container-policy.md
+- [[SECURITY-POLICY-FINAL]] - document - docs/security/SECURITY-POLICY-FINAL.md
+- [[SECURITY_VALUE_PROPOSITION]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 - [[Secret Management Hierarchy (1Password → Docker Secrets → Env)]] - rationale - docs/security/container-policy.md
-- [[Tech Stack]] - document - dashboard/README.md
+- [[Ultra-Conservative Credential Display Policy]] - rationale - docs/security/SECURITY-POLICY-FINAL.md
 - [[Wazuh CVE-2025-24016 (CVSS 9.9)]] - concept - docs/security/security-supply-chain.md
 - [[container-policy]] - document - docs/security/container-policy.md
 - [[security-supply-chain]] - document - docs/security/security-supply-chain.md
@@ -32,15 +37,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 171]]
 - 1 edge to [[_COMMUNITY_Community 1235]]
-- 1 edge to [[_COMMUNITY_Community 171]]
-- 1 edge to [[_COMMUNITY_Community 1236]]
+- 1 edge to [[_COMMUNITY_Community 242]]
+- 1 edge to [[_COMMUNITY_Community 421]]
+- 1 edge to [[_COMMUNITY_Community 821]]
+- 1 edge to [[_COMMUNITY_Community 631]]
+- 1 edge to [[_COMMUNITY_Community 319]]
+- 1 edge to [[_COMMUNITY_Community 527]]
 - 1 edge to [[_COMMUNITY_Community 598]]
 - 1 edge to [[_COMMUNITY_Community 773]]
+- 1 edge to [[_COMMUNITY_Community 331]]
 
 ## Top bridge nodes
-- [[AgentShroud Dashboard]] - degree 5, connects to 1 community
+- [[SECURITY-POLICY-FINAL]] - degree 4, connects to 3 communities
+- [[SECURITY_VALUE_PROPOSITION]] - degree 7, connects to 2 communities
+- [[Features_1]] - degree 6, connects to 1 community
 - [[container-policy]] - degree 5, connects to 1 community
-- [[Kill Switch]] - degree 3, connects to 1 community
-- [[security-supply-chain]] - degree 3, connects to 1 community
-- [[Read-Only Filesystem (Planned)]] - degree 2, connects to 1 community
+- [[Ultra-Conservative Credential Display Policy]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 31
 ---
 
 # Community 277
 
-**Members:** 32 nodes
+**Members:** 31 nodes
 
 ## Members
 - [[.test_custom_prefix()]] - code - gateway/tests/test_security_toolchain.py
@@ -27,7 +27,6 @@ members: 32
 - [[.test_summary_error()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_summary_top_cves_ids()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_summary_warning_high_only()]] - code - gateway/tests/test_security_toolchain.py
-- [[Any_70]] - code - gateway/security/trivy_report.py
 - [[Custom report_prefix is used verbatim.]] - rationale - gateway/tests/test_security_toolchain.py
 - [[Default report_prefix produces a 'trivy-' filename.]] - rationale - gateway/tests/test_security_toolchain.py
 - [[Parse raw Trivy JSON output into a structured summary.      Args         raw R]] - rationale - gateway/security/trivy_report.py
@@ -49,15 +48,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 66]]
 - 5 edges to [[_COMMUNITY_Community 580]]
+- 4 edges to [[_COMMUNITY_Community 342]]
 - 3 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 784]]
+- 2 edges to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 675]]
+- 1 edge to [[_COMMUNITY_Community 784]]
 
 ## Top bridge nodes
-- [[parse_trivy_output()]] - degree 23, connects to 3 communities
+- [[parse_trivy_output()]] - degree 23, connects to 4 communities
+- [[save_report()_1]] - degree 11, connects to 3 communities
 - [[TestTrivyParser]] - degree 12, connects to 2 communities
-- [[save_report()_1]] - degree 11, connects to 2 communities
 - [[TestTrivySummary_1]] - degree 7, connects to 2 communities
 - [[TestTrivySaveReport]] - degree 6, connects to 2 communities

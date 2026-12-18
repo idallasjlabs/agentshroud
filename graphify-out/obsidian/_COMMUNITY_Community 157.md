@@ -55,10 +55,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 54]]
+- 8 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 
 ## Top bridge nodes
-- [[test_edge_profiles.py]] - degree 11, connects to 1 community
+- [[test_edge_profiles.py]] - degree 11, connects to 2 communities
 - [[TestShippedProfiles]] - degree 10, connects to 1 community
 - [[TestEnableFromEnvironment]] - degree 10, connects to 1 community
 - [[TestFailClosed]] - degree 6, connects to 1 community

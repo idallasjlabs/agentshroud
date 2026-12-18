@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/contributors.py"
 type: "code"
-community: "Community 8"
+community: "Community 489"
 location: "L24"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_8
+  - community/Community_489
 ---
 
 # ContributorManager
@@ -72,4 +72,4 @@ tags:
 - [[router.py_1]] - `imports` [EXTRACTED]
 - [[test_soc_contributors.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_8
+#graphify/code #graphify/INFERRED #community/Community_489

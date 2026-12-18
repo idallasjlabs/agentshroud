@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Community 272"
+community: "Community 278"
 location: "L457"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_278
 ---
 
 # Format parameters with risk highlighting.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._format_parameters_with_highlighting()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_272
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

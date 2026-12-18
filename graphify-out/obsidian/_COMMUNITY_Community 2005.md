@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 2005
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_format_hardened_message_with_normalization()]] - code - gateway/tests/test_approval_hardening.py
-- [[Test hardened message formatting when description is normalized.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[7. Build Troubleshooting]] - document - docs/runbooks/colima-docker-guide.md
+- [[Clean rebuild (safe — preserves workspace, config, SSH)]] - document - docs/runbooks/colima-docker-guide.md
+- [[Diagnose first real disk full vs. phantom no space]] - document - docs/runbooks/colima-docker-guide.md
+- [[Full wipe (destructive — removes all state)]] - document - docs/runbooks/colima-docker-guide.md
+- [[Symptom `E You don't have enough free space in apt-dl` — Docker data partition has plenty of free space]] - document - docs/runbooks/colima-docker-guide.md
+- [[Symptom `E You don't have enough free space in apt-dl` — Docker data partition is 80% full]] - document - docs/runbooks/colima-docker-guide.md
+- [[Symptom `W GPG error ... At least one invalid signature was encountered`]] - document - docs/runbooks/colima-docker-guide.md
+- [[Symptom `exit code 100` on apt-get install]] - document - docs/runbooks/colima-docker-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 367]]
-- 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 194]]
 
 ## Top bridge nodes
-- [[.test_format_hardened_message_with_normalization()]] - degree 3, connects to 2 communities
+- [[7. Build Troubleshooting]] - degree 8, connects to 1 community

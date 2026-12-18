@@ -1,34 +1,25 @@
 ---
 type: community
-members: 61
+members: 51
 ---
 
 # Community 58
 
-**Members:** 61 nodes
+**Members:** 51 nodes
 
 ## Members
 - [[.__init__()_152]] - code - gateway/tests/test_a2a_proxy.py
-- [[.__init__()_153]] - code - gateway/tests/test_a2a_proxy.py
 - [[.__init__()_154]] - code - gateway/tests/test_a2a_proxy.py
-- [[.__post_init__()_4]] - code - gateway/security/differential_pii_detector.py
 - [[.forward()_2]] - code - gateway/tests/test_a2a_proxy.py
-- [[.log_event()_1]] - code - gateway/tests/test_a2a_proxy.py
 - [[A SendMessage containing PII must have it redacted in what's forwarded     to He]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[A filedata Part must not be silently dropped or mis-scanned as text —     it's]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[A freshly-constructed, un-set result must default to blocked, not     allowed —]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[A2APolicyEngine_3]] - code - gateway/tests/test_a2a_proxy.py
 - [[A2AProxy_1]] - code - gateway/tests/test_a2a_proxy.py
-- [[A2AProxyResult]] - code - gateway/proxy/a2a_proxy.py
 - [[An unparseable request must be rejected through the same     process_inbound_req]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Configuration for DifferentialPIIDetector.      Attributes         tool_result_]] - rationale - gateway/security/differential_pii_detector.py
-- [[DifferentialPIIConfig]] - code - gateway/security/differential_pii_detector.py
 - [[GET .well-knownagent-card.json must pass through with NO authpeer     require]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[Pre-1.0 peers send lowercasepath-style method names — Hermes accepts     both f]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[Records what it was asked to forward; returns a canned response.]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Result of proxying a single inbound A2A request.]] - rationale - gateway/proxy/a2a_proxy.py
 - [[Token comparison must not leak timing information — same guarantee as     Hermes]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[_Event]] - code - gateway/tests/test_a2a_proxy.py
 - [[_StubAuditStore]] - code - gateway/tests/test_a2a_proxy.py
 - [[_StubForwarder]] - code - gateway/tests/test_a2a_proxy.py
 - [[_base_policy_engine()]] - code - gateway/tests/test_a2a_proxy.py
@@ -62,7 +53,6 @@ members: 61
 - [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_process_inbound_request_task_ownership_violation_blocked()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_process_inbound_request_unknown_token_is_blocked()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_proxy_result_defaults_are_safe()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_resolve_peer_id_from_known_bearer_token()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_resolve_peer_id_malformed_header_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_resolve_peer_id_missing_header_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
@@ -78,14 +68,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 1608]]
-- 23 edges to [[_COMMUNITY_Community 34]]
-- 7 edges to [[_COMMUNITY_Community 300]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 16 edges to [[_COMMUNITY_Community 1608]]
+- 15 edges to [[_COMMUNITY_Community 227]]
+- 14 edges to [[_COMMUNITY_Community 34]]
 
 ## Top bridge nodes
 - [[test_a2a_proxy.py]] - degree 49, connects to 3 communities
 - [[A2AProxy_1]] - degree 27, connects to 3 communities
 - [[_StubForwarder]] - degree 26, connects to 3 communities
-- [[A2AProxyResult]] - degree 15, connects to 3 communities
 - [[_StubAuditStore]] - degree 12, connects to 3 communities
+- [[A2APolicyEngine_3]] - degree 10, connects to 3 communities

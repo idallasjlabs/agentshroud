@@ -32,7 +32,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 32]]
 - 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 714]]
+- 3 edges to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
 - [[_DummyTargetWriter_1]] - degree 9, connects to 3 communities

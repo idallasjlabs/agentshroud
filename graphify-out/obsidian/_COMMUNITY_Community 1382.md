@@ -1,19 +1,25 @@
 ---
 type: community
-members: 6
+members: 12
 ---
 
 # Community 1382
 
-**Members:** 6 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[8. Docker System Pruning]] - document - docs/runbooks/colima-docker-guide.md
-- [[Check what would be removed (dry run)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Nuclear prune (removes everything including volumes)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Prune from inside Colima VM (use when host-side prune hangs)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Reclaim space from dangling layers in overlay2]] - document - docs/runbooks/colima-docker-guide.md
-- [[Safe prune (removes only stopped containers + unused images + build cache)]] - document - docs/runbooks/colima-docker-guide.md
+- [[Cloud & FinOps]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[Content & Communication]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[Core Development]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[Data Operations]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[Investigation]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[MCP Tools]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[Production Safety]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[Reference_1]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[SecureClaw (Project-Specific)]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[Skills by Category]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[System Utilities]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[Workflow_7]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 338]]
 
 ## Top bridge nodes
-- [[8. Docker System Pruning]] - degree 6, connects to 1 community
+- [[Skills by Category]] - degree 12, connects to 1 community

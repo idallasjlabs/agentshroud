@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 50"
+community: "Community 51"
 location: "L5233"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_51
 ---
 
 # Pipeline-blocked caption payloads must have the caption replaced.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_json_caption_pipeline_block_replaces_caption()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_50
+#graphify/rationale #graphify/EXTRACTED #community/Community_51

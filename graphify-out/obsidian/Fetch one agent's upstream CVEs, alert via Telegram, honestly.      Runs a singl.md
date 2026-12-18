@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "rationale"
-community: "Community 440"
+community: "Community 342"
 location: "L670"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_440
+  - community/Community_342
 ---
 
 # Fetch one agent's upstream CVEs, alert via Telegram, honestly.      Runs a singl
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_upstream_cve_check()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_440
+#graphify/rationale #graphify/EXTRACTED #community/Community_342

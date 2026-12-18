@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "Community 299"
+community: "Community 79"
 location: "L72"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_299
+  - community/Community_79
 ---
 
 # ProxyResult
@@ -31,4 +31,4 @@ tags:
 - [[test_mcp_proxy_endpoint.py]] - `imports` [EXTRACTED]
 - [[test_mcp_result_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_299
+#graphify/code #graphify/INFERRED #community/Community_79

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 81"
+community: "Community 1729"
 location: "L3925"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_1729
 ---
 
 # Map internal status/policy texts to user-safe replacement notices.          Pure
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._apply_outbound_status_notices()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_81
+#graphify/rationale #graphify/EXTRACTED #community/Community_1729

@@ -98,13 +98,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Community 68]]
+- 37 edges to [[_COMMUNITY_Community 68]]
 - 10 edges to [[_COMMUNITY_Community 24]]
 - 10 edges to [[_COMMUNITY_Community 930]]
-- 9 edges to [[_COMMUNITY_Community 714]]
 - 6 edges to [[_COMMUNITY_Community 1323]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
 - [[HTTPConnectProxy]] - degree 87, connects to 7 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_instruction_envelope.py"
 type: "rationale"
-community: "Community 792"
+community: "Community 88"
 location: "L54"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_792
+  - community/Community_88
 ---
 
 # Two signers sharing the same key can cross-verify envelopes.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_different_signers_same_key_verify()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_792
+#graphify/rationale #graphify/EXTRACTED #community/Community_88

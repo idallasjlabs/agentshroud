@@ -41,11 +41,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 358]]
+- 1 edge to [[_COMMUNITY_Community 372]]
 - 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 1550]]
 - 1 edge to [[_COMMUNITY_Community 191]]
-- 1 edge to [[_COMMUNITY_Community 279]]
+- 1 edge to [[_COMMUNITY_Community 254]]
 
 ## Top bridge nodes
-- [[TestDockerEngine]] - degree 29, connects to 4 communities
+- [[TestDockerEngine]] - degree 29, connects to 6 communities
 - [[.setup_method()_23]] - degree 2, connects to 1 community

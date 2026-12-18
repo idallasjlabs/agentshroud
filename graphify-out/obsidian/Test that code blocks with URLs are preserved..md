@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "Community 227"
+community: "Community 278"
 location: "L192"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_227
+  - community/Community_278
 ---
 
 # Test that code blocks with URLs are preserved.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_code_blocks_preserved()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_227
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

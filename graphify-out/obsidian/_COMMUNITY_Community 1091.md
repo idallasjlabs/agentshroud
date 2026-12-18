@@ -1,23 +1,30 @@
 ---
 type: community
-members: 10
+members: 17
 ---
 
 # Community 1091
 
-**Members:** 10 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.pg()_1]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_benign_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_direct_injection_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_empty_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_lower_threshold_than_direct_scan()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_role_override_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
-- [[Explicit ignore-instructions payload embedded in a tool result.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[TestToolResultScan]] - code - gateway/tests/test_prompt_guard.py
-- [[Tests for indirect prompt injection detection in tool results.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Tool result scan blocks at score ≥ 0.6 vs direct scan threshold of 0.8.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[.__init__()_33]] - code - gateway/ingest_api/router.py
+- [[._build_forward_payload()]] - code - gateway/ingest_api/router.py
+- [[.forward_to_agent()]] - code - gateway/ingest_api/router.py
+- [[.forward_to_agent_stream()]] - code - gateway/ingest_api/router.py
+- [[.health_check()]] - code - gateway/ingest_api/router.py
+- [[.list_targets()]] - code - gateway/ingest_api/router.py
+- [[.register_bots()]] - code - gateway/ingest_api/router.py
+- [[AgentTarget_1]] - code - gateway/ingest_api/router.py
+- [[Any_19]] - code - gateway/ingest_api/router.py
+- [[Build the outbound payload for `target`, shared by the blocking and         stre]] - rationale - gateway/ingest_api/router.py
+- [[Check health of one or all agent targets          Args             target Spec]] - rationale - gateway/ingest_api/router.py
+- [[Forward sanitized content to agent via HTTP POST          Args             targ]] - rationale - gateway/ingest_api/router.py
+- [[Initialize router          Args             config Router configuration]] - rationale - gateway/ingest_api/router.py
+- [[Populate routing targets from the bots registry.          Iterates all BotConfig]] - rationale - gateway/ingest_api/router.py
+- [[Return all configured agent targets          Returns             List of AgentT]] - rationale - gateway/ingest_api/router.py
+- [[RouterConfig_1]] - code - gateway/ingest_api/router.py
+- [[Stream sanitized content to an OpenAI-compatible agent, yielding text         de]] - rationale - gateway/ingest_api/router.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +34,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 802]]
-- 1 edge to [[_COMMUNITY_Community 390]]
+- 10 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[TestToolResultScan]] - degree 11, connects to 4 communities
-- [[.pg()_1]] - degree 2, connects to 1 community
+- [[AgentTarget_1]] - degree 11, connects to 3 communities
+- [[Any_19]] - degree 7, connects to 3 communities
+- [[RouterConfig_1]] - degree 4, connects to 3 communities
+- [[.forward_to_agent()]] - degree 6, connects to 2 communities
+- [[.forward_to_agent_stream()]] - degree 6, connects to 2 communities

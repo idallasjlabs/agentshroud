@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1709
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_absolute_and_relative_paths()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_editor_command_and_quotes()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_no_paths()]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestExtractFilePaths]] - code - gateway/tests/test_middleware_coverage.py
+- [[.setup_method()_25]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_compose_not_supported()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_health_check()_1]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_inspect_non_json()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_network_graceful_fail()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_pause_fallback()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_ps_text_parse()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_run_ignores_seccomp()]] - code - gateway/tests/test_runtime_engines.py
+- [[TestAppleContainerEngine]] - code - gateway/tests/test_runtime_engines.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +26,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 372]]
+- 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 358]]
+- 1 edge to [[_COMMUNITY_Community 1550]]
+- 1 edge to [[_COMMUNITY_Community 191]]
+- 1 edge to [[_COMMUNITY_Community 254]]
 
 ## Top bridge nodes
-- [[TestExtractFilePaths]] - degree 8, connects to 4 communities
+- [[TestAppleContainerEngine]] - degree 14, connects to 6 communities
+- [[.setup_method()_25]] - degree 2, connects to 1 community

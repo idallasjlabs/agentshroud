@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 301"
+community: "Community 1"
 location: "L3970"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_1
 ---
 
 # Set a user's role (owner only).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[set_user_role()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_301
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

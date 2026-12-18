@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Community 272"
+community: "Community 278"
 location: "L420"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_278
 ---
 
 # Format an approval message with hardening measures applied.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.format_hardened_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_272
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

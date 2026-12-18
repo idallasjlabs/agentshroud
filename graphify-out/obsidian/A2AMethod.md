@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "Community 300"
+community: "Community 227"
 location: "L77"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_300
+  - community/Community_227
 ---
 
 # A2AMethod
@@ -42,4 +42,4 @@ tags:
 - [[test_a2a_policy_default_failclosed.py]] - `imports` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_300
+#graphify/code #graphify/INFERRED #community/Community_227

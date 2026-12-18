@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "Community 9"
+community: "Community 2061"
 location: "L417"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_2061
 ---
 
 # An invalid role string in the map falls back to READ_ONLY.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_get_role_invalid_string_defaults_to_readonly()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/Community_2061

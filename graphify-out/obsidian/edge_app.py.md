@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "Community 54"
+community: "Community 544"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_544
 ---
 
 # edge_app.py
@@ -28,4 +28,4 @@ tags:
 - [[verify_shipped_descriptors()]] - `imports` [EXTRACTED]
 - [[verify_signature_only()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_544

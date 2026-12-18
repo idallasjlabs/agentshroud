@@ -72,14 +72,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Community 62]]
-- 7 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 714]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 714]]
 - 3 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 182]]
 - 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[WebContentScanner]] - degree 34, connects to 6 communities
+- [[WebContentScanner]] - degree 34, connects to 7 communities
 - [[TestDangerousXMLDetection]] - degree 14, connects to 1 community
 - [[ScanResult]] - degree 10, connects to 1 community
 - [[ContentFinding]] - degree 8, connects to 1 community

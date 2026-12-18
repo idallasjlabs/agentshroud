@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_fuzz.py"
 type: "code"
-community: "Community 88"
+community: "Community 792"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_792
 ---
 
 # test_lab_search_length_cap()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_edge_fuzz.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_792

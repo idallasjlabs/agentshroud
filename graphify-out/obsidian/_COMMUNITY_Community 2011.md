@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 2011
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[get_activity(bot_id=...) returns only entries matching that bot_id.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_filters_by_bot_id()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[.test_non_owner_cannot_view_other_sessions()]] - code - gateway/tests/test_session_manager.py
+- [[.test_non_owner_empty_when_no_session()]] - code - gateway/tests/test_session_manager.py
+- [[.test_owner_can_access_any_session()]] - code - gateway/tests/test_session_manager.py
+- [[.test_owner_can_view_all_sessions()]] - code - gateway/tests/test_session_manager.py
+- [[.test_user_can_access_own_session()]] - code - gateway/tests/test_session_manager.py
+- [[.test_user_cannot_access_other_session()]] - code - gateway/tests/test_session_manager.py
+- [[TestAccessControl_2]] - code - gateway/tests/test_session_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 2 edges to [[_COMMUNITY_Community 541]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[test_get_activity_filters_by_bot_id()]] - degree 2, connects to 1 community
+- [[TestAccessControl_2]] - degree 9, connects to 2 communities

@@ -1,23 +1,24 @@
 ---
 type: community
-members: 47
+members: 49
 ---
 
 # Community 97
 
-**Members:** 47 nodes
+**Members:** 49 nodes
 
 ## Members
 - [[.test_get_module_mode_enforce_override()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_get_module_mode_no_env_override()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[.test_get_module_mode_no_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_get_module_mode_respect_global_override()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_get_module_mode_with_override()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_global_monitor_override_downgrades_all()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[.test_monitor_mode_warning_message_format()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_monitor_mode_warnings_all_modules()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_monitor_mode_warnings_no_warnings_in_enforce()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_pii_sanitizer_default_action()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_pii_sanitizer_default_enforcement()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_pii_sanitizer_mode_param()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_security_config_all_defaults_enforce()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_security_config_dns_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[.test_security_config_egress_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
@@ -36,6 +37,8 @@ members: 47
 - [[Security module configuration]] - rationale - gateway/ingest_api/config.py
 - [[SecurityConfig_3]] - code - gateway/ingest_api/config.py
 - [[SecurityModuleConfig]] - code - gateway/ingest_api/config.py
+- [[Test PIISanitizer accepts and stores mode parameter.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test PIISanitizer defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test get_module_mode returns enforce when explicitly set.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test get_module_mode returns enforce when no override set.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test get_module_mode returns monitor when AGENTSHROUD_MODE=monitor.]] - rationale - gateway/tests/test_enforce_defaults.py
@@ -43,7 +46,6 @@ members: 47
 - [[Test that SecurityModuleConfig defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test that all core modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test that core security modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that get_module_mode respects AGENTSHROUD_MODE env var.]] - rationale - gateway/tests/test_observatory_mode.py
 - [[Test that individual modules respect the enforcemonitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test that monitor mode warnings contain required information.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test that no warnings are logged when all modules are in enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
@@ -64,21 +66,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 278]]
+- 26 edges to [[_COMMUNITY_Community 278]]
 - 11 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 585]]
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 585]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 489]]
 - 1 edge to [[_COMMUNITY_Community 549]]
-- 1 edge to [[_COMMUNITY_Community 423]]
-- 1 edge to [[_COMMUNITY_Community 876]]
 - 1 edge to [[_COMMUNITY_Community 625]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 182]]
+- 1 edge to [[_COMMUNITY_Community 403]]
+- 1 edge to [[_COMMUNITY_Community 423]]
 
 ## Top bridge nodes
-- [[TestSecurityConfigDefaults]] - degree 30, connects to 6 communities
-- [[SecurityConfig_3]] - degree 30, connects to 5 communities
-- [[SecurityModuleConfig]] - degree 15, connects to 5 communities
-- [[get_module_mode()]] - degree 14, connects to 5 communities
-- [[check_monitor_mode_warnings()]] - degree 9, connects to 3 communities
+- [[TestSecurityConfigDefaults]] - degree 30, connects to 8 communities
+- [[SecurityConfig_3]] - degree 30, connects to 4 communities
+- [[SecurityModuleConfig]] - degree 15, connects to 4 communities
+- [[get_module_mode()]] - degree 14, connects to 4 communities
+- [[check_monitor_mode_warnings()]] - degree 9, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Community 1690"
+community: "Community 171"
 location: "L366"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1690
+  - community/Community_171
 ---
 
 # Trust Level Progression
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Authentication and Authorization Framework]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1690
+#graphify/document #graphify/EXTRACTED #community/Community_171

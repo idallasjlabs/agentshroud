@@ -24,8 +24,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
 - [[.test_non_long_poll_timeout_is_15s()]] - degree 5, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "code"
-community: "Community 450"
+community: "Community 9"
 location: "L525"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_450
+  - community/Community_9
 ---
 
 # TestReversibilityScoring
@@ -25,4 +25,4 @@ tags:
 - [[ToolChainAnalyzer]] - `uses` [INFERRED]
 - [[test_tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_450
+#graphify/code #graphify/INFERRED #community/Community_9

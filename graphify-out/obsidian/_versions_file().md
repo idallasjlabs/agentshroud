@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[.test_install_that_lands_the_wrong_version_fails_and_rolls_back()]] - `calls` [EXTRACTED]
 - [[.test_non_sha_pin_is_refused_before_touching_hermes()]] - `calls` [EXTRACTED]
-- [[Path_47]] - `references` [EXTRACTED]
+- [[Path_48]] - `references` [EXTRACTED]
 - [[_run()_5]] - `calls` [EXTRACTED]
 - [[test_update_conduit_push.py]] - `contains` [EXTRACTED]
 

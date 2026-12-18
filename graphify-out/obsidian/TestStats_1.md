@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "Community 714"
+community: "Community 24"
 location: "L461"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_714
+  - community/Community_24
 ---
 
 # TestStats
@@ -22,4 +22,4 @@ tags:
 - [[WebProxyConfig]] - `uses` [INFERRED]
 - [[test_web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_714
+#graphify/code #graphify/INFERRED #community/Community_24

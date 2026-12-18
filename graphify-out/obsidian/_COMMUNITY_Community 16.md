@@ -138,32 +138,31 @@ SORT file.name ASC
 - 195 edges to [[_COMMUNITY_Community 4]]
 - 15 edges to [[_COMMUNITY_Community 61]]
 - 8 edges to [[_COMMUNITY_Community 626]]
+- 7 edges to [[_COMMUNITY_Community 627]]
 - 6 edges to [[_COMMUNITY_Community 278]]
 - 6 edges to [[_COMMUNITY_Community 81]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 627]]
+- 4 edges to [[_COMMUNITY_Community 1335]]
 - 4 edges to [[_COMMUNITY_Community 1251]]
 - 4 edges to [[_COMMUNITY_Community 1093]]
-- 3 edges to [[_COMMUNITY_Community 856]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 1031]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 2053]]
+- 1 edge to [[_COMMUNITY_Community 2063]]
+- 1 edge to [[_COMMUNITY_Community 2070]]
 - 1 edge to [[_COMMUNITY_Community 2052]]
-- 1 edge to [[_COMMUNITY_Community 2054]]
-- 1 edge to [[_COMMUNITY_Community 2051]]
-- 1 edge to [[_COMMUNITY_Community 2060]]
-- 1 edge to [[_COMMUNITY_Community 2061]]
-- 1 edge to [[_COMMUNITY_Community 2058]]
-- 1 edge to [[_COMMUNITY_Community 2059]]
-- 1 edge to [[_COMMUNITY_Community 2062]]
-- 1 edge to [[_COMMUNITY_Community 2057]]
-- 1 edge to [[_COMMUNITY_Community 2055]]
-- 1 edge to [[_COMMUNITY_Community 2056]]
+- 1 edge to [[_COMMUNITY_Community 2079]]
+- 1 edge to [[_COMMUNITY_Community 2071]]
+- 1 edge to [[_COMMUNITY_Community 2066]]
+- 1 edge to [[_COMMUNITY_Community 2103]]
+- 1 edge to [[_COMMUNITY_Community 2104]]
+- 1 edge to [[_COMMUNITY_Community 2099]]
+- 1 edge to [[_COMMUNITY_Community 2106]]
+- 1 edge to [[_COMMUNITY_Community 2087]]
+- 1 edge to [[_COMMUNITY_Community 2105]]
 
 ## Top bridge nodes
-- [[_wrap_response()]] - degree 234, connects to 19 communities
-- [[test_telegram_proxy_inbound.py]] - degree 30, connects to 13 communities
+- [[_wrap_response()]] - degree 234, connects to 18 communities
+- [[test_telegram_proxy_inbound.py]] - degree 30, connects to 12 communities
 - [[TestProgressiveLockdownUX]] - degree 28, connects to 4 communities
 - [[TestGroupMentionFilter]] - degree 12, connects to 4 communities
 - [[TestPerBotGroupMentionFilter]] - degree 12, connects to 4 communities

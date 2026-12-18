@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # Community 372
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[.age_days()]] - code - gateway/security/key_rotation.py
-- [[.is_in_grace_period()]] - code - gateway/security/key_rotation.py
-- [[.manager()]] - code - gateway/tests/test_key_rotation.py
-- [[.sample_credential()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_age_calculation()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_get_credential_status()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_get_health_score_all_healthy()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_get_health_score_mixed_states()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_grace_period_tracking()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_register_credential()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_should_warn()]] - code - gateway/tests/test_key_rotation.py
-- [[Age of credential in days.]] - rationale - gateway/security/key_rotation.py
-- [[Create a manager with test configuration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Create a sample credential for testing.]] - rationale - gateway/tests/test_key_rotation.py
-- [[CredentialInfo]] - code - gateway/security/key_rotation.py
-- [[Information about a managed credential.]] - rationale - gateway/security/key_rotation.py
-- [[Test credential age calculation.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test credential registration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test credential status reporting.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test grace period status tracking.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test health score calculation with all healthy credentials.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test health score with mixed credential states.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test key rotation manager functionality.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test warning threshold calculation.]] - rationale - gateway/tests/test_key_rotation.py
-- [[TestKeyRotationManager]] - code - gateway/tests/test_key_rotation.py
-- [[Whether credential is currently in grace period.]] - rationale - gateway/security/key_rotation.py
+- [[.__init__()_63]] - code - gateway/runtime/apple_engine.py
+- [[._cmd()]] - code - gateway/runtime/apple_engine.py
+- [[.build()]] - code - gateway/runtime/apple_engine.py
+- [[.compose_down()]] - code - gateway/runtime/apple_engine.py
+- [[.compose_up()]] - code - gateway/runtime/apple_engine.py
+- [[.exec()]] - code - gateway/runtime/apple_engine.py
+- [[.health_check()_2]] - code - gateway/runtime/apple_engine.py
+- [[.inspect()]] - code - gateway/runtime/apple_engine.py
+- [[.logs()]] - code - gateway/runtime/apple_engine.py
+- [[.network_create()]] - code - gateway/runtime/apple_engine.py
+- [[.network_rm()]] - code - gateway/runtime/apple_engine.py
+- [[.pause()]] - code - gateway/runtime/apple_engine.py
+- [[.ps()]] - code - gateway/runtime/apple_engine.py
+- [[.pull()]] - code - gateway/runtime/apple_engine.py
+- [[.push()]] - code - gateway/runtime/apple_engine.py
+- [[.rm()]] - code - gateway/runtime/apple_engine.py
+- [[.run()_6]] - code - gateway/runtime/apple_engine.py
+- [[.stop()_5]] - code - gateway/runtime/apple_engine.py
+- [[.unpause()]] - code - gateway/runtime/apple_engine.py
+- [[.volume_create()]] - code - gateway/runtime/apple_engine.py
+- [[.volume_rm()]] - code - gateway/runtime/apple_engine.py
+- [[Any_35]] - code - gateway/runtime/apple_engine.py
+- [[AppleContainerEngine]] - code - gateway/runtime/apple_engine.py
+- [[Container engine backed by Apple's `container` CLI.]] - rationale - gateway/runtime/apple_engine.py
+- [[ContainerInfo]] - code - gateway/runtime/apple_engine.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,16 +42,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 444]]
-- 5 edges to [[_COMMUNITY_Community 793]]
-- 5 edges to [[_COMMUNITY_Community 487]]
-- 3 edges to [[_COMMUNITY_Community 457]]
-- 1 edge to [[_COMMUNITY_Community 1557]]
+- 5 edges to [[_COMMUNITY_Community 106]]
+- 5 edges to [[_COMMUNITY_Community 1550]]
+- 3 edges to [[_COMMUNITY_Community 254]]
+- 2 edges to [[_COMMUNITY_Community 1685]]
+- 2 edges to [[_COMMUNITY_Community 1709]]
+- 1 edge to [[_COMMUNITY_Community 358]]
+- 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 279]]
+- 1 edge to [[_COMMUNITY_Community 431]]
+- 1 edge to [[_COMMUNITY_Community 2010]]
+- 1 edge to [[_COMMUNITY_Community 191]]
+- 1 edge to [[_COMMUNITY_Community 969]]
+- 1 edge to [[_COMMUNITY_Community 1186]]
 
 ## Top bridge nodes
-- [[CredentialInfo]] - degree 35, connects to 6 communities
-- [[TestKeyRotationManager]] - degree 15, connects to 3 communities
-- [[.manager()]] - degree 4, connects to 2 communities
-- [[.test_should_warn()]] - degree 4, connects to 1 community
-- [[.test_age_calculation()]] - degree 3, connects to 1 community
+- [[AppleContainerEngine]] - degree 43, connects to 13 communities
+- [[ContainerInfo]] - degree 3, connects to 2 communities
+- [[Any_35]] - degree 3, connects to 2 communities

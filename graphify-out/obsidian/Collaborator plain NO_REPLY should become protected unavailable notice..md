@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2195"
+community: "Community 50"
 location: "L465"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2195
+  - community/Community_50
 ---
 
 # Collaborator plain NO_REPLY should become protected unavailable notice.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_plain_no_reply_token_for_collaborator_gets_protected_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2195
+#graphify/rationale #graphify/EXTRACTED #community/Community_50

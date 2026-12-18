@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "Community 301"
+community: "Community 278"
 location: "L173"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_301
+  - community/Community_278
 ---
 
 # ToolTier
@@ -34,4 +34,4 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[ToolTier_2]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_301
+#graphify/code #graphify/INFERRED #community/Community_278

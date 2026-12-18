@@ -1,11 +1,11 @@
 ---
 type: community
-members: 90
+members: 86
 ---
 
 # Community 30
 
-**Members:** 90 nodes
+**Members:** 86 nodes
 
 ## Members
 - [[.__aenter__()_3]] - code - gateway/tests/test_llm_proxy.py
@@ -14,8 +14,6 @@ members: 90
 - [[.__init__()_194]] - code - gateway/tests/test_llm_proxy.py
 - [[.__init__()_195]] - code - gateway/tests/test_llm_proxy.py
 - [[.__init__()_196]] - code - gateway/tests/test_llm_proxy.py
-- [[._flatten_fieldflare_schema()]] - code - gateway/proxy/llm_proxy.py
-- [[._merge_object_schemas()]] - code - gateway/proxy/llm_proxy.py
 - [[.aiter_bytes()]] - code - gateway/tests/test_llm_proxy.py
 - [[.aread()]] - code - gateway/tests/test_llm_proxy.py
 - [[.block_credentials()_1]] - code - gateway/tests/test_llm_proxy.py
@@ -47,11 +45,9 @@ members: 90
 - [[Regression 2026-09-16 openai-local is AgentShroud's own local-model     prov]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Repeated connect failures log one WARNING per window, not per request.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Return a monkeypatched urlopen that captures the Request headers.]] - rationale - gateway/tests/test_llm_proxy.py
-- [[Rewrite a tool-parameter JSON schema into the subset Fieldflare's         Gemma]] - rationale - gateway/proxy/llm_proxy.py
 - [[Same regression as test_proxy_messages_strips_openai_local_prefix_and_routes_to_]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Streaming Anthropic request triggers inject_headers before httpx connects.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[The combined path v1chatcompletions with model=gemini- must end     up POST]] - rationale - gateway/tests/test_gemini_via_openai_path.py
-- [[Union several object schemas into one (see _flatten_fieldflare_schema).]] - rationale - gateway/proxy/llm_proxy.py
 - [[_FakeSanitizer]] - code - gateway/tests/test_llm_proxy.py
 - [[_FakeToolACL]] - code - gateway/tests/test_llm_proxy.py
 - [[_HeadFakeResponse]] - code - gateway/tests/test_llm_proxy.py
@@ -107,18 +103,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 20]]
+- 28 edges to [[_COMMUNITY_Community 20]]
 - 5 edges to [[_COMMUNITY_Community 44]]
 - 4 edges to [[_COMMUNITY_Community 69]]
 - 3 edges to [[_COMMUNITY_Community 188]]
 - 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 192]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 147]]
 - 2 edges to [[_COMMUNITY_Community 1558]]
 - 2 edges to [[_COMMUNITY_Community 1226]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 192]]
 - 1 edge to [[_COMMUNITY_Community 1088]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 1335]]
 
 ## Top bridge nodes
 - [[LLMProxy]] - degree 81, connects to 10 communities

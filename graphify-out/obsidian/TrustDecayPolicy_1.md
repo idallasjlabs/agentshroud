@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "code"
-community: "Community 6"
+community: "Community 36"
 location: "L41"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_6
+  - community/Community_36
 ---
 
 # TrustDecayPolicy
@@ -25,4 +25,4 @@ tags:
 - [[ledger()_1]] - `references` [EXTRACTED]
 - [[policy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_6
+#graphify/code #graphify/INFERRED #community/Community_36

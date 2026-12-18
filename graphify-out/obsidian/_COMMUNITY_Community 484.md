@@ -38,8 +38,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 131]]
+- 3 edges to [[_COMMUNITY_Community 1335]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
 - [[TestEmailSend]] - degree 11, connects to 1 community

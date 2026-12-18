@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_owner_approve_ambiguous_multiple_pending_shows_usage()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner approve without target, with 2+ pending collaborator         requests, is]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_get_all_roles_invalid_string_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[get_all_roles with an invalid role string falls back to READ_ONLY per entry.]] - rationale - gateway/tests/test_group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 662]]
 
 ## Top bridge nodes
-- [[.test_owner_approve_ambiguous_multiple_pending_shows_usage()]] - degree 7, connects to 2 communities
+- [[.test_get_all_roles_invalid_string_defaults_to_readonly()]] - degree 3, connects to 1 community

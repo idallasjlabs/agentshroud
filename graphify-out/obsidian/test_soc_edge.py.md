@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "Community 250"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_250
+  - community/Community_9
 ---
 
 # test_soc_edge.py
@@ -31,7 +31,7 @@ tags:
 - [[TestLocalAgentHealthHelper]] - `contains` [EXTRACTED]
 - [[VendorStats]] - `imports` [EXTRACTED]
 - [[WSEventType]] - `imports` [EXTRACTED]
-- [[_bot()_1]] - `contains` [EXTRACTED]
+- [[_bot()_2]] - `contains` [EXTRACTED]
 - [[_coerce_to_ws_event()]] - `imports` [EXTRACTED]
 - [[_no_rows()]] - `contains` [EXTRACTED]
 - [[_profile()_2]] - `contains` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[test_command_center_shows_deployment_and_connection()]] - `contains` [EXTRACTED]
 - [[test_edge_service_exposes_enforced_profiles()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_250
+#graphify/code #graphify/EXTRACTED #community/Community_9

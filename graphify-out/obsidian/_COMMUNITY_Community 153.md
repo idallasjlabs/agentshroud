@@ -55,14 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 1335]]
 
 ## Top bridge nodes
-- [[DataExfilVolumeGuard]] - degree 25, connects to 2 communities
-- [[DataExfilVolumeConfig]] - degree 21, connects to 2 communities
 - [[_make_pipeline()_1]] - degree 6, connects to 2 communities
 - [[test_pipeline_no_guard_is_unchanged()]] - degree 3, connects to 2 communities
+- [[DataExfilVolumeGuard]] - degree 25, connects to 1 community
+- [[DataExfilVolumeConfig]] - degree 21, connects to 1 community
 - [[test_data_exfil_volume_guard.py]] - degree 21, connects to 1 community

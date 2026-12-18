@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "Community 58"
+community: "Community 227"
 location: "L83"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_58
+  - community/Community_227
 ---
 
 # A2AProxyResult
@@ -28,4 +28,4 @@ tags:
 - [[test_a2a_proxy.py]] - `imports` [EXTRACTED]
 - [[test_proxy_result_defaults_are_safe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_58
+#graphify/code #graphify/INFERRED #community/Community_227

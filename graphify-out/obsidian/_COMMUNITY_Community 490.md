@@ -23,7 +23,7 @@ members: 30
 - [[A JSON-corrupt file is silently skipped, others are still returned.]] - rationale - gateway/tests/test_scanner_integration.py
 - [[Directory exists but contains only fs scan files — returns .]] - rationale - gateway/tests/test_scanner_integration.py
 - [[Files named trivy-.json (fs scans) are not included.]] - rationale - gateway/tests/test_scanner_integration.py
-- [[Path_41]] - code - gateway/tests/test_scanner_integration.py
+- [[Path_42]] - code - gateway/tests/test_scanner_integration.py
 - [[Return True if clamd Unix socket tmpclamd.ctl is connectable.]] - rationale - gateway/security/scanner_integration.py
 - [[Return latest ClamAV scan summary from saved reports.      When ClamAV is instal]] - rationale - gateway/security/scanner_integration.py
 - [[Return per-image Trivy scan summaries from saved image reports.      Reads repor]] - rationale - gateway/security/scanner_integration.py
@@ -47,16 +47,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 233]]
+- 11 edges to [[_COMMUNITY_Community 233]]
+- 5 edges to [[_COMMUNITY_Community 354]]
 - 4 edges to [[_COMMUNITY_Community 1097]]
-- 4 edges to [[_COMMUNITY_Community 580]]
-- 3 edges to [[_COMMUNITY_Community 620]]
-- 2 edges to [[_COMMUNITY_Community 684]]
+- 3 edges to [[_COMMUNITY_Community 684]]
+- 3 edges to [[_COMMUNITY_Community 272]]
 - 1 edge to [[_COMMUNITY_Community 176]]
 
 ## Top bridge nodes
-- [[get_clamav_summary()]] - degree 13, connects to 5 communities
-- [[Path_41]] - degree 18, connects to 3 communities
-- [[get_trivy_image_summaries()]] - degree 14, connects to 3 communities
+- [[get_clamav_summary()]] - degree 13, connects to 6 communities
+- [[Path_42]] - degree 18, connects to 4 communities
+- [[get_trivy_image_summaries()]] - degree 14, connects to 4 communities
 - [[_write_image_report()]] - degree 11, connects to 1 community
 - [[_clean_trivy_report()]] - degree 10, connects to 1 community

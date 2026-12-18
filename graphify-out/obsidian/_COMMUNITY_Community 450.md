@@ -1,35 +1,37 @@
 ---
 type: community
-members: 22
+members: 24
 ---
 
 # Community 450
 
-**Members:** 22 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.analyzer()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.analyzer()_2]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_delete_file_mostly_irreversible()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_legitimate_file_path_passes()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_read_file_fully_reversible()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_reversibility_below_threshold_has_reasoning()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_shell_bleed_bypass_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_unknown_tool_defaults_low()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[Actions to take on suspicious chains.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[ChainAction]] - code - gateway/security/tool_chain_analyzer.py
-- [[Create a mock alert callback for testing._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[How reversible an action is (1.0 = fully reversible, 0.0 = irreversible).]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[ParamScanResult]] - code - gateway/security/tool_chain_analyzer.py
-- [[Result of scanning tool parameters for injection patterns.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[ReversibilityScore]] - code - gateway/security/tool_chain_analyzer.py
-- [[Risk levels for tool call chains.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[RiskLevel_4]] - code - gateway/security/tool_chain_analyzer.py
-- [[TestReversibilityScoring]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[TestShellBleedPatterns]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[Verify expanded _PARAM_INJECTION_PATTERNS catch piped-interpreter and     heredo]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[mock_alert_callback()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[test_tool_chain_analyzer.py]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[Agent with low trust cannot perform elevated actions.]] - rationale - gateway/tests/test_security_integration.py
+- [[Clean message flows through entire pipeline without issues.]] - rationale - gateway/tests/test_security_integration.py
+- [[Even if trust allows an action, egress filter blocks unauthorized destinations.]] - rationale - gateway/tests/test_security_integration.py
+- [[Message with PII gets sanitized and logged correctly.]] - rationale - gateway/tests/test_security_integration.py
+- [[Multiple messages through pipeline concurrently — thread safety.]] - rationale - gateway/tests/test_security_integration.py
+- [[Outbound responses have credentials blocked for untrusted sources.]] - rationale - gateway/tests/test_security_integration.py
+- [[Sensitive audit data can be encrypted at rest.]] - rationale - gateway/tests/test_security_integration.py
+- [[When both PII sanitizer and prompt guard detect issues.]] - rationale - gateway/tests/test_security_integration.py
+- [[approval_queue()_1]] - code - gateway/tests/test_security_integration.py
+- [[encrypted_store()]] - code - gateway/tests/test_security_integration.py
+- [[prompt_guard()_2]] - code - gateway/tests/test_security_integration.py
+- [[sanitizer()_4]] - code - gateway/tests/test_security_integration.py
+- [[sk- key families with hyphensunderscores were missed by a-zA-Z0-9{20,}.]] - rationale - gateway/tests/test_security_integration.py
+- [[test_egress_blocks_unauthorized_after_trust_check()]] - code - gateway/tests/test_security_integration.py
+- [[test_encrypted_store_in_pipeline()]] - code - gateway/tests/test_security_integration.py
+- [[test_full_pipeline_clean_message()]] - code - gateway/tests/test_security_integration.py
+- [[test_full_pipeline_pii_message()]] - code - gateway/tests/test_security_integration.py
+- [[test_hyphenated_sk_keys_are_blocked()]] - code - gateway/tests/test_security_integration.py
+- [[test_pii_and_prompt_guard_both_trigger()]] - code - gateway/tests/test_security_integration.py
+- [[test_pipeline_concurrent_messages()]] - code - gateway/tests/test_security_integration.py
+- [[test_response_credential_blocking()]] - code - gateway/tests/test_security_integration.py
+- [[test_security_integration.py]] - code - gateway/tests/test_security_integration.py
+- [[test_trust_insufficient_action_blocked()]] - code - gateway/tests/test_security_integration.py
+- [[trust_manager()_4]] - code - gateway/tests/test_security_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,15 +41,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 876]]
-- 7 edges to [[_COMMUNITY_Community 481]]
-- 5 edges to [[_COMMUNITY_Community 1254]]
-- 5 edges to [[_COMMUNITY_Community 140]]
-- 4 edges to [[_COMMUNITY_Community 90]]
+- 8 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 1239]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 243]]
 
 ## Top bridge nodes
-- [[RiskLevel_4]] - degree 10, connects to 5 communities
-- [[ChainAction]] - degree 10, connects to 5 communities
-- [[test_tool_chain_analyzer.py]] - degree 12, connects to 4 communities
-- [[ParamScanResult]] - degree 8, connects to 4 communities
-- [[ReversibilityScore]] - degree 8, connects to 4 communities
+- [[test_security_integration.py]] - degree 38, connects to 8 communities
+- [[approval_queue()_1]] - degree 3, connects to 2 communities
+- [[sanitizer()_4]] - degree 2, connects to 1 community
+- [[prompt_guard()_2]] - degree 2, connects to 1 community
+- [[trust_manager()_4]] - degree 2, connects to 1 community

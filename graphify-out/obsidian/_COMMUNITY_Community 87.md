@@ -67,13 +67,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 269]]
+- 21 edges to [[_COMMUNITY_Community 135]]
+- 10 edges to [[_COMMUNITY_Community 269]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
+- [[make_httpx_fetcher()]] - degree 18, connects to 3 communities
 - [[FetchOutcome]] - degree 21, connects to 2 communities
-- [[make_httpx_fetcher()]] - degree 18, connects to 2 communities
 - [[_FakeStreamResponse]] - degree 16, connects to 2 communities
 - [[TestMakeHttpxFetcher]] - degree 13, connects to 2 communities
 - [[test_intel_endpoint.py]] - degree 12, connects to 2 communities

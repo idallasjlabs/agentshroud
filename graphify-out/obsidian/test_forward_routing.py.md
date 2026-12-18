@@ -24,5 +24,6 @@ tags:
 - [[_make_mock_app_state()]] - `contains` [EXTRACTED]
 - [[_make_trust_app_state()]] - `contains` [EXTRACTED]
 - [[forward.py]] - `imports_from` [EXTRACTED]
+- [[test_example_openclaw_hostname_matches_compose_container_hostname()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_96

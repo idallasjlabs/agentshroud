@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "Community 2"
-location: "L36"
+community: "Community 93"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_93
 ---
 
 # ForwardError
@@ -25,8 +25,9 @@ tags:
 - [[router.py]] - `contains` [EXTRACTED]
 - [[test_forward_stream.py]] - `imports` [EXTRACTED]
 - [[test_forward_stream_forward_error_still_emits_done_event()]] - `calls` [EXTRACTED]
+- [[test_forward_undelivered_returns_502_and_still_records_ledger()]] - `calls` [EXTRACTED]
 - [[test_router.py]] - `imports` [EXTRACTED]
 - [[test_router_openai_translation.py]] - `imports` [EXTRACTED]
 - [[test_router_streaming.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_93

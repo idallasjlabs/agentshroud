@@ -1,17 +1,16 @@
 ---
 type: community
-members: 43
+members: 41
 ---
 
 # Community 122
 
-**Members:** 43 nodes
+**Members:** 41 nodes
 
 ## Members
 - [[.__init__()_208]] - code - gateway/tests/test_sanitizer.py
 - [[.__init__()_209]] - code - gateway/tests/test_sanitizer.py
 - [[.analyze()_2]] - code - gateway/tests/test_sanitizer.py
-- [[.anonymize()]] - code - gateway/tests/test_sanitizer.py
 - [[Bare 10-digit Telegram UID must pass through unchanged — no PHONE_NUMBER.]] - rationale - gateway/tests/test_sanitizer.py
 - [[Phone number with separator must still be redacted.]] - rationale - gateway/tests/test_sanitizer.py
 - [[Regex-only path must not match bare 10-digit digit string as phone number.]] - rationale - gateway/tests/test_sanitizer.py
@@ -24,7 +23,6 @@ members: 43
 - [[Test phone number redaction]] - rationale - gateway/tests/test_sanitizer.py
 - [[UID in parens — as written in contributor logs — must not be redacted.]] - rationale - gateway/tests/test_sanitizer.py
 - [[_FakeAnalyzer]] - code - gateway/tests/test_sanitizer.py
-- [[_FakeAnonymizer]] - code - gateway/tests/test_sanitizer.py
 - [[_FakeRecognizerResult_1]] - code - gateway/tests/test_sanitizer.py
 - [[_presidio_sanitizer()]] - code - gateway/tests/test_sanitizer.py
 - [[_regex_sanitizer()]] - code - gateway/tests/test_sanitizer.py

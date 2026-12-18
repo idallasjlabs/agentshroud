@@ -1,44 +1,46 @@
 ---
 type: community
-members: 31
+members: 33
 ---
 
 # Community 243
 
-**Members:** 31 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[Add security headers to all responses (defense-in-depth).      Also catches Pyth]] - rationale - gateway/ingest_api/main.py
-- [[ApprovalDecision]] - code - gateway/ingest_api/models.py
-- [[Log all incoming requests      Never logs request bodies (may contain PII).]] - rationale - gateway/ingest_api/main.py
-- [[Reject request bodies larger than 1MB before parsing.      Checks Content-Length]] - rationale - gateway/ingest_api/main.py
-- [[Test ApprovalDecision with valid data]] - rationale - gateway/tests/test_main_simple.py
-- [[Test FastAPI lifespan initialization]] - rationale - gateway/tests/test_main_simple.py
-- [[Test global exception handler]] - rationale - gateway/tests/test_main_simple.py
-- [[Test global exception handler with HTTPException]] - rationale - gateway/tests/test_main_simple.py
-- [[Test request logging middleware]] - rationale - gateway/tests/test_main_simple.py
-- [[User's decision on a pending approval request]] - rationale - gateway/ingest_api/models.py
-- [[limit_request_body re-injects a fully-read chunked body and calls downstream.]] - rationale - gateway/tests/test_main_simple.py
-- [[limit_request_body rejects chunked bodies over 1MB with 413.]] - rationale - gateway/tests/test_main_simple.py
-- [[limit_request_body returns a clean 400 when the client drops mid-upload.      Wi]] - rationale - gateway/tests/test_main_simple.py
-- [[limit_request_body()]] - code - gateway/ingest_api/main.py
-- [[log_requests()]] - code - gateway/ingest_api/main.py
-- [[security_headers_middleware adds expected security headers.]] - rationale - gateway/tests/test_main_simple.py
-- [[security_headers_middleware re-raises BaseExceptions that are not groups.]] - rationale - gateway/tests/test_main_simple.py
-- [[security_headers_middleware returns 500 when anyio BaseExceptionGroup is raised.]] - rationale - gateway/tests/test_main_simple.py
-- [[security_headers_middleware()]] - code - gateway/ingest_api/main.py
-- [[test_approval_decision_valid()]] - code - gateway/tests/test_main_simple.py
-- [[test_global_exception_handler()]] - code - gateway/tests/test_main_simple.py
-- [[test_global_exception_handler_http_exception()]] - code - gateway/tests/test_main_simple.py
-- [[test_lifespan_initialization()]] - code - gateway/tests/test_main_simple.py
-- [[test_limit_request_body_chunked_body_over_limit_rejected()]] - code - gateway/tests/test_main_simple.py
-- [[test_limit_request_body_chunked_body_within_limit_passes_through()]] - code - gateway/tests/test_main_simple.py
-- [[test_limit_request_body_client_disconnect_returns_clean_response()]] - code - gateway/tests/test_main_simple.py
-- [[test_log_requests_middleware()]] - code - gateway/tests/test_main_simple.py
-- [[test_main_simple.py]] - code - gateway/tests/test_main_simple.py
-- [[test_security_headers_middleware_catches_exception_group()]] - code - gateway/tests/test_main_simple.py
-- [[test_security_headers_middleware_normal_response()]] - code - gateway/tests/test_main_simple.py
-- [[test_security_headers_middleware_reraises_non_group()]] - code - gateway/tests/test_main_simple.py
+- [[.set_agent_policy()]] - code - gateway/security/egress_filter.py
+- [[.test_agent_specific_policy()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_connect_proxy_policy_allows_smtp_gmail_465()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_connect_proxy_policy_allows_smtp_mail_me_587()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_default_policy_allows_imaps()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_default_policy_allows_smtp_submission()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_default_policy_allows_smtps()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_egress_filter_blocks_mcp_exfil()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_egress_filter_loaded()]] - code - gateway/tests/test_security_audit.py
+- [[.test_matches_domain_exact()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_domain_wildcard()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_ip_cidr()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_ip_invalid()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_ip_single()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_port()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_port_empty_allows_all()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_non_email_port_still_denied_for_unlisted_domain()]] - code - gateway/tests/test_egress_filter.py
+- [[Egress filter should be available for MCP network calls.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Egress policy for an agent or global default.]] - rationale - gateway/security/egress_filter.py
+- [[EgressPolicy]] - code - gateway/security/egress_filter.py
+- [[EgressPolicy default allows port 465 (SMTPS).]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressPolicy default allows port 587 (SMTP submissionSTARTTLS).]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressPolicy default allows port 993 (IMAPS).]] - rationale - gateway/tests/test_egress_filter.py
+- [[Per-agent policies override the default.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Port 465 on an un-allowlisted domain is still denied in enforce mode.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Ports 465 (SMTPS), 587 (SMTP submission), 993 (IMAPS) must be allowed     by the]] - rationale - gateway/tests/test_egress_filter.py
+- [[Set a per-agent egress policy.]] - rationale - gateway/security/egress_filter.py
+- [[TestEgressPolicy]] - code - gateway/tests/test_egress_filter.py
+- [[TestPerAgentPolicy]] - code - gateway/tests/test_egress_filter.py
+- [[TestSMTPIMAPPorts]] - code - gateway/tests/test_egress_filter.py
+- [[Unit tests for EgressPolicy matching methods.]] - rationale - gateway/tests/test_egress_filter.py
+- [[http_connect_proxy policy allows CONNECT smtp.gmail.com465.]] - rationale - gateway/tests/test_egress_filter.py
+- [[http_connect_proxy policy allows CONNECT smtp.mail.me.com587.]] - rationale - gateway/tests/test_egress_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,15 +50,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 301]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 208]]
-- 2 edges to [[_COMMUNITY_Community 1239]]
+- 28 edges to [[_COMMUNITY_Community 42]]
+- 20 edges to [[_COMMUNITY_Community 5]]
+- 14 edges to [[_COMMUNITY_Community 278]]
+- 9 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 308]]
+- 7 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 1236]]
+- 2 edges to [[_COMMUNITY_Community 1678]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 2007]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 706]]
+- 1 edge to [[_COMMUNITY_Community 586]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 450]]
 
 ## Top bridge nodes
-- [[test_main_simple.py]] - degree 22, connects to 3 communities
-- [[limit_request_body()]] - degree 8, connects to 3 communities
-- [[security_headers_middleware()]] - degree 8, connects to 3 communities
-- [[ApprovalDecision]] - degree 6, connects to 3 communities
-- [[log_requests()]] - degree 5, connects to 2 communities
+- [[EgressPolicy]] - degree 99, connects to 20 communities
+- [[TestEgressPolicy]] - degree 15, connects to 3 communities
+- [[TestSMTPIMAPPorts]] - degree 14, connects to 3 communities
+- [[TestPerAgentPolicy]] - degree 9, connects to 3 communities
+- [[.test_connect_proxy_policy_allows_smtp_gmail_465()]] - degree 5, connects to 2 communities

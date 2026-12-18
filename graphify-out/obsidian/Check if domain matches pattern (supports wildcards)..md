@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "Community 1699"
+community: "Community 278"
 location: "L126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1699
+  - community/Community_278
 ---
 
 # Check if domain matches pattern (supports wildcards).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._domain_matches_pattern()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1699
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

@@ -78,7 +78,7 @@ members: 113
 - [[IntEnum]] - code
 - [[Ordered severity ladder (``IntEnum`` so comparisons work).]] - rationale - gateway/security/skill_guard.py
 - [[Path_24]] - code - gateway/skills/scan.py
-- [[Path_44]] - code - gateway/tests/test_skill_guard.py
+- [[Path_45]] - code - gateway/tests/test_skill_guard.py
 - [[Raised when SkillGuard is handed content it cannot scan.]] - rationale - gateway/security/skill_guard.py
 - [[Read every manifest entry under source, failing CLOSED on unreadable files.]] - rationale - gateway/skills/scan.py
 - [[Recommendation]] - code - gateway/security/skill_guard.py
@@ -130,14 +130,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 1419]]
 - 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 220]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 182]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 1996]]
 

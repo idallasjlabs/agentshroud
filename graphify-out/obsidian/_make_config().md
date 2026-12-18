@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_isolation.py"
 type: "code"
-community: "Community 7"
+community: "Community 367"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_367
 ---
 
 # _make_config()
@@ -35,4 +35,4 @@ tags:
 - [[Helper to create a ContainerConfig with sensible defaults.]] - `rationale_for` [EXTRACTED]
 - [[test_agent_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_367

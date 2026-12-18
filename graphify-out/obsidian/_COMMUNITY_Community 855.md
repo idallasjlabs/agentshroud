@@ -1,27 +1,32 @@
 ---
 type: community
-members: 14
+members: 19
 ---
 
 # Community 855
 
-**Members:** 14 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.test_backslash_encoded_rejected()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_dotdot_or_backslash_in_query_still_rejected()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_dotdot_path_rejected()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_encoded_slash_in_query_value_is_allowed()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_encoded_traversal_rejected()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_login_redirect_query_is_forwarded()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_mixed_case_encoded_rejected()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_proxy_returns_400_on_traversal()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_proxy_returns_400_on_traversal_in_query()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_safe_path_passes()]] - code - gateway/tests/test_main_endpoints.py
-- [[TestHermesDashboardPathTraversal]] - code - gateway/tests/test_main_endpoints.py
-- [[hermes_dashboard_proxy must reject traversal sequences before forwarding.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[hermes_dashboard_proxy raises HTTPException(400) for traversal in path.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[hermes_dashboard_proxy raises HTTPException(400) for traversal in query string.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[.test_actual_test_count_meets_minimum()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_all_module_attrs_exist_after_init()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_endpoint_reports_no_key_collisions_and_high_total()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_every_pipeline_module_attr_is_a_lifespan_kwarg()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_manage_modules_endpoint_uses_the_same_registry()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_module_has_implementation()]] - code - gateway/tests/test_docs_accuracy.py
+- [[.test_readme_p1_count_matches_middleware_manager()]] - code - gateway/tests/test_docs_accuracy.py
+- [[Every SecurityPipeline.ALL_MODULE_ATTRS name must be passed as a kwarg     in li]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Execute the real endpoint against a fully-populated app_state and         verify]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[TestLifespanWiresEveryPipelineModule]] - code - gateway/tests/test_docs_accuracy.py
+- [[TestManageModulesEndpointAccuracy]] - code - gateway/tests/test_docs_accuracy.py
+- [[TestReadmeModulesMatchCode]] - code - gateway/tests/test_docs_accuracy.py
+- [[TestTestCountAccuracy]] - code - gateway/tests/test_docs_accuracy.py
+- [[The endpoint's P1 section must be generated from ALL_MODULE_ATTRS,         not a]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Verify managemodules enumerates every module MiddlewareManager wires.      Mid]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Verify each module listed in README has actual implementation.]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Verify test count claims in READMEdocs are reasonable.]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[We should have at least 350 tests (README says 351+).]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[test_docs_accuracy.py]] - code - gateway/tests/test_docs_accuracy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +36,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 7 edges to [[_COMMUNITY_Community 278]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[TestHermesDashboardPathTraversal]] - degree 14, connects to 2 communities
-- [[.test_proxy_returns_400_on_traversal()]] - degree 3, connects to 1 community
-- [[.test_proxy_returns_400_on_traversal_in_query()]] - degree 3, connects to 1 community
+- [[test_docs_accuracy.py]] - degree 11, connects to 4 communities
+- [[TestManageModulesEndpointAccuracy]] - degree 8, connects to 2 communities
+- [[TestReadmeModulesMatchCode]] - degree 5, connects to 2 communities
+- [[TestLifespanWiresEveryPipelineModule]] - degree 5, connects to 2 communities
+- [[TestTestCountAccuracy]] - degree 5, connects to 2 communities

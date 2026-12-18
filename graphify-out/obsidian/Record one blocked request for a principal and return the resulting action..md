@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "rationale"
-community: "Community 683"
+community: "Community 226"
 location: "L202"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_683
+  - community/Community_226
 ---
 
 # Record one blocked request for a principal and return the resulting action.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.record_block()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_683
+#graphify/rationale #graphify/EXTRACTED #community/Community_226

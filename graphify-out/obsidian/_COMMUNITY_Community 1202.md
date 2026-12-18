@@ -1,21 +1,27 @@
 ---
 type: community
-members: 8
+members: 14
 ---
 
 # Community 1202
 
-**Members:** 8 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Test that token verification uses constant-time comparison]] - rationale - gateway/tests/test_auth.py
-- [[Test token verification with invalid token]] - rationale - gateway/tests/test_auth.py
-- [[Test token verification with valid token]] - rationale - gateway/tests/test_auth.py
-- [[Verify token using constant-time comparison      Uses hmac.compare_digest to pre]] - rationale - gateway/ingest_api/auth.py
-- [[test_verify_token_constant_time()]] - code - gateway/tests/test_auth.py
-- [[test_verify_token_invalid()]] - code - gateway/tests/test_auth.py
-- [[test_verify_token_valid()]] - code - gateway/tests/test_auth.py
-- [[verify_token()]] - code - gateway/ingest_api/auth.py
+- [[.generate_compose()]] - code - gateway/security/agent_isolation.py
+- [[.get()_3]] - code - gateway/security/agent_isolation.py
+- [[.list_agents()]] - code - gateway/security/agent_isolation.py
+- [[.verify_network_isolation()]] - code - gateway/security/agent_isolation.py
+- [[.verify_shared_nothing()]] - code - gateway/security/agent_isolation.py
+- [[.verify_volume_isolation()]] - code - gateway/security/agent_isolation.py
+- [[Full shared-nothing verification network + volume + security settings.]] - rationale - gateway/security/agent_isolation.py
+- [[Generate Docker Compose config for all registered agents.]] - rationale - gateway/security/agent_isolation.py
+- [[Get container config for an agent.]] - rationale - gateway/security/agent_isolation.py
+- [[IsolationCheck]] - code - gateway/security/agent_isolation.py
+- [[List all registered agent IDs.]] - rationale - gateway/security/agent_isolation.py
+- [[Verify that each agent has its own network namespace.]] - rationale - gateway/security/agent_isolation.py
+- [[Verify that each agent has its own volume (no shared filesystems).]] - rationale - gateway/security/agent_isolation.py
+- [[agent_isolation.py]] - code - gateway/security/agent_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +31,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
+- 5 edges to [[_COMMUNITY_Community 367]]
+- 3 edges to [[_COMMUNITY_Community 1336]]
+- 2 edges to [[_COMMUNITY_Community 706]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[verify_token()]] - degree 11, connects to 5 communities
-- [[test_verify_token_valid()]] - degree 3, connects to 1 community
-- [[test_verify_token_invalid()]] - degree 3, connects to 1 community
-- [[test_verify_token_constant_time()]] - degree 3, connects to 1 community
+- [[agent_isolation.py]] - degree 7, connects to 6 communities
+- [[.get()_3]] - degree 7, connects to 2 communities
+- [[.verify_shared_nothing()]] - degree 7, connects to 1 community
+- [[.list_agents()]] - degree 6, connects to 1 community
+- [[.verify_network_isolation()]] - degree 6, connects to 1 community

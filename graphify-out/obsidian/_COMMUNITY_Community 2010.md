@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 2010
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[record_activity without bot_id stores bot_id=None in the entry.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_record_activity_stores_bot_id_none_when_omitted()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[.client()_3]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_install()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_installer_page()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_prerequisites()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_runtimes()]] - code - gateway/tests/test_runtime_engines.py
+- [[Installer must not fake completion SCRUM-107.          The endpoint has no auto]] - rationale - gateway/tests/test_runtime_engines.py
+- [[TestInstallerAPI]] - code - gateway/tests/test_runtime_engines.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 1 edge to [[_COMMUNITY_Community 372]]
+- 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 358]]
+- 1 edge to [[_COMMUNITY_Community 1550]]
+- 1 edge to [[_COMMUNITY_Community 191]]
+- 1 edge to [[_COMMUNITY_Community 254]]
 
 ## Top bridge nodes
-- [[test_record_activity_stores_bot_id_none_when_omitted()]] - degree 2, connects to 1 community
+- [[TestInstallerAPI]] - degree 11, connects to 6 communities

@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 2043
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_config_from_env()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[Test configuration from environment variables.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Fallback activity summary when tracker data is unavailableempty.]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[_build_activity_summary_from_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[test_build_activity_summary_from_contributor_logs()]] - code - gateway/tests/test_dashboard.py
+- [[test_build_activity_summary_from_contributor_logs_accepts_non_bullet_lines()]] - code - gateway/tests/test_dashboard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +21,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 848]]
+- 1 edge to [[_COMMUNITY_Community 1095]]
 
 ## Top bridge nodes
-- [[.test_config_from_env()]] - degree 2, connects to 1 community
+- [[_build_activity_summary_from_contributor_logs()]] - degree 8, connects to 3 communities
+- [[test_build_activity_summary_from_contributor_logs()]] - degree 2, connects to 1 community
+- [[test_build_activity_summary_from_contributor_logs_accepts_non_bullet_lines()]] - degree 2, connects to 1 community

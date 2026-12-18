@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "Community 1709"
+community: "Community 13"
 location: "L756"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1709
+  - community/Community_13
 ---
 
 # TestExtractFilePaths
@@ -21,4 +21,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1709
+#graphify/code #graphify/INFERRED #community/Community_13

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_store.py"
 type: "rationale"
-community: "Community 706"
+community: "Community 1239"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_706
+  - community/Community_1239
 ---
 
 # Items saved by one store instance are visible to another.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_persist_and_reload()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_706
+#graphify/rationale #graphify/EXTRACTED #community/Community_1239

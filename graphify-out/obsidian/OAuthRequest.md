@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/oauth_security.py"
 type: "code"
-community: "Community 254"
+community: "Community 109"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_109
 ---
 
 # OAuthRequest
@@ -30,4 +30,4 @@ tags:
 - [[TestStateValidation]] - `uses` [INFERRED]
 - [[oauth_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/Community_109

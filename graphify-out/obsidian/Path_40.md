@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "Community 549"
+community: "Community 423"
 location: "L268"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_549
+  - community/Community_423
 ---
 
 # Path
@@ -18,4 +18,4 @@ tags:
 - [[ModeRequest]] - `uses` [INFERRED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_549
+#graphify/code #graphify/INFERRED #community/Community_423

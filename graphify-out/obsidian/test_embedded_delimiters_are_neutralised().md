@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_untrusted_envelope.py"
 type: "code"
-community: "Community 54"
+community: "Community 88"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_88
 ---
 
 # test_embedded_delimiters_are_neutralised()
@@ -17,4 +17,4 @@ tags:
 - [[test_untrusted_envelope.py]] - `contains` [EXTRACTED]
 - [[wrap_untrusted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Community 1186
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or     'YYYY-MM-DD_1]] - rationale - scripts/export-email-reports.py
-- [[Path_54]] - code - scripts/export-email-reports.py
-- [[Why report .md source files stand in for a missing sent-mail ledger]] - rationale - scripts/export-email-reports.py
-- [[_list_report_files()]] - code - scripts/export-email-reports.py
-- [[_parse_since()_1]] - code - scripts/export-email-reports.py
-- [[_report_date()]] - code - scripts/export-email-reports.py
-- [[datetime_8]] - code - scripts/export-email-reports.py
-- [[export-email-reports.py]] - code - scripts/export-email-reports.py
-- [[export_bot()]] - code - scripts/export-email-reports.py
-- [[main()_21]] - code - scripts/export-email-reports.py
+- [[.client()_2]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_check_agentshroud_updates()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_check_openclaw_updates()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_export_config()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_get_config()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_get_logs()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_killswitch_freeze()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_killswitch_invalid_mode()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_killswitch_no_confirm()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_security_report()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_status()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_stop_service()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_update_history()]] - code - gateway/tests/test_runtime_engines.py
+- [[Test the management API endpoints with mocked runtime.]] - rationale - gateway/tests/test_runtime_engines.py
+- [[TestWebAPI]] - code - gateway/tests/test_runtime_engines.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +32,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 502]]
+- 1 edge to [[_COMMUNITY_Community 372]]
+- 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 358]]
+- 1 edge to [[_COMMUNITY_Community 1550]]
+- 1 edge to [[_COMMUNITY_Community 191]]
+- 1 edge to [[_COMMUNITY_Community 254]]
 
 ## Top bridge nodes
-- [[_parse_since()_1]] - degree 6, connects to 1 community
+- [[TestWebAPI]] - degree 20, connects to 6 communities

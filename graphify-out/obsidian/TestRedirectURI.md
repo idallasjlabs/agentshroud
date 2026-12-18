@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_oauth_security.py"
 type: "code"
-community: "Community 254"
+community: "Community 109"
 location: "L163"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_254
+  - community/Community_109
 ---
 
 # TestRedirectURI
@@ -24,4 +24,4 @@ tags:
 - [[RedirectMismatch]] - `uses` [INFERRED]
 - [[test_oauth_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_254
+#graphify/code #graphify/INFERRED #community/Community_109

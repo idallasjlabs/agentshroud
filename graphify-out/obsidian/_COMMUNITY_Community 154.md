@@ -55,14 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 278]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 1335]]
 
 ## Top bridge nodes
-- [[RateLimitGuard]] - degree 25, connects to 2 communities
-- [[RateLimitConfig]] - degree 21, connects to 2 communities
 - [[_make_pipeline()_3]] - degree 6, connects to 2 communities
 - [[test_pipeline_no_guard_is_unchanged()_1]] - degree 4, connects to 2 communities
+- [[RateLimitGuard]] - degree 25, connects to 1 community
+- [[RateLimitConfig]] - degree 21, connects to 1 community
 - [[test_rate_limit_guard.py]] - degree 21, connects to 1 community

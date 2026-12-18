@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 54"
+community: "Community 88"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_88
 ---
 
 # PkeStatus
@@ -30,4 +30,4 @@ tags:
 - [[test_pke_status_reports_freshness_the_descriptor_promises()]] - `calls` [EXTRACTED]
 - [[test_pke_status_summary_and_per_feed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -33,8 +33,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 32]]
 - 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 714]]
-- 1 edge to [[_COMMUNITY_Community 186]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
 - [[StreamReader_2]] - degree 6, connects to 2 communities

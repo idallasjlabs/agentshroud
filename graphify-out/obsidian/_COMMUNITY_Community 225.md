@@ -1,17 +1,16 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # Community 225
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 ## Members
 - [[AgentShroud Recovery Plan v0.4.0 (Partial)]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
 - [[AgentShroud White Paper (HTML rendering)]] - paper - docs/papers/agentshroud-whitepaper.html
 - [[AgentShroud White Paper v1.1 (Feb 2026)]] - paper - docs/papers/agentshroud-whitepaper.md
-- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[AgentShroud v0.7.0 Enforcement Audit Results]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
 - [[AgentShroud v0.7.0 — Enforcement Audit Results]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
 - [[ContextGuard (context window poisoning defense)]] - concept - docs/papers/agentshroud-whitepaper.md
@@ -51,13 +50,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 193]]
+- 7 edges to [[_COMMUNITY_Community 193]]
 - 2 edges to [[_COMMUNITY_Community 224]]
 - 1 edge to [[_COMMUNITY_Community 1283]]
 - 1 edge to [[_COMMUNITY_Community 268]]
 
 ## Top bridge nodes
 - [[Voice Terminal — ESP32-S3-BOX-3 Integration Guide]] - degree 5, connects to 2 communities
-- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - degree 18, connects to 1 community
+- [[AgentShroud v0.7.0 Enforcement Audit Results]] - degree 19, connects to 1 community
 - [[AgentShroud White Paper v1.1 (Feb 2026)]] - degree 12, connects to 1 community
 - [[enforcement-audit-script.py (P0P1P2 module smoke test)]] - degree 11, connects to 1 community
+- [[Egress Filter  SSRF Protection]] - degree 6, connects to 1 community

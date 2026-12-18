@@ -34,11 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 342]]
+- 2 edges to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 585]]
 - 1 edge to [[_COMMUNITY_Community 277]]
 
 ## Top bridge nodes
-- [[_build_image_targets()]] - degree 13, connects to 3 communities
+- [[_build_image_targets()]] - degree 13, connects to 4 communities
 - [[TestBuildImageTargets]] - degree 9, connects to 1 community
 - [[_running_image()]] - degree 3, connects to 1 community

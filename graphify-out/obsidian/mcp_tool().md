@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "code"
-community: "Community 148"
+community: "Community 398"
 location: "L370"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_398
 ---
 
 # mcp_tool()
@@ -17,4 +17,4 @@ tags:
 - [[call_pipeline.py]] - `imports` [EXTRACTED]
 - [[descriptors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_398

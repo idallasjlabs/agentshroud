@@ -52,8 +52,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[ConfigIntegrityMonitor]] - degree 26, connects to 2 communities
+- [[ConfigIntegrityMonitor]] - degree 26, connects to 1 community

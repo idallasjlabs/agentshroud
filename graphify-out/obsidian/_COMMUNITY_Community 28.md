@@ -1,11 +1,11 @@
 ---
 type: community
-members: 98
+members: 99
 ---
 
 # Community 28
 
-**Members:** 98 nodes
+**Members:** 99 nodes
 
 ## Members
 - [[.__init__()_110]] - code - gateway/security/mcp_policy.py
@@ -42,6 +42,7 @@ members: 98
 - [[Any_53]] - code - gateway/security/mcp_policy.py
 - [[Decides allow  deny  require-approval for MCP tool calls.      Usage]] - rationale - gateway/security/mcp_policy.py
 - [[Declarative MCP security policy.      Loaded from the ``mcp_policy`` section of]] - rationale - gateway/security/mcp_policy.py
+- [[End-to-end the engine wired into MCPProxy with a REAL approval queue     must n]] - rationale - gateway/tests/test_mcp_policy.py
 - [[Evaluate a single MCP tool call. Pure — no IO, no side effects         beyond b]] - rationale - gateway/security/mcp_policy.py
 - [[Evaluate and resolve the decision to a terminal ALLOWDENY.          For REQUIRE]] - rationale - gateway/security/mcp_policy.py
 - [[Fail-closed intent even on a known server, an obviously destructive         too]] - rationale - gateway/tests/test_mcp_policy_default_failclosed.py
@@ -56,7 +57,6 @@ members: 98
 - [[MCPPolicyEngine]] - code - gateway/security/mcp_policy.py
 - [[MCPPolicyEngine_1]] - code - gateway/tests/test_mcp_policy.py
 - [[Minimal stand-in for EnhancedApprovalQueue.      Records submissions and returns]] - rationale - gateway/tests/test_mcp_policy.py
-- [[MonkeyPatch]] - code - gateway/tests/test_mcp_policy.py
 - [[Normalize a servertool reference for robust, evasion-resistant matching.      A]] - rationale - gateway/security/mcp_policy.py
 - [[Owner skips the approval gate for high-risk tools, but a denylisted     tool is]] - rationale - gateway/tests/test_mcp_policy.py
 - [[Parse a policy config from a plain dict (e.g. loaded from YAML)._1]] - rationale - gateway/security/mcp_policy.py
@@ -102,6 +102,7 @@ members: 98
 - [[test_mcp_policy_default_failclosed.py]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
 - [[test_mcp_proxy_allows_policy_permitted_call()]] - code - gateway/tests/test_mcp_policy.py
 - [[test_mcp_proxy_blocks_policy_denied_call()]] - code - gateway/tests/test_mcp_policy.py
+- [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - code - gateway/tests/test_mcp_policy.py
 - [[test_owner_bypass_defaults_to_rbac_owner_identity()]] - code - gateway/tests/test_mcp_policy.py
 - [[test_owner_bypasses_approval_but_not_hard_deny()]] - code - gateway/tests/test_mcp_policy.py
 - [[test_server_and_tool_matching_is_case_insensitive()]] - code - gateway/tests/test_mcp_policy.py
@@ -115,20 +116,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 1239]]
-- 16 edges to [[_COMMUNITY_Community 33]]
-- 13 edges to [[_COMMUNITY_Community 9]]
+- 22 edges to [[_COMMUNITY_Community 1239]]
+- 15 edges to [[_COMMUNITY_Community 9]]
+- 14 edges to [[_COMMUNITY_Community 33]]
 - 8 edges to [[_COMMUNITY_Community 585]]
-- 6 edges to [[_COMMUNITY_Community 305]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 252]]
+- 5 edges to [[_COMMUNITY_Community 305]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 227]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[MCPPolicyEngine]] - degree 44, connects to 4 communities
 - [[test_mcp_policy.py]] - degree 44, connects to 4 communities
 - [[MCPPolicyEngine_1]] - degree 39, connects to 4 communities
 - [[_FakeApprovalQueue]] - degree 20, connects to 4 communities
 - [[MCPPolicyConfig_1]] - degree 14, connects to 4 communities
+- [[MCPPolicyEngine]] - degree 44, connects to 3 communities

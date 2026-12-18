@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/canvas_proxy.py"
 type: "code"
 community: "Community 540"
-location: "L91"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED

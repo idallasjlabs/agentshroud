@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privacy_policy.py"
 type: "code"
-community: "Community 55"
+community: "Community 9"
 location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_55
+  - community/Community_9
 ---
 
 # RBACConfig
@@ -20,4 +20,4 @@ tags:
 - [[TeamsConfig]] - `uses` [INFERRED]
 - [[_make_rbac()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_55
+#graphify/code #graphify/INFERRED #community/Community_9

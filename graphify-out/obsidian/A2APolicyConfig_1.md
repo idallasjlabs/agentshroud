@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "code"
-community: "Community 45"
+community: "Community 1608"
 location: "L38"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_45
+  - community/Community_1608
 ---
 
 # A2APolicyConfig
@@ -19,4 +19,4 @@ tags:
 - [[A2APolicyEngine_1]] - `uses` [INFERRED]
 - [[_base_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_45
+#graphify/code #graphify/INFERRED #community/Community_1608

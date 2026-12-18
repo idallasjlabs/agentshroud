@@ -34,8 +34,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 440]]
+- 3 edges to [[_COMMUNITY_Community 342]]
+- 2 edges to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
 - [[format_upstream_cve_alert()]] - degree 17, connects to 2 communities

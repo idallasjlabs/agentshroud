@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 344
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[.__init__()_111]] - code - gateway/security/memory_integrity.py
@@ -15,7 +15,6 @@ members: 32
 - [[._load_integrity_database()]] - code - gateway/security/memory_integrity.py
 - [[._load_write_windows()]] - code - gateway/security/memory_integrity.py
 - [[._save_integrity_database()]] - code - gateway/security/memory_integrity.py
-- [[._save_write_windows()]] - code - gateway/security/memory_integrity.py
 - [[.from_dict()_8]] - code - gateway/security/memory_integrity.py
 - [[.get_integrity_status()]] - code - gateway/security/memory_integrity.py
 - [[.get_recent_alerts()]] - code - gateway/security/memory_integrity.py
@@ -36,7 +35,6 @@ members: 32
 - [[MemoryIntegrityConfig_1]] - code - gateway/security/memory_integrity.py
 - [[Path_17]] - code - gateway/security/memory_integrity.py
 - [[Record of a file's integrity state.]] - rationale - gateway/security/memory_integrity.py
-- [[Save active write windows to disk.]] - rationale - gateway/security/memory_integrity.py
 - [[Save integrity database to disk.]] - rationale - gateway/security/memory_integrity.py
 - [[Scan a single file for integrity changes.]] - rationale - gateway/security/memory_integrity.py
 - [[Scan all configured monitored files and directories.]] - rationale - gateway/security/memory_integrity.py
@@ -49,7 +47,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 36]]
+- 19 edges to [[_COMMUNITY_Community 278]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_lifespan_prune.py"
 type: "code"
-community: "Community 662"
+community: "Community 373"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/Community_373
 ---
 
 # test_is_fixture_uid_blocks_short_numeric()
@@ -15,4 +15,4 @@ tags:
 - [[_is_fixture_uid()]] - `calls` [EXTRACTED]
 - [[test_lifespan_prune.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_662
+#graphify/code #graphify/EXTRACTED #community/Community_373

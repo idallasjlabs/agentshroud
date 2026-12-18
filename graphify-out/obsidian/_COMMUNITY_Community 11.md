@@ -1,36 +1,78 @@
 ---
 type: community
-members: 143
+members: 298
 ---
 
 # Community 11
 
-**Members:** 143 nodes
+**Members:** 298 nodes
 
 ## Members
+- [[.__init__()_62]] - code - gateway/proxy/webhook_receiver.py
+- [[.__init__()_100]] - code - gateway/security/group_workspace.py
 - [[.__init__()_133]] - code - gateway/security/shared_memory.py
+- [[._can_create_directory()]] - code - gateway/proxy/webhook_receiver.py
 - [[._is_authorized_group_writer()]] - code - gateway/security/shared_memory.py
+- [[._is_owner()_1]] - code - gateway/security/group_workspace.py
+- [[._require_memory()]] - code - gateway/security/group_workspace.py
 - [[._strip_private_content()]] - code - gateway/security/shared_memory.py
+- [[.append_dm_memory()]] - code - gateway/security/group_workspace.py
+- [[.append_group_memory()]] - code - gateway/security/group_workspace.py
 - [[.append_to_group_memory()]] - code - gateway/security/shared_memory.py
 - [[.append_to_user_memory()]] - code - gateway/security/shared_memory.py
+- [[.can_access()]] - code - gateway/security/group_workspace.py
+- [[.can_user_access_session()]] - code - gateway/security/session_manager.py
 - [[.contains_private_content()]] - code - gateway/security/shared_memory.py
+- [[.dm_workspace_id()]] - code - gateway/security/group_workspace.py
 - [[.get_group_memory()]] - code - gateway/security/shared_memory.py
 - [[.get_merged_memory_for_user()]] - code - gateway/security/shared_memory.py
 - [[.get_topic_scoped_memory()]] - code - gateway/security/shared_memory.py
 - [[.get_user_memory()]] - code - gateway/security/shared_memory.py
+- [[.group_workspace_id()]] - code - gateway/security/group_workspace.py
+- [[.proxy()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.read_dm_memory()]] - code - gateway/security/group_workspace.py
+- [[.read_group_memory()]] - code - gateway/security/group_workspace.py
+- [[.resolve_workspace()]] - code - gateway/security/group_workspace.py
+- [[.session_manager()_1]] - code - gateway/tests/test_session_isolation.py
+- [[.temp_workspace()_1]] - code - gateway/tests/test_session_isolation.py
+- [[.temp_workspace()_3]] - code - gateway/tests/test_session_isolation.py
+- [[.test_active_group_appears_first()]] - code - gateway/tests/test_shared_memory.py
 - [[.test_ai_security_research_domains_in_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_append_to_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_append_to_user_memory()]] - code - gateway/tests/test_shared_memory.py
 - [[.test_bot_agent_ids_are_namespace_separated_from_user_ids()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_clean_text_not_flagged()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_collaborator_gets_filtered_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_complete_user_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_cross_group_member_blocked()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_cross_group_member_write_is_blocked()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_detects_api_key_pattern()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_bearer_token()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_private_section_header()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_disabled_gate_returns_none_manager()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_disabled_manager_denies_group_resolve()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_disabled_manager_still_allows_dm()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_context_needs_no_membership()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_context_resolves_to_user_namespace()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_workspace_id_differs_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_write_invisible_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_duckduckgo_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[.test_empty_author_is_denied()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_empty_tool_calls_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_empty_tool_results_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_enabled_default_true()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_failover_search_engines_in_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[.test_foreign_writer_blocked()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_get_group_memory_empty_initially()]] - code - gateway/tests/test_shared_memory.py
 - [[.test_get_user_memory_openclaw_and_hermes_are_separate_paths()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_get_user_memory_returns_string()]] - code - gateway/tests/test_shared_memory.py
 - [[.test_group_a_write_invisible_from_group_b()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_a_write_invisible_from_group_b()_1]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_group_b_write_invisible_from_group_a()]] - code - gateway/tests/test_group_isolation.py
 - [[.test_group_id_uses_group_prefix_namespace()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_keyed_by_raw_chat_id()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_group_memory_physically_isolated()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_group_write_invisible_from_user_dm()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_write_invisible_from_dm()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_group_write_io_failure_returns_false()]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[.test_group_writes_are_independent_namespaces()]] - code - gateway/tests/test_group_isolation.py
 - [[.test_hc_ping_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
@@ -41,26 +83,73 @@ members: 143
 - [[.test_hermes_violation_does_not_affect_openclaw_trust()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[.test_legacy_no_author_write_still_appends()]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[.test_legacy_no_rbac_write_still_appends()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_manager_is_wired()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_allowed_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_member_authorized()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_member_can_access_group_workspace()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_contextvar_preserved()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_of_a_cannot_read_group_b_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_of_a_denied_group_b()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_resolves_to_shared_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_member_write_succeeds()]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[.test_merged_memory_separates_group_and_dm()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_members_share_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_memory_helpers_require_shared_memory()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_missing_rbac_is_denied()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_multiple_appends_accumulate()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_no_rbac_owner_check_is_false()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_no_teams_config_fails_closed()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_non_member_blocked_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_non_member_contextvar_isolated_to_none()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_non_member_write_is_blocked()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_non_owner_cross_path_plain_message_still_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
 - [[.test_nousresearch_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[.test_openclaw_memory_write_does_not_appear_in_hermes_memory()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[.test_openclaw_violation_does_not_affect_hermes_trust()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_owner_admin_access()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_owner_allowed_in_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_owner_gets_unfiltered_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_owner_message_mentioning_other_users_file_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_owner_plain_message_with_path_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_owner_sees_all_groups()]] - code - gateway/tests/test_shared_memory.py
 - [[.test_owner_write_into_user_memory_succeeds()]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[.test_owner_write_succeeds()]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[.test_path_traversal_rejected_for_crafted_bot_id()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[.test_path_traversal_rejected_for_crafted_user_id()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_plain_chat_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_plain_message_mentioning_config_yaml_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_plain_message_mentioning_etc_passwd_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_plain_message_mentioning_memory_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_rbac_without_is_owner_callable()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_run_standalone_sets_matching_bridge_port()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[.test_self_write_succeeds()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_session_persistence()]] - code - gateway/tests/test_session_isolation.py
 - [[.test_shared_memory_manager_get_user_memory_accepts_bot_id()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_stranger_cannot_access()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_cannot_read_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_cannot_write_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_resolve_raises()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_strip_private_content_redacts_api_key()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_strip_private_section()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_system_owner_can_access_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_tool_call_with_unauthorized_path_still_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_tool_calls_key_detected()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_tool_results_key_detected()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_topic_scoped_excludes_non_matching_project_scoped_group()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_topic_scoped_includes_local_only_group()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_topic_scoped_returns_matching_group()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_two_members_of_same_group_share_one_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_type_field_message_not_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_type_field_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_unknown_group_denied()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_unknown_group_write_is_blocked()]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[.test_user_dm_write_invisible_from_group()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_user_dm_write_invisible_from_other_group()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_unknown_user_sees_only_private_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_does_not_see_other_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_memory_isolated_between_users()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_sees_own_private_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_sees_their_group_memory()]] - code - gateway/tests/test_shared_memory.py
 - [[.test_user_session_paths_contain_bot_id()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[.test_user_write_io_failure_returns_false()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_workspace_ids_are_distinct_per_group()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[A legitimate group member's write lands.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 - [[A member of group B cannot write into group A's memory.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 - [[A non-owner author cannot write into another user's private memory.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
@@ -70,6 +159,8 @@ members: 143
 - [[An emptyNone author is never authorized.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 - [[Append a timestamped entry to the group shared memory file.          Authorizati]] - rationale - gateway/security/shared_memory.py
 - [[Append content to user's private memory file.          Authorization (RT-5, WS-E]] - rationale - gateway/security/shared_memory.py
+- [[Append to a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
+- [[Append to a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
 - [[BT-H1 SharedMemoryManager.get_user_memory must accept a bot_id parameter.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[BT-H3 The filesystem paths for openclaw and hermes sessions differ.          Re]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[BT-H4 (reverse) Writing to Hermes workspace does not bleed into OpenClaw.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
@@ -80,13 +171,21 @@ members: 143
 - [[Back-compat with no RBAC context supplied, the namespace-isolation         call]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 - [[Both groups store separate content with no cross-contamination.]] - rationale - gateway/tests/test_group_isolation.py
 - [[Build merged memory context for bot prompt injection.          Includes]] - rationale - gateway/security/shared_memory.py
+- [[Canonical workspace id for a direct-message context ``dm-{user_id}``.]] - rationale - gateway/security/group_workspace.py
+- [[Canonical workspace id for a group chat_id ``group-{chat_id}``.]] - rationale - gateway/security/group_workspace.py
+- [[Check if a user can access another user's session.]] - rationale - gateway/security/session_manager.py
+- [[Check if we can create the given directory path.]] - rationale - gateway/proxy/webhook_receiver.py
 - [[Content appended to group-A memory must not appear in group-B memory.]] - rationale - gateway/tests/test_group_isolation.py
 - [[Content appended to group-B must not appear in group-A memory.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Content written to a group must not appear in any user's private DM memory.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Content written to a user DM must not appear in any group memory.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Create a session manager.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace for testing._1]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace._1]] - rationale - gateway/tests/test_session_isolation.py
+- [[End-to-end integration tests for session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[FileSandbox must NOT block plain chat messages that mention file-like words.]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
 - [[Finding BT-H1BT-H2BT-H3 SharedMemoryManager must not collapse bot workspaces.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Finding RT-N1RT-N2 TrustManager uses shared in-memory DB keyed by agent_id.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Group workspace content must not leak into any user's DM workspace.]] - rationale - gateway/tests/test_group_isolation.py
+- [[GroupAccessDenied]] - code - gateway/security/group_workspace.py
+- [[GroupWorkspaceManager]] - code - gateway/security/group_workspace.py
 - [[Hermes base image is from nousresearch.com — must be in egress allowlist.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Hermes ddgs-based web search requires duckduckgo.com.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Hermes heartbeat uses hc-ping.com for dead-man's switch.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
@@ -94,63 +193,119 @@ members: 143
 - [[High-level shared-memory API wrapping UserSessionManager storage.]] - rationale - gateway/security/shared_memory.py
 - [[If the underlying session store raises, the authorized write reports         fai]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 - [[Isolated temporary workspace for session manager.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Manages per-user, per-bot session isolation.      Sessions are keyed by (user_id]] - rationale - gateway/security/session_manager.py
+- [[MiddlewareManager with real session_manager, all other deps mocked.      Uses __]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
 - [[No RBAC principal → cannot authorize → deny (fail-closed).]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[Owner (8096968754) must not be blocked by content-pattern scanning.     They sho]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
 - [[PR190 failover search engines must be allowlisted.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Path_6]] - code - gateway/proxy/webhook_receiver.py
 - [[RT-N1 (reverse) Hermes violation must not demote OpenClaw.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[RT-N1 Recording a violation against openclaw MUST NOT change hermes trust.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[RT-N2 Bot agent IDs ('openclaw', 'hermes') are separate from user IDs.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[RT-N3 After seeding, hermes trust level is STANDARD (matching lifespan.py).]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[RT-N3 lifespan.py seeds 'hermes' with STANDARD trust.      Verifies the seeding]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Raised when a user is not permitted to access a group workspace.      Subclasses]] - rationale - gateway/security/group_workspace.py
+- [[Read a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
+- [[Read a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
 - [[Read raw group shared memory. Returns empty string if not yet created.]] - rationale - gateway/security/shared_memory.py
 - [[Read raw private memory for a user.          Args             user_id The user]] - rationale - gateway/security/shared_memory.py
 - [[Remove private-looking content from shared memory before serving         to non-]] - rationale - gateway/security/shared_memory.py
+- [[Resolve and access-control shared group workspaces.      Args         teams_con]] - rationale - gateway/security/group_workspace.py
+- [[Resolve the workspacecontext for an inbound message, fail-closed.          Retu]] - rationale - gateway/security/group_workspace.py
+- [[Resolved workspacecontext identity for a single inbound message.      Attribute]] - rationale - gateway/security/group_workspace.py
+- [[Result of the shared outbound text security scan.      processed a scan path (c]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Return True if ``author_id`` may WRITE to ``group_id`` shared memory.          R]] - rationale - gateway/security/shared_memory.py
 - [[Return True if text contains patterns matching privatesensitive content.]] - rationale - gateway/security/shared_memory.py
+- [[Return True if user_id is the system owner (oversight override).]] - rationale - gateway/security/group_workspace.py
+- [[Return True if user_id may access the workspace for ``group_chat_id``.]] - rationale - gateway/security/group_workspace.py
 - [[Return memory from groups whose focus_topics match the query text.          For]] - rationale - gateway/security/shared_memory.py
 - [[Session directory path must embed bot_id so filesystem confirms isolation.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Session manager must reject bot_id with path traversal characters.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Session manager must reject user_id with path traversal characters.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[SharedMemoryManager]] - code - gateway/security/shared_memory.py
+- [[Simulate the chokepoint a non-member's active group id is cleared.]] - rationale - gateway/tests/test_group_workspace_manager.py
+- [[Test WebhookReceiver integration with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test complete isolation between two users.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that owneradmin can access all user sessions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that sessions persist across manager restarts.]] - rationale - gateway/tests/test_session_isolation.py
 - [[TestAuthorizationHelper]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[TestBotIdIsolationInSharedMemory]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestConfigGate]] - code - gateway/tests/test_group_workspace_manager.py
 - [[TestCrossBotTrustPivot]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[TestGroupMemoryInvisibleFromDM]] - code - gateway/tests/test_group_isolation.py
+- [[TestCrossGroupIsolation]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestDefensiveGuards]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestDmIsolation]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestFileSandboxSkippedForPlainMessages]] - code - gateway/tests/test_file_sandbox_message_gate.py
 - [[TestGroupMemoryNamespaceIsolation]] - code - gateway/tests/test_group_isolation.py
+- [[TestGroupMemoryReadWrite]] - code - gateway/tests/test_shared_memory.py
 - [[TestGroupMemoryWriteACL]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[TestHermesDashboardBridgeReachability]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[TestHermesDashboardForwarderBinding]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[TestHermesEgressAllowlist]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[TestHermesTrustSeeding]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestInboundChokepointWiring]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestIsToolCallRequest]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[TestMembersShareGroupWorkspace]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestMergedMemory]] - code - gateway/tests/test_shared_memory.py
+- [[TestNonMemberDenied]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestOwnerBypassContentPatternChecks]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[TestPrivateContentDetection]] - code - gateway/tests/test_shared_memory.py
+- [[TestSessionIsolationEndToEnd]] - code - gateway/tests/test_session_isolation.py
 - [[TestSessionPathSeparation]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestTopicScopedMemory]] - code - gateway/tests/test_shared_memory.py
 - [[TestUserMemoryWriteACL]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[TestUserPrivateMemory]] - code - gateway/tests/test_shared_memory.py
+- [[TestWebhookReceiverIntegration]] - code - gateway/tests/test_session_isolation.py
 - [[TestWriteFailurePath]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[The owner may write into any group's memory.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 - [[The owner may write into any user's private memory.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
-- [[User DM content must not leak into a group the user is NOT a member of.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Unit tests for the _is_tool_call_request helper (TDD RED phase).]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[UserSessionManager]] - code - gateway/security/session_manager.py
 - [[Verifies per-bot session path layout is correctly separated.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Verify that Hermes-specific egress destinations are in the canonical allowlist.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[WorkspaceContext]] - code - gateway/security/group_workspace.py
 - [[Writes in group-A must not be readable from group-B.]] - rationale - gateway/tests/test_group_isolation.py
 - [[Writing to a group that does not exist in the RBAC config is denied.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
-- [[get_merged_memory_for_user returns group section and private section separately.]] - rationale - gateway/tests/test_group_isolation.py
+- [[_OutboundScan]] - code - gateway/proxy/telegram_proxy.py
+- [[_plain_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[_tool_call_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[_tool_result_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
 - [[group-A and group-B memory files must be in separate directories.]] - rationale - gateway/tests/test_group_isolation.py
 - [[group-{chat_id} sessions must live under the 'groups' subdirectory.]] - rationale - gateway/tests/test_group_isolation.py
+- [[group_workspace.py]] - code - gateway/security/group_workspace.py
+- [[manager()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[manager()_1]] - code - gateway/tests/test_group_workspace_manager.py
 - [[rbac()]] - code - gateway/tests/test_group_isolation.py
+- [[rbac()_2]] - code - gateway/tests/test_group_workspace_manager.py
+- [[rbac()_4]] - code - gateway/tests/test_shared_memory.py
 - [[rbac()_5]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[run-standalone.sh is the actual deploy path for Hermes (docker run, not]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[session_manager()]] - code - gateway/tests/test_file_sandbox_message_gate.py
 - [[session_manager()_1]] - code - gateway/tests/test_group_isolation.py
+- [[session_manager()_2]] - code - gateway/tests/test_group_workspace_manager.py
 - [[session_manager()_3]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[session_manager()_4]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[session_mgr()]] - code - gateway/tests/test_shared_memory.py
 - [[shared_memory()]] - code - gateway/tests/test_group_isolation.py
+- [[shared_memory()_1]] - code - gateway/tests/test_group_workspace_manager.py
 - [[shared_memory()_2]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[shared_memory.py]] - code - gateway/security/shared_memory.py
 - [[smm()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[smm()_1]] - code - gateway/tests/test_shared_memory.py
 - [[teams()_2]] - code - gateway/tests/test_group_isolation.py
+- [[teams()_4]] - code - gateway/tests/test_group_workspace_manager.py
+- [[temp_workspace()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[test_file_sandbox_message_gate.py]] - code - gateway/tests/test_file_sandbox_message_gate.py
 - [[test_group_isolation.py]] - code - gateway/tests/test_group_isolation.py
+- [[test_group_workspace_manager.py]] - code - gateway/tests/test_group_workspace_manager.py
 - [[test_security_regressions_v1_2.py]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[test_session_isolation.py]] - code - gateway/tests/test_session_isolation.py
+- [[test_shared_memory.py]] - code - gateway/tests/test_shared_memory.py
 - [[test_shared_memory_write_acl.py]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[tmp_workspace()]] - code - gateway/tests/test_group_isolation.py
 - [[tmp_workspace()_1]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[trust_manager()_5]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[tmp_workspace()_2]] - code - gateway/tests/test_shared_memory.py
+- [[webhook_receiver.py]] - code - gateway/proxy/webhook_receiver.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -160,18 +315,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 107]]
+- 39 edges to [[_COMMUNITY_Community 9]]
+- 32 edges to [[_COMMUNITY_Community 12]]
+- 30 edges to [[_COMMUNITY_Community 278]]
+- 26 edges to [[_COMMUNITY_Community 13]]
 - 17 edges to [[_COMMUNITY_Community 6]]
-- 13 edges to [[_COMMUNITY_Community 42]]
-- 12 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 12]]
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 199]]
+- 11 edges to [[_COMMUNITY_Community 17]]
+- 10 edges to [[_COMMUNITY_Community 81]]
+- 9 edges to [[_COMMUNITY_Community 107]]
+- 7 edges to [[_COMMUNITY_Community 541]]
+- 4 edges to [[_COMMUNITY_Community 1557]]
+- 3 edges to [[_COMMUNITY_Community 2009]]
+- 3 edges to [[_COMMUNITY_Community 1699]]
+- 3 edges to [[_COMMUNITY_Community 1690]]
+- 3 edges to [[_COMMUNITY_Community 1335]]
+- 3 edges to [[_COMMUNITY_Community 752]]
+- 3 edges to [[_COMMUNITY_Community 432]]
+- 3 edges to [[_COMMUNITY_Community 1252]]
+- 3 edges to [[_COMMUNITY_Community 1089]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 706]]
+- 2 edges to [[_COMMUNITY_Community 1336]]
 - 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 429]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 226]]
+- 1 edge to [[_COMMUNITY_Community 2021]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 2011]]
+- 1 edge to [[_COMMUNITY_Community 2018]]
+- 1 edge to [[_COMMUNITY_Community 2015]]
 
 ## Top bridge nodes
-- [[SharedMemoryManager]] - degree 56, connects to 6 communities
-- [[test_group_isolation.py]] - degree 14, connects to 4 communities
-- [[TestGroupMemoryNamespaceIsolation]] - degree 13, connects to 4 communities
-- [[TestGroupMemoryInvisibleFromDM]] - degree 12, connects to 4 communities
-- [[test_shared_memory_write_acl.py]] - degree 11, connects to 3 communities
+- [[UserSessionManager]] - degree 142, connects to 20 communities
+- [[_OutboundScan]] - degree 9, connects to 7 communities
+- [[test_group_isolation.py]] - degree 14, connects to 6 communities
+- [[GroupWorkspaceManager]] - degree 38, connects to 5 communities
+- [[test_session_isolation.py]] - degree 8, connects to 5 communities

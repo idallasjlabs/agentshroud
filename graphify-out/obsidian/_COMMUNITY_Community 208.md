@@ -1,22 +1,19 @@
 ---
 type: community
-members: 126
+members: 98
 ---
 
 # Community 208
 
-**Members:** 126 nodes
+**Members:** 98 nodes
 
 ## Members
 - [[.config()_1]] - code - gateway/tests/test_config_validation.py
 - [[.config()_2]] - code - gateway/tests/test_config_validation.py
 - [[.config()_3]] - code - gateway/tests/test_config_validation.py
-- [[.content_not_empty()]] - code - gateway/ingest_api/models.py
-- [[.filter()_1]] - code - gateway/ingest_api/lifespan.py
 - [[.test_approval_queue_enabled()_1]] - code - gateway/tests/test_config_validation.py
 - [[.test_chat_console_script_uses_repo_relative_exec()]] - code - gateway/tests/test_config_validation.py
 - [[.test_compose_sets_nemotron_local_model_overrides()]] - code - gateway/tests/test_config_validation.py
-- [[.test_empty_content_rejected()]] - code - gateway/tests/test_config_validation.py
 - [[.test_file_exists()]] - code - gateway/tests/test_config_validation.py
 - [[.test_gateway_yaml_ssh_hosts_cover_all_lab_hosts()]] - code - gateway/tests/test_config_validation.py
 - [[.test_has_auth_token()]] - code - gateway/tests/test_config_validation.py
@@ -31,7 +28,6 @@ members: 126
 - [[.test_hermes_startup_telegram_calls_use_system_header()]] - code - gateway/tests/test_config_validation.py
 - [[.test_init_config_skips_anthropic_auth_seed_for_local_model()]] - code - gateway/tests/test_config_validation.py
 - [[.test_invalid_router_url_rejected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_invalid_source_rejected()]] - code - gateway/tests/test_config_validation.py
 - [[.test_invalid_target_url_rejected()]] - code - gateway/tests/test_config_validation.py
 - [[.test_kill_switch_enabled()_1]] - code - gateway/tests/test_config_validation.py
 - [[.test_lifespan_op_prewarm_guarded_against_pytest()]] - code - gateway/tests/test_config_validation.py
@@ -64,14 +60,9 @@ members: 126
 - [[.test_tailscale_enabled()]] - code - gateway/tests/test_config_validation.py
 - [[.test_valid_forward_request()]] - code - gateway/tests/test_config_validation.py
 - [[.test_valid_router_url_accepted()]] - code - gateway/tests/test_config_validation.py
-- [[.validate_default_url()]] - code - gateway/ingest_api/config.py
-- [[.validate_source()]] - code - gateway/ingest_api/models.py
-- [[.validate_targets()]] - code - gateway/ingest_api/config.py
 - [[Bot startup should not load Anthropic secrets when Ollama local model is configu]] - rationale - gateway/tests/test_config_validation.py
-- [[Both bots must be reachable via the same router without conflict.]] - rationale - gateway/tests/test_router.py
 - [[Chat console launcher should be robust to current working directory.]] - rationale - gateway/tests/test_config_validation.py
 - [[Control center launcher should be robust to current working directory.]] - rationale - gateway/tests/test_config_validation.py
-- [[ForwardRequest]] - code - gateway/ingest_api/models.py
 - [[GatewayConfig validation behavior.]] - rationale - gateway/tests/test_config_validation.py
 - [[HERMES_DASHBOARD_INSECURE may only be enabled with a loopback-only host publish.]] - rationale - gateway/tests/test_config_validation.py
 - [[Hermes Dockerfile must install xxd — terminal_tool hex dumps fail without it.]] - rationale - gateway/tests/test_config_validation.py
@@ -81,10 +72,8 @@ members: 126
 - [[Hermes startup notifications must use X-AgentShroud-System 1 (bypasses content]] - rationale - gateway/tests/test_config_validation.py
 - [[Init config should seed auth profiles for cloud providers and Ollama in local mo]] - rationale - gateway/tests/test_config_validation.py
 - [[Lifespan filter should suppress repeated malformed HTTP warning noise.]] - rationale - gateway/tests/test_config_validation.py
-- [[LogRecord_1]] - code - gateway/ingest_api/lifespan.py
 - [[Main compose stack should expose a single model-mode switch with localcloud ref]] - rationale - gateway/tests/test_config_validation.py
 - [[Model switch helper should support local and major cloud providers.]] - rationale - gateway/tests/test_config_validation.py
-- [[Multi-agent router configuration]] - rationale - gateway/ingest_api/config.py
 - [[Online notice must appear after readiness probes to avoid premature status signa]] - rationale - gateway/tests/test_config_validation.py
 - [[OpenClaw SOUL.md must carry the same 'never blanket-refuse cannot connect' direc]] - rationale - gateway/tests/test_config_validation.py
 - [[OpenClaw patch script should default to local Ollama but keep API adapter config]] - rationale - gateway/tests/test_config_validation.py
@@ -95,25 +84,16 @@ members: 126
 - [[Path_28]] - code - gateway/tests/test_config_validation.py
 - [[Primary compose stack should bind OpenClaw gateway to lan by default for host Co]] - rationale - gateway/tests/test_config_validation.py
 - [[Proxy CIDR fallback should include current 10.254 ranges plus legacy compatibili]] - rationale - gateway/tests/test_config_validation.py
-- [[Request to forward content through the gateway      Received from iOS Shortcuts,]] - rationale - gateway/ingest_api/models.py
-- [[RouterConfig]] - code - gateway/ingest_api/config.py
 - [[Startup notification Telegram calls should be marked as system-originated.]] - rationale - gateway/tests/test_config_validation.py
 - [[Startup script should verify Telegrammodel readiness before sending online noti]] - rationale - gateway/tests/test_config_validation.py
 - [[Startup wrapper should default OpenClaw bind to loopback unless explicitly overr]] - rationale - gateway/tests/test_config_validation.py
 - [[Startupshutdown notifications should use minimal, non-identifying text.]] - rationale - gateway/tests/test_config_validation.py
-- [[Suppress noisy uvicorn warning spam for malformed probe traffic.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Test ForwardRequest rejects empty content]] - rationale - gateway/tests/test_main_simple.py
-- [[Test ForwardRequest rejects invalid source]] - rationale - gateway/tests/test_main_simple.py
-- [[Test ForwardRequest with valid data]] - rationale - gateway/tests/test_main_simple.py
 - [[TestAllExampleConfigsExist]] - code - gateway/tests/test_config_validation.py
 - [[TestConfigValidation]] - code - gateway/tests/test_config_validation.py
 - [[TestMinimalConfig]] - code - gateway/tests/test_config_validation.py
 - [[TestRecommendedConfig]] - code - gateway/tests/test_config_validation.py
 - [[The 1Password prewarm thread must never spawn real op subprocesses under pytest.]] - rationale - gateway/tests/test_config_validation.py
-- [[Validate that default_url uses httphttps and targets an internal Docker host.]] - rationale - gateway/ingest_api/config.py
-- [[Validate that each target URL uses httphttps and targets an internal Docker hos]] - rationale - gateway/ingest_api/config.py
 - [[Verify all referenced example configs exist.]] - rationale - gateway/tests/test_config_validation.py
-- [[_DropInvalidHTTPRequestFilter]] - code - gateway/ingest_api/lifespan.py
 - [[_parse_env_file()]] - code - gateway/tests/test_config_validation.py
 - [[agentshroud.yaml must define all three lab hosts in ssh.hosts as agentshroud-bot]] - rationale - gateway/tests/test_config_validation.py
 - [[apply-patches.js must create per-chat group-{chatId} agents for the approval rou]] - rationale - gateway/tests/test_config_validation.py
@@ -125,15 +105,7 @@ members: 126
 - [[openclaw init patch script must seed control UI origins for non-loopback bind.]] - rationale - gateway/tests/test_config_validation.py
 - [[patch-slack-sdk.sh must stay quiet when the pong patch is already applied.]] - rationale - gateway/tests/test_config_validation.py
 - [[recommended.env should balance security and usability.]] - rationale - gateway/tests/test_config_validation.py
-- [[route_to='hermes' must resolve to the Hermes AgentTarget.]] - rationale - gateway/tests/test_router.py
-- [[router()_2]] - code - gateway/tests/test_router_openai_translation.py
-- [[router()_3]] - code - gateway/tests/test_router_streaming.py
 - [[test_config_validation.py]] - code - gateway/tests/test_config_validation.py
-- [[test_forward_request_valid()]] - code - gateway/tests/test_main_simple.py
-- [[test_forward_request_validation_empty_content()]] - code - gateway/tests/test_main_simple.py
-- [[test_forward_request_validation_invalid_source()]] - code - gateway/tests/test_main_simple.py
-- [[test_hermes_and_openclaw_coexist()]] - code - gateway/tests/test_router.py
-- [[test_resolves_hermes_target()]] - code - gateway/tests/test_router.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -143,32 +115,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Community 2]]
-- 19 edges to [[_COMMUNITY_Community 60]]
-- 12 edges to [[_COMMUNITY_Community 19]]
+- 10 edges to [[_COMMUNITY_Community 19]]
 - 9 edges to [[_COMMUNITY_Community 123]]
-- 7 edges to [[_COMMUNITY_Community 96]]
-- 5 edges to [[_COMMUNITY_Community 585]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 515]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 243]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 250]]
 - 2 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 301]]
-- 1 edge to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 515]]
 
 ## Top bridge nodes
-- [[ForwardRequest]] - degree 56, connects to 10 communities
-- [[_DropInvalidHTTPRequestFilter]] - degree 15, connects to 10 communities
-- [[RouterConfig]] - degree 66, connects to 9 communities
-- [[LogRecord_1]] - degree 10, connects to 9 communities
-- [[test_resolves_hermes_target()]] - degree 5, connects to 2 communities
+- [[test_config_validation.py]] - degree 9, connects to 4 communities
+- [[TestConfigValidation]] - degree 45, connects to 2 communities
+- [[TestRecommendedConfig]] - degree 10, connects to 2 communities
+- [[TestMinimalConfig]] - degree 9, connects to 2 communities
+- [[TestAllExampleConfigsExist]] - degree 5, connects to 2 communities

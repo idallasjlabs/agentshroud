@@ -1,22 +1,21 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/tests/test_openclaw_chat_api.py"
 type: "code"
-community: "Community 250"
-location: "L84"
+community: "Community 2"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_250
+  - community/Community_2
 ---
 
 # _bot()
 
 ## Connections
-- [[.test_derived_hosted_local()]] - `calls` [EXTRACTED]
-- [[.test_edge_disabled_local_only_derived()]] - `calls` [EXTRACTED]
-- [[.test_explicit_mode_filters_rows()]] - `calls` [EXTRACTED]
-- [[.test_health_timeout_reads_unknown()]] - `calls` [EXTRACTED]
-- [[.test_local_health_from_service_manager()]] - `calls` [EXTRACTED]
-- [[test_soc_edge.py]] - `contains` [EXTRACTED]
+- [[BotConfig]] - `calls` [EXTRACTED]
+- [[test_api_key_secret_rejects_non_secret_names()]] - `calls` [EXTRACTED]
+- [[test_openclaw_chat_api.py]] - `contains` [EXTRACTED]
+- [[test_register_bots_default_secret_name_unchanged()]] - `calls` [EXTRACTED]
+- [[test_register_bots_reads_named_secret()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_250
+#graphify/code #graphify/EXTRACTED #community/Community_2

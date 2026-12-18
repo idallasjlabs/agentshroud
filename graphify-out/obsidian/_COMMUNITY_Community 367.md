@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # Community 367
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[.test_basic_detection()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_custom_config()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_default_config()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_default_detection()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_denied_request_creation()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_format_hardened_message_basic()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_format_hardened_message_with_security_concerns()]] - code - gateway/tests/test_approval_hardening.py
-- [[DeceptionDetection]] - code - gateway/security/approval_hardening.py
-- [[DeniedRequest]] - code - gateway/security/approval_hardening.py
-- [[Record of a denied approval request.]] - rationale - gateway/security/approval_hardening.py
-- [[Result of deception detection analysis.]] - rationale - gateway/security/approval_hardening.py
-- [[Test DeceptionDetection dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test DeniedRequest dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test approval hardening configuration.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test basic detection result creation.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test basic hardened message formatting.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test custom configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test default configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test denied request creation.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection with default values.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test hardened message formatting with security concerns.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[TestApprovalHardeningConfig]] - code - gateway/tests/test_approval_hardening.py
-- [[TestDeceptionDetection]] - code - gateway/tests/test_approval_hardening.py
-- [[TestDeniedRequest]] - code - gateway/tests/test_approval_hardening.py
-- [[approval_hardening.py]] - code - gateway/security/approval_hardening.py
-- [[test_approval_hardening.py]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_capabilities_not_dropped_flagged()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_compose_contains_all_agents()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_compose_networks_are_internal()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_compose_security_opts()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_fully_isolated_agents_pass()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_new_privileges_allowed_flagged()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_separate_networks_pass()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_separate_volumes_pass()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_shared_network_detected()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_shared_network_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_shared_volume_detected()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_shared_volume_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_single_agent_fully_secure()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_writable_root_flagged()]] - code - gateway/tests/test_agent_isolation.py
+- [[A single properly-configured agent should have zero issues.]] - rationale - gateway/tests/test_agent_isolation.py
+- [[ContainerConfig_1]] - code - gateway/tests/test_agent_isolation.py
+- [[Helper to create a ContainerConfig with sensible defaults.]] - rationale - gateway/tests/test_agent_isolation.py
+- [[IsolationVerifier]] - code - gateway/security/agent_isolation.py
+- [[TestGenerateCompose]] - code - gateway/tests/test_agent_isolation.py
+- [[TestNetworkIsolation]] - code - gateway/tests/test_agent_isolation.py
+- [[TestSharedNothing]] - code - gateway/tests/test_agent_isolation.py
+- [[TestVolumeIsolation]] - code - gateway/tests/test_agent_isolation.py
+- [[Verify container isolation properties.]] - rationale - gateway/security/agent_isolation.py
+- [[_make_config()]] - code - gateway/tests/test_agent_isolation.py
+- [[test_agent_isolation.py]] - code - gateway/tests/test_agent_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +42,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 278]]
-- 6 edges to [[_COMMUNITY_Community 272]]
-- 5 edges to [[_COMMUNITY_Community 156]]
-- 1 edge to [[_COMMUNITY_Community 2005]]
+- 27 edges to [[_COMMUNITY_Community 1336]]
+- 15 edges to [[_COMMUNITY_Community 706]]
+- 13 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 1202]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 1236]]
 - 1 edge to [[_COMMUNITY_Community 1678]]
+- 1 edge to [[_COMMUNITY_Community 586]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[DeceptionDetection]] - degree 18, connects to 3 communities
-- [[DeniedRequest]] - degree 9, connects to 2 communities
-- [[test_approval_hardening.py]] - degree 8, connects to 2 communities
-- [[TestApprovalHardeningConfig]] - degree 8, connects to 1 community
-- [[TestDeceptionDetection]] - degree 8, connects to 1 community
+- [[IsolationVerifier]] - degree 49, connects to 9 communities
+- [[TestSharedNothing]] - degree 12, connects to 3 communities
+- [[test_agent_isolation.py]] - degree 10, connects to 3 communities
+- [[TestGenerateCompose]] - degree 8, connects to 3 communities
+- [[TestNetworkIsolation]] - degree 7, connects to 3 communities

@@ -1,44 +1,42 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 254
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[.test_cookie_custom_max_age_expires_sooner()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_expired_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_tamper_detected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_within_max_age_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_wrong_client_fails()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_wrong_scope_fails()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_create_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_different_uri_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_empty_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_empty_state_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_exact_match_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_http_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_path_traversal_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_pkce_plain_rejected_when_s256_required()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_pkce_required_missing_challenge()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_pkce_s256_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_pkce_verifier_validation()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_short_state_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_state_replay_detected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_static_shared_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_unique_client_id_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_valid_state_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_validate_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
-- [[OAuthRequest]] - code - gateway/security/oauth_security.py
-- [[TestClientValidation]] - code - gateway/tests/test_oauth_security.py
-- [[TestConsentCookieBinding]] - code - gateway/tests/test_oauth_security.py
-- [[TestPKCE]] - code - gateway/tests/test_oauth_security.py
-- [[TestRedirectURI]] - code - gateway/tests/test_oauth_security.py
-- [[TestStateValidation]] - code - gateway/tests/test_oauth_security.py
-- [[test_oauth_security.py]] - code - gateway/tests/test_oauth_security.py
-- [[validator()]] - code - gateway/tests/test_oauth_security.py
+- [[.client()_4]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_dashboard_page()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_get_features_apple()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_get_features_docker()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_get_features_podman()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_missing_features()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_security_options_apple()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_security_options_docker()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_security_options_podman()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_security_options_unknown()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_warn_missing()]] - code - gateway/tests/test_runtime_engines.py
+- [[A security feature with runtime support info.]] - rationale - gateway/runtime/security.py
+- [[Aggregate security report.]] - rationale - gateway/web/api.py
+- [[Return features NOT available for a given runtime.]] - rationale - gateway/runtime/security.py
+- [[Return features available for a given runtime.]] - rationale - gateway/runtime/security.py
+- [[Return recommended security CLI options for a runtime.]] - rationale - gateway/runtime/security.py
+- [[Return warning messages for missing security features.]] - rationale - gateway/runtime/security.py
+- [[SecurityFeature]] - code - gateway/runtime/security.py
+- [[TestManagementPage]] - code - gateway/tests/test_runtime_engines.py
+- [[TestSecurityFeatures]] - code - gateway/tests/test_runtime_engines.py
+- [[Validate runtime name to prevent attribute access injection.]] - rationale - gateway/runtime/security.py
+- [[_validate_runtime()]] - code - gateway/runtime/security.py
+- [[get_features_for_runtime()]] - code - gateway/runtime/security.py
+- [[get_missing_features()]] - code - gateway/runtime/security.py
+- [[get_security_options()]] - code - gateway/runtime/security.py
+- [[security.py]] - code - gateway/runtime/security.py
+- [[security_report()]] - code - gateway/web/api.py
+- [[test_runtime_engines.py]] - code - gateway/tests/test_runtime_engines.py
+- [[warn_missing_features()]] - code - gateway/runtime/security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,11 +46,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 278]]
+- 8 edges to [[_COMMUNITY_Community 279]]
+- 6 edges to [[_COMMUNITY_Community 248]]
+- 5 edges to [[_COMMUNITY_Community 1550]]
+- 4 edges to [[_COMMUNITY_Community 191]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 372]]
+- 3 edges to [[_COMMUNITY_Community 358]]
+- 2 edges to [[_COMMUNITY_Community 1685]]
+- 2 edges to [[_COMMUNITY_Community 969]]
+- 1 edge to [[_COMMUNITY_Community 1709]]
+- 1 edge to [[_COMMUNITY_Community 431]]
+- 1 edge to [[_COMMUNITY_Community 2010]]
+- 1 edge to [[_COMMUNITY_Community 1186]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[OAuthRequest]] - degree 17, connects to 1 community
-- [[TestConsentCookieBinding]] - degree 15, connects to 1 community
-- [[TestStateValidation]] - degree 11, connects to 1 community
-- [[TestPKCE]] - degree 11, connects to 1 community
-- [[TestRedirectURI]] - degree 11, connects to 1 community
+- [[test_runtime_engines.py]] - degree 29, connects to 13 communities
+- [[TestSecurityFeatures]] - degree 16, connects to 6 communities
+- [[TestManagementPage]] - degree 8, connects to 5 communities
+- [[security.py]] - degree 9, connects to 2 communities
+- [[warn_missing_features()]] - degree 9, connects to 2 communities
