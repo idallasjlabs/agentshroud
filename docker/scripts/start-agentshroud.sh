@@ -159,12 +159,17 @@ if command -v docker >/dev/null 2>&1 && [ -n "${DOCKER_HOST:-}" ]; then
     # to the image ID that :latest has locally — and the image is pinned
     # (v2.0.2, or @sha256), so :latest was absent or stale and the filter
     # selected nothing: prod had 41-49 of them on 2026-12-01 against a cap of 8.
+    # It never selects github-mcp-<account>-<pid>: that is the name the HOST's
+    # Claude Code MCP wrappers give the same image on the same daemon
+    # (llm_settings mcp-servers/github/*/github-mcp-wrapper.sh). Those belong to
+    # the operator, not this agent; matching them by image made OpenClaw rename
+    # them openclaw-mcp-github-* and stop live operator sessions (2026-12-18).
     # Anything else is passed to `docker ps --filter` as before.
     _ps_select() {
         # $1 = selector, $2 = --format template (no leading spaces)
         if [ "$1" = "mcp-github" ]; then
             docker ps -a --format "{{.Image}} {{.Names}} $2" 2>/dev/null \
-              | awk '$1 ~ /^ghcr\.io\/github\/github-mcp-server([:@]|$)/ || $2 ~ /^openclaw-mcp-github-/' \
+              | awk '$2 !~ /^github-mcp-/ && ($1 ~ /^ghcr\.io\/github\/github-mcp-server([:@]|$)/ || $2 ~ /^openclaw-mcp-github-/)' \
               | cut -d' ' -f3-
         else
             docker ps -a --filter "$1" --format "$2" 2>/dev/null
