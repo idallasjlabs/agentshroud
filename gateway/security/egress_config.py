@@ -151,6 +151,7 @@ PERMANENT_EGRESS_DOMAINS: list[str] = [
     "api.feedbin.com",  # subscription/tagging/entry management (Basic auth)
     "news.google.com",  # gnews: shorthand feeds in feeds.yaml
     "idallasj.github.io",  # published feed verification (GitHub Pages)
+    "idallasjlabs.github.io",  # pke-podcast feeds (base moved 2026-12-16)
     "api.podcastindex.org",  # weekly podcast discovery
     "itunes.apple.com",  # iTunes Search API (podcast discovery, no key)
     "api.elevenlabs.io",  # pke pipeline TTS (episode audio)
