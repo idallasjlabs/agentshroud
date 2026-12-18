@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION.md"
 type: "rationale"
-community: "Community 1236"
+community: "Community 480"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1236
+  - community/Community_480
 ---
 
 # Approval Queue — Core Security Value
@@ -14,4 +14,4 @@ tags:
 - [[Approval Queue Control]] - `semantically_similar_to` [INFERRED]
 - [[SECURITY_VALUE_PROPOSITION]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1236
+#graphify/rationale #graphify/EXTRACTED #community/Community_480

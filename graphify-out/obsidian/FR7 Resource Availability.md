@@ -1,11 +1,11 @@
 ---
 source_file: "docs/compliance/iec-62443-matrix.md"
 type: "concept"
-community: "Community 258"
+community: "Community 502"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_502
 ---
 
 # FR7: Resource Availability
@@ -14,4 +14,4 @@ tags:
 - [[backup-bot-memory.sh]] - `references` [EXTRACTED]
 - [[iec-62443-matrix]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_258
+#graphify/concept #graphify/EXTRACTED #community/Community_502

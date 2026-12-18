@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/wazuh_client.py"
 type: "code"
-community: "Community 580"
+community: "Community 272"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_580
+  - community/Community_272
 ---
 
 # Any
@@ -18,4 +18,4 @@ tags:
 - [[parse_alert()_1]] - `references` [EXTRACTED]
 - [[read_alerts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_580
+#graphify/code #graphify/EXTRACTED #community/Community_272

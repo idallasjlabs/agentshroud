@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "Community 110"
+community: "Community 278"
 location: "L379"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_110
+  - community/Community_278
 ---
 
 # Any
@@ -15,4 +15,4 @@ tags:
 - [[.get_lifecycle_status()]] - `references` [EXTRACTED]
 - [[MemoryLifecycleConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_110
+#graphify/code #graphify/INFERRED #community/Community_278

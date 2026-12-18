@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "Community 88"
+community: "Community 544"
 location: "L420"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_544
 ---
 
 # EdgeGuard
@@ -25,4 +25,4 @@ tags:
 - [[test_edge_guard_never_500s_or_passes_batches()]] - `calls` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_544

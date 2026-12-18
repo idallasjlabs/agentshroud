@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "Community 90"
+community: "Community 9"
 location: "L1247"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_9
 ---
 
 # Best-effort repo-relative path string for display (falls back to str).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_rel()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_90
+#graphify/rationale #graphify/EXTRACTED #community/Community_9

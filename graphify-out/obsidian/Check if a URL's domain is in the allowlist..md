@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "Community 1699"
+community: "Community 278"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1699
+  - community/Community_278
 ---
 
 # Check if a URL's domain is in the allowlist.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._is_domain_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1699
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

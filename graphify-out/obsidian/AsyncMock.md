@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 15"
+community: "Community 1335"
 location: "L8630"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_15
+  - community/Community_1335
 ---
 
 # AsyncMock
@@ -217,9 +217,11 @@ tags:
 - [[test_egress_rule_remove()]] - `calls` [INFERRED]
 - [[test_egress_rules_fallback_empty()]] - `calls` [INFERRED]
 - [[test_egress_rules_source_tagging()]] - `calls` [INFERRED]
+- [[test_forward_delivered_returns_201()]] - `calls` [INFERRED]
 - [[test_forward_stream_drops_credential_bearing_sentence()]] - `calls` [INFERRED]
 - [[test_forward_stream_ledger_failure_still_emits_done_event()]] - `calls` [INFERRED]
 - [[test_forward_stream_rejects_non_openai_compat_target()]] - `calls` [INFERRED]
+- [[test_forward_undelivered_returns_502_and_still_records_ledger()]] - `calls` [INFERRED]
 - [[test_launch_scan_background_exec_failure()]] - `calls` [INFERRED]
 - [[test_launch_scan_background_success()]] - `calls` [INFERRED]
 - [[test_listen_without_end_times_out()]] - `calls` [INFERRED]
@@ -250,4 +252,4 @@ tags:
 - [[test_ws_pipeline_error_logs_and_recovers_to_idle()]] - `calls` [INFERRED]
 - [[test_ws_stop_during_speaking_aborts_tts()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_15
+#graphify/code #graphify/INFERRED #community/Community_1335

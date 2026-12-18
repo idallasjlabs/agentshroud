@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "rationale"
-community: "Community 6"
+community: "Community 36"
 location: "L223"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_36
 ---
 
 # An incident on openclaw should not re-apply to openclaw via the ledger.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_no_self_propagation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

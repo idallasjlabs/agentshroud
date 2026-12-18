@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 2053"
+community: "Community 4"
 location: "L3263"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2053
+  - community/Community_4
 ---
 
 # Conceptual auth workflow questions should be answered safely (not hard-blocked).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_auth_question_about_own_keys_gets_safe_guidance()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2053
+#graphify/rationale #graphify/EXTRACTED #community/Community_4

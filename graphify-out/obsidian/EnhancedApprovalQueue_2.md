@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "Community 299"
+community: "Community 79"
 location: "L230"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_299
+  - community/Community_79
 ---
 
 # EnhancedApprovalQueue
@@ -21,4 +21,4 @@ tags:
 - [[MCPServerConfig]] - `uses` [INFERRED]
 - [[MCPTransport]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_299
+#graphify/code #graphify/INFERRED #community/Community_79

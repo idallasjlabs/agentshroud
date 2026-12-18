@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/colima-docker-guide.md"
 type: "document"
-community: "Community 1382"
+community: "Community 194"
 location: "L411"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1382
+  - community/Community_194
 ---
 
 # Check what would be removed (dry run)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[8. Docker System Pruning]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1382
+#graphify/document #graphify/EXTRACTED #community/Community_194

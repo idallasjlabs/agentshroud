@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "rationale"
-community: "Community 2"
-location: "L390"
+community: "Community 1091"
+location: "L401"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_1091
 ---
 
 # Check health of one or all agent targets          Args:             target: Spec
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.health_check()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/Community_1091
