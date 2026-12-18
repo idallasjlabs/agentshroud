@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e.py"
 type: "rationale"
-community: "Community 250"
-location: "L146"
+community: "Community 1157"
+location: "L150"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_250
+  - community/Community_1157
 ---
 
 # GET /dashboard/stats returns JSON stats.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_dashboard_stats_returns_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_250
+#graphify/rationale #graphify/EXTRACTED #community/Community_1157

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "code"
-community: "Community 299"
+community: "Community 33"
 location: "L75"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_299
+  - community/Community_33
 ---
 
 # FindingType
@@ -40,4 +40,4 @@ tags:
 - [[mcp_inspector.py]] - `contains` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_299
+#graphify/code #graphify/INFERRED #community/Community_33

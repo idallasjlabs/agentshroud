@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "Community 91"
+community: "Community 1419"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_91
+  - community/Community_1419
 ---
 
 # ManifestEntry
@@ -16,7 +16,7 @@ tags:
 - [[.from_file()]] - `method` [EXTRACTED]
 - [[.to_dict()_13]] - `method` [EXTRACTED]
 - [[A single item in the skills manifest.]] - `rationale_for` [EXTRACTED]
-- [[Path_45]] - `uses` [INFERRED]
+- [[Path_46]] - `uses` [INFERRED]
 - [[TestClient_1]] - `uses` [INFERRED]
 - [[TestDeployDryRun]] - `uses` [INFERRED]
 - [[TestDeployManifest]] - `uses` [INFERRED]
@@ -28,4 +28,4 @@ tags:
 - [[manifest.py]] - `contains` [EXTRACTED]
 - [[test_skills_manifest_sync.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_91
+#graphify/code #graphify/INFERRED #community/Community_1419

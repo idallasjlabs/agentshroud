@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "Community 107"
+community: "Community 1252"
 location: "L371"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_1252
 ---
 
 # If the write to the temp file fails mid-flight, the existing         registry on
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_atomic_save_never_leaves_partial_registry_on_crash()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_107
+#graphify/rationale #graphify/EXTRACTED #community/Community_1252

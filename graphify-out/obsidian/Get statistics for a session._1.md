@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 876"
+community: "Community 481"
 location: "L531"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_876
+  - community/Community_481
 ---
 
 # Get statistics for a session.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_session_stats()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_876
+#graphify/rationale #graphify/EXTRACTED #community/Community_481

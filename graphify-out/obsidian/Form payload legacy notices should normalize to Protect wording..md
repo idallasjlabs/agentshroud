@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2203"
+community: "Community 43"
 location: "L634"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2203
+  - community/Community_43
 ---
 
 # Form payload legacy notices should normalize to Protect wording.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_legacy_block_notice_is_normalized_form()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2203
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

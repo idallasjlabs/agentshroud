@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_store.py"
 type: "code"
-community: "Community 706"
+community: "Community 1239"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_706
+  - community/Community_1239
 ---
 
 # Path
@@ -23,4 +23,4 @@ tags:
 - [[test_persist_and_reload()]] - `references` [EXTRACTED]
 - [[test_store_survives_restart()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_706
+#graphify/code #graphify/EXTRACTED #community/Community_1239

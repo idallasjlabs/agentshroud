@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 54"
+community: "Community 148"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_148
 ---
 
 # LabSearch
@@ -28,4 +28,4 @@ tags:
 - [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - `calls` [EXTRACTED]
 - [[test_shellish_input_never_executes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_148

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2079"
+community: "Community 50"
 location: "L1383"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2079
+  - community/Community_50
 ---
 
 # Healthcheck SKILL.md sandbox errors should rewrite when payload uses caption fie
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_healthcheck_skill_error_is_rewritten_for_json_caption_field()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2079
+#graphify/rationale #graphify/EXTRACTED #community/Community_50

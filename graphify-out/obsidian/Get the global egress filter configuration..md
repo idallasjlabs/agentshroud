@@ -2,7 +2,7 @@
 source_file: "gateway/security/egress_config.py"
 type: "rationale"
 community: "Community 5"
-location: "L359"
+location: "L360"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

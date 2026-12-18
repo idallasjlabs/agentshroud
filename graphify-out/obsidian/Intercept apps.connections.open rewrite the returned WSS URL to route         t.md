@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/slack_proxy.py"
 type: "rationale"
-community: "Community 830"
+community: "Community 15"
 location: "L363"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_830
+  - community/Community_15
 ---
 
 # Intercept apps.connections.open: rewrite the returned WSS URL to route         t
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._intercept_connections_open()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_830
+#graphify/rationale #graphify/EXTRACTED #community/Community_15

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2170"
+community: "Community 43"
 location: "L2937"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2170
+  - community/Community_43
 ---
 
 # Literal IP targets should not enter interactive domain approval flow.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_raw_web_fetch_json_ip_host_does_not_queue_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2170
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "code"
-community: "Community 299"
+community: "Community 33"
 location: "L130"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_299
+  - community/Community_33
 ---
 
 # MCPInspector
@@ -87,4 +87,4 @@ tags:
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_299
+#graphify/code #graphify/INFERRED #community/Community_33

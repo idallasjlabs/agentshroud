@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "Community 358"
+community: "Community 226"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_358
+  - community/Community_226
 ---
 
 # FakeRBAC
@@ -21,4 +21,4 @@ tags:
 - [[_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_358
+#graphify/code #graphify/INFERRED #community/Community_226

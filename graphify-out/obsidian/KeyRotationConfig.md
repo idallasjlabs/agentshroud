@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "code"
-community: "Community 444"
+community: "Community 23"
 location: "L122"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_444
+  - community/Community_23
 ---
 
 # KeyRotationConfig
@@ -16,4 +16,4 @@ tags:
 - [[CredentialRotationPolicy_1]] - `uses` [INFERRED]
 - [[KeyRotationConfig_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_444
+#graphify/code #graphify/INFERRED #community/Community_23

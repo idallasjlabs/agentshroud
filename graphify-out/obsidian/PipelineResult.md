@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "Community 354"
+community: "Community 149"
 location: "L51"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_354
+  - community/Community_149
 ---
 
 # PipelineResult
@@ -37,4 +37,4 @@ tags:
 - [[pipeline.py]] - `contains` [EXTRACTED]
 - [[test_telegram_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_354
+#graphify/code #graphify/INFERRED #community/Community_149

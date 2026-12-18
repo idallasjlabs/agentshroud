@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "Community 81"
+community: "Community 199"
 location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_199
 ---
 
 # PromptGuard
@@ -28,4 +28,4 @@ tags:
 - [[_any_detector_fires()]] - `references` [EXTRACTED]
 - [[_prompt_guard_detects()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_199

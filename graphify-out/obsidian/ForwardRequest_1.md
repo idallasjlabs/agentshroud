@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/router.py"
 type: "code"
 community: "Community 2"
-location: "L116"
+location: "L123"
 tags:
   - graphify/code
   - graphify/INFERRED

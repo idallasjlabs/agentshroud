@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2192"
+community: "Community 50"
 location: "L37"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2192
+  - community/Community_50
 ---
 
 # Phone numbers in outbound messages must be redacted by PII sanitizer.          R
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_pii_redacted_on_outbound()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2192
+#graphify/rationale #graphify/EXTRACTED #community/Community_50
