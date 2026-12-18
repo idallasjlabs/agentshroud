@@ -1638,6 +1638,31 @@ check "T47: 22 sandboxes, cap 20 -> the 2 oldest IDLE ones go, a busy one is spa
 check "T47: no reaper pass selects github-mcp-server by the :latest tag any more" \
     "$(! grep -q 'ancestor=ghcr.io/github/github-mcp-server:latest' "$START47" && echo true || echo false)"
 
+# ── T47b: the reaper never touches the operator's own GitHub MCP containers ──
+# 2026-12-18: the host's Claude Code MCP wrappers start the same image as
+# `docker run --name github-mcp-<account>-<pid>` on the same daemon. Selecting by
+# image alone made OpenClaw rename them openclaw-mcp-github-* and stop the oldest
+# over the cap, cutting live operator sessions off from GitHub.
+FX47B="$TMPROOT/t47/containers-b"
+{
+  printf 'host1|github-mcp-labs-60016|ghcr.io/github/github-mcp-server:latest|2026-11-29 01:00:00 +0000 UTC|1\n'
+  printf 'host2|github-mcp-agentshroud-711|ghcr.io/github/github-mcp-server:v2.0.2|2026-11-29 02:00:00 +0000 UTC|1\n'
+  for i in 01 02 03 04 05 06 07 08 09 10; do
+    printf 'mcp%s|openclaw-mcp-github-mcp%s|ghcr.io/github/github-mcp-server:v2.0.2|2026-11-30 %s:00:00 +0000 UTC|1\n' "$i" "$i" "$i"
+  done
+  printf 'rnd1|eager_turing|ghcr.io/github/github-mcp-server:v2.0.2|2026-11-30 11:00:00 +0000 UTC|1\n'
+} > "$FX47B"
+cp "$FX47" "$FX47.a" && cp "$FX47B" "$FX47"
+reap47 "$_mcpcall47"
+check "T47b: host github-mcp-<account>-<pid> containers are never removed; the cap still applies to the agent's own" \
+    "$([ "$(sort "$RM47" | tr '\n' ' ')" = "mcp01 mcp02 mcp03 " ] && echo true || echo false)" "removed=$(tr '\n' ' ' < "$RM47")"
+# The fake docker hides ids already in the rm log, so start from an empty one.
+: > "$RM47"
+_sel47b="$(env -i PATH="$BIN47:/usr/bin:/bin" "$BASH_BIN" -c "$_h47"$'\n''_ps_select mcp-github "{{.ID}} {{.Names}}"' 2>/dev/null | awk '{print $1}' | sort | tr '\n' ' ')"
+check "T47b: the rename/reap selector skips host containers and keeps Docker-named and renamed agent ones" \
+    "$(case " $_sel47b" in *" host1 "*|*" host2 "*) echo false ;; *" rnd1 "*) echo true ;; *) echo false ;; esac)" "selected=$_sel47b"
+cp "$FX47.a" "$FX47"
+
 # ── T48: verify asserts the RUNNING agent version equals the pin ─────────────
 # 2026-12-06: the run reported PASS and merged "Hermes 0.23.6" while the healthy
 # container still ran 0.23.5 (the new pin did not even build).
