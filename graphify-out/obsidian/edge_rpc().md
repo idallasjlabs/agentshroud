@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/routes.py"
 type: "code"
-community: "Community 3"
+community: "Community 544"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_544
 ---
 
 # edge_rpc()
@@ -18,4 +18,4 @@ tags:
 - [[_methods()]] - `calls` [EXTRACTED]
 - [[routes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_544

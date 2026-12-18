@@ -1,25 +1,32 @@
 ---
 type: community
-members: 12
+members: 19
 ---
 
 # Community 973
 
-**Members:** 12 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.__init__()_138]] - code - gateway/security/tool_result_injection.py
-- [[.scan_tool_result()_3]] - code - gateway/security/tool_result_injection.py
-- [[Initialize the scanner with optional custom rules.          Args             cu]] - rationale - gateway/security/tool_result_injection.py
-- [[InjectionResult]] - code - gateway/security/tool_result_injection.py
-- [[InjectionRule]] - code - gateway/security/tool_result_injection.py
-- [[Result from tool result injection scan.]] - rationale - gateway/security/tool_result_injection.py
-- [[Rule for detecting injection patterns in tool results.]] - rationale - gateway/security/tool_result_injection.py
-- [[Scan tool result content for injection attempts.          Args             tool]] - rationale - gateway/security/tool_result_injection.py
+- [[._filter_outbound_multipart()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_owner_chat()]] - code - gateway/proxy/telegram_proxy.py
+- [[._multipart_boundary()]] - code - gateway/proxy/telegram_proxy.py
+- [[._multipart_get_field()]] - code - gateway/proxy/telegram_proxy.py
+- [[._multipart_replace_field()]] - code - gateway/proxy/telegram_proxy.py
+- [[._notify_user_blocked()]] - code - gateway/proxy/telegram_proxy.py
+- [[._sanitize_reason()]] - code - gateway/proxy/telegram_proxy.py
+- [[Detect potential base64-encoded payloads in text.     Returns list of decoded st]] - rationale - gateway/security/input_normalizer.py
+- [[Extract a non-file text field value from a multipartform-data body.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Extract the boundary token from a multipart Content-Type header.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Filter multipartform-data outbound bodies (sendPhotosendDocument).          Te]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Replace a non-file text field value in a multipartform-data body.          Only]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return True when chat_id belongs to the configured owner.          Handles both]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send a user-friendly notification when a message is blocked.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Strip internal paths and module names from block reasons before user display.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Strip potentially malicious markdown from tool results.      Removes     - Mark]] - rationale - gateway/security/input_normalizer.py
+- [[detect_base64_payloads()]] - code - gateway/security/input_normalizer.py
 - [[input_normalizer.py]] - code - gateway/security/input_normalizer.py
 - [[strip_markdown_exfil()]] - code - gateway/security/input_normalizer.py
-- [[tool_result_injection.py]] - code - gateway/security/tool_result_injection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,17 +36,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 10 edges to [[_COMMUNITY_Community 81]]
+- 7 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 996]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 1076]]
-- 1 edge to [[_COMMUNITY_Community 149]]
 
 ## Top bridge nodes
-- [[tool_result_injection.py]] - degree 8, connects to 5 communities
-- [[.scan_tool_result()_3]] - degree 7, connects to 3 communities
-- [[strip_markdown_exfil()]] - degree 7, connects to 2 communities
-- [[input_normalizer.py]] - degree 3, connects to 2 communities
-- [[.__init__()_138]] - degree 3, connects to 1 community
+- [[._notify_user_blocked()]] - degree 7, connects to 3 communities
+- [[strip_markdown_exfil()]] - degree 7, connects to 3 communities
+- [[._filter_outbound_multipart()]] - degree 12, connects to 2 communities
+- [[._is_owner_chat()]] - degree 5, connects to 2 communities
+- [[detect_base64_payloads()]] - degree 4, connects to 2 communities

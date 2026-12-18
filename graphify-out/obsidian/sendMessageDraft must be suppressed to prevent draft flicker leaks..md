@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_pipeline.py"
 type: "rationale"
-community: "Community 354"
+community: "Community 149"
 location: "L216"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_149
 ---
 
 # sendMessageDraft must be suppressed to prevent draft flicker leaks.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_send_message_draft_also_runs_outbound_filtering()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_354
+#graphify/rationale #graphify/EXTRACTED #community/Community_149

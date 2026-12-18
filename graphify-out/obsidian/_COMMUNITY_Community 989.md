@@ -29,8 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 
 ## Top bridge nodes
-- [[TestRuntimeRewriteHelpers]] - degree 16, connects to 2 communities
+- [[TestRuntimeRewriteHelpers]] - degree 16, connects to 3 communities

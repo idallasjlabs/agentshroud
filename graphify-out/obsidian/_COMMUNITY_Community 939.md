@@ -102,7 +102,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 1335]]
 
 ## Top bridge nodes
 - [[_g()]] - degree 8, connects to 1 community

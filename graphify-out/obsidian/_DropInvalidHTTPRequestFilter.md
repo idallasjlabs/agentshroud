@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "Community 208"
+community: "Community 278"
 location: "L62"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_208
+  - community/Community_278
 ---
 
 # _DropInvalidHTTPRequestFilter
@@ -28,4 +28,4 @@ tags:
 - [[lifespan.py]] - `contains` [EXTRACTED]
 - [[test_config_validation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_208
+#graphify/code #graphify/INFERRED #community/Community_278

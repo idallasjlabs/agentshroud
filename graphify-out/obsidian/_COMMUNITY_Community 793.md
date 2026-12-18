@@ -1,28 +1,33 @@
 ---
 type: community
-members: 15
+members: 20
 ---
 
 # Community 793
 
-**Members:** 15 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[.test_emergency_disabled_trigger_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_get_all_credentials_status_lists_registered()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_get_credential_status_none_for_unknown()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_health_score_empty_is_perfect()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_in_progress_is_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_max_attempts_exceeded_is_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_not_due_without_force_is_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_retire_clears_old_reference_when_grace_expired()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_retire_noop_when_no_grace_period()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_store_failure_marks_failed()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_unknown_credential_returns_error()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestEmergencyAndRetire]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestRotateGuardBranches]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestStatusHelpers]] - code - gateway/tests/test_key_rotation_internals.py
-- [[_old_cred()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[._handle_addtogroup_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_groups_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_projects_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_rmfromgroup_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_setmode_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._mirror_to_owner_if_collaborator()]] - code - gateway/proxy/telegram_proxy.py
+- [[._queue_collaborator_access_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_collaborator_pending_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_admin_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_telegram_with_keyboard()]] - code - gateway/proxy/telegram_proxy.py
+- [[Handle addtogroup user_id group_id (owner only).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle groups — list groups this user belongs to.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle projects — list accessible projects.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle rmfromgroup user_id group_id (owner or group admin).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle setmode group_iduser_id local_onlyproject_scopedfull_access (owne]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Queue owner approval request for unknownrevoked users.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send a Telegram message with an inline keyboard.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send a rate-limited activity mirror to the owner chat for collaborator messages.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic owner admin notice without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic pending-approval notice to unknownrevoked users.]] - rationale - gateway/proxy/telegram_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 444]]
-- 5 edges to [[_COMMUNITY_Community 372]]
+- 18 edges to [[_COMMUNITY_Community 81]]
+- 11 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 620]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 996]]
+- 1 edge to [[_COMMUNITY_Community 1010]]
 
 ## Top bridge nodes
-- [[TestRotateGuardBranches]] - degree 11, connects to 3 communities
-- [[TestStatusHelpers]] - degree 9, connects to 3 communities
-- [[TestEmergencyAndRetire]] - degree 9, connects to 3 communities
-- [[_old_cred()]] - degree 9, connects to 2 communities
-- [[.test_not_due_without_force_is_rejected()]] - degree 2, connects to 1 community
+- [[._send_owner_admin_notice()]] - degree 12, connects to 3 communities
+- [[._handle_addtogroup_command()]] - degree 7, connects to 2 communities
+- [[._handle_rmfromgroup_command()]] - degree 7, connects to 2 communities
+- [[._handle_setmode_command()]] - degree 6, connects to 2 communities
+- [[._mirror_to_owner_if_collaborator()]] - degree 5, connects to 2 communities

@@ -51,15 +51,14 @@ SORT file.name ASC
 - 17 edges to [[_COMMUNITY_Community 149]]
 - 5 edges to [[_COMMUNITY_Community 104]]
 - 4 edges to [[_COMMUNITY_Community 309]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 2046]]
 - 1 edge to [[_COMMUNITY_Community 2048]]
 - 1 edge to [[_COMMUNITY_Community 2047]]
 
 ## Top bridge nodes
-- [[OutboundInfoFilter]] - degree 37, connects to 8 communities
+- [[OutboundInfoFilter]] - degree 37, connects to 7 communities
 - [[InfoCategory]] - degree 9, connects to 3 communities
 - [[outbound_filter.py]] - degree 6, connects to 3 communities
 - [[test_outbound_filter.py]] - degree 5, connects to 2 communities

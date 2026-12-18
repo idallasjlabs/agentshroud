@@ -1,11 +1,11 @@
 ---
 type: community
-members: 48
+members: 49
 ---
 
 # Community 96
 
-**Members:** 48 nodes
+**Members:** 49 nodes
 
 ## Members
 - [[.__init__()_180]] - code - gateway/tests/test_forward_routing.py
@@ -55,6 +55,7 @@ members: 48
 - [[_make_mock_app_state()]] - code - gateway/tests/test_forward_routing.py
 - [[_make_trust_app_state()]] - code - gateway/tests/test_forward_routing.py
 - [[process_inbound must receive metadata={'user_id' ...} from forward so that]] - rationale - gateway/tests/test_forward_routing.py
+- [[test_example_openclaw_hostname_matches_compose_container_hostname()]] - code - gateway/tests/test_forward_routing.py
 - [[test_forward_routing.py]] - code - gateway/tests/test_forward_routing.py
 
 ## Live Query (requires Dataview plugin)
@@ -66,12 +67,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 208]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 131]]
+- 7 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 1335]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[test_forward_routing.py]] - degree 12, connects to 3 communities
+- [[test_forward_routing.py]] - degree 13, connects to 3 communities
 - [[_PipelineCaptor]] - degree 16, connects to 2 communities
 - [[_TrustCaptor]] - degree 13, connects to 2 communities
 - [[TestOwnerTrustElevation]] - degree 10, connects to 2 communities

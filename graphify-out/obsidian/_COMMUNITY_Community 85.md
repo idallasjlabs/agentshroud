@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 22
 ---
 
 # Community 85
 
-**Members:** 26 nodes
+**Members:** 22 nodes
 
 ## Members
 - [[.__init__()_126]] - code - gateway/security/prompt_protection.py
@@ -15,10 +15,8 @@ members: 26
 - [[._redact_fuzzy_match()]] - code - gateway/security/prompt_protection.py
 - [[.add_protected_content()]] - code - gateway/security/prompt_protection.py
 - [[.get_protection_stats()]] - code - gateway/security/prompt_protection.py
-- [[.register_bot_hostnames()]] - code - gateway/security/prompt_protection.py
 - [[.scan_response()_2]] - code - gateway/security/prompt_protection.py
 - [[A piece of content that should be protected from disclosure.]] - rationale - gateway/security/prompt_protection.py
-- [[Add bot container hostnames to the infrastructure detection patterns.          C]] - rationale - gateway/security/prompt_protection.py
 - [[Add content to the protected registry.          Args             name Identifi]] - rationale - gateway/security/prompt_protection.py
 - [[Any_60]] - code - gateway/security/prompt_protection.py
 - [[Calculate similarity between text and protected content.]] - rationale - gateway/security/prompt_protection.py
@@ -26,8 +24,6 @@ members: 26
 - [[Get statistics about the protection system.]] - rationale - gateway/security/prompt_protection.py
 - [[Initialize prompt protection system.          Args             config Configur]] - rationale - gateway/security/prompt_protection.py
 - [[Load protected content from configured sources.]] - rationale - gateway/security/prompt_protection.py
-- [[Main system prompt protection engine.      Maintains fingerprints of sensitive c]] - rationale - gateway/security/prompt_protection.py
-- [[PromptProtection]] - code - gateway/security/prompt_protection.py
 - [[ProtectedContent]] - code - gateway/security/prompt_protection.py
 - [[Redact text that fuzzy matches protected content.]] - rationale - gateway/security/prompt_protection.py
 - [[RedactionResult_2]] - code - gateway/security/prompt_protection.py
@@ -43,10 +39,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 9 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[PromptProtection]] - degree 20, connects to 4 communities
+- [[.__init__()_126]] - degree 5, connects to 1 community
+- [[.scan_response()_2]] - degree 5, connects to 1 community
+- [[._load_protected_content()]] - degree 4, connects to 1 community
+- [[.add_protected_content()]] - degree 4, connects to 1 community
+- [[._calculate_similarity()]] - degree 4, connects to 1 community

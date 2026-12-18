@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "Community 452"
+community: "Community 2016"
 location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_452
+  - community/Community_2016
 ---
 
 # proxy_status()
@@ -15,4 +15,4 @@ tags:
 - [[Proxy statistics (requests allowedblockedflagged).]] - `rationale_for` [EXTRACTED]
 - [[dashboard_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_452
+#graphify/code #graphify/EXTRACTED #community/Community_2016

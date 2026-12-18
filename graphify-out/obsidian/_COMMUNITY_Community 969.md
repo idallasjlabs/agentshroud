@@ -29,14 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 106]]
 - 2 edges to [[_COMMUNITY_Community 22]]
 - 2 edges to [[_COMMUNITY_Community 1662]]
-- 2 edges to [[_COMMUNITY_Community 279]]
+- 2 edges to [[_COMMUNITY_Community 254]]
+- 1 edge to [[_COMMUNITY_Community 372]]
 - 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 358]]
+- 1 edge to [[_COMMUNITY_Community 1550]]
 - 1 edge to [[_COMMUNITY_Community 191]]
 
 ## Top bridge nodes
-- [[TestRuntimeConfig]] - degree 12, connects to 4 communities
+- [[TestRuntimeConfig]] - degree 12, connects to 6 communities
 - [[RuntimeConfig]] - degree 10, connects to 3 communities
 - [[config.py_1]] - degree 2, connects to 1 community

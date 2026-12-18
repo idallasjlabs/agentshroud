@@ -1,16 +1,18 @@
 ---
 type: community
-members: 48
+members: 52
 ---
 
 # Community 95
 
-**Members:** 48 nodes
+**Members:** 52 nodes
 
 ## Members
 - [[.send_json()]] - code - gateway/tests/test_approval_queue.py
 - [[A WebSocket stand-in whose send_json never returns — models a dead     client (c]] - rationale - gateway/tests/test_approval_queue.py
 - [[Create approval queue configuration for testing]] - rationale - gateway/tests/test_approval_queue.py
+- [[Create approval queue instance for testing]] - rationale - gateway/tests/test_approval_queue.py
+- [[Queue should restore persisted items from store file on startup.]] - rationale - gateway/tests/test_approval_queue.py
 - [[Queue store file should persist items and status transitions.]] - rationale - gateway/tests/test_approval_queue.py
 - [[SCRUM-110 cleanup_decided() must persist the removal, not just mutate     the i]] - rationale - gateway/tests/test_approval_queue.py
 - [[SCRUM-110 writes go through a temp file + os.replace so a crash     mid-write c]] - rationale - gateway/tests/test_approval_queue.py
@@ -29,6 +31,7 @@ members: 48
 - [[Test that get_pending excludes decided requests]] - rationale - gateway/tests/test_approval_queue.py
 - [[Test that requests expire after timeout]] - rationale - gateway/tests/test_approval_queue.py
 - [[_HangingWebSocket]] - code - gateway/tests/test_approval_queue.py
+- [[approval_queue()]] - code - gateway/tests/test_approval_queue.py
 - [[broadcast() bounds each client's send with a timeout — defense in     depth so a]] - rationale - gateway/tests/test_approval_queue.py
 - [[cleanup_decided() must not remove pending items regardless of age.]] - rationale - gateway/tests/test_approval_queue.py
 - [[cleanup_decided() should not remove decided items newer than threshold.]] - rationale - gateway/tests/test_approval_queue.py
@@ -53,6 +56,7 @@ members: 48
 - [[test_persist_pending_store_writes_atomically()]] - code - gateway/tests/test_approval_queue.py
 - [[test_request_expiration()]] - code - gateway/tests/test_approval_queue.py
 - [[test_store_persists_submit_and_decision()]] - code - gateway/tests/test_approval_queue.py
+- [[test_store_restores_items_on_init()]] - code - gateway/tests/test_approval_queue.py
 - [[test_submit_approval_request()]] - code - gateway/tests/test_approval_queue.py
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - code - gateway/tests/test_approval_queue.py
 - [[test_websocket_disconnect()]] - code - gateway/tests/test_approval_queue.py
@@ -66,8 +70,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 22 edges to [[_COMMUNITY_Community 1239]]
-- 7 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 1335]]
 
 ## Top bridge nodes
 - [[test_approval_queue.py]] - degree 30, connects to 3 communities
