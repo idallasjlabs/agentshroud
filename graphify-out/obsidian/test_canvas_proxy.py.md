@@ -12,9 +12,14 @@ tags:
 # test_canvas_proxy.py
 
 ## Connections
+- [[_run_http()]] - `contains` [EXTRACTED]
 - [[test_client_forwarding_headers_are_never_forwarded()]] - `contains` [EXTRACTED]
 - [[test_default_upstream_is_current_container_name()]] - `contains` [EXTRACTED]
 - [[test_env_override_takes_precedence()]] - `contains` [EXTRACTED]
+- [[test_every_tailscale_header_is_dropped()]] - `contains` [EXTRACTED]
 - [[test_forwarding_headers_dropped_in_any_case()]] - `contains` [EXTRACTED]
+- [[test_gzip_upstream_body_matches_content_length()]] - `contains` [EXTRACTED]
+- [[test_head_response_headers_pass_through()]] - `contains` [EXTRACTED]
+- [[test_plain_upstream_keeps_exact_content_length()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1549

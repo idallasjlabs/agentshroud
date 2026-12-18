@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_fuzz.py"
 type: "code"
-community: "Community 88"
+community: "Community 792"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_792
 ---
 
 # test_edge_fuzz.py
@@ -38,4 +38,4 @@ tags:
 - [[test_vault_title_never_carries_shell_or_paths()]] - `contains` [EXTRACTED]
 - [[test_vault_title_schema_and_facade_agree()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_792

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "Community 54"
+community: "Community 148"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_148
 ---
 
 # test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()
@@ -17,4 +17,4 @@ tags:
 - [[_searxng_proxy()]] - `calls` [EXTRACTED]
 - [[test_edge_facades.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_148

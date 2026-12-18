@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "Community 54"
+community: "Community 148"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_148
 ---
 
 # test_edge_e2e_sdk.py
@@ -47,4 +47,4 @@ tags:
 - [[test_gateway_rpc_requires_service_token()]] - `contains` [EXTRACTED]
 - [[test_registration_refused_without_enrollment_window()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_148

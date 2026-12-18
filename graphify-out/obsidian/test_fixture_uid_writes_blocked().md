@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_tracker.py"
 type: "code"
-community: "Community 2017"
+community: "Community 373"
 location: "L400"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2017
+  - community/Community_373
 ---
 
 # test_fixture_uid_writes_blocked()
@@ -16,4 +16,4 @@ tags:
 - [[Short numeric UIDs ( 7 digits) must be silently dropped before any write.]] - `rationale_for` [EXTRACTED]
 - [[test_collaborator_tracker.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2017
+#graphify/code #graphify/EXTRACTED #community/Community_373

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_store.py"
 type: "code"
-community: "Community 706"
+community: "Community 1239"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_706
+  - community/Community_1239
 ---
 
 # test_audit_store_initialize_is_idempotent()
@@ -17,4 +17,4 @@ tags:
 - [[Path_26]] - `references` [EXTRACTED]
 - [[test_approval_store.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_706
+#graphify/code #graphify/EXTRACTED #community/Community_1239
