@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "rationale"
-community: "Community 192"
+community: "Community 147"
 location: "L26"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_192
+  - community/Community_147
 ---
 
 # Raised when a local-model call is rejected because estimated VRAM usage     woul
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[VRAMHeadroomError]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_192
+#graphify/rationale #graphify/EXTRACTED #community/Community_147

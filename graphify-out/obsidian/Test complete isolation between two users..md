@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 752"
+community: "Community 11"
 location: "L503"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_752
+  - community/Community_11
 ---
 
 # Test complete isolation between two users.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_complete_user_isolation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_752
+#graphify/rationale #graphify/EXTRACTED #community/Community_11

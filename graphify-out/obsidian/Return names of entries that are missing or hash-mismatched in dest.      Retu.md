@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "rationale"
-community: "Community 91"
+community: "Community 1419"
 location: "L253"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_1419
 ---
 
 # Return names of entries that are missing or hash-mismatched in *dest*.      Retu
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[validate_manifest()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_91
+#graphify/rationale #graphify/EXTRACTED #community/Community_1419

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "rationale"
-community: "Community 243"
+community: "Community 1"
 location: "L183"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Community_1
 ---
 
 # Test global exception handler
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_global_exception_handler()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_243
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

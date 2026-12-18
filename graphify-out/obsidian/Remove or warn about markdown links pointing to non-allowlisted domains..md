@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "Community 513"
+community: "Community 278"
 location: "L200"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_513
+  - community/Community_278
 ---
 
 # Remove or warn about markdown links pointing to non-allowlisted domains.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.sanitize_links()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_513
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

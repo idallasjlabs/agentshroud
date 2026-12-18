@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[.scan_file()_1]] - `calls` [EXTRACTED]
 - [[CompletedProcess_7]] - `uses` [INFERRED]
-- [[Path_44]] - `uses` [INFERRED]
+- [[Path_45]] - `uses` [INFERRED]
 - [[Raised when SkillGuard is handed content it cannot scan.]] - `rationale_for` [EXTRACTED]
 - [[ScanResult_4]] - `uses` [INFERRED]
 - [[SkillGuard_1]] - `uses` [INFERRED]

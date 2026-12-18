@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 243"
+community: "Community 1"
 location: "L301"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Community_1
 ---
 
 # Reject request bodies larger than 1MB before parsing.      Checks Content-Length
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[limit_request_body()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_243
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

@@ -22,7 +22,7 @@ tags:
 - [[Aggregated result of scanning a skill file or an entire skill tree.]] - `rationale_for` [EXTRACTED]
 - [[CompletedProcess_7]] - `uses` [INFERRED]
 - [[Path_24]] - `uses` [INFERRED]
-- [[Path_44]] - `uses` [INFERRED]
+- [[Path_45]] - `uses` [INFERRED]
 - [[ScanResult_3]] - `uses` [INFERRED]
 - [[ScanResult_4]] - `uses` [INFERRED]
 - [[SkillGuard_1]] - `uses` [INFERRED]

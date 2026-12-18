@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/router.py"
 type: "rationale"
 community: "Community 2"
-location: "L31"
+location: "L35"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

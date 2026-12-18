@@ -19,7 +19,7 @@ tags:
 - [[.scan_skill_tree()]] - `method` [EXTRACTED]
 - [[CompletedProcess_7]] - `uses` [INFERRED]
 - [[Path_24]] - `uses` [INFERRED]
-- [[Path_44]] - `uses` [INFERRED]
+- [[Path_45]] - `uses` [INFERRED]
 - [[Scan skill  MCP  agent-definition payloads for supply-chain risk.      Usage]] - `rationale_for` [EXTRACTED]
 - [[ScanResult_3]] - `uses` [INFERRED]
 - [[ScanResult_4]] - `uses` [INFERRED]
