@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_tracker.py"
 type: "rationale"
-community: "Community 2018"
+community: "Community 373"
 location: "L417"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2018
+  - community/Community_373
 ---
 
 # 10-digit real UID must still be written to JSONL and markdown.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_real_uid_writes_unblocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2018
+#graphify/rationale #graphify/EXTRACTED #community/Community_373
