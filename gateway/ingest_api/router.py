@@ -182,7 +182,7 @@ class MultiAgentRouter:
             # 30-60 s which is unusable for voice; Haiku responds in 3-8 s.
             # GATEWAY_CHAT_MODEL overrides the default without a code change.
             # A target's own chat_model wins: OpenClaw reads "model" as an agent
-            # target ("openclaw/default"), not a provider model id.
+            # target ("openclaw/main"), not a provider model id.
             _chat_model = target.chat_model or os.environ.get(
                 "GATEWAY_CHAT_MODEL", "claude-haiku-4-5-20251001"
             )

@@ -87,7 +87,7 @@ class BotConfig(BaseModel):
     chat_model: Optional[str] = Field(
         default=None,
         description="'model' value for OpenAI-compatible chat_path payloads. OpenClaw treats it "
-        "as an agent target ('openclaw/default'). Default: GATEWAY_CHAT_MODEL.",
+        "as an agent target ('openclaw/<agentId>', e.g. 'openclaw/main'). Default: GATEWAY_CHAT_MODEL.",
     )
 
     @field_validator("api_key_secret")

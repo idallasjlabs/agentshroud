@@ -65,7 +65,25 @@ def test_example_config_routes_openclaw_to_chat_completions():
     assert oc["chat_path"] == "/v1/chat/completions"
     # A Docker secret name, not a value.
     assert oc["api_key_secret"] == "gateway_password"  # pragma: allowlist secret
-    assert oc["chat_model"] == "openclaw/default"
+    assert oc["chat_model"] == "openclaw/main"
+
+
+def test_chat_model_names_the_owner_agent_the_patch_seeds(tmp_path):
+    # The roster always holds several agents (main, collaborator, collab-*), so
+    # OpenClaw answers "openclaw/default" with 400 "Multiple agents are
+    # configured ... Select an agent explicitly" (seen on dev 2026-12-18).
+    # chat_model must name an agent the patch creates and binds to the owner.
+    bots = yaml.safe_load((REPO_ROOT / "agentshroud.yaml.example").read_text())["bots"]
+    agent_id = bots["openclaw"]["chat_model"].split("/", 1)[1]
+    cfg = _run_patch(tmp_path)
+    ids = [a["id"] for a in cfg["agents"]["list"]]
+    assert agent_id in ids
+    owner_bound = [
+        b
+        for b in cfg.get("bindings", [])
+        if b.get("agentId") == agent_id and (b.get("match") or {}).get("peer", {}).get("id")
+    ]
+    assert owner_bound, f"agent {agent_id!r} must be the owner's Telegram-bound agent"
 
 
 def _bot(**kw):
@@ -101,13 +119,13 @@ def test_register_bots_reads_named_secret(tmp_path, monkeypatch):
             "openclaw": _bot(
                 chat_path="/v1/chat/completions",
                 api_key_secret="gateway_password",  # pragma: allowlist secret
-                chat_model="openclaw/default",
+                chat_model="openclaw/main",
             )
         }
     )
     t = r.targets["openclaw"]
     assert t.api_key == "s3cret"  # pragma: allowlist secret (test fixture)
-    assert t.chat_model == "openclaw/default"
+    assert t.chat_model == "openclaw/main"
 
 
 def test_register_bots_default_secret_name_unchanged(tmp_path, monkeypatch):
@@ -132,10 +150,10 @@ def test_payload_uses_target_chat_model(monkeypatch):
         name="openclaw",
         url="http://agentshroud-openclaw:18789",
         chat_path="/v1/chat/completions",
-        chat_model="openclaw/default",
+        chat_model="openclaw/main",
     )
     hermes = AgentTarget(name="hermes", url="http://h:8642", chat_path="/v1/chat/completions")
-    assert r._build_forward_payload(oc, "hi", "l", {})["model"] == "openclaw/default"
+    assert r._build_forward_payload(oc, "hi", "l", {})["model"] == "openclaw/main"
     assert r._build_forward_payload(hermes, "hi", "l", {})["model"] == "claude-haiku-x"
 
 
