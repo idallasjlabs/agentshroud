@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "Community 305"
+community: "Community 21"
 location: "L146"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_305
+  - community/Community_21
 ---
 
 # TestDataclasses
@@ -30,4 +30,4 @@ tags:
 - [[StdioConnection]] - `uses` [INFERRED]
 - [[test_mcp_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_305
+#graphify/code #graphify/INFERRED #community/Community_21

@@ -112,7 +112,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 31 edges to [[_COMMUNITY_Community 56]]
 - 8 edges to [[_COMMUNITY_Community 167]]
-- 6 edges to [[_COMMUNITY_Community 1335]]
+- 6 edges to [[_COMMUNITY_Community 15]]
 - 6 edges to [[_COMMUNITY_Community 990]]
 - 6 edges to [[_COMMUNITY_Community 844]]
 - 5 edges to [[_COMMUNITY_Community 1158]]

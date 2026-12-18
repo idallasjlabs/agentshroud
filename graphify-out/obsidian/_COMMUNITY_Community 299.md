@@ -1,31 +1,34 @@
 ---
 type: community
-members: 18
+members: 21
 ---
 
 # Community 299
 
-**Members:** 18 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[._emit_privacy_event()]] - code - gateway/proxy/mcp_proxy.py
-- [[._execute_tool_call()]] - code - gateway/proxy/mcp_proxy.py
-- [[._extract_egress_targets()]] - code - gateway/proxy/mcp_proxy.py
-- [[._sanitize_admin_private_data()]] - code - gateway/proxy/mcp_proxy.py
-- [[.check_approval_required()]] - code - gateway/proxy/mcp_proxy.py
-- [[.get_or_create()]] - code - gateway/proxy/mcp_proxy.py
-- [[.process_tool_call()]] - code - gateway/proxy/mcp_proxy.py
-- [[.process_tool_result()_1]] - code - gateway/proxy/mcp_proxy.py
-- [[.send_request()_1]] - code - gateway/proxy/mcp_proxy.py
-- [[Actually execute the tool call against the MCP server.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Best-effort privacy event emission.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Check if a tool call requires approval and wait for it if needed.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Extract outbound URL-like targets from nested MCP tool parameters.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Get existing connection or create a new one.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Process a tool result coming back (for cases where execution happens externally)]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Process an MCP tool call through the security pipeline.          Args]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Redact admin-private data from tool results for non-owner agents.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Send an HTTP request to the MCP server.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[.__init__()_193]] - code - gateway/tests/test_key_rotation.py
+- [[.setup_manager_with_credential()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_check_and_rotate_due_credentials()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_emergency_rotation()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_grace_period_cleanup()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_register_validator()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_rotation_with_validation_failure()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_successful_rotation_workflow()]] - code - gateway/tests/test_key_rotation.py
+- [[.validate()_2]] - code - gateway/tests/test_key_rotation.py
+- [[Mock validation that can be controlled.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Mock validator for testing.]] - rationale - gateway/tests/test_key_rotation.py
+- [[MockValidator]] - code - gateway/tests/test_key_rotation.py
+- [[Set up manager with a credential that needs rotation.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test bulk rotation check and execution.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test complete successful rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test emergency rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test grace period and old credential cleanup.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test rotation workflow with validation failure and rollback.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test the complete rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test validator registration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[TestKeyRotationWorkflow]] - code - gateway/tests/test_key_rotation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +38,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 33]]
-- 7 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 305]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 182]]
+- 4 edges to [[_COMMUNITY_Community 457]]
+- 2 edges to [[_COMMUNITY_Community 481]]
+- 2 edges to [[_COMMUNITY_Community 876]]
+- 1 edge to [[_COMMUNITY_Community 620]]
 
 ## Top bridge nodes
-- [[._execute_tool_call()]] - degree 8, connects to 3 communities
-- [[._sanitize_admin_private_data()]] - degree 6, connects to 3 communities
-- [[.process_tool_result()_1]] - degree 6, connects to 3 communities
-- [[._extract_egress_targets()]] - degree 5, connects to 3 communities
-- [[.process_tool_call()]] - degree 9, connects to 2 communities
+- [[MockValidator]] - degree 14, connects to 5 communities
+- [[TestKeyRotationWorkflow]] - degree 14, connects to 5 communities
+- [[.setup_manager_with_credential()]] - degree 6, connects to 3 communities
+- [[.test_check_and_rotate_due_credentials()]] - degree 6, connects to 3 communities
+- [[.test_register_validator()]] - degree 3, connects to 1 community

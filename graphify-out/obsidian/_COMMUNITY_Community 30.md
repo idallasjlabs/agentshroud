@@ -108,13 +108,13 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 69]]
 - 3 edges to [[_COMMUNITY_Community 188]]
 - 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 97]]
 - 2 edges to [[_COMMUNITY_Community 147]]
 - 2 edges to [[_COMMUNITY_Community 1558]]
 - 2 edges to [[_COMMUNITY_Community 1226]]
 - 1 edge to [[_COMMUNITY_Community 192]]
 - 1 edge to [[_COMMUNITY_Community 1088]]
-- 1 edge to [[_COMMUNITY_Community 1335]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
 - [[LLMProxy]] - degree 81, connects to 10 communities

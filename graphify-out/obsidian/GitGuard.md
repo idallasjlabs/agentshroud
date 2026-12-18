@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "Community 403"
+community: "Community 278"
 location: "L49"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_403
+  - community/Community_278
 ---
 
 # GitGuard
@@ -94,4 +94,4 @@ tags:
 - [[test_round2_hardening.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_403
+#graphify/code #graphify/INFERRED #community/Community_278

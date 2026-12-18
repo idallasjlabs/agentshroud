@@ -37,9 +37,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 373]]
 
 ## Top bridge nodes
 - [[TestLooksLikeSafeCollaboratorInfoQuery]] - degree 24, connects to 3 communities

@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 1310
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[._create_detection_patterns()]] - code - gateway/security/output_canary.py
-- [[._create_invisible_canary()]] - code - gateway/security/output_canary.py
-- [[.generate_canary()]] - code - gateway/security/output_canary.py
-- [[Create an invisible version of the canary using various techniques.          Arg]] - rationale - gateway/security/output_canary.py
-- [[Create regex patterns to detect the canary in responses.          Args]] - rationale - gateway/security/output_canary.py
-- [[Generate and store a canary for this session.          Args             session]] - rationale - gateway/security/output_canary.py
-- [[Pattern_2]] - code - gateway/security/output_canary.py
+- [[.test_get_trust_registered()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_get_trust_unregistered()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_register_idempotent()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_register_new_agent()]] - code - gateway/tests/test_trust_manager.py
+- [[Test agent registration and initial trust.]] - rationale - gateway/tests/test_trust_manager.py
+- [[TestAgentRegistration]] - code - gateway/tests/test_trust_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[.generate_canary()]] - degree 4, connects to 1 community
-- [[._create_detection_patterns()]] - degree 4, connects to 1 community
-- [[._create_invisible_canary()]] - degree 3, connects to 1 community
+- [[TestAgentRegistration]] - degree 9, connects to 2 communities

@@ -1,36 +1,47 @@
 ---
 type: community
-members: 23
+members: 34
 ---
 
 # Community 107
 
-**Members:** 23 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[._save_sessions()]] - code - gateway/security/session_manager.py
-- [[._validate_bot_id()]] - code - gateway/security/session_manager.py
-- [[.add_conversation_message()]] - code - gateway/security/session_manager.py
-- [[.get_or_create_session()]] - code - gateway/security/session_manager.py
-- [[.get_session_context()]] - code - gateway/security/session_manager.py
-- [[.get_session_prompt_addition()]] - code - gateway/security/session_manager.py
-- [[.get_user_workspace_path()]] - code - gateway/security/session_manager.py
-- [[.reanchor_system_prompt()]] - code - gateway/security/session_manager.py
-- [[.to_dict()_11]] - code - gateway/security/session_manager.py
-- [[.update_user_trust_level()]] - code - gateway/security/session_manager.py
-- [[A single message in a conversation.]] - rationale - gateway/security/session_manager.py
-- [[Add a message to the user's conversation history for a specific bot.]] - rationale - gateway/security/session_manager.py
-- [[Any_65]] - code - gateway/security/session_manager.py
-- [[Atomically persist current sessions to the metadata file.          Writes are se]] - rationale - gateway/security/session_manager.py
-- [[ConversationMessage]] - code - gateway/security/session_manager.py
-- [[Convert session to dictionary for serialization.]] - rationale - gateway/security/session_manager.py
-- [[Get existing session or create a new one for the (user_id, bot_id) pair.]] - rationale - gateway/security/session_manager.py
-- [[Get session context for injection into agent request.]] - rationale - gateway/security/session_manager.py
-- [[Get session-specific prompt addition for the agent.]] - rationale - gateway/security/session_manager.py
-- [[Get the workspace path for a user within a bot's namespace.]] - rationale - gateway/security/session_manager.py
-- [[Return the system prompt with a re-anchoring preamble prepended.          Called]] - rationale - gateway/security/session_manager.py
-- [[Update the trust level for a user within a bot's namespace.]] - rationale - gateway/security/session_manager.py
-- [[Validate and sanitize bot_id to prevent path traversal.          Allows alphanum]] - rationale - gateway/security/session_manager.py
+- [[.__init__()_134]] - code - gateway/security/skill_guard.py
+- [[._line_at()]] - code - gateway/security/skill_guard.py
+- [[._scan_opaque_blobs()]] - code - gateway/security/skill_guard.py
+- [[.blocked()]] - code - gateway/security/skill_guard.py
+- [[.extend()]] - code - gateway/security/skill_guard.py
+- [[.recommendation()]] - code - gateway/security/skill_guard.py
+- [[.scan_file()_1]] - code - gateway/security/skill_guard.py
+- [[.scan_skill_tree()]] - code - gateway/security/skill_guard.py
+- [[.severity()]] - code - gateway/security/skill_guard.py
+- [[A single supply-chain finding within a scanned skill artefact.]] - rationale - gateway/security/skill_guard.py
+- [[ALLOW below MEDIUM, FLAG at MEDIUMHIGH, BLOCK at CRITICAL.]] - rationale - gateway/security/skill_guard.py
+- [[Aggregated result of scanning a skill file or an entire skill tree.]] - rationale - gateway/security/skill_guard.py
+- [[CompletedProcess_7]] - code - gateway/tests/test_skill_guard.py
+- [[Finding]] - code - gateway/security/skill_guard.py
+- [[Flag long opaque base64hex runs as probable obfuscated payloads.]] - rationale - gateway/security/skill_guard.py
+- [[Highest severity across all findings (``NONE`` when clean).]] - rationale - gateway/security/skill_guard.py
+- [[Path_24]] - code - gateway/skills/scan.py
+- [[Read every manifest entry under source, failing CLOSED on unreadable files.]] - rationale - gateway/skills/scan.py
+- [[Recommendation]] - code - gateway/security/skill_guard.py
+- [[Scan every file in a skillMCPagent tree and aggregate findings.          ``fil]] - rationale - gateway/security/skill_guard.py
+- [[Scan one skill artefact (``name`` = relative path, ``content`` = text).]] - rationale - gateway/security/skill_guard.py
+- [[Scan skill  MCP  agent-definition payloads for supply-chain risk.      Usage]] - rationale - gateway/security/skill_guard.py
+- [[ScanResult_2]] - code - gateway/security/skill_guard.py
+- [[ScanResult_3]] - code - gateway/skills/scan.py
+- [[ScanResult_4]] - code - gateway/tests/test_skill_guard.py
+- [[SkillGuard]] - code - gateway/security/skill_guard.py
+- [[What the caller should do with the scanned skill.]] - rationale - gateway/security/skill_guard.py
+- [[_Rule]] - code - gateway/security/skill_guard.py
+- [[_build_tree()]] - code - gateway/skills/scan.py
+- [[_c()]] - code - gateway/security/skill_guard.py
+- [[_print_findings()]] - code - gateway/skills/scan.py
+- [[main()_15]] - code - gateway/skills/scan.py
+- [[scan.py]] - code - gateway/skills/scan.py
+- [[skill_guard.py]] - code - gateway/security/skill_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,14 +51,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 1557]]
-- 2 edges to [[_COMMUNITY_Community 2009]]
-- 2 edges to [[_COMMUNITY_Community 541]]
+- 39 edges to [[_COMMUNITY_Community 221]]
+- 27 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[.get_or_create_session()]] - degree 12, connects to 4 communities
-- [[ConversationMessage]] - degree 4, connects to 2 communities
-- [[._save_sessions()]] - degree 6, connects to 1 community
-- [[.add_conversation_message()]] - degree 6, connects to 1 community
-- [[Any_65]] - degree 5, connects to 1 community
+- [[SkillGuard]] - degree 33, connects to 3 communities
+- [[skill_guard.py]] - degree 9, connects to 3 communities
+- [[ScanResult_2]] - degree 32, connects to 2 communities
+- [[Recommendation]] - degree 27, connects to 2 communities
+- [[scan.py]] - degree 8, connects to 2 communities

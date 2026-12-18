@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 857
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_false_on_empty_string()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_false_on_non_string()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_no_false_positive_on_domain_mention()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_no_false_positive_on_generic_llm_response()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_true_on_callback_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_true_on_deny_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_true_on_real_egress_banner_header()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Common LLM prose with 'risk', 'tool', 'id' must NOT trigger the matcher.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Generic 'domain' mention without the egress emoji must not trigger.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Inline-keyboard callback tokens must always match (egress_allow_always_uuid).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestInternalBannerMatcher]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[The canonical 🌐 Egress Request header from TelegramEgressNotifier must match.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[_contains_internal_approval_banner must only fire on real egress banners.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[egress_deny_ callback token must match.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_10_x_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_127_0_0_1_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_169_254_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_192_168_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_decimal_ip_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_hex_ip_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ipv4_mapped_ipv6_192_168_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ipv4_mapped_ipv6_blocked()_2]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ipv6_loopback_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_localhost_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_public_ip_allowed()_1]] - code - gateway/tests/test_web_proxy.py
+- [[TestSSRFBlocking]] - code - gateway/tests/test_web_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 
 ## Top bridge nodes
-- [[TestInternalBannerMatcher]] - degree 13, connects to 3 communities
+- [[TestSSRFBlocking]] - degree 18, connects to 2 communities

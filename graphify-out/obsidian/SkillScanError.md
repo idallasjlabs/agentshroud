@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "Community 221"
+community: "Community 135"
 location: "L72"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_221
+  - community/Community_135
 ---
 
 # SkillScanError
@@ -37,4 +37,4 @@ tags:
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 - [[test_skill_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_221
+#graphify/code #graphify/INFERRED #community/Community_135

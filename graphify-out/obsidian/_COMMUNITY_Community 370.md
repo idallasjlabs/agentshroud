@@ -1,11 +1,11 @@
 ---
 type: community
-members: 42
+members: 41
 ---
 
 # Community 370
 
-**Members:** 42 nodes
+**Members:** 41 nodes
 
 ## Members
 - [[.__init__()_80]] - code - gateway/security/consent_framework.py
@@ -38,7 +38,6 @@ members: 42
 - [[.validate_config()]] - code - gateway/security/consent_framework.py
 - [[.validate_configs()]] - code - gateway/security/consent_framework.py
 - [[ConfigValidationError]] - code - gateway/security/consent_framework.py
-- [[ConsentDecision]] - code - gateway/security/consent_framework.py
 - [[ConsentFramework]] - code - gateway/security/consent_framework.py
 - [[ServerConfig]] - code - gateway/security/consent_framework.py
 - [[ShellInjectionDetected]] - code - gateway/security/consent_framework.py
@@ -59,15 +58,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 278]]
-- 6 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 147]]
+- 11 edges to [[_COMMUNITY_Community 109]]
+- 10 edges to [[_COMMUNITY_Community 278]]
 - 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[ConsentDecision]] - degree 33, connects to 6 communities
 - [[ConsentFramework]] - degree 26, connects to 1 community
-- [[ConfigValidationError]] - degree 3, connects to 1 community
+- [[TestServerConfigValidation]] - degree 13, connects to 1 community
+- [[TestEnvironmentValidation]] - degree 10, connects to 1 community
+- [[TestWhitelistBlacklist]] - degree 9, connects to 1 community
+- [[TestConsentDecision]] - degree 8, connects to 1 community

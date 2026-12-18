@@ -1,21 +1,15 @@
 ---
 type: community
-members: 8
+members: 2
 ---
 
 # Community 2007
 
-**Members:** 8 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_domains_in_default_allowlist()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_domains_not_denylisted()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_egress_filter_allows_in_enforce_mode()]] - code - gateway/tests/test_egress_filter.py
-- [[All four domains must be in EgressFilterConfig's default allowlist.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter in enforce mode allows all four domains for openclaw.]] - rationale - gateway/tests/test_egress_filter.py
-- [[None of the four domains should match the default denylist.]] - rationale - gateway/tests/test_egress_filter.py
-- [[TestOpenClawResearchDomainsAllowlisted]] - code - gateway/tests/test_egress_filter.py
-- [[Verify that OpenClaw's web_searchresearch destinations are pre-approved.      T]] - rationale - gateway/tests/test_egress_filter.py
+- [[process_webhook passes agent_id as bot_id to record_activity.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_webhook_receiver_passes_agent_id_as_bot_id()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 308]]
-- 1 edge to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 432]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 
 ## Top bridge nodes
-- [[TestOpenClawResearchDomainsAllowlisted]] - degree 11, connects to 4 communities
-- [[.test_egress_filter_allows_in_enforce_mode()]] - degree 4, connects to 2 communities
-- [[.test_domains_in_default_allowlist()]] - degree 3, connects to 1 community
-- [[.test_domains_not_denylisted()]] - degree 3, connects to 1 community
+- [[test_webhook_receiver_passes_agent_id_as_bot_id()]] - degree 3, connects to 2 communities

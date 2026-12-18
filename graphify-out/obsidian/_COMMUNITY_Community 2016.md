@@ -1,19 +1,15 @@
 ---
 type: community
-members: 6
+members: 2
 ---
 
 # Community 2016
 
-**Members:** 6 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
-- [[Logging handler that pushes records into the LogBuffer.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
-- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
-- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
-- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[.test_collaborator_web_access_policy_question_gets_safe_info_not_blocked()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Conceptual egress-policy questions should get safe info, not hard block.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,12 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 452]]
-- 3 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[dashboard_endpoints.py]] - degree 15, connects to 5 communities
-- [[BufferHandler]] - degree 4, connects to 2 communities
+- [[.test_collaborator_web_access_policy_question_gets_safe_info_not_blocked()]] - degree 7, connects to 2 communities

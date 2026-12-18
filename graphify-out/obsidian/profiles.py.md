@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "code"
-community: "Community 148"
+community: "Community 250"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_250
 ---
 
 # profiles.py
@@ -24,4 +24,4 @@ tags:
 - [[test_edge_profiles.py]] - `imports_from` [EXTRACTED]
 - [[test_soc_edge.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_250

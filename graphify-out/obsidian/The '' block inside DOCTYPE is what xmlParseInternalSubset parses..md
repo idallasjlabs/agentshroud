@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "rationale"
-community: "Community 70"
+community: "Community 431"
 location: "L31"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_431
 ---
 
 # The '[' block inside DOCTYPE is what xmlParseInternalSubset parses.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_doctype_internal_subset_detected()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_70
+#graphify/rationale #graphify/EXTRACTED #community/Community_431

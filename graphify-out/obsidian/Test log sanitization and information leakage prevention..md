@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 147"
+community: "Community 278"
 location: "L952"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_278
 ---
 
 # Test log sanitization and information leakage prevention.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestLoggingSecurity]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_147
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

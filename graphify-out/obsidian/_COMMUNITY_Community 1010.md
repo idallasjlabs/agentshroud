@@ -1,31 +1,22 @@
 ---
 type: community
-members: 18
+members: 9
 ---
 
 # Community 1010
 
-**Members:** 18 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[._resolve_display_name()]] - code - gateway/proxy/telegram_proxy.py
-- [[._send_local_help_notice()]] - code - gateway/proxy/telegram_proxy.py
-- [[._send_local_model_notice()]] - code - gateway/proxy/telegram_proxy.py
-- [[._send_local_notice_with_fallback()]] - code - gateway/proxy/telegram_proxy.py
-- [[._send_local_start_notice()]] - code - gateway/proxy/telegram_proxy.py
-- [[._send_local_whoami_notice()]] - code - gateway/proxy/telegram_proxy.py
-- [[._send_owner_activity_notice()]] - code - gateway/proxy/telegram_proxy.py
-- [[._send_owner_collabs_notice()]] - code - gateway/proxy/telegram_proxy.py
-- [[._send_owner_pending_notice()]] - code - gateway/proxy/telegram_proxy.py
-- [[Resolve a readable label for user id when available.          Priority user sel]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Send deterministic help command list without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Send deterministic start notice without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Send deterministic identityrole notice to simplify approval workflows.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Send deterministic model status without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Send deterministic owner pending-approval snapshot.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Send local command response with deterministic fallback text.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Send owner a summary of recent collaborator activity (last hour).]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Send owner-friendly collaborator roster with known labels.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[.test_clean_params_no_findings()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_fake_system_prompt_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_identity_override_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_low_confidence_not_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_nested_injection_caught()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_normal_text_not_flagged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_prompt_override_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_special_token_injection()]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestInjectionDetection]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,15 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 620]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 996]]
-- 1 edge to [[_COMMUNITY_Community 793]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 228]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 305]]
 
 ## Top bridge nodes
-- [[._send_local_notice_with_fallback()]] - degree 13, connects to 4 communities
-- [[._resolve_display_name()]] - degree 6, connects to 2 communities
-- [[._send_local_model_notice()]] - degree 4, connects to 1 community
-- [[._send_owner_pending_notice()]] - degree 4, connects to 1 community
-- [[._send_owner_collabs_notice()]] - degree 4, connects to 1 community
+- [[TestInjectionDetection]] - degree 22, connects to 6 communities

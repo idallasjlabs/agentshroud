@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/compose_generator.py"
 type: "rationale"
-community: "Community 248"
+community: "Community 191"
 location: "L183"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_191
 ---
 
 # Generate a shell script to start services with Apple Containers.      Apple Cont
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[generate_apple_script()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_248
+#graphify/rationale #graphify/EXTRACTED #community/Community_191

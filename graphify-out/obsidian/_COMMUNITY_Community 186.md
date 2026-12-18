@@ -33,13 +33,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 109]]
+- 5 edges to [[_COMMUNITY_Community 278]]
 - 3 edges to [[_COMMUNITY_Community 580]]
-- 2 edges to [[_COMMUNITY_Community 278]]
 - 2 edges to [[_COMMUNITY_Community 336]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 1323]]
 
 ## Top bridge nodes
-- [[parse_clamscan_output()]] - degree 18, connects to 3 communities
+- [[parse_clamscan_output()]] - degree 18, connects to 5 communities
 - [[TestClamAVParser]] - degree 9, connects to 2 communities
 - [[TestClamAVSummary]] - degree 5, connects to 2 communities
 - [[.test_clamav_parse_clean()]] - degree 2, connects to 1 community

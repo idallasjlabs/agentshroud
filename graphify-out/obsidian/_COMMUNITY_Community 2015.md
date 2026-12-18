@@ -1,19 +1,15 @@
 ---
 type: community
-members: 6
+members: 2
 ---
 
 # Community 2015
 
-**Members:** 6 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_default_trust_level_is_untrusted()]] - code - gateway/tests/test_session_manager.py
-- [[.test_get_or_create_returns_same_session()]] - code - gateway/tests/test_session_manager.py
-- [[.test_memory_file_created()]] - code - gateway/tests/test_session_manager.py
-- [[.test_sessions_are_isolated()]] - code - gateway/tests/test_session_manager.py
-- [[.test_workspace_directory_created()]] - code - gateway/tests/test_session_manager.py
-- [[TestSessionIsolation]] - code - gateway/tests/test_session_manager.py
+- [[.test_collaborator_function_calls_payload_text_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator function_calls payload should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 541]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[TestSessionIsolation]] - degree 8, connects to 2 communities
+- [[.test_collaborator_function_calls_payload_text_is_quarantined()]] - degree 7, connects to 2 communities

@@ -1,30 +1,27 @@
 ---
 type: community
-members: 17
+members: 14
 ---
 
 # Community 675
 
-**Members:** 17 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[._no_docker()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_always_includes_every_configured_bot_image()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_always_includes_gateway_image()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_deduplication()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_env_var_adds_extra_targets()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_env_var_empty_string_ignored()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_gateway_container_name_is_env_overridable()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_whitespace_stripped_from_env_var()]] - code - gateway/tests/test_daily_cve_report.py
-- [[Build the list of container image targets for Trivy image scanning.      Prefers]] - rationale - gateway/security/daily_cve_report.py
-- [[Deployments that rename the gateway container (dev runs         agentshroud-marv]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Empty AGENTSHROUD_TRIVY_IMAGES adds no extra entries beyond         gateway + th]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Pin _running_image to the docker-unavailable fallback path so these         test]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Regression guard AGENTSHROUD_TRIVY_IMAGES used to be the ONLY         source of]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Resolve the image tag a container is ACTUALLY running, via docker CLI.      The]] - rationale - gateway/security/daily_cve_report.py
-- [[TestBuildImageTargets]] - code - gateway/tests/test_daily_cve_report.py
-- [[_build_image_targets()]] - code - gateway/security/daily_cve_report.py
-- [[_running_image()]] - code - gateway/security/daily_cve_report.py
+- [[.test_backslash_encoded_rejected()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_dotdot_or_backslash_in_query_still_rejected()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_dotdot_path_rejected()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_encoded_slash_in_query_value_is_allowed()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_encoded_traversal_rejected()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_login_redirect_query_is_forwarded()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_mixed_case_encoded_rejected()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_proxy_returns_400_on_traversal()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_proxy_returns_400_on_traversal_in_query()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_safe_path_passes()]] - code - gateway/tests/test_main_endpoints.py
+- [[TestHermesDashboardPathTraversal]] - code - gateway/tests/test_main_endpoints.py
+- [[hermes_dashboard_proxy must reject traversal sequences before forwarding.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[hermes_dashboard_proxy raises HTTPException(400) for traversal in path.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[hermes_dashboard_proxy raises HTTPException(400) for traversal in query string.]] - rationale - gateway/tests/test_main_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 342]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 585]]
-- 1 edge to [[_COMMUNITY_Community 277]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
-- [[_build_image_targets()]] - degree 13, connects to 4 communities
-- [[TestBuildImageTargets]] - degree 9, connects to 1 community
-- [[_running_image()]] - degree 3, connects to 1 community
+- [[TestHermesDashboardPathTraversal]] - degree 14, connects to 2 communities
+- [[.test_proxy_returns_400_on_traversal()]] - degree 3, connects to 1 community
+- [[.test_proxy_returns_400_on_traversal_in_query()]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 14"
+community: "Community 398"
 location: "L771"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_398
 ---
 
 # Remove expired session rules and timed-out requests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.cleanup_expired()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_14
+#graphify/rationale #graphify/EXTRACTED #community/Community_398

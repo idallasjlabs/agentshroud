@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "Community 182"
+community: "Community 109"
 location: "L32"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_182
+  - community/Community_109
 ---
 
 # AlertSeverity
@@ -22,4 +22,4 @@ tags:
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_182
+#graphify/code #graphify/INFERRED #community/Community_109

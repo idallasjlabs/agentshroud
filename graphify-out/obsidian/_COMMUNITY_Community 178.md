@@ -1,11 +1,11 @@
 ---
 type: community
-members: 39
+members: 40
 ---
 
 # Community 178
 
-**Members:** 39 nodes
+**Members:** 40 nodes
 
 ## Members
 - [[.test_all_clean()_1]] - code - gateway/tests/test_security_toolchain.py
@@ -44,6 +44,7 @@ members: 39
 - [[format_report()]] - code - gateway/security/health_report.py
 - [[generate_report()]] - code - gateway/security/health_report.py
 - [[get_trend()]] - code - gateway/security/health_report.py
+- [[health_report.py]] - code - gateway/security/health_report.py
 - [[init_db()]] - code - gateway/security/health_report.py
 - [[save_to_history()]] - code - gateway/security/health_report.py
 - [[score_to_grade()]] - code - gateway/security/health_report.py
@@ -57,12 +58,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Community 580]]
-- 8 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 278]]
+- 4 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[generate_report()]] - degree 12, connects to 2 communities
 - [[TestHealthScoring]] - degree 12, connects to 2 communities
-- [[calculate_tool_score()]] - degree 11, connects to 2 communities
-- [[calculate_overall_score()]] - degree 9, connects to 2 communities
-- [[score_to_grade()]] - degree 9, connects to 2 communities
+- [[health_report.py]] - degree 10, connects to 2 communities
+- [[TestHealthReport]] - degree 6, connects to 2 communities
+- [[TestHealthOverallScore]] - degree 5, connects to 2 communities
+- [[generate_report()]] - degree 12, connects to 1 community

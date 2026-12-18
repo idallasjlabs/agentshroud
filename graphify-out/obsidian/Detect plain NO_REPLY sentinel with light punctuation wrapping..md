@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 1729"
+community: "Community 81"
 location: "L1165"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1729
+  - community/Community_81
 ---
 
 # Detect plain NO_REPLY sentinel with light punctuation wrapping.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._is_no_reply_token()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1729
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

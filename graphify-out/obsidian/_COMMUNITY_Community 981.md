@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 981
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.audit_store()]] - code - gateway/tests/test_audit_export.py
-- [[.test_hash_chain_integrity()]] - code - gateway/tests/test_audit_export.py
-- [[.test_log_event()]] - code - gateway/tests/test_audit_export.py
-- [[.test_query_events()]] - code - gateway/tests/test_audit_export.py
-- [[.test_stats()]] - code - gateway/tests/test_audit_export.py
-- [[Create in-memory audit store for testing.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test AuditStore functionality.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test audit store statistics.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test hash chain maintains integrity.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test logging audit events.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test querying events with filters.]] - rationale - gateway/tests/test_audit_export.py
-- [[TestAuditStore]] - code - gateway/tests/test_audit_export.py
+- [[.test_age_calculation()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_grace_period_tracking()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_should_rotate()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_should_warn()]] - code - gateway/tests/test_key_rotation.py
+- [[Test credential age calculation.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test credential information tracking.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test grace period status tracking.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test rotation requirement calculation.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test warning threshold calculation.]] - rationale - gateway/tests/test_key_rotation.py
+- [[TestCredentialInfo]] - code - gateway/tests/test_key_rotation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +27,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 392]]
-- 1 edge to [[_COMMUNITY_Community 1007]]
-- 1 edge to [[_COMMUNITY_Community 510]]
-- 1 edge to [[_COMMUNITY_Community 436]]
-- 1 edge to [[_COMMUNITY_Community 1242]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 182]]
+- 1 edge to [[_COMMUNITY_Community 481]]
+- 1 edge to [[_COMMUNITY_Community 457]]
+- 1 edge to [[_COMMUNITY_Community 876]]
 
 ## Top bridge nodes
-- [[TestAuditStore]] - degree 11, connects to 5 communities
-- [[.audit_store()]] - degree 3, connects to 1 community
+- [[TestCredentialInfo]] - degree 12, connects to 5 communities
+- [[.test_should_warn()]] - degree 4, connects to 2 communities
+- [[.test_should_rotate()]] - degree 4, connects to 2 communities
+- [[.test_age_calculation()]] - degree 3, connects to 1 community
+- [[.test_grace_period_tracking()]] - degree 3, connects to 1 community

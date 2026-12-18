@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "Community 135"
+community: "Community 22"
 location: "L123"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_135
+  - community/Community_22
 ---
 
 # CitationVerifier
@@ -55,4 +55,4 @@ tags:
 - [[test_default_allowlist_uses_permanent_egress_domains()]] - `calls` [EXTRACTED]
 - [[test_intel_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_135
+#graphify/code #graphify/INFERRED #community/Community_22

@@ -1,20 +1,15 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # Community 2011
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_non_owner_cannot_view_other_sessions()]] - code - gateway/tests/test_session_manager.py
-- [[.test_non_owner_empty_when_no_session()]] - code - gateway/tests/test_session_manager.py
-- [[.test_owner_can_access_any_session()]] - code - gateway/tests/test_session_manager.py
-- [[.test_owner_can_view_all_sessions()]] - code - gateway/tests/test_session_manager.py
-- [[.test_user_can_access_own_session()]] - code - gateway/tests/test_session_manager.py
-- [[.test_user_cannot_access_other_session()]] - code - gateway/tests/test_session_manager.py
-- [[TestAccessControl_2]] - code - gateway/tests/test_session_manager.py
+- [[10-digit real UID must still be written to JSONL and markdown.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_real_uid_writes_unblocked()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 541]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 
 ## Top bridge nodes
-- [[TestAccessControl_2]] - degree 9, connects to 2 communities
+- [[test_real_uid_writes_unblocked()]] - degree 3, connects to 2 communities

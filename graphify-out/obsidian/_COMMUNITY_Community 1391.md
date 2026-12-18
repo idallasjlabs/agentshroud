@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1391
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Common Scenarios]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 1 New BrowserComputer]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 2 Safari Private Window]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 3 Multiple Computers]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 4 LostStolen Device]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 5 Clear All Devices (Nuclear Option)]] - document - docs/setup/DEVICE_PAIRING.md
+- [[.test_encoding_bypass_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_url_encoded_payload_normalized()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_zero_width_space_stripped()]] - code - gateway/tests/test_adversarial_injection.py
+- [[Encoding bypass variants — validates InputNormalizer multi-pass decode.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[TestEncodingBypass]] - code - gateway/tests/test_adversarial_injection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 331]]
+- 5 edges to [[_COMMUNITY_Community 199]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 434]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[Common Scenarios]] - degree 6, connects to 1 community
+- [[TestEncodingBypass]] - degree 8, connects to 3 communities
+- [[.test_encoding_bypass_detection_rate()]] - degree 5, connects to 2 communities
+- [[.test_url_encoded_payload_normalized()]] - degree 2, connects to 1 community
+- [[.test_zero_width_space_stripped()]] - degree 2, connects to 1 community

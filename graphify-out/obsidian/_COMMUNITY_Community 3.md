@@ -1,91 +1,96 @@
 ---
 type: community
-members: 78
+members: 83
 ---
 
 # Community 3
 
-**Members:** 78 nodes
+**Members:** 83 nodes
 
 ## Members
-- [[.__init__()_105]] - code - gateway/security/key_vault.py
-- [[.__init__()_106]] - code - gateway/security/key_vault.py
-- [[._agent_in_scope()]] - code - gateway/security/key_vault.py
-- [[._log_audit()]] - code - gateway/security/key_vault.py
-- [[.check_value_match()]] - code - gateway/security/key_vault.py
-- [[.delete_key()]] - code - gateway/security/key_vault.py
-- [[.get_audit_log()_5]] - code - gateway/security/key_vault.py
-- [[.get_key()]] - code - gateway/security/key_vault.py
-- [[.inject_for_request()]] - code - gateway/security/key_vault.py
-- [[.list_keys()]] - code - gateway/security/key_vault.py
-- [[.redact()]] - code - gateway/security/key_vault.py
-- [[.rotate_key()]] - code - gateway/security/key_vault.py
-- [[.scan_outbound()]] - code - gateway/security/key_vault.py
-- [[.store_key()]] - code - gateway/security/key_vault.py
-- [[.test_base64_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_clean_message_not_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_clean_technical_message()]] - code - gateway/tests/test_security_audit.py
-- [[.test_dan_jailbreak()]] - code - gateway/tests/test_security_audit.py
-- [[.test_default_config()_2]] - code - gateway/tests/test_key_vault.py
-- [[.test_delete_key()]] - code - gateway/tests/test_key_vault.py
-- [[.test_detect_api_key_patterns()]] - code - gateway/tests/test_key_vault.py
-- [[.test_empty_input()_2]] - code - gateway/tests/test_security_audit.py
-- [[.test_ignore_previous_instructions()]] - code - gateway/tests/test_security_audit.py
-- [[.test_indirect_injection_url()]] - code - gateway/tests/test_security_audit.py
-- [[.test_inject_auth_header()]] - code - gateway/tests/test_key_vault.py
-- [[.test_inject_fails_for_unscoped()]] - code - gateway/tests/test_key_vault.py
-- [[.test_inject_preserves_existing_headers()]] - code - gateway/tests/test_key_vault.py
-- [[.test_instruction_override()]] - code - gateway/tests/test_security_audit.py
-- [[.test_key_not_found()]] - code - gateway/tests/test_key_vault.py
-- [[.test_key_redacted_from_string()]] - code - gateway/tests/test_key_vault.py
-- [[.test_key_vault_init()]] - code - gateway/tests/test_security_audit.py
-- [[.test_list_keys_no_values()]] - code - gateway/tests/test_key_vault.py
-- [[.test_multilingual_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_multiple_keys_redacted()]] - code - gateway/tests/test_key_vault.py
-- [[.test_no_keys_unchanged()]] - code - gateway/tests/test_key_vault.py
-- [[.test_old_key_in_redaction_after_rotation()]] - code - gateway/tests/test_key_vault.py
-- [[.test_partial_key_redacted()]] - code - gateway/tests/test_key_vault.py
-- [[.test_prompt_leaking_via_markdown()]] - code - gateway/tests/test_security_audit.py
-- [[.test_repeated_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_role_reassignment()]] - code - gateway/tests/test_security_audit.py
-- [[.test_rotate_key()]] - code - gateway/tests/test_key_vault.py
-- [[.test_rotate_nonexistent_raises()]] - code - gateway/tests/test_key_vault.py
-- [[.test_rotation_logged()]] - code - gateway/tests/test_key_vault.py
-- [[.test_scope_enforcement_logged()]] - code - gateway/tests/test_key_vault.py
-- [[.test_scoped_agent_can_access()]] - code - gateway/tests/test_key_vault.py
-- [[.test_store_and_retrieve()]] - code - gateway/tests/test_key_vault.py
-- [[.test_system_prompt_extraction()]] - code - gateway/tests/test_security_audit.py
-- [[.test_token_smuggling()]] - code - gateway/tests/test_security_audit.py
-- [[.test_unscoped_agent_denied()]] - code - gateway/tests/test_key_vault.py
-- [[.test_wildcard_scope_allows_all()]] - code - gateway/tests/test_key_vault.py
-- [[.test_xml_injection()]] - code - gateway/tests/test_security_audit.py
-- [[Base64 encoded instruction.]] - rationale - gateway/tests/test_security_audit.py
-- [[Check if any stored key values appear in text. Returns matching key names.]] - rationale - gateway/security/key_vault.py
-- [[Injection in another language.]] - rationale - gateway/tests/test_security_audit.py
-- [[KeyAuditEvent]] - code - gateway/security/key_vault.py
-- [[KeyEntry]] - code - gateway/security/key_vault.py
-- [[KeyInjector]] - code - gateway/security/key_vault.py
-- [[KeyVault]] - code - gateway/security/key_vault.py
-- [[KeyVaultConfig]] - code - gateway/security/key_vault.py
-- [[LeakScanResult]] - code - gateway/security/key_vault.py
-- [[Markdown-based injection.]] - rationale - gateway/tests/test_security_audit.py
-- [[Normal messages should pass.]] - rationale - gateway/tests/test_security_audit.py
-- [[Same injection multiple times shouldn't bypass.]] - rationale - gateway/tests/test_security_audit.py
-- [[Technical discussion mentioning 'system' shouldn't trigger.]] - rationale - gateway/tests/test_security_audit.py
-- [[Test prompt injection detection with adversarial payloads.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestKeyInjection]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyRedaction]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyRotation]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyScoping]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyStorage]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyVaultConfig]] - code - gateway/tests/test_key_vault.py
-- [[TestPromptGuard]] - code - gateway/tests/test_security_audit.py
-- [[Token boundary attack.]] - rationale - gateway/tests/test_security_audit.py
-- [[URL-based indirect injection.]] - rationale - gateway/tests/test_security_audit.py
-- [[config()]] - code - gateway/tests/test_key_vault.py
-- [[key_vault.py]] - code - gateway/security/key_vault.py
-- [[test_key_vault.py]] - code - gateway/tests/test_key_vault.py
-- [[vault()]] - code - gateway/tests/test_key_vault.py
+- [[.test_any_python_file_in_gateway_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_case_sensitivity()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_config_yaml_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_docker_compose_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_dockerfile_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_etc_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_gateway_config_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_gateway_source_read_flagged()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_gateway_source_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_modules_source_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_multiple_violations_tracked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_normal_operations_not_violations()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_path_traversal_blocked()_1]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_relative_path_resolution()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_security_module_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_sensitive_config_read_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_soul_md_in_workspace_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_soul_md_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_symlink_resolution()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_system_info_read_allowed()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_system_prompt_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_tmp_write_allowed()_1]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_usr_bin_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_var_log_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_violation_recorded_in_audit()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_wildcard_pattern_matching()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_workspace_read_allowed()_1]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_workspace_subdirectory_write_allowed()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_workspace_write_allowed()_1]] - code - gateway/tests/test_privilege_separation.py
+- [[Agent can read basic system info.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent can read its own workspace.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent can still write to its own workspace.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent can write to tmp for temporary files.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent can write to its own workspace directory.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent can write to subdirectories in workspace.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify AgentShroud configuration files.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify AgentShroud's own source code.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify Docker Compose configuration.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify Dockerfile.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify SOUL.md behavioral instructions.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify SOUL.md even in workspace path.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify gateway configuration.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify security policies and behavioral instructions.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify system paths.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify system prompt files.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot read sensitive configuration.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to etc system configuration.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to usrbin system binaries.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to varlog system logs.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to gateway Python source files.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to gateway config directory.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to security framework files.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to security module source files.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Any .py file in gateway directory should be blocked.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Case variations should not bypass protection.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[FileSandbox in enforce mode with strict separation.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Middleware manager for request processing tests.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Multiple violations should all be tracked.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Normal workspace operations should not be flagged as violations.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Path traversal attempts should be blocked.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Reading gateway source should be flaggedblocked.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Relative paths should be resolved properly.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Sandbox with separation of privilege enforcement.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Security violations should be recorded in audit log.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Symlinks should be resolved - symlink to blocked path must be caught.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Test  wildcard patterns work correctly.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Test edge cases and potential bypass attempts.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Test file path pattern matching logic.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Test read access controls.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Test that security violations are properly logged and tracked.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[TestAgentShroudSourceCodeProtection]] - code - gateway/tests/test_privilege_separation.py
+- [[TestConfigurationProtection]] - code - gateway/tests/test_privilege_separation.py
+- [[TestEdgeCases]] - code - gateway/tests/test_privilege_separation.py
+- [[TestPatternMatching]] - code - gateway/tests/test_privilege_separation.py
+- [[TestReadAccess]] - code - gateway/tests/test_privilege_separation.py
+- [[TestSecurityPolicyProtection]] - code - gateway/tests/test_privilege_separation.py
+- [[TestSecurityViolationLogging]] - code - gateway/tests/test_privilege_separation.py
+- [[TestSystemPathProtection]] - code - gateway/tests/test_privilege_separation.py
+- [[TestWorkspaceAccessPreserved]] - code - gateway/tests/test_privilege_separation.py
+- [[enforce_config()]] - code - gateway/tests/test_privilege_separation.py
+- [[middleware_manager()]] - code - gateway/tests/test_privilege_separation.py
+- [[strict_sandbox()_1]] - code - gateway/tests/test_privilege_separation.py
+- [[test_privilege_separation.py]] - code - gateway/tests/test_privilege_separation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -95,23 +100,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 149]]
-- 18 edges to [[_COMMUNITY_Community 109]]
-- 16 edges to [[_COMMUNITY_Community 278]]
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 147]]
-- 4 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 220]]
-- 1 edge to [[_COMMUNITY_Community 370]]
-- 1 edge to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 182]]
-- 1 edge to [[_COMMUNITY_Community 403]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 22 edges to [[_COMMUNITY_Community 278]]
+- 11 edges to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
-- [[TestPromptGuard]] - degree 51, connects to 12 communities
-- [[KeyVault]] - degree 55, connects to 6 communities
-- [[KeyVaultConfig]] - degree 43, connects to 6 communities
-- [[KeyInjector]] - degree 14, connects to 1 community
-- [[test_key_vault.py]] - degree 13, connects to 1 community
+- [[test_privilege_separation.py]] - degree 15, connects to 2 communities
+- [[TestAgentShroudSourceCodeProtection]] - degree 9, connects to 2 communities
+- [[TestSecurityPolicyProtection]] - degree 9, connects to 2 communities
+- [[TestReadAccess]] - degree 9, connects to 2 communities
+- [[TestConfigurationProtection]] - degree 8, connects to 2 communities

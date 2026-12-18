@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "rationale"
-community: "Community 70"
+community: "Community 431"
 location: "L66"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_431
 ---
 
 # HTML5's bare <!DOCTYPE html> has no internal subset and is harmless.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_plain_html_not_flagged()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_70
+#graphify/rationale #graphify/EXTRACTED #community/Community_431

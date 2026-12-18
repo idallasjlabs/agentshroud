@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/disaster-recovery-backup.sh"
 type: "code"
-community: "Community 502"
+community: "Community 258"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/Community_258
 ---
 
 # disaster-recovery-backup.sh
@@ -16,4 +16,4 @@ tags:
 - [[backup-bot-memory.sh]] - `shares_data_with` [EXTRACTED]
 - [[disaster-recovery-backup.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/Community_258

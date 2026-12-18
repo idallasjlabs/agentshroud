@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 392
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.__init__()_74]] - code - gateway/security/audit_store.py
-- [[._get_latest_hash()]] - code - gateway/security/audit_store.py
-- [[.audit_store()_1]] - code - gateway/tests/test_audit_export.py
-- [[.close()_11]] - code - gateway/security/audit_store.py
-- [[.get_recent_entries()]] - code - gateway/security/audit_store.py
-- [[.get_stats()_14]] - code - gateway/security/audit_store.py
-- [[.initialize()_3]] - code - gateway/security/audit_store.py
-- [[.query_events()]] - code - gateway/security/audit_store.py
-- [[AuditStore_1]] - code - gateway/security/audit_store.py
-- [[Close the database connection._1]] - rationale - gateway/security/audit_store.py
-- [[Create audit store with test data.]] - rationale - gateway/tests/test_audit_export.py
-- [[Get audit store statistics.]] - rationale - gateway/security/audit_store.py
-- [[Get the entry_hash of the most recent event for chain continuation.]] - rationale - gateway/security/audit_store.py
-- [[Open the database, create the schema, and run column migrations.          Initia]] - rationale - gateway/security/audit_store.py
-- [[Path_9]] - code - gateway/security/audit_store.py
-- [[Query audit events with optional filters.          Args             bot_id Whe]] - rationale - gateway/security/audit_store.py
-- [[Return the most recent audit entries (alias for query_events with limit).]] - rationale - gateway/security/audit_store.py
-- [[SQLite-backed audit event store with tamper-evident hash chain.]] - rationale - gateway/security/audit_store.py
-- [[audit_export.py]] - code - gateway/security/audit_export.py
-- [[audit_store.py]] - code - gateway/security/audit_store.py
+- [[.approval_queue()]] - code - gateway/tests/test_egress_approval.py
+- [[.get_decision_log()]] - code - gateway/security/egress_approval.py
+- [[.get_emergency_status()]] - code - gateway/security/egress_approval.py
+- [[.get_pending_requests()]] - code - gateway/security/egress_approval.py
+- [[.log_external_decision()]] - code - gateway/security/egress_approval.py
+- [[.mock_app_state()]] - code - gateway/tests/test_egress_approval.py
+- [[.set_emergency_block_all()]] - code - gateway/security/egress_approval.py
+- [[.set_event_bus()_1]] - code - gateway/security/egress_approval.py
+- [[Create EgressApprovalQueue instance for testing.]] - rationale - gateway/tests/test_egress_approval.py
+- [[EgressApprovalQueue]] - code - gateway/security/egress_approval.py
+- [[Enabledisable emergency global egress deny.]] - rationale - gateway/security/egress_approval.py
+- [[Get emergency block-all state.]] - rationale - gateway/security/egress_approval.py
+- [[Get list of pending approval requests.]] - rationale - gateway/security/egress_approval.py
+- [[Log an automatic allowdeny from EgressFilter.check() (non-interactive).]] - rationale - gateway/security/egress_approval.py
+- [[Mock app_state with egress approval queue.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Return recent approvaldenial decisions (CC-40).]] - rationale - gateway/security/egress_approval.py
+- [[Set optional event bus for approval telemetry.]] - rationale - gateway/security/egress_approval.py
+- [[Thread-safe asyncio queue for managing egress approval requests.      Features]] - rationale - gateway/security/egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,22 +35,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 148]]
-- 7 edges to [[_COMMUNITY_Community 436]]
-- 6 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 278]]
-- 4 edges to [[_COMMUNITY_Community 510]]
-- 4 edges to [[_COMMUNITY_Community 1239]]
-- 4 edges to [[_COMMUNITY_Community 1242]]
-- 3 edges to [[_COMMUNITY_Community 1007]]
-- 3 edges to [[_COMMUNITY_Community 1083]]
-- 2 edges to [[_COMMUNITY_Community 459]]
-- 2 edges to [[_COMMUNITY_Community 981]]
-- 2 edges to [[_COMMUNITY_Community 986]]
+- 7 edges to [[_COMMUNITY_Community 398]]
+- 5 edges to [[_COMMUNITY_Community 848]]
+- 4 edges to [[_COMMUNITY_Community 1335]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 1340]]
+- 2 edges to [[_COMMUNITY_Community 1382]]
+- 2 edges to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[AuditStore_1]] - degree 58, connects to 12 communities
-- [[audit_export.py]] - degree 5, connects to 3 communities
-- [[.query_events()]] - degree 4, connects to 1 community
-- [[audit_store.py]] - degree 3, connects to 1 community
-- [[._get_latest_hash()]] - degree 3, connects to 1 community
+- [[EgressApprovalQueue]] - degree 31, connects to 7 communities
+- [[.approval_queue()]] - degree 3, connects to 1 community
+- [[.mock_app_state()]] - degree 3, connects to 1 community

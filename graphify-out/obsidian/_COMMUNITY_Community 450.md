@@ -1,37 +1,28 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # Community 450
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Agent with low trust cannot perform elevated actions.]] - rationale - gateway/tests/test_security_integration.py
-- [[Clean message flows through entire pipeline without issues.]] - rationale - gateway/tests/test_security_integration.py
-- [[Even if trust allows an action, egress filter blocks unauthorized destinations.]] - rationale - gateway/tests/test_security_integration.py
-- [[Message with PII gets sanitized and logged correctly.]] - rationale - gateway/tests/test_security_integration.py
-- [[Multiple messages through pipeline concurrently — thread safety.]] - rationale - gateway/tests/test_security_integration.py
-- [[Outbound responses have credentials blocked for untrusted sources.]] - rationale - gateway/tests/test_security_integration.py
-- [[Sensitive audit data can be encrypted at rest.]] - rationale - gateway/tests/test_security_integration.py
-- [[When both PII sanitizer and prompt guard detect issues.]] - rationale - gateway/tests/test_security_integration.py
-- [[approval_queue()_1]] - code - gateway/tests/test_security_integration.py
-- [[encrypted_store()]] - code - gateway/tests/test_security_integration.py
-- [[prompt_guard()_2]] - code - gateway/tests/test_security_integration.py
-- [[sanitizer()_4]] - code - gateway/tests/test_security_integration.py
-- [[sk- key families with hyphensunderscores were missed by a-zA-Z0-9{20,}.]] - rationale - gateway/tests/test_security_integration.py
-- [[test_egress_blocks_unauthorized_after_trust_check()]] - code - gateway/tests/test_security_integration.py
-- [[test_encrypted_store_in_pipeline()]] - code - gateway/tests/test_security_integration.py
-- [[test_full_pipeline_clean_message()]] - code - gateway/tests/test_security_integration.py
-- [[test_full_pipeline_pii_message()]] - code - gateway/tests/test_security_integration.py
-- [[test_hyphenated_sk_keys_are_blocked()]] - code - gateway/tests/test_security_integration.py
-- [[test_pii_and_prompt_guard_both_trigger()]] - code - gateway/tests/test_security_integration.py
-- [[test_pipeline_concurrent_messages()]] - code - gateway/tests/test_security_integration.py
-- [[test_response_credential_blocking()]] - code - gateway/tests/test_security_integration.py
-- [[test_security_integration.py]] - code - gateway/tests/test_security_integration.py
-- [[test_trust_insufficient_action_blocked()]] - code - gateway/tests/test_security_integration.py
-- [[trust_manager()_4]] - code - gateway/tests/test_security_integration.py
+- [[._triage()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_finding_severity_is_critical()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_libxml2_dtd_uaf_classifies_as_xxe_not_dos()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_unrelated_classes_unchanged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_web_proxy_blocks_on_dangerous_xml()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_xxe_class_is_covered_by_the_gateway_control()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[FindingSeverity]] - code - gateway/proxy/web_content_scanner.py
+- [[It calls itself DoS; the generic DOS profile is containment-only.          Left]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[Proves enforcement, not just detection.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[TestDangerousXMLIsBlockedNotFlagged]] - code - gateway/tests/test_xml_dtd_control.py
+- [[TestTriageClassLevelCoverage]] - code - gateway/tests/test_xml_dtd_control.py
+- [[The distinction this whole control rests on.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[The durable statement is at the CLASS level, not per-CVE.      A register entry]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[The new rule runs first, so prove it does not swallow neighbours.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[test_xml_dtd_control.py]] - code - gateway/tests/test_xml_dtd_control.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,18 +32,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 1239]]
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 243]]
+- 5 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 431]]
 
 ## Top bridge nodes
-- [[test_security_integration.py]] - degree 38, connects to 8 communities
-- [[approval_queue()_1]] - degree 3, connects to 2 communities
-- [[sanitizer()_4]] - degree 2, connects to 1 community
-- [[prompt_guard()_2]] - degree 2, connects to 1 community
-- [[trust_manager()_4]] - degree 2, connects to 1 community
+- [[FindingSeverity]] - degree 7, connects to 3 communities
+- [[test_xml_dtd_control.py]] - degree 5, connects to 2 communities
+- [[TestTriageClassLevelCoverage]] - degree 8, connects to 1 community
+- [[TestDangerousXMLIsBlockedNotFlagged]] - degree 6, connects to 1 community
+- [[.test_finding_severity_is_critical()]] - degree 2, connects to 1 community

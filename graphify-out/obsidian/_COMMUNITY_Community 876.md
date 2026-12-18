@@ -1,16 +1,24 @@
 ---
 type: community
-members: 3
+members: 11
 ---
 
 # Community 876
 
-**Members:** 3 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.add_alert_callback()_2]] - code - gateway/security/tool_chain_analyzer.py
-- [[Add a callback function for chain detection alerts.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[callable_1]] - code - gateway/security/tool_chain_analyzer.py
+- [[.test_default_policy_values()]] - code - gateway/tests/test_key_rotation.py
+- [[Test credential rotation policy configuration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test default policy has reasonable values.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test the managecredentialshealth endpoint.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test the managecredentialsstatus endpoint.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test the POST managecredentialsrotate{credential_id} endpoint.]] - rationale - gateway/tests/test_key_rotation.py
+- [[TestCredentialRotationPolicy]] - code - gateway/tests/test_key_rotation.py
+- [[test_credentials_health_endpoint()]] - code - gateway/tests/test_key_rotation.py
+- [[test_credentials_status_endpoint()]] - code - gateway/tests/test_key_rotation.py
+- [[test_key_rotation.py]] - code - gateway/tests/test_key_rotation.py
+- [[test_rotate_credential_endpoint()]] - code - gateway/tests/test_key_rotation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +28,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 6 edges to [[_COMMUNITY_Community 182]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 481]]
+- 2 edges to [[_COMMUNITY_Community 457]]
+- 2 edges to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 981]]
+- 1 edge to [[_COMMUNITY_Community 620]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[.add_alert_callback()_2]] - degree 3, connects to 1 community
+- [[test_key_rotation.py]] - degree 16, connects to 8 communities
+- [[TestCredentialRotationPolicy]] - degree 9, connects to 4 communities
+- [[.test_default_policy_values()]] - degree 3, connects to 1 community

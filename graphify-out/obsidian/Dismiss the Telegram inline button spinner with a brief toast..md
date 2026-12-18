@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 620"
+community: "Community 81"
 location: "L7341"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_620
+  - community/Community_81
 ---
 
 # Dismiss the Telegram inline button spinner with a brief toast.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._answer_callback_query()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_620
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

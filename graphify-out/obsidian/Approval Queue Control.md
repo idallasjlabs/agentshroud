@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "rationale"
-community: "Community 480"
+community: "Community 784"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_480
+  - community/Community_784
 ---
 
 # Approval Queue Control
@@ -15,4 +15,4 @@ tags:
 - [[Approval Queue — Core Security Value]] - `semantically_similar_to` [INFERRED]
 - [[Four-Layer Access Security Model (Password  Pairing  Allowlist  Approval)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_480
+#graphify/rationale #graphify/EXTRACTED #community/Community_784

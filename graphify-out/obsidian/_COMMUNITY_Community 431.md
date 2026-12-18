@@ -1,37 +1,31 @@
 ---
 type: community
-members: 24
+members: 18
 ---
 
 # Community 431
 
-**Members:** 24 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.setup_method()_23]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_build()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_build_with_args()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_compose_down()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_compose_up()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_exec()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_health_check_fail()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_health_check_ok()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_inspect()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_logs()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_network_create()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_network_create_internal()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_pause_unpause()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_ps()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_ps_empty()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_pull()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_push()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_rm()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_rm_force()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_run_basic()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_run_with_options()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_stop()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_volume_create()]] - code - gateway/tests/test_runtime_engines.py
-- [[TestDockerEngine]] - code - gateway/tests/test_runtime_engines.py
+- [[.setUp()_1]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_billion_laughs_detected()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_case_insensitive()_3]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_detected_in_svg()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_detected_when_mislabelled_as_text()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_doctype_internal_subset_detected()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_entity_declaration_detected()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_external_dtd_reference_detected()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_json_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_plain_html_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_plain_xml_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[A document with no DTD is untouched — this must not break feeds.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[An attacker controls the Content-Type header, so sniff the body.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[Entity declarations carry both XXE and billion-laughs.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[HTML5's bare !DOCTYPE html has no internal subset and is harmless.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[No internal subset, but still pulls a remote DTD.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[TestDangerousXMLDetection]] - code - gateway/tests/test_xml_dtd_control.py
+- [[The '' block inside DOCTYPE is what xmlParseInternalSubset parses.]] - rationale - gateway/tests/test_xml_dtd_control.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,13 +35,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 358]]
-- 1 edge to [[_COMMUNITY_Community 372]]
-- 1 edge to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 1550]]
-- 1 edge to [[_COMMUNITY_Community 191]]
-- 1 edge to [[_COMMUNITY_Community 254]]
+- 2 edges to [[_COMMUNITY_Community 450]]
+- 2 edges to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[TestDockerEngine]] - degree 29, connects to 6 communities
-- [[.setup_method()_23]] - degree 2, connects to 1 community
+- [[TestDangerousXMLDetection]] - degree 14, connects to 2 communities
+- [[.setUp()_1]] - degree 2, connects to 1 community

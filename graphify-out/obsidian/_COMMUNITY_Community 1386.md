@@ -1,25 +1,18 @@
 ---
 type: community
-members: 12
+members: 5
 ---
 
 # Community 1386
 
-**Members:** 12 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Cloud & FinOps_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Content & Communication_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Core Development_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Data Operations_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Investigation_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[MCP Tools_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Production Safety_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Reference_2]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[SecureClaw (Project-Specific)_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Skills by Category_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[System Utilities_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Workflow_9]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Layer 1 Pattern Matching]] - document - docs/security/security-architecture.md
+- [[Layer 2 Unicode Normalization]] - document - docs/security/security-architecture.md
+- [[Layer 3 Multi-Layer Decoding]] - document - docs/security/security-architecture.md
+- [[Multi-Layer Detection Strategy]] - document - docs/security/security-architecture.md
+- [[Prompt Injection Defense]] - document - docs/security/security-architecture.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 340]]
+- 1 edge to [[_COMMUNITY_Community 171]]
 
 ## Top bridge nodes
-- [[Skills by Category_1]] - degree 12, connects to 1 community
+- [[Prompt Injection Defense]] - degree 2, connects to 1 community

@@ -1,15 +1,16 @@
 ---
 type: community
-members: 75
+members: 92
 ---
 
 # Community 42
 
-**Members:** 75 nodes
+**Members:** 92 nodes
 
 ## Members
 - [[.__init__()_179]] - code - gateway/tests/test_egress_filter.py
 - [[.log_event()_2]] - code - gateway/tests/test_egress_filter.py
+- [[.test_agent_specific_policy()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_allow_is_not_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_allowed_cidr()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_allowed_domain_passes()]] - code - gateway/tests/test_egress_filter.py
@@ -18,6 +19,11 @@ members: 75
 - [[.test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_attempt_fields()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_bare_hostname()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_connect_proxy_policy_allows_smtp_gmail_465()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_connect_proxy_policy_allows_smtp_mail_me_587()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_default_policy_allows_imaps()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_default_policy_allows_smtp_submission()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_default_policy_allows_smtps()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_denied_domain_overrides_allow()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_deny_has_details()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_deny_is_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
@@ -29,6 +35,7 @@ members: 75
 - [[.test_log_filters_by_agent()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_log_records_attempts()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_log_size_limit()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_non_email_port_still_denied_for_unlisted_domain()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_port_not_allowed()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_private_ip_allowed_if_in_policy_allowlist()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_private_ip_blocked_ssrf()]] - code - gateway/tests/test_egress_filter.py
@@ -53,10 +60,16 @@ members: 75
 - [[EgressFilter must NOT notify when domain is allowed.]] - rationale - gateway/tests/test_egress_filter.py
 - [[EgressFilter must call notifier when blocking an unknown domain.]] - rationale - gateway/tests/test_egress_filter.py
 - [[EgressFilter records attempts and provides stats.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressPolicy default allows port 465 (SMTPS).]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressPolicy default allows port 587 (SMTP submissionSTARTTLS).]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressPolicy default allows port 993 (IMAPS).]] - rationale - gateway/tests/test_egress_filter.py
 - [[FakeAuditStore]] - code - gateway/tests/test_egress_filter.py
 - [[IP allowlist and private-IP SSRF protection.]] - rationale - gateway/tests/test_egress_filter.py
 - [[Interactive egress approval flow (allow once  deny).]] - rationale - gateway/tests/test_egress_filter.py
 - [[Only DENY decisions are persisted to the tamper-evident audit store.      ALLOW]] - rationale - gateway/tests/test_egress_filter.py
+- [[Per-agent policies override the default.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Port 465 on an un-allowlisted domain is still denied in enforce mode.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Ports 465 (SMTPS), 587 (SMTP submission), 993 (IMAPS) must be allowed     by the]] - rationale - gateway/tests/test_egress_filter.py
 - [[Private IPs are blocked by default to prevent SSRF.]] - rationale - gateway/tests/test_egress_filter.py
 - [[Private IPs pass if explicitly in the EgressPolicy allowlist (SSRF check).]] - rationale - gateway/tests/test_egress_filter.py
 - [[Result of an approval request.]] - rationale - gateway/security/egress_approval.py
@@ -67,6 +80,8 @@ members: 75
 - [[TestInteractiveApproval]] - code - gateway/tests/test_egress_filter.py
 - [[TestLogging]] - code - gateway/tests/test_egress_filter.py
 - [[TestMonitorMode_2]] - code - gateway/tests/test_egress_filter.py
+- [[TestPerAgentPolicy]] - code - gateway/tests/test_egress_filter.py
+- [[TestSMTPIMAPPorts]] - code - gateway/tests/test_egress_filter.py
 - [[TestURLParsing]] - code - gateway/tests/test_egress_filter.py
 - [[Timed approval for one domain must not allow other domains.]] - rationale - gateway/tests/test_egress_filter.py
 - [[_make_deny_all_filter()]] - code - gateway/tests/test_egress_filter.py
@@ -74,6 +89,8 @@ members: 75
 - [[flush_notifications with no notifier set should not crash.]] - rationale - gateway/tests/test_egress_filter.py
 - [[grant_timed_approval should purge expired entries on each call.]] - rationale - gateway/tests/test_egress_filter.py
 - [[grant_timed_approval with a malformed date should not raise or store anything.]] - rationale - gateway/tests/test_egress_filter.py
+- [[http_connect_proxy policy allows CONNECT smtp.gmail.com465.]] - rationale - gateway/tests/test_egress_filter.py
+- [[http_connect_proxy policy allows CONNECT smtp.mail.me.com587.]] - rationale - gateway/tests/test_egress_filter.py
 - [[test_egress_filter.py]] - code - gateway/tests/test_egress_filter.py
 - [[test_egress_filter_flush_without_notifier()]] - code - gateway/tests/test_egress_filter.py
 - [[test_egress_filter_no_notification_on_allow()]] - code - gateway/tests/test_egress_filter.py
@@ -92,17 +109,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 43 edges to [[_COMMUNITY_Community 5]]
-- 28 edges to [[_COMMUNITY_Community 243]]
-- 11 edges to [[_COMMUNITY_Community 308]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 2007]]
+- 40 edges to [[_COMMUNITY_Community 5]]
+- 30 edges to [[_COMMUNITY_Community 308]]
+- 27 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 1335]]
 - 3 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 1340]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[test_egress_filter.py]] - degree 29, connects to 4 communities
-- [[ApprovalResult]] - degree 22, connects to 4 communities
-- [[EgressFilter_2]] - degree 21, connects to 4 communities
+- [[ApprovalResult]] - degree 22, connects to 6 communities
+- [[test_egress_filter.py]] - degree 29, connects to 3 communities
+- [[EgressFilter_2]] - degree 21, connects to 3 communities
 - [[TestEnforceMode]] - degree 15, connects to 3 communities
 - [[TestIPRules]] - degree 14, connects to 3 communities

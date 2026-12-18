@@ -48,7 +48,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 308]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
 - [[Counter]] - degree 4, connects to 2 communities

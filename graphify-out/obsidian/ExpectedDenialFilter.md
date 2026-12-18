@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "Community 148"
+community: "Community 544"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_544
 ---
 
 # ExpectedDenialFilter
@@ -24,4 +24,4 @@ tags:
 - [[edge_app.py]] - `contains` [EXTRACTED]
 - [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_544

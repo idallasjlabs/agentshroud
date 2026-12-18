@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "rationale"
-community: "Community 6"
+community: "Community 354"
 location: "L370"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_354
 ---
 
 # Verify you can't jump from UNTRUSTED to FULL in one step.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_trust_escalation_attack()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/Community_354

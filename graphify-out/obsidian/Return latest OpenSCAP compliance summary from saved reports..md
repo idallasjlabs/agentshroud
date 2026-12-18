@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "Community 354"
+community: "Community 684"
 location: "L778"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_684
 ---
 
 # Return latest OpenSCAP compliance summary from saved reports.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_openscap_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_354
+#graphify/rationale #graphify/EXTRACTED #community/Community_684

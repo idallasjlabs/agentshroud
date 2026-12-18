@@ -1,60 +1,44 @@
 ---
 type: community
-members: 47
+members: 31
 ---
 
 # Community 140
 
-**Members:** 47 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[.__init__()_40]] - code - gateway/proxy/forwarder.py
-- [[.forward()_1]] - code - gateway/proxy/forwarder.py
-- [[.get_stats()_2]] - code - gateway/proxy/forwarder.py
-- [[.health_check()_1]] - code - gateway/proxy/forwarder.py
-- [[.set_response_handler()]] - code - gateway/proxy/forwarder.py
-- [[.to_dict()_5]] - code - gateway/security/canary.py
-- [[Any_23]] - code - gateway/proxy/forwarder.py
-- [[Any_43]] - code - gateway/security/canary.py
-- [[Canary result should serialize to dict properly.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should detect that fake PII was stripped.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should fail proxy check with unhealthy forwarder.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should fail when no pipeline configured.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should pass proxy check with healthy forwarder.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should pass when pipeline is properly configured.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should verify audit chain integrity.]] - rationale - gateway/tests/test_canary.py
-- [[CanaryCheck]] - code - gateway/security/canary.py
-- [[CanaryResult]] - code - gateway/security/canary.py
-- [[Check if the OpenClaw backend is healthy.]] - rationale - gateway/proxy/forwarder.py
-- [[Configuration for the HTTP forwarder.]] - rationale - gateway/proxy/forwarder.py
-- [[Forward a request to the OpenClaw backend.]] - rationale - gateway/proxy/forwarder.py
-- [[ForwardResult]] - code - gateway/proxy/forwarder.py
-- [[ForwarderConfig]] - code - gateway/proxy/forwarder.py
-- [[Forwards sanitized requests to the OpenClaw backend.      In production, uses ai]] - rationale - gateway/proxy/forwarder.py
-- [[HTTPForwarder]] - code - gateway/proxy/forwarder.py
-- [[Individual canary check result.]] - rationale - gateway/security/canary.py
-- [[Result of forwarding a request.]] - rationale - gateway/proxy/forwarder.py
-- [[Result of running the canary system.]] - rationale - gateway/security/canary.py
-- [[Run the canary verification system.      Args         pipeline SecurityPipelin]] - rationale - gateway/security/canary.py
-- [[Set a mock response handler for testing.]] - rationale - gateway/proxy/forwarder.py
-- [[Verify canary message contains the expected fake PII.]] - rationale - gateway/tests/test_canary.py
-- [[Verify forwarder handles errors gracefully.]] - rationale - gateway/tests/test_e2e_proxy.py
-- [[canary.py]] - code - gateway/security/canary.py
-- [[forwarder()_1]] - code - gateway/tests/test_e2e_proxy.py
-- [[forwarder.py]] - code - gateway/proxy/forwarder.py
-- [[healthy_forwarder()]] - code - gateway/tests/test_canary.py
-- [[run_canary()]] - code - gateway/security/canary.py
-- [[test_canary.py]] - code - gateway/tests/test_canary.py
-- [[test_canary_fails_without_pipeline()]] - code - gateway/tests/test_canary.py
-- [[test_canary_message_contains_fake_pii()]] - code - gateway/tests/test_canary.py
-- [[test_canary_passes_with_pipeline()]] - code - gateway/tests/test_canary.py
-- [[test_canary_result_serialization()]] - code - gateway/tests/test_canary.py
-- [[test_canary_verifies_audit_chain()]] - code - gateway/tests/test_canary.py
-- [[test_canary_verifies_pii_stripping()]] - code - gateway/tests/test_canary.py
-- [[test_canary_with_healthy_forwarder()]] - code - gateway/tests/test_canary.py
-- [[test_canary_with_unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
-- [[test_forwarder_error_handling()]] - code - gateway/tests/test_e2e_proxy.py
-- [[unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[.test_cookie_custom_max_age_expires_sooner()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_expired_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_tamper_detected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_within_max_age_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_wrong_client_fails()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_wrong_scope_fails()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_create_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_different_uri_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_empty_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_empty_state_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_exact_match_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_http_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_path_traversal_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_plain_rejected_when_s256_required()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_required_missing_challenge()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_s256_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_verifier_validation()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_short_state_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_state_replay_detected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_static_shared_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_unique_client_id_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_valid_state_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_validate_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
+- [[OAuthRequest]] - code - gateway/security/oauth_security.py
+- [[TestClientValidation]] - code - gateway/tests/test_oauth_security.py
+- [[TestConsentCookieBinding]] - code - gateway/tests/test_oauth_security.py
+- [[TestPKCE]] - code - gateway/tests/test_oauth_security.py
+- [[TestRedirectURI]] - code - gateway/tests/test_oauth_security.py
+- [[TestStateValidation]] - code - gateway/tests/test_oauth_security.py
+- [[test_oauth_security.py]] - code - gateway/tests/test_oauth_security.py
+- [[validator()]] - code - gateway/tests/test_oauth_security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,15 +48,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 23 edges to [[_COMMUNITY_Community 278]]
+- 8 edges to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
-- [[test_canary.py]] - degree 19, connects to 2 communities
-- [[run_canary()]] - degree 14, connects to 2 communities
-- [[HTTPForwarder]] - degree 15, connects to 1 community
-- [[ForwarderConfig]] - degree 11, connects to 1 community
-- [[test_forwarder_error_handling()]] - degree 5, connects to 1 community
+- [[TestConsentCookieBinding]] - degree 15, connects to 2 communities
+- [[TestStateValidation]] - degree 11, connects to 2 communities
+- [[TestPKCE]] - degree 11, connects to 2 communities
+- [[TestRedirectURI]] - degree 11, connects to 2 communities
+- [[TestClientValidation]] - degree 10, connects to 2 communities

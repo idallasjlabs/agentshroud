@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2273"
+community: "Community 43"
 location: "L357"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2273
+  - community/Community_43
 ---
 
 # A blocked fragment should cascade-block immediate follow-up chunks.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_block_cascade_blocks_followup_fragment()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2273
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

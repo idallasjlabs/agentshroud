@@ -31,9 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 436]]
 
 ## Top bridge nodes
-- [[StatusResponse]] - degree 10, connects to 2 communities
+- [[StatusResponse]] - degree 10, connects to 3 communities
 - [[health_check_detail()]] - degree 4, connects to 1 community

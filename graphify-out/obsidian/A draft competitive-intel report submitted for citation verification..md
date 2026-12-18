@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "Community 135"
+community: "Community 22"
 location: "L1142"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_22
 ---
 
 # A draft competitive-intel report submitted for citation verification.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[IntelDraftRequest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_135
+#graphify/rationale #graphify/EXTRACTED #community/Community_22

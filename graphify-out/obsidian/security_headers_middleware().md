@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 1"
+community: "Community 110"
 location: "L377"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_110
 ---
 
 # security_headers_middleware()
@@ -21,4 +21,4 @@ tags:
 - [[test_security_headers_middleware_normal_response()]] - `calls` [EXTRACTED]
 - [[test_security_headers_middleware_reraises_non_group()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_110

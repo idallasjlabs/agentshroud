@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 989
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.test_rewrite_known_runtime_errors_accepts_hyphen_delimiter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_accepts_underscore_delimiter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_handles_non_string_input()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_cannot_to_access_variant()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_healthcheck_skill_sandbox_error()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_http_status_without_body()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_memory_embedding_provider_error()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_no_response_generated_phrase()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_requires_skill_marker_for_healthcheck_branch()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_returns_none_for_unrelated_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestRuntimeRewriteHelpers]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Unit tests for deterministic runtime error rewrite helper behavior.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_blocked_entry_logged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_chain_entries_linked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_hash_chain_changes_on_append()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_hash_chain_genesis()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_hash_chain_valid()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_log_tool_call()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_log_tool_result()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_pii_redacted_flag()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_tampered_chain_detected()]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestAuditTrail]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 228]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 305]]
 
 ## Top bridge nodes
-- [[TestRuntimeRewriteHelpers]] - degree 16, connects to 3 communities
+- [[TestAuditTrail]] - degree 23, connects to 6 communities

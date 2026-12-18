@@ -47,10 +47,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 390]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 367]]
+- 1 edge to [[_COMMUNITY_Community 802]]
+- 1 edge to [[_COMMUNITY_Community 390]]
 
 ## Top bridge nodes
-- [[TestNewPatternsV080]] - degree 32, connects to 3 communities
+- [[TestNewPatternsV080]] - degree 32, connects to 4 communities
 - [[.pg()]] - degree 2, connects to 1 community

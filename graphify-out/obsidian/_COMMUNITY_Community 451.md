@@ -39,10 +39,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[TestToolPermission]] - degree 27, connects to 2 communities
+- [[TestToolPermission]] - degree 27, connects to 3 communities
 - [[.test_privacy_policy_overrides_patterns()]] - degree 2, connects to 1 community
 - [[.test_privacy_policy_status_when_missing_file()]] - degree 2, connects to 1 community

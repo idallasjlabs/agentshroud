@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "Community 981"
+community: "Community 436"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_981
+  - community/Community_436
 ---
 
 # TestAuditStore
@@ -24,4 +24,4 @@ tags:
 - [[Test AuditStore functionality.]] - `rationale_for` [EXTRACTED]
 - [[test_audit_export.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_981
+#graphify/code #graphify/EXTRACTED #community/Community_436

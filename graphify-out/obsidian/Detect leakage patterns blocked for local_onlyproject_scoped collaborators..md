@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 131"
+community: "Community 81"
 location: "L2658"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_81
 ---
 
 # Detect leakage patterns blocked for local_only/project_scoped collaborators.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._contains_high_risk_collaborator_leakage()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_131
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

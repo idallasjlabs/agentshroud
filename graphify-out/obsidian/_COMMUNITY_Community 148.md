@@ -1,11 +1,11 @@
 ---
 type: community
-members: 168
+members: 150
 ---
 
 # Community 148
 
-**Members:** 168 nodes
+**Members:** 150 nodes
 
 ## Members
 - [[.__call__()_10]] - code - gateway/tests/test_edge_pipeline.py
@@ -14,120 +14,115 @@ members: 168
 - [[.__init__()_12]] - code - gateway/inbound_edge/call_pipeline.py
 - [[.__init__()_17]] - code - gateway/inbound_edge/edge_jwt.py
 - [[.__init__()_18]] - code - gateway/inbound_edge/edge_jwt.py
-- [[.__init__()_19]] - code - gateway/inbound_edge/facades.py
-- [[.__init__()_24]] - code - gateway/inbound_edge/oauth_service.py
 - [[.__init__()_25]] - code - gateway/inbound_edge/oauth_service.py
-- [[.__init__()_172]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.__init__()_173]] - code - gateway/tests/test_edge_e2e_sdk.py
 - [[.__init__()_176]] - code - gateway/tests/test_edge_pipeline.py
 - [[.__init__()_177]] - code - gateway/tests/test_edge_pipeline.py
 - [[._alert()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[._authenticate()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[._card()]] - code - gateway/tests/test_edge_approvals.py
 - [[._check_limits()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[._count_denial()]] - code - gateway/inbound_edge/call_pipeline.py
-- [[._denied()]] - code - gateway/inbound_edge/oauth_service.py
-- [[._issue()]] - code - gateway/inbound_edge/oauth_service.py
+- [[._idem_key()]] - code - gateway/inbound_edge/approvals.py
 - [[._p0()]] - code - gateway/inbound_edge/call_pipeline.py
-- [[._profile()]] - code - gateway/inbound_edge/oauth_service.py
+- [[._proxy()]] - code - gateway/tests/test_edge_approvals.py
 - [[._record()]] - code - gateway/inbound_edge/call_pipeline.py
-- [[._record()_3]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[._refuse_if_killed()]] - code - gateway/inbound_edge/oauth_service.py
-- [[._say()]] - code - gateway/inbound_edge/oauth_service.py
+- [[._run()_2]] - code - gateway/tests/test_edge_approvals.py
 - [[._scrub()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[._status()]] - code - gateway/inbound_edge/approvals.py
 - [[._strike()]] - code - gateway/inbound_edge/call_pipeline.py
-- [[._vendor_of()]] - code - gateway/inbound_edge/oauth_service.py
+- [[._update()]] - code - gateway/tests/test_edge_approvals.py
 - [[._visible_tools()]] - code - gateway/inbound_edge/call_pipeline.py
-- [[.authorize()_1]] - code - gateway/inbound_edge/oauth_service.py
 - [[.call_tool()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[.close()_5]] - code - gateway/inbound_edge/service.py
-- [[.consent_submit()]] - code - gateway/inbound_edge/oauth_service.py
-- [[.consent_view()]] - code - gateway/inbound_edge/oauth_service.py
-- [[.detection_count()]] - code - gateway/security/canary_tripwire.py
 - [[.enforcing()]] - code - gateway/inbound_edge/profiles.py
-- [[.exchange_authorization_code()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.exchange_refresh_token()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.filter()]] - code - gateway/inbound_edge/edge_app.py
-- [[.get_client()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.get_client_info()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.get_tokens()]] - code - gateway/tests/test_edge_e2e_sdk.py
 - [[.handle_callback()]] - code - gateway/inbound_edge/approvals.py
 - [[.hit()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[.list_tools()]] - code - gateway/inbound_edge/call_pipeline.py
-- [[.load_access_token()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.load_authorization_code()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.load_refresh_token()_1]] - code - gateway/inbound_edge/oauth_service.py
 - [[.mint_access()]] - code - gateway/inbound_edge/edge_jwt.py
+- [[.principal_id()]] - code - gateway/inbound_edge/edge_jwt.py
 - [[.profiles()]] - code - gateway/inbound_edge/service.py
 - [[.record_auth_denial()]] - code - gateway/inbound_edge/call_pipeline.py
-- [[.register_canary()]] - code - gateway/security/canary_tripwire.py
-- [[.register_client()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.revoke_token()_1]] - code - gateway/inbound_edge/oauth_service.py
+- [[.redeem()]] - code - gateway/inbound_edge/approvals.py
+- [[.request()_2]] - code - gateway/inbound_edge/approvals.py
 - [[.run()]] - code - gateway/inbound_edge/call_pipeline.py
-- [[.run()_11]] - code - gateway/tests/test_edge_e2e_sdk.py
 - [[.run()_12]] - code - gateway/tests/test_edge_pipeline.py
 - [[.service_token_ok()]] - code - gateway/inbound_edge/service.py
-- [[.set_client_info()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.set_tokens()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.test_mcp_error_denial_becomes_one_info_line()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.test_signed_by_another_key()]] - code - gateway/tests/test_edge_jwt.py
-- [[.test_unexpected_errors_keep_their_traceback()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.test_wrong_audience()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_after_use_a_new_request_needs_a_new_approval()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_approved_executes_exactly_once()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_card_has_no_field_for_agent_prose()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_card_snapshot()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_changed_args_are_denied()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_concurrent_redeem_executes_once()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_expired_is_denied()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_first_call_returns_pending_ticket_and_notifies()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_large_args_truncated_with_full_hash()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_markup_cannot_break_out_of_the_card()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_non_owner_button_ignored()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_non_owner_tap_is_flagged_not_owner()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_one_approval_cannot_run_twice_via_two_tickets()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_other_client_cannot_use_ticket()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_other_tool_cannot_use_ticket()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_owner_button_approves()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_owner_tap_reaches_edge_and_is_not_forwarded()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_queue_timeout_is_deny()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_rejected_is_denied()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_repeat_request_reuses_the_pending_approval()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_ticket_is_excluded_from_args_hash()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_unapproved_ticket_is_pending_not_executed()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_unknown_request_and_garbage()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_unknown_ticket()]] - code - gateway/tests/test_edge_approvals.py
 - [[.tool_access()]] - code - gateway/inbound_edge/profiles.py
 - [[.verify_access()]] - code - gateway/inbound_edge/edge_jwt.py
-- [[A vendor profile is invalid. The edge must not start.]] - rationale - gateway/inbound_edge/profiles.py
-- [[AES-256 key for sealing client secrets, derived from the gateway-only signing ke]] - rationale - gateway/inbound_edge/oauth_service.py
+- [[Any_5]] - code - gateway/inbound_edge/approvals.py
 - [[Any_6]] - code - gateway/inbound_edge/call_pipeline.py
-- [[Any_11]] - code - gateway/inbound_edge/oauth_service.py
 - [[Any_13]] - code - gateway/inbound_edge/service.py
+- [[ApprovalContext]] - code - gateway/inbound_edge/approvals.py
+- [[ApprovalDenied]] - code - gateway/inbound_edge/approvals.py
+- [[ApprovalPending]] - code - gateway/inbound_edge/approvals.py
 - [[Audit an OAuth-layer refusal of an identified vendor (EdgeOAuthService.on_denied]] - rationale - gateway/inbound_edge/call_pipeline.py
+- [[Authorise exactly one execution, or raise. Never returns on a bad ticket.]] - rationale - gateway/inbound_edge/approvals.py
 - [[CallContext]] - code - gateway/inbound_edge/call_pipeline.py
-- [[CanaryTripwire]] - code - gateway/security/canary_tripwire.py
 - [[Clock_1]] - code - gateway/tests/test_edge_pipeline.py
-- [[Draft202012Validator]] - code - gateway/inbound_edge/profiles.py
 - [[EdgeApprovals]] - code - gateway/inbound_edge/approvals.py
 - [[EdgeCallPipeline]] - code - gateway/inbound_edge/call_pipeline.py
 - [[EdgeDeps]] - code - gateway/inbound_edge/call_pipeline.py
-- [[EdgeOAuthService]] - code - gateway/inbound_edge/oauth_service.py
 - [[EdgePrincipal]] - code - gateway/inbound_edge/call_pipeline.py
+- [[EdgePrincipal_1]] - code - gateway/inbound_edge/edge_jwt.py
 - [[EdgeService]] - code - gateway/inbound_edge/service.py
 - [[EdgeStore_1]] - code - gateway/inbound_edge/edge_jwt.py
 - [[EdgeStore_2]] - code - gateway/inbound_edge/oauth_service.py
 - [[EdgeStore_3]] - code - gateway/inbound_edge/service.py
-- [[End-to-end through the real wiring with the default URL, lab_search must not]] - rationale - gateway/tests/test_edge_facades.py
 - [[Exception]] - code
-- [[ExpectedDenialFilter]] - code - gateway/inbound_edge/edge_app.py
 - [[Facade]] - code - gateway/inbound_edge/call_pipeline.py
-- [[Facade_1]] - code - gateway/tests/test_edge_e2e_sdk.py
 - [[FakeFacade]] - code - gateway/tests/test_edge_pipeline.py
+- [[Hash of the canonical arguments, excluding the ticket itself.]] - rationale - gateway/inbound_edge/approvals.py
 - [[HermesDelegate]] - code - gateway/inbound_edge/facades.py
 - [[In-memory counters for the Command Center (reset on restart).]] - rationale - gateway/inbound_edge/call_pipeline.py
-- [[K1 final on prod the SDK's Mcp-Param check lists tools internally and logs the]] - rationale - gateway/tests/test_edge_e2e_sdk.py
-- [[LabSearch]] - code - gateway/inbound_edge/facades.py
-- [[Load and validate every ``.yaml````.yml`` profile in ``directory``.      Rais]] - rationale - gateway/inbound_edge/profiles.py
 - [[LockdownLevel]] - code - gateway/inbound_edge/call_pipeline.py
-- [[LockdownLevel_1]] - code - gateway/security/progressive_lockdown.py
-- [[LogRecord]] - code - gateway/inbound_edge/edge_app.py
-- [[Maps onto an RFC 6749  7591 error code at the HTTP layer.]] - rationale - gateway/inbound_edge/oauth_service.py
-- [[MemoryTokenStorage]] - code - gateway/tests/test_edge_e2e_sdk.py
 - [[Mint and authoritatively verify edge access tokens (gateway only).]] - rationale - gateway/inbound_edge/edge_jwt.py
+- [[Namespaced identity used by every downstream module. Never an owner ID.]] - rationale - gateway/inbound_edge/edge_jwt.py
 - [[Notify]] - code - gateway/inbound_edge/oauth_service.py
-- [[OAuthFailure]] - code - gateway/inbound_edge/oauth_service.py
-- [[Path_1]] - code - gateway/inbound_edge/profiles.py
-- [[ProfileError]] - code - gateway/inbound_edge/profiles.py
-- [[Proxy for lab_search's call to SearXNG.      The egress proxy controls internet]] - rationale - gateway/inbound_edge/service.py
-- [[Register a new canary value at runtime for dynamic tripwire testing.]] - rationale - gateway/security/canary_tripwire.py
+- [[PendingApproval]] - code - gateway/inbound_edge/approvals.py
+- [[Plain-text card (no parse mode, so nothing in the args can format it).]] - rationale - gateway/inbound_edge/approvals.py
+- [[Queue (or re-use) the approval for this exact call and issue a ticket.]] - rationale - gateway/inbound_edge/approvals.py
 - [[Sliding one-minute window counter keyed by principal or vendor.]] - rationale - gateway/inbound_edge/call_pipeline.py
 - [[Stable per-install canary values, created once and kept in the edge store.]] - rationale - gateway/inbound_edge/service.py
+- [[T5 the owner sees raw arguments and their hash — never agent-written prose.]] - rationale - gateway/tests/test_edge_approvals.py
 - [[Telegram inline-button handler. Returns the toast text to show.]] - rationale - gateway/inbound_edge/approvals.py
-- [[TestAuditRecord]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestCommandCenterStats]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestExpectedDenialLogging]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[TestMonitorMode]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestT4AuthN]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestApprovalCard]] - code - gateway/tests/test_edge_approvals.py
+- [[TestCallback]] - code - gateway/tests/test_edge_approvals.py
+- [[TestIdempotency]] - code - gateway/tests/test_edge_approvals.py
+- [[TestNoApprovalNoExecution]] - code - gateway/tests/test_edge_approvals.py
+- [[TestTelegramDispatch]] - code - gateway/tests/test_edge_approvals.py
+- [[TestTicketBinding]] - code - gateway/tests/test_edge_approvals.py
+- [[The MCP ``Tool`` view of a descriptor (internal fields stripped).]] - rationale - gateway/inbound_edge/descriptors.py
 - [[The Obsidian base URL if it names a local service, else ``None`` (tools hidden).]] - rationale - gateway/inbound_edge/service.py
-- [[The SDK's Mcp-Param check lists tools internally and logs a refused listing]] - rationale - gateway/inbound_edge/edge_app.py
+- [[The owner has not decided yet. Not an error for the caller — try again later.]] - rationale - gateway/inbound_edge/approvals.py
 - [[The presented token must not be honoured. ``str(exc)`` is safe to audit.      ``]] - rationale - gateway/inbound_edge/edge_jwt.py
+- [[The proxy routes edge_appr buttons to the edge with the owner check.]] - rationale - gateway/tests/test_edge_approvals.py
+- [[The ticket cannot authorise this call. ``str(exc)`` is safe to return.]] - rationale - gateway/inbound_edge/approvals.py
 - [[The validated vendor profiles the pipeline enforces (read by the Command Center)]] - rationale - gateway/inbound_edge/service.py
+- [[There is no summaryjustification input to render_card at all.]] - rationale - gateway/tests/test_edge_approvals.py
 - [[Today' for vault_tasks in the owner's timezone (GATEWAY_TZ).]] - rationale - gateway/inbound_edge/service.py
 - [[TokenRejected]] - code - gateway/inbound_edge/edge_jwt.py
 - [[TokenService]] - code - gateway/inbound_edge/edge_jwt.py
@@ -140,42 +135,29 @@ members: 168
 - [[Whole secret file (PEM is multi-line; gateway.utils.secrets keeps only the last]] - rationale - gateway/inbound_edge/service.py
 - [[_Denied]] - code - gateway/inbound_edge/call_pipeline.py
 - [[_Window]] - code - gateway/inbound_edge/call_pipeline.py
-- [[_client()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[_ctx()]] - code - gateway/tests/test_edge_approvals.py
+- [[_iso()]] - code - gateway/inbound_edge/approvals.py
 - [[_obsidian_today()]] - code - gateway/inbound_edge/service.py
 - [[_obsidian_url()]] - code - gateway/inbound_edge/service.py
-- [[_parse()]] - code - gateway/inbound_edge/profiles.py
+- [[_principal()]] - code - gateway/tests/test_edge_approvals.py
 - [[_rank()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[_read_secret_blob()]] - code - gateway/inbound_edge/service.py
-- [[_schema_validator()]] - code - gateway/inbound_edge/profiles.py
-- [[_searxng_proxy()]] - code - gateway/inbound_edge/service.py
+- [[_result()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[_string_leaves()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[_telegram_send()_2]] - code - gateway/inbound_edge/service.py
 - [[_write_budget()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[``read````write`` when the vendor may call ``tool``, else ``None``.]] - rationale - gateway/inbound_edge/profiles.py
+- [[approvals.py]] - code - gateway/inbound_edge/approvals.py
+- [[args_sha256()]] - code - gateway/inbound_edge/approvals.py
 - [[build_edge_service()]] - code - gateway/inbound_edge/service.py
 - [[call_pipeline.py]] - code - gateway/inbound_edge/call_pipeline.py
-- [[derive_seal_key()]] - code - gateway/inbound_edge/oauth_service.py
 - [[edge()_1]] - code - gateway/tests/test_edge_pipeline.py
-- [[generate_signing_key_pem()]] - code - gateway/inbound_edge/edge_jwt.py
-- [[load_profiles()]] - code - gateway/inbound_edge/profiles.py
+- [[mcp_tool()]] - code - gateway/inbound_edge/descriptors.py
 - [[oauth_service.py]] - code - gateway/inbound_edge/oauth_service.py
-- [[profiles.py]] - code - gateway/inbound_edge/profiles.py
+- [[render_card()]] - code - gateway/inbound_edge/approvals.py
 - [[service.py]] - code - gateway/inbound_edge/service.py
-- [[stack()]] - code - gateway/tests/test_edge_e2e_sdk.py
 - [[store_canaries()]] - code - gateway/inbound_edge/service.py
-- [[svc()]] - code - gateway/tests/test_edge_jwt.py
-- [[svc()_1]] - code - gateway/tests/test_edge_oauth.py
-- [[test_command_center_has_agents_and_edge_tabs()]] - code - gateway/tests/test_soc_edge.py
-- [[test_command_center_shows_deployment_and_connection()]] - code - gateway/tests/test_soc_edge.py
-- [[test_edge_e2e_sdk.py]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_edge_guard()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_edge_oauth.py]] - code - gateway/tests/test_edge_oauth.py
-- [[test_edge_pipeline.py]] - code - gateway/tests/test_edge_pipeline.py
-- [[test_full_oauth_and_tool_calls_with_sdk_client()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_gateway_rpc_requires_service_token()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - code - gateway/tests/test_edge_facades.py
-- [[test_registration_refused_without_enrollment_window()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_shellish_input_never_executes()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_edge_approvals.py]] - code - gateway/tests/test_edge_approvals.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -185,50 +167,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 122 edges to [[_COMMUNITY_Community 1239]]
-- 89 edges to [[_COMMUNITY_Community 54]]
+- 69 edges to [[_COMMUNITY_Community 1239]]
 - 53 edges to [[_COMMUNITY_Community 67]]
-- 47 edges to [[_COMMUNITY_Community 88]]
-- 38 edges to [[_COMMUNITY_Community 226]]
-- 36 edges to [[_COMMUNITY_Community 544]]
-- 30 edges to [[_COMMUNITY_Community 9]]
-- 26 edges to [[_COMMUNITY_Community 101]]
-- 21 edges to [[_COMMUNITY_Community 198]]
-- 14 edges to [[_COMMUNITY_Community 306]]
-- 13 edges to [[_COMMUNITY_Community 392]]
-- 13 edges to [[_COMMUNITY_Community 47]]
-- 10 edges to [[_COMMUNITY_Community 2909]]
-- 6 edges to [[_COMMUNITY_Community 278]]
-- 6 edges to [[_COMMUNITY_Community 398]]
+- 51 edges to [[_COMMUNITY_Community 544]]
+- 37 edges to [[_COMMUNITY_Community 88]]
+- 31 edges to [[_COMMUNITY_Community 198]]
+- 24 edges to [[_COMMUNITY_Community 101]]
+- 22 edges to [[_COMMUNITY_Community 250]]
+- 17 edges to [[_COMMUNITY_Community 226]]
+- 11 edges to [[_COMMUNITY_Community 97]]
+- 10 edges to [[_COMMUNITY_Community 278]]
+- 10 edges to [[_COMMUNITY_Community 81]]
+- 10 edges to [[_COMMUNITY_Community 47]]
+- 9 edges to [[_COMMUNITY_Community 306]]
+- 9 edges to [[_COMMUNITY_Community 54]]
+- 7 edges to [[_COMMUNITY_Community 2909]]
 - 6 edges to [[_COMMUNITY_Community 434]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 1395]]
-- 3 edges to [[_COMMUNITY_Community 250]]
-- 3 edges to [[_COMMUNITY_Community 792]]
-- 2 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 298]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 1395]]
+- 2 edges to [[_COMMUNITY_Community 792]]
+- 2 edges to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 125]]
 - 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 128]]
 - 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 - 1 edge to [[_COMMUNITY_Community 220]]
 - 1 edge to [[_COMMUNITY_Community 370]]
 - 1 edge to [[_COMMUNITY_Community 269]]
-- 1 edge to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 147]]
 - 1 edge to [[_COMMUNITY_Community 485]]
 - 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 207]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 299]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
 - [[Exception]] - degree 19, connects to 15 communities
-- [[test_edge_pipeline.py]] - degree 39, connects to 8 communities
-- [[test_edge_e2e_sdk.py]] - degree 34, connects to 7 communities
-- [[build_edge_service()]] - degree 32, connects to 7 communities
-- [[service.py]] - degree 30, connects to 7 communities
+- [[build_edge_service()]] - degree 32, connects to 11 communities
+- [[service.py]] - degree 30, connects to 11 communities
+- [[edge()_1]] - degree 23, connects to 11 communities
+- [[EdgeService]] - degree 36, connects to 10 communities

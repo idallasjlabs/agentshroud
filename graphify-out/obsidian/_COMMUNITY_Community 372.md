@@ -1,38 +1,32 @@
 ---
 type: community
-members: 25
+members: 19
 ---
 
 # Community 372
 
-**Members:** 25 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.__init__()_63]] - code - gateway/runtime/apple_engine.py
-- [[._cmd()]] - code - gateway/runtime/apple_engine.py
-- [[.build()]] - code - gateway/runtime/apple_engine.py
-- [[.compose_down()]] - code - gateway/runtime/apple_engine.py
-- [[.compose_up()]] - code - gateway/runtime/apple_engine.py
-- [[.exec()]] - code - gateway/runtime/apple_engine.py
-- [[.health_check()_2]] - code - gateway/runtime/apple_engine.py
-- [[.inspect()]] - code - gateway/runtime/apple_engine.py
-- [[.logs()]] - code - gateway/runtime/apple_engine.py
-- [[.network_create()]] - code - gateway/runtime/apple_engine.py
-- [[.network_rm()]] - code - gateway/runtime/apple_engine.py
-- [[.pause()]] - code - gateway/runtime/apple_engine.py
-- [[.ps()]] - code - gateway/runtime/apple_engine.py
-- [[.pull()]] - code - gateway/runtime/apple_engine.py
-- [[.push()]] - code - gateway/runtime/apple_engine.py
-- [[.rm()]] - code - gateway/runtime/apple_engine.py
-- [[.run()_6]] - code - gateway/runtime/apple_engine.py
-- [[.stop()_5]] - code - gateway/runtime/apple_engine.py
-- [[.unpause()]] - code - gateway/runtime/apple_engine.py
-- [[.volume_create()]] - code - gateway/runtime/apple_engine.py
-- [[.volume_rm()]] - code - gateway/runtime/apple_engine.py
-- [[Any_35]] - code - gateway/runtime/apple_engine.py
-- [[AppleContainerEngine]] - code - gateway/runtime/apple_engine.py
-- [[Container engine backed by Apple's `container` CLI.]] - rationale - gateway/runtime/apple_engine.py
-- [[ContainerInfo]] - code - gateway/runtime/apple_engine.py
+- [[.setup_method()_26]] - code - gateway/tests/test_security_hardening.py
+- [[.test_b64_roundtrip()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_custom_key_id()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_different_encryptions_differ()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_encrypt_decrypt_bytes()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_encrypt_decrypt_dict()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_encrypt_decrypt_string()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_env_var_secret()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_file_secret()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_blob_key_id()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_invalid_blob_too_short()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_invalid_blob_version()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_key_rotation()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_key_rotation_auto_increment()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_large_data()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_no_secret_raises()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_wrong_key_fails()_1]] - code - gateway/tests/test_security_hardening.py
+- [[Same plaintext should produce different blobs (random saltnonce).]] - rationale - gateway/tests/test_security_hardening.py
+- [[TestEncryptedStore]] - code - gateway/tests/test_security_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,21 +36,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 5 edges to [[_COMMUNITY_Community 1550]]
-- 3 edges to [[_COMMUNITY_Community 254]]
-- 2 edges to [[_COMMUNITY_Community 1685]]
-- 2 edges to [[_COMMUNITY_Community 1709]]
-- 1 edge to [[_COMMUNITY_Community 358]]
-- 1 edge to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 279]]
-- 1 edge to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 2010]]
-- 1 edge to [[_COMMUNITY_Community 191]]
-- 1 edge to [[_COMMUNITY_Community 969]]
-- 1 edge to [[_COMMUNITY_Community 1186]]
+- 14 edges to [[_COMMUNITY_Community 278]]
+- 5 edges to [[_COMMUNITY_Community 367]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 308]]
+- 1 edge to [[_COMMUNITY_Community 586]]
 
 ## Top bridge nodes
-- [[AppleContainerEngine]] - degree 43, connects to 13 communities
-- [[ContainerInfo]] - degree 3, connects to 2 communities
-- [[Any_35]] - degree 3, connects to 2 communities
+- [[TestEncryptedStore]] - degree 35, connects to 6 communities
+- [[.setup_method()_26]] - degree 2, connects to 1 community
+- [[.test_wrong_key_fails()_1]] - degree 2, connects to 1 community
+- [[.test_custom_key_id()]] - degree 2, connects to 1 community
+- [[.test_key_rotation_auto_increment()]] - degree 2, connects to 1 community

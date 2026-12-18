@@ -1,32 +1,25 @@
 ---
 type: community
-members: 19
+members: 12
 ---
 
 # Community 855
 
-**Members:** 19 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_actual_test_count_meets_minimum()]] - code - gateway/tests/test_docs_accuracy.py
-- [[.test_all_module_attrs_exist_after_init()]] - code - gateway/tests/test_docs_accuracy.py
-- [[.test_endpoint_reports_no_key_collisions_and_high_total()]] - code - gateway/tests/test_docs_accuracy.py
-- [[.test_every_pipeline_module_attr_is_a_lifespan_kwarg()]] - code - gateway/tests/test_docs_accuracy.py
-- [[.test_manage_modules_endpoint_uses_the_same_registry()]] - code - gateway/tests/test_docs_accuracy.py
-- [[.test_module_has_implementation()]] - code - gateway/tests/test_docs_accuracy.py
-- [[.test_readme_p1_count_matches_middleware_manager()]] - code - gateway/tests/test_docs_accuracy.py
-- [[Every SecurityPipeline.ALL_MODULE_ATTRS name must be passed as a kwarg     in li]] - rationale - gateway/tests/test_docs_accuracy.py
-- [[Execute the real endpoint against a fully-populated app_state and         verify]] - rationale - gateway/tests/test_docs_accuracy.py
-- [[TestLifespanWiresEveryPipelineModule]] - code - gateway/tests/test_docs_accuracy.py
-- [[TestManageModulesEndpointAccuracy]] - code - gateway/tests/test_docs_accuracy.py
-- [[TestReadmeModulesMatchCode]] - code - gateway/tests/test_docs_accuracy.py
-- [[TestTestCountAccuracy]] - code - gateway/tests/test_docs_accuracy.py
-- [[The endpoint's P1 section must be generated from ALL_MODULE_ATTRS,         not a]] - rationale - gateway/tests/test_docs_accuracy.py
-- [[Verify managemodules enumerates every module MiddlewareManager wires.      Mid]] - rationale - gateway/tests/test_docs_accuracy.py
-- [[Verify each module listed in README has actual implementation.]] - rationale - gateway/tests/test_docs_accuracy.py
-- [[Verify test count claims in READMEdocs are reasonable.]] - rationale - gateway/tests/test_docs_accuracy.py
-- [[We should have at least 350 tests (README says 351+).]] - rationale - gateway/tests/test_docs_accuracy.py
-- [[test_docs_accuracy.py]] - code - gateway/tests/test_docs_accuracy.py
+- [[._contains_env_access_patterns()]] - code - gateway/security/env_guard.py
+- [[._looks_like_credential()]] - code - gateway/security/env_guard.py
+- [[._record_leakage()]] - code - gateway/security/env_guard.py
+- [[.check_command_execution()]] - code - gateway/security/env_guard.py
+- [[.check_file_access()]] - code - gateway/security/env_guard.py
+- [[.scrub_command_output()]] - code - gateway/security/env_guard.py
+- [[Check if a value looks like a credential.]] - rationale - gateway/security/env_guard.py
+- [[Check if command contains patterns that could access environment.]] - rationale - gateway/security/env_guard.py
+- [[Check if command execution should be blocked to prevent environment leakage.]] - rationale - gateway/security/env_guard.py
+- [[Check if file access should be blocked to prevent environment leakage.]] - rationale - gateway/security/env_guard.py
+- [[Record a detected environment leakage.]] - rationale - gateway/security/env_guard.py
+- [[Scrub environment variables and API keys from command output.          Args]] - rationale - gateway/security/env_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,14 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 278]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 145]]
 
 ## Top bridge nodes
-- [[test_docs_accuracy.py]] - degree 11, connects to 4 communities
-- [[TestManageModulesEndpointAccuracy]] - degree 8, connects to 2 communities
-- [[TestReadmeModulesMatchCode]] - degree 5, connects to 2 communities
-- [[TestLifespanWiresEveryPipelineModule]] - degree 5, connects to 2 communities
-- [[TestTestCountAccuracy]] - degree 5, connects to 2 communities
+- [[._record_leakage()]] - degree 6, connects to 2 communities
+- [[.check_command_execution()]] - degree 5, connects to 2 communities
+- [[.scrub_command_output()]] - degree 4, connects to 1 community
+- [[.check_file_access()]] - degree 3, connects to 1 community
+- [[._contains_env_access_patterns()]] - degree 3, connects to 1 community

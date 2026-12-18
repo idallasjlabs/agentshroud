@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "Community 1242"
+community: "Community 436"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1242
+  - community/Community_436
 ---
 
 # test_audit_export.py
@@ -25,4 +25,4 @@ tags:
 - [[_assert_linear_chain()]] - `contains` [EXTRACTED]
 - [[_chain_rows()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1242
+#graphify/code #graphify/EXTRACTED #community/Community_436

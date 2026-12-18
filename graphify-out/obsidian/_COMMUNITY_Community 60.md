@@ -1,13 +1,14 @@
 ---
 type: community
-members: 58
+members: 60
 ---
 
 # Community 60
 
-**Members:** 58 nodes
+**Members:** 60 nodes
 
 ## Members
+- [[.test_client_disconnect_returns_499()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_cookie_not_secure_on_http()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_dashboard_bad_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_dashboard_bad_token_returns_403()]] - code - gateway/tests/test_security_fixes.py
@@ -63,6 +64,7 @@ members: 58
 - [[WS wsapprovals closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
 - [[WS wsapprovals rejects the master auth token -- R3-L4 removed the         mast]] - rationale - gateway/tests/test_security_fixes.py
 - [[WebSocket endpoints must validate token during handshake, not first message]] - rationale - gateway/tests/test_security_fixes.py
+- [[When body() raises ClientDisconnect the handler returns 499 without crashing.]] - rationale - gateway/tests/test_security_fixes.py
 - [[client()_13]] - code - gateway/tests/test_security_fixes.py
 - [[sync_client()_1]] - code - gateway/tests/test_security_fixes.py
 - [[test_security_fixes.py]] - code - gateway/tests/test_security_fixes.py
@@ -75,15 +77,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 141]]
-- 10 edges to [[_COMMUNITY_Community 38]]
-- 9 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 830]]
+- 20 edges to [[_COMMUNITY_Community 19]]
+- 9 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 298]]
 - 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[test_security_fixes.py]] - degree 17, connects to 5 communities
-- [[TestWebSocketHandshakeAuth]] - degree 12, connects to 4 communities
-- [[TestManagementWSTokenScoping]] - degree 9, connects to 4 communities
-- [[TestTelegramProxyClientDisconnect]] - degree 6, connects to 4 communities
-- [[TestDashboardCookieAuth]] - degree 10, connects to 3 communities
+- [[test_security_fixes.py]] - degree 17, connects to 4 communities
+- [[TestWebSocketHandshakeAuth]] - degree 12, connects to 3 communities
+- [[TestManagementWSTokenScoping]] - degree 9, connects to 3 communities
+- [[TestDashboardCookieAuth]] - degree 10, connects to 2 communities
+- [[TestDashboardWSToken]] - degree 8, connects to 2 communities

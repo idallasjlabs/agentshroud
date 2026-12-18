@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/backup-bot-memory.sh"
 type: "code"
-community: "Community 502"
+community: "Community 258"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/Community_258
 ---
 
 # backup-bot-memory.sh
@@ -17,4 +17,4 @@ tags:
 - [[backup-bot-memory.sh script]] - `contains` [EXTRACTED]
 - [[disaster-recovery-backup.sh]] - `shares_data_with` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/Community_258

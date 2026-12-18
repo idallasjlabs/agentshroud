@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_lifespan_prune.py"
 type: "rationale"
-community: "Community 373"
+community: "Community 97"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_373
+  - community/Community_97
 ---
 
 # Startup prune must remove fixture markdown files from every contributor dir.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_prune_walks_all_contributor_dirs()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_373
+#graphify/rationale #graphify/EXTRACTED #community/Community_97

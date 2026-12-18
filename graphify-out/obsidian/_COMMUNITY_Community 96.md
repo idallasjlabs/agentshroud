@@ -68,8 +68,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 2]]
 - 7 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 1335]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
 - [[test_forward_routing.py]] - degree 13, connects to 3 communities

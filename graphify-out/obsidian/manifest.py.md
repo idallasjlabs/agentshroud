@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "Community 1419"
+community: "Community 91"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1419
+  - community/Community_91
 ---
 
 # manifest.py
@@ -19,4 +19,4 @@ tags:
 - [[plan_deploy()]] - `contains` [EXTRACTED]
 - [[validate_manifest()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1419
+#graphify/code #graphify/EXTRACTED #community/Community_91

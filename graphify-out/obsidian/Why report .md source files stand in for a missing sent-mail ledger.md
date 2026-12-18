@@ -1,11 +1,11 @@
 ---
 source_file: "scripts/export-email-reports.py"
 type: "rationale"
-community: "Community 502"
+community: "Community 973"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/Community_973
 ---
 
 # Why report .md source files stand in for a missing sent-mail ledger
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[export_bot()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_502
+#graphify/rationale #graphify/EXTRACTED #community/Community_973

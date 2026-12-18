@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox_message_gate.py"
 type: "rationale"
-community: "Community 11"
+community: "Community 176"
 location: "L142"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_176
 ---
 
 # FileSandbox must NOT block plain chat messages that mention file-like words.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestFileSandboxSkippedForPlainMessages]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_11
+#graphify/rationale #graphify/EXTRACTED #community/Community_176

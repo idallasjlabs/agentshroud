@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_email_owner_bypasses_pii.py"
 type: "rationale"
-community: "Community 1335"
+community: "Community 15"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1335
+  - community/Community_15
 ---
 
 # Unknown recipient's body is PII-scrubbed before approval queue submission.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_unknown_recipient_body_still_scrubbed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1335
+#graphify/rationale #graphify/EXTRACTED #community/Community_15

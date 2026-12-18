@@ -1,11 +1,11 @@
 ---
 type: community
-members: 140
+members: 139
 ---
 
 # Community 13
 
-**Members:** 140 nodes
+**Members:** 139 nodes
 
 ## Members
 - [[.__init__()_204]] - code - gateway/tests/test_middleware_coverage.py
@@ -147,7 +147,6 @@ members: 140
 - [[mm()]] - code - gateway/tests/test_middleware_coverage.py
 - [[temp_workspace()_1]] - code - gateway/tests/test_middleware_coverage.py
 - [[test_middleware_coverage.py]] - code - gateway/tests/test_middleware_coverage.py
-- [[usm()]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -157,10 +156,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 54 edges to [[_COMMUNITY_Community 278]]
-- 26 edges to [[_COMMUNITY_Community 54]]
+- 54 edges to [[_COMMUNITY_Community 109]]
+- 26 edges to [[_COMMUNITY_Community 0]]
 - 26 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 1335]]
+- 3 edges to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
 - [[test_middleware_coverage.py]] - degree 38, connects to 4 communities

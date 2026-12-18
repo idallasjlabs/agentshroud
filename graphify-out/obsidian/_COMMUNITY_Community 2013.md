@@ -1,19 +1,15 @@
 ---
 type: community
-members: 6
+members: 2
 ---
 
 # Community 2013
 
-**Members:** 6 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[._is_valid_domain_name()]] - code - gateway/proxy/telegram_proxy.py
-- [[._looks_like_filename_reference()]] - code - gateway/proxy/telegram_proxy.py
-- [[._trigger_web_fetch_approval()]] - code - gateway/proxy/telegram_proxy.py
-- [[Best-effort check to avoid treating local file names as egress domains.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Queue an interactive egress approval when raw web_fetch JSON leaks.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Validate normalized domain labels to avoid malformed allowlist entries.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Owner's Telegram first_name with pipe chars is replaced by owner_display_name.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_owner_display_name_overrides_pipe()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 
 ## Top bridge nodes
-- [[._trigger_web_fetch_approval()]] - degree 8, connects to 2 communities
-- [[._looks_like_filename_reference()]] - degree 4, connects to 1 community
-- [[._is_valid_domain_name()]] - degree 3, connects to 1 community
+- [[test_owner_display_name_overrides_pipe()]] - degree 3, connects to 2 communities

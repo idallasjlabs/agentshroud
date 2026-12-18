@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "Community 675"
+community: "Community 66"
 location: "L1089"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_675
+  - community/Community_66
 ---
 
 # Deployments that rename the gateway container (dev runs         agentshroud-marv
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_gateway_container_name_is_env_overridable()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_675
+#graphify/rationale #graphify/EXTRACTED #community/Community_66

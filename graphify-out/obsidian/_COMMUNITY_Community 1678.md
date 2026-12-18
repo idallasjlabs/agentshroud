@@ -1,24 +1,17 @@
 ---
 type: community
-members: 11
+members: 4
 ---
 
 # Community 1678
 
-**Members:** 11 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.setup_method()_33]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv4_mapped_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv4_mapped_ipv6_private()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv4_private()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv6_link_local()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv6_ula()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_link_local()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_localhost_variants()]] - code - gateway/tests/test_security_hardening.py
-- [[TestEgressSSRF]] - code - gateway/tests/test_security_hardening.py
-- [[Tests for SSRF protection in egress filter.]] - rationale - gateway/tests/test_security_hardening.py
+- [[.test_second_message_after_window_sends_again()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_two_messages_within_window_send_only_one_mirror()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOwnerMirrorCoalescing]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mirror_to_owner_if_collaborator must coalesce within the window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,17 +21,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 706]]
-- 1 edge to [[_COMMUNITY_Community 1336]]
-- 1 edge to [[_COMMUNITY_Community 367]]
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[TestEgressSSRF]] - degree 28, connects to 10 communities
-- [[.setup_method()_33]] - degree 3, connects to 2 communities
+- [[TestOwnerMirrorCoalescing]] - degree 8, connects to 3 communities
+- [[.test_two_messages_within_window_send_only_one_mirror()]] - degree 3, connects to 2 communities
+- [[.test_second_message_after_window_sends_again()]] - degree 3, connects to 2 communities

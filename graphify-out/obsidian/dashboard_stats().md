@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "Community 1095"
+community: "Community 1"
 location: "L514"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1095
+  - community/Community_1
 ---
 
 # dashboard_stats()
@@ -18,4 +18,4 @@ tags:
 - [[_build_egress_live_snapshot()]] - `calls` [EXTRACTED]
 - [[dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1095
+#graphify/code #graphify/EXTRACTED #community/Community_1

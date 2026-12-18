@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "Community 856"
+community: "Community 9"
 location: "L150"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_856
+  - community/Community_9
 ---
 
 # web_search is NOT a high-risk tool.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_is_high_risk_false_for_web_search()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_856
+#graphify/rationale #graphify/EXTRACTED #community/Community_9

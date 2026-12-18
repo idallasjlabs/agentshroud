@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "rationale"
-community: "Community 450"
+community: "Community 278"
 location: "L115"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_450
+  - community/Community_278
 ---
 
 # Clean message flows through entire pipeline without issues.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_full_pipeline_clean_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_450
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

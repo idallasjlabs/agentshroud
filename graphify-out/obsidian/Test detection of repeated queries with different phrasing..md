@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "rationale"
-community: "Community 100"
+community: "Community 90"
 location: "L242"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_90
 ---
 
 # Test detection of repeated queries with different phrasing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_repeated_query_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_100
+#graphify/rationale #graphify/EXTRACTED #community/Community_90

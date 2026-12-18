@@ -1,11 +1,11 @@
 ---
 source_file: "scripts/backup-bot-memory.sh"
 type: "concept"
-community: "Community 502"
+community: "Community 258"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/Community_258
 ---
 
 # agentshroud-openclaw bot container
@@ -15,4 +15,4 @@ tags:
 - [[disaster-recovery-backup.sh]] - `references` [EXTRACTED]
 - [[export_openclaw()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_502
+#graphify/concept #graphify/EXTRACTED #community/Community_258

@@ -96,7 +96,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 278]]
+- 25 edges to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
 - [[TestPathIsolationManager]] - degree 24, connects to 1 community

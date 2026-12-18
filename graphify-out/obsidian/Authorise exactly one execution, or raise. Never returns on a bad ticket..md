@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "rationale"
-community: "Community 1239"
+community: "Community 148"
 location: "L218"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/Community_148
 ---
 
 # Authorise exactly one execution, or raise. Never returns on a bad ticket.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.redeem()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1239
+#graphify/rationale #graphify/EXTRACTED #community/Community_148

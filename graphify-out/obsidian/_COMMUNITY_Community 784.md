@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 784
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.test_run_binary_not_found()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_empty_stdout_is_error_not_clean()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_image_scan_type()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_nonzero_exit_code_is_error()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_parse_error()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_success()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_timeout()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_whitespace_only_stdout_is_error()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_trivy_binary_not_found()]] - code - gateway/tests/test_security_audit.py
-- [[A 0-byteempty stdout means the scan failed to produce output --         it must]] - rationale - gateway/tests/test_security_toolchain.py
-- [[Run a Trivy scan and return parsed results.      Args         target Scan targ]] - rationale - gateway/security/trivy_report.py
-- [[TestTrivyRun]] - code - gateway/tests/test_security_toolchain.py
-- [[returncode 0 = clean, 1 = vulns found (both expected); anything         else mea]] - rationale - gateway/tests/test_security_toolchain.py
-- [[run_trivy_scan()_1]] - code - gateway/security/trivy_report.py
-- [[scan_type='image' is passed correctly to the trivy binary.]] - rationale - gateway/tests/test_security_toolchain.py
+- [[Approval Queue Control]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
+- [[Approval Queue — Core Security Value]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[DEVICE_PAIRING]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Defense in Depth (Bot Instructions + Gateway + Audit Log)]] - rationale - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[Four-Layer Access Security Model (Password  Pairing  Allowlist  Approval)]] - rationale - docs/setup/DEVICE_PAIRING.md
+- [[MVP Recommendation (Option A)]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Multi-Layer .gitignore Secret Protection]] - rationale - docs/security/SECURITY_VERIFICATION.md
+- [[Multi-UserMulti-Tenant Threat Model (Reversal Driver)]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[SECURITY-IMPLEMENTATION-VERIFICATION]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[SECURITY-POLICY-FINAL]] - document - docs/security/SECURITY-POLICY-FINAL.md
+- [[SECURITY_VALUE_PROPOSITION]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[SECURITY_VERIFICATION]] - document - docs/security/SECURITY_VERIFICATION.md
+- [[Ultra-Conservative Credential Display Policy]] - rationale - docs/security/SECURITY-POLICY-FINAL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +30,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 342]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 580]]
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 277]]
+- 1 edge to [[_COMMUNITY_Community 242]]
+- 1 edge to [[_COMMUNITY_Community 421]]
+- 1 edge to [[_COMMUNITY_Community 526]]
+- 1 edge to [[_COMMUNITY_Community 631]]
+- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 480]]
+- 1 edge to [[_COMMUNITY_Community 319]]
+- 1 edge to [[_COMMUNITY_Community 527]]
+- 1 edge to [[_COMMUNITY_Community 821]]
+- 1 edge to [[_COMMUNITY_Community 331]]
 
 ## Top bridge nodes
-- [[run_trivy_scan()_1]] - degree 17, connects to 4 communities
-- [[TestTrivyRun]] - degree 10, connects to 2 communities
-- [[.test_trivy_binary_not_found()]] - degree 2, connects to 1 community
+- [[SECURITY_VALUE_PROPOSITION]] - degree 7, connects to 3 communities
+- [[SECURITY-POLICY-FINAL]] - degree 4, connects to 3 communities
+- [[SECURITY-IMPLEMENTATION-VERIFICATION]] - degree 4, connects to 1 community
+- [[SECURITY_VERIFICATION]] - degree 3, connects to 1 community
+- [[DEVICE_PAIRING]] - degree 3, connects to 1 community

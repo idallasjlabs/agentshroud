@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Community 876"
+community: "Community 109"
 location: "L576"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_876
+  - community/Community_109
 ---
 
 # callable
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.add_alert_callback()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_876
+#graphify/code #graphify/EXTRACTED #community/Community_109

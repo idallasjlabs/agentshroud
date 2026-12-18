@@ -1,24 +1,17 @@
 ---
 type: community
-members: 11
+members: 4
 ---
 
 # Community 1663
 
-**Members:** 11 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_below_alert_threshold_logs_warning()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_duplicate_hashes_detected()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_injected_untrusted_segment_lowers_score()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_pristine_context_scores_high()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_tampered_system_prompt_lowers_score()]] - code - gateway/tests/test_context_integrity.py
-- [[A well-formed context with valid HMAC should score close to 1.0.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Duplicate content hashes reduce score.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Mismatched HMAC should reduce score by at least 0.15.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Score below 0.6 should produce a warning log.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Untrusted segment injected after system segment reduces score.]] - rationale - gateway/tests/test_context_integrity.py
-- [[_make_segment()]] - code - gateway/tests/test_context_integrity.py
+- [[API Key Security]] - document - docs/security/security-architecture.md
+- [[Approval Queue Workflow]] - document - docs/security/security-architecture.md
+- [[Authentication and Authorization Framework]] - document - docs/security/security-architecture.md
+- [[Trust Level Progression]] - document - docs/security/security-architecture.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 802]]
+- 1 edge to [[_COMMUNITY_Community 171]]
 
 ## Top bridge nodes
-- [[_make_segment()]] - degree 7, connects to 1 community
-- [[.test_pristine_context_scores_high()]] - degree 3, connects to 1 community
-- [[.test_tampered_system_prompt_lowers_score()]] - degree 3, connects to 1 community
-- [[.test_injected_untrusted_segment_lowers_score()]] - degree 3, connects to 1 community
-- [[.test_below_alert_threshold_logs_warning()]] - degree 3, connects to 1 community
+- [[Authentication and Authorization Framework]] - degree 4, connects to 1 community

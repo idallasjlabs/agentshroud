@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "Community 1007"
+community: "Community 436"
 location: "L185"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1007
+  - community/Community_436
 ---
 
 # Create test export configuration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.export_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1007
+#graphify/rationale #graphify/EXTRACTED #community/Community_436

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "Community 714"
+community: "Community 24"
 location: "L38"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_714
+  - community/Community_24
 ---
 
 # ProxyAction
@@ -44,4 +44,4 @@ tags:
 - [[test_web_proxy_security.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_714
+#graphify/code #graphify/INFERRED #community/Community_24

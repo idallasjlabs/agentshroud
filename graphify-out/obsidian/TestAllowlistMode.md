@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "Community 1511"
+community: "Community 24"
 location: "L528"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1511
+  - community/Community_24
 ---
 
 # TestAllowlistMode
@@ -30,4 +30,4 @@ tags:
 - [[WebProxyConfig]] - `uses` [INFERRED]
 - [[test_web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1511
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 47
+members: 52
 ---
 
 # Community 101
 
-**Members:** 47 nodes
+**Members:** 52 nodes
 
 ## Members
 - [[.__call__()_8]] - code - gateway/tests/test_edge_jwt.py
@@ -32,10 +32,12 @@ members: 47
 - [[.test_refresh_rotation_and_reuse_revokes_family()]] - code - gateway/tests/test_edge_jwt.py
 - [[.test_revoked_jti()]] - code - gateway/tests/test_edge_jwt.py
 - [[.test_secrets_are_stored_hashed()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_signed_by_another_key()]] - code - gateway/tests/test_edge_jwt.py
 - [[.test_sub_must_match_vendor_and_client()]] - code - gateway/tests/test_edge_jwt.py
 - [[.test_tampered_payload()]] - code - gateway/tests/test_edge_jwt.py
 - [[.test_unkill_restores()]] - code - gateway/tests/test_edge_jwt.py
 - [[.test_unsigned_alg_none()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_wrong_audience()]] - code - gateway/tests/test_edge_jwt.py
 - [[.test_wrong_issuer()]] - code - gateway/tests/test_edge_jwt.py
 - [[A correctly signed token the issuer has no record of (e.g. from another]] - rationale - gateway/tests/test_edge_jwt.py
 - [[Algorithm confusion HMAC 'signed' with the published public key.]] - rationale - gateway/tests/test_edge_jwt.py
@@ -52,7 +54,10 @@ members: 47
 - [[_forge()]] - code - gateway/tests/test_edge_jwt.py
 - [[_token()]] - code - gateway/tests/test_edge_jwt.py
 - [[edge_jwt.py]] - code - gateway/inbound_edge/edge_jwt.py
+- [[generate_signing_key_pem()]] - code - gateway/inbound_edge/edge_jwt.py
+- [[secrets_dir()_1]] - code - gateway/tests/test_edge_service_routes.py
 - [[store()_2]] - code - gateway/tests/test_edge_jwt.py
+- [[svc()]] - code - gateway/tests/test_edge_jwt.py
 - [[test_edge_jwt.py]] - code - gateway/tests/test_edge_jwt.py
 - [[verify_signature_only()]] - code - gateway/inbound_edge/edge_jwt.py
 
@@ -64,14 +69,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 148]]
+- 24 edges to [[_COMMUNITY_Community 148]]
+- 6 edges to [[_COMMUNITY_Community 544]]
 - 3 edges to [[_COMMUNITY_Community 2909]]
-- 2 edges to [[_COMMUNITY_Community 544]]
-- 1 edge to [[_COMMUNITY_Community 1239]]
+- 2 edges to [[_COMMUNITY_Community 198]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[edge_jwt.py]] - degree 7, connects to 3 communities
+- [[generate_signing_key_pem()]] - degree 13, connects to 4 communities
 - [[test_edge_jwt.py]] - degree 15, connects to 2 communities
+- [[edge_jwt.py]] - degree 7, connects to 2 communities
 - [[TestRejected]] - degree 16, connects to 1 community
-- [[_token()]] - degree 12, connects to 1 community
 - [[verify_signature_only()]] - degree 9, connects to 1 community

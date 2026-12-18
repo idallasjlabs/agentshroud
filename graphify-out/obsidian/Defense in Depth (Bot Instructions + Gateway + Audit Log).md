@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md"
 type: "rationale"
-community: "Community 821"
+community: "Community 784"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_821
+  - community/Community_784
 ---
 
 # Defense in Depth (Bot Instructions + Gateway + Audit Log)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SECURITY-IMPLEMENTATION-VERIFICATION]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_821
+#graphify/rationale #graphify/EXTRACTED #community/Community_784

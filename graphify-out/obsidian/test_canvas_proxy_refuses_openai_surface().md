@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_openclaw_chat_api.py"
 type: "code"
-community: "Community 2"
+community: "Community 26"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_26
 ---
 
 # test_canvas_proxy_refuses_openai_surface()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_openclaw_chat_api.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_26

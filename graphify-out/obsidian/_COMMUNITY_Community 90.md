@@ -1,47 +1,164 @@
 ---
 type: community
-members: 70
+members: 280
 ---
 
 # Community 90
 
-**Members:** 70 nodes
+**Members:** 280 nodes
 
 ## Members
+- [[.__init__()_146]] - code - gateway/soc/services.py
+- [[._calculate_risk_score()]] - code - gateway/security/tool_chain_analyzer.py
+- [[._cleanup_old_sessions()_1]] - code - gateway/security/tool_chain_analyzer.py
 - [[._describe_service()]] - code - gateway/soc/services.py
+- [[._detect_chain_patterns()]] - code - gateway/security/tool_chain_analyzer.py
+- [[._load_custom_patterns()]] - code - gateway/security/tool_chain_analyzer.py
+- [[._matches_source_pattern()]] - code - gateway/security/tool_chain_analyzer.py
+- [[._trigger_alert()_1]] - code - gateway/security/tool_chain_analyzer.py
+- [[.analyze_tool_call()]] - code - gateway/security/tool_chain_analyzer.py
+- [[.analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.analyzer()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.analyzer()_2]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.get_service()]] - code - gateway/soc/services.py
 - [[.list_services()]] - code - gateway/soc/services.py
+- [[.test_agent_response_analysis()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_alert_callbacks()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_alert_callbacks()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_approval_system()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_approved_status()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_basic_message_tracking()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_basic_tool_call_tracking()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_blocked_session_behavior()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_chain_length_limits()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_clean_params_pass()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_config_file_to_outbound()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_confirmation_required()]] - code - gateway/tests/test_soc_models.py
+- [[.test_consistent_response_scores_high()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_construction()]] - code - gateway/tests/test_soc_models.py
 - [[.test_construction()_1]] - code - gateway/tests/test_soc_models.py
-- [[.test_construction()_2]] - code - gateway/tests/test_soc_models.py
+- [[.test_credential_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_credential_to_outbound_blocking()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_cumulative_scoring()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_custom_patterns()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_defaults()_2]] - code - gateway/tests/test_soc_models.py
+- [[.test_delete_file_mostly_irreversible()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_destructive_requires_confirmation()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_disabled_analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_disabled_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_edge_cases()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_edge_cases()_3]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_error_model()]] - code - gateway/tests/test_soc_models.py
+- [[.test_exec_to_network_pattern()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_file_reference_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_global_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_global_stats()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_infrastructure_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_initialization()_1]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_initialization()_4]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_language_mismatch_or_anomalies()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_legitimate_file_path_passes()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_multiple_params_scanned()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_normal_tool_sequences_allowed()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_off_topic_response_scores_low()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_param_path_traversal_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_param_sql_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_param_template_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_pattern_configuration()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_pending_status_default()]] - code - gateway/tests/test_soc_egress.py
 - [[.test_permission_denied_error()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_pii_fragment_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_rapid_file_enumeration()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_read_file_fully_reversible()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_read_to_http_exfiltration()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_read_to_message_exfiltration()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_red_risk_high_threat()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_repeated_query_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_reversibility_below_threshold_has_reasoning()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_risk_score_calculation()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_running_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_sanitization_returns_cleaned()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_sequential_extraction_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_blocking()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_cleanup()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_cleanup()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_session_reset()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_stats()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_shell_bleed_bypass_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_standby_service()]] - code - gateway/tests/test_soc_services.py
 - [[.test_stopped_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_system_info_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_threshold_warnings()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_time_window_expiry()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_tool_name_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_unhealthy_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_unknown_tool_defaults_low()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_unsolicited_tool_call_flagged()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_with_resource_usage()]] - code - gateway/tests/test_soc_models.py
+- [[.tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[A detected suspicious chain.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Actions to take on suspicious chains.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[AgentShroud's stance on one vulnerability class.]] - rationale - scripts/triage-cve-mitigations.py
+- [[Alert severity levels.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[AlertLevel]] - code - gateway/security/multi_turn_tracker.py
+- [[Analyze a tool call for suspicious chain patterns.          Args             se]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[Any_74]] - code - gateway/soc/services.py
+- [[Any_87]] - code - scripts/triage-cve-mitigations.py
+- [[Best-effort repo-relative path string for display (falls back to str).]] - rationale - scripts/triage-cve-mitigations.py
+- [[CLI entry point.      Args         argv Optional argv override (for tests).]] - rationale - scripts/triage-cve-mitigations.py
+- [[Calculate risk score for a detected chain.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Categories of information that contribute to disclosure scoring.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[ChainAction]] - code - gateway/security/tool_chain_analyzer.py
+- [[ChainMatch]] - code - gateway/security/tool_chain_analyzer.py
+- [[ChainPattern]] - code - gateway/security/tool_chain_analyzer.py
+- [[Check if a call matches the source pattern, including parameter analysis.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ClassProfile]] - code - scripts/triage-cve-mitigations.py
+- [[Classify an advisory into its vulnerability class from title+description.      D]] - rationale - scripts/triage-cve-mitigations.py
+- [[Compute resulting-status counts and gap themes from triage results.      Args]] - rationale - scripts/triage-cve-mitigations.py
 - [[ContributorRecord_1]] - code - gateway/soc/models.py
+- [[Coverage]] - code - scripts/triage-cve-mitigations.py
+- [[Create a MultiTurnTracker instance for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Create a ToolChainAnalyzer instance for testing.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Create a mock alert callback for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Create a mock alert callback for testing._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Definition of a suspicious tool call pattern.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Detect if current call completes a suspicious pattern.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[DisclosureCategory]] - code - gateway/security/multi_turn_tracker.py
 - [[EgressRequest_1]] - code - gateway/soc/models.py
 - [[EgressStatus]] - code - gateway/soc/models.py
+- [[Enum]] - code
+- [[Fixed taxonomy of advisory vulnerability classes.]] - rationale - scripts/triage-cve-mitigations.py
 - [[HealthStatus]] - code - gateway/soc/models.py
 - [[HealthStatus_1]] - code - gateway/soc/services.py
+- [[How reversible an action is (1.0 = fully reversible, 0.0 = irreversible).]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Load custom patterns from configuration.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ParamScanResult]] - code - gateway/security/tool_chain_analyzer.py
+- [[Parse a dotted numeric version (e.g. ``2026.4.11`` or ``2026.7.1-2``)     to]] - rationale - scripts/triage-cve-mitigations.py
+- [[Path_60]] - code - scripts/triage-cve-mitigations.py
+- [[Per-agent gap report path.      This used to be the single constant ``_GAP_REPOR]] - rationale - scripts/triage-cve-mitigations.py
 - [[Platform]] - code - gateway/soc/models.py
+- [[Produce an honest mitigation verdict for a single advisory entry.      Combines]] - rationale - scripts/triage-cve-mitigations.py
 - [[Query Docker daemon directly via Unix socket — no CLI needed.]] - rationale - gateway/soc/services.py
+- [[Re-derive a verdict for EVERY entry in agent_id's registry.      ``triage_agen]] - rationale - scripts/triage-cve-mitigations.py
+- [[Read the raw pinned ``OPENCLAW_VERSION`` string from dockerversions.env.      R]] - rationale - scripts/triage-cve-mitigations.py
+- [[Remove old sessions to prevent memory bloat._1]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Render a Python list-of-strings literal matching the file's style.]] - rationale - scripts/triage-cve-mitigations.py
+- [[Render the gap report markdown (development plan).      Args         agent_id]] - rationale - scripts/triage-cve-mitigations.py
+- [[Represents a single tool call.]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[ResourceUsage_1]] - code - gateway/soc/models.py
+- [[Result of scanning tool parameters for injection patterns.]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[Return 'running', 'stopped', or 'not_installed' for clamd (CC-01).]] - rationale - gateway/soc/services.py
 - [[Return 'running', 'stopped', or 'not_installed' for fluent-bit (CC-01).]] - rationale - gateway/soc/services.py
 - [[Return 'running', 'stopped', or 'not_installed' for openscap (CC-01).]] - rationale - gateway/soc/services.py
 - [[Return 'running', 'stopped', or 'not_installed' for wazuh-agentd (CC-01).]] - rationale - gateway/soc/services.py
 - [[Return ServiceDescriptor for each known container plus internal gateway services]] - rationale - gateway/soc/services.py
 - [[Return the gateway's own container plus each configured bot's real     container]] - rationale - gateway/soc/services.py
+- [[Return the index just past a field value that may span multiple lines.      Trac]] - rationale - scripts/triage-cve-mitigations.py
+- [[ReversibilityScore]] - code - gateway/security/tool_chain_analyzer.py
+- [[Rewrite ``status``  ``mitigation``  ``defense_layers`` in place.      For each]] - rationale - scripts/triage-cve-mitigations.py
+- [[Risk levels for tool call chains.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[RiskLevel_4]] - code - gateway/security/tool_chain_analyzer.py
 - [[RiskLevel_5]] - code - gateway/soc/models.py
 - [[SCLError]] - code - gateway/soc/models.py
 - [[STANDBY = binary installed but cannot run in this environment; should be healthy]] - rationale - gateway/tests/test_soc_services.py
@@ -49,35 +166,128 @@ members: 70
 - [[ServiceDescriptor_1]] - code - gateway/soc/services.py
 - [[ServiceStatus]] - code - gateway/soc/models.py
 - [[ServiceStatus_1]] - code - gateway/soc/services.py
+- [[SessionChainContext]] - code - gateway/security/tool_chain_analyzer.py
+- [[Test alert callback functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test alert callback functionality._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test analysis of agent responses for potential leaks.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test approval system interface.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test basic message tracking functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test basic tool call tracking functionality.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test behavior of blocked sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test cases for MultiTurnTracker class.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test cases for ToolChainAnalyzer class.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test cleanup of old sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test cleanup of old sessions._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of PII fragment patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of config file access → outbound pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of credential-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of exec → network communication pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of file reference patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of infrastructure-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of rapid file enumeration.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of read → HTTP exfiltration pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of read → message exfiltration pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of repeated queries with different phrasing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of sequential extraction patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of system information queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of tool inventory queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test edge cases and error conditions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test edge cases and error conditions._2]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test getting global statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test getting global statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test getting session statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test getting session statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test loading custom patterns from configuration.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test proper initialization of MultiTurnTracker.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test proper initialization of ToolChainAnalyzer.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test risk score calculation for detected chains.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test session reset functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test that chain length limits are respected.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that credential access → outbound tools are blocked.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that disabled analyzer allows all calls.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that disabled tracker doesn't track or score.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test that normal tool sequences pass through.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that patterns are properly configured.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that patterns don't match outside time windows.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that scores accumulate across turns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test that sessions get blocked at high scores.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test threshold-based warning system.]] - rationale - gateway/tests/test_multi_turn_tracker.py
 - [[TestConfirmationModel]] - code - gateway/tests/test_soc_egress.py
 - [[TestContributorRecord]] - code - gateway/tests/test_soc_models.py
 - [[TestEgressRequest]] - code - gateway/tests/test_soc_models.py
 - [[TestEgressRequestModel]] - code - gateway/tests/test_soc_egress.py
+- [[TestMultiTurnTracker_1]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[TestParamSanitization]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[TestResponseConsistency]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[TestReversibilityScoring]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[TestSCLError]] - code - gateway/tests/test_soc_models.py
 - [[TestServiceDescriptor]] - code - gateway/tests/test_soc_models.py
 - [[TestServiceDescriptorDefaults]] - code - gateway/tests/test_soc_services.py
-- [[TestWSEvent]] - code - gateway/tests/test_soc_models.py
+- [[TestShellBleedPatterns]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[TestToolChainAnalyzer_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[The status that will actually be written for a result.      Unapplied verdicts f]] - rationale - scripts/triage-cve-mitigations.py
+- [[The verdict for one advisory.]] - rationale - scripts/triage-cve-mitigations.py
+- [[Threat levels for detected issues.]] - rationale - gateway/security/git_guard.py
+- [[ThreatLevel_2]] - code - gateway/security/git_guard.py
+- [[Tool call chain context for a session.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ToolCall]] - code - gateway/security/tool_chain_analyzer.py
+- [[Triage every ``under_review`` entry for agent_id (per-agent isolated).      Re]] - rationale - scripts/triage-cve-mitigations.py
+- [[TriageResult]] - code - scripts/triage-cve-mitigations.py
+- [[Trigger alert callbacks for a detected chain.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[True when ``fixed_in`` version is = the running image (already patched).      A]] - rationale - scripts/triage-cve-mitigations.py
+- [[URLVerdict]] - code - gateway/proxy/url_analyzer.py
 - [[UserRole]] - code - gateway/soc/contributors.py
 - [[UserRole_1]] - code - gateway/soc/models.py
 - [[Validate ServiceDescriptor model defaults — no real container calls.]] - rationale - gateway/tests/test_soc_services.py
-- [[WSEvent]] - code - gateway/soc/models.py
+- [[Verify expanded _PARAM_INJECTION_PATTERNS catch piped-interpreter and     heredo]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[VulnClass]] - code - scripts/triage-cve-mitigations.py
+- [[Why agent_id cannot be triaged, or None if it can.]] - rationale - scripts/triage-cve-mitigations.py
 - [[_check_clamd()]] - code - gateway/soc/services.py
 - [[_check_fluent_bit()]] - code - gateway/soc/services.py
 - [[_check_openscap()]] - code - gateway/soc/services.py
 - [[_check_wazuh_agent()]] - code - gateway/soc/services.py
+- [[_consume_field]] - code - scripts/triage-cve-mitigations.py
+- [[_consume_field()]] - code - scripts/triage-cve-mitigations.py
 - [[_engine_health_to_health()]] - code - gateway/soc/services.py
 - [[_engine_status_to_service_status()]] - code - gateway/soc/services.py
 - [[_inspect_via_socket()]] - code - gateway/soc/services.py
 - [[_known_services()]] - code - gateway/soc/services.py
 - [[_new_uuid()]] - code - gateway/soc/models.py
 - [[_now_iso()]] - code - gateway/soc/models.py
+- [[_py_list_literal()]] - code - scripts/triage-cve-mitigations.py
+- [[_read_running_version_str()]] - code - scripts/triage-cve-mitigations.py
+- [[_rel()]] - code - scripts/triage-cve-mitigations.py
 - [[_role_enum()]] - code - gateway/soc/contributors.py
+- [[classify()_2]] - code - scripts/triage-cve-mitigations.py
 - [[contributors.py]] - code - gateway/soc/contributors.py
+- [[final_status()]] - code - scripts/triage-cve-mitigations.py
+- [[gap_report_path()]] - code - scripts/triage-cve-mitigations.py
+- [[is_source_fixed()]] - code - scripts/triage-cve-mitigations.py
+- [[main()_30]] - code - scripts/triage-cve-mitigations.py
+- [[mock_alert_callback()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[mock_alert_callback()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[models.py_1]] - code - gateway/soc/models.py
+- [[multi_turn_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[multi_turn_tracker.py]] - code - gateway/security/multi_turn_tracker.py
+- [[parse_version()_1]] - code - scripts/triage-cve-mitigations.py
+- [[render_gap_report()]] - code - scripts/triage-cve-mitigations.py
+- [[rewrite_registry_text()_1]] - code - scripts/triage-cve-mitigations.py
 - [[services.py]] - code - gateway/soc/services.py
+- [[str]] - code
+- [[summarize()]] - code - scripts/triage-cve-mitigations.py
+- [[test_multi_turn_tracker.py]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[test_soc_egress.py]] - code - gateway/tests/test_soc_egress.py
 - [[test_soc_models.py]] - code - gateway/tests/test_soc_models.py
 - [[test_soc_services.py]] - code - gateway/tests/test_soc_services.py
+- [[test_tool_chain_analyzer.py]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[tool_chain_analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[tool_chain_analyzer.py]] - code - gateway/security/tool_chain_analyzer.py
+- [[triage-cve-mitigations.py]] - code - scripts/triage-cve-mitigations.py
+- [[triage_agent()]] - code - scripts/triage-cve-mitigations.py
+- [[triage_agent_full()]] - code - scripts/triage-cve-mitigations.py
+- [[triage_entry()]] - code - scripts/triage-cve-mitigations.py
+- [[untriageable_reason()]] - code - scripts/triage-cve-mitigations.py
+- [[url_analyzer.py]] - code - gateway/proxy/url_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,18 +297,71 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Community 9]]
-- 22 edges to [[_COMMUNITY_Community 489]]
-- 17 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 487]]
-- 4 edges to [[_COMMUNITY_Community 29]]
+- 40 edges to [[_COMMUNITY_Community 489]]
+- 39 edges to [[_COMMUNITY_Community 109]]
+- 12 edges to [[_COMMUNITY_Community 71]]
+- 10 edges to [[_COMMUNITY_Community 35]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 29]]
+- 6 edges to [[_COMMUNITY_Community 278]]
+- 5 edges to [[_COMMUNITY_Community 149]]
+- 5 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 344]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 427]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 367]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 252]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 226]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 714]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 450]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 227]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 1335]]
+- 2 edges to [[_COMMUNITY_Community 403]]
+- 2 edges to [[_COMMUNITY_Community 881]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 1248]]
+- 2 edges to [[_COMMUNITY_Community 167]]
 - 2 edges to [[_COMMUNITY_Community 585]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 300]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 436]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 662]]
+- 1 edge to [[_COMMUNITY_Community 182]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 1090]]
+- 1 edge to [[_COMMUNITY_Community 683]]
+- 1 edge to [[_COMMUNITY_Community 2051]]
+- 1 edge to [[_COMMUNITY_Community 1092]]
 - 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 183]]
 
 ## Top bridge nodes
+- [[Enum]] - degree 105, connects to 48 communities
+- [[str]] - degree 43, connects to 21 communities
 - [[models.py_1]] - degree 27, connects to 4 communities
+- [[multi_turn_tracker.py]] - degree 8, connects to 4 communities
 - [[test_soc_models.py]] - degree 22, connects to 3 communities
-- [[ServiceDescriptor]] - degree 19, connects to 3 communities
-- [[ServiceStatus]] - degree 13, connects to 3 communities
-- [[contributors.py]] - degree 8, connects to 3 communities

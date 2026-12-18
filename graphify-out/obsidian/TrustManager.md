@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "Community 2008"
+community: "Community 36"
 location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2008
+  - community/Community_36
 ---
 
 # TrustManager
@@ -15,4 +15,4 @@ tags:
 - [[.register_trust_manager()]] - `references` [EXTRACTED]
 - [[TrustManager_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2008
+#graphify/code #graphify/EXTRACTED #community/Community_36

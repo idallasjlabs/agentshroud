@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "Community 1091"
+community: "Community 123"
 location: "L56"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1091
+  - community/Community_123
 ---
 
 # RouterConfig
@@ -17,4 +17,4 @@ tags:
 - [[ForwardRequest]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1091
+#graphify/code #graphify/INFERRED #community/Community_123

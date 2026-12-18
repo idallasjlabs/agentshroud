@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "rationale"
-community: "Community 176"
+community: "Community 1097"
 location: "L972"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_1097
 ---
 
 # _compute_weighted_subscore returns 100.0 when all domains score 5.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_compute_weighted_subscore_full_score()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_176
+#graphify/rationale #graphify/EXTRACTED #community/Community_1097

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2158"
+community: "Community 43"
 location: "L1815"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2158
+  - community/Community_43
 ---
 
 # Healthcheck SKILL.md sandbox errors should rewrite when form payload uses messag
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_healthcheck_skill_error_is_rewritten_for_form_message_field()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2158
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

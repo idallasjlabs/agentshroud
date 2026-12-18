@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Community 459
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[._export_cef()]] - code - gateway/security/audit_export.py
-- [[._export_json()]] - code - gateway/security/audit_export.py
-- [[._export_jsonld()]] - code - gateway/security/audit_export.py
-- [[.export_events()]] - code - gateway/security/audit_export.py
-- [[AuditEvent]] - code - gateway/security/audit_export.py
-- [[Export audit events in the specified format.          Args             start_ti]] - rationale - gateway/security/audit_export.py
-- [[Export events in Common Event Format (CEF).          CEF Format CEFVersionDev]] - rationale - gateway/security/audit_export.py
-- [[Export events in JSON-LD format with security ontology.]] - rationale - gateway/security/audit_export.py
-- [[Export events in standard JSON format.]] - rationale - gateway/security/audit_export.py
-- [[TextIO]] - code - gateway/security/audit_export.py
+- [[.test_confidence_is_bounded()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_low_confidence_partial_stays_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_mitigation_narrative_nonempty_when_applied()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_not_source_fixed_full_class_is_fully_mitigated_without_source_fix()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_not_source_fixed_partial_class_is_partially_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_source_fixed_full_class_is_fully_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_source_fixed_partial_class_upgrades_to_fully()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_uncovered_class_not_source_fixed_is_gap()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_uncovered_class_source_fixed_uses_source_fix()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_unknown_class_not_source_fixed_stays_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[A version guaranteed newer than the real pinned RUNNING_VERSION, for     tests t]] - rationale - gateway/tests/test_triage_cve_mitigations.py
+- [[TestTriageEntry]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[_entry()_1]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[_not_yet_fixed()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[test_triage_cve_mitigations.py]] - code - gateway/tests/test_triage_cve_mitigations.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 510]]
-- 2 edges to [[_COMMUNITY_Community 436]]
-- 2 edges to [[_COMMUNITY_Community 392]]
+- 17 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 1511]]
+- 3 edges to [[_COMMUNITY_Community 1306]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 1419]]
 
 ## Top bridge nodes
-- [[AuditEvent]] - degree 6, connects to 3 communities
-- [[TextIO]] - degree 3, connects to 2 communities
-- [[.export_events()]] - degree 6, connects to 1 community
-- [[._export_cef()]] - degree 4, connects to 1 community
-- [[._export_jsonld()]] - degree 4, connects to 1 community
+- [[test_triage_cve_mitigations.py]] - degree 12, connects to 5 communities
+- [[_entry()_1]] - degree 15, connects to 3 communities
+- [[_not_yet_fixed()]] - degree 9, connects to 2 communities
+- [[TestTriageEntry]] - degree 12, connects to 1 community
+- [[.test_not_source_fixed_full_class_is_fully_mitigated_without_source_fix()]] - degree 4, connects to 1 community

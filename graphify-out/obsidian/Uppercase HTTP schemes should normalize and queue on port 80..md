@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2272"
+community: "Community 51"
 location: "L3526"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2272
+  - community/Community_51
 ---
 
 # Uppercase HTTP schemes should normalize and queue on port 80.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_raw_web_fetch_json_uppercase_http_scheme_queues_port_80_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2272
+#graphify/rationale #graphify/EXTRACTED #community/Community_51

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2208"
+community: "Community 50"
 location: "L3104"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2208
+  - community/Community_50
 ---
 
 # Trailing markdown backtick in leaked URL should normalize for approval.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_raw_web_fetch_json_url_with_trailing_backtick_still_queues_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2208
+#graphify/rationale #graphify/EXTRACTED #community/Community_50

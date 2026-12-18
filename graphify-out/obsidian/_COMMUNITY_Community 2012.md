@@ -1,20 +1,15 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # Community 2012
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_clean_text_passes()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[.test_empty_text_returns_clean()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[.test_python_eval_detected()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[.test_shell_injection_detected()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[.test_sql_injection_detected()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[.xml_filter()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[TestCommandInjectionScan]] - code - gateway/tests/test_xml_leak_filter.py
+- [[UIDs matching test_user prefix must be silently dropped.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_test_user_prefix_blocked()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 356]]
-- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 
 ## Top bridge nodes
-- [[TestCommandInjectionScan]] - degree 9, connects to 2 communities
-- [[.xml_filter()]] - degree 2, connects to 1 community
+- [[test_test_user_prefix_blocked()]] - degree 3, connects to 2 communities

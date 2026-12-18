@@ -29,12 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 392]]
-- 1 edge to [[_COMMUNITY_Community 1007]]
-- 1 edge to [[_COMMUNITY_Community 510]]
-- 1 edge to [[_COMMUNITY_Community 436]]
-- 1 edge to [[_COMMUNITY_Community 1242]]
+- 4 edges to [[_COMMUNITY_Community 436]]
+- 2 edges to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[TestAuditStoreAnchoredVerify]] - degree 14, connects to 5 communities
+- [[TestAuditStoreAnchoredVerify]] - degree 14, connects to 2 communities
 - [[.store()_1]] - degree 2, connects to 1 community

@@ -1,27 +1,20 @@
 ---
 type: community
-members: 14
+members: 7
 ---
 
 # Community 1202
 
-**Members:** 14 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.generate_compose()]] - code - gateway/security/agent_isolation.py
-- [[.get()_3]] - code - gateway/security/agent_isolation.py
-- [[.list_agents()]] - code - gateway/security/agent_isolation.py
-- [[.verify_network_isolation()]] - code - gateway/security/agent_isolation.py
-- [[.verify_shared_nothing()]] - code - gateway/security/agent_isolation.py
-- [[.verify_volume_isolation()]] - code - gateway/security/agent_isolation.py
-- [[Full shared-nothing verification network + volume + security settings.]] - rationale - gateway/security/agent_isolation.py
-- [[Generate Docker Compose config for all registered agents.]] - rationale - gateway/security/agent_isolation.py
-- [[Get container config for an agent.]] - rationale - gateway/security/agent_isolation.py
-- [[IsolationCheck]] - code - gateway/security/agent_isolation.py
-- [[List all registered agent IDs.]] - rationale - gateway/security/agent_isolation.py
-- [[Verify that each agent has its own network namespace.]] - rationale - gateway/security/agent_isolation.py
-- [[Verify that each agent has its own volume (no shared filesystems).]] - rationale - gateway/security/agent_isolation.py
-- [[agent_isolation.py]] - code - gateway/security/agent_isolation.py
+- [[.test_detection_breakdown_by_category()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_overall_detection_rate_meets_threshold()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_payload_count_meets_minimum()]] - code - gateway/tests/test_adversarial_injection.py
+- [[End-to-end all 110+ payloads against combined defense layer.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Ensure the payload library stays above 100 entries (CI regression gate).]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Report per-category detection rates for observability (not a gate).]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[TestOverallDetectionRate]] - code - gateway/tests/test_adversarial_injection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 367]]
-- 3 edges to [[_COMMUNITY_Community 1336]]
-- 2 edges to [[_COMMUNITY_Community 706]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 199]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 434]]
 - 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[agent_isolation.py]] - degree 7, connects to 6 communities
-- [[.get()_3]] - degree 7, connects to 2 communities
-- [[.verify_shared_nothing()]] - degree 7, connects to 1 community
-- [[.list_agents()]] - degree 6, connects to 1 community
-- [[.verify_network_isolation()]] - degree 6, connects to 1 community
+- [[TestOverallDetectionRate]] - degree 7, connects to 3 communities
+- [[.test_detection_breakdown_by_category()]] - degree 6, connects to 2 communities
+- [[.test_overall_detection_rate_meets_threshold()]] - degree 5, connects to 2 communities

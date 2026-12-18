@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_triage_cve_mitigations.py"
 type: "code"
-community: "Community 62"
+community: "Community 459"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_459
 ---
 
 # test_triage_cve_mitigations.py
@@ -25,4 +25,4 @@ tags:
 - [[_not_yet_fixed()]] - `contains` [EXTRACTED]
 - [[_t()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_459

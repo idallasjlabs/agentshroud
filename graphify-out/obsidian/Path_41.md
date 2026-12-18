@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_openclaw_chat_api.py"
 type: "code"
-community: "Community 2"
+community: "Community 26"
 location: "L27"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2
+  - community/Community_26
 ---
 
 # Path
@@ -16,4 +16,4 @@ tags:
 - [[BotConfig]] - `uses` [INFERRED]
 - [[_run_patch()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/INFERRED #community/Community_26

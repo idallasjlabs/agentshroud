@@ -20,9 +20,9 @@ members: 45
 - [[5) LANGUAGE & TOOLING STANDARDS]] - document - CLAUDE.md
 - [[6) SECURITY & SAFETY REQUIREMENTS_1]] - document - CLAUDE.md
 - [[7) AGENTSHROUD-SPECIFIC CONSTRAINTS]] - document - CLAUDE.md
-- [[75 Active Security Modules — No Stubs]] - document - CLAUDE.md
 - [[8) OUTPUT FORMATTING CONTRACT]] - document - CLAUDE.md
 - [[9) GOVERNANCE & DECISION-MAKING]] - document - CLAUDE.md
+- [[94 Active Security Modules — No Stubs]] - document - CLAUDE.md
 - [[Applies to Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)]] - document - CLAUDE.md
 - [[Avoid_1]] - document - CLAUDE.md
 - [[CLAUDE_1]] - document - CLAUDE.md

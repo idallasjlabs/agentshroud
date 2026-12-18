@@ -1,11 +1,11 @@
 ---
 type: community
-members: 135
+members: 131
 ---
 
 # Community 226
 
-**Members:** 135 nodes
+**Members:** 131 nodes
 
 ## Members
 - [[.__call__()_14]] - code - gateway/tests/test_progressive_lockdown.py
@@ -16,8 +16,6 @@ members: 135
 - [[._claim_notify()]] - code - gateway/security/progressive_lockdown.py
 - [[._effective_level()]] - code - gateway/security/progressive_lockdown.py
 - [[._get_state()]] - code - gateway/security/progressive_lockdown.py
-- [[._handle_critical()]] - code - gateway/security/falco_monitor.py
-- [[._process_new_alerts()]] - code - gateway/security/falco_monitor.py
 - [[._refresh()]] - code - gateway/security/progressive_lockdown.py
 - [[._run_owner_cmd()]] - code - gateway/tests/test_progressive_lockdown.py
 - [[._run_owner_cmd()_1]] - code - gateway/tests/test_progressive_lockdown.py
@@ -32,7 +30,6 @@ members: 135
 - [[.process_inbound()_6]] - code - gateway/tests/test_progressive_lockdown.py
 - [[.record_block()]] - code - gateway/security/progressive_lockdown.py
 - [[.reset()_2]] - code - gateway/security/progressive_lockdown.py
-- [[.run()_9]] - code - gateway/security/falco_monitor.py
 - [[.stop()_10]] - code - gateway/security/falco_monitor.py
 - [[.test_accepts_string_level()]] - code - gateway/tests/test_progressive_lockdown.py
 - [[.test_alert_level_at_3_blocks()]] - code - gateway/tests/test_progressive_lockdown.py
@@ -93,11 +90,11 @@ members: 135
 - [[FalcoAlertWatcher]] - code - gateway/security/falco_monitor.py
 - [[Jump a principal directly to `level` (never lowers its current level).]] - rationale - gateway/security/progressive_lockdown.py
 - [[LockdownAction]] - code - gateway/security/progressive_lockdown.py
+- [[LockdownLevel_1]] - code - gateway/security/progressive_lockdown.py
 - [[Owner command reset lockdown state for a principal. Returns True if existed.]] - rationale - gateway/security/progressive_lockdown.py
 - [[Owner messages must never be blocked by the suspension logic.]] - rationale - gateway/tests/test_progressive_lockdown.py
 - [[Owner should receive an escalation notice on the 3rd block.]] - rationale - gateway/tests/test_progressive_lockdown.py
 - [[PassthroughPipeline]] - code - gateway/tests/test_progressive_lockdown.py
-- [[Poll Falco alert files until stopped.]] - rationale - gateway/security/falco_monitor.py
 - [[ProgressiveLockdown]] - code - gateway/security/progressive_lockdown.py
 - [[Record one blocked request for a principal and return the resulting action.]] - rationale - gateway/security/progressive_lockdown.py
 - [[Return True if the principal's session is currently suspended.]] - rationale - gateway/security/progressive_lockdown.py
@@ -133,7 +130,6 @@ members: 135
 - [[_max_level()]] - code - gateway/security/progressive_lockdown.py
 - [[_wrap()]] - code - gateway/tests/test_progressive_lockdown.py
 - [[progressive_lockdown.py]] - code - gateway/security/progressive_lockdown.py
-- [[state()]] - code - gateway/tests/test_soc_edge.py
 - [[test_critical_alert_triggers_lockdown()]] - code - gateway/tests/test_falco_watcher.py
 - [[test_deduplication_same_alert_twice()]] - code - gateway/tests/test_falco_watcher.py
 - [[test_falco_watcher.py]] - code - gateway/tests/test_falco_watcher.py
@@ -152,25 +148,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 148]]
-- 19 edges to [[_COMMUNITY_Community 81]]
-- 10 edges to [[_COMMUNITY_Community 9]]
+- 22 edges to [[_COMMUNITY_Community 67]]
+- 20 edges to [[_COMMUNITY_Community 81]]
+- 17 edges to [[_COMMUNITY_Community 148]]
+- 17 edges to [[_COMMUNITY_Community 250]]
 - 9 edges to [[_COMMUNITY_Community 489]]
-- 6 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 580]]
-- 3 edges to [[_COMMUNITY_Community 544]]
-- 2 edges to [[_COMMUNITY_Community 278]]
+- 8 edges to [[_COMMUNITY_Community 544]]
+- 5 edges to [[_COMMUNITY_Community 580]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 1335]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[ProgressiveLockdown]] - degree 110, connects to 12 communities
-- [[test_progressive_lockdown.py]] - degree 23, connects to 3 communities
+- [[ProgressiveLockdown]] - degree 110, connects to 10 communities
+- [[LockdownLevel_1]] - degree 61, connects to 5 communities
 - [[FalcoAlertWatcher]] - degree 34, connects to 2 communities
-- [[TestProgressiveLockdownUnit]] - degree 16, connects to 2 communities
-- [[FakeClock]] - degree 14, connects to 2 communities
+- [[test_progressive_lockdown.py]] - degree 23, connects to 2 communities
+- [[_make_proxy()_1]] - degree 18, connects to 1 community
