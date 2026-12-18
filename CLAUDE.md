@@ -213,8 +213,8 @@ Configuration locations:
 | **Product** | AgentShroud™ — Enterprise Governance Proxy for Autonomous AI Agents |
 | **Trademark** | AgentShroud™ — Isaiah Dallas Jefferson, Jr. — Federal registration pending |
 | **CIE** | Isaiah Jefferson |
-| **Current Version** | v1.6.0 |
-| **Language** | Python 3.9+ |
+| **Current Version** | v1.7.0 (source of truth: `version` in `gateway/pyproject.toml`) |
+| **Language** | Python 3.10+ (`requires-python` in `gateway/pyproject.toml`; images run 3.13) |
 | **Test Coverage** | CI gate: 84% (`--cov-fail-under=84` in `.github/workflows/ci.yml`; `gateway/pyproject.toml fail_under=85` is the tool default, CI's flag overrides it) — 7,000+ tests; maintain or improve. Run `pytest --collect-only gateway/tests/` for the current exact count, it grows with the codebase. |
 
 AgentShroud sits as a transparent proxy between AI agents and the systems they
@@ -223,7 +223,7 @@ intercepted, inspected, logged, and policy-enforced without disrupting the agent
 native workflow.
 
 ```
-AI Agent → AgentShroud Gateway (75 security modules) → Target System
+AI Agent → AgentShroud Gateway (94 security modules) → Target System
 ```
 
 Control surfaces: Telegram, iOS Shortcuts, Browser Extension, SSH, REST API — all over Tailscale.
@@ -392,7 +392,9 @@ When uncertain, call it out explicitly and ask before proceeding.
 ## 7) AGENTSHROUD-SPECIFIC CONSTRAINTS
 ──────────────────────────────────────────────────────────────────────────────
 
-### 75 Active Security Modules — No Stubs
+### 94 Active Security Modules — No Stubs
+
+Count: `find gateway/security -name '*.py' ! -name '__init__.py' | wc -l` (94 on 2026-12-18). Recount instead of trusting this number.
 
 | Tier | Modules |
 |------|---------|
@@ -426,7 +428,7 @@ When uncertain, call it out explicitly and ask before proceeding.
 | Path | Contents |
 |------|----------|
 | `gateway/` | Core proxy, runtime, approval queue, ingest API, SSH proxy |
-| `gateway/security/` | All 75 security modules |
+| `gateway/security/` | All security modules (94 on 2026-12-18) |
 | `gateway/soc/` | SOC collaboration features |
 | `gateway/proxy/` | Request interception and routing |
 | `gateway/runtime/` | Agent runtime management |
