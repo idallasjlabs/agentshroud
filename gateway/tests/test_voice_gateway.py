@@ -28,6 +28,7 @@ from __future__ import annotations
 import asyncio
 import json
 import struct
+from pathlib import Path
 from unittest.mock import AsyncMock, MagicMock, patch
 
 import pytest
@@ -3700,3 +3701,46 @@ def test_load_ota_tokens_sources(tmp_path, monkeypatch):
     # Nothing configured at all → empty allowlist (un-gated).
     monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
     assert srv._load_ota_tokens() == set()
+
+
+# ── Image build: torch compatibility ────────────────────────────────────────
+# misaki[en] (via kokoro) pulls spacy-curated-transformers. With spacy 3.8 /
+# thinc 10 the resolver can only pick spacy-curated-transformers 0.3.1 ->
+# curated-transformers 0.1.1, whose module body runs `@torch.jit.script`.
+# torch 2.16 removed torch.jit.script, so the kokoro preload at build time
+# died with AttributeError and the 2026-12-20 Sunday upgrade rolled back.
+# Kokoro uses lang_code "a" -> misaki G2P with en_core_web_sm (trf=False), which
+# never needs the curated-transformers stack, so it is removed after install.
+_VG_DOCKERFILE = Path(__file__).resolve().parents[2] / "voice_gateway" / "Dockerfile"
+_CURATED_PKGS = ("spacy-curated-transformers", "curated-transformers", "curated-tokenizers")
+
+
+def _dockerfile_text() -> str:
+    return _VG_DOCKERFILE.read_text(encoding="utf-8")
+
+
+def test_dockerfile_removes_curated_transformers_before_kokoro_preload():
+    text = _dockerfile_text()
+    req = text.index("-r requirements.txt")
+    preload = text.index("from kokoro import KPipeline")
+    uninstall = text.find("pip uninstall")
+    assert uninstall != -1, "voice_gateway/Dockerfile must uninstall the curated-transformers stack"
+    assert (
+        req < uninstall < preload
+    ), "uninstall must run after requirements install, before the kokoro preload"
+    uninstall_line = text[uninstall : text.index("\n\n", uninstall)]
+    for pkg in _CURATED_PKGS:
+        assert pkg in uninstall_line, f"{pkg} must be uninstalled"
+
+
+def test_dockerfile_build_fails_if_curated_transformers_still_importable():
+    # Proves the removal, not just that the uninstall command ran (CLAUDE.md 0.0).
+    text = _dockerfile_text()
+    assert "importlib.util.find_spec('curated_transformers') is None" in text
+
+
+def test_kokoro_runtime_uses_non_transformer_english_pipeline():
+    # The removal is only safe while TTS uses the small spaCy model path.
+    tts = (_VG_DOCKERFILE.parent / "tts.py").read_text(encoding="utf-8")
+    assert 'KPipeline(lang_code="a")' in tts
+    assert "trf=True" not in tts

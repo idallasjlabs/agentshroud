@@ -93,6 +93,16 @@ RUN set -e; \
         exit 1; \
     fi
 
+# misaki[en] (kokoro's G2P) declares spacy-curated-transformers. Against spacy
+# 3.8 / thinc 10 the resolver can only pick spacy-curated-transformers 0.3.1 ->
+# curated-transformers 0.1.1, which runs `@torch.jit.script` at import; torch
+# 2.16 removed torch.jit.script, so the kokoro preload below died and the
+# 2026-12-20 Sunday upgrade rolled back. tts.py uses KPipeline(lang_code="a"),
+# i.e. misaki with en_core_web_sm (trf=False), which never loads that stack.
+# Remove it so torch can stay on latest, and fail the build if it is still there.
+RUN pip uninstall -y spacy-curated-transformers curated-transformers curated-tokenizers && \
+    python -c "import importlib.util, sys; sys.exit(0 if importlib.util.find_spec('curated_transformers') is None and importlib.util.find_spec('spacy_curated_transformers') is None else 1)"
+
 # Pre-bake the Kokoro TTS model weights so runtime needs ZERO egress.
 # voice-gateway runs on agentshroud-isolated; HF_HUB_OFFLINE=1 blocks all
 # outbound at runtime.  We download here at build time while internet is available.

@@ -51,6 +51,12 @@ ignore = [
     "E402",   # module import not at top — copyright header + docstring precede imports project-wide
 ]
 
+[tool.ruff.lint.isort]
+# CI's isort (run from the repo root) sees voice_gateway/ as first-party; ruff,
+# run with this file's root, would merge it into the third-party block and the
+# pre-commit hook and CI would fight over the same import lines.
+known-first-party = ["voice_gateway"]
+
 [tool.black]
 line-length = 100
 target-version = ["py39"]
