@@ -111,7 +111,7 @@ RUN set -eux; \
 # forced current, then overlay the result onto the release-binary install
 # below instead of using the download as-is.
 FROM golang:1.27-trixie@sha256:0927a69e8e51ee2a7c8a9eebd81faf0dc9b363f3192a7e84f8c9b41635565f3c AS cosign-builder
-ARG COSIGN_VERSION=3.1.6
+ARG COSIGN_VERSION=3.1.7
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
     git clone --depth 1 --branch "v${COSIGN_VERSION}" \
