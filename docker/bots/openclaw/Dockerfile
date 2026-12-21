@@ -47,7 +47,7 @@ RUN set -eux; \
 # Re-pinned 2026-10-24 to Node v24.22.1: OpenClaw 2026.10.6 refuses to run on
 # the old pin's Node 24.21.0 ("openclaw requires Node >=24.22.1 <25, or
 # >=26.12.1"), which failed its compat check before Sunday's upgrade.
-FROM node:24-trixie-slim@sha256:dba4ec110a0d6a2f5c030319586a231e634325e344b80577e25f9cbf303aa6f7
+FROM node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6
 ENV DEBIAN_FRONTEND=noninteractive
 
 # Install system dependencies
