@@ -230,8 +230,27 @@ async def test_proxy_messages_strips_openai_local_prefix_and_routes_to_backend(m
     assert status == 200
     # nemotron-3.5-lightning-rapid routes to Rapid-MLX, NOT Ollama.
     assert captured["url"].startswith(llm_proxy_module.RAPID_MLX_API_BASE)
-    # Rapid-MLX only recognizes its weights by full local path.
+    # The gateway forwards Rapid-MLX's configured served name.
     assert captured["body"]["model"] == llm_proxy_module.RAPID_MLX_MODEL_ID
+
+
+def test_rapid_mlx_default_model_id_is_served_name_not_weights_path(monkeypatch):
+    """marvin's Rapid-MLX runs with --served-model-name nemotron-3.5-lightning-rapid
+    (since 2026-12-20, Qwen3.6-35B weights behind that name). It answers only
+    to that name: the old weights path 404s with model_not_found, which broke
+    every OpenClaw model call through the gateway. The default must be the
+    served name, so a weights swap on the host never breaks the gateway."""
+    import importlib
+
+    monkeypatch.delenv("RAPID_MLX_MODEL_ID", raising=False)
+    reloaded = importlib.reload(llm_proxy_module)
+    try:
+        assert reloaded.RAPID_MLX_MODEL_ID == "nemotron-3.5-lightning-rapid"
+        assert reloaded.LLMProxy._normalize_local_model(
+            "nemotron-3.5-lightning-rapid", reloaded.RAPID_MLX_API_BASE
+        ) == ("nemotron-3.5-lightning-rapid")
+    finally:
+        importlib.reload(llm_proxy_module)
 
 
 @pytest.mark.asyncio

@@ -331,7 +331,9 @@ _oc_image_bin="/usr/local/bin/openclaw"
 [ -x "${_oc_image_bin}" ] || _oc_image_bin="$(command -v openclaw || true)"
 if [ -n "${_oc_image_bin}" ]; then
   _cfg_doctor_status="$("${_oc_image_bin}" doctor 2>&1 || true)"
-  if printf '%s' "${_cfg_doctor_status}" | grep -qiE "requires (legacy )?(credential )?migration|requires migration|doctor --fix|config is invalid|migration refused|config unavailable"; then
+  # Here-string, not a pipe: under pipefail `printf | grep -q` reads false on
+  # large doctor output (grep exits early, printf takes SIGPIPE).
+  if grep -qiE "requires (legacy )?(credential )?migration|requires migration|doctor --fix|config is invalid|migration refused|config unavailable" <<<"${_cfg_doctor_status}"; then
     if _cfg_doctor_out="$("${_oc_image_bin}" doctor --fix 2>&1)"; then
       echo "[init] ✓ Normalized openclaw.json after config writes (openclaw doctor --fix)"
     else
