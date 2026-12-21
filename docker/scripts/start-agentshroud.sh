@@ -588,7 +588,9 @@ _oc_image_bin="/usr/local/bin/openclaw"
 [ -x "$_oc_image_bin" ] || _oc_image_bin="$(command -v openclaw || true)"
 if [ -n "$_oc_image_bin" ]; then
   _doctor_status="$("$_oc_image_bin" doctor 2>&1 || true)"
-  if printf '%s' "$_doctor_status" | grep -qiE "requires (legacy )?(credential )?migration|requires migration|doctor --fix|migration refused|config unavailable"; then
+  # Here-string, not a pipe: under pipefail `printf | grep -q` reads false on
+  # large doctor output (grep exits early, printf takes SIGPIPE).
+  if grep -qiE "requires (legacy )?(credential )?migration|requires migration|doctor --fix|migration refused|config unavailable" <<<"${_doctor_status}"; then
     echo "[startup] Pending OpenClaw migration detected — running 'openclaw doctor --fix' before gateway start..."
     if _doctor_out="$("$_oc_image_bin" doctor --fix 2>&1)"; then
       echo "[startup] ✓ openclaw doctor --fix completed"

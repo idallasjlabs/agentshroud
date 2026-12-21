@@ -401,6 +401,25 @@ done
 check "S24: Dockerfile release downloads retry transient HTTP errors" \
     "$_s24_ok" "$_s24_detail"
 
+# S25: the doctor-repair trigger must still fire when doctor prints a lot. Both
+# scripts run under `set -o pipefail`; `printf ... | grep -q` exits on the first
+# match, printf takes SIGPIPE and the `if` reads false. 2026.12.17's doctor
+# printed ~87 KB, so the post-seed repair was silently skipped and every model
+# call failed with AUTH_PROFILE_MIGRATION_REQUIRED (dev, 2026-12-21).
+_s25_ok=true; _s25_detail=""
+for _s25_f in "$REPO/docker/scripts/init-openclaw-config.sh" "$REPO/docker/scripts/start-agentshroud.sh"; do
+    _s25_cond="$(grep -E '^[[:space:]]*if .*grep -qiE "[^"]*doctor --fix' "$_s25_f" | head -1 | sed -E 's/^[[:space:]]*if //; s/; then[[:space:]]*$//')"
+    if [ -z "$_s25_cond" ] || ! bash -c '
+        set -euo pipefail
+        _doctor_status="requires legacy credential migration"$'"'"'\n'"'"'"$(head -c 300000 /dev/zero | tr "\0" x | fold -w 100)"
+        _cfg_doctor_status="$_doctor_status"
+        if eval "$1"; then exit 0; else exit 1; fi' _ "$_s25_cond"; then
+        _s25_ok=false; _s25_detail+="$(basename "$_s25_f") misses a match in large doctor output; "
+    fi
+done
+check "S25: doctor-repair trigger fires on large doctor output under pipefail" \
+    "$_s25_ok" "$_s25_detail"
+
 # ── Summary ────────────────────────────────────────────────────────────────
 echo ""
 total=$(( pass + fail ))
