@@ -160,7 +160,7 @@ RUN set -eux; \
 # M8: Base image pinned to SHA256 digest for supply chain integrity
 # SCRUM-101: digest refreshed 2026-07-14 to latest patched python:3.13-slim (clears base OS CVEs).
 # 2026-09-26 Sunday upgrade: digest refreshed again (same tag) — was 8d9d0b8b..., now 7c61056e...
-FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 AS builder
+FROM python:3.13-slim@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534 AS builder
 
 WORKDIR /build
 ENV PIP_ROOT_USER_ACTION=ignore
@@ -183,7 +183,7 @@ RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
 # === Runtime Stage ===
 # SCRUM-101: digest refreshed 2026-07-14 to latest patched python:3.13-slim (clears base OS CVEs).
 # 2026-09-26 Sunday upgrade: digest refreshed again (same tag) — was 8d9d0b8b..., now 7c61056e...
-FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+FROM python:3.13-slim@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534
 
 WORKDIR /app
 ENV PIP_ROOT_USER_ACTION=ignore
