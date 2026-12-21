@@ -80,14 +80,12 @@ FIELDFLARE_API_BASE = os.environ.get("FIELDFLARE_API_BASE") or "http://host.dock
 # crashes was partly an unbounded Metal cache OOM (50.8GB peak observed),
 # now capped via RAPID_MLX_CACHE_MB/RAPID_MLX_GPU_UTIL in the local-llms repo.
 RAPID_MLX_API_BASE = os.environ.get("RAPID_MLX_API_BASE") or "http://host.docker.internal:8002"
-# Rapid-MLX's own /v1/models reports its loaded weights by full local path, not
-# a friendly name — a short alias like "qwen3-14b-rapid" must be translated
-# before forwarding (see _normalize_local_model). Overridable since this path
-# is host-specific.
-RAPID_MLX_MODEL_ID = os.environ.get(
-    "RAPID_MLX_MODEL_ID",
-    "/Users/ijefferson.admin/.cache/lm-studio/models/mlx-community/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-4bit",
-)
+# The model name Rapid-MLX answers to; every alias routed to :8002 is rewritten
+# to it (see _normalize_local_model). Since 2026-12-20 marvin's server runs with
+# --served-model-name nemotron-3.5-lightning-rapid (Qwen3.6-35B weights behind
+# it) and 404s the old weights path with model_not_found, which broke every
+# OpenClaw call. The served name survives host weight swaps; override per host.
+RAPID_MLX_MODEL_ID = os.environ.get("RAPID_MLX_MODEL_ID", "nemotron-3.5-lightning-rapid")
 # oMLX — OpenAI-compatible local server (agentshroud_mlx/local-llms project),
 # hosts DeepSeek-R1-0528-Qwen3-8B and gemma-4-12B-it-4bit. Unlike the other
 # local backends, oMLX requires a bearer token (see OMLX_API_KEY below) —
@@ -421,7 +419,7 @@ class LLMProxy:
         # colons ('qwen3:14b'). Normalize so the dispatch matches a loaded model.
         if base_url == LMSTUDIO_API_BASE:
             return local_model.replace(":", "-")
-        # Rapid-MLX only recognizes its weights by full local path — confirmed
+        # Rapid-MLX answers only to RAPID_MLX_MODEL_ID (its served name) — confirmed
         # live 2026-08-18: requesting "qwen3-14b-rapid" 404s with "model does
         # not exist. Available: /Users/.../Qwen3-14B-MLX-4bit".
         if base_url == RAPID_MLX_API_BASE:
