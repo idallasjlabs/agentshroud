@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# refresh — re-run the read-only collectors and rebuild project-map.html.
+# Usage: docs/project-map/refresh        (from anywhere)
+set -euo pipefail
+cd "$(dirname "$0")"
+PY=""
+for p in python3 python3.13 python3.12 "$HOME/.local/share/uv/tools/graphifyy/bin/python"; do
+  if command -v "$p" >/dev/null 2>&1 && "$p" -c 'import yaml' 2>/dev/null; then PY="$p"; break; fi
+done
+[ -n "$PY" ] || { echo "refresh: no Python with PyYAML found (needed to read docker-compose.yml)" >&2; exit 1; }
+"$PY" src/collect.py
+python3 src/map.py
