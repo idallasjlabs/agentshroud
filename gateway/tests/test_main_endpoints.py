@@ -606,6 +606,68 @@ class TestHermesDashboardProxyHeaders:
         assert resp.body == body
         assert resp.status_code == 200
 
+    def test_browser_accept_encoding_is_not_forwarded_upstream(self, monkeypatch):
+        """Same Brotli bug as the Control UI proxy (marvin 2026-12-22): the
+        browser's Accept-Encoding must not reach upstream, so httpx offers only
+        codings it can decode."""
+        import asyncio
+        from unittest.mock import MagicMock
+
+        import httpx
+
+        from gateway.ingest_api import main as main_mod
+
+        seen = {}
+
+        class _Resp:
+            headers = httpx.Headers({"content-type": "text/html"})
+            content = b"<html>ok</html>"
+            status_code = 200
+
+        class _Client:
+            def __init__(self, *a, **k):
+                pass
+
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *a):
+                return False
+
+            async def request(self, **kwargs):
+                seen.update(kwargs)
+                return _Resp()
+
+        monkeypatch.setattr(httpx, "AsyncClient", _Client)
+        request = MagicMock()
+        request.url.query = ""
+        request.method = "GET"
+        request.headers = {"accept-encoding": "gzip, deflate, br", "accept": "text/html"}
+
+        async def _body():
+            return b""
+
+        request.body = _body
+        asyncio.run(main_mod.hermes_dashboard_proxy(path="index.html", request=request))
+        assert "accept-encoding" not in {k.lower() for k in seen["headers"]}
+        assert seen["headers"]["accept"] == "text/html"
+
+    def test_undecoded_upstream_encoding_keeps_its_header(self, monkeypatch):
+        packed = b"\x1b\x03\x00still-compressed"
+        resp = self._run_proxy(
+            monkeypatch,
+            [
+                ("content-type", "text/html"),
+                ("content-encoding", "x-not-decodable"),
+                ("content-length", str(len(packed))),
+            ],
+            body=packed,
+        )
+        headers = dict(resp.raw_headers)
+        assert headers[b"content-encoding"] == b"x-not-decodable"
+        assert headers[b"content-length"] == str(len(packed)).encode()
+        assert resp.body == packed
+
 
 class TestHermesDashboardWsProxy:
     """hermes_dashboard_ws_proxy: WebSocket counterpart of hermes_dashboard_proxy.
