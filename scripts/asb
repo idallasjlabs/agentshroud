@@ -137,9 +137,66 @@ _preserve_nonempty_secrets() {
 }
 # END preserve-nonempty-secrets
 
+# BEGIN lock-down-secrets
+# Make the ephemeral secrets dir owner-only: dir 700, every file in it 600.
+# This replaces a `chmod 755` dir / `chmod 644` files relaxation that let any
+# local account read every secret and undid the owner's own chmod on each
+# asb up/update/Sunday run (prod, 2026-12-23). Colima's virtiofs bind-mounts
+# 600 files fine for every container uid (checked on dev the same day).
+# Optional $HOME/.agentshroud/secrets-readers lists local accounts, one per
+# line (# comments allowed), that may also read the files, e.g. agentshroud-bot
+# on prod. The grants are re-applied to the fresh dir on every run as per-user
+# ACLs; nothing is ever granted to a group or to everyone.
+_lock_down_secrets_dir() {
+  local dir="$1" readers_file="$HOME/.agentshroud/secrets-readers" line u f
+  [ -d "$dir" ] || return 0
+  chmod 700 "$dir"
+  for f in "$dir"/*; do
+    [ -f "$f" ] && chmod 600 "$f"
+  done
+  [ -f "$readers_file" ] || return 0
+  while IFS= read -r line || [ -n "$line" ]; do
+    u="${line%%#*}"
+    u="${u//[[:space:]]/}"
+    [ -n "$u" ] || continue
+    if [[ ! "$u" =~ ^[a-z_][a-z0-9._-]{0,31}$ ]]; then
+      echo "  WARN: secrets-readers: skipped invalid reader name" >&2
+      continue
+    fi
+    if ! id -u "$u" >/dev/null 2>&1; then
+      echo "  WARN: secrets-readers: skipped unknown reader '$u'" >&2
+      continue
+    fi
+    if [ "$(uname -s)" = "Darwin" ]; then
+      chmod +a "user:$u allow list,search" "$dir" \
+        || echo "  WARN: secrets-readers: could not grant '$u' access to $dir" >&2
+      for f in "$dir"/*.txt; do
+        [ -f "$f" ] || continue
+        chmod +a "user:$u allow read" "$f" \
+          || echo "  WARN: secrets-readers: could not grant '$u' read on $(basename "$f")" >&2
+      done
+    elif command -v setfacl >/dev/null 2>&1; then
+      setfacl -m "u:$u:rx" "$dir" \
+        || echo "  WARN: secrets-readers: could not grant '$u' access to $dir" >&2
+      for f in "$dir"/*.txt; do
+        [ -f "$f" ] || continue
+        setfacl -m "u:$u:r" "$f" \
+          || echo "  WARN: secrets-readers: could not grant '$u' read on $(basename "$f")" >&2
+      done
+    else
+      echo "  WARN: setfacl not found — secrets-readers grant for '$u' not applied" >&2
+    fi
+  done < "$readers_file"
+}
+# END lock-down-secrets
+
 setup_ephemeral_secrets() {
   local tmpdir="$HOME/.agentshroud/.asb-secrets"
   local prevdir="$tmpdir.prev"
+  # Every file written below starts owner-only (umask 077), so no secret is
+  # readable by other accounts even before _lock_down_secrets_dir runs.
+  local _asb_old_umask; _asb_old_umask="$(umask)"
+  umask 077
   # Rotation still happens (fresh dir every run), but the previous dir is
   # kept as .prev until extract has finished so nothing is lost if the
   # backend cannot supply a value or the run is interrupted. A leftover
@@ -154,6 +211,7 @@ setup_ephemeral_secrets() {
     mv "$tmpdir" "$prevdir"
   fi
   mkdir -p "$tmpdir"
+  chmod 700 "$tmpdir"
 
   # ── Step 1: Create empty placeholders for ALL secrets referenced in the
   # compose override. This must happen BEFORE extract so Docker Compose always
@@ -383,11 +441,9 @@ secrets:
 YAML
   fi
 
-  # The Docker daemon inside the Colima VM runs under a different UID and cannot
-  # stat files created with chmod 600. Relax permissions on this ephemeral tmpdir
-  # so the daemon can bind-mount the files.
-  chmod 755 "$tmpdir"
-  chmod 644 "$tmpdir"/*.txt 2>/dev/null || true
+  # Owner-only, plus any per-user grants from secrets-readers (see above).
+  _lock_down_secrets_dir "$tmpdir"
+  umask "$_asb_old_umask"
   # Flush these specific files so Colima's virtiofs sees them before Docker tries
   # to bind-mount. A bare `sync` was used here previously, but macOS's sync(2) is
   # global — it flushes every mounted filesystem, not just this tmpdir — so an
