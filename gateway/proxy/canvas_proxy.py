@@ -69,6 +69,30 @@ _HOP_BY_HOP = frozenset(
 _DECODED_BODY_HEADERS = frozenset({"content-encoding", "content-length"})
 
 
+def _httpx_decodable_encodings() -> frozenset[str]:
+    """Content codings this process's httpx can decode. "br" and "zstd" appear
+    only when brotli/zstandard are installed; the gateway image has neither."""
+    try:
+        from httpx._decoders import SUPPORTED_DECODERS
+    except ImportError:  # private module moved: assume httpx's built-in codings only
+        return frozenset({"identity", "gzip", "deflate"})
+    return frozenset(SUPPORTED_DECODERS)
+
+
+DECODABLE_ENCODINGS = _httpx_decodable_encodings()
+
+
+def body_was_decoded(content_encoding: str | None) -> bool:
+    """True when httpx decoded every listed coding, so the body we hold is plain.
+
+    httpx skips codings it cannot decode and returns those bytes unchanged:
+    their Content-Encoding must then reach the client (marvin 2026-12-22, a
+    Brotli Control UI page rendered as garbage in Safari).
+    """
+    codings = [c.strip().lower() for c in (content_encoding or "").split(",") if c.strip()]
+    return bool(codings) and all(c in DECODABLE_ENCODINGS for c in codings)
+
+
 def _read_gateway_password() -> str:
     """Return gateway password from secret file or env var."""
     path = os.environ.get("GATEWAY_AUTH_TOKEN_FILE", "/run/secrets/gateway_password")
@@ -145,6 +169,8 @@ def _build_proxy_headers(incoming_headers: dict[str, str]) -> dict[str, str]:
         if (
             lower in _HOP_BY_HOP
             or lower == "authorization"
+            # httpx then offers only the codings it can decode (no "br" here).
+            or lower == "accept-encoding"
             or lower in _CLIENT_FORWARDING
             or lower.startswith("tailscale-")
         ):
@@ -263,13 +289,15 @@ async def _handle_http(scope: dict[str, Any], receive: Any, send: Any) -> None:
         await send({"type": "http.response.body", "body": error_body, "more_body": False})
         return
 
-    # Forward upstream response. httpx has already decoded any content-encoding
-    # (gzip/br/deflate), so the upstream content-encoding and compressed
-    # content-length no longer describe the body; relaying them made the ASGI
-    # server raise "Response content longer than Content-Length".
+    # Forward upstream response. When httpx decoded the content-encoding, the
+    # upstream content-encoding and compressed content-length no longer describe
+    # the body; relaying them made the ASGI server raise "Response content longer
+    # than Content-Length". A coding httpx cannot decode is relayed as-is.
     # HEAD responses carry no body, so their headers pass through unchanged.
     body = upstream.content
-    decoded = "content-encoding" in upstream.headers and scope["method"] != "HEAD"
+    decoded = body_was_decoded(upstream.headers.get("content-encoding")) and (
+        scope["method"] != "HEAD"
+    )
     response_headers = [
         [k.lower().encode("latin-1"), v.encode("latin-1")]
         for k, v in upstream.headers.items()

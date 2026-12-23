@@ -40,6 +40,7 @@ from starlette.responses import RedirectResponse
 
 from gateway import __version__
 
+from ..proxy.canvas_proxy import body_was_decoded
 from ..proxy.collaborator_greeter import CollaboratorGreeter
 from ..proxy.mcp_proxy import MCPToolCall, MCPToolResult
 from ..proxy.pipeline import SecurityPipeline
@@ -4887,7 +4888,8 @@ async def hermes_dashboard_proxy(path: str, request: Request):
     headers = {
         k: v
         for k, v in request.headers.items()
-        if k.lower() not in ("host", "connection", "transfer-encoding")
+        # accept-encoding: httpx then offers only codings it can decode (no "br").
+        if k.lower() not in ("host", "connection", "transfer-encoding", "accept-encoding")
     }
     body = await request.body()
     try:
@@ -4906,16 +4908,20 @@ async def hermes_dashboard_proxy(path: str, request: Request):
         # them into ONE comma-joined Set-Cookie, which RFC 6265 forbids —
         # python/urllib then keeps only the first cookie (found on prod
         # 2026-10-16 on the gateway-routed Conduit path). Content-Encoding /
-        # Content-Length are dropped because httpx has already decoded the
-        # body: Starlette recomputes Content-Length for the bytes we send.
+        # Content-Length are dropped only when httpx decoded the body:
+        # Starlette recomputes Content-Length for the bytes we send. A coding
+        # httpx cannot decode keeps both headers, since the bytes are unchanged.
         _hop_by_hop = {
             "transfer-encoding",
             "connection",
-            "content-encoding",
-            "content-length",
             "keep-alive",
             "proxy-connection",
         }
+        _encoding = next(
+            (v for k, v in resp.headers.multi_items() if k.lower() == "content-encoding"), None
+        )
+        if body_was_decoded(_encoding):
+            _hop_by_hop |= {"content-encoding", "content-length"}
         out = _Resp(content=resp.content, status_code=resp.status_code)
         out.raw_headers.extend(
             (k.lower().encode("latin-1"), v.encode("latin-1"))
