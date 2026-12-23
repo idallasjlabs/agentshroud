@@ -137,9 +137,45 @@ _preserve_nonempty_secrets() {
 }
 # END preserve-nonempty-secrets
 
+# The ephemeral secrets dir must be owner-only. 2026-12-22: all 32 files in it
+# were found mode 644 (readable by every local account) because the dir and its
+# placeholders were created under the default umask 022; the owner chmod'ed them
+# 600 and added a read ACL for the dev account by hand, and every later asb /
+# update / Sunday run silently undid both. Called after extract, so it also
+# covers files written by setup-secrets.sh and the compose override.
+# ASB_SECRETS_READ_ACL_USER: account granted read via a macOS ACL (default
+# agentshroud-bot, the owner's 2026-12-22 choice); set it empty to grant none.
+_lock_ephemeral_secrets() {
+  local dir="$1" f acl_user="${ASB_SECRETS_READ_ACL_USER-agentshroud-bot}"
+  [ -d "$dir" ] || return 0
+  chmod 700 "$dir"
+  for f in "$dir"/*; do
+    [ -f "$f" ] && chmod 600 "$f"
+  done
+  [ -n "$acl_user" ] || return 0
+  [ "$(uname -s)" = "Darwin" ] || return 0
+  if ! id -u "$acl_user" >/dev/null 2>&1; then
+    echo "  NOTE: no account '$acl_user' on this host — secrets stay owner-only, no read ACL added" >&2
+    return 0
+  fi
+  # Remove before add so repeated runs never stack duplicate entries.
+  chmod -a "user:$acl_user allow list,search" "$dir" 2>/dev/null || true
+  chmod +a "user:$acl_user allow list,search" "$dir"
+  for f in "$dir"/*; do
+    [ -f "$f" ] || continue
+    chmod -a "user:$acl_user allow read" "$f" 2>/dev/null || true
+    chmod +a "user:$acl_user allow read" "$f"
+  done
+}
+
 setup_ephemeral_secrets() {
   local tmpdir="$HOME/.agentshroud/.asb-secrets"
   local prevdir="$tmpdir.prev"
+  # Everything this function creates (dir, placeholders, copies, the override)
+  # is born owner-only; the caller's umask is restored at the end.
+  local _asb_old_umask
+  _asb_old_umask="$(umask)"
+  umask 077
   # Rotation still happens (fresh dir every run), but the previous dir is
   # kept as .prev until extract has finished so nothing is lost if the
   # backend cannot supply a value or the run is interrupted. A leftover
@@ -411,6 +447,8 @@ for name in os.listdir('$tmpdir'):
             os.close(fd)
 " || echo "WARN: could not fsync ephemeral secrets — continuing anyway"
 
+  _lock_ephemeral_secrets "$tmpdir"
+  umask "$_asb_old_umask"
   COMPOSE="$COMPOSE -f $override"
 }
 
