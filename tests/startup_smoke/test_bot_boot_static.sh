@@ -436,11 +436,11 @@ _s26_seed() {  # a secrets dir with the old world-readable modes
 }
 # (a) no readers file: plain owner-only modes.
 _s26_dir="$(mktemp -d)"; _s26_home="$(mktemp -d)"; _s26_seed "$_s26_dir"
-( eval "$_s26_block"; HOME="$_s26_home" _lock_down_secrets_dir "$_s26_dir" ) >/dev/null 2>&1 || true
+( eval "$_s26_block"; HOME="$_s26_home" ASB_SECRETS_READ_ACL_USER= _lock_ephemeral_secrets "$_s26_dir" ) >/dev/null 2>&1 || true
 _s26_got="$(_s26_mode "$_s26_dir")|$(_s26_mode "$_s26_dir/gateway_password.txt")|$(_s26_mode "$_s26_dir/docker-compose.secrets-override.yml")"
 _s26_ok=false
 [[ -n "$_s26_block" && "$_s26_got" == "700|600|600" ]] && _s26_ok=true
-check "S26: asb _lock_down_secrets_dir makes the secrets dir 700 and its files 600" \
+check "S26: asb _lock_ephemeral_secrets makes the secrets dir 700 and its files 600" \
     "$_s26_ok" "expected '700|600|600', got '${_s26_got}'"
 rm -rf "$_s26_dir" "$_s26_home"
 # (b) readers file: grants read to the named, existing accounts only; invalid
@@ -453,7 +453,7 @@ mkdir -p "$_s26_home/.agentshroud"
 printf '# comment line\n\n%s\nnot a valid name!\nno-such-user-s26\n' "$_s26_me" > "$_s26_home/.agentshroud/secrets-readers"
 _s26_out="$(
     eval "$_s26_block"
-    HOME="$_s26_home" _lock_down_secrets_dir "$_s26_dir" 2>&1
+    HOME="$_s26_home" ASB_SECRETS_READ_ACL_USER= _lock_ephemeral_secrets "$_s26_dir" 2>&1
 )" || true
 _s26_acl=false; _s26_acl_detail=""
 if [[ "$(uname -s)" == "Darwin" ]]; then
