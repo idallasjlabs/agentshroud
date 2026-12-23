@@ -409,6 +409,8 @@ firmware/voice-terminal/ota-release/
 local-llms/exports/
 # Sunday upgrade run artifacts (reports are records, logs/backups are not)
 reports/upgrade-run-*.log
+# sunday-upgrade-apply.sh console output (100s of KB each, raw build logs).
+reports/sunday-apply-*.out
 backups/
 # Sunday upgrade run artifacts (baseline/scan JSON, generated rollback.sh, run logs).
 # Regenerated every run by scripts/sunday-upgrade-apply.sh — records, not source.
