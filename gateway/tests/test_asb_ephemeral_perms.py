@@ -55,13 +55,19 @@ def _assert_reader_granted(tmp_path: Path, files: list[Path], user: str) -> None
             ["ls", "-le", str(tmp_path)], capture_output=True, text=True
         ).stdout
         assert listing.count(f"user:{user} allow read") == len(files)
+        assert _mode(tmp_path) == 0o700
         assert all(_mode(f) == 0o600 for f in files)
     elif shutil.which("getfacl"):
-        # Linux setfacl: the ACL mask shows in the group bits, so check the entries.
-        for f in files:
-            acl = subprocess.run(["getfacl", "-p", str(f)], capture_output=True, text=True).stdout
-            assert f"user:{user}:r--" in acl and "group::---" in acl and "other::---" in acl, acl
+        # Linux setfacl: the ACL mask shows in the group bits (dir 750, files 640),
+        # so check the entries — group and other must still get nothing.
+        for path, perm in [(tmp_path, "r-x"), *[(f, "r--") for f in files]]:
+            acl = subprocess.run(
+                ["getfacl", "-p", str(path)], capture_output=True, text=True
+            ).stdout
+            assert f"user:{user}:{perm}" in acl, acl
+            assert "group::---" in acl and "other::---" in acl, acl
     else:
+        assert _mode(tmp_path) == 0o700
         assert all(_mode(f) == 0o600 for f in files)
 
 
@@ -97,7 +103,6 @@ def test_lock_ignores_a_reader_account_that_does_not_exist(tmp_path):
 def test_lock_grants_the_reader_account_read_only(tmp_path):
     files = _seed(tmp_path)
     _run_lock(tmp_path, acl_user=_me())
-    assert _mode(tmp_path) == 0o700
     _assert_reader_granted(tmp_path, files, _me())
 
 
