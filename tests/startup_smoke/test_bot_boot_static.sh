@@ -428,33 +428,44 @@ check "S25: doctor-repair trigger fires on large doctor output under pipefail" \
 # day), so the relaxation is not needed. Behavioral: run the real function from
 # scripts/asb on a temp dir, with an optional readers file naming this user.
 _s26_block="$(sed -n '/^# BEGIN lock-down-secrets$/,/^# END lock-down-secrets$/p' "$asb_sh")"
-_s26_dir="$(mktemp -d)"; _s26_home="$(mktemp -d)"
-printf 'x' > "$_s26_dir/gateway_password.txt"; chmod 644 "$_s26_dir/gateway_password.txt"
-printf 'secrets: {}\n' > "$_s26_dir/docker-compose.secrets-override.yml"
-chmod 755 "$_s26_dir"
-_s26_me="$(id -un)"
-mkdir -p "$_s26_home/.agentshroud"
-printf '# comment line\n\n%s\nnot a valid name!\nno-such-user-s26\n' "$_s26_me" > "$_s26_home/.agentshroud/secrets-readers"
-_s26_mode() { stat -f '%Lp' "$1" 2>/dev/null || stat -c '%a' "$1"; }
-_s26_out="$(
-    eval "$_s26_block"
-    HOME="$_s26_home" _lock_down_secrets_dir "$_s26_dir" 2>&1
-)" || true
+_s26_mode() { stat -c '%a' "$1" 2>/dev/null || stat -f '%Lp' "$1"; }  # GNU first: GNU `stat -f` means filesystem status
+_s26_seed() {  # a secrets dir with the old world-readable modes
+    printf 'x' > "$1/gateway_password.txt"; chmod 644 "$1/gateway_password.txt"
+    printf 'secrets: {}\n' > "$1/docker-compose.secrets-override.yml"; chmod 644 "$1/docker-compose.secrets-override.yml"
+    chmod 755 "$1"
+}
+# (a) no readers file: plain owner-only modes.
+_s26_dir="$(mktemp -d)"; _s26_home="$(mktemp -d)"; _s26_seed "$_s26_dir"
+( eval "$_s26_block"; HOME="$_s26_home" _lock_down_secrets_dir "$_s26_dir" ) >/dev/null 2>&1 || true
 _s26_got="$(_s26_mode "$_s26_dir")|$(_s26_mode "$_s26_dir/gateway_password.txt")|$(_s26_mode "$_s26_dir/docker-compose.secrets-override.yml")"
 _s26_ok=false
 [[ -n "$_s26_block" && "$_s26_got" == "700|600|600" ]] && _s26_ok=true
 check "S26: asb _lock_down_secrets_dir makes the secrets dir 700 and its files 600" \
     "$_s26_ok" "expected '700|600|600', got '${_s26_got}'"
-# The readers file grants read to the named, existing accounts only; invalid
-# names and unknown users are reported and skipped, never applied.
+rm -rf "$_s26_dir" "$_s26_home"
+# (b) readers file: grants read to the named, existing accounts only; invalid
+# names and unknown users are reported and skipped, never applied. Group and
+# everyone still get nothing. On Linux the ACL mask shows in the group bits, so
+# check the group::/other:: entries rather than the mode.
+_s26_dir="$(mktemp -d)"; _s26_home="$(mktemp -d)"; _s26_seed "$_s26_dir"
+_s26_me="$(id -un)"
+mkdir -p "$_s26_home/.agentshroud"
+printf '# comment line\n\n%s\nnot a valid name!\nno-such-user-s26\n' "$_s26_me" > "$_s26_home/.agentshroud/secrets-readers"
+_s26_out="$(
+    eval "$_s26_block"
+    HOME="$_s26_home" _lock_down_secrets_dir "$_s26_dir" 2>&1
+)" || true
 _s26_acl=false; _s26_acl_detail=""
 if [[ "$(uname -s)" == "Darwin" ]]; then
     ls -le "$_s26_dir/gateway_password.txt" | grep -q "user:${_s26_me} allow read" \
-        && ls -led "$_s26_dir" | grep -q "user:${_s26_me} allow list,search" && _s26_acl=true
-    _s26_acl_detail="no 'user:${_s26_me}' ACL on the file/dir"
+        && ls -led "$_s26_dir" | grep -q "user:${_s26_me} allow list,search" \
+        && [[ "$(_s26_mode "$_s26_dir")|$(_s26_mode "$_s26_dir/gateway_password.txt")" == "700|600" ]] && _s26_acl=true
+    _s26_acl_detail="no 'user:${_s26_me}' ACL on the file/dir, or modes not 700/600"
 elif command -v getfacl >/dev/null 2>&1; then
-    getfacl -p "$_s26_dir/gateway_password.txt" 2>/dev/null | grep -q "^user:${_s26_me}:r--" && _s26_acl=true
-    _s26_acl_detail="no 'user:${_s26_me}:r--' ACL on the file"
+    _s26_facl="$(getfacl -p "$_s26_dir/gateway_password.txt" 2>/dev/null)"
+    grep -q "^user:${_s26_me}:r--" <<<"$_s26_facl" && grep -q '^group::---' <<<"$_s26_facl" \
+        && grep -q '^other::---' <<<"$_s26_facl" && _s26_acl=true
+    _s26_acl_detail="expected user:${_s26_me}:r--, group::---, other::--- in: ${_s26_facl//$'\n'/ }"
 else
     grep -q 'WARN: setfacl not found' <<<"$_s26_out" && _s26_acl=true
     _s26_acl_detail="expected a 'setfacl not found' warning without getfacl/setfacl"
