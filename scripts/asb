@@ -153,9 +153,12 @@ _lock_ephemeral_secrets() {
     [ -f "$f" ] && chmod 600 "$f"
   done
   [ -n "$acl_user" ] || return 0
-  [ "$(uname -s)" = "Darwin" ] || return 0
   if ! id -u "$acl_user" >/dev/null 2>&1; then
     echo "  NOTE: no account '$acl_user' on this host — secrets stay owner-only, no read ACL added" >&2
+    return 0
+  fi
+  if [ "$(uname -s)" != "Darwin" ]; then
+    echo "  NOTE: read ACL for '$acl_user' needs macOS — secrets stay owner-only here" >&2
     return 0
   fi
   # Remove before add so repeated runs never stack duplicate entries.
