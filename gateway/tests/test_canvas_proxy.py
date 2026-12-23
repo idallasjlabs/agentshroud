@@ -162,3 +162,88 @@ def test_head_response_headers_pass_through(monkeypatch):
     assert headers["content-length"] == "1234"
     assert headers["content-encoding"] == "gzip"
     assert body["body"] == b""
+
+
+def _run_http_capture(monkeypatch, upstream_response, client_headers):
+    """Like _run_http, but sends client headers and records the upstream request."""
+    import asyncio
+
+    import httpx
+
+    seen = {}
+
+    def _handler(request):
+        seen["request"] = request
+        return upstream_response
+
+    real_client = httpx.AsyncClient
+    transport = httpx.MockTransport(_handler)
+    monkeypatch.setattr(
+        canvas_proxy.httpx,
+        "AsyncClient",
+        lambda **kw: real_client(transport=transport, **kw),
+    )
+    monkeypatch.setattr(canvas_proxy, "_SKIP_BASIC_AUTH", True)
+    sent = []
+
+    async def receive():
+        return {"type": "http.request", "body": b"", "more_body": False}
+
+    async def send(event):
+        sent.append(event)
+
+    scope = {
+        "type": "http",
+        "method": "GET",
+        "path": "/chat",
+        "query_string": b"session=main",
+        "headers": [(k.encode(), v.encode()) for k, v in client_headers],
+    }
+    asyncio.run(canvas_proxy._handle_http(scope, receive, send))
+    return seen["request"], sent[0], sent[1]
+
+
+def test_browser_accept_encoding_is_not_forwarded_upstream(monkeypatch):
+    """Safari sends Accept-Encoding: br. The gateway's httpx has no brotli
+    decoder, so forwarding it made OpenClaw answer in Brotli, which httpx
+    passed through still compressed (marvin, 2026-12-22: Control UI rendered
+    as garbage). Upstream may only be offered codings httpx can decode."""
+    import httpx
+
+    request, start, body = _run_http_capture(
+        monkeypatch,
+        httpx.Response(200, content=b"<html>ok</html>", headers={"content-type": "text/html"}),
+        [("accept-encoding", "gzip, deflate, br"), ("accept", "text/html")],
+    )
+    offered = {
+        c.strip() for c in request.headers.get("accept-encoding", "").split(",") if c.strip()
+    }
+    assert offered, "httpx should still offer the codings it can decode"
+    assert offered <= canvas_proxy.DECODABLE_ENCODINGS
+    assert body["body"] == b"<html>ok</html>"
+
+
+def test_undecoded_upstream_encoding_is_relayed_with_its_header(monkeypatch):
+    """If upstream still returns a coding httpx cannot decode, the bytes are
+    still encoded: Content-Encoding and the real Content-Length must reach the
+    browser, or it renders compressed bytes as text."""
+    import httpx
+
+    packed = b"\x1b\x03\x00\xf8compressed-bytes"
+    _, start, body = _run_http_capture(
+        monkeypatch,
+        httpx.Response(
+            200,
+            content=packed,
+            headers={
+                "content-encoding": "x-not-decodable",
+                "content-length": str(len(packed)),
+                "content-type": "text/html",
+            },
+        ),
+        [("accept", "text/html")],
+    )
+    headers = {k.decode(): v.decode() for k, v in start["headers"]}
+    assert body["body"] == packed
+    assert headers["content-encoding"] == "x-not-decodable"
+    assert headers["content-length"] == str(len(packed))
