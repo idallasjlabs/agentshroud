@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
+source_file: "gateway/tests/test_op_proxy.py"
 type: "code"
-community: "TestMCPProxyEndpoint"
-location: "L76"
+community: "app"
+location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMCPProxyEndpoint
+  - community/app
 ---
 
 # .test_requires_auth()
 
 ## Connections
-- [[POST mcpproxy without auth should return 401.]] - `rationale_for` [EXTRACTED]
-- [[TestMCPProxyEndpoint_1]] - `method` [EXTRACTED]
-- [[asyncio_73]] - `references` [EXTRACTED]
+- [[Endpoint returns 401 without auth override._2]] - `rationale_for` [EXTRACTED]
+- [[TestOpProxyEndpoint]] - `method` [EXTRACTED]
+- [[auth_dep()_3]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMCPProxyEndpoint
+#graphify/code #graphify/EXTRACTED #community/app

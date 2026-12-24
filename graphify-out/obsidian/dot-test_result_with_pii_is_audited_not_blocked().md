@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[A result containing PII is audited and redacted — never blocked (results are…]] - `rationale_for` [EXTRACTED]
 - [[TestMCPResultEndpoint]] - `method` [EXTRACTED]
-- [[asyncio_8]] - `references` [EXTRACTED]
+- [[asyncio_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

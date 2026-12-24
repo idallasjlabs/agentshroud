@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_runtime_profile_memory_error_text_is_rewritten_generic"
+community: "_make_sanitizer"
 location: "L911"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_runtime_profile_memory_error_text_is_rewritten_generic
+  - community/_make_sanitizer
 ---
 
 # .test_runtime_profile_memory_error_text_is_rewritten_generic()
@@ -15,6 +15,6 @@ tags:
 - [[Previously emitted runtime-profile memory text should be normalized to generic…]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_46]] - `references` [EXTRACTED]
+- [[asyncio_70]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_runtime_profile_memory_error_text_is_rewritten_generic
+#graphify/code #graphify/EXTRACTED #community/_make_sanitizer

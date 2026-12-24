@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestClassify]] - `method` [EXTRACTED]
 - [[_t()]] - `calls` [EXTRACTED]
-- [[parametrize_12]] - `references` [EXTRACTED]
+- [[parametrize_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_t

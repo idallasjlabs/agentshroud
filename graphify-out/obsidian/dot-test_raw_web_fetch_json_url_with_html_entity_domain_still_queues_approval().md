@@ -15,7 +15,7 @@ tags:
 - [[HTML-entity encoded domains in leaked JSON should normalize before approval.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_46]] - `references` [EXTRACTED]
-- [[check_async()_9]] - `contains` [EXTRACTED]
+- [[asyncio_70]] - `references` [EXTRACTED]
+- [[check_async()_26]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval

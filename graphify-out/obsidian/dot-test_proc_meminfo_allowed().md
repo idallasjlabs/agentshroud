@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "FileSandbox"
+community: "TestFileSandbox"
 location: "L532"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/TestFileSandbox
 ---
 
 # .test_proc_meminfo_allowed()
@@ -15,4 +15,4 @@ tags:
 - [[Allowed read path should pass.]] - `rationale_for` [EXTRACTED]
 - [[TestFileSandbox]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/TestFileSandbox

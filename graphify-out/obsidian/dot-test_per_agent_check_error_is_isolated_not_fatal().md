@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[A raised per-agent check error is ISOLATED — the ingest still completes. Per-…]] - `rationale_for` [EXTRACTED]
 - [[TestGhsaIngestScheduler]] - `method` [EXTRACTED]
-- [[_boom()_8]] - `indirect_call` [INFERRED]
+- [[_boom()_10]] - `indirect_call` [INFERRED]
 - [[_sleep()_1]] - `contains` [EXTRACTED]
 - [[_sleep()_2]] - `indirect_call` [INFERRED]
-- [[asyncio_60]] - `references` [EXTRACTED]
+- [[asyncio_66]] - `references` [EXTRACTED]
 - [[now()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_sleep

@@ -12,11 +12,11 @@ tags:
 # .test_project_scoped_collaborator_still_blocked_by_middleware()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[TestFullAccessMiddlewareBypass]] - `method` [EXTRACTED]
 - [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
+- [[asyncio_4]] - `references` [EXTRACTED]
 - [[fake_notify_blocked()_2]] - `contains` [EXTRACTED]
 - [[fake_notify_blocked()]] - `indirect_call` [INFERRED]
 - [[process_request()_2]] - `contains` [EXTRACTED]

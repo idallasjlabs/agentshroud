@@ -12,11 +12,11 @@ tags:
 # .test_pipeline_not_called_without_text()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[Updates without text (e.g. photos) should skip the pipeline.]] - `rationale_for` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
-- [[process_inbound()]] - `contains` [EXTRACTED]
+- [[asyncio_4]] - `references` [EXTRACTED]
+- [[process_inbound()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockingPipeline

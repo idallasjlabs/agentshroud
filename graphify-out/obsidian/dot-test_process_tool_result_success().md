@@ -17,6 +17,6 @@ tags:
 - [[RedactionResult]] - `calls` [EXTRACTED]
 - [[Test successful tool result processing]] - `rationale_for` [EXTRACTED]
 - [[TestMiddlewareIntegration]] - `method` [EXTRACTED]
-- [[asyncio_1]] - `references` [EXTRACTED]
+- [[asyncio_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PIIConfig

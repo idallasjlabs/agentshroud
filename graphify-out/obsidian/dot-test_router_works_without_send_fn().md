@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "code"
-community: "GroupApprovalRouter"
+community: "ApprovalRequest"
 location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupApprovalRouter
+  - community/ApprovalRequest
 ---
 
 # .test_router_works_without_send_fn()
@@ -16,6 +16,6 @@ tags:
 - [[GroupApprovalRouter]] - `calls` [EXTRACTED]
 - [[Router with no send_message_fn uses the default stub (no network calls).]] - `rationale_for` [EXTRACTED]
 - [[TestGroupApprovalRouterDefaultSend]] - `method` [EXTRACTED]
-- [[asyncio_34]] - `references` [EXTRACTED]
+- [[asyncio_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -12,7 +12,7 @@ tags:
 # .test_proxy_uses_injected_instance()
 
 ## Connections
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[ProgressiveLockdown]] - `calls` [EXTRACTED]
 - [[TestTelegramProxyInjection]] - `method` [EXTRACTED]
 

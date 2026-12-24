@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "test_config_validation.py"
-location: "L132"
+community: "TestParanoidConfig"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_config_validationpy
+  - community/TestParanoidConfig
 ---
 
 # .test_pii_enabled()
 
 ## Connections
-- [[TestRecommendedConfig]] - `method` [EXTRACTED]
+- [[TestParanoidConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_config_validationpy
+#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig

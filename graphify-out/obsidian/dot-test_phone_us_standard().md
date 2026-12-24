@@ -12,8 +12,8 @@ tags:
 # .test_phone_us_standard()
 
 ## Connections
-- [[TestPIIDetection]] - `method` [EXTRACTED]
+- [[TestPIIDetection_2]] - `method` [EXTRACTED]
 - [[US phone (555) 867-5309.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_24]] - `references` [EXTRACTED]
+- [[asyncio_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPIIDetection

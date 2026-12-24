@@ -12,7 +12,7 @@ tags:
 # .test_scan_response_no_block_when_block_disabled()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
+- [[CanaryConfig_1]] - `calls` [EXTRACTED]
 - [[CanaryTripwire]] - `calls` [EXTRACTED]
 - [[TestCanaryTripwire]] - `method` [EXTRACTED]
 

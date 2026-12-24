@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_intel_endpoint.py"
+source_file: "gateway/tests/test_channel_ownership.py"
 type: "code"
-community: "test_intel_endpoint.py"
-location: "L173"
+community: "TestEmailSend"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_intel_endpointpy
+  - community/TestEmailSend
 ---
 
 # .test_requires_auth()
 
 ## Connections
-- [[TestSubmitAuth]] - `method` [EXTRACTED]
-- [[_draft()]] - `calls` [EXTRACTED]
+- [[Endpoint returns 401 without auth override.]] - `rationale_for` [EXTRACTED]
+- [[TestEmailSend]] - `method` [EXTRACTED]
+- [[app()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy
+#graphify/code #graphify/EXTRACTED #community/TestEmailSend

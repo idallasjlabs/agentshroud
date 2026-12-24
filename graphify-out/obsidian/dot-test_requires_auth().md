@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_channel_ownership.py"
+source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "app"
-location: "L79"
+community: "_inject_fetcher"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/_inject_fetcher
 ---
 
 # .test_requires_auth()
 
 ## Connections
-- [[Endpoint returns 401 without auth override.]] - `rationale_for` [EXTRACTED]
-- [[TestTelegramWebhook]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[TestSubmitAuth]] - `method` [EXTRACTED]
+- [[_draft()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/_inject_fetcher

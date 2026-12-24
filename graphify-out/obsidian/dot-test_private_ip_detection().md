@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "deep_security_test"
+community: ".__init__"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/__init__
 ---
 
 # .test_private_ip_detection()
@@ -15,4 +15,4 @@ tags:
 - [[Known private ranges should be detected.]] - `rationale_for` [EXTRACTED]
 - [[TestDNSRebinding]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/__init__

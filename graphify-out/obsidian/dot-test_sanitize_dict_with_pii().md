@@ -17,6 +17,6 @@ tags:
 - [[RedactionResult]] - `calls` [EXTRACTED]
 - [[Test sanitizing dictionary content with PII]] - `rationale_for` [EXTRACTED]
 - [[TestToolResultSanitizer]] - `method` [EXTRACTED]
-- [[asyncio_1]] - `references` [EXTRACTED]
+- [[asyncio_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PIIConfig

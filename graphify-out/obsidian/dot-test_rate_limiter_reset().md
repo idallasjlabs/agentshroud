@@ -12,7 +12,7 @@ tags:
 # .test_rate_limiter_reset()
 
 ## Connections
-- [[RateLimiter_1]] - `calls` [EXTRACTED]
-- [[TestRateLimiting_3]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[TestRateLimiting]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WebProxy

@@ -15,7 +15,7 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[Trailing quote punctuation in leaked URL should still normalize and queue…]] - `rationale_for` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_46]] - `references` [EXTRACTED]
-- [[check_async()_5]] - `contains` [EXTRACTED]
+- [[asyncio_70]] - `references` [EXTRACTED]
+- [[check_async()_16]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_url_with_trailing_quote_still_queues_approval

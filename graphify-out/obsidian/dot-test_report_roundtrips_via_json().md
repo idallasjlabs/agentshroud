@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_intel_pipeline.py"
 type: "code"
-community: "CompetitiveIntelReport"
+community: "TestCompetitiveIntelReportSchema"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CompetitiveIntelReport
+  - community/TestCompetitiveIntelReportSchema
 ---
 
 # .test_report_roundtrips_via_json()
@@ -15,4 +15,4 @@ tags:
 - [[CompetitorEntry]] - `calls` [EXTRACTED]
 - [[TestCompetitiveIntelReportSchema]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport
+#graphify/code #graphify/EXTRACTED #community/TestCompetitiveIntelReportSchema

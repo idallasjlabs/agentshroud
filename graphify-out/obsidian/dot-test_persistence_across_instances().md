@@ -12,7 +12,7 @@ tags:
 # .test_persistence_across_instances()
 
 ## Connections
-- [[TestPersistence]] - `method` [EXTRACTED]
+- [[TestPersistence_2]] - `method` [EXTRACTED]
 - [[TrustManager]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrustManager

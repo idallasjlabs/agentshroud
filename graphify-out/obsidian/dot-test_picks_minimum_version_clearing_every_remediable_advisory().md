@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestPlanRemediation]] - `method` [EXTRACTED]
-- [[_entry()]] - `calls` [EXTRACTED]
+- [[_entry()_1]] - `calls` [EXTRACTED]
 - [[plan_remediation()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/plan_remediation

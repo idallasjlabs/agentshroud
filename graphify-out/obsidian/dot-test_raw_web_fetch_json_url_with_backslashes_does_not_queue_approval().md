@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_raw_web_fetch_json_url_with_backslashes_does_not_queue_approval"
+community: "asyncio"
 location: "L3169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_raw_web_fetch_json_url_with_backslashes_does_not_queue_approval
+  - community/asyncio
 ---
 
 # .test_raw_web_fetch_json_url_with_backslashes_does_not_queue_approval()
@@ -15,7 +15,7 @@ tags:
 - [[Backslash-containing URLs should be rejected to avoid parser confusion.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_46]] - `references` [EXTRACTED]
-- [[check_async()_19]] - `contains` [EXTRACTED]
+- [[asyncio_70]] - `references` [EXTRACTED]
+- [[check_async()_36]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_url_with_backslashes_does_not_queue_approval
+#graphify/code #graphify/EXTRACTED #community/asyncio

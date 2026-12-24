@@ -12,7 +12,7 @@ tags:
 # .test_proxy_falls_back_to_private_instance_when_standalone()
 
 ## Connections
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestTelegramProxyInjection]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

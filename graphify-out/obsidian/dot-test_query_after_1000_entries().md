@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PromptGuard"
+community: "TestSecurityPipelineChainLatency"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/TestSecurityPipelineChainLatency
 ---
 
 # .test_query_after_1000_entries()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Query performance after 1000 entries.]] - `rationale_for` [EXTRACTED]
 - [[TestAuditChainPerformance]] - `method` [EXTRACTED]
-- [[asyncio_58]] - `references` [EXTRACTED]
+- [[asyncio_68]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/TestSecurityPipelineChainLatency
