@@ -1,0 +1,49 @@
+# Sunday Upgrade 2026-11-01 — PROD run (`ijefferson.admin`, started 06:00 ET)
+
+## 1. Summary
+**BLOCKED (awaiting dev handoff)** — nothing applied to prod; prod healthy on its baseline.
+Root-cause review done in the same session; structural fix is **PR #557** (open, not merged — needs CI green + owner admin override).
+
+## 2. Environment mapping
+- `whoami` = `ijefferson.admin` → PROD. Dev = `agentshroud-bot` (separate Colima VM, schedule is **cron**, Sundays 03:00 + retries 05/08/11/14 — `scripts/launchd/install.sh:115-116`).
+- Shared handoff dir: newest file `dev-result-2026-10-26.json` (PASS). No `dev-result-2026-11-01.json`, no `dev-merge-commit-2026-11-01.txt`.
+
+## 3. Upgrade table
+| Component | Env | Before | After | Status | Notes |
+|---|---|---|---|---|---|
+| OpenClaw | prod | 2026.10.6 | 2026.10.6 | BLOCKED (awaiting dev) | npm latest 2026.10.9 (`discover_upstream_versions.py`, 2026-11-01 06:0x). 2026.10.7+ moves `agents.list`→`agents.entries`; `docker/config/openclaw/apply-patches.js` still writes `agents.list` (versions.env comment, held back 10-25) — **code change still owed** |
+| Hermes | prod | 0.22.5 | 0.22.5 | ALREADY CURRENT | discovery: dockerhub latest v0.22.5, 2026-11-01 |
+| Everything else (Wazuh, Falco, ClamAV, Trivy, Fluent Bit, socket-proxy, searxng, LibreChat+datastores, voice gateway, Conduit plugin, GH Actions, base images, lockfiles, SDKs) | prod | unchanged | unchanged | NOT INVENTORIED | Inventory/scan phases were not run. Not evidence of currency. |
+
+### 3a. Per-component change report
+None — no version changed.
+
+### 3b. Not updated this run — plan for the week
+#### Whole upgrade — stays on baseline
+- Why: no dev PASS handoff; **why dev wrote nothing is UNVERIFIED** — dev's cron log (`~bot/Library/Logs/sunday-upgrade.log`) and `reports/upgrade-run-2026-11-01.log` are outside prod's readable dirs. Observed from prod: no dev `sunday-upgrade.sh`/claude process, no `agentshroud-upgrade-2026-11-01` tmux session, no apply lock; the bot account has an ssh-spawned tmux running `claude --resume agentshroud-dev` since Oct 28 03:55 and **no GUI login** (only `ijefferson.admin` has loginwindow/Finder). Dev checkout state (branch / dirty / behind) is unknown.
+- Candidate causes, ranked by what the code makes likely (NOT confirmed): (a) launcher exit 4 — dev checkout not on `main` because an interactive dev session shares it; (b) launcher fast-forwarded itself mid-run (#553 merged 10-28) and bash executed a splice of old/new text; (c) cron did not fire / lacks access; (d) `.done` marker from an earlier ABORTED session suppressed retries.
+- Plan: as `agentshroud-bot`, read `~/Library/Logs/sunday-upgrade.log` (+`.err`), `crontab -l`, `git -C ~/Development/agentshroud status -sb`; then merge PR #557 and run `scripts/launchd/install.sh` on both accounts. After #557 every launcher exit writes `launcher-<account>-<date>.json` to the shared dir, so the next miss is readable from prod.
+- Owner: owner action (merge #557, dev-account log read) · Target: Mon 2026-11-02; on-demand dev run: `bash scripts/sunday-upgrade.sh --force --reason "2026-11-01 missed"` as `agentshroud-bot`
+- Tracking: PR #557
+
+## 4. Security findings
+Not collected (scan phase not run). Nothing claimed FIXED or ACCEPTED. Accepted-risk register entry CVE-2026-6653 expired 2026-10-27 per the 10-18 report — **needs review**.
+
+## 5. Verification evidence
+- `docker ps` 06:0x ET: gateway, hermes-v2, openclaw, voice-gateway, wazuh-agent, wazuh-manager, docker-socket-proxy all `Up 4 days (healthy)`. Health only; no end-to-end request.
+- `docker/versions.env`: OPENCLAW 2026.10.6, HERMES 0.22.5 (unchanged).
+- PR #557 tests: `scripts/smoke.d/test-sunday-upgrade-scan.sh` → `Tests: 100  Passed: 100  Failed: 0` (T21–T26 new).
+
+## 6. Breaking changes / needs human
+- Merge PR #557 (changes prod's scheduler; owner admin override per your rules, after CI green).
+- Dev account: read the cron log, check checkout branch, run `scripts/launchd/install.sh` after merge.
+- Migrate `docker/config/openclaw/apply-patches.js` to `agents.entries` so OpenClaw 2026.10.9 can ship.
+- Likely follow-up (from code reading, not reproduced): prod no-op gate may return exit 25 after merge because prod's before/after pins are equal.
+- Prod housekeeping done this run: moved untracked `reports/upgrade-2026-10-25.md` and `.upgrade-2026-10-25.done` aside (`*-prod-aborted`) because they collide with PR #555 and would abort the next launcher fast-forward.
+- Jira: no run ticket (dev creates it; none exists). Atlassian MCP not exercised.
+
+## 7. Rollback instructions
+Prod stack unchanged — nothing to roll back. PR #557 backout: revert the merge commit, then re-run `scripts/launchd/install.sh` as `ijefferson.admin`.
+
+## 8. Time spent
+~1h20m including the root-cause review; the 90-minute budget was not hit; no stack change was started.

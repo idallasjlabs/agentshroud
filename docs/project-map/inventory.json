@@ -1,7 +1,7 @@
 {
- "snapshot": "2026-12-18, commit ea94d602e8",
- "commit": "ea94d602e8",
- "commit_date": "2026-12-18",
+ "snapshot": "2026-12-23, commit 5c4808d710",
+ "commit": "5c4808d710",
+ "commit_date": "2026-12-23",
  "repo": "agentshroud",
  "purpose": "AgentShroud is a security proxy that sits between autonomous AI agents (OpenClaw, Hermes, and hosted assistants such as Claude) and everything they touch. Every message, AI request, web call, command and tool call is checked, logged and allowed, held for the owner’s approval, or blocked, without changing how the agents work.",
  "components": [
@@ -307,7 +307,7 @@
    "sources": [
     "docker-compose.secure.yml",
     "docker-compose.sidecar.yml",
-    "CLAUDE.md:460"
+    "CLAUDE.md:462"
    ],
    "tag": ""
   },
@@ -633,13 +633,13 @@
    "id": "colima",
    "name": "Colima VM",
    "type": "vm",
-   "version": "8 CPU / 12GiB / 120GiB disk",
+   "version": "4 CPU / 12GiB / 120GiB disk",
    "host": "marvin",
    "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The Linux virtual machine on marvin where Docker and all the containers run.",
-   "technical_description": "colima list: Running aarch64 8 12GiB 120GiB.",
+   "technical_description": "colima list: Running aarch64 4 12GiB 120GiB.",
    "attributes": {},
    "sources": [
     "command: colima list"
@@ -689,7 +689,7 @@
    "id": "cosign",
    "name": "Cosign",
    "type": "tool",
-   "version": "3.1.6",
+   "version": "3.1.7",
    "host": "inside gateway container",
    "status": "installed",
    "zone": "personal",
@@ -795,7 +795,7 @@
     "tracked_files": 2
    },
    "sources": [
-    "gateway/ingest_api/main.py:4056"
+    "gateway/ingest_api/main.py:4057"
    ],
    "tag": ""
   },
@@ -1104,6 +1104,25 @@
    "tag": "docs"
   },
   {
+   "id": "doc-project-map",
+   "name": "docs/project-map",
+   "type": "doc",
+   "version": "not versioned",
+   "host": "docs/project-map/",
+   "status": "configured",
+   "zone": "personal",
+   "confidence": "verified",
+   "plain_description": "Project documents: project map (12 files).",
+   "technical_description": "docs/project-map/",
+   "attributes": {
+    "tracked_files": 12
+   },
+   "sources": [
+    "docs/project-map/"
+   ],
+   "tag": "docs"
+  },
+  {
    "id": "doc-reference",
    "name": "docs/reference",
    "type": "doc",
@@ -1296,16 +1315,16 @@
    "type": "container",
    "version": "v1.106.6",
    "host": "marvin · Docker",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A dedicated Tailscale node that publishes only the MCP edge to the internet, so the gateway itself is never public.",
-   "technical_description": "tailscale/tailscale container on edge-ingress + edge-egress networks; serve config docker/edge-funnel/serve.json proxies /mcp, /.well-known/, /authorize, /token, /register to agentshroud-mcp-edge:8443. Profile edge-funnel. Live: Up 12 hours (healthy) (tailscale/tailscale:v1.106.6).",
+   "technical_description": "tailscale/tailscale container on edge-ingress + edge-egress networks; serve config docker/edge-funnel/serve.json proxies /mcp, /.well-known/, /authorize, /token, /register to agentshroud-mcp-edge:8443. Profile edge-funnel. Live: not in docker ps -a.",
    "attributes": {
     "tracked_files": 1
    },
    "sources": [
-    "docker/docker-compose.yml:1100",
+    "docker/docker-compose.yml:1098",
     "docker/edge-funnel/serve.json",
     "command: docker ps"
    ],
@@ -1363,7 +1382,7 @@
     "tracked_files": 5
    },
    "sources": [
-    "gateway/ingest_api/main.py:1967",
+    "gateway/ingest_api/main.py:1968",
     "agentshroud.yaml.example:62"
    ],
    "tag": ""
@@ -1428,7 +1447,7 @@
    "type": "model",
    "version": "version unknown",
    "host": "marvin :8238",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "An AI model server running on marvin itself, used when the cloud is unavailable or for local-only jobs.",
@@ -1500,11 +1519,11 @@
    "type": "container",
    "version": "1.7.0",
    "host": "marvin · Docker",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The security checkpoint. Every message, AI request, web call and tool call from the agents passes through it to be checked, logged and allowed or blocked.",
-   "technical_description": "FastAPI app gateway/ingest_api/main.py run by uvicorn; ports 127.0.0.1:8080:8080, 127.0.0.1:18789:18789, 127.0.0.1:9119:9119, 127.0.0.1:8642:8642, 127.0.0.1:8443:8443. Networks internal, isolated, dmz. Falco, ClamAV and Fluent Bit run inside this container. Live: Up 4 hours (healthy) (agentshroud-gateway:1.7.0).",
+   "technical_description": "FastAPI app gateway/ingest_api/main.py run by uvicorn; ports 127.0.0.1:8080:8080, 127.0.0.1:18789:18789, 127.0.0.1:9119:9119, 127.0.0.1:8642:8642, 127.0.0.1:8443:8443. Networks internal, isolated, dmz. Falco, ClamAV and Fluent Bit run inside this container. Live: not in docker ps -a.",
    "attributes": {
     "ports": "127.0.0.1:8080:8080, 127.0.0.1:18789:18789, 127.0.0.1:9119:9119, 127.0.0.1:8642:8642, 127.0.0.1:8443:8443",
     "python": "3.13-slim (digest pinned)",
@@ -1542,11 +1561,11 @@
    "type": "container",
    "version": "latest (floating tag)",
    "host": "marvin · Docker",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Helper containers that give OpenClaw GitHub tools. They are started outside the compose file and use a floating \"latest\" image.",
-   "technical_description": "Seen live: openclaw-mcp-github-6c24f74fb489, openclaw-mcp-github-1b1dd92dc955, image ghcr.io/github/github-mcp-server:latest. Not declared in docker/docker-compose.yml.",
+   "technical_description": "Seen live: none, image ghcr.io/github/github-mcp-server:latest. Not declared in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
     "command: docker ps"
@@ -1582,9 +1601,9 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A pre-built map of every code symbol so people and agents can answer questions without re-reading the code.",
-   "technical_description": "graphify-out/ (committed, ~57464 files); refreshed with /graphify . --update --obsidian.",
+   "technical_description": "graphify-out/ (committed, ~57479 files); refreshed with /graphify . --update --obsidian.",
    "attributes": {
-    "tracked_files": 57464
+    "tracked_files": 57479
    },
    "sources": [
     "graphify-out/GRAPH_REPORT.md",
@@ -1698,9 +1717,9 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The automated checks for the gateway, run on every change.",
-   "technical_description": "pytest suite in gateway/tests (272 files); pytest.ini at repo root.",
+   "technical_description": "pytest suite in gateway/tests (275 files); pytest.ini at repo root.",
    "attributes": {
-    "tracked_files": 274
+    "tracked_files": 277
    },
    "sources": [
     "gateway/tests/",
@@ -1769,18 +1788,18 @@
    "id": "hermes",
    "name": "Hermes Agent",
    "type": "agent",
-   "version": "Hermes 1.0.4 (image 1.7.0)",
+   "version": "Hermes 1.0.8 (image 1.7.0)",
    "host": "marvin · Docker",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The second AI agent, kept fully separate from OpenClaw. It runs scheduled research and report jobs, the Daily Brief, and backs the Conduit app.",
-   "technical_description": "Built FROM the Nous Research hermes-agent image pinned by digest (HERMES_IMAGE) plus AgentShroud layers; API :8642, dashboard :9119; compose profile hermes/full; container agentshroud-hermes-v2. Live: Up 12 hours (healthy) (agentshroud/hermes:1.7.0).",
+   "technical_description": "Built FROM the Nous Research hermes-agent image pinned by digest (HERMES_IMAGE) plus AgentShroud layers; API :8642, dashboard :9119; compose profile hermes/full; container agentshroud-hermes-v2. Live: not in docker ps -a.",
    "attributes": {
     "tracked_files": 35
    },
    "sources": [
-    "docker/docker-compose.yml:724",
+    "docker/docker-compose.yml:722",
     "docker/versions.env",
     "command: docker ps"
    ],
@@ -1799,7 +1818,7 @@
    "technical_description": "HTTP and websocket /hermes-dashboard/{path} in main.py -> hermes:9119; published on Funnel :443 / and /hermes.",
    "attributes": {},
    "sources": [
-    "gateway/ingest_api/main.py:4870"
+    "gateway/ingest_api/main.py:4871"
    ],
    "tag": ""
   },
@@ -2857,7 +2876,7 @@
    "id": "lib-pyyaml",
    "name": "pyyaml",
    "type": "library",
-   "version": ">=6.0.4,<7.0.0",
+   "version": ">=6.0.5,<7.0.0",
    "host": "gateway image",
    "status": "installed",
    "zone": "personal",
@@ -2925,7 +2944,7 @@
    "id": "lib-urllib3",
    "name": "urllib3",
    "type": "library",
-   "version": ">=2.8.0",
+   "version": ">=2.8.1",
    "host": "gateway image",
    "status": "installed",
    "zone": "personal",
@@ -2987,8 +3006,8 @@
     "tracked_files": 5
    },
    "sources": [
-    "gateway/proxy/llm_proxy.py:248",
-    "gateway/ingest_api/main.py:4318"
+    "gateway/proxy/llm_proxy.py:246",
+    "gateway/ingest_api/main.py:4319"
    ],
    "tag": ""
   },
@@ -3017,7 +3036,7 @@
    "type": "model",
    "version": "version unknown",
    "host": "marvin :1234",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "An AI model server running on marvin itself, used when the cloud is unavailable or for local-only jobs.",
@@ -3071,16 +3090,16 @@
    "type": "container",
    "version": "1.7.0",
    "host": "marvin · Docker",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The internet-facing doorway for hosted AI agents. It only speaks the MCP protocol and checks sign-in; every decision is made by the gateway.",
-   "technical_description": "gateway/inbound_edge/edge_app.py (create_app) in its own image; OAuth/JWT via edge_jwt.py + oauth_service.py; forwards calls to the gateway /rpc with edge_gateway_token. Networks dmz + edge-ingress. Live: Up 12 hours (healthy) (agentshroud-mcp-edge:1.7.0).",
+   "technical_description": "gateway/inbound_edge/edge_app.py (create_app) in its own image; OAuth/JWT via edge_jwt.py + oauth_service.py; forwards calls to the gateway /rpc with edge_gateway_token. Networks dmz + edge-ingress. Live: not in docker ps -a.",
    "attributes": {
     "tracked_files": 1
    },
    "sources": [
-    "docker/docker-compose.yml:1028",
+    "docker/docker-compose.yml:1026",
     "gateway/inbound_edge/edge_app.py:479",
     "command: docker ps"
    ],
@@ -3101,7 +3120,7 @@
     "tracked_files": 5
    },
    "sources": [
-    "gateway/ingest_api/main.py:715",
+    "gateway/ingest_api/main.py:716",
     "agentshroud.yaml.example:336"
    ],
    "tag": ""
@@ -3137,7 +3156,7 @@
    "technical_description": "bridge 10.254.112.0/24, internal=False.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1273"
+    "docker/docker-compose.yml:1271"
    ],
    "tag": "dnet"
   },
@@ -3154,7 +3173,7 @@
    "technical_description": "bridge 10.254.113.0/24, internal=True.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1254"
+    "docker/docker-compose.yml:1252"
    ],
    "tag": "dnet"
   },
@@ -3171,7 +3190,7 @@
    "technical_description": "bridge 10.254.115.0/24, internal=False.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1268"
+    "docker/docker-compose.yml:1266"
    ],
    "tag": "dnet"
   },
@@ -3188,7 +3207,7 @@
    "technical_description": "bridge 10.254.114.0/24, internal=True.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1261"
+    "docker/docker-compose.yml:1259"
    ],
    "tag": "dnet"
   },
@@ -3205,7 +3224,7 @@
    "technical_description": "bridge 10.254.110.0/24, internal=False.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1236"
+    "docker/docker-compose.yml:1234"
    ],
    "tag": "dnet"
   },
@@ -3222,7 +3241,7 @@
    "technical_description": "bridge 10.254.111.0/24, internal=True.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1242"
+    "docker/docker-compose.yml:1240"
    ],
    "tag": "dnet"
   },
@@ -3287,7 +3306,7 @@
    "type": "model",
    "version": "version unknown",
    "host": "marvin :11434",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "An AI model server running on marvin itself, used when the cloud is unavailable or for local-only jobs.",
@@ -3305,14 +3324,14 @@
    "type": "model",
    "version": "version unknown",
    "host": "marvin :8000",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "An AI model server running on marvin itself, used when the cloud is unavailable or for local-only jobs.",
    "technical_description": "host.docker.internal:8000 (OMLX_API_BASE in gateway/proxy/llm_proxy.py). Status from listening ports (lsof).",
    "attributes": {},
    "sources": [
-    "gateway/proxy/llm_proxy.py:98",
+    "gateway/proxy/llm_proxy.py:96",
     "command: lsof -iTCP -sTCP:LISTEN"
    ],
    "tag": ""
@@ -3376,18 +3395,18 @@
    "id": "openclaw",
    "name": "OpenClaw",
    "type": "agent",
-   "version": "OpenClaw 2026.12.12 (image 1.7.0)",
+   "version": "OpenClaw 2026.12.17 (image 1.7.0)",
    "host": "marvin · Docker",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The main AI agent. It chats on Telegram and Slack, runs skills and scheduled jobs, and can only reach the outside world through the gateway.",
-   "technical_description": "Node 24 image docker/bots/openclaw/Dockerfile with OpenClaw 2026.12.12 patched by apply-patches.js; OpenAI-compatible /v1/chat/completions on :18789; only on the isolated network. Startup script docker/scripts/start-agentshroud.sh. Live: Up 4 hours (healthy) (agentshroud-openclaw:1.7.0).",
+   "technical_description": "Node 24 image docker/bots/openclaw/Dockerfile with OpenClaw 2026.12.17 patched by apply-patches.js; OpenAI-compatible /v1/chat/completions on :18789; only on the isolated network. Startup script docker/scripts/start-agentshroud.sh. Live: not in docker ps -a.",
    "attributes": {
     "tracked_files": 12
    },
    "sources": [
-    "docker/docker-compose.yml:532",
+    "docker/docker-compose.yml:531",
     "docker/versions.env",
     "agentshroud.yaml.example:158",
     "command: docker ps"
@@ -3409,7 +3428,7 @@
     "tracked_files": 2
    },
    "sources": [
-    "gateway/ingest_api/main.py:2622"
+    "gateway/ingest_api/main.py:2623"
    ],
    "tag": "scanner"
   },
@@ -3427,7 +3446,7 @@
    "attributes": {},
    "sources": [
     "gateway/security/collaborator_tracker.py",
-    "docker/docker-compose.yml:131"
+    "docker/docker-compose.yml:130"
    ],
    "tag": ""
   },
@@ -3665,7 +3684,7 @@
    "type": "model",
    "version": "version unknown",
    "host": "marvin :8002",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "An AI model server running on marvin itself, used when the cloud is unavailable or for local-only jobs.",
@@ -3759,9 +3778,9 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The written results of each Sunday upgrade, plus the machine-readable file that lets prod upgrade only after dev passed.",
-   "technical_description": "reports/upgrade-*.md (38 tracked) and the dev->prod handoff JSON written by sunday-upgrade-apply.sh --env dev.",
+   "technical_description": "reports/upgrade-*.md (88 tracked) and the dev->prod handoff JSON written by sunday-upgrade-apply.sh --env dev.",
    "attributes": {
-    "tracked_files": 38
+    "tracked_files": 88
    },
    "sources": [
     "scripts/sunday-upgrade-apply.sh:19"
@@ -3890,12 +3909,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:904",
+   "technical_description": "gateway/ingest_api/main.py:905",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:904"
+    "gateway/ingest_api/main.py:905"
    ],
    "tag": "route"
   },
@@ -3909,12 +3928,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4106",
+   "technical_description": "gateway/ingest_api/main.py:4107",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4106"
+    "gateway/ingest_api/main.py:4107"
    ],
    "tag": "route"
   },
@@ -3928,12 +3947,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2047",
+   "technical_description": "gateway/ingest_api/main.py:2048",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2047"
+    "gateway/ingest_api/main.py:2048"
    ],
    "tag": "route"
   },
@@ -3985,12 +4004,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:434",
+   "technical_description": "gateway/ingest_api/main.py:435",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:434"
+    "gateway/ingest_api/main.py:435"
    ],
    "tag": "route"
   },
@@ -4080,12 +4099,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:918",
+   "technical_description": "gateway/ingest_api/main.py:919",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:918"
+    "gateway/ingest_api/main.py:919"
    ],
    "tag": "route"
   },
@@ -4156,12 +4175,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:959",
+   "technical_description": "gateway/ingest_api/main.py:960",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:959"
+    "gateway/ingest_api/main.py:960"
    ],
    "tag": "route"
   },
@@ -4175,12 +4194,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:971",
+   "technical_description": "gateway/ingest_api/main.py:972",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:971"
+    "gateway/ingest_api/main.py:972"
    ],
    "tag": "route"
   },
@@ -4935,12 +4954,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:867",
+   "technical_description": "gateway/ingest_api/main.py:868",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:867"
+    "gateway/ingest_api/main.py:868"
    ],
    "tag": "route"
   },
@@ -4954,12 +4973,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:892",
+   "technical_description": "gateway/ingest_api/main.py:893",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:892"
+    "gateway/ingest_api/main.py:893"
    ],
    "tag": "route"
   },
@@ -4992,12 +5011,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4540",
+   "technical_description": "gateway/ingest_api/main.py:4541",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4540"
+    "gateway/ingest_api/main.py:4541"
    ],
    "tag": "route"
   },
@@ -5049,12 +5068,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4136",
+   "technical_description": "gateway/ingest_api/main.py:4137",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4136"
+    "gateway/ingest_api/main.py:4137"
    ],
    "tag": "route"
   },
@@ -5068,12 +5087,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2766",
+   "technical_description": "gateway/ingest_api/main.py:2767",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2766"
+    "gateway/ingest_api/main.py:2767"
    ],
    "tag": "route"
   },
@@ -5087,12 +5106,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4056",
+   "technical_description": "gateway/ingest_api/main.py:4057",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4056"
+    "gateway/ingest_api/main.py:4057"
    ],
    "tag": "route"
   },
@@ -5106,12 +5125,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4069",
+   "technical_description": "gateway/ingest_api/main.py:4070",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4069"
+    "gateway/ingest_api/main.py:4070"
    ],
    "tag": "route"
   },
@@ -5125,12 +5144,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1937",
+   "technical_description": "gateway/ingest_api/main.py:1938",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1937"
+    "gateway/ingest_api/main.py:1938"
    ],
    "tag": "route"
   },
@@ -5144,12 +5163,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1870",
+   "technical_description": "gateway/ingest_api/main.py:1871",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1870"
+    "gateway/ingest_api/main.py:1871"
    ],
    "tag": "route"
   },
@@ -5163,12 +5182,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2066",
+   "technical_description": "gateway/ingest_api/main.py:2067",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2066"
+    "gateway/ingest_api/main.py:2067"
    ],
    "tag": "route"
   },
@@ -5182,12 +5201,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2003",
+   "technical_description": "gateway/ingest_api/main.py:2004",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2003"
+    "gateway/ingest_api/main.py:2004"
    ],
    "tag": "route"
   },
@@ -5201,12 +5220,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1821",
+   "technical_description": "gateway/ingest_api/main.py:1822",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1821"
+    "gateway/ingest_api/main.py:1822"
    ],
    "tag": "route"
   },
@@ -5220,12 +5239,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1581",
+   "technical_description": "gateway/ingest_api/main.py:1582",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1581"
+    "gateway/ingest_api/main.py:1582"
    ],
    "tag": "route"
   },
@@ -5239,12 +5258,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:3901",
+   "technical_description": "gateway/ingest_api/main.py:3902",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:3901"
+    "gateway/ingest_api/main.py:3902"
    ],
    "tag": "route"
   },
@@ -5258,12 +5277,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1246",
+   "technical_description": "gateway/ingest_api/main.py:1247",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1246"
+    "gateway/ingest_api/main.py:1247"
    ],
    "tag": "route"
   },
@@ -5277,12 +5296,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2579",
+   "technical_description": "gateway/ingest_api/main.py:2580",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2579"
+    "gateway/ingest_api/main.py:2580"
    ],
    "tag": "route"
   },
@@ -5296,12 +5315,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2555",
+   "technical_description": "gateway/ingest_api/main.py:2556",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2555"
+    "gateway/ingest_api/main.py:2556"
    ],
    "tag": "route"
   },
@@ -5315,12 +5334,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2086",
+   "technical_description": "gateway/ingest_api/main.py:2087",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2086"
+    "gateway/ingest_api/main.py:2087"
    ],
    "tag": "route"
   },
@@ -5334,12 +5353,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2193",
+   "technical_description": "gateway/ingest_api/main.py:2194",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2193"
+    "gateway/ingest_api/main.py:2194"
    ],
    "tag": "route"
   },
@@ -5353,12 +5372,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2220",
+   "technical_description": "gateway/ingest_api/main.py:2221",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2220"
+    "gateway/ingest_api/main.py:2221"
    ],
    "tag": "route"
   },
@@ -5372,12 +5391,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4031",
+   "technical_description": "gateway/ingest_api/main.py:4032",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4031"
+    "gateway/ingest_api/main.py:4032"
    ],
    "tag": "route"
   },
@@ -5391,12 +5410,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:3928",
+   "technical_description": "gateway/ingest_api/main.py:3929",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:3928"
+    "gateway/ingest_api/main.py:3929"
    ],
    "tag": "route"
   },
@@ -5410,12 +5429,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4002",
+   "technical_description": "gateway/ingest_api/main.py:4003",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4002"
+    "gateway/ingest_api/main.py:4003"
    ],
    "tag": "route"
   },
@@ -5429,12 +5448,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1808",
+   "technical_description": "gateway/ingest_api/main.py:1809",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1808"
+    "gateway/ingest_api/main.py:1809"
    ],
    "tag": "route"
   },
@@ -5448,12 +5467,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1783",
+   "technical_description": "gateway/ingest_api/main.py:1784",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1783"
+    "gateway/ingest_api/main.py:1784"
    ],
    "tag": "route"
   },
@@ -5467,12 +5486,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1625",
+   "technical_description": "gateway/ingest_api/main.py:1626",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1625"
+    "gateway/ingest_api/main.py:1626"
    ],
    "tag": "route"
   },
@@ -5486,12 +5505,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2339",
+   "technical_description": "gateway/ingest_api/main.py:2340",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2339"
+    "gateway/ingest_api/main.py:2340"
    ],
    "tag": "route"
   },
@@ -5505,12 +5524,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2348",
+   "technical_description": "gateway/ingest_api/main.py:2349",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2348"
+    "gateway/ingest_api/main.py:2349"
    ],
    "tag": "route"
   },
@@ -5524,12 +5543,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2515",
+   "technical_description": "gateway/ingest_api/main.py:2516",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2515"
+    "gateway/ingest_api/main.py:2516"
    ],
    "tag": "route"
   },
@@ -5543,12 +5562,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2369",
+   "technical_description": "gateway/ingest_api/main.py:2370",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2369"
+    "gateway/ingest_api/main.py:2370"
    ],
    "tag": "route"
   },
@@ -5562,12 +5581,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1844",
+   "technical_description": "gateway/ingest_api/main.py:1845",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1844"
+    "gateway/ingest_api/main.py:1845"
    ],
    "tag": "route"
   },
@@ -5657,12 +5676,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:539",
+   "technical_description": "gateway/ingest_api/main.py:540",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:539"
+    "gateway/ingest_api/main.py:540"
    ],
    "tag": "route"
   },
@@ -6018,17 +6037,17 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:235",
+   "technical_description": "gateway/ingest_api/main.py:236",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:235"
+    "gateway/ingest_api/main.py:236"
    ],
    "tag": "route"
   },
   {
-   "id": "rt-get-soc-236",
+   "id": "rt-get-soc-237",
    "name": "GET /soc/",
    "type": "route",
    "version": "not versioned",
@@ -6037,12 +6056,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:236",
+   "technical_description": "gateway/ingest_api/main.py:237",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:236"
+    "gateway/ingest_api/main.py:237"
    ],
    "tag": "route"
   },
@@ -6056,12 +6075,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1232",
+   "technical_description": "gateway/ingest_api/main.py:1233",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1232"
+    "gateway/ingest_api/main.py:1233"
    ],
    "tag": "route"
   },
@@ -6075,12 +6094,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1224",
+   "technical_description": "gateway/ingest_api/main.py:1225",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1224"
+    "gateway/ingest_api/main.py:1225"
    ],
    "tag": "route"
   },
@@ -6341,12 +6360,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1711",
+   "technical_description": "gateway/ingest_api/main.py:1712",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1711"
+    "gateway/ingest_api/main.py:1712"
    ],
    "tag": "route"
   },
@@ -6379,12 +6398,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:931",
+   "technical_description": "gateway/ingest_api/main.py:932",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:931"
+    "gateway/ingest_api/main.py:932"
    ],
    "tag": "route"
   },
@@ -6550,12 +6569,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:553",
+   "technical_description": "gateway/ingest_api/main.py:554",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:553"
+    "gateway/ingest_api/main.py:554"
    ],
    "tag": "route"
   },
@@ -7006,12 +7025,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1570",
+   "technical_description": "gateway/ingest_api/main.py:1571",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1570"
+    "gateway/ingest_api/main.py:1571"
    ],
    "tag": "route"
   },
@@ -7025,12 +7044,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:3280",
+   "technical_description": "gateway/ingest_api/main.py:3281",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:3280"
+    "gateway/ingest_api/main.py:3281"
    ],
    "tag": "route"
   },
@@ -7044,12 +7063,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4092",
+   "technical_description": "gateway/ingest_api/main.py:4093",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4092"
+    "gateway/ingest_api/main.py:4093"
    ],
    "tag": "route"
   },
@@ -7063,12 +7082,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4120",
+   "technical_description": "gateway/ingest_api/main.py:4121",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4120"
+    "gateway/ingest_api/main.py:4121"
    ],
    "tag": "route"
   },
@@ -7082,12 +7101,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2076",
+   "technical_description": "gateway/ingest_api/main.py:2077",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2076"
+    "gateway/ingest_api/main.py:2077"
    ],
    "tag": "route"
   },
@@ -7101,12 +7120,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1967",
+   "technical_description": "gateway/ingest_api/main.py:1968",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1967"
+    "gateway/ingest_api/main.py:1968"
    ],
    "tag": "route"
   },
@@ -7120,12 +7139,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1985",
+   "technical_description": "gateway/ingest_api/main.py:1986",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1985"
+    "gateway/ingest_api/main.py:1986"
    ],
    "tag": "route"
   },
@@ -7139,12 +7158,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2015",
+   "technical_description": "gateway/ingest_api/main.py:2016",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2015"
+    "gateway/ingest_api/main.py:2016"
    ],
    "tag": "route"
   },
@@ -7158,12 +7177,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:3870",
+   "technical_description": "gateway/ingest_api/main.py:3871",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:3870"
+    "gateway/ingest_api/main.py:3871"
    ],
    "tag": "route"
   },
@@ -7177,12 +7196,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2153",
+   "technical_description": "gateway/ingest_api/main.py:2154",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2153"
+    "gateway/ingest_api/main.py:2154"
    ],
    "tag": "route"
   },
@@ -7196,12 +7215,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2113",
+   "technical_description": "gateway/ingest_api/main.py:2114",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2113"
+    "gateway/ingest_api/main.py:2114"
    ],
    "tag": "route"
   },
@@ -7215,12 +7234,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2299",
+   "technical_description": "gateway/ingest_api/main.py:2300",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2299"
+    "gateway/ingest_api/main.py:2300"
    ],
    "tag": "route"
   },
@@ -7234,12 +7253,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2259",
+   "technical_description": "gateway/ingest_api/main.py:2260",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2259"
+    "gateway/ingest_api/main.py:2260"
    ],
    "tag": "route"
   },
@@ -7253,12 +7272,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2712",
+   "technical_description": "gateway/ingest_api/main.py:2713",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2712"
+    "gateway/ingest_api/main.py:2713"
    ],
    "tag": "route"
   },
@@ -7272,12 +7291,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:3105",
+   "technical_description": "gateway/ingest_api/main.py:3106",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:3105"
+    "gateway/ingest_api/main.py:3106"
    ],
    "tag": "route"
   },
@@ -7291,12 +7310,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1502",
+   "technical_description": "gateway/ingest_api/main.py:1503",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1502"
+    "gateway/ingest_api/main.py:1503"
    ],
    "tag": "route"
   },
@@ -7310,12 +7329,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:2622",
+   "technical_description": "gateway/ingest_api/main.py:2623",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:2622"
+    "gateway/ingest_api/main.py:2623"
    ],
    "tag": "route"
   },
@@ -7329,12 +7348,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1535",
+   "technical_description": "gateway/ingest_api/main.py:1536",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1535"
+    "gateway/ingest_api/main.py:1536"
    ],
    "tag": "route"
   },
@@ -7348,12 +7367,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:715",
+   "technical_description": "gateway/ingest_api/main.py:716",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:715"
+    "gateway/ingest_api/main.py:716"
    ],
    "tag": "route"
   },
@@ -7367,12 +7386,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:816",
+   "technical_description": "gateway/ingest_api/main.py:817",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:816"
+    "gateway/ingest_api/main.py:817"
    ],
    "tag": "route"
   },
@@ -7671,12 +7690,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:985",
+   "technical_description": "gateway/ingest_api/main.py:986",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:985"
+    "gateway/ingest_api/main.py:986"
    ],
    "tag": "route"
   },
@@ -7690,12 +7709,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:1123",
+   "technical_description": "gateway/ingest_api/main.py:1124",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:1123"
+    "gateway/ingest_api/main.py:1124"
    ],
    "tag": "route"
   },
@@ -8089,12 +8108,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:3968",
+   "technical_description": "gateway/ingest_api/main.py:3969",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:3968"
+    "gateway/ingest_api/main.py:3969"
    ],
    "tag": "route"
   },
@@ -8203,12 +8222,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4933",
+   "technical_description": "gateway/ingest_api/main.py:4939",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4933"
+    "gateway/ingest_api/main.py:4939"
    ],
    "tag": "route"
   },
@@ -8222,12 +8241,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4768",
+   "technical_description": "gateway/ingest_api/main.py:4769",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4768"
+    "gateway/ingest_api/main.py:4769"
    ],
    "tag": "route"
   },
@@ -9530,7 +9549,7 @@
    "type": "external",
    "version": "not versioned",
    "host": "marvin · Docker (other project)",
-   "status": "running",
+   "status": "unknown",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A private search engine on marvin used by the edge’s lab_search tool.",
@@ -11343,7 +11362,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file 1password_bot_email.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1174"
+    "docker/docker-compose.yml:1172"
    ],
    "tag": "secret"
   },
@@ -11360,7 +11379,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file 1password_bot_master_password.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1176"
+    "docker/docker-compose.yml:1174"
    ],
    "tag": "secret"
   },
@@ -11377,7 +11396,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file 1password_bot_secret_key.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1178"
+    "docker/docker-compose.yml:1176"
    ],
    "tag": "secret"
   },
@@ -11396,7 +11415,7 @@
     "tracked_files": 12
    },
    "sources": [
-    "docker/docker-compose.yml:125"
+    "docker/docker-compose.yml"
    ],
    "tag": "secret"
   },
@@ -11413,7 +11432,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file anthropic_oauth_token.txt; mounted into: gateway, openclaw, hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1168"
+    "docker/docker-compose.yml:1166"
    ],
    "tag": "secret"
   },
@@ -11430,7 +11449,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file brave_api_key.txt; mounted into: hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1194"
+    "docker/docker-compose.yml:1192"
    ],
    "tag": "secret"
   },
@@ -11447,7 +11466,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file edge_funnel_authkey.txt; mounted into: agentshroud-edge-funnel.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1213"
+    "docker/docker-compose.yml:1211"
    ],
    "tag": "secret"
   },
@@ -11464,7 +11483,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file edge_gateway_token.txt; mounted into: gateway, agentshroud-mcp-edge.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1210"
+    "docker/docker-compose.yml:1208"
    ],
    "tag": "secret"
   },
@@ -11481,7 +11500,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file edge_signing_key.txt; mounted into: gateway.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1208"
+    "docker/docker-compose.yml:1206"
    ],
    "tag": "secret"
   },
@@ -11498,7 +11517,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file gateway_healthchecks_url.txt; mounted into: gateway.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1202"
+    "docker/docker-compose.yml:1200"
    ],
    "tag": "secret"
   },
@@ -11515,7 +11534,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file gateway_password.txt; mounted into: gateway, openclaw, hermes, voice-gateway.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1164"
+    "docker/docker-compose.yml:1162"
    ],
    "tag": "secret"
   },
@@ -11532,7 +11551,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file github_pat.txt; mounted into: hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1198"
+    "docker/docker-compose.yml:1196"
    ],
    "tag": "secret"
   },
@@ -11549,7 +11568,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file google_api_key.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1172"
+    "docker/docker-compose.yml:1170"
    ],
    "tag": "secret"
   },
@@ -11566,7 +11585,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file hermes_api_key.txt; mounted into: gateway, hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1196"
+    "docker/docker-compose.yml:1194"
    ],
    "tag": "secret"
   },
@@ -11583,7 +11602,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file hermes_healthchecks_url.txt; mounted into: hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1200"
+    "docker/docker-compose.yml:1198"
    ],
    "tag": "secret"
   },
@@ -11600,7 +11619,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file hermes_telegram_bot_token.txt; mounted into: gateway, hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1188"
+    "docker/docker-compose.yml:1186"
    ],
    "tag": "secret"
   },
@@ -11617,7 +11636,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file obsidian_api_key.txt; mounted into: gateway.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1216"
+    "docker/docker-compose.yml:1214"
    ],
    "tag": "secret"
   },
@@ -11634,7 +11653,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file openai_api_key.txt; mounted into: gateway, openclaw, hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1170"
+    "docker/docker-compose.yml:1168"
    ],
    "tag": "secret"
   },
@@ -11651,7 +11670,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file openclaw_healthchecks_url.txt; mounted into: openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1204"
+    "docker/docker-compose.yml:1202"
    ],
    "tag": "secret"
   },
@@ -11668,7 +11687,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file slack_app_token.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1186"
+    "docker/docker-compose.yml:1184"
    ],
    "tag": "secret"
   },
@@ -11685,7 +11704,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file slack_app_token_hermes.txt; mounted into: hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1192"
+    "docker/docker-compose.yml:1190"
    ],
    "tag": "secret"
   },
@@ -11702,7 +11721,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file slack_bot_token.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1182"
+    "docker/docker-compose.yml:1180"
    ],
    "tag": "secret"
   },
@@ -11719,7 +11738,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file slack_bot_token_hermes.txt; mounted into: hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1190"
+    "docker/docker-compose.yml:1188"
    ],
    "tag": "secret"
   },
@@ -11736,7 +11755,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file slack_signing_secret.txt; mounted into: gateway.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1184"
+    "docker/docker-compose.yml:1182"
    ],
    "tag": "secret"
   },
@@ -11753,7 +11772,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file telegram_bot_token_production.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1180"
+    "docker/docker-compose.yml:1178"
    ],
    "tag": "secret"
   },
@@ -11770,7 +11789,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file voice_gateway_token.txt; mounted into: voice-gateway.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1166"
+    "docker/docker-compose.yml:1164"
    ],
    "tag": "secret"
   },
@@ -12815,7 +12834,7 @@
     "tracked_files": 1
    },
    "sources": [
-    "gateway/ingest_api/main.py:4723"
+    "gateway/ingest_api/main.py:4724"
    ],
    "tag": ""
   },
@@ -12898,16 +12917,16 @@
    "type": "container",
    "version": "digest pinned",
    "host": "marvin · Docker",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Lets the agents start helper containers without giving them full control of Docker.",
-   "technical_description": "tecnativa/docker-socket-proxy pinned by digest; isolated network only. Live: Up 12 hours (healthy) (411fc62cb99f).",
+   "technical_description": "tecnativa/docker-socket-proxy pinned by digest; isolated network only. Live: not in docker ps -a.",
    "attributes": {
     "tracked_files": 1
    },
    "sources": [
-    "docker/docker-compose.yml:466",
+    "docker/docker-compose.yml:465",
     "command: docker ps"
    ],
    "tag": ""
@@ -12927,7 +12946,7 @@
     "tracked_files": 2
    },
    "sources": [
-    "gateway/ingest_api/main.py:985",
+    "gateway/ingest_api/main.py:986",
     "agentshroud.yaml.example:366"
    ],
    "tag": ""
@@ -12994,7 +13013,7 @@
    "id": "syft",
    "name": "Syft",
    "type": "tool",
-   "version": "1.57.2",
+   "version": "1.58.0",
    "host": "inside gateway container",
    "status": "installed",
    "zone": "personal",
@@ -13020,7 +13039,7 @@
    "technical_description": "tailscale serve publishes gateway and helper ports tailnet-only; Funnel is on for: 443. Script: scripts/tailscale-serve.sh.",
    "attributes": {
     "funnel_ports": "443",
-    "tailnet_https_ports": "443, 1234, 3001, 3080, 5001, 5678, 8000, 8002, 8080, 8082, 8090, 8238, 8490, 8581, 8642, 8765, 8888, 9119, 18789, 19999"
+    "tailnet_https_ports": "443, 1234, 3001, 3080, 5001, 5678, 8000, 8002, 8080, 8082, 8090, 8238, 8490, 8581, 8582, 8642, 8765, 8888, 9119, 18789, 19999"
    },
    "sources": [
     "command: tailscale serve status --json",
@@ -13041,8 +13060,8 @@
    "technical_description": "Two distinct bot tokens: telegram_bot_token (OpenClaw) and hermes_telegram_bot_token (Hermes).",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:532",
-    "docker/docker-compose.yml:724"
+    "docker/docker-compose.yml:531",
+    "docker/docker-compose.yml:722"
    ],
    "tag": ""
   },
@@ -13081,7 +13100,7 @@
    },
    "sources": [
     "gateway/proxy/telegram_proxy.py:4",
-    "gateway/ingest_api/main.py:4596"
+    "gateway/ingest_api/main.py:4597"
    ],
    "tag": ""
   },
@@ -13131,7 +13150,7 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "One file that pins the versions of AgentShroud, OpenClaw, Hermes and the Conduit relay.",
-   "technical_description": "AGENTSHROUD_VERSION=1.7.0, OPENCLAW_VERSION=2026.12.12, HERMES_VERSION=1.0.4, CONDUIT_PUSH_REPO=kaishi00/hermes-conduit-notifier, CONDUIT_PUSH_REF=f56bbb963f001c58a83fb02909eb8b44173ed668, CONDUIT_PUSH_VERSION=0.58.0",
+   "technical_description": "AGENTSHROUD_VERSION=1.7.0, OPENCLAW_VERSION=2026.12.17, HERMES_VERSION=1.0.8, CONDUIT_PUSH_REPO=kaishi00/hermes-conduit-notifier, CONDUIT_PUSH_REF=f56bbb963f001c58a83fb02909eb8b44173ed668, CONDUIT_PUSH_VERSION=0.58.0",
    "attributes": {
     "tracked_files": 1
    },
@@ -13146,16 +13165,16 @@
    "type": "container",
    "version": "image not tagged",
    "host": "marvin · Docker",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Turns speech from the voice terminal into text, passes it to an agent, and speaks the reply back.",
-   "technical_description": "voice_gateway/server.py (FastAPI) with faster-whisper speech-to-text and Kokoro text-to-speech; listens 127.0.0.1:8765; reaches agents through the gateway. Python 3.12 base image (others use 3.13). Image has no version tag. Live: Up 12 hours (healthy) (agentshroud-voice-gateway).",
+   "technical_description": "voice_gateway/server.py (FastAPI) with faster-whisper speech-to-text and Kokoro text-to-speech; listens 127.0.0.1:8765; reaches agents through the gateway. Python 3.12 base image (others use 3.13). Image has no version tag. Live: not in docker ps -a.",
    "attributes": {
     "tracked_files": 7
    },
    "sources": [
-    "docker/docker-compose.yml:885",
+    "docker/docker-compose.yml:883",
     "voice_gateway/server.py:20",
     "command: docker ps"
    ],
@@ -13174,7 +13193,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1297"
+    "docker/docker-compose.yml:1295"
    ],
    "tag": "volume"
   },
@@ -13191,7 +13210,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1333"
+    "docker/docker-compose.yml:1331"
    ],
    "tag": "volume"
   },
@@ -13208,7 +13227,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1291"
+    "docker/docker-compose.yml:1289"
    ],
    "tag": "volume"
   },
@@ -13225,7 +13244,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1295"
+    "docker/docker-compose.yml:1293"
    ],
    "tag": "volume"
   },
@@ -13242,7 +13261,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1293"
+    "docker/docker-compose.yml:1291"
    ],
    "tag": "volume"
   },
@@ -13259,7 +13278,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1329"
+    "docker/docker-compose.yml:1327"
    ],
    "tag": "volume"
   },
@@ -13276,7 +13295,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1289"
+    "docker/docker-compose.yml:1287"
    ],
    "tag": "volume"
   },
@@ -13293,7 +13312,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1327"
+    "docker/docker-compose.yml:1325"
    ],
    "tag": "volume"
   },
@@ -13310,7 +13329,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1285"
+    "docker/docker-compose.yml:1283"
    ],
    "tag": "volume"
   },
@@ -13327,7 +13346,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1335"
+    "docker/docker-compose.yml:1333"
    ],
    "tag": "volume"
   },
@@ -13344,7 +13363,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1331"
+    "docker/docker-compose.yml:1329"
    ],
    "tag": "volume"
   },
@@ -13361,7 +13380,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1299"
+    "docker/docker-compose.yml:1297"
    ],
    "tag": "volume"
   },
@@ -13378,7 +13397,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1301"
+    "docker/docker-compose.yml:1299"
    ],
    "tag": "volume"
   },
@@ -13395,7 +13414,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1305"
+    "docker/docker-compose.yml:1303"
    ],
    "tag": "volume"
   },
@@ -13412,7 +13431,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1303"
+    "docker/docker-compose.yml:1301"
    ],
    "tag": "volume"
   },
@@ -13429,7 +13448,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1317"
+    "docker/docker-compose.yml:1315"
    ],
    "tag": "volume"
   },
@@ -13446,7 +13465,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1319"
+    "docker/docker-compose.yml:1317"
    ],
    "tag": "volume"
   },
@@ -13463,7 +13482,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1325"
+    "docker/docker-compose.yml:1323"
    ],
    "tag": "volume"
   },
@@ -13480,7 +13499,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1307"
+    "docker/docker-compose.yml:1305"
    ],
    "tag": "volume"
   },
@@ -13497,7 +13516,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1315"
+    "docker/docker-compose.yml:1313"
    ],
    "tag": "volume"
   },
@@ -13514,7 +13533,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1309"
+    "docker/docker-compose.yml:1307"
    ],
    "tag": "volume"
   },
@@ -13531,7 +13550,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1311"
+    "docker/docker-compose.yml:1309"
    ],
    "tag": "volume"
   },
@@ -13548,7 +13567,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1323"
+    "docker/docker-compose.yml:1321"
    ],
    "tag": "volume"
   },
@@ -13565,7 +13584,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1313"
+    "docker/docker-compose.yml:1311"
    ],
    "tag": "volume"
   },
@@ -13582,7 +13601,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1321"
+    "docker/docker-compose.yml:1319"
    ],
    "tag": "volume"
   },
@@ -13592,16 +13611,16 @@
    "type": "container",
    "version": "1.7.0",
    "host": "marvin · Docker",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Watches files and logs and reports to the Wazuh manager. It runs in its own container so it can drop root rights safely.",
-   "technical_description": "docker/wazuh-agent/Dockerfile (WAZUH_VERSION 4.14.11); split out of the gateway on 2026-09-06. Live: Up 12 hours (healthy) (agentshroud-wazuh-agent:1.7.0).",
+   "technical_description": "docker/wazuh-agent/Dockerfile (WAZUH_VERSION 4.14.11); split out of the gateway on 2026-09-06. Live: not in docker ps -a.",
    "attributes": {
     "tracked_files": 1
    },
    "sources": [
-    "docker/docker-compose.yml:379",
+    "docker/docker-compose.yml:378",
     "command: docker ps"
    ],
    "tag": ""
@@ -13612,14 +13631,14 @@
    "type": "container",
    "version": "4.14.11",
    "host": "marvin · Docker",
-   "status": "running",
+   "status": "stopped",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Collects security events from the agents and the gateway and raises alerts.",
-   "technical_description": "wazuh/wazuh-manager image; isolated network. Live: Up 12 hours (healthy) (wazuh/wazuh-manager:4.14.11). Needs `wazuh-control start` after a VM restart (reported).",
+   "technical_description": "wazuh/wazuh-manager image; isolated network. Live: not in docker ps -a. Needs `wazuh-control start` after a VM restart (reported).",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:320",
+    "docker/docker-compose.yml:319",
     "command: docker ps"
    ],
    "tag": ""
@@ -13989,7 +14008,7 @@
    "type": "uses",
    "label": "chats with the bots",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "owner",
@@ -14173,7 +14192,7 @@
    "type": "authenticates-with",
    "label": "joins Tailscale",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1100"
+   "source": "docker/docker-compose.yml:1098"
   },
   {
    "from": "mcp-edge",
@@ -14197,7 +14216,7 @@
    "type": "authenticates-with",
    "label": "proves itself to the gateway",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1028"
+   "source": "docker/docker-compose.yml:1026"
   },
   {
    "from": "edge-auth",
@@ -14221,7 +14240,7 @@
    "type": "authenticates-with",
    "label": "device token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:885"
+   "source": "docker/docker-compose.yml:883"
   },
   {
    "from": "voice-gw",
@@ -14229,7 +14248,7 @@
    "type": "authenticates-with",
    "label": "gateway token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:885"
+   "source": "docker/docker-compose.yml:883"
   },
   {
    "from": "gw-app",
@@ -15589,7 +15608,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:434"
+   "source": "gateway/ingest_api/main.py:435"
   },
   {
    "from": "rt-get-3246",
@@ -15629,7 +15648,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:918"
+   "source": "gateway/ingest_api/main.py:919"
   },
   {
    "from": "rt-get-agents-2210",
@@ -15653,7 +15672,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1711"
+   "source": "gateway/ingest_api/main.py:1712"
   },
   {
    "from": "rt-post-api-install",
@@ -15677,7 +15696,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:959"
+   "source": "gateway/ingest_api/main.py:960"
   },
   {
    "from": "rt-post-api-reports",
@@ -15685,7 +15704,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:931"
+   "source": "gateway/ingest_api/main.py:932"
   },
   {
    "from": "rt-get-api-reports-report-id",
@@ -15693,7 +15712,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:971"
+   "source": "gateway/ingest_api/main.py:972"
   },
   {
    "from": "rt-get-api-runtimes",
@@ -15869,7 +15888,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:553"
+   "source": "gateway/ingest_api/main.py:554"
   },
   {
    "from": "rt-post-credentials-rotate-credential-id",
@@ -16277,7 +16296,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4933"
+   "source": "gateway/ingest_api/main.py:4939"
   },
   {
    "from": "rt-get-history",
@@ -16349,7 +16368,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:867"
+   "source": "gateway/ingest_api/main.py:868"
   },
   {
    "from": "rt-delete-ledger-entry-id",
@@ -16357,7 +16376,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:904"
+   "source": "gateway/ingest_api/main.py:905"
   },
   {
    "from": "rt-get-ledger-entry-id",
@@ -16365,7 +16384,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:892"
+   "source": "gateway/ingest_api/main.py:893"
   },
   {
    "from": "rt-get-llm-proxy-stats",
@@ -16373,7 +16392,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4540"
+   "source": "gateway/ingest_api/main.py:4541"
   },
   {
    "from": "rt-get-llm-failover",
@@ -16405,7 +16424,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1570"
+   "source": "gateway/ingest_api/main.py:1571"
   },
   {
    "from": "rt-get-manage-compliance-soc2",
@@ -16413,7 +16432,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4136"
+   "source": "gateway/ingest_api/main.py:4137"
   },
   {
    "from": "rt-get-manage-container-security",
@@ -16421,7 +16440,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2766"
+   "source": "gateway/ingest_api/main.py:2767"
   },
   {
    "from": "rt-post-manage-deep-test",
@@ -16429,7 +16448,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:3280"
+   "source": "gateway/ingest_api/main.py:3281"
   },
   {
    "from": "rt-get-manage-dns",
@@ -16437,7 +16456,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4056"
+   "source": "gateway/ingest_api/main.py:4057"
   },
   {
    "from": "rt-delete-manage-dns-blocked",
@@ -16445,7 +16464,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4106"
+   "source": "gateway/ingest_api/main.py:4107"
   },
   {
    "from": "rt-get-manage-dns-blocked",
@@ -16453,7 +16472,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4069"
+   "source": "gateway/ingest_api/main.py:4070"
   },
   {
    "from": "rt-post-manage-dns-blocked",
@@ -16461,7 +16480,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4092"
+   "source": "gateway/ingest_api/main.py:4093"
   },
   {
    "from": "rt-post-manage-dns-refresh",
@@ -16469,7 +16488,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4120"
+   "source": "gateway/ingest_api/main.py:4121"
   },
   {
    "from": "rt-post-manage-egress-emergency-block",
@@ -16477,7 +16496,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2076"
+   "source": "gateway/ingest_api/main.py:2077"
   },
   {
    "from": "rt-get-manage-egress-log",
@@ -16485,7 +16504,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1937"
+   "source": "gateway/ingest_api/main.py:1938"
   },
   {
    "from": "rt-get-manage-egress-pending",
@@ -16493,7 +16512,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1870"
+   "source": "gateway/ingest_api/main.py:1871"
   },
   {
    "from": "rt-get-manage-egress-risk",
@@ -16501,7 +16520,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2066"
+   "source": "gateway/ingest_api/main.py:2067"
   },
   {
    "from": "rt-delete-manage-egress-rules",
@@ -16509,7 +16528,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2047"
+   "source": "gateway/ingest_api/main.py:2048"
   },
   {
    "from": "rt-get-manage-egress-rules",
@@ -16517,7 +16536,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2003"
+   "source": "gateway/ingest_api/main.py:2004"
   },
   {
    "from": "rt-post-manage-egress-rules",
@@ -16525,7 +16544,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2015"
+   "source": "gateway/ingest_api/main.py:2016"
   },
   {
    "from": "rt-post-manage-egress-request-id-approve",
@@ -16533,7 +16552,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1967"
+   "source": "gateway/ingest_api/main.py:1968"
   },
   {
    "from": "rt-post-manage-egress-request-id-deny",
@@ -16541,7 +16560,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1985"
+   "source": "gateway/ingest_api/main.py:1986"
   },
   {
    "from": "rt-get-manage-falco-alerts",
@@ -16549,7 +16568,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1821"
+   "source": "gateway/ingest_api/main.py:1822"
   },
   {
    "from": "rt-get-manage-health",
@@ -16557,7 +16576,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1581"
+   "source": "gateway/ingest_api/main.py:1582"
   },
   {
    "from": "rt-get-manage-killswitch-status",
@@ -16565,7 +16584,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:3901"
+   "source": "gateway/ingest_api/main.py:3902"
   },
   {
    "from": "rt-post-manage-killswitch-verify",
@@ -16573,7 +16592,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:3870"
+   "source": "gateway/ingest_api/main.py:3871"
   },
   {
    "from": "rt-get-manage-modules",
@@ -16581,7 +16600,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1246"
+   "source": "gateway/ingest_api/main.py:1247"
   },
   {
    "from": "rt-get-manage-privacy-audit",
@@ -16589,7 +16608,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2579"
+   "source": "gateway/ingest_api/main.py:2580"
   },
   {
    "from": "rt-get-manage-privacy-policy",
@@ -16597,7 +16616,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2555"
+   "source": "gateway/ingest_api/main.py:2556"
   },
   {
    "from": "rt-get-manage-quarantine-blocked-messages",
@@ -16605,7 +16624,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2086"
+   "source": "gateway/ingest_api/main.py:2087"
   },
   {
    "from": "rt-post-manage-quarantine-blocked-messages-message-id-discard",
@@ -16613,7 +16632,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2153"
+   "source": "gateway/ingest_api/main.py:2154"
   },
   {
    "from": "rt-post-manage-quarantine-blocked-messages-message-id-release",
@@ -16621,7 +16640,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2113"
+   "source": "gateway/ingest_api/main.py:2114"
   },
   {
    "from": "rt-get-manage-quarantine-blocked-outbound",
@@ -16629,7 +16648,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2193"
+   "source": "gateway/ingest_api/main.py:2194"
   },
   {
    "from": "rt-post-manage-quarantine-blocked-outbound-message-id-discard",
@@ -16637,7 +16656,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2299"
+   "source": "gateway/ingest_api/main.py:2300"
   },
   {
    "from": "rt-post-manage-quarantine-blocked-outbound-message-id-release",
@@ -16645,7 +16664,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2259"
+   "source": "gateway/ingest_api/main.py:2260"
   },
   {
    "from": "rt-get-manage-quarantine-summary",
@@ -16653,7 +16672,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2220"
+   "source": "gateway/ingest_api/main.py:2221"
   },
   {
    "from": "rt-get-manage-rbac-my-permissions",
@@ -16661,7 +16680,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4031"
+   "source": "gateway/ingest_api/main.py:4032"
   },
   {
    "from": "rt-get-manage-rbac-users",
@@ -16669,7 +16688,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:3928"
+   "source": "gateway/ingest_api/main.py:3929"
   },
   {
    "from": "rt-put-manage-rbac-users-target-user-id",
@@ -16677,7 +16696,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:3968"
+   "source": "gateway/ingest_api/main.py:3969"
   },
   {
    "from": "rt-get-manage-rbac-users-user-id-permissions",
@@ -16685,7 +16704,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4002"
+   "source": "gateway/ingest_api/main.py:4003"
   },
   {
    "from": "rt-post-manage-scan-all",
@@ -16693,7 +16712,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2712"
+   "source": "gateway/ingest_api/main.py:2713"
   },
   {
    "from": "rt-post-manage-scan-cis-benchmark",
@@ -16701,7 +16720,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:3105"
+   "source": "gateway/ingest_api/main.py:3106"
   },
   {
    "from": "rt-post-manage-scan-clamav",
@@ -16709,7 +16728,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1502"
+   "source": "gateway/ingest_api/main.py:1503"
   },
   {
    "from": "rt-post-manage-scan-openscap",
@@ -16717,7 +16736,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2622"
+   "source": "gateway/ingest_api/main.py:2623"
   },
   {
    "from": "rt-post-manage-scan-trivy",
@@ -16725,7 +16744,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1535"
+   "source": "gateway/ingest_api/main.py:1536"
   },
   {
    "from": "rt-get-manage-scanners-history",
@@ -16733,7 +16752,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1808"
+   "source": "gateway/ingest_api/main.py:1809"
   },
   {
    "from": "rt-get-manage-scanners-summary",
@@ -16741,7 +16760,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1783"
+   "source": "gateway/ingest_api/main.py:1784"
   },
   {
    "from": "rt-get-manage-security-report",
@@ -16749,7 +16768,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1625"
+   "source": "gateway/ingest_api/main.py:1626"
   },
   {
    "from": "rt-get-manage-soc-correlation",
@@ -16757,7 +16776,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2339"
+   "source": "gateway/ingest_api/main.py:2340"
   },
   {
    "from": "rt-get-manage-soc-events",
@@ -16765,7 +16784,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2348"
+   "source": "gateway/ingest_api/main.py:2349"
   },
   {
    "from": "rt-get-manage-soc-export",
@@ -16773,7 +16792,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2515"
+   "source": "gateway/ingest_api/main.py:2516"
   },
   {
    "from": "rt-get-manage-soc-report",
@@ -16781,7 +16800,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:2369"
+   "source": "gateway/ingest_api/main.py:2370"
   },
   {
    "from": "rt-get-manage-wazuh-alerts",
@@ -16789,7 +16808,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1844"
+   "source": "gateway/ingest_api/main.py:1845"
   },
   {
    "from": "rt-post-mcp-proxy",
@@ -16797,7 +16816,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:715"
+   "source": "gateway/ingest_api/main.py:716"
   },
   {
    "from": "rt-post-mcp-result",
@@ -16805,7 +16824,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:816"
+   "source": "gateway/ingest_api/main.py:817"
   },
   {
    "from": "rt-get-mode",
@@ -16853,7 +16872,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:539"
+   "source": "gateway/ingest_api/main.py:540"
   },
   {
    "from": "rt-get-proxy-status-201",
@@ -17141,7 +17160,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4768"
+   "source": "gateway/ingest_api/main.py:4769"
   },
   {
    "from": "rt-get-soc",
@@ -17149,15 +17168,15 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:235"
+   "source": "gateway/ingest_api/main.py:236"
   },
   {
-   "from": "rt-get-soc-236",
+   "from": "rt-get-soc-237",
    "to": "gw-app",
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:236"
+   "source": "gateway/ingest_api/main.py:237"
   },
   {
    "from": "rt-post-ssh-exec",
@@ -17165,7 +17184,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:985"
+   "source": "gateway/ingest_api/main.py:986"
   },
   {
    "from": "rt-get-ssh-history",
@@ -17173,7 +17192,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1232"
+   "source": "gateway/ingest_api/main.py:1233"
   },
   {
    "from": "rt-get-ssh-hosts",
@@ -17181,7 +17200,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1224"
+   "source": "gateway/ingest_api/main.py:1225"
   },
   {
    "from": "rt-get-ssh-hosts-247",
@@ -17197,7 +17216,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1123"
+   "source": "gateway/ingest_api/main.py:1124"
   },
   {
    "from": "rt-get-status",
@@ -17725,7 +17744,7 @@
    "type": "proxies-to",
    "label": "local model failover",
    "confidence": "verified",
-   "source": "gateway/proxy/llm_proxy.py:98"
+   "source": "gateway/proxy/llm_proxy.py:96"
   },
   {
    "from": "llm-proxy",
@@ -17757,7 +17776,7 @@
    "type": "writes",
    "label": "failover events",
    "confidence": "inferred",
-   "source": "gateway/proxy/llm_proxy.py:280"
+   "source": "gateway/proxy/llm_proxy.py:278"
   },
   {
    "from": "mcp-proxy",
@@ -17781,7 +17800,7 @@
    "type": "calls",
    "label": "new website -> owner approval",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:1967"
+   "source": "gateway/ingest_api/main.py:1968"
   },
   {
    "from": "egress",
@@ -17965,7 +17984,7 @@
    "type": "proxies-to",
    "label": "Hermes dashboard :9119",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4843"
+   "source": "gateway/ingest_api/main.py:4844"
   },
   {
    "from": "canvas",
@@ -18037,7 +18056,7 @@
    "type": "reads",
    "label": "GET /ledger",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:496"
+   "source": "gateway/ingest_api/main.py:497"
   },
   {
    "from": "gw-runtime",
@@ -18061,7 +18080,7 @@
    "type": "calls-model",
    "label": "all AI requests go through the gateway /v1",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18077,7 +18096,7 @@
    "type": "proxies-to",
    "label": "web traffic through the gateway",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:585"
+   "source": "docker/docker-compose.yml:583"
   },
   {
    "from": "openclaw",
@@ -18101,7 +18120,7 @@
    "type": "calls",
    "label": "helper containers",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18109,7 +18128,7 @@
    "type": "calls",
    "label": "alive pings",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:578"
+   "source": "docker/docker-compose.yml:577"
   },
   {
    "from": "openclaw",
@@ -18117,7 +18136,7 @@
    "type": "depends-on",
    "label": "compose depends_on",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18133,7 +18152,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18149,7 +18168,7 @@
    "type": "calls-model",
    "label": "all AI requests go through the gateway /v1",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -18165,7 +18184,7 @@
    "type": "proxies-to",
    "label": "web traffic through the gateway",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:585"
+   "source": "docker/docker-compose.yml:583"
   },
   {
    "from": "hermes",
@@ -18189,7 +18208,7 @@
    "type": "calls",
    "label": "helper containers",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -18197,7 +18216,7 @@
    "type": "calls",
    "label": "alive pings",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:763"
+   "source": "docker/docker-compose.yml:761"
   },
   {
    "from": "hermes",
@@ -18205,7 +18224,7 @@
    "type": "depends-on",
    "label": "compose depends_on",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -18221,7 +18240,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -18877,7 +18896,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/gateway_password",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18885,7 +18904,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/telegram_bot_token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18893,7 +18912,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/slack_bot_token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18901,7 +18920,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/slack_app_token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18909,7 +18928,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/anthropic_oauth_token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18917,7 +18936,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/openai_api_key",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18925,7 +18944,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/google_api_key",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18933,7 +18952,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/1password_bot_email",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18941,7 +18960,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/1password_bot_master_password",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18949,7 +18968,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/1password_bot_secret_key",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -18957,7 +18976,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/openclaw_healthchecks_url",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "hermes",
@@ -18965,7 +18984,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/hermes_telegram_bot_token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -18973,7 +18992,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/slack_bot_token_hermes",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -18981,7 +19000,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/slack_app_token_hermes",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -18989,7 +19008,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/brave_api_key",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -18997,7 +19016,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/anthropic_oauth_token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -19005,7 +19024,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/openai_api_key",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -19013,7 +19032,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/hermes_api_key",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -19021,7 +19040,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/github_pat",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -19029,7 +19048,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/hermes_healthchecks_url",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -19037,7 +19056,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/gateway_password",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "gateway",
@@ -19141,7 +19160,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/etc",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:320"
+   "source": "docker/docker-compose.yml:319"
   },
   {
    "from": "wazuh-mgr",
@@ -19149,7 +19168,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/logs",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:320"
+   "source": "docker/docker-compose.yml:319"
   },
   {
    "from": "wazuh-mgr",
@@ -19157,7 +19176,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/queue",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:320"
+   "source": "docker/docker-compose.yml:319"
   },
   {
    "from": "wazuh-mgr",
@@ -19165,7 +19184,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/var/multigroups",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:320"
+   "source": "docker/docker-compose.yml:319"
   },
   {
    "from": "wazuh-mgr",
@@ -19173,7 +19192,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/integrations",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:320"
+   "source": "docker/docker-compose.yml:319"
   },
   {
    "from": "wazuh-mgr",
@@ -19181,7 +19200,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/active-response/bin",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:320"
+   "source": "docker/docker-compose.yml:319"
   },
   {
    "from": "wazuh-mgr",
@@ -19189,7 +19208,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/agentless",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:320"
+   "source": "docker/docker-compose.yml:319"
   },
   {
    "from": "wazuh-mgr",
@@ -19197,7 +19216,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/wodles",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:320"
+   "source": "docker/docker-compose.yml:319"
   },
   {
    "from": "wazuh-mgr",
@@ -19205,7 +19224,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/stats",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:320"
+   "source": "docker/docker-compose.yml:319"
   },
   {
    "from": "wazuh-mgr",
@@ -19213,7 +19232,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/api/configuration",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:320"
+   "source": "docker/docker-compose.yml:319"
   },
   {
    "from": "wazuh-mgr",
@@ -19221,7 +19240,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:320"
+   "source": "docker/docker-compose.yml:319"
   },
   {
    "from": "wazuh-agent",
@@ -19229,7 +19248,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/log/security",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:379"
+   "source": "docker/docker-compose.yml:378"
   },
   {
    "from": "wazuh-agent",
@@ -19237,7 +19256,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/log/falco",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:379"
+   "source": "docker/docker-compose.yml:378"
   },
   {
    "from": "wazuh-agent",
@@ -19245,7 +19264,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/logs/alerts",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:379"
+   "source": "docker/docker-compose.yml:378"
   },
   {
    "from": "wazuh-agent",
@@ -19253,7 +19272,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/etc",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:379"
+   "source": "docker/docker-compose.yml:378"
   },
   {
    "from": "wazuh-agent",
@@ -19261,7 +19280,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:379"
+   "source": "docker/docker-compose.yml:378"
   },
   {
    "from": "sock-proxy",
@@ -19269,7 +19288,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:466"
+   "source": "docker/docker-compose.yml:465"
   },
   {
    "from": "openclaw",
@@ -19277,7 +19296,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/.openclaw",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -19285,7 +19304,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/.agentshroud",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -19293,7 +19312,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/agentshroud/workspace",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -19301,7 +19320,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/agentshroud/gateway-data",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -19309,7 +19328,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/.ssh",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -19317,7 +19336,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/.npm-global",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -19325,7 +19344,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/.cache/ms-playwright",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -19333,7 +19352,7 @@
    "type": "stores-data-in",
    "label": "mounted at /app/memory-backups",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -19341,7 +19360,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/logs/alerts",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "openclaw",
@@ -19349,7 +19368,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:532"
+   "source": "docker/docker-compose.yml:531"
   },
   {
    "from": "hermes",
@@ -19357,7 +19376,7 @@
    "type": "stores-data-in",
    "label": "mounted at /opt/data",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -19365,7 +19384,7 @@
    "type": "stores-data-in",
    "label": "mounted at /data/gateway",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "hermes",
@@ -19373,7 +19392,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:724"
+   "source": "docker/docker-compose.yml:722"
   },
   {
    "from": "voice-gw",
@@ -19381,7 +19400,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:885"
+   "source": "docker/docker-compose.yml:883"
   },
   {
    "from": "voice-gw",
@@ -19389,7 +19408,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:885"
+   "source": "docker/docker-compose.yml:883"
   },
   {
    "from": "mcp-edge",
@@ -19397,7 +19416,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1028"
+   "source": "docker/docker-compose.yml:1026"
   },
   {
    "from": "mcp-edge",
@@ -19405,7 +19424,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1028"
+   "source": "docker/docker-compose.yml:1026"
   },
   {
    "from": "edge-funnel",
@@ -19413,7 +19432,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/lib/tailscale",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1100"
+   "source": "docker/docker-compose.yml:1098"
   },
   {
    "from": "edge-funnel",
@@ -19421,7 +19440,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1100"
+   "source": "docker/docker-compose.yml:1098"
   },
   {
    "from": "edge-funnel",
@@ -19429,7 +19448,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1100"
+   "source": "docker/docker-compose.yml:1098"
   },
   {
    "from": "ledger",
@@ -19485,7 +19504,7 @@
    "type": "sends-to",
    "label": "security events",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:379"
+   "source": "docker/docker-compose.yml:378"
   },
   {
    "from": "wazuh-agent",
@@ -19493,7 +19512,7 @@
    "type": "watches",
    "label": "files and logs",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:379"
+   "source": "docker/docker-compose.yml:378"
   },
   {
    "from": "gateway",
@@ -19509,7 +19528,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1028"
+   "source": "docker/docker-compose.yml:1026"
   },
   {
    "from": "edge-funnel",
@@ -19517,7 +19536,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1100"
+   "source": "docker/docker-compose.yml:1098"
   },
   {
    "from": "voice-gw",
@@ -19525,7 +19544,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:885"
+   "source": "docker/docker-compose.yml:883"
   },
   {
    "from": "sock-proxy",
@@ -19533,7 +19552,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:466"
+   "source": "docker/docker-compose.yml:465"
   },
   {
    "from": "wazuh-mgr",
@@ -19541,7 +19560,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:320"
+   "source": "docker/docker-compose.yml:319"
   },
   {
    "from": "wazuh-agent",
@@ -19549,7 +19568,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:379"
+   "source": "docker/docker-compose.yml:378"
   },
   {
    "from": "gh-mcp",
@@ -19629,7 +19648,7 @@
    "type": "runs-on",
    "label": "host process",
    "confidence": "verified",
-   "source": "gateway/proxy/llm_proxy.py:98"
+   "source": "gateway/proxy/llm_proxy.py:96"
   },
   {
    "from": "obsidian",
@@ -20674,21 +20693,14 @@
  "live": {
   "docker_ok": true,
   "containers": {
-   "agentshroud-gateway": "Up 4 hours (healthy)",
-   "agentshroud-openclaw": "Up 4 hours (healthy)",
-   "openclaw-mcp-github-6c24f74fb489": "Up 11 hours",
-   "openclaw-mcp-github-1b1dd92dc955": "Up 12 hours",
-   "homeassistant": "Exited (137) 33 hours ago",
-   "agentshroud-hermes-v2": "Up 12 hours (healthy)",
-   "agentshroud-edge-funnel": "Up 12 hours (healthy)",
-   "agentshroud-wazuh-agent": "Up 12 hours (healthy)",
-   "agentshroud-voice-gateway": "Up 12 hours (healthy)",
-   "agentshroud-mcp-edge": "Up 12 hours (healthy)",
-   "agentshroud-docker-socket-proxy": "Up 12 hours (healthy)",
-   "agentshroud-wazuh-manager": "Up 12 hours (healthy)",
-   "librechat-meilisearch": "Up 12 hours",
-   "librechat-mongodb": "Up 12 hours",
-   "searxng-local": "Up 12 hours"
+   "agentshroud-dev-gateway": "Up 3 hours (healthy)",
+   "agentshroud-dev-hermes-v2": "Up 3 hours (healthy)",
+   "agentshroud-dev-openclaw": "Up 3 hours (healthy)",
+   "agentshroud-dev-wazuh-agent": "Up 3 hours (healthy)",
+   "agentshroud-dev-voice-gateway": "Up 3 hours (healthy)",
+   "agentshroud-dev-mcp-edge": "Up 3 hours (healthy)",
+   "agentshroud-dev-wazuh-manager": "Up 3 hours (healthy)",
+   "agentshroud-dev-docker-socket-proxy": "Up 3 hours (healthy)"
   },
   "funnel_ports": [
    "443"

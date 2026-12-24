@@ -550,24 +550,23 @@ the network, and do NOT alert the owner or the other environment about DNS. Tria
    resolve while the daemon is healthy. Call it "suspected" and ask the owner before
    alerting anyone.
 
-### Closeout gotchas (2026-12 year-end audit)
+### Gotchas that have cost hours (2026 year-end audit, SCRUM-795)
 
-- **Secrets permissions:** `scripts/asb` locks `~/.agentshroud/.asb-secrets` to 700/600 on every run
-  (`_lock_ephemeral_secrets`, between the `# BEGIN/END lock-down-secrets` markers). To let another account
-  read the secrets, list it in `~/.agentshroud/secrets-readers` (one per line). Never add a `chmod` that
-  widens these modes; containers read 600 files fine through Colima virtiofs.
-- **Linux ACL mask:** after `setfacl` grants a named user read access, `ls -l` shows the ACL mask in the
-  group bits (e.g. `-rw-r-----+`). That doesn't mean the group can read the file; check with `getfacl`.
-- **Smoke tests must clear the environment variables they depend on** (e.g. `unset BRAVE_API_KEY` at the top of the check),
-  or they pass or fail depending on whoever runs them (S13, fixed in #685).
-- **macOS CI job "cancelled" with 0 steps** means GitHub had no macOS runner free, not a failing test.
-  Rerun it; check `steps` in `gh api .../actions/runs/<id>/jobs` before calling it a test failure.
+- Dev compose bind-mounts the main checkout's `gateway/` over `/app/gateway`: testing a worktree needs an override pointing at it.
+- zsh: never name a variable `path` (it is `$PATH`).
+- Keychain items read over SSH need `-T /usr/bin/security`; `-T ""` fails with exit 36.
+- Portable file mode: `stat -c '%a' f 2>/dev/null || stat -f '%Lp' f` (GNU `stat -f` means filesystem).
+- `tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh` is not in CI: run it by hand after touching `scripts/sunday-upgrade*.sh` or `.trivyignore.yaml`.
+- Secrets permissions: `scripts/asb` relocks `~/.agentshroud/.asb-secrets` to 700/600 on every run (`_lock_ephemeral_secrets`, between `# BEGIN/END lock-down-secrets`). Grant another account read access by listing it in `~/.agentshroud/secrets-readers`; never add a widening `chmod`. Containers read 600 files fine through Colima virtiofs.
+- Linux ACL mask: after `setfacl` grants a named user, `ls -l` shows the mask in the group bits (`-rw-r-----+`); the group still can't read. Check with `getfacl`.
+- Smoke tests must `unset` the environment variables they check (S13 and `BRAVE_API_KEY`, #685), or the result depends on who runs them.
+- A macOS CI job or benchmark "cancelled" with 0 steps means GitHub had no macOS runner, not a failing test. Check `steps` in `gh api repos/<repo>/actions/runs/<id>/jobs`, then rerun.
 
 ### MCP tools available
 
 | MCP Server | Capabilities |
 |------------|--------------|
-| GitHub | Repos, PRs, issues, code search |
-| Atlassian | Jira issues, Confluence pages |
+| GitHub | Repos, PRs, issues, code search (`gh` CLI when the MCP is down) |
+| Atlassian | Jira/Confluence on **agentshroudai.atlassian.net** via the `twg` CLI; the Atlassian MCP only reaches another site |
 
 MCP skills: `/mcpm-doctor`, `/mcpm-auth-reset`

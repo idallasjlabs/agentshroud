@@ -200,6 +200,9 @@ _s13_end="$(tail -n "+${_s13_start:-1}" "$hermes_start_sh" | grep -n '^done$' | 
 _s13_loop="$(sed -n "${_s13_start},$(( _s13_start + _s13_end - 1 ))p" "$hermes_start_sh")"
 _s13_missing="$(
     _HERMES_EXPECTED_SECRETS="brave_api_key feedbin_email feedbin_password"  # pragma: allowlist secret -- names, not values
+    # "nothing else": a BRAVE_API_KEY exported in the caller's shell (common on
+    # the owner's Mac) would satisfy the check and make S13 fail locally only.
+    unset BRAVE_API_KEY
     FEEDBIN_EMAIL="user@example.invalid" FEEDBIN_PASSWORD="x"  # pragma: allowlist secret -- test fixture
     export FEEDBIN_EMAIL FEEDBIN_PASSWORD
     eval "$_s13_loop" 2>/dev/null
