@@ -1,17 +1,18 @@
 ---
-source_file: "docs/setup/IMESSAGE_FIX.md"
+source_file: "docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md"
 type: "document"
-community: "Community 1077"
-location: "L90"
+community: "PHASE_3A_3B_IMPLEMENTATION.md"
+location: "L293"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1077
+  - community/PHASE_3A_3B_IMPLEMENTATIONmd
 ---
 
 # Next Steps
 
 ## Connections
-- [[iMessage Integration Fix - Using imsg + imessage-exporter]] - `contains` [EXTRACTED]
+- [[PHASE_3A_3B_IMPLEMENTATION]] - `contains` [EXTRACTED]
+- [[Phase 3A & 3B Implementation Summary]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1077
+#graphify/document #graphify/EXTRACTED #community/PHASE_3A_3B_IMPLEMENTATIONmd

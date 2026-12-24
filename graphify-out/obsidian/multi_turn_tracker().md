@@ -1,19 +1,21 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "code"
-community: "Community 90"
+community: "TestResponseConsistency"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/TestResponseConsistency
 ---
 
 # multi_turn_tracker()
 
 ## Connections
+- [[dot-_filter_inbound_updates()]] - `indirect_call` [INFERRED]
 - [[Create a MultiTurnTracker instance for testing.]] - `rationale_for` [EXTRACTED]
-- [[MultiTurnTracker]] - `calls` [EXTRACTED]
+- [[MultiTurnTracker]] - `uses` [INFERRED]
+- [[fixture_15]] - `references` [EXTRACTED]
 - [[test_multi_turn_tracker.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/TestResponseConsistency

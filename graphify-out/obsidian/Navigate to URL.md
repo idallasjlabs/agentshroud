@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: "skills/custom/securebrowser/SKILL.md"
 type: "document"
-community: "Community 260"
-location: "L59"
+community: "SecureBrowser - Enterprise Secure Browser Automation"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/SecureBrowser_-_Enterprise_Secure_Browser_Automation
 ---
 
 # Navigate to URL
 
 ## Connections
-- [[Usage]] - `contains` [EXTRACTED]
+- [[Usage_93]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_260
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automation

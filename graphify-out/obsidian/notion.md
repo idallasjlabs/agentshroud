@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/notion/SKILL.md"
 type: "document"
-community: "Community 1210"
+community: "notion"
 location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1210
+  - community/notion
 ---
 
 # notion
@@ -15,9 +15,9 @@ tags:
 - [[API Basics]] - `contains` [EXTRACTED]
 - [[Common Operations_1]] - `contains` [EXTRACTED]
 - [[Key Differences in 2025-09-03]] - `contains` [EXTRACTED]
-- [[Notes_6]] - `contains` [EXTRACTED]
+- [[Notes_3]] - `contains` [EXTRACTED]
 - [[Property Types]] - `contains` [EXTRACTED]
-- [[SKILL_228]] - `contains` [EXTRACTED]
-- [[Setup_12]] - `contains` [EXTRACTED]
+- [[Setup_1]] - `contains` [EXTRACTED]
+- [[notionSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1210
+#graphify/document #graphify/EXTRACTED #community/notion

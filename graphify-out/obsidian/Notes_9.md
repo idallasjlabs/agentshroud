@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/video-frames/SKILL.md"
+source_file: "reports/upgrade-2026-12-15-dev.md"
 type: "document"
-community: "Community 1721"
-location: "L43"
+community: "Sunday Upgrade 2026-12-15 — DEV (on-demand, `--force`, no clock window)"
+location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1721
+  - community/Sunday_Upgrade_2026-12-15__DEV_on-demand_--force_no_clock_window
 ---
 
 # Notes
 
 ## Connections
-- [[Video Frames (ffmpeg)]] - `contains` [EXTRACTED]
+- [[Sunday Upgrade 2026-12-15 — DEV (on-demand, `--force`, no clock window)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1721
+#graphify/document #graphify/EXTRACTED #community/Sunday_Upgrade_2026-12-15__DEV_on-demand_--force_no_clock_window

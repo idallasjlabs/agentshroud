@@ -1,17 +1,20 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1704"
-location: "L327"
+community: "AgentShroud Setup Guide"
+location: "L667"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1704
+  - community/AgentShroud_Setup_Guide
 ---
 
 # Multi-Instance Setup
 
 ## Connections
-- [[Step 5 Configure Ports]] - `contains` [EXTRACTED]
+- [[AgentShroud Setup Guide]] - `contains` [EXTRACTED]
+- [[Environment Variables_2]] - `contains` [EXTRACTED]
+- [[Mac Studio Example]] - `contains` [EXTRACTED]
+- [[Port Auto-Detection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1704
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Setup_Guide

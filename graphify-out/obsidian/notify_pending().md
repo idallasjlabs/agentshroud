@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "asyncio"
+community: "EgressFilter"
 location: "L475"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/EgressFilter
 ---
 
 # notify_pending()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_egress_filter_no_notification_on_allow()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "rationale"
-community: "Community 88"
+community: "ObsidianVault"
 location: "L738"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/ObsidianVault
 ---
 
 # One pipeline facade per ``vault_*`` tool, all sharing an :class:`ObsidianVault`.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[VaultTool]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_88
+#graphify/rationale #graphify/EXTRACTED #community/ObsidianVault

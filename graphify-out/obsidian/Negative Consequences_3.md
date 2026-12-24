@@ -1,12 +1,12 @@
 ---
-source_file: "docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md"
+source_file: "docs/architecture/adr/ADR-009-enforce-by-default.md"
 type: "document"
-community: "Community 1192"
-location: "L47"
+community: "ADR-009: Enforce-by-Default Security Philosophy"
+location: "L81"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1192
+  - community/ADR-009_Enforce-by-Default_Security_Philosophy
 ---
 
 # Negative Consequences
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Consequences_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1192
+#graphify/document #graphify/EXTRACTED #community/ADR-009_Enforce-by-Default_Security_Philosophy

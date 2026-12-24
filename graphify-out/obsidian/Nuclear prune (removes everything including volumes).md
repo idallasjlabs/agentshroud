@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/colima-docker-guide.md"
 type: "document"
-community: "Community 1252"
+community: "8. Docker System Pruning"
 location: "L418"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1252
+  - community/8_Docker_System_Pruning
 ---
 
 # Nuclear prune (removes everything including volumes)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[8. Docker System Pruning]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1252
+#graphify/document #graphify/EXTRACTED #community/8_Docker_System_Pruning

@@ -1,17 +1,17 @@
 ---
-source_file: "browser-extension/package.json"
+source_file: "docker/config/openclaw/skills/i-browser/package.json"
 type: "code"
-community: "Community 837"
+community: "openclaw/skills/i-browser/package.json"
 location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_837
+  - community/openclaw/skills/i-browser/packagejson
 ---
 
 # name
 
 ## Connections
-- [[package.json_1]] - `contains` [EXTRACTED]
+- [[openclawskillsi-browserpackage.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_837
+#graphify/code #graphify/EXTRACTED #community/openclaw/skills/i-browser/packagejson

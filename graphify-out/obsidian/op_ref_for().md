@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[cmd_dump_op_refs()]] - `calls` [EXTRACTED]
-- [[op_get()]] - `calls` [EXTRACTED]
+- [[op_get_exact()]] - `calls` [EXTRACTED]
 - [[setup-secrets.sh]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/setup-secretssh

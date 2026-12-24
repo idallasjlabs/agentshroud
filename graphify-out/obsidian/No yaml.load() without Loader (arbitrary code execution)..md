@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 278"
+community: "TestDependencySecurity"
 location: "L643"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/TestDependencySecurity
 ---
 
 # No yaml.load() without Loader (arbitrary code execution).
 
 ## Connections
-- [[.test_no_yaml_unsafe_load()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_no_yaml_unsafe_load()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/TestDependencySecurity

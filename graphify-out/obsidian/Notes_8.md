@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/trello/SKILL.md"
+source_file: "skills/openclaw/xurl/SKILL.md"
 type: "document"
-community: "Community 932"
-location: "L78"
+community: "xurl — Agent Skill Reference"
+location: "L453"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_932
+  - community/xurl__Agent_Skill_Reference
 ---
 
 # Notes
 
 ## Connections
-- [[Trello Skill]] - `contains` [EXTRACTED]
+- [[xurl — Agent Skill Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_932
+#graphify/document #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference

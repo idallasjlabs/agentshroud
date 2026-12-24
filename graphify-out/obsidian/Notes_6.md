@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/notion/SKILL.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "Community 1210"
-location: "L167"
+community: "1. GitHub OAuth (Device Authorization Flow)"
+location: "L125"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1210
+  - community/1_GitHub_OAuth_Device_Authorization_Flow
 ---
 
 # Notes
 
 ## Connections
-- [[notion]] - `contains` [EXTRACTED]
+- [[1. GitHub OAuth (Device Authorization Flow)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1210
+#graphify/document #graphify/EXTRACTED #community/1_GitHub_OAuth_Device_Authorization_Flow

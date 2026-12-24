@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_mfa_guard.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L45"
+community: ".test_gives_up_and_marks_sent_after_max_retries"
+location: "L1880"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/test_gives_up_and_marks_sent_after_max_retries
 ---
 
 # now()
 
 ## Connections
-- [[fixture_112]] - `references` [EXTRACTED]
-- [[test_mfa_guard.py]] - `contains` [EXTRACTED]
+- [[dot-test_successful_send_marks_sent_immediately_no_retry()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries

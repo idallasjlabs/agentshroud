@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 81"
+community: "TelegramAPIProxy"
 location: "L8191"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/TelegramAPIProxy
 ---
 
 # Notify a collaborator that a privileged command is not available.
 
 ## Connections
-- [[._notify_collaborator_command_blocked()]] - `rationale_for` [EXTRACTED]
+- [[dot-_notify_collaborator_command_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_81
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

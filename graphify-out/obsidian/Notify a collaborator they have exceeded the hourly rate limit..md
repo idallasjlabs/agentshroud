@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 81"
+community: "TelegramAPIProxy"
 location: "L7092"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/TelegramAPIProxy
 ---
 
 # Notify a collaborator they have exceeded the hourly rate limit.
 
 ## Connections
-- [[._send_rate_limit_notice()]] - `rationale_for` [EXTRACTED]
+- [[dot-_send_rate_limit_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_81
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy
