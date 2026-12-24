@@ -12,7 +12,7 @@ tags:
 # .test_get_module_mode_enforce_override()
 
 ## Connections
-- [[SecurityConfig_4]] - `calls` [EXTRACTED]
+- [[SecurityConfig]] - `calls` [EXTRACTED]
 - [[Test get_module_mode returns enforce when explicitly set.]] - `rationale_for` [EXTRACTED]
 - [[TestEnforceDefaults]] - `method` [EXTRACTED]
 - [[dict]] - `references` [EXTRACTED]

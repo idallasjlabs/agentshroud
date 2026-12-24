@@ -16,9 +16,9 @@ tags:
 - [[TestGroupPresenceProbe]] - `method` [EXTRACTED]
 - [[_make_group_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
-- [[fake_send()_10]] - `contains` [EXTRACTED]
-- [[fake_send()_14]] - `indirect_call` [INFERRED]
+- [[asyncio_4]] - `references` [EXTRACTED]
+- [[fake_send()_7]] - `contains` [EXTRACTED]
+- [[fake_send()_11]] - `indirect_call` [INFERRED]
 - [[hello' (bare) in a group triggers '✅ @agentshroud_bot online' from openclaw.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_proxy

@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "code"
-community: "OutputCanary"
+community: "CanaryConfig"
 location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputCanary
+  - community/CanaryConfig
 ---
 
 # .test_incident_logging()
 
 ## Connections
-- [[CanaryConfig_1]] - `calls` [EXTRACTED]
+- [[CanaryConfig]] - `calls` [EXTRACTED]
 - [[OutputCanary]] - `calls` [EXTRACTED]
 - [[Test that incidents are logged when enabled.]] - `rationale_for` [EXTRACTED]
 - [[TestOutputCanary]] - `method` [EXTRACTED]
-- [[patch_7]] - `references` [EXTRACTED]
+- [[patch]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputCanary
+#graphify/code #graphify/EXTRACTED #community/CanaryConfig

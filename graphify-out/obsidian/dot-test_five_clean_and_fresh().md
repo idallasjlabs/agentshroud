@@ -12,7 +12,7 @@ tags:
 # .test_five_clean_and_fresh()
 
 ## Connections
-- [[TestScoreVulnerabilityManagement_1]] - `method` [EXTRACTED]
+- [[TestScoreVulnerabilityManagement]] - `method` [EXTRACTED]
 - [[_mock_dir_with_fresh_files()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_mock_dir_with_fresh_files

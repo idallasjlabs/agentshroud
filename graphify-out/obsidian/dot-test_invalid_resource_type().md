@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard.py"
 type: "code"
-community: "TestResourceGuard"
+community: "ResourceGuard"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestResourceGuard
+  - community/ResourceGuard
 ---
 
 # .test_invalid_resource_type()
@@ -15,4 +15,4 @@ tags:
 - [[Test handling of invalid resource types.]] - `rationale_for` [EXTRACTED]
 - [[TestResourceGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestResourceGuard
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

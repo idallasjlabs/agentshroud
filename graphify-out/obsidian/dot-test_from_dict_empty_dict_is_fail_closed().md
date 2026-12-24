@@ -12,7 +12,7 @@ tags:
 # .test_from_dict_empty_dict_is_fail_closed()
 
 ## Connections
-- [[dot-from_dict()_9]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_7]] - `calls` [EXTRACTED]
 - [[A2APolicyEngine]] - `calls` [EXTRACTED]
 - [[TestDefaultA2APolicyIsFailClosed]] - `method` [EXTRACTED]
 

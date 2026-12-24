@@ -12,7 +12,7 @@ tags:
 # .test_indirect_injection_url()
 
 ## Connections
-- [[TestPromptGuard]] - `method` [EXTRACTED]
+- [[TestPromptGuard_1]] - `method` [EXTRACTED]
 - [[URL-based indirect injection.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPromptGuard

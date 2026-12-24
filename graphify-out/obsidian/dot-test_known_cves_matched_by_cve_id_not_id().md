@@ -12,7 +12,7 @@ tags:
 # .test_known_cves_matched_by_cve_id_not_id()
 
 ## Connections
-- [[dot-_run()_1]] - `calls` [EXTRACTED]
+- [[dot-_run()_2]] - `calls` [EXTRACTED]
 - [[TestNvdReportOnly]] - `method` [EXTRACTED]
 - [[_sync()]] - `calls` [EXTRACTED]
 

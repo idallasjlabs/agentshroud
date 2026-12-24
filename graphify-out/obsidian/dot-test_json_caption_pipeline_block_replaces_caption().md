@@ -16,7 +16,7 @@ tags:
 - [[Pipeline-blocked caption payloads must have the caption replaced.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundScanUnification]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_46]] - `references` [EXTRACTED]
-- [[process_outbound()_19]] - `contains` [EXTRACTED]
+- [[asyncio_70]] - `references` [EXTRACTED]
+- [[process_outbound()_21]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestOutboundScanUnification

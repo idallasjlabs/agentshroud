@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test GET managemode endpoint returns correct structure.]] - `rationale_for` [EXTRACTED]
 - [[TestObservatoryModeAPI]] - `method` [EXTRACTED]
-- [[asyncio_66]] - `references` [EXTRACTED]
+- [[asyncio_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

@@ -12,9 +12,9 @@ tags:
 # .test_full_access_disclosure_text()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[TestFullAccessMiddlewareBypass]] - `method` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
+- [[asyncio_4]] - `references` [EXTRACTED]
 - [[fake_send_text()_1]] - `indirect_call` [INFERRED]
 - [[full_access collaborator must receive the general-access disclosure message.]] - `rationale_for` [EXTRACTED]
 

@@ -12,7 +12,7 @@ tags:
 # .test_initial_when_not_run()
 
 ## Connections
-- [[TestScoreVulnerabilityManagement]] - `method` [EXTRACTED]
+- [[TestScoreVulnerabilityManagement_1]] - `method` [EXTRACTED]
 - [[_score_vulnerability_management()]] - `calls` [EXTRACTED]
 - [[_trivy_not_run()]] - `calls` [EXTRACTED]
 

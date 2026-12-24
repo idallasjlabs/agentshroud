@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[FalcoAlertWatcher]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[ProgressiveLockdown]] - `calls` [EXTRACTED]
 - [[TestLifespanWiring]] - `method` [EXTRACTED]
-- [[asyncio_7]] - `references` [EXTRACTED]
+- [[asyncio_85]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

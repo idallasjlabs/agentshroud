@@ -15,6 +15,6 @@ tags:
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[TestExecuteResultInspectionBinding]] - `method` [EXTRACTED]
 - [[_fake_execute()]] - `indirect_call` [INFERRED]
-- [[asyncio_67]] - `references` [EXTRACTED]
+- [[asyncio_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPToolCall

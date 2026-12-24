@@ -16,8 +16,8 @@ tags:
 - [[TestCanvasWebSocket]] - `method` [EXTRACTED]
 - [[_ws_scope()]] - `calls` [EXTRACTED]
 - [[broken_connect()]] - `indirect_call` [INFERRED]
-- [[receive()_1]] - `contains` [EXTRACTED]
-- [[receive()]] - `indirect_call` [INFERRED]
+- [[receive()_2]] - `contains` [EXTRACTED]
+- [[receive()_1]] - `indirect_call` [INFERRED]
 - [[send()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_run_asgi

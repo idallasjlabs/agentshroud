@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestMain]] - `method` [EXTRACTED]
-- [[_entry()_1]] - `calls` [EXTRACTED]
+- [[_entry()]] - `calls` [EXTRACTED]
 - [[_t()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_t

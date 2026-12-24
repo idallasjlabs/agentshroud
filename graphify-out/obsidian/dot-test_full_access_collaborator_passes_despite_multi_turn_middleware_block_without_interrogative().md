@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-_looks_like_safe_collaborator_info_query()]] - `calls` [EXTRACTED]
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[TestFullAccessMiddlewareBypass]] - `method` [EXTRACTED]
 - [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
+- [[asyncio_4]] - `references` [EXTRACTED]
 - [[fake_notify_blocked()_1]] - `contains` [EXTRACTED]
 - [[fake_notify_blocked()]] - `indirect_call` [INFERRED]
 - [[full_access bypass applies even when the message has no interrogative marker.…]] - `rationale_for` [EXTRACTED]

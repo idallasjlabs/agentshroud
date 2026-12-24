@@ -12,7 +12,7 @@ tags:
 # .test_initial_when_infected()
 
 ## Connections
-- [[TestScoreMalwareDefense]] - `method` [EXTRACTED]
+- [[TestScoreMalwareDefense_1]] - `method` [EXTRACTED]
 - [[_clamav_infected()]] - `calls` [EXTRACTED]
 - [[_score_malware_defense()]] - `calls` [EXTRACTED]
 

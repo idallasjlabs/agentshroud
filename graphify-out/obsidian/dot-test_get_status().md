@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_killswitch_monitor.py"
 type: "code"
-community: "KillSwitchConfig"
+community: "KillSwitchMonitor"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/KillSwitchMonitor
 ---
 
 # .test_get_status()
@@ -17,4 +17,4 @@ tags:
 - [[Test status retrieval.]] - `rationale_for` [EXTRACTED]
 - [[TestKillSwitchMonitor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

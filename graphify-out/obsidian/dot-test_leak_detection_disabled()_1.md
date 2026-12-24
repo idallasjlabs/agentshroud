@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_credential_injector.py"
+source_file: "gateway/tests/test_credential_isolation.py"
 type: "code"
-community: "TestLeakDetection"
-location: "L150"
+community: "CredentialInjectorConfig"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestLeakDetection
+  - community/CredentialInjectorConfig
 ---
 
 # .test_leak_detection_disabled()
 
 ## Connections
+- [[CredentialInjector]] - `calls` [EXTRACTED]
 - [[CredentialInjectorConfig]] - `calls` [EXTRACTED]
-- [[TestLeakDetection]] - `method` [EXTRACTED]
+- [[TestCredentialLeakDetection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestLeakDetection
+#graphify/code #graphify/EXTRACTED #community/CredentialInjectorConfig

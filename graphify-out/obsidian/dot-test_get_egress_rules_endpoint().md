@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "code"
-community: "asyncio"
+community: "TestEgressApprovalQueue"
 location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestEgressApprovalQueue
 ---
 
 # .test_get_egress_rules_endpoint()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Test GET manageegressrules endpoint.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalAPI]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[asyncio_62]] - `references` [EXTRACTED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[asyncio_75]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

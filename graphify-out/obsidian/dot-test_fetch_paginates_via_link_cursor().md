@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[TestFetch]] - `method` [EXTRACTED]
-- [[__enter__()_5]] - `contains` [EXTRACTED]
-- [[__exit__()_5]] - `contains` [EXTRACTED]
-- [[__init__()_20]] - `contains` [EXTRACTED]
+- [[__enter__()_4]] - `contains` [EXTRACTED]
+- [[__exit__()_4]] - `contains` [EXTRACTED]
+- [[__init__()_27]] - `contains` [EXTRACTED]
 - [[_adv()]] - `calls` [EXTRACTED]
 - [[_fake_urlopen()_6]] - `contains` [EXTRACTED]
 - [[_fake_urlopen()_9]] - `indirect_call` [INFERRED]

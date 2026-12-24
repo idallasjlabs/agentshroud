@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_url_analyzer.py"
+source_file: "gateway/tests/test_browser_security.py"
 type: "code"
-community: "URLAnalyzer"
-location: "L120"
+community: "BrowserSecurityGuard"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/BrowserSecurityGuard
 ---
 
 # .test_https_allowed()
 
 ## Connections
-- [[TestLegitimateURLsAllowed]] - `method` [EXTRACTED]
+- [[TestCredentialProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

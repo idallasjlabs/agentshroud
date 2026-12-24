@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_mcp_result_endpoint.py"
+source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
 community: "ProxyResult"
-location: "L175"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,9 @@ tags:
 # .test_header_user_id_overrides_body_agent_id()
 
 ## Connections
-- [[TestMCPResultEndpoint]] - `method` [EXTRACTED]
+- [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
 - [[_capture()_4]] - `indirect_call` [INFERRED]
-- [[asyncio_8]] - `references` [EXTRACTED]
+- [[asyncio_21]] - `references` [EXTRACTED]
+- [[x-agentshroud-user-id header must override spoofable body agent_id.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

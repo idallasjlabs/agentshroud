@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[TestLifespanWiring]] - `method` [EXTRACTED]
-- [[__init__()_1]] - `contains` [EXTRACTED]
-- [[asyncio_7]] - `references` [EXTRACTED]
-- [[run()]] - `contains` [EXTRACTED]
+- [[__init__()_26]] - `contains` [EXTRACTED]
+- [[asyncio_85]] - `references` [EXTRACTED]
+- [[run()_6]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

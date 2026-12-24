@@ -12,7 +12,7 @@ tags:
 # .test_from_env_set()
 
 ## Connections
-- [[dot-from_env()_1]] - `calls` [EXTRACTED]
+- [[dot-from_env()]] - `calls` [EXTRACTED]
 - [[TestRuntimeConfig]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/apipy
