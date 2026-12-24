@@ -1,21 +1,21 @@
 ---
 source_file: "docs/setup/ICLOUD-SERVICES-SETUP.md"
 type: "document"
-community: "Community 256"
+community: "iCloud Services Setup - Complete Guide"
 location: "L434"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/iCloud_Services_Setup_-_Complete_Guide
 ---
 
 # 🔍 Troubleshooting
 
 ## Connections
-- [[401 Unauthorized_8]] - `contains` [EXTRACTED]
+- [[401 Unauthorized]] - `contains` [EXTRACTED]
 - [[403 Forbidden]] - `contains` [EXTRACTED]
-- [[Connection timeout_8]] - `contains` [EXTRACTED]
+- [[Connection timeout]] - `contains` [EXTRACTED]
 - [[Notes folder not found]] - `contains` [EXTRACTED]
 - [[iCloud Services Setup - Complete Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_256
+#graphify/document #graphify/EXTRACTED #community/iCloud_Services_Setup_-_Complete_Guide
