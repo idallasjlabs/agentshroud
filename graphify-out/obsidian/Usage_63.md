@@ -1,23 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
+source_file: "docker/config/hermes/skills/i-mcpm/README.md"
 type: "document"
-community: "Community 314"
-location: "L55"
+community: "MCP Tools Usage (MCPM)"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_314
+  - community/MCP_Tools_Usage_MCPM
 ---
 
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_8]] - `contains` [EXTRACTED]
-- [[Click Element_6]] - `contains` [EXTRACTED]
-- [[Extract Data_6]] - `contains` [EXTRACTED]
-- [[Fetch JavaScript-Heavy Page (Node.js)_6]] - `contains` [EXTRACTED]
-- [[Fill Form_6]] - `contains` [EXTRACTED]
-- [[Navigate to URL_6]] - `contains` [EXTRACTED]
-- [[Take Screenshot_6]] - `contains` [EXTRACTED]
+- [[MCP Tools Usage (MCPM)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_314
+#graphify/document #graphify/EXTRACTED #community/MCP_Tools_Usage_MCPM

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/apollo/README.md"
+source_file: "docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md"
 type: "document"
-community: "Community 1422"
-location: "L10"
+community: "AGENTSHROUD_MODE"
+location: "L50"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1422
+  - community/AGENTSHROUD_MODE
 ---
 
 # Usage
 
 ## Connections
-- [[Apollo — Audio Systems Producer_1]] - `contains` [EXTRACTED]
+- [[AGENTSHROUD_MODE_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1422
+#graphify/document #graphify/EXTRACTED #community/AGENTSHROUD_MODE

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/atlas/SKILL.md"
+source_file: ".github/agents/i-athena.agent.md"
 type: "document"
-community: "Community 653"
-location: "L154"
+community: "Athena — Knowledge Distiller"
+location: "L136"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_653
+  - community/Athena__Knowledge_Distiller
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[Atlas — Curriculum Architect_2]] - `contains` [EXTRACTED]
+- [[description of what this does_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_653
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

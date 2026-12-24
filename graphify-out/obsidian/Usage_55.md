@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mcpm-auth-reset.md"
+source_file: ".agents/skills/socrates/README.md"
 type: "document"
-community: "Community 218"
-location: "L20"
+community: "Socrates — Dialogue Architect"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Socrates__Dialogue_Architect
 ---
 
 # Usage
 
 ## Connections
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_5]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_218
+#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

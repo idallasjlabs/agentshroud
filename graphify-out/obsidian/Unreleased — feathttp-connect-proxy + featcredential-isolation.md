@@ -1,30 +1,30 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 1307"
+community: "Added"
 location: "L945"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1307
+  - community/Added
 ---
 
 # [Unreleased] — feat/http-connect-proxy + feat/credential-isolation
 
 ## Connections
-- [[Added]] - `contains` [EXTRACTED]
-- [[Added_11]] - `contains` [EXTRACTED]
-- [[Added_12]] - `contains` [EXTRACTED]
-- [[Changed]] - `contains` [EXTRACTED]
-- [[Changed_7]] - `contains` [EXTRACTED]
+- [[Added_2]] - `contains` [EXTRACTED]
+- [[Added_6]] - `contains` [EXTRACTED]
+- [[Added_7]] - `contains` [EXTRACTED]
+- [[Changed_3]] - `contains` [EXTRACTED]
+- [[Changed_2]] - `contains` [EXTRACTED]
 - [[Changelog — AgentShroud™]] - `contains` [EXTRACTED]
-- [[Fixed]] - `contains` [EXTRACTED]
-- [[Fixed_15]] - `contains` [EXTRACTED]
-- [[Security_12]] - `contains` [EXTRACTED]
-- [[Security_16]] - `contains` [EXTRACTED]
-- [[Summary_1]] - `contains` [EXTRACTED]
+- [[Fixed_5]] - `contains` [EXTRACTED]
+- [[Fixed_2]] - `contains` [EXTRACTED]
+- [[Security_23]] - `contains` [EXTRACTED]
+- [[Security_22]] - `contains` [EXTRACTED]
+- [[Summary_35]] - `contains` [EXTRACTED]
 - [[Summary_18]] - `contains` [EXTRACTED]
-- [[Tests]] - `contains` [EXTRACTED]
-- [[Tests_4]] - `contains` [EXTRACTED]
+- [[Tests_3]] - `contains` [EXTRACTED]
+- [[Tests_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1307
+#graphify/document #graphify/EXTRACTED #community/Added

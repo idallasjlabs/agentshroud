@@ -1,17 +1,17 @@
 ---
-source_file: ".github/copilot-instructions.md"
+source_file: ".agents/skills/mnemosyne/README.md"
 type: "document"
-community: "Community 2031"
-location: "L589"
+community: "Mnemosyne — Retention Engineer"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2031
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Usage
 
 ## Connections
-- [[1) PROJECT IDENTITY]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2031
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

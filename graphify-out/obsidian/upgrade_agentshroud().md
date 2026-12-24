@@ -1,22 +1,24 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 22"
+community: "api.py"
 location: "L703"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/apipy
 ---
 
 # upgrade_agentshroud()
 
 ## Connections
+- [[dot-from_env()]] - `calls` [EXTRACTED]
 - [[Pull latest AgentShroud, test, rebuild, restart. Auto-rollback on failure.]] - `rationale_for` [EXTRACTED]
-- [[RuntimeError]] - `calls` [EXTRACTED]
+- [[RuntimeConfig]] - `uses` [INFERRED]
 - [[UpdateRequest]] - `references` [EXTRACTED]
 - [[_get_engine()]] - `calls` [EXTRACTED]
-- [[api.py]] - `contains` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
+- [[post_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/apipy

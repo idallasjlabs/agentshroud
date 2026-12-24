@@ -1,26 +1,26 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 688"
+community: "[0.9.0] — feat/v0.9.0-soc-team-collab — \"Sentinel\" (2026-03-18)"
 location: "L878"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_688
+  - community/090__feat/v090-soc-team-collab__Sentinel_2026-03-18
 ---
 
 # [Unreleased] — feat/v0.8.0-enforcement-hardening (session 3 — 2026-03-15)
 
 ## Connections
-- [[Added]] - `contains` [EXTRACTED]
-- [[Changed]] - `contains` [EXTRACTED]
+- [[Added_2]] - `contains` [EXTRACTED]
+- [[Changed_3]] - `contains` [EXTRACTED]
 - [[Changelog — AgentShroud™]] - `contains` [EXTRACTED]
-- [[Fixed]] - `contains` [EXTRACTED]
-- [[Fixed_13]] - `contains` [EXTRACTED]
-- [[Summary_1]] - `contains` [EXTRACTED]
-- [[Summary_16]] - `contains` [EXTRACTED]
-- [[Tests]] - `contains` [EXTRACTED]
-- [[Tests_2]] - `contains` [EXTRACTED]
+- [[Fixed_4]] - `contains` [EXTRACTED]
+- [[Fixed_5]] - `contains` [EXTRACTED]
+- [[Summary_35]] - `contains` [EXTRACTED]
+- [[Summary_30]] - `contains` [EXTRACTED]
+- [[Tests_7]] - `contains` [EXTRACTED]
+- [[Tests_5]] - `contains` [EXTRACTED]
 - [[Tranche Status]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_688
+#graphify/document #graphify/EXTRACTED #community/090__feat/v090-soc-team-collab__Sentinel_2026-03-18

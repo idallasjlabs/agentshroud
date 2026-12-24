@@ -1,23 +1,17 @@
 ---
-source_file: ".opencode/agents/browser.md"
+source_file: ".agents/skills/sec-defense/README.md"
 type: "document"
-community: "Community 280"
-location: "L56"
+community: "Blue Team Security Auditor (SEC-DEFENSE)"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Blue_Team_Security_Auditor_SEC-DEFENSE
 ---
 
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_6]] - `contains` [EXTRACTED]
-- [[Click Element_5]] - `contains` [EXTRACTED]
-- [[Extract Data_5]] - `contains` [EXTRACTED]
-- [[Fetch JavaScript-Heavy Page (Node.js)_5]] - `contains` [EXTRACTED]
-- [[Fill Form_5]] - `contains` [EXTRACTED]
-- [[Navigate to URL_5]] - `contains` [EXTRACTED]
-- [[Take Screenshot_5]] - `contains` [EXTRACTED]
+- [[Blue Team Security Auditor (SEC-DEFENSE)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_280
+#graphify/document #graphify/EXTRACTED #community/Blue_Team_Security_Auditor_SEC-DEFENSE

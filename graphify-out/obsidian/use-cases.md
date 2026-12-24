@@ -1,17 +1,17 @@
 ---
 source_file: "docs/requirements/use-cases.md"
 type: "document"
-community: "Community 834"
+community: "Use Cases"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_834
+  - community/Use_Cases
 ---
 
 # use-cases.md
 
 ## Connections
-- [[Use Cases_2]] - `contains` [EXTRACTED]
+- [[Use Cases_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_834
+#graphify/document #graphify/EXTRACTED #community/Use_Cases

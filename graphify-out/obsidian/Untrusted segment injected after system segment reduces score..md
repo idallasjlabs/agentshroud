@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_context_integrity.py"
 type: "rationale"
-community: "Community 802"
+community: "PromptGuard"
 location: "L74"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_802
+  - community/PromptGuard
 ---
 
 # Untrusted segment injected after system segment reduces score.
 
 ## Connections
-- [[.test_injected_untrusted_segment_lowers_score()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_injected_untrusted_segment_lowers_score()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_802
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

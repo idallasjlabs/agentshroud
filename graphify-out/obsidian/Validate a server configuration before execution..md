@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/consent_framework.py"
 type: "rationale"
-community: "Community 370"
+community: "ServerConfig"
 location: "L94"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_370
+  - community/ServerConfig
 ---
 
 # Validate a server configuration before execution.
 
 ## Connections
-- [[.validate_config()]] - `rationale_for` [EXTRACTED]
+- [[dot-validate_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_370
+#graphify/rationale #graphify/EXTRACTED #community/ServerConfig

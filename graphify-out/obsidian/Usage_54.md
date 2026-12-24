@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/graphify.md"
+source_file: ".agents/skills/sec-offense/README.md"
 type: "document"
-community: "Community 474"
-location: "L11"
+community: "Red Team Adversarial Tester (SEC-OFFENSE)"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_474
+  - community/Red_Team_Adversarial_Tester_SEC-OFFENSE
 ---
 
 # Usage
 
 ## Connections
-- [[graphify_9]] - `contains` [EXTRACTED]
+- [[Red Team Adversarial Tester (SEC-OFFENSE)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_474
+#graphify/document #graphify/EXTRACTED #community/Red_Team_Adversarial_Tester_SEC-OFFENSE

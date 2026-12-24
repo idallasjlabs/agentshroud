@@ -1,23 +1,17 @@
 ---
-source_file: ".omp/agents/browser.md"
+source_file: ".agents/skills/oracle/README.md"
 type: "document"
-community: "Community 275"
-location: "L56"
+community: "Oracle — Feedback Analyst"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_275
+  - community/Oracle__Feedback_Analyst
 ---
 
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
-- [[Click Element_4]] - `contains` [EXTRACTED]
-- [[Extract Data_4]] - `contains` [EXTRACTED]
-- [[Fetch JavaScript-Heavy Page (Node.js)_4]] - `contains` [EXTRACTED]
-- [[Fill Form_4]] - `contains` [EXTRACTED]
-- [[Navigate to URL_4]] - `contains` [EXTRACTED]
-- [[Take Screenshot_4]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_275
+#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

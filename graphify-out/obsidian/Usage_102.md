@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-browser/README.md"
+source_file: "skills/README.md"
 type: "document"
-community: "Community 1688"
-location: "L10"
+community: "agentshroud-blueteam/SKILL.md"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1688
+  - community/agentshroud-blueteam/SKILLmd
 ---
 
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_9]] - `contains` [EXTRACTED]
+- [[AgentShroud Skills Library]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1688
+#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd

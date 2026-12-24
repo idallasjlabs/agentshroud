@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 111"
-location: "L222"
+community: "TestNormalizeForSpeech"
+location: "L223"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/TestNormalizeForSpeech
 ---
 
 # Unit tests for voice_gateway.tts.normalize_for_speech.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestNormalizeForSpeech]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_111
+#graphify/rationale #graphify/EXTRACTED #community/TestNormalizeForSpeech

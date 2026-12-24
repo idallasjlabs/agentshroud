@@ -1,11 +1,11 @@
 ---
 source_file: "docs/project/legal/USPTO-APPLICATION.md"
 type: "concept"
-community: "Community 428"
+community: "AgentShroud™ — Trademark Prior Use Record"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_428
+  - community/AgentShroud__Trademark_Prior_Use_Record
 ---
 
 # USPTO Class 009 Filing (Downloadable Software)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[USPTO-APPLICATION]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_428
+#graphify/concept #graphify/EXTRACTED #community/AgentShroud__Trademark_Prior_Use_Record

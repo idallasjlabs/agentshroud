@@ -12,6 +12,6 @@ tags:
 # URL Analyzer — detect SSRF, data exfiltration, and suspicious URL patterns.…
 
 ## Connections
-- [[url_analyzer.py]] - `rationale_for` [EXTRACTED]
+- [[url_analyzer.py_2]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/URLAnalyzer

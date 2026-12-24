@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-sec/README.md"
+source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 83"
-location: "L10"
+community: "1) PROJECT IDENTITY"
+location: "L589"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/1_PROJECT_IDENTITY
 ---
 
 # Usage
 
 ## Connections
-- [[Security Review (SEC)_1]] - `contains` [EXTRACTED]
+- [[1) PROJECT IDENTITY]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_83
+#graphify/document #graphify/EXTRACTED #community/1_PROJECT_IDENTITY

@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "0. AWS API MCP Server (Official)"
-location: "L142"
+community: "3. AWS MCP Server (awslabs.aws-api-mcp-server)"
+location: "L247"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/0_AWS_API_MCP_Server_Official
+  - community/3_AWS_MCP_Server_awslabsaws-api-mcp-server
 ---
 
 # Usage Examples
 
 ## Connections
-- [[0. AWS API MCP Server (Official)]] - `contains` [EXTRACTED]
+- [[3. AWS MCP Server (awslabs.aws-api-mcp-server)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/0_AWS_API_MCP_Server_Official
+#graphify/document #graphify/EXTRACTED #community/3_AWS_MCP_Server_awslabsaws-api-mcp-server

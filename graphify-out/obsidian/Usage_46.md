@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/graphify.agent.md"
+source_file: ".agents/skills/i-ps/README.md"
 type: "document"
-community: "Community 461"
-location: "L15"
+community: "Production Safety Checklist (PROD-SAFETY)"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_461
+  - community/Production_Safety_Checklist_PROD-SAFETY
 ---
 
 # Usage
 
 ## Connections
-- [[graphify_5]] - `contains` [EXTRACTED]
+- [[Production Safety Checklist (PROD-SAFETY)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_461
+#graphify/document #graphify/EXTRACTED #community/Production_Safety_Checklist_PROD-SAFETY
