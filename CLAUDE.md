@@ -550,11 +550,19 @@ the network, and do NOT alert the owner or the other environment about DNS. Tria
    resolve while the daemon is healthy. Call it "suspected" and ask the owner before
    alerting anyone.
 
+### Gotchas that have cost hours (2026 year-end audit, SCRUM-795)
+
+- Dev compose bind-mounts the main checkout's `gateway/` over `/app/gateway`: testing a worktree needs an override pointing at it.
+- zsh: never name a variable `path` (it is `$PATH`).
+- Keychain items read over SSH need `-T /usr/bin/security`; `-T ""` fails with exit 36.
+- Portable file mode: `stat -c '%a' f 2>/dev/null || stat -f '%Lp' f` (GNU `stat -f` means filesystem).
+- `tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh` is not in CI: run it by hand after touching `scripts/sunday-upgrade*.sh` or `.trivyignore.yaml`.
+
 ### MCP tools available
 
 | MCP Server | Capabilities |
 |------------|--------------|
-| GitHub | Repos, PRs, issues, code search |
-| Atlassian | Jira issues, Confluence pages |
+| GitHub | Repos, PRs, issues, code search (`gh` CLI when the MCP is down) |
+| Atlassian | Jira/Confluence on **agentshroudai.atlassian.net** via the `twg` CLI; the Atlassian MCP only reaches another site |
 
 MCP skills: `/mcpm-doctor`, `/mcpm-auth-reset`
