@@ -423,6 +423,63 @@ done
 check "S25: doctor-repair trigger fires on large doctor output under pipefail" \
     "$_s25_ok" "$_s25_detail"
 
+# S26: asb leaves the ephemeral secrets dir owner-only. It used to end with
+# `chmod 755` on the dir and `chmod 644` on every file, so any local account
+# could read every secret, and each asb up/update/Sunday run undid the owner's
+# chmod 600 + per-user ACL (prod, 2026-12-23). Colima's virtiofs bind-mounts a
+# 600 file fine for container uids 0/1001/10000/65534 (checked on dev the same
+# day), so the relaxation is not needed. Behavioral: run the real function from
+# scripts/asb on a temp dir, with an optional readers file naming this user.
+_s26_block="$(sed -n '/^# BEGIN lock-down-secrets$/,/^# END lock-down-secrets$/p' "$asb_sh")"
+_s26_mode() { stat -c '%a' "$1" 2>/dev/null || stat -f '%Lp' "$1"; }  # GNU first: GNU `stat -f` means filesystem status
+_s26_seed() {  # a secrets dir with the old world-readable modes
+    printf 'x' > "$1/gateway_password.txt"; chmod 644 "$1/gateway_password.txt"
+    printf 'secrets: {}\n' > "$1/docker-compose.secrets-override.yml"; chmod 644 "$1/docker-compose.secrets-override.yml"
+    chmod 755 "$1"
+}
+# (a) no readers file: plain owner-only modes.
+_s26_dir="$(mktemp -d)"; _s26_home="$(mktemp -d)"; _s26_seed "$_s26_dir"
+( eval "$_s26_block"; HOME="$_s26_home" ASB_SECRETS_READ_ACL_USER= _lock_ephemeral_secrets "$_s26_dir" ) >/dev/null 2>&1 || true
+_s26_got="$(_s26_mode "$_s26_dir")|$(_s26_mode "$_s26_dir/gateway_password.txt")|$(_s26_mode "$_s26_dir/docker-compose.secrets-override.yml")"
+_s26_ok=false
+[[ -n "$_s26_block" && "$_s26_got" == "700|600|600" ]] && _s26_ok=true
+check "S26: asb _lock_ephemeral_secrets makes the secrets dir 700 and its files 600" \
+    "$_s26_ok" "expected '700|600|600', got '${_s26_got}'"
+rm -rf "$_s26_dir" "$_s26_home"
+# (b) readers file: grants read to the named, existing accounts only; invalid
+# names and unknown users are reported and skipped, never applied. Group and
+# everyone still get nothing. On Linux the ACL mask shows in the group bits, so
+# check the group::/other:: entries rather than the mode.
+_s26_dir="$(mktemp -d)"; _s26_home="$(mktemp -d)"; _s26_seed "$_s26_dir"
+_s26_me="$(id -un)"
+mkdir -p "$_s26_home/.agentshroud"
+printf '# comment line\n\n%s\nnot a valid name!\nno-such-user-s26\n' "$_s26_me" > "$_s26_home/.agentshroud/secrets-readers"
+_s26_out="$(
+    eval "$_s26_block"
+    HOME="$_s26_home" ASB_SECRETS_READ_ACL_USER= _lock_ephemeral_secrets "$_s26_dir" 2>&1
+)" || true
+_s26_acl=false; _s26_acl_detail=""
+if [[ "$(uname -s)" == "Darwin" ]]; then
+    ls -le "$_s26_dir/gateway_password.txt" | grep -q "user:${_s26_me} allow read" \
+        && ls -led "$_s26_dir" | grep -q "user:${_s26_me} allow list,search" \
+        && [[ "$(_s26_mode "$_s26_dir")|$(_s26_mode "$_s26_dir/gateway_password.txt")" == "700|600" ]] && _s26_acl=true
+    _s26_acl_detail="no 'user:${_s26_me}' ACL on the file/dir, or modes not 700/600"
+elif command -v getfacl >/dev/null 2>&1; then
+    _s26_facl="$(getfacl -p "$_s26_dir/gateway_password.txt" 2>/dev/null)"
+    grep -q "^user:${_s26_me}:r--" <<<"$_s26_facl" && grep -q '^group::---' <<<"$_s26_facl" \
+        && grep -q '^other::---' <<<"$_s26_facl" && _s26_acl=true
+    _s26_acl_detail="expected user:${_s26_me}:r--, group::---, other::--- in: ${_s26_facl//$'\n'/ }"
+else
+    grep -q 'WARN: setfacl not found' <<<"$_s26_out" && _s26_acl=true
+    _s26_acl_detail="expected a 'setfacl not found' warning without getfacl/setfacl"
+fi
+grep -q "skipped invalid reader name" <<<"$_s26_out" && grep -q "skipped unknown reader 'no-such-user-s26'" <<<"$_s26_out" \
+    || { _s26_acl=false; _s26_acl_detail+="; invalid/unknown readers not reported: ${_s26_out}"; }
+check "S26: secrets-readers grants read to listed accounts only, skips invalid/unknown names" \
+    "$_s26_acl" "$_s26_acl_detail"
+chmod -R u+rwx "$_s26_dir" 2>/dev/null || true
+rm -rf "$_s26_dir" "$_s26_home"
+
 # ── Summary ────────────────────────────────────────────────────────────────
 echo ""
 total=$(( pass + fail ))
