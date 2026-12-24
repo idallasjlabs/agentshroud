@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_make_proxy"
+community: "DraftEntry"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/DraftEntry
 ---
 
 # parametrize
 
 ## Connections
-- [[test_fieldflare_shim_leaves_accepted_tool_choice_strings_alone()]] - `references` [EXTRACTED]
-- [[test_model_ref_round_trip()]] - `references` [EXTRACTED]
+- [[dot-test_host_confusion_urls_rejected_and_never_fetched()]] - `references` [EXTRACTED]
+- [[dot-test_ssrf_unsafe_urls_rejected_before_fetch()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/DraftEntry

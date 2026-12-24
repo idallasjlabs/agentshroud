@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/tests/test_edge_network_isolation.py"
+source_file: ""
 type: "code"
-community: "Community 76"
-location: "L95"
+community: "AlertDispatcher"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/AlertDispatcher
 ---
 
 # Path
 
 ## Connections
-- [[_load()_1]] - `references` [EXTRACTED]
+- [[dispatcher()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/AlertDispatcher

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 20"
-location: "L787"
+community: ".proxy_messages"
+location: "L785"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/proxy_messages
 ---
 
 # Persist a failover event to the audit chain if wired.
 
 ## Connections
-- [[._record_failover_event()]] - `rationale_for` [EXTRACTED]
+- [[dot-_record_failover_event()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_20
+#graphify/rationale #graphify/EXTRACTED #community/proxy_messages

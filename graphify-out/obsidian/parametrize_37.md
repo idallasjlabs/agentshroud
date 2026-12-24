@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_forward_stream.py"
+community: "test_edge_network_isolation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/test_edge_network_isolationpy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_resolve_trust_level_maps_trust_score_to_tier()]] - `references` [EXTRACTED]
+- [[test_check_fails_when_control_removed()]] - `references` [EXTRACTED]
+- [[test_gateway_mounts_edge_config_read_only()]] - `references` [EXTRACTED]
+- [[test_gateway_receives_pke_feed_list()]] - `references` [EXTRACTED]
+- [[test_isolation_control_holds()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy

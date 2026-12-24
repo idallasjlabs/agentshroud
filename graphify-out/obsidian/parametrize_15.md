@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "DraftEntry"
+community: "_coerce_to_ws_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DraftEntry
+  - community/_coerce_to_ws_event
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_host_confusion_urls_rejected_and_never_fetched()]] - `references` [EXTRACTED]
-- [[dot-test_ssrf_unsafe_urls_rejected_before_fetch()]] - `references` [EXTRACTED]
+- [[dot-test_string_mapping()]] - `references` [EXTRACTED]
+- [[dot-test_type_mapping()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DraftEntry
+#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event

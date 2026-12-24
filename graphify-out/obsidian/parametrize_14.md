@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestProductionCompose"
+community: "TestComplianceMaths"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestProductionCompose
+  - community/TestComplianceMaths
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_has_services_key()]] - `references` [EXTRACTED]
-- [[dot-test_valid_yaml()]] - `references` [EXTRACTED]
+- [[dot-test_compliance_levels()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestProductionCompose
+#graphify/code #graphify/EXTRACTED #community/TestComplianceMaths

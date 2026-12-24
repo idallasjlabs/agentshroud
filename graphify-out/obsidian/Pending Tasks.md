@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/workspace/memory/context.md"
 type: "document"
-community: "Community 1637"
+community: "context.md"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1637
+  - community/contextmd
 ---
 
 # Pending Tasks
 
 ## Connections
-- [[context]] - `contains` [EXTRACTED]
+- [[context_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1637
+#graphify/document #graphify/EXTRACTED #community/contextmd

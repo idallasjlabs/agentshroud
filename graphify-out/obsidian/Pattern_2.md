@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/security/output_canary.py"
+source_file: ""
 type: "code"
-community: "Community 109"
-location: "L170"
+community: "HeuristicClassifier"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/HeuristicClassifier
 ---
 
 # Pattern
 
 ## Connections
-- [[._create_detection_patterns()]] - `references` [EXTRACTED]
+- [[dot-_score_signal()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

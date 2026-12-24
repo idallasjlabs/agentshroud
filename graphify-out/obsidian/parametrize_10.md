@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "test_hermes_model_resolver.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_hermes_model_resolverpy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_endpoint_survives_adversarial_body()]] - `references` [EXTRACTED]
+- [[test_provider_for_model()]] - `references` [EXTRACTED]
+- [[test_strip_provider_prefix()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_hermes_model_resolverpy

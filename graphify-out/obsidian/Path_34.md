@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/tests/test_generate_cve_page.py"
+source_file: ""
 type: "code"
-community: "Community 139"
-location: "L249"
+community: "MCPPolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/MCPPolicyEngine
 ---
 
 # Path
 
 ## Connections
-- [[._run_generate()]] - `references` [EXTRACTED]
+- [[_write()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

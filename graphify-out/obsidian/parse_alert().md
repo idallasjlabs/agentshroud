@@ -1,22 +1,22 @@
 ---
-source_file: "gateway/security/falco_monitor.py"
+source_file: "gateway/security/wazuh_client.py"
 type: "code"
-community: "Community 580"
-location: "L116"
+community: "wazuh_client.py"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_580
+  - community/wazuh_clientpy
 ---
 
 # parse_alert()
 
 ## Connections
-- [[._process_new_alerts()]] - `calls` [EXTRACTED]
-- [[Any_48]] - `references` [EXTRACTED]
-- [[Parse a single Falco alert.      Args         raw Raw Falco alert JSON.      R]] - `rationale_for` [EXTRACTED]
-- [[falco_monitor.py]] - `contains` [EXTRACTED]
+- [[Any_42]] - `references` [EXTRACTED]
+- [[Parse a single Wazuh alert. Args raw Raw Wazuh alert JSON. Returns Parsed…]] - `rationale_for` [EXTRACTED]
+- [[level_to_severity()]] - `calls` [EXTRACTED]
 - [[read_alerts()]] - `calls` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
+- [[wazuh_client.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_580
+#graphify/code #graphify/EXTRACTED #community/wazuh_clientpy

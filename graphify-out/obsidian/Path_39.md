@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_network_validator_gate.py"
+source_file: ""
 type: "code"
-community: "Community 57"
-location: "L33"
+community: "middleware.py"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_57
+  - graphify/EXTRACTED
+  - community/middlewarepy
 ---
 
 # Path
 
 ## Connections
-- [[NetworkValidator]] - `uses` [INFERRED]
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[dot-__init__()_135]] - `references` [EXTRACTED]
+- [[dot-archive_file()]] - `references` [EXTRACTED]
+- [[dot-validate_memory_write()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

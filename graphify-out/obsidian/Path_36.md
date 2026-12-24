@@ -1,18 +1,16 @@
 ---
-source_file: "gateway/tests/test_lifespan_prune.py"
+source_file: ""
 type: "code"
-community: "Community 97"
-location: "L43"
+community: "migrate-cve-registry-ghsa.py"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_97
+  - graphify/EXTRACTED
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # Path
 
 ## Connections
-- [[CollaboratorActivityTracker]] - `uses` [INFERRED]
-- [[_make_md()]] - `references` [EXTRACTED]
+- [[load_snapshot()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

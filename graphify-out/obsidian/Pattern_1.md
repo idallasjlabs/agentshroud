@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/security/log_sanitizer.py"
+source_file: ""
 type: "code"
-community: "Community 278"
-location: "L24"
+community: "discover_upstream_versions.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/discover_upstream_versionspy
 ---
 
 # Pattern
 
 ## Connections
-- [[._compile_patterns()]] - `references` [EXTRACTED]
+- [[_tag_pattern()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy

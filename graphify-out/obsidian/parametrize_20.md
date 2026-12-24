@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "facades.py"
+community: "test_security_integration.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/test_security_integrationpy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `references` [EXTRACTED]
+- [[test_hyphenated_sk_keys_are_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/facadespy
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

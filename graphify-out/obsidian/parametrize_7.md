@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ServiceManager"
+community: "test_soc_services_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/test_soc_services_coveragepy
 ---
 
 # parametrize
@@ -14,4 +14,4 @@ tags:
 - [[dot-test_engine_health_mapping()]] - `references` [EXTRACTED]
 - [[dot-test_engine_status_mapping()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/test_soc_services_coveragepy

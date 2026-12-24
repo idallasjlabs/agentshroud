@@ -1,21 +1,19 @@
 ---
-source_file: "gateway/tests/test_multi_host_test.py"
+source_file: ""
 type: "code"
-community: "Community 877"
-location: "L324"
+community: "middleware.py"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_877
+  - graphify/EXTRACTED
+  - community/middlewarepy
 ---
 
 # Path
 
 ## Connections
-- [[HostResult]] - `uses` [INFERRED]
-- [[HostStatus]] - `uses` [INFERRED]
-- [[MultiHostResult]] - `uses` [INFERRED]
-- [[_run_wrapper()]] - `references` [EXTRACTED]
-- [[_write_exec()]] - `references` [EXTRACTED]
+- [[dot-__init__()_134]] - `references` [EXTRACTED]
+- [[dot-_compute_file_hash()]] - `references` [EXTRACTED]
+- [[dot-_detect_modification_source()]] - `references` [EXTRACTED]
+- [[dot-scan_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_877
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

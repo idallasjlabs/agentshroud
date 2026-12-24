@@ -1,19 +1,18 @@
 ---
-source_file: "scripts/export-email-reports.py"
+source_file: ".pi/mcp.json"
 type: "code"
-community: "Community 973"
-location: "L96"
+community: ".pi/mcp.json"
+location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_973
+  - community/pi/mcpjson
 ---
 
-# Path
+# PATH
 
 ## Connections
-- [[_report_date()]] - `calls` [EXTRACTED]
-- [[export_bot()]] - `references` [EXTRACTED]
-- [[main()_21]] - `calls` [EXTRACTED]
+- [[safari_5]] - `requires_env` [EXTRACTED]
+- [[xmind_5]] - `requires_env` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_973
+#graphify/code #graphify/EXTRACTED #community/pi/mcpjson

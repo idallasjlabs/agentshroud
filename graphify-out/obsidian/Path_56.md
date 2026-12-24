@@ -1,18 +1,16 @@
 ---
-source_file: "scripts/export-telegram-history.py"
+source_file: ""
 type: "code"
-community: "Community 502"
-location: "L101"
+community: "NetworkValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/NetworkValidator
 ---
 
 # Path
 
 ## Connections
-- [[export()]] - `references` [EXTRACTED]
-- [[main()_22]] - `calls` [EXTRACTED]
+- [[tmp_compose()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/NetworkValidator

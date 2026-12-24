@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: ".test_logging"
+community: "patch"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_logging
+  - community/patch
 ---
 
 # patch
 
 ## Connections
-- [[dot-test_logging()]] - `references` [EXTRACTED]
+- [[dot-test_cleanup_old_denied_requests()]] - `references` [EXTRACTED]
+- [[dot-test_cooldown_period_enforcement()]] - `references` [EXTRACTED]
+- [[dot-test_different_requests_not_in_cooldown()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_logging
+#graphify/code #graphify/EXTRACTED #community/patch

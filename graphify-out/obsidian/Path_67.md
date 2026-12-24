@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_alert_dispatcher_retry.py"
+community: "DNSBlocklist"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_alert_dispatcher_retrypy
+  - community/DNSBlocklist
 ---
 
 # Path
 
 ## Connections
-- [[dispatcher()_1]] - `references` [EXTRACTED]
+- [[dot-__init__()_206]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

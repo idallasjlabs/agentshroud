@@ -1,18 +1,17 @@
 ---
-source_file: "scripts/triage-cve-mitigations.py"
+source_file: ""
 type: "code"
-community: "Community 90"
-location: "L130"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/ingest_api/configpy
 ---
 
 # Path
 
 ## Connections
-- [[_rel()]] - `references` [EXTRACTED]
-- [[gap_report_path()]] - `references` [EXTRACTED]
+- [[_load()]] - `references` [EXTRACTED]
+- [[_write()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

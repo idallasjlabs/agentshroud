@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_write"
+community: "test_sanitizer.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_write
+  - community/test_sanitizerpy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_invalid_profile_refuses_to_load()]] - `references` [EXTRACTED]
+- [[test_min_confidence_cannot_be_lowered_below_floor()]] - `references` [EXTRACTED]
+- [[test_monitor_mode_reports_but_never_mutates()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_write
+#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy

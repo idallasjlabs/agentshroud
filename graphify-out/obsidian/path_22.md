@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/wazuh_client.py"
+source_file: "skills/custom/browser-fetch/browser-fetch.js"
 type: "code"
-community: "Community 272"
-location: "L66"
+community: "browser-fetch.js"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/browser-fetchjs
 ---
 
-# Path
+# path
 
 ## Connections
-- [[read_alerts()_1]] - `references` [EXTRACTED]
+- [[browser-fetch.js_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/browser-fetchjs

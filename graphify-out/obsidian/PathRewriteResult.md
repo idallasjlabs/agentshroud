@@ -1,25 +1,23 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "Community 40"
+community: "PathIsolationManager"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/PathIsolationManager
 ---
 
 # PathRewriteResult
 
 ## Connections
-- [[.rewrite_path()]] - `references` [EXTRACTED]
-- [[.test_basic_result()]] - `calls` [EXTRACTED]
-- [[.test_blocked_result()]] - `calls` [EXTRACTED]
+- [[dot-rewrite_path()]] - `calls` [EXTRACTED]
+- [[dot-test_basic_result()]] - `calls` [EXTRACTED]
+- [[dot-test_blocked_result()]] - `calls` [EXTRACTED]
 - [[Result of path rewriting operation.]] - `rationale_for` [EXTRACTED]
-- [[TestPathIsolationConfig]] - `uses` [INFERRED]
-- [[TestPathIsolationManager]] - `uses` [INFERRED]
 - [[TestPathRewriteResult]] - `uses` [INFERRED]
 - [[path_isolation.py]] - `contains` [EXTRACTED]
 - [[test_path_isolation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/PathIsolationManager

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/TELEGRAM_GMAIL_SETUP.md"
 type: "document"
-community: "Community 177"
+community: "Telegram & Gmail Integration Guide"
 location: "L307"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # Part 7: Maintaining Functionality
@@ -16,4 +16,4 @@ tags:
 - [[Telegram & Gmail Integration Guide]] - `contains` [EXTRACTED]
 - [[When Upgrading macOS]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_177
+#graphify/document #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

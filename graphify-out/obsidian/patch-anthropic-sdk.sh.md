@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/patch-anthropic-sdk.sh"
 type: "code"
-community: "Community 1960"
+community: "patch-anthropic-sdk.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1960
+  - community/patch-anthropic-sdksh
 ---
 
 # patch-anthropic-sdk.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[patch-anthropic-sdk.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1960
+#graphify/code #graphify/EXTRACTED #community/patch-anthropic-sdksh

@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_lifespan_prune.py"
+community: "CompetitiveIntelReport"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_lifespan_prunepy
+  - community/CompetitiveIntelReport
 ---
 
 # Path
 
 ## Connections
-- [[_make_md()]] - `references` [EXTRACTED]
+- [[dot-__init__()_197]] - `references` [EXTRACTED]
+- [[dot-_load_latest_file()]] - `references` [EXTRACTED]
+- [[dot-save()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_lifespan_prunepy
+#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport

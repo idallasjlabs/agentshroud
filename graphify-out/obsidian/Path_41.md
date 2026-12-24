@@ -1,19 +1,27 @@
 ---
-source_file: "gateway/tests/test_openclaw_chat_api.py"
+source_file: ""
 type: "code"
-community: "Community 26"
-location: "L27"
+community: "discover_upstream_versions.py"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_26
+  - graphify/EXTRACTED
+  - community/discover_upstream_versionspy
 ---
 
 # Path
 
 ## Connections
-- [[AgentTarget]] - `uses` [INFERRED]
-- [[BotConfig]] - `uses` [INFERRED]
-- [[_run_patch()]] - `references` [EXTRACTED]
+- [[_apply_row()]] - `references` [EXTRACTED]
+- [[_arg_rows()]] - `references` [EXTRACTED]
+- [[_edit()]] - `references` [EXTRACTED]
+- [[_image_rows()]] - `references` [EXTRACTED]
+- [[_pin_files()]] - `references` [EXTRACTED]
+- [[_read_env()_1]] - `references` [EXTRACTED]
+- [[_wazuh_row()]] - `references` [EXTRACTED]
+- [[apply_and_commit()]] - `references` [EXTRACTED]
+- [[apply_inventory()]] - `references` [EXTRACTED]
+- [[build_inventory()]] - `references` [EXTRACTED]
+- [[merge_green_dependabot()]] - `references` [EXTRACTED]
+- [[run_inventory()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy

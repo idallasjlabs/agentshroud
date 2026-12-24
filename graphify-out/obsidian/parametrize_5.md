@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ForwardRequest"
+community: "test_api_contract_fuzz.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/test_api_contract_fuzzpy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_shortcut_content_types_accepted()]] - `references` [EXTRACTED]
+- [[test_endpoint_survives_adversarial_body()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ForwardRequest
+#graphify/code #graphify/EXTRACTED #community/test_api_contract_fuzzpy

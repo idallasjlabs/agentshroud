@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolChainAnalyzer"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolChainAnalyzer
+  - community/A2APolicyConfig
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_shell_bleed_bypass_blocked()]] - `references` [EXTRACTED]
+- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

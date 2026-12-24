@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/models.py"
+community: "test_edge_fuzz.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/test_edge_fuzzpy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_string_mapping()]] - `references` [EXTRACTED]
-- [[dot-test_type_mapping()]] - `references` [EXTRACTED]
+- [[test_unknown_keys_always_rejected()]] - `references` [EXTRACTED]
+- [[test_vault_enums_closed()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/test_edge_fuzzpy

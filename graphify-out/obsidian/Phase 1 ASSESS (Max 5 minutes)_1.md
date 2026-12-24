@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-production/SKILL.md"
+source_file: "docker/config/hermes/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 735"
-location: "L25"
+community: "Phase 3: MITIGATE (Rollback First!)"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_735
+  - community/Phase_3_MITIGATE_Rollback_First
 ---
 
 # Phase 1: ASSESS (Max 5 minutes)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Incident Response Workflow_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_735
+#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

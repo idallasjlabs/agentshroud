@@ -1,21 +1,17 @@
 ---
-source_file: "gateway/tests/test_observatory_mode.py"
+source_file: ""
 type: "code"
-community: "Community 549"
-location: "L268"
+community: "_run_4b"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_549
+  - graphify/EXTRACTED
+  - community/_run_4b
 ---
 
 # Path
 
 ## Connections
-- [[._make_monitor()]] - `references` [EXTRACTED]
-- [[KillSwitchConfig]] - `uses` [INFERRED]
-- [[KillSwitchMonitor]] - `uses` [INFERRED]
-- [[ModeRequest]] - `uses` [INFERRED]
-- [[SecurityPipeline]] - `uses` [INFERRED]
+- [[_run()_7]] - `references` [EXTRACTED]
+- [[_run_4b()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_549
+#graphify/code #graphify/EXTRACTED #community/_run_4b

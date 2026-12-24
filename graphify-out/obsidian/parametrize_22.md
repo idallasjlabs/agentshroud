@@ -1,20 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_deployment_mode.py"
+community: "PipelineAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_deployment_modepy
+  - community/PipelineAction
 ---
 
 # parametrize
 
 ## Connections
-- [[test_compose_flags_per_mode()]] - `references` [EXTRACTED]
-- [[test_edge_funnel_profile_is_opt_in_and_needs_an_edge_mode()]] - `references` [EXTRACTED]
-- [[test_environment_value_wins()]] - `references` [EXTRACTED]
-- [[test_unknown_mode_fails_closed()]] - `references` [EXTRACTED]
-- [[test_what_each_mode_runs()]] - `references` [EXTRACTED]
+- [[test_apt_repo_signatures_are_verified()]] - `references` [EXTRACTED]
+- [[test_clamav_comes_from_forky_and_nothing_else_does()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_deployment_modepy
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

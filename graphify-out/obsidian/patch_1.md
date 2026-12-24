@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "patch"
+community: "ResourceGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch
+  - community/ResourceGuard
 ---
 
 # patch
 
 ## Connections
-- [[dot-test_cleanup_old_denied_requests()]] - `references` [EXTRACTED]
-- [[dot-test_cooldown_period_enforcement()]] - `references` [EXTRACTED]
-- [[dot-test_different_requests_not_in_cooldown()]] - `references` [EXTRACTED]
+- [[dot-test_brief_spike_below_debounce_does_not_alert()]] - `references` [EXTRACTED]
+- [[dot-test_system_resource_monitoring_alerts_after_debounce()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

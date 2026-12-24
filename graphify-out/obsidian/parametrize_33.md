@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_integration.py"
+community: "test_check_benchmark_regression.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/test_check_benchmark_regressionpy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_hyphenated_sk_keys_are_blocked()]] - `references` [EXTRACTED]
+- [[test_missing_expected_metric_exits_nonzero()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/test_check_benchmark_regressionpy
