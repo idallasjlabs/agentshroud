@@ -1,17 +1,17 @@
 ---
-source_file: "branding/README.md"
+source_file: "docs/vault/03 - Configuration/Dockerfile.bot.md"
 type: "document"
-community: "Community 911"
-location: "L5"
+community: "Dockerfile — Bot (OpenClaw)"
+location: "L85"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_911
+  - community/Dockerfile__Bot_OpenClaw
 ---
 
 # Directory Structure
 
 ## Connections
-- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
+- [[Dockerfile — Bot (OpenClaw)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_911
+#graphify/document #graphify/EXTRACTED #community/Dockerfile__Bot_OpenClaw

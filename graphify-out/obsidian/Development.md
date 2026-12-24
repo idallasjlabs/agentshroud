@@ -1,17 +1,17 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Community 1283"
+community: "README.md"
 location: "L479"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1283
+  - community/READMEmd
 ---
 
 # Development
 
 ## Connections
-- [[README_37]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1283
+#graphify/document #graphify/EXTRACTED #community/READMEmd

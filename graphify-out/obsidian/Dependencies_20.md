@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-ti.agent.md"
+source_file: ".agents/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 438"
-location: "L307"
+community: ".agents/skills/i-tw/SKILL.md"
+location: "L247"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_438
+  - community/agents/skills/i-tw/SKILLmd
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_3]] - `contains` [EXTRACTED]
+- [[→ {site site1, test_mode True, output_prefix _testsite1}_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_438
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-tw/SKILLmd

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mm.agent.md"
+source_file: "docker/config/openclaw/skills/i-ui/SKILL.md"
 type: "document"
-community: "Community 318"
-location: "L342"
+community: "Skill: UI Expert (UI)"
+location: "L390"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_318
+  - community/Skill_UI_Expert_UI
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_3]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_318
+#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI

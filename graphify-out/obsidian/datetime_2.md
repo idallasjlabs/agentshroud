@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/audit_archive.py"
+source_file: ""
 type: "code"
-community: "Community 146"
-location: "L46"
+community: "wazuh_client.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/wazuh_clientpy
 ---
 
 # datetime
 
 ## Connections
-- [[archive_old_events()]] - `references` [EXTRACTED]
-- [[audit_archive.py]] - `imports_from` [EXTRACTED]
+- [[read_alerts()]] - `references` [EXTRACTED]
+- [[wazuh_client.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/wazuh_clientpy

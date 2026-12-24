@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/data_exfil_volume_guard.py"
 type: "code"
-community: "Community 153"
+community: "DataExfilVolumeGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/DataExfilVolumeGuard
 ---
 
 # data_exfil_volume_guard.py
@@ -16,5 +16,6 @@ tags:
 - [[DataExfilVolumeGuard]] - `contains` [EXTRACTED]
 - [[VolumeVerdict]] - `contains` [EXTRACTED]
 - [[_SessionState]] - `contains` [EXTRACTED]
+- [[test_data_exfil_volume_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard

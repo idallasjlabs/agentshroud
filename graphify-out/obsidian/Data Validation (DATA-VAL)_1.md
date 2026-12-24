@@ -1,21 +1,21 @@
 ---
 source_file: "docker/config/hermes/skills/i-data/README.md"
 type: "document"
-community: "Community 83"
+community: "hermes/skills/i-bs/README.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/hermes/skills/i-bs/READMEmd
 ---
 
 # Data Validation (DATA-VAL)
 
 ## Connections
-- [[Purpose_46]] - `contains` [EXTRACTED]
-- [[README_47]] - `contains` [EXTRACTED]
-- [[README_51]] - `contains` [EXTRACTED]
-- [[Related Skills_64]] - `contains` [EXTRACTED]
-- [[Usage_68]] - `contains` [EXTRACTED]
+- [[Purpose_155]] - `contains` [EXTRACTED]
+- [[Related Skills_118]] - `contains` [EXTRACTED]
+- [[Usage_130]] - `contains` [EXTRACTED]
+- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[hermesskillsi-dataREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_83
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-bs/READMEmd

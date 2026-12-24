@@ -1,20 +1,17 @@
 ---
-source_file: "scripts/export-bot-conversations.py"
+source_file: ""
 type: "code"
-community: "Community 502"
-location: "L43"
+community: "test_edge_facades.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/test_edge_facadespy
 ---
 
 # datetime
 
 ## Connections
-- [[_parse_since()]] - `references` [EXTRACTED]
-- [[export-bot-conversations.py]] - `imports_from` [EXTRACTED]
-- [[export_hermes()]] - `references` [EXTRACTED]
-- [[export_openclaw()]] - `references` [EXTRACTED]
+- [[dot-__init__()_179]] - `references` [EXTRACTED]
+- [[facades.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy

@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/hermes/workspace/jira_weekly_review.py"
+source_file: ""
 type: "code"
-community: "Community 296"
-location: "L140"
+community: "archive_old_events"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/archive_old_events
 ---
 
 # datetime
 
 ## Connections
-- [[build_weekly_summary()]] - `references` [EXTRACTED]
-- [[jira_weekly_review.py]] - `imports_from` [EXTRACTED]
+- [[archive_old_events()]] - `references` [EXTRACTED]
+- [[audit_archive.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_296
+#graphify/code #graphify/EXTRACTED #community/archive_old_events

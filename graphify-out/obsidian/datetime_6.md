@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/wazuh_client.py"
+source_file: ""
 type: "code"
-community: "Community 272"
-location: "L66"
+community: "export-bot-conversations.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/export-bot-conversationspy
 ---
 
 # datetime
 
 ## Connections
-- [[read_alerts()_1]] - `references` [EXTRACTED]
-- [[wazuh_client.py]] - `imports_from` [EXTRACTED]
+- [[_parse_since()_1]] - `references` [EXTRACTED]
+- [[export()]] - `references` [EXTRACTED]
+- [[export-telegram-history.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

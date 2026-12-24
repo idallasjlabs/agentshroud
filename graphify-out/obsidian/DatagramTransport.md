@@ -1,18 +1,16 @@
 ---
-source_file: "gateway/proxy/dns_forwarder.py"
+source_file: ""
 type: "code"
-community: "Community 1012"
-location: "L279"
+community: "test_dns_canvas_coverage.py"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_1012
+  - graphify/EXTRACTED
+  - community/test_dns_canvas_coveragepy
 ---
 
 # DatagramTransport
 
 ## Connections
-- [[DNSBlocklist]] - `uses` [INFERRED]
 - [[start_dns_forwarder()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1012
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

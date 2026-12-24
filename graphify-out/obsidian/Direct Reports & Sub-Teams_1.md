@@ -1,8 +1,8 @@
 ---
-source_file: ".llm_settings/scripts/CLAUDE.md"
+source_file: ".github/copilot-instructions.md"
 type: "document"
 community: "LLM Operating Context — Isaiah Jefferson"
-location: "L46"
+location: "L66"
 tags:
   - graphify/document
   - graphify/EXTRACTED

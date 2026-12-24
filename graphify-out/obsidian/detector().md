@@ -1,19 +1,20 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "Community 34"
+community: "DifferentialPIIDetector"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/DifferentialPIIDetector
 ---
 
 # detector()
 
 ## Connections
-- [[DifferentialPIIConfig_1]] - `references` [EXTRACTED]
-- [[DifferentialPIIDetector_1]] - `references` [EXTRACTED]
+- [[DifferentialPIIConfig]] - `uses` [INFERRED]
+- [[DifferentialPIIDetector]] - `uses` [INFERRED]
+- [[fixture_90]] - `references` [EXTRACTED]
 - [[test_differential_pii_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

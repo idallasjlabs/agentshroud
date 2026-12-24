@@ -1,20 +1,17 @@
 ---
-source_file: "scripts/export-email-reports.py"
+source_file: ""
 type: "code"
-community: "Community 973"
-location: "L41"
+community: "test_security_toolchain.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_973
+  - community/test_security_toolchainpy
 ---
 
 # datetime
 
 ## Connections
-- [[_parse_since()_1]] - `references` [EXTRACTED]
-- [[_report_date()]] - `references` [EXTRACTED]
-- [[export-email-reports.py]] - `imports_from` [EXTRACTED]
-- [[export_bot()]] - `references` [EXTRACTED]
+- [[falco_monitor.py]] - `imports_from` [EXTRACTED]
+- [[read_alerts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_973
+#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

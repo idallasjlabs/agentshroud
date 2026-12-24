@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/bot_config.py"
 type: "rationale"
 community: "ingest_api/config.py"
-location: "L20"
+location: "L26"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

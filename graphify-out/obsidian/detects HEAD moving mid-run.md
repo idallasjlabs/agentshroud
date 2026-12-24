@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_sunday_upgrade_head_guard.sh"
 type: "code"
-community: "Community 77"
+community: "sunday-upgrade-apply.sh"
 location: "L83-L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/sunday-upgrade-applysh
 ---
 
 # detects HEAD moving mid-run
@@ -15,4 +15,4 @@ tags:
 - [[Shared working-tree stability guard]] - `references` [EXTRACTED]
 - [[_assert_head_unchanged()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh

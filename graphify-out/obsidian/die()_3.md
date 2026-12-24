@@ -1,18 +1,22 @@
 ---
-source_file: "scripts/update-conduit-push.sh"
+source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 1052"
-location: "L37"
+community: "sunday-upgrade-apply.sh"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1052
+  - community/sunday-upgrade-applysh
 ---
 
 # die()
 
 ## Connections
-- [[update-conduit-push.sh]] - `defines` [EXTRACTED]
-- [[update-conduit-push.sh script]] - `calls` [EXTRACTED]
+- [[_attempt_rollback()]] - `calls` [EXTRACTED]
+- [[err()_2]] - `calls` [EXTRACTED]
+- [[phase_baseline()]] - `calls` [EXTRACTED]
+- [[phase_preflight()]] - `calls` [EXTRACTED]
+- [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
+- [[sunday-upgrade-apply.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1052
+#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh

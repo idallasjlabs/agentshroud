@@ -1,30 +1,23 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "Community 53"
+community: "DelegationPrivilege"
 location: "L54"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_53
+  - graphify/EXTRACTED
+  - community/DelegationPrivilege
 ---
 
 # DelegationError
 
 ## Connections
-- [[._require_owner()]] - `calls` [EXTRACTED]
-- [[.delegate()]] - `calls` [EXTRACTED]
-- [[DelegationManager_1]] - `uses` [INFERRED]
+- [[dot-_require_owner()]] - `calls` [EXTRACTED]
+- [[dot-delegate()]] - `calls` [EXTRACTED]
 - [[Raised when a delegation operation is invalid.]] - `rationale_for` [EXTRACTED]
-- [[TestAccessControl]] - `uses` [INFERRED]
-- [[TestDelegateBasic]] - `uses` [INFERRED]
-- [[TestIsDelegated]] - `uses` [INFERRED]
-- [[TestListAndCleanup]] - `uses` [INFERRED]
-- [[TestRedelegation]] - `uses` [INFERRED]
-- [[TestRevoke]] - `uses` [INFERRED]
-- [[TestSerialization]] - `uses` [INFERRED]
-- [[ValueError]] - `inherits` [EXTRACTED]
+- [[TestAccessControl_2]] - `uses` [INFERRED]
+- [[ValueError_2]] - `inherits` [EXTRACTED]
 - [[delegation.py]] - `contains` [EXTRACTED]
 - [[test_delegation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

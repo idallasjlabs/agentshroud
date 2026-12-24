@@ -1,11 +1,11 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Community 171"
+community: "AgentShroud Security Architecture"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Defense-in-Depth
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Security Architecture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_171
+#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

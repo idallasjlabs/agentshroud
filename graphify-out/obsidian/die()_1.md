@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/lib/sunday-scan.sh"
+source_file: "scripts/canary-deploy.sh"
 type: "code"
-community: "Community 664"
-location: "L85"
+community: "canary-deploy.sh"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_664
+  - community/canary-deploysh
 ---
 
 # die()
 
 ## Connections
-- [[sunday-scan.sh]] - `defines` [EXTRACTED]
-- [[sunday_run_scan_gate()]] - `calls` [EXTRACTED]
+- [[canary-deploy.sh]] - `defines` [EXTRACTED]
+- [[canary-deploy.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_664
+#graphify/code #graphify/EXTRACTED #community/canary-deploysh

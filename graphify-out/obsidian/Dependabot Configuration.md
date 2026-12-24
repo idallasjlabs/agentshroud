@@ -1,11 +1,11 @@
 ---
 source_file: ".github/dependabot.yml"
 type: "code"
-community: "Community 2278"
+community: "Dependabot Configuration"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2278
+  - community/Dependabot_Configuration
 ---
 
 # Dependabot Configuration
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Presidio-Anonymizer 2.2.364 Version Pin-Out]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2278
+#graphify/code #graphify/EXTRACTED #community/Dependabot_Configuration

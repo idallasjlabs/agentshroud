@@ -1,17 +1,17 @@
 ---
-source_file: "skills/README.md"
+source_file: ".llm_settings/docs/AWS_AGENT_README.md"
 type: "document"
-community: "Community 334"
-location: "L5"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_334
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Directory Structure
 
 ## Connections
-- [[AgentShroud Skills Library]] - `contains` [EXTRACTED]
+- [[Installation_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_334
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

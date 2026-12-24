@@ -1,13 +1,13 @@
 ---
 source_file: ".agents/skills/i-devsecops/SKILL.md"
 type: "document"
-community: "Community 2375"
+community: "DevSecOps Skill"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2375
+  - community/DevSecOps_Skill
 ---
 
 # DevSecOps Skill
 
-#graphify/document #graphify/EXTRACTED #community/Community_2375
+#graphify/document #graphify/EXTRACTED #community/DevSecOps_Skill
