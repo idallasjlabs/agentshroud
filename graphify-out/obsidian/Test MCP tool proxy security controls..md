@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 278"
+community: "PromptGuard"
 location: "L459"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/PromptGuard
 ---
 
 # Test MCP tool proxy security controls.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestMCPSecurity]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

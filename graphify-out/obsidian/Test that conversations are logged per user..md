@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 432"
+community: "UserSessionManager"
 location: "L301"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_432
+  - community/UserSessionManager
 ---
 
 # Test that conversations are logged per user.
 
 ## Connections
-- [[.test_webhook_conversation_logging()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_webhook_conversation_logging()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_432
+#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager

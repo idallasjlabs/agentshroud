@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "rationale"
-community: "Community 1239"
+community: "EdgeStore"
 location: "L109"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/EdgeStore
 ---
 
 # Test risk tier lookup.
 
 ## Connections
-- [[.test_get_tool_risk_tier()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_get_tool_risk_tier()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1239
+#graphify/rationale #graphify/EXTRACTED #community/EdgeStore

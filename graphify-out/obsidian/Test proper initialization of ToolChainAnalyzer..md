@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 90"
+community: "ToolChainAnalyzer"
 location: "L40"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/ToolChainAnalyzer
 ---
 
 # Test proper initialization of ToolChainAnalyzer.
 
 ## Connections
-- [[.test_initialization()_4]] - `rationale_for` [EXTRACTED]
+- [[dot-test_initialization()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_90
+#graphify/rationale #graphify/EXTRACTED #community/ToolChainAnalyzer

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "Community 85"
+community: "ToolResultSanitizer"
 location: "L381"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/ToolResultSanitizer
 ---
 
 # Test performance with large content.
 
 ## Connections
-- [[.test_performance_with_large_content()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_performance_with_large_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_85
+#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer

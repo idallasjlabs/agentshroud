@@ -1,12 +1,12 @@
 ---
 source_file: "docker/QUICKSTART.md"
 type: "document"
-community: "Community 923"
+community: "AgentShroud Phase 3 - Quick Start Guide"
 location: "L166"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_923
+  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
 ---
 
 # Test the System
@@ -18,4 +18,4 @@ tags:
 - [[4. Verify Isaiah's Personality]] - `contains` [EXTRACTED]
 - [[AgentShroud Phase 3 - Quick Start Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_923
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide

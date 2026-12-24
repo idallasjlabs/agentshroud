@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "Community 0"
+community: "PIIConfig"
 location: "L445"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/PIIConfig
 ---
 
 # Test scanning iCloud contact data for PII
 
 ## Connections
-- [[.test_icloud_contact_scanning()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_icloud_contact_scanning()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/PIIConfig

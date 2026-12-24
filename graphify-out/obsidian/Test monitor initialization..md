@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_killswitch_monitor.py"
 type: "rationale"
-community: "Community 423"
+community: "KillSwitchMonitor"
 location: "L44"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/KillSwitchMonitor
 ---
 
 # Test monitor initialization.
 
 ## Connections
-- [[.test_init()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_init()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_423
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

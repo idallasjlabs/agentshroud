@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "rationale"
-community: "Community 120"
+community: "run"
 location: "L263"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/run
 ---
 
 # Test that content is properly fingerprinted with hashes.
 
 ## Connections
-- [[.test_hash_fingerprinting()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_hash_fingerprinting()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_120
+#graphify/rationale #graphify/EXTRACTED #community/run

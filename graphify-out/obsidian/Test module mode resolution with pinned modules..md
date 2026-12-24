@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "rationale"
-community: "Community 625"
+community: "test_observatory_mode.py"
 location: "L447"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_625
+  - community/test_observatory_modepy
 ---
 
 # Test module mode resolution with pinned modules.
 
 ## Connections
-- [[.test_module_mode_resolution()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_module_mode_resolution()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_625
+#graphify/rationale #graphify/EXTRACTED #community/test_observatory_modepy

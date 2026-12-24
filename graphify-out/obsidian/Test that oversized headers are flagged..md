@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_metadata_guard.py"
 type: "rationale"
-community: "Community 137"
+community: "MetadataGuard"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/MetadataGuard
 ---
 
 # Test that oversized headers are flagged.
 
 ## Connections
-- [[.test_check_oversized_headers_flags_large_headers()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_check_oversized_headers_flags_large_headers()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_137
+#graphify/rationale #graphify/EXTRACTED #community/MetadataGuard

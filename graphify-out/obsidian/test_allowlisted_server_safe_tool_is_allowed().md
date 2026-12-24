@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "MCPPolicyEngine"
 location: "L61"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_28
+  - graphify/INFERRED
+  - community/MCPPolicyEngine
 ---
 
 # test_allowlisted_server_safe_tool_is_allowed()
 
 ## Connections
-- [[MCPPolicyEngine_1]] - `references` [EXTRACTED]
+- [[MCPPolicyAction]] - `uses` [INFERRED]
+- [[MCPPolicyEngine]] - `uses` [INFERRED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/INFERRED #community/MCPPolicyEngine

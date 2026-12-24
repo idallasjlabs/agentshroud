@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 2044"
+community: "TestOutboundInfoFilter"
 location: "L102"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2044
+  - community/TestOutboundInfoFilter
 ---
 
 # Test that sensitive MCP tool names are filtered.
 
 ## Connections
-- [[.test_mcp_tool_filtering()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_mcp_tool_filtering()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2044
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter

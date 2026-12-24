@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "Community 74"
+community: "test_edge_obsidian_vault.py"
 location: "L583"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/test_edge_obsidian_vaultpy
 ---
 
 # test_archive_moves_every_file_but_sync()
 
 ## Connections
 - [[FakeVault]] - `calls` [EXTRACTED]
-- [[_run()_3]] - `calls` [EXTRACTED]
+- [[_run()_4]] - `calls` [EXTRACTED]
 - [[_vault()]] - `calls` [EXTRACTED]
 - [[test_edge_obsidian_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy
