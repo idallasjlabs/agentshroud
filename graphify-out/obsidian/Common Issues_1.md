@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/troubleshooting.md"
 type: "document"
-community: "Community 241"
+community: "Known Log Messages"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/Known_Log_Messages
 ---
 
 # Common Issues
@@ -19,7 +19,7 @@ tags:
 - [[PII Sanitizer Blocking Legitimate Content]] - `contains` [EXTRACTED]
 - [[SSH Command Approval Stuck]] - `contains` [EXTRACTED]
 - [[Tailscale Serve Not Working]] - `contains` [EXTRACTED]
-- [[Tests Failing]] - `contains` [EXTRACTED]
+- [[Tests Failing_1]] - `contains` [EXTRACTED]
 - [[Troubleshooting Runbook — AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_241
+#graphify/document #graphify/EXTRACTED #community/Known_Log_Messages

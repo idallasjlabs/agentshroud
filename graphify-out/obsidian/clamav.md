@@ -1,22 +1,17 @@
 ---
 source_file: "docs/vault/05 - Dependencies/clamav.md"
 type: "document"
-community: "Community 1284"
-location: "L9"
+community: "ClamAV"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1284
+  - community/ClamAV
 ---
 
-# ClamAV
+# clamav.md
 
 ## Connections
-- [[First Boot]] - `contains` [EXTRACTED]
-- [[Gateway Usage]] - `contains` [EXTRACTED]
-- [[Installation_2]] - `contains` [EXTRACTED]
-- [[Purpose_185]] - `contains` [EXTRACTED]
-- [[Related Notes_40]] - `contains` [EXTRACTED]
-- [[clamav]] - `contains` [EXTRACTED]
+- [[ClamAV_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1284
+#graphify/document #graphify/EXTRACTED #community/ClamAV

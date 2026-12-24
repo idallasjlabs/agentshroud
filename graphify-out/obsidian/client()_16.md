@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "chatbot/test_main.py"
 type: "code"
-community: "Community 10"
-location: "L135"
+community: "chatbot/main.py"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/chatbot/mainpy
 ---
 
 # client()
 
 ## Connections
-- [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
+- [[fixture_119]] - `references` [EXTRACTED]
+- [[test_main.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

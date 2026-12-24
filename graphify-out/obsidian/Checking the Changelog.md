@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/updating.md"
 type: "document"
-community: "Community 956"
+community: "Updating AgentShroud"
 location: "L82"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_956
+  - community/Updating_AgentShroud
 ---
 
 # Checking the Changelog
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Updating AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_956
+#graphify/document #graphify/EXTRACTED #community/Updating_AgentShroud

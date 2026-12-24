@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "Community 67"
+community: "AuditStore"
 location: "L167"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/AuditStore
 ---
 
 # Close the database connection.
 
 ## Connections
-- [[.close()_11]] - `rationale_for` [EXTRACTED]
+- [[dot-close()_23]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_67
+#graphify/rationale #graphify/EXTRACTED #community/AuditStore

@@ -12,6 +12,6 @@ tags:
 # Codex CLI Not Loading AGENTS.md
 
 ## Connections
-- [[Troubleshooting_47]] - `contains` [EXTRACTED]
+- [[Troubleshooting_13]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AI_Tools_Configuration_Summary

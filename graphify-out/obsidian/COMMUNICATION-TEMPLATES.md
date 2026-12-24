@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/legal/COMMUNICATION-TEMPLATES.md"
 type: "document"
-community: "Community 1253"
+community: "COMMUNICATION-TEMPLATES.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1253
+  - community/COMMUNICATION-TEMPLATESmd
 ---
 
 # COMMUNICATION-TEMPLATES.md
@@ -18,4 +18,4 @@ tags:
 - [[Option 3 — Full Collaborator Trademark Notice]] - `references` [EXTRACTED]
 - [[Option 4 — Documentation Footer Trademark Notice]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1253
+#graphify/document #graphify/EXTRACTED #community/COMMUNICATION-TEMPLATESmd

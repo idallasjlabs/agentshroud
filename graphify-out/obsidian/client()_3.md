@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_chat_completions_alias.py"
+source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "Community 1330"
-location: "L27"
+community: "test_security_fixes.py"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1330
+  - community/test_security_fixespy
 ---
 
 # client()
 
 ## Connections
-- [[AsyncMock]] - `calls` [INFERRED]
-- [[test_chat_completions_alias.py]] - `contains` [EXTRACTED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[fixture_44]] - `references` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1330
+#graphify/code #graphify/EXTRACTED #community/test_security_fixespy

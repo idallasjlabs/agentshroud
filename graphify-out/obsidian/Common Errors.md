@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-mcpm.md"
+source_file: "docker/config/openclaw/skills/i-mcpm/SKILL.md"
 type: "document"
-community: "Community 1041"
-location: "L142"
+community: "Skill: MCP Tools Usage (MCP-TOOLS)"
+location: "L139"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1041
+  - community/Skill_MCP_Tools_Usage_MCP-TOOLS
 ---
 
 # Common Errors
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MCP Troubleshooting]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1041
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Tools_Usage_MCP-TOOLS

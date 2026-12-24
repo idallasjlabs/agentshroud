@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/token_validation.py"
 type: "rationale"
-community: "deep_security_test"
+community: "TokenValidator"
 location: "L152"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/TokenValidator
 ---
 
 # Close the audit-log database connection.
 
 ## Connections
-- [[dot-close()_19]] - `rationale_for` [EXTRACTED]
+- [[dot-close()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/deep_security_test
+#graphify/rationale #graphify/EXTRACTED #community/TokenValidator

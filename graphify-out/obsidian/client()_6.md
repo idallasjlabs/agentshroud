@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_e2e.py"
+source_file: "gateway/tests/test_soc_egress_endpoints.py"
 type: "code"
-community: "Community 1157"
-location: "L24"
+community: "test_soc_egress_endpoints.py"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1157
+  - community/test_soc_egress_endpointspy
 ---
 
 # client()
 
 ## Connections
-- [[Fully initialized async client with lifespan.]] - `rationale_for` [EXTRACTED]
-- [[test_e2e.py]] - `contains` [EXTRACTED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[fixture_66]] - `references` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_soc_egress_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1157
+#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy

@@ -1,17 +1,17 @@
 ---
 source_file: "src/interfaces/text_control_center.py"
 type: "rationale"
-community: "Community 337"
+community: "ControlCenter"
 location: "L121"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_337
+  - community/ControlCenter
 ---
 
 # Clear screen and position cursor at home
 
 ## Connections
-- [[.clear_screen()]] - `rationale_for` [EXTRACTED]
+- [[dot-clear_screen()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_337
+#graphify/rationale #graphify/EXTRACTED #community/ControlCenter

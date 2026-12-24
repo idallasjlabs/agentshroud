@@ -1,20 +1,21 @@
 ---
-source_file: ".agents/skills/i-cr/README.md"
+source_file: "docker/config/openclaw/skills/i-cr/README.md"
 type: "document"
-community: "Community 1414"
+community: "Code Review (CR)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1414
+  - community/Code_Review_CR
 ---
 
 # Code Review (CR)
 
 ## Connections
-- [[Purpose_10]] - `contains` [EXTRACTED]
-- [[README_10]] - `contains` [EXTRACTED]
-- [[Related Skills_13]] - `contains` [EXTRACTED]
-- [[Usage_15]] - `contains` [EXTRACTED]
+- [[Purpose_63]] - `contains` [EXTRACTED]
+- [[Related Skills_21]] - `contains` [EXTRACTED]
+- [[Usage_27]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crREADME]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1414
+#graphify/document #graphify/EXTRACTED #community/Code_Review_CR

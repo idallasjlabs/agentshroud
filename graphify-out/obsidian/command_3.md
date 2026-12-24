@@ -1,17 +1,17 @@
 ---
 source_file: "opencode.json"
 type: "code"
-community: "Community 143"
-location: "L34"
+community: "mcp"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/mcp
 ---
 
 # command
 
 ## Connections
-- [[safari_5]] - `contains` [EXTRACTED]
+- [[home-assistant]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/mcp

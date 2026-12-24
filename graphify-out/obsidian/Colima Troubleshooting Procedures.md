@@ -1,16 +1,16 @@
 ---
 source_file: "docs/runbooks/RUNBOOK.md"
 type: "concept"
-community: "Community 658"
+community: "AgentShroud Deployment & Troubleshooting Runbook"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_658
+  - community/AgentShroud_Deployment__Troubleshooting_Runbook
 ---
 
 # Colima Troubleshooting Procedures
 
 ## Connections
-- [[RUNBOOK]] - `references` [EXTRACTED]
+- [[RUNBOOK_1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_658
+#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Deployment__Troubleshooting_Runbook

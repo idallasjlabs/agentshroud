@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/clamav_scanner.py"
 type: "rationale"
-community: "Community 97"
+community: "PipelineAction"
 location: "L53"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/PipelineAction
 ---
 
 # clamdscan' when the resident clamd can take the scan, else 'clamscan'.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[preferred_scan_binary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_97
+#graphify/rationale #graphify/EXTRACTED #community/PipelineAction

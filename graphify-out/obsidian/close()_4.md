@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_telegram_executor.py"
 type: "code"
 community: "test_hermes_forwarder_drops_non_http"
-location: "L90"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # close()
 
 ## Connections
-- [[_fake_open_connection()]] - `contains` [EXTRACTED]
+- [[test_hermes_forwarder_drops_non_http()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_hermes_forwarder_drops_non_http

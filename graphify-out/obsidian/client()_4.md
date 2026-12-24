@@ -1,17 +1,25 @@
 ---
-source_file: "gateway/tests/test_dashboard.py"
+source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "Community 298"
-location: "L32"
+community: "test_ssh_endpoints.py"
+location: "L79"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_298
+  - graphify/INFERRED
+  - community/test_ssh_endpointspy
 ---
 
 # client()
 
 ## Connections
-- [[test_dashboard.py]] - `contains` [EXTRACTED]
+- [[ApprovalQueue]] - `uses` [INFERRED]
+- [[DataLedger]] - `uses` [INFERRED]
+- [[MultiAgentRouter]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
+- [[SSHProxy]] - `uses` [INFERRED]
+- [[Set up app state and provide TestClient.]] - `rationale_for` [EXTRACTED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[fixture_49]] - `references` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/INFERRED #community/test_ssh_endpointspy

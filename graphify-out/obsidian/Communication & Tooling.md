@@ -1,17 +1,17 @@
 ---
 source_file: "docs/TEAM.md"
 type: "document"
-community: "Community 659"
+community: "AgentShroud Development Team — Agile Structure"
 location: "L138"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_659
+  - community/AgentShroud_Development_Team__Agile_Structure
 ---
 
 # Communication & Tooling
 
 ## Connections
-- [[Development Environment]] - `contains` [EXTRACTED]
+- [[Development Environment_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_659
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Development_Team__Agile_Structure

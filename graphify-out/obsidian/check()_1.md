@@ -1,18 +1,19 @@
 ---
-source_file: "scripts/post-deploy-check.sh"
+source_file: "scripts/smoke.d/test-edge-isolation.sh"
 type: "code"
-community: "Community 902"
-location: "L65"
+community: "test-edge-isolation.sh"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_902
+  - community/test-edge-isolationsh
 ---
 
 # check()
 
 ## Connections
-- [[post-deploy-check.sh]] - `defines` [EXTRACTED]
-- [[post-deploy-check.sh script]] - `calls` [EXTRACTED]
+- [[_assert_blocked()]] - `calls` [EXTRACTED]
+- [[test-edge-isolation.sh]] - `defines` [EXTRACTED]
+- [[test-edge-isolation.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_902
+#graphify/code #graphify/EXTRACTED #community/test-edge-isolationsh

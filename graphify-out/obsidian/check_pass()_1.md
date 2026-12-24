@@ -1,18 +1,18 @@
 ---
-source_file: "docker/scripts/verify-security.sh"
+source_file: "docker/scripts/health-check.sh"
 type: "code"
-community: "Community 1508"
-location: "L29"
+community: "health-check.sh"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1508
+  - community/health-checksh
 ---
 
 # check_pass()
 
 ## Connections
-- [[verify-security.sh]] - `defines` [EXTRACTED]
-- [[verify-security.sh script]] - `calls` [EXTRACTED]
+- [[health-check.sh]] - `defines` [EXTRACTED]
+- [[health-check.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1508
+#graphify/code #graphify/EXTRACTED #community/health-checksh

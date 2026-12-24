@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_executor.py"
+source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "test_hermes_forwarder_drops_non_http"
-location: "L69"
+community: "._fake_aiohttp"
+location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_forwarder_drops_non_http
+  - community/_fake_aiohttp
 ---
 
 # close()
 
 ## Connections
-- [[test_hermes_forwarder_drops_non_http()]] - `contains` [EXTRACTED]
+- [[dot-_fake_aiohttp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_forwarder_drops_non_http
+#graphify/code #graphify/EXTRACTED #community/_fake_aiohttp

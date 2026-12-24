@@ -1,19 +1,18 @@
 ---
-source_file: "scripts/smoke.d/test-edge-isolation.sh"
+source_file: "scripts/smoke.d/test-skills-sync.sh"
 type: "code"
-community: "Community 1229"
-location: "L53"
+community: "test-skills-sync.sh"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1229
+  - community/test-skills-syncsh
 ---
 
 # check()
 
 ## Connections
-- [[_assert_blocked()]] - `calls` [EXTRACTED]
-- [[test-edge-isolation.sh]] - `defines` [EXTRACTED]
-- [[test-edge-isolation.sh script]] - `calls` [EXTRACTED]
+- [[test-skills-sync.sh]] - `defines` [EXTRACTED]
+- [[test-skills-sync.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1229
+#graphify/code #graphify/EXTRACTED #community/test-skills-syncsh

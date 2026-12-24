@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "code"
-community: "Community 76"
+community: "test_edge_network_isolation.py"
 location: "L344"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_76
+  - graphify/INFERRED
+  - community/test_edge_network_isolationpy
 ---
 
 # check_funnel_no_ports_or_host_access()
 
 ## Connections
-- [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
+- [[test_edge_network_isolation.py]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/INFERRED #community/test_edge_network_isolationpy

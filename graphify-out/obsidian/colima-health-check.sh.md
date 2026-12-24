@@ -1,18 +1,18 @@
 ---
 source_file: "docker/scripts/colima-health-check.sh"
 type: "code"
-community: "Community 673"
+community: "colima-health-check.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_673
+  - community/colima-health-checksh
 ---
 
 # colima-health-check.sh
 
 ## Connections
-- [[PATH_5]] - `defines` [EXTRACTED]
+- [[PATH_71]] - `defines` [EXTRACTED]
 - [[_bounded()]] - `defines` [EXTRACTED]
 - [[_colima_vm_flags()]] - `defines` [EXTRACTED]
 - [[_dead_dns_servers()]] - `defines` [EXTRACTED]
@@ -23,10 +23,10 @@ tags:
 - [[colima()]] - `defines` [EXTRACTED]
 - [[colima-health-check.sh script]] - `contains` [EXTRACTED]
 - [[docker()]] - `defines` [EXTRACTED]
-- [[log()]] - `defines` [EXTRACTED]
-- [[notify()_1]] - `defines` [EXTRACTED]
+- [[log()_11]] - `defines` [EXTRACTED]
+- [[notify()_4]] - `defines` [EXTRACTED]
 - [[read_state()]] - `defines` [EXTRACTED]
 - [[resolve_docker_host()]] - `defines` [EXTRACTED]
 - [[write_state()]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_673
+#graphify/code #graphify/EXTRACTED #community/colima-health-checksh

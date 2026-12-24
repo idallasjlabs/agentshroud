@@ -1,20 +1,20 @@
 ---
 source_file: ".agents/skills/i-cr/SKILL.md"
 type: "document"
-community: "Community 685"
+community: "Project Management (SKILL)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_685
+  - community/Project_Management_SKILL
 ---
 
 # Code Review (i-cr)
 
 ## Connections
 - [[Project Management (SKILL)]] - `references` [EXTRACTED]
-- [[Purpose_44]] - `contains` [EXTRACTED]
-- [[README_47]] - `contains` [EXTRACTED]
-- [[Related Skills_62]] - `contains` [EXTRACTED]
-- [[Usage_66]] - `contains` [EXTRACTED]
+- [[Purpose_137]] - `contains` [EXTRACTED]
+- [[Related Skills_108]] - `contains` [EXTRACTED]
+- [[Usage_125]] - `contains` [EXTRACTED]
+- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_685
+#graphify/document #graphify/EXTRACTED #community/Project_Management_SKILL
