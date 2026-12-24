@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/cron/scripts/prefetch-ghsa-registry.sh"
 type: "code"
-community: "Community 2546"
+community: "prefetch-ghsa-registry.sh (known-GHSA-ID cache prefetch)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2546
+  - community/prefetch-ghsa-registrysh_known-GHSA-ID_cache_prefetch
 ---
 
 # prefetch-ghsa-registry.sh (known-GHSA-ID cache prefetch)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2546
+#graphify/code #graphify/EXTRACTED #community/prefetch-ghsa-registrysh_known-GHSA-ID_cache_prefetch

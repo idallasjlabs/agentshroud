@@ -1,12 +1,12 @@
 ---
 source_file: ".github/ISSUE_TEMPLATE/postmortem.md"
 type: "document"
-community: "Community 1203"
+community: "postmortem.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1203
+  - community/postmortemmd
 ---
 
 # postmortem.md
@@ -15,9 +15,9 @@ tags:
 - [[Contributing Factors]] - `contains` [EXTRACTED]
 - [[Follow-Up Actions]] - `contains` [EXTRACTED]
 - [[Incident Summary]] - `contains` [EXTRACTED]
-- [[Remediation]] - `contains` [EXTRACTED]
-- [[Root Cause]] - `contains` [EXTRACTED]
+- [[Remediation_1]] - `contains` [EXTRACTED]
+- [[Root Cause_2]] - `contains` [EXTRACTED]
 - [[Test Added to Prevent Recurrence (MANDATORY)]] - `contains` [EXTRACTED]
 - [[Timeline]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1203
+#graphify/document #graphify/EXTRACTED #community/postmortemmd

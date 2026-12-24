@@ -1,17 +1,18 @@
 ---
-source_file: "docs/integrations/voice-terminal-esp32-s3.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "Community 551"
-location: "L41"
+community: "MCP / OAuth Environment Configuration Guide"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_551
+  - community/MCP_/_OAuth_Environment_Configuration_Guide
 ---
 
 # Prerequisites
 
 ## Connections
-- [[Voice Terminal — ESP32-S3-BOX-3 (Optional AgentShroud Add-On)]] - `contains` [EXTRACTED]
+- [[MCP  OAuth Environment Configuration Guide]] - `contains` [EXTRACTED]
+- [[UV Package Manager (Required for AWS MCP)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_551
+#graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/falco-rules.md"
+source_file: "docs/operations/incident-response.md"
 type: "document"
-community: "Community 1099"
-location: "L48"
+community: "AgentShroud Incident Response Plan"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1099
+  - community/AgentShroud_Incident_Response_Plan
 ---
 
 # Priority Levels
 
 ## Connections
-- [[falco-rules.yaml]] - `contains` [EXTRACTED]
+- [[Incident Classification System]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1099
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Incident_Response_Plan

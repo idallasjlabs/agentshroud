@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/troubleshooting.md"
 type: "document"
-community: "Community 241"
+community: "Known Log Messages"
 location: "L58"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/Known_Log_Messages
 ---
 
 # PII Sanitizer Blocking Legitimate Content
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Common Issues_1]] - `contains` [EXTRACTED]
 - [[ContextGuard False Positive Collaborator Block]] - `semantically_similar_to` [INFERRED]
-- [[troubleshooting]] - `references` [EXTRACTED]
+- [[troubleshooting_16]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_241
+#graphify/document #graphify/EXTRACTED #community/Known_Log_Messages

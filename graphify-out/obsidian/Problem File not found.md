@@ -1,17 +1,17 @@
 ---
 source_file: "docs/architecture/WORKSPACE_USAGE.md"
 type: "document"
-community: "Community 169"
+community: "OpenClaw Workspace Usage Guide"
 location: "L290"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/OpenClaw_Workspace_Usage_Guide
 ---
 
 # Problem: "File not found"
 
 ## Connections
-- [[Troubleshooting_37]] - `contains` [EXTRACTED]
+- [[Troubleshooting_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_169
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Workspace_Usage_Guide

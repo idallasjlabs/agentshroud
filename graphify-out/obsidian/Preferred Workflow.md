@@ -1,17 +1,17 @@
 ---
-source_file: "CLAUDE.md"
+source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 276"
-location: "L301"
+community: "2) HOW TO WORK IN THIS REPO (SDLC EXPECTATIONS)"
+location: "L608"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/2_HOW_TO_WORK_IN_THIS_REPO_SDLC_EXPECTATIONS
 ---
 
-# Preferred workflow
+# Preferred Workflow
 
 ## Connections
-- [[3) SDLC — HOW TO WORK IN THIS REPO]] - `contains` [EXTRACTED]
+- [[2) HOW TO WORK IN THIS REPO (SDLC EXPECTATIONS)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/2_HOW_TO_WORK_IN_THIS_REPO_SDLC_EXPECTATIONS

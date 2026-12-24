@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-ps.md"
+source_file: ".agents/skills/i-ps/SKILL.md"
 type: "document"
-community: "Community 460"
-location: "L23"
+community: "Pre-Deployment Checklist"
+location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_460
+  - community/Pre-Deployment_Checklist
 ---
 
 # Pre-Deployment Checklist
@@ -22,4 +22,4 @@ tags:
 - [[8. Service Control Commands]] - `contains` [EXTRACTED]
 - [[Skill Production Safety Checklist (PROD-SAFETY)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_460
+#graphify/document #graphify/EXTRACTED #community/Pre-Deployment_Checklist

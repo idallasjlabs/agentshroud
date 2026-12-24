@@ -1,18 +1,23 @@
 ---
-source_file: "gateway/tests/test_redteam_probes.py"
+source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "Community 75"
-location: "L69"
+community: "PromptGuard"
+location: "L67"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_75
+  - graphify/INFERRED
+  - community/PromptGuard
 ---
 
 # pipeline()
 
 ## Connections
-- [[_make_full_pipeline()]] - `calls` [EXTRACTED]
-- [[test_redteam_probes.py]] - `contains` [EXTRACTED]
+- [[CanaryTripwire]] - `uses` [INFERRED]
+- [[ContextGuard]] - `uses` [INFERRED]
+- [[EncodingDetector]] - `uses` [INFERRED]
+- [[PromptGuard]] - `uses` [INFERRED]
+- [[SecurityPipeline]] - `uses` [INFERRED]
+- [[fixture_5]] - `references` [EXTRACTED]
+- [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/INFERRED #community/PromptGuard

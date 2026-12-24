@@ -1,17 +1,17 @@
 ---
-source_file: "docs/operations/linux.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 813"
-location: "L3"
+community: "0. AWS API MCP Server (Official)"
+location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_813
+  - community/0_AWS_API_MCP_Server_Official
 ---
 
 # Prerequisites
 
 ## Connections
-- [[Deploying AgentShroud on Linux (x86_64  aarch64)]] - `contains` [EXTRACTED]
+- [[0. AWS API MCP Server (Official)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_813
+#graphify/document #graphify/EXTRACTED #community/0_AWS_API_MCP_Server_Official

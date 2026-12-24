@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "code"
-community: "Community 2225"
+community: "Path Isolation Manager Tests"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2225
+  - community/Path_Isolation_Manager_Tests
 ---
 
 # Privilege Separation File Sandbox Tests
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Path Isolation Manager Tests]] - `semantically_similar_to` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_2225
+#graphify/code #graphify/INFERRED #community/Path_Isolation_Manager_Tests

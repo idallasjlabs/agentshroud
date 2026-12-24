@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "TestOutboundScanUnification"
-location: "L5262"
+community: "asyncio"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutboundScanUnification
+  - community/asyncio
 ---
 
 # process_outbound()
 
 ## Connections
-- [[dot-test_form_owner_id_redaction_continues_to_pipeline_scan()]] - `contains` [EXTRACTED]
+- [[dot-test_outbound_fails_closed_for_non_owner()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutboundScanUnification
+#graphify/code #graphify/EXTRACTED #community/asyncio

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/plan.md"
 type: "document"
-community: "Community 2322"
+community: "plan.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2322
+  - community/planmd
 ---
 
 # plan.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[plan_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2322
+#graphify/document #graphify/EXTRACTED #community/planmd

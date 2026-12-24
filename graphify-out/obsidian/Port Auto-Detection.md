@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1147"
+community: "AgentShroud Setup Guide"
 location: "L709"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1147
+  - community/AgentShroud_Setup_Guide
 ---
 
 # Port Auto-Detection
 
 ## Connections
-- [[Multi-Instance Setup_1]] - `contains` [EXTRACTED]
+- [[Multi-Instance Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1147
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Setup_Guide

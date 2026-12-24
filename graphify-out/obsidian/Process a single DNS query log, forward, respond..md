@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/dns_forwarder.py"
 type: "rationale"
-community: "Community 897"
+community: "DNSForwarderProtocol"
 location: "L178"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_897
+  - community/DNSForwarderProtocol
 ---
 
 # Process a single DNS query: log, forward, respond.
 
 ## Connections
-- [[._handle_query()]] - `rationale_for` [EXTRACTED]
+- [[dot-_handle_query()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_897
+#graphify/rationale #graphify/EXTRACTED #community/DNSForwarderProtocol

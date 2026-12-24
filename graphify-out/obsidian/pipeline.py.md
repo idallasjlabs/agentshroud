@@ -1,30 +1,19 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
-type: "code"
-community: "Community 149"
+source_file: "docs/vault/02 - Modules/Proxy Layer/pipeline.py.md"
+type: "document"
+community: "Architecture Overview.md"
 location: "L1"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Architecture_Overviewmd
 ---
 
-# pipeline.py
+# pipeline.py.md
 
 ## Connections
-- [[AuditChain]] - `contains` [EXTRACTED]
-- [[AuditChainEntry]] - `contains` [EXTRACTED]
-- [[BotIncidentSeverity]] - `imports` [EXTRACTED]
-- [[Enum]] - `imports_from` [EXTRACTED]
-- [[FilterResult]] - `imports` [EXTRACTED]
-- [[InjectionAction]] - `imports` [EXTRACTED]
-- [[PipelineAction]] - `contains` [EXTRACTED]
-- [[PipelineResult]] - `contains` [EXTRACTED]
-- [[RBACConfig_1]] - `imports` [EXTRACTED]
-- [[SecurityPipeline]] - `contains` [EXTRACTED]
-- [[ViolationType]] - `imports` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[main.py_2]] - `imports_from` [EXTRACTED]
-- [[state.py]] - `imports_from` [EXTRACTED]
+- [[Architecture Overview_2]] - `references` [EXTRACTED]
+- [[Data Flow]] - `references` [EXTRACTED]
+- [[pipeline.py — Security Pipeline]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd

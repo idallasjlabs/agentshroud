@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
 community: "TestOutboundScanUnification"
-location: "L5236"
+location: "L5357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # process_outbound()
 
 ## Connections
-- [[dot-test_json_caption_pipeline_block_replaces_caption()]] - `contains` [EXTRACTED]
+- [[dot-test_fail_closed_replaces_caption_payload()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestOutboundScanUnification

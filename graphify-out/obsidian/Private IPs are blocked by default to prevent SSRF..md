@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "Community 42"
+community: "EgressFilter"
 location: "L128"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/EgressFilter
 ---
 
 # Private IPs are blocked by default to prevent SSRF.
 
 ## Connections
-- [[.test_private_ip_blocked_ssrf()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_private_ip_blocked_ssrf()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_42
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilter
