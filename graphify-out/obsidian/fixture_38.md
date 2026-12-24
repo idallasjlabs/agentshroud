@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "telegram_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/telegram_proxypy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_2]] - `references` [EXTRACTED]
+- [[teams()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/telegram_proxypy

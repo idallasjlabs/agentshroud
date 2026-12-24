@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestNvdAppend"
+community: "TokenValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestNvdAppend
+  - community/TokenValidator
 ---
 
 # fixture
 
 ## Connections
-- [[dot-registry()]] - `references` [EXTRACTED]
+- [[validator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestNvdAppend
+#graphify/code #graphify/EXTRACTED #community/TokenValidator

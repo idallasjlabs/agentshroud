@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "test_e2e_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_e2e_proxypy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_5]] - `references` [EXTRACTED]
-- [[sync_client()]] - `references` [EXTRACTED]
+- [[canary_pipeline()]] - `references` [EXTRACTED]
+- [[healthy_forwarder()]] - `references` [EXTRACTED]
+- [[unhealthy_forwarder()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

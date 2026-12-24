@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_e2e.py"
+community: "DelegationPrivilege"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2epy
+  - community/DelegationPrivilege
 ---
 
 # fixture
 
 ## Connections
-- [[client()_17]] - `references` [EXTRACTED]
+- [[mgr()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2epy
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

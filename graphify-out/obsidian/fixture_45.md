@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ConfigIntegrityMonitor"
+community: "run"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ConfigIntegrityMonitor
+  - community/run
 ---
 
 # fixture
 
 ## Connections
-- [[dirs()]] - `references` [EXTRACTED]
+- [[prompt_protection()]] - `references` [EXTRACTED]
+- [[sample_protected_content()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ConfigIntegrityMonitor
+#graphify/code #graphify/EXTRACTED #community/run

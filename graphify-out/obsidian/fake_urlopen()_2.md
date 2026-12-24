@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "fake_urlopen"
-location: "L6883"
+community: "test_llm_proxy_failover.py"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fake_urlopen
+  - community/test_llm_proxy_failoverpy
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_block_notice_sent_without_markdown_parse_mode()]] - `contains` [EXTRACTED]
+- [[test_forward_request_default_still_retries_429()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fake_urlopen
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

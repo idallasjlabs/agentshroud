@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "URLAnalyzer"
+community: "test_redteam_probes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/test_redteam_probespy
 ---
 
 # fixture
 
 ## Connections
-- [[analyzer()]] - `references` [EXTRACTED]
+- [[pipeline()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

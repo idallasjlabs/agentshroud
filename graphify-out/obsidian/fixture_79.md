@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "_is_op_reference_allowed"
+community: "test_file_sandbox_message_gate.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/test_file_sandbox_message_gatepy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_9]] - `references` [EXTRACTED]
+- [[manager()_1]] - `references` [EXTRACTED]
+- [[session_manager()]] - `references` [EXTRACTED]
+- [[temp_workspace()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy

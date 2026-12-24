@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dns_canvas_coverage.py"
+community: "._make_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/_make_proxy
 ---
 
 # fixture
 
 ## Connections
-- [[fake_httpx_client()]] - `references` [EXTRACTED]
-- [[gateway_password()]] - `references` [EXTRACTED]
+- [[_no_owner_mirror()]] - `references` [EXTRACTED]
+- [[_no_real_telegram_network()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

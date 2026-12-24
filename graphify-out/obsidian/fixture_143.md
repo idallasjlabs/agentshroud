@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "CredentialInjector"
+community: ".from_source"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CredentialInjector
+  - community/from_source
 ---
 
 # fixture
 
 ## Connections
-- [[dot-injector()]] - `references` [EXTRACTED]
-- [[dot-injector()_1]] - `references` [EXTRACTED]
-- [[dot-injector_with_secrets()]] - `references` [EXTRACTED]
+- [[dot-client()_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CredentialInjector
+#graphify/code #graphify/EXTRACTED #community/from_source

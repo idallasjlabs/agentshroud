@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "ServerConfig"
+community: "UserSessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/UserSessionManager
 ---
 
 # fixture
 
 ## Connections
-- [[framework()]] - `references` [EXTRACTED]
+- [[session_manager()_2]] - `references` [EXTRACTED]
+- [[smm()]] - `references` [EXTRACTED]
+- [[tmp_workspace()]] - `references` [EXTRACTED]
+- [[trust_manager()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

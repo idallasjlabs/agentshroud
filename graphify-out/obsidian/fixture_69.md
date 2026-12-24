@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/AgentTarget
 ---
 
 # fixture
 
 ## Connections
-- [[Clock]] - `references` [EXTRACTED]
-- [[store()_3]] - `references` [EXTRACTED]
-- [[svc()]] - `references` [EXTRACTED]
+- [[router()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

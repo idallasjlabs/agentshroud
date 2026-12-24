@@ -1,18 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_middleware_coverage.py"
+community: "TrustManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_middleware_coveragepy
+  - community/TrustManager
 ---
 
 # fixture
 
 ## Connections
-- [[mm()]] - `references` [EXTRACTED]
-- [[temp_workspace()_1]] - `references` [EXTRACTED]
-- [[usm()]] - `references` [EXTRACTED]
+- [[manager()_4]] - `references` [EXTRACTED]
+- [[strict_config()_1]] - `references` [EXTRACTED]
+- [[strict_manager()]] - `references` [EXTRACTED]
+- [[trust_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy
+#graphify/code #graphify/EXTRACTED #community/TrustManager

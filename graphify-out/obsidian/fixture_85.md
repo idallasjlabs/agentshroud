@@ -12,10 +12,10 @@ tags:
 
 ## Connections
 - [[dot-proxy()]] - `references` [EXTRACTED]
-- [[manager()_3]] - `references` [EXTRACTED]
-- [[rbac()_5]] - `references` [EXTRACTED]
-- [[session_manager()_4]] - `references` [EXTRACTED]
-- [[shared_memory()_2]] - `references` [EXTRACTED]
-- [[teams()_3]] - `references` [EXTRACTED]
+- [[manager()_2]] - `references` [EXTRACTED]
+- [[rbac()]] - `references` [EXTRACTED]
+- [[session_manager()_1]] - `references` [EXTRACTED]
+- [[shared_memory()]] - `references` [EXTRACTED]
+- [[teams()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

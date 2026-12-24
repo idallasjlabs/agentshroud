@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_web_api_coverage.py"
+community: "test_ssh_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_web_api_coveragepy
+  - community/test_ssh_endpointspy
 ---
 
 # fixture
 
 ## Connections
-- [[_module_state_guard()]] - `references` [EXTRACTED]
-- [[client()_8]] - `references` [EXTRACTED]
+- [[proxy()_1]] - `references` [EXTRACTED]
+- [[ssh_config()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_web_api_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_ssh_endpointspy

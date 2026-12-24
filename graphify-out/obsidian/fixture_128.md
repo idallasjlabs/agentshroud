@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ContextGuard"
+community: "TestOpenAPIContract"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/TestOpenAPIContract
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_4]] - `references` [EXTRACTED]
-- [[scorer()]] - `references` [EXTRACTED]
+- [[dot-client()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/TestOpenAPIContract

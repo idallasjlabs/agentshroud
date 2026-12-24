@@ -1,17 +1,17 @@
 ---
-source_file: "branding/QUICK-REFERENCE.md"
+source_file: "docker/scripts/README.md"
 type: "document"
-community: "Community 782"
-location: "L75"
+community: "OpenClaw Management Scripts"
+location: "L296"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_782
+  - community/OpenClaw_Management_Scripts
 ---
 
 # File Locations
 
 ## Connections
-- [[AgentShroud Brand Quick Reference]] - `contains` [EXTRACTED]
+- [[OpenClaw Management Scripts]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_782
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Management_Scripts

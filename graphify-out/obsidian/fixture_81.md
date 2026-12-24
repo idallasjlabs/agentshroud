@@ -1,20 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "AuditStore"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[dot-audit_store()]] - `references` [EXTRACTED]
-- [[dot-audit_store()_1]] - `references` [EXTRACTED]
-- [[dot-export_config()]] - `references` [EXTRACTED]
-- [[dot-store()_1]] - `references` [EXTRACTED]
-- [[dot-store()_2]] - `references` [EXTRACTED]
+- [[approval_queue()_1]] - `references` [EXTRACTED]
+- [[queue_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditStore
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

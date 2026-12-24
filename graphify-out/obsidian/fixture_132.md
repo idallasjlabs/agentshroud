@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_integration.py"
+community: "TestRewriteRequestHeaders"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/TestRewriteRequestHeaders
 ---
 
 # fixture
 
 ## Connections
-- [[ledger()_1]] - `references` [EXTRACTED]
+- [[bridge_module()]] - `references` [EXTRACTED]
+- [[relay_module()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/TestRewriteRequestHeaders

@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "FileSandbox"
+community: "_is_op_reference_allowed"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/_is_op_reference_allowed
 ---
 
 # fixture
 
 ## Connections
-- [[enforce_config()]] - `references` [EXTRACTED]
-- [[middleware_manager()]] - `references` [EXTRACTED]
-- [[strict_sandbox()_1]] - `references` [EXTRACTED]
+- [[client()_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

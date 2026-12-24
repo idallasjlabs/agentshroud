@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_make_token"
+community: "test_voice_gateway.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_token
+  - community/test_voice_gatewaypy
 ---
 
 # fixture
 
 ## Connections
-- [[validator()_1]] - `references` [EXTRACTED]
+- [[_reset_reply_resume()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_token
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

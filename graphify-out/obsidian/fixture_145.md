@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_colima_firewall_route.py"
+community: "URLAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_colima_firewall_routepy
+  - community/URLAnalyzer
 ---
 
 # fixture
 
 ## Connections
-- [[run()_7]] - `references` [EXTRACTED]
+- [[analyzer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_colima_firewall_routepy
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

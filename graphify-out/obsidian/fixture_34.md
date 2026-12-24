@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_filter_xml_blocks.py"
+community: "TestNvdAppend"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_filter_xml_blockspy
+  - community/TestNvdAppend
 ---
 
 # fixture
 
 ## Connections
-- [[sanitizer()_2]] - `references` [EXTRACTED]
+- [[dot-registry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_filter_xml_blockspy
+#graphify/code #graphify/EXTRACTED #community/TestNvdAppend

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_integration.py"
+community: "PromptGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/PromptGuard
 ---
 
 # fixture
 
 ## Connections
-- [[proxy()_2]] - `references` [EXTRACTED]
-- [[ssh_config()_1]] - `references` [EXTRACTED]
+- [[dot-guard()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

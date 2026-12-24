@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ContextGuard"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/RBACConfig
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_5]] - `references` [EXTRACTED]
+- [[rbac()_4]] - `references` [EXTRACTED]
+- [[session_manager()_4]] - `references` [EXTRACTED]
+- [[shared_memory()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

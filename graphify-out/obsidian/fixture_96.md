@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "PermissionLevel"
+community: "test_soc_edge.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PermissionLevel
+  - community/test_soc_edgepy
 ---
 
 # fixture
 
 ## Connections
-- [[config()_3]] - `references` [EXTRACTED]
-- [[mgr()_2]] - `references` [EXTRACTED]
+- [[client()_9]] - `references` [EXTRACTED]
+- [[edge()_1]] - `references` [EXTRACTED]
+- [[holder()_1]] - `references` [EXTRACTED]
+- [[state()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PermissionLevel
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

@@ -11,10 +11,6 @@ tags:
 # fixture
 
 ## Connections
-- [[dot-_close_middleware_after()]] - `references` [EXTRACTED]
-- [[dot-default_config()]] - `references` [EXTRACTED]
-- [[dot-mock_config()]] - `references` [EXTRACTED]
-- [[dot-sanitizer()]] - `references` [EXTRACTED]
-- [[dot-tool_config()]] - `references` [EXTRACTED]
+- [[sanitizer()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PIIConfig

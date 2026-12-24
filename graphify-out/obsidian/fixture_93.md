@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_e2e_watchtower.py"
+community: "test_soc_realtime_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_watchtowerpy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[pii_config()_1]] - `references` [EXTRACTED]
-- [[pipeline()_1]] - `references` [EXTRACTED]
-- [[sanitizer()_3]] - `references` [EXTRACTED]
-- [[trust_manager()_2]] - `references` [EXTRACTED]
+- [[clean_auth_env()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

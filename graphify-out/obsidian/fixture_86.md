@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "A2AProxy"
+community: "KillSwitchMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/KillSwitchMonitor
 ---
 
 # fixture
 
 ## Connections
-- [[forwarder()_1]] - `references` [EXTRACTED]
-- [[proxy()_1]] - `references` [EXTRACTED]
+- [[config()_2]] - `references` [EXTRACTED]
+- [[dispatcher()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

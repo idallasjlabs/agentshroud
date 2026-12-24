@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_benchmark_regression.py"
+community: "ResourceGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_benchmark_regressionpy
+  - community/ResourceGuard
 ---
 
 # fixture
 
 ## Connections
-- [[_write_results()]] - `references` [EXTRACTED]
+- [[guard()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

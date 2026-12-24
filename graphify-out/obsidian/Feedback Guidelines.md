@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-cr.md"
+source_file: "docker/config/hermes/skills/i-cr/SKILL.md"
 type: "document"
-community: "Community 1296"
-location: "L36"
+community: "hermes/skills/i-cr/SKILL.md"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1296
+  - community/hermes/skills/i-cr/SKILLmd
 ---
 
 # Feedback Guidelines
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Code Review (CR)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1296
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd

@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_file_sandbox_message_gate.py"
+community: "OutputSchemaEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandbox_message_gatepy
+  - community/OutputSchemaEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[manager()_2]] - `references` [EXTRACTED]
-- [[session_manager()]] - `references` [EXTRACTED]
-- [[temp_workspace()]] - `references` [EXTRACTED]
+- [[enforcer()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy
+#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer

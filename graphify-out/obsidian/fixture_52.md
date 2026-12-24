@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "OAuthFailure"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/OAuthFailure
 ---
 
 # fixture
 
 ## Connections
-- [[approval_queue()]] - `references` [EXTRACTED]
-- [[queue_config()]] - `references` [EXTRACTED]
+- [[dot-denials()]] - `references` [EXTRACTED]
+- [[svc()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/OAuthFailure

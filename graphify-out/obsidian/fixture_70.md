@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "IntelReportStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/IntelReportStore
 ---
 
 # fixture
 
 ## Connections
-- [[edge()]] - `references` [EXTRACTED]
+- [[dot-store()]] - `references` [EXTRACTED]
+- [[dot-store_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

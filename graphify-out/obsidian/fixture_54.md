@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_scanner_integration_coverage.py"
+community: "test_benchmark_regression.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integration_coveragepy
+  - community/test_benchmark_regressionpy
 ---
 
 # fixture
 
 ## Connections
-- [[flags()]] - `references` [EXTRACTED]
-- [[fs()]] - `references` [EXTRACTED]
-- [[tools()]] - `references` [EXTRACTED]
+- [[_write_results()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy

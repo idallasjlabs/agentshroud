@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "OutputSchemaEnforcer"
+community: "FileSandbox"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/FileSandbox
 ---
 
 # fixture
 
 ## Connections
-- [[enforcer()]] - `references` [EXTRACTED]
+- [[default_config()_1]] - `references` [EXTRACTED]
+- [[sandbox()]] - `references` [EXTRACTED]
+- [[strict_config()]] - `references` [EXTRACTED]
+- [[strict_sandbox()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

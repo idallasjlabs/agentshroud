@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
-location: "L5431"
+community: "asyncio"
+location: "L6851"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_outboundpy
+  - community/asyncio
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[_FakeResp]] - `calls` [EXTRACTED]
-- [[_run_forward()]] - `indirect_call` [INFERRED]
+- [[dot-test_rate_limit_notice_mentions_configured_limit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/EXTRACTED #community/asyncio

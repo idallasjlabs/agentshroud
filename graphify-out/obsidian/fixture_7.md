@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "OAuthSecurityValidator"
+community: "TestMultiBotIsolation"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OAuthSecurityValidator
+  - community/TestMultiBotIsolation
 ---
 
 # fixture
 
 ## Connections
-- [[validator()]] - `references` [EXTRACTED]
+- [[mgr()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator
+#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation

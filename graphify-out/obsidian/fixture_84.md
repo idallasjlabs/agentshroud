@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "descriptors.py"
+community: "A2APolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/descriptorspy
+  - community/A2APolicyEngine
 ---
 
 # fixture
 
 ## Connections
-- [[secrets_dir()_1]] - `references` [EXTRACTED]
-- [[signed_descriptors()]] - `references` [EXTRACTED]
+- [[engine()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/descriptorspy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

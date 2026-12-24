@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestReportAPI"
+community: "TestServiceManagerGetLogs"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestReportAPI
+  - community/TestServiceManagerGetLogs
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()]] - `references` [EXTRACTED]
-- [[store()_2]] - `references` [EXTRACTED]
+- [[dot-mgr_with_engine()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestReportAPI
+#graphify/code #graphify/EXTRACTED #community/TestServiceManagerGetLogs

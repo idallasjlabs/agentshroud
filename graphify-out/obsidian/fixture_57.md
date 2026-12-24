@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyRotationManager"
+community: "TestEgressTelegramNotify"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/TestEgressTelegramNotify
 ---
 
 # fixture
 
 ## Connections
-- [[manager()]] - `references` [EXTRACTED]
+- [[dot-notifier()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/code #graphify/EXTRACTED #community/TestEgressTelegramNotify

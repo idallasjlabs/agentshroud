@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "test_resource_guard_limits.py"
+community: "ToolChainAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_resource_guard_limitspy
+  - community/ToolChainAnalyzer
 ---
 
 # fixture
 
 ## Connections
-- [[guard()]] - `references` [EXTRACTED]
+- [[dot-analyzer()]] - `references` [EXTRACTED]
+- [[dot-analyzer()_1]] - `references` [EXTRACTED]
+- [[dot-analyzer()_2]] - `references` [EXTRACTED]
+- [[mock_alert_callback()]] - `references` [EXTRACTED]
+- [[tool_chain_analyzer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

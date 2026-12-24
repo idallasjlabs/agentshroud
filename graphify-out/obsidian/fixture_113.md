@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_collaborator_responses.py"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_responsespy
+  - community/ingest_api/configpy
 ---
 
 # fixture
 
 ## Connections
-- [[project()]] - `references` [EXTRACTED]
-- [[teams()_4]] - `references` [EXTRACTED]
+- [[auth_headers()_4]] - `references` [EXTRACTED]
+- [[client()_15]] - `references` [EXTRACTED]
+- [[ssh_config()_2]] - `references` [EXTRACTED]
+- [[test_config_with_ssh()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_responsespy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

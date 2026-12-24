@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "PrivacyPolicyEnforcer"
+community: "test_middleware_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/test_middleware_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[default_policy()]] - `references` [EXTRACTED]
-- [[enforcer()_3]] - `references` [EXTRACTED]
-- [[rbac()_6]] - `references` [EXTRACTED]
+- [[mm()]] - `references` [EXTRACTED]
+- [[temp_workspace()_1]] - `references` [EXTRACTED]
+- [[usm()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy

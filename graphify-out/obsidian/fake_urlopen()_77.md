@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_multibot.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "TestMultiBotContextvarRouting"
-location: "L243"
+community: "_make_update"
+location: "L5183"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/TestMultiBotContextvarRouting
+  - graphify/EXTRACTED
+  - community/_make_update
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_send_telegram_text_falls_back_to_default_token()]] - `indirect_call` [INFERRED]
-- [[dot-test_send_telegram_text_uses_inbound_token()]] - `indirect_call` [INFERRED]
+- [[dot-test_self_diagnostic_with_fullwidth_chars_is_handled_locally()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestMultiBotContextvarRouting
+#graphify/code #graphify/EXTRACTED #community/_make_update

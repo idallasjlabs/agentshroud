@@ -1,23 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "FileSandbox"
+community: "TestEgressApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/TestEgressApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_6]] - `references` [EXTRACTED]
-- [[dot-guard()_4]] - `references` [EXTRACTED]
-- [[dot-monitor_sandbox()]] - `references` [EXTRACTED]
-- [[dot-sandbox()]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_2]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_3]] - `references` [EXTRACTED]
-- [[dot-store()_3]] - `references` [EXTRACTED]
-- [[dot-token_validator()]] - `references` [EXTRACTED]
+- [[dot-approval_queue()]] - `references` [EXTRACTED]
+- [[dot-mock_app_state()]] - `references` [EXTRACTED]
+- [[dot-mock_auth()]] - `references` [EXTRACTED]
+- [[dot-temp_rules_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

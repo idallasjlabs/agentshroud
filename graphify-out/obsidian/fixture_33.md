@@ -1,22 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_e2e_proxy.py"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/EdgeStore
 ---
 
 # fixture
 
 ## Connections
-- [[egress_filter()]] - `references` [EXTRACTED]
-- [[forwarder()]] - `references` [EXTRACTED]
-- [[pii_config()]] - `references` [EXTRACTED]
-- [[pipeline()]] - `references` [EXTRACTED]
-- [[prompt_guard()]] - `references` [EXTRACTED]
-- [[sanitizer()_1]] - `references` [EXTRACTED]
-- [[trust_manager()]] - `references` [EXTRACTED]
+- [[dot-mcp_proxy_with_approval()]] - `references` [EXTRACTED]
+- [[enhanced_queue()]] - `references` [EXTRACTED]
+- [[temp_store()]] - `references` [EXTRACTED]
+- [[tool_risk_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

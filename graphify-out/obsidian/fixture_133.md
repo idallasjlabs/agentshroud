@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_integration.py"
+community: "app"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/app
 ---
 
 # fixture
 
 ## Connections
-- [[router()_2]] - `references` [EXTRACTED]
+- [[bypass_auth()]] - `references` [EXTRACTED]
+- [[client()_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/app

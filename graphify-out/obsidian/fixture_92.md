@@ -1,20 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "PromptGuard"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/SessionManager
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_1]] - `references` [EXTRACTED]
-- [[dot-guard()_2]] - `references` [EXTRACTED]
-- [[dot-pg()]] - `references` [EXTRACTED]
-- [[dot-pg()_1]] - `references` [EXTRACTED]
-- [[prompt_guard()_1]] - `references` [EXTRACTED]
+- [[dot-manager()_2]] - `references` [EXTRACTED]
+- [[manager()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/SessionManager

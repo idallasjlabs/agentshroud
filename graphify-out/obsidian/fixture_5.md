@@ -1,18 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "TestMinimalConfig"
+community: "test_e2e_watchtower.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMinimalConfig
+  - community/test_e2e_watchtowerpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()]] - `references` [EXTRACTED]
-- [[dot-config()_1]] - `references` [EXTRACTED]
-- [[dot-config()_2]] - `references` [EXTRACTED]
+- [[pii_config()]] - `references` [EXTRACTED]
+- [[pipeline()_2]] - `references` [EXTRACTED]
+- [[sanitizer()_2]] - `references` [EXTRACTED]
+- [[trust_manager()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMinimalConfig
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

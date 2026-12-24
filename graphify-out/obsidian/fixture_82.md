@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_intel_endpoint.py"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_intel_endpointpy
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[client()_10]] - `references` [EXTRACTED]
+- [[queue()]] - `references` [EXTRACTED]
+- [[store()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

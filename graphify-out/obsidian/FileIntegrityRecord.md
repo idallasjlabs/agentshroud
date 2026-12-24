@@ -1,22 +1,21 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "Community 344"
+community: "middleware.py"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/middlewarepy
 ---
 
 # FileIntegrityRecord
 
 ## Connections
-- [[.from_dict()_8]] - `method` [EXTRACTED]
-- [[.scan_file()]] - `references` [EXTRACTED]
-- [[.to_dict()_10]] - `method` [EXTRACTED]
-- [[MemoryIntegrityConfig]] - `uses` [INFERRED]
+- [[dot-from_dict()_5]] - `method` [EXTRACTED]
+- [[dot-scan_file()]] - `calls` [EXTRACTED]
+- [[dot-to_dict()_6]] - `method` [EXTRACTED]
 - [[Record of a file's integrity state.]] - `rationale_for` [EXTRACTED]
 - [[memory_integrity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

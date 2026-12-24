@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "make_event"
+community: "test_collaborator_tracker.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/test_collaborator_trackerpy
 ---
 
 # fixture
 
 ## Connections
-- [[bus()]] - `references` [EXTRACTED]
+- [[log_file()]] - `references` [EXTRACTED]
+- [[tracker()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_trackerpy

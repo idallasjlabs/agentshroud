@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "AlertDispatcher"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/AlertDispatcher
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()]] - `references` [EXTRACTED]
-- [[session_manager()_1]] - `references` [EXTRACTED]
-- [[shared_memory()]] - `references` [EXTRACTED]
-- [[teams()_1]] - `references` [EXTRACTED]
-- [[tmp_workspace()]] - `references` [EXTRACTED]
+- [[dispatcher()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/AlertDispatcher

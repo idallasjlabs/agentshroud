@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/EdgeStore
 ---
 
 # fixture
 
 ## Connections
-- [[config()]] - `references` [EXTRACTED]
-- [[vault()]] - `references` [EXTRACTED]
+- [[Clock]] - `references` [EXTRACTED]
+- [[store()_2]] - `references` [EXTRACTED]
+- [[svc()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

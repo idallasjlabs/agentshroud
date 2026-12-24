@@ -1,19 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "test_soc_router_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/test_soc_router_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()_1]] - `references` [EXTRACTED]
-- [[session_mgr()]] - `references` [EXTRACTED]
-- [[smm()_1]] - `references` [EXTRACTED]
-- [[tmp_workspace()_2]] - `references` [EXTRACTED]
+- [[client()_7]] - `references` [EXTRACTED]
+- [[holder()]] - `references` [EXTRACTED]
+- [[ks_engine()]] - `references` [EXTRACTED]
+- [[state()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/05 - Dependencies/pydantic.md"
 type: "document"
-community: "Community 1167"
+community: "pydantic.md"
 location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1167
+  - community/pydanticmd
 ---
 
 # Field Validators
 
 ## Connections
-- [[Pydantic]] - `contains` [EXTRACTED]
+- [[Pydantic_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1167
+#graphify/document #graphify/EXTRACTED #community/pydanticmd

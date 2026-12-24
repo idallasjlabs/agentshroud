@@ -1,22 +1,21 @@
 ---
-source_file: "gateway/tests/test_observatory_mode.py"
-type: "code"
-community: "Community 549"
-location: "L60"
+source_file: "docs/vault/05 - Dependencies/fastapi.md"
+type: "document"
+community: "fastapi.md"
+location: "L9"
 tags:
-  - graphify/code
-  - graphify/INFERRED
-  - community/Community_549
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/fastapimd
 ---
 
 # FastAPI
 
 ## Connections
-- [[KillSwitchConfig]] - `uses` [INFERRED]
-- [[KillSwitchMonitor]] - `uses` [INFERRED]
-- [[ModeRequest]] - `uses` [INFERRED]
-- [[SecurityPipeline]] - `uses` [INFERRED]
-- [[_make_app()]] - `references` [EXTRACTED]
-- [[test_observatory_mode.py]] - `imports_from` [EXTRACTED]
+- [[Key FastAPI Features Used]] - `contains` [EXTRACTED]
+- [[Purpose_127]] - `contains` [EXTRACTED]
+- [[Related Notes_58]] - `contains` [EXTRACTED]
+- [[Where Used_4]] - `contains` [EXTRACTED]
+- [[fastapi_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_549
+#graphify/document #graphify/EXTRACTED #community/fastapimd

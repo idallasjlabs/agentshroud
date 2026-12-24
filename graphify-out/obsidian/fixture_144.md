@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TestVersionRoutes"
+community: "PrivacyPolicyEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestVersionRoutes
+  - community/PrivacyPolicyEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[app()]] - `references` [EXTRACTED]
-- [[client()_21]] - `references` [EXTRACTED]
-- [[tmp_version_db()]] - `references` [EXTRACTED]
+- [[default_policy()]] - `references` [EXTRACTED]
+- [[enforcer()_3]] - `references` [EXTRACTED]
+- [[rbac()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestVersionRoutes
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

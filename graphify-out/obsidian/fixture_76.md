@@ -1,16 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "BrowserSecurityGuard"
+community: "test_security_integration.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/test_security_integrationpy
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_3]] - `references` [EXTRACTED]
+- [[approval_queue()]] - `references` [EXTRACTED]
+- [[egress_filter()_1]] - `references` [EXTRACTED]
+- [[encrypted_store()]] - `references` [EXTRACTED]
+- [[full_pipeline_config()]] - `references` [EXTRACTED]
+- [[ledger()]] - `references` [EXTRACTED]
+- [[prompt_guard()_1]] - `references` [EXTRACTED]
+- [[sanitizer()_4]] - `references` [EXTRACTED]
+- [[trust_manager()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

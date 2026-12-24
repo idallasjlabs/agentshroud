@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "BaseModel"
+community: "ApprovalRequest"
 location: "L290"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/BaseModel
+  - community/ApprovalRequest
 ---
 
 # Fetch a single ledger entry by ID Args: entry_id: Entry UUID Returns:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_entry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/BaseModel
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

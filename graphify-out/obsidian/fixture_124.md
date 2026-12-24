@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "version_routes.py"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/version_routespy
+  - community/RBACConfig
 ---
 
 # fixture
 
 ## Connections
-- [[tmp_db()]] - `references` [EXTRACTED]
+- [[rbac()_1]] - `references` [EXTRACTED]
+- [[session_manager()_3]] - `references` [EXTRACTED]
+- [[shared_memory()_1]] - `references` [EXTRACTED]
+- [[teams()_3]] - `references` [EXTRACTED]
+- [[tmp_workspace()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/version_routespy
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

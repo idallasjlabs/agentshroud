@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "TrustLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/TrustLevel
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()_2]] - `references` [EXTRACTED]
-- [[session_manager()_3]] - `references` [EXTRACTED]
-- [[shared_memory()_1]] - `references` [EXTRACTED]
+- [[trust_manager()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

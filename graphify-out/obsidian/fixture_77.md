@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_tool_acl.py"
+community: "test_edge_fuzz.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tool_aclpy
+  - community/test_edge_fuzzpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-enforcer()]] - `references` [EXTRACTED]
-- [[enforcer()_1]] - `references` [EXTRACTED]
-- [[rbac()_3]] - `references` [EXTRACTED]
+- [[no_exec()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy
+#graphify/code #graphify/EXTRACTED #community/test_edge_fuzzpy

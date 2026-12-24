@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "SessionManager"
+community: "DifferentialPIIDetector"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/DifferentialPIIDetector
 ---
 
 # fixture
 
 ## Connections
-- [[dot-manager()_1]] - `references` [EXTRACTED]
-- [[manager()_4]] - `references` [EXTRACTED]
+- [[default_config()_2]] - `references` [EXTRACTED]
+- [[detector()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

@@ -11,7 +11,6 @@ tags:
 # fixture
 
 ## Connections
-- [[router()_1]] - `references` [EXTRACTED]
-- [[router_config()]] - `references` [EXTRACTED]
+- [[ledger()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_llm_proxy_failover.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "test_llm_proxy_failover.py"
-location: "L763"
+community: "test_telegram_proxy_outbound.py"
+location: "L5431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxy_failoverpy
+  - community/test_telegram_proxy_outboundpy
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[test_forward_request_slow_read_does_not_block_event_loop()]] - `contains` [EXTRACTED]
+- [[_FakeResp_1]] - `calls` [EXTRACTED]
+- [[_run_forward()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy
+#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy

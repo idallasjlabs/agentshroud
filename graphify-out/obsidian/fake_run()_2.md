@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_web_api_coverage.py"
+source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "_engine"
-location: "L687"
+community: "PipelineAction"
+location: "L310"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/_engine
+  - graphify/INFERRED
+  - community/PipelineAction
 ---
 
 # fake_run()
 
 ## Connections
-- [[dot-test_check_updates_reports_behind()]] - `contains` [EXTRACTED]
+- [[_run_capture()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_engine
+#graphify/code #graphify/INFERRED #community/PipelineAction
