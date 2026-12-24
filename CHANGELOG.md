@@ -39,7 +39,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Control UI proxy served Brotli bytes with no `Content-Encoding` when the browser sent `Accept-Encoding: br`, so the page rendered as garbage. The canvas and ingest proxies now pass only encodings they can label (#681, SCRUM-791).
-- `asb` relaxed `~/.agentshroud/.asb-secrets` to 755/644 on every run. It now keeps the folder 0700 and files 0600, granting the bot account read access by ACL only (`ASB_SECRETS_READ_ACL_USER`, default `agentshroud-bot`) (#682).
+- `asb` relaxed `~/.agentshroud/.asb-secrets` to 755/644 on every run. It now keeps the folder 0700 and files 0600, granting the bot account read access by ACL only (`ASB_SECRETS_READ_ACL_USER`, default `agentshroud-bot`; optional extra readers in `~/.agentshroud/secrets-readers`) (#682, #683).
 - `.trivyignore.yaml` carried CVE-2026-145924 twice; the short-dated copy expired on 2026-12-22 and failed the register check. Merged into one entry, and every entry now states its gateway (arm 2) coverage (SCRUM-795).
 - Inbound Edge consent: **Link** did nothing, then said "Authorisation request expired". The page's `form-action 'self'` policy made the browser block the redirect back to the vendor (claude.ai). The policy now also allows that request's own callback origin, and nothing else (SCRUM-198).
 - SOC killswitch endpoints (UI and both CLIs) returned `ok: true` without killing anything (SCRUM-199).
