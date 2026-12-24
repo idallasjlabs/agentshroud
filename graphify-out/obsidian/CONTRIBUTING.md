@@ -1,17 +1,20 @@
 ---
-source_file: "docs/security/SECURITY_ARCHITECTURE.md"
+source_file: "CONTRIBUTING.md"
 type: "document"
-community: "Community 171"
-location: "L515"
+community: "README.md"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/READMEmd
 ---
 
-# Contributing
+# CONTRIBUTING.md
 
 ## Connections
-- [[For Open-Source Contributors]] - `contains` [EXTRACTED]
+- [[Contributing to AgentShroud™]] - `contains` [EXTRACTED]
+- [[README]] - `references` [EXTRACTED]
+- [[SECURITY]] - `references` [EXTRACTED]
+- [[TRADEMARK_1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_171
+#graphify/document #graphify/EXTRACTED #community/READMEmd

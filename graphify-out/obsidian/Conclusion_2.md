@@ -1,17 +1,17 @@
 ---
-source_file: "docs/security/SECURITY_VERIFICATION.md"
+source_file: "docs/archive/SECURITY-ANALYSIS.md"
 type: "document"
-community: "Community 821"
-location: "L112"
+community: "AgentShroud Security Analysis & Hardening"
+location: "L476"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_821
+  - community/AgentShroud_Security_Analysis__Hardening
 ---
 
 # Conclusion
 
 ## Connections
-- [[Security Verification Report]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Analysis & Hardening]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_821
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Analysis__Hardening

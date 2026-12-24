@@ -1,49 +1,26 @@
 ---
 source_file: "gateway/security/consent_framework.py"
 type: "code"
-community: "Community 278"
+community: "ServerConfig"
 location: "L40"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/ServerConfig
 ---
 
 # ConsentDecision
 
 ## Connections
-- [[.test_decision_approved()]] - `calls` [EXTRACTED]
-- [[.test_decision_denied()]] - `calls` [EXTRACTED]
-- [[.test_decision_has_timestamp()]] - `calls` [EXTRACTED]
-- [[.validate_config()]] - `references` [EXTRACTED]
-- [[.validate_configs()]] - `references` [EXTRACTED]
-- [[TestAuditTrail_1]] - `uses` [INFERRED]
-- [[TestAuth_1]] - `uses` [INFERRED]
-- [[TestConcurrency_1]] - `uses` [INFERRED]
+- [[dot-test_decision_approved()]] - `calls` [INFERRED]
+- [[dot-test_decision_denied()]] - `calls` [INFERRED]
+- [[dot-test_decision_has_timestamp()]] - `calls` [INFERRED]
+- [[dot-validate_config()]] - `calls` [EXTRACTED]
+- [[dot-validate_configs()]] - `references` [EXTRACTED]
+- [[TestAuth]] - `uses` [INFERRED]
 - [[TestConsentDecision]] - `uses` [INFERRED]
-- [[TestContainerSecurity]] - `uses` [INFERRED]
-- [[TestContextGuard_1]] - `uses` [INFERRED]
-- [[TestCryptography]] - `uses` [INFERRED]
-- [[TestDependencySecurity]] - `uses` [INFERRED]
-- [[TestDoSPrevention]] - `uses` [INFERRED]
-- [[TestEnvironmentValidation]] - `uses` [INFERRED]
-- [[TestExfiltrationDetection]] - `uses` [INFERRED]
-- [[TestFileSandbox]] - `uses` [INFERRED]
-- [[TestHTTPSecurity]] - `uses` [INFERRED]
-- [[TestInfoLeakage]] - `uses` [INFERRED]
-- [[TestLoggingSecurity]] - `uses` [INFERRED]
-- [[TestMCPSecurity]] - `uses` [INFERRED]
-- [[TestNetworkSecurity]] - `uses` [INFERRED]
-- [[TestPIIDetection_1]] - `uses` [INFERRED]
-- [[TestPrivilegeEscalation]] - `uses` [INFERRED]
-- [[TestPromptGuard]] - `uses` [INFERRED]
-- [[TestResourceProtection]] - `uses` [INFERRED]
-- [[TestServerConfigValidation]] - `uses` [INFERRED]
-- [[TestSupplyChain_1]] - `uses` [INFERRED]
-- [[TestTimingAttacks]] - `uses` [INFERRED]
-- [[TestWebSecurity]] - `uses` [INFERRED]
-- [[TestWhitelistBlacklist]] - `uses` [INFERRED]
+- [[TestPrivilegeEscalation_1]] - `uses` [INFERRED]
 - [[consent_framework.py]] - `contains` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/ServerConfig

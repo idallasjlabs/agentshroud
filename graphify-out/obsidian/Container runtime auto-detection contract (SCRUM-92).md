@@ -1,14 +1,14 @@
 ---
 source_file: "docker/README.md"
 type: "rationale"
-community: "Community 2569"
+community: "Container runtime auto-detection contract (SCRUM-92)"
 location: "docker/README.md:30"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2569
+  - community/Container_runtime_auto-detection_contract_SCRUM-92
 ---
 
 # Container runtime auto-detection contract (SCRUM-92)
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2569
+#graphify/rationale #graphify/EXTRACTED #community/Container_runtime_auto-detection_contract_SCRUM-92

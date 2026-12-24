@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "Community 436"
+community: "AuditEvent"
 location: "L90"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_436
+  - community/AuditEvent
 ---
 
 # Convert to dictionary representation.
 
 ## Connections
-- [[.to_dict()_4]] - `rationale_for` [EXTRACTED]
+- [[dot-to_dict()_10]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_436
+#graphify/rationale #graphify/EXTRACTED #community/AuditEvent

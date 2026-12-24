@@ -1,17 +1,18 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/egress_filter.py.md"
+source_file: "skills/openclaw/canvas/SKILL.md"
 type: "document"
-community: "Community 774"
-location: "L70"
+community: "Canvas Skill"
+location: "L58"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_774
+  - community/Canvas_Skill
 ---
 
 # Configuration
 
 ## Connections
-- [[egress_filter.py_2]] - `contains` [EXTRACTED]
+- [[Canvas Skill]] - `contains` [EXTRACTED]
+- [[Live Reload]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_774
+#graphify/document #graphify/EXTRACTED #community/Canvas_Skill

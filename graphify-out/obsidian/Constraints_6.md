@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-pr/SKILL.md"
+source_file: ".github/agents/i-pr.agent.md"
 type: "document"
-community: "Community 1119"
-location: "L48"
+community: "Skill: Pull Request (PR) Generator"
+location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1119
+  - community/Skill_Pull_Request_PR_Generator
 ---
 
 # Constraints
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_6]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1119
+#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

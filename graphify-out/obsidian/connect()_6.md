@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "docs/project-map/src/check.mjs"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L3011"
+community: "check.mjs"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/checkmjs
 ---
 
 # connect()
 
 ## Connections
-- [[_unix_call()]] - `contains` [EXTRACTED]
+- [[check.mjs]] - `contains` [EXTRACTED]
+- [[sleep()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/checkmjs

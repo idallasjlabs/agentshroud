@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "Community 6"
+community: "TrustLevel"
 location: "L145"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/TrustLevel
 ---
 
 # Convert score to trust level based on thresholds.
 
 ## Connections
-- [[._score_to_level()]] - `rationale_for` [EXTRACTED]
+- [[dot-_score_to_level()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/TrustLevel

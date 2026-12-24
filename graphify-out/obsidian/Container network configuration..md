@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "rationale"
-community: "Community 57"
+community: "NetworkValidator"
 location: "L37"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/NetworkValidator
 ---
 
 # Container network configuration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[NetworkConfiguration]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_57
+#graphify/rationale #graphify/EXTRACTED #community/NetworkValidator

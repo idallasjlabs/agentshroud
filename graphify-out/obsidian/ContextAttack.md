@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "Community 840"
+community: "PromptGuard"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_840
+  - community/PromptGuard
 ---
 
 # ContextAttack
 
 ## Connections
-- [[._detect_hidden_instructions()]] - `references` [EXTRACTED]
-- [[._detect_instruction_injection()]] - `references` [EXTRACTED]
-- [[._detect_rapid_context_growth()]] - `references` [EXTRACTED]
-- [[._detect_repetition_attacks()]] - `references` [EXTRACTED]
-- [[.analyze_message()]] - `references` [EXTRACTED]
+- [[dot-_detect_hidden_instructions()]] - `calls` [EXTRACTED]
+- [[dot-_detect_instruction_injection()]] - `calls` [EXTRACTED]
+- [[dot-_detect_rapid_context_growth()]] - `calls` [EXTRACTED]
+- [[dot-_detect_repetition_attacks()]] - `calls` [EXTRACTED]
+- [[dot-analyze_message()]] - `calls` [EXTRACTED]
 - [[Detected context window attack attempt.]] - `rationale_for` [EXTRACTED]
 - [[context_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_840
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "rationale"
-community: "Community 840"
+community: "PromptGuard"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_840
+  - community/PromptGuard
 ---
 
 # Context tracking for a session.
 
 ## Connections
-- [[SessionContext]] - `rationale_for` [EXTRACTED]
+- [[SessionContext_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_840
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

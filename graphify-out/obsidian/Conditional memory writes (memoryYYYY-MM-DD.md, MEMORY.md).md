@@ -1,16 +1,16 @@
 ---
 source_file: "skills/openclaw/healthcheck/SKILL.md"
 type: "concept"
-community: "Community 1179"
+community: "gh-issues/SKILL.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1179
+  - community/gh-issues/SKILLmd
 ---
 
 # Conditional memory writes (memory/YYYY-MM-DD.md, MEMORY.md)
 
 ## Connections
-- [[SKILL_222]] - `references` [EXTRACTED]
+- [[healthcheckSKILL]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1179
+#graphify/concept #graphify/EXTRACTED #community/gh-issues/SKILLmd

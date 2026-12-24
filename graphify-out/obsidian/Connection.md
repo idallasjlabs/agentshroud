@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: ""
 type: "code"
-community: "Community 2909"
-location: "L132"
+community: "archive_old_events"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2909
+  - community/archive_old_events
 ---
 
 # Connection
 
 ## Connections
-- [[.db()]] - `references` [EXTRACTED]
+- [[dot-db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2909
+#graphify/code #graphify/EXTRACTED #community/archive_old_events

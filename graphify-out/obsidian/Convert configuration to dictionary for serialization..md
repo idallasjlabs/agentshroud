@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/killswitch_config.py"
 type: "rationale"
-community: "Community 423"
+community: "KillSwitchMonitor"
 location: "L101"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/KillSwitchMonitor
 ---
 
 # Convert configuration to dictionary for serialization.
 
 ## Connections
-- [[.to_dict()_9]] - `rationale_for` [EXTRACTED]
+- [[dot-to_dict()_8]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_423
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

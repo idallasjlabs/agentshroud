@@ -1,22 +1,23 @@
 ---
 source_file: "gateway/security/consent_framework.py"
 type: "code"
-community: "Community 370"
+community: "ServerConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_370
+  - community/ServerConfig
 ---
 
 # consent_framework.py
 
 ## Connections
 - [[ConfigValidationError]] - `contains` [EXTRACTED]
+- [[Consent Framework Module - Pre-configuration consent for MCP server…]] - `rationale_for` [EXTRACTED]
 - [[ConsentDecision]] - `contains` [EXTRACTED]
 - [[ConsentFramework]] - `contains` [EXTRACTED]
 - [[ServerConfig]] - `contains` [EXTRACTED]
 - [[ShellInjectionDetected]] - `contains` [EXTRACTED]
-- [[test_consent_framework.py]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_370
+#graphify/code #graphify/EXTRACTED #community/ServerConfig

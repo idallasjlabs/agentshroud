@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "Community 9"
+community: "RBACConfig"
 location: "L54"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/RBACConfig
 ---
 
 # Configuration for Role-Based Access Control.
 
 ## Connections
-- [[RBACConfig_1]] - `rationale_for` [EXTRACTED]
+- [[RBACConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

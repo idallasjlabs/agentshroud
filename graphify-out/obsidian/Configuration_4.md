@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/icloud.md"
+source_file: "docs/planning/v0.8/v0.8.0-release-plan.md"
 type: "document"
-community: "Community 345"
-location: "L126"
+community: "7. Pi-hole DNS Security Layer (Built-In)"
+location: "L267"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_345
+  - community/7_Pi-hole_DNS_Security_Layer_Built-In
 ---
 
 # Configuration
 
 ## Connections
-- [[iCloud Services_4]] - `contains` [EXTRACTED]
+- [[7. Pi-hole DNS Security Layer (Built-In)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_345
+#graphify/document #graphify/EXTRACTED #community/7_Pi-hole_DNS_Security_Layer_Built-In

@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/tests/test_docker_overload_guards.py"
+source_file: ""
 type: "code"
-community: "Community 939"
-location: "L41"
+community: "test_bots_ssh_exec_wrapper.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/test_bots_ssh_exec_wrapperpy
 ---
 
 # CompletedProcess
 
 ## Connections
-- [[_bash()_1]] - `references` [EXTRACTED]
+- [[_run_wrapper_capture_bearer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/test_bots_ssh_exec_wrapperpy

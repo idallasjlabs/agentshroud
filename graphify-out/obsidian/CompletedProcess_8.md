@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/tests/test_switch_model_idempotent.py"
+source_file: ""
 type: "code"
-community: "Community 117"
-location: "L41"
+community: "test_asb_ephemeral_perms.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/test_asb_ephemeral_permspy
 ---
 
 # CompletedProcess
 
 ## Connections
-- [[_run_switch()]] - `references` [EXTRACTED]
+- [[_run_lock()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/test_asb_ephemeral_permspy

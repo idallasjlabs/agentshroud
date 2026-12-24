@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/OPENCLAW_SETUP.md"
 type: "document"
-community: "Community 179"
+community: "OpenClaw Setup Guide - agentshroud.ai Bot"
 location: "L370"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/OpenClaw_Setup_Guide_-_agentshroudai_Bot
 ---
 
 # Control UI Not Accessible
 
 ## Connections
-- [[Troubleshooting_49]] - `contains` [EXTRACTED]
+- [[Troubleshooting_22]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_179
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Setup_Guide_-_agentshroudai_Bot

@@ -1,12 +1,11 @@
 ---
-source_file: "gateway/security/health_report.py"
+source_file: ""
 type: "code"
-community: "Community 178"
-location: "L116"
+community: "generate_report"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/generate_report
 ---
 
 # Connection
@@ -14,4 +13,4 @@ tags:
 ## Connections
 - [[init_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/generate_report

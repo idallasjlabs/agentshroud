@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_agent_cve_registry.py"
+source_file: ""
 type: "code"
-community: "Community 37"
-location: "L580"
+community: "test_setup_store_one_cli.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/test_setup_store_one_clipy
 ---
 
 # CompletedProcess
 
 ## Connections
-- [[_run_triage()]] - `references` [EXTRACTED]
+- [[_ref()]] - `references` [EXTRACTED]
+- [[_run()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/test_setup_store_one_clipy

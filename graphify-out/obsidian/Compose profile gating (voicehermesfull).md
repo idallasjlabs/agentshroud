@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/asb"
 type: "rationale"
-community: "Community 1574"
+community: "asb clean-rebuild [full|hermes]"
 location: "L625-L630"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1574
+  - community/asb_clean-rebuild_fullhermes
 ---
 
 # Compose profile gating (voice/hermes/full)
@@ -17,4 +17,4 @@ tags:
 - [[asb clean-rebuild fullhermes]] - `rationale_for` [EXTRACTED]
 - [[asb rebuild fullhermes]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1574
+#graphify/rationale #graphify/EXTRACTED #community/asb_clean-rebuild_fullhermes

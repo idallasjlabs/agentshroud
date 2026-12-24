@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/icloud/SKILL.md"
+source_file: "docs/archive/CONNECTION-GUIDE.md"
 type: "document"
-community: "iCloud Services"
-location: "L147"
+community: "AgentShroud Control UI Connection Guide"
+location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/AgentShroud_Control_UI_Connection_Guide
 ---
 
 # "Connection timeout"
 
 ## Connections
-- [[Troubleshooting_51]] - `contains` [EXTRACTED]
+- [[Troubleshooting_64]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Control_UI_Connection_Guide

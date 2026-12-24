@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/drift_detector.py.md"
+source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "Community 607"
-location: "L84"
+community: "AgentShroud Prerequisites"
+location: "L552"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_607
+  - community/AgentShroud_Prerequisites
 ---
 
 # Configuration
 
 ## Connections
-- [[drift_detector.py_2]] - `contains` [EXTRACTED]
+- [[✅ Setup Checklist_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_607
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Prerequisites

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/scanner_integration.py"
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "scanner_integration.py"
-location: "L359"
+community: "test_soc_router_coverage.py"
+location: "L3011"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/test_soc_router_coveragepy
 ---
 
 # connect()
 
 ## Connections
-- [[_is_container_running()]] - `contains` [EXTRACTED]
+- [[_unix_call()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

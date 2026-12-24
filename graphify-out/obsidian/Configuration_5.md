@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "Community 353"
-location: "L126"
+community: "3. AWS MCP Server (awslabs.aws-api-mcp-server)"
+location: "L184"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/3_AWS_MCP_Server_awslabsaws-api-mcp-server
 ---
 
 # Configuration
 
 ## Connections
-- [[iCloud Services_5]] - `contains` [EXTRACTED]
+- [[3. AWS MCP Server (awslabs.aws-api-mcp-server)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_353
+#graphify/document #graphify/EXTRACTED #community/3_AWS_MCP_Server_awslabsaws-api-mcp-server

@@ -1,20 +1,22 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "Community 21"
-location: "L33"
+community: "test_mcp_proxy.py"
+location: "L69"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_21
+  - graphify/INFERRED
+  - community/test_mcp_proxypy
 ---
 
 # config()
 
 ## Connections
-- [[MCPProxyConfig]] - `calls` [EXTRACTED]
-- [[MCPServerConfig]] - `calls` [EXTRACTED]
-- [[MCPToolConfig]] - `calls` [EXTRACTED]
-- [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
+- [[MCPProxyConfig]] - `uses` [INFERRED]
+- [[MCPServerConfig]] - `uses` [INFERRED]
+- [[MCPToolConfig]] - `uses` [INFERRED]
+- [[PermissionLevel]] - `uses` [INFERRED]
+- [[fixture_140]] - `references` [EXTRACTED]
+- [[test_mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/INFERRED #community/test_mcp_proxypy

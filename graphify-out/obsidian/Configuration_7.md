@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-icloud/SKILL.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 381"
-location: "L125"
+community: "2. AWS RDS MCP Server"
+location: "L842"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_381
+  - community/2_AWS_RDS_MCP_Server
 ---
 
 # Configuration
 
 ## Connections
-- [[iCloud Services_7]] - `contains` [EXTRACTED]
+- [[2. AWS RDS MCP Server]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_381
+#graphify/document #graphify/EXTRACTED #community/2_AWS_RDS_MCP_Server

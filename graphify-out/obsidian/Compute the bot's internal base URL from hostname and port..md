@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/bot_config.py"
 type: "rationale"
-community: "Community 26"
+community: "ingest_api/config.py"
 location: "L102"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/ingest_api/configpy
 ---
 
 # Compute the bot's internal base URL from hostname and port.
 
 ## Connections
-- [[.base_url()]] - `rationale_for` [EXTRACTED]
+- [[dot-base_url()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_26
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy

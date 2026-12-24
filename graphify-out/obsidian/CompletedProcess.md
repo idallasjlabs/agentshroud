@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/runtime/engine.py"
+source_file: ""
 type: "code"
-community: "Community 106"
-location: "L36"
+community: "DockerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/DockerEngine
 ---
 
 # CompletedProcess
 
 ## Connections
-- [[._run()]] - `references` [EXTRACTED]
+- [[dot-_run()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/DockerEngine
