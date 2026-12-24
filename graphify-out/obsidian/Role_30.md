@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-tdd.md"
+source_file: "docker/config/openclaw/skills/i-daedalus/SKILL.md"
 type: "document"
-community: "Community 868"
-location: "L12"
+community: "Daedalus — Concept Illustrator"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_868
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Role
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_868
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

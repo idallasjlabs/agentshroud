@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "test_scanner_integration.py"
+community: "Any"
 location: "L836"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_scanner_integrationpy
+  - community/Any
 ---
 
 # Return Fluent Bit log collector status. Fluent Bit is a log shipper, not a…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_fluent_bit_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_scanner_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Any

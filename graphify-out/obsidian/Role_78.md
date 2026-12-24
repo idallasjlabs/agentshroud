@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/atlas.md"
+source_file: ".omp/agents/i-pr.md"
 type: "document"
-community: "Community 655"
-location: "L10"
+community: "Skill: Pull Request (PR) Generator"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_655
+  - community/Skill_Pull_Request_PR_Generator
 ---
 
 # Role
 
 ## Connections
-- [[Atlas — Curriculum Architect_3]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_655
+#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

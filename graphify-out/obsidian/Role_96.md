@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-pm.md"
+source_file: ".github/agents/i-mnemosyne.agent.md"
 type: "document"
-community: "Community 548"
-location: "L10"
+community: "Mnemosyne — Retention Engineer"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_548
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Role
 
 ## Connections
-- [[Skill Project Management (PM)_2]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_548
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

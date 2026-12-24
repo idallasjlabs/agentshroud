@@ -1,19 +1,20 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "Community 2"
+community: "AgentTarget"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/AgentTarget
 ---
 
 # router_config()
 
 ## Connections
 - [[Create a router configuration for testing]] - `rationale_for` [EXTRACTED]
-- [[RouterConfig]] - `calls` [EXTRACTED]
+- [[RouterConfig]] - `uses` [INFERRED]
+- [[fixture_68]] - `references` [EXTRACTED]
 - [[test_router.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

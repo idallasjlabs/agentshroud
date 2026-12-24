@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-mcpm-doctor.md"
+source_file: ".omp/agents/i-sec.md"
 type: "document"
-community: "Community 534"
-location: "L10"
+community: "Skill: Security Review (SEC)"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_534
+  - community/Skill_Security_Review_SEC
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Doctor (MCPM-DOCTOR)]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_534
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

@@ -1,26 +1,20 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Restart Procedure.md"
 type: "document"
-community: "Community 1003"
-location: "L9"
+community: "Architecture Overview.md"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1003
+  - community/Architecture_Overviewmd
 ---
 
-# Restart Procedure
+# Restart Procedure.md
 
 ## Connections
-- [[After Config Change]] - `contains` [EXTRACTED]
-- [[After Secret Rotation]] - `contains` [EXTRACTED]
-- [[Bot Only Restart]] - `contains` [EXTRACTED]
-- [[Full Stack Restart]] - `contains` [EXTRACTED]
-- [[Gateway Only Restart]] - `contains` [EXTRACTED]
-- [[Related Notes_69]] - `contains` [EXTRACTED]
-- [[Restart Procedure_1]] - `contains` [EXTRACTED]
-- [[Restart Verification]] - `contains` [EXTRACTED]
-- [[When to Restart]] - `contains` [EXTRACTED]
-- [[Zero-Downtime Restart (Advanced)]] - `contains` [EXTRACTED]
+- [[Quick Reference_15]] - `references` [EXTRACTED]
+- [[Restart Procedure]] - `contains` [EXTRACTED]
+- [[Shutdown & Recovery]] - `references` [EXTRACTED]
+- [[Startup Sequence_1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1003
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd

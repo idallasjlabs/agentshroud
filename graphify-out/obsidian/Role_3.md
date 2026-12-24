@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/apollo.md"
+source_file: ".opencode/agents/apollo.md"
 type: "document"
-community: "Community 798"
-location: "L10"
+community: "Technical Specification"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_798
+  - community/Technical_Specification
 ---
 
 # Role
 
 ## Connections
-- [[Apollo — Audio Systems Producer]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_798
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

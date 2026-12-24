@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "rationale"
-community: "Community 90"
+community: "soc/models.py"
 location: "L94"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/soc/modelspy
 ---
 
 # Return 'running', 'stopped', or 'not_installed' for fluent-bit (CC-01).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_check_fluent_bit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_90
+#graphify/rationale #graphify/EXTRACTED #community/soc/modelspy

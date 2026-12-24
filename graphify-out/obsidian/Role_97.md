@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-pr.md"
+source_file: ".github/agents/i-oracle.agent.md"
 type: "document"
-community: "Community 1116"
-location: "L10"
+community: "Oracle — Feedback Analyst"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1116
+  - community/Oracle__Feedback_Analyst
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_2]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1116
+#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-bs.md"
+source_file: ".cursor/agents/i-tdd.md"
 type: "document"
-community: "Community 530"
-location: "L10"
+community: "Skill: Test-Driven Development (TDD)"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_530
+  - community/Skill_Test-Driven_Development_TDD
 ---
 
 # Role
 
 ## Connections
-- [[Skill Branding Specialist (BS)]] - `contains` [EXTRACTED]
+- [[Skill Test-Driven Development (TDD)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_530
+#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

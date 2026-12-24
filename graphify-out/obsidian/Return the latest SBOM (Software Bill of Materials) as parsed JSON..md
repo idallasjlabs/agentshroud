@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "Community 254"
+community: "get_sbom"
 location: "L862"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/get_sbom
 ---
 
 # Return the latest SBOM (Software Bill of Materials) as parsed JSON.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_sbom()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_254
+#graphify/rationale #graphify/EXTRACTED #community/get_sbom

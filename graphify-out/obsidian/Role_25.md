@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-production.md"
+source_file: ".agents/skills/athena/SKILL.md"
 type: "document"
-community: "Community 644"
-location: "L10"
+community: "Athena — Knowledge Distiller"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_644
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Role
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_644
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_router_openai_translation.py"
+source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "Community 19"
-location: "L25"
+community: "AgentTarget"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/AgentTarget
 ---
 
 # router()
 
 ## Connections
-- [[MultiAgentRouter]] - `calls` [EXTRACTED]
-- [[RouterConfig]] - `calls` [EXTRACTED]
-- [[test_router_openai_translation.py]] - `contains` [EXTRACTED]
+- [[MultiAgentRouter]] - `uses` [INFERRED]
+- [[RouterConfig]] - `uses` [INFERRED]
+- [[fixture_69]] - `references` [EXTRACTED]
+- [[test_router_streaming.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

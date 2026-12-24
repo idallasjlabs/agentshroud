@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-cicd.md"
+source_file: "docker/config/openclaw/skills/i-sec/SKILL.md"
 type: "document"
-community: "Community 1294"
-location: "L10"
+community: "Skill: Security Review (SEC)"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1294
+  - community/Skill_Security_Review_SEC
 ---
 
 # Role
 
 ## Connections
-- [[Skill CICD Pipeline Advisor (CICD)]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1294
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

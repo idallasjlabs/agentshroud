@@ -1,17 +1,26 @@
 ---
-source_file: "docs/operations/runbook.md"
+source_file: "docs/vault/08 - Runbooks/Restart Procedure.md"
 type: "document"
-community: "Community 190"
-location: "L95"
+community: "Restart Procedure"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Restart_Procedure
 ---
 
 # Restart Procedure
 
 ## Connections
-- [[1. Starting and Stopping AgentShroud]] - `contains` [EXTRACTED]
+- [[After Config Change]] - `contains` [EXTRACTED]
+- [[After Secret Rotation]] - `contains` [EXTRACTED]
+- [[Bot Only Restart]] - `contains` [EXTRACTED]
+- [[Full Stack Restart]] - `contains` [EXTRACTED]
+- [[Gateway Only Restart]] - `contains` [EXTRACTED]
+- [[Related Notes_19]] - `contains` [EXTRACTED]
+- [[Restart Procedure_2]] - `contains` [EXTRACTED]
+- [[Restart Verification]] - `contains` [EXTRACTED]
+- [[When to Restart]] - `contains` [EXTRACTED]
+- [[Zero-Downtime Restart (Advanced)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_190
+#graphify/document #graphify/EXTRACTED #community/Restart_Procedure

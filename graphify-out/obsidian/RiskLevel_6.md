@@ -1,22 +1,23 @@
 ---
-source_file: "skills/custom/securebrowser/scripts/browse.py"
+source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 132"
-location: "L34"
+community: "soc/models.py"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/soc/modelspy
 ---
 
 # RiskLevel
 
 ## Connections
-- [[._classify_risk()_3]] - `references` [EXTRACTED]
-- [[._log_action()_3]] - `references` [EXTRACTED]
-- [[._requires_approval()_3]] - `references` [EXTRACTED]
-- [[Enum]] - `inherits` [EXTRACTED]
-- [[Risk classification for browser actions_3]] - `rationale_for` [EXTRACTED]
-- [[browse.py_3]] - `contains` [EXTRACTED]
+- [[Enum_41]] - `inherits` [EXTRACTED]
+- [[TestEgressRequest]] - `uses` [INFERRED]
+- [[TestEgressRequestModel]] - `uses` [INFERRED]
+- [[socmodels.py]] - `contains` [EXTRACTED]
+- [[str_24]] - `inherits` [EXTRACTED]
+- [[test_soc_egress.py]] - `imports` [EXTRACTED]
+- [[test_soc_models.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

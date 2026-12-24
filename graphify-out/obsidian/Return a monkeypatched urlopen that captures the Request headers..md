@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "rationale"
-community: "Community 30"
-location: "L413"
+community: "test_llm_proxy.py"
+location: "L432"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/test_llm_proxypy
 ---
 
 # Return a monkeypatched urlopen that captures the Request headers.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_make_fake_urlopen()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_30
+#graphify/rationale #graphify/EXTRACTED #community/test_llm_proxypy

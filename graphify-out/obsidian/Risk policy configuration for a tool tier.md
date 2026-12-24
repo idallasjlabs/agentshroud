@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "rationale"
-community: "Community 1239"
+community: "EdgeStore"
 location: "L192"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/EdgeStore
 ---
 
 # Risk policy configuration for a tool tier
 
 ## Connections
-- [[ToolRiskPolicy_1]] - `rationale_for` [EXTRACTED]
+- [[ToolRiskPolicy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1239
+#graphify/rationale #graphify/EXTRACTED #community/EdgeStore

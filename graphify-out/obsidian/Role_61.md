@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-production/SKILL.md"
+source_file: ".opencode/agents/i-mcpm.md"
 type: "document"
-community: "Community 735"
-location: "L8"
+community: "Available MCP Servers"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_735
+  - community/Available_MCP_Servers
 ---
 
 # Role
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_1]] - `contains` [EXTRACTED]
+- [[Skill MCP Tools Usage (MCP-TOOLS)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_735
+#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-session-prompt.md"
+source_file: ".opencode/agents/mnemosyne.md"
 type: "document"
-community: "Community 879"
-location: "L10"
+community: "Mnemosyne — Retention Engineer"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_879
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Role
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_2]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_879
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

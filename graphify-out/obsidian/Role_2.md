@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/soc/auth.py"
-type: "code"
-community: "Community 71"
-location: "L141"
+source_file: ".omp/agents/apollo.md"
+type: "document"
+community: "Technical Specification"
+location: "L9"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Technical_Specification
 ---
 
 # Role
 
 ## Connections
-- [[.__init__()_144]] - `references` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

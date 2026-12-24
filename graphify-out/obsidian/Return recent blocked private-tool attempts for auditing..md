@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "Community 79"
+community: ".get_private_access_events"
 location: "L279"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/get_private_access_events
 ---
 
 # Return recent blocked private-tool attempts for auditing.
 
 ## Connections
-- [[.get_private_access_events()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_private_access_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_79
+#graphify/rationale #graphify/EXTRACTED #community/get_private_access_events

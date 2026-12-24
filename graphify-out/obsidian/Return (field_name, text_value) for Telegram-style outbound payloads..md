@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 81"
+community: "._filter_outbound"
 location: "L2924"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/_filter_outbound
 ---
 
 # Return (field_name, text_value) for Telegram-style outbound payloads.
 
 ## Connections
-- [[._resolve_text_field()]] - `rationale_for` [EXTRACTED]
+- [[dot-_resolve_text_field()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_81
+#graphify/rationale #graphify/EXTRACTED #community/_filter_outbound

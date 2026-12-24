@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/shared_memory.py"
 type: "rationale"
-community: "Community 11"
+community: "RBACConfig"
 location: "L366"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/RBACConfig
 ---
 
 # Return True if text contains patterns matching private/sensitive content.
 
 ## Connections
-- [[.contains_private_content()]] - `rationale_for` [EXTRACTED]
+- [[dot-contains_private_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_11
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

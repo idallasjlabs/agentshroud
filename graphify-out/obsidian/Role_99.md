@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-ps.md"
+source_file: ".omp/agents/mnemosyne.md"
 type: "document"
-community: "Community 466"
-location: "L10"
+community: "Mnemosyne — Retention Engineer"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_466
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Role
 
 ## Connections
-- [[Skill Production Safety Checklist (PROD-SAFETY)_2]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_466
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

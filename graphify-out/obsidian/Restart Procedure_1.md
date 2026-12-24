@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/08 - Runbooks/Restart Procedure.md"
+source_file: "docs/operations/runbook.md"
 type: "document"
-community: "Community 1003"
-location: "L1"
+community: "AgentShroud Operations Runbook"
+location: "L95"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1003
+  - community/AgentShroud_Operations_Runbook
 ---
 
-# Restart Procedure.md
+# Restart Procedure
 
 ## Connections
-- [[Restart Procedure_2]] - `contains` [EXTRACTED]
+- [[1. Starting and Stopping AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1003
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Operations_Runbook

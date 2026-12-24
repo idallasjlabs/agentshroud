@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-pca.md"
+source_file: ".github/agents/i-hermes.agent.md"
 type: "document"
-community: "Community 701"
-location: "L10"
+community: "Hermes — Reference Verifier"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_701
+  - community/Hermes__Reference_Verifier
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pre-Change Analysis (PCA)_2]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_701
+#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier

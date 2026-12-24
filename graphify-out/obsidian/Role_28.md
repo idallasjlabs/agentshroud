@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-sec.md"
+source_file: ".agents/skills/i-odev/SKILL.md"
 type: "document"
-community: "Community 866"
-location: "L10"
+community: "Mode A — Single task"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_866
+  - community/Mode_A__Single_task
 ---
 
 # Role
 
 ## Connections
-- [[Skill Security Review (SEC)]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_866
+#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

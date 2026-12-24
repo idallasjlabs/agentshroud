@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "rationale"
-community: "Community 36"
+community: "TrustManager"
 location: "L214"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/TrustManager
 ---
 
 # Return the registered peers for *bot_name* (empty list if none).
 
 ## Connections
-- [[.peers_of()]] - `rationale_for` [EXTRACTED]
+- [[dot-peers_of()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_36
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-production.md"
+source_file: ".omp/agents/hermes.md"
 type: "document"
-community: "Community 656"
-location: "L10"
+community: "Hermes — Reference Verifier"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_656
+  - community/Hermes__Reference_Verifier
 ---
 
 # Role
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_2]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_656
+#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier

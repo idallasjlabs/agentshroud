@@ -12,7 +12,7 @@ tags:
 # restart()
 
 ## Connections
-- [[run_1]] - `defines` [EXTRACTED]
+- [[run_2]] - `defines` [EXTRACTED]
 - [[run script]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/run

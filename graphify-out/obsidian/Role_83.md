@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-cicd.md"
+source_file: ".agents/agents/hermes.md"
 type: "document"
-community: "Community 1308"
+community: "Hermes — Reference Verifier"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1308
+  - community/Hermes__Reference_Verifier
 ---
 
 # Role
 
 ## Connections
-- [[Skill CICD Pipeline Advisor (CICD)_2]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1308
+#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier
