@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 20"
-location: "L1972"
+community: ".proxy_messages"
+location: "L1970"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/proxy_messages
 ---
 
 # Apply XML and credential filters to text.
 
 ## Connections
-- [[._apply_filters()]] - `rationale_for` [EXTRACTED]
+- [[dot-_apply_filters()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_20
+#graphify/rationale #graphify/EXTRACTED #community/proxy_messages

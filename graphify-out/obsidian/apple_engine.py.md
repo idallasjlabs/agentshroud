@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/runtime/apple_engine.py"
 type: "code"
-community: "Community 106"
+community: "DockerEngine"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/DockerEngine
 ---
 
 # apple_engine.py
 
 ## Connections
 - [[AppleContainerEngine]] - `contains` [EXTRACTED]
-- [[ContainerEngine_2]] - `imports` [EXTRACTED]
-- [[ContainerInfo_2]] - `imports` [EXTRACTED]
-- [[__init__.py_9]] - `re_exports` [EXTRACTED]
+- [[ContainerEngine]] - `imports` [EXTRACTED]
+- [[ContainerInfo]] - `imports` [EXTRACTED]
 - [[engine.py]] - `imports_from` [EXTRACTED]
+- [[runtime__init__.py]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

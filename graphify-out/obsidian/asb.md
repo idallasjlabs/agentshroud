@@ -19,6 +19,7 @@ tags:
 - [[_fstrim_colima_datadisk()]] - `defines` [EXTRACTED]
 - [[_hermes_down()]] - `defines` [EXTRACTED]
 - [[_hermes_up()]] - `defines` [EXTRACTED]
+- [[_lock_ephemeral_secrets()]] - `defines` [EXTRACTED]
 - [[_preserve_nonempty_secrets()]] - `defines` [EXTRACTED]
 - [[_prune_docker()]] - `defines` [EXTRACTED]
 - [[_prune_superseded_images()]] - `defines` [EXTRACTED]

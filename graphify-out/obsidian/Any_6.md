@@ -1,35 +1,21 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: ""
 type: "code"
-community: "Community 148"
-location: "L84"
+community: "ToolChainAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/ToolChainAnalyzer
 ---
 
 # Any
 
 ## Connections
-- [[._count_denial()]] - `references` [EXTRACTED]
-- [[._p0()]] - `references` [EXTRACTED]
-- [[._record()]] - `references` [EXTRACTED]
-- [[._scrub()]] - `references` [EXTRACTED]
-- [[.call_tool()]] - `references` [EXTRACTED]
-- [[.list_tools()]] - `references` [EXTRACTED]
-- [[.record_auth_denial()]] - `references` [EXTRACTED]
-- [[.run()]] - `references` [EXTRACTED]
-- [[ApprovalContext]] - `uses` [INFERRED]
-- [[ApprovalDenied]] - `uses` [INFERRED]
-- [[ApprovalPending]] - `uses` [INFERRED]
-- [[EdgeApprovals]] - `uses` [INFERRED]
-- [[EdgePrincipal_1]] - `uses` [INFERRED]
-- [[LockdownLevel_1]] - `uses` [INFERRED]
-- [[TokenRejected]] - `uses` [INFERRED]
-- [[TokenService]] - `uses` [INFERRED]
-- [[VendorProfile_2]] - `uses` [INFERRED]
-- [[_result()]] - `references` [EXTRACTED]
-- [[_string_leaves()]] - `references` [EXTRACTED]
+- [[dot-__init__()_8]] - `references` [EXTRACTED]
+- [[dot-analyze_tool_call()]] - `references` [EXTRACTED]
+- [[dot-get_global_stats()]] - `references` [EXTRACTED]
+- [[dot-get_session_stats()]] - `references` [EXTRACTED]
+- [[dot-sanitize_tool_params()]] - `references` [EXTRACTED]
+- [[dot-score_reversibility()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

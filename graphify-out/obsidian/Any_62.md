@@ -1,18 +1,16 @@
 ---
-source_file: "gateway/security/report_store.py"
+source_file: ""
 type: "code"
-community: "Community 1234"
-location: "L182"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1234
+  - community/SessionManager
 ---
 
 # Any
 
 ## Connections
-- [[.get()_4]] - `references` [EXTRACTED]
-- [[.list()]] - `references` [EXTRACTED]
+- [[dot-validate_event()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1234
+#graphify/code #graphify/EXTRACTED #community/SessionManager

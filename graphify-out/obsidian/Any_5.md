@@ -1,22 +1,16 @@
 ---
-source_file: "gateway/inbound_edge/approvals.py"
+source_file: ""
 type: "code"
-community: "Community 148"
-location: "L80"
+community: "DockerEngine"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_148
+  - graphify/EXTRACTED
+  - community/DockerEngine
 ---
 
 # Any
 
 ## Connections
-- [[ApprovalRequest_3]] - `uses` [INFERRED]
-- [[EdgePrincipal_1]] - `uses` [INFERRED]
-- [[EnhancedApprovalQueue]] - `uses` [INFERRED]
-- [[ToolRiskPolicy_1]] - `uses` [INFERRED]
-- [[args_sha256()]] - `references` [EXTRACTED]
-- [[render_card()]] - `references` [EXTRACTED]
+- [[dot-inspect()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

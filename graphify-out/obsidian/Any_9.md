@@ -1,18 +1,23 @@
 ---
-source_file: "gateway/inbound_edge/edge_jwt.py"
+source_file: ""
 type: "code"
-community: "Community 101"
-location: "L86"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/MiddlewareManager
 ---
 
 # Any
 
 ## Connections
-- [[_decode()]] - `references` [EXTRACTED]
-- [[verify_signature_only()]] - `references` [EXTRACTED]
+- [[dot-_analyze_request_for_rbac()]] - `references` [EXTRACTED]
+- [[dot-_check_cross_session_access()]] - `references` [EXTRACTED]
+- [[dot-_check_rbac_permissions()]] - `references` [EXTRACTED]
+- [[dot-_enforce_session_isolation()]] - `references` [EXTRACTED]
+- [[dot-_extract_user_id()]] - `references` [EXTRACTED]
+- [[dot-_is_tool_call_request()]] - `references` [EXTRACTED]
+- [[dot-process_request()]] - `references` [EXTRACTED]
+- [[dot-process_tool_result()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

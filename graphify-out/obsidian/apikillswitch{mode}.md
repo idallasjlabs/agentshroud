@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/web/templates/management.html"
 type: "concept"
-community: "Community 1280"
+community: "Management Dashboard"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1280
+  - community/Management_Dashboard
 ---
 
 # /api/killswitch/{mode}
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Management Dashboard]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1280
+#graphify/concept #graphify/EXTRACTED #community/Management_Dashboard

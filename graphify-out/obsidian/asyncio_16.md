@@ -1,19 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "test_voice_latency_guard.py"
+community: "TestServiceManagerGetLogs"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_latency_guardpy
+  - community/TestServiceManagerGetLogs
 ---
 
 # asyncio
 
 ## Connections
-- [[test_call_agent_default_body_has_no_metadata()]] - `references` [EXTRACTED]
-- [[test_call_agent_no_memory_on_adds_ephemeral_tag()]] - `references` [EXTRACTED]
-- [[test_call_agent_records_latency_on_read_timeout()]] - `references` [EXTRACTED]
-- [[test_call_agent_records_latency_on_success()]] - `references` [EXTRACTED]
+- [[dot-test_get_logs_module_filter_case_insensitive()]] - `references` [EXTRACTED]
+- [[dot-test_get_logs_module_filter_empty_returns_all()]] - `references` [EXTRACTED]
+- [[dot-test_get_logs_module_filter_excludes_non_matching()]] - `references` [EXTRACTED]
+- [[dot-test_get_logs_module_filter_keeps_matching_lines()]] - `references` [EXTRACTED]
+- [[dot-test_get_logs_no_engine_returns_empty()]] - `references` [EXTRACTED]
+- [[dot-test_get_logs_no_filter_returns_tail()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy
+#graphify/code #graphify/EXTRACTED #community/TestServiceManagerGetLogs

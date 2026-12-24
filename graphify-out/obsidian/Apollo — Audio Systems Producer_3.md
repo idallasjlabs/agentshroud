@@ -1,22 +1,20 @@
 ---
-source_file: ".cursor/agents/apollo.md"
+source_file: ".agents/skills/apollo/README.md"
 type: "document"
-community: "Community 803"
-location: "L8"
+community: "Apollo — Audio Systems Producer"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_803
+  - community/Apollo__Audio_Systems_Producer
 ---
 
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[Input Requirements_20]] - `contains` [EXTRACTED]
-- [[Output_4]] - `contains` [EXTRACTED]
-- [[Quality Checklist_18]] - `contains` [EXTRACTED]
-- [[Role_76]] - `contains` [EXTRACTED]
-- [[Technical Specification_2]] - `contains` [EXTRACTED]
-- [[apollo_1]] - `contains` [EXTRACTED]
+- [[Purpose_59]] - `contains` [EXTRACTED]
+- [[Related Skills_17]] - `contains` [EXTRACTED]
+- [[Usage_23]] - `contains` [EXTRACTED]
+- [[apolloREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_803
+#graphify/document #graphify/EXTRACTED #community/Apollo__Audio_Systems_Producer

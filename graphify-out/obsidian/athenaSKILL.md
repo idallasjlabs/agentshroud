@@ -12,7 +12,7 @@ tags:
 # athena/SKILL.md
 
 ## Connections
-- [[description of what this does_1]] - `contains` [EXTRACTED]
-- [[Athena — Knowledge Distiller_1]] - `contains` [EXTRACTED]
+- [[description of what this does_3]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

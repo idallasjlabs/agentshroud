@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/soc_correlation.py"
+source_file: ""
 type: "code"
-community: "Community 1"
-location: "L44"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/lifespanpy
 ---
 
 # Any
 
 ## Connections
-- [[.to_dict()_12]] - `references` [EXTRACTED]
+- [[dot-get_recent()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_14]] - `references` [EXTRACTED]
+- [[dot-to_dict()_9]] - `references` [EXTRACTED]
+- [[make_event()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

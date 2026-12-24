@@ -1,22 +1,23 @@
 ---
-source_file: "docs/api/integration-guide.md"
+source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
 type: "document"
-community: "Community 371"
-location: "L14"
+community: "Architecture Overview"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_371
+  - community/Architecture_Overview
 ---
 
 # Architecture Overview
 
 ## Connections
-- [[2.1 Design Principle Transparent Proxy]] - `contains` [EXTRACTED]
-- [[2.2 Why Transparent Proxy]] - `contains` [EXTRACTED]
-- [[2.3 Data Flow]] - `contains` [EXTRACTED]
-- [[AgentShroud Enterprise Governance for Autonomous AI Agents]] - `contains` [EXTRACTED]
-- [[Local LLM Support — Implementation Review]] - `contains` [EXTRACTED]
-- [[OpenClaw Integration (Primary Target)]] - `contains` [EXTRACTED]
+- [[Architecture Overview_2]] - `contains` [EXTRACTED]
+- [[Container Architecture]] - `contains` [EXTRACTED]
+- [[Full System Diagram]] - `contains` [EXTRACTED]
+- [[Gateway Internal Layer Order]] - `contains` [EXTRACTED]
+- [[Network Topology_2]] - `contains` [EXTRACTED]
+- [[Related Notes_21]] - `contains` [EXTRACTED]
+- [[Summary_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_371
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overview

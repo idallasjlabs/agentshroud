@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/apollo.md"
+source_file: ".github/agents/i-apollo.agent.md"
 type: "document"
-community: "Community 798"
-location: "L8"
+community: "Technical Specification"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_798
+  - community/Technical_Specification
 ---
 
 # Apollo — Audio Systems Producer
@@ -15,8 +15,8 @@ tags:
 - [[Input Requirements]] - `contains` [EXTRACTED]
 - [[Output]] - `contains` [EXTRACTED]
 - [[Quality Checklist]] - `contains` [EXTRACTED]
-- [[Role_3]] - `contains` [EXTRACTED]
+- [[Role_1]] - `contains` [EXTRACTED]
 - [[Technical Specification]] - `contains` [EXTRACTED]
-- [[apollo]] - `contains` [EXTRACTED]
+- [[i-apollo.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_798
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

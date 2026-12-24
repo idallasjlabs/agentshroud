@@ -1,26 +1,27 @@
 ---
-source_file: ".cursor/agents/atlas.md"
+source_file: "docker/config/hermes/skills/i-atlas/SKILL.md"
 type: "document"
-community: "Community 655"
-location: "L8"
+community: "Atlas — Curriculum Architect"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_655
+  - community/Atlas__Curriculum_Architect
 ---
 
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[Input Requirements_22]] - `contains` [EXTRACTED]
-- [[OKE Channel — CPA Exam Context_2]] - `contains` [EXTRACTED]
-- [[Output Format_30]] - `contains` [EXTRACTED]
-- [[Persona_17]] - `contains` [EXTRACTED]
-- [[Quality Checklist_20]] - `contains` [EXTRACTED]
-- [[Role_78]] - `contains` [EXTRACTED]
-- [[System Prompt_17]] - `contains` [EXTRACTED]
-- [[User Prompt Template_9]] - `contains` [EXTRACTED]
-- [[User Prompt Template — OKE Channel_2]] - `contains` [EXTRACTED]
-- [[atlas_1]] - `contains` [EXTRACTED]
+- [[Input Requirements_53]] - `contains` [EXTRACTED]
+- [[OKE Channel — CPA Exam Context]] - `contains` [EXTRACTED]
+- [[Output Format_78]] - `contains` [EXTRACTED]
+- [[Persona_48]] - `contains` [EXTRACTED]
+- [[Quality Checklist_51]] - `contains` [EXTRACTED]
+- [[Role_159]] - `contains` [EXTRACTED]
+- [[System Prompt_48]] - `contains` [EXTRACTED]
+- [[User Prompt Template_16]] - `contains` [EXTRACTED]
+- [[User Prompt Template — OKE Channel]] - `contains` [EXTRACTED]
+- [[hermesskillsi-atlasSKILL]] - `contains` [EXTRACTED]
+- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_655
+#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

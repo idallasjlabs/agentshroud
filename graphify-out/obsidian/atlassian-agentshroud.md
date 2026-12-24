@@ -1,18 +1,20 @@
 ---
-source_file: ".cursor/mcp.json"
+source_file: "opencode.json"
 type: "code"
-community: "Community 505"
-location: "L1"
+community: "mcp"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_505
+  - community/mcp
 ---
 
 # atlassian-agentshroud
 
 ## Connections
-- [[.llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh]] - `references` [EXTRACTED]
-- [[mcp.json]] - `contains` [EXTRACTED]
+- [[command]] - `contains` [EXTRACTED]
+- [[enabled]] - `contains` [EXTRACTED]
+- [[mcp]] - `contains` [EXTRACTED]
+- [[type_5]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_505
+#graphify/code #graphify/EXTRACTED #community/mcp

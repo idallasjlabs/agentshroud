@@ -1,22 +1,24 @@
 ---
-source_file: "gateway/tools/agentshroud_manager.py"
+source_file: ""
 type: "code"
-community: "Community 753"
-location: "L68"
+community: "test_edge_network_isolation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/test_edge_network_isolationpy
 ---
 
 # Any
 
 ## Connections
-- [[check_current_version()]] - `references` [EXTRACTED]
-- [[downgrade()]] - `references` [EXTRACTED]
-- [[list_versions()]] - `references` [EXTRACTED]
-- [[rollback()]] - `references` [EXTRACTED]
-- [[security_review()]] - `references` [EXTRACTED]
-- [[upgrade()]] - `references` [EXTRACTED]
+- [[_Override]] - `references` [EXTRACTED]
+- [[_compose()]] - `references` [EXTRACTED]
+- [[_environment()]] - `references` [EXTRACTED]
+- [[_load()_1]] - `references` [EXTRACTED]
+- [[_merge()]] - `references` [EXTRACTED]
+- [[_networks()]] - `references` [EXTRACTED]
+- [[_published()]] - `references` [EXTRACTED]
+- [[_strip()]] - `references` [EXTRACTED]
+- [[_subnets()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_753
+#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy

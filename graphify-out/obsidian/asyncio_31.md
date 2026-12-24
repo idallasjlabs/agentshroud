@@ -1,22 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "EgressFilter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/EgressFilter
 ---
 
 # asyncio
 
 ## Connections
-- [[test_generic_target_returns_json_as_is()]] - `references` [EXTRACTED]
-- [[test_generic_target_sends_content_body()]] - `references` [EXTRACTED]
-- [[test_openai_empty_choices_raises_forward_error()]] - `references` [EXTRACTED]
-- [[test_openai_malformed_response_raises_forward_error()]] - `references` [EXTRACTED]
-- [[test_openai_payload_includes_model()]] - `references` [EXTRACTED]
-- [[test_openai_target_returns_content_string()]] - `references` [EXTRACTED]
-- [[test_openai_target_sends_messages_body()]] - `references` [EXTRACTED]
+- [[dot-test_allow_is_not_persisted_to_audit_store()]] - `references` [EXTRACTED]
+- [[dot-test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - `references` [EXTRACTED]
+- [[dot-test_deny_is_persisted_to_audit_store()]] - `references` [EXTRACTED]
+- [[dot-test_emits_egress_event_to_event_bus()]] - `references` [EXTRACTED]
+- [[dot-test_unknown_domain_allowed_when_approved()]] - `references` [EXTRACTED]
+- [[dot-test_unknown_domain_denied_when_denied()]] - `references` [EXTRACTED]
+- [[test_egress_filter_flush_without_notifier()]] - `references` [EXTRACTED]
+- [[test_egress_filter_no_notification_on_allow()]] - `references` [EXTRACTED]
+- [[test_egress_filter_notifies_on_deny()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

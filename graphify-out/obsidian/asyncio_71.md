@@ -1,30 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "test_observatory_mode.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/test_observatory_modepy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_decide_mfa_disabled_approves_without_code()]] - `references` [EXTRACTED]
-- [[test_decide_mfa_enabled_invalid_code_denied()]] - `references` [EXTRACTED]
-- [[test_decide_mfa_enabled_missing_code_denied()]] - `references` [EXTRACTED]
-- [[test_decide_mfa_enabled_replayed_code_denied()]] - `references` [EXTRACTED]
-- [[test_decide_mfa_enabled_valid_code_approves()]] - `references` [EXTRACTED]
-- [[test_decide_reject_never_requires_mfa()]] - `references` [EXTRACTED]
-- [[test_enhanced_decide_missing_code_denied()]] - `references` [EXTRACTED]
-- [[test_enhanced_decide_missing_item_fail_closed()]] - `references` [EXTRACTED]
-- [[test_enhanced_decide_reject_no_mfa()]] - `references` [EXTRACTED]
-- [[test_enhanced_decide_valid_code_approves()]] - `references` [EXTRACTED]
-- [[test_enhanced_tool_call_critical_allowed_with_mfa()]] - `references` [EXTRACTED]
-- [[test_enhanced_tool_call_critical_blocked_without_mfa()]] - `references` [EXTRACTED]
-- [[test_enhanced_tool_call_high_allowed_with_mfa()]] - `references` [EXTRACTED]
-- [[test_enhanced_tool_call_high_blocked_without_mfa()]] - `references` [EXTRACTED]
-- [[test_enhanced_tool_call_medium_not_gated()]] - `references` [EXTRACTED]
+- [[dot-test_auto_revert_restores_enforce()]] - `references` [EXTRACTED]
+- [[dot-test_auto_revert_timer_logic()]] - `references` [EXTRACTED]
+- [[dot-test_get_observatory_mode_endpoint()]] - `references` [EXTRACTED]
+- [[dot-test_observatory_mode_state_initialization()]] - `references` [EXTRACTED]
+- [[dot-test_revert_task_created_on_put()]] - `references` [EXTRACTED]
+- [[dot-test_second_put_cancels_previous_task()]] - `references` [EXTRACTED]
+- [[dot-test_set_observatory_mode_endpoint()]] - `references` [EXTRACTED]
+- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

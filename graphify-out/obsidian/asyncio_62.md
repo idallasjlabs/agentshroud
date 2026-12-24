@@ -1,34 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "asyncio"
+community: "test_telegram_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_telegram_pipelinepy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_add_egress_rule_endpoint()]] - `references` [EXTRACTED]
-- [[dot-test_allowlist_persistence()]] - `references` [EXTRACTED]
-- [[dot-test_approval_flow_once()]] - `references` [EXTRACTED]
-- [[dot-test_approval_flow_permanent()]] - `references` [EXTRACTED]
-- [[dot-test_approval_flow_session()]] - `references` [EXTRACTED]
-- [[dot-test_approve_endpoint_logic()]] - `references` [EXTRACTED]
-- [[dot-test_cleanup_expired_requests()_1]] - `references` [EXTRACTED]
-- [[dot-test_denial_flow()]] - `references` [EXTRACTED]
-- [[dot-test_deny_endpoint_logic()]] - `references` [EXTRACTED]
-- [[dot-test_denylist_persistence()]] - `references` [EXTRACTED]
-- [[dot-test_emergency_block_all_denies_requests()]] - `references` [EXTRACTED]
-- [[dot-test_existing_rule_bypass()]] - `references` [EXTRACTED]
-- [[dot-test_get_egress_rules_endpoint()]] - `references` [EXTRACTED]
-- [[dot-test_pending_requests_endpoint()]] - `references` [EXTRACTED]
-- [[dot-test_remove_egress_rule_endpoint()]] - `references` [EXTRACTED]
-- [[dot-test_rule_management()]] - `references` [EXTRACTED]
-- [[dot-test_session_rules_not_persisted()]] - `references` [EXTRACTED]
-- [[dot-test_timeout_behavior()]] - `references` [EXTRACTED]
-- [[test_egress_approval.py]] - `imports` [EXTRACTED]
+- [[dot-test_blocked_non_owner_drops_update_and_increments_stats()]] - `references` [EXTRACTED]
+- [[dot-test_blocked_owner_message_allowed_through_with_sanitized_text()]] - `references` [EXTRACTED]
+- [[dot-test_no_pipeline_falls_back_to_direct_sanitizer()]] - `references` [EXTRACTED]
+- [[dot-test_outbound_blocked_replaces_text()]] - `references` [EXTRACTED]
+- [[dot-test_pipeline_exception_allows_owner_through()]] - `references` [EXTRACTED]
+- [[dot-test_pipeline_exception_fails_closed_for_non_owner()]] - `references` [EXTRACTED]
+- [[dot-test_pipeline_process_inbound_called_with_skip_context_guard()]] - `references` [EXTRACTED]
+- [[dot-test_pipeline_process_outbound_called_for_send_message()]] - `references` [EXTRACTED]
+- [[dot-test_send_message_draft_also_runs_outbound_filtering()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_telegram_pipelinepy

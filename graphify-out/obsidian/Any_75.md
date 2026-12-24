@@ -1,25 +1,16 @@
 ---
-source_file: "gateway/tests/test_edge_network_isolation.py"
+source_file: ""
 type: "code"
-community: "Community 76"
-location: "L81"
+community: "SOCWebSocketHandler"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/SOCWebSocketHandler
 ---
 
 # Any
 
 ## Connections
-- [[_Override]] - `references` [EXTRACTED]
-- [[_compose()]] - `references` [EXTRACTED]
-- [[_environment()]] - `references` [EXTRACTED]
-- [[_load()_1]] - `references` [EXTRACTED]
-- [[_merge()]] - `references` [EXTRACTED]
-- [[_networks()]] - `references` [EXTRACTED]
-- [[_published()]] - `references` [EXTRACTED]
-- [[_strip()]] - `references` [EXTRACTED]
-- [[_subnets()]] - `references` [EXTRACTED]
+- [[dot-_handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler

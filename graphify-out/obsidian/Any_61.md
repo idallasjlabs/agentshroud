@@ -1,21 +1,20 @@
 ---
-source_file: "gateway/security/rbac.py"
+source_file: ""
 type: "code"
-community: "Community 9"
-location: "L187"
+community: "AlertTelegramRelay"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_9
+  - graphify/EXTRACTED
+  - community/AlertTelegramRelay
 ---
 
 # Any
 
 ## Connections
-- [[.check_permission()]] - `references` [EXTRACTED]
-- [[.get_user_permissions_summary()]] - `references` [EXTRACTED]
-- [[RBACConfig_1]] - `uses` [INFERRED]
-- [[Role_1]] - `uses` [INFERRED]
-- [[ToolTier_2]] - `uses` [INFERRED]
+- [[dot-__call__()_10]] - `references` [EXTRACTED]
+- [[dot-__init__()_159]] - `references` [EXTRACTED]
+- [[dot-_clean_tool()]] - `references` [EXTRACTED]
+- [[dot-_coerce()]] - `references` [EXTRACTED]
+- [[dot-_handle()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

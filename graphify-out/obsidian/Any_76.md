@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_resource_guard_wiring.py"
+source_file: ""
 type: "code"
-community: "Community 147"
-location: "L62"
+community: "TestWebProxySecurityIntegration"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_147
+  - graphify/EXTRACTED
+  - community/TestWebProxySecurityIntegration
 ---
 
 # Any
 
 ## Connections
-- [[._build_bridge()]] - `references` [EXTRACTED]
-- [[ResourceGuard]] - `uses` [INFERRED]
-- [[ResourceLimits]] - `uses` [INFERRED]
+- [[dot-_audit()_1]] - `references` [EXTRACTED]
+- [[dot-get_stats()_17]] - `references` [EXTRACTED]
+- [[dot-to_dict()_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

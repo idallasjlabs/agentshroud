@@ -1,18 +1,16 @@
 ---
-source_file: "gateway/proxy/collaborator_greeter.py"
+source_file: ""
 type: "code"
-community: "Community 161"
-location: "L36"
+community: "ObsidianVault"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/ObsidianVault
 ---
 
 # AsyncClient
 
 ## Connections
-- [[.__init__()_37]] - `references` [EXTRACTED]
-- [[._get_client()]] - `references` [EXTRACTED]
+- [[dot-_client()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "make_event"
+community: "test_soc_egress_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/test_soc_egress_endpointspy
 ---
 
 # asyncio
@@ -35,4 +35,4 @@ tags:
 - [[test_soc_scanners_recent_returns_history()]] - `references` [EXTRACTED]
 - [[test_soc_scanners_recent_status_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy

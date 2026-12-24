@@ -1,52 +1,36 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPToolCall"
+community: "_make_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/_make_proxy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_admin_private_data_not_redacted_for_owner()]] - `references` [EXTRACTED]
-- [[dot-test_admin_private_data_redacted_for_non_owner()]] - `references` [EXTRACTED]
-- [[dot-test_audit_entry_created()]] - `references` [EXTRACTED]
-- [[dot-test_chain_includes_blocked()]] - `references` [EXTRACTED]
-- [[dot-test_chain_valid_after_calls()]] - `references` [EXTRACTED]
-- [[dot-test_clean_call_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_clean_result_passes()]] - `references` [EXTRACTED]
-- [[dot-test_disabled_server_blocked()]] - `references` [EXTRACTED]
-- [[dot-test_egress_allows_non_url_tool_call()]] - `references` [EXTRACTED]
-- [[dot-test_egress_denied_blocks_url_tool_call()]] - `references` [EXTRACTED]
-- [[dot-test_elevated_agent_can_execute()]] - `references` [EXTRACTED]
-- [[dot-test_error_result_logged()]] - `references` [EXTRACTED]
-- [[dot-test_execute_none_content_result_does_not_unbind()]] - `references` [EXTRACTED]
-- [[dot-test_execute_with_content_still_inspects()]] - `references` [EXTRACTED]
-- [[dot-test_gateway_contributor_paths_redacted_for_non_owner()]] - `references` [EXTRACTED]
-- [[dot-test_gateway_data_parameter_violation_blocks_non_owner()]] - `references` [EXTRACTED]
-- [[dot-test_injection_blocked()]] - `references` [EXTRACTED]
-- [[dot-test_memory_markers_redacted_for_non_owner()]] - `references` [EXTRACTED]
-- [[dot-test_mixed_allowed_blocked_chain()]] - `references` [EXTRACTED]
-- [[dot-test_passthrough_allows_everything()]] - `references` [EXTRACTED]
-- [[dot-test_passthrough_still_audits()]] - `references` [EXTRACTED]
-- [[dot-test_pii_redacted_in_params()]] - `references` [EXTRACTED]
-- [[dot-test_pii_redacted_in_result()]] - `references` [EXTRACTED]
-- [[dot-test_private_parameter_violation_blocks_non_owner()]] - `references` [EXTRACTED]
-- [[dot-test_private_redaction_emits_privacy_event()]] - `references` [EXTRACTED]
-- [[dot-test_private_tool_violation_emits_event()]] - `references` [EXTRACTED]
-- [[dot-test_processing_time_recorded()]] - `references` [EXTRACTED]
-- [[dot-test_rate_limit_enforced()_1]] - `references` [EXTRACTED]
-- [[dot-test_read_only_agent_can_read()]] - `references` [EXTRACTED]
-- [[dot-test_read_only_agent_denied_execute()]] - `references` [EXTRACTED]
-- [[dot-test_result_audit_logged()]] - `references` [EXTRACTED]
-- [[dot-test_result_processing_time()]] - `references` [EXTRACTED]
-- [[dot-test_session_store_parameter_violation_blocks_non_owner()]] - `references` [EXTRACTED]
-- [[dot-test_stats_blocked_counted()]] - `references` [EXTRACTED]
-- [[dot-test_stats_tracking()]] - `references` [EXTRACTED]
-- [[dot-test_unknown_server_default_allow()_1]] - `references` [EXTRACTED]
-- [[dot-test_workspace_contributor_parameter_violation_blocks_non_owner()]] - `references` [EXTRACTED]
+- [[test_cloud_mode_anthropic_tool_use_shape_passes_through()]] - `references` [EXTRACTED]
+- [[test_deepseek_r1_routes_to_mlxlm()]] - `references` [EXTRACTED]
+- [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - `references` [EXTRACTED]
+- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - `references` [EXTRACTED]
+- [[test_hermes_cloud_mode_uses_anthropic_endpoint()]] - `references` [EXTRACTED]
+- [[test_hermes_openai_path_local_model_routed_correctly()]] - `references` [EXTRACTED]
+- [[test_local_mode_anthropic_tool_use_shape_passes_through()]] - `references` [EXTRACTED]
+- [[test_local_mode_openai_tool_call_shape_passes_through()]] - `references` [EXTRACTED]
+- [[test_local_oom_failover_disabled_does_not_retry()]] - `references` [EXTRACTED]
+- [[test_local_oom_no_secondary_falls_through_to_503()]] - `references` [EXTRACTED]
+- [[test_local_oom_triggers_secondary_failover()]] - `references` [EXTRACTED]
+- [[test_local_p99_timeout_triggers_secondary_failover()]] - `references` [EXTRACTED]
+- [[test_local_secondary_failover_anthropic_path()]] - `references` [EXTRACTED]
+- [[test_local_secondary_failover_exception_returns_none()]] - `references` [EXTRACTED]
+- [[test_local_secondary_failover_secondary_non_200_returns_none()]] - `references` [EXTRACTED]
+- [[test_local_secondary_failover_unknown_path_returns_none()]] - `references` [EXTRACTED]
+- [[test_mlx_community_deepseek_routes_to_mlxlm()]] - `references` [EXTRACTED]
+- [[test_model_ref_round_trip()]] - `references` [EXTRACTED]
+- [[test_non_fieldflare_local_route_keeps_fields()]] - `references` [EXTRACTED]
+- [[test_normalize_local_model_provider_prefix_stripped_before_normalize()]] - `references` [EXTRACTED]
+- [[test_stats_local_secondary_failover_succeeded_incremented()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

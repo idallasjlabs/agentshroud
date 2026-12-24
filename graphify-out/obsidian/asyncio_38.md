@@ -1,24 +1,28 @@
 ---
 source_file: ""
 type: "code"
-community: "make_event"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/A2AProxy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_async_subscriber()]] - `references` [EXTRACTED]
-- [[test_auth_failure_escalation()]] - `references` [EXTRACTED]
-- [[test_emit_no_subscribers_no_error()]] - `references` [EXTRACTED]
-- [[test_emit_to_multiple_subscribers()]] - `references` [EXTRACTED]
-- [[test_event_has_required_fields()]] - `references` [EXTRACTED]
-- [[test_get_recent()]] - `references` [EXTRACTED]
-- [[test_get_stats()_1]] - `references` [EXTRACTED]
-- [[test_subscribe_receive_events()]] - `references` [EXTRACTED]
-- [[test_unsubscribe_stops_events()]] - `references` [EXTRACTED]
+- [[test_agent_card_discovery_is_never_policy_gated()]] - `references` [EXTRACTED]
+- [[test_agent_card_discovery_is_still_audited()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_allowed_peer_low_risk_forwards()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_binary_part_is_forwarded_unscanned_and_flagged()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_denial_is_also_logged_to_audit_store()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_denied_peer_never_reaches_hermes()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_high_risk_method_without_approval_queue_denied()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_logs_to_audit_store_when_configured()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_malformed_body_is_blocked()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_missing_auth_is_blocked_and_never_forwarded()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_task_ownership_violation_blocked()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_unknown_token_is_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

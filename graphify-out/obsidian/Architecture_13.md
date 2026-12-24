@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/canvas/SKILL.md"
+source_file: "docs/architecture/per-agent-isolation.md"
 type: "document"
-community: "Community 446"
-location: "L15"
+community: "Per-Agent Container Isolation Architecture"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_446
+  - community/Per-Agent_Container_Isolation_Architecture
 ---
 
 # Architecture
 
 ## Connections
-- [[How It Works_3]] - `contains` [EXTRACTED]
+- [[Per-Agent Container Isolation Architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_446
+#graphify/document #graphify/EXTRACTED #community/Per-Agent_Container_Isolation_Architecture

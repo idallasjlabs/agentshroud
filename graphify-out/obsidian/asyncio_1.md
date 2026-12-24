@@ -11,15 +11,13 @@ tags:
 # asyncio
 
 ## Connections
-- [[dot-test_email_content_scanning()]] - `references` [EXTRACTED]
-- [[dot-test_empty_content_handling()]] - `references` [EXTRACTED]
-- [[dot-test_icloud_contact_scanning()]] - `references` [EXTRACTED]
-- [[dot-test_process_tool_result_no_sanitizer()]] - `references` [EXTRACTED]
-- [[dot-test_process_tool_result_sanitizer_error()]] - `references` [EXTRACTED]
-- [[dot-test_process_tool_result_success()]] - `references` [EXTRACTED]
-- [[dot-test_sanitize_dict_with_pii()]] - `references` [EXTRACTED]
-- [[dot-test_sanitize_disabled()]] - `references` [EXTRACTED]
-- [[dot-test_sanitize_string_with_pii()]] - `references` [EXTRACTED]
-- [[dot-test_tool_specific_configuration()]] - `references` [EXTRACTED]
+- [[test_canary_fails_without_pipeline()]] - `references` [EXTRACTED]
+- [[test_canary_message_contains_fake_pii()]] - `references` [EXTRACTED]
+- [[test_canary_passes_with_pipeline()]] - `references` [EXTRACTED]
+- [[test_canary_result_serialization()]] - `references` [EXTRACTED]
+- [[test_canary_verifies_audit_chain()]] - `references` [EXTRACTED]
+- [[test_canary_verifies_pii_stripping()]] - `references` [EXTRACTED]
+- [[test_canary_with_healthy_forwarder()]] - `references` [EXTRACTED]
+- [[test_canary_with_unhealthy_forwarder()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PIIConfig

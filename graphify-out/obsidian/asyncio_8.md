@@ -1,25 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "ProxyResult"
+community: "test_us_ssn_regex_tightened.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/test_us_ssn_regex_tightenedpy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_body_agent_id_used_without_header()]] - `references` [EXTRACTED]
-- [[dot-test_clean_result_accepted()]] - `references` [EXTRACTED]
-- [[dot-test_header_user_id_overrides_body_agent_id()]] - `references` [EXTRACTED]
-- [[dot-test_invalid_header_identity_rejected()]] - `references` [EXTRACTED]
-- [[dot-test_owner_body_identity_rejected_without_header()]] - `references` [EXTRACTED]
-- [[dot-test_result_missing_server_name_rejected()]] - `references` [EXTRACTED]
-- [[dot-test_result_requires_auth()]] - `references` [EXTRACTED]
-- [[dot-test_result_returns_processing_time()]] - `references` [EXTRACTED]
-- [[dot-test_result_with_null_content()]] - `references` [EXTRACTED]
-- [[dot-test_result_with_pii_is_audited_not_blocked()]] - `references` [EXTRACTED]
+- [[test_cve_dense_report_body_preserved()]] - `references` [EXTRACTED]
+- [[test_cve_pattern_not_flagged_as_ssn()]] - `references` [EXTRACTED]
+- [[test_cve_with_five_digit_suffix_not_flagged()]] - `references` [EXTRACTED]
+- [[test_real_ssn_still_flagged()]] - `references` [EXTRACTED]
+- [[test_ssn_at_start_of_string_still_flagged()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyResult
+#graphify/code #graphify/EXTRACTED #community/test_us_ssn_regex_tightenedpy

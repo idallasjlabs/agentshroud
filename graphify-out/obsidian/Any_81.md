@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/web/dashboard_endpoints.py"
+source_file: ""
 type: "code"
-community: "Community 452"
-location: "L67"
+community: "._extract_egress_targets"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_452
+  - community/_extract_egress_targets
 ---
 
 # Any
 
 ## Connections
-- [[.recent()]] - `references` [EXTRACTED]
-- [[.tail()]] - `references` [EXTRACTED]
-- [[_check_host()]] - `references` [EXTRACTED]
+- [[dot-_execute_tool_call()]] - `references` [EXTRACTED]
+- [[dot-_extract_egress_targets()]] - `references` [EXTRACTED]
+- [[dot-_sanitize_admin_private_data()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_18]] - `references` [EXTRACTED]
+- [[dot-send_request()_1]] - `references` [EXTRACTED]
+- [[dot-send_request()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_452
+#graphify/code #graphify/EXTRACTED #community/_extract_egress_targets

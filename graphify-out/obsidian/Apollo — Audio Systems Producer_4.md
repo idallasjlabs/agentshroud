@@ -1,22 +1,20 @@
 ---
-source_file: ".github/agents/i-apollo.agent.md"
+source_file: "docker/config/hermes/skills/i-apollo/README.md"
 type: "document"
-community: "Community 799"
-location: "L11"
+community: "Apollo — Audio Systems Producer"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_799
+  - community/Apollo__Audio_Systems_Producer
 ---
 
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[Input Requirements_30]] - `contains` [EXTRACTED]
-- [[Output_6]] - `contains` [EXTRACTED]
-- [[Quality Checklist_27]] - `contains` [EXTRACTED]
-- [[Role_113]] - `contains` [EXTRACTED]
-- [[Technical Specification_3]] - `contains` [EXTRACTED]
-- [[i-apollo.agent]] - `contains` [EXTRACTED]
+- [[Purpose_93]] - `contains` [EXTRACTED]
+- [[Related Skills_51]] - `contains` [EXTRACTED]
+- [[Usage_57]] - `contains` [EXTRACTED]
+- [[hermesskillsi-apolloREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_799
+#graphify/document #graphify/EXTRACTED #community/Apollo__Audio_Systems_Producer

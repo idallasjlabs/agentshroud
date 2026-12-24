@@ -1,18 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "RateLimitGuard"
+community: "ProxyResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimitGuard
+  - community/ProxyResult
 ---
 
 # asyncio
 
 ## Connections
-- [[test_pipeline_blocks_and_downstream_not_reached()]] - `references` [EXTRACTED]
-- [[test_pipeline_disabled_guard_passthrough()]] - `references` [EXTRACTED]
-- [[test_pipeline_no_guard_is_unchanged()]] - `references` [EXTRACTED]
+- [[dot-test_body_agent_id_used_when_header_missing()]] - `references` [EXTRACTED]
+- [[dot-test_clean_tool_call_allowed()]] - `references` [EXTRACTED]
+- [[dot-test_empty_parameters_allowed()]] - `references` [EXTRACTED]
+- [[dot-test_header_user_id_overrides_body_agent_id()]] - `references` [EXTRACTED]
+- [[dot-test_injection_in_parameters_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_invalid_header_identity_rejected()]] - `references` [EXTRACTED]
+- [[dot-test_missing_required_fields_returns_422()]] - `references` [EXTRACTED]
+- [[dot-test_owner_body_identity_rejected_without_header()]] - `references` [EXTRACTED]
+- [[dot-test_requires_auth()_1]] - `references` [EXTRACTED]
+- [[dot-test_response_includes_processing_time()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimitGuard
+#graphify/code #graphify/EXTRACTED #community/ProxyResult

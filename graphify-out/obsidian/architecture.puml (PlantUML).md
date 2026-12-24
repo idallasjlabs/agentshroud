@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/daedalus.md"
+source_file: "docker/config/hermes/skills/i-daedalus/SKILL.md"
 type: "document"
-community: "Community 1004"
-location: "L31"
+community: "Daedalus — Concept Illustrator"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1004
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # architecture.puml (PlantUML)
 
 ## Connections
-- [[Output Format_2]] - `contains` [EXTRACTED]
+- [[Output Format_18]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1004
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

@@ -1,20 +1,31 @@
 ---
-source_file: "gateway/security/resource_guard.py"
+source_file: ""
 type: "code"
-community: "Community 147"
-location: "L102"
+community: "Any"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Any
 ---
 
 # Any
 
 ## Connections
-- [[._alert_high_usage()]] - `references` [EXTRACTED]
-- [[._get_disk_io_stats()]] - `references` [EXTRACTED]
-- [[.add_alert_callback()_1]] - `references` [EXTRACTED]
-- [[.get_usage_stats()]] - `references` [EXTRACTED]
+- [[_clamav_clean()]] - `references` [EXTRACTED]
+- [[_clamav_infected()]] - `references` [EXTRACTED]
+- [[_clean_trivy_report()]] - `references` [EXTRACTED]
+- [[_critical_trivy_report()]] - `references` [EXTRACTED]
+- [[_falco_clean()]] - `references` [EXTRACTED]
+- [[_falco_critical()]] - `references` [EXTRACTED]
+- [[_falco_not_run()]] - `references` [EXTRACTED]
+- [[_openscap_clean()]] - `references` [EXTRACTED]
+- [[_openscap_not_run()]] - `references` [EXTRACTED]
+- [[_openscap_warn()]] - `references` [EXTRACTED]
+- [[_trivy_clean()]] - `references` [EXTRACTED]
+- [[_trivy_critical()]] - `references` [EXTRACTED]
+- [[_trivy_not_run()]] - `references` [EXTRACTED]
+- [[_wazuh_clean()]] - `references` [EXTRACTED]
+- [[_wazuh_not_run()]] - `references` [EXTRACTED]
+- [[_write_image_report()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Any

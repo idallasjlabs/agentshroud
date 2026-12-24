@@ -15,11 +15,11 @@ tags:
 - [[add_group_member()]] - `references` [EXTRACTED]
 - [[approve()_3]] - `references` [EXTRACTED]
 - [[deny()_3]] - `references` [EXTRACTED]
-- [[get_logs()_1]] - `references` [EXTRACTED]
-- [[restart_service()_1]] - `references` [EXTRACTED]
-- [[scan()_4]] - `references` [EXTRACTED]
+- [[get_logs()_2]] - `references` [EXTRACTED]
+- [[restart_service()_2]] - `references` [EXTRACTED]
+- [[scan()_3]] - `references` [EXTRACTED]
 - [[set_mode()_1]] - `references` [EXTRACTED]
-- [[stop_service()_1]] - `references` [EXTRACTED]
+- [[stop_service()_2]] - `references` [EXTRACTED]
 - [[tail()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/cli/mainpy

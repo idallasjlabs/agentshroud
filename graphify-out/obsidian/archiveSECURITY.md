@@ -12,6 +12,6 @@ tags:
 # archive/SECURITY.md
 
 ## Connections
-- [[Security Architecture_9]] - `contains` [EXTRACTED]
+- [[Security Architecture]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Security_Architecture
