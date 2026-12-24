@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "test_session_manager.py"
+community: "TestMultiBotIsolation"
 location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_session_managerpy
+  - community/TestMultiBotIsolation
 ---
 
 # .test_session_to_dict_and_back()
 
 ## Connections
-- [[dot-from_dict()_4]] - `calls` [EXTRACTED]
-- [[TestSerialization_1]] - `method` [EXTRACTED]
+- [[dot-from_dict()]] - `calls` [EXTRACTED]
+- [[TestSerialization]] - `method` [EXTRACTED]
 - [[UserSession]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_session_managerpy
+#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation

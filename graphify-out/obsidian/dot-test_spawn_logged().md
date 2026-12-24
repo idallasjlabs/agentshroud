@@ -12,6 +12,6 @@ tags:
 # .test_spawn_logged()
 
 ## Connections
-- [[TestAuditTrail_2]] - `method` [EXTRACTED]
+- [[TestAuditTrail_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SubagentMonitor

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_context_guard.py"
 type: "code"
-community: "ContextGuard"
+community: "PromptGuard"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/PromptGuard
 ---
 
 # .test_short_repetitions_allowed()
@@ -15,4 +15,4 @@ tags:
 - [[TestCheckMessage]] - `method` [EXTRACTED]
 - [[check_message()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

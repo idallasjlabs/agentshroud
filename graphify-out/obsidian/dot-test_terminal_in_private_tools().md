@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "test_tool_acl.py"
+community: "TestCVE2026_9367TerminalToolDenied"
 location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tool_aclpy
+  - community/TestCVE2026_9367TerminalToolDenied
 ---
 
 # .test_terminal_in_private_tools()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestCVE2026_9367TerminalToolDenied]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy
+#graphify/code #graphify/EXTRACTED #community/TestCVE2026_9367TerminalToolDenied

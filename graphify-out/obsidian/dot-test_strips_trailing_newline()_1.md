@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_credential_injector.py"
+source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "load_all_secret_file_values"
-location: "L311"
+community: "tail"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_all_secret_file_values
+  - community/tail
 ---
 
 # .test_strips_trailing_newline()
 
 ## Connections
-- [[TestLoadAllSecretFileValues]] - `method` [EXTRACTED]
-- [[load_all_secret_file_values()]] - `calls` [EXTRACTED]
+- [[TestTail]] - `method` [EXTRACTED]
+- [[tail()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_all_secret_file_values
+#graphify/code #graphify/EXTRACTED #community/tail

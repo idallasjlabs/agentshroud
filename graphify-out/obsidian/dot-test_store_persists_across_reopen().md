@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "ApprovalRequest"
 location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/ApprovalRequest
 ---
 
 # .test_store_persists_across_reopen()
@@ -16,6 +16,6 @@ tags:
 - [[ApprovalStore]] - `calls` [EXTRACTED]
 - [[Items survive store closereopen cycle.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalStorePersistence]] - `method` [EXTRACTED]
-- [[asyncio_14]] - `references` [EXTRACTED]
+- [[asyncio_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

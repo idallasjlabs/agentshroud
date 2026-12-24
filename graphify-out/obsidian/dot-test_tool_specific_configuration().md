@@ -16,6 +16,6 @@ tags:
 - [[RedactionResult]] - `calls` [EXTRACTED]
 - [[Test that different tools get different PII configurations]] - `rationale_for` [EXTRACTED]
 - [[TestToolResultSanitizer]] - `method` [EXTRACTED]
-- [[asyncio_1]] - `references` [EXTRACTED]
+- [[asyncio_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PIIConfig

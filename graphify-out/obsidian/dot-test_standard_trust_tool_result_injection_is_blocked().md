@@ -17,6 +17,6 @@ tags:
 - [[STANDARD-trust source also blocked — only FULL bypasses the block.]] - `rationale_for` [EXTRACTED]
 - [[SecurityPipeline]] - `calls` [EXTRACTED]
 - [[TestPromptGuardToolResultTrustGate]] - `method` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
+- [[asyncio_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecurityPipeline

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "soc/models.py"
+community: "_coerce_to_ws_event"
 location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/_coerce_to_ws_event
 ---
 
 # .test_string_mapping()
 
 ## Connections
 - [[TestMapSeverity]] - `method` [EXTRACTED]
-- [[parametrize_21]] - `references` [EXTRACTED]
+- [[parametrize_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_status.py"
 type: "code"
-community: "BaseModel"
+community: "ApprovalRequest"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BaseModel
+  - community/ApprovalRequest
 ---
 
 # .test_status_response_optional_fields()
@@ -16,4 +16,4 @@ tags:
 - [[Test that new fields are optional (backward compat).]] - `rationale_for` [EXTRACTED]
 - [[TestEnhancedStatus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BaseModel
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "TestStreamingProxyStatusPropagation"
-location: "L823"
+community: "test_main_endpoints.py"
+location: "L979"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestStreamingProxyStatusPropagation
+  - community/test_main_endpointspy
 ---
 
 # .test_upstream_400_returns_400_with_body()
@@ -17,6 +17,6 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[StreamHead]] - `calls` [EXTRACTED]
 - [[TestStreamingProxyStatusPropagation]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestStreamingProxyStatusPropagation
+#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy

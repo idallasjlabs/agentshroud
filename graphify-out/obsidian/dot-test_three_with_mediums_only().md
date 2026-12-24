@@ -12,6 +12,6 @@ tags:
 # .test_three_with_mediums_only()
 
 ## Connections
-- [[TestScoreVulnerabilityManagement_1]] - `method` [EXTRACTED]
+- [[TestScoreVulnerabilityManagement]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestScoreVulnerabilityManagement

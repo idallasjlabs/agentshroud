@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_websocket.py"
 type: "code"
-community: "soc/models.py"
+community: "_coerce_to_ws_event"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/_coerce_to_ws_event
 ---
 
 # .test_security_event()
@@ -15,4 +15,4 @@ tags:
 - [[TestCoerceToWSEvent]] - `method` [EXTRACTED]
 - [[_coerce_to_ws_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event

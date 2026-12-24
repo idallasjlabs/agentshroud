@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_web_proxy.py"
+source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "WebProxy"
-location: "L546"
+community: "EgressFilter"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/EgressFilter
 ---
 
 # .test_unlisted_domain_blocked()
 
 ## Connections
-- [[TestAllowlistMode]] - `method` [EXTRACTED]
+- [[TestEnforceMode]] - `method` [EXTRACTED]
+- [[_make_filter()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

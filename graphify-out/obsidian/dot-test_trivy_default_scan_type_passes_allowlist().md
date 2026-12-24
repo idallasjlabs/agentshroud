@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
 community: "app"
-location: "L696"
+location: "L852"
 tags:
   - graphify/code
   - graphify/EXTRACTED

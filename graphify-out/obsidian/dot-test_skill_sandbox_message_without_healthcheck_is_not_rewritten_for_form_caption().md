@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "asyncio"
+community: ".test_skill_sandbox_message_without_healthcheck_is_not_rewritten_for_form_caption"
 location: "L1678"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_skill_sandbox_message_without_healthcheck_is_not_rewritten_for_form_caption
 ---
 
 # .test_skill_sandbox_message_without_healthcheck_is_not_rewritten_for_form_caption()
@@ -15,6 +15,6 @@ tags:
 - [[Form caption should keep non-healthcheck SKILL.md sandbox text unchanged.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_46]] - `references` [EXTRACTED]
+- [[asyncio_70]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_skill_sandbox_message_without_healthcheck_is_not_rewritten_for_form_caption

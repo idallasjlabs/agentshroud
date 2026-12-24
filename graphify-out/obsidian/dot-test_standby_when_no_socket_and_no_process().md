@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "_patch_open"
+community: "test_soc_services_coverage.py"
 location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_open
+  - community/test_soc_services_coveragepy
 ---
 
 # .test_standby_when_no_socket_and_no_process()
 
 ## Connections
 - [[TestCheckClamd]] - `method` [EXTRACTED]
-- [[__init__()_16]] - `contains` [EXTRACTED]
+- [[__init__()_4]] - `contains` [EXTRACTED]
 - [[connect()_4]] - `contains` [EXTRACTED]
 - [[settimeout()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_open
+#graphify/code #graphify/EXTRACTED #community/test_soc_services_coveragepy

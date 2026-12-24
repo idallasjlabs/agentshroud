@@ -12,7 +12,7 @@ tags:
 # .test_unexpected_errors_keep_their_traceback()
 
 ## Connections
-- [[dot-_record()_2]] - `calls` [EXTRACTED]
+- [[dot-_record()_3]] - `calls` [EXTRACTED]
 - [[ExpectedDenialFilter]] - `calls` [EXTRACTED]
 - [[TestExpectedDenialLogging]] - `method` [EXTRACTED]
 
