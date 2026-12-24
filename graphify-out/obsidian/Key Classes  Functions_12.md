@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/forwarder.py.md"
 type: "document"
-community: "Community 900"
-location: "L22"
+community: "forwarder.py"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_900
+  - community/forwarderpy
 ---
 
 # Key Classes / Functions
 
 ## Connections
-- [[mcp_config.py_2]] - `contains` [EXTRACTED]
+- [[forwarder.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_900
+#graphify/document #graphify/EXTRACTED #community/forwarderpy

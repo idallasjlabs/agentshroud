@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 260"
-location: "L269"
+community: "SecureBrowser Skill"
+location: "L341"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/SecureBrowser_Skill
 ---
 
 # Limitations
 
 ## Connections
-- [[Browser — Secure Browser Automation]] - `contains` [EXTRACTED]
+- [[SecureBrowser Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_260
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Skill

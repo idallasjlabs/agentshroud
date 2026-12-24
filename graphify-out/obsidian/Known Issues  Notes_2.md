@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/ledger.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/main.py.md"
 type: "document"
-community: "Community 703"
-location: "L100"
+community: "main.py"
+location: "L456"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_703
+  - community/mainpy
 ---
 
 # Known Issues / Notes
 
 ## Connections
-- [[ledger.py_2]] - `contains` [EXTRACTED]
+- [[main.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_703
+#graphify/document #graphify/EXTRACTED #community/mainpy

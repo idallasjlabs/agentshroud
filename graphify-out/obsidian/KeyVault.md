@@ -1,71 +1,42 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "Community 149"
+community: "KeyVault"
 location: "L65"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_149
+  - graphify/EXTRACTED
+  - community/KeyVault
 ---
 
 # KeyVault
 
 ## Connections
-- [[.__init__()_106]] - `references` [EXTRACTED]
-- [[.__init__()_107]] - `references` [EXTRACTED]
-- [[.__init__()_105]] - `method` [EXTRACTED]
-- [[._agent_in_scope()]] - `method` [EXTRACTED]
-- [[._log_audit()]] - `method` [EXTRACTED]
-- [[._make_vault_pipeline()]] - `calls` [EXTRACTED]
-- [[.check_value_match()]] - `method` [EXTRACTED]
-- [[.delete_key()]] - `method` [EXTRACTED]
-- [[.get_audit_log()_5]] - `method` [EXTRACTED]
-- [[.get_key()]] - `method` [EXTRACTED]
-- [[.list_keys()]] - `method` [EXTRACTED]
-- [[.redact()]] - `method` [EXTRACTED]
-- [[.rotate_key()]] - `method` [EXTRACTED]
-- [[.store_key()]] - `method` [EXTRACTED]
-- [[.test_detect_api_key_patterns()]] - `calls` [EXTRACTED]
-- [[.test_key_vault_init()]] - `calls` [EXTRACTED]
-- [[TestAuditChain]] - `uses` [INFERRED]
-- [[TestAuditChainBounded]] - `uses` [INFERRED]
-- [[TestAuditTrail_1]] - `uses` [INFERRED]
-- [[TestAuth_1]] - `uses` [INFERRED]
-- [[TestContainerSecurity]] - `uses` [INFERRED]
-- [[TestContextGuard_1]] - `uses` [INFERRED]
-- [[TestContextGuardInPipeline]] - `uses` [INFERRED]
-- [[TestContextIntegrityInPipeline]] - `uses` [INFERRED]
+- [[dot-__init__()_10]] - `references` [EXTRACTED]
+- [[dot-__init__()_11]] - `references` [EXTRACTED]
+- [[dot-__init__()_12]] - `method` [EXTRACTED]
+- [[dot-_agent_in_scope()]] - `method` [EXTRACTED]
+- [[dot-_log_audit()]] - `method` [EXTRACTED]
+- [[dot-_make_vault_pipeline()]] - `calls` [EXTRACTED]
+- [[dot-check_value_match()]] - `method` [EXTRACTED]
+- [[dot-delete_key()]] - `method` [EXTRACTED]
+- [[dot-get_audit_log()]] - `method` [EXTRACTED]
+- [[dot-get_key()]] - `method` [EXTRACTED]
+- [[dot-list_keys()]] - `method` [EXTRACTED]
+- [[dot-redact()]] - `method` [EXTRACTED]
+- [[dot-rotate_key()]] - `method` [EXTRACTED]
+- [[dot-store_key()]] - `method` [EXTRACTED]
+- [[dot-test_detect_api_key_patterns()]] - `calls` [EXTRACTED]
+- [[dot-test_key_vault_init()]] - `calls` [EXTRACTED]
 - [[TestCryptography]] - `uses` [INFERRED]
-- [[TestEnvelopeSignerInPipeline]] - `uses` [INFERRED]
-- [[TestFileSandbox]] - `uses` [INFERRED]
-- [[TestInboundPIIOwnerExemption]] - `uses` [INFERRED]
-- [[TestKeyInjection]] - `uses` [INFERRED]
 - [[TestKeyLeakDetection]] - `uses` [INFERRED]
 - [[TestKeyLeakDetection_1]] - `uses` [INFERRED]
-- [[TestKeyRedaction]] - `uses` [INFERRED]
-- [[TestKeyRotation]] - `uses` [INFERRED]
-- [[TestKeyScoping]] - `uses` [INFERRED]
-- [[TestKeyStorage]] - `uses` [INFERRED]
-- [[TestKeyVaultConfig]] - `uses` [INFERRED]
-- [[TestLoggingSecurity]] - `uses` [INFERRED]
-- [[TestNetworkSecurity]] - `uses` [INFERRED]
-- [[TestOutboundFilterResultBinding]] - `uses` [INFERRED]
-- [[TestPIIBlockModeInPipeline]] - `uses` [INFERRED]
-- [[TestPIIDetection_1]] - `uses` [INFERRED]
-- [[TestPromptGuard]] - `uses` [INFERRED]
-- [[TestPromptGuardToolResultTrustGate]] - `uses` [INFERRED]
-- [[TestResourceProtection]] - `uses` [INFERRED]
-- [[TestSupplyChain_1]] - `uses` [INFERRED]
-- [[TestTrustViolationRecording]] - `uses` [INFERRED]
-- [[_FakeAttack]] - `uses` [INFERRED]
-- [[_FakeIntegrityScore]] - `uses` [INFERRED]
 - [[key_vault.py]] - `contains` [EXTRACTED]
-- [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[test_key_vault.py]] - `imports` [EXTRACTED]
 - [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[vault()]] - `calls` [EXTRACTED]
+- [[vault()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/KeyVault

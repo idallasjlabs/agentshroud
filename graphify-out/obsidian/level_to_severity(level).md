@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/wazuh_client.py.md"
 type: "document"
-community: "Community 718"
+community: "wazuh_client.py"
 location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_718
+  - community/wazuh_clientpy
 ---
 
 # level_to_severity(level)
 
 ## Connections
-- [[Function Details_51]] - `contains` [EXTRACTED]
+- [[Function Details_38]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_718
+#graphify/document #graphify/EXTRACTED #community/wazuh_clientpy

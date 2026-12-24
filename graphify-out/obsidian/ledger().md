@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_audit_chain.py"
+source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "Community 19"
-location: "L22"
+community: "test_security_integration.py"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/test_security_integrationpy
 ---
 
 # ledger()
 
 ## Connections
-- [[DataLedger]] - `calls` [EXTRACTED]
-- [[LedgerConfig]] - `calls` [EXTRACTED]
-- [[test_audit_chain.py]] - `contains` [EXTRACTED]
+- [[DataLedger]] - `uses` [INFERRED]
+- [[LedgerConfig]] - `uses` [INFERRED]
+- [[fixture_76]] - `references` [EXTRACTED]
+- [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

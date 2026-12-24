@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/browser-fetch/package.json"
-type: "code"
-community: "Community 1045"
-location: "L11"
+source_file: "skills/custom/securebrowser/README.md"
+type: "document"
+community: "SecureBrowser Skill"
+location: "L396"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1045
+  - community/SecureBrowser_Skill
 ---
 
-# license
+# License
 
 ## Connections
-- [[package.json_4]] - `contains` [EXTRACTED]
+- [[SecureBrowser Skill]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1045
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Skill

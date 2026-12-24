@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_config.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/drift_detector.py.md"
 type: "document"
-community: "Community 968"
-location: "L23"
+community: "drift_detector.py"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_968
+  - community/drift_detectorpy
 ---
 
 # Key Classes / Functions
 
 ## Connections
-- [[web_config.py_2]] - `contains` [EXTRACTED]
+- [[drift_detector.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_968
+#graphify/document #graphify/EXTRACTED #community/drift_detectorpy

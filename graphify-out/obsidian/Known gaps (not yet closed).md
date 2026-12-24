@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 532"
+community: "Changelog — AgentShroud™"
 location: "L205"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_532
+  - community/Changelog__AgentShroud
 ---
 
 # Known gaps (not yet closed)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1.5.2 (2026-08-23)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_532
+#graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud

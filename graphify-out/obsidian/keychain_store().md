@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[cmd_migrate()]] - `calls` [EXTRACTED]
 - [[ensure_keychain()_1]] - `calls` [EXTRACTED]
+- [[get_secret()_1]] - `calls` [EXTRACTED]
 - [[setup-secrets.sh]] - `defines` [EXTRACTED]
 - [[store_secret()]] - `calls` [EXTRACTED]
 
