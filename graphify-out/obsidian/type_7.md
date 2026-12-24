@@ -1,17 +1,17 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: "opencode.json"
 type: "code"
-community: "Community 812"
-location: "L18"
+community: "mcp"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_812
+  - community/mcp
 ---
 
 # type
 
 ## Connections
-- [[auth]] - `contains` [EXTRACTED]
+- [[github-agentshroud]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_812
+#graphify/code #graphify/EXTRACTED #community/mcp

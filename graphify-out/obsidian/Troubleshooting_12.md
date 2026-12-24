@@ -1,21 +1,20 @@
 ---
-source_file: ".github/COPILOT_CLI_SETUP.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 1762"
-location: "L392"
+community: "Troubleshooting"
+location: "L1807"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1762
+  - community/Troubleshooting
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Agent Not Found]] - `contains` [EXTRACTED]
-- [[Authentication Issues_3]] - `contains` [EXTRACTED]
-- [[Configuration Not Loading]] - `contains` [EXTRACTED]
-- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
-- [[Path Permission Denied]] - `contains` [EXTRACTED]
+- [[Connection Issues]] - `contains` [EXTRACTED]
+- [[MCP Server Configuration for Additional Services]] - `contains` [EXTRACTED]
+- [[MCP Server Not Found]] - `contains` [EXTRACTED]
+- [[Permission Errors]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1762
+#graphify/document #graphify/EXTRACTED #community/Troubleshooting

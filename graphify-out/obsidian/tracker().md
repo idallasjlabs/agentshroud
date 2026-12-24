@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_collaborator_tracker.py"
+source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "Community 373"
-location: "L18"
+community: "PIIConfig"
+location: "L278"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_373
+  - graphify/INFERRED
+  - community/PIIConfig
 ---
 
 # tracker()
 
 ## Connections
-- [[CollaboratorActivityTracker]] - `calls` [EXTRACTED]
-- [[test_collaborator_tracker.py]] - `contains` [EXTRACTED]
+- [[dot-_close_middleware_after()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_373
+#graphify/code #graphify/INFERRED #community/PIIConfig

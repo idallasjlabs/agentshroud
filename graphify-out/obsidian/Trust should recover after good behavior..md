@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 278"
+community: "test_security_audit.py"
 location: "L442"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/test_security_auditpy
 ---
 
 # Trust should recover after good behavior.
 
 ## Connections
-- [[.test_trust_recovery()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_trust_recovery()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

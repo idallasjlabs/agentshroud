@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "Community 124"
+community: "SubagentMonitor"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/SubagentMonitor
 ---
 
 # ToolCheckResult
 
 ## Connections
-- [[.check_tool_usage()]] - `references` [EXTRACTED]
+- [[dot-check_tool_usage()]] - `calls` [EXTRACTED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

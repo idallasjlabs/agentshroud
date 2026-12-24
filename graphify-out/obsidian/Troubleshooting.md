@@ -1,21 +1,17 @@
 ---
-source_file: "docs/runbooks/troubleshooting.md"
+source_file: "docker/bot-capabilities.md"
 type: "document"
-community: "Community 241"
-location: "L1"
+community: "Credential Management - 1Password Integration"
+location: "L211"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/Credential_Management_-_1Password_Integration
 ---
 
-# troubleshooting.md
+# Troubleshooting
 
 ## Connections
-- [[Kill Switch Won't Deactivate Troubleshooting]] - `references` [EXTRACTED]
-- [[Known Log Messages]] - `references` [EXTRACTED]
-- [[PII Sanitizer Blocking Legitimate Content]] - `references` [EXTRACTED]
-- [[RUNBOOK]] - `conceptually_related_to` [INFERRED]
-- [[Troubleshooting Runbook — AgentShroud]] - `contains` [EXTRACTED]
+- [[Credential Management - 1Password Integration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_241
+#graphify/document #graphify/EXTRACTED #community/Credential_Management_-_1Password_Integration

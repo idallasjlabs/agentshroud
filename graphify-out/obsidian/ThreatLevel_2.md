@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "Community 90"
+community: "GitGuard"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/GitGuard
 ---
 
 # ThreatLevel
 
 ## Connections
-- [[Enum]] - `inherits` [EXTRACTED]
+- [[Enum_25]] - `inherits` [EXTRACTED]
 - [[Threat levels for detected issues.]] - `rationale_for` [EXTRACTED]
 - [[git_guard.py]] - `contains` [EXTRACTED]
-- [[str]] - `inherits` [EXTRACTED]
+- [[str_13]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/GitGuard

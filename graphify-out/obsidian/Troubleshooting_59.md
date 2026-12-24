@@ -1,22 +1,17 @@
 ---
-source_file: "docs/runbooks/RUNBOOK.md"
+source_file: "shortcuts/README.md"
 type: "document"
-community: "AgentShroud Deployment & Troubleshooting Runbook"
-location: "L53"
+community: "iOS / macOS Shortcuts — Relay to AgentShroud"
+location: "L291"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Deployment__Troubleshooting_Runbook
+  - community/iOS_/_macOS_Shortcuts__Relay_to_AgentShroud
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Fatal glibc error Cannot allocate TLS block]] - `contains` [EXTRACTED]
-- [[AgentShroud Deployment & Troubleshooting Runbook]] - `contains` [EXTRACTED]
-- [[Colima won't start]] - `contains` [EXTRACTED]
-- [[Container starts but unhealthy]] - `contains` [EXTRACTED]
-- [[Docker says Cannot connect to Docker daemon]] - `contains` [EXTRACTED]
-- [[Tests failing after deploy]] - `contains` [EXTRACTED]
+- [[iOS  macOS Shortcuts — Relay to AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Deployment__Troubleshooting_Runbook
+#graphify/document #graphify/EXTRACTED #community/iOS_/_macOS_Shortcuts__Relay_to_AgentShroud

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "Community 9"
+community: "Role"
 location: "L44"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Role
 ---
 
 # Tool security tiers for RBAC permissions.
 
 ## Connections
-- [[ToolTier_2]] - `rationale_for` [EXTRACTED]
+- [[ToolTier]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/Role

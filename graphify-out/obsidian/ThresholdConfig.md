@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "code"
-community: "Community 1092"
+community: "MultiTurnTracker"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1092
+  - community/MultiTurnTracker
 ---
 
 # ThresholdConfig
 
 ## Connections
-- [[.__init__()_116]] - `calls` [EXTRACTED]
+- [[dot-__init__()_9]] - `calls` [EXTRACTED]
 - [[Configuration for alert thresholds.]] - `rationale_for` [EXTRACTED]
 - [[multi_turn_tracker.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1092
+#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

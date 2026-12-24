@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/troubleshooting.md"
 type: "document"
-community: "Community 241"
+community: "Known Log Messages"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/Known_Log_Messages
 ---
 
 # Troubleshooting Runbook — AgentShroud
@@ -16,6 +16,6 @@ tags:
 - [[Diagnostic Commands]] - `contains` [EXTRACTED]
 - [[Getting Help]] - `contains` [EXTRACTED]
 - [[Known Log Messages]] - `contains` [EXTRACTED]
-- [[troubleshooting]] - `contains` [EXTRACTED]
+- [[troubleshooting_16]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_241
+#graphify/document #graphify/EXTRACTED #community/Known_Log_Messages

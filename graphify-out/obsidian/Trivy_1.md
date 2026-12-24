@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[ARM64 Support]] - `contains` [EXTRACTED]
 - [[Gateway Usage_1]] - `contains` [EXTRACTED]
-- [[Purpose_33]] - `contains` [EXTRACTED]
-- [[Related Notes_49]] - `contains` [EXTRACTED]
+- [[Purpose_43]] - `contains` [EXTRACTED]
+- [[Related Notes_50]] - `contains` [EXTRACTED]
 - [[Script Usage]] - `contains` [EXTRACTED]
 - [[trivy]] - `contains` [EXTRACTED]
 

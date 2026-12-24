@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "rationale"
-community: "Community 88"
+community: "ObsidianVault"
 location: "L257"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/ObsidianVault
 ---
 
 # Unexpected upstream behaviour: fail closed (the pipeline denies the call).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[VaultError]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_88
+#graphify/rationale #graphify/EXTRACTED #community/ObsidianVault

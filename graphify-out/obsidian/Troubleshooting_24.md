@@ -1,20 +1,20 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: "docker/scripts/README.md"
 type: "document"
-community: "Community 353"
-location: "L143"
+community: "OpenClaw Management Scripts"
+location: "L247"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/OpenClaw_Management_Scripts
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[401 Unauthorized_5]] - `contains` [EXTRACTED]
-- [[CalendarContacts not found_5]] - `contains` [EXTRACTED]
-- [[Connection timeout_5]] - `contains` [EXTRACTED]
-- [[iCloud Services_5]] - `contains` [EXTRACTED]
+- [[Missing auth for API providers]] - `contains` [EXTRACTED]
+- [[Container unhealthy_1]] - `contains` [EXTRACTED]
+- [[OpenClaw Management Scripts]] - `contains` [EXTRACTED]
+- [[Telegram bot not responding]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_353
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Management_Scripts

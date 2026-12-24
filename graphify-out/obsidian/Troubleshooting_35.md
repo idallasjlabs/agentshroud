@@ -1,21 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md"
+source_file: ".llm_settings/docs/AWS_AGENT_README.md"
 type: "document"
-community: "Community 162"
-location: "L246"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L319"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Access Denied_7]] - `contains` [EXTRACTED]
-- [[Token expired (SSO)_7]] - `contains` [EXTRACTED]
-- [[Unable to locate credentials_7]] - `contains` [EXTRACTED]
-- [[MCP Not Using Profile_7]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_7]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_162
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

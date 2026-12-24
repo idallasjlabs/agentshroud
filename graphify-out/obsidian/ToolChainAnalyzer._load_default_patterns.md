@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Community 2709"
+community: "ToolChainAnalyzer._load_default_patterns"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2709
+  - community/ToolChainAnalyzer_load_default_patterns
 ---
 
 # ToolChainAnalyzer._load_default_patterns
 
-#graphify/code #graphify/EXTRACTED #community/Community_2709
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer_load_default_patterns

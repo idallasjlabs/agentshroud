@@ -1,17 +1,17 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: "opencode.json"
 type: "code"
-community: "Community 707"
-location: "L16"
+community: "mcp"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_707
+  - community/mcp
 ---
 
 # type
 
 ## Connections
-- [[monitor_ack]] - `contains` [EXTRACTED]
+- [[devonthink]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_707
+#graphify/code #graphify/EXTRACTED #community/mcp

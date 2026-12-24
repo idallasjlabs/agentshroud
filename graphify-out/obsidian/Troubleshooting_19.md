@@ -1,21 +1,21 @@
 ---
 source_file: ".omp/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "Community 174"
+community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
 location: "L248"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Access Denied_4]] - `contains` [EXTRACTED]
-- [[Token expired (SSO)_4]] - `contains` [EXTRACTED]
-- [[Unable to locate credentials_4]] - `contains` [EXTRACTED]
-- [[MCP Not Using Profile_4]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_4]] - `contains` [EXTRACTED]
+- [[Access Denied_6]] - `contains` [EXTRACTED]
+- [[Token expired (SSO)_6]] - `contains` [EXTRACTED]
+- [[Unable to locate credentials_6]] - `contains` [EXTRACTED]
+- [[MCP Not Using Profile_6]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_174
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE

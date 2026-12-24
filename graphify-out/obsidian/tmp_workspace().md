@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_group_isolation.py"
+source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "Community 11"
-location: "L61"
+community: "UserSessionManager"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/UserSessionManager
 ---
 
 # tmp_workspace()
 
 ## Connections
-- [[test_group_isolation.py]] - `contains` [EXTRACTED]
+- [[Isolated temporary workspace for session manager.]] - `rationale_for` [EXTRACTED]
+- [[fixture_88]] - `references` [EXTRACTED]
+- [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

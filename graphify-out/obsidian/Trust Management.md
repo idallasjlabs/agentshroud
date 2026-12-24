@@ -1,13 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Community 2610"
+community: "Trust Management"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2610
+  - community/Trust_Management
 ---
 
 # Trust Management
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2610
+#graphify/concept #graphify/EXTRACTED #community/Trust_Management

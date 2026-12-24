@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/legal/TRADEMARK.md"
 type: "document"
-community: "Community 1378"
+community: "AgentShroud™ Brand Guidelines"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1378
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # Trademark Notice
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Contact_2]] - `contains` [EXTRACTED]
 - [[Standard Footer]] - `contains` [EXTRACTED]
-- [[TRADEMARK]] - `contains` [EXTRACTED]
+- [[TRADEMARK_1]] - `contains` [EXTRACTED]
 - [[Trademark Details]] - `contains` [EXTRACTED]
-- [[Usage Guidelines_3]] - `contains` [EXTRACTED]
+- [[Usage Guidelines_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1378
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

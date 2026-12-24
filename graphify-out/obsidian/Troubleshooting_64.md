@@ -1,17 +1,20 @@
 ---
-source_file: "docs/setup-slack.md"
+source_file: "docs/archive/CONNECTION-GUIDE.md"
 type: "document"
-community: "Slack Channel Setup"
-location: "L171"
+community: "AgentShroud Control UI Connection Guide"
+location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Slack_Channel_Setup
+  - community/AgentShroud_Control_UI_Connection_Guide
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Slack Channel Setup]] - `contains` [EXTRACTED]
+- [[Cannot connect to gateway]] - `contains` [EXTRACTED]
+- [[Connection timeout_10]] - `contains` [EXTRACTED]
+- [[Disconnected (1006) no reason]] - `contains` [EXTRACTED]
+- [[AgentShroud Control UI Connection Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Slack_Channel_Setup
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Control_UI_Connection_Guide

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "rationale"
-community: "Community 88"
+community: "test_edge_obsidian_vault.py"
 location: "L342"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/test_edge_obsidian_vaultpy
 ---
 
 # Unchecked ``- [ ]`` lines that sit outside ``%% … %%`` comment blocks.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_open_tasks()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_88
+#graphify/rationale #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy

@@ -1,22 +1,22 @@
 ---
-source_file: ".cursor/agents/i-mcpm-auth-reset.md"
+source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 210"
-location: "L163"
+community: "SecureBrowser Skill"
+location: "L293"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_210
+  - community/SecureBrowser_Skill
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[AWS Token expired (SSO)_2]] - `contains` [EXTRACTED]
-- [[AWS Unable to locate credentials_2]] - `contains` [EXTRACTED]
-- [[Atlassian OAuth flow failed_2]] - `contains` [EXTRACTED]
-- [[GitHub Bad credentials_2]] - `contains` [EXTRACTED]
-- [[GitHub Docker image not found_2]] - `contains` [EXTRACTED]
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_2]] - `contains` [EXTRACTED]
+- [[Approval required but none granted]] - `contains` [EXTRACTED]
+- [[Browser timeout]] - `contains` [EXTRACTED]
+- [[CAPTCHA detected]] - `contains` [EXTRACTED]
+- [[Credential extraction blocked]] - `contains` [EXTRACTED]
+- [[URL not in allowlist]] - `contains` [EXTRACTED]
+- [[SecureBrowser Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_210
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Skill

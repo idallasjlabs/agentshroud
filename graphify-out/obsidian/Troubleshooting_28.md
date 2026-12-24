@@ -1,22 +1,22 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
+source_file: ".github/agents/i-mcpm-auth-reset.agent.md"
 type: "document"
-community: "Community 314"
-location: "L281"
+community: "Skill: MCP Auth Reset (MCPM-AUTH-RESET)"
+location: "L166"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_314
+  - community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Action requires approval but none granted_6]] - `contains` [EXTRACTED]
-- [[Browser timeout_6]] - `contains` [EXTRACTED]
-- [[CAPTCHA detected_6]] - `contains` [EXTRACTED]
-- [[Rate limit exceeded_6]] - `contains` [EXTRACTED]
-- [[URL not in allowlist_6]] - `contains` [EXTRACTED]
-- [[Browser — Secure Browser Automation_8]] - `contains` [EXTRACTED]
+- [[AWS Token expired (SSO)_4]] - `contains` [EXTRACTED]
+- [[AWS Unable to locate credentials_4]] - `contains` [EXTRACTED]
+- [[Atlassian OAuth flow failed_4]] - `contains` [EXTRACTED]
+- [[GitHub Bad credentials_4]] - `contains` [EXTRACTED]
+- [[GitHub Docker image not found_4]] - `contains` [EXTRACTED]
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_314
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET

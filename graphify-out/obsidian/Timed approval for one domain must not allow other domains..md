@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "Community 42"
+community: "EgressFilter"
 location: "L532"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/EgressFilter
 ---
 
 # Timed approval for one domain must not allow other domains.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_grant_timed_approval_does_not_affect_other_domains()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_42
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilter

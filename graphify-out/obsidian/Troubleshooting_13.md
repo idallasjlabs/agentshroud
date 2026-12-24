@@ -1,22 +1,21 @@
 ---
-source_file: ".github/agents/i-browser.agent.md"
+source_file: ".llm_settings/docs/CONFIGURATION_SUMMARY.md"
 type: "document"
-community: "Community 263"
-location: "L286"
+community: "AI Tools Configuration Summary"
+location: "L331"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_263
+  - community/AI_Tools_Configuration_Summary
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Action requires approval but none granted_3]] - `contains` [EXTRACTED]
-- [[Browser timeout_3]] - `contains` [EXTRACTED]
-- [[CAPTCHA detected_3]] - `contains` [EXTRACTED]
-- [[Rate limit exceeded_3]] - `contains` [EXTRACTED]
-- [[URL not in allowlist_3]] - `contains` [EXTRACTED]
-- [[Browser — Secure Browser Automation_4]] - `contains` [EXTRACTED]
+- [[AI Tools Configuration Summary]] - `contains` [EXTRACTED]
+- [[Claude Code Not Loading CLAUDE]] - `contains` [EXTRACTED]
+- [[Codex CLI Not Loading AGENTS]] - `contains` [EXTRACTED]
+- [[Gemini CLI Not Loading Context]] - `contains` [EXTRACTED]
+- [[GitHub Copilot CLI Agents Not Found]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_263
+#graphify/document #graphify/EXTRACTED #community/AI_Tools_Configuration_Summary

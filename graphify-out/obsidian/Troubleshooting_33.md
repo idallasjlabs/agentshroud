@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/openclaw/skills/i-icloud/SKILL.md"
+source_file: "docs/setup/DEVICE_PAIRING.md"
 type: "document"
-community: "Community 381"
-location: "L142"
+community: "AgentShroud Device Pairing Management"
+location: "L333"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_381
+  - community/AgentShroud_Device_Pairing_Management
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[401 Unauthorized_7]] - `contains` [EXTRACTED]
-- [[CalendarContacts not found_7]] - `contains` [EXTRACTED]
-- [[Connection timeout_7]] - `contains` [EXTRACTED]
-- [[iCloud Services_7]] - `contains` [EXTRACTED]
+- [[AgentShroud Device Pairing Management]] - `contains` [EXTRACTED]
+- [[Problem pairing required but no pending requests]] - `contains` [EXTRACTED]
+- [[Problem Approved device still can't connect]] - `contains` [EXTRACTED]
+- [[Problem Too many pending requests]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_381
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management
