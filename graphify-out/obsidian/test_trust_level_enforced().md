@@ -1,19 +1,20 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "Community 17"
+community: "test_e2e_proxy.py"
 location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/test_e2e_proxypy
 ---
 
 # test_trust_level_enforced()
 
 ## Connections
-- [[.process_inbound()_1]] - `calls` [EXTRACTED]
 - [[Low-trust agent requests elevated action — verify denied.]] - `rationale_for` [EXTRACTED]
+- [[PipelineAction]] - `uses` [INFERRED]
+- [[asyncio_27]] - `references` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

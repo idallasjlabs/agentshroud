@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "Community 988"
+community: "test_sync_cve_registry_ghsa.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_988
+  - community/test_sync_cve_registry_ghsapy
 ---
 
 # test_sync_cve_registry_ghsa.py
@@ -22,8 +22,9 @@ tags:
 - [[TestProcessGhsaAdvisories]] - `contains` [EXTRACTED]
 - [[TestSerialization_2]] - `contains` [EXTRACTED]
 - [[TestSnapshotSmoke]] - `contains` [EXTRACTED]
+- [[Tests for scriptssync-cve-registry.py — Phase 1 GHSA under_review auto-…]] - `rationale_for` [EXTRACTED]
 - [[_adv()]] - `contains` [EXTRACTED]
 - [[_exec_registry()]] - `contains` [EXTRACTED]
 - [[_sync()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_988
+#graphify/code #graphify/EXTRACTED #community/test_sync_cve_registry_ghsapy

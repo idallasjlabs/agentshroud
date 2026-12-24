@@ -1,25 +1,19 @@
 ---
-source_file: "gateway/tests/test_skill_guard.py"
+source_file: ""
 type: "code"
-community: "Community 135"
-location: "L360"
+community: "Path"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_135
+  - graphify/EXTRACTED
+  - community/Path
 ---
 
 # TestClient
 
 ## Connections
-- [[.client()_6]] - `references` [EXTRACTED]
-- [[.test_reload_allows_clean_skill()]] - `references` [EXTRACTED]
-- [[.test_reload_blocks_dangerous_skill()]] - `references` [EXTRACTED]
-- [[.test_reload_fails_closed_on_unreadable_file()]] - `references` [EXTRACTED]
-- [[Recommendation]] - `uses` [INFERRED]
-- [[ScanResult_2]] - `uses` [INFERRED]
-- [[Severity]] - `uses` [INFERRED]
-- [[SkillGuard]] - `uses` [INFERRED]
-- [[SkillScanError]] - `uses` [INFERRED]
+- [[dot-client()_5]] - `references` [EXTRACTED]
+- [[dot-test_reload_allows_clean_skill()]] - `references` [EXTRACTED]
+- [[dot-test_reload_blocks_dangerous_skill()]] - `references` [EXTRACTED]
+- [[dot-test_reload_fails_closed_on_unreadable_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Path

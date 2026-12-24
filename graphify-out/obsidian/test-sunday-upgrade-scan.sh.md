@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-sunday-upgrade-scan.sh"
 type: "code"
-community: "Community 119"
+community: "test-sunday-upgrade-scan.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/test-sunday-upgrade-scansh
 ---
 
 # test-sunday-upgrade-scan.sh
@@ -15,7 +15,7 @@ tags:
 - [[act39()]] - `defines` [EXTRACTED]
 - [[act44()]] - `defines` [EXTRACTED]
 - [[bgate42()]] - `defines` [EXTRACTED]
-- [[check()_7]] - `defines` [EXTRACTED]
+- [[check()_9]] - `defines` [EXTRACTED]
 - [[d33()]] - `defines` [EXTRACTED]
 - [[deadline()]] - `defines` [EXTRACTED]
 - [[dev_gate()]] - `defines` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[make_fake_repo()]] - `defines` [EXTRACTED]
 - [[mark38()]] - `defines` [EXTRACTED]
 - [[need45()]] - `defines` [EXTRACTED]
-- [[notify()_2]] - `defines` [EXTRACTED]
+- [[notify()_3]] - `defines` [EXTRACTED]
 - [[outcome30()]] - `defines` [EXTRACTED]
 - [[past38()]] - `defines` [EXTRACTED]
 - [[pub37()]] - `defines` [EXTRACTED]
@@ -55,4 +55,4 @@ tags:
 - [[write_dev_result()]] - `defines` [EXTRACTED]
 - [[write_fake()]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/test-sunday-upgrade-scansh

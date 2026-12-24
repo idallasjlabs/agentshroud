@@ -1,23 +1,18 @@
 ---
-source_file: "gateway/tests/test_skills_manifest_sync.py"
+source_file: ""
 type: "code"
-community: "Community 91"
-location: "L328"
+community: ".from_source"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/from_source
 ---
 
 # TestClient
 
 ## Connections
-- [[.client()_7]] - `references` [EXTRACTED]
-- [[.test_reload_requires_auth()]] - `calls` [EXTRACTED]
-- [[.test_reload_returns_200_with_skills_list()]] - `references` [EXTRACTED]
-- [[.test_reload_returns_500_on_source_missing()]] - `references` [EXTRACTED]
-- [[ManifestEntry]] - `uses` [INFERRED]
-- [[PlannedAction]] - `uses` [INFERRED]
-- [[SkillsManifest]] - `uses` [INFERRED]
+- [[dot-client()_7]] - `references` [EXTRACTED]
+- [[dot-test_reload_returns_200_with_skills_list()]] - `references` [EXTRACTED]
+- [[dot-test_reload_returns_500_on_source_missing()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/from_source

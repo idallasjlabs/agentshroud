@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "code"
-community: "Community 90"
+community: "ToolChainAnalyzer"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/ToolChainAnalyzer
 ---
 
 # test_tool_chain_analyzer.py
@@ -16,13 +16,15 @@ tags:
 - [[ChainMatch]] - `imports` [EXTRACTED]
 - [[ParamScanResult]] - `imports` [EXTRACTED]
 - [[ReversibilityScore]] - `imports` [EXTRACTED]
-- [[RiskLevel_4]] - `imports` [EXTRACTED]
+- [[RiskLevel]] - `imports` [EXTRACTED]
 - [[TestParamSanitization]] - `contains` [EXTRACTED]
 - [[TestReversibilityScoring]] - `contains` [EXTRACTED]
 - [[TestShellBleedPatterns]] - `contains` [EXTRACTED]
-- [[TestToolChainAnalyzer_1]] - `contains` [EXTRACTED]
+- [[TestToolChainAnalyzer]] - `contains` [EXTRACTED]
+- [[Tests for Tool Chain Analyzer module.]] - `rationale_for` [EXTRACTED]
 - [[ToolChainAnalyzer]] - `imports` [EXTRACTED]
-- [[mock_alert_callback()_1]] - `contains` [EXTRACTED]
+- [[mock_alert_callback()]] - `contains` [EXTRACTED]
 - [[tool_chain_analyzer()]] - `contains` [EXTRACTED]
+- [[tool_chain_analyzer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

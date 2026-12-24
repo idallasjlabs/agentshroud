@@ -1,24 +1,21 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "code"
-community: "Community 212"
+community: "ApprovalHardeningConfig"
 location: "L18"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_212
+  - graphify/EXTRACTED
+  - community/ApprovalHardeningConfig
 ---
 
 # TestApprovalHardeningConfig
 
 ## Connections
-- [[.test_custom_config()]] - `method` [EXTRACTED]
-- [[.test_default_config()]] - `method` [EXTRACTED]
-- [[ApprovalHardening]] - `uses` [INFERRED]
+- [[dot-test_custom_config()]] - `method` [EXTRACTED]
+- [[dot-test_default_config()_1]] - `method` [EXTRACTED]
 - [[ApprovalHardeningConfig]] - `uses` [INFERRED]
-- [[DeceptionDetection]] - `uses` [INFERRED]
-- [[DeniedRequest]] - `uses` [INFERRED]
 - [[Test approval hardening configuration.]] - `rationale_for` [EXTRACTED]
 - [[test_approval_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/ApprovalHardeningConfig

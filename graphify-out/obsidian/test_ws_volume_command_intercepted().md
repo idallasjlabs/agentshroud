@@ -1,20 +1,24 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 56"
-location: "L2547"
+community: "asyncio"
+location: "L2548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/asyncio
 ---
 
 # test_ws_volume_command_intercepted()
 
 ## Connections
+- [[_agent_must_not_be_called()_7]] - `indirect_call` [INFERRED]
+- [[_capture_synth()_8]] - `contains` [EXTRACTED]
+- [[_capture_synth()]] - `indirect_call` [INFERRED]
 - [[_mock_ws()]] - `calls` [EXTRACTED]
 - [[_pcm_bytes()]] - `calls` [EXTRACTED]
-- [[set volume X%' must NOT reach the agent the server sends a     {cmdset_volu]] - `rationale_for` [EXTRACTED]
+- [[asyncio_46]] - `references` [EXTRACTED]
+- [[set volume X%' must NOT reach the agent the server sends a…]] - `rationale_for` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/asyncio

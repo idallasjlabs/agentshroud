@@ -1,21 +1,22 @@
 ---
 source_file: "gateway/tests/test_voice_latency_guard.py"
 type: "code"
-community: "Community 167"
+community: "server.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/serverpy
 ---
 
 # test_voice_latency_guard.py
 
 ## Connections
+- [[SCRUM-56 — Hermes voice-turn latency guard. Covers the two config-gated…]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `imports` [EXTRACTED]
-- [[_mock_stream_resp()_1]] - `contains` [EXTRACTED]
+- [[_mock_stream_resp()]] - `contains` [EXTRACTED]
 - [[_record_turn_latency()]] - `imports` [EXTRACTED]
-- [[_sse_body()_1]] - `contains` [EXTRACTED]
+- [[_sse_body()]] - `contains` [EXTRACTED]
 - [[_voice_forward_metadata()]] - `imports` [EXTRACTED]
 - [[server.py]] - `imports_from` [EXTRACTED]
 - [[test_call_agent_default_body_has_no_metadata()]] - `contains` [EXTRACTED]
@@ -32,4 +33,4 @@ tags:
 - [[test_voice_forward_metadata_module_default_is_off()]] - `contains` [EXTRACTED]
 - [[test_voice_forward_metadata_on_sets_no_memory_tag()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/serverpy

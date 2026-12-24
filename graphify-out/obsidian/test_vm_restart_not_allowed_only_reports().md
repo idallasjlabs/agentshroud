@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "Community 939"
+community: "_colima"
 location: "L556"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/_colima
 ---
 
 # test_vm_restart_not_allowed_only_reports()
@@ -16,4 +16,4 @@ tags:
 - [[_vmnet()]] - `calls` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/_colima

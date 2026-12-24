@@ -1,26 +1,23 @@
 ---
-source_file: "gateway/tests/test_delegation.py"
+source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "Community 53"
-location: "L113"
+community: "TestMultiBotIsolation"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/TestMultiBotIsolation
 ---
 
 # TestAccessControl
 
 ## Connections
-- [[.test_duration_over_max_rejected()]] - `method` [EXTRACTED]
-- [[.test_duration_zero_rejected()]] - `method` [EXTRACTED]
-- [[.test_non_owner_cannot_delegate()]] - `method` [EXTRACTED]
-- [[.test_non_owner_cannot_revoke()]] - `method` [EXTRACTED]
-- [[.test_owner_cannot_self_delegate()]] - `method` [EXTRACTED]
-- [[Delegation]] - `uses` [INFERRED]
-- [[DelegationError]] - `uses` [INFERRED]
-- [[DelegationManager]] - `uses` [INFERRED]
-- [[DelegationPrivilege]] - `uses` [INFERRED]
-- [[test_delegation.py]] - `contains` [EXTRACTED]
+- [[dot-test_non_owner_cannot_view_other_sessions()]] - `method` [EXTRACTED]
+- [[dot-test_non_owner_empty_when_no_session()]] - `method` [EXTRACTED]
+- [[dot-test_owner_can_access_any_session()]] - `method` [EXTRACTED]
+- [[dot-test_owner_can_view_all_sessions()]] - `method` [EXTRACTED]
+- [[dot-test_user_can_access_own_session()]] - `method` [EXTRACTED]
+- [[dot-test_user_cannot_access_other_session()]] - `method` [EXTRACTED]
+- [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation

@@ -1,24 +1,21 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "code"
-community: "Community 212"
+community: "DeceptionDetection"
 location: "L424"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_212
+  - graphify/EXTRACTED
+  - community/DeceptionDetection
 ---
 
 # TestDeceptionDetection
 
 ## Connections
-- [[.test_basic_detection()]] - `method` [EXTRACTED]
-- [[.test_default_detection()]] - `method` [EXTRACTED]
-- [[ApprovalHardening]] - `uses` [INFERRED]
-- [[ApprovalHardeningConfig]] - `uses` [INFERRED]
+- [[dot-test_basic_detection()]] - `method` [EXTRACTED]
+- [[dot-test_default_detection()]] - `method` [EXTRACTED]
 - [[DeceptionDetection]] - `uses` [INFERRED]
-- [[DeniedRequest]] - `uses` [INFERRED]
 - [[Test DeceptionDetection dataclass.]] - `rationale_for` [EXTRACTED]
 - [[test_approval_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/DeceptionDetection

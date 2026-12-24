@@ -1,25 +1,20 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "Community 876"
+community: "KeyRotationConfig"
 location: "L47"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_876
+  - graphify/EXTRACTED
+  - community/KeyRotationConfig
 ---
 
 # TestCredentialRotationPolicy
 
 ## Connections
-- [[.test_default_policy_values()]] - `method` [EXTRACTED]
-- [[CredentialInfo]] - `uses` [INFERRED]
-- [[CredentialRotationPolicy_1]] - `uses` [INFERRED]
-- [[CredentialValidator]] - `uses` [INFERRED]
-- [[KeyRotationConfig_1]] - `uses` [INFERRED]
-- [[KeyRotationManager]] - `uses` [INFERRED]
-- [[RotationStatus]] - `uses` [INFERRED]
+- [[dot-test_default_policy_values()]] - `method` [EXTRACTED]
+- [[CredentialRotationPolicy]] - `uses` [INFERRED]
 - [[Test credential rotation policy configuration.]] - `rationale_for` [EXTRACTED]
 - [[test_key_rotation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_876
+#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig

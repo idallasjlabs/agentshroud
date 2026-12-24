@@ -1,19 +1,20 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "Community 432"
+community: "test_e2e_proxy.py"
 location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_432
+  - community/test_e2e_proxypy
 ---
 
 # test_webhook_blocks_injection()
 
 ## Connections
 - [[Verify webhook receiver blocks prompt injection.]] - `rationale_for` [EXTRACTED]
-- [[WebhookReceiver]] - `calls` [EXTRACTED]
+- [[WebhookReceiver]] - `uses` [INFERRED]
+- [[asyncio_27]] - `references` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_432
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

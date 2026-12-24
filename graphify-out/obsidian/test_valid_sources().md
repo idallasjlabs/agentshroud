@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "code"
-community: "Community 123"
+community: "TestConfigValidation"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/TestConfigValidation
 ---
 
 # test_valid_sources()
@@ -16,4 +16,4 @@ tags:
 - [[Test all valid sources are accepted]] - `rationale_for` [EXTRACTED]
 - [[test_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/TestConfigValidation

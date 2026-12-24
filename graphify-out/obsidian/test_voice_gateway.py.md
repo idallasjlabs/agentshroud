@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 27"
+community: "test_voice_gateway.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/test_voice_gatewaypy
 ---
 
 # test_voice_gateway.py
@@ -14,19 +14,22 @@ tags:
 ## Connections
 - [[TestNormalizeForSpeech]] - `contains` [EXTRACTED]
 - [[TestSplitForSpeech]] - `contains` [EXTRACTED]
+- [[Tests for the Voice Gateway FastAPI app (server.py, stt.py, tts.py). All…]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `imports` [EXTRACTED]
 - [[_call_llm_stream()]] - `imports` [EXTRACTED]
+- [[_dockerfile_text()]] - `contains` [EXTRACTED]
 - [[_fake_kokoro_pipeline()]] - `contains` [EXTRACTED]
 - [[_fw_client()]] - `contains` [EXTRACTED]
 - [[_mock_llm_stream_resp()]] - `contains` [EXTRACTED]
-- [[_mock_stream_resp()]] - `contains` [EXTRACTED]
+- [[_mock_stream_resp()_1]] - `contains` [EXTRACTED]
 - [[_mock_ws()]] - `contains` [EXTRACTED]
 - [[_openai_delta_lines()]] - `contains` [EXTRACTED]
 - [[_pcm_bytes()]] - `contains` [EXTRACTED]
 - [[_resample_s16le_mono()]] - `imports` [EXTRACTED]
 - [[_reset_reply_resume()]] - `contains` [EXTRACTED]
 - [[_run_disconnect_test()]] - `contains` [EXTRACTED]
-- [[_sse_body()]] - `contains` [EXTRACTED]
+- [[_sse_body()_1]] - `contains` [EXTRACTED]
+- [[asyncio_46]] - `imports` [EXTRACTED]
 - [[normalize_for_speech()]] - `imports` [EXTRACTED]
 - [[server.py]] - `imports_from` [EXTRACTED]
 - [[split_for_speech()]] - `imports` [EXTRACTED]
@@ -49,6 +52,8 @@ tags:
 - [[test_call_llm_stream_sends_full_history()]] - `contains` [EXTRACTED]
 - [[test_call_llm_stream_skips_malformed_chunks()]] - `contains` [EXTRACTED]
 - [[test_call_llm_stream_yields_sentences()]] - `contains` [EXTRACTED]
+- [[test_dockerfile_build_fails_if_curated_transformers_still_importable()]] - `contains` [EXTRACTED]
+- [[test_dockerfile_removes_curated_transformers_before_kokoro_preload()]] - `contains` [EXTRACTED]
 - [[test_firmware_bin_304_on_matching_if_none_match()]] - `contains` [EXTRACTED]
 - [[test_firmware_bin_404_when_absent()]] - `contains` [EXTRACTED]
 - [[test_firmware_bin_auth_and_etag()]] - `contains` [EXTRACTED]
@@ -57,6 +62,7 @@ tags:
 - [[test_health_returns_ok()]] - `contains` [EXTRACTED]
 - [[test_health_supports_head()]] - `contains` [EXTRACTED]
 - [[test_is_volume_query_forms()]] - `contains` [EXTRACTED]
+- [[test_kokoro_runtime_uses_non_transformer_english_pipeline()]] - `contains` [EXTRACTED]
 - [[test_lifespan_tolerates_warmup_failure()]] - `contains` [EXTRACTED]
 - [[test_listen_offset_resumes_partial_upload()]] - `contains` [EXTRACTED]
 - [[test_listen_offset_with_stale_cache_degrades_to_fresh()]] - `contains` [EXTRACTED]
@@ -127,4 +133,4 @@ tags:
 - [[test_ws_volume_query_unknown_state_intercepted()]] - `contains` [EXTRACTED]
 - [[tts.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

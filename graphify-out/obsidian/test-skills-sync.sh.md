@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-skills-sync.sh"
 type: "code"
-community: "Community 1523"
+community: "test-skills-sync.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1523
+  - community/test-skills-syncsh
 ---
 
 # test-skills-sync.sh
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PYTHONPATH]] - `defines` [EXTRACTED]
 - [[SKILLGUARD_TEST_DEST_ROOT]] - `defines` [EXTRACTED]
-- [[check()_6]] - `defines` [EXTRACTED]
+- [[check()_4]] - `defines` [EXTRACTED]
 - [[test-skills-sync.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1523
+#graphify/code #graphify/EXTRACTED #community/test-skills-syncsh

@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "Community 19"
+community: "test_ssh_endpoints.py"
 location: "L210"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_19
+  - graphify/EXTRACTED
+  - community/test_ssh_endpointspy
 ---
 
 # TestApprovalQueuePIISanitization
 
 ## Connections
-- [[.test_ssh_approval_sanitizes_command_pii()]] - `method` [EXTRACTED]
+- [[dot-test_ssh_approval_sanitizes_command_pii()]] - `method` [EXTRACTED]
 - [[Approval queue details must be PII-sanitized before storage]] - `rationale_for` [EXTRACTED]
 - [[SSHConfig]] - `uses` [INFERRED]
 - [[SSHHostConfig]] - `uses` [INFERRED]
 - [[SSHProxy]] - `uses` [INFERRED]
 - [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/test_ssh_endpointspy
