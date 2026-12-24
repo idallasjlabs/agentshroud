@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 839"
+community: "Community 532"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_839
+  - community/Community_532
 ---
 
 # [Unreleased]
@@ -17,4 +17,4 @@ tags:
 - [[Changelog — AgentShroud™]] - `contains` [EXTRACTED]
 - [[Fixed]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_839
+#graphify/document #graphify/EXTRACTED #community/Community_532

@@ -1,15 +1,22 @@
 ---
 type: community
-members: 2
+members: 9
 ---
 
 # Community 2050
 
-**Members:** 2 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_tailscale_hostname_filtering()]] - code - gateway/tests/test_outbound_filter.py
-- [[Test that Tailscale hostnames are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or     'YYYY-MM-DD_2]] - rationale - scripts/export-telegram-history.py
+- [[Path_57]] - code - scripts/export-telegram-history.py
+- [[_parse_since()_2]] - code - scripts/export-telegram-history.py
+- [[_require_env()]] - code - scripts/export-telegram-history.py
+- [[_serialize()]] - code - scripts/export-telegram-history.py
+- [[datetime_9]] - code - scripts/export-telegram-history.py
+- [[export()]] - code - scripts/export-telegram-history.py
+- [[export-telegram-history.py]] - code - scripts/export-telegram-history.py
+- [[main()_22]] - code - scripts/export-telegram-history.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 502]]
+- 1 edge to [[_COMMUNITY_Community 973]]
 
 ## Top bridge nodes
-- [[.test_tailscale_hostname_filtering()]] - degree 2, connects to 1 community
+- [[_parse_since()_2]] - degree 6, connects to 2 communities
+- [[export()]] - degree 7, connects to 1 community

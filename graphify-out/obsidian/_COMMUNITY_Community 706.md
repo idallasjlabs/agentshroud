@@ -1,27 +1,34 @@
 ---
 type: community
-members: 14
+members: 21
 ---
 
 # Community 706
 
-**Members:** 14 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.test_forward_file_download_returns_raw_body_sentinel()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_oversized_document_update_is_dropped()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_proxy_request_api_path_still_json_parsed()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_proxy_request_file_download_error_returns_502()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_proxy_request_file_prefix_returns_binary_sentinel()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_within_limit_document_update_passes()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Inbound update with document.file_size  limit must be dropped (CVE-2026-32049).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Inbound update with document.file_size within limit must pass (CVE-2026-32049).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[TestFileDownload]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Tests for _forward_file_download() and proxy_request() binary path.      Regress]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[_forward_file_download returns dict with _raw_body, _content_type, _status_code.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[proxy_request returns 502 sentinel when file download raises.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[proxy_request with path_prefix='file' returns _raw_body sentinel (no JSON parse]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[proxy_request without file prefix still JSON-parses the response.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Any_7]] - code - gateway/inbound_edge/descriptors.py
+- [[Canonical JSON sorted keys, no insignificant whitespace, UTF-8.]] - rationale - gateway/inbound_edge/descriptors.py
+- [[DescriptorIntegrityError]] - code - gateway/inbound_edge/descriptors.py
+- [[Ed25519PublicKey]] - code - gateway/inbound_edge/descriptors.py
+- [[Startup check against the manifest, signature and key committed under config.]] - rationale - gateway/inbound_edge/descriptors.py
+- [[The served descriptors do not match the signed manifest. Refuse to start.]] - rationale - gateway/inbound_edge/descriptors.py
+- [[Verify the manifest signature, then that ``descriptors`` match it exactly.]] - rationale - gateway/inbound_edge/descriptors.py
+- [[_keychain_has()]] - code - gateway/inbound_edge/descriptors.py
+- [[_keychain_read()]] - code - gateway/inbound_edge/descriptors.py
+- [[_keychain_store()]] - code - gateway/inbound_edge/descriptors.py
+- [[_load_public_key()]] - code - gateway/inbound_edge/descriptors.py
+- [[_text()]] - code - gateway/inbound_edge/descriptors.py
+- [[_vault_read()]] - code - gateway/inbound_edge/descriptors.py
+- [[_vault_write()]] - code - gateway/inbound_edge/descriptors.py
+- [[build_manifest()]] - code - gateway/inbound_edge/descriptors.py
+- [[canonical_bytes()]] - code - gateway/inbound_edge/descriptors.py
+- [[descriptor_hash()]] - code - gateway/inbound_edge/descriptors.py
+- [[descriptors.py]] - code - gateway/inbound_edge/descriptors.py
+- [[main()_12]] - code - gateway/inbound_edge/descriptors.py
+- [[verify_descriptors()]] - code - gateway/inbound_edge/descriptors.py
+- [[verify_shipped_descriptors()]] - code - gateway/inbound_edge/descriptors.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,15 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_Community 544]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[TestFileDownload]] - degree 12, connects to 5 communities
-- [[.test_oversized_document_update_is_dropped()]] - degree 6, connects to 2 communities
-- [[.test_within_limit_document_update_passes()]] - degree 6, connects to 2 communities
-- [[.test_forward_file_download_returns_raw_body_sentinel()]] - degree 3, connects to 1 community
-- [[.test_proxy_request_file_prefix_returns_binary_sentinel()]] - degree 3, connects to 1 community
+- [[descriptors.py]] - degree 17, connects to 3 communities
+- [[verify_shipped_descriptors()]] - degree 8, connects to 2 communities
+- [[canonical_bytes()]] - degree 10, connects to 1 community
+- [[DescriptorIntegrityError]] - degree 6, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "Community 97"
+community: "Community 451"
 location: "L270"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_451
 ---
 
 # Redact text that fuzzy matches protected content.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._redact_fuzzy_match()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_97
+#graphify/rationale #graphify/EXTRACTED #community/Community_451

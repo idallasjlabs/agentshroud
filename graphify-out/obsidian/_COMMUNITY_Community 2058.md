@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 2058
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.test_collaborator_empty_text_with_message_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Empty text field must not bypass filtering when message contains tool payload.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_network_request_flagged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_sensitive_blocked_strict_with_injection()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_sensitive_not_blocked_default()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_shell_command_flagged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[In strict mode, sensitive ops with injection ARE blocked.]] - rationale - gateway/tests/test_mcp_proxy.py
+- [[Sensitive ops are flagged but not blocked in default mode.]] - rationale - gateway/tests/test_mcp_proxy.py
+- [[TestSensitiveOps]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +24,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 1254]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 228]]
+- 1 edge to [[_COMMUNITY_Community 1010]]
+- 1 edge to [[_COMMUNITY_Community 1236]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 305]]
 
 ## Top bridge nodes
-- [[.test_collaborator_empty_text_with_message_payload_is_normalized_json()]] - degree 4, connects to 3 communities
+- [[TestSensitiveOps]] - degree 18, connects to 8 communities

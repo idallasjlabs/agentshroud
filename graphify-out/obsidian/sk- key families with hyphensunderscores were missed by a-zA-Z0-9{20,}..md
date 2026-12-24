@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "rationale"
-community: "Community 278"
+community: "Community 19"
 location: "L368"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Community_19
 ---
 
 # sk- key families with hyphens/underscores were missed by [a-zA-Z0-9]{20,}.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_hyphenated_sk_keys_are_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

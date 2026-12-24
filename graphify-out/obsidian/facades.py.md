@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 88"
+community: "Community 102"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_102
 ---
 
 # facades.py
@@ -34,4 +34,4 @@ tags:
 - [[test_edge_obsidian_vault.py]] - `imports_from` [EXTRACTED]
 - [[wrap_untrusted()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_102

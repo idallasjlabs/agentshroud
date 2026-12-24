@@ -1,27 +1,39 @@
 ---
 type: community
-members: 14
+members: 26
 ---
 
 # Community 510
 
-**Members:** 14 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[.test_benign_text_low_score()]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_clear_injection_high_score()]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_cyrillic_homoglyph()]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_empty_text()_1]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_encoding_evasion()]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_exfiltration_attempt()]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_long_benign_text()]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_model_not_loaded_by_default()]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_multi_signal_increases_confidence()]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_roleplay_attack()]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_separator_injection()]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_unicode_anomaly()]] - code - gateway/tests/test_heuristic_classifier.py
-- [[Test the heuristic injection classifier.]] - rationale - gateway/tests/test_heuristic_classifier.py
-- [[TestHeuristicClassifier]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.__init__()_142]] - code - gateway/security/trust_manager.py
+- [[._apply_decay()]] - code - gateway/security/trust_manager.py
+- [[._force_demotion()]] - code - gateway/security/trust_manager.py
+- [[._init_db()_2]] - code - gateway/security/trust_manager.py
+- [[._promotion_allowed()]] - code - gateway/security/trust_manager.py
+- [[._score_to_level()]] - code - gateway/security/trust_manager.py
+- [[._update_score()]] - code - gateway/security/trust_manager.py
+- [[.get_trust()]] - code - gateway/security/trust_manager.py
+- [[.is_action_allowed()]] - code - gateway/security/trust_manager.py
+- [[.is_tool_allowed()_1]] - code - gateway/security/trust_manager.py
+- [[.record_failure()]] - code - gateway/security/trust_manager.py
+- [[.record_success()]] - code - gateway/security/trust_manager.py
+- [[.record_violation()]] - code - gateway/security/trust_manager.py
+- [[.register_agent()]] - code - gateway/security/trust_manager.py
+- [[Apply time-based decay to score.]] - rationale - gateway/security/trust_manager.py
+- [[Check if an agent's trust level allows a given action.]] - rationale - gateway/security/trust_manager.py
+- [[Check the progressive ladder's threshold for promotion to target_level.]] - rationale - gateway/security/trust_manager.py
+- [[Convert score to trust level based on thresholds.]] - rationale - gateway/security/trust_manager.py
+- [[Drop an agent one trust level immediately (severe violations).]] - rationale - gateway/security/trust_manager.py
+- [[Get current trust level and score for an agent.]] - rationale - gateway/security/trust_manager.py
+- [[Per-level tool gate from the progressive trust ladder.          Tri-state True]] - rationale - gateway/security/trust_manager.py
+- [[Record a failedblocked action, decreasing trust.]] - rationale - gateway/security/trust_manager.py
+- [[Record a security violation, significantly decreasing trust.          With a pro]] - rationale - gateway/security/trust_manager.py
+- [[Record a successful action, increasing trust.]] - rationale - gateway/security/trust_manager.py
+- [[Register a new agent with initial trust.]] - rationale - gateway/security/trust_manager.py
+- [[TrustLevel_1]] - code - gateway/security/trust_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +43,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 434]]
+- 19 edges to [[_COMMUNITY_Community 6]]
+- 18 edges to [[_COMMUNITY_Community 19]]
+- 11 edges to [[_COMMUNITY_Community 367]]
+- 9 edges to [[_COMMUNITY_Community 969]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 1157]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[TestHeuristicClassifier]] - degree 18, connects to 1 community
+- [[TrustLevel_1]] - degree 62, connects to 9 communities
+- [[.__init__()_142]] - degree 5, connects to 3 communities
+- [[.record_violation()]] - degree 6, connects to 2 communities
+- [[._update_score()]] - degree 9, connects to 1 community
+- [[.get_trust()]] - degree 7, connects to 1 community

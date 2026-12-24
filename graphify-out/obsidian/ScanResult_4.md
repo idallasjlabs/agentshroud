@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "Community 107"
+community: "Community 221"
 location: "L50"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_107
+  - community/Community_221
 ---
 
 # ScanResult
@@ -19,4 +19,4 @@ tags:
 - [[SkillScanError]] - `uses` [INFERRED]
 - [[_finding_categories()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_107
+#graphify/code #graphify/INFERRED #community/Community_221

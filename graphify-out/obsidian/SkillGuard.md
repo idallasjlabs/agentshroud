@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "Community 107"
+community: "Community 221"
 location: "L296"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_107
+  - community/Community_221
 ---
 
 # SkillGuard
@@ -17,9 +17,9 @@ tags:
 - [[._scan_opaque_blobs()]] - `method` [EXTRACTED]
 - [[.scan_file()_1]] - `method` [EXTRACTED]
 - [[.scan_skill_tree()]] - `method` [EXTRACTED]
-- [[CompletedProcess_7]] - `uses` [INFERRED]
+- [[CompletedProcess_8]] - `uses` [INFERRED]
 - [[Path_24]] - `uses` [INFERRED]
-- [[Path_45]] - `uses` [INFERRED]
+- [[Path_46]] - `uses` [INFERRED]
 - [[Scan skill  MCP  agent-definition payloads for supply-chain risk.      Usage]] - `rationale_for` [EXTRACTED]
 - [[ScanResult_3]] - `uses` [INFERRED]
 - [[ScanResult_4]] - `uses` [INFERRED]
@@ -46,4 +46,4 @@ tags:
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 - [[test_skill_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_107
+#graphify/code #graphify/INFERRED #community/Community_221

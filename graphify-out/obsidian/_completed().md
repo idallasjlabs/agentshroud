@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[.test_returns_none_when_all_paths_fail()]] - `calls` [EXTRACTED]
-- [[CompletedProcess_5]] - `references` [EXTRACTED]
+- [[CompletedProcess_6]] - `references` [EXTRACTED]
 - [[test_gmail_credential_retrieval.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_429

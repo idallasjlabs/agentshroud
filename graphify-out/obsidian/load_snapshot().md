@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Any_84]] - `references` [EXTRACTED]
-- [[Path_58]] - `references` [EXTRACTED]
+- [[Path_59]] - `references` [EXTRACTED]
 - [[gather_advisories()]] - `calls` [EXTRACTED]
 - [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
 

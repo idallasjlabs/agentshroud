@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 2052
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_collaborator_approval_action_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator attempts to approvedeny requests should be blocked.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_env_token_and_url_used()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_explicit_args_win()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_gateway_password_fallback()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_missing_token_raises_value_error()]] - code - gateway/tests/test_cli_coverage.py
+- [[Build SCLClient from args or environment variables.]] - rationale - gateway/cli/client.py
+- [[TestClientFromEnv]] - code - gateway/tests/test_cli_coverage.py
+- [[client.py]] - code - gateway/cli/client.py
+- [[client_from_env()]] - code - gateway/cli/client.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 270]]
+- 2 edges to [[_COMMUNITY_Community 273]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[.test_collaborator_approval_action_request_is_blocked_and_quarantined()]] - degree 7, connects to 2 communities
+- [[client_from_env()]] - degree 9, connects to 2 communities
+- [[TestClientFromEnv]] - degree 6, connects to 2 communities
+- [[client.py]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "Community 109"
+community: "Community 278"
 location: "L73"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_109
+  - community/Community_278
 ---
 
 # MiddlewareResult
@@ -139,4 +139,4 @@ tags:
 - [[test_middleware_coverage.py]] - `imports` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_109
+#graphify/code #graphify/INFERRED #community/Community_278

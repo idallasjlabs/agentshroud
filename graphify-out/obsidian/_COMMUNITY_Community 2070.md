@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 2070
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_memory_error_without_error_keyword_is_not_rewritten_for_json_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[JSON message field with embeddingprovider hints but no error keyword should rem]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_store_nonzero_returncode_is_false()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_store_rejects_malformed_reference()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_store_success()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_store_timeout_is_false()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[TestStoreIn1Password]] - code - gateway/tests/test_key_rotation_internals.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 182]]
+- 1 edge to [[_COMMUNITY_Community 620]]
+- 1 edge to [[_COMMUNITY_Community 457]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[.test_memory_error_without_error_keyword_is_not_rewritten_for_json_message_field()]] - degree 4, connects to 3 communities
+- [[TestStoreIn1Password]] - degree 10, connects to 4 communities

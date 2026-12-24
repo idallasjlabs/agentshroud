@@ -1,25 +1,32 @@
 ---
 type: community
-members: 12
+members: 19
 ---
 
 # Community 848
 
-**Members:** 12 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[._append_decision()]] - code - gateway/security/egress_approval.py
-- [[._check_existing_rule()]] - code - gateway/security/egress_approval.py
-- [[.approve()]] - code - gateway/security/egress_approval.py
-- [[.deny()]] - code - gateway/security/egress_approval.py
-- [[.preload_permanent_rules()]] - code - gateway/security/egress_approval.py
-- [[Append an entry to the capped decision audit log (CC-40).]] - rationale - gateway/security/egress_approval.py
-- [[Approve a pending egress request.          Args             request_id ID of r]] - rationale - gateway/security/egress_approval.py
-- [[Check if domain matches an existing rule.]] - rationale - gateway/security/egress_approval.py
-- [[Deny a pending egress request.          Args             request_id ID of requ]] - rationale - gateway/security/egress_approval.py
-- [[EgressRule]] - code - gateway/security/egress_approval.py
-- [[Pre-approve known service domains at startup without interactive prompts.]] - rationale - gateway/security/egress_approval.py
-- [[Represents an egress allowdeny rule.]] - rationale - gateway/security/egress_approval.py
+- [[.test_is_high_risk_false_for_web_search()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_high_risk_true_for_email_sending()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_high_risk_true_for_external_api_calls()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_high_risk_true_for_file_deletion()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_high_risk_true_for_skill_installation()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_member_resolves_to_member_role()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_non_member_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_owner_resolves_to_owner_role()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_user_resolves_to_readonly_role()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_unknown_group_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[GroupRoleResolver correctly maps Telegram user IDs to per-group roles.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only user resolves to GroupRole.READ_ONLY.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Regular member resolves to GroupRole.MEMBER.]] - rationale - gateway/tests/test_group_rbac.py
+- [[TestGroupRoleResolver]] - code - gateway/tests/test_group_rbac.py
+- [[Unknown group_chat_id defaults to GroupRole.READ_ONLY.]] - rationale - gateway/tests/test_group_rbac.py
+- [[User not in role map defaults to GroupRole.READ_ONLY (deny-by-default).]] - rationale - gateway/tests/test_group_rbac.py
+- [[email_sending is recognized as a high-risk tool.]] - rationale - gateway/tests/test_group_rbac.py
+- [[owner_in_group resolves to GroupRole.OWNER.]] - rationale - gateway/tests/test_group_rbac.py
+- [[web_search is NOT a high-risk tool.]] - rationale - gateway/tests/test_group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,17 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 392]]
-- 3 edges to [[_COMMUNITY_Community 398]]
-- 2 edges to [[_COMMUNITY_Community 298]]
-- 2 edges to [[_COMMUNITY_Community 436]]
-- 1 edge to [[_COMMUNITY_Community 1335]]
-- 1 edge to [[_COMMUNITY_Community 1382]]
-- 1 edge to [[_COMMUNITY_Community 1340]]
+- 3 edges to [[_COMMUNITY_Community 662]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[.approve()]] - degree 7, connects to 4 communities
-- [[.deny()]] - degree 7, connects to 4 communities
-- [[EgressRule]] - degree 8, connects to 3 communities
-- [[._check_existing_rule()]] - degree 5, connects to 2 communities
-- [[.preload_permanent_rules()]] - degree 4, connects to 1 community
+- [[TestGroupRoleResolver]] - degree 18, connects to 4 communities

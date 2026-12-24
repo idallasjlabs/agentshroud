@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "Community 109"
+community: "Community 278"
 location: "L86"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_109
+  - community/Community_278
 ---
 
 # MiddlewareManager
@@ -193,4 +193,4 @@ tags:
 - [[test_session_isolation.py]] - `imports` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_109
+#graphify/code #graphify/INFERRED #community/Community_278

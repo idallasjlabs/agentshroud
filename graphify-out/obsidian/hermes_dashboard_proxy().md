@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/main.py"
 type: "code"
 community: "Community 1"
-location: "L4874"
+location: "L4875"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -18,6 +18,7 @@ tags:
 - [[HTTPException]] - `calls` [EXTRACTED]
 - [[Request_2]] - `references` [EXTRACTED]
 - [[Reverse-proxy the Hermes Agent dashboard through the gateway.]] - `rationale_for` [EXTRACTED]
+- [[body_was_decoded()]] - `calls` [EXTRACTED]
 - [[main.py_2]] - `contains` [EXTRACTED]
 - [[test_main_endpoints.py]] - `imports` [EXTRACTED]
 

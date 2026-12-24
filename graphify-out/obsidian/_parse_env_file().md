@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "Community 515"
+community: "Community 208"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_515
+  - community/Community_208
 ---
 
 # _parse_env_file()
@@ -16,7 +16,7 @@ tags:
 - [[.config()_1]] - `calls` [EXTRACTED]
 - [[.config()_3]] - `calls` [EXTRACTED]
 - [[Parse a .env file into a dict (ignoring comments and blanks).]] - `rationale_for` [EXTRACTED]
-- [[Path_28]] - `references` [EXTRACTED]
+- [[Path_29]] - `references` [EXTRACTED]
 - [[test_config_validation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_515
+#graphify/code #graphify/EXTRACTED #community/Community_208

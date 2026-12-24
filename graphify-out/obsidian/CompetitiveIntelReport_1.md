@@ -30,7 +30,7 @@ tags:
 - [[FetchOutcome_1]] - `uses` [INFERRED]
 - [[Fetcher]] - `uses` [INFERRED]
 - [[IntelReportStore_1]] - `uses` [INFERRED]
-- [[Path_35]] - `uses` [INFERRED]
+- [[Path_36]] - `uses` [INFERRED]
 - [[Schema for a Hermes-generated competitive intelligence report.      The ``conten]] - `rationale_for` [EXTRACTED]
 - [[TestCompetitiveIntelReportSchema]] - `uses` [INFERRED]
 - [[TestFetchOutcome]] - `uses` [INFERRED]

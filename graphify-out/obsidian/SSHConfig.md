@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ssh_config.py"
 type: "code"
-community: "Community 19"
+community: "Community 60"
 location: "L42"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/Community_60
 ---
 
 # SSHConfig
@@ -73,4 +73,4 @@ tags:
 - [[test_ssh_proxy.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/Community_60

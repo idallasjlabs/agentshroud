@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 392"
+community: "Community 14"
 location: "L646"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_392
+  - community/Community_14
 ---
 
 # Log an automatic allow/deny from EgressFilter.check() (non-interactive).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.log_external_decision()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_392
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

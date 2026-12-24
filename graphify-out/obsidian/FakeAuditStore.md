@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "Community 42"
+community: "Community 308"
 location: "L277"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_42
+  - community/Community_308
 ---
 
 # FakeAuditStore
@@ -24,4 +24,4 @@ tags:
 - [[EgressPolicy]] - `uses` [INFERRED]
 - [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_42
+#graphify/code #graphify/INFERRED #community/Community_308

@@ -29,8 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 839]]
-- 1 edge to [[_COMMUNITY_Community 532]]
+- 5 edges to [[_COMMUNITY_Community 839]]
+- 2 edges to [[_COMMUNITY_Community 532]]
 
 ## Top bridge nodes
 - [[1.5.0 A2A Governance (2026-08-14)]] - degree 10, connects to 2 communities

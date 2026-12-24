@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "Community 308"
+community: "Community 5"
 location: "L124"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_308
+  - community/Community_5
 ---
 
 # Record a time-limited interactive approval for a domain.          Called by the
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.grant_timed_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_308
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

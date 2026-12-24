@@ -12,7 +12,7 @@ tags:
 # tailscale-check.sh script
 
 ## Connections
-- [[fail()_4]] - `calls` [EXTRACTED]
+- [[fail()_5]] - `calls` [EXTRACTED]
 - [[ok()_1]] - `calls` [EXTRACTED]
 - [[tailscale-check.sh]] - `contains` [EXTRACTED]
 - [[warn()_6]] - `calls` [EXTRACTED]

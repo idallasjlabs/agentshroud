@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 16
 ---
 
 # Community 1197
 
-**Members:** 10 nodes
+**Members:** 16 nodes
 
 ## Members
 - [[1. Scope of Change_1]] - document - .agents/skills/i-pca/SKILL.md
@@ -17,7 +17,13 @@ members: 10
 - [[7. Open Questions_1]] - document - .agents/skills/i-pca/SKILL.md
 - [[8. Verification Plan_1]] - document - .agents/skills/i-pca/SKILL.md
 - [[9. Current Production Status Reviewed_1]] - document - .agents/skills/i-pca/SKILL.md
+- [[Closing Gate_1]] - document - .agents/skills/i-pca/SKILL.md
+- [[Output Format Rules_1]] - document - .agents/skills/i-pca/SKILL.md
 - [[Output Sections (ALL required)_1]] - document - .agents/skills/i-pca/SKILL.md
+- [[Persisted Artifact Mode (opt-in repos only)_1]] - document - .agents/skills/i-pca/SKILL.md
+- [[Role_58]] - document - .agents/skills/i-pca/SKILL.md
+- [[SKILL_39]] - document - .agents/skills/i-pca/SKILL.md
+- [[Skill Pre-Change Analysis (PCA)_1]] - document - .agents/skills/i-pca/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,8 +33,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1539]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 - 1 edge to [[_COMMUNITY_Community 1352]]
 
 ## Top bridge nodes
-- [[Output Sections (ALL required)_1]] - degree 11, connects to 2 communities
+- [[Output Sections (ALL required)_1]] - degree 11, connects to 1 community
+- [[Skill Pre-Change Analysis (PCA)_1]] - degree 7, connects to 1 community

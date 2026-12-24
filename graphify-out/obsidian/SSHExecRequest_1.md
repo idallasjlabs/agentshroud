@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "Community 436"
+community: "Community 1"
 location: "L237"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_436
+  - community/Community_1
 ---
 
 # SSHExecRequest
@@ -26,4 +26,4 @@ tags:
 - [[main.py_2]] - `imports` [EXTRACTED]
 - [[models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_436
+#graphify/code #graphify/INFERRED #community/Community_1

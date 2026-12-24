@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/reviews/enforcement-audit-script.py"
 type: "code"
-community: "Community 225"
+community: "Community 193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_193
 ---
 
 # enforcement-audit-script.py (P0/P1/P2 module smoke test)
@@ -23,4 +23,4 @@ tags:
 - [[Trust Manager  Progressive Trust System]] - `implements` [EXTRACTED]
 - [[XMLFunction-Call Leak Filter]] - `implements` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_193

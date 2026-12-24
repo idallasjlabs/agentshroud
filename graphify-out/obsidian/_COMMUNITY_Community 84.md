@@ -73,10 +73,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 164]]
 - 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
+- [[CronStateMonitor]] - degree 35, connects to 2 communities
 - [[Task]] - degree 3, connects to 2 communities
-- [[CronStateMonitor]] - degree 35, connects to 1 community

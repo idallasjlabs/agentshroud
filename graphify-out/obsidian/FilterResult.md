@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "Community 100"
+community: "Community 881"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_100
+  - community/Community_881
 ---
 
 # FilterResult
@@ -23,4 +23,4 @@ tags:
 - [[outbound_filter.py]] - `contains` [EXTRACTED]
 - [[pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_100
+#graphify/code #graphify/INFERRED #community/Community_881

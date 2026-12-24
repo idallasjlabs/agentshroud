@@ -1,11 +1,11 @@
 ---
 type: community
-members: 62
+members: 68
 ---
 
 # Community 49
 
-**Members:** 62 nodes
+**Members:** 68 nodes
 
 ## Members
 - [[.test_attachments_scanned()]] - code - gateway/tests/test_slack_proxy.py
@@ -19,6 +19,11 @@ members: 62
 - [[.test_consume_relay_token_one_time()]] - code - gateway/tests/test_slack_proxy.py
 - [[.test_consume_relay_token_unknown()]] - code - gateway/tests/test_slack_proxy.py
 - [[.test_each_reconnect_issues_unique_token()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_extract_user_id_slack()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_extract_user_id_slack_missing_event()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_extract_user_id_telegram_unchanged()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_extract_username_slack()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_extract_username_slack_fallback_to_user_id()]] - code - gateway/tests/test_slack_proxy.py
 - [[.test_file_upload_initial_comment_scanned()]] - code - gateway/tests/test_slack_proxy.py
 - [[.test_get_stats_returns_counters()]] - code - gateway/tests/test_slack_proxy.py
 - [[.test_is_owner_channel_empty_owner_uid_always_false()]] - code - gateway/tests/test_slack_proxy.py
@@ -58,6 +63,7 @@ members: 62
 - [[TestOwnerChannelFiltering]] - code - gateway/tests/test_slack_proxy.py
 - [[TestProxyOutbound]] - code - gateway/tests/test_slack_proxy.py
 - [[TestSocketModeRelay]] - code - gateway/tests/test_slack_proxy.py
+- [[TestWebhookReceiverSlackExtraction]] - code - gateway/tests/test_slack_proxy.py
 - [[_make_proxy()_2]] - code - gateway/tests/test_slack_proxy.py
 - [[_pass_result()]] - code - gateway/tests/test_slack_proxy.py
 - [[apps.connections.open Slack error response returned unchanged.]] - rationale - gateway/tests/test_slack_proxy.py
@@ -79,9 +85,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 15]]
-- 7 edges to [[_COMMUNITY_Community 131]]
-- 5 edges to [[_COMMUNITY_Community 432]]
+- 33 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 432]]
 - 2 edges to [[_COMMUNITY_Community 745]]
 
 ## Top bridge nodes

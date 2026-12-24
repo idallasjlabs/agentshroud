@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "rationale"
-community: "Community 250"
+community: "Community 71"
 location: "L42"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_250
+  - community/Community_71
 ---
 
 # RBAC is recorded, not enforced; owner is switchable.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FakeCaller]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_250
+#graphify/rationale #graphify/EXTRACTED #community/Community_71

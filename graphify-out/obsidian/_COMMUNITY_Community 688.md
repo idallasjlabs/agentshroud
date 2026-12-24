@@ -35,9 +35,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 839]]
-- 2 edges to [[_COMMUNITY_Community 532]]
-- 1 edge to [[_COMMUNITY_Community 1307]]
+- 8 edges to [[_COMMUNITY_Community 839]]
+- 4 edges to [[_COMMUNITY_Community 532]]
 
 ## Top bridge nodes
 - [[Unreleased — featv0.8.0-enforcement-hardening (session 3 — 2026-03-15)]] - degree 10, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "Community 109"
+community: "Community 278"
 location: "L40"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_109
+  - community/Community_278
 ---
 
 # DNSFilterConfig
@@ -62,4 +62,4 @@ tags:
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_109
+#graphify/code #graphify/INFERRED #community/Community_278

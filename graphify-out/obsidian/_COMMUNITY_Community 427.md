@@ -1,37 +1,42 @@
 ---
 type: community
-members: 24
+members: 29
 ---
 
 # Community 427
 
-**Members:** 24 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[._add_disclosure_event()]] - code - gateway/security/multi_turn_tracker.py
-- [[._analyze_agent_response()]] - code - gateway/security/multi_turn_tracker.py
-- [[._analyze_user_message()]] - code - gateway/security/multi_turn_tracker.py
-- [[._check_thresholds()]] - code - gateway/security/multi_turn_tracker.py
-- [[._cleanup_old_sessions()]] - code - gateway/security/multi_turn_tracker.py
-- [[._normalize_query()]] - code - gateway/security/multi_turn_tracker.py
-- [[._score_message_patterns()]] - code - gateway/security/multi_turn_tracker.py
-- [[._score_response_patterns()]] - code - gateway/security/multi_turn_tracker.py
-- [[._trigger_alert()]] - code - gateway/security/multi_turn_tracker.py
-- [[.track_message()]] - code - gateway/security/multi_turn_tracker.py
-- [[A single disclosure event in a session.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Add a disclosure event to the session.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Analyze agent response for potential information leaks.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Analyze user message for disclosure patterns.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Check session score against thresholds and take action.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Context tracking for a single session.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[DisclosureEvent]] - code - gateway/security/multi_turn_tracker.py
-- [[Normalize query for repeated query detection.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Remove old sessions to prevent memory bloat.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Score agent response for potential leaks.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Score message based on disclosure patterns.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[SessionContext_1]] - code - gateway/security/multi_turn_tracker.py
-- [[Track a message and response pair for disclosure analysis.          Args]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Trigger alert callbacks.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[.__init__()_65]] - code - gateway/runtime/podman_engine.py
+- [[._cmd()_2]] - code - gateway/runtime/podman_engine.py
+- [[._detect_compose()]] - code - gateway/runtime/podman_engine.py
+- [[.build()_3]] - code - gateway/runtime/podman_engine.py
+- [[.compose_down()_3]] - code - gateway/runtime/podman_engine.py
+- [[.compose_up()_3]] - code - gateway/runtime/podman_engine.py
+- [[.exec()_3]] - code - gateway/runtime/podman_engine.py
+- [[.generate_systemd()]] - code - gateway/runtime/podman_engine.py
+- [[.health_check()_5]] - code - gateway/runtime/podman_engine.py
+- [[.inspect()_3]] - code - gateway/runtime/podman_engine.py
+- [[.logs()_3]] - code - gateway/runtime/podman_engine.py
+- [[.network_create()_3]] - code - gateway/runtime/podman_engine.py
+- [[.network_rm()_3]] - code - gateway/runtime/podman_engine.py
+- [[.pause()_3]] - code - gateway/runtime/podman_engine.py
+- [[.ps()_3]] - code - gateway/runtime/podman_engine.py
+- [[.pull()_3]] - code - gateway/runtime/podman_engine.py
+- [[.push()_3]] - code - gateway/runtime/podman_engine.py
+- [[.rm()_3]] - code - gateway/runtime/podman_engine.py
+- [[.run()_8]] - code - gateway/runtime/podman_engine.py
+- [[.stop()_8]] - code - gateway/runtime/podman_engine.py
+- [[.unpause()_3]] - code - gateway/runtime/podman_engine.py
+- [[.volume_create()_3]] - code - gateway/runtime/podman_engine.py
+- [[.volume_rm()_3]] - code - gateway/runtime/podman_engine.py
+- [[Any_38]] - code - gateway/runtime/podman_engine.py
+- [[Container engine backed by the Podman CLI.]] - rationale - gateway/runtime/podman_engine.py
+- [[ContainerInfo_3]] - code - gateway/runtime/podman_engine.py
+- [[Detect podman compose or podman-compose.]] - rationale - gateway/runtime/podman_engine.py
+- [[Generate a systemd unit file for a container.]] - rationale - gateway/runtime/podman_engine.py
+- [[PodmanEngine]] - code - gateway/runtime/podman_engine.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,12 +46,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 109]]
-- 4 edges to [[_COMMUNITY_Community 90]]
+- 14 edges to [[_COMMUNITY_Community 191]]
+- 6 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 279]]
+- 1 edge to [[_COMMUNITY_Community 358]]
 
 ## Top bridge nodes
-- [[._add_disclosure_event()]] - degree 8, connects to 2 communities
-- [[._trigger_alert()]] - degree 5, connects to 2 communities
-- [[SessionContext_1]] - degree 10, connects to 1 community
-- [[.track_message()]] - degree 7, connects to 1 community
-- [[._analyze_user_message()]] - degree 7, connects to 1 community
+- [[PodmanEngine]] - degree 45, connects to 5 communities
+- [[ContainerInfo_3]] - degree 3, connects to 2 communities
+- [[Any_38]] - degree 3, connects to 2 communities

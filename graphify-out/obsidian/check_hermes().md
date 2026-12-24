@@ -16,7 +16,7 @@ tags:
 - [[Sunday Upgrade Report 2026-09-14 (dev account)]] - `references` [EXTRACTED]
 - [[check-vendor-compat.sh]] - `defines` [EXTRACTED]
 - [[check-vendor-compat.sh script]] - `calls` [EXTRACTED]
-- [[fail()_3]] - `calls` [EXTRACTED]
+- [[fail()_4]] - `calls` [EXTRACTED]
 - [[pass()_2]] - `calls` [EXTRACTED]
 - [[warn()_2]] - `calls` [EXTRACTED]
 

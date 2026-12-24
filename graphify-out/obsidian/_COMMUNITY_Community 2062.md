@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # Community 2062
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_memory_provider_error_is_rewritten_for_json_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Memory provider runtime errors should rewrite when payload uses message field.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Could not reach or confirm]] - document - docs/project-map/GAPS.md
+- [[Docs that disagree with the code]] - document - docs/project-map/GAPS.md
+- [[GAPS]] - document - docs/project-map/GAPS.md
+- [[Inventory lines that do not apply]] - document - docs/project-map/GAPS.md
+- [[Problems and surprises]] - document - docs/project-map/GAPS.md
+- [[Project map gaps, conflicts and surprises]] - document - docs/project-map/GAPS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,11 +21,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2062
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-
-## Top bridge nodes
-- [[.test_memory_provider_error_is_rewritten_for_json_message_field()]] - degree 4, connects to 3 communities

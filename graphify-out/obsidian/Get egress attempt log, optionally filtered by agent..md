@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "Community 308"
+community: "Community 5"
 location: "L609"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_308
+  - community/Community_5
 ---
 
 # Get egress attempt log, optionally filtered by agent.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_log()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_308
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

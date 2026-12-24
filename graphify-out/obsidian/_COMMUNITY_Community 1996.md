@@ -1,13 +1,14 @@
 ---
 type: community
-members: 126
+members: 127
 ---
 
 # Community 1996
 
-**Members:** 126 nodes
+**Members:** 127 nodes
 
 ## Members
+- [[.test_auto_revert_restores_enforce()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_check_bot_updates_npm_failure_and_exec_failure()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_check_bot_updates_npm_missing_binary()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_check_bot_updates_update_available()]] - code - gateway/tests/test_web_api_coverage.py
@@ -51,14 +52,14 @@ members: 126
 - [[.test_report_with_healthy_runtime()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_report_with_unhealthy_runtime_falls_back_to_docker()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_requires_confirmation()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_resolves_hermes_to_the_real_renamed_container()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_resolves_openclaw_to_the_convention_default()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_restart_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_restart_service_success()_1]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_revert_task_created_on_put()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_rollback_agentshroud_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_rollback_agentshroud_success()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_rollback_bot()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_rollback_openclaw_alias()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_second_put_cancels_previous_task()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_set_mode_cancels_previous_revert_task()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_set_mode_clamps_high_revert()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_set_mode_enforce_revert_task_is_noop()]] - code - gateway/tests/test_web_api_coverage.py
@@ -73,7 +74,6 @@ members: 126
 - [[.test_stop_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_stop_service_success()_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_streams_logs_then_cleans_up_on_disconnect()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_unknown_bot_id_falls_back_to_the_naive_guess()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_update_config_rejects_unknown_keys()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_update_config_round_trips_bots_key()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_update_config_without_existing_file_skips_backup()]] - code - gateway/tests/test_web_api_coverage.py
@@ -94,15 +94,20 @@ members: 126
 - [[.test_validate_rejects_empty_and_unprefixed()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_validate_rejects_expired_token()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_validate_rejects_unknown_token()]] - code - gateway/tests/test_web_api_coverage.py
+- [[A revert task is created (and is an asyncio.Task).]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Auto-revert task sets mode back to enforce after delay.]] - rationale - gateway/tests/test_observatory_mode.py
 - [[Build a subprocess.run double that simulates the upgrade git flow.]] - rationale - gateway/tests/test_web_api_coverage.py
+- [[HTTPAuthorizationCredentials_1]] - code - gateway/web/api.py
 - [[KillSwitchAction]] - code - gateway/web/api.py
 - [[ModeRequest]] - code - gateway/web/api.py
 - [[Require valid Bearer token for all management endpoints.]] - rationale - gateway/web/api.py
-- [[Resolve the real Docker container name for a given bot_id — from     BotConfig.r]] - rationale - gateway/web/api.py
 - [[Restore AGENTSHROUD_MODE, revert task, and WS token registry per test.]] - rationale - gateway/tests/test_web_api_coverage.py
 - [[SCRUM-107 the `bots` top-level key must be allowed through PUT         apicon]] - rationale - gateway/tests/test_web_api_coverage.py
+- [[Second PUT cancels the first revert task.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Set AGENTSHROUD_MODE at runtime with automatic revert to 'enforce'.]] - rationale - gateway/web/api.py
 - [[SimpleNamespace_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestAgentshroudUpdates]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestAutoRevert]] - code - gateway/tests/test_observatory_mode.py
 - [[TestBotUpdates]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestConfig_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestDefaultBotDockerfile]] - code - gateway/tests/test_web_api_coverage.py
@@ -115,25 +120,21 @@ members: 126
 - [[TestOpenclawAliases]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestRebuild]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestRequireAuth]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestResolveBotContainer]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestSecurityReport]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestServiceControl]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestStatus_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestWsLogs]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestWsUpdates]] - code - gateway/tests/test_web_api_coverage.py
 - [[UpdateRequest]] - code - gateway/web/api.py
-- [[Verify token using constant-time comparison      Uses hmac.compare_digest to pre]] - rationale - gateway/ingest_api/auth.py
 - [[_container()]] - code - gateway/tests/test_web_api_coverage.py
 - [[_engine()]] - code - gateway/tests/test_web_api_coverage.py
 - [[_fake_ws()]] - code - gateway/tests/test_web_api_coverage.py
 - [[_gitless_run()]] - code - gateway/tests/test_web_api_coverage.py
 - [[_module_state_guard()]] - code - gateway/tests/test_web_api_coverage.py
-- [[_resolve_bot_container must use BotConfig.resolved_container_name, not     a har]] - rationale - gateway/tests/test_web_api_coverage.py
-- [[_resolve_bot_container()]] - code - gateway/web/api.py
 - [[client()_21]] - code - gateway/tests/test_web_api_coverage.py
 - [[require_auth()_1]] - code - gateway/web/api.py
+- [[set_mode()_1]] - code - gateway/web/api.py
 - [[test_web_api_coverage.py]] - code - gateway/tests/test_web_api_coverage.py
-- [[verify_token()]] - code - gateway/ingest_api/auth.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -143,30 +144,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 22]]
-- 14 edges to [[_COMMUNITY_Community 549]]
+- 17 edges to [[_COMMUNITY_Community 423]]
+- 14 edges to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 107]]
 - 5 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 269]]
 - 3 edges to [[_COMMUNITY_Community 489]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 585]]
-- 2 edges to [[_COMMUNITY_Community 423]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 876]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 220]]
+- 1 edge to [[_COMMUNITY_Community 1202]]
+- 1 edge to [[_COMMUNITY_Community 182]]
 - 1 edge to [[_COMMUNITY_Community 1406]]
-- 1 edge to [[_COMMUNITY_Community 625]]
 - 1 edge to [[_COMMUNITY_Community 191]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 752]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 248]]
 
 ## Top bridge nodes
-- [[require_auth()_1]] - degree 17, connects to 11 communities
-- [[ModeRequest]] - degree 47, connects to 5 communities
-- [[verify_token()]] - degree 11, connects to 4 communities
-- [[TestModeRequestModel]] - degree 8, connects to 3 communities
-- [[UpdateRequest]] - degree 29, connects to 2 communities
+- [[require_auth()_1]] - degree 17, connects to 12 communities
+- [[ModeRequest]] - degree 47, connects to 6 communities
+- [[UpdateRequest]] - degree 29, connects to 4 communities
+- [[KillSwitchAction]] - degree 27, connects to 4 communities
+- [[set_mode()_1]] - degree 8, connects to 3 communities

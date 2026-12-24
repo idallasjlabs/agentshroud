@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
 community: "Community 30"
-location: "L588"
+location: "L607"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 48
+members: 49
 ---
 
 # Community 2909
 
-**Members:** 48 nodes
+**Members:** 49 nodes
 
 ## Members
 - [[.__init__()_26]] - code - gateway/inbound_edge/store.py
@@ -55,6 +55,7 @@ members: 48
 - [[True exactly once for an unexpired code bound to ``vendor``; else None.]] - rationale - gateway/inbound_edge/store.py
 - [[Whether ``jti`` was ever issued (and not yet purged) — guards a typo'd kill.]] - rationale - gateway/inbound_edge/store.py
 - [[_h()]] - code - gateway/inbound_edge/store.py
+- [[store()_2]] - code - gateway/tests/test_edge_jwt.py
 - [[store.py_1]] - code - gateway/inbound_edge/store.py
 
 ## Live Query (requires Dataview plugin)
@@ -65,13 +66,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 148]]
-- 3 edges to [[_COMMUNITY_Community 101]]
+- 5 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 88]]
 - 2 edges to [[_COMMUNITY_Community 544]]
+- 2 edges to [[_COMMUNITY_Community 101]]
 - 2 edges to [[_COMMUNITY_Community 198]]
-- 2 edges to [[_COMMUNITY_Community 250]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 1239]]
-- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[EdgeStore_4]] - degree 52, connects to 7 communities
+- [[EdgeStore_4]] - degree 52, connects to 8 communities
+- [[store()_2]] - degree 2, connects to 1 community

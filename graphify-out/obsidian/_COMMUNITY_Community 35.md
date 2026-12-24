@@ -78,15 +78,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 90]]
+- 11 edges to [[_COMMUNITY_Community 90]]
 - 6 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 109]]
 - 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 278]]
 - 2 edges to [[_COMMUNITY_Community 714]]
 - 2 edges to [[_COMMUNITY_Community 683]]
 
 ## Top bridge nodes
-- [[URLAnalyzer]] - degree 25, connects to 5 communities
+- [[URLAnalyzer]] - degree 25, connects to 4 communities
 - [[WebProxyConfig_1]] - degree 4, connects to 3 communities
 - [[URLAnalyzer_1]] - degree 4, connects to 3 communities
 - [[WebContentScanner_1]] - degree 4, connects to 3 communities

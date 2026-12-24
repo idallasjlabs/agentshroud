@@ -1,31 +1,43 @@
 ---
 type: community
-members: 18
+members: 30
 ---
 
 # Community 398
 
-**Members:** 18 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[._rule_to_dict()]] - code - gateway/security/egress_approval.py
-- [[._save_rules()]] - code - gateway/security/egress_approval.py
-- [[.add_rule()]] - code - gateway/security/egress_approval.py
-- [[.cleanup_expired()_2]] - code - gateway/security/egress_approval.py
-- [[.get_all_rules()]] - code - gateway/security/egress_approval.py
-- [[.matches()]] - code - gateway/security/egress_approval.py
-- [[.remove_rule()]] - code - gateway/security/egress_approval.py
-- [[.revoke_decision()]] - code - gateway/security/egress_approval.py
-- [[.to_dict()_8]] - code - gateway/security/egress_approval.py
-- [[Add or modify an egress rule.          Args             domain Target domain]] - rationale - gateway/security/egress_approval.py
-- [[Defines who an egress rule applies to.      kind values       all   — applies]] - rationale - gateway/security/egress_approval.py
-- [[EgressScope]] - code - gateway/security/egress_approval.py
-- [[Get all rules (permanent and session) with scope information.]] - rationale - gateway/security/egress_approval.py
-- [[Remove an egress rule.          Args             domain Domain to remove rule]] - rationale - gateway/security/egress_approval.py
-- [[Remove expired session rules and timed-out requests.]] - rationale - gateway/security/egress_approval.py
-- [[Return True if this scope applies to the given user context.]] - rationale - gateway/security/egress_approval.py
-- [[Revoke an active rule associated with a decision log entry (CC-40).]] - rationale - gateway/security/egress_approval.py
-- [[Save rules to persistent storage.]] - rationale - gateway/security/egress_approval.py
+- [[1. Summary line_23]] - document - reports/upgrade-2026-12-15-dev.md
+- [[1. Summary line (final)]] - document - reports/upgrade-2026-12-15-dev.md
+- [[2. Environment mapping_36]] - document - reports/upgrade-2026-12-15-dev.md
+- [[3. Upgrade table (launcher inventory `reportssunday2026-12-15inventory.md`)]] - document - reports/upgrade-2026-12-15-dev.md
+- [[3a. Per-component change report_23]] - document - reports/upgrade-2026-12-15-dev.md
+- [[3b. Not updated this run — plan_1]] - document - reports/upgrade-2026-12-15-dev.md
+- [[4. Security findings_32]] - document - reports/upgrade-2026-12-15-dev.md
+- [[5. Verification evidence_30]] - document - reports/upgrade-2026-12-15-dev.md
+- [[6. Breaking changes  needs human_12]] - document - reports/upgrade-2026-12-15-dev.md
+- [[7. Rollback_26]] - document - reports/upgrade-2026-12-15-dev.md
+- [[8. Time spent_17]] - document - reports/upgrade-2026-12-15-dev.md
+- [[ATTEMPT 3 RESULT (supersedes the ABORTED summary above) — 1553 → 1727 EST]] - document - reports/upgrade-2026-12-15-dev.md
+- [[All 12 branch bumps — stay on baseline, wanted the versions in section 3]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Attempt 1 (0934-1031) exit 35 (post-build scan gate)]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Attempt 2 (1035-1105) STOPPED at the 90-minute budget, not completed]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Attempt 3 — started 1553 EST (on-demand, no clock window; after 654)]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Evidence (machine record re-read, not my narrative)]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Gaps (not passes)]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Live versions inside running containers (from → to, state proven)]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Needs human]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Notes_3]] - document - reports/upgrade-2026-12-15-dev.md
+- [[PR and merge (attempt 3)]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Rollback]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Summary line PARTIAL (0 failed; held conduit_push 0.58.0→0.281.0; unpublished Wazuh 5.0.0; skipped Dependabot 652 CI red; report-only ClamAV 1.4.7 vs 1.5.5). Merged.]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Sunday Upgrade 2026-12-15 — DEV (on-demand, `--force`, no clock window)]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Time]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Verification_20]] - document - reports/upgrade-2026-12-15-dev.md
+- [[Wazuh 5.0.0 — UPSTREAM_UNPUBLISHED; Dependabot 652 — CI not green; ClamAV — Debian forky 1.4.7 vs upstream 1.5.5 (REPORT_ONLY); node 26  python 3.15 base lines not moved.]] - document - reports/upgrade-2026-12-15-dev.md
+- [[conduit_push — stays on 0.58.0, wanted 0.281.0 (HELD, owner review of new hookstools; see inventory.md)]] - document - reports/upgrade-2026-12-15-dev.md
+- [[upgrade-2026-12-15-dev]] - document - reports/upgrade-2026-12-15-dev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,18 +45,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_398
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 392]]
-- 3 edges to [[_COMMUNITY_Community 848]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 1335]]
-- 1 edge to [[_COMMUNITY_Community 436]]
-- 1 edge to [[_COMMUNITY_Community 1382]]
-
-## Top bridge nodes
-- [[EgressScope]] - degree 10, connects to 3 communities
-- [[.add_rule()]] - degree 6, connects to 3 communities
-- [[._save_rules()]] - degree 10, connects to 2 communities
-- [[._rule_to_dict()]] - degree 4, connects to 1 community
-- [[.get_all_rules()]] - degree 3, connects to 1 community

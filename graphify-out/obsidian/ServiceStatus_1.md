@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "Community 90"
+community: "Community 7"
 location: "L190"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_90
+  - community/Community_7
 ---
 
 # ServiceStatus
@@ -17,4 +17,4 @@ tags:
 - [[ServiceStatus]] - `uses` [INFERRED]
 - [[_engine_status_to_service_status()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_90
+#graphify/code #graphify/INFERRED #community/Community_7

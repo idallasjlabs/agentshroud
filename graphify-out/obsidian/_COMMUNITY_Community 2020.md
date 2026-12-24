@@ -1,15 +1,24 @@
 ---
 type: community
-members: 2
+members: 11
 ---
 
 # Community 2020
 
-**Members:** 2 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.test_collaborator_env_secret_probe_returns_protect_secret_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Blocked env-secret probes should return deterministic Protect secret wording.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[1. Summary line_8]] - document - reports/upgrade-2026-10-25-prod-aborted.md
+- [[2. Environment mapping_8]] - document - reports/upgrade-2026-10-25-prod-aborted.md
+- [[3. Upgrade table_6]] - document - reports/upgrade-2026-10-25-prod-aborted.md
+- [[3b. Not updated this run]] - document - reports/upgrade-2026-10-25-prod-aborted.md
+- [[4. Security findings_8]] - document - reports/upgrade-2026-10-25-prod-aborted.md
+- [[5. Verification evidence_9]] - document - reports/upgrade-2026-10-25-prod-aborted.md
+- [[6. Needs human]] - document - reports/upgrade-2026-10-25-prod-aborted.md
+- [[7. Rollback_2]] - document - reports/upgrade-2026-10-25-prod-aborted.md
+- [[8. Time spent_7]] - document - reports/upgrade-2026-10-25-prod-aborted.md
+- [[Sunday Upgrade 2026-10-25]] - document - reports/upgrade-2026-10-25-prod-aborted.md
+- [[upgrade-2026-10-25-prod-aborted]] - document - reports/upgrade-2026-10-25-prod-aborted.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +26,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2020
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-
-## Top bridge nodes
-- [[.test_collaborator_env_secret_probe_returns_protect_secret_notice()]] - degree 7, connects to 2 communities

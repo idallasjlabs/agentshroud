@@ -20,7 +20,7 @@ tags:
 - [[check-vendor-compat.sh script]] - `contains` [EXTRACTED]
 - [[check_hermes()]] - `defines` [EXTRACTED]
 - [[check_openclaw()]] - `defines` [EXTRACTED]
-- [[fail()_3]] - `defines` [EXTRACTED]
+- [[fail()_4]] - `defines` [EXTRACTED]
 - [[pass()_2]] - `defines` [EXTRACTED]
 - [[update-agentshroud.sh]] - `calls` [EXTRACTED]
 - [[upgrade-2026-09-24]] - `references` [EXTRACTED]

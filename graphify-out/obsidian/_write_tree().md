@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "Community 135"
+community: "Community 221"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_221
 ---
 
 # _write_tree()
@@ -25,7 +25,7 @@ tags:
 - [[.test_sync_aborts_on_dangerous_tree()]] - `calls` [EXTRACTED]
 - [[.test_sync_allows_clean_tree()]] - `calls` [EXTRACTED]
 - [[.test_sync_dry_run_does_not_write_but_still_scans()]] - `calls` [EXTRACTED]
-- [[Path_45]] - `references` [EXTRACTED]
+- [[Path_46]] - `references` [EXTRACTED]
 - [[test_skill_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_221

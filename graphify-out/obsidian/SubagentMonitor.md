@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "Community 124"
+community: "Community 278"
 location: "L66"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_124
+  - community/Community_278
 ---
 
 # SubagentMonitor
@@ -58,4 +58,4 @@ tags:
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_124
+#graphify/code #graphify/INFERRED #community/Community_278

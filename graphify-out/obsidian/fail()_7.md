@@ -1,22 +1,18 @@
 ---
-source_file: "scripts/verify-proxy.sh"
+source_file: "tests/startup_smoke/test_sunday_prompt_unattended.sh"
 type: "code"
-community: "verify-proxy.sh"
-location: "L23"
+community: "Community 1542"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/verify-proxysh
+  - community/Community_1542
 ---
 
 # fail()
 
 ## Connections
-- [[run_bypass()]] - `calls` [EXTRACTED]
-- [[run_canary()_1]] - `calls` [EXTRACTED]
-- [[run_chain()]] - `calls` [EXTRACTED]
-- [[run_full()]] - `calls` [EXTRACTED]
-- [[run_quick()]] - `calls` [EXTRACTED]
-- [[verify-proxy.sh]] - `defines` [EXTRACTED]
+- [[test_sunday_prompt_unattended.sh]] - `defines` [EXTRACTED]
+- [[test_sunday_prompt_unattended.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/verify-proxysh
+#graphify/code #graphify/EXTRACTED #community/Community_1542

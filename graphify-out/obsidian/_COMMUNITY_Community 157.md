@@ -55,8 +55,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 250]]
+- 8 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 198]]
 
 ## Top bridge nodes
 - [[test_edge_profiles.py]] - degree 11, connects to 2 communities

@@ -9,8 +9,8 @@ members: 20
 
 ## Members
 - [[check()_2]] - code - scripts/preflight-check.sh
-- [[fail()_4]] - code - scripts/tailscale-check.sh
-- [[fail()_5]] - code - scripts/verify-proxy.sh
+- [[fail()_5]] - code - scripts/tailscale-check.sh
+- [[fail()_6]] - code - scripts/verify-proxy.sh
 - [[info()_2]] - code - scripts/verify-proxy.sh
 - [[infra-check.sh]] - code - scripts/infra-check.sh
 - [[infra-check.sh script]] - code - scripts/infra-check.sh

@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/check_benchmark_regression.py"
+source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 1349"
-location: "L59"
+community: "Community 86"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1349
+  - community/Community_86
 ---
 
 # Path
 
 ## Connections
-- [[_load_json()]] - `references` [EXTRACTED]
-- [[check()]] - `references` [EXTRACTED]
+- [[read_pin()]] - `references` [EXTRACTED]
+- [[write_pin()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1349
+#graphify/code #graphify/EXTRACTED #community/Community_86

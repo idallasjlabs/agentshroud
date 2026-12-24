@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "rationale"
-community: "Community 149"
+community: "Community 19"
 location: "L357"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_19
 ---
 
 # E2E-10: SecurityPipeline refuses to operate without PII sanitizer.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestE2E10FailClosed]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_149
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

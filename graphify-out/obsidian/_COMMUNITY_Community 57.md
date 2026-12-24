@@ -1,14 +1,13 @@
 ---
 type: community
-members: 71
+members: 67
 ---
 
 # Community 57
 
-**Members:** 71 nodes
+**Members:** 67 nodes
 
 ## Members
-- [[.__init__()_117]] - code - gateway/security/network_validator.py
 - [[._parse_service_network_config()]] - code - gateway/security/network_validator.py
 - [[._validate_container_runtime_config()]] - code - gateway/security/network_validator.py
 - [[._validate_dns_configuration()]] - code - gateway/security/network_validator.py
@@ -24,7 +23,6 @@ members: 71
 - [[.test_get_security_report_shape()]] - code - gateway/tests/test_network_validator_gate.py
 - [[.test_network_security_finding_structure()]] - code - gateway/tests/test_network_validator.py
 - [[.test_network_validation_comprehensive_rules()]] - code - gateway/tests/test_network_validator.py
-- [[.test_network_validator_init()]] - code - gateway/tests/test_security_audit.py
 - [[.test_privileged_service_is_critical()]] - code - gateway/tests/test_network_validator_gate.py
 - [[.test_validate_docker_compose_config_empty_config()]] - code - gateway/tests/test_network_validator.py
 - [[.test_validate_docker_compose_config_host_network_flagged()]] - code - gateway/tests/test_network_validator.py
@@ -45,9 +43,8 @@ members: 71
 - [[Get comprehensive network security report.]] - rationale - gateway/security/network_validator.py
 - [[NetworkConfiguration]] - code - gateway/security/network_validator.py
 - [[NetworkSecurityFinding]] - code - gateway/security/network_validator.py
-- [[NetworkValidator]] - code - gateway/security/network_validator.py
 - [[Parse network configuration for a service.]] - rationale - gateway/security/network_validator.py
-- [[Path_39]] - code - gateway/tests/test_network_validator_gate.py
+- [[Path_40]] - code - gateway/tests/test_network_validator_gate.py
 - [[Test NetworkSecurityFinding dataclass structure.]] - rationale - gateway/tests/test_network_validator.py
 - [[Test comprehensive network validation rules.]] - rationale - gateway/tests/test_network_validator.py
 - [[Test detection of multiple configuration violations.]] - rationale - gateway/tests/test_network_validator.py
@@ -65,7 +62,6 @@ members: 71
 - [[TestValidatorAPI]] - code - gateway/tests/test_network_validator_gate.py
 - [[Validate DNS configuration for security.]] - rationale - gateway/security/network_validator.py
 - [[Validate a single container's runtime network configuration.]] - rationale - gateway/security/network_validator.py
-- [[Validate container network isolation and security.]] - rationale - gateway/security/network_validator.py
 - [[Validate docker-compose network configuration.          Args             compos]] - rationale - gateway/security/network_validator.py
 - [[Validate network definitions in compose file.]] - rationale - gateway/security/network_validator.py
 - [[Validate network mode configurations.]] - rationale - gateway/security/network_validator.py
@@ -88,11 +84,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 109]]
-- 14 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 97]]
+- 22 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[NetworkValidator]] - degree 53, connects to 3 communities
-- [[network_validator.py]] - degree 5, connects to 1 community
-- [[.test_network_validator_init()]] - degree 2, connects to 1 community
+- [[network_validator.py]] - degree 5, connects to 2 communities
+- [[TestNetworkValidator]] - degree 15, connects to 1 community
+- [[.validate_docker_compose_config()]] - degree 11, connects to 1 community
+- [[validate_network_security()]] - degree 9, connects to 1 community
+- [[test_network_validator_gate.py]] - degree 6, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 113
+members: 97
 ---
 
 # Community 29
 
-**Members:** 113 nodes
+**Members:** 97 nodes
 
 ## Members
 - [[._make_state_with_bot()]] - code - gateway/tests/test_soc_bots.py
@@ -59,27 +59,18 @@ members: 113
 - [[.test_single_bot_returns_list_of_one()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_unknown_bot_id_returns_error()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_unknown_bot_returns_error()]] - code - gateway/tests/test_soc_bots.py
-- [[Any_72]] - code - gateway/soc/event_adapter.py
 - [[Backward-compat config attr absent → return single OpenClaw default.]] - rationale - gateway/tests/test_soc_bots.py
 - [[Backward-compat no bots section → return single OpenClaw default.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Best-effort conversion of arbitrary event dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
-- [[Best-effort mapping of arbitrary severity strings to Severity enum.]] - rationale - gateway/soc/event_adapter.py
 - [[Bot not in config → image='', scan skipped, score based on egress only.]] - rationale - gateway/tests/test_soc_bots.py
 - [[Bot with no image scan data should default criticalhighmedium to 0.]] - rationale - gateway/tests/test_soc_bots.py
 - [[Build an SCLCaller with OWNER role — no FastAPI dependency resolution.]] - rationale - gateway/tests/test_soc_bots.py
 - [[Container Security Scorecard — 12-domain maturity assessment.      Standards bas]] - rationale - gateway/soc/router.py
-- [[Convert AuditEvent (from AuditStore) to SecurityEvent.      AuditEvent fields e]] - rationale - gateway/soc/event_adapter.py
-- [[Convert a PipelineResult to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
-- [[Convert an AnomalyAlert (from EgressMonitorSOCCorrelation) to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
-- [[Convert an EgressAttempt or egress dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
 - [[If egress_filter.get_stats raises, denials defaults to 0 (no crash).]] - rationale - gateway/tests/test_soc_bots.py
 - [[Per-bot scorecard scoped to a single bot's image scan and egress stats.      Sco]] - rationale - gateway/security/scanner_integration.py
 - [[Return egress decision history (approvedenytimeout) (CC-40).]] - rationale - gateway/soc/router.py
 - [[Return the list of registered bots. Falls back to backward-compat OpenClaw defau]] - rationale - gateway/soc/router.py
 - [[Return the tracked advisory registry for the wrapped AI agent.      When bot_id]] - rationale - gateway/soc/router.py
-- [[SecurityEvent]] - code - gateway/soc/event_adapter.py
 - [[SecurityEvent_1]] - code - gateway/soc/models.py
-- [[Severity_1]] - code - gateway/soc/event_adapter.py
 - [[TestAgentCvesBotId]] - code - gateway/tests/test_soc_bots.py
 - [[TestBotSelectorFrontend]] - code - gateway/tests/test_soc_bots.py
 - [[TestCollaboratorActivityBotFilter]] - code - gateway/tests/test_soc_bots.py
@@ -104,14 +95,7 @@ members: 113
 - [[_make_m6_bot_config()]] - code - gateway/tests/test_soc_bots.py
 - [[_make_m6_caller()]] - code - gateway/tests/test_soc_bots.py
 - [[_make_owner_caller()]] - code - gateway/tests/test_soc_bots.py
-- [[_map_severity()]] - code - gateway/soc/event_adapter.py
 - [[compute_bot_scorecard()]] - code - gateway/security/scanner_integration.py
-- [[event_adapter.py]] - code - gateway/soc/event_adapter.py
-- [[from_anomaly_alert()]] - code - gateway/soc/event_adapter.py
-- [[from_audit_chain_entry()]] - code - gateway/soc/event_adapter.py
-- [[from_dict()]] - code - gateway/soc/event_adapter.py
-- [[from_egress_attempt()]] - code - gateway/soc/event_adapter.py
-- [[from_pipeline_result()]] - code - gateway/soc/event_adapter.py
 - [[get_agent_cves()]] - code - gateway/soc/router.py
 - [[get_config()]] - code - gateway/soc/router.py
 - [[get_egress_history()]] - code - gateway/soc/router.py
@@ -130,11 +114,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 8]]
-- 30 edges to [[_COMMUNITY_Community 9]]
+- 31 edges to [[_COMMUNITY_Community 8]]
+- 18 edges to [[_COMMUNITY_Community 71]]
+- 14 edges to [[_COMMUNITY_Community 278]]
+- 10 edges to [[_COMMUNITY_Community 855]]
 - 9 edges to [[_COMMUNITY_Community 15]]
-- 8 edges to [[_COMMUNITY_Community 90]]
-- 7 edges to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 7]]
 - 3 edges to [[_COMMUNITY_Community 489]]
 - 2 edges to [[_COMMUNITY_Community 1097]]
 - 2 edges to [[_COMMUNITY_Community 233]]
@@ -142,7 +127,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[test_soc_bots.py]] - degree 38, connects to 5 communities
+- [[SecurityEvent_1]] - degree 19, connects to 4 communities
 - [[compute_bot_scorecard()]] - degree 21, connects to 3 communities
-- [[SecurityEvent_1]] - degree 19, connects to 3 communities
-- [[event_adapter.py]] - degree 11, connects to 3 communities
 - [[_make_owner_caller()]] - degree 29, connects to 2 communities
+- [[TestComputeBotScorecard_1]] - degree 19, connects to 2 communities

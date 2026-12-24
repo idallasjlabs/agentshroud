@@ -1,18 +1,19 @@
 ---
-source_file: "scripts/tailscale-check.sh"
+source_file: "scripts/check-vendor-compat.sh"
 type: "code"
-community: "Community 630"
-location: "L17"
+community: "Community 113"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_630
+  - community/Community_113
 ---
 
 # fail()
 
 ## Connections
-- [[tailscale-check.sh]] - `defines` [EXTRACTED]
-- [[tailscale-check.sh script]] - `calls` [EXTRACTED]
+- [[check-vendor-compat.sh]] - `defines` [EXTRACTED]
+- [[check_hermes()]] - `calls` [EXTRACTED]
+- [[check_openclaw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_630
+#graphify/code #graphify/EXTRACTED #community/Community_113

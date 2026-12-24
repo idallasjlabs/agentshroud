@@ -1,39 +1,45 @@
 ---
 type: community
-members: 26
+members: 32
 ---
 
 # Community 373
 
-**Members:** 26 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[log_file()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_collaborator_entry_has_is_owner_false()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_collaborator_tracker.py]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_correlation_id_absent_when_not_provided()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_correlation_id_included_when_provided()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_ignores_non_numeric_timestamps()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_respects_limit()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_respects_since()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_returns_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_returns_entries_newest_first()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_message_preview_newlines_normalized()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_message_preview_truncated()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_multiple_entries_appended()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_owner_correlation_id_is_stored()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_record_activity_mirror_handles_delimiter_chars_in_username()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_record_activity_mirror_is_single_line_for_multiline_message()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_record_activity_mirrors_to_contributor_daily_log()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_records_known_collaborator()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_summary_counts()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_summary_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_summary_handles_non_numeric_timestamps()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_summary_last_activity_is_latest_timestamp()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_unknown_user_is_skipped()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_unknown_user_recorded_when_dynamic_tracking_enabled()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_username_is_normalized_for_log_safety()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[tracker()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[.body_not_empty()]] - code - gateway/ingest_api/models.py
+- [[.subject_not_empty()]] - code - gateway/ingest_api/models.py
+- [[Auth dependency that uses the app state config._2]] - rationale - gateway/ingest_api/routes/forward.py
+- [[AuthRequired_3]] - code - gateway/ingest_api/routes/forward.py
+- [[Email send gateway (P3 channel ownership).      The bot submits email send requ]] - rationale - gateway/ingest_api/routes/forward.py
+- [[EmailSendRequest]] - code - gateway/ingest_api/models.py
+- [[EmailSendRequest_1]] - code - gateway/ingest_api/routes/forward.py
+- [[EmailSendResponse]] - code - gateway/ingest_api/models.py
+- [[Everything the post-routing forwarding steps (blocking or streaming)     need, o]] - rationale - gateway/ingest_api/routes/forward.py
+- [[ForwardRequest_2]] - code - gateway/ingest_api/routes/forward.py
+- [[ForwardResponse]] - code - gateway/ingest_api/models.py
+- [[Main ingest endpoint      Receives data from iOS Shortcuts, browser extension, o]] - rationale - gateway/ingest_api/routes/forward.py
+- [[OwnerEmailRequest]] - code - gateway/ingest_api/routes/forward.py
+- [[Request_5]] - code - gateway/ingest_api/routes/forward.py
+- [[Request to send an email through the gateway (P3 channel ownership).      The b]] - rationale - gateway/ingest_api/models.py
+- [[Response after content is ingested, sanitized, and logged]] - rationale - gateway/ingest_api/models.py
+- [[Response from POST emailsend.]] - rationale - gateway/ingest_api/models.py
+- [[Return True if the email address is on the pre-approved recipient list.]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Send an email to the owner without exposing the recipient address in the request]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Streaming variant of forward for OpenAI-compat agents (Hermes).      Same inbou]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Target resolution + P1 middleware + inbound security pipeline —     shared by th]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Telegram inbound webhook (P3 channel ownership).      All Telegram messages des]] - rationale - gateway/ingest_api/routes/forward.py
+- [[_InboundResult]] - code - gateway/ingest_api/routes/forward.py
+- [[_is_email_recipient_allowed()]] - code - gateway/ingest_api/routes/forward.py
+- [[_process_inbound()]] - code - gateway/ingest_api/routes/forward.py
+- [[auth_dep()_3]] - code - gateway/ingest_api/routes/forward.py
+- [[email_send()]] - code - gateway/ingest_api/routes/forward.py
+- [[email_send_owner()]] - code - gateway/ingest_api/routes/forward.py
+- [[forward.py]] - code - gateway/ingest_api/routes/forward.py
+- [[forward_content()]] - code - gateway/ingest_api/routes/forward.py
+- [[forward_content_stream()]] - code - gateway/ingest_api/routes/forward.py
+- [[telegram_webhook()]] - code - gateway/ingest_api/routes/forward.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,23 +49,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 432]]
-- 1 edge to [[_COMMUNITY_Community 2010]]
-- 1 edge to [[_COMMUNITY_Community 1730]]
-- 1 edge to [[_COMMUNITY_Community 2006]]
-- 1 edge to [[_COMMUNITY_Community 2005]]
-- 1 edge to [[_COMMUNITY_Community 2013]]
-- 1 edge to [[_COMMUNITY_Community 2014]]
-- 1 edge to [[_COMMUNITY_Community 2009]]
-- 1 edge to [[_COMMUNITY_Community 2008]]
-- 1 edge to [[_COMMUNITY_Community 2011]]
-- 1 edge to [[_COMMUNITY_Community 1729]]
-- 1 edge to [[_COMMUNITY_Community 1719]]
-- 1 edge to [[_COMMUNITY_Community 2012]]
-- 1 edge to [[_COMMUNITY_Community 2007]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 278]]
+- 7 edges to [[_COMMUNITY_Community 93]]
+- 4 edges to [[_COMMUNITY_Community 489]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 207]]
+- 2 edges to [[_COMMUNITY_Community 1239]]
+- 2 edges to [[_COMMUNITY_Community 432]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 429]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 484]]
+- 1 edge to [[_COMMUNITY_Community 2045]]
 
 ## Top bridge nodes
-- [[test_collaborator_tracker.py]] - degree 40, connects to 15 communities
-- [[tracker()]] - degree 2, connects to 1 community
-- [[test_unknown_user_recorded_when_dynamic_tracking_enabled()]] - degree 2, connects to 1 community
+- [[forward.py]] - degree 35, connects to 10 communities
+- [[auth_dep()_3]] - degree 8, connects to 5 communities
+- [[email_send()]] - degree 10, connects to 2 communities
+- [[_process_inbound()]] - degree 9, connects to 2 communities
+- [[forward_content()]] - degree 8, connects to 2 communities

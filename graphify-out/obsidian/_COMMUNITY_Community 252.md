@@ -1,11 +1,11 @@
 ---
 type: community
-members: 33
+members: 30
 ---
 
 # Community 252
 
-**Members:** 33 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[.__init__()_115]] - code - gateway/security/module_stats.py
@@ -14,19 +14,16 @@ members: 33
 - [[.setup_method()_13]] - code - gateway/tests/test_module_stats.py
 - [[.setup_method()_14]] - code - gateway/tests/test_module_stats.py
 - [[.snapshot()]] - code - gateway/security/module_stats.py
-- [[.test_allowed_egress_counts_as_allowed()]] - code - gateway/tests/test_module_stats.py
-- [[.test_denied_egress_counts_as_blocked()]] - code - gateway/tests/test_module_stats.py
 - [[.test_record_decision_helper()]] - code - gateway/tests/test_module_stats.py
 - [[.test_record_decision_never_raises()]] - code - gateway/tests/test_module_stats.py
 - [[.test_tool_acl_can_use_tool_records()]] - code - gateway/tests/test_module_stats.py
 - [[Decision]] - code - gateway/security/module_stats.py
+- [[EgressAction]] - code - gateway/security/egress_filter.py
 - [[Ergonomic recorder for enforcement points — never raises.      ``sanitized=True`]] - rationale - gateway/security/module_stats.py
 - [[ModuleStatsCollector]] - code - gateway/security/module_stats.py
 - [[Record one enforcement decision for ``module``.          Never raises an unknow]] - rationale - gateway/security/module_stats.py
 - [[Return a per-module stats snapshot with totals and block rate.]] - rationale - gateway/security/module_stats.py
-- [[SCRUM-80 F1 regression — a DENIED egress attempt must count as blocked.      The]] - rationale - gateway/tests/test_module_stats.py
 - [[SCRUM-80 — the record helper + wrapped enforcement points feed real data.]] - rationale - gateway/tests/test_module_stats.py
-- [[TestEgressWiringEndToEnd]] - code - gateway/tests/test_module_stats.py
 - [[TestEnforcementWiring]] - code - gateway/tests/test_module_stats.py
 - [[Thread-safe per-module allowblocksanitize counters.]] - rationale - gateway/security/module_stats.py
 - [[get_collector()]] - code - gateway/security/module_stats.py
@@ -50,18 +47,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 308]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 90]]
+- 17 edges to [[_COMMUNITY_Community 5]]
+- 12 edges to [[_COMMUNITY_Community 42]]
+- 11 edges to [[_COMMUNITY_Community 367]]
+- 5 edges to [[_COMMUNITY_Community 90]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 308]]
+- 3 edges to [[_COMMUNITY_Community 68]]
 - 2 edges to [[_COMMUNITY_Community 227]]
 - 2 edges to [[_COMMUNITY_Community 300]]
-- 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 1310]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 220]]
+- 1 edge to [[_COMMUNITY_Community 924]]
+- 1 edge to [[_COMMUNITY_Community 662]]
 
 ## Top bridge nodes
-- [[record_decision()]] - degree 17, connects to 6 communities
-- [[test_module_stats.py]] - degree 17, connects to 3 communities
-- [[TestEnforcementWiring]] - degree 11, connects to 3 communities
-- [[TestEgressWiringEndToEnd]] - degree 10, connects to 3 communities
-- [[get_collector()]] - degree 11, connects to 1 community
+- [[EgressAction]] - degree 45, connects to 10 communities
+- [[record_decision()]] - degree 17, connects to 8 communities
+- [[test_module_stats.py]] - degree 17, connects to 2 communities
+- [[get_collector()]] - degree 11, connects to 2 communities
+- [[TestEnforcementWiring]] - degree 11, connects to 2 communities

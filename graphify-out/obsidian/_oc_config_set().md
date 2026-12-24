@@ -2,7 +2,7 @@
 source_file: "docker/scripts/init-openclaw-config.sh"
 type: "code"
 community: "Community 1675"
-location: "L495"
+location: "L497"
 tags:
   - graphify/code
   - graphify/EXTRACTED

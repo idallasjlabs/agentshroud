@@ -1,14 +1,13 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # Community 31
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[.__init__()_56]] - code - gateway/proxy/telegram_proxy.py
 - [[.__post_init__()_8]] - code - gateway/security/rbac_config.py
 - [[Append a collaborator UID to the persistent store (idempotent, file-locked).]] - rationale - gateway/security/rbac_config.py
 - [[Ensure the persistence store's parent directory exists. Returns False on failure]] - rationale - gateway/security/rbac_config.py
@@ -42,21 +41,22 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 8]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 301]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 5 edges to [[_COMMUNITY_Community 278]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 374]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 226]]
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 1391]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 489]]
 
 ## Top bridge nodes
 - [[rbac_config.py]] - degree 23, connects to 7 communities
-- [[.__init__()_56]] - degree 5, connects to 4 communities
+- [[load_paused_collaborator_ids()]] - degree 7, connects to 4 communities
 - [[persist_approved_collaborator()]] - degree 9, connects to 3 communities
 - [[pause_collaborator()]] - degree 9, connects to 3 communities
 - [[unpause_collaborator()]] - degree 9, connects to 3 communities

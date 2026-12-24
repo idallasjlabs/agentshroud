@@ -1,18 +1,28 @@
 ---
 type: community
-members: 5
+members: 15
 ---
 
 # Community 1382
 
-**Members:** 5 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.__init__()_90]] - code - gateway/security/egress_approval.py
-- [[._load_rules()]] - code - gateway/security/egress_approval.py
-- [[.from_dict()_6]] - code - gateway/security/egress_approval.py
-- [[Initialize the approval queue.          Args             rules_file Path to pe]] - rationale - gateway/security/egress_approval.py
-- [[Load rules from persistent storage.]] - rationale - gateway/security/egress_approval.py
+- [[1. Summary_16]] - document - reports/upgrade-2026-12-20-prod.md
+- [[2. Environment mapping_39]] - document - reports/upgrade-2026-12-20-prod.md
+- [[3. Upgrade table_27]] - document - reports/upgrade-2026-12-20-prod.md
+- [[3a. Per-component change report_26]] - document - reports/upgrade-2026-12-20-prod.md
+- [[3b. Not updated this run — plan for the week_14]] - document - reports/upgrade-2026-12-20-prod.md
+- [[4. Security findings_35]] - document - reports/upgrade-2026-12-20-prod.md
+- [[5. Verification evidence_33]] - document - reports/upgrade-2026-12-20-prod.md
+- [[6. Breaking changes  needs human_14]] - document - reports/upgrade-2026-12-20-prod.md
+- [[7. Rollback instructions_12]] - document - reports/upgrade-2026-12-20-prod.md
+- [[8. Time spent_19]] - document - reports/upgrade-2026-12-20-prod.md
+- [[Conduit push — stays on prod's current pin, wanted 0.58.0 @ f56bbb963f]] - document - reports/upgrade-2026-12-20-prod.md
+- [[Hermes — stays on 1.0.4, wanted 1.0.8 (dev tested 1.0.7)]] - document - reports/upgrade-2026-12-20-prod.md
+- [[OpenClaw — stays on 2026.12.12, wanted 2026.12.16]] - document - reports/upgrade-2026-12-20-prod.md
+- [[Sunday Upgrade 2026-12-20 — PROD (ijefferson.admin)]] - document - reports/upgrade-2026-12-20-prod.md
+- [[upgrade-2026-12-20-prod]] - document - reports/upgrade-2026-12-20-prod.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,15 +30,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1382
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 392]]
-- 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 436]]
-- 1 edge to [[_COMMUNITY_Community 398]]
-- 1 edge to [[_COMMUNITY_Community 848]]
-
-## Top bridge nodes
-- [[._load_rules()]] - degree 6, connects to 3 communities
-- [[.from_dict()_6]] - degree 3, connects to 2 communities
-- [[.__init__()_90]] - degree 3, connects to 1 community

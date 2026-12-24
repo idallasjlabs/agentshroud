@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "Community 308"
+community: "Community 5"
 location: "L406"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_308
+  - community/Community_5
 ---
 
 # TestEgressFilter
@@ -47,4 +47,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_308
+#graphify/code #graphify/INFERRED #community/Community_5

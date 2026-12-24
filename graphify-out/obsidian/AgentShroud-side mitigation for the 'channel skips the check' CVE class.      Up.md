@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "rationale"
-community: "Community 9"
+community: "Community 1532"
 location: "L337"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_1532
 ---
 
 # AgentShroud-side mitigation for the 'channel skips the check' CVE class.      Up
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestOriginAwareAuthorization]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/Community_1532

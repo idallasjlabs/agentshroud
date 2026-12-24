@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 1158"
-location: "L1257"
+community: "Community 167"
+location: "L1258"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1158
+  - community/Community_167
 ---
 
 # A single corrupted SSE line logs a warning and is skipped — it must not     abor
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1158
+#graphify/rationale #graphify/EXTRACTED #community/Community_167

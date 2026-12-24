@@ -1,11 +1,11 @@
 ---
 source_file: "docs/integrations/voice-terminal-esp32-s3.md"
 type: "document"
-community: "Community 225"
+community: "Community 193"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_193
 ---
 
 # Voice Terminal — ESP32-S3-BOX-3 Integration Guide
@@ -17,4 +17,4 @@ tags:
 - [[README_117]] - `references` [EXTRACTED]
 - [[voice-gateway service (ESP32 voice terminal backend)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_225
+#graphify/document #graphify/EXTRACTED #community/Community_193

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "Community 135"
+community: "Community 221"
 location: "L458"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_221
 ---
 
 # _run_scan_cli()
@@ -16,8 +16,8 @@ tags:
 - [[.test_cli_blocks_dangerous_tree_nonzero()]] - `calls` [EXTRACTED]
 - [[.test_cli_fails_closed_on_unreadable_file()]] - `calls` [EXTRACTED]
 - [[.test_cli_missing_source_nonzero()]] - `calls` [EXTRACTED]
-- [[CompletedProcess_7]] - `references` [EXTRACTED]
-- [[Path_45]] - `references` [EXTRACTED]
+- [[CompletedProcess_8]] - `references` [EXTRACTED]
+- [[Path_46]] - `references` [EXTRACTED]
 - [[test_skill_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_221

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/governance/BRANCH_PROTECTION.md"
 type: "concept"
-community: "Community 385"
+community: "Community 2049"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_385
+  - community/Community_2049
 ---
 
 # Local PreToolUse hook block_main_commits.sh (blocks commit/push/merge on main before GitHub is reached)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GitHub Branch Protection — main (docsgovernanceBRANCH_PROTECTION.md)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_385
+#graphify/concept #graphify/EXTRACTED #community/Community_2049

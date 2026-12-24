@@ -1,35 +1,33 @@
 ---
 type: community
-members: 22
+members: 20
 ---
 
 # Community 752
 
-**Members:** 22 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[.middleware_manager()]] - code - gateway/tests/test_session_isolation.py
-- [[.temp_workspace()_2]] - code - gateway/tests/test_session_isolation.py
-- [[.test_middleware_cross_session_blocking()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_middleware_file_path_isolation()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_middleware_normalizes_invisible_unicode()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_middleware_own_workspace_allowed()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_middleware_owner_bypass()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_middleware_session_context_injection()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_middleware_user_identification()]] - code - gateway/tests/test_session_isolation.py
-- [[.test_multi_turn_block_reason_hides_score()]] - code - gateway/tests/test_session_isolation.py
-- [[Blocked multi-turn sessions should not disclose scoring details.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Create a temporary workspace.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Create middleware manager with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Input normalization should strip zero-width obfuscation before guards run.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test middleware enforcement of session boundaries.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that middleware blocks access to sensitive system files.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that middleware blocks cross-session access attempts.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that middleware injects session context.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that middleware requires user identification.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that owner can perform cross-session actions.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that users can access their own workspace.]] - rationale - gateway/tests/test_session_isolation.py
-- [[TestMiddlewareSessionEnforcement]] - code - gateway/tests/test_session_isolation.py
+- [[.by_name()]] - code - gateway/skills/manifest.py
+- [[.client()_7]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_hash_changes_when_content_changes()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_hash_is_sha256_of_content()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_reload_requires_auth()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_reload_returns_200_with_skills_list()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_reload_returns_500_on_source_missing()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_serialise_roundtrip()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.to_dict()_13]] - code - gateway/skills/manifest.py
+- [[.to_dict()_14]] - code - gateway/skills/manifest.py
+- [[.to_json()]] - code - gateway/skills/manifest.py
+- [[A single item in the skills manifest.]] - rationale - gateway/skills/manifest.py
+- [[In-memory representation of the skillsagentsMCP manifest.]] - rationale - gateway/skills/manifest.py
+- [[ManifestEntry]] - code - gateway/skills/manifest.py
+- [[SkillsManifest]] - code - gateway/skills/manifest.py
+- [[TestClient_1]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[TestManifestEntry]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[TestSkillsReloadEndpoint]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[_sha256()_1]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[test_skills_manifest_sync.py]] - code - gateway/tests/test_skills_manifest_sync.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,11 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 432]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 34 edges to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Community 2057]]
+- 3 edges to [[_COMMUNITY_Community 221]]
+- 2 edges to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[TestMiddlewareSessionEnforcement]] - degree 16, connects to 4 communities
-- [[.middleware_manager()]] - degree 4, connects to 2 communities
+- [[SkillsManifest]] - degree 23, connects to 5 communities
+- [[test_skills_manifest_sync.py]] - degree 16, connects to 3 communities
+- [[ManifestEntry]] - degree 15, connects to 3 communities
+- [[TestSkillsReloadEndpoint]] - degree 8, connects to 1 community
+- [[TestManifestEntry]] - degree 7, connects to 1 community

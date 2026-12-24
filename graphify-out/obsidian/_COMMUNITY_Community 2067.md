@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 2067
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_collaborator_empty_text_with_content_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Empty text field must not bypass filtering when content contains tool payload.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Denials]] - document - reports/upgrade-2026-11-10.md
+- [[Gates (all quoted)]] - document - reports/upgrade-2026-11-10.md
+- [[Result PARTIAL — prod promoted to dev's PASS set; newer upstream not promoted]] - document - reports/upgrade-2026-11-10.md
+- [[Sunday upgrade — on-demand prod promotion 2026-11-10]] - document - reports/upgrade-2026-11-10.md
+- [[upgrade-2026-11-10]] - document - reports/upgrade-2026-11-10.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,11 +20,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2067
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-
-## Top bridge nodes
-- [[.test_collaborator_empty_text_with_content_payload_is_normalized_json()]] - degree 4, connects to 3 communities

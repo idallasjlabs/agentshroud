@@ -1,44 +1,59 @@
 ---
 type: community
-members: 31
+members: 46
 ---
 
 # Community 135
 
-**Members:** 31 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[._run_sync()]] - code - gateway/tests/test_skill_guard.py
-- [[.client()_6]] - code - gateway/tests/test_skill_guard.py
-- [[.test_cli_allows_clean_tree_zero()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_cli_blocks_dangerous_tree_nonzero()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_cli_fails_closed_on_unreadable_file()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_cli_missing_source_nonzero()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_main_clean_tree_returns_ok()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_main_dangerous_tree_returns_blocked()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_main_empty_source_returns_usage()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_main_flag_only_tree_returns_ok()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_main_missing_source_returns_usage()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_main_unreadable_file_fails_closed()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reload_allows_clean_skill()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reload_blocks_dangerous_skill()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reload_fails_closed_on_unreadable_file()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_sync_aborts_on_dangerous_tree()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_sync_allows_clean_tree()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_sync_dry_run_does_not_write_but_still_scans()]] - code - gateway/tests/test_skill_guard.py
-- [[Exercise ``gateway.skills.scan.main`` directly for exit-code coverage.]] - rationale - gateway/tests/test_skill_guard.py
-- [[Path_45]] - code - gateway/tests/test_skill_guard.py
-- [[Raised when SkillGuard is handed content it cannot scan.]] - rationale - gateway/security/skill_guard.py
-- [[SkillScanError]] - code - gateway/security/skill_guard.py
-- [[TestClient]] - code - gateway/tests/test_skill_guard.py
-- [[TestReloadIntegration]] - code - gateway/tests/test_skill_guard.py
-- [[TestScanEntrypoint]] - code - gateway/tests/test_skill_guard.py
-- [[TestScanEntrypointInProcess]] - code - gateway/tests/test_skill_guard.py
-- [[TestSyncScriptPreflight]] - code - gateway/tests/test_skill_guard.py
-- [[The parallel bash sync path must invoke SkillGuard before copying.]] - rationale - gateway/tests/test_skill_guard.py
-- [[_run_scan_cli()]] - code - gateway/tests/test_skill_guard.py
-- [[_write_tree()]] - code - gateway/tests/test_skill_guard.py
-- [[test_skill_guard.py]] - code - gateway/tests/test_skill_guard.py
+- [[.test_agent_response_analysis()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_alert_callbacks()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_basic_message_tracking()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_blocked_session_behavior()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_credential_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_cumulative_scoring()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_disabled_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_edge_cases()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_file_reference_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_global_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_infrastructure_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_initialization()_1]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_pii_fragment_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_repeated_query_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_sequential_extraction_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_blocking()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_cleanup()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_reset()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_system_info_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_threshold_warnings()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_tool_name_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[Test alert callback functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test analysis of agent responses for potential leaks.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test basic message tracking functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test behavior of blocked sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test cases for MultiTurnTracker class.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test cleanup of old sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of PII fragment patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of credential-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of file reference patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of infrastructure-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of repeated queries with different phrasing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of sequential extraction patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of system information queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of tool inventory queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test edge cases and error conditions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test getting global statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test getting session statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test proper initialization of MultiTurnTracker.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test session reset functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test that disabled tracker doesn't track or score.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test that scores accumulate across turns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test that sessions get blocked at high scores.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test threshold-based warning system.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[TestMultiTurnTracker_1]] - code - gateway/tests/test_multi_turn_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,14 +63,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 221]]
-- 27 edges to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[test_skill_guard.py]] - degree 25, connects to 3 communities
-- [[SkillScanError]] - degree 24, connects to 3 communities
-- [[Path_45]] - degree 24, connects to 2 communities
-- [[TestScanEntrypointInProcess]] - degree 13, connects to 2 communities
-- [[TestSyncScriptPreflight]] - degree 11, connects to 2 communities
+- [[TestMultiTurnTracker_1]] - degree 27, connects to 2 communities
+- [[.test_disabled_tracker()]] - degree 3, connects to 1 community

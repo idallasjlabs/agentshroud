@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "Community 2017"
+community: "Community 1239"
 location: "L351"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2017
+  - community/Community_1239
 ---
 
 # Accept a WebSocket connection and add to connected set          Args:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.connect()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2017
+#graphify/rationale #graphify/EXTRACTED #community/Community_1239

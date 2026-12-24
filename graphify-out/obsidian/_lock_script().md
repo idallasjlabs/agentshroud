@@ -12,9 +12,9 @@ tags:
 # _lock_script()
 
 ## Connections
-- [[Path_32]] - `references` [EXTRACTED]
+- [[Path_33]] - `references` [EXTRACTED]
 - [[_block()_1]] - `calls` [EXTRACTED]
-- [[_run_lock()]] - `calls` [EXTRACTED]
+- [[_run_lock()_1]] - `calls` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_939

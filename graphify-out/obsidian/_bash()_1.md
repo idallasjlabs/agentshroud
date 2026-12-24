@@ -12,12 +12,12 @@ tags:
 # _bash()
 
 ## Connections
-- [[CompletedProcess_4]] - `references` [EXTRACTED]
-- [[Path_32]] - `references` [EXTRACTED]
+- [[CompletedProcess_5]] - `references` [EXTRACTED]
+- [[Path_33]] - `references` [EXTRACTED]
 - [[_built_gate()]] - `calls` [EXTRACTED]
 - [[_prepare()]] - `calls` [EXTRACTED]
 - [[_run_apply_guard()]] - `calls` [EXTRACTED]
-- [[_run_lock()]] - `calls` [EXTRACTED]
+- [[_run_lock()_1]] - `calls` [EXTRACTED]
 - [[_vmnet()]] - `calls` [EXTRACTED]
 - [[test_docker_output_and_exit_code_pass_through()]] - `calls` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]

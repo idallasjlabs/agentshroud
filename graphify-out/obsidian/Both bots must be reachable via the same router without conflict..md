@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "rationale"
-community: "Community 19"
+community: "Community 2"
 location: "L353"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_2
 ---
 
 # Both bots must be reachable via the same router without conflict.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_hermes_and_openclaw_coexist()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

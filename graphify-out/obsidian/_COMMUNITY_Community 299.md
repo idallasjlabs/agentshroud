@@ -38,16 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 182]]
+- 12 edges to [[_COMMUNITY_Community 182]]
+- 5 edges to [[_COMMUNITY_Community 620]]
 - 4 edges to [[_COMMUNITY_Community 457]]
-- 2 edges to [[_COMMUNITY_Community 481]]
-- 2 edges to [[_COMMUNITY_Community 876]]
-- 1 edge to [[_COMMUNITY_Community 620]]
 
 ## Top bridge nodes
-- [[MockValidator]] - degree 14, connects to 5 communities
-- [[TestKeyRotationWorkflow]] - degree 14, connects to 5 communities
+- [[MockValidator]] - degree 14, connects to 3 communities
+- [[TestKeyRotationWorkflow]] - degree 14, connects to 3 communities
 - [[.setup_manager_with_credential()]] - degree 6, connects to 3 communities
 - [[.test_check_and_rotate_due_credentials()]] - degree 6, connects to 3 communities
 - [[.test_register_validator()]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/consent_framework.py"
 type: "code"
-community: "Community 370"
+community: "Community 278"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_370
+  - community/Community_278
 ---
 
 # ConsentFramework
@@ -39,4 +39,4 @@ tags:
 - [[framework()]] - `calls` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_370
+#graphify/code #graphify/EXTRACTED #community/Community_278

@@ -8,21 +8,21 @@ members: 33
 **Members:** 33 nodes
 
 ## Members
-- [[1. Summary line_10]] - document - reports/upgrade-2026-11-15.md
-- [[2. Environment mapping_11]] - document - reports/upgrade-2026-11-15.md
+- [[1. Summary line_11]] - document - reports/upgrade-2026-11-15.md
+- [[2. Environment mapping_13]] - document - reports/upgrade-2026-11-15.md
 - [[3. Upgrade table (latest via scriptsdiscover_upstream_versions.py, 2026-11-15 ~0105 ET)]] - document - reports/upgrade-2026-11-15.md
-- [[3a. Per-component change report_3]] - document - reports/upgrade-2026-11-15.md
 - [[3a. Per-component change report_4]] - document - reports/upgrade-2026-11-15.md
+- [[3a. Per-component change report_5]] - document - reports/upgrade-2026-11-15.md
 - [[3b. Not updated this run — plan]] - document - reports/upgrade-2026-11-15.md
-- [[3b. Not updated this run — plan for the week_3]] - document - reports/upgrade-2026-11-15.md
-- [[4. Security findings_10]] - document - reports/upgrade-2026-11-15.md
-- [[4. Security findings_11]] - document - reports/upgrade-2026-11-15.md
-- [[5. Verification evidence_11]] - document - reports/upgrade-2026-11-15.md
+- [[3b. Not updated this run — plan for the week_4]] - document - reports/upgrade-2026-11-15.md
+- [[4. Security findings_12]] - document - reports/upgrade-2026-11-15.md
+- [[4. Security findings_13]] - document - reports/upgrade-2026-11-15.md
+- [[5. Verification evidence_13]] - document - reports/upgrade-2026-11-15.md
 - [[5. Verification evidence (trimmed)]] - document - reports/upgrade-2026-11-15.md
-- [[6. Breaking changes  needs human_4]] - document - reports/upgrade-2026-11-15.md
+- [[6. Breaking changes  needs human_5]] - document - reports/upgrade-2026-11-15.md
 - [[6. Needs human  follow-ups]] - document - reports/upgrade-2026-11-15.md
-- [[7. Rollback_2]] - document - reports/upgrade-2026-11-15.md
 - [[7. Rollback_3]] - document - reports/upgrade-2026-11-15.md
+- [[7. Rollback_4]] - document - reports/upgrade-2026-11-15.md
 - [[8. Time_2]] - document - reports/upgrade-2026-11-15.md
 - [[8. Time_3]] - document - reports/upgrade-2026-11-15.md
 - [[ADDENDUM — second DEV session, 0400 ET onward (written mid-run; superseded by final summary if one follows)]] - document - reports/upgrade-2026-11-15.md

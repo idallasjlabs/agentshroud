@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 183"
+community: "Community 86"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_86
 ---
 
 # parse_version()
@@ -16,4 +16,4 @@ tags:
 - [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
 - [[plan_remediation()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_86

@@ -1,19 +1,29 @@
 ---
 type: community
-members: 6
+members: 16
 ---
 
 # Community 1310
 
-**Members:** 6 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[.test_get_trust_registered()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_get_trust_unregistered()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_register_idempotent()_1]] - code - gateway/tests/test_trust_manager.py
-- [[.test_register_new_agent()]] - code - gateway/tests/test_trust_manager.py
-- [[Test agent registration and initial trust.]] - rationale - gateway/tests/test_trust_manager.py
-- [[TestAgentRegistration]] - code - gateway/tests/test_trust_manager.py
+- [[.test_default_config()_1]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_denylist_wildcards()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_effective_allowlist_basic()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_effective_allowlist_with_denylist()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_egress_mode_override()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_from_environment_enforce()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_from_environment_monitor()]] - code - gateway/tests/test_egress_enforce.py
+- [[Test EgressFilterConfig functionality.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test allowlist with denylist in strict mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test basic allowlist functionality.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test config creation from environment in enforce mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test config creation from environment in monitor mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test default configuration values._1]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test denylist wildcard matching.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test specific egress mode environment variable.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[TestEgressFilterConfig]] - code - gateway/tests/test_egress_enforce.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +33,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
-- [[TestAgentRegistration]] - degree 9, connects to 2 communities
+- [[TestEgressFilterConfig]] - degree 12, connects to 2 communities
+- [[.test_default_config()_1]] - degree 3, connects to 1 community
+- [[.test_effective_allowlist_basic()]] - degree 3, connects to 1 community
+- [[.test_effective_allowlist_with_denylist()]] - degree 3, connects to 1 community
+- [[.test_denylist_wildcards()]] - degree 3, connects to 1 community

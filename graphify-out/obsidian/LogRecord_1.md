@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "Community 97"
+community: "Community 19"
 location: "L65"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_97
+  - community/Community_19
 ---
 
 # LogRecord
@@ -23,4 +23,4 @@ tags:
 - [[RBACConfig_1]] - `uses` [INFERRED]
 - [[UserSessionManager]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_97
+#graphify/code #graphify/INFERRED #community/Community_19

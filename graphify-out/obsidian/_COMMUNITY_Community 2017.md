@@ -1,18 +1,25 @@
 ---
 type: community
-members: 5
+members: 12
 ---
 
 # Community 2017
 
-**Members:** 5 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.connect()_1]] - code - gateway/approval_queue/queue.py
-- [[.disconnect()_1]] - code - gateway/approval_queue/queue.py
-- [[Accept a WebSocket connection and add to connected set          Args]] - rationale - gateway/approval_queue/queue.py
-- [[Remove a WebSocket connection from connected set          Args             webs]] - rationale - gateway/approval_queue/queue.py
-- [[WebSocket_1]] - code - gateway/approval_queue/queue.py
+- [[.test_dashboard_bad_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_bad_token_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_cookie_auth_serves_html()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_no_auth_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_token_sets_cookie_and_redirects()]] - code - gateway/tests/test_security_fixes.py
+- [[Dashboard should set httpOnly cookie and redirect to clean URL]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboard with invalid cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboard with no auth returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboard with valid cookie serves HTML_1]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardtoken=valid sets cookie and redirects to dashboard]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardtoken=wrong returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[TestDashboardCookieAuth]] - code - gateway/tests/test_security_fixes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[.connect()_1]] - degree 3, connects to 1 community
-- [[.disconnect()_1]] - degree 3, connects to 1 community
+- [[TestDashboardCookieAuth]] - degree 10, connects to 2 communities

@@ -20,7 +20,7 @@ tags:
 - [[.test_ignores_non_image_prefixed_files()]] - `calls` [EXTRACTED]
 - [[.test_returns_one_entry_per_report_file()]] - `calls` [EXTRACTED]
 - [[Any_77]] - `references` [EXTRACTED]
-- [[Path_42]] - `references` [EXTRACTED]
+- [[Path_43]] - `references` [EXTRACTED]
 - [[Write a fake image report file in the expected filename format.]] - `rationale_for` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 

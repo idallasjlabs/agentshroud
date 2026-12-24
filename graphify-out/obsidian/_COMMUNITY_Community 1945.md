@@ -1,17 +1,26 @@
 ---
 type: community
-members: 4
+members: 13
 ---
 
 # Community 1945
 
-**Members:** 4 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[DELIVERABLE 4 — v1.0 Roadmap]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[Phase 1 Foundation Hardening (v0.8.0, completed)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[Phase 2 Detection Enhancement (v0.9.3–v0.9.5, Weeks 5-10)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[Phase 3 Operational Maturity (v0.9.6–v1.0.0, Weeks 11-16)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[1. Summary_5]] - document - reports/upgrade-2026-11-24-20261124-1003.md
+- [[2. Environment mapping_16]] - document - reports/upgrade-2026-11-24-20261124-1003.md
+- [[3. Upgrade table_12]] - document - reports/upgrade-2026-11-24-20261124-1003.md
+- [[3a. Per-component change report_7]] - document - reports/upgrade-2026-11-24-20261124-1003.md
+- [[3b. Not updated this run_2]] - document - reports/upgrade-2026-11-24-20261124-1003.md
+- [[4. Security findings_15]] - document - reports/upgrade-2026-11-24-20261124-1003.md
+- [[5. Verification evidence_15]] - document - reports/upgrade-2026-11-24-20261124-1003.md
+- [[6. Needs human_1]] - document - reports/upgrade-2026-11-24-20261124-1003.md
+- [[7. Rollback_7]] - document - reports/upgrade-2026-11-24-20261124-1003.md
+- [[8. Time_4]] - document - reports/upgrade-2026-11-24-20261124-1003.md
+- [[Entire dev-passed set (AgentShroud 1.7.0, OpenClaw 2026.11.3, Hermes 0.23.3, Conduit 0.58.0) — prod stays on baseline]] - document - reports/upgrade-2026-11-24-20261124-1003.md
+- [[Sunday Upgrade (prod catch-up) — 2026-11-24]] - document - reports/upgrade-2026-11-24-20261124-1003.md
+- [[upgrade-2026-11-24-20261124-1003]] - document - reports/upgrade-2026-11-24-20261124-1003.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +28,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1945
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1352]]
-
-## Top bridge nodes
-- [[DELIVERABLE 4 — v1.0 Roadmap]] - degree 4, connects to 1 community

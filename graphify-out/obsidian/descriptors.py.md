@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "code"
-community: "Community 544"
+community: "Community 706"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/Community_706
 ---
 
 # descriptors.py
@@ -30,4 +30,4 @@ tags:
 - [[verify_descriptors()]] - `contains` [EXTRACTED]
 - [[verify_shipped_descriptors()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_544
+#graphify/code #graphify/EXTRACTED #community/Community_706

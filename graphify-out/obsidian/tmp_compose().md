@@ -15,7 +15,7 @@ tags:
 - [[.test_clean_compose_yields_zero_critical()]] - `calls` [EXTRACTED]
 - [[.test_get_security_report_shape()]] - `calls` [EXTRACTED]
 - [[.test_privileged_service_is_critical()]] - `calls` [EXTRACTED]
-- [[Path_39]] - `references` [EXTRACTED]
+- [[Path_40]] - `references` [EXTRACTED]
 - [[test_network_validator_gate.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

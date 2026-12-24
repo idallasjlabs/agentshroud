@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 2054
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.test_non_owner_overlong_fqdn_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Domains over 253 chars should be rejected from preflight approval.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[._create_detection_patterns()]] - code - gateway/security/output_canary.py
+- [[._create_invisible_canary()]] - code - gateway/security/output_canary.py
+- [[.generate_canary()]] - code - gateway/security/output_canary.py
+- [[Create an invisible version of the canary using various techniques.          Arg]] - rationale - gateway/security/output_canary.py
+- [[Create regex patterns to detect the canary in responses.          Args]] - rationale - gateway/security/output_canary.py
+- [[Generate and store a canary for this session.          Args             session]] - rationale - gateway/security/output_canary.py
+- [[Pattern_2]] - code - gateway/security/output_canary.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[.test_non_owner_overlong_fqdn_does_not_queue_egress_preflight()]] - degree 7, connects to 2 communities
+- [[.generate_canary()]] - degree 4, connects to 1 community
+- [[._create_detection_patterns()]] - degree 4, connects to 1 community
+- [[._create_invisible_canary()]] - degree 3, connects to 1 community

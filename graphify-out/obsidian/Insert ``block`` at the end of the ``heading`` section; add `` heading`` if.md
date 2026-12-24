@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "rationale"
-community: "Community 88"
+community: "Community 102"
 location: "L354"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_102
 ---
 
 # Insert ``block`` at the end of the ``<heading>`` section; add ``## heading`` if
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_insert_under_heading()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_88
+#graphify/rationale #graphify/EXTRACTED #community/Community_102

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "rationale"
-community: "Community 75"
+community: "Community 19"
 location: "L353"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_19
 ---
 
 # Non-owner collaborators must be blocked by prompt guard.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_non_owner_blocked_by_prompt_guard()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_75
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

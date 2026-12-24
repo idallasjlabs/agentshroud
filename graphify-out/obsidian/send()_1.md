@@ -1,17 +1,21 @@
 ---
-source_file: "gateway/tests/test_dns_canvas_coverage.py"
+source_file: "docs/project-map/src/check.mjs"
 type: "code"
-community: "_run_asgi"
-location: "L574"
+community: "Community 793"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_asgi
+  - community/Community_793
 ---
 
 # send()
 
 ## Connections
-- [[_run_asgi()]] - `contains` [EXTRACTED]
+- [[check.mjs]] - `contains` [EXTRACTED]
+- [[ev()]] - `calls` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
+- [[shot()]] - `calls` [EXTRACTED]
+- [[size()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_asgi
+#graphify/code #graphify/EXTRACTED #community/Community_793

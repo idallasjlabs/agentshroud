@@ -31,7 +31,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 302]]
-- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 1159]]
 
 ## Top bridge nodes
 - [[stt.py]] - degree 9, connects to 3 communities

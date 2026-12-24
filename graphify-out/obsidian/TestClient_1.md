@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "code"
-community: "Community 91"
+community: "Community 752"
 location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_752
 ---
 
 # TestClient
@@ -20,4 +20,4 @@ tags:
 - [[PlannedAction]] - `uses` [INFERRED]
 - [[SkillsManifest]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_752

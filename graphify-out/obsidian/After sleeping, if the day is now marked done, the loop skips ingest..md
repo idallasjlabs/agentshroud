@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "Community 793"
+community: "Community 342"
 location: "L1635"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_793
+  - community/Community_342
 ---
 
 # After sleeping, if the day is now marked done, the loop skips ingest.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_skips_ingest_when_marked_done_after_wake()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_793
+#graphify/rationale #graphify/EXTRACTED #community/Community_342

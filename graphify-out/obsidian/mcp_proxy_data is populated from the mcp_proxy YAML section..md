@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "rationale"
-community: "Community 585"
+community: "Community 220"
 location: "L274"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/Community_220
 ---
 
 # mcp_proxy_data is populated from the mcp_proxy YAML section.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_mcp_proxy_data_parsed_from_yaml()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_585
+#graphify/rationale #graphify/EXTRACTED #community/Community_220

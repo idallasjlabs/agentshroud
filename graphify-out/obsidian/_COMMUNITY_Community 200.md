@@ -19,7 +19,7 @@ members: 33
 - [[Homebrew (macOS)]] - document - skills/openclaw/xurl/SKILL.md
 - [[Installation_3]] - document - skills/openclaw/xurl/SKILL.md
 - [[Media Upload]] - document - skills/openclaw/xurl/SKILL.md
-- [[Notes_11]] - document - skills/openclaw/xurl/SKILL.md
+- [[Notes_12]] - document - skills/openclaw/xurl/SKILL.md
 - [[Other auth methods]] - document - skills/openclaw/xurl/SKILL.md
 - [[Output Format_113]] - document - skills/openclaw/xurl/SKILL.md
 - [[Post with an image]] - document - skills/openclaw/xurl/SKILL.md

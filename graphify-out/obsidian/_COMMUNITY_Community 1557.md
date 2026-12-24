@@ -1,17 +1,27 @@
 ---
 type: community
-members: 4
+members: 14
 ---
 
 # Community 1557
 
-**Members:** 4 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.send_request()]] - code - gateway/proxy/mcp_proxy.py
-- [[.start()_1]] - code - gateway/proxy/mcp_proxy.py
-- [[Send a JSON-RPC request and read the response.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Start the MCP server process.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Path_42]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[_bot()_1]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[_run_patch()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_api_key_secret_rejects_non_secret_names()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_canvas_proxy_refuses_openai_surface()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_chat_model_names_the_owner_agent_the_patch_seeds()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_example_config_routes_openclaw_to_chat_completions()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_openclaw_chat_api.py]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_patch_enables_chat_completions_only()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_patch_is_idempotent()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_patch_kill_switch_disables_endpoint()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_payload_uses_target_chat_model()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_register_bots_default_secret_name_unchanged()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_register_bots_reads_named_secret()]] - code - gateway/tests/test_openclaw_chat_api.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[.send_request()]] - degree 4, connects to 2 communities
-- [[.start()_1]] - degree 3, connects to 1 community
+- [[test_openclaw_chat_api.py]] - degree 15, connects to 2 communities
+- [[Path_42]] - degree 3, connects to 2 communities
+- [[_bot()_1]] - degree 5, connects to 1 community
+- [[test_payload_uses_target_chat_model()]] - degree 2, connects to 1 community

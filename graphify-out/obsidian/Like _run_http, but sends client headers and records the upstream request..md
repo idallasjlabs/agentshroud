@@ -1,0 +1,17 @@
+---
+source_file: "gateway/tests/test_canvas_proxy.py"
+type: "rationale"
+community: "Community 1549"
+location: "L168"
+tags:
+  - graphify/rationale
+  - graphify/EXTRACTED
+  - community/Community_1549
+---
+
+# Like _run_http, but sends client headers and records the upstream request.
+
+## Connections
+- [[_run_http_capture()]] - `rationale_for` [EXTRACTED]
+
+#graphify/rationale #graphify/EXTRACTED #community/Community_1549

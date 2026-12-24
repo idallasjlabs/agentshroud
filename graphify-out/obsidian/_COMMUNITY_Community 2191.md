@@ -19,9 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[.test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval()]] - degree 4, connects to 3 communities
+- [[.test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval()]] - degree 4, connects to 1 community

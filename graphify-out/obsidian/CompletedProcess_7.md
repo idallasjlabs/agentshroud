@@ -1,22 +1,18 @@
 ---
-source_file: "gateway/tests/test_skill_guard.py"
+source_file: "gateway/tests/test_setup_store_one_cli.py"
 type: "code"
-community: "Community 107"
-location: "L458"
+community: "Community 1110"
+location: "L21"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_107
+  - graphify/EXTRACTED
+  - community/Community_1110
 ---
 
 # CompletedProcess
 
 ## Connections
-- [[Recommendation]] - `uses` [INFERRED]
-- [[ScanResult_2]] - `uses` [INFERRED]
-- [[Severity]] - `uses` [INFERRED]
-- [[SkillGuard]] - `uses` [INFERRED]
-- [[SkillScanError]] - `uses` [INFERRED]
-- [[_run_scan_cli()]] - `references` [EXTRACTED]
+- [[_ref()]] - `references` [EXTRACTED]
+- [[_run()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_1110

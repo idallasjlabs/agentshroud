@@ -12,6 +12,6 @@ tags:
 # Conduit push plugin — stays 0.58.0, upstream 0.177.3 (HEAD 7aaaea559a)
 
 ## Connections
-- [[3b. Not updated this run — plan for the week_3]] - `contains` [EXTRACTED]
+- [[3b. Not updated this run — plan for the week_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_251

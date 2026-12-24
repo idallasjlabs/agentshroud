@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2171"
+community: "Community 43"
 location: "L296"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2171
+  - community/Community_43
 ---
 
 # Messages above hard size cap should be blocked to prevent split bypass.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_long_outbound_message_blocked_for_non_owner()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2171
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

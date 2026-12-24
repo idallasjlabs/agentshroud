@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "rationale"
-community: "Community 135"
+community: "Community 221"
 location: "L472"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_221
 ---
 
 # Exercise ``gateway.skills.scan.main`` directly for exit-code coverage.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestScanEntrypointInProcess]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_135
+#graphify/rationale #graphify/EXTRACTED #community/Community_221

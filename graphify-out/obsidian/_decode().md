@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "Community 101"
+community: "Community 148"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_148
 ---
 
 # _decode()
@@ -18,4 +18,4 @@ tags:
 - [[edge_jwt.py]] - `contains` [EXTRACTED]
 - [[verify_signature_only()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_148

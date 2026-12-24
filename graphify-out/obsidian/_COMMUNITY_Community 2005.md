@@ -1,15 +1,26 @@
 ---
 type: community
-members: 2
+members: 13
 ---
 
 # Community 2005
 
-**Members:** 2 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[get_activity_summary returns a by_bot breakdown keyed by bot_id.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_summary_includes_by_bot()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[1. Summary_6]] - document - reports/upgrade-2026-11-24-20261124-1004.md
+- [[2. Environment mapping_17]] - document - reports/upgrade-2026-11-24-20261124-1004.md
+- [[3. Upgrade table_13]] - document - reports/upgrade-2026-11-24-20261124-1004.md
+- [[3a. Per-component change report_8]] - document - reports/upgrade-2026-11-24-20261124-1004.md
+- [[3b. Not updated this run_3]] - document - reports/upgrade-2026-11-24-20261124-1004.md
+- [[4. Security findings_16]] - document - reports/upgrade-2026-11-24-20261124-1004.md
+- [[5. Verification evidence_16]] - document - reports/upgrade-2026-11-24-20261124-1004.md
+- [[6. Needs human_2]] - document - reports/upgrade-2026-11-24-20261124-1004.md
+- [[7. Rollback_8]] - document - reports/upgrade-2026-11-24-20261124-1004.md
+- [[8. Time_5]] - document - reports/upgrade-2026-11-24-20261124-1004.md
+- [[Entire dev-passed set (AgentShroud 1.7.0, OpenClaw 2026.11.3, Hermes 0.23.3, Conduit 0.58.0) — prod stays on baseline_1]] - document - reports/upgrade-2026-11-24-20261124-1004.md
+- [[Sunday Upgrade (prod catch-up) — 2026-11-24_1]] - document - reports/upgrade-2026-11-24-20261124-1004.md
+- [[upgrade-2026-11-24-20261124-1004]] - document - reports/upgrade-2026-11-24-20261124-1004.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,9 +28,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2005
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 373]]
-
-## Top bridge nodes
-- [[test_get_activity_summary_includes_by_bot()]] - degree 2, connects to 1 community

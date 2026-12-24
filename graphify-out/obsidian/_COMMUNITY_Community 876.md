@@ -1,24 +1,31 @@
 ---
 type: community
-members: 11
+members: 18
 ---
 
 # Community 876
 
-**Members:** 11 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.test_default_policy_values()]] - code - gateway/tests/test_key_rotation.py
-- [[Test credential rotation policy configuration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test default policy has reasonable values.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test the managecredentialshealth endpoint.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test the managecredentialsstatus endpoint.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test the POST managecredentialsrotate{credential_id} endpoint.]] - rationale - gateway/tests/test_key_rotation.py
-- [[TestCredentialRotationPolicy]] - code - gateway/tests/test_key_rotation.py
-- [[test_credentials_health_endpoint()]] - code - gateway/tests/test_key_rotation.py
-- [[test_credentials_status_endpoint()]] - code - gateway/tests/test_key_rotation.py
-- [[test_key_rotation.py]] - code - gateway/tests/test_key_rotation.py
-- [[test_rotate_credential_endpoint()]] - code - gateway/tests/test_key_rotation.py
+- [[1. Summary line_16]] - document - reports/upgrade-2026-12-01-prod.md
+- [[2. Environment mapping_22]] - document - reports/upgrade-2026-12-01-prod.md
+- [[3. Upgrade table (prod)]] - document - reports/upgrade-2026-12-01-prod.md
+- [[3b. Not updated this run_7]] - document - reports/upgrade-2026-12-01-prod.md
+- [[6. Needs human  dev follow-ups]] - document - reports/upgrade-2026-12-01-prod.md
+- [[7. Rollback_13]] - document - reports/upgrade-2026-12-01-prod.md
+- [[8. Time_9]] - document - reports/upgrade-2026-12-01-prod.md
+- [[AgentShroud Upgrade — PROD — 2026-12-01 (PROMOTED, attempt 5)]] - document - reports/upgrade-2026-12-01-prod.md
+- [[Attempt 1 (0535–0559 ET) — apply exit 30, ROLLED BACK]] - document - reports/upgrade-2026-12-01-prod.md
+- [[Attempt 2 (0559–0616 ET) — apply exit 30, ROLLED BACK (same cause)]] - document - reports/upgrade-2026-12-01-prod.md
+- [[Attempt 3 (0640–0721 ET) — deployed, then killed before verify]] - document - reports/upgrade-2026-12-01-prod.md
+- [[Attempt 4 (1049–1335 ET) — FAILED, nothing changed]] - document - reports/upgrade-2026-12-01-prod.md
+- [[Attempt 5 (1630–1653 ET) — PROMOTED]] - document - reports/upgrade-2026-12-01-prod.md
+- [[Cutover gates (0b)]] - document - reports/upgrade-2026-12-01-prod.md
+- [[Discovery (scriptsdiscover_upstream_versions.py --json, 2026-12-01)]] - document - reports/upgrade-2026-12-01-prod.md
+- [[HIGH findings (53–184 per image) and the two accepted CRITICALs]] - document - reports/upgrade-2026-12-01-prod.md
+- [[OpenClaw 2026.11.13]] - document - reports/upgrade-2026-12-01-prod.md
+- [[upgrade-2026-12-01-prod]] - document - reports/upgrade-2026-12-01-prod.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,18 +33,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_876
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 182]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 481]]
-- 2 edges to [[_COMMUNITY_Community 457]]
-- 2 edges to [[_COMMUNITY_Community 299]]
-- 1 edge to [[_COMMUNITY_Community 981]]
-- 1 edge to [[_COMMUNITY_Community 620]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
-
-## Top bridge nodes
-- [[test_key_rotation.py]] - degree 16, connects to 8 communities
-- [[TestCredentialRotationPolicy]] - degree 9, connects to 4 communities
-- [[.test_default_policy_values()]] - degree 3, connects to 1 community

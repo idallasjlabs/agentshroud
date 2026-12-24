@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "Community 11"
+community: "Community 586"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_586
 ---
 
 # Any
@@ -18,4 +18,4 @@ tags:
 - [[.reanchor_system_prompt()]] - `references` [EXTRACTED]
 - [[.to_dict()_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_586

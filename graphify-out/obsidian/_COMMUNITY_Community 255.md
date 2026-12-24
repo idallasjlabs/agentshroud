@@ -48,7 +48,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[OutputSchemaEnforcer]] - degree 11, connects to 1 community
+- [[OutputSchemaEnforcer]] - degree 11, connects to 2 communities

@@ -51,17 +51,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 278]]
+- 10 edges to [[_COMMUNITY_Community 19]]
 - 7 edges to [[_COMMUNITY_Community 1331]]
-- 3 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 1]]
 - 2 edges to [[_COMMUNITY_Community 390]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 283]]
 - 1 edge to [[_COMMUNITY_Community 996]]
 - 1 edge to [[_COMMUNITY_Community 1007]]
 
 ## Top bridge nodes
 - [[SystemPromptFingerprint]] - degree 13, connects to 5 communities
-- [[ContextIntegrityScorer]] - degree 12, connects to 3 communities
+- [[ContextIntegrityScorer]] - degree 12, connects to 4 communities
 - [[TestContextIntegrityScorer]] - degree 11, connects to 2 communities
 - [[IntegrityScore]] - degree 8, connects to 2 communities
 - [[test_context_integrity.py]] - degree 8, connects to 2 communities

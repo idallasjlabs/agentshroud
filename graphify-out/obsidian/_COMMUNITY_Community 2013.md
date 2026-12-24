@@ -1,15 +1,25 @@
 ---
 type: community
-members: 2
+members: 12
 ---
 
 # Community 2013
 
-**Members:** 2 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Owner's Telegram first_name with pipe chars is replaced by owner_display_name.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_owner_display_name_overrides_pipe()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[1. Summary_8]] - document - reports/upgrade-2026-11-29.md
+- [[2. Environment mapping_19]] - document - reports/upgrade-2026-11-29.md
+- [[3. Upgrade table (read-only discovery only)]] - document - reports/upgrade-2026-11-29.md
+- [[3a. Per-component change report_10]] - document - reports/upgrade-2026-11-29.md
+- [[3b. Not updated this run_5]] - document - reports/upgrade-2026-11-29.md
+- [[4. Security findings_18]] - document - reports/upgrade-2026-11-29.md
+- [[5. Verification evidence_18]] - document - reports/upgrade-2026-11-29.md
+- [[6. Needs human_4]] - document - reports/upgrade-2026-11-29.md
+- [[7. Rollback_10]] - document - reports/upgrade-2026-11-29.md
+- [[8. Time_7]] - document - reports/upgrade-2026-11-29.md
+- [[Sunday Upgrade 2026-11-29 — PROD run (ijefferson.admin)]] - document - reports/upgrade-2026-11-29.md
+- [[upgrade-2026-11-29]] - document - reports/upgrade-2026-11-29.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +27,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2013
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 373]]
-
-## Top bridge nodes
-- [[test_owner_display_name_overrides_pipe()]] - degree 3, connects to 2 communities

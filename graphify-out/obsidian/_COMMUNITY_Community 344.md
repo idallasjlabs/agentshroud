@@ -1,11 +1,11 @@
 ---
 type: community
-members: 140
+members: 144
 ---
 
 # Community 344
 
-**Members:** 140 nodes
+**Members:** 144 nodes
 
 ## Members
 - [[.__init__()_111]] - code - gateway/security/memory_integrity.py
@@ -72,7 +72,6 @@ members: 140
 - [[Clean up old threat records.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Clean up test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
 - [[Clean up test environment._1]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Combined memory security configuration.]] - rationale - gateway/security/memory_config.py
 - [[Compute SHA-256 hash of a file.]] - rationale - gateway/security/memory_integrity.py
 - [[Configuration for memory file integrity monitoring.]] - rationale - gateway/security/memory_config.py
 - [[Configuration for memory lifecycle management.]] - rationale - gateway/security/memory_config.py
@@ -83,12 +82,14 @@ members: 140
 - [[Detected threat in memory file content.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Enforce retention policy for daily notes.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Enforce size limit for MEMORY.md file.]] - rationale - gateway/security/memory_lifecycle.py
+- [[FastAPI lifespan - startup and shutdown]] - rationale - gateway/ingest_api/lifespan.py
 - [[FileIntegrityRecord]] - code - gateway/security/memory_integrity.py
 - [[Get alerts from the last N hours.]] - rationale - gateway/security/memory_integrity.py
 - [[Get current integrity monitoring status.]] - rationale - gateway/security/memory_integrity.py
 - [[Get current lifecycle management status.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Get retention actions taken in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Get threats detected in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
 - [[Load active write windows from disk.]] - rationale - gateway/security/memory_integrity.py
 - [[Load integrity database from disk.]] - rationale - gateway/security/memory_integrity.py
 - [[Manages memory file lifecycle and content security.]] - rationale - gateway/security/memory_lifecycle.py
@@ -98,13 +99,13 @@ members: 140
 - [[MemoryLifecycleConfig]] - code - gateway/security/memory_config.py
 - [[MemoryLifecycleConfig_1]] - code - gateway/security/memory_lifecycle.py
 - [[MemoryLifecycleManager]] - code - gateway/security/memory_lifecycle.py
-- [[MemorySecurityConfig]] - code - gateway/security/memory_config.py
 - [[ModificationSource]] - code - gateway/security/memory_integrity.py
 - [[Monitors integrity of critical memory files.]] - rationale - gateway/security/memory_integrity.py
 - [[Path_17]] - code - gateway/security/memory_integrity.py
 - [[Path_18]] - code - gateway/security/memory_lifecycle.py
 - [[Record of a file's integrity state.]] - rationale - gateway/security/memory_integrity.py
 - [[Register an expected write to a file to prevent false alerts.]] - rationale - gateway/security/memory_integrity.py
+- [[Resolve each configured bot's OWN Telegram token, distinct from the default.]] - rationale - gateway/ingest_api/lifespan.py
 - [[RetentionAction]] - code - gateway/security/memory_lifecycle.py
 - [[Run all lifecycle maintenance tasks.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Sanitize content by removingredacting threats.]] - rationale - gateway/security/memory_lifecycle.py
@@ -144,6 +145,9 @@ members: 140
 - [[TestMemorySecurityIntegration]] - code - gateway/tests/test_memory_lifecycle.py
 - [[Types of content threats detected in memory files.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Validate content before writing to memory file.]] - rationale - gateway/security/memory_lifecycle.py
+- [[_build_per_bot_telegram_tokens()]] - code - gateway/ingest_api/lifespan.py
+- [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
+- [[lifespan()_1]] - code - gateway/ingest_api/lifespan.py
 - [[memory_config.py]] - code - gateway/security/memory_config.py
 - [[memory_integrity.py]] - code - gateway/security/memory_integrity.py
 - [[memory_lifecycle.py]] - code - gateway/security/memory_lifecycle.py
@@ -157,14 +161,57 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 109]]
-- 8 edges to [[_COMMUNITY_Community 97]]
+- 39 edges to [[_COMMUNITY_Community 278]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 19]]
 - 4 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 1662]]
+- 4 edges to [[_COMMUNITY_Community 367]]
+- 4 edges to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 1239]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 544]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 220]]
+- 1 edge to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 1012]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 425]]
+- 1 edge to [[_COMMUNITY_Community 436]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 802]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 423]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 881]]
+- 1 edge to [[_COMMUNITY_Community 255]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 451]]
+- 1 edge to [[_COMMUNITY_Community 374]]
+- 1 edge to [[_COMMUNITY_Community 1234]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
+- [[lifespan()_1]] - degree 83, connects to 45 communities
 - [[MemoryIntegrityMonitor]] - degree 37, connects to 2 communities
 - [[MemoryLifecycleManager]] - degree 36, connects to 2 communities
-- [[MemorySecurityConfig]] - degree 19, connects to 2 communities
 - [[memory_lifecycle.py]] - degree 7, connects to 2 communities
-- [[MemoryIntegrityConfig]] - degree 18, connects to 1 community
+- [[_install_uvicorn_warning_filter()]] - degree 4, connects to 2 communities

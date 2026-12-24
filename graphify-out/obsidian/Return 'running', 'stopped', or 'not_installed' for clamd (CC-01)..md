@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "rationale"
-community: "Community 90"
+community: "Community 7"
 location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_7
 ---
 
 # Return 'running', 'stopped', or 'not_installed' for clamd (CC-01).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_check_clamd()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_90
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

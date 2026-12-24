@@ -1,16 +1,27 @@
 ---
 type: community
-members: 3
+members: 14
 ---
 
 # Community 1684
 
-**Members:** 3 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.test_high_confidence_payloads()]] - code - gateway/tests/test_adversarial_injection.py
-- [[PromptGuard scans high-confidence classic payloads with non-zero score.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[TestPromptGuardDirectly]] - code - gateway/tests/test_adversarial_injection.py
+- [[C()]] - code - docs/project-map/src/collect.py
+- [[E()]] - code - docs/project-map/src/collect.py
+- [[First sentence of a Python module docstring, if any.]] - rationale - docs/project-map/src/collect.py
+- [[R()]] - code - docs/project-map/src/collect.py
+- [[arg()]] - code - docs/project-map/src/collect.py
+- [[collect.py]] - code - docs/project-map/src/collect.py
+- [[doc1()]] - code - docs/project-map/src/collect.py
+- [[live()]] - code - docs/project-map/src/collect.py
+- [[loc()]] - code - docs/project-map/src/collect.py
+- [[owner_of()]] - code - docs/project-map/src/collect.py
+- [[pathline' of the first line matching pat (regex), or the bare path.]] - rationale - docs/project-map/src/collect.py
+- [[read()]] - code - docs/project-map/src/collect.py
+- [[sh()]] - code - docs/project-map/src/collect.py
+- [[svc_src()]] - code - docs/project-map/src/collect.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,12 +29,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_1684
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 199]]
-- 1 edge to [[_COMMUNITY_Community 434]]
-- 1 edge to [[_COMMUNITY_Community 278]]
-
-## Top bridge nodes
-- [[TestPromptGuardDirectly]] - degree 5, connects to 3 communities
-- [[.test_high_confidence_payloads()]] - degree 2, connects to 1 community

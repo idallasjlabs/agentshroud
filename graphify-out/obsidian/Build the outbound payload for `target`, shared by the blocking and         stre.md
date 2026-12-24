@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "rationale"
-community: "Community 123"
+community: "Community 2"
 location: "L168"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_2
 ---
 
 # Build the outbound payload for `target`, shared by the blocking and         stre
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._build_forward_payload()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_123
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

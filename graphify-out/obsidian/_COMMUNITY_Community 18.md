@@ -1,17 +1,16 @@
 ---
 type: community
-members: 124
+members: 122
 ---
 
 # Community 18
 
-**Members:** 124 nodes
+**Members:** 122 nodes
 
 ## Members
-- [[.__aenter__()_6]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.__aexit__()_6]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.__init__()_199]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.stream()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.block_credentials()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.filter_xml_blocks()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.sanitize()_4]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[A Gemma model that is NOT Turbo Fieldflare's exact ID still falls     through to]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Anthropic-format tool_use response returns the same shape in local mode.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Cloud mode Anthropic tool_use responses are unmodified (baseline parity).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
@@ -32,13 +31,12 @@ members: 124
 - [[Secondary failover for Anthropic-format (v1messages) path translates and retur]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Secondary model returning non-200 increments failed stat and returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Single-branch unions unwrap, null-only unions are left alone, and a     union ne]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Stands in for httpx.AsyncClient inside LLMProxy._stream().]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[The shim must not leak onto backends that accept these fields (LM Studio).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Turbo Fieldflare's exact model ID must win over the generic 'gemma' LM     Studi]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Unknown path (not v1messages, not is_openai) returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[VRAMHeadroomError must be a distinct exception, not a subclass of ResourceWarnin]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[When AGENTSHROUD_LOCAL_FAILOVER_ON_OOM=0, OOM passes through without retry.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_FakeStreamClient]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_FakeSanitizer_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[_anthropic_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[_anthropic_tool_use_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[_get_local_model strips the provider prefix for a Fieldflare ref, same     as it]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
@@ -141,13 +139,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 147]]
+- 12 edges to [[_COMMUNITY_Community 147]]
 - 3 edges to [[_COMMUNITY_Community 30]]
 - 3 edges to [[_COMMUNITY_Community 192]]
 - 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 2065]]
 
 ## Top bridge nodes
-- [[test_llm_proxy_local_parity.py]] - degree 82, connects to 4 communities
+- [[test_llm_proxy_local_parity.py]] - degree 82, connects to 5 communities
 - [[_make_proxy()]] - degree 28, connects to 3 communities
-- [[_FakeStreamClient]] - degree 10, connects to 2 communities
+- [[_FakeSanitizer_1]] - degree 9, connects to 2 communities
 - [[test_vram_headroom_error_is_not_resource_warning()]] - degree 3, connects to 1 community

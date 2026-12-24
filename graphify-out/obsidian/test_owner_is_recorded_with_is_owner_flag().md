@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_tracker.py"
 type: "code"
-community: "Community 2014"
+community: "Community 97"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2014
+  - community/Community_97
 ---
 
 # test_owner_is_recorded_with_is_owner_flag()
@@ -15,4 +15,4 @@ tags:
 - [[Owner messages are now recorded with is_owner=True (not silently dropped).]] - `rationale_for` [EXTRACTED]
 - [[test_collaborator_tracker.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2014
+#graphify/code #graphify/EXTRACTED #community/Community_97

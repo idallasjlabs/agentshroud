@@ -11,9 +11,9 @@ members: 85
 - [[A live stand-in for lazydocker, with a chosen number of open sockets.]] - rationale - gateway/tests/test_docker_overload_guards.py
 - [[A scan-before.json from before this change has counts, not IDs.]] - rationale - gateway/tests/test_docker_overload_guards.py
 - [[A timeout means overloaded, not a dead socket; a restart would not help.]] - rationale - gateway/tests/test_docker_overload_guards.py
-- [[CompletedProcess_4]] - code - gateway/tests/test_docker_overload_guards.py
+- [[CompletedProcess_5]] - code - gateway/tests/test_docker_overload_guards.py
 - [[GitHub's macOS runners have no `timeout` the 2026-12-15 CI run of the     new g]] - rationale - gateway/tests/test_docker_overload_guards.py
-- [[Path_32]] - code - gateway/tests/test_docker_overload_guards.py
+- [[Path_33]] - code - gateway/tests/test_docker_overload_guards.py
 - [[Popen]] - code - gateway/tests/test_docker_overload_guards.py
 - [[_age()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[_baseline()]] - code - gateway/tests/test_docker_overload_guards.py
@@ -28,7 +28,7 @@ members: 85
 - [[_lock_script()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[_prepare()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[_run_apply_guard()]] - code - gateway/tests/test_docker_overload_guards.py
-- [[_run_lock()]] - code - gateway/tests/test_docker_overload_guards.py
+- [[_run_lock()_1]] - code - gateway/tests/test_docker_overload_guards.py
 - [[_tool()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[_vmnet()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[_wait_dev()]] - code - gateway/tests/test_docker_overload_guards.py

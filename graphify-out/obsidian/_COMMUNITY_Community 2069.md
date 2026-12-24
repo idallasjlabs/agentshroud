@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 2069
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_collaborator_empty_text_with_draft_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Empty text field must not bypass filtering when draft contains tool payload.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_at_least_one()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_three_when_semgrep_and_precommit_present()]] - code - gateway/tests/test_scanner_integration.py
+- [[Score domain 11 Secure Development (0-5).      1=Trivy in build, 2=semgrep conf]] - rationale - gateway/security/scanner_integration.py
+- [[TestScoreSecureDevelopment]] - code - gateway/tests/test_scanner_integration.py
+- [[_score_secure_development()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +22,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 1097]]
+- 2 edges to [[_COMMUNITY_Community 233]]
 
 ## Top bridge nodes
-- [[.test_collaborator_empty_text_with_draft_payload_is_normalized_json()]] - degree 4, connects to 3 communities
+- [[_score_secure_development()]] - degree 7, connects to 2 communities
+- [[TestScoreSecureDevelopment]] - degree 3, connects to 1 community

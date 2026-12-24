@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "code"
-community: "Community 481"
+community: "Community 182"
 location: "L107"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_481
+  - community/Community_182
 ---
 
 # CredentialValidator
@@ -34,4 +34,4 @@ tags:
 - [[test_key_rotation.py]] - `imports` [EXTRACTED]
 - [[test_key_rotation_internals.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_481
+#graphify/code #graphify/INFERRED #community/Community_182

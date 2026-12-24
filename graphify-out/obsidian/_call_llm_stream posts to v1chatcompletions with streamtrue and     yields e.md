@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 1256"
-location: "L574"
+community: "Community 1159"
+location: "L575"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1256
+  - community/Community_1159
 ---
 
 # _call_llm_stream posts to /v1/chat/completions with stream:true and     yields e
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_call_llm_stream_yields_sentences()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1256
+#graphify/rationale #graphify/EXTRACTED #community/Community_1159

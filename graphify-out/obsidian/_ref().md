@@ -12,8 +12,8 @@ tags:
 # _ref()
 
 ## Connections
-- [[CompletedProcess_6]] - `references` [EXTRACTED]
-- [[Path_44]] - `references` [EXTRACTED]
+- [[CompletedProcess_7]] - `references` [EXTRACTED]
+- [[Path_45]] - `references` [EXTRACTED]
 - [[test_podcastindex_key_maps_to_its_exact_item()]] - `calls` [EXTRACTED]
 - [[test_podcastindex_secret_maps_to_its_exact_item()]] - `calls` [EXTRACTED]
 - [[test_setup_store_one_cli.py]] - `contains` [EXTRACTED]

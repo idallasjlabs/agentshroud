@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "Community 549"
+community: "Community 423"
 location: "L156"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_549
+  - community/Community_423
 ---
 
 # TestCriticalLogging
@@ -20,4 +20,4 @@ tags:
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[test_observatory_mode.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_549
+#graphify/code #graphify/INFERRED #community/Community_423

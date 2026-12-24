@@ -1,32 +1,46 @@
 ---
 type: community
-members: 19
+members: 33
 ---
 
 # Community 372
 
-**Members:** 19 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[.setup_method()_26]] - code - gateway/tests/test_security_hardening.py
-- [[.test_b64_roundtrip()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_custom_key_id()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_different_encryptions_differ()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_bytes()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_dict()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_string()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_env_var_secret()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_file_secret()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_get_blob_key_id()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_invalid_blob_too_short()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_invalid_blob_version()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_key_rotation()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_key_rotation_auto_increment()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_large_data()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_no_secret_raises()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_wrong_key_fails()_1]] - code - gateway/tests/test_security_hardening.py
-- [[Same plaintext should produce different blobs (random saltnonce).]] - rationale - gateway/tests/test_security_hardening.py
-- [[TestEncryptedStore]] - code - gateway/tests/test_security_hardening.py
+- [[.record()_1]] - code - gateway/security/egress_monitor.py
+- [[.test_alert_has_description()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_alert_has_severity()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_alert_monitor_mode_no_block()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_default_mode_is_enforce()_1]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_empty_summary()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_generous_baselines()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_high_volume_triggers_alert()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_normal_multi_channel_not_flagged()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_normal_volume_no_alert()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_record_dns_event()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_record_file_event()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_record_http_event()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_record_mcp_event()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_slow_drip_across_channels()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_summary_report()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_unusual_destination_flagged()]] - code - gateway/tests/test_egress_monitor.py
+- [[AlertSeverity]] - code - gateway/security/egress_monitor.py
+- [[Alerts in monitor mode should never block.]] - rationale - gateway/tests/test_egress_monitor.py
+- [[Default mode is enforce after v0.8.0 enforcement hardening._1]] - rationale - gateway/tests/test_egress_monitor.py
+- [[EgressEvent]] - code - gateway/security/egress_monitor.py
+- [[Normal usage across channels should not trigger drip detection.]] - rationale - gateway/tests/test_egress_monitor.py
+- [[Small amounts across multiple channels should be detected.]] - rationale - gateway/tests/test_egress_monitor.py
+- [[TestAlertGeneration]] - code - gateway/tests/test_egress_monitor.py
+- [[TestAnomalyDetection]] - code - gateway/tests/test_egress_monitor.py
+- [[TestDailySummary]] - code - gateway/tests/test_egress_monitor.py
+- [[TestEgressMonitorConfig]] - code - gateway/tests/test_egress_monitor.py
+- [[TestEventRecording]] - code - gateway/tests/test_egress_monitor.py
+- [[TestSlowDripDetection]] - code - gateway/tests/test_egress_monitor.py
+- [[default_config()_2]] - code - gateway/tests/test_egress_monitor.py
+- [[monitor()]] - code - gateway/tests/test_egress_monitor.py
+- [[monitor_config()_1]] - code - gateway/tests/test_egress_monitor.py
+- [[test_egress_monitor.py]] - code - gateway/tests/test_egress_monitor.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,16 +50,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 278]]
-- 5 edges to [[_COMMUNITY_Community 367]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 308]]
-- 1 edge to [[_COMMUNITY_Community 586]]
+- 45 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 714]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
-- [[TestEncryptedStore]] - degree 35, connects to 6 communities
-- [[.setup_method()_26]] - degree 2, connects to 1 community
-- [[.test_wrong_key_fails()_1]] - degree 2, connects to 1 community
-- [[.test_custom_key_id()]] - degree 2, connects to 1 community
-- [[.test_key_rotation_auto_increment()]] - degree 2, connects to 1 community
+- [[EgressEvent]] - degree 48, connects to 5 communities
+- [[AlertSeverity]] - degree 9, connects to 2 communities
+- [[test_egress_monitor.py]] - degree 14, connects to 1 community
+- [[TestEventRecording]] - degree 10, connects to 1 community
+- [[TestAnomalyDetection]] - degree 9, connects to 1 community

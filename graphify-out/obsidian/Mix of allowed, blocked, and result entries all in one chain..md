@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "rationale"
-community: "Community 33"
+community: "Community 305"
 location: "L1226"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_305
 ---
 
 # Mix of allowed, blocked, and result entries all in one chain.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_mixed_allowed_blocked_chain()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/Community_305

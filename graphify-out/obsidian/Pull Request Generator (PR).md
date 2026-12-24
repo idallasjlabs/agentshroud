@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-pr/README.md"
 type: "document"
-community: "Community 1642"
+community: "Community 98"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1642
+  - community/Community_98
 ---
 
 # Pull Request Generator (PR)
@@ -18,4 +18,4 @@ tags:
 - [[SKILL_19]] - `contains` [EXTRACTED]
 - [[Usage_25]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1642
+#graphify/document #graphify/EXTRACTED #community/Community_98

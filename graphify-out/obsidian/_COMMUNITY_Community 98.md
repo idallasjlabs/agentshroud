@@ -1,11 +1,11 @@
 ---
 type: community
-members: 54
+members: 59
 ---
 
 # Community 98
 
-**Members:** 54 nodes
+**Members:** 59 nodes
 
 ## Members
 - [[Data Validation (DATA-VAL)]] - document - .agents/skills/i-data/README.md
@@ -24,21 +24,25 @@ members: 54
 - [[Phase 6 · CI  → `cicdSKILL.md`_1]] - document - .agents/skills/i-mc/SKILL.md
 - [[Phase 7 · Deploy  → `psSKILL.md`_1]] - document - .agents/skills/i-mc/SKILL.md
 - [[Production-Specific Review Checks_1]] - document - .agents/skills/i-cr/SKILL.md
+- [[Pull Request Generator (PR)]] - document - .agents/skills/i-pr/README.md
 - [[Purpose_11]] - document - .agents/skills/i-data/README.md
 - [[Purpose_12]] - document - .agents/skills/i-gg/README.md
 - [[Purpose_16]] - document - .agents/skills/i-mcpm-doctor/README.md
 - [[Purpose_17]] - document - .agents/skills/i-mcpm/README.md
+- [[Purpose_19]] - document - .agents/skills/i-pr/README.md
 - [[Purpose_26]] - document - .agents/skills/i-tw/README.md
 - [[Quick Commands_1]] - document - .agents/skills/i-mc/SKILL.md
 - [[README_11]] - document - .agents/skills/i-data/README.md
 - [[README_12]] - document - .agents/skills/i-gg/README.md
 - [[README_16]] - document - .agents/skills/i-mcpm-doctor/README.md
 - [[README_17]] - document - .agents/skills/i-mcpm/README.md
+- [[README_19]] - document - .agents/skills/i-pr/README.md
 - [[README_26]] - document - .agents/skills/i-tw/README.md
 - [[Related Skills_14]] - document - .agents/skills/i-data/README.md
 - [[Related Skills_15]] - document - .agents/skills/i-gg/README.md
 - [[Related Skills_21]] - document - .agents/skills/i-mcpm-doctor/README.md
 - [[Related Skills_23]] - document - .agents/skills/i-mcpm/README.md
+- [[Related Skills_25]] - document - .agents/skills/i-pr/README.md
 - [[Related Skills_32]] - document - .agents/skills/i-tw/README.md
 - [[Review Principles_1]] - document - .agents/skills/i-cr/SKILL.md
 - [[Role_47]] - document - .agents/skills/i-cr/SKILL.md
@@ -61,6 +65,7 @@ members: 54
 - [[Usage_17]] - document - .agents/skills/i-gg/README.md
 - [[Usage_22]] - document - .agents/skills/i-mcpm-doctor/README.md
 - [[Usage_23]] - document - .agents/skills/i-mcpm/README.md
+- [[Usage_25]] - document - .agents/skills/i-pr/README.md
 - [[Usage_32]] - document - .agents/skills/i-tw/README.md
 
 ## Live Query (requires Dataview plugin)
@@ -80,10 +85,9 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 201]]
 - 1 edge to [[_COMMUNITY_Community 1804]]
 - 1 edge to [[_COMMUNITY_Community 368]]
-- 1 edge to [[_COMMUNITY_Community 1539]]
+- 1 edge to [[_COMMUNITY_Community 1197]]
 - 1 edge to [[_COMMUNITY_Community 685]]
 - 1 edge to [[_COMMUNITY_Community 640]]
-- 1 edge to [[_COMMUNITY_Community 1642]]
 - 1 edge to [[_COMMUNITY_Community 1277]]
 - 1 edge to [[_COMMUNITY_Community 559]]
 - 1 edge to [[_COMMUNITY_Community 603]]
@@ -98,4 +102,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 290]]
 
 ## Top bridge nodes
-- [[SKILL_19]] - degree 39, connects to 25 communities
+- [[SKILL_19]] - degree 39, connects to 24 communities

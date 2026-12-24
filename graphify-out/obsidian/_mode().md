@@ -1,17 +1,21 @@
 ---
-source_file: "scripts/smoke.d/test-edge-keygen.sh"
+source_file: "gateway/tests/test_asb_ephemeral_perms.py"
 type: "code"
-community: "Community 1237"
-location: "L55"
+community: "Community 1550"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1237
+  - community/Community_1550
 ---
 
 # _mode()
 
 ## Connections
-- [[test-edge-keygen.sh]] - `defines` [EXTRACTED]
+- [[Path_27]] - `references` [EXTRACTED]
+- [[_assert_reader_granted()]] - `calls` [EXTRACTED]
+- [[test_asb_ephemeral_perms.py]] - `contains` [EXTRACTED]
+- [[test_lock_ignores_a_reader_account_that_does_not_exist()]] - `calls` [EXTRACTED]
+- [[test_lock_makes_dir_owner_only_and_files_0600()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1237
+#graphify/code #graphify/EXTRACTED #community/Community_1550

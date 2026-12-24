@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/event_adapter.py"
 type: "code"
-community: "Community 29"
+community: "Community 855"
 location: "L23"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_29
+  - community/Community_855
 ---
 
 # Severity
@@ -16,4 +16,4 @@ tags:
 - [[Severity_2]] - `uses` [INFERRED]
 - [[_map_severity()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_29
+#graphify/code #graphify/INFERRED #community/Community_855

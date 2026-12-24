@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 113]]
 
 ## Top bridge nodes
 - [[AgentShroud Sunday Upgrade — 2026-09-24 (DEV run)]] - degree 10, connects to 1 community

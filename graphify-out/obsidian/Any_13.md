@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "Community 148"
+community: "Community 88"
 location: "L171"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_148
+  - community/Community_88
 ---
 
 # Any
@@ -30,4 +30,4 @@ tags:
 - [[VendorProfile_2]] - `uses` [INFERRED]
 - [[build_edge_service()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_148
+#graphify/code #graphify/INFERRED #community/Community_88

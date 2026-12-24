@@ -1,21 +1,17 @@
 ---
 type: community
-members: 62
+members: 48
 ---
 
 # Community 55
 
-**Members:** 62 nodes
+**Members:** 48 nodes
 
 ## Members
-- [[.__init__()_123]] - code - gateway/security/privacy_policy.py
 - [[._get_role_value()]] - code - gateway/security/privacy_policy.py
 - [[._user_in_allowed_groups()]] - code - gateway/security/privacy_policy.py
 - [[.contains_private_data()]] - code - gateway/security/privacy_policy.py
-- [[.default()]] - code - gateway/security/privacy_policy.py
 - [[.filter_response()_1]] - code - gateway/security/privacy_policy.py
-- [[.from_dict()_9]] - code - gateway/security/privacy_policy.py
-- [[.from_dict()_10]] - code - gateway/security/privacy_policy.py
 - [[.is_service_allowed()]] - code - gateway/security/privacy_policy.py
 - [[.should_alert()]] - code - gateway/security/privacy_policy.py
 - [[.should_audit()]] - code - gateway/security/privacy_policy.py
@@ -45,20 +41,11 @@ members: 62
 - [[.test_should_not_audit_unknown_service()]] - code - gateway/tests/test_privacy_policy.py
 - [[.test_unknown_service_allowed_by_default()]] - code - gateway/tests/test_privacy_policy.py
 - [[Evaluates access control and filters responses per privacy policy.]] - rationale - gateway/security/privacy_policy.py
-- [[Parse from a YAMLdict representation.          Example YAML             privac]] - rationale - gateway/security/privacy_policy.py
-- [[Privacy classification for a service.]] - rationale - gateway/security/privacy_policy.py
-- [[Privacy policy configuration.      Loaded from agentshroud.yaml `privacy` secti]] - rationale - gateway/security/privacy_policy.py
-- [[Privacy policy for a single service.]] - rationale - gateway/security/privacy_policy.py
-- [[PrivacyPolicy]] - code - gateway/security/privacy_policy.py
 - [[PrivacyPolicyEnforcer]] - code - gateway/security/privacy_policy.py
-- [[RBACConfig_2]] - code - gateway/tests/test_privacy_policy.py
 - [[Return True if an access attempt to this service should be logged.]] - rationale - gateway/security/privacy_policy.py
 - [[Return True if text appears to contain admin-private data.]] - rationale - gateway/security/privacy_policy.py
 - [[Return True if the owner should be alerted about this access attempt.]] - rationale - gateway/security/privacy_policy.py
 - [[Return True if user_id may access the named service.]] - rationale - gateway/security/privacy_policy.py
-- [[Return a default policy with all known private services locked down.]] - rationale - gateway/security/privacy_policy.py
-- [[ServicePolicy]] - code - gateway/security/privacy_policy.py
-- [[ServicePrivacy]] - code - gateway/security/privacy_policy.py
 - [[Strip admin-private content from a response before delivering to user.]] - rationale - gateway/security/privacy_policy.py
 - [[TestAuditAndAlert]] - code - gateway/tests/test_privacy_policy.py
 - [[TestPrivacyPolicyParsing]] - code - gateway/tests/test_privacy_policy.py
@@ -67,7 +54,6 @@ members: 62
 - [[_make_rbac()]] - code - gateway/tests/test_privacy_policy.py
 - [[default_policy()]] - code - gateway/tests/test_privacy_policy.py
 - [[enforcer()_2]] - code - gateway/tests/test_privacy_policy.py
-- [[privacy_policy.py]] - code - gateway/security/privacy_policy.py
 - [[rbac()_3]] - code - gateway/tests/test_privacy_policy.py
 - [[test_privacy_policy.py]] - code - gateway/tests/test_privacy_policy.py
 
@@ -79,14 +65,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 1662]]
+- 14 edges to [[_COMMUNITY_Community 90]]
+- 7 edges to [[_COMMUNITY_Community 278]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[PrivacyPolicyEnforcer]] - degree 26, connects to 2 communities
-- [[PrivacyPolicy]] - degree 13, connects to 2 communities
-- [[ServicePrivacy]] - degree 12, connects to 2 communities
-- [[privacy_policy.py]] - degree 6, connects to 2 communities
-- [[TestResponseFiltering]] - degree 15, connects to 1 community
+- [[PrivacyPolicyEnforcer]] - degree 26, connects to 4 communities
+- [[TestResponseFiltering]] - degree 15, connects to 4 communities
+- [[test_privacy_policy.py]] - degree 14, connects to 4 communities
+- [[TestServiceAccessControl]] - degree 14, connects to 4 communities
+- [[TestPrivacyPolicyParsing]] - degree 12, connects to 4 communities

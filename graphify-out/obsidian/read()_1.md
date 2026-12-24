@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "tests/startup_smoke/test_wire_llm_settings.js"
 type: "code"
-community: "_wrap_response"
-location: "L8792"
+community: "Community 789"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_wrap_response
+  - community/Community_789
 ---
 
 # read()
 
 ## Connections
-- [[dot-test_forward_file_download_aborts_at_size_limit()]] - `contains` [EXTRACTED]
+- [[readHermesMcpServers()]] - `calls` [EXTRACTED]
+- [[test_wire_llm_settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_wrap_response
+#graphify/code #graphify/EXTRACTED #community/Community_789

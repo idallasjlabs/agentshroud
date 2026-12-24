@@ -8,7 +8,7 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[CompletedProcess_3]] - code - gateway/tests/test_deployment_mode.py
+- [[CompletedProcess_4]] - code - gateway/tests/test_deployment_mode.py
 - [[Run scriptsasb's real _deployment_setup and report the variables it leaves.]] - rationale - gateway/tests/test_deployment_mode.py
 - [[The dedicated Funnel node is public exposure, so it never starts by mode     alo]] - rationale - gateway/tests/test_deployment_mode.py
 - [[_asb_setup()]] - code - gateway/tests/test_deployment_mode.py

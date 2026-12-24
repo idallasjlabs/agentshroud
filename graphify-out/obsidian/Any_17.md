@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "Community 436"
+community: "Community 1"
 location: "L347"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_436
+  - community/Community_1
 ---
 
 # Any
@@ -17,4 +17,4 @@ tags:
 - [[LedgerEntry_1]] - `uses` [INFERRED]
 - [[LedgerQueryResponse_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_436
+#graphify/code #graphify/INFERRED #community/Community_1

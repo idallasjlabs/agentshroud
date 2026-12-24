@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "code"
-community: "Community 7"
+community: "Community 367"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_367
 ---
 
 # encrypted_store.py
@@ -15,4 +15,4 @@ tags:
 - [[EncryptedStore]] - `contains` [EXTRACTED]
 - [[_secure_zero()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_367

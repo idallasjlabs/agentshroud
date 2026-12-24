@@ -1,19 +1,28 @@
 ---
 type: community
-members: 6
+members: 15
 ---
 
 # Community 1394
 
-**Members:** 6 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.__enter__()_1]] - code - gateway/tests/test_cli_coverage.py
-- [[.__exit__()_1]] - code - gateway/tests/test_cli_coverage.py
-- [[.__init__()_158]] - code - gateway/tests/test_cli_coverage.py
-- [[.read()]] - code - gateway/tests/test_cli_coverage.py
-- [[Context-manager stand-in for the object urlopen() yields.]] - rationale - gateway/tests/test_cli_coverage.py
-- [[_FakeHTTPResponse]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_basic_result()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_blocked_result()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_custom_config()_2]] - code - gateway/tests/test_path_isolation.py
+- [[.test_default_config()_5]] - code - gateway/tests/test_path_isolation.py
+- [[PathRewriteResult]] - code - gateway/security/path_isolation.py
+- [[Result of path rewriting operation.]] - rationale - gateway/security/path_isolation.py
+- [[Test PathRewriteResult dataclass.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test basic result creation.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocked result creation.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test custom configuration values._1]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test default configuration values._4]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path isolation configuration.]] - rationale - gateway/tests/test_path_isolation.py
+- [[TestPathIsolationConfig]] - code - gateway/tests/test_path_isolation.py
+- [[TestPathRewriteResult]] - code - gateway/tests/test_path_isolation.py
+- [[test_path_isolation.py]] - code - gateway/tests/test_path_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +32,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 270]]
-- 1 edge to [[_COMMUNITY_Community 273]]
+- 9 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 1680]]
 
 ## Top bridge nodes
-- [[_FakeHTTPResponse]] - degree 7, connects to 2 communities
+- [[PathRewriteResult]] - degree 9, connects to 3 communities
+- [[test_path_isolation.py]] - degree 6, connects to 2 communities
+- [[TestPathIsolationConfig]] - degree 7, connects to 1 community
+- [[TestPathRewriteResult]] - degree 7, connects to 1 community
+- [[.test_default_config()_5]] - degree 3, connects to 1 community

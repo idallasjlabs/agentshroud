@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # Community 2065
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_collaborator_form_empty_text_with_caption_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload empty text should not shadow caption filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.__aenter__()_6]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__aexit__()_6]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__init__()_199]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.stream()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[Stands in for httpx.AsyncClient inside LLMProxy._stream().]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[_FakeStreamClient]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +23,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[.test_collaborator_form_empty_text_with_caption_payload_is_normalized()]] - degree 4, connects to 3 communities
+- [[_FakeStreamClient]] - degree 10, connects to 3 communities

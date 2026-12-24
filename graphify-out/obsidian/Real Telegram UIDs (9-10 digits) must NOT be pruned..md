@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_tracker.py"
 type: "rationale"
-community: "Community 2009"
+community: "Community 97"
 location: "L391"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2009
+  - community/Community_97
 ---
 
 # Real Telegram UIDs (9-10 digits) must NOT be pruned.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_pruner_real_telegram_uids_not_flagged()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2009
+#graphify/rationale #graphify/EXTRACTED #community/Community_97

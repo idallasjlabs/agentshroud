@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "Community 793"
+community: "Community 342"
 location: "L1625"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_793
+  - community/Community_342
 ---
 
 # _already_ingested_ghsa_today returns False on a malformed sentinel.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_already_ingested_helper_swallows_read_error()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_793
+#graphify/rationale #graphify/EXTRACTED #community/Community_342

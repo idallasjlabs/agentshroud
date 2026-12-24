@@ -20,7 +20,7 @@ members: 30
 - [[MatchResult]] - code - scripts/migrate-cve-registry-ghsa.py
 - [[Namespace]] - code - scripts/migrate-cve-registry-ghsa.py
 - [[Outcome of matching one registry entry to the advisory feed.]] - rationale - scripts/migrate-cve-registry-ghsa.py
-- [[Path_58]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[Path_59]] - code - scripts/migrate-cve-registry-ghsa.py
 - [[Render the manual-review markdown listing every unmatched entry.]] - rationale - scripts/migrate-cve-registry-ghsa.py
 - [[Return per-agent advisory lists from snapshot or live GitHub.]] - rationale - scripts/migrate-cve-registry-ghsa.py
 - [[Rewrite every ``id old`` line and set ghsa_idcve_id right after it.]] - rationale - scripts/migrate-cve-registry-ghsa.py
@@ -47,7 +47,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 308]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 - 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes

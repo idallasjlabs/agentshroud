@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 2072
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_collaborator_access_not_configured_user_id_leakage_is_redacted_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload user-id enrollment leakage should also be blocked.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Migration Notes]] - document - CHANGELOG.md
+- [[Recommended Steps]] - document - CHANGELOG.md
+- [[v0.3.0 → v0.4.0]] - document - CHANGELOG.md
+- [[v0.4.0 → v0.5.0]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 839]]
 
 ## Top bridge nodes
-- [[.test_collaborator_access_not_configured_user_id_leakage_is_redacted_form()]] - degree 4, connects to 3 communities
+- [[Migration Notes]] - degree 4, connects to 1 community

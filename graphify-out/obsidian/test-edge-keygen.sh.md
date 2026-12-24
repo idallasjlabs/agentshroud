@@ -12,7 +12,7 @@ tags:
 # test-edge-keygen.sh
 
 ## Connections
-- [[_mode()]] - `defines` [EXTRACTED]
+- [[_mode()_1]] - `defines` [EXTRACTED]
 - [[check()_5]] - `defines` [EXTRACTED]
 - [[run_sourced()]] - `defines` [EXTRACTED]
 - [[test-edge-keygen.sh script]] - `contains` [EXTRACTED]

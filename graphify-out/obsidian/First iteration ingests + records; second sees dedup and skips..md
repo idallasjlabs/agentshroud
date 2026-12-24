@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "Community 793"
+community: "Community 342"
 location: "L1478"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_793
+  - community/Community_342
 ---
 
 # First iteration ingests + records; second sees dedup and skips.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_runs_ingest_records_then_skips_next_iteration()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_793
+#graphify/rationale #graphify/EXTRACTED #community/Community_342

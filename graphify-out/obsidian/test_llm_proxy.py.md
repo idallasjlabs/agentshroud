@@ -45,6 +45,7 @@ tags:
 - [[test_proxy_messages_strips_openai_local_prefix_and_routes_to_backend()]] - `contains` [EXTRACTED]
 - [[test_proxy_messages_timeout_returns_anthropic_compatible_fallback()]] - `contains` [EXTRACTED]
 - [[test_proxy_messages_timeout_returns_openai_compatible_fallback()]] - `contains` [EXTRACTED]
+- [[test_rapid_mlx_default_model_id_is_served_name_not_weights_path()]] - `contains` [EXTRACTED]
 - [[test_scan_request_data_scans_messages_without_name_error()]] - `contains` [EXTRACTED]
 - [[test_streaming_cloud_non_quota_400_also_propagates()]] - `contains` [EXTRACTED]
 - [[test_streaming_connect_failure_keeps_in_stream_error_frame()]] - `contains` [EXTRACTED]

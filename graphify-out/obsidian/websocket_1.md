@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "Community 2017"
+community: "Community 1239"
 location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2017
+  - community/Community_1239
 ---
 
 # WebSocket
@@ -15,4 +15,4 @@ tags:
 - [[.connect()_1]] - `references` [EXTRACTED]
 - [[.disconnect()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2017
+#graphify/code #graphify/EXTRACTED #community/Community_1239

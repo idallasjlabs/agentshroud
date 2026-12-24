@@ -1,22 +1,30 @@
 ---
 type: community
-members: 9
+members: 17
 ---
 
 # Community 1158
 
-**Members:** 9 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[A single corrupted SSE line logs a warning and is skipped — it must not     abor]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A stream that goes straight to 'done' with no sentence events (e.g.     everythi]] - rationale - gateway/tests/test_voice_gateway.py
-- [[SSE keepalive comments (' ...') and blank lines are ignored, not     treated as]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_call_agent_stream POSTs to forwardstream and yields each sentence     event a]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_sse_body()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_empty_stream_yields_nothing()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_skips_blank_and_comment_lines()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_yields_sentences_in_order()]] - code - gateway/tests/test_voice_gateway.py
+- [[._no_docker()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_always_includes_every_configured_bot_image()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_always_includes_gateway_image()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_deduplication()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_env_var_adds_extra_targets()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_env_var_empty_string_ignored()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_gateway_container_name_is_env_overridable()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_whitespace_stripped_from_env_var()]] - code - gateway/tests/test_daily_cve_report.py
+- [[Build the list of container image targets for Trivy image scanning.      Prefers]] - rationale - gateway/security/daily_cve_report.py
+- [[Deployments that rename the gateway container (dev runs         agentshroud-marv]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Empty AGENTSHROUD_TRIVY_IMAGES adds no extra entries beyond         gateway + th]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Pin _running_image to the docker-unavailable fallback path so these         test]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Regression guard AGENTSHROUD_TRIVY_IMAGES used to be the ONLY         source of]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Resolve the image tag a container is ACTUALLY running, via docker CLI.      The]] - rationale - gateway/security/daily_cve_report.py
+- [[TestBuildImageTargets]] - code - gateway/tests/test_daily_cve_report.py
+- [[_build_image_targets()]] - code - gateway/security/daily_cve_report.py
+- [[_running_image()]] - code - gateway/security/daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 167]]
+- 3 edges to [[_COMMUNITY_Community 342]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 220]]
+- 1 edge to [[_COMMUNITY_Community 277]]
 
 ## Top bridge nodes
-- [[test_call_agent_stream_yields_sentences_in_order()]] - degree 4, connects to 2 communities
-- [[test_call_agent_stream_empty_stream_yields_nothing()]] - degree 4, connects to 2 communities
-- [[test_call_agent_stream_skips_blank_and_comment_lines()]] - degree 4, connects to 2 communities
-- [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - degree 4, connects to 2 communities
-- [[_sse_body()]] - degree 5, connects to 1 community
+- [[_build_image_targets()]] - degree 13, connects to 4 communities
+- [[TestBuildImageTargets]] - degree 9, connects to 1 community
+- [[_running_image()]] - degree 3, connects to 1 community

@@ -35,7 +35,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 995]]
-- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 1159]]
 
 ## Top bridge nodes
 - [[tts.py]] - degree 7, connects to 2 communities

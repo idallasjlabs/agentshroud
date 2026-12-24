@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2200"
+community: "Community 43"
 location: "L545"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2200
+  - community/Community_43
 ---
 
 # Internal session lock errors should be rewritten to safe user guidance.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_session_lock_error_is_sanitized_for_users()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2200
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

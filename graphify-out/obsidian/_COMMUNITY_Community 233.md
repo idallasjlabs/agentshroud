@@ -1,18 +1,17 @@
 ---
 type: community
-members: 69
+members: 68
 ---
 
 # Community 233
 
-**Members:** 69 nodes
+**Members:** 68 nodes
 
 ## Members
 - [[._patch_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_baseline_at_least_two()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_baseline_three_when_openscap_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_baseline_three_without_daemon_config()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_capped_at_five()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_clean_tools_improve_score()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_defined_when_all_passing_no_report_on_disk()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_defined_when_oscap_binary_present()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_five_when_openscap_clean()]] - code - gateway/tests/test_scanner_integration.py
@@ -53,8 +52,8 @@ members: 69
 - [[TestScoreImageIntegrity]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreIncidentResponse]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreLoggingMonitoring]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreNetworkSegmentation]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreRuntimeProtection]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreSecretsManagement]] - code - gateway/tests/test_scanner_integration.py
 - [[_clamav_clean()]] - code - gateway/tests/test_scanner_integration.py
 - [[_clamav_infected()]] - code - gateway/tests/test_scanner_integration.py
 - [[_falco_clean()]] - code - gateway/tests/test_scanner_integration.py
@@ -87,17 +86,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 39 edges to [[_COMMUNITY_Community 1097]]
+- 13 edges to [[_COMMUNITY_Community 155]]
 - 13 edges to [[_COMMUNITY_Community 490]]
-- 11 edges to [[_COMMUNITY_Community 254]]
-- 11 edges to [[_COMMUNITY_Community 155]]
+- 9 edges to [[_COMMUNITY_Community 254]]
 - 8 edges to [[_COMMUNITY_Community 272]]
 - 7 edges to [[_COMMUNITY_Community 684]]
 - 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 2069]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
+- [[test_scanner_integration.py]] - degree 61, connects to 7 communities
 - [[Any_64]] - degree 22, connects to 7 communities
 - [[aggregate_results()]] - degree 19, connects to 7 communities
-- [[test_scanner_integration.py]] - degree 61, connects to 6 communities
 - [[_score_image_integrity()]] - degree 10, connects to 2 communities
 - [[_score_compliance_auditing()]] - degree 10, connects to 2 communities

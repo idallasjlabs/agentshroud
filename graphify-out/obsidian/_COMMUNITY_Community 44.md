@@ -1,11 +1,11 @@
 ---
 type: community
-members: 72
+members: 75
 ---
 
 # Community 44
 
-**Members:** 72 nodes
+**Members:** 75 nodes
 
 ## Members
 - [[._gen()]] - code - gateway/tests/test_main_endpoints.py
@@ -19,6 +19,7 @@ members: 72
 - [[.test_approval_decision()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_approval_queue_list()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_bots_inventory_matches_the_real_container_name()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_browser_accept_encoding_is_not_forwarded_upstream()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_clamav_default_target_passes_allowlist()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_clamav_invalid_target_returns_400()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_decoded_body_drops_upstream_encoding_and_recomputes_length()]] - code - gateway/tests/test_main_endpoints.py
@@ -39,6 +40,7 @@ members: 72
 - [[.test_status_endpoint()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_trivy_default_scan_type_passes_allowlist()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_trivy_invalid_scan_type_returns_400()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_undecoded_upstream_encoding_keeps_its_header()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_upstream_200_streams_sse_as_before()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_upstream_400_returns_400_with_body()]] - code - gateway/tests/test_main_endpoints.py
 - [[apialerts must reject non-localhost callers (S1 fix).]] - rationale - gateway/tests/test_main_endpoints.py
@@ -49,6 +51,7 @@ members: 72
 - [[JSON upstream responses must stay JSON.]] - rationale - gateway/tests/test_main_endpoints.py
 - [[Plain-text upstream errors must not turn into gateway 500s.]] - rationale - gateway/tests/test_main_endpoints.py
 - [[Regression tests for v1beta proxy response handling.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Same Brotli bug as the Control UI proxy (marvin 2026-12-22) the         browser]] - rationale - gateway/tests/test_main_endpoints.py
 - [[StreamHead]] - code - gateway/proxy/llm_proxy.py
 - [[Test forward endpoint with middleware integration.]] - rationale - gateway/tests/test_main_endpoints.py
 - [[Test mcpproxy endpoint.]] - rationale - gateway/tests/test_main_endpoints.py
@@ -89,13 +92,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 109]]
+- 14 edges to [[_COMMUNITY_Community 278]]
 - 12 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 1]]
 - 5 edges to [[_COMMUNITY_Community 30]]
 - 3 edges to [[_COMMUNITY_Community 886]]
 - 2 edges to [[_COMMUNITY_Community 675]]
-- 1 edge to [[_COMMUNITY_Community 436]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 1558]]
 - 1 edge to [[_COMMUNITY_Community 939]]

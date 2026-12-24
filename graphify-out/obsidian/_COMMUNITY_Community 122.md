@@ -58,12 +58,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 97]]
+- 13 edges to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[test_sanitizer.py]] - degree 30, connects to 2 communities
-- [[_regex_sanitizer()]] - degree 11, connects to 2 communities
-- [[_presidio_sanitizer()]] - degree 8, connects to 2 communities
-- [[_FakeAnalyzer]] - degree 7, connects to 2 communities
-- [[_FakeRecognizerResult_1]] - degree 5, connects to 2 communities
+- [[test_sanitizer.py]] - degree 30, connects to 1 community
+- [[_regex_sanitizer()]] - degree 11, connects to 1 community
+- [[_presidio_sanitizer()]] - degree 8, connects to 1 community
+- [[_FakeAnalyzer]] - degree 7, connects to 1 community
+- [[_FakeRecognizerResult_1]] - degree 5, connects to 1 community

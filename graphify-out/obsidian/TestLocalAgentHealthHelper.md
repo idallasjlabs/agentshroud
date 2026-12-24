@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "Community 250"
+community: "Community 71"
 location: "L328"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_250
+  - community/Community_71
 ---
 
 # TestLocalAgentHealthHelper
@@ -25,4 +25,4 @@ tags:
 - [[VendorStats]] - `uses` [INFERRED]
 - [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_250
+#graphify/code #graphify/INFERRED #community/Community_71

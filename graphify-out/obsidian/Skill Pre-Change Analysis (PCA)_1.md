@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-pca/SKILL.md"
 type: "document"
-community: "Community 1539"
+community: "Community 1197"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1539
+  - community/Community_1197
 ---
 
 # Skill: Pre-Change Analysis (PCA)
@@ -20,4 +20,4 @@ tags:
 - [[SKILL_19]] - `contains` [EXTRACTED]
 - [[SKILL_39]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1539
+#graphify/document #graphify/EXTRACTED #community/Community_1197

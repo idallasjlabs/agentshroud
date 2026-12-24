@@ -70,11 +70,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 22 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 90]]
 - 2 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 372]]
 
 ## Top bridge nodes
 - [[WebProxyResult]] - degree 16, connects to 4 communities

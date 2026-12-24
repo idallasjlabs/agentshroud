@@ -1,25 +1,24 @@
 ---
-source_file: "gateway/tests/test_docker_overload_guards.py"
+source_file: "gateway/tests/test_asb_ephemeral_perms.py"
 type: "code"
-community: "Community 939"
-location: "L252"
+community: "Community 1550"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/Community_1550
 ---
 
 # _run_lock()
 
 ## Connections
-- [[_bash()_1]] - `calls` [EXTRACTED]
-- [[_lock_script()]] - `calls` [EXTRACTED]
-- [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
-- [[test_exit_never_removes_another_runs_lock()]] - `calls` [EXTRACTED]
-- [[test_lock_is_released_after_a_normal_run()]] - `calls` [EXTRACTED]
-- [[test_lock_of_a_dead_owner_is_taken_over_at_once()]] - `calls` [EXTRACTED]
-- [[test_lock_whose_pid_now_belongs_to_something_else_is_taken_over()]] - `calls` [EXTRACTED]
-- [[test_lock_without_an_owner_falls_back_to_its_age()]] - `calls` [EXTRACTED]
-- [[test_old_lock_with_a_live_owner_is_respected()]] - `calls` [EXTRACTED]
+- [[CompletedProcess_2]] - `references` [EXTRACTED]
+- [[Path_27]] - `references` [EXTRACTED]
+- [[_function()]] - `calls` [EXTRACTED]
+- [[test_asb_ephemeral_perms.py]] - `contains` [EXTRACTED]
+- [[test_lock_grants_the_reader_account_read_only()]] - `calls` [EXTRACTED]
+- [[test_lock_ignores_a_reader_account_that_does_not_exist()]] - `calls` [EXTRACTED]
+- [[test_lock_makes_dir_owner_only_and_files_0600()]] - `calls` [EXTRACTED]
+- [[test_readers_file_takes_precedence_and_skips_bad_names()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/Community_1550

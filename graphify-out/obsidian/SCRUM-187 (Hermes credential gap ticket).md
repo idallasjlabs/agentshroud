@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-27.md"
 type: "concept"
-community: "Community 351"
+community: "Community 108"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_351
+  - community/Community_108
 ---
 
 # SCRUM-187 (Hermes credential gap ticket)
@@ -16,4 +16,4 @@ tags:
 - [[upgrade-2026-09-27-20260927-1400]] - `references` [EXTRACTED]
 - [[upgrade-2026-09-27]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_351
+#graphify/concept #graphify/EXTRACTED #community/Community_108

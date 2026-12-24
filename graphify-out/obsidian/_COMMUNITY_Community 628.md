@@ -16,7 +16,7 @@ members: 18
 - [[Common Commands_3]] - document - skills/openclaw/tmux/SKILL.md
 - [[Example Sessions]] - document - skills/openclaw/tmux/SKILL.md
 - [[List Sessions]] - document - skills/openclaw/tmux/SKILL.md
-- [[Notes_7]] - document - skills/openclaw/tmux/SKILL.md
+- [[Notes_8]] - document - skills/openclaw/tmux/SKILL.md
 - [[SKILL_244]] - document - skills/openclaw/tmux/SKILL.md
 - [[Send Keys]] - document - skills/openclaw/tmux/SKILL.md
 - [[Send Task to Session]] - document - skills/openclaw/tmux/SKILL.md

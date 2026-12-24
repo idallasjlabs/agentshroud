@@ -51,7 +51,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 319]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 193]]
 
 ## Top bridge nodes
 - [[README_117]] - degree 3, connects to 2 communities

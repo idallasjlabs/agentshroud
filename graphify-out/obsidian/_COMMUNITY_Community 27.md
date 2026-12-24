@@ -1,17 +1,16 @@
 ---
 type: community
-members: 93
+members: 95
 ---
 
 # Community 27
 
-**Members:** 93 nodes
+**Members:** 95 nodes
 
 ## Members
 - [[usetellasktalk toswitch to... modelagent - ('model', gateway     mo]] - rationale - gateway/tests/test_voice_gateway.py
 - [[voice is the one endpoint reachable over the public internet (Tailscale     Fun]] - rationale - gateway/tests/test_voice_gateway.py
 - [[A modelpipeline warm-up failure at startup must NOT down the gateway.      Regr]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A non-400 HTTP error (e.g. 500) is a real failure, not the OpenClaw     no-strea]] - rationale - gateway/tests/test_voice_gateway.py
 - [[After a set, the read query reports the tracked level in percent.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Before any set, the read query reports an unknown-state calibration hint.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Build a mock httpx.Response usable as the yield value of a mocked     AsyncClien]] - rationale - gateway/tests/test_voice_gateway.py
@@ -49,6 +48,7 @@ members: 93
 - [[_call_agent_stream must POST to forwardstream with streamtrue, not     the ol]] - rationale - gateway/tests/test_voice_gateway.py
 - [[_call_agent_stream must pass a structured httpx.Timeout to AsyncClient.      The]] - rationale - gateway/tests/test_voice_gateway.py
 - [[_call_agent_stream must yield a spoken fallback string and log a WARNING     whe]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_dockerfile_text()]] - code - gateway/tests/test_voice_gateway.py
 - [[_load_ota_tokens merges env + secret file and falls back to the WS token.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[_mock_llm_stream_resp()]] - code - gateway/tests/test_voice_gateway.py
 - [[_mock_stream_resp()]] - code - gateway/tests/test_voice_gateway.py
@@ -58,12 +58,14 @@ members: 93
 - [[test_answer_volume_query_returns_tracked_level()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_answer_volume_query_unknown_before_any_set()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_call_agent_read_timeout_returns_fallback()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_non_400_http_error_falls_back()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_call_agent_stream_posts_to_forward_stream_endpoint()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_call_agent_uses_structured_timeout()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_dockerfile_build_fails_if_curated_transformers_still_importable()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_dockerfile_removes_curated_transformers_before_kokoro_preload()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_health_returns_ok()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_health_supports_head()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_is_volume_query_forms()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_kokoro_runtime_uses_non_transformer_english_pipeline()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_lifespan_tolerates_warmup_failure()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_listen_without_end_times_out()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_load_ota_tokens_sources()]] - code - gateway/tests/test_voice_gateway.py
@@ -111,20 +113,19 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 31 edges to [[_COMMUNITY_Community 56]]
-- 8 edges to [[_COMMUNITY_Community 167]]
+- 9 edges to [[_COMMUNITY_Community 167]]
+- 8 edges to [[_COMMUNITY_Community 1159]]
 - 6 edges to [[_COMMUNITY_Community 15]]
 - 6 edges to [[_COMMUNITY_Community 990]]
 - 6 edges to [[_COMMUNITY_Community 844]]
-- 5 edges to [[_COMMUNITY_Community 1158]]
 - 4 edges to [[_COMMUNITY_Community 1255]]
-- 4 edges to [[_COMMUNITY_Community 1256]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 995]]
 - 1 edge to [[_COMMUNITY_Community 142]]
 
 ## Top bridge nodes
-- [[test_voice_gateway.py]] - degree 114, connects to 10 communities
+- [[test_voice_gateway.py]] - degree 118, connects to 9 communities
 - [[_run_disconnect_test()]] - degree 5, connects to 1 community
-- [[test_call_agent_stream_non_400_http_error_falls_back()]] - degree 3, connects to 1 community
 - [[test_ws_pipeline_error_logs_and_recovers_to_idle()]] - degree 3, connects to 1 community
 - [[test_ws_direct_agent_pipeline_error_pops_history_and_recovery_send_fails()]] - degree 3, connects to 1 community
+- [[test_ws_dirty_close_before_initial_state_is_handled_cleanly()]] - degree 3, connects to 1 community

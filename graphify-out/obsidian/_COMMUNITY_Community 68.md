@@ -74,7 +74,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 27 edges to [[_COMMUNITY_Community 32]]
 - 18 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
 - [[test_http_proxy.py]] - degree 35, connects to 3 communities
