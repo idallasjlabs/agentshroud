@@ -1,20 +1,21 @@
 ---
-source_file: ".agents/skills/sad/README.md"
+source_file: "docker/config/hermes/skills/i-sad/README.md"
 type: "document"
-community: "Community 1505"
+community: "System Audit Documentation"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1505
+  - community/System_Audit_Documentation
 ---
 
 # System Audit Documentation
 
 ## Connections
-- [[Purpose_31]] - `contains` [EXTRACTED]
-- [[README_31]] - `contains` [EXTRACTED]
-- [[Related Skills_37]] - `contains` [EXTRACTED]
-- [[Usage_37]] - `contains` [EXTRACTED]
+- [[Purpose_56]] - `contains` [EXTRACTED]
+- [[Related Skills_14]] - `contains` [EXTRACTED]
+- [[Usage_19]] - `contains` [EXTRACTED]
+- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[hermesskillsi-sadREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1505
+#graphify/document #graphify/EXTRACTED #community/System_Audit_Documentation

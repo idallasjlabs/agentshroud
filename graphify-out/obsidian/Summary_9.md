@@ -1,17 +1,20 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/planning/RELEASE-PLAN.md"
 type: "document"
-community: "Community 839"
-location: "L472"
+community: "Summary"
+location: "L434"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_839
+  - community/Summary
 ---
 
 # Summary
 
 ## Connections
-- [[1.2.2 — releasev1.2.2 (2026-06-28)]] - `contains` [EXTRACTED]
+- [[Key Changes (2026-03-04 1216 UTC)]] - `contains` [EXTRACTED]
+- [[Key Changes (2026-03-20)]] - `contains` [EXTRACTED]
+- [[Key Changes (2026-04-08)]] - `contains` [EXTRACTED]
+- [[🛡️ AgentShroud Release Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_839
+#graphify/document #graphify/EXTRACTED #community/Summary

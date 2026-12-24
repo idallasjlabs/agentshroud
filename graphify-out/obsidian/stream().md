@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "asyncio"
-location: "L1500"
+community: "mock_stream"
+location: "L1501"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/mock_stream
 ---
 
 # stream()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_call_agent_uses_structured_timeout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/mock_stream

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade-approve.sh"
 type: "code"
-community: "Community 2969"
+community: "sunday-upgrade-approve.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2969
+  - community/sunday-upgrade-approvesh
 ---
 
 # sunday-upgrade-approve.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sunday-upgrade-approve.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2969
+#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-approvesh

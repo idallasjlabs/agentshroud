@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "rationale"
-community: "Community 53"
+community: "DelegationPrivilege"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/DelegationPrivilege
 ---
 
 # Subset of privileges that can be delegated by the owner.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DelegationPrivilege]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_53
+#graphify/rationale #graphify/EXTRACTED #community/DelegationPrivilege

@@ -1,17 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "triage-cve-mitigations.py"
+community: "soc/models.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/soc/modelspy
 ---
 
 # str
 
 ## Connections
-- [[Coverage]] - `inherits` [EXTRACTED]
-- [[VulnClass]] - `inherits` [EXTRACTED]
+- [[AuditResult]] - `inherits` [EXTRACTED]
+- [[EgressStatus]] - `inherits` [EXTRACTED]
+- [[HealthStatus]] - `inherits` [EXTRACTED]
+- [[Platform]] - `inherits` [EXTRACTED]
+- [[RiskLevel_6]] - `inherits` [EXTRACTED]
+- [[SCLInterface]] - `inherits` [EXTRACTED]
+- [[ServiceStatus]] - `inherits` [EXTRACTED]
+- [[Severity_1]] - `inherits` [EXTRACTED]
+- [[UserRole]] - `inherits` [EXTRACTED]
+- [[WSEventType]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

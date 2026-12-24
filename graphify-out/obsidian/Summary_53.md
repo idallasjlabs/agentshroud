@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/vault/06 - Containers & Services/agentshroud-gateway.md"
 type: "document"
-community: "Changelog — AgentShroud™"
-location: "L661"
+community: "agentshroud-gateway"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Changelog__AgentShroud
+  - community/agentshroud-gateway
 ---
 
 # Summary
 
 ## Connections
-- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - `contains` [EXTRACTED]
+- [[agentshroud-gateway_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/agentshroud-gateway

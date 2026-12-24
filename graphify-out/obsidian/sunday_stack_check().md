@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 1498"
+community: "sunday-scan.sh"
 location: "L1069"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1498
+  - community/sunday-scansh
 ---
 
 # sunday_stack_check()
@@ -15,4 +15,4 @@ tags:
 - [[sunday-scan.sh]] - `defines` [EXTRACTED]
 - [[sunday_restore_stack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1498
+#graphify/code #graphify/EXTRACTED #community/sunday-scansh

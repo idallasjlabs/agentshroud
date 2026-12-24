@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressFilter"
+community: "prompt_guard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/prompt_guardpy
 ---
 
 # str
 
 ## Connections
-- [[EgressAction]] - `inherits` [EXTRACTED]
+- [[ThreatAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/prompt_guardpy

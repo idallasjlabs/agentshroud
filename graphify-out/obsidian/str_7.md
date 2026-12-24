@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_module_stats.py"
+community: "EgressFilter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_module_statspy
+  - community/EgressFilter
 ---
 
 # str
 
 ## Connections
-- [[Decision]] - `inherits` [EXTRACTED]
+- [[EgressAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_module_statspy
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

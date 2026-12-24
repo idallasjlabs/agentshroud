@@ -1,11 +1,11 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "concept"
-community: "Community 507"
+community: "agentshroud-ieee-paper.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_507
+  - community/agentshroud-ieee-papermd
 ---
 
 # step-ca Private Certificate Authority
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mutual TLS Container Communication]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_507
+#graphify/concept #graphify/EXTRACTED #community/agentshroud-ieee-papermd

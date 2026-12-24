@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "tool_chain_analyzer.py"
+community: "web_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tool_chain_analyzerpy
+  - community/web_proxypy
 ---
 
 # str
 
 ## Connections
-- [[ChainAction]] - `inherits` [EXTRACTED]
-- [[RiskLevel]] - `inherits` [EXTRACTED]
+- [[ProxyAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

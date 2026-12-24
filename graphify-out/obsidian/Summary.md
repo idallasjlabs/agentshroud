@@ -1,17 +1,17 @@
 ---
-source_file: ".github/PULL_REQUEST_TEMPLATE.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 810"
-location: "L1"
+community: "[1.5.0] \"A2A Governance\" (2026-08-14)"
+location: "L263"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_810
+  - community/150_A2A_Governance_2026-08-14
 ---
 
 # Summary
 
 ## Connections
-- [[PULL_REQUEST_TEMPLATE]] - `contains` [EXTRACTED]
+- [[1.5.0 A2A Governance (2026-08-14)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_810
+#graphify/document #graphify/EXTRACTED #community/150_A2A_Governance_2026-08-14

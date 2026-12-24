@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/graphify.md"
+source_file: "docker/config/openclaw/skills/graphify/SKILL.md"
 type: "document"
-community: "Community 458"
-location: "L289"
+community: "What You Must Do When Invoked"
+location: "L486"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_458
+  - community/What_You_Must_Do_When_Invoked
 ---
 
 # Step 9 - Save manifest, update cost tracker, clean up, and report
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What You Must Do When Invoked]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_458
+#graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1706"
+community: "Prerequisites"
 location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1706
+  - community/Prerequisites
 ---
 
 # Supported Platforms
 
 ## Connections
-- [[Prerequisites_12]] - `contains` [EXTRACTED]
+- [[Prerequisites_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1706
+#graphify/document #graphify/EXTRACTED #community/Prerequisites

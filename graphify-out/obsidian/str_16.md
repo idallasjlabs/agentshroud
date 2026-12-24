@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Role"
+community: "SubagentMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Role
+  - community/SubagentMonitor
 ---
 
 # str
 
 ## Connections
-- [[Role]] - `inherits` [EXTRACTED]
-- [[ToolTier]] - `inherits` [EXTRACTED]
+- [[SubagentEventType]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Role
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

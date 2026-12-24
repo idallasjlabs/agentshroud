@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "WebProxy"
+community: "URLAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/URLAnalyzer
 ---
 
 # str
 
 ## Connections
-- [[ProxyAction]] - `inherits` [EXTRACTED]
+- [[URLVerdict]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

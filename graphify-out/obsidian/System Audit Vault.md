@@ -1,20 +1,20 @@
 ---
 source_file: ".agents/skills/sav/README.md"
 type: "document"
-community: "Community 1506"
+community: "System Audit Vault"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1506
+  - community/System_Audit_Vault
 ---
 
 # System Audit Vault
 
 ## Connections
-- [[Purpose_32]] - `contains` [EXTRACTED]
-- [[README_32]] - `contains` [EXTRACTED]
-- [[Related Skills_38]] - `contains` [EXTRACTED]
-- [[Usage_38]] - `contains` [EXTRACTED]
+- [[Purpose_88]] - `contains` [EXTRACTED]
+- [[Related Skills_46]] - `contains` [EXTRACTED]
+- [[Usage_52]] - `contains` [EXTRACTED]
+- [[savREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1506
+#graphify/document #graphify/EXTRACTED #community/System_Audit_Vault

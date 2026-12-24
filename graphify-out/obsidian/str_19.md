@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "PrivacyPolicyEnforcer"
+community: "test_mcp_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/test_mcp_proxypy
 ---
 
 # str
 
 ## Connections
-- [[ServicePrivacy]] - `inherits` [EXTRACTED]
+- [[MCPTransport]] - `inherits` [EXTRACTED]
+- [[PermissionLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

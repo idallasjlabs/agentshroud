@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/main.py"
 type: "code"
 community: "EnvironmentGuard"
-location: "L3466"
+location: "L3473"
 tags:
   - graphify/code
   - graphify/EXTRACTED

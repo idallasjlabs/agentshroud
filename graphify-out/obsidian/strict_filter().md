@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "Community 109"
+community: ".__init__"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/__init__
 ---
 
 # strict_filter()
 
 ## Connections
-- [[DNSFilter]] - `calls` [EXTRACTED]
+- [[DNSFilter]] - `uses` [INFERRED]
+- [[fixture_98]] - `references` [EXTRACTED]
 - [[test_dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/__init__

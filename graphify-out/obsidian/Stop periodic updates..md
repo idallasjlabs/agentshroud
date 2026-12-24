@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/dns_blocklist.py"
 type: "rationale"
-community: "Community 116"
+community: "DNSBlocklist"
 location: "L274"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/DNSBlocklist
 ---
 
 # Stop periodic updates.
 
 ## Connections
-- [[.stop()]] - `rationale_for` [EXTRACTED]
+- [[dot-stop()_8]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_116
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

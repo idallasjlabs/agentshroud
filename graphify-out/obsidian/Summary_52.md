@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/vault/06 - Containers & Services/agentshroud-bot.md"
 type: "document"
-community: "Changelog — AgentShroud™"
-location: "L611"
+community: "agentshroud-bot"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Changelog__AgentShroud
+  - community/agentshroud-bot
 ---
 
 # Summary
 
 ## Connections
-- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - `contains` [EXTRACTED]
+- [[agentshroud-bot_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/agentshroud-bot

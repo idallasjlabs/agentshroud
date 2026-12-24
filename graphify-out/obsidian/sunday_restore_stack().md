@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 1498"
+community: "sunday-scan.sh"
 location: "L1098"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1498
+  - community/sunday-scansh
 ---
 
 # sunday_restore_stack()
@@ -17,6 +17,6 @@ tags:
 - [[sunday_stack_rollback()]] - `calls` [EXTRACTED]
 - [[sunday_stack_start()]] - `calls` [EXTRACTED]
 - [[sunday_wait_docker()]] - `calls` [EXTRACTED]
-- [[warn()_3]] - `calls` [EXTRACTED]
+- [[warn()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1498
+#graphify/code #graphify/EXTRACTED #community/sunday-scansh

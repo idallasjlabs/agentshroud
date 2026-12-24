@@ -1,21 +1,24 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 22"
-location: "L381"
+community: "cli/main.py"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/cli/mainpy
 ---
 
 # stop_service()
 
 ## Connections
-- [[HTTPException]] - `calls` [INFERRED]
-- [[Stop a specific service container.]] - `rationale_for` [EXTRACTED]
-- [[_get_engine()]] - `calls` [EXTRACTED]
-- [[_validate_service_name()]] - `calls` [EXTRACTED]
-- [[api.py]] - `contains` [EXTRACTED]
+- [[SCLClient]] - `uses` [INFERRED]
+- [[Stop a service container.]] - `rationale_for` [EXTRACTED]
+- [[_output()]] - `calls` [EXTRACTED]
+- [[argument]] - `references` [EXTRACTED]
+- [[climain.py]] - `contains` [EXTRACTED]
+- [[command_6]] - `references` [EXTRACTED]
+- [[option_1]] - `references` [EXTRACTED]
+- [[pass_context]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/cli/mainpy

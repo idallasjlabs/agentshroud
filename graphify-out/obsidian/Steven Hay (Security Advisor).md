@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/v0.9/release-notes-v0.9.0.md"
 type: "concept"
-community: "Community 482"
+community: "AgentShroud v0.8.0 \"Watchtower\" Release Plan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_482
+  - community/AgentShroud_v080_Watchtower_Release_Plan
 ---
 
 # Steven Hay (Security Advisor)
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud v0.8.0 Watchtower Release Plan]] - `references` [EXTRACTED]
 - [[AgentShroud v0.9.0 Deep Hardening Release Notes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_482
+#graphify/concept #graphify/EXTRACTED #community/AgentShroud_v080_Watchtower_Release_Plan

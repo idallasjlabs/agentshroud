@@ -1,17 +1,18 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 129"
+community: "sunday-scan.sh"
 location: "L1135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/sunday-scansh
 ---
 
 # sunday_telegram_post()
 
 ## Connections
 - [[sunday-scan.sh]] - `defines` [EXTRACTED]
+- [[sunday_notify_direct()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/sunday-scansh

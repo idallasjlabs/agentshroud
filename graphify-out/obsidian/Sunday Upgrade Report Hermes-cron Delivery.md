@@ -1,13 +1,13 @@
 ---
 source_file: "scripts/hermes-cron/sunday-upgrade-report.sh"
 type: "code"
-community: "Community 2850"
+community: "Sunday Upgrade Report Hermes-cron Delivery"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2850
+  - community/Sunday_Upgrade_Report_Hermes-cron_Delivery
 ---
 
 # Sunday Upgrade Report Hermes-cron Delivery
 
-#graphify/code #graphify/EXTRACTED #community/Community_2850
+#graphify/code #graphify/EXTRACTED #community/Sunday_Upgrade_Report_Hermes-cron_Delivery

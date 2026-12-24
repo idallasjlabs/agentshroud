@@ -1,22 +1,17 @@
 ---
-source_file: "gateway/proxy/http_proxy.py"
+source_file: ""
 type: "code"
-community: "Community 1323"
-location: "L174"
+community: "_handle"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1323
+  - community/_handle
 ---
 
 # StreamWriter
 
 ## Connections
-- [[._handle_client()]] - `references` [EXTRACTED]
-- [[._process_connect()]] - `references` [EXTRACTED]
-- [[._relay()]] - `references` [EXTRACTED]
-- [[._relay_and_scan()]] - `references` [EXTRACTED]
-- [[WebProxy_1]] - `uses` [INFERRED]
-- [[WebProxyConfig]] - `uses` [INFERRED]
+- [[_handle()_1]] - `references` [EXTRACTED]
+- [[_pump()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1323
+#graphify/code #graphify/EXTRACTED #community/_handle

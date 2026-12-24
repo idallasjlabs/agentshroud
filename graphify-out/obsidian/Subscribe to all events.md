@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "rationale"
-community: "Community 97"
+community: "lifespan.py"
 location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/lifespanpy
 ---
 
 # Subscribe to all events
 
 ## Connections
-- [[.subscribe()]] - `rationale_for` [EXTRACTED]
+- [[dot-subscribe()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_97
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

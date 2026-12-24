@@ -1,12 +1,11 @@
 ---
-source_file: "docker/bots/hermes/dashboard_bridge.py"
+source_file: ""
 type: "code"
-community: "Community 1142"
-location: "L89"
+community: "_handle"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1142
+  - community/_handle
 ---
 
 # StreamWriter
@@ -15,4 +14,4 @@ tags:
 - [[_handle()]] - `references` [EXTRACTED]
 - [[_pipe()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1142
+#graphify/code #graphify/EXTRACTED #community/_handle

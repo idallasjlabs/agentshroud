@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e.py"
 type: "rationale"
-community: "Community 1157"
+community: "lifespan.py"
 location: "L119"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1157
+  - community/lifespanpy
 ---
 
 # Submit SSH command → approval queued.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ssh_submit_queues_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1157
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

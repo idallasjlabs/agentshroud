@@ -1,19 +1,20 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 664"
+community: "sunday-scan.sh"
 location: "L578"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_664
+  - community/sunday-scansh
 ---
 
 # sunday_prune_rollback_anchors()
 
 ## Connections
-- [[log()_7]] - `calls` [EXTRACTED]
+- [[log()_9]] - `calls` [EXTRACTED]
+- [[phase_baseline()]] - `calls` [EXTRACTED]
 - [[sunday-scan.sh]] - `defines` [EXTRACTED]
-- [[warn()_3]] - `calls` [EXTRACTED]
+- [[warn()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_664
+#graphify/code #graphify/EXTRACTED #community/sunday-scansh

@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "reports/upgrade-2026-09-06-20260906-0808.md"
 type: "document"
-community: "Community 1880"
-location: "L916"
+community: "SecurityFinding"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1880
+  - community/SecurityFinding
 ---
 
 # Summary
 
 ## Connections
-- [[Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]] - `contains` [EXTRACTED]
+- [[AgentShroud Weekly Upgrade — 2026-09-06]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1880
+#graphify/document #graphify/EXTRACTED #community/SecurityFinding

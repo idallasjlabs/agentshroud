@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/router.py"
 type: "rationale"
 community: "AgentTarget"
-location: "L297"
+location: "L308"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

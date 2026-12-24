@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "GitGuard"
+community: "multi_turn_tracker.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/multi_turn_trackerpy
 ---
 
 # str
 
 ## Connections
-- [[ThreatLevel]] - `inherits` [EXTRACTED]
+- [[AlertLevel]] - `inherits` [EXTRACTED]
+- [[DisclosureCategory]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/multi_turn_trackerpy

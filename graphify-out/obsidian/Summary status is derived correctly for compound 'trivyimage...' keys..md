@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "rationale"
-community: "Community 721"
+community: "TestStartupScannerKeying"
 location: "L428"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_721
+  - community/TestStartupScannerKeying
 ---
 
 # Summary status is derived correctly for compound 'trivy:image:...' keys.
 
 ## Connections
-- [[.test_image_key_summary_severity_computed()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_image_key_summary_severity_computed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_721
+#graphify/rationale #graphify/EXTRACTED #community/TestStartupScannerKeying

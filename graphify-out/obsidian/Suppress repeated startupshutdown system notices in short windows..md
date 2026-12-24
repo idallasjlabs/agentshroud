@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 81"
+community: "._filter_outbound"
 location: "L4179"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/_filter_outbound
 ---
 
 # Suppress repeated startup/shutdown system notices in short windows.
 
 ## Connections
-- [[._suppress_duplicate_system_notice()]] - `rationale_for` [EXTRACTED]
+- [[dot-_suppress_duplicate_system_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_81
+#graphify/rationale #graphify/EXTRACTED #community/_filter_outbound

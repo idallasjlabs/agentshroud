@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/main.py"
 type: "code"
 community: "LogSanitizer"
-location: "L3490"
+location: "L3497"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,18 +1,18 @@
 ---
 source_file: "scripts/sunday-upgrade.sh"
 type: "code"
-community: "Community 1569"
+community: "sunday-upgrade.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1569
+  - community/sunday-upgradesh
 ---
 
 # sunday-upgrade.sh
 
 ## Connections
-- [[PATH_11]] - `defines` [EXTRACTED]
+- [[PATH_18]] - `defines` [EXTRACTED]
 - [[SUNDAY_SESSION_ID]] - `defines` [EXTRACTED]
 - [[_check_dialog()]] - `defines` [EXTRACTED]
 - [[_notify_on_exit()]] - `defines` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[_switch_to_main()]] - `defines` [EXTRACTED]
 - [[sunday-upgrade.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1569
+#graphify/code #graphify/EXTRACTED #community/sunday-upgradesh

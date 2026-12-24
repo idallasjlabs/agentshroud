@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/WORKSPACE_USAGE.md"
+source_file: ".llm_settings/UPGRADE_LOG.md"
 type: "document"
-community: "Community 169"
-location: "L366"
+community: "2026-03-08 — AI Engineering OS v1.0 Integration"
+location: "L69"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/2026-03-08__AI_Engineering_OS_v10_Integration
 ---
 
 # Summary
 
 ## Connections
-- [[OpenClaw Workspace Usage Guide]] - `contains` [EXTRACTED]
+- [[2026-05-05 — Skills `i-` Prefix, MCP Expansion, `--mcp` Flag]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_169
+#graphify/document #graphify/EXTRACTED #community/2026-03-08__AI_Engineering_OS_v10_Integration

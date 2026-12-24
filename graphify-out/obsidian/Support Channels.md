@@ -12,6 +12,6 @@ tags:
 # Support Channels
 
 ## Connections
-- [[Getting Help_2]] - `contains` [EXTRACTED]
+- [[Getting Help_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Documentation
