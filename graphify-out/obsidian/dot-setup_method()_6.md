@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_xml_leak_filter.py"
+source_file: "gateway/tests/test_resource_guard.py"
 type: "code"
-community: "TestXMLLeakFilter"
+community: "ResourceGuard"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestXMLLeakFilter
+  - community/ResourceGuard
 ---
 
 # .setup_method()
 
 ## Connections
-- [[Set up test fixtures.]] - `rationale_for` [EXTRACTED]
-- [[TestXMLLeakFilter]] - `method` [EXTRACTED]
-- [[XMLLeakFilter]] - `calls` [EXTRACTED]
+- [[ResourceGuard]] - `calls` [EXTRACTED]
+- [[ResourceLimits]] - `calls` [EXTRACTED]
+- [[TestResourceGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestXMLLeakFilter
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

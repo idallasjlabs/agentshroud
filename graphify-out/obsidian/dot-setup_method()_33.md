@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_memory_lifecycle.py"
+source_file: "gateway/tests/test_log_sanitizer.py"
 type: "code"
-community: "TestMemoryIntegrityMonitor"
-location: "L70"
+community: "LogSanitizer"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMemoryIntegrityMonitor
+  - community/LogSanitizer
 ---
 
 # .setup_method()
 
 ## Connections
-- [[MemoryIntegrityConfig]] - `calls` [EXTRACTED]
-- [[MemoryIntegrityMonitor]] - `calls` [EXTRACTED]
-- [[Set up test environment._3]] - `rationale_for` [EXTRACTED]
-- [[TestMemoryIntegrityMonitor]] - `method` [EXTRACTED]
+- [[LogSanitizer]] - `calls` [EXTRACTED]
+- [[TestLogSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMemoryIntegrityMonitor
+#graphify/code #graphify/EXTRACTED #community/LogSanitizer

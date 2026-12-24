@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[TestEgressFilterPaths]] - `method` [EXTRACTED]
-- [[check_async()]] - `indirect_call` [INFERRED]
+- [[check_async()_3]] - `indirect_call` [INFERRED]
 - [[make_call()]] - `calls` [EXTRACTED]
-- [[make_proxy()]] - `calls` [EXTRACTED]
+- [[make_proxy()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/make_proxy

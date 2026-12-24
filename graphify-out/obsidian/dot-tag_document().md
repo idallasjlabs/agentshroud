@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "code"
-community: "deep_security_test"
+community: "MetadataGuard"
 location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/MetadataGuard
 ---
 
 # .tag_document()
@@ -16,4 +16,4 @@ tags:
 - [[DocumentTag]] - `calls` [EXTRACTED]
 - [[MetadataGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/MetadataGuard

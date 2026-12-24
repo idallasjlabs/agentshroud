@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_security_hardening.py"
+source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "TestTrustManager"
-location: "L284"
+community: "app"
+location: "L823"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestTrustManager
+  - community/app
 ---
 
 # .teardown_method()
 
 ## Connections
-- [[TestTrustManager]] - `method` [EXTRACTED]
+- [[TestScanParameterAllowlists]] - `method` [EXTRACTED]
+- [[auth_dep()_3]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestTrustManager
+#graphify/code #graphify/EXTRACTED #community/app

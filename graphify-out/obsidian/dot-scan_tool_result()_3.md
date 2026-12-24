@@ -1,23 +1,20 @@
 ---
-source_file: "gateway/security/tool_result_injection.py"
+source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
-location: "L245"
+community: "PromptGuard"
+location: "L786"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/PromptGuard
 ---
 
 # .scan_tool_result()
 
 ## Connections
-- [[dot-_detect_encoded_injection()]] - `calls` [EXTRACTED]
-- [[dot-_detect_unicode_obfuscation()]] - `calls` [EXTRACTED]
-- [[InjectionResult]] - `calls` [EXTRACTED]
-- [[Scan tool result content for injection attempts. Args tool_name Name of the…]] - `rationale_for` [EXTRACTED]
-- [[ToolResultInjectionScanner]] - `method` [EXTRACTED]
-- [[normalize_input()]] - `calls` [EXTRACTED]
-- [[strip_markdown_exfil()]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[PromptGuard]] - `method` [EXTRACTED]
+- [[Scan tool result content for indirect prompt injection. Tool results (web…]] - `rationale_for` [EXTRACTED]
+- [[ScanResult_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/egress_filter.py"
+source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "EgressFilter"
-location: "L119"
+community: "EgressApprovalQueue"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/EgressApprovalQueue
 ---
 
 # .set_event_bus()
 
 ## Connections
-- [[EgressFilter]] - `method` [EXTRACTED]
-- [[Set optional event bus for real-time egress telemetry.]] - `rationale_for` [EXTRACTED]
+- [[EgressApprovalQueue]] - `method` [EXTRACTED]
+- [[Set optional event bus for approval telemetry.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue

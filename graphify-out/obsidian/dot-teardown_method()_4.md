@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_rbac.py"
+source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "code"
-community: "Role"
-location: "L352"
+community: "middleware.py"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Role
+  - community/middlewarepy
 ---
 
 # .teardown_method()
 
 ## Connections
-- [[Close sqlite-holding sub-modules so Python 3.13's GC does not finalize them…]] - `rationale_for` [EXTRACTED]
-- [[TestRBACIntegration]] - `method` [EXTRACTED]
+- [[Clean up integration test environment.]] - `rationale_for` [EXTRACTED]
+- [[TestMemorySecurityIntegration]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Role
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

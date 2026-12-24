@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_security_hardening.py"
+source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "TestTrustManager"
-location: "L281"
+community: "patch"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestTrustManager
+  - community/patch
 ---
 
 # .setup_method()
 
 ## Connections
-- [[TestTrustManager]] - `method` [EXTRACTED]
-- [[TrustManager]] - `calls` [EXTRACTED]
+- [[AppleContainerEngine]] - `calls` [EXTRACTED]
+- [[TestAppleContainerEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestTrustManager
+#graphify/code #graphify/EXTRACTED #community/patch

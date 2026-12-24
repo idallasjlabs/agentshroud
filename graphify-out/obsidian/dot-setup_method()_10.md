@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_main_endpoints.py"
+source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "app"
-location: "L663"
+community: "EgressFilter"
+location: "L845"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/EgressFilter
 ---
 
 # .setup_method()
 
 ## Connections
-- [[TestScanParameterAllowlists]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[EgressFilter]] - `calls` [EXTRACTED]
+- [[EgressPolicy]] - `calls` [EXTRACTED]
+- [[TestEgressSSRF]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

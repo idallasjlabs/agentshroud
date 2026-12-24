@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_memory_lifecycle.py"
+source_file: "gateway/tests/test_dns_blocklist.py"
 type: "code"
-community: "TestMemoryLifecycleManager"
-location: "L192"
+community: "DNSBlocklist"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMemoryLifecycleManager
+  - community/DNSBlocklist
 ---
 
 # .setup_method()
 
 ## Connections
-- [[MemoryLifecycleConfig]] - `calls` [EXTRACTED]
-- [[MemoryLifecycleManager]] - `calls` [EXTRACTED]
-- [[Set up test environment._2]] - `rationale_for` [EXTRACTED]
-- [[TestMemoryLifecycleManager]] - `method` [EXTRACTED]
+- [[DNSBlocklist]] - `calls` [EXTRACTED]
+- [[TestIsBlocked]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMemoryLifecycleManager
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

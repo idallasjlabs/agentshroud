@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_performance.py"
+source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "PromptGuard"
-location: "L52"
+community: "PIIConfig"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/PIIConfig
 ---
 
 # .sanitizer()
 
 ## Connections
-- [[PIIConfig]] - `calls` [EXTRACTED]
-- [[PIISanitizer]] - `calls` [EXTRACTED]
-- [[TestPIISanitizerPerformance]] - `method` [EXTRACTED]
-- [[fixture_91]] - `references` [EXTRACTED]
+- [[TestToolResultSanitizer]] - `method` [EXTRACTED]
+- [[Tool result sanitizer instance for tests]] - `rationale_for` [EXTRACTED]
+- [[ToolResultSanitizer]] - `calls` [EXTRACTED]
+- [[fixture_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

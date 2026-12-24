@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "code"
-community: "run"
+community: "PathIsolationManager"
 location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/PathIsolationManager
 ---
 
 # .test_basic_result()
@@ -16,4 +16,4 @@ tags:
 - [[Test basic result creation.]] - `rationale_for` [EXTRACTED]
 - [[TestPathRewriteResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/PathIsolationManager

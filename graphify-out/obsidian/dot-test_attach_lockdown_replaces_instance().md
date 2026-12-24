@@ -12,7 +12,7 @@ tags:
 # .test_attach_lockdown_replaces_instance()
 
 ## Connections
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[ProgressiveLockdown]] - `calls` [EXTRACTED]
 - [[TestTelegramProxyInjection]] - `method` [EXTRACTED]
 

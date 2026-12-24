@@ -12,7 +12,7 @@ tags:
 # .test_approved_status()
 
 ## Connections
-- [[EgressRequest]] - `calls` [EXTRACTED]
+- [[EgressRequest_1]] - `calls` [EXTRACTED]
 - [[TestEgressRequestModel]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/modelspy

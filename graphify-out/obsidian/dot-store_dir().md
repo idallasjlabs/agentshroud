@@ -12,8 +12,8 @@ tags:
 # .store_dir()
 
 ## Connections
-- [[Path_43]] - `references` [EXTRACTED]
+- [[Path_29]] - `references` [EXTRACTED]
 - [[TestIntelReportStore]] - `method` [EXTRACTED]
-- [[fixture_80]] - `references` [EXTRACTED]
+- [[fixture_70]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IntelReportStore

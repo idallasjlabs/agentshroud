@@ -16,7 +16,7 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[TestMultiFieldOutboundScanning]] - `method` [EXTRACTED]
 - [[_make_proxy()_3]] - `calls` [EXTRACTED]
-- [[asyncio_54]] - `references` [EXTRACTED]
-- [[scan()_2]] - `indirect_call` [INFERRED]
+- [[asyncio_65]] - `references` [EXTRACTED]
+- [[scan()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_proxy

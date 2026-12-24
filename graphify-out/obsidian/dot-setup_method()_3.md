@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_security_hardening.py"
+source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "TestPromptGuardEvasion"
-location: "L800"
+community: "MiddlewareManager"
+location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuardEvasion
+  - community/MiddlewareManager
 ---
 
 # .setup_method()
 
 ## Connections
-- [[PromptGuard]] - `calls` [EXTRACTED]
-- [[TestPromptGuardEvasion]] - `method` [EXTRACTED]
+- [[MiddlewareManager]] - `calls` [EXTRACTED]
+- [[Set up test environment.]] - `rationale_for` [EXTRACTED]
+- [[TestRBACIntegration]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuardEvasion
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

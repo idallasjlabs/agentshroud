@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "app"
-location: "L723"
+community: "test_main_endpoints.py"
+location: "L879"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_main_endpointspy
 ---
 
 # .test_alerts_rejected_from_non_localhost()
 
 ## Connections
 - [[TestAlertsLocalhostEnforcement]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy

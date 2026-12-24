@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_web_proxy_security.py"
+source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "code"
-community: "TestWebProxySecurityIntegration"
-location: "L62"
+community: "WebContentScanner"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/WebContentScanner
 ---
 
 # .setUp()
 
 ## Connections
-- [[Set up test fixtures._1]] - `rationale_for` [EXTRACTED]
-- [[TestWebProxySecurityIntegration]] - `method` [EXTRACTED]
-- [[WebProxy]] - `calls` [EXTRACTED]
+- [[TestDangerousXMLDetection]] - `method` [EXTRACTED]
+- [[WebContentScanner]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

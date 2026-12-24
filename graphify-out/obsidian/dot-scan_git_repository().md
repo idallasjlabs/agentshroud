@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "SecurityFinding"
+community: "GitGuard"
 location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityFinding
+  - community/GitGuard
 ---
 
 # .scan_git_repository()
@@ -21,4 +21,4 @@ tags:
 - [[Scan a git repository for malicious hooks and scripts. Args repo_path Path to…]] - `rationale_for` [EXTRACTED]
 - [[SecurityFinding]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityFinding
+#graphify/code #graphify/EXTRACTED #community/GitGuard

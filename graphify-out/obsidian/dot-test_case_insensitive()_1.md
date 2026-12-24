@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_xml_dtd_control.py"
+source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "WebContentScanner"
-location: "L90"
+community: "WebProxy"
+location: "L598"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebContentScanner
+  - community/WebProxy
 ---
 
 # .test_case_insensitive()
 
 ## Connections
-- [[TestDangerousXMLDetection]] - `method` [EXTRACTED]
+- [[TestIsDomainAllowed]] - `method` [EXTRACTED]
+- [[WebProxyConfig]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebContentScanner
+#graphify/code #graphify/EXTRACTED #community/WebProxy

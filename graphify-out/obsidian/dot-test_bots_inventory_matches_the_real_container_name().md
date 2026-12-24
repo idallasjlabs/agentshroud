@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "hermes_dashboard_ws_proxy"
-location: "L765"
+community: "test_main_endpoints.py"
+location: "L921"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes_dashboard_ws_proxy
+  - community/test_main_endpointspy
 ---
 
 # .test_bots_inventory_matches_the_real_container_name()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[TestHealthCheckDetailBotsInventory]] - `method` [EXTRACTED]
-- [[asyncio_36]] - `references` [EXTRACTED]
+- [[asyncio_82]] - `references` [EXTRACTED]
 - [[health()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy
+#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy

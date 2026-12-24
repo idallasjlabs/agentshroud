@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestAgentshroudUpdates]] - `method` [EXTRACTED]
-- [[fake_run()_2]] - `contains` [EXTRACTED]
-- [[fake_run()_1]] - `indirect_call` [INFERRED]
+- [[fake_run()_1]] - `contains` [EXTRACTED]
+- [[fake_run()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_engine

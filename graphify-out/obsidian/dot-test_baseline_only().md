@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "test_scanner_integration_coverage.py"
-location: "L743"
+community: "TestLoggingMonitoring"
+location: "L681"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integration_coveragepy
+  - community/TestLoggingMonitoring
 ---
 
 # .test_baseline_only()
 
 ## Connections
-- [[TestDataConfidentiality]] - `method` [EXTRACTED]
+- [[TestLoggingMonitoring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy
+#graphify/code #graphify/EXTRACTED #community/TestLoggingMonitoring

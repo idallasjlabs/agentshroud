@@ -1,24 +1,20 @@
 ---
-source_file: "gateway/security/prompt_guard.py"
+source_file: "gateway/proxy/sidecar.py"
 type: "code"
-community: "PromptGuard"
-location: "L705"
+community: "test_e2e_proxy.py"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/test_e2e_proxypy
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-_check_encoded_content()]] - `calls` [EXTRACTED]
-- [[dot-_check_unicode_tricks()]] - `calls` [EXTRACTED]
-- [[dot-scan_tool_result()_1]] - `calls` [EXTRACTED]
-- [[PromptGuard]] - `method` [EXTRACTED]
-- [[Scan input text for prompt injection patterns. Args text The user input to…]] - `rationale_for` [EXTRACTED]
-- [[ScanResult]] - `calls` [EXTRACTED]
-- [[detect_base64_payloads()]] - `calls` [EXTRACTED]
-- [[normalize_input()]] - `calls` [EXTRACTED]
+- [[Scan a message through the security pipeline.]] - `rationale_for` [EXTRACTED]
+- [[ScanRequest]] - `references` [EXTRACTED]
+- [[ScanResponse]] - `calls` [EXTRACTED]
+- [[SidecarScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

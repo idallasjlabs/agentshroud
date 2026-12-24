@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "code"
-community: "run"
+community: "PathIsolationManager"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/PathIsolationManager
 ---
 
 # .temp_dir()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Create temporary directory for testing.]] - `rationale_for` [EXTRACTED]
 - [[TestPathIsolationManager]] - `method` [EXTRACTED]
-- [[fixture_130]] - `references` [EXTRACTED]
+- [[fixture_63]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/PathIsolationManager

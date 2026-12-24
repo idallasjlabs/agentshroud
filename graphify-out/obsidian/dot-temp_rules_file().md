@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "code"
-community: "fixture"
+community: "TestEgressApprovalQueue"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fixture
+  - community/TestEgressApprovalQueue
 ---
 
 # .temp_rules_file()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Create temporary rules file for testing.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalQueue]] - `method` [EXTRACTED]
-- [[fixture_21]] - `references` [EXTRACTED]
+- [[fixture_107]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fixture
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

@@ -1,22 +1,24 @@
 ---
-source_file: "gateway/security/canary_tripwire.py"
+source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "CanaryTripwire"
-location: "L136"
+community: "PromptGuard"
+location: "L705"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/PromptGuard
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-_check_encoded()]] - `calls` [EXTRACTED]
-- [[dot-_check_plain()]] - `calls` [EXTRACTED]
-- [[dot-_record()_3]] - `calls` [EXTRACTED]
-- [[dot-scan_response()]] - `calls` [EXTRACTED]
-- [[CanaryResult_1]] - `calls` [EXTRACTED]
-- [[CanaryTripwire]] - `method` [EXTRACTED]
+- [[dot-_check_encoded_content()]] - `calls` [EXTRACTED]
+- [[dot-_check_unicode_tricks()]] - `calls` [EXTRACTED]
+- [[dot-scan_tool_result()_3]] - `calls` [EXTRACTED]
+- [[PromptGuard]] - `method` [EXTRACTED]
+- [[Scan input text for prompt injection patterns. Args text The user input to…]] - `rationale_for` [EXTRACTED]
+- [[ScanResult_1]] - `calls` [EXTRACTED]
+- [[detect_base64_payloads()]] - `calls` [EXTRACTED]
+- [[normalize_input()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[Base64 encoded instruction.]] - `rationale_for` [EXTRACTED]
-- [[TestPromptGuard]] - `method` [EXTRACTED]
+- [[TestPromptGuard_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPromptGuard

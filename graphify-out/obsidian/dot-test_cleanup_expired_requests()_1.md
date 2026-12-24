@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "code"
-community: "ApprovalMode"
+community: "TestEgressApprovalQueue"
 location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalMode
+  - community/TestEgressApprovalQueue
 ---
 
 # .test_cleanup_expired_requests()
 
 ## Connections
-- [[EgressRequest_1]] - `calls` [EXTRACTED]
+- [[EgressRequest]] - `calls` [EXTRACTED]
 - [[Test cleanup of expired pending requests.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalQueue]] - `method` [EXTRACTED]
-- [[asyncio_62]] - `references` [EXTRACTED]
+- [[asyncio_75]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalMode
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

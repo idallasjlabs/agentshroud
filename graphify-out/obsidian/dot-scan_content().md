@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "SecurityFinding"
+community: "GitGuard"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityFinding
+  - community/GitGuard
 ---
 
 # .scan_content()
@@ -17,4 +17,4 @@ tags:
 - [[Scan arbitrary text content for malicious gitsupply-chain patterns. This is…]] - `rationale_for` [EXTRACTED]
 - [[SecurityFinding]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityFinding
+#graphify/code #graphify/EXTRACTED #community/GitGuard
