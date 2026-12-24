@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/skill-creator/SKILL.md"
 type: "document"
-community: "Community 293"
+community: "Skill Creation Process"
 location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Skill_Creation_Process
 ---
 
 # What Skills Provide
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[About Skills]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_293
+#graphify/document #graphify/EXTRACTED #community/Skill_Creation_Process

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/aws.md"
+source_file: ".agents/agents/aws.md"
 type: "document"
-community: "Community 213"
-location: "L365"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L366"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_213
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Workflow
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_4]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_213
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

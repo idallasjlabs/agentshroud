@@ -1,13 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Community 2612"
+community: "Zero-Config Deployment"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2612
+  - community/Zero-Config_Deployment
 ---
 
 # Zero-Config Deployment
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2612
+#graphify/concept #graphify/EXTRACTED #community/Zero-Config_Deployment

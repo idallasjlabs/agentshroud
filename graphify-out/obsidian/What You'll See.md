@@ -1,12 +1,12 @@
 ---
 source_file: "docs/user-guide.md"
 type: "document"
-community: "Community 388"
+community: "AgentShroud User Guide"
 location: "L82"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_388
+  - community/AgentShroud_User_Guide
 ---
 
 # What You'll See
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Dashboard Overview]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_388
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_User_Guide

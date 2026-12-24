@@ -1,22 +1,22 @@
 ---
-source_file: ".pi/mcp.json"
+source_file: ".omp/mcp.json"
 type: "code"
-community: "Community 524"
+community: ".omp/mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_524
+  - community/omp/mcpjson
 ---
 
 # xmind
 
 ## Connections
-- [[opthomebrewbinnpx_4]] - `references` [EXTRACTED]
-- [[PATH_4]] - `requires_env` [EXTRACTED]
+- [[dot-ompmcp.json]] - `contains` [EXTRACTED]
+- [[opthomebrewbinnpx_3]] - `references` [EXTRACTED]
+- [[PATH_54]] - `requires_env` [EXTRACTED]
 - [[autoOpenFile_4]] - `requires_env` [EXTRACTED]
-- [[mcp.json_3]] - `contains` [EXTRACTED]
 - [[outputPath_4]] - `requires_env` [EXTRACTED]
-- [[xmind-generator-mcp_4]] - `references` [EXTRACTED]
+- [[xmind-generator-mcp_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_524
+#graphify/code #graphify/EXTRACTED #community/omp/mcpjson

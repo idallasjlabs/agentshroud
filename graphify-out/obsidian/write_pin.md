@@ -1,13 +1,13 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 2844"
+community: "write_pin"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2844
+  - community/write_pin
 ---
 
 # write_pin
 
-#graphify/code #graphify/EXTRACTED #community/Community_2844
+#graphify/code #graphify/EXTRACTED #community/write_pin

@@ -1,21 +1,22 @@
 ---
-source_file: "opencode.json"
+source_file: ".pi/mcp.json"
 type: "code"
-community: "Community 143"
-location: "L18"
+community: ".pi/mcp.json"
+location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/pi/mcpjson
 ---
 
 # xmind
 
 ## Connections
-- [[command_2]] - `contains` [EXTRACTED]
-- [[enabled_3]] - `contains` [EXTRACTED]
-- [[environment]] - `contains` [EXTRACTED]
-- [[mcp]] - `contains` [EXTRACTED]
-- [[type_30]] - `contains` [EXTRACTED]
+- [[dot-pimcp.json]] - `contains` [EXTRACTED]
+- [[opthomebrewbinnpx_4]] - `references` [EXTRACTED]
+- [[PATH_55]] - `requires_env` [EXTRACTED]
+- [[autoOpenFile_5]] - `requires_env` [EXTRACTED]
+- [[outputPath_5]] - `requires_env` [EXTRACTED]
+- [[xmind-generator-mcp_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/pi/mcpjson

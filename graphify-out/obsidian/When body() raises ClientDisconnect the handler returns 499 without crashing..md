@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "rationale"
-community: "Community 60"
+community: "test_security_fixes.py"
 location: "L398"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/test_security_fixespy
 ---
 
 # When body() raises ClientDisconnect the handler returns 499 without crashing.
 
 ## Connections
-- [[.test_client_disconnect_returns_499()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_client_disconnect_returns_499()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_60
+#graphify/rationale #graphify/EXTRACTED #community/test_security_fixespy
