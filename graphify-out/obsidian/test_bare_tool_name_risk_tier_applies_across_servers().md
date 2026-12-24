@@ -1,20 +1,22 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "MCPPolicyEngine"
 location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/MCPPolicyEngine
 ---
 
 # test_bare_tool_name_risk_tier_applies_across_servers()
 
 ## Connections
-- [[A risk tier declared with a bare tool name applies on any allowlisted     server]] - `rationale_for` [EXTRACTED]
+- [[dot-from_dict()_4]] - `calls` [EXTRACTED]
+- [[A risk tier declared with a bare tool name applies on any allowlisted server…]] - `rationale_for` [EXTRACTED]
+- [[MCPPolicyAction]] - `uses` [INFERRED]
+- [[MCPPolicyConfig]] - `uses` [INFERRED]
 - [[MCPPolicyEngine]] - `calls` [EXTRACTED]
-- [[MCPPolicyEngine_1]] - `calls` [EXTRACTED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_event_bus.py"
 type: "code"
-community: "Community 298"
+community: "lifespan.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/lifespanpy
 ---
 
 # test_event_bus.py
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[EventBus]] - `imports` [EXTRACTED]
 - [[bus()]] - `contains` [EXTRACTED]
+- [[event_bus.py]] - `imports_from` [EXTRACTED]
 - [[make_event()]] - `imports` [EXTRACTED]
 - [[test_async_subscriber()]] - `contains` [EXTRACTED]
 - [[test_auth_failure_escalation()]] - `contains` [EXTRACTED]
@@ -25,4 +26,4 @@ tags:
 - [[test_subscribe_receive_events()]] - `contains` [EXTRACTED]
 - [[test_unsubscribe_stops_events()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

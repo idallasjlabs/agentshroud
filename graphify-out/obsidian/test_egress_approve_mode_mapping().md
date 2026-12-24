@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 15"
+community: "AsyncMock"
 location: "L535"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_15
+  - graphify/INFERRED
+  - community/AsyncMock
 ---
 
 # test_egress_approve_mode_mapping()
 
 ## Connections
+- [[ApprovalMode]] - `uses` [INFERRED]
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/INFERRED #community/AsyncMock

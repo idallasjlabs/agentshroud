@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "Community 122"
+community: "test_sanitizer.py"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/test_sanitizerpy
 ---
 
 # test_email_detection()
 
 ## Connections
 - [[Test email address redaction]] - `rationale_for` [EXTRACTED]
+- [[asyncio_23]] - `references` [EXTRACTED]
 - [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy

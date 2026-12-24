@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "Community 1239"
+community: "ApprovalRequest"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/ApprovalRequest
 ---
 
 # test_decide_nonexistent_request()
 
 ## Connections
 - [[Test deciding on nonexistent request raises KeyError]] - `rationale_for` [EXTRACTED]
+- [[asyncio_51]] - `references` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1239
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

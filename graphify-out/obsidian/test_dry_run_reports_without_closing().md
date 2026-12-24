@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "Community 939"
+community: "_bash"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/_bash
 ---
 
 # test_dry_run_reports_without_closing()
@@ -16,4 +16,4 @@ tags:
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 - [[viewer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/_bash

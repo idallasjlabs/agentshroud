@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "code"
-community: "Community 1"
+community: "app"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/app
 ---
 
 # test_channel_ownership.py
@@ -14,9 +14,12 @@ tags:
 ## Connections
 - [[TestEmailSend]] - `contains` [EXTRACTED]
 - [[TestTelegramWebhook]] - `contains` [EXTRACTED]
-- [[auth_dep()]] - `imports` [EXTRACTED]
+- [[Tests for P3 Channel Ownership — Telegram webhook + email send. TDD red phase…]] - `rationale_for` [EXTRACTED]
 - [[auth_dep()_3]] - `imports` [EXTRACTED]
+- [[auth_dep()_4]] - `imports` [EXTRACTED]
 - [[bypass_auth()]] - `contains` [EXTRACTED]
-- [[client()_2]] - `contains` [EXTRACTED]
+- [[client()_18]] - `contains` [EXTRACTED]
+- [[forward.py]] - `imports_from` [EXTRACTED]
+- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/app

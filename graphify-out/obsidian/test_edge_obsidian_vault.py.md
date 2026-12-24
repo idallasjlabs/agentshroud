@@ -1,24 +1,27 @@
 ---
 source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "Community 74"
+community: "test_edge_obsidian_vault.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/test_edge_obsidian_vaultpy
 ---
 
 # test_edge_obsidian_vault.py
 
 ## Connections
-- [[EnvelopeSigner_1]] - `imports` [EXTRACTED]
+- [[EnvelopeSigner]] - `imports` [EXTRACTED]
 - [[FakeVault]] - `contains` [EXTRACTED]
 - [[_assert_wrapped()]] - `contains` [EXTRACTED]
 - [[_base_files()]] - `contains` [EXTRACTED]
-- [[_run()_3]] - `contains` [EXTRACTED]
+- [[_run()_4]] - `contains` [EXTRACTED]
 - [[_vault()]] - `contains` [EXTRACTED]
+- [[descriptors.py]] - `imports_from` [EXTRACTED]
 - [[facades.py]] - `imports_from` [EXTRACTED]
+- [[httpx_1]] - `imports` [EXTRACTED]
+- [[instruction_envelope.py]] - `imports_from` [EXTRACTED]
 - [[test_append_conflict_fails_closed()]] - `contains` [EXTRACTED]
 - [[test_archive_limits()]] - `contains` [EXTRACTED]
 - [[test_archive_moves_every_file_but_sync()]] - `contains` [EXTRACTED]
@@ -61,4 +64,4 @@ tags:
 - [[test_write_guard_blocks_a_buggy_builder()]] - `contains` [EXTRACTED]
 - [[unwrap_untrusted()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy

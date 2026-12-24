@@ -1,21 +1,23 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "Community 42"
+community: "EgressFilter"
 location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/EgressFilter
 ---
 
 # test_egress_filter_notifies_on_deny()
 
 ## Connections
-- [[EgressFilter_2]] - `calls` [EXTRACTED]
+- [[EgressFilter]] - `uses` [INFERRED]
 - [[EgressFilter must call notifier when blocking an unknown domain.]] - `rationale_for` [EXTRACTED]
-- [[EgressFilterConfig]] - `calls` [EXTRACTED]
-- [[EgressPolicy]] - `calls` [EXTRACTED]
+- [[EgressFilterConfig]] - `uses` [INFERRED]
+- [[EgressPolicy]] - `uses` [INFERRED]
+- [[asyncio_31]] - `references` [EXTRACTED]
+- [[notify_pending()_1]] - `contains` [EXTRACTED]
 - [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

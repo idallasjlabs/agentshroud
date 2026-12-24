@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_mfa_guard.py"
 type: "code"
-community: "Community 47"
+community: "test_mfa_guard.py"
 location: "L472"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/test_mfa_guardpy
 ---
 
 # test_enhanced_tool_call_high_blocked_without_mfa()
 
 ## Connections
 - [[_submit_tool_call()]] - `calls` [EXTRACTED]
+- [[asyncio_78]] - `references` [EXTRACTED]
 - [[test_mfa_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_monitor.py"
 type: "code"
-community: "Community 109"
+community: "web_proxy.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/web_proxypy
 ---
 
 # test_egress_monitor.py
@@ -23,8 +23,10 @@ tags:
 - [[TestEgressMonitorConfig]] - `contains` [EXTRACTED]
 - [[TestEventRecording]] - `contains` [EXTRACTED]
 - [[TestSlowDripDetection]] - `contains` [EXTRACTED]
-- [[default_config()_2]] - `contains` [EXTRACTED]
+- [[Tests for unified egress monitoring.]] - `rationale_for` [EXTRACTED]
+- [[default_config()]] - `contains` [EXTRACTED]
+- [[egress_monitor.py]] - `imports_from` [EXTRACTED]
 - [[monitor()]] - `contains` [EXTRACTED]
-- [[monitor_config()_1]] - `contains` [EXTRACTED]
+- [[monitor_config()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

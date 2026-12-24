@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "Community 52"
+community: "FileSandbox"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/FileSandbox
 ---
 
 # test_file_sandbox.py
@@ -21,9 +21,11 @@ tags:
 - [[TestPIIScanning]] - `contains` [EXTRACTED]
 - [[TestSensitivePathBlocking]] - `contains` [EXTRACTED]
 - [[TestStagingPatternDetection]] - `contains` [EXTRACTED]
-- [[default_config()_3]] - `contains` [EXTRACTED]
+- [[Tests for file IO sandboxing.]] - `rationale_for` [EXTRACTED]
+- [[default_config()_1]] - `contains` [EXTRACTED]
+- [[file_sandbox.py]] - `imports_from` [EXTRACTED]
 - [[sandbox()]] - `contains` [EXTRACTED]
-- [[strict_config()_1]] - `contains` [EXTRACTED]
+- [[strict_config()]] - `contains` [EXTRACTED]
 - [[strict_sandbox()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

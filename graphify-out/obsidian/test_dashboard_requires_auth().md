@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "code"
-community: "Community 298"
+community: "test_dashboard.py"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/test_dashboardpy
 ---
 
 # test_dashboard_requires_auth()
 
 ## Connections
 - [[GET dashboard without auth returns 403]] - `rationale_for` [EXTRACTED]
+- [[asyncio_3]] - `references` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

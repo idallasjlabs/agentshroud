@@ -1,17 +1,18 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "code"
-community: "Community 92"
+community: "test_docs_accuracy.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/test_docs_accuracypy
 ---
 
 # test_docs_accuracy.py
 
 ## Connections
+- [[Documentation Verification Tests — ensure docs match reality.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `imports` [EXTRACTED]
 - [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[TestContributingMdAccuracy]] - `contains` [EXTRACTED]
@@ -22,6 +23,6 @@ tags:
 - [[TestSecurityMdAccuracy]] - `contains` [EXTRACTED]
 - [[TestTestCountAccuracy]] - `contains` [EXTRACTED]
 - [[_read_file()]] - `contains` [EXTRACTED]
-- [[main.py_2]] - `imports_from` [EXTRACTED]
+- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/test_docs_accuracypy

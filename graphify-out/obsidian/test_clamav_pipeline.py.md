@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "Community 336"
+community: "PipelineAction"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_336
+  - community/PipelineAction
 ---
 
 # test_clamav_pipeline.py
@@ -14,13 +14,16 @@ tags:
 ## Connections
 - [[PipelineAction]] - `imports` [EXTRACTED]
 - [[SecurityPipeline]] - `imports` [EXTRACTED]
+- [[Tests for ClamAV inline pipeline integration. Covers - scan_bytes() happy…]] - `rationale_for` [EXTRACTED]
 - [[_b64_payload()]] - `contains` [EXTRACTED]
 - [[_instant_wait_for()]] - `contains` [EXTRACTED]
-- [[_make_pipeline()]] - `contains` [EXTRACTED]
+- [[_make_pipeline()_3]] - `contains` [EXTRACTED]
 - [[_run_capture()]] - `contains` [EXTRACTED]
 - [[_timeout_wait_for()]] - `contains` [EXTRACTED]
+- [[asyncio_49]] - `imports` [EXTRACTED]
 - [[clamav_scanner.py]] - `imports_from` [EXTRACTED]
 - [[clamd_sock_path()]] - `contains` [EXTRACTED]
+- [[pipeline.py_1]] - `imports_from` [EXTRACTED]
 - [[scan_bytes()]] - `imports` [EXTRACTED]
 - [[test_apt_repo_signatures_are_verified()]] - `contains` [EXTRACTED]
 - [[test_clamav_comes_from_forky_and_nothing_else_does()]] - `contains` [EXTRACTED]
@@ -44,4 +47,4 @@ tags:
 - [[test_scan_bytes_infected()]] - `contains` [EXTRACTED]
 - [[test_scan_bytes_timeout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_336
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

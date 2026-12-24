@@ -1,20 +1,21 @@
 ---
 source_file: "gateway/tests/test_falco_watcher.py"
 type: "code"
-community: "Community 226"
+community: "FalcoAlertWatcher"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_226
+  - community/FalcoAlertWatcher
 ---
 
 # test_critical_alert_triggers_lockdown()
 
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
-- [[FalcoAlertWatcher]] - `calls` [EXTRACTED]
+- [[FalcoAlertWatcher]] - `uses` [INFERRED]
 - [[_make_alert()]] - `calls` [EXTRACTED]
+- [[asyncio_74]] - `references` [EXTRACTED]
 - [[test_falco_watcher.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_226
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

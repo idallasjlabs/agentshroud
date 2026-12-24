@@ -1,21 +1,22 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 30"
-location: "L502"
+community: "test_llm_proxy.py"
+location: "L521"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/test_llm_proxypy
 ---
 
 # test_credential_injector_called_in_streaming_path()
 
 ## Connections
-- [[LLMProxy]] - `calls` [EXTRACTED]
+- [[LLMProxy]] - `uses` [INFERRED]
 - [[Streaming Anthropic request triggers inject_headers before httpx connects.]] - `rationale_for` [EXTRACTED]
 - [[_FakeSanitizer]] - `calls` [EXTRACTED]
 - [[_TrackingInjector]] - `calls` [EXTRACTED]
+- [[asyncio_50]] - `references` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

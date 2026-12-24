@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "Community 15"
+community: "ApprovalRequest"
 location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/ApprovalRequest
 ---
 
 # test_broadcast_with_failed_client()
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[Test broadcast handles failed client sends]] - `rationale_for` [EXTRACTED]
+- [[asyncio_51]] - `references` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

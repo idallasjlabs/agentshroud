@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 990"
-location: "L3664"
+community: "test_voice_gateway.py"
+location: "L3665"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_990
+  - community/test_voice_gatewaypy
 ---
 
 # test_firmware_bin_404_when_absent()
@@ -16,4 +16,4 @@ tags:
 - [[_fw_client()]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_990
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

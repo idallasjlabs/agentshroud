@@ -1,20 +1,23 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 1158"
-location: "L1256"
+community: "mock_stream"
+location: "L1257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1158
+  - community/mock_stream
 ---
 
 # test_call_agent_stream_malformed_json_line_skipped_not_fatal()
 
 ## Connections
-- [[A single corrupted SSE line logs a warning and is skipped — it must not     abor]] - `rationale_for` [EXTRACTED]
+- [[A single corrupted SSE line logs a warning and is skipped — it must not abort…]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
-- [[_sse_body()]] - `calls` [EXTRACTED]
+- [[_sse_body()_1]] - `calls` [EXTRACTED]
+- [[asyncio_46]] - `references` [EXTRACTED]
+- [[mock_stream()_14]] - `contains` [EXTRACTED]
+- [[mock_stream()_24]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1158
+#graphify/code #graphify/EXTRACTED #community/mock_stream

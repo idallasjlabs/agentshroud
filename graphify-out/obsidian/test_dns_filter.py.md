@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "Community 109"
+community: ".__init__"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/__init__
 ---
 
 # test_dns_filter.py
@@ -15,19 +15,21 @@ tags:
 - [[DNSFilter]] - `imports` [EXTRACTED]
 - [[DNSFilterConfig]] - `imports` [EXTRACTED]
 - [[EntropyCalculator]] - `imports` [EXTRACTED]
-- [[TestAuditLogging]] - `contains` [EXTRACTED]
+- [[TestAuditLogging_1]] - `contains` [EXTRACTED]
 - [[TestDNSAllowlist]] - `contains` [EXTRACTED]
 - [[TestDNSFilterConfig]] - `contains` [EXTRACTED]
 - [[TestDNSRebinding]] - `contains` [EXTRACTED]
 - [[TestDNSTunnelingDetection]] - `contains` [EXTRACTED]
 - [[TestEntropyCalculator]] - `contains` [EXTRACTED]
 - [[TestNormalDNSResolution]] - `contains` [EXTRACTED]
-- [[TestRateLimiting]] - `contains` [EXTRACTED]
-- [[default_config()_1]] - `contains` [EXTRACTED]
+- [[TestRateLimiting_3]] - `contains` [EXTRACTED]
+- [[Tests for DNS exfiltration prevention.]] - `rationale_for` [EXTRACTED]
+- [[default_config()_3]] - `contains` [EXTRACTED]
 - [[dns_filter()]] - `contains` [EXTRACTED]
-- [[monitor_config()]] - `contains` [EXTRACTED]
+- [[dns_filter.py]] - `imports_from` [EXTRACTED]
+- [[monitor_config()_1]] - `contains` [EXTRACTED]
 - [[monitor_filter()]] - `contains` [EXTRACTED]
-- [[strict_config()]] - `contains` [EXTRACTED]
+- [[strict_config()_2]] - `contains` [EXTRACTED]
 - [[strict_filter()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/__init__
