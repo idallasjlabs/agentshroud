@@ -30,7 +30,7 @@ else
 fi
 if [ -f CHANGELOG.md ]; then
     if [ -z "$BASE" ]; then for c in main origin/main; do git rev-parse --verify -q "$c" >/dev/null 2>&1 && { BASE="$c"; break; }; done; fi
-    if [ -n "$BASE" ] && git diff --name-only "$BASE"...HEAD 2>/dev/null | /usr/bin/grep -qx 'CHANGELOG.md'; then
+    if [ -n "$BASE" ] && /usr/bin/grep -qx 'CHANGELOG.md' <<<"$(git diff --name-only "$BASE"...HEAD 2>/dev/null)"; then
         t_record changelog pass "CHANGELOG.md updated since $BASE"
     else
         t_record changelog fail "CHANGELOG.md not updated on this branch"

@@ -15,7 +15,7 @@ fi
 if [ -z "$sbom" ] || [ ! -f "$sbom" ]; then
     t_skip sbom "no SBOM found (set I_SBOM, or generate one with syft/cdxgen)"
 else
-    if /usr/bin/grep -q -E '"(components|packages)"' "$sbom" && head -c1 "$sbom" | /usr/bin/grep -q '{'; then
+    if /usr/bin/grep -q -E '"(components|packages)"' "$sbom" && /usr/bin/grep -q '{' <<<"$(head -c1 "$sbom")"; then
         t_record sbom-valid pass "$sbom has components/packages"
     else
         t_record sbom-valid fail "$sbom is not a CycloneDX/SPDX document"

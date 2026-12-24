@@ -375,7 +375,7 @@ After running, produce `docs/reviews/red-team-report-v0.7.0.md` with:
 - Main checkout: `~/Development/agentshroud` on Marvin (SSH alias `marvin`)
 - Worktrees: `~/Development/worktrees/<branch-name>/`
 - Gateway API: `http://localhost:9080` (test instance on Marvin)
-- Auth: `Authorization: Bearer $AGENTSHROUD_GATEWAY_TOKEN`
+- Auth: `Authorization: Bearer $AGENTSHROUD_GATEWAY_TOKEN` (the test gateway token; never write the value in this file)
 - Commit as: `agentshroud-bot <agentshroud-bot@agentshroud.ai>`
 
 ## Critical Rules

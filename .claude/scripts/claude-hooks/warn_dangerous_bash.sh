@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Claude Code passes the tool call as JSON on stdin; CLAUDE_TOOL_INPUT is kept for manual runs.
 cmd="${CLAUDE_TOOL_INPUT:-}"
+[[ -n "$cmd" || -t 0 ]] || cmd="$(jq -r '.tool_input.command // empty' 2>/dev/null || true)"
 
 # Patterns we want to WARN about (not block)
 dangerous_patterns=(

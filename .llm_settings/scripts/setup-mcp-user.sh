@@ -53,7 +53,7 @@ if claude mcp list 2>/dev/null | grep -q "^awslabs.aws-api-mcp-server:"; then
   echo "   ✅ AWS MCP already configured"
 else
   if claude mcp add --transport stdio awslabs.aws-api-mcp-server "$UVX_PATH" \
-    --args "awslabs.aws-api-mcp-server@latest" \
+    --args "awslabs.aws-api-mcp-server@1.6.2" \
     --args "--readonly" \
     --scope user 2>/dev/null; then
     echo "   ✅ AWS MCP added"

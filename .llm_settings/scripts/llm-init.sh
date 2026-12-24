@@ -155,6 +155,29 @@ _llm_init_reconcile_settings_local() {
 # ─────────────────────────────────────────────────────────────────────────────
 _LLM_INIT_ALL_TOOLS="claude codex gemini copilot opencode crush agy grok pi omp cursor"
 _LLM_INIT_TOOLS=" $_LLM_INIT_ALL_TOOLS "
+_LLM_INIT_CORE_TOOLS="claude codex gemini copilot"
+
+# _llm_init_tool_installed <tool> — rc 0 if the tool's CLI is on PATH.
+# Cursor's CLI is `cursor-agent` (older installs: `cursor`).
+_llm_init_tool_installed() {
+    local _b
+    case "$1" in
+        cursor) for _b in cursor-agent cursor; do command -v "$_b" >/dev/null 2>&1 && return 0; done; return 1 ;;
+        *)      command -v "$1" >/dev/null 2>&1 ;;
+    esac
+}
+
+# _llm_init_installed_tools — the default selection: the core tools plus each
+# extra CLI found on PATH. LLM_INIT_DETECT_TOOLS=0 turns detection off (= all).
+_llm_init_installed_tools() {
+    if [ "${LLM_INIT_DETECT_TOOLS:-1}" = "0" ]; then echo "$_LLM_INIT_ALL_TOOLS"; return 0; fi
+    local _t _out="$_LLM_INIT_CORE_TOOLS"
+    for _t in $_LLM_INIT_ALL_TOOLS; do
+        case " $_LLM_INIT_CORE_TOOLS " in *" $_t "*) continue ;; esac
+        _llm_init_tool_installed "$_t" && _out="$_out $_t"
+    done
+    echo "$_out"
+}
 
 # _llm_init_parse_tools <csv> — validates and sets _LLM_INIT_TOOLS. rc 2 on bad input.
 _llm_init_parse_tools() {
@@ -162,7 +185,7 @@ _llm_init_parse_tools() {
     local -a _items=()
     if [ -z "${_csv//[[:space:]]/}" ]; then
         echo "llm-init: --tools requires a value" >&2
-        echo "          valid: ${_LLM_INIT_ALL_TOOLS// / | } | all" >&2
+        echo "          valid: ${_LLM_INIT_ALL_TOOLS// / | } | all | installed" >&2
         return 2
     fi
     IFS=',' read -r -a _items <<< "$_csv"
@@ -173,16 +196,27 @@ _llm_init_parse_tools() {
             _sel=" $_LLM_INIT_ALL_TOOLS "
             continue
         fi
+        if [ "$_t" = "installed" ]; then
+            local _i
+            for _i in $(_llm_init_installed_tools); do
+                case "$_sel" in *" $_i "*) ;; *) _sel="${_sel}${_i} " ;; esac
+            done
+            continue
+        fi
         case " $_LLM_INIT_ALL_TOOLS " in
             *" $_t "*) ;;
             *)
                 echo "llm-init: unknown --tools value: '${_t}'" >&2
-                echo "          valid: ${_LLM_INIT_ALL_TOOLS// / | } | all" >&2
+                echo "          valid: ${_LLM_INIT_ALL_TOOLS// / | } | all | installed" >&2
                 return 2 ;;
         esac
         case "$_sel" in *" $_t "*) ;; *) _sel="${_sel}${_t} " ;; esac
     done
-    case "$_sel" in *" claude "*) ;; *) _sel=" claude${_sel}" ;; esac   # Claude is always deployed
+    if [ "${_LLM_INIT_NO_CLAUDE:-false}" = "true" ]; then
+        _sel="${_sel/ claude / }"   # work persona: Claude is never deployed
+    else
+        case "$_sel" in *" claude "*) ;; *) _sel=" claude${_sel}" ;; esac   # Claude is always deployed
+    fi
     _LLM_INIT_TOOLS="$_sel"
 }
 
@@ -667,6 +701,76 @@ _llm_init_mcp_emit_tools() {
     return 0
 }
 
+# _llm_init_mcp_prune_unselected <dry_run> — a deselected tool keeps its MCP file, but not
+# account servers that are no longer in .mcp.json. Removes nothing else, never adds a server,
+# never creates or deletes a file. (_llm_init_render_mcp already filters the Claude, Gemini,
+# Copilot and Codex files whether or not those tools are selected.)
+_llm_init_mcp_prune_unselected() {
+    local _dry="${1:-false}" _t _f _drop="" _s _tmp _hit
+    local _begin="# >>> llm-init mcp >>>" _end="# <<< llm-init mcp <<<"
+    # Servers that carry an account: current and deprecated names (see _llm_init_mcp_canon).
+    local _accounts="github github-idallasj github-labs github-agentshroud github-fluence atlassian-idallasj atlassian-labs atlassian-agentshroud atlassian-fluence awslabs.aws-api-mcp-server"
+    # Without a readable .mcp.json the current selection is unknown: prune nothing.
+    command -v jq >/dev/null 2>&1 && jq -e '.mcpServers | type == "object"' .mcp.json >/dev/null 2>&1 || return 0
+    for _s in $(printf '%s' "$_accounts"); do
+        jq -e --arg s "$_s" '.mcpServers | has($s)' .mcp.json >/dev/null 2>&1 || _drop="${_drop:+$_drop }$_s"
+    done
+    for _t in opencode crush agy grok pi omp cursor; do
+        _llm_init_tool_enabled "$_t" && continue
+        case "$_t" in
+            opencode) _f="opencode.json" ;;
+            crush)    _f=".crush.json" ;;
+            agy)      _f=".agents/plugins/llm-settings/mcp_config.json" ;;
+            grok)     _f=".grok/config.toml" ;;
+            *)        _f=".$_t/mcp.json" ;;
+        esac
+        [ -f "$_f" ] || continue
+        _tmp="${_f}.$$.tmp"
+        if [ "$_t" = grok ]; then
+            # Only between the llm-init markers; a server's sub-tables (.env) go with it.
+            awk -v b="$_begin" -v e="$_end" -v drop="$_drop" '
+                BEGIN { n = split(drop, a, " "); for (i = 1; i <= n; i++) d[a[i]] = 1 }
+                $0 == b { inb = 1 }
+                $0 == e { inb = 0; skip = 0 }
+                inb && /^\[/ {
+                    k = $0; skip = 0
+                    if (sub(/^\[mcp_servers\./, "", k)) {
+                        if (k ~ /^"/) { sub(/^"/, "", k); sub(/".*$/, "", k) } else sub(/[].].*$/, "", k)
+                        skip = (k in d)
+                    }
+                }
+                !skip
+            ' "$_f" > "$_tmp" 2>/dev/null || { rm -f "$_tmp"; echo "   ⚠️  [mcp-prune] could not read $_f — left unchanged" >&2; continue; }
+            _hit=true; cmp -s "$_f" "$_tmp" && _hit=false
+        else
+            if ! jq -e 'type == "object"' "$_f" >/dev/null 2>&1; then
+                echo "   ⚠️  [mcp-prune] $_f is not a valid JSON object — left unchanged" >&2
+                continue
+            fi
+            _hit="$(jq --arg drop "$_drop" '($drop | split(" ")) as $d
+                | [(.mcpServers, .mcp) | objects | keys[] | select(. as $k | $d | index([$k]))] | length > 0' "$_f" 2>/dev/null)" || _hit=false
+            if [ "$_hit" = true ] && ! jq --arg drop "$_drop" '($drop | split(" ")) as $d
+                | def prune: if type == "object" then with_entries(select(.key as $k | $d | index([$k]) | not)) else . end;
+                  (if has("mcpServers") then .mcpServers |= prune else . end)
+                | (if has("mcp") then .mcp |= prune else . end)' "$_f" > "$_tmp" 2>/dev/null; then
+                rm -f "$_tmp"
+                echo "   ⚠️  [mcp-prune] could not rewrite $_f — left unchanged" >&2
+                continue
+            fi
+        fi
+        if [ "$_hit" != true ]; then
+            rm -f "$_tmp"
+        elif [ "$_dry" = "true" ]; then
+            rm -f "$_tmp"
+            echo "   ℹ️  [dry-run] Would remove old account servers from $_f ($_t is not selected)"
+        else
+            \mv -f "$_tmp" "$_f"
+            echo "   🧹 $_f: removed old account servers ($_t is not selected)"
+        fi
+    done
+    return 0
+}
+
 # ─────────────────────────────────────────────────────────────────────────────
 # Testing agents (i- suite): agents-src/ is the single source; scripts/render-agents.sh
 # renders it into .llm_settings/{agents,skills}, which the per-tool sync below converts for
@@ -895,6 +999,154 @@ _llm_init_gmail_global_hint() {
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
+# _llm_init_mcp_canon <name>
+#
+# Maps deprecated MCP server names to their current ones, so older
+# .llm_settings/repo-mcp-servers markers and --mcp habits keep working:
+#   github, github-idallasj → github-labs     (therealidallasj / idallasjlabs)
+#   atlassian-idallasj      → atlassian-labs  (idallasjlabs.atlassian.net)
+# Any other name is printed unchanged.
+# ─────────────────────────────────────────────────────────────────────────────
+_llm_init_mcp_canon() {
+    case "$1" in
+        github|github-idallasj) echo "github-labs" ;;
+        atlassian-idallasj)     echo "atlassian-labs" ;;
+        *)                      echo "$1" ;;
+    esac
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Personas — keep Work (Fluence) and Personal (Labs / AgentShroud) apart.
+#
+#   work         GitHub idallasj (github-fluence), fluenceenergy.atlassian.net, AWS;
+#                tools agy, gemini, codex, copilot — never Claude.
+#   labs         GitHub therealidallasj / idallasjlabs, idallasjlabs.atlassian.net;
+#                aws allowed when asked for (--mcp aws or the repo's marker).
+#   agentshroud  GitHub agentshroud-ai (idallasjlabs/agentshroud*), agentshroudai.atlassian.net;
+#                aws allowed when asked for.
+#
+# Resolution (first match wins; _llm_init_persona_resolve):
+#   1. --work / --personal          (--personal picks labs or agentshroud from git)
+#   2. .llm_settings/repo-persona   (written only by an explicit flag)
+#   3. the repo's resolved git user.email  (same includeIf rules as `git who`)
+#   4. the origin URL (SSH host alias, then owner/repo)
+#   none → legacy behaviour, nothing filtered.
+#
+# An explicit persona (1-2) applies the full preset: tools, MCP servers, tenant.
+# A detected persona (3-4) only applies the guard: cross-persona MCP servers,
+# wrapper folders and credential files are left out, and the tenant is set.
+# ─────────────────────────────────────────────────────────────────────────────
+_llm_init_persona_tools() {
+    case "$1" in
+        work) echo "agy,gemini,codex,copilot" ;;
+        labs|agentshroud) echo "claude,codex,copilot,opencode,crush,grok,pi,omp,cursor" ;;
+    esac
+}
+
+# macuse and twg stay opt-in (they register or check per machine, not per repo).
+_llm_init_persona_mcp() {
+    case "$1" in
+        work)        echo "github-fluence atlassian-fluence aws" ;;
+        labs)        echo "github-labs atlassian-labs xmind safari home-assistant devonthink gmail" ;;
+        agentshroud) echo "github-agentshroud atlassian-agentshroud xmind safari home-assistant devonthink gmail" ;;
+    esac
+}
+
+_llm_init_persona_tenant() {
+    case "$1" in
+        work) echo "fluenceenergy" ;;
+        labs) echo "idallasjlabs" ;;
+        agentshroud) echo "agentshroudai" ;;
+    esac
+}
+
+# _llm_init_persona_forbids <persona> <mcp-server> — rc 0 if the server belongs
+# to another persona and must not be deployed.
+_llm_init_persona_forbids() {
+    local _s
+    _s="$(_llm_init_mcp_canon "$2")"
+    case "$1" in
+        work)
+            case "$_s" in
+                github-labs|github-agentshroud|atlassian-labs|atlassian-agentshroud|\
+                gmail|home-assistant|devonthink) return 0 ;;
+            esac ;;
+        labs|agentshroud)
+            # aws is allowed: opt-in only (not in the preset), AWS_PROFILE=default, --readonly.
+            case "$_s" in
+                github-fluence|atlassian-fluence) return 0 ;;
+            esac ;;
+    esac
+    return 1
+}
+
+# _llm_init_persona_forbidden_paths <persona> — wrapper folders under
+# .llm_settings/mcp-servers/ that belong to another persona.
+_llm_init_persona_forbidden_paths() {
+    case "$1" in
+        work)
+            echo "github/labs github/agentshroud github/idallasj github/default"
+            echo "atlassian/labs atlassian/idallasj atlassian/agentshroud"
+            echo "gmail home-assistant devonthink" ;;
+        labs|agentshroud)
+            echo "github/fluence atlassian/fluence" ;;
+    esac
+}
+
+# _llm_init_persona_detect — prints work|labs|agentshroud and the source, from
+# git in the current directory, or nothing.
+_llm_init_persona_detect() {
+    local _email _url _p _repo _owner _host
+    _email="$(git config user.email 2>/dev/null | tr '[:upper:]' '[:lower:]')"
+    case "$_email" in
+        *@fluenceenergy.com)                              echo "work git-email"; return 0 ;;
+        *+agentshroud-ai@users.noreply.github.com|agentshroud.ai@gmail.com)
+                                                          echo "agentshroud git-email"; return 0 ;;
+        # therealidallasj (was therealidallasj-bot): match the account id, which a rename keeps.
+        261914081+*@users.noreply.github.com)             echo "labs git-email"; return 0 ;;
+    esac
+    _url="$(git config --get remote.origin.url 2>/dev/null | tr '[:upper:]' '[:lower:]')"
+    [ -n "$_url" ] || return 0
+    _host=""
+    case "$_url" in
+        git@*:*) _host="${_url#git@}"; _host="${_host%%:*}" ;;
+        ssh://*) _host="${_url#ssh://}"; _host="${_host#*@}"; _host="${_host%%[:/]*}" ;;
+    esac
+    case "$_host" in
+        github-work) echo "work git-origin"; return 0 ;;
+        github-as)   echo "agentshroud git-origin"; return 0 ;;
+        github-labs) echo "labs git-origin"; return 0 ;;
+    esac
+    _p="${_url%.git}"; _p="${_p%/}"; _p="${_p//://}"
+    _repo="${_p##*/}"; _p="${_p%/*}"; _owner="${_p##*/}"
+    case "$_owner/$_repo" in
+        idallasjlabs/agentshroud*|agentshroud-ai/*)      echo "agentshroud git-origin" ;;
+        idallasjlabs/*|therealidallasj/*|therealidallasj-bot/*|brettg2018/matic|idallasj/pke)
+                                                          echo "labs git-origin" ;;
+        fluenceenergy/*|fitdevops/*|aeses/*|idallasj/*)   echo "work git-origin" ;;
+    esac
+}
+
+# _llm_init_persona_resolve <flag: work|personal|""> — prints "<persona> <source>"
+# or nothing.
+_llm_init_persona_resolve() {
+    local _flag="${1:-}" _det _m
+    _det="$(_llm_init_persona_detect)"
+    case "$_flag" in
+        work) echo "work flag"; return 0 ;;
+        personal)
+            case "$_det" in agentshroud*) echo "agentshroud flag" ;; *) echo "labs flag" ;; esac
+            return 0 ;;
+    esac
+    if [ -f .llm_settings/repo-persona ]; then
+        _m="$(grep -v '^#' .llm_settings/repo-persona | tr -d '[:space:]' | head -c 20)"
+        case "$_m" in work|labs|agentshroud) echo "$_m marker"; return 0 ;; esac
+    fi
+    [ -n "$_det" ] && echo "$_det"
+    return 0
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
 # _llm_init_render_mcp [--dry-run]
 #
 # Reads .llm_settings/repo-tenants (in the current directory) and filters the
@@ -920,6 +1172,8 @@ _llm_init_render_mcp() {
             _line="${_line%%#*}"           # strip inline comments
             _line="${_line//[[:space:]]/}" # strip whitespace
             [ -z "$_line" ] && continue
+            _line="$(_llm_init_mcp_canon "$_line")"
+            case " ${_selected_names[*]-} " in *" $_line "*) continue ;; esac   # old + new name → one entry
             _selected_names+=("$_line")
         done < "$_mcp_marker"
 
@@ -930,10 +1184,9 @@ _llm_init_render_mcp() {
         local _gmail_selected=false
         for _sn in "${_selected_names[@]}"; do
             case "$_sn" in
-                github)                _jk="github";                    _tk="github" ;;
                 github-fluence)        _jk="github-fluence";            _tk="github-fluence" ;;
                 github-agentshroud)    _jk="github-agentshroud";        _tk="github-agentshroud" ;;
-                github-idallasj)       _jk="github-idallasj";           _tk="github-idallasj" ;;
+                github-labs)           _jk="github-labs";               _tk="github-labs" ;;
                 aws)                   _jk="awslabs.aws-api-mcp-server"; _tk="awslabs.aws-api-mcp-server" ;;
                 xmind)                 _jk="xmind";                     _tk="xmind" ;;
                 safari)                _jk="safari";                    _tk="safari" ;;
@@ -941,7 +1194,7 @@ _llm_init_render_mcp() {
                 devonthink)            _jk="devonthink";                _tk="devonthink" ;;
                 atlassian-fluence)     _jk="atlassian-fluence";         _tk="atlassian-fluence" ;;
                 atlassian-agentshroud) _jk="atlassian-agentshroud";     _tk="atlassian-agentshroud" ;;
-                atlassian-idallasj)    _jk="atlassian-idallasj";        _tk="atlassian-idallasj" ;;
+                atlassian-labs)        _jk="atlassian-labs";            _tk="atlassian-labs" ;;
                 macuse) continue ;;  # global user-scope registration (_llm_init_ensure_macuse) — no per-repo file entry
                 gmail) _gmail_selected=true; continue ;;  # generated per account (_llm_init_render_gmail) — no static entry
                 twg) continue ;;  # global per-machine CLI, not an MCP server (_llm_init_check_twg) — no per-repo file entry
@@ -1082,7 +1335,7 @@ _llm_init_render_mcp() {
                 [ -z "$_line" ] && continue
                 case "$_line" in
                     fluenceenergy)   _active_keys+=("atlassian-fluence") ;;
-                    therealidallasj) _active_keys+=("atlassian-idallasj") ;;
+                    therealidallasj|idallasjlabs) _active_keys+=("atlassian-labs") ;;
                     agentshroudai)   _active_keys+=("atlassian-agentshroud") ;;
                     *) echo "   ⚠️  [render-mcp] Unknown tenant '$_line' in $_tenant_marker — skipping" >&2 ;;
                 esac
@@ -1186,6 +1439,21 @@ _llm_init_render_mcp() {
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
+# _llm_init_codex_has_mcp <name>
+#
+# Returns 0 when Codex's user config (${CODEX_HOME:-~/.codex}/config.toml) has
+# an [mcp_servers.<name>] (or [mcp_servers."<name>"]) table. Reads the file
+# only: running `codex mcp get` starts the codex binary, which raises a macOS
+# security prompt on every llm-init run. Sub-tables such as
+# [mcp_servers.<name>.env] and longer names such as <name>-x do not match.
+# ─────────────────────────────────────────────────────────────────────────────
+_llm_init_codex_has_mcp() {
+    local _cfg="${CODEX_HOME:-$HOME/.codex}/config.toml"
+    [ -f "$_cfg" ] || return 1
+    grep -Eq "^[[:space:]]*\[mcp_servers\.(\"$1\"|$1)\][[:space:]]*(#.*)?$" "$_cfg"
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
 # _llm_init_ensure_macuse <dry_run>
 #
 # macuse (https://macuse.app/) is a single macOS native-app MCP server. Unlike
@@ -1240,9 +1508,10 @@ _llm_init_ensure_macuse() {
         echo "      ⚠️  gemini not found on PATH — skipping" >&2
     fi
 
-    # codex (no --scope flag — mcp add is always global)
+    # codex (no --scope flag — mcp add is always global). Read config.toml first:
+    # starting the codex binary is what raises the macOS "codex" security prompt.
     if command -v codex >/dev/null 2>&1; then
-        if codex mcp get macuse >/dev/null 2>&1; then
+        if _llm_init_codex_has_mcp macuse || codex mcp get macuse >/dev/null 2>&1; then
             echo "      ✅ codex: already registered"
         elif [ "$_dry_run" = "true" ]; then
             echo "      ℹ️  [dry-run] Would run: codex mcp add macuse -- $_bin mcp"
@@ -1299,7 +1568,7 @@ _llm_init_mcp_context() {
         case "$_s" in
             github-fluence|atlassian-fluence)
                 _fl=true ;;
-            github|github-idallasj|github-agentshroud|atlassian-idallasj|atlassian-agentshroud)
+            github|github-idallasj|github-labs|github-agentshroud|atlassian-idallasj|atlassian-labs|atlassian-agentshroud)
                 _pe=true ;;
         esac
     done
@@ -2240,6 +2509,21 @@ _llm_init_doctor_gemini() {
     fi
     echo ""
 
+    # ── 3. Your Gemini CLI sign-in (user scope, report only) ─────────
+    # A saved "gemini-api-key" overrides GOOGLE_GENAI_USE_VERTEXAI=true, so requests
+    # skip Vertex AI and go to AI Studio. Never changed here: llm-init --gemini-setup fixes it.
+    local _usf="$HOME/.gemini/settings.json" _uauth="none"
+    if command -v jq >/dev/null 2>&1 && [ -s "$_usf" ]; then
+        _uauth="$(jq -r '.security.auth.selectedType // "none"' "$_usf" 2>/dev/null || echo unreadable)"
+    fi
+    if [ "$_uauth" = "vertex-ai" ]; then
+        echo "   ✅ Your Gemini CLI auth: vertex-ai ($_usf)"
+    else
+        echo "   ⚠️  Your Gemini CLI auth: ${_uauth:-unreadable} (not vertex-ai) — run: llm-init --gemini-setup"
+        _flagged=$((_flagged+1))
+    fi
+    echo ""
+
     # ── Summary ───────────────────────────────────────────────────────
     echo "   ── doctor summary ──────────────────────────────"
     echo "   fixes applied/planned: $_fixed   flags: $_flagged   validation failures: $_failed"
@@ -2395,6 +2679,19 @@ _llm_init_doctor_agy() {
             _agy_doc_bad "repo is not in trustedWorkspaces — agy may ignore workspace skills/agents/plugins; start agy in $_root once and accept the trust prompt"
         fi
         echo "      permissions.allow entries: $(jq '.permissions.allow // [] | length' "$_settings" 2>/dev/null)"
+        local _gp _gl
+        _gp="$(jq -r '.gcp.project // empty' "$_settings" 2>/dev/null)"
+        _gl="$(jq -r '.gcp.location // empty' "$_settings" 2>/dev/null)"
+        if [ -n "$_gp" ] && [ "$_gl" = "global" ]; then
+            _agy_doc_ok "gcp.project=$_gp, gcp.location=global"
+        else
+            _agy_doc_warn "gcp.project/gcp.location not set (got '${_gp:-none}'/'${_gl:-none}') — run: llm-init --agy-setup"
+        fi
+    fi
+    if [ -f "$HOME/.agy-vertex.sh" ]; then
+        echo "      agy wrapper: ~/.agy-vertex.sh installed"
+    else
+        echo "      agy wrapper: ~/.agy-vertex.sh not installed (llm-init --agy-setup; not needed if you define agy() yourself)"
     fi
     if [ -f "$HOME/.config/gcloud/application_default_credentials.json" ]; then
         echo "      ADC credentials file: present (validity not checked)"
@@ -2517,7 +2814,8 @@ _llm_init_doctor_agy() {
         _exp="$(mktemp -d "${TMPDIR:-/tmp}/agy-doctor.XXXXXX")"
         ( cd "$_exp" \
             && _LLM_INIT_TOOLS=" claude agy " _llm_init_deploy_shared_skills false "$_src" all \
-            && _LLM_INIT_TOOLS=" claude agy " _llm_init_deploy_tool_agents false "$_src" all ) >/dev/null 2>&1
+            && _LLM_INIT_TOOLS=" claude agy " _llm_init_deploy_tool_agents false "$_src" all \
+            && _llm_init_agent_reference_paths false "$_src" ) >/dev/null 2>&1
         for _d in "$_exp/.agents/skills"/*/; do
             [ -d "$_d" ] || continue
             _n="$(basename "$_d")"
@@ -2721,13 +3019,370 @@ _llm_init_shell_bootstrap() {
         fi
     fi
     echo "   Done. Open a new shell (or: . $_rc) to pick up the wrapper."
+    echo ""
+    echo "♊ Gemini CLI user setup"
+    _llm_init_gemini_user_setup false
+    echo ""
+    echo "🛰️  Antigravity CLI (agy) user setup"
+    _llm_init_agy_user_setup false
+    echo ""
+    echo "⌨️  Vim mode defaults"
+    _llm_init_vim_setup false claude agy
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# _llm_init_agy_user_setup <dry_run> [llm_settings_root]
+#
+# User-level Antigravity CLI (agy) setup for the person running llm-init — the
+# agy counterpart of the gemini/vertex wrapper. Runs on every deploy that has agy
+# in the tool selection, from --shell-bootstrap, and as `llm-init --agy-setup`.
+# Touches only $HOME, never the repo, and writes no secrets:
+#   1. installs agy to ~/.local/bin with Google's installer when no agy exists
+#      (never reinstalls or updates one: agy self-updates)
+#   2. sets gcp.project / gcp.location in ~/.gemini/antigravity-cli/settings.json,
+#      keeping every other key (trustedWorkspaces, permissions, ...)
+#   3. installs ~/.agy-vertex.sh (ADC login check + default model) and one guarded
+#      source line in ~/.zshrc or ~/.bashrc — not when agy() is already defined
+#      in the rc file or ~/.aliasesrc (the user's own wrapper wins)
+# Idempotent; dry-run writes nothing. Failures warn and never abort the deploy.
+#   LLM_INIT_NO_AGY_SETUP=1    skip all of it      (also: llm-init --no-agy-setup)
+#   LLM_INIT_NO_AGY_INSTALL=1  skip only the binary install
+#   AGY_VERTEX_PROJECT         project  (default: $GEMINI_VERTEX_PROJECT, then ot-data-rca-dev)
+#   AGY_DEFAULT_MODEL          model    (default: gemini-4-carbon-high)
+# Rollback: delete ~/.agy-vertex.sh and its line in the rc file; the gcp keys are
+# the same ones agy's own /settings writes.
+# ─────────────────────────────────────────────────────────────────────────────
+_llm_init_agy_user_setup() {
+    local _dry="${1:-false}" _root="${2:-}"
+    if [ "${LLM_INIT_NO_AGY_SETUP:-}" = "1" ]; then
+        echo "   ⏭️  skipped (LLM_INIT_NO_AGY_SETUP=1)"
+        return 0
+    fi
+    local _project="${AGY_VERTEX_PROJECT:-${GEMINI_VERTEX_PROJECT:-ot-data-rca-dev}}"
+    local _model="${AGY_DEFAULT_MODEL:-gemini-4-carbon-high}"
+    local _url="https://antigravity.google/cli/install.sh"   # Google's official agy installer
+    local _install="curl -fsSL $_url | bash"
+
+    # ── 1. binary ──
+    local _bin="$HOME/.local/bin/agy"
+    [ -x "$_bin" ] || _bin="$(type -P agy 2>/dev/null || true)"
+    if [ -n "$_bin" ]; then
+        echo "   ✅ agy present: $_bin"
+    elif [ "${LLM_INIT_NO_AGY_INSTALL:-}" = "1" ]; then
+        echo "   ⚠️  agy not installed (LLM_INIT_NO_AGY_INSTALL=1) — install: $_install"
+    elif [ "$_dry" = true ]; then
+        echo "   [dry-run] would install agy: $_install"
+    elif ! command -v curl >/dev/null 2>&1; then
+        echo "   ⚠️  agy not installed and curl not found — install: $_install"
+    else
+        echo "   ⬇️  Installing agy with Google's installer (→ ~/.local/bin)..."
+        curl -fsSL "$_url" | bash
+        _bin="$HOME/.local/bin/agy"
+        [ -x "$_bin" ] || _bin="$(type -P agy 2>/dev/null || true)"
+        if [ -n "$_bin" ]; then
+            echo "   ✅ agy installed: $_bin"
+        else
+            echo "   ⚠️  agy install failed — retry: $_install"
+        fi
+    fi
+
+    # ── 2. settings.json: gcp project + location ──
+    local _sf="$HOME/.gemini/antigravity-cli/settings.json"
+    if ! command -v jq >/dev/null 2>&1; then
+        echo "   ⚠️  jq not found — set gcp.project=$_project and gcp.location=global in $_sf yourself"
+    elif [ -s "$_sf" ] && ! jq empty "$_sf" >/dev/null 2>&1; then
+        echo "   ⚠️  $_sf is not valid JSON — left unchanged; fix it, then re-run llm-init"
+    elif [ -s "$_sf" ] && jq -e --arg p "$_project" '.gcp.project == $p and .gcp.location == "global"' "$_sf" >/dev/null 2>&1; then
+        echo "   ✅ agy settings: gcp.project=$_project, gcp.location=global"
+    elif [ "$_dry" = true ]; then
+        echo "   [dry-run] would set gcp.project=$_project, gcp.location=global in $_sf"
+    else
+        local _tmp="$_sf.llm-init.$$" _filter='.gcp = ((.gcp // {}) + {project: $p, location: "global"})'
+        mkdir -p "${_sf%/*}"
+        if [ -s "$_sf" ]; then
+            jq --arg p "$_project" "$_filter" "$_sf" > "$_tmp" 2>/dev/null
+        else
+            jq -n --arg p "$_project" "{} | $_filter" > "$_tmp" 2>/dev/null
+        fi
+        if [ -s "$_tmp" ] && jq empty "$_tmp" >/dev/null 2>&1; then
+            \mv -f "$_tmp" "$_sf"
+            echo "   ✅ agy settings: gcp.project=$_project, gcp.location=global ($_sf)"
+        else
+            rm -f "$_tmp"
+            echo "   ⚠️  could not update $_sf"
+        fi
+    fi
+
+    # ── 3. shell wrapper + rc line ──
+    local _snip="" _dest="$HOME/.agy-vertex.sh" _rc=""
+    if [ -n "$_root" ] && [ -f "$_root/.llm_settings/shell/agy-vertex.sh" ]; then
+        _snip="$_root/.llm_settings/shell/agy-vertex.sh"
+    elif [ -n "${BASH_SOURCE[0]:-}" ] && [ -f "$(dirname "${BASH_SOURCE[0]}")/../shell/agy-vertex.sh" ]; then
+        _snip="$(cd "$(dirname "${BASH_SOURCE[0]}")/../shell" && pwd)/agy-vertex.sh"
+    fi
+    case "${SHELL:-}" in
+        */zsh)  _rc="$HOME/.zshrc" ;;
+        */bash) _rc="$HOME/.bashrc" ;;
+    esac
+    # shellcheck disable=SC2016  # $HOME must stay literal in the rc line
+    local _line='[ -f "$HOME/.agy-vertex.sh" ] && . "$HOME/.agy-vertex.sh"'
+    if [ -z "$_snip" ]; then
+        echo "   ⚠️  agy-vertex.sh not found in llm_settings — shell wrapper skipped"
+    else
+        if cmp -s "$_snip" "$_dest"; then
+            echo "   ✅ $_dest up to date"
+        elif [ "$_dry" = true ]; then
+            echo "   [dry-run] would install $_dest"
+        elif bash -n "$_snip" && cp "$_snip" "$_dest"; then
+            echo "   ✅ installed $_dest"
+        else
+            echo "   ⚠️  could not install $_dest"
+        fi
+        if [ -z "$_rc" ]; then
+            echo "   ⚠️  unsupported shell '${SHELL:-unset}' (zsh and bash supported) — add to your rc: $_line"
+        elif [ -f "$_rc" ] && grep -qF '.agy-vertex.sh' "$_rc"; then
+            echo "   ✅ $_rc sources $_dest"
+        elif grep -Eqs '^[[:space:]]*(function[[:space:]]+agy([[:space:]]|\(|\{|$)|agy[[:space:]]*\(\))' "$_rc" "$HOME/.aliasesrc"; then
+            echo "   ℹ️  agy() is already defined in your shell setup — $_dest not sourced; make its default model $_model there"
+        elif [ "$_dry" = true ]; then
+            echo "   [dry-run] would add to $_rc: $_line"
+        else
+            printf '\n# Antigravity CLI (agy) on the team Google Cloud project (added by llm-init)\n%s\n' "$_line" >> "$_rc"
+            echo "   ✅ $_rc sources $_dest (open a new shell)"
+        fi
+    fi
+
+    # ── 4. summary (read-only) ──
+    local _ver="not installed" _adc="gcloud not found — https://cloud.google.com/sdk/docs/install"
+    if [ -n "$_bin" ] && [ -x "$_bin" ]; then _ver="$("$_bin" --version 2>/dev/null | head -1)"; fi
+    if command -v gcloud >/dev/null 2>&1; then
+        if gcloud auth application-default print-access-token >/dev/null 2>&1; then
+            _adc="valid"
+        else
+            _adc="missing — the first agy run logs in (gcloud auth application-default login)"
+        fi
+    fi
+    echo "   agy ${_ver:-unknown} | project $_project | default model $_model | ADC $_adc"
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# _llm_init_vim_setup <dry_run> <tool>...   (tools: claude, agy)
+#
+# Vim mode as the default prompt editor for the person running llm-init. Runs on
+# every deploy (claude always; agy when it is in the tool selection) and from
+# --shell-bootstrap. Touches only $HOME, never the repo, and writes no secrets:
+#   claude → ~/.claude/settings.json                   editorMode=vim, vimInsertModeRemaps {jj: <Esc>}
+#   agy    → ~/.gemini/antigravity-cli/settings.json   editorMode=vim, vimInsertFirst=true
+# A key is added only when it is absent: a choice the person already made (for
+# example editorMode "normal") is never changed. Every other key is kept.
+# Idempotent; dry-run writes nothing. Failures warn and never abort the deploy.
+#   LLM_INIT_NO_VIM=1   skip all of it   (also: llm-init --no-vim)
+# Rollback: /config (Claude Code) or /settings (agy), or delete those keys.
+# ─────────────────────────────────────────────────────────────────────────────
+_llm_init_vim_setup() {
+    local _dry="${1:-false}"; shift || true
+    if [ "${LLM_INIT_NO_VIM:-}" = "1" ]; then
+        echo "   ⏭️  Vim mode defaults: skipped (LLM_INIT_NO_VIM=1)"
+        return 0
+    fi
+    local _t
+    for _t in "$@"; do
+        case "$_t" in
+            claude) _llm_init_vim_defaults "$_dry" "$HOME/.claude/settings.json" "Claude Code" \
+                        '{"editorMode":"vim","vimInsertModeRemaps":{"jj":"<Esc>"}}' ;;
+            agy)    _llm_init_vim_defaults "$_dry" "$HOME/.gemini/antigravity-cli/settings.json" "agy" \
+                        '{"editorMode":"vim","vimInsertFirst":true}' ;;
+        esac
+    done
+}
+
+# _llm_init_vim_defaults <dry_run> <settings_file> <label> <defaults_json>
+# Adds each top-level key of <defaults_json> that <settings_file> lacks, keeping
+# the file's own keys and their order. Missing file → created. Invalid JSON or a
+# non-object → left unchanged with a warning.
+_llm_init_vim_defaults() {
+    local _dry="$1" _sf="$2" _label="$3" _defs="$4"
+    if ! command -v jq >/dev/null 2>&1; then
+        echo "   ⚠️  $_label: jq not found — set vim mode yourself in $_sf"
+        return 0
+    fi
+    local _cur='{}'
+    if [ -s "$_sf" ]; then
+        if ! jq -e 'type == "object"' "$_sf" >/dev/null 2>&1; then
+            echo "   ⚠️  $_label: $_sf is not valid JSON (or not an object) — left unchanged; fix it, then re-run llm-init"
+            return 0
+        fi
+        _cur="$(cat "$_sf")"
+    fi
+    local _missing
+    _missing="$(jq -r --argjson d "$_defs" '. as $o | [$d | keys_unsorted[] | select(. as $k | $o | has($k) | not)] | join(", ")' <<<"$_cur" 2>/dev/null)"
+    if [ -z "$_missing" ]; then
+        echo "   ✅ $_label: vim defaults already set (editorMode=$(jq -r '.editorMode | tostring' <<<"$_cur" 2>/dev/null)), left as is"
+        return 0
+    fi
+    if [ "$_dry" = true ]; then
+        echo "   [dry-run] $_label: would add $_missing (vim mode) to $_sf"
+        return 0
+    fi
+    local _tmp="$_sf.llm-init.$$"
+    mkdir -p "${_sf%/*}"
+    if jq --argjson d "$_defs" '. as $o | . + ($d | with_entries(select(.key as $k | ($o | has($k)) | not)))' <<<"$_cur" > "$_tmp" 2>/dev/null \
+       && [ -s "$_tmp" ] && jq empty "$_tmp" >/dev/null 2>&1; then
+        \mv -f "$_tmp" "$_sf"
+        echo "   ✅ $_label: vim mode on (added $_missing) → $_sf"
+    else
+        rm -f "$_tmp"
+        echo "   ⚠️  $_label: could not update $_sf"
+    fi
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# _llm_init_gemini_user_setup <dry_run> [llm_settings_root]
+#
+# User-level Gemini CLI setup for the person running llm-init, so `gemini` runs on
+# Vertex AI (the team Google Cloud project) with gemini-4-carbon by default. Runs
+# on every deploy that has gemini in the tool selection, from --shell-bootstrap,
+# and as `llm-init --gemini-setup`. Touches only $HOME, never the repo, no secrets:
+#   1. sets security.auth.selectedType = "vertex-ai" in ~/.gemini/settings.json,
+#      keeping every other key. A saved "gemini-api-key" overrides the wrapper's
+#      GOOGLE_GENAI_USE_VERTEXAI=true and sends requests to AI Studio instead.
+#   2. installs ~/.gemini-vertex.<zsh|bash> (ADC login + default model) and one
+#      guarded source line in ~/.zshrc or ~/.bashrc — not when gemini() is already
+#      defined in the rc file or ~/.aliasesrc (the user's own wrapper wins)
+# Never installs Gemini CLI itself (npm or Homebrew: the user's choice).
+# Idempotent; dry-run writes nothing. Failures warn and never abort the deploy.
+#   LLM_INIT_NO_GEMINI_SETUP=1  skip all of it   (also: llm-init --no-gemini-setup)
+#   GEMINI_VERTEX_PROJECT       project (default ot-data-rca-dev)
+#   GEMINI_VERTEX_MODEL         model   (default gemini-4-carbon)
+# Rollback: delete ~/.gemini-vertex.<shell> and its rc line; pick another sign-in
+# method with /auth inside gemini.
+# ─────────────────────────────────────────────────────────────────────────────
+_llm_init_gemini_user_setup() {
+    local _dry="${1:-false}" _root="${2:-}"
+    if [ "${LLM_INIT_NO_GEMINI_SETUP:-}" = "1" ]; then
+        echo "   ⏭️  skipped (LLM_INIT_NO_GEMINI_SETUP=1)"
+        return 0
+    fi
+    local _project="${GEMINI_VERTEX_PROJECT:-ot-data-rca-dev}"
+    local _model="${GEMINI_VERTEX_MODEL:-gemini-4-carbon}"
+
+    # ── 1. settings.json: sign in through Vertex AI ──
+    local _sf="$HOME/.gemini/settings.json" _cur="none"
+    if ! command -v jq >/dev/null 2>&1; then
+        echo "   ⚠️  jq not found — set security.auth.selectedType to \"vertex-ai\" in $_sf yourself (or /auth in gemini)"
+    elif [ -s "$_sf" ] && ! jq empty "$_sf" >/dev/null 2>&1; then
+        echo "   ⚠️  $_sf is not valid JSON — left unchanged; fix it, then re-run llm-init"
+        _cur="unknown"
+    else
+        [ -s "$_sf" ] && _cur="$(jq -r '.security.auth.selectedType // "none"' "$_sf" 2>/dev/null)"
+        if [ "$_cur" = "vertex-ai" ]; then
+            echo "   ✅ Gemini CLI auth: vertex-ai"
+        elif [ "$_dry" = true ]; then
+            echo "   [dry-run] would set security.auth.selectedType=vertex-ai in $_sf (now: $_cur)"
+        else
+            local _tmp="$_sf.llm-init.$$" _filter='.security.auth.selectedType = "vertex-ai"'
+            mkdir -p "${_sf%/*}"
+            if [ -s "$_sf" ]; then
+                jq "$_filter" "$_sf" > "$_tmp" 2>/dev/null
+            else
+                jq -n "{} | $_filter" > "$_tmp" 2>/dev/null
+            fi
+            if [ -s "$_tmp" ] && jq empty "$_tmp" >/dev/null 2>&1; then
+                \mv -f "$_tmp" "$_sf"
+                echo "   ✅ Gemini CLI auth: vertex-ai (was $_cur) in $_sf"
+                _cur="vertex-ai"
+            else
+                rm -f "$_tmp"
+                echo "   ⚠️  could not update $_sf"
+            fi
+        fi
+    fi
+
+    # ── 2. shell wrapper + rc line ──
+    local _sh="" _rc=""
+    case "${SHELL:-}" in
+        */zsh)  _sh="zsh";  _rc="$HOME/.zshrc" ;;
+        */bash) _sh="bash"; _rc="$HOME/.bashrc" ;;
+    esac
+    local _snip="" _dest="$HOME/.gemini-vertex.$_sh"
+    if [ -z "$_sh" ]; then
+        echo "   ⚠️  unsupported shell '${SHELL:-unset}' (zsh and bash supported) — Gemini wrapper skipped"
+    else
+        if [ -n "$_root" ] && [ -f "$_root/.llm_settings/shell/gemini-vertex.$_sh" ]; then
+            _snip="$_root/.llm_settings/shell/gemini-vertex.$_sh"
+        elif [ -n "${BASH_SOURCE[0]:-}" ] && [ -f "$(dirname "${BASH_SOURCE[0]}")/../shell/gemini-vertex.$_sh" ]; then
+            _snip="$(cd "$(dirname "${BASH_SOURCE[0]}")/../shell" && pwd)/gemini-vertex.$_sh"
+        fi
+        local _line="[ -f \"\$HOME/.gemini-vertex.$_sh\" ] && . \"\$HOME/.gemini-vertex.$_sh\""
+        if [ -z "$_snip" ]; then
+            echo "   ⚠️  gemini-vertex.$_sh not found in llm_settings — shell wrapper skipped"
+        else
+            if cmp -s "$_snip" "$_dest"; then
+                echo "   ✅ $_dest up to date"
+            elif [ "$_dry" = true ]; then
+                echo "   [dry-run] would install $_dest"
+            elif { [ "$_sh" = bash ] && bash -n "$_snip"; } || { [ "$_sh" = zsh ] && { ! command -v zsh >/dev/null 2>&1 || zsh -n "$_snip"; }; }; then
+                cp "$_snip" "$_dest" && echo "   ✅ installed $_dest"
+            else
+                echo "   ⚠️  $_snip failed its syntax check — not installed"
+            fi
+            if [ -f "$_rc" ] && grep -qF ".gemini-vertex.$_sh" "$_rc"; then
+                echo "   ✅ $_rc sources $_dest"
+            elif grep -Eqs '^[[:space:]]*(function[[:space:]]+gemini([[:space:]]|\(|\{|$)|gemini[[:space:]]*\(\))' "$_rc" "$HOME/.aliasesrc"; then
+                echo "   ℹ️  gemini() is already defined in your shell setup — $_dest not sourced; make its default model $_model there"
+            elif [ "$_dry" = true ]; then
+                echo "   [dry-run] would add to $_rc: $_line"
+            else
+                printf '\n# Gemini CLI via Vertex AI (added by llm-init)\n%s\n' "$_line" >> "$_rc"
+                echo "   ✅ $_rc sources $_dest (open a new shell)"
+            fi
+        fi
+    fi
+
+    # ── 3. summary (read-only) ──
+    local _bin _ver="not installed — install Gemini CLI (npm package @google/gemini-cli)"
+    _bin="$HOME/.local/bin/gemini"
+    [ -x "$_bin" ] || _bin="$(type -P gemini 2>/dev/null || true)"
+    if [ -n "$_bin" ]; then _ver="$("$_bin" --version 2>/dev/null | head -1)"; fi
+    echo "   gemini ${_ver:-unknown} | project $_project | default model $_model | auth $_cur"
+}
+
+# _llm_init_ask_yn <question> — rc 0 only when a person at a terminal answers y.
+# Without a terminal on stdin (CI, agents, `</dev/null`, pipes) it never waits:
+# it prints that the step was skipped and returns 1 (the prompts default to No).
+_llm_init_ask_yn() {
+    if [ ! -t 0 ]; then
+        echo "   ℹ️  $1 — skipped (non-interactive)"
+        return 1
+    fi
+    local _ans=""
+    read -r -p "   $1 [y/N] " -n 1 _ans || true
+    echo
+    [[ "$_ans" =~ ^[Yy]$ ]]
+}
+
+# _llm_init_time_limited <seconds> <cmd> [args...] — run cmd in its own process
+# group; after <seconds> kill the whole group (uvx/python children included) and
+# return 142. Portable (perl ships with macOS and every common Linux). Without
+# perl the command runs unbounded.
+_llm_init_time_limited() {
+    local _secs="$1"; shift
+    if ! command -v perl >/dev/null 2>&1; then "$@"; return $?; fi
+    perl -e '
+        my $t = shift; my $p = fork; die "fork: $!" unless defined $p;
+        if (!$p) { setpgrp(0, 0); exec @ARGV or exit 127 }
+        $SIG{ALRM} = sub { kill "TERM", -$p; sleep 1; kill "KILL", -$p; waitpid($p, 0); exit 142 };
+        alarm $t; waitpid($p, 0);
+        exit($? & 127 ? 128 + ($? & 127) : $? >> 8);
+    ' "$_secs" "$@"
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
 # _llm_init_merge_claude_md <src> <tgt> <dry_run>
 #
 # Smart CLAUDE.md deployment:
-#   - No target       → deploy full template (as before)
+#   - No target       → the llm-init block plus a short project stub for this
+#                       repo (never llm_settings' own project sections)
 #   - Has markers     → replace only the llm-init block, preserve repo sections
 #   - No markers      → preserve entirely (repo owns its own CLAUDE.md)
 # ─────────────────────────────────────────────────────────────────────────────
@@ -2739,14 +3394,41 @@ _llm_init_merge_claude_md() {
     local _start_marker="## LLM OPERATING CONTEXT (llm-init)"
     local _end_marker="END OF LLM OPERATING CONTEXT (llm-init)"
 
-    # Case 1: No target — deploy full template
+    # Case 1: No target — the llm-init block plus a project stub. The source file
+    # is llm_settings' own CLAUDE.md, so its other sections (knowledge map, project
+    # identity, key files) describe llm_settings and must not be copied.
     if [ ! -f "$_tgt" ]; then
         if $_dry_run; then
             echo "   ℹ️  [dry-run] Would deploy CLAUDE.md (new)"
-        else
-            cp "$_src" "$_tgt"
-            echo "   ✅ CLAUDE.md deployed (new)"
+            return 0
         fi
+        if ! grep -q "$_start_marker" "$_src" || ! grep -q "$_end_marker" "$_src"; then
+            echo "   ⚠️  Source CLAUDE.md missing llm-init markers; skipping"
+            return 1
+        fi
+        local _s1 _s2 _repo _url
+        _s1=$(( $(grep -n "$_start_marker" "$_src" | head -1 | cut -d: -f1) - 1 ))
+        _s2=$(( $(grep -n "$_end_marker"   "$_src" | head -1 | cut -d: -f1) + 1 ))
+        _url="$(git config --get remote.origin.url 2>/dev/null || true)"
+        if [ -n "$_url" ]; then
+            _repo="$(printf '%s' "$_url" | sed -E 's#\.git$##; s#^.*[:/]([^/]+/[^/]+)$#\1#')"
+        else
+            _repo="$(basename "$PWD")"
+        fi
+        {
+            printf '# %s\n\n' "$(basename "$_tgt")"
+            sed -n "${_s1},${_s2}p" "$_src"
+            printf '\n'
+            printf '──────────────────────────────────────────────────────────────────────────────\n'
+            printf '## PROJECT\n'
+            printf '──────────────────────────────────────────────────────────────────────────────\n\n'
+            printf '| Field | Value |\n|-------|-------|\n'
+            printf '| **Repo** | %s |\n' "$_repo"
+            printf '| **Purpose** | _Describe what this project does and who uses it._ |\n'
+            printf '| **Language** | _Main languages and tools._ |\n\n'
+            printf '### Key files\n\n- _List the files an assistant should read first._\n'
+        } > "$_tgt"
+        echo "   ✅ $(basename "$_tgt") deployed (new: llm-init block + project stub to fill in)"
         return 0
     fi
 
@@ -2791,6 +3473,211 @@ _llm_init_merge_claude_md() {
 
     \mv -f "$_tmpfile" "$_tgt"
     echo "   ✅ CLAUDE.md updated (llm-init block refreshed, repo-specific sections preserved)"
+
+    # Older llm-init versions copied llm_settings' own project sections into new
+    # repos. Point that out (never edit repo sections), except in llm_settings.
+    local _src_top _tgt_top
+    _src_top="$(cd "$(dirname "$_src")" && git rev-parse --show-toplevel 2>/dev/null || pwd -P)"
+    _tgt_top="$(cd "$(dirname "$_tgt")" && git rev-parse --show-toplevel 2>/dev/null || pwd -P)"
+    if [ "$_src_top" != "$_tgt_top" ] \
+        && grep -qE '^\| \*\*Repo\*\* \| idallasj(labs)?/llm_settings \|' "$_tgt"; then
+        echo "   ⚠️  $(basename "$_tgt") still has llm_settings' own project sections (from an older llm-init):"
+        echo "      replace the PROJECT IDENTITY / Key Files / knowledge-map parts with this repo's."
+    fi
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# _llm_init_append_missing_lines <template> <target> <dry_run> <label>
+#   Append-only merge for line lists (.gitignore, .gitallowed). Adds the
+#   template's non-blank, non-comment lines that the target does not already
+#   contain verbatim, after a one-time marker. Existing lines are never
+#   rewritten, reordered or removed, so the repo's own ordering (including
+#   `!negation` rules), comments and blank lines survive. Idempotent.
+# ─────────────────────────────────────────────────────────────────────────────
+_llm_init_append_missing_lines() {
+    local _tpl="$1" _tgt="$2" _dry_run="${3:-false}" _label="${4:-$2}" _missing _n
+    _missing="$(awk 'NR==FNR { have[$0]=1; next }
+                     /^[[:space:]]*$/ || /^[[:space:]]*#/ { next }
+                     !($0 in have) && !seen[$0]++' "$_tgt" "$_tpl")"
+    if [ -z "$_missing" ]; then
+        echo "   ✅ $_label already has all template patterns"
+        return 0
+    fi
+    _n="$(printf '%s\n' "$_missing" | wc -l | tr -d ' ')"
+    if $_dry_run; then
+        echo "   ℹ️  [dry-run] Would append $_n missing template pattern(s) to $_label"
+        return 0
+    fi
+    {
+        # Make sure the existing last line is terminated before appending.
+        [ -s "$_tgt" ] && [ -n "$(tail -c1 "$_tgt")" ] && printf '\n'
+        printf '\n# ── added by llm-init ──\n%s\n' "$_missing"
+    } >> "$_tgt"
+    echo "   ✅ $_label: appended $_n missing template pattern(s); existing lines untouched"
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Deploy manifest (.llm_settings/repo-deployed-files)
+#
+# Repos keep their own agents, skills and commands next to the ones llm-init
+# deploys (.claude/agents, .claude/skills, .gemini/agents, .codex/agents, ...).
+# llm-init therefore never wipes those folders. It records every file it
+# deploys there and, on the next run, removes only files that were in the
+# previous manifest and are no longer deployed (e.g. a retired skill).
+# Without a manifest (first run of this version) nothing is removed.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# _llm_init_rsync_list <src_dir> <rsync-args...> — relative paths of every file
+# `rsync -a <args> <src_dir>/ <dest>/` would copy (no writes anywhere).
+_llm_init_rsync_list() {
+    local _src="$1" _empty; shift
+    _empty="$(mktemp -d "${TMPDIR:-/tmp}/llm-init-list.XXXXXX")" || return 1
+    rsync -a --dry-run --out-format='%n' "$@" "$_src/" "$_empty/" 2>/dev/null | grep -v '/$' || true
+    rmdir "$_empty" 2>/dev/null || true
+}
+
+# _llm_init_manifest_safe <path> — rc 0 if a manifest entry may be removed:
+# relative, under .claude/ .gemini/ .codex/ or .github/agents|agent-prompts/,
+# and no ".." component.
+_llm_init_manifest_safe() {
+    case "$1" in
+        /*|*'/../'*|../*|*/..|..) return 1 ;;
+        .claude/?*|.gemini/?*|.codex/?*|.github/agents/?*|.github/agent-prompts/?*) return 0 ;;
+    esac
+    return 1
+}
+
+# _llm_init_prune_managed <manifest> <deployed_list> <dry_run> <roots>
+#   <roots>: space-separated tool folders deployed on this run (".claude/ .codex/").
+#   Removes files listed in <manifest>, under one of <roots>, that are not in
+#   <deployed_list>; entries under other roots (tool not selected this run) are
+#   kept as they are. Writes the result (sorted, unique) as the new manifest.
+#   Unsafe entries are skipped with a warning and dropped. With no manifest,
+#   removes nothing and reports how many other files sit in the tool folders.
+_llm_init_prune_managed() {
+    local _man="$1" _new="$2" _dry="${3:-false}" _roots="${4:-.claude/ .gemini/ .codex/}"
+    local _p _d _r _in _removed=0 _other _sorted _carry=""
+    _sorted="$(LC_ALL=C sort -u "$_new")"
+    if [ -f "$_man" ]; then
+        while IFS= read -r _p; do
+            [ -z "$_p" ] && continue
+            case "$_p" in \#*) continue ;; esac
+            if ! _llm_init_manifest_safe "$_p"; then
+                echo "   ⚠️  repo-deployed-files: skipped unsafe path '$_p'" >&2
+                continue
+            fi
+            printf '%s\n' "$_sorted" | grep -qxF -- "$_p" && continue
+            _in=false
+            for _r in $_roots; do case "$_p" in "$_r"*) _in=true ;; esac; done
+            if ! $_in; then _carry="$_carry$_p"$'\n'; continue; fi
+            [ -e "$_p" ] || [ -L "$_p" ] || continue
+            if $_dry; then
+                echo "   ℹ️  [dry-run] Would remove retired llm-init file: $_p"
+            else
+                rm -f -- "$_p"
+                # tidy now-empty parent folders, never the tool root itself
+                _d="$(dirname "$_p")"
+                while [ "$_d" != . ] && [ "$_d" != .claude ] && [ "$_d" != .gemini ] && [ "$_d" != .codex ] && [ "$_d" != .github ]; do
+                    rmdir "$_d" 2>/dev/null || break
+                    _d="$(dirname "$_d")"
+                done
+            fi
+            _removed=$((_removed + 1))
+        done < "$_man"
+        [ "$_removed" -gt 0 ] && ! $_dry && echo "   🧹 Removed $_removed retired llm-init file(s) (listed in repo-deployed-files)"
+    else
+        _other="$(find .claude .gemini .codex .github/agents .github/agent-prompts -type f \
+                    ! -name 'settings.local.json*' ! -name '*.local.*' ! -name '*.bak' 2>/dev/null \
+                  | sed 's|^\./||' | LC_ALL=C sort -u \
+                  | LC_ALL=C comm -23 - <(printf '%s\n' "$_sorted") | wc -l | tr -d ' ')"
+        [ "${_other:-0}" -gt 0 ] && \
+            echo "   ℹ️  $_other repo files in .claude/.gemini/.codex/.github agents left in place (not deployed by llm-init)"
+    fi
+    $_dry && return 0
+    mkdir -p "$(dirname "$_man")"
+    {
+        printf '# llm-init deploy manifest: files llm-init wrote into .claude/.gemini/.codex.\n'
+        printf '# Only these are ever removed by llm-init (when no longer deployed). Do not edit.\n'
+        printf '%s\n%s' "$_sorted" "$_carry" | grep -v '^$' | LC_ALL=C sort -u
+    } > "$_man"
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# _llm_init_merge_claude_settings <src> <tgt> <dry_run>
+#
+# .claude/settings.json is the repo's file once it exists: repos add their own
+# permissions and options, and a plain copy used to wipe them on every redeploy.
+#   - No target       → deploy the llm_settings file
+#   - Invalid target  → leave it untouched, warn (never overwrite)
+#   - Otherwise merge:
+#       hooks                         llm_settings wins (hook wiring stays current)
+#       permissions.allow/deny/ask    repo entries first, then llm_settings entries
+#                                     the repo lacks; nothing is ever removed
+#       every other key (incl.        repo value wins; llm_settings only fills in
+#       permissions.defaultMode)      keys the repo does not have
+# Deterministic, so a second run leaves the file byte-identical. Needs jq; without
+# it the repo's file is kept as-is.
+# ─────────────────────────────────────────────────────────────────────────────
+_llm_init_merge_claude_settings() {
+    local _src="$1" _tgt="$2" _dry_run="${3:-false}"
+    [ -f "$_src" ] || return 0
+
+    if [ ! -e "$_tgt" ]; then
+        if $_dry_run; then
+            echo "   ℹ️  [dry-run] Would deploy $_tgt (new)"
+        else
+            cp "$_src" "$_tgt" && echo "   ✅ $_tgt deployed (new)"
+        fi
+        return 0
+    fi
+    if ! command -v jq >/dev/null 2>&1; then
+        echo "   ⚠️  jq not found — $_tgt kept as-is (llm_settings hooks/permissions not merged)" >&2
+        return 0
+    fi
+    if ! jq -e 'type == "object"' "$_tgt" >/dev/null 2>&1; then
+        echo "   ⚠️  $_tgt is not a valid JSON object — left untouched; fix it and re-run llm-init" >&2
+        return 0
+    fi
+
+    local _merged
+    _merged="$(jq -n --slurpfile r "$_tgt" --slurpfile s "$_src" '
+        def fill($base; $extra):
+            reduce ($extra | keys_unsorted[]) as $k ($base;
+                if has($k) then . else .[$k] = $extra[$k] end);
+        ($r[0]) as $repo | ($s[0]) as $src
+        | fill($repo; $src)
+        | if ($src | has("hooks")) then .hooks = $src.hooks else . end
+        | if ($src.permissions | type) == "object" then
+              .permissions = fill(($repo.permissions // {}); $src.permissions)
+              | reduce ("allow", "deny", "ask") as $k (.;
+                    if ($src.permissions[$k] | type) != "array" then .
+                    else (($repo.permissions[$k] // []) | if type == "array" then . else [] end) as $mine
+                         | .permissions[$k] = ($mine + [ $src.permissions[$k][]
+                                                         | select(. as $e | any($mine[]; . == $e) | not) ]
+                                                    | reduce .[] as $x ([]; if any(.[]; . == $x) then . else . + [$x] end))
+                    end)
+          else . end')" || {
+        echo "   ⚠️  merge of $_tgt failed — left untouched" >&2
+        return 0
+    }
+
+    # Same content (key order aside) → leave the file byte-for-byte as it is, so a
+    # repo's own formatting is never churned and re-runs stay idempotent.
+    if [ "$(printf '%s' "$_merged" | jq -S .)" = "$(jq -S . "$_tgt")" ]; then
+        echo "   ✅ $_tgt already up to date (repo settings kept)"
+        return 0
+    fi
+    local _added
+    _added="$(jq -n --argjson m "$_merged" --slurpfile r "$_tgt" '
+        [("allow","deny","ask") as $k | (($m.permissions[$k] // []) | length) - (($r[0].permissions[$k] // []) | if type == "array" then length else 0 end)] | add')"
+    if $_dry_run; then
+        echo "   ℹ️  [dry-run] Would merge llm_settings hooks and ${_added} permission entr(y/ies) into $_tgt (repo settings kept)"
+        return 0
+    fi
+    local _tmp
+    _tmp="$(mktemp "${_tgt}.merge.XXXXXX")" || return 1
+    printf '%s\n' "$_merged" > "$_tmp" && \mv -f "$_tmp" "$_tgt" || { rm -f "$_tmp"; return 1; }
+    echo "   ✅ $_tgt merged (repo settings kept; hooks refreshed; ${_added} permission entr(y/ies) added)"
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -2875,7 +3762,14 @@ llm-init() {
     local skill_profile="all"
     local tools_arg=""
     _LLM_INIT_TOOLS=" $_LLM_INIT_ALL_TOOLS "   # reset: llm-init may run several times in one shell
+    _LLM_INIT_PERSONA=""          # work | labs | agentshroud (see _llm_init_persona_resolve)
+    _LLM_INIT_NO_CLAUDE=false     # true only for an explicit work persona
+    local persona_flag=""
     local env_store=""
+    local no_agy_setup=false
+    local no_gemini_setup=false
+    local no_vim=false
+    local _mcp_new=""
     # ── Subcommand dispatch (must precede flag parsing — the catch-all
     #    below would otherwise swallow 'doctor' as a target directory) ──
     if [[ "${1:-}" == "doctor" ]]; then
@@ -2903,44 +3797,79 @@ llm-init() {
         _llm_init_shell_bootstrap "$@"
         return $?
     fi
+    if [[ "${1:-}" == "--agy-setup" ]]; then
+        shift
+        local _agy_dry=false
+        case "${1:-}" in
+            --dry-run|-n) _agy_dry=true ;;
+            "") ;;
+            *) echo "llm-init: unknown --agy-setup arg: '$1' (only --dry-run)" >&2; return 2 ;;
+        esac
+        echo "🛰️  Antigravity CLI (agy) user setup"
+        _llm_init_agy_user_setup "$_agy_dry"
+        return 0
+    fi
+    if [[ "${1:-}" == "--gemini-setup" ]]; then
+        shift
+        local _gem_dry=false
+        case "${1:-}" in
+            --dry-run|-n) _gem_dry=true ;;
+            "") ;;
+            *) echo "llm-init: unknown --gemini-setup arg: '$1' (only --dry-run)" >&2; return 2 ;;
+        esac
+        echo "♊ Gemini CLI user setup"
+        _llm_init_gemini_user_setup "$_gem_dry"
+        return 0
+    fi
 
     while [[ $# -gt 0 ]]; do
         case "$1" in
             --dry-run|-n) dry_run=true; shift ;;
+            --work|--personal)
+                if [ -n "$persona_flag" ] && [ "$persona_flag" != "${1#--}" ]; then
+                    echo "llm-init: --work and --personal are mutually exclusive" >&2
+                    return 2
+                fi
+                persona_flag="${1#--}"; shift ;;
             --keep) keep_existing_mcp=true; shift ;;
+            --no-agy-setup) no_agy_setup=true; shift ;;
+            --no-gemini-setup) no_gemini_setup=true; shift ;;
+            --no-vim) no_vim=true; shift ;;
             --mcp)
                 shift
                 case "${1:-}" in
-                    github|github-idallasj|github-fluence|github-agentshroud|\
+                    github-labs|github-fluence|github-agentshroud|\
                     aws|xmind|safari|home-assistant|devonthink|gmail|macuse|twg|\
-                    atlassian-fluence|atlassian-agentshroud|atlassian-idallasj)
-                        mcp_servers+=("$1") ;;
+                    atlassian-fluence|atlassian-agentshroud|atlassian-labs|\
+                    github|github-idallasj|atlassian-idallasj)   # last line: deprecated names
+                        _mcp_new="$(_llm_init_mcp_canon "$1")"
+                        case " ${mcp_servers[*]-} " in *" $_mcp_new "*) ;; *) mcp_servers+=("$_mcp_new") ;; esac ;;
                     all)
                         # macuse and twg are intentionally excluded — both register/run
                         # globally at user scope (not a per-repo file entry) and must
                         # stay opt-in.
-                        mcp_servers+=("github" "github-idallasj" "github-fluence" "github-agentshroud" \
+                        mcp_servers+=("github-labs" "github-fluence" "github-agentshroud" \
                                       "aws" "xmind" "safari" "home-assistant" "devonthink" "gmail" \
-                                      "atlassian-fluence" "atlassian-agentshroud" "atlassian-idallasj") ;;
+                                      "atlassian-fluence" "atlassian-agentshroud" "atlassian-labs") ;;
                     fluence)
                         mcp_servers+=("github-fluence" "atlassian-fluence" "aws") ;;
                     personal)
                         # "all" minus the fluence trio — macuse and twg stay opt-in-only, same as "all".
-                        mcp_servers+=("github" "github-idallasj" "github-agentshroud" \
+                        mcp_servers+=("github-labs" "github-agentshroud" \
                                       "xmind" "safari" "home-assistant" "devonthink" "gmail" \
-                                      "atlassian-agentshroud" "atlassian-idallasj") ;;
+                                      "atlassian-agentshroud" "atlassian-labs") ;;
                     "")
                         echo "llm-init: --mcp requires a value" >&2
-                        echo "          valid: github | github-idallasj | github-fluence | github-agentshroud |" >&2
+                        echo "          valid: github-labs | github-fluence | github-agentshroud |" >&2
                         echo "                 aws | xmind | safari | home-assistant | devonthink | gmail | macuse | twg |" >&2
-                        echo "                 atlassian-fluence | atlassian-agentshroud | atlassian-idallasj |" >&2
+                        echo "                 atlassian-fluence | atlassian-agentshroud | atlassian-labs |" >&2
                         echo "                 all | fluence | personal" >&2
                         return 2 ;;
                     *)
                         echo "llm-init: unknown --mcp value: '$1'" >&2
-                        echo "          valid: github | github-idallasj | github-fluence | github-agentshroud |" >&2
+                        echo "          valid: github-labs | github-fluence | github-agentshroud |" >&2
                         echo "                 aws | xmind | safari | home-assistant | devonthink | gmail | macuse | twg |" >&2
-                        echo "                 atlassian-fluence | atlassian-agentshroud | atlassian-idallasj |" >&2
+                        echo "                 atlassian-fluence | atlassian-agentshroud | atlassian-labs |" >&2
                         echo "                 all | fluence | personal" >&2
                         return 2 ;;
                 esac
@@ -2988,10 +3917,9 @@ llm-init() {
                 echo "                         .github/mcp.json."
                 echo "                         Writes .llm_settings/repo-mcp-servers (per-repo)."
                 echo "                         Values:"
-                echo "                           github                → GitHub MCP (generic/legacy)"
-                echo "                           github-idallasj       → github.com/idallasj (personal)"
-                echo "                           github-fluence        → github.com/fluenceenergy (work)"
-                echo "                           github-agentshroud    → github.com/agentshroud"
+                echo "                           github-labs           → therealidallasj / idallasjlabs org (personal)"
+                echo "                           github-fluence        → idallasj: FluenceEnergy, FITDevOps, aeses (work)"
+                echo "                           github-agentshroud    → agentshroud-ai (idallasjlabs/agentshroud*)"
                 echo "                           aws                   → AWS API MCP (readonly, uvx)"
                 echo "                           xmind                 → XMind mind-map MCP (npx)"
                 echo "                           safari                → Safari browser automation MCP"
@@ -3003,14 +3931,16 @@ llm-init() {
                 echo "                           twg                   → Atlassian Teamwork Graph CLI status check"
                 echo "                           atlassian-fluence     → fluenceenergy.atlassian.net"
                 echo "                           atlassian-agentshroud → agentshroudai.atlassian.net"
-                echo "                           atlassian-idallasj    → idallasj.atlassian.net (OAuth)"
+                echo "                           atlassian-labs        → idallasjlabs.atlassian.net (OAuth)"
+                echo "                         Deprecated names still accepted: github, github-idallasj → github-labs;"
+                echo "                         atlassian-idallasj → atlassian-labs."
                 echo "                           all                   → all of the above EXCEPT macuse and twg"
                 echo "                           fluence               → github-fluence + atlassian-fluence + aws"
                 echo "                           personal              → all EXCEPT macuse, twg, and the fluence trio"
                 echo "                         Examples:"
                 echo "                           llm-init --mcp github-fluence --mcp atlassian-fluence ."
-                echo "                           llm-init --mcp github-idallasj --mcp home-assistant ."
-                echo "                           llm-init --mcp github --mcp safari --mcp home-assistant ."
+                echo "                           llm-init --mcp github-labs --mcp home-assistant ."
+                echo "                           llm-init --mcp github-labs --mcp safari --mcp home-assistant ."
                 echo "                           llm-init --mcp all ."
                 echo "                           llm-init --mcp fluence ."
                 echo "                           llm-init --mcp personal ."
@@ -3048,9 +3978,21 @@ llm-init() {
                 echo "                         Profile definitions: .llm_settings/skill-profiles/<profile>.txt"
                 echo "                         To restore skills: re-run llm-init --skills <profile> ."
                 echo ""
-                echo "  --tools <list>         Comma-separated CLIs to deploy (default: all):"
+                echo "  --work                 Work persona (Fluence): agy, gemini, codex, copilot — never Claude;"
+                echo "                         MCP github-fluence, atlassian-fluence, aws; tenant fluenceenergy."
+                echo "  --personal             Personal persona: labs (therealidallasj, idallasjlabs.atlassian.net)"
+                echo "                         or agentshroud (agentshroud-ai, agentshroudai.atlassian.net), picked from"
+                echo "                         the repo's git email/origin. Claude + the other personal CLIs."
+                echo "                         Either flag is saved in .llm_settings/repo-persona; --tools/--mcp override"
+                echo "                         the preset. Without a flag the persona is detected from git and only"
+                echo "                         guards: other personas' MCP servers and wrapper folders are left out."
+                echo ""
+                echo "  --tools <list>         Comma-separated CLIs to deploy (default: installed):"
                 echo "                           claude codex gemini copilot opencode crush agy grok pi omp cursor"
-                echo "                         Claude is always deployed (it feeds the others). Per tool:"
+                echo "                           installed = claude codex gemini copilot + the other CLIs found on"
+                echo "                           PATH here; all = every tool. LLM_INIT_DETECT_TOOLS=0 makes"
+                echo "                           installed mean all."
+                echo "                         Claude is always deployed (it feeds the others), except with --work. Per tool:"
                 echo "                           opencode → opencode.json + .opencode/agents + .agents/skills"
                 echo "                           crush    → .crush.json + .agents/skills"
                 echo "                           agy      → .agents/{skills,agents,plugins/llm-settings} (Antigravity)"
@@ -3061,7 +4003,8 @@ llm-init() {
                 echo "                         MCP files are derived from the filtered .mcp.json, so --mcp"
                 echo "                         applies to every tool. Persisted in .llm_settings/repo-tools"
                 echo "                         (sticky when --tools is omitted); other tools' files are never"
-                echo "                         deleted when deselected."
+                echo "                         deleted when deselected, but account servers that are no"
+                echo "                         longer selected are removed from their MCP files."
                 echo ""
                 echo "  --env [PATH]           Deploy .env files from local secrets store to target repo."
                 echo "                         Always overwrites existing .env files (store is authoritative)."
@@ -3070,7 +4013,7 @@ llm-init() {
                 echo "                         Default store: ~/.llm-secrets"
                 echo "                         Run setup-env-store.sh first to create the store."
                 echo "                         Example: llm-init --env ."
-                echo "                                  llm-init --mcp github-idallasj --env ."
+                echo "                                  llm-init --mcp github-labs --env ."
                 echo "                                  llm-init --env ~/my-secrets ."
                 echo ""
                 echo "  doctor --gemini        Repair + validate an already-deployed repo's Gemini"
@@ -3090,6 +4033,40 @@ llm-init() {
                 echo "                         or .bash) and adds a guarded source line to your rc."
                 echo "                         Optional: --theme <name> sets ui.theme in"
                 echo "                         ~/.gemini/settings.json (user scope only — never repo)."
+                echo ""
+                echo "  --no-gemini-setup      Skip the user-level Gemini CLI setup that every deploy with"
+                echo "                         gemini selected runs (same as LLM_INIT_NO_GEMINI_SETUP=1)."
+                echo ""
+                echo "  --gemini-setup [--dry-run] User-level Gemini CLI setup only (\$HOME, never the"
+                echo "                         repo): sets security.auth.selectedType=vertex-ai in"
+                echo "                         ~/.gemini/settings.json (a saved API-key sign-in would"
+                echo "                         bypass Vertex AI), installs ~/.gemini-vertex.zsh or .bash"
+                echo "                         (ADC login, project GEMINI_VERTEX_PROJECT, default model"
+                echo "                         GEMINI_VERTEX_MODEL=gemini-4-carbon) and sources it from"
+                echo "                         ~/.zshrc or ~/.bashrc unless gemini() is already defined."
+                echo "                         Never installs Gemini CLI. Idempotent. Also runs on every"
+                echo "                         deploy that has gemini selected, and from --shell-bootstrap."
+                echo ""
+                echo "  --no-agy-setup         Skip the user-level agy setup that every deploy with agy"
+                echo "                         selected runs (same as LLM_INIT_NO_AGY_SETUP=1)."
+                echo ""
+                echo "  --no-vim               Don't set vim mode as the default prompt editor. Every deploy"
+                echo "                         adds editorMode=vim (+ jj → Esc) to ~/.claude/settings.json and,"
+                echo "                         with agy selected, editorMode=vim + vimInsertFirst to"
+                echo "                         ~/.gemini/antigravity-cli/settings.json — only keys that are"
+                echo "                         absent; an editor mode you chose is never changed"
+                echo "                         (same as LLM_INIT_NO_VIM=1)."
+                echo ""
+                echo "  --agy-setup [--dry-run] User-level Antigravity CLI (agy) setup only (\$HOME, never"
+                echo "                         the repo): installs agy to ~/.local/bin if missing (Google's"
+                echo "                         installer; LLM_INIT_NO_AGY_INSTALL=1 skips it), sets"
+                echo "                         gcp.project/location in ~/.gemini/antigravity-cli/settings.json"
+                echo "                         (AGY_VERTEX_PROJECT, default ot-data-rca-dev / global), installs"
+                echo "                         ~/.agy-vertex.sh (ADC login + default model AGY_DEFAULT_MODEL,"
+                echo "                         default gemini-4-carbon-high) and sources it from ~/.zshrc or"
+                echo "                         ~/.bashrc unless agy() is already defined. Idempotent. Also"
+                echo "                         runs on every deploy that has agy selected, and from"
+                echo "                         --shell-bootstrap."
                 echo ""
                 echo "  --help,    -h          Show this help message"
                 echo "  target_directory       Directory to deploy to (default: .)"
@@ -3296,8 +4273,20 @@ llm-init() {
     echo "🧹 Checking for old deployment structure..."
     local cleaned=false
 
-    # Old files/directories to remove
-    local old_items=(
+    # Stale nested scope copies llm-init itself created inside .llm_settings/
+    # (when it was once run on the llm_settings repo). Only these are removed.
+    local owned_stale=(
+        ".llm_settings/scripts/.claude"
+        ".llm_settings/scripts/.gemini"
+        ".llm_settings/scripts/.codex"
+        ".llm_settings/scripts/.github"
+        ".llm_settings/scripts/.mcp.json"
+        ".llm_settings/scripts/.llm_settings"
+    )
+    # Root-level names from a long-retired layout. They may now be the repo's
+    # own files (Gemini CLI reads a root GEMINI.md), so they are NEVER removed,
+    # tracked or not — only reported.
+    local legacy_root=(
         "github-mcp-server"
         "AI_TOOLS_CONFIGURATION_GUIDE.md"
         "CONFIGURATION_SUMMARY.md"
@@ -3307,36 +4296,30 @@ llm-init() {
         ".llm_env_example"
         "new-skills"
         "llm_settings"
-        # Stale nested scope copies — created when llm-init was previously run
-        # on the llm_settings repo itself. These must not exist in target repos.
-        ".llm_settings/scripts/.claude"
-        ".llm_settings/scripts/.gemini"
-        ".llm_settings/scripts/.codex"
-        ".llm_settings/scripts/.github"
-        ".llm_settings/scripts/.mcp.json"
-        ".llm_settings/scripts/.llm_settings"
     )
 
-    for item in "${old_items[@]}"; do
-        if [ -e "$item" ]; then
-            if git ls-files --error-unmatch "$item" >/dev/null 2>&1; then
-                echo "   🗑️  Removing tracked: $item"
-                $dry_run || git rm -rf "$item" 2>/dev/null
-                cleaned=true
-            elif [ -d "$item" ]; then
-                echo "   🗑️  Removing directory: $item"
-                $dry_run || rm -rf "$item"
-                cleaned=true
-            elif [ -f "$item" ]; then
-                echo "   🗑️  Removing file: $item"
-                $dry_run || rm -f "$item"
-                cleaned=true
-            fi
+    local item
+    for item in "${owned_stale[@]}"; do
+        [ -e "$item" ] || [ -L "$item" ] || continue
+        if git ls-files --error-unmatch "$item" >/dev/null 2>&1; then
+            echo "   ⚠️  $item: stale llm-init copy but tracked by git, left in place (git rm it yourself)"
+        else
+            echo "   🗑️  Removing stale copy: $item"
+            $dry_run || rm -rf "$item"
+            cleaned=true
         fi
     done
+    for item in "${legacy_root[@]}"; do
+        [ -e "$item" ] || [ -L "$item" ] || continue
+        echo "   ⚠️  $item: legacy llm-init file name, left in place (delete it yourself if it's a stale copy)"
+    done
 
-    # Glob-safe cleanup for new-skills-*.tgz — use find to avoid zsh "no matches found" error
+    # Glob-safe cleanup for new-skills-*.tgz build artefacts (untracked only).
     while IFS= read -r _tgz; do
+        if git ls-files --error-unmatch "$_tgz" >/dev/null 2>&1; then
+            echo "   ⚠️  $_tgz: tracked by git, left in place"
+            continue
+        fi
         echo "   🗑️  Removing file: $_tgz"
         $dry_run || rm -f "$_tgz"
         cleaned=true
@@ -3410,6 +4393,110 @@ llm-init() {
     fi
     echo ""
 
+    # ── Persona (--work / --personal) ─────────────────────────────
+    echo "🎭 Persona"
+    local _persona_line _persona_src="" _persona_explicit=false
+    local -a _persona_rsync_excl=()
+    _persona_line="$(_llm_init_persona_resolve "$persona_flag")"
+    if [ -n "$_persona_line" ]; then
+        _LLM_INIT_PERSONA="${_persona_line%% *}"
+        _persona_src="${_persona_line#* }"
+    fi
+    case "$_persona_src" in flag|marker) _persona_explicit=true ;; esac
+    if [ -z "$_LLM_INIT_PERSONA" ]; then
+        echo "   ℹ️  None (no --work/--personal, repo-persona, or matching git email/origin) — nothing filtered"
+    else
+        if $_persona_explicit; then
+            echo "   🎭 $_LLM_INIT_PERSONA (from $_persona_src) — preset and guard"
+            [ "$_LLM_INIT_PERSONA" = "work" ] && _LLM_INIT_NO_CLAUDE=true
+        else
+            echo "   🎭 $_LLM_INIT_PERSONA (detected from $_persona_src) — guard only; use --work or --personal for the full preset"
+        fi
+        # Preset: only when the persona flag was given on this run.
+        if [ "$_persona_src" = "flag" ]; then
+            if [ ${#mcp_servers[@]} -eq 0 ]; then
+                read -r -a mcp_servers <<< "$(_llm_init_persona_mcp "$_LLM_INIT_PERSONA")"
+                echo "   📌 MCP preset: ${mcp_servers[*]}"
+            fi
+            if [ -z "$tools_arg" ]; then
+                tools_arg="$(_llm_init_persona_tools "$_LLM_INIT_PERSONA")"
+                echo "   🧰 Tools preset: $tools_arg"
+            fi
+            if ! $dry_run; then
+                mkdir -p .llm_settings
+                {
+                    printf '# llm-init persona — generated %s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+                    printf '# Values: work | labs | agentshroud. Change with:  llm-init --work . | llm-init --personal .\n'
+                    printf '%s\n' "$_LLM_INIT_PERSONA"
+                } > .llm_settings/repo-persona
+            fi
+        fi
+        if [ -n "$tools_arg" ]; then
+            _llm_init_parse_tools "$tools_arg" || return 2
+        fi
+        # Guard: servers that belong to another persona are never deployed.
+        local -a _persona_keep=()
+        local _ps
+        for _ps in ${mcp_servers[@]+"${mcp_servers[@]}"}; do
+            if _llm_init_persona_forbids "$_LLM_INIT_PERSONA" "$_ps"; then
+                echo "   🚫 Dropped --mcp $_ps (not a $_LLM_INIT_PERSONA server)"
+            else
+                _persona_keep+=("$_ps")
+            fi
+        done
+        mcp_servers=(${_persona_keep[@]+"${_persona_keep[@]}"})
+        if [ ${#mcp_servers[@]} -eq 0 ]; then
+            local -a _persona_cur=()
+            local _pl
+            if [ -f .llm_settings/repo-mcp-servers ]; then
+                while IFS= read -r _pl; do
+                    _pl="${_pl%%#*}"; _pl="${_pl//[[:space:]]/}"
+                    [ -n "$_pl" ] && _persona_cur+=("$(_llm_init_mcp_canon "$_pl")")
+                done < .llm_settings/repo-mcp-servers
+            else
+                # No selection yet means "all"; keep all of this persona's.
+                _persona_cur=(github-labs github-fluence github-agentshroud aws xmind safari home-assistant \
+                              devonthink gmail atlassian-fluence atlassian-agentshroud atlassian-labs)
+            fi
+            local _persona_dirty=false
+            for _pl in ${_persona_cur[@]+"${_persona_cur[@]}"}; do
+                if _llm_init_persona_forbids "$_LLM_INIT_PERSONA" "$_pl"; then
+                    _persona_dirty=true
+                    echo "   🚫 Removing $_pl from this repo's MCP selection (not a $_LLM_INIT_PERSONA server)"
+                else
+                    mcp_servers+=("$_pl")
+                fi
+            done
+            if ! $_persona_dirty; then
+                mcp_servers=()   # nothing to change: keep the existing selection as it is
+            elif [ ${#mcp_servers[@]} -eq 0 ]; then
+                read -r -a mcp_servers <<< "$(_llm_init_persona_mcp "$_LLM_INIT_PERSONA")"
+            fi
+        fi
+        # Tenant marker follows the persona.
+        local _persona_tenant _cur_tenant=""
+        _persona_tenant="$(_llm_init_persona_tenant "$_LLM_INIT_PERSONA")"
+        [ -f .llm_settings/repo-tenants ] && _cur_tenant="$(grep -v '^#' .llm_settings/repo-tenants | tr -d '[:space:]')"
+        if [ "$_cur_tenant" != "$_persona_tenant" ]; then
+            if $dry_run; then
+                echo "   ℹ️  [dry-run] Would set .llm_settings/repo-tenants: $_persona_tenant"
+            else
+                mkdir -p .llm_settings
+                {
+                    printf '# llm-init Atlassian tenant — set from the %s persona\n' "$_LLM_INIT_PERSONA"
+                    printf '%s\n' "$_persona_tenant"
+                } > .llm_settings/repo-tenants
+                echo "   🏷️  Tenant: $_persona_tenant${_cur_tenant:+ (was: $_cur_tenant)}"
+            fi
+        fi
+        # Wrapper folders (and their credential files) of other personas stay out.
+        local _pp
+        for _pp in $(_llm_init_persona_forbidden_paths "$_LLM_INIT_PERSONA"); do
+            _persona_rsync_excl+=("--exclude=/mcp-servers/$_pp")
+        done
+    fi
+    echo ""
+
     # ── MCP Server Selection Marker File ──────────────────────────
     echo "🔌 MCP Server Selection"
     local _mcp_marker_file=".llm_settings/repo-mcp-servers"
@@ -3423,13 +4510,17 @@ llm-init() {
                 _line="${_line%%#*}"
                 _line="${_line//[[:space:]]/}"
                 [ -z "$_line" ] && continue
-                _mcp_seed+=("$_line")
+                _mcp_seed+=("$(_llm_init_mcp_canon "$_line")")
             done < "$_mcp_marker_file"
         fi
         # Deduplicate while preserving order (seed first, then this run's selection)
         local -a _mcp_deduped=()
         local _mcp_seen=""
         for _ms in ${_mcp_seed[@]+"${_mcp_seed[@]}"} "${mcp_servers[@]}"; do
+            if [ -n "$_LLM_INIT_PERSONA" ] && _llm_init_persona_forbids "$_LLM_INIT_PERSONA" "$_ms"; then
+                echo "   🚫 Not keeping $_ms (not a $_LLM_INIT_PERSONA server)"
+                continue
+            fi
             if [[ "$_mcp_seen" != *"|${_ms}|"* ]]; then
                 _mcp_deduped+=("$_ms")
                 _mcp_seen="${_mcp_seen}|${_ms}|"
@@ -3439,8 +4530,9 @@ llm-init() {
             mkdir -p .llm_settings
             {
                 printf '# llm-init MCP server selection — generated %s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
-                printf '# Values: github | aws | xmind | safari | home-assistant | devonthink | gmail | macuse | twg |\n'
-                printf '#         atlassian-fluence | atlassian-agentshroud | atlassian-idallasj |\n'
+                printf '# Values: github-labs | github-fluence | github-agentshroud | aws | xmind | safari |\n'
+                printf '#         home-assistant | devonthink | gmail | macuse | twg |\n'
+                printf '#         atlassian-fluence | atlassian-agentshroud | atlassian-labs |\n'
                 printf '#         all | fluence | personal\n'
                 printf '# (macuse registers globally per-machine — see _llm_init_ensure_macuse)\n'
                 printf '# (twg is not an MCP server — see _llm_init_check_twg)\n'
@@ -3472,8 +4564,13 @@ llm-init() {
             mkdir -p .llm_settings
             {
                 printf '# llm-init tool selection — generated %s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
-                printf '# Values: all | claude | codex | gemini | copilot | opencode | crush | agy | grok | pi | omp | cursor\n'
-                printf '# Claude is always deployed. Change with:  llm-init --tools a,b,c .\n'
+                printf '# Values: installed | all | claude | codex | gemini | copilot | opencode | crush | agy | grok | pi | omp | cursor\n'
+                if $_LLM_INIT_NO_CLAUDE; then
+                    printf '# Work persona: Claude is never deployed. Change with:  llm-init --tools a,b,c .\n'
+                else
+                    printf '# Claude is always deployed. Change with:  llm-init --tools a,b,c .\n'
+                fi
+                printf '# selection: explicit (--tools)\n'
                 printf '%s\n' "$tools_arg" | tr ',' '\n' | tr -d '[:blank:]' | tr '[:upper:]' '[:lower:]' | grep -v '^$'
             } > "$_tools_marker_file"
         fi
@@ -3481,23 +4578,37 @@ llm-init() {
     elif [ -f "$_tools_marker_file" ]; then
         local _tools_csv
         _tools_csv="$(grep -v '^#' "$_tools_marker_file" | tr -d '[:blank:]' | grep -v '^$' | tr '\n' ',' | sed 's/,$//')"
+        # Before "installed" existed, llm-init wrote "all" when --tools was omitted.
+        # Only an explicit --tools choice (marked) keeps meaning every tool.
+        if [ "$_tools_csv" = "all" ] && ! grep -q '^# selection: explicit' "$_tools_marker_file"; then
+            _tools_csv="installed"
+        fi
         if [ -n "$_tools_csv" ] && _llm_init_parse_tools "$_tools_csv" 2>/dev/null; then
             echo "🧰 Tools: ${_LLM_INIT_TOOLS//  / } (from $_tools_marker_file)"
         else
-            _LLM_INIT_TOOLS=" $_LLM_INIT_ALL_TOOLS "
-            echo "🧰 Tools: all (unreadable $_tools_marker_file — using default)"
+            _llm_init_parse_tools installed
+            echo "🧰 Tools: ${_LLM_INIT_TOOLS//  / } (unreadable $_tools_marker_file — using installed CLIs)"
         fi
     else
         if ! $dry_run; then
             mkdir -p .llm_settings
             {
                 printf '# llm-init tool selection — generated %s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
-                printf '# Values: all | claude | codex | gemini | copilot | opencode | crush | agy | grok | pi | omp | cursor\n'
-                printf '# Claude is always deployed. Change with:  llm-init --tools a,b,c .\n'
-                printf 'all\n'
+                printf '# Values: installed | all | claude | codex | gemini | copilot | opencode | crush | agy | grok | pi | omp | cursor\n'
+                if $_LLM_INIT_NO_CLAUDE; then
+                    printf '# Work persona: Claude is never deployed. Change with:  llm-init --tools a,b,c .\n'
+                else
+                    printf '# Claude is always deployed. Change with:  llm-init --tools a,b,c .\n'
+                fi
+                printf 'installed\n'
             } > "$_tools_marker_file"
         fi
-        echo "🧰 Tools: all (default)"
+        _llm_init_parse_tools installed
+        echo "🧰 Tools: ${_LLM_INIT_TOOLS//  / } (default: core tools + CLIs installed here)"
+    fi
+    if $_LLM_INIT_NO_CLAUDE; then
+        _LLM_INIT_TOOLS="${_LLM_INIT_TOOLS/ claude / }"
+        echo "   ⏭️  Claude excluded (work persona)"
     fi
     echo ""
 
@@ -3508,39 +4619,45 @@ llm-init() {
     echo "📦 Copying configurations..."
     echo ""
 
+    # Agents/skills/commands are generated into a staging dir, then copied into
+    # the repo WITHOUT deleting anything. The staged files plus the tool-root
+    # files form this run's deploy list (see _llm_init_prune_managed).
+    local _stage _deployed
+    _stage="$(mktemp -d "${TMPDIR:-/tmp}/llm-init-stage.XXXXXX")" || return 1
+    _deployed="$_stage/.deployed-list"
+    : > "$_deployed"
+
     # 1. Claude Code (PRIMARY Developer)
     echo "1️⃣  Claude Code (PRIMARY)"
+    if ! _llm_init_tool_enabled claude; then
+        echo "   ⏭️  Skipped (${_LLM_INIT_PERSONA:+$_LLM_INIT_PERSONA persona: }Claude not selected)"
+        if [ -e .claude ] || [ -e CLAUDE.md ]; then
+            echo "   ⚠️  .claude/ or CLAUDE.md from an earlier deploy is still here; llm-init leaves it alone."
+            echo "      Remove it yourself if this repo should have no Claude configuration."
+        fi
+    else
     if [ -d "$source_dir/.claude" ]; then
-        rsync -a $rsync_dry --delete \
-            --exclude='settings.local.json' \
-            --exclude='*.local.*' \
-            --exclude='.cache/' \
-            --exclude='tmp/' \
-            --exclude='logs/' \
-            --exclude='.credentials.json' \
-            --exclude='history.jsonl' \
-            --exclude='debug/' \
-            --exclude='file-history/' \
-            --exclude='paste-cache/' \
-            --exclude='session-env/' \
-            --exclude='shell-snapshots/' \
-            --exclude='stats-cache.json' \
-            --exclude='statsig/' \
-            --exclude='todos/' \
-            --exclude='agents/' \
-            --exclude='skills/' \
-            --exclude='worktrees/' \
-            "$source_dir/.claude/" .claude/
+        local -a _claude_excl=(
+            --exclude='settings.local.json' --exclude='/settings.json' --exclude='*.local.*'
+            --exclude='.cache/' --exclude='tmp/' --exclude='logs/' --exclude='.credentials.json'
+            --exclude='history.jsonl' --exclude='debug/' --exclude='file-history/'
+            --exclude='paste-cache/' --exclude='session-env/' --exclude='shell-snapshots/'
+            --exclude='stats-cache.json' --exclude='statsig/' --exclude='todos/'
+            --exclude='agents/' --exclude='skills/' --exclude='worktrees/'
+        )
+        # No --delete: files the repo added to .claude/ are the repo's.
+        rsync -a $rsync_dry "${_claude_excl[@]}" "$source_dir/.claude/" .claude/
+        _llm_init_rsync_list "$source_dir/.claude" "${_claude_excl[@]}" | sed 's|^|.claude/|' >> "$_deployed"
         echo "   ✅ .claude/ synchronized (secrets preserved)"
+        # settings.json belongs to the repo once it exists: merge, never replace
+        $dry_run || mkdir -p .claude
+        _llm_init_merge_claude_settings "$source_dir/.claude/settings.json" ".claude/settings.json" "$dry_run"
 
         # Sync skills from canonical source (.llm_settings/skills/) into .claude/skills/
         if [ -d "$llm_settings_src/skills" ]; then
-            # Clean up existing skills directory to remove obsolete skills
-            if ! $dry_run && [ -d ".claude/skills" ]; then
-                rm -rf .claude/skills/*
-            fi
-
-            $dry_run || mkdir -p ".claude/skills"
+            # Never wipe .claude/skills: repos keep their own skills there. Retired
+            # llm-init skills are removed via the deploy manifest instead.
+            mkdir -p "$_stage/.claude/skills"
             _llm_init_skill_map_load "$llm_settings_src"
 
             local skill_count=0
@@ -3552,8 +4669,8 @@ llm-init() {
                     skill_dest="$(_llm_init_skill_name_for "$skill_name")"
                     if ! $dry_run; then
                         # rsync entire directory so skills with subdirectories (e.g. graphify/references/) are fully deployed
-                        rsync -a "$skill_dir" ".claude/skills/$skill_dest/"
-                        _llm_init_normalize_skill_name ".claude/skills/$skill_dest/SKILL.md" "$skill_dest"
+                        rsync -a "$skill_dir" "$_stage/.claude/skills/$skill_dest/"
+                        _llm_init_normalize_skill_name "$_stage/.claude/skills/$skill_dest/SKILL.md" "$skill_dest"
                     fi
                     ((skill_count++))
                 fi
@@ -3563,12 +4680,11 @@ llm-init() {
 
         # Sync agents from canonical source (.llm_settings/agents/) into .claude/agents/
         if [ -d "$llm_settings_src/agents" ]; then
-            $dry_run || rm -rf .claude/agents
-            $dry_run || mkdir -p .claude/agents
+            mkdir -p "$_stage/.claude/agents"
             local agent_count=0
             for agent_file in "$llm_settings_src/agents"/*.md; do
                 [ -f "$agent_file" ] || continue
-                $dry_run || cp "$agent_file" ".claude/agents/$(basename "$agent_file")"
+                $dry_run || cp "$agent_file" "$_stage/.claude/agents/$(basename "$agent_file")"
                 ((agent_count++))
             done
             echo "   ✅ .claude/agents/ synchronized ($agent_count agents from .llm_settings/agents/)"
@@ -3576,9 +4692,11 @@ llm-init() {
 
         # Deploy ORCHESTRATOR.md
         if [ -f "$source_dir/.claude/ORCHESTRATOR.md" ]; then
-            $dry_run || cp "$source_dir/.claude/ORCHESTRATOR.md" ".claude/ORCHESTRATOR.md"
+            $dry_run || { mkdir -p "$_stage/.claude" && cp "$source_dir/.claude/ORCHESTRATOR.md" "$_stage/.claude/ORCHESTRATOR.md"; }
             echo "   ✅ .claude/ORCHESTRATOR.md deployed"
         fi
+        # Copy the staged agents/skills into the repo (adds/overwrites, never deletes).
+        $dry_run || { mkdir -p .claude && rsync -a "$_stage/.claude/" .claude/; }
     else
         echo "   ⚠️  .claude/ directory not found in source"
     fi
@@ -3590,6 +4708,7 @@ llm-init() {
     fi
 
     _llm_init_ensure_production_gate_marker "$dry_run"
+    fi
 
     echo ""
 
@@ -3598,15 +4717,14 @@ llm-init() {
     if ! _llm_init_tool_enabled gemini; then
         echo "   ⏭️  Skipped (not in --tools)"
     elif [ -d "$llm_settings_src/.gemini" ]; then
-        rsync -a $rsync_dry --delete \
-            --exclude='settings.local.json' \
-            --exclude='*.local.*' \
-            --exclude='.cache/' \
-            --exclude='tmp/' \
-            --exclude='logs/' \
-            --exclude='agents/' \
-            --exclude='commands/' \
-            "$llm_settings_src/.gemini/" .gemini/
+        local -a _gemini_excl=(
+            --exclude='settings.local.json' --exclude='*.local.*' --exclude='.cache/'
+            --exclude='tmp/' --exclude='logs/' --exclude='agents/' --exclude='commands/'
+            --exclude='agent-prompts/'
+        )
+        # No --delete: files the repo added to .gemini/ are the repo's.
+        rsync -a $rsync_dry "${_gemini_excl[@]}" "$llm_settings_src/.gemini/" .gemini/
+        _llm_init_rsync_list "$llm_settings_src/.gemini" "${_gemini_excl[@]}" | sed 's|^|.gemini/|' >> "$_deployed"
         # Patch hardcoded macOS paths after sync (skip in dry-run)
         if ! $dry_run && [ -f ".gemini/settings.json" ] && [ -n "$uvx_path" ]; then
             sed -i.bak \
@@ -3626,11 +4744,8 @@ llm-init() {
         # All files are converted to Gemini format: name+description frontmatter only,
         # digit-prefixed filenames rewritten, README.md excluded.
         if [ -d "$llm_settings_src/skills" ]; then
-            $dry_run || rm -rf .gemini/agents
-            $dry_run || mkdir -p .gemini/agents
-            $dry_run || rm -rf .gemini/commands
-            $dry_run || mkdir -p .gemini/commands
-            $dry_run || rm -rf .gemini/agent-prompts
+            # Generated into the staging dir; never wipes the repo's own agents/commands.
+            mkdir -p "$_stage/.gemini/agents" "$_stage/.gemini/commands"
             local gemini_skill_count=0
             for skill_dir in "$llm_settings_src/skills"/*/; do
                 local skill_name
@@ -3641,13 +4756,13 @@ llm-init() {
                     # it goes to .gemini/agent-prompts/ verbatim instead
                     if _llm_init_gemini_excluded "$skill_name"; then
                         if ! $dry_run; then
-                            mkdir -p .gemini/agent-prompts
-                            cp "$skill_dir/SKILL.md" ".gemini/agent-prompts/${skill_name}.md"
+                            mkdir -p "$_stage/.gemini/agent-prompts"
+                            cp "$skill_dir/SKILL.md" "$_stage/.gemini/agent-prompts/${skill_name}.md"
                         fi
                         continue
                     fi
-                    $dry_run || _llm_init_convert_for_gemini "$skill_dir/SKILL.md" ".gemini/agents" "$skill_name"
-                    $dry_run || _llm_init_convert_for_gemini_command "$skill_dir/SKILL.md" ".gemini/commands" "$skill_name"
+                    $dry_run || _llm_init_convert_for_gemini "$skill_dir/SKILL.md" "$_stage/.gemini/agents" "$skill_name"
+                    $dry_run || _llm_init_convert_for_gemini_command "$skill_dir/SKILL.md" "$_stage/.gemini/commands" "$skill_name"
                     ((gemini_skill_count++))
                 fi
             done
@@ -3657,13 +4772,13 @@ llm-init() {
                     [ -f "$agent_file" ] || continue
                     if _llm_init_gemini_excluded "$(basename "${agent_file%.md}")"; then
                         if ! $dry_run; then
-                            mkdir -p .gemini/agent-prompts
-                            cp "$agent_file" ".gemini/agent-prompts/$(basename "$agent_file")"
+                            mkdir -p "$_stage/.gemini/agent-prompts"
+                            cp "$agent_file" "$_stage/.gemini/agent-prompts/$(basename "$agent_file")"
                         fi
                         continue
                     fi
-                    $dry_run || _llm_init_convert_for_gemini "$agent_file" ".gemini/agents"
-                    $dry_run || _llm_init_convert_for_gemini_command "$agent_file" ".gemini/commands"
+                    $dry_run || _llm_init_convert_for_gemini "$agent_file" "$_stage/.gemini/agents"
+                    $dry_run || _llm_init_convert_for_gemini_command "$agent_file" "$_stage/.gemini/commands"
                 done
             fi
             # Also sync agents from MCP server templates (e.g. github/.gemini/agents/)
@@ -3671,10 +4786,11 @@ llm-init() {
                 for agent_file in "$llm_settings_src/mcp-servers/github/.gemini/agents"/*.md; do
                     [ -f "$agent_file" ] || continue
                     [[ "$(basename "$agent_file")" == "README.md" ]] && continue
-                    $dry_run || _llm_init_convert_for_gemini "$agent_file" ".gemini/agents"
-                    $dry_run || _llm_init_convert_for_gemini_command "$agent_file" ".gemini/commands"
+                    $dry_run || _llm_init_convert_for_gemini "$agent_file" "$_stage/.gemini/agents"
+                    $dry_run || _llm_init_convert_for_gemini_command "$agent_file" "$_stage/.gemini/commands"
                 done
             fi
+            $dry_run || rsync -a "$_stage/.gemini/" .gemini/
             echo "   ✅ .gemini/ synchronized ($gemini_skill_count skills [$skill_profile profile] + agents + commands, MCP configured)"
         else
             local gemini_agents
@@ -3691,14 +4807,13 @@ llm-init() {
     if ! _llm_init_tool_enabled codex; then
         echo "   ⏭️  Skipped (not in --tools)"
     elif [ -d "$llm_settings_src/.codex" ]; then
-        rsync -a $rsync_dry --delete \
-            --exclude='config.local.toml' \
-            --exclude='*.local.*' \
-            --exclude='.cache/' \
-            --exclude='tmp/' \
-            --exclude='logs/' \
-            --exclude='agents/' \
-            "$llm_settings_src/.codex/" .codex/
+        local -a _codex_excl=(
+            --exclude='config.local.toml' --exclude='*.local.*' --exclude='.cache/'
+            --exclude='tmp/' --exclude='logs/' --exclude='agents/' --exclude='/hooks.json'
+        )
+        # No --delete: files the repo added to .codex/ are the repo's.
+        rsync -a $rsync_dry "${_codex_excl[@]}" "$llm_settings_src/.codex/" .codex/
+        _llm_init_rsync_list "$llm_settings_src/.codex" "${_codex_excl[@]}" | sed 's|^|.codex/|' >> "$_deployed"
         # Patch hardcoded macOS paths after sync (skip in dry-run)
         if ! $dry_run && [ -f ".codex/config.toml" ] && [ -n "$uvx_path" ]; then
             sed -i.bak \
@@ -3709,15 +4824,21 @@ llm-init() {
         fi
         # Sync agents from canonical source (.llm_settings/skills/) into .codex/agents/
         if [ -d "$llm_settings_src/skills" ]; then
-            $dry_run || rm -rf .codex/agents
-            $dry_run || mkdir -p .codex/agents
+            # Only the .md agents are ours. TOML agents (Codex-native) and hooks.json (excluded
+            # above) belong to the repo and are often untracked, so removing them is permanent.
+            if ! $dry_run; then
+                [ -L .codex/agents ] && rm -f .codex/agents
+                mkdir -p .codex/agents
+            fi
+            # Generated into the staging dir; the repo's own .md agents are kept.
+            mkdir -p "$_stage/.codex/agents"
             local codex_skill_count=0
             for skill_dir in "$llm_settings_src/skills"/*/; do
                 local skill_name
                 skill_name=$(basename "$skill_dir")
                 if [ -f "$skill_dir/SKILL.md" ]; then
                     _llm_init_skill_allowed "$skill_name" "$skill_profile" "$llm_settings_src" || continue
-                    $dry_run || cp "$skill_dir/SKILL.md" ".codex/agents/$skill_name.md"
+                    $dry_run || cp "$skill_dir/SKILL.md" "$_stage/.codex/agents/$skill_name.md"
                     ((codex_skill_count++))
                 fi
             done
@@ -3725,9 +4846,10 @@ llm-init() {
             if [ -d "$llm_settings_src/agents" ]; then
                 for agent_file in "$llm_settings_src/agents"/*.md; do
                     [ -f "$agent_file" ] || continue
-                    $dry_run || cp "$agent_file" ".codex/agents/$(basename "$agent_file")"
+                    $dry_run || cp "$agent_file" "$_stage/.codex/agents/$(basename "$agent_file")"
                 done
             fi
+            $dry_run || rsync -a "$_stage/.codex/" .codex/
             echo "   ✅ .codex/ synchronized ($codex_skill_count skills [$skill_profile profile] + agents, MCP configured)"
         else
             local codex_agents
@@ -3815,9 +4937,8 @@ llm-init() {
         # tools omitted — defaults to all); reference material routes to
         # .github/agent-prompts/ verbatim instead of becoming an invocable agent.
         if [ -d "$llm_settings_src/skills" ]; then
-            $dry_run || rm -rf .github/agents
-            $dry_run || mkdir -p .github/agents
-            $dry_run || rm -rf .github/agent-prompts
+            # Generated into the staging dir; never wipes the repo's own Copilot agents.
+            mkdir -p "$_stage/.github/agents"
             local copilot_skill_count=0
             for skill_dir in "$llm_settings_src/skills"/*/; do
                 local skill_name
@@ -3826,12 +4947,12 @@ llm-init() {
                     _llm_init_skill_allowed "$skill_name" "$skill_profile" "$llm_settings_src" || continue
                     if _llm_init_gemini_excluded "$skill_name"; then
                         if ! $dry_run; then
-                            mkdir -p .github/agent-prompts
-                            cp "$skill_dir/SKILL.md" ".github/agent-prompts/${skill_name}.md"
+                            mkdir -p "$_stage/.github/agent-prompts"
+                            cp "$skill_dir/SKILL.md" "$_stage/.github/agent-prompts/${skill_name}.md"
                         fi
                         continue
                     fi
-                    $dry_run || _llm_init_convert_for_copilot "$skill_dir/SKILL.md" ".github/agents" "$skill_name"
+                    $dry_run || _llm_init_convert_for_copilot "$skill_dir/SKILL.md" "$_stage/.github/agents" "$skill_name"
                     ((copilot_skill_count++))
                 fi
             done
@@ -3841,14 +4962,15 @@ llm-init() {
                     [ -f "$agent_file" ] || continue
                     if _llm_init_gemini_excluded "$(basename "${agent_file%.md}")"; then
                         if ! $dry_run; then
-                            mkdir -p .github/agent-prompts
-                            cp "$agent_file" ".github/agent-prompts/$(basename "$agent_file")"
+                            mkdir -p "$_stage/.github/agent-prompts"
+                            cp "$agent_file" "$_stage/.github/agent-prompts/$(basename "$agent_file")"
                         fi
                         continue
                     fi
-                    $dry_run || _llm_init_convert_for_copilot "$agent_file" ".github/agents"
+                    $dry_run || _llm_init_convert_for_copilot "$agent_file" "$_stage/.github/agents"
                 done
             fi
+            $dry_run || { mkdir -p .github && rsync -a "$_stage/.github/" .github/; }
             echo "   ✅ .github/agents/ synchronized ($copilot_skill_count skills [$skill_profile profile] + agents, MCP configured)"
         else
             local copilot_agents
@@ -3923,6 +5045,11 @@ llm-init() {
             --filter='protect repo-mcp-servers' \
             --filter='exclude repo-tools' \
             --filter='protect repo-tools' \
+            --filter='exclude repo-persona' \
+            --filter='protect repo-persona' \
+            --filter='exclude repo-deployed-files' \
+            --filter='protect repo-deployed-files' \
+            ${_persona_rsync_excl[@]+"${_persona_rsync_excl[@]}"} \
             --exclude='.DS_Store' \
             --exclude='.cache/' \
             --exclude='tmp/' \
@@ -3950,6 +5077,17 @@ llm-init() {
         fi
 
         echo "   ✅ .llm_settings/ synchronized (secrets preserved, scripts executable)"
+        if [ -n "$_LLM_INIT_PERSONA" ]; then
+            local _lp _left=""
+            for _lp in $(_llm_init_persona_forbidden_paths "$_LLM_INIT_PERSONA"); do
+                [ -e ".llm_settings/mcp-servers/$_lp" ] || [ -L ".llm_settings/mcp-servers/$_lp" ] && _left="$_left .llm_settings/mcp-servers/$_lp"
+            done
+            if [ -n "$_left" ]; then
+                echo "   ⚠️  Wrapper folders of another persona remain from an earlier deploy (not deleted;"
+                echo "      they may hold credential files). Review, then remove them yourself:"
+                echo "      rm -rf$_left"
+            fi
+        fi
 
         # ── Env file deployment (--env flag) ──────────────────────────
         if [[ -n "${env_store:-}" ]]; then
@@ -3965,13 +5103,12 @@ llm-init() {
                     # Scoped to selected MCP servers
                     for _srv in "${mcp_servers[@]}"; do
                         case "$_srv" in
-                            github)                _env_paths+=("github/default") ;;
-                            github-idallasj)       _env_paths+=("github/idallasj") ;;
+                            github-labs)           _env_paths+=("github/labs") ;;
                             github-fluence)        _env_paths+=("github/fluence") ;;
                             github-agentshroud)    _env_paths+=("github/agentshroud") ;;
                             atlassian-fluence)     _env_paths+=("atlassian/fluence") ;;
                             atlassian-agentshroud) _env_paths+=("atlassian/agentshroud") ;;
-                            atlassian-idallasj)    _env_paths+=("atlassian/idallasj") ;;
+                            atlassian-labs)        _env_paths+=("atlassian/idallasj") ;;   # atlassian/labs is a symlink to it
                             home-assistant)        _env_paths+=("home-assistant") ;;
                             devonthink)            _env_paths+=("devonthink") ;;
                             # aws, xmind, safari have no credentials — skip silently
@@ -3981,6 +5118,9 @@ llm-init() {
                     # No --mcp filter: deploy all .env files in store
                     while IFS= read -r -d '' _src_env; do
                         local _rel="${_src_env#"$env_src/"}"
+                        if [ -n "$_LLM_INIT_PERSONA" ] && case " $(_llm_init_persona_forbidden_paths "$_LLM_INIT_PERSONA" | tr '\n' ' ') " in *" $(dirname "$_rel") "*) true ;; *) false ;; esac; then
+                            continue   # another persona's credentials
+                        fi
                         _env_paths+=("$(dirname "$_rel")")
                     done < <(find "$env_src" -name ".env" -type f -print0 2>/dev/null | sort -z)
                 fi
@@ -4042,13 +5182,7 @@ llm-init() {
     # Deploy .gitignore (augment if exists)
     if [ -f "$llm_settings_src/templates/.gitignore" ]; then
         if [ -f ".gitignore" ]; then
-            if $dry_run; then
-                echo "   ℹ️  [dry-run] Would merge missing patterns into existing .gitignore"
-            else
-                cat "$llm_settings_src/templates/.gitignore" >> .gitignore
-                awk '!seen[$0]++' .gitignore > .gitignore.tmp && mv .gitignore.tmp .gitignore
-                echo "   ✅ .gitignore augmented with missing template patterns"
-            fi
+            _llm_init_append_missing_lines "$llm_settings_src/templates/.gitignore" .gitignore "$dry_run" .gitignore
         else
             rsync -a $rsync_dry "$llm_settings_src/templates/.gitignore" .
             echo "   ✅ .gitignore deployed from template"
@@ -4072,15 +5206,7 @@ llm-init() {
     # Deploy .gitallowed (always augment if exists)
     if [ -f "$llm_settings_src/templates/.gitallowed" ]; then
         if [ -f ".gitallowed" ]; then
-            if $dry_run; then
-                echo "   ℹ️  [dry-run] Would merge template patterns into existing .gitallowed"
-            else
-                # Append template patterns if not already present
-                cat "$llm_settings_src/templates/.gitallowed" >> .gitallowed
-                # Remove duplicates while preserving comments
-                awk '!seen[$0]++' .gitallowed > .gitallowed.tmp && mv .gitallowed.tmp .gitallowed
-                echo "   ✅ .gitallowed merged with template"
-            fi
+            _llm_init_append_missing_lines "$llm_settings_src/templates/.gitallowed" .gitallowed "$dry_run" .gitallowed
         else
             rsync -a $rsync_dry "$llm_settings_src/templates/.gitallowed" .
             echo "   ✅ .gitallowed deployed from template"
@@ -4140,12 +5266,34 @@ llm-init() {
                     if grep -q "detect-secrets" ".pre-commit-config.yaml" 2>/dev/null; then
                         if [ ! -f ".secrets.baseline" ]; then
                             echo "   📊 Creating secrets baseline..."
+                            # Try each scanner until one writes a baseline: a detect-secrets on
+                            # PATH can be a broken shim (e.g. a conda env missing the module).
+                            # uvx runs the repo's own hook rev: a baseline from a newer version
+                            # names plugins an older hook cannot load (e.g. 1.5.0 vs 1.4.0).
+                            # Each scan is time-limited: on a very large repo (tens of thousands of
+                            # files, big JSON/media) a scan can run for hours. After a timeout the
+                            # other scanners are skipped, since they would be just as slow.
+                            local _bl_to="${LLM_INIT_BASELINE_TIMEOUT:-300}" _bl_rc=0 _bl_timed_out=false
                             if command -v detect-secrets &> /dev/null; then
-                                detect-secrets scan > .secrets.baseline 2>/dev/null || true
-                            else
-                                python3 -m detect_secrets scan > .secrets.baseline 2>/dev/null || true
+                                _llm_init_time_limited "$_bl_to" detect-secrets scan > .secrets.baseline 2>/dev/null; _bl_rc=$?
+                                [ "$_bl_rc" -eq 142 ] && _bl_timed_out=true
                             fi
-                            if [ -s ".secrets.baseline" ]; then
+                            if ! $_bl_timed_out && [ ! -s ".secrets.baseline" ] && python3 -c 'import detect_secrets' 2>/dev/null; then
+                                _llm_init_time_limited "$_bl_to" python3 -m detect_secrets.main scan > .secrets.baseline 2>/dev/null; _bl_rc=$?
+                                [ "$_bl_rc" -eq 142 ] && _bl_timed_out=true
+                            fi
+                            if ! $_bl_timed_out && [ ! -s ".secrets.baseline" ] && command -v uvx &> /dev/null; then
+                                _ds_rev="$(grep -A1 'Yelp/detect-secrets' .pre-commit-config.yaml | sed -n 's/.*rev:[[:space:]]*v\{0,1\}\([0-9][0-9.]*\).*/\1/p' | head -1)"
+                                _llm_init_time_limited "$_bl_to" uvx --from "detect-secrets==${_ds_rev:-1.5.0}" detect-secrets scan > .secrets.baseline 2>/dev/null; _bl_rc=$?
+                                [ "$_bl_rc" -eq 142 ] && _bl_timed_out=true
+                            fi
+                            if $_bl_timed_out; then
+                                rm -f .secrets.baseline
+                                echo "   ⚠️  secrets baseline scan timed out after ${_bl_to}s — .secrets.baseline NOT created."
+                                echo "      Run it by hand (it may take a while on a repo this size):"
+                                echo "      detect-secrets scan > .secrets.baseline"
+                                echo "      (or raise the limit: LLM_INIT_BASELINE_TIMEOUT=<seconds> llm-init …)"
+                            elif [ -s ".secrets.baseline" ]; then
                                 echo "   ✅ .secrets.baseline created"
                             else
                                 rm -f .secrets.baseline
@@ -4159,9 +5307,7 @@ llm-init() {
                     echo "   ✅ Pre-commit hooks installed"
 
                     # Optional: Run once to verify
-                    read -p "   Run pre-commit on all files now? [y/N] " -n 1 -r
-                    echo
-                    if [[ $REPLY =~ ^[Yy]$ ]]; then
+                    if _llm_init_ask_yn "Run pre-commit on all files now?"; then
                         echo "   🔍 Running pre-commit checks..."
                         pre-commit run --all-files || true
                         echo ""
@@ -4222,9 +5368,7 @@ llm-init() {
             if $dry_run; then
                 echo "   ℹ️  [dry-run] Would prompt: Run security audit now?"
             else
-                read -p "   Run security audit now? [y/N] " -n 1 -r
-                echo
-                if [[ $REPLY =~ ^[Yy]$ ]]; then
+                if _llm_init_ask_yn "Run security audit now?"; then
                     echo ""
                     .llm_settings/scripts/security/security-audit.sh
                     echo ""
@@ -4312,9 +5456,7 @@ llm-init() {
         if $dry_run; then
             echo "   ℹ️  [dry-run] Would prompt: Configure MCP servers globally?"
         else
-            read -p "   Configure MCP servers globally (user-level)? [y/N] " -n 1 -r
-            echo
-            if [[ $REPLY =~ ^[Yy]$ ]]; then
+            if _llm_init_ask_yn "Configure MCP servers globally (user-level)?"; then
                 echo ""
                 .llm_settings/scripts/setup-mcp-user.sh
                 echo ""
@@ -4325,6 +5467,21 @@ llm-init() {
             fi
         fi
     fi
+
+    # Deploy manifest: remove only retired files llm-init itself deployed before,
+    # and only in the tool folders deployed on this run.
+    if $dry_run; then
+        echo "   ℹ️  [dry-run] Deploy manifest not checked or written"
+    else
+        ( cd "$_stage" && find .claude .gemini .codex .github -type f 2>/dev/null ) >> "$_deployed"
+        local _roots=""
+        _llm_init_tool_enabled claude && [ -d "$source_dir/.claude" ] && _roots="$_roots .claude/"
+        _llm_init_tool_enabled gemini && [ -d "$llm_settings_src/.gemini" ] && _roots="$_roots .gemini/"
+        _llm_init_tool_enabled codex  && [ -d "$llm_settings_src/.codex" ]  && _roots="$_roots .codex/"
+        _llm_init_tool_enabled copilot && [ -d "$_stage/.github" ] && _roots="$_roots .github/agents/ .github/agent-prompts/"
+        [ -n "$_roots" ] && _llm_init_prune_managed .llm_settings/repo-deployed-files "$_deployed" false "$_roots"
+    fi
+    rm -rf "$_stage"
 
     # Apply MCP server filtering after all rsync operations
     echo ""
@@ -4337,6 +5494,17 @@ llm-init() {
         echo "🧰 Emitting MCP config for the additional CLIs..."
         _llm_init_mcp_emit_tools "$dry_run"
         echo ""
+    fi
+    _llm_init_mcp_prune_unselected "$dry_run"
+    # .mcp.json is Claude's file; without Claude it was only the source for the
+    # derived configs above.
+    if ! _llm_init_tool_enabled claude && [ -f .mcp.json ] && ! $dry_run; then
+        if git ls-files --error-unmatch .mcp.json >/dev/null 2>&1; then
+            echo "   ⚠️  .mcp.json is tracked in git; left in place (Claude is not selected)"
+        else
+            rm -f .mcp.json
+            echo "   🧹 Removed .mcp.json (Claude is not selected)"
+        fi
     fi
 
     echo "🧪 Testing agents summary..."
@@ -4405,6 +5573,31 @@ llm-init() {
         echo ""
     fi
 
+    # Gemini CLI: user-level Vertex AI setup for whoever runs the deploy ($HOME only)
+    if _llm_init_tool_enabled gemini && ! $no_gemini_setup; then
+        echo "♊ Gemini CLI user setup"
+        _llm_init_gemini_user_setup "$dry_run" "$source_dir"
+        echo ""
+    fi
+
+    # agy (Antigravity CLI): user-level setup for whoever runs the deploy ($HOME only)
+    if _llm_init_tool_enabled agy && ! $no_agy_setup; then
+        echo "🛰️  Antigravity CLI (agy) user setup"
+        _llm_init_agy_user_setup "$dry_run" "$source_dir"
+        echo ""
+    fi
+
+    # Vim mode defaults: user-level ($HOME only); only keys the person hasn't set
+    echo "⌨️  Vim mode defaults"
+    if $no_vim; then
+        echo "   ⏭️  Vim mode defaults: skipped (--no-vim)"
+    else
+        local _vim_tools=(claude)
+        _llm_init_tool_enabled agy && _vim_tools+=(agy)
+        _llm_init_vim_setup "$dry_run" "${_vim_tools[@]}"
+    fi
+    echo ""
+
     # Security status
     echo "🔒 Security features installed:"
     if command -v pre-commit &> /dev/null && [ -f ".pre-commit-config.yaml" ]; then
@@ -4456,6 +5649,7 @@ if [[ "${BASH_SOURCE[0]}" != "${0}" ]]; then
     export -f llm-init
     export -f _llm_init_render_mcp
     export -f _llm_init_ensure_macuse
+    export -f _llm_init_codex_has_mcp
     export -f _llm_init_check_twg
     export -f _llm_init_bounded
     export -f _llm_init_mcp_context
@@ -4484,6 +5678,7 @@ if [[ "${BASH_SOURCE[0]}" != "${0}" ]]; then
     export -f _llm_init_skill_name_for
     export -f _llm_init_mcp_emit_grok
     export -f _llm_init_mcp_emit_tools
+    export -f _llm_init_mcp_prune_unselected
     export -f _llm_init_render_testing_agents
     export -f _llm_init_testing_summary
     export -f _llm_init_gmail_accounts
@@ -4494,10 +5689,23 @@ if [[ "${BASH_SOURCE[0]}" != "${0}" ]]; then
     export -f _llm_init_doctor_gemini
     export -f _llm_init_doctor_agy
     export -f _llm_init_shell_bootstrap
+    export -f _llm_init_agy_user_setup
+    export -f _llm_init_vim_setup
+    export -f _llm_init_vim_defaults
+    export -f _llm_init_gemini_user_setup
+    export -f _llm_init_mcp_canon
+    export -f _llm_init_persona_tools
+    export -f _llm_init_persona_mcp
+    export -f _llm_init_persona_tenant
+    export -f _llm_init_persona_forbids
+    export -f _llm_init_persona_forbidden_paths
+    export -f _llm_init_persona_detect
+    export -f _llm_init_persona_resolve
     echo "✅ llm-init function loaded"
     echo "   Usage: llm-init [--dry-run] [--mcp <server>]... [--keep] [--skills <profile>] [--tools <list>] [target_directory]"
-    echo "   MCP servers: github | aws | xmind | safari | home-assistant | devonthink | gmail | macuse | twg |"
-    echo "                atlassian-fluence | atlassian-agentshroud | atlassian-idallasj |"
+    echo "   MCP servers: github-labs | github-fluence | github-agentshroud | aws | xmind | safari |"
+    echo "                home-assistant | devonthink | gmail | macuse | twg |"
+    echo "                atlassian-fluence | atlassian-agentshroud | atlassian-labs |"
     echo "                all | fluence | personal"
     echo "   --keep: add to the existing MCP selection instead of replacing it"
     echo "   Run: llm-init --help for full usage"

@@ -1,6 +1,6 @@
 ---
 name: i-code-reviewer
-description: "Pre-commit peer review plus mandatory system-wide change impact analysis: lint and complexity, then changed files mapped to jobs, tables, queries, consumers and schedules. Absorbs the former i-cr. Impact analysis is required on every change."
+description: "Pre-commit peer review plus mandatory system-wide change impact analysis: lint and complexity, then changed files mapped to jobs, tables, queries, consumers and schedules. Absorbs the former i-cr. Impact analysis is required on every change. On request, runs a report-only dead-code audit."
 ---
 
 <!-- GENERATED — edit agents-src/ (render with scripts/render-agents.sh). Do not hand-edit. -->
@@ -25,6 +25,7 @@ description: "Pre-commit peer review plus mandatory system-wide change impact an
 - Production safety checks from the former i-cr stay mandatory: blast radius, rollback, test isolation, Athena cost guards, IAM.
 - Report evidence (command + output), never assertions. Flag assumptions explicitly.
 - Gate scripts run in `I_GATE=report` by default; in `block` mode a failure stops the stage.
+- Dead-code audits are report-only: no deletions or diffs until the user says "PROCEED WITH REMOVAL" (see the skill's Dead-code audit mode).
 - Never write secrets, never touch production data, read-only by default.
 
 ## Testing types owned (priority order)
@@ -33,6 +34,7 @@ description: "Pre-commit peer review plus mandatory system-wide change impact an
 2. Peer review of the diff (correctness, readability, 400-line rule)
 3. Lint and complexity thresholds
 4. Production-safety review: blast radius, rollback path, test isolation, cost guards
+5. Dead-code audit (on request): report-only repository audit of unused, redundant and legacy code; no removal before "PROCEED WITH REMOVAL"
 
 ## Playbook
 

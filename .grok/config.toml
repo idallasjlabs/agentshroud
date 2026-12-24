@@ -1,5 +1,9 @@
 # >>> llm-init mcp >>>
 # Generated from .mcp.json by llm-init (change with: llm-init --mcp ...). Do not edit inside this block.
+[mcp_servers.github-labs]
+command = ".llm_settings/mcp-servers/github/labs/github-mcp-wrapper.sh"
+args = []
+
 [mcp_servers.github-agentshroud]
 command = ".llm_settings/mcp-servers/github/agentshroud/github-mcp-wrapper.sh"
 args = []
@@ -8,9 +12,13 @@ args = []
 command = ".llm_settings/mcp-servers/atlassian/agentshroud/mcp-atlassian.sh"
 args = []
 
+[mcp_servers.atlassian-labs]
+command = ".llm_settings/mcp-servers/atlassian/labs/mcp-atlassian.sh"
+args = []
+
 [mcp_servers.xmind]
 command = "/opt/homebrew/bin/npx"
-args = ["-y","xmind-generator-mcp"]
+args = ["-y","xmind-generator-mcp@0.1.2"]
 
 [mcp_servers.xmind.env]
 PATH = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
@@ -19,7 +27,7 @@ autoOpenFile = "true"
 
 [mcp_servers.safari]
 command = "/opt/homebrew/bin/npx"
-args = ["-y","safari-mcp"]
+args = ["-y","safari-mcp@2.25.0"]
 
 [mcp_servers.safari.env]
 PATH = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"

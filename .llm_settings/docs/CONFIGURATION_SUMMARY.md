@@ -224,7 +224,7 @@ npm install -g @github/copilot
 | **atlassian-fluence** | ✅ Working | `.llm_settings/mcp-servers/atlassian/fluence/` — API token |
 | **atlassian-agentshroud** | ✅ Working | `.llm_settings/mcp-servers/atlassian/agentshroud/` — API token |
 | **atlassian-idallasj** | ✅ Working | `.llm_settings/mcp-servers/atlassian/idallasj/` — OAuth |
-| **awslabs.aws-api-mcp-server** | ✅ Working | `uvx awslabs.aws-api-mcp-server@latest --readonly` |
+| **awslabs.aws-api-mcp-server** | ✅ Working | `uvx awslabs.aws-api-mcp-server@1.6.2 --readonly` |
 | **xmind** | ✅ Working | `npx xmind-generator-mcp` — outputs `.xmind` to `~/Desktop` |
 | **safari** | ✅ Working | `npx safari-mcp` — browser automation |
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 SecureBrowser - Enterprise-grade secure browser automation
-Part of AgentShroud "One Claw Tied Behind Your Back" framework
+Part of SecureClaw "One Claw Tied Behind Your Back" framework
 
 Security Features:
 - URL allowlisting
@@ -12,27 +12,32 @@ Security Features:
 - No credential extraction
 """
 
+import argparse
 import asyncio
+import hashlib
 import json
 import sys
-import argparse
-import yaml
-import hashlib
-from pathlib import Path
-from datetime import datetime
-from typing import Dict, List, Optional, Any
 from dataclasses import dataclass
+from datetime import datetime
 from enum import Enum
+from pathlib import Path
+from typing import Any
+
+import yaml
 
 try:
-    from playwright.async_api import async_playwright, Browser, BrowserContext, Page
+    from playwright.async_api import Browser, BrowserContext, Page, async_playwright
 except ImportError:
-    print("ERROR: Playwright not installed. Run: playwright install chromium", file=sys.stderr)
+    print(
+        "ERROR: Playwright not installed. Run: playwright install chromium",
+        file=sys.stderr,
+    )
     sys.exit(1)
 
 
 class RiskLevel(Enum):
     """Risk classification for browser actions"""
+
     LOW = "LOW"
     MEDIUM = "MEDIUM"
     HIGH = "HIGH"
@@ -42,12 +47,13 @@ class RiskLevel(Enum):
 @dataclass
 class SecurityConfig:
     """Security configuration for browser automation"""
-    url_allowlist: List[str]
-    url_blocklist: List[str]
-    approval_required: List[Dict]
-    rate_limits: Dict[str, int]
-    audit: Dict[str, Any]
-    browser: Dict[str, Any]
+
+    url_allowlist: list[str]
+    url_blocklist: list[str]
+    approval_required: list[dict]
+    rate_limits: dict[str, int]
+    audit: dict[str, Any]
+    browser: dict[str, Any]
 
 
 class SecureBrowser:
@@ -63,11 +69,13 @@ class SecureBrowser:
     """
 
     def __init__(self, config_path: str = None):
-        self.config_path = config_path or "/home/node/.openclaw/skills/securebrowser/config.yaml"
+        self.config_path = (
+            config_path or "/home/node/.openclaw/skills/securebrowser/config.yaml"
+        )
         self.config = self._load_config()
-        self.browser: Optional[Browser] = None
-        self.context: Optional[BrowserContext] = None
-        self.page: Optional[Page] = None
+        self.browser: Browser | None = None
+        self.context: BrowserContext | None = None
+        self.page: Page | None = None
         self.audit_log = []
 
     def _load_config(self) -> SecurityConfig:
@@ -81,28 +89,28 @@ class SecureBrowser:
                     "apple.com",
                     "icloud.com",
                     "account.apple.com",
-                    "appleid.apple.com"
+                    "appleid.apple.com",
                 ],
                 url_blocklist=["*.onion", "*.torproject.org"],
                 approval_required=[
-                    {"action": "fill_form", "patterns": ["password", "credit_card", "ssn"]},
-                    {"action": "execute_javascript", "always": True}
+                    {
+                        "action": "fill_form",
+                        "patterns": ["password", "credit_card", "ssn"],
+                    },
+                    {"action": "execute_javascript", "always": True},
                 ],
-                rate_limits={
-                    "requests_per_minute": 30,
-                    "requests_per_hour": 500
-                },
+                rate_limits={"requests_per_minute": 30, "requests_per_hour": 500},
                 audit={
                     "log_all_actions": True,
                     "save_screenshots": True,
-                    "screenshot_dir": "/home/node/.openclaw/audit/screenshots"
+                    "screenshot_dir": "/home/node/.openclaw/audit/screenshots",
                 },
                 browser={
                     "headless": True,
                     "timeout": 30000,
-                    "user_agent": "AgentShroud/1.0 (Enterprise Browser Automation)",
-                    "block_third_party_cookies": True
-                }
+                    "user_agent": "SecureClaw/1.0 (Enterprise Browser Automation)",
+                    "block_third_party_cookies": True,
+                },
             )
 
         with open(config_file) as f:
@@ -154,13 +162,17 @@ class SecureBrowser:
         # HIGH: Password/credential fields
         if action == "fill_form" or action == "fill_field":
             field_name = kwargs.get("field", "").lower()
-            if any(word in field_name for word in ["password", "credit_card", "ssn", "cvv"]):
+            if any(
+                word in field_name for word in ["password", "credit_card", "ssn", "cvv"]
+            ):
                 return RiskLevel.HIGH
 
         # HIGH: Destructive actions
         if action == "click":
             selector = kwargs.get("selector", "").lower()
-            if any(word in selector for word in ["delete", "remove", "cancel", "destroy"]):
+            if any(
+                word in selector for word in ["delete", "remove", "cancel", "destroy"]
+            ):
                 return RiskLevel.HIGH
 
         # MEDIUM: Form submissions, clicks
@@ -197,7 +209,7 @@ class SecureBrowser:
             "timestamp": datetime.now().isoformat(),
             "type": event_type,
             "details": details,
-            "reason": reason
+            "reason": reason,
         }
         self.audit_log.append(entry)
         print(f"[SECURITY] {event_type}: {details} - {reason}", file=sys.stderr)
@@ -209,7 +221,7 @@ class SecureBrowser:
             "action": action,
             "url": url,
             "risk_level": risk.value,
-            "details": kwargs
+            "details": kwargs,
         }
         self.audit_log.append(entry)
 
@@ -230,7 +242,7 @@ class SecureBrowser:
                 user_agent=self.config.browser.get("user_agent"),
                 accept_downloads=False,  # Security: No downloads
                 java_script_enabled=True,
-                ignore_https_errors=False  # Security: Enforce HTTPS
+                ignore_https_errors=False,  # Security: Enforce HTTPS
             )
 
             # Security: Block third-party resources if configured
@@ -242,7 +254,7 @@ class SecureBrowser:
 
             self.page = await self.context.new_page()
 
-    async def navigate(self, url: str, screenshot: bool = False) -> Dict:
+    async def navigate(self, url: str, screenshot: bool = False) -> dict:
         """
         Navigate to URL
 
@@ -264,11 +276,7 @@ class SecureBrowser:
         # Navigate
         await self.page.goto(url, timeout=self.config.browser.get("timeout", 30000))
 
-        result = {
-            "success": True,
-            "url": url,
-            "title": await self.page.title()
-        }
+        result = {"success": True, "url": url, "title": await self.page.title()}
 
         # Screenshot if requested
         if screenshot and self.config.audit.get("save_screenshots"):
@@ -290,7 +298,9 @@ class SecureBrowser:
         await self.page.screenshot(path=str(filepath))
         return str(filepath)
 
-    async def fill_field(self, selector: str, value: str, risk_override: Optional[str] = None) -> Dict:
+    async def fill_field(
+        self, selector: str, value: str, risk_override: str | None = None
+    ) -> dict:
         """
         Fill a single form field
 
@@ -300,24 +310,34 @@ class SecureBrowser:
             raise RuntimeError("Browser not initialized. Call navigate() first.")
 
         # Classify risk
-        risk = RiskLevel[risk_override] if risk_override else self._classify_risk("fill_field", field=selector, value=value)
+        risk = (
+            RiskLevel[risk_override]
+            if risk_override
+            else self._classify_risk("fill_field", field=selector, value=value)
+        )
 
         # Check approval requirement
         if self._requires_approval("fill_field", risk, field=selector):
             # In production, this would integrate with approval queue
-            self._log_security_event("APPROVAL_REQUIRED", f"Field: {selector}, Risk: {risk.value}")
+            self._log_security_event(
+                "APPROVAL_REQUIRED", f"Field: {selector}, Risk: {risk.value}"
+            )
             raise SecurityError(f"Approval required for field: {selector}")
 
         # Log action (redact sensitive values)
-        log_value = "[REDACTED]" if risk in [RiskLevel.HIGH, RiskLevel.CRITICAL] else value[:20]
-        self._log_action("fill_field", self.page.url, risk, selector=selector, value=log_value)
+        log_value = (
+            "[REDACTED]" if risk in [RiskLevel.HIGH, RiskLevel.CRITICAL] else value[:20]
+        )
+        self._log_action(
+            "fill_field", self.page.url, risk, selector=selector, value=log_value
+        )
 
         # Fill field
         await self.page.fill(selector, value)
 
         return {"success": True, "selector": selector, "risk_level": risk.value}
 
-    async def click(self, selector: str, wait_for: Optional[str] = None) -> Dict:
+    async def click(self, selector: str, wait_for: str | None = None) -> dict:
         """
         Click an element
 
@@ -331,7 +351,9 @@ class SecureBrowser:
 
         # Check approval
         if self._requires_approval("click", risk, selector=selector):
-            self._log_security_event("APPROVAL_REQUIRED", f"Click: {selector}, Risk: {risk.value}")
+            self._log_security_event(
+                "APPROVAL_REQUIRED", f"Click: {selector}, Risk: {risk.value}"
+            )
             raise SecurityError(f"Approval required to click: {selector}")
 
         # Log action
@@ -346,7 +368,7 @@ class SecureBrowser:
 
         return {"success": True, "selector": selector, "risk_level": risk.value}
 
-    async def extract(self, selector: str, attribute: str = "textContent") -> Dict:
+    async def extract(self, selector: str, attribute: str = "textContent") -> dict:
         """
         Extract data from page
 
@@ -356,13 +378,20 @@ class SecureBrowser:
             raise RuntimeError("Browser not initialized. Call navigate() first.")
 
         # Security: Block credential extraction
-        if any(word in selector.lower() for word in ["password", "secret", "token", "api_key"]):
-            self._log_security_event("EXTRACTION_BLOCKED", f"Attempted credential extraction: {selector}")
+        if any(
+            word in selector.lower()
+            for word in ["password", "secret", "token", "api_key"]
+        ):
+            self._log_security_event(
+                "EXTRACTION_BLOCKED", f"Attempted credential extraction: {selector}"
+            )
             raise SecurityError("Credential extraction not allowed")
 
         # Classify risk
         risk = RiskLevel.LOW
-        self._log_action("extract", self.page.url, risk, selector=selector, attribute=attribute)
+        self._log_action(
+            "extract", self.page.url, risk, selector=selector, attribute=attribute
+        )
 
         # Extract data
         element = await self.page.query_selector(selector)
@@ -375,6 +404,28 @@ class SecureBrowser:
             value = await element.get_attribute(attribute)
 
         return {"success": True, "selector": selector, "value": value}
+
+    async def detect_captcha(self) -> bool:
+        """Detect if CAPTCHA is present on page"""
+        if self.page is None:
+            return False
+
+        # Common CAPTCHA indicators
+        captcha_selectors = [
+            "iframe[src*='recaptcha']",
+            "iframe[src*='hcaptcha']",
+            "div[class*='captcha']",
+            "#captcha",
+            ".g-recaptcha",
+        ]
+
+        for selector in captcha_selectors:
+            element = await self.page.query_selector(selector)
+            if element:
+                self._log_security_event("CAPTCHA_DETECTED", f"Selector: {selector}")
+                return True
+
+        return False
 
     async def close(self):
         """Clean up browser resources"""
@@ -396,19 +447,20 @@ class SecureBrowser:
         for risk, count in sorted(risk_counts.items()):
             print(f"  {risk}: {count}", file=sys.stderr)
 
-    def get_audit_log(self) -> List[Dict]:
+    def get_audit_log(self) -> list[dict]:
         """Return complete audit log"""
         return self.audit_log
 
 
 class SecurityError(Exception):
     """Raised when security policy is violated"""
-    pass
 
 
 async def main():
     """CLI interface for SecureBrowser"""
-    parser = argparse.ArgumentParser(description="SecureBrowser - Enterprise Secure Browser Automation")
+    parser = argparse.ArgumentParser(
+        description="SecureBrowser - Enterprise Secure Browser Automation"
+    )
     subparsers = parser.add_subparsers(dest="command", help="Command to execute")
 
     # Navigate command
@@ -420,22 +472,32 @@ async def main():
     fill_parser = subparsers.add_parser("fill-field", help="Fill a form field")
     fill_parser.add_argument("--selector", required=True, help="CSS selector")
     fill_parser.add_argument("--value", required=True, help="Value to fill")
-    fill_parser.add_argument("--risk", choices=["LOW", "MEDIUM", "HIGH", "CRITICAL"], help="Override risk level")
+    fill_parser.add_argument(
+        "--risk",
+        choices=["LOW", "MEDIUM", "HIGH", "CRITICAL"],
+        help="Override risk level",
+    )
 
     # Click command
     click_parser = subparsers.add_parser("click", help="Click an element")
     click_parser.add_argument("--selector", required=True, help="CSS selector")
-    click_parser.add_argument("--wait-for", choices=["navigation"], help="What to wait for after click")
+    click_parser.add_argument(
+        "--wait-for", choices=["navigation"], help="What to wait for after click"
+    )
 
     # Extract command
     extract_parser = subparsers.add_parser("extract", help="Extract data from page")
     extract_parser.add_argument("--selector", required=True, help="CSS selector")
-    extract_parser.add_argument("--attribute", default="textContent", help="Attribute to extract")
+    extract_parser.add_argument(
+        "--attribute", default="textContent", help="Attribute to extract"
+    )
 
     # Screenshot command
     screenshot_parser = subparsers.add_parser("screenshot", help="Take screenshot")
     screenshot_parser.add_argument("--output", help="Output path")
-    screenshot_parser.add_argument("--full-page", action="store_true", help="Full page screenshot")
+    screenshot_parser.add_argument(
+        "--full-page", action="store_true", help="Full page screenshot"
+    )
 
     args = parser.parse_args()
 
@@ -452,7 +514,9 @@ async def main():
 
         elif args.command == "fill-field":
             # First navigate (URL should be set previously or passed)
-            result = await browser.fill_field(args.selector, args.value, risk_override=args.risk)
+            result = await browser.fill_field(
+                args.selector, args.value, risk_override=args.risk
+            )
             print(json.dumps(result, indent=2))
 
         elif args.command == "click":
@@ -468,10 +532,16 @@ async def main():
             print(json.dumps({"success": True, "path": screenshot_path}, indent=2))
 
     except SecurityError as e:
-        print(json.dumps({"success": False, "error": str(e), "type": "SecurityError"}), file=sys.stderr)
+        print(
+            json.dumps({"success": False, "error": str(e), "type": "SecurityError"}),
+            file=sys.stderr,
+        )
         sys.exit(1)
     except Exception as e:
-        print(json.dumps({"success": False, "error": str(e), "type": type(e).__name__}), file=sys.stderr)
+        print(
+            json.dumps({"success": False, "error": str(e), "type": type(e).__name__}),
+            file=sys.stderr,
+        )
         sys.exit(1)
     finally:
         await browser.close()

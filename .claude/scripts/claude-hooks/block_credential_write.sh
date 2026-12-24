@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # .claude/scripts/claude-hooks/block_credential_write.sh
 #
-# PreToolUse hook for EditTool and WriteTool.
+# PreToolUse hook for Edit and Write.
 # Scans the content being written for high-entropy strings matching common
 # credential patterns. Blocks the tool call with exit 2 if a match is found.
 #
@@ -12,10 +12,10 @@
 
 set -euo pipefail
 
-# The content to be written is passed as the CLAUDE_TOOL_INPUT_FILE env var
-# (a temp file), or as a JSON fragment via CLAUDE_TOOL_INPUT.
-# Parse from CLAUDE_TOOL_INPUT (JSON string) via the new_string / content field.
+# Claude Code passes the tool call as JSON on stdin: Write sends tool_input.content,
+# Edit sends tool_input.new_string. CLAUDE_TOOL_INPUT (raw text) is kept for manual runs.
 input="${CLAUDE_TOOL_INPUT:-}"
+[[ -n "$input" || -t 0 ]] || input="$(jq -r '.tool_input | [.content, .new_string, (.edits[]?.new_string)] | map(select(. != null)) | join("\n")' 2>/dev/null || true)"
 
 # If no input, nothing to scan
 [[ -z "$input" ]] && exit 0
@@ -54,18 +54,18 @@ declare -a PATTERNS=(
 
 for pattern in "${PATTERNS[@]}"; do
     if echo "$input" | grep -qE "$pattern" 2>/dev/null; then
-        echo ""
-        echo "BLOCKED [block_credential_write]: potential secret detected in written content."
-        echo "  Matched pattern: $pattern"
-        echo ""
-        echo "  Rule R2 — Never write secret values into source files."
-        echo "  Use environment variables, Docker secrets, or op:// references instead."
-        echo ""
-        echo "  If this is a test fixture (fake token for unit tests):"
-        echo "    Use an obviously-fake value like 'xoxb-test-123' that does NOT"
-        echo "    match the length/entropy of a real token, or set:"
-        echo "    CLAUDE_ALLOW_CREDENTIAL_WRITE=1 (document why in the commit message)"
-        echo ""
+        echo "" >&2
+        echo "BLOCKED [block_credential_write]: potential secret detected in written content." >&2
+        echo "  Matched pattern: $pattern" >&2
+        echo "" >&2
+        echo "  Rule R2 — Never write secret values into source files." >&2
+        echo "  Use environment variables, Docker secrets, or op:// references instead." >&2
+        echo "" >&2
+        echo "  If this is a test fixture (fake token for unit tests):" >&2
+        echo "    Use an obviously-fake value like 'xoxb-test-123' that does NOT" >&2
+        echo "    match the length/entropy of a real token, or set:" >&2
+        echo "    CLAUDE_ALLOW_CREDENTIAL_WRITE=1 (document why in the commit message)" >&2
+        echo "" >&2
         exit 2
     fi
 done

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# block_secret_read.sh — PreToolUse hook (BashTool)
+# block_secret_read.sh — PreToolUse hook (Bash)
 #
 # Blocks shell read commands (cat, head, tail, grep, etc.) from reading
 # secret files. When a secret needs to be inspected, give the user the
@@ -10,7 +10,9 @@
 
 set -euo pipefail
 
+# Claude Code passes the tool call as JSON on stdin; CLAUDE_TOOL_INPUT is kept for manual runs.
 cmd="${CLAUDE_TOOL_INPUT:-}"
+[[ -n "$cmd" || -t 0 ]] || cmd="$(jq -r '.tool_input.command // empty' 2>/dev/null || true)"
 
 # Only trigger on commands that can print file contents
 if ! [[ "$cmd" =~ (^|[[:space:];|&])(cat|head|tail|less|more|grep|awk|sed|xxd|od|strings|base64|printf|echo)[[:space:]] ]]; then
@@ -23,12 +25,12 @@ deny_patterns=(
     "\.agentshroud/secrets/"
     "/run/secrets/"
     "history\.env"
-    "(^|[[:space:]\"'/])\.env([[:space:]\"'$]|\.)"
+    "(^|[[:space:]\"'/])\.env([[:space:]\"']|\.|$)"
 )
 
 for pattern in "${deny_patterns[@]}"; do
     if [[ "$cmd" =~ $pattern ]]; then
-        cat >&2 <<BLOCKED
+        cat >&2 <<MSG
 BLOCKED by block_secret_read.sh:
 
   Do NOT read secret files into the transcript. Give the user the
@@ -42,7 +44,7 @@ BLOCKED by block_secret_read.sh:
     wc -c ~/.agentshroud/secrets/<name>.txt              # check length only
 
   Matched pattern: $pattern
-BLOCKED
+MSG
         exit 2
     fi
 done

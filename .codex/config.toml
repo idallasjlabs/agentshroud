@@ -3,6 +3,12 @@
 # NOTE: single-table [mcp_servers.X] form — codex >= 0.154 rejects the
 # array-of-tables [[mcp_servers.X]] form ("invalid type: map, expected a string").
 
+[mcp_servers.github-labs]
+command = ".llm_settings/mcp-servers/github/labs/github-mcp-wrapper.sh"
+args = []
+timeout = 60000
+trust = false
+
 [mcp_servers.github-agentshroud]
 command = ".llm_settings/mcp-servers/github/agentshroud/github-mcp-wrapper.sh"
 args = []
@@ -15,9 +21,15 @@ args = []
 timeout = 1800000
 trust = false
 
+[mcp_servers.atlassian-labs]
+command = ".llm_settings/mcp-servers/atlassian/labs/mcp-atlassian.sh"
+args = []
+timeout = 1800000
+trust = false
+
 [mcp_servers.xmind]
 command = "/opt/homebrew/bin/npx"
-args = ["-y", "xmind-generator-mcp"]
+args = ["-y", "xmind-generator-mcp@0.1.2"]
 timeout = 60000
 trust = false
 
@@ -28,7 +40,7 @@ autoOpenFile = "true"
 
 [mcp_servers.safari]
 command = "/opt/homebrew/bin/npx"
-args = ["-y", "safari-mcp"]
+args = ["-y", "safari-mcp@2.25.0"]
 timeout = 60000
 trust = false
 
