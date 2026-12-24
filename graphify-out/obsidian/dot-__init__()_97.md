@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/proxy/mcp_audit.py"
+source_file: "gateway/web/api.py"
 type: "code"
-community: "MCPAuditTrail"
-location: "L62"
+community: "api.py"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPAuditTrail
+  - community/apipy
 ---
 
 # .__init__()
 
 ## Connections
-- [[MCPAuditTrail]] - `method` [EXTRACTED]
+- [[dot-__init__()_98]] - `calls` [EXTRACTED]
+- [[KillSwitchError]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail
+#graphify/code #graphify/EXTRACTED #community/apipy

@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "KillSwitchError"
-location: "L964"
+community: "ResourceGuard"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchError
+  - community/ResourceGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_35]] - `calls` [EXTRACTED]
-- [[dot-__init__()_36]] - `calls` [EXTRACTED]
-- [[SkillGuardBlocked]] - `method` [EXTRACTED]
+- [[dot-_get_disk_io_stats()]] - `calls` [EXTRACTED]
+- [[dot-_start_monitoring_task()]] - `calls` [EXTRACTED]
+- [[ResourceGuard]] - `method` [EXTRACTED]
+- [[ResourceLimits]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchError
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

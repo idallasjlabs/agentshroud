@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/security/killswitch_monitor.py"
+source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "KillSwitchConfig"
-location: "L37"
+community: "EgressFilter"
+location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/EgressFilter
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-from_env()]] - `calls` [EXTRACTED]
-- [[Any_52]] - `references` [EXTRACTED]
-- [[KillSwitchConfig]] - `references` [EXTRACTED]
-- [[KillSwitchMonitor]] - `method` [EXTRACTED]
+- [[FakeAuditStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

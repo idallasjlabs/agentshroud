@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_dns_canvas_coverage.py"
+source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "_FakeWSConnect"
-location: "L751"
+community: "test_llm_proxy.py"
+location: "L824"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeWSConnect
+  - community/test_llm_proxypy
 ---
 
 # .__aexit__()
 
 ## Connections
-- [[_FakeWSConnect]] - `method` [EXTRACTED]
+- [[_HeadFakeResponse]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeWSConnect
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

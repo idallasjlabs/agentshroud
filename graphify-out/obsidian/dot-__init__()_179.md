@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L149"
+community: "test_edge_facades.py"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/test_edge_facadespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[EdgeSettings]] - `references` [EXTRACTED]
-- [[GatewayBackedProvider]] - `method` [EXTRACTED]
-- [[GatewayClient]] - `references` [EXTRACTED]
+- [[PkeStatus]] - `method` [EXTRACTED]
+- [[datetime_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy

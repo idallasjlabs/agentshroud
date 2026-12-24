@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/ingest_api/auth.py"
+source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "RateLimiter"
-location: "L37"
+community: "prompt_guard.py"
+location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimiter
+  - community/prompt_guardpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args max_requests Maximum requests allowed in the time window window_seconds…]] - `rationale_for` [EXTRACTED]
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[Args block_threshold Score at or above which input is blocked.…]] - `rationale_for` [EXTRACTED]
+- [[PatternRule]] - `references` [EXTRACTED]
+- [[PromptGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimiter
+#graphify/code #graphify/EXTRACTED #community/prompt_guardpy

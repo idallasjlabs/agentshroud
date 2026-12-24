@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/security/session_security.py"
 type: "code"
-community: "facades.py"
-location: "L61"
+community: "SessionManager"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/SessionManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[LabSearch]] - `method` [EXTRACTED]
+- [[SessionManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/facadespy
+#graphify/code #graphify/EXTRACTED #community/SessionManager

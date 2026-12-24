@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/path_isolation.py"
+source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "run"
-location: "L65"
+community: "test_mcp_proxy.py"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/test_mcp_proxypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_ensure_base_directory()]] - `calls` [EXTRACTED]
-- [[PathIsolationConfig]] - `references` [EXTRACTED]
-- [[PathIsolationManager]] - `method` [EXTRACTED]
+- [[MCPServerConfig]] - `references` [EXTRACTED]
+- [[StdioConnection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

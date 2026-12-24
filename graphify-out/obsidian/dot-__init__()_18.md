@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/egress_approval.py"
+source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "EgressScope"
-location: "L155"
+community: "CanaryConfig"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressScope
+  - community/CanaryConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_load_rules()]] - `calls` [EXTRACTED]
-- [[EgressApprovalQueue]] - `method` [EXTRACTED]
-- [[Initialize the approval queue. Args rules_file Path to persistent rules…]] - `rationale_for` [EXTRACTED]
+- [[CanaryConfig]] - `calls` [EXTRACTED]
+- [[Initialize the Output Canary System. Args config Optional configuration. Uses…]] - `rationale_for` [EXTRACTED]
+- [[OutputCanary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressScope
+#graphify/code #graphify/EXTRACTED #community/CanaryConfig

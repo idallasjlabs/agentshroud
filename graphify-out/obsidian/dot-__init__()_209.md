@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/proxy/dns_blocklist.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "DNSBlocklist"
-location: "L64"
+community: "test_progressive_lockdown.py"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/test_progressive_lockdownpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[DNSBlocklist]] - `method` [EXTRACTED]
-- [[Path_68]] - `references` [EXTRACTED]
+- [[FakeRBAC_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/runtime/apple_engine.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L111"
+community: "AppleContainerEngine"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/AppleContainerEngine
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_178]] - `calls` [EXTRACTED]
-- [[Any_64]] - `references` [EXTRACTED]
-- [[GatewayError]] - `method` [EXTRACTED]
+- [[AppleContainerEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine

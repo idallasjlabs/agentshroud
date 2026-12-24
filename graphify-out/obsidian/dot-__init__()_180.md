@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/proxy/telegram_egress_notify.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L120"
+community: "EgressTelegramNotifier"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/EgressTelegramNotifier
 ---
 
 # .__init__()
 
 ## Connections
-- [[AsyncBaseTransport]] - `references` [EXTRACTED]
-- [[EdgeSettings]] - `references` [EXTRACTED]
-- [[GatewayClient]] - `method` [EXTRACTED]
+- [[EgressTelegramNotifier]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/EgressTelegramNotifier

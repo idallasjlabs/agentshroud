@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/soc/auth.py"
+source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "Role"
-location: "L141"
+community: ".__init__"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Role
+  - community/__init__
 ---
 
 # .__init__()
 
 ## Connections
-- [[RBACManager]] - `references` [EXTRACTED]
-- [[Role]] - `references` [EXTRACTED]
-- [[SCLCaller]] - `method` [EXTRACTED]
+- [[DNSFilter]] - `method` [EXTRACTED]
+- [[DNSFilterConfig]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Role
+#graphify/code #graphify/EXTRACTED #community/__init__

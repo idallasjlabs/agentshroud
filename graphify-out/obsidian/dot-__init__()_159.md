@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/consent_framework.py"
+source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "code"
-community: "ServerConfig"
-location: "L71"
+community: "AlertTelegramRelay"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/AlertTelegramRelay
 ---
 
 # .__init__()
 
 ## Connections
-- [[ConsentFramework]] - `method` [EXTRACTED]
+- [[AlertTelegramRelay]] - `method` [EXTRACTED]
+- [[Any_61]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

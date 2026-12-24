@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/cross_bot_trust_ledger.py"
+source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "TrustManager"
-location: "L98"
+community: "MCPPolicyEngine"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/MCPPolicyEngine
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[TrustDecayPolicy]] - `method` [EXTRACTED]
+- [[MCPPolicyConfig]] - `method` [EXTRACTED]
+- [[RBACConfig]] - `calls` [EXTRACTED]
+- [[_norm()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

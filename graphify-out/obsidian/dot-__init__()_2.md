@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/cross_bot_trust_ledger.py"
+source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "TrustManager"
-location: "L148"
+community: "PIIConfig"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/PIIConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[CrossBotTrustLedger]] - `method` [EXTRACTED]
-- [[TrustDecayPolicy]] - `calls` [EXTRACTED]
+- [[ToolResultPIIConfig]] - `references` [EXTRACTED]
+- [[ToolResultSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "SecurityFinding"
+community: "GitGuard"
 location: "L381"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityFinding
+  - community/GitGuard
 ---
 
 # ._analyze_script_content()
@@ -18,4 +18,4 @@ tags:
 - [[GitGuard]] - `method` [EXTRACTED]
 - [[SecurityFinding]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityFinding
+#graphify/code #graphify/EXTRACTED #community/GitGuard

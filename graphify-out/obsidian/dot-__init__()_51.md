@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/security/resource_guard.py"
+source_file: "gateway/proxy/http_proxy.py"
 type: "code"
-community: "._get_disk_io_stats"
-location: "L88"
+community: "WebProxy"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_get_disk_io_stats
+  - community/WebProxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_get_disk_io_stats()]] - `calls` [EXTRACTED]
-- [[dot-_start_monitoring_task()]] - `calls` [EXTRACTED]
-- [[ResourceGuard]] - `method` [EXTRACTED]
-- [[ResourceLimits]] - `calls` [EXTRACTED]
+- [[EgressFilter]] - `references` [EXTRACTED]
+- [[HTTPConnectProxy]] - `method` [EXTRACTED]
+- [[WebProxy]] - `references` [EXTRACTED]
+- [[WebProxyConfig]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_get_disk_io_stats
+#graphify/code #graphify/EXTRACTED #community/WebProxy

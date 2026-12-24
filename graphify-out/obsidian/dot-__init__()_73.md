@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/forwarder.py"
+source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "test_e2e_proxy.py"
-location: "L57"
+community: "ProgressiveLockdown"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/ProgressiveLockdown
 ---
 
 # .__init__()
 
 ## Connections
-- [[ForwarderConfig]] - `calls` [EXTRACTED]
-- [[HTTPForwarder]] - `method` [EXTRACTED]
+- [[Args decay_window_seconds When set, only blocks recorded within this many…]] - `rationale_for` [EXTRACTED]
+- [[ProgressiveLockdown]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown

@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_differential_pii_detector.py"
+source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "DifferentialPIIDetector"
-location: "L210"
+community: "ToolResultInjectionScanner"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DifferentialPIIDetector
+  - community/ToolResultInjectionScanner
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeRecognizerResult_1]] - `method` [EXTRACTED]
+- [[Initialize the scanner with optional custom rules. Args custom_rules…]] - `rationale_for` [EXTRACTED]
+- [[InjectionRule]] - `references` [EXTRACTED]
+- [[ToolResultInjectionScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector
+#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner

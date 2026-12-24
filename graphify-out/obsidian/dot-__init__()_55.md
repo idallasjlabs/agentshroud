@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/soc/services.py"
+source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "ServiceManager"
-location: "L218"
+community: "test_sanitizer.py"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/test_sanitizerpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_17]] - `references` [EXTRACTED]
-- [[ServiceManager]] - `method` [EXTRACTED]
+- [[_FakeAnalyzer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy

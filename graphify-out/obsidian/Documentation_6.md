@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "1. Claude Code (PRIMARY Developer)"
-location: "L128"
+community: "11. Hard Guardrails (Non-Negotiables)"
+location: "L387"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_Claude_Code_PRIMARY_Developer
+  - community/11_Hard_Guardrails_Non-Negotiables
 ---
 
 # Documentation
 
 ## Connections
-- [[1. Claude Code (PRIMARY Developer)]] - `contains` [EXTRACTED]
+- [[11. Hard Guardrails (Non-Negotiables)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_Claude_Code_PRIMARY_Developer
+#graphify/document #graphify/EXTRACTED #community/11_Hard_Guardrails_Non-Negotiables

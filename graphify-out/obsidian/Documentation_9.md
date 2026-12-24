@@ -1,17 +1,17 @@
 ---
-source_file: "branding/INDEX.md"
+source_file: ".llm_settings/scripts/CLAUDE.md"
 type: "document"
-community: "🎨 Quick Access"
-location: "L81"
+community: "11. Hard Guardrails (Non-Negotiables)"
+location: "L367"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_Quick_Access
+  - community/11_Hard_Guardrails_Non-Negotiables
 ---
 
 # Documentation
 
 ## Connections
-- [[🎨 Quick Access]] - `contains` [EXTRACTED]
+- [[11. Hard Guardrails (Non-Negotiables)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_Quick_Access
+#graphify/document #graphify/EXTRACTED #community/11_Hard_Guardrails_Non-Negotiables

@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_egress_filter.py"
+source_file: "gateway/security/log_sanitizer.py"
 type: "code"
-community: "asyncio"
-location: "L278"
+community: "LogSanitizer"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/LogSanitizer
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeAuditStore]] - `method` [EXTRACTED]
+- [[dot-__init__()_211]] - `calls` [EXTRACTED]
+- [[dot-_compile_patterns()]] - `calls` [EXTRACTED]
+- [[LogSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/LogSanitizer

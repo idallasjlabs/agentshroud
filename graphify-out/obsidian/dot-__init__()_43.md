@@ -1,18 +1,18 @@
 ---
-source_file: "skills/custom/securebrowser/scripts/browse.py"
+source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "SecureBrowser"
-location: "L65"
+community: "EdgeStore"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_load_config()_3]] - `calls` [EXTRACTED]
-- [[SecureBrowser_3]] - `method` [EXTRACTED]
+- [[dot-__init__()_44]] - `calls` [EXTRACTED]
+- [[TokenRejected]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/router.py"
 type: "code"
 community: "AgentTarget"
-location: "L152"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[dot-forward_to_agent()]] - `calls` [EXTRACTED]
 - [[dot-forward_to_agent_stream()]] - `calls` [EXTRACTED]
 - [[AgentTarget]] - `references` [EXTRACTED]
-- [[Any_24]] - `references` [EXTRACTED]
+- [[Any_40]] - `references` [EXTRACTED]
 - [[Build the outbound payload for `target`, shared by the blocking and streaming…]] - `rationale_for` [EXTRACTED]
 - [[MultiAgentRouter]] - `method` [EXTRACTED]
 

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/browser_security.py"
+source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "BrowserSecurityGuard"
-location: "L96"
+community: "test_llm_proxy.py"
+location: "L410"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/test_llm_proxypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[BrowserSecurityGuard]] - `method` [EXTRACTED]
+- [[_TrackingInjector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

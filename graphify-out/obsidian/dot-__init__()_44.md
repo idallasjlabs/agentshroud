@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/dashboard/proxy_status.py"
+source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "ProxyDashboard"
-location: "L83"
+community: "EdgeStore"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyDashboard
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[ProxyDashboard]] - `method` [EXTRACTED]
+- [[dot-__init__()_43]] - `calls` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[TokenService]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyDashboard
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

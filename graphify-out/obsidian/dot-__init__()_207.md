@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/canary_tripwire.py"
+source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "CanaryTripwire"
-location: "L45"
+community: "test_citation_verifier.py"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/test_citation_verifierpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
-- [[CanaryTripwire]] - `method` [EXTRACTED]
+- [[_FakeFetcher]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/test_citation_verifierpy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/instruction_envelope.py"
+source_file: "gateway/security/group_rbac.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L52"
+community: "GroupRoleResolver"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/GroupRoleResolver
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvelopeSigner]] - `method` [EXTRACTED]
+- [[GroupRoleResolver]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

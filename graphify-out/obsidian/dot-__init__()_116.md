@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/edge_jwt.py"
+source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "EdgeStore"
-location: "L52"
+community: "MCPPolicyEngine"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/MCPPolicyEngine
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_117]] - `calls` [EXTRACTED]
-- [[TokenRejected]] - `method` [EXTRACTED]
+- [[MCPPolicyConfig]] - `calls` [EXTRACTED]
+- [[MCPPolicyEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

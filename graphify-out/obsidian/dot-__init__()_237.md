@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_obsidian_vault.py"
+source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "test_edge_obsidian_vault.py"
-location: "L51"
+community: "URLAnalyzer"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_obsidian_vaultpy
+  - community/URLAnalyzer
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeVault]] - `method` [EXTRACTED]
+- [[Args resolve_dns If True, resolve hostnames to IPs and check those too.…]] - `rationale_for` [EXTRACTED]
+- [[URLAnalyzer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

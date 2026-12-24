@@ -1,16 +1,16 @@
 ---
 source_file: "docs/vault/03 - Configuration/Dockerfile.gateway.md"
 type: "document"
-community: "Community 1055"
+community: "Dockerfile — Gateway"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1055
+  - community/Dockerfile__Gateway
 ---
 
 # Dockerfile.gateway vault note
 
 ## Connections
-- [[Security Hardening_2]] - `references` [EXTRACTED]
+- [[Security Hardening]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1055
+#graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_discover_upstream_versions.py"
+source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
-community: "FakeSources"
-location: "L464"
+community: "SecureBrowser"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeSources
+  - community/SecureBrowser
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeSources]] - `method` [EXTRACTED]
+- [[dot-_load_config()]] - `calls` [EXTRACTED]
+- [[SecureBrowser]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeSources
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

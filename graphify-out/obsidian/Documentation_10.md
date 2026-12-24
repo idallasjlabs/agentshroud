@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/scripts/CLAUDE.md"
+source_file: "docker/README.md"
 type: "document"
-community: "11. Hard Guardrails (Non-Negotiables)"
-location: "L367"
+community: "AgentShroud Docker Configuration"
+location: "L102"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/11_Hard_Guardrails_Non-Negotiables
+  - community/AgentShroud_Docker_Configuration
 ---
 
 # Documentation
 
 ## Connections
-- [[11. Hard Guardrails (Non-Negotiables)_1]] - `contains` [EXTRACTED]
+- [[Files_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/11_Hard_Guardrails_Non-Negotiables
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration

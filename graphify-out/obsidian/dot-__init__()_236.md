@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/security/credential_injector.py"
+source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "CredentialInjector"
-location: "L105"
+community: "TestConfigValidation"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CredentialInjector
+  - community/TestConfigValidation
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_load_credentials()]] - `calls` [EXTRACTED]
-- [[dot-_load_default_mappings()]] - `calls` [EXTRACTED]
-- [[CredentialInjector]] - `method` [EXTRACTED]
-- [[CredentialInjectorConfig]] - `calls` [EXTRACTED]
+- [[Initialize router Args config Router configuration]] - `rationale_for` [EXTRACTED]
+- [[MultiAgentRouter]] - `method` [EXTRACTED]
+- [[RouterConfig]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CredentialInjector
+#graphify/code #graphify/EXTRACTED #community/TestConfigValidation

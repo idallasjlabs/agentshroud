@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_wiring.py"
 type: "code"
-community: "TestResourceGuardAlertBridge"
+community: "ResourceGuard"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestResourceGuardAlertBridge
+  - community/ResourceGuard
 ---
 
 # ._build_bridge()
@@ -16,9 +16,9 @@ tags:
 - [[dot-test_missing_timestamp_falls_back_to_zero()]] - `calls` [EXTRACTED]
 - [[dot-test_non_spike_alert_dispatched_with_medium_severity()]] - `calls` [EXTRACTED]
 - [[dot-test_spike_alert_dispatched_with_high_severity()]] - `calls` [EXTRACTED]
-- [[Any_7]] - `references` [EXTRACTED]
+- [[Any_20]] - `references` [EXTRACTED]
 - [[Recreate the lifespan bridge closure verbatim from…]] - `rationale_for` [EXTRACTED]
 - [[TestResourceGuardAlertBridge]] - `method` [EXTRACTED]
 - [[_resource_alert_bridge()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestResourceGuardAlertBridge
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

@@ -1,21 +1,17 @@
 ---
-source_file: "gateway/security/tool_chain_analyzer.py"
+source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "ChainPattern"
-location: "L183"
+community: "EdgeStore"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChainPattern
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_load_custom_patterns()]] - `calls` [EXTRACTED]
-- [[dot-_load_default_patterns()]] - `calls` [EXTRACTED]
-- [[Any_11]] - `references` [EXTRACTED]
-- [[Initialize the tool chain analyzer. Args config Configuration dictionary with…]] - `rationale_for` [EXTRACTED]
-- [[ToolChainAnalyzer]] - `method` [EXTRACTED]
+- [[FakeFacade]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChainPattern
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

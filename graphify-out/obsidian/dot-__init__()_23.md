@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/intel_report.py"
+source_file: "gateway/proxy/mcp_inspector.py"
 type: "code"
-community: "ReportIntegrityError"
-location: "L205"
+community: "MCPInspector"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportIntegrityError
+  - community/MCPInspector
 ---
 
 # .__init__()
 
 ## Connections
-- [[IntelReportStore]] - `method` [EXTRACTED]
-- [[Path_10]] - `references` [EXTRACTED]
+- [[MCPInspector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportIntegrityError
+#graphify/code #graphify/EXTRACTED #community/MCPInspector

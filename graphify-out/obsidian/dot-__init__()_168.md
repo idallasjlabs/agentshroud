@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "facades.py"
-location: "L742"
+community: "TrustManager"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/TrustManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[ObsidianVault]] - `references` [EXTRACTED]
-- [[VaultTool]] - `method` [EXTRACTED]
+- [[CrossBotTrustLedger]] - `method` [EXTRACTED]
+- [[TrustDecayPolicy]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/facadespy
+#graphify/code #graphify/EXTRACTED #community/TrustManager

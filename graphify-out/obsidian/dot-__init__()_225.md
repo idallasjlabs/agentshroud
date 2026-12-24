@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L1510"
+community: "ObsidianVault"
+location: "L742"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/ObsidianVault
 ---
 
 # .__init__()
 
 ## Connections
-- [[AsyncMock]] - `calls` [INFERRED]
-- [[_FakeDecideQueue]] - `method` [EXTRACTED]
+- [[ObsidianVault]] - `references` [EXTRACTED]
+- [[VaultTool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault

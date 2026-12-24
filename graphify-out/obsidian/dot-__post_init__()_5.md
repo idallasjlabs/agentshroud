@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/a2a_policy.py"
+source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "a2a_policy.py"
-location: "L199"
+community: "TrustManager"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/a2a_policypy
+  - community/TrustManager
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[A2APolicyConfig]] - `method` [EXTRACTED]
-- [[_norm()_1]] - `calls` [EXTRACTED]
+- [[TrustDecayPolicy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/a2a_policypy
+#graphify/code #graphify/EXTRACTED #community/TrustManager

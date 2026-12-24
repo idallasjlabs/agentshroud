@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_forward_stream.py"
+source_file: "gateway/soc/auth.py"
 type: "code"
-community: "test_forward_stream.py"
-location: "L140"
+community: "Role"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/Role
 ---
 
 # .__init__()
 
 ## Connections
-- [[_PassthroughPipeline]] - `method` [EXTRACTED]
+- [[RBACManager]] - `references` [EXTRACTED]
+- [[Role]] - `references` [EXTRACTED]
+- [[SCLCaller]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/Role

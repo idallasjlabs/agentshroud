@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/ingest_api/email_service.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "GatewayEmailService"
-location: "L51"
+community: "OAuthFailure"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/OAuthFailure
 ---
 
 # .__init__()
 
 ## Connections
-- [[GatewayEmailService]] - `method` [EXTRACTED]
-- [[TransportFactory]] - `references` [EXTRACTED]
+- [[dot-__init__()_45]] - `calls` [EXTRACTED]
+- [[OAuthFailure]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/code #graphify/EXTRACTED #community/OAuthFailure

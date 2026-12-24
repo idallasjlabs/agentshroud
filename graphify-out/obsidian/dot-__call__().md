@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_jira_dev_ticket.py"
+source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "test_jira_dev_ticket.py"
-location: "L258"
+community: "test_edge_obsidian_vault.py"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_jira_dev_ticketpy
+  - community/test_edge_obsidian_vaultpy
 ---
 
 # .__call__()
 
 ## Connections
-- [[_MockTransport]] - `method` [EXTRACTED]
+- [[dot-_listing()]] - `calls` [EXTRACTED]
+- [[dot-_path()]] - `calls` [EXTRACTED]
+- [[FakeVault]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_jira_dev_ticketpy
+#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy

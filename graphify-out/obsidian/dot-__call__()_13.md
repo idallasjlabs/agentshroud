@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L442"
+community: "test_citation_verifier.py"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/test_citation_verifierpy
 ---
 
 # .__call__()
 
 ## Connections
-- [[dot-_send_plain()]] - `calls` [EXTRACTED]
-- [[EdgeGuard]] - `method` [EXTRACTED]
-- [[replay()]] - `indirect_call` [INFERRED]
+- [[FetchOutcome]] - `references` [EXTRACTED]
+- [[_FakeFetcher]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/test_citation_verifierpy

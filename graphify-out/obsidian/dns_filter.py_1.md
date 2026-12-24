@@ -1,17 +1,18 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/dns_filter.py.md"
 type: "document"
-community: "Community 717"
+community: "dns_filter.py"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_717
+  - community/dns_filterpy
 ---
 
 # dns_filter.py.md
 
 ## Connections
+- [[Data Flow]] - `references` [EXTRACTED]
 - [[dns_filter.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_717
+#graphify/document #graphify/EXTRACTED #community/dns_filterpy

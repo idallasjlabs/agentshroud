@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/security/rbac_config.py"
+source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "Role"
-location: "L85"
+community: "TrustManager"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Role
+  - community/TrustManager
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[Initialize user roles based on configuration.]] - `rationale_for` [EXTRACTED]
-- [[RBACConfig]] - `method` [EXTRACTED]
-- [[load_persisted_collaborators()]] - `calls` [EXTRACTED]
-- [[load_removed_collaborator_ids()]] - `calls` [EXTRACTED]
+- [[TrustConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Role
+#graphify/code #graphify/EXTRACTED #community/TrustManager

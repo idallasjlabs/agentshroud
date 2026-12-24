@@ -1,12 +1,12 @@
 ---
 source_file: "docker/DOCKER-VPN-NETWORKING.md"
 type: "document"
-community: "Community 1235"
+community: "dashboard/README.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1235
+  - community/dashboard/READMEmd
 ---
 
 # DOCKER-VPN-NETWORKING.md
@@ -19,4 +19,4 @@ tags:
 - [[VpnKitTransparentProxy Setting]] - `references` [EXTRACTED]
 - [[gVisor Networking Mode (Docker Desktop, problematic)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1235
+#graphify/document #graphify/EXTRACTED #community/dashboard/READMEmd

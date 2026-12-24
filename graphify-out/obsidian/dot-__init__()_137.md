@@ -1,18 +1,22 @@
 ---
-source_file: "gateway/approval_queue/group_router.py"
+source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "GroupApprovalRouter"
-location: "L49"
+community: "ApprovalRequest"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupApprovalRouter
+  - community/ApprovalRequest
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_47]] - `references` [EXTRACTED]
-- [[GroupApprovalRouter]] - `method` [EXTRACTED]
+- [[dot-_load_pending_store()]] - `calls` [EXTRACTED]
+- [[dot-from_env()_3]] - `calls` [EXTRACTED]
+- [[ApprovalQueue]] - `method` [EXTRACTED]
+- [[ApprovalQueueConfig]] - `references` [EXTRACTED]
+- [[Initialize approval queue Args config Approval queue configuration mfa_guard…]] - `rationale_for` [EXTRACTED]
+- [[MFAGuard]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

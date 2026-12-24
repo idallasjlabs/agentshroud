@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_obsidian_vault.py"
+source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "code"
-community: "test_edge_obsidian_vault.py"
-location: "L73"
+community: "CronStateMonitor"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_obsidian_vaultpy
+  - community/CronStateMonitor
 ---
 
 # .__call__()
 
 ## Connections
-- [[dot-_listing()]] - `calls` [EXTRACTED]
-- [[dot-_path()_1]] - `calls` [EXTRACTED]
-- [[FakeVault]] - `method` [EXTRACTED]
+- [[_DispatchSpy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy
+#graphify/code #graphify/EXTRACTED #community/CronStateMonitor

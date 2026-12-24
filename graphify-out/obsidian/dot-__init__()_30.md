@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L384"
+community: "FakeKeychain"
+location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/FakeKeychain
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvelopeSigner]] - `references` [EXTRACTED]
-- [[ObsidianVault]] - `method` [EXTRACTED]
-- [[date]] - `references` [EXTRACTED]
+- [[FakeKeychain]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/FakeKeychain

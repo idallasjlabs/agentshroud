@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/security/collaborator_tracker.py"
 type: "code"
-community: "facades.py"
-location: "L91"
+community: "CollaboratorActivityTracker"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/CollaboratorActivityTracker
 ---
 
 # .__init__()
 
 ## Connections
-- [[PkeStatus]] - `method` [EXTRACTED]
-- [[datetime_5]] - `references` [EXTRACTED]
+- [[CollaboratorActivityTracker]] - `method` [EXTRACTED]
+- [[Path_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/facadespy
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

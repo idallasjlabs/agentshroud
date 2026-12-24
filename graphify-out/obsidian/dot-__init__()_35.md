@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/security/audit_export.py"
 type: "code"
-community: "KillSwitchError"
-location: "L117"
+community: "AuditExportConfig"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchError
+  - community/AuditExportConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_36]] - `calls` [EXTRACTED]
-- [[KillSwitchError]] - `method` [EXTRACTED]
+- [[AuditExportConfig]] - `references` [EXTRACTED]
+- [[AuditExporter]] - `method` [EXTRACTED]
+- [[AuditStore]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchError
+#graphify/code #graphify/EXTRACTED #community/AuditExportConfig

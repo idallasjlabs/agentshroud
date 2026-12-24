@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_sanitizer.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "test_sanitizer.py"
-location: "L154"
+community: "EnvelopeSigner"
+location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_sanitizerpy
+  - community/EnvelopeSigner
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeAnalyzer]] - `method` [EXTRACTED]
+- [[EnvelopeSigner]] - `references` [EXTRACTED]
+- [[ObsidianVault]] - `method` [EXTRACTED]
+- [[date]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

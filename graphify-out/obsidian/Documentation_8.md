@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
+source_file: "branding/INDEX.md"
 type: "document"
-community: "Resources"
-location: "L636"
+community: "🎨 Quick Access"
+location: "L81"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Resources
+  - community/_Quick_Access
 ---
 
 # Documentation
 
 ## Connections
-- [[Resources]] - `contains` [EXTRACTED]
+- [[🎨 Quick Access]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Resources
+#graphify/document #graphify/EXTRACTED #community/_Quick_Access

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/README.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Community 654"
-location: "L102"
+community: "1. Claude Code (PRIMARY Developer)"
+location: "L128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_654
+  - community/1_Claude_Code_PRIMARY_Developer
 ---
 
 # Documentation
 
 ## Connections
-- [[Files]] - `contains` [EXTRACTED]
+- [[1. Claude Code (PRIMARY Developer)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_654
+#graphify/document #graphify/EXTRACTED #community/1_Claude_Code_PRIMARY_Developer

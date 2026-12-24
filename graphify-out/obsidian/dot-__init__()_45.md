@@ -1,17 +1,23 @@
 ---
-source_file: "gateway/tests/test_forward_routing.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "_TrustCaptor"
-location: "L404"
+community: "EdgeStore"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_TrustCaptor
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[_TrustCaptor]] - `method` [EXTRACTED]
+- [[dot-__init__()_87]] - `calls` [EXTRACTED]
+- [[Any_31]] - `references` [EXTRACTED]
+- [[EdgeOAuthService]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[Notify]] - `references` [EXTRACTED]
+- [[TokenService]] - `references` [EXTRACTED]
+- [[VendorProfile]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_TrustCaptor
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

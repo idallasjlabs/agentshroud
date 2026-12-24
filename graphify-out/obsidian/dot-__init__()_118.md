@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "EdgeStore"
-location: "L115"
+community: "migrate-cve-registry-ghsa.py"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # .__init__()
 
 ## Connections
-- [[EdgeStore]] - `method` [EXTRACTED]
-- [[Path_38]] - `references` [EXTRACTED]
+- [[MatchResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

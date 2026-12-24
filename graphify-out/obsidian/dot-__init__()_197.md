@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/tool_result_injection.py"
+source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
-location: "L176"
+community: "CompetitiveIntelReport"
+location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/CompetitiveIntelReport
 ---
 
 # .__init__()
 
 ## Connections
-- [[Initialize the scanner with optional custom rules. Args custom_rules…]] - `rationale_for` [EXTRACTED]
-- [[InjectionRule]] - `references` [EXTRACTED]
-- [[ToolResultInjectionScanner]] - `method` [EXTRACTED]
+- [[IntelReportStore]] - `method` [EXTRACTED]
+- [[Path_65]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport

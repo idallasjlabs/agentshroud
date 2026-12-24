@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "call_pipeline.py"
-location: "L115"
+community: "test_edge_service_routes.py"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_175]] - `calls` [EXTRACTED]
-- [[_Denied]] - `method` [EXTRACTED]
+- [[AsyncBaseTransport]] - `references` [EXTRACTED]
+- [[EdgeSettings]] - `references` [EXTRACTED]
+- [[GatewayClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

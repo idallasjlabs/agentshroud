@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/tests/test_edge_descriptors.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "FakeKeychain"
-location: "L244"
+community: "EdgeStore"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeKeychain
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeKeychain]] - `method` [EXTRACTED]
+- [[dot-__init__()_40]] - `calls` [EXTRACTED]
+- [[EdgeCallPipeline]] - `method` [EXTRACTED]
+- [[EdgeDeps]] - `references` [EXTRACTED]
+- [[_Window]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeKeychain
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

@@ -12,7 +12,7 @@ tags:
 # ._check_base64()
 
 ## Connections
-- [[dot-analyze()]] - `calls` [EXTRACTED]
+- [[dot-analyze()_2]] - `calls` [EXTRACTED]
 - [[Check for base64-encoded data in URL path and query values.]] - `rationale_for` [EXTRACTED]
 - [[URLAnalysisResult]] - `references` [EXTRACTED]
 - [[URLAnalyzer]] - `method` [EXTRACTED]

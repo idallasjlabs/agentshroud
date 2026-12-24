@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/a2a_policy.py"
+source_file: "gateway/security/shared_memory.py"
 type: "code"
-community: "A2APolicyConfig"
-location: "L393"
+community: "RBACConfig"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/RBACConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[A2APolicyConfig]] - `calls` [EXTRACTED]
-- [[A2APolicyEngine]] - `method` [EXTRACTED]
+- [[SharedMemoryManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

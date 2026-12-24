@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/progressive_lockdown.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "ProgressiveLockdown"
-location: "L122"
+community: "EdgeStore"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveLockdown
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args decay_window_seconds When set, only blocks recorded within this many…]] - `rationale_for` [EXTRACTED]
-- [[ProgressiveLockdown]] - `method` [EXTRACTED]
+- [[dot-__init__()_41]] - `calls` [EXTRACTED]
+- [[_Denied]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/ingest_api/alert_telegram_relay.py"
+source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
 community: "AlertTelegramRelay"
-location: "L55"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .__init__()
 
 ## Connections
-- [[AlertTelegramRelay]] - `method` [EXTRACTED]
-- [[Any_56]] - `references` [EXTRACTED]
+- [[_SendSpy]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

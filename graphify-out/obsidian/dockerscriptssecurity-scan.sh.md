@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[alert_if_critical()]] - `defines` [EXTRACTED]
-- [[log()_1]] - `defines` [EXTRACTED]
+- [[log()]] - `defines` [EXTRACTED]
 - [[run_clamav()]] - `defines` [EXTRACTED]
 - [[run_oscap()]] - `defines` [EXTRACTED]
 - [[run_sbom()]] - `defines` [EXTRACTED]

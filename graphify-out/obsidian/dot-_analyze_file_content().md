@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "SecurityFinding"
+community: "GitGuard"
 location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityFinding
+  - community/GitGuard
 ---
 
 # ._analyze_file_content()
@@ -17,7 +17,7 @@ tags:
 - [[dot-_scan_pyproject_toml()]] - `calls` [EXTRACTED]
 - [[Analyze file content for malicious patterns.]] - `rationale_for` [EXTRACTED]
 - [[GitGuard]] - `method` [EXTRACTED]
-- [[Path_46]] - `references` [EXTRACTED]
+- [[Path_42]] - `references` [EXTRACTED]
 - [[SecurityFinding]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityFinding
+#graphify/code #graphify/EXTRACTED #community/GitGuard
