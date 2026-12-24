@@ -213,7 +213,9 @@ class TestShippedProfiles:
             "vault_tasks",
         ]
         assert len([a for a in vault.values() if a == "write"]) == 7
-        assert prof.daily_vault_writes == 0 and prof.daily_delegations == 20  # reads-first pilot
+        # Read pilot passed; owner raised vault writes to 25/day (runbook §1b step 5).
+        # Every write still needs a Telegram approval ticket first.
+        assert prof.daily_vault_writes == 25 and prof.daily_delegations == 20
 
     def test_delegate_is_write_everywhere(self):
         for vendor, prof in p.load_profiles(p.VENDORS_DIR).items():

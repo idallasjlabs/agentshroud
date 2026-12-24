@@ -47,10 +47,11 @@ limits:
   daily_calls: 500
   daily_delegations: 20
   # Approved vault_* writes per day, counted apart from Hermes delegations.
-  # 0 = every vault write is refused server-side (budget) even if approved: the
-  # pilot proves reads first. Raise it (e.g. 25) in a reviewed change after the
-  # read pilot passes (docs/inbound-mcp-edge/04-runbook.md §1b).
-  daily_vault_writes: 0
+  # 0 refuses every vault write server-side. Raised from 0 to 25 by the owner on
+  # 2026-12-24 after the read pilot (docs/inbound-mcp-edge/04-runbook.md §1b):
+  # three Duet appends were refused by budget that day. Each write still needs a
+  # Telegram approval ticket; the budget only caps approved writes per UTC day.
+  daily_vault_writes: 25
 dlp:
   mode: redact
   min_confidence: 0.9
