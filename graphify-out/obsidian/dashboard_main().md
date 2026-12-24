@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/web/management.py"
 type: "code"
-community: "Community 5"
+community: "Community 248"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_248
 ---
 
 # dashboard_main()
 
 ## Connections
-- [[Path_50]] - `calls` [EXTRACTED]
+- [[Path_51]] - `calls` [EXTRACTED]
 - [[Serve the main dashboard page.]] - `rationale_for` [EXTRACTED]
 - [[management.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_248

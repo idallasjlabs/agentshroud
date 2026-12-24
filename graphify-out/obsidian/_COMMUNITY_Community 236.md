@@ -1,21 +1,13 @@
 ---
 type: community
-members: 33
+members: 24
 ---
 
 # Community 236
 
-**Members:** 33 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[3A.1 Re-enable seccomp profiles ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.2 Make OpenClaw container read-only ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.3 Remove NET_RAW capability ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.4 Add mDNSBonjour disable ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.5 Move gateway password to Docker secrets ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.6 Create verify-security.sh ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.7 Create scan.sh (OpenSCAP) ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.8 Change DM policy to allowlist ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[3B.1 Create killswitch.sh ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[Created]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[DM Policy Allowlist Configuration]] - concept - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
@@ -31,7 +23,6 @@ members: 33
 - [[PHASE_3A_3B_IMPLEMENTATION]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[Phase 3A & 3B Implementation Summary]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[Phase 3A Testing]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Phase 3A Security Completion (COMPLETE)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[Phase 3B.1 Testing]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[Phase 3B.1 Kill Switch (COMPLETE)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[Pre-Test Preparation]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
@@ -51,13 +42,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 258]]
+- 2 edges to [[_COMMUNITY_Community 2046]]
 - 2 edges to [[_COMMUNITY_Community 1370]]
 - 1 edge to [[_COMMUNITY_Community 646]]
 - 1 edge to [[_COMMUNITY_Community 983]]
 
 ## Top bridge nodes
+- [[PHASE_3A_3B_IMPLEMENTATION]] - degree 15, connects to 2 communities
 - [[Kill Switch (freeze  shutdown  disconnect)]] - degree 3, connects to 2 communities
-- [[PHASE_3A_3B_IMPLEMENTATION]] - degree 15, connects to 1 community
+- [[Phase 3A & 3B Implementation Summary]] - degree 8, connects to 1 community
 - [[DM Policy Allowlist Configuration]] - degree 2, connects to 1 community
 - [[Gateway Password Moved to Docker Secrets]] - degree 2, connects to 1 community
-- [[NET_RAW Capability Removal]] - degree 2, connects to 1 community

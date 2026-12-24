@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 2101
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_memory_provider_error_slash_variant_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Slash-separated embeddingprovider wording should rewrite for form payloads.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[._cleanup_user_directory()]] - code - gateway/security/path_isolation.py
+- [[.end_user_session()]] - code - gateway/security/path_isolation.py
+- [[Clean up a user's isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[End a user session and optionally clean up their isolated directory.]] - rationale - gateway/security/path_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 1680]]
 
 ## Top bridge nodes
-- [[.test_memory_provider_error_slash_variant_is_rewritten_for_form_payload()]] - degree 4, connects to 3 communities
+- [[._cleanup_user_directory()]] - degree 4, connects to 2 communities
+- [[.end_user_session()]] - degree 3, connects to 1 community

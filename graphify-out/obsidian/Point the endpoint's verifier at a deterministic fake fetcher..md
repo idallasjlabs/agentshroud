@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_intel_endpoint.py"
 type: "rationale"
-community: "Community 87"
+community: "Community 1202"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_1202
 ---
 
 # Point the endpoint's verifier at a deterministic fake fetcher.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_inject_fetcher()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_87
+#graphify/rationale #graphify/EXTRACTED #community/Community_1202

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary_tripwire.py"
 type: "rationale"
-community: "Community 306"
+community: "Community 19"
 location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/Community_19
 ---
 
 # Register a new canary value at runtime for dynamic tripwire testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.register_canary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_306
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

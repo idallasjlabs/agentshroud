@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "Community 97"
+community: "Community 19"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_19
 ---
 
 # Initialize sanitizer          Args:             config: PII configuration from a
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_34]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_97
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

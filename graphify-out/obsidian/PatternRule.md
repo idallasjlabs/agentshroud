@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "Community 586"
+community: "Community 367"
 location: "L45"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_586
+  - community/Community_367
 ---
 
 # PatternRule
@@ -28,4 +28,4 @@ tags:
 - [[prompt_guard.py]] - `contains` [EXTRACTED]
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_586
+#graphify/code #graphify/INFERRED #community/Community_367

@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "rationale"
-community: "Community 167"
+community: "Community 1159"
 location: "L679"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/Community_1159
 ---
 
 # Build a system message with the current date/time for voice context.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_voice_system_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_167
+#graphify/rationale #graphify/EXTRACTED #community/Community_1159

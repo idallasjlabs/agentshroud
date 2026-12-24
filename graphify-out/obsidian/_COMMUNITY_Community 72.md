@@ -1,15 +1,13 @@
 ---
 type: community
-members: 78
+members: 72
 ---
 
 # Community 72
 
-**Members:** 78 nodes
+**Members:** 72 nodes
 
 ## Members
-- [[.test_default_format_for_pipe()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_is_tty_and_default_format_for_tty()]] - code - gateway/tests/test_cli_coverage.py
 - [[.test_output_json()]] - code - gateway/tests/test_cli_coverage.py
 - [[.test_output_table_caps_columns_at_eight()]] - code - gateway/tests/test_cli_coverage.py
 - [[.test_output_table_dict()]] - code - gateway/tests/test_cli_coverage.py
@@ -22,7 +20,6 @@ members: 78
 - [[.test_print_table_empty_rows_is_noop()]] - code - gateway/tests/test_cli_coverage.py
 - [[Add a collaborator by Telegram user ID.]] - rationale - gateway/cli/main.py
 - [[Add a user to a group.]] - rationale - gateway/cli/main.py
-- [[AgentShroud SOC CLI — Shared Command Layer.]] - rationale - gateway/cli/main.py
 - [[Aggregate health report.]] - rationale - gateway/cli/main.py
 - [[Any_4]] - code - gateway/cli/main.py
 - [[Approve an egress request by ID.]] - rationale - gateway/cli/main.py
@@ -48,17 +45,15 @@ members: 78
 - [[Stream real-time events or logs via WebSocket.]] - rationale - gateway/cli/main.py
 - [[TestOutputHelpers]] - code - gateway/tests/test_cli_coverage.py
 - [[Trigger a security scan.]] - rationale - gateway/cli/main.py
-- [[_default_format()]] - code - gateway/cli/main.py
 - [[_edge_result()]] - code - gateway/cli/main.py
 - [[_edge_target()]] - code - gateway/cli/main.py
 - [[_edge_target_options()]] - code - gateway/cli/main.py
-- [[_is_tty()]] - code - gateway/cli/main.py
 - [[_output()]] - code - gateway/cli/main.py
 - [[_print_table()]] - code - gateway/cli/main.py
+- [[_tail_ws()]] - code - gateway/cli/main.py
 - [[add_collaborator()]] - code - gateway/cli/main.py
 - [[add_group_member()]] - code - gateway/cli/main.py
 - [[approve()]] - code - gateway/cli/main.py
-- [[cli()]] - code - gateway/cli/main.py
 - [[deny()]] - code - gateway/cli/main.py
 - [[edge()]] - code - gateway/cli/main.py
 - [[edge_enroll()]] - code - gateway/cli/main.py
@@ -76,7 +71,6 @@ members: 78
 - [[get_risk()]] - code - gateway/cli/main.py
 - [[get_services()]] - code - gateway/cli/main.py
 - [[get_users()]] - code - gateway/cli/main.py
-- [[main()_11]] - code - gateway/cli/main.py
 - [[main.py_1]] - code - gateway/cli/main.py
 - [[restart()]] - code - gateway/cli/main.py
 - [[restart_service()]] - code - gateway/cli/main.py
@@ -95,13 +89,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 273]]
-- 5 edges to [[_COMMUNITY_Community 270]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 2021]]
+- 7 edges to [[_COMMUNITY_Community 273]]
+- 4 edges to [[_COMMUNITY_Community 270]]
+- 1 edge to [[_COMMUNITY_Community 2052]]
 
 ## Top bridge nodes
 - [[main.py_1]] - degree 41, connects to 3 communities
-- [[TestOutputHelpers]] - degree 14, connects to 2 communities
-- [[cli()]] - degree 7, connects to 2 communities
-- [[tail()]] - degree 5, connects to 2 communities
+- [[TestOutputHelpers]] - degree 14, connects to 3 communities
 - [[_output()]] - degree 33, connects to 1 community
+- [[get()]] - degree 11, connects to 1 community
+- [[_tail_ws()]] - degree 7, connects to 1 community

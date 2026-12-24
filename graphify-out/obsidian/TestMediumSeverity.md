@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_injection.py"
 type: "code"
-community: "Community 102"
+community: "Community 149"
 location: "L79"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_102
+  - community/Community_149
 ---
 
 # TestMediumSeverity
@@ -19,4 +19,4 @@ tags:
 - [[ToolResultInjectionScanner]] - `uses` [INFERRED]
 - [[test_tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_102
+#graphify/code #graphify/INFERRED #community/Community_149

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "Community 549"
+community: "Community 1996"
 location: "L174"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_549
+  - community/Community_1996
 ---
 
 # TestAutoRevert
@@ -21,4 +21,4 @@ tags:
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[test_observatory_mode.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_549
+#graphify/code #graphify/INFERRED #community/Community_1996

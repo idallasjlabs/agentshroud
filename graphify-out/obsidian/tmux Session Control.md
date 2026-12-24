@@ -15,7 +15,7 @@ tags:
 - [[Claude Code Session Patterns]] - `contains` [EXTRACTED]
 - [[Common Commands_3]] - `contains` [EXTRACTED]
 - [[Example Sessions]] - `contains` [EXTRACTED]
-- [[Notes_7]] - `contains` [EXTRACTED]
+- [[Notes_8]] - `contains` [EXTRACTED]
 - [[SKILL_244]] - `contains` [EXTRACTED]
 - [[Sending Input Safely]] - `contains` [EXTRACTED]
 - [[When NOT to Use_2]] - `contains` [EXTRACTED]

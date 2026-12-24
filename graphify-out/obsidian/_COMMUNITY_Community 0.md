@@ -1,40 +1,35 @@
 ---
 type: community
-members: 145
+members: 103
 ---
 
 # Community 0
 
-**Members:** 145 nodes
+**Members:** 103 nodes
 
 ## Members
 - [[.__init__()_139]] - code - gateway/security/tool_result_sanitizer.py
 - [[.__init__()_140]] - code - gateway/security/tool_result_sanitizer.py
+- [[._apply_enforcement()]] - code - gateway/ingest_api/sanitizer.py
 - [[._close_middleware_after()]] - code - gateway/tests/test_tool_result_pii.py
 - [[._extract_dict_content()]] - code - gateway/security/tool_result_sanitizer.py
 - [[._extract_scannable_content()]] - code - gateway/security/tool_result_sanitizer.py
 - [[._get_sanitizer_for_tool()]] - code - gateway/security/tool_result_sanitizer.py
 - [[._log_redaction_audit()]] - code - gateway/security/tool_result_sanitizer.py
 - [[._reconstruct_result()]] - code - gateway/security/tool_result_sanitizer.py
-- [[.anonymize()]] - code - gateway/tests/test_sanitizer.py
+- [[._resolve_threshold()]] - code - gateway/ingest_api/sanitizer.py
+- [[._sanitize_presidio()]] - code - gateway/ingest_api/sanitizer.py
+- [[._sanitize_regex()]] - code - gateway/ingest_api/sanitizer.py
 - [[.default_config()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.get_config_for_tool()]] - code - gateway/security/tool_result_sanitizer.py
-- [[.guard()_2]] - code - gateway/tests/test_performance.py
 - [[.mock_config()]] - code - gateway/tests/test_tool_result_pii.py
-- [[.pipeline()]] - code - gateway/tests/test_performance.py
+- [[.sanitize()]] - code - gateway/ingest_api/sanitizer.py
 - [[.sanitize_tool_result()]] - code - gateway/security/tool_result_sanitizer.py
-- [[.sanitizer()]] - code - gateway/tests/test_performance.py
 - [[.sanitizer()_3]] - code - gateway/tests/test_tool_result_pii.py
-- [[.set_config()]] - code - gateway/ingest_api/middleware.py
-- [[.test_10000_lookups_under_1s()]] - code - gateway/tests/test_performance.py
-- [[.test_1000_entries_under_5s()]] - code - gateway/tests/test_performance.py
-- [[.test_1000_messages_under_10s()]] - code - gateway/tests/test_performance.py
-- [[.test_1000_messages_under_5s()]] - code - gateway/tests/test_performance.py
-- [[.test_100_inbound_messages_under_5s()]] - code - gateway/tests/test_performance.py
-- [[.test_100_outbound_messages_under_5s()]] - code - gateway/tests/test_performance.py
+- [[.test_all_production_tool_overrides_meet_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_config_with_tool_result_pii()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_default_config()_6]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_default_pii_config_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
-- [[.test_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
 - [[.test_email_content_scanning()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_empty_content_handling()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_extract_scannable_content_dict()]] - code - gateway/tests/test_tool_result_pii.py
@@ -45,62 +40,38 @@ members: 145
 - [[.test_middleware_set_config()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_middleware_set_config_disabled()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_middleware_set_config_missing()]] - code - gateway/tests/test_tool_result_pii.py
-- [[.test_pii_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
-- [[.test_pii_inbound_latency()]] - code - gateway/tests/test_performance.py
 - [[.test_process_tool_result_no_sanitizer()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_process_tool_result_sanitizer_error()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_process_tool_result_success()]] - code - gateway/tests/test_tool_result_pii.py
-- [[.test_query_after_1000_entries()]] - code - gateway/tests/test_performance.py
 - [[.test_sanitize_dict_with_pii()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_sanitize_disabled()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_sanitize_string_with_pii()]] - code - gateway/tests/test_tool_result_pii.py
-- [[.test_single_inbound_under_200ms()]] - code - gateway/tests/test_performance.py
-- [[.test_single_outbound_under_200ms()]] - code - gateway/tests/test_performance.py
 - [[.test_tool_result_config_default_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_tool_specific_config()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_tool_specific_configuration()]] - code - gateway/tests/test_tool_result_pii.py
-- [[.test_trust_update_performance()]] - code - gateway/tests/test_performance.py
 - [[.tool_config()]] - code - gateway/tests/test_tool_result_pii.py
-- [[100 messages through process_inbound in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[100 messages through process_outbound in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[1000 trust updates (mix of successfailure).]] - rationale - gateway/tests/test_performance.py
-- [[10000 trust lookups in under 1 second.]] - rationale - gateway/tests/test_performance.py
 - [[Any_69]] - code - gateway/security/tool_result_sanitizer.py
-- [[Audit chain 1000 entries in  5s.]] - rationale - gateway/tests/test_performance.py
+- [[Apply monitorenforce + redactblock semantics to a redaction result.]] - rationale - gateway/ingest_api/sanitizer.py
 - [[CLAUDE.md §7.8 mandates a 0.9 minimum PII confidence — guard the floor.      The]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Default PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[End-to-end pipeline latency for a single message.]] - rationale - gateway/tests/test_performance.py
+- [[Detect PII in content and apply the enforcement action          Args]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Extract text content from various tool result formats for PII scanning]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Get PII config for a specific tool, applying overrides if configured]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Get or create a PIISanitizer instance for the specified tool]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Individual redaction record]] - rationale - gateway/ingest_api/models.py
-- [[Injection attempts should be detected even under load.]] - rationale - gateway/tests/test_performance.py
 - [[Log PII redaction for audit trail without logging actual PII]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Mock configuration for middleware tests]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[PII configuration with per-tool overrides]] - rationale - gateway/security/tool_result_sanitizer.py
-- [[PII detection and redaction configuration]] - rationale - gateway/ingest_api/config.py
-- [[PII sanitizer 1000 messages in  10s.]] - rationale - gateway/tests/test_performance.py
-- [[PII-laden messages through inbound pipeline — verify redaction + timing.]] - rationale - gateway/tests/test_performance.py
-- [[PIIConfig]] - code - gateway/ingest_api/config.py
-- [[PIIConfig_2]] - code - gateway/security/tool_result_sanitizer.py
-- [[PIISanitizer_1]] - code - gateway/security/tool_result_sanitizer.py
-- [[Pipeline with all modules disabled acts as passthrough.]] - rationale - gateway/tests/test_security_integration.py
-- [[Pipeline with only PII enabled, prompt guard disabled.]] - rationale - gateway/tests/test_security_integration.py
-- [[Process 1000 mixed messages in under 10 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[Prompt guard 1000 messages in  5s.]] - rationale - gateway/tests/test_performance.py
-- [[Query performance after 1000 entries.]] - rationale - gateway/tests/test_performance.py
 - [[Reconstruct the tool result with sanitized content]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Recursively extract string content from dictionary]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[RedactionDetail]] - code - gateway/ingest_api/models.py
 - [[RedactionResult]] - code - gateway/ingest_api/models.py
-- [[RedactionResult_3]] - code - gateway/security/tool_result_sanitizer.py
+- [[RedactionResult_1]] - code - gateway/ingest_api/sanitizer.py
 - [[Result of PII sanitization]] - rationale - gateway/ingest_api/models.py
+- [[Return the effective confidence threshold for one call (raise-only).          Th]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Sanitize a tool result for PII before it reaches the agent          Args]] - rationale - gateway/security/tool_result_sanitizer.py
-- [[Scan 1000 messages in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[SecurityPipeline.process_inboundoutbound latency via the real pipeline class.]] - rationale - gateway/tests/test_performance.py
-- [[Set configuration and initialize tool result sanitizer]] - rationale - gateway/ingest_api/middleware.py
-- [[Single message through SecurityPipeline.process_inbound  200ms.]] - rationale - gateway/tests/test_performance.py
-- [[Single message through SecurityPipeline.process_outbound  200ms.]] - rationale - gateway/tests/test_performance.py
+- [[Sanitize using Microsoft Presidio          Wraps synchronous Presidio calls in a]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Sanitize using regex patterns (fallback mode)          Detects         - US_SSN]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Test configuration loading and validation]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test content extraction from dictionary results]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test content extraction from list results]] - rationale - gateway/tests/test_tool_result_pii.py
@@ -119,38 +90,25 @@ members: 145
 - [[Test scanning email content for sensitive data]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test scanning iCloud contact data for PII]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test successful tool result processing]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test that configuration includes tool result PII settings]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test that different tools get different PII configurations]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test the ToolResultPIIConfig configuration class]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test the ToolResultSanitizer class]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test tool result processing when sanitizer not configured]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test tool result processing when sanitizer raises an exception]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test tool-specific configuration overrides]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[TestAuditChainPerformance]] - code - gateway/tests/test_performance.py
 - [[TestConfidenceFloor]] - code - gateway/tests/test_tool_result_pii.py
 - [[TestConfigurationLoading]] - code - gateway/tests/test_tool_result_pii.py
-- [[TestFullPipelineLatency]] - code - gateway/tests/test_performance.py
 - [[TestMiddlewareIntegration]] - code - gateway/tests/test_tool_result_pii.py
-- [[TestPIISanitizerPerformance]] - code - gateway/tests/test_performance.py
-- [[TestPromptGuardPerformance]] - code - gateway/tests/test_performance.py
 - [[TestRealWorldScenarios]] - code - gateway/tests/test_tool_result_pii.py
-- [[TestSecurityPipelineChainLatency]] - code - gateway/tests/test_performance.py
 - [[TestToolResultPIIConfig]] - code - gateway/tests/test_tool_result_pii.py
 - [[TestToolResultSanitizer]] - code - gateway/tests/test_tool_result_pii.py
-- [[TestTrustManagerPerformance]] - code - gateway/tests/test_performance.py
 - [[Tool result PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Tool result PII sanitizer with per-tool configuration]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Tool result sanitizer instance for tests]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[ToolResultPIIConfig]] - code - gateway/security/tool_result_sanitizer.py
 - [[ToolResultSanitizer]] - code - gateway/security/tool_result_sanitizer.py
 - [[Track every MiddlewareManager instantiated in this class and         close its s]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Trust check 10000 lookups in  1s.]] - rationale - gateway/tests/test_performance.py
-- [[Verify detection accuracy doesn't degrade at scale.]] - rationale - gateway/tests/test_performance.py
-- [[Write 1000 audit entries in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[_FakeAnonymizer]] - code - gateway/tests/test_sanitizer.py
-- [[pii_config()_1]] - code - gateway/tests/test_e2e_watchtower.py
-- [[test_performance.py]] - code - gateway/tests/test_performance.py
-- [[test_pipeline_all_modules_disabled()]] - code - gateway/tests/test_security_integration.py
-- [[test_pipeline_selective_modules()]] - code - gateway/tests/test_security_integration.py
 - [[test_tool_result_pii.py]] - code - gateway/tests/test_tool_result_pii.py
 - [[tool_result_sanitizer.py]] - code - gateway/security/tool_result_sanitizer.py
 
@@ -162,44 +120,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 50 edges to [[_COMMUNITY_Community 97]]
-- 48 edges to [[_COMMUNITY_Community 19]]
-- 46 edges to [[_COMMUNITY_Community 109]]
-- 40 edges to [[_COMMUNITY_Community 149]]
-- 33 edges to [[_COMMUNITY_Community 278]]
-- 26 edges to [[_COMMUNITY_Community 13]]
-- 11 edges to [[_COMMUNITY_Community 67]]
-- 8 edges to [[_COMMUNITY_Community 544]]
-- 8 edges to [[_COMMUNITY_Community 157]]
-- 7 edges to [[_COMMUNITY_Community 122]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 250]]
-- 4 edges to [[_COMMUNITY_Community 148]]
-- 3 edges to [[_COMMUNITY_Community 489]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 585]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 436]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 1030]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 519]]
-- 1 edge to [[_COMMUNITY_Community 574]]
-- 1 edge to [[_COMMUNITY_Community 492]]
-- 1 edge to [[_COMMUNITY_Community 518]]
-- 1 edge to [[_COMMUNITY_Community 378]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 1678]]
-- 1 edge to [[_COMMUNITY_Community 1091]]
-- 1 edge to [[_COMMUNITY_Community 1242]]
+- 47 edges to [[_COMMUNITY_Community 19]]
+- 36 edges to [[_COMMUNITY_Community 278]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 489]]
 
 ## Top bridge nodes
-- [[PIIConfig]] - degree 232, connects to 33 communities
 - [[RedactionResult]] - degree 27, connects to 4 communities
 - [[RedactionDetail]] - degree 20, connects to 4 communities
-- [[TestSecurityPipelineChainLatency]] - degree 15, connects to 4 communities
-- [[test_performance.py]] - degree 14, connects to 4 communities
+- [[ToolResultSanitizer]] - degree 34, connects to 2 communities
+- [[ToolResultPIIConfig]] - degree 33, connects to 2 communities
+- [[TestToolResultSanitizer]] - degree 21, connects to 2 communities

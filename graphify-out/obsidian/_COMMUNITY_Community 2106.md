@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Community 2106
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_json_without_content_type_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type must not bypass outbound JSON leak filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.get_stats()_18]] - code - gateway/security/path_isolation.py
+- [[Get statistics about path isolation manager.]] - rationale - gateway/security/path_isolation.py
+- [[any]] - code - gateway/security/path_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[.test_json_without_content_type_is_still_filtered()]] - degree 4, connects to 3 communities
+- [[.get_stats()_18]] - degree 3, connects to 1 community

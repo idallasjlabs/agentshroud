@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_config_validation.py"
+source_file: "gateway/tests/test_config_hot_reload.py"
 type: "code"
-community: "Community 515"
-location: "L17"
+community: "Community 585"
+location: "L58"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_515
+  - graphify/EXTRACTED
+  - community/Community_585
 ---
 
 # Path
 
 ## Connections
-- [[ForwardRequest]] - `uses` [INFERRED]
-- [[RouterConfig]] - `uses` [INFERRED]
-- [[_parse_env_file()]] - `references` [EXTRACTED]
+- [[GatewayConfig_1]] - `uses` [INFERRED]
+- [[_load()]] - `references` [EXTRACTED]
+- [[_write()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_515
+#graphify/code #graphify/EXTRACTED #community/Community_585

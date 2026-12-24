@@ -1,11 +1,11 @@
 ---
 source_file: "docs/papers/agentshroud-whitepaper.md"
 type: "concept"
-community: "Community 225"
+community: "Community 193"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_193
 ---
 
 # ContextGuard (context window poisoning defense)
@@ -16,4 +16,4 @@ tags:
 - [[AgentShroud v0.7.0 Enforcement Audit Results]] - `references` [EXTRACTED]
 - [[enforcement-audit-script.py (P0P1P2 module smoke test)]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_225
+#graphify/concept #graphify/EXTRACTED #community/Community_193

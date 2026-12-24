@@ -1,15 +1,26 @@
 ---
 type: community
-members: 2
+members: 13
 ---
 
 # Community 2011
 
-**Members:** 2 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[10-digit real UID must still be written to JSONL and markdown.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_real_uid_writes_unblocked()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[.test_cross_group_member_write_is_blocked()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_legacy_no_rbac_write_still_appends()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_member_write_succeeds()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_non_member_write_is_blocked()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_owner_write_succeeds()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[.test_unknown_group_write_is_blocked()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[A legitimate group member's write lands.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[A member of group B cannot write into group A's memory.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[A user who is NOT a member of the target group cannot poison its memory.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[Back-compat with no RBAC context supplied, the namespace-isolation         call]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[TestGroupMemoryWriteACL]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[The owner may write into any group's memory.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[Writing to a group that does not exist in the RBAC config is denied.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[test_real_uid_writes_unblocked()]] - degree 3, connects to 2 communities
+- [[TestGroupMemoryWriteACL]] - degree 11, connects to 3 communities

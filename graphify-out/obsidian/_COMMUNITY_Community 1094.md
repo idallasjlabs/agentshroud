@@ -27,9 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
 - [[._make_owner_proxy()]] - degree 7, connects to 2 communities

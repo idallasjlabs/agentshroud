@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "Community 1335"
+community: "Community 14"
 location: "L295"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1335
+  - community/Community_14
 ---
 
 # Test cleanup of expired pending requests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_cleanup_expired_requests()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1335
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

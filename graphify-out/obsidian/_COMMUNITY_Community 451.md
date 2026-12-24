@@ -1,35 +1,39 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 451
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[.test_admin_allowed_at_trust_3()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_admin_denied_at_trust_2()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_admin_private_tool_allowed_for_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_admin_private_tool_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_exec_denied_at_trust_1()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_memory_dot_search_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_memory_get_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_privacy_policy_overrides_patterns()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_privacy_policy_status_when_missing_file()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_allowed_for_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_agentshroud_memory_subpath()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_gateway_contributor_logs()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_memory_subpath()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_nested_private_reference()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_session_store_path()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_workspace_contributor_logs()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_redaction_event_summary()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_read_tool_at_trust_0()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_write_tool_allowed_at_trust_1()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_write_tool_denied_at_trust_0()]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestToolPermission]] - code - gateway/tests/test_mcp_permissions.py
+- [[.__init__()_126]] - code - gateway/security/prompt_protection.py
+- [[._calculate_similarity()]] - code - gateway/security/prompt_protection.py
+- [[._compile_detection_patterns()_1]] - code - gateway/security/prompt_protection.py
+- [[._load_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[._redact_fuzzy_match()]] - code - gateway/security/prompt_protection.py
+- [[.add_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[.get_protection_stats()]] - code - gateway/security/prompt_protection.py
+- [[.register_bot_hostnames()]] - code - gateway/security/prompt_protection.py
+- [[.scan_response()_2]] - code - gateway/security/prompt_protection.py
+- [[A piece of content that should be protected from disclosure.]] - rationale - gateway/security/prompt_protection.py
+- [[Add bot container hostnames to the infrastructure detection patterns.          C]] - rationale - gateway/security/prompt_protection.py
+- [[Add content to the protected registry.          Args             name Identifi]] - rationale - gateway/security/prompt_protection.py
+- [[Any_60]] - code - gateway/security/prompt_protection.py
+- [[Calculate similarity between text and protected content.]] - rationale - gateway/security/prompt_protection.py
+- [[Compile regex patterns for detecting disclosure attempts.]] - rationale - gateway/security/prompt_protection.py
+- [[Get statistics about the protection system.]] - rationale - gateway/security/prompt_protection.py
+- [[Initialize prompt protection system.          Args             config Configur]] - rationale - gateway/security/prompt_protection.py
+- [[Load protected content from configured sources.]] - rationale - gateway/security/prompt_protection.py
+- [[Main system prompt protection engine.      Maintains fingerprints of sensitive c]] - rationale - gateway/security/prompt_protection.py
+- [[PromptProtection]] - code - gateway/security/prompt_protection.py
+- [[ProtectedContent]] - code - gateway/security/prompt_protection.py
+- [[Redact text that fuzzy matches protected content.]] - rationale - gateway/security/prompt_protection.py
+- [[RedactionResult_2]] - code - gateway/security/prompt_protection.py
+- [[Result of scanning and redacting content.]] - rationale - gateway/security/prompt_protection.py
+- [[Scan text for protected content and return redacted version.          Args]] - rationale - gateway/security/prompt_protection.py
+- [[prompt_protection.py]] - code - gateway/security/prompt_protection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,11 +43,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[TestToolPermission]] - degree 27, connects to 3 communities
-- [[.test_privacy_policy_overrides_patterns()]] - degree 2, connects to 1 community
-- [[.test_privacy_policy_status_when_missing_file()]] - degree 2, connects to 1 community
+- [[PromptProtection]] - degree 20, connects to 4 communities

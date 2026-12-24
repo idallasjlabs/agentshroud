@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2139"
+community: "Community 43"
 location: "L1903"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2139
+  - community/Community_43
 ---
 
 # Form payload NO_REPLY punctuation variant should still normalize.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_urlencoded_plain_no_reply_with_punctuation_is_still_filtered()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2139
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

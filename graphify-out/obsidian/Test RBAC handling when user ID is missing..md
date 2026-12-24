@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "Community 109"
+community: "Community 278"
 location: "L406"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_278
 ---
 
 # Test RBAC handling when user ID is missing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_rbac_handles_missing_user_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_109
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

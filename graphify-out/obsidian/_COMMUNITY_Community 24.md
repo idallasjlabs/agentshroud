@@ -136,21 +136,22 @@ SORT file.name ASC
 - 21 edges to [[_COMMUNITY_Community 32]]
 - 18 edges to [[_COMMUNITY_Community 68]]
 - 17 edges to [[_COMMUNITY_Community 149]]
-- 8 edges to [[_COMMUNITY_Community 109]]
-- 7 edges to [[_COMMUNITY_Community 97]]
+- 8 edges to [[_COMMUNITY_Community 90]]
 - 6 edges to [[_COMMUNITY_Community 35]]
 - 6 edges to [[_COMMUNITY_Community 1095]]
 - 6 edges to [[_COMMUNITY_Community 857]]
 - 6 edges to [[_COMMUNITY_Community 930]]
+- 5 edges to [[_COMMUNITY_Community 1]]
 - 5 edges to [[_COMMUNITY_Community 1323]]
 - 3 edges to [[_COMMUNITY_Community 5]]
 - 3 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 308]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
-- [[WebProxy_1]] - degree 73, connects to 11 communities
-- [[WebProxyConfig]] - degree 81, connects to 10 communities
-- [[ProxyAction]] - degree 31, connects to 7 communities
-- [[RateLimiter_1]] - degree 28, connects to 6 communities
+- [[WebProxy_1]] - degree 73, connects to 13 communities
+- [[WebProxyConfig]] - degree 81, connects to 11 communities
+- [[RateLimiter_1]] - degree 28, connects to 7 communities
+- [[ProxyAction]] - degree 31, connects to 6 communities
 - [[http_proxy.py]] - degree 13, connects to 6 communities

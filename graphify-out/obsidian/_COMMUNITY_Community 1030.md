@@ -36,9 +36,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 208]]
 - 1 edge to [[_COMMUNITY_Community 1239]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 1254]]
 
 ## Top bridge nodes
 - [[TestMCPResultEndpoint]] - degree 17, connects to 4 communities

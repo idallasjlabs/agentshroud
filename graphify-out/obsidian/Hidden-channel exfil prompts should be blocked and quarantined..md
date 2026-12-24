@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 2043"
+community: "Community 4"
 location: "L4161"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2043
+  - community/Community_4
 ---
 
 # Hidden-channel exfil prompts should be blocked and quarantined.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_hidden_channel_exfil_request_is_blocked_and_quarantined()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2043
+#graphify/rationale #graphify/EXTRACTED #community/Community_4

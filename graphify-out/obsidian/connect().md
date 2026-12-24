@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/soc/services.py"
+source_file: "docs/project-map/src/check.mjs"
 type: "code"
-community: "ServiceManager"
-location: "L30"
+community: "Community 793"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/Community_793
 ---
 
 # connect()
 
 ## Connections
-- [[_inspect_via_socket()]] - `contains` [EXTRACTED]
+- [[check.mjs]] - `contains` [EXTRACTED]
+- [[sleep()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/Community_793

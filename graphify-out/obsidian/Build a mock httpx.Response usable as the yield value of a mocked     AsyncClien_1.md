@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
 community: "Community 27"
-location: "L1119"
+location: "L1120"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

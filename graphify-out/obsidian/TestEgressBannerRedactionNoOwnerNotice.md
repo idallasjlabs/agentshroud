@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 97"
+community: "Community 19"
 location: "L4712"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_97
+  - community/Community_19
 ---
 
 # TestEgressBannerRedactionNoOwnerNotice
@@ -20,4 +20,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_97
+#graphify/code #graphify/INFERRED #community/Community_19

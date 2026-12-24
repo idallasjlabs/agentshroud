@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 12"
+community: "Community 54"
 location: "L8076"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_54
 ---
 
 # Handle /setmode <group_id|user_id> <local_only|project_scoped|full_access> (owne
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._handle_setmode_command()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_12
+#graphify/rationale #graphify/EXTRACTED #community/Community_54

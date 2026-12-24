@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 793"
+community: "Community 342"
 location: "L1475"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_793
+  - community/Community_342
 ---
 
 # TestGhsaIngestScheduler
@@ -20,4 +20,4 @@ tags:
 - [[.test_skips_when_already_ingested_today()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_793
+#graphify/code #graphify/EXTRACTED #community/Community_342

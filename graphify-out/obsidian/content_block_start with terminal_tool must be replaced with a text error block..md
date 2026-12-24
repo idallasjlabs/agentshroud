@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "rationale"
 community: "Community 30"
-location: "L551"
+location: "L570"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

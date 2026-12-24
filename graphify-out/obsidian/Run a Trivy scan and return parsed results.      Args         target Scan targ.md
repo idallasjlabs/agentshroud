@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trivy_report.py"
 type: "rationale"
-community: "Community 277"
+community: "Community 1395"
 location: "L35"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_1395
 ---
 
 # Run a Trivy scan and return parsed results.      Args:         target: Scan targ
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_trivy_scan()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_277
+#graphify/rationale #graphify/EXTRACTED #community/Community_1395

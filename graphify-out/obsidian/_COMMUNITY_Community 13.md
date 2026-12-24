@@ -1,11 +1,11 @@
 ---
 type: community
-members: 139
+members: 136
 ---
 
 # Community 13
 
-**Members:** 139 nodes
+**Members:** 136 nodes
 
 ## Members
 - [[.__init__()_204]] - code - gateway/tests/test_middleware_coverage.py
@@ -23,9 +23,6 @@ members: 139
 - [[.test_bots_resolution_error_swallowed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_browser_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_clean_message_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_close_stops_resource_guard()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_close_swallows_stop_errors()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_close_with_no_resource_guard()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_command_indicator_allowed_when_check_passes()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_command_indicator_blocked()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_context_guard_init_raise_recorded_and_logged()]] - code - gateway/tests/test_middleware_coverage.py
@@ -118,7 +115,6 @@ members: 139
 - [[MiddlewareManager built via __new__ — every module attr explicitly None     so e]] - rationale - gateway/tests/test_middleware_coverage.py
 - [[TestAnalyzeRequestForRBAC]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestBrowserSecurity]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestClose]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestContextGuard]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestCriticalGuardInitFailClosed]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestCrossSessionAccess]] - code - gateway/tests/test_middleware_coverage.py
@@ -147,6 +143,7 @@ members: 139
 - [[mm()]] - code - gateway/tests/test_middleware_coverage.py
 - [[temp_workspace()_1]] - code - gateway/tests/test_middleware_coverage.py
 - [[test_middleware_coverage.py]] - code - gateway/tests/test_middleware_coverage.py
+- [[usm()]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -156,14 +153,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 54 edges to [[_COMMUNITY_Community 109]]
-- 26 edges to [[_COMMUNITY_Community 0]]
-- 26 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 15]]
+- 78 edges to [[_COMMUNITY_Community 278]]
+- 25 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[test_middleware_coverage.py]] - degree 38, connects to 4 communities
-- [[_FakeRBAC]] - degree 21, connects to 3 communities
-- [[TestProcessRequestIdentity]] - degree 13, connects to 3 communities
-- [[TestAnalyzeRequestForRBAC]] - degree 13, connects to 3 communities
-- [[TestIsPathAllowedForUser]] - degree 12, connects to 3 communities
+- [[test_middleware_coverage.py]] - degree 38, connects to 3 communities
+- [[_FakeRBAC]] - degree 21, connects to 2 communities
+- [[TestProcessRequestIdentity]] - degree 13, connects to 2 communities
+- [[TestAnalyzeRequestForRBAC]] - degree 13, connects to 2 communities
+- [[TestIsPathAllowedForUser]] - degree 12, connects to 2 communities

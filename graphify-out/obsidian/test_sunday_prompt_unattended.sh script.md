@@ -12,7 +12,7 @@ tags:
 # test_sunday_prompt_unattended.sh script
 
 ## Connections
-- [[fail()_6]] - `calls` [EXTRACTED]
+- [[fail()_7]] - `calls` [EXTRACTED]
 - [[pass()_4]] - `calls` [EXTRACTED]
 - [[test_sunday_prompt_unattended.sh]] - `contains` [EXTRACTED]
 

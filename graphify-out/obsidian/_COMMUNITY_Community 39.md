@@ -15,7 +15,7 @@ members: 41
 - [[Apply each BEHIND row and commit it on its own (pathspec-scoped), so a     bump]] - rationale - scripts/discover_upstream_versions.py
 - [[Merge each Dependabot PR whose CI is green into the run's branch, so its     bum]] - rationale - scripts/discover_upstream_versions.py
 - [[One row per pinned component in ``root``. Never omits a pin.]] - rationale - scripts/discover_upstream_versions.py
-- [[Path_53]] - code - scripts/discover_upstream_versions.py
+- [[Path_54]] - code - scripts/discover_upstream_versions.py
 - [[Pattern_3]] - code - scripts/discover_upstream_versions.py
 - [[Tag records for a Docker Hub repository, newest first (via curl).      curl, not]] - rationale - scripts/discover_upstream_versions.py
 - [[The report's upgrade table — one line per row, nothing dropped.]] - rationale - scripts/discover_upstream_versions.py
@@ -61,17 +61,16 @@ SORT file.name ASC
 - 13 edges to [[_COMMUNITY_Community 1457]]
 - 6 edges to [[_COMMUNITY_Community 589]]
 - 6 edges to [[_COMMUNITY_Community 435]]
-- 4 edges to [[_COMMUNITY_Community 108]]
+- 5 edges to [[_COMMUNITY_Community 108]]
 - 3 edges to [[_COMMUNITY_Community 48]]
 - 2 edges to [[_COMMUNITY_Community 1602]]
 - 2 edges to [[_COMMUNITY_Community 1233]]
 - 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 351]]
 - 1 edge to [[_COMMUNITY_Community 113]]
 - 1 edge to [[_COMMUNITY_Community 1499]]
 
 ## Top bridge nodes
-- [[discover_upstream_versions.py]] - degree 41, connects to 11 communities
+- [[discover_upstream_versions.py]] - degree 41, connects to 10 communities
 - [[Any_83]] - degree 19, connects to 3 communities
 - [[_wazuh_row()]] - degree 13, connects to 3 communities
 - [[run_inventory()]] - degree 11, connects to 2 communities

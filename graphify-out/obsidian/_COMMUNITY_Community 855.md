@@ -1,25 +1,31 @@
 ---
 type: community
-members: 12
+members: 18
 ---
 
 # Community 855
 
-**Members:** 12 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[._contains_env_access_patterns()]] - code - gateway/security/env_guard.py
-- [[._looks_like_credential()]] - code - gateway/security/env_guard.py
-- [[._record_leakage()]] - code - gateway/security/env_guard.py
-- [[.check_command_execution()]] - code - gateway/security/env_guard.py
-- [[.check_file_access()]] - code - gateway/security/env_guard.py
-- [[.scrub_command_output()]] - code - gateway/security/env_guard.py
-- [[Check if a value looks like a credential.]] - rationale - gateway/security/env_guard.py
-- [[Check if command contains patterns that could access environment.]] - rationale - gateway/security/env_guard.py
-- [[Check if command execution should be blocked to prevent environment leakage.]] - rationale - gateway/security/env_guard.py
-- [[Check if file access should be blocked to prevent environment leakage.]] - rationale - gateway/security/env_guard.py
-- [[Record a detected environment leakage.]] - rationale - gateway/security/env_guard.py
-- [[Scrub environment variables and API keys from command output.          Args]] - rationale - gateway/security/env_guard.py
+- [[Any_72]] - code - gateway/soc/event_adapter.py
+- [[Best-effort conversion of arbitrary event dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
+- [[Best-effort mapping of arbitrary severity strings to Severity enum.]] - rationale - gateway/soc/event_adapter.py
+- [[Collect recent SecurityEvents from AuditStore (async-safe read).]] - rationale - gateway/soc/event_adapter.py
+- [[Convert AuditEvent (from AuditStore) to SecurityEvent.      AuditEvent fields e]] - rationale - gateway/soc/event_adapter.py
+- [[Convert a PipelineResult to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
+- [[Convert an AnomalyAlert (from EgressMonitorSOCCorrelation) to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
+- [[Convert an EgressAttempt or egress dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
+- [[SecurityEvent]] - code - gateway/soc/event_adapter.py
+- [[Severity_1]] - code - gateway/soc/event_adapter.py
+- [[_map_severity()]] - code - gateway/soc/event_adapter.py
+- [[collect_recent_events()]] - code - gateway/soc/event_adapter.py
+- [[event_adapter.py]] - code - gateway/soc/event_adapter.py
+- [[from_anomaly_alert()]] - code - gateway/soc/event_adapter.py
+- [[from_audit_chain_entry()]] - code - gateway/soc/event_adapter.py
+- [[from_dict()]] - code - gateway/soc/event_adapter.py
+- [[from_egress_attempt()]] - code - gateway/soc/event_adapter.py
+- [[from_pipeline_result()]] - code - gateway/soc/event_adapter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +35,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 145]]
+- 10 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[._record_leakage()]] - degree 6, connects to 2 communities
-- [[.check_command_execution()]] - degree 5, connects to 2 communities
-- [[.scrub_command_output()]] - degree 4, connects to 1 community
-- [[.check_file_access()]] - degree 3, connects to 1 community
-- [[._contains_env_access_patterns()]] - degree 3, connects to 1 community
+- [[event_adapter.py]] - degree 11, connects to 3 communities
+- [[Any_72]] - degree 9, connects to 2 communities
+- [[collect_recent_events()]] - degree 9, connects to 2 communities
+- [[SecurityEvent]] - degree 8, connects to 2 communities
+- [[from_dict()]] - degree 8, connects to 2 communities

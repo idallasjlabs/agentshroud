@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "Community 97"
+community: "Community 451"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_451
 ---
 
 # prompt_protection.py
@@ -16,4 +16,4 @@ tags:
 - [[ProtectedContent]] - `contains` [EXTRACTED]
 - [[RedactionResult_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_451

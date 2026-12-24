@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "Community 220"
+community: "Community 90"
 location: "L23"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_220
+  - community/Community_90
 ---
 
 # ThreatLevel
@@ -20,4 +20,4 @@ tags:
 - [[TestURLReputation]] - `uses` [INFERRED]
 - [[browser_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_220
+#graphify/code #graphify/INFERRED #community/Community_90

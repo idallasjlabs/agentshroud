@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_proxy_request_suppresses_delayed_starting_notice_emoji_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Delayed-starting dedupe should tolerate emoji variation drift.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_cleanup_abandoned_directories()]] - code - gateway/tests/test_path_isolation.py
+- [[Test cleanup of abandoned user directories.]] - rationale - gateway/tests/test_path_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[.test_proxy_request_suppresses_delayed_starting_notice_emoji_variants()]] - degree 4, connects to 3 communities
+- [[.test_cleanup_abandoned_directories()]] - degree 2, connects to 1 community

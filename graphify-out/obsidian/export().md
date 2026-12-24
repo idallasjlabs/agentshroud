@@ -1,18 +1,18 @@
 ---
 source_file: "scripts/export-telegram-history.py"
 type: "code"
-community: "Community 502"
+community: "Community 2050"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/Community_2050
 ---
 
 # export()
 
 ## Connections
-- [[Path_56]] - `references` [EXTRACTED]
+- [[Path_57]] - `references` [EXTRACTED]
 - [[_require_env()]] - `calls` [EXTRACTED]
 - [[_serialize()]] - `calls` [EXTRACTED]
 - [[datetime_9]] - `references` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[export_hermes()]] - `conceptually_related_to` [INFERRED]
 - [[main()_22]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/Community_2050

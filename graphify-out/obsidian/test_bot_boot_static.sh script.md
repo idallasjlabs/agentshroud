@@ -12,6 +12,7 @@ tags:
 # test_bot_boot_static.sh script
 
 ## Connections
+- [[_s26_seed()]] - `calls` [EXTRACTED]
 - [[check()_9]] - `calls` [EXTRACTED]
 - [[test_bot_boot_static.sh]] - `contains` [EXTRACTED]
 

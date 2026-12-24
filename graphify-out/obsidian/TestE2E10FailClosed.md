@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "Community 149"
+community: "Community 19"
 location: "L356"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/Community_19
 ---
 
 # TestE2E10FailClosed
@@ -28,4 +28,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/Community_19

@@ -29,10 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 423]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 549]]
+- 3 edges to [[_COMMUNITY_Community 423]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[TestSetMode]] - degree 14, connects to 4 communities
+- [[TestSetMode]] - degree 14, connects to 3 communities

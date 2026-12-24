@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # Community 2060
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_collaborator_egress_approval_banner_is_redacted_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload approval banners must be redacted for collaborators.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[FR7 Resource Availability]] - concept - docs/compliance/iec-62443-matrix.md
+- [[agentshroud-openclaw bot container]] - concept - scripts/backup-bot-memory.sh
+- [[backup-bot-memory.sh]] - code - scripts/backup-bot-memory.sh
+- [[backup-bot-memory.sh script]] - code - scripts/backup-bot-memory.sh
+- [[disaster-recovery-backup.sh]] - code - scripts/disaster-recovery-backup.sh
+- [[disaster-recovery-backup.sh script]] - code - scripts/disaster-recovery-backup.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +23,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 502]]
+- 1 edge to [[_COMMUNITY_Community 258]]
 
 ## Top bridge nodes
-- [[.test_collaborator_egress_approval_banner_is_redacted_form()]] - degree 4, connects to 3 communities
+- [[agentshroud-openclaw bot container]] - degree 3, connects to 1 community
+- [[FR7 Resource Availability]] - degree 2, connects to 1 community

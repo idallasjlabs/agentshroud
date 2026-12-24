@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ledger.py"
 type: "rationale"
-community: "Community 915"
+community: "Community 19"
 location: "L160"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_915
+  - community/Community_19
 ---
 
 # Test querying ledger with time range filters
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_query_with_time_filters()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_915
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

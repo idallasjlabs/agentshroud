@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[.severity()]] - `references` [EXTRACTED]
-- [[CompletedProcess_7]] - `uses` [INFERRED]
+- [[CompletedProcess_8]] - `uses` [INFERRED]
 - [[IntEnum]] - `inherits` [EXTRACTED]
 - [[Ordered severity ladder (``IntEnum`` so comparisons work).]] - `rationale_for` [EXTRACTED]
-- [[Path_45]] - `uses` [INFERRED]
+- [[Path_46]] - `uses` [INFERRED]
 - [[ScanResult_4]] - `uses` [INFERRED]
 - [[SkillGuard_1]] - `uses` [INFERRED]
 - [[TestAggregation]] - `uses` [INFERRED]

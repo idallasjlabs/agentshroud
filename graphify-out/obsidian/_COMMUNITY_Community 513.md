@@ -40,12 +40,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 342]]
+- 8 edges to [[_COMMUNITY_Community 342]]
 - 6 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 277]]
 
 ## Top bridge nodes
-- [[format_cve_report()]] - degree 17, connects to 3 communities
+- [[format_cve_report()]] - degree 17, connects to 2 communities
 - [[_make_report()]] - degree 15, connects to 1 community
 - [[TestFormatCveReport]] - degree 12, connects to 1 community
 - [[TestRunAndSendCveReport]] - degree 4, connects to 1 community

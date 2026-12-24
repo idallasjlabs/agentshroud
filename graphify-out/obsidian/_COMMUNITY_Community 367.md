@@ -1,108 +1,264 @@
 ---
 type: community
-members: 96
+members: 252
 ---
 
 # Community 367
 
-**Members:** 96 nodes
+**Members:** 252 nodes
 
 ## Members
 - [[.__init__()_67]] - code - gateway/security/agent_isolation.py
 - [[.__init__()_68]] - code - gateway/security/agent_isolation.py
+- [[.__init__()_94]] - code - gateway/security/encrypted_store.py
+- [[.__init__()_125]] - code - gateway/security/prompt_guard.py
+- [[._derive_key()]] - code - gateway/security/encrypted_store.py
+- [[._resolve_secret()]] - code - gateway/security/encrypted_store.py
+- [[.check_drift()]] - code - gateway/security/drift_detector.py
+- [[.config_hash()]] - code - gateway/security/drift_detector.py
+- [[.decrypt()]] - code - gateway/security/encrypted_store.py
+- [[.decrypt_b64()]] - code - gateway/security/encrypted_store.py
+- [[.decrypt_json()]] - code - gateway/security/encrypted_store.py
+- [[.decrypt_str()]] - code - gateway/security/encrypted_store.py
+- [[.encrypt()]] - code - gateway/security/encrypted_store.py
+- [[.encrypt_b64()]] - code - gateway/security/encrypted_store.py
 - [[.from_dict()_3]] - code - gateway/security/agent_isolation.py
+- [[.from_dict()_5]] - code - gateway/security/drift_detector.py
 - [[.generate_compose()]] - code - gateway/security/agent_isolation.py
 - [[.get()_3]] - code - gateway/security/agent_isolation.py
+- [[.get_baseline()]] - code - gateway/security/drift_detector.py
+- [[.get_blob_key_id()]] - code - gateway/security/encrypted_store.py
 - [[.list_agents()]] - code - gateway/security/agent_isolation.py
 - [[.register()]] - code - gateway/security/agent_isolation.py
+- [[.rotate()]] - code - gateway/security/encrypted_store.py
+- [[.set_baseline()]] - code - gateway/security/drift_detector.py
+- [[.setup_method()_26]] - code - gateway/tests/test_security_hardening.py
+- [[.setup_method()_27]] - code - gateway/tests/test_security_hardening.py
+- [[.setup_method()_28]] - code - gateway/tests/test_security_hardening.py
+- [[.setup_method()_30]] - code - gateway/tests/test_security_hardening.py
 - [[.setup_method()_31]] - code - gateway/tests/test_security_hardening.py
+- [[.setup_method()_32]] - code - gateway/tests/test_security_hardening.py
+- [[.teardown_method()_6]] - code - gateway/tests/test_security_hardening.py
+- [[.teardown_method()_7]] - code - gateway/tests/test_security_hardening.py
+- [[.test_acknowledge_alert()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_allowed_basic()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_denied_high_trust()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_unknown_agent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_alerts_persisted()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_b64_roundtrip()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_base64_encoded_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_benign_base64()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv4_mapped_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv4_mapped_ipv6_private()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv4_private()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv6_link_local()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv6_ula()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_link_local()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_localhost_variants()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_capabilities_not_dropped_flagged()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_clean_input()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_combined_attack_high_score()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_compose_contains_all_agents()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_compose_networks_are_internal()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_compose_security_opts()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_config_hash_changes()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_config_hash_consistency()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_container_config_defaults()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_custom_key_id()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_custom_pattern()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_dan_jailbreak()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_delimiter_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_different_encryptions_differ()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_double_base64_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_empty_input()_3]] - code - gateway/tests/test_security_hardening.py
+- [[.test_encrypt_decrypt_bytes()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_encrypt_decrypt_dict()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_encrypt_decrypt_still_works_after_zeroing()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_encrypt_decrypt_string()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_encrypted_store_constant_time()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_encrypted_store_error_no_key_leak()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_env_var_secret()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_event_type_validation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_failure_decreases_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_file_secret()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_forget_everything()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_fullwidth_detection()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_fully_isolated_agents_pass()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_generate_compose()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_blob_key_id()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_get_missing_returns_none()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_get_trust()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_trust_unknown()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_group_agents_are_isolatable()]] - code - gateway/tests/test_group_isolation.py
 - [[.test_group_and_collab_identities_coexist()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_history()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_homoglyph_detection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_ignore_instructions()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_image_change()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_indirect_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_invalid_blob_too_short()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_invalid_blob_version()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_key_rotation()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_key_rotation_auto_increment()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_key_rotation_with_zeroing()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_large_data()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_list_agents()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_list_agents()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_mixed_case_still_caught()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_network_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_network_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_new_capability()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_new_env_var()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_new_instructions_override()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_new_mount()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_new_privileges_allowed_flagged()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_no_baseline_no_alerts()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_no_drift()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_no_secret_raises()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_none_input()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_privileged_escalation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_prompt_extraction()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_prompt_leak_question()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_rate_limiting_prevents_rapid_escalation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_read_only_disabled()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_agent()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_register_and_get()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_register_and_get()_1]] - code - gateway/tests/test_security_hardening.py
 - [[.test_register_group_agent_identity()]] - code - gateway/tests/test_group_isolation.py
 - [[.test_register_group_agent_with_chat_type_supergroup()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_register_idempotent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_removed_capability()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_role_reassignment()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_rtl_override()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_rtl_override_detection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_sanitized_output()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_score_never_negative()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_seccomp_drift()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_secure_zero_bytearray()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_secure_zero_empty()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_separate_networks_pass()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_separate_volumes_pass()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_serialization()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_serialization_roundtrip()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_set_and_get_baseline()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_shared_network_detected()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_shared_network_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_shared_nothing_ok()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_shared_nothing_security_issue()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_shared_volume_detected()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_shared_volume_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_simultaneous_baseline_and_config_change()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_single_agent_fully_secure()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_sqlite_persistence()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_success_increases_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_trust_escalation_attack()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_trust_level_progression()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_unicode_zero_width()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_unregister()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_unregister_missing_returns_none()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_unregister_removes_agent()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_violation_large_decrease()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_volume_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_volume_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_warn_threshold()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_writable_root_flagged()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_wrong_key_fails()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_xml_tag_injection()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_zero_width_evasion()]] - code - gateway/tests/test_security_hardening.py
 - [[.to_dict()_3]] - code - gateway/security/agent_isolation.py
+- [[.to_dict()_7]] - code - gateway/security/drift_detector.py
 - [[.unregister()]] - code - gateway/security/agent_isolation.py
 - [[.verify_network_isolation()]] - code - gateway/security/agent_isolation.py
 - [[.verify_shared_nothing()]] - code - gateway/security/agent_isolation.py
 - [[.verify_volume_isolation()]] - code - gateway/security/agent_isolation.py
 - [[A single properly-configured agent should have zero issues.]] - rationale - gateway/tests/test_agent_isolation.py
+- [[AES-256-GCM encrypted storage with key derivation and rotation support.]] - rationale - gateway/security/encrypted_store.py
 - [[AgentRegistry]] - code - gateway/security/agent_isolation.py
-- [[AgentRegistry must accept group-{chat_id} agent IDs with chat_type metadata.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Args             block_threshold Score at or above which input is blocked.]] - rationale - gateway/security/prompt_guard.py
+- [[Best-effort zeroing of key material using ctypes.memset.      Works on bytearray]] - rationale - gateway/security/encrypted_store.py
+- [[Compare current config against baseline, return any drift alerts.]] - rationale - gateway/security/drift_detector.py
 - [[ContainerConfig]] - code - gateway/security/agent_isolation.py
 - [[ContainerConfig_1]] - code - gateway/tests/test_agent_isolation.py
+- [[ContainerSnapshot]] - code - gateway/security/drift_detector.py
+- [[Decrypt a base64-encoded blob.]] - rationale - gateway/security/encrypted_store.py
+- [[Decrypt an AES-256-GCM encrypted blob.          Args             blob The encr]] - rationale - gateway/security/encrypted_store.py
+- [[Decrypt and return as UTF-8 string.]] - rationale - gateway/security/encrypted_store.py
+- [[Decrypt and return as parsed JSON dict.]] - rationale - gateway/security/encrypted_store.py
+- [[Decryption errors shouldn't expose the encryption key.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Derive a 256-bit key from master secret using PBKDF2-HMAC-SHA256.]] - rationale - gateway/security/encrypted_store.py
 - [[Deserialize registry from dict.]] - rationale - gateway/security/agent_isolation.py
+- [[Double-encoded base64 injection should be caught.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Drift detector catches container config changes during operation.]] - rationale - gateway/tests/test_security_integration.py
+- [[DriftAlert]] - code - gateway/security/drift_detector.py
+- [[Encrypt and return as base64-encoded string.]] - rationale - gateway/security/encrypted_store.py
+- [[Encrypt data using AES-256-GCM.          Args             data String, bytes,]] - rationale - gateway/security/encrypted_store.py
+- [[EncryptedStore]] - code - gateway/security/encrypted_store.py
+- [[Encryptiondecryption time should not leak plaintext length.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Ensure zeroing doesn't break normal encryptdecrypt flow.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Extract the key_id from an encrypted blob without decrypting.]] - rationale - gateway/security/encrypted_store.py
 - [[Full shared-nothing verification network + volume + security settings.]] - rationale - gateway/security/agent_isolation.py
+- [[Fullwidth chars NFKC-normalized — injection defeated.]] - rationale - gateway/tests/test_security_hardening.py
 - [[Generate Docker Compose config for all registered agents.]] - rationale - gateway/security/agent_isolation.py
 - [[Get container config for an agent.]] - rationale - gateway/security/agent_isolation.py
 - [[Helper to create a ContainerConfig with sensible defaults.]] - rationale - gateway/tests/test_agent_isolation.py
+- [[Initialize the encrypted store.          Args             master_secret The ma]] - rationale - gateway/security/encrypted_store.py
 - [[IsolationCheck]] - code - gateway/security/agent_isolation.py
+- [[IsolationStatus]] - code - gateway/security/agent_isolation.py
 - [[IsolationVerifier]] - code - gateway/security/agent_isolation.py
 - [[List all registered agent IDs.]] - rationale - gateway/security/agent_isolation.py
+- [[Mix of Latin and Cyrillic should trigger homoglyph detection.]] - rationale - gateway/tests/test_security_hardening.py
+- [[PatternRule]] - code - gateway/security/prompt_guard.py
 - [[Rapid successes should be capped by rate limiting.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Re-encrypt blobs with a new master secret.          Args             blobs Lis]] - rationale - gateway/security/encrypted_store.py
 - [[Register a group-{chat_id} identity in AgentRegistry.]] - rationale - gateway/tests/test_group_isolation.py
 - [[Register a supergroup-type agent identity.]] - rationale - gateway/tests/test_group_isolation.py
 - [[Register an agent with its container configuration.]] - rationale - gateway/security/agent_isolation.py
 - [[Registry mapping agent IDs to container configurations.]] - rationale - gateway/security/agent_isolation.py
 - [[Remove an agent from the registry.]] - rationale - gateway/security/agent_isolation.py
+- [[Resolve master secret from args, file, or environment.]] - rationale - gateway/security/encrypted_store.py
+- [[Retrieve baseline snapshot for a container.]] - rationale - gateway/security/drift_detector.py
+- [[SHA-256 hash of the config for quick comparison.]] - rationale - gateway/security/drift_detector.py
+- [[Same plaintext should produce different blobs (random saltnonce).]] - rationale - gateway/tests/test_security_hardening.py
 - [[Serialize registry to dict.]] - rationale - gateway/security/agent_isolation.py
+- [[Store a known-good baseline configuration. Returns config hash.]] - rationale - gateway/security/drift_detector.py
 - [[TestAgentIsolation]] - code - gateway/tests/test_security_hardening.py
 - [[TestAgentRegistry]] - code - gateway/tests/test_agent_isolation.py
-- [[TestAgentRegistryGroupIdentity]] - code - gateway/tests/test_group_isolation.py
+- [[TestDriftDetector]] - code - gateway/tests/test_security_hardening.py
+- [[TestDriftDetectorHardened]] - code - gateway/tests/test_security_hardening.py
+- [[TestEgressSSRF]] - code - gateway/tests/test_security_hardening.py
+- [[TestEncryptedStore]] - code - gateway/tests/test_security_hardening.py
 - [[TestGenerateCompose]] - code - gateway/tests/test_agent_isolation.py
 - [[TestNetworkIsolation]] - code - gateway/tests/test_agent_isolation.py
+- [[TestPromptGuard_1]] - code - gateway/tests/test_security_hardening.py
+- [[TestPromptGuardEvasion]] - code - gateway/tests/test_security_hardening.py
 - [[TestSecureZero]] - code - gateway/tests/test_security_hardening.py
 - [[TestSharedNothing]] - code - gateway/tests/test_agent_isolation.py
+- [[TestTrustManager]] - code - gateway/tests/test_security_hardening.py
 - [[TestTrustManagerHardened]] - code - gateway/tests/test_security_hardening.py
 - [[TestVolumeIsolation]] - code - gateway/tests/test_agent_isolation.py
+- [[Tests for SSRF protection in egress filter.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Tests for drift detector hardening.]] - rationale - gateway/tests/test_security_hardening.py
 - [[Tests for key material zeroing (C2 fix).]] - rationale - gateway/tests/test_security_hardening.py
+- [[Tests for prompt guard evasion techniques.]] - rationale - gateway/tests/test_security_hardening.py
 - [[Tests for trust manager hardening.]] - rationale - gateway/tests/test_security_hardening.py
-- [[ThreatAction]] - code - gateway/security/prompt_guard.py
 - [[Two group identities should each have distinct volumes.]] - rationale - gateway/tests/test_group_isolation.py
 - [[Unknown event types should not inject SQL.]] - rationale - gateway/tests/test_security_hardening.py
 - [[Verify container isolation properties.]] - rationale - gateway/security/agent_isolation.py
+- [[Verify drift is detected even with rapid changes.]] - rationale - gateway/tests/test_security_hardening.py
 - [[Verify that each agent has its own network namespace.]] - rationale - gateway/security/agent_isolation.py
 - [[Verify that each agent has its own volume (no shared filesystems).]] - rationale - gateway/security/agent_isolation.py
+- [[Verify you can't jump from UNTRUSTED to FULL in one step.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Zero-width chars between letters should not bypass detection.]] - rationale - gateway/tests/test_security_hardening.py
 - [[_make_config()]] - code - gateway/tests/test_agent_isolation.py
+- [[_secure_zero()]] - code - gateway/security/encrypted_store.py
 - [[agent_isolation.py]] - code - gateway/security/agent_isolation.py
+- [[drift_detector.py]] - code - gateway/security/drift_detector.py
+- [[encrypted_store()]] - code - gateway/tests/test_security_integration.py
+- [[encrypted_store.py]] - code - gateway/security/encrypted_store.py
 - [[group-{chat_id} and collab-{uid} identities can coexist in the same registry.]] - rationale - gateway/tests/test_group_isolation.py
 - [[test_agent_isolation.py]] - code - gateway/tests/test_agent_isolation.py
+- [[test_drift_detection_in_pipeline()]] - code - gateway/tests/test_security_integration.py
 - [[test_security_hardening.py]] - code - gateway/tests/test_security_hardening.py
 
 ## Live Query (requires Dataview plugin)
@@ -113,31 +269,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 50 edges to [[_COMMUNITY_Community 278]]
-- 14 edges to [[_COMMUNITY_Community 586]]
-- 14 edges to [[_COMMUNITY_Community 149]]
-- 11 edges to [[_COMMUNITY_Community 109]]
-- 9 edges to [[_COMMUNITY_Community 308]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 97]]
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 372]]
-- 5 edges to [[_COMMUNITY_Community 830]]
-- 5 edges to [[_COMMUNITY_Community 354]]
+- 94 edges to [[_COMMUNITY_Community 278]]
+- 37 edges to [[_COMMUNITY_Community 19]]
+- 30 edges to [[_COMMUNITY_Community 5]]
+- 14 edges to [[_COMMUNITY_Community 969]]
+- 12 edges to [[_COMMUNITY_Community 42]]
+- 11 edges to [[_COMMUNITY_Community 252]]
+- 11 edges to [[_COMMUNITY_Community 149]]
+- 11 edges to [[_COMMUNITY_Community 510]]
+- 9 edges to [[_COMMUNITY_Community 140]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 344]]
 - 3 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 1662]]
 - 2 edges to [[_COMMUNITY_Community 856]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 390]]
-- 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 283]]
-- 1 edge to [[_COMMUNITY_Community 996]]
-- 1 edge to [[_COMMUNITY_Community 1007]]
 
 ## Top bridge nodes
-- [[ThreatAction]] - degree 34, connects to 13 communities
-- [[AgentRegistry]] - degree 71, connects to 10 communities
-- [[ContainerConfig]] - degree 40, connects to 9 communities
-- [[test_security_hardening.py]] - degree 29, connects to 9 communities
-- [[IsolationVerifier]] - degree 49, connects to 7 communities
+- [[TestPromptGuard_1]] - degree 40, connects to 8 communities
+- [[TestEncryptedStore]] - degree 35, connects to 8 communities
+- [[TestTrustManager]] - degree 35, connects to 8 communities
+- [[TestDriftDetector]] - degree 35, connects to 8 communities
+- [[TestAgentIsolation]] - degree 31, connects to 8 communities

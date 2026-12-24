@@ -19,10 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 626]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[.test_form_outbound_pipeline_block_non_owner()]] - degree 5, connects to 4 communities
+- [[.test_form_outbound_pipeline_block_non_owner()]] - degree 5, connects to 2 communities

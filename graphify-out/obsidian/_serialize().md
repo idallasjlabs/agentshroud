@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-telegram-history.py"
 type: "code"
-community: "Community 502"
+community: "Community 2050"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/Community_2050
 ---
 
 # _serialize()
@@ -15,4 +15,4 @@ tags:
 - [[export()]] - `calls` [EXTRACTED]
 - [[export-telegram-history.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/Community_2050

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "Community 148"
+community: "Community 88"
 location: "L66"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_148
+  - community/Community_88
 ---
 
 # EdgeService
@@ -49,4 +49,4 @@ tags:
 - [[test_edge_service_exposes_enforced_profiles()]] - `calls` [EXTRACTED]
 - [[test_soc_edge.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_148
+#graphify/code #graphify/INFERRED #community/Community_88

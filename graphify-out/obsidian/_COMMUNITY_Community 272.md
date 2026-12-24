@@ -56,14 +56,13 @@ SORT file.name ASC
 - 8 edges to [[_COMMUNITY_Community 233]]
 - 6 edges to [[_COMMUNITY_Community 580]]
 - 4 edges to [[_COMMUNITY_Community 490]]
-- 2 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 1]]
 - 2 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 254]]
 
 ## Top bridge nodes
 - [[generate_summary()_3]] - degree 12, connects to 4 communities
 - [[get_wazuh_summary()]] - degree 14, connects to 3 communities
-- [[wazuh_client.py]] - degree 10, connects to 3 communities
 - [[get_falco_summary()]] - degree 13, connects to 2 communities
+- [[wazuh_client.py]] - degree 10, connects to 2 communities
 - [[TestWazuhParser]] - degree 8, connects to 2 communities

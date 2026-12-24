@@ -35,17 +35,18 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Community 116]]
 - 8 edges to [[_COMMUNITY_Community 671]]
-- 4 edges to [[_COMMUNITY_Community 97]]
 - 4 edges to [[_COMMUNITY_Community 897]]
 - 4 edges to [[_COMMUNITY_Community 791]]
 - 4 edges to [[_COMMUNITY_Community 486]]
+- 3 edges to [[_COMMUNITY_Community 1]]
 - 2 edges to [[_COMMUNITY_Community 1225]]
 - 2 edges to [[_COMMUNITY_Community 571]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 1397]]
 
 ## Top bridge nodes
 - [[DNSForwarderProtocol]] - degree 31, connects to 8 communities
 - [[dns_forwarder.py]] - degree 10, connects to 5 communities
-- [[start_dns_forwarder()]] - degree 9, connects to 2 communities
+- [[start_dns_forwarder()]] - degree 9, connects to 3 communities
 - [[TestStartDNSForwarder]] - degree 4, connects to 2 communities
 - [[dns_blocklist.py]] - degree 3, connects to 2 communities

@@ -23,7 +23,7 @@ members: 30
 - [[A JSON-corrupt file is silently skipped, others are still returned.]] - rationale - gateway/tests/test_scanner_integration.py
 - [[Directory exists but contains only fs scan files — returns .]] - rationale - gateway/tests/test_scanner_integration.py
 - [[Files named trivy-.json (fs scans) are not included.]] - rationale - gateway/tests/test_scanner_integration.py
-- [[Path_42]] - code - gateway/tests/test_scanner_integration.py
+- [[Path_43]] - code - gateway/tests/test_scanner_integration.py
 - [[Return True if clamd Unix socket tmpclamd.ctl is connectable.]] - rationale - gateway/security/scanner_integration.py
 - [[Return latest ClamAV scan summary from saved reports.      When ClamAV is instal]] - rationale - gateway/security/scanner_integration.py
 - [[Return per-image Trivy scan summaries from saved image reports.      Reads repor]] - rationale - gateway/security/scanner_integration.py
@@ -55,7 +55,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[get_clamav_summary()]] - degree 13, connects to 4 communities
-- [[Path_42]] - degree 18, connects to 3 communities
+- [[Path_43]] - degree 18, connects to 3 communities
 - [[get_trivy_image_summaries()]] - degree 14, connects to 3 communities
 - [[_write_image_report()]] - degree 11, connects to 1 community
 - [[_clean_trivy_report()]] - degree 10, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 88"
+community: "Community 102"
 location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_102
 ---
 
 # ObsidianVault
@@ -66,4 +66,4 @@ tags:
 - [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 - [[test_vault_shellish_text_is_stored_inert_and_never_executes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_102

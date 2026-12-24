@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auto_remediate_cves.py"
 type: "rationale"
-community: "Community 183"
+community: "Community 86"
 location: "L125"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_86
 ---
 
 # An operator may cap how far forward an unattended job may jump.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_max_target_caps_the_bump()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_183
+#graphify/rationale #graphify/EXTRACTED #community/Community_86

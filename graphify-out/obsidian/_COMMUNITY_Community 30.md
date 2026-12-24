@@ -1,11 +1,11 @@
 ---
 type: community
-members: 86
+members: 92
 ---
 
 # Community 30
 
-**Members:** 86 nodes
+**Members:** 92 nodes
 
 ## Members
 - [[.__aenter__()_3]] - code - gateway/tests/test_llm_proxy.py
@@ -14,6 +14,8 @@ members: 86
 - [[.__init__()_194]] - code - gateway/tests/test_llm_proxy.py
 - [[.__init__()_195]] - code - gateway/tests/test_llm_proxy.py
 - [[.__init__()_196]] - code - gateway/tests/test_llm_proxy.py
+- [[._flatten_fieldflare_schema()]] - code - gateway/proxy/llm_proxy.py
+- [[._merge_object_schemas()]] - code - gateway/proxy/llm_proxy.py
 - [[.aiter_bytes()]] - code - gateway/tests/test_llm_proxy.py
 - [[.aread()]] - code - gateway/tests/test_llm_proxy.py
 - [[.block_credentials()_1]] - code - gateway/tests/test_llm_proxy.py
@@ -45,9 +47,11 @@ members: 86
 - [[Regression 2026-09-16 openai-local is AgentShroud's own local-model     prov]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Repeated connect failures log one WARNING per window, not per request.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Return a monkeypatched urlopen that captures the Request headers.]] - rationale - gateway/tests/test_llm_proxy.py
+- [[Rewrite a tool-parameter JSON schema into the subset Fieldflare's         Gemma]] - rationale - gateway/proxy/llm_proxy.py
 - [[Same regression as test_proxy_messages_strips_openai_local_prefix_and_routes_to_]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Streaming Anthropic request triggers inject_headers before httpx connects.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[The combined path v1chatcompletions with model=gemini- must end     up POST]] - rationale - gateway/tests/test_gemini_via_openai_path.py
+- [[Union several object schemas into one (see _flatten_fieldflare_schema).]] - rationale - gateway/proxy/llm_proxy.py
 - [[_FakeSanitizer]] - code - gateway/tests/test_llm_proxy.py
 - [[_FakeToolACL]] - code - gateway/tests/test_llm_proxy.py
 - [[_HeadFakeResponse]] - code - gateway/tests/test_llm_proxy.py
@@ -57,6 +61,7 @@ members: 86
 - [[_proxy_with_connect_refused()]] - code - gateway/tests/test_llm_proxy.py
 - [[_run_stream()]] - code - gateway/tests/test_llm_proxy.py
 - [[content_block_start with terminal_tool must be replaced with a text error block.]] - rationale - gateway/tests/test_llm_proxy.py
+- [[marvin's Rapid-MLX runs with --served-model-name nemotron-3.5-lightning-rapid]] - rationale - gateway/tests/test_llm_proxy.py
 - [[mlx_lm down (connection refused) → 503 backend_unavailable with start hint.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[test_all_streaming_clients_use_the_shared_connect_timeout_constant()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_backend_unavailable_warning_rate_limited()]] - code - gateway/tests/test_llm_proxy.py
@@ -84,6 +89,7 @@ members: 86
 - [[test_proxy_messages_timeout_returns_anthropic_compatible_fallback()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_proxy_messages_timeout_returns_openai_compatible_fallback()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_proxy_rewrites_gemini_via_openai_path()]] - code - gateway/tests/test_gemini_via_openai_path.py
+- [[test_rapid_mlx_default_model_id_is_served_name_not_weights_path()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_scan_request_data_scans_messages_without_name_error()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_streaming_cloud_non_quota_400_also_propagates()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_streaming_connect_failure_keeps_in_stream_error_frame()]] - code - gateway/tests/test_llm_proxy.py
@@ -103,22 +109,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Community 20]]
+- 27 edges to [[_COMMUNITY_Community 20]]
 - 5 edges to [[_COMMUNITY_Community 44]]
 - 4 edges to [[_COMMUNITY_Community 69]]
 - 3 edges to [[_COMMUNITY_Community 188]]
 - 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 147]]
 - 2 edges to [[_COMMUNITY_Community 1558]]
 - 2 edges to [[_COMMUNITY_Community 1226]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 2065]]
 - 1 edge to [[_COMMUNITY_Community 192]]
 - 1 edge to [[_COMMUNITY_Community 1088]]
 - 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[LLMProxy]] - degree 81, connects to 10 communities
-- [[test_llm_proxy.py]] - degree 43, connects to 3 communities
+- [[LLMProxy]] - degree 81, connects to 12 communities
+- [[test_llm_proxy.py]] - degree 44, connects to 3 communities
 - [[_FakeSanitizer]] - degree 25, connects to 1 community
 - [[_TrackingInjector]] - degree 10, connects to 1 community
 - [[_FakeToolACL]] - degree 9, connects to 1 community

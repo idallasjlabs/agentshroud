@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 2057
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.test_collaborator_form_high_risk_leakage_text_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Collaborator form payload with raw toolfile leakage markers should be blocked.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_drift_detected_on_hash_mismatch()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_drift_detected_on_missing_file()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_no_drift_returns_empty_list()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_returns_all_drifted_items()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[Return names of entries that are missing or hash-mismatched in dest.      Retu]] - rationale - gateway/skills/manifest.py
+- [[TestValidateManifest]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[validate_manifest()]] - code - gateway/skills/manifest.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 14 edges to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Community 752]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
 
 ## Top bridge nodes
-- [[.test_collaborator_form_high_risk_leakage_text_is_normalized()]] - degree 4, connects to 3 communities
+- [[validate_manifest()]] - degree 9, connects to 3 communities
+- [[TestValidateManifest]] - degree 8, connects to 2 communities
+- [[.test_no_drift_returns_empty_list()]] - degree 5, connects to 1 community
+- [[.test_drift_detected_on_hash_mismatch()]] - degree 5, connects to 1 community
+- [[.test_drift_detected_on_missing_file()]] - degree 5, connects to 1 community

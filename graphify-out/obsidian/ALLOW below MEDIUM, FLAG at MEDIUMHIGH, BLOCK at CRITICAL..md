@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "rationale"
-community: "Community 107"
+community: "Community 221"
 location: "L121"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_221
 ---
 
 # ALLOW below MEDIUM, FLAG at MEDIUM/HIGH, BLOCK at CRITICAL.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.recommendation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_107
+#graphify/rationale #graphify/EXTRACTED #community/Community_221

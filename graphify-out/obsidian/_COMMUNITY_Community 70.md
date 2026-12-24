@@ -42,17 +42,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 450]]
 - 4 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 90]]
 - 3 edges to [[_COMMUNITY_Community 24]]
 - 3 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 109]]
 - 2 edges to [[_COMMUNITY_Community 714]]
 - 2 edges to [[_COMMUNITY_Community 459]]
 - 2 edges to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 1419]]
 - 1 edge to [[_COMMUNITY_Community 1511]]
 - 1 edge to [[_COMMUNITY_Community 1306]]
 
 ## Top bridge nodes
 - [[WebContentScanner]] - degree 34, connects to 11 communities
-- [[web_content_scanner.py]] - degree 6, connects to 3 communities
+- [[web_content_scanner.py]] - degree 6, connects to 2 communities

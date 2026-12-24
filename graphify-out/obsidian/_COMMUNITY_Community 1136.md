@@ -13,7 +13,7 @@ members: 11
 - [[Common Commands_1]] - document - skills/openclaw/bear-notes/SKILL.md
 - [[Configuration_26]] - document - skills/openclaw/bear-notes/SKILL.md
 - [[Getting a Bear Token]] - document - skills/openclaw/bear-notes/SKILL.md
-- [[Notes_3]] - document - skills/openclaw/bear-notes/SKILL.md
+- [[Notes_4]] - document - skills/openclaw/bear-notes/SKILL.md
 - [[Options]] - document - skills/openclaw/bear-notes/SKILL.md
 - [[SKILL_205]] - document - skills/openclaw/apple-notes/SKILL.md
 - [[SKILL_207]] - document - skills/openclaw/bear-notes/SKILL.md

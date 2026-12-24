@@ -1,19 +1,17 @@
 ---
-source_file: "scripts/check-vendor-compat.sh"
+source_file: "docs/project-map/src/check.mjs"
 type: "code"
-community: "Community 113"
-location: "L55"
+community: "Community 793"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_113
+  - community/Community_793
 ---
 
 # fail()
 
 ## Connections
-- [[check-vendor-compat.sh]] - `defines` [EXTRACTED]
-- [[check_hermes()]] - `calls` [EXTRACTED]
-- [[check_openclaw()]] - `calls` [EXTRACTED]
+- [[check.mjs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_113
+#graphify/code #graphify/EXTRACTED #community/Community_793

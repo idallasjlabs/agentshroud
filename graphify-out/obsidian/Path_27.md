@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_config_hot_reload.py"
+source_file: "gateway/tests/test_asb_ephemeral_perms.py"
 type: "code"
-community: "Community 585"
-location: "L58"
+community: "Community 1550"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/Community_1550
 ---
 
 # Path
 
 ## Connections
-- [[GatewayConfig_1]] - `uses` [INFERRED]
-- [[_load()]] - `references` [EXTRACTED]
-- [[_write()]] - `references` [EXTRACTED]
+- [[_assert_reader_granted()]] - `references` [EXTRACTED]
+- [[_mode()]] - `references` [EXTRACTED]
+- [[_run_lock()]] - `references` [EXTRACTED]
+- [[_seed()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/EXTRACTED #community/Community_1550

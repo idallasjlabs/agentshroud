@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 924
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.test_empty_payload_returns_200()]] - code - gateway/tests/test_channel_ownership.py
-- [[.test_non_json_body_returns_200()]] - code - gateway/tests/test_channel_ownership.py
-- [[.test_passthrough_status_without_pipeline()]] - code - gateway/tests/test_channel_ownership.py
-- [[.test_requires_auth()]] - code - gateway/tests/test_channel_ownership.py
-- [[.test_response_has_status_field()]] - code - gateway/tests/test_channel_ownership.py
-- [[.test_valid_payload_returns_200()]] - code - gateway/tests/test_channel_ownership.py
-- [[Empty payload is handled gracefully (skipped, not error).]] - rationale - gateway/tests/test_channel_ownership.py
-- [[Endpoint returns 401 without auth override.]] - rationale - gateway/tests/test_channel_ownership.py
-- [[Malformed body is handled defensively (empty dict fallback).]] - rationale - gateway/tests/test_channel_ownership.py
-- [[Response always includes a 'status' field.]] - rationale - gateway/tests/test_channel_ownership.py
-- [[Standard Telegram message payload is accepted.]] - rationale - gateway/tests/test_channel_ownership.py
-- [[TestTelegramWebhook]] - code - gateway/tests/test_channel_ownership.py
-- [[Without a pipeline configured, status is passthrough (not error).]] - rationale - gateway/tests/test_channel_ownership.py
+- [[.__post_init__()_5]] - code - gateway/security/mcp_policy.py
+- [[._decide()_1]] - code - gateway/security/mcp_policy.py
+- [[._tier_for()_1]] - code - gateway/security/mcp_policy.py
+- [[.allowed()_1]] - code - gateway/security/mcp_policy.py
+- [[.enforce()_1]] - code - gateway/security/mcp_policy.py
+- [[.evaluate()_1]] - code - gateway/security/mcp_policy.py
+- [[.from_dict()_7]] - code - gateway/security/mcp_policy.py
+- [[Any_53]] - code - gateway/security/mcp_policy.py
+- [[Evaluate a single MCP tool call. Pure — no IO, no side effects         beyond b]] - rationale - gateway/security/mcp_policy.py
+- [[Evaluate and resolve the decision to a terminal ALLOWDENY.          For REQUIRE]] - rationale - gateway/security/mcp_policy.py
+- [[MCPPolicyDecision]] - code - gateway/security/mcp_policy.py
+- [[Normalize a servertool reference for robust, evasion-resistant matching.      A]] - rationale - gateway/security/mcp_policy.py
+- [[Parse a policy config from a plain dict (e.g. loaded from YAML)._1]] - rationale - gateway/security/mcp_policy.py
+- [[Resolve the risk tier for a tool.          Explicit classification (qualified be]] - rationale - gateway/security/mcp_policy.py
+- [[The result of evaluating a single MCP tool call against the policy.]] - rationale - gateway/security/mcp_policy.py
+- [[True only for a terminal ALLOW.          REQUIRE_APPROVAL is not allowed on it]] - rationale - gateway/security/mcp_policy.py
+- [[_norm()_1]] - code - gateway/security/mcp_policy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +34,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 220]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 1239]]
+- 1 edge to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
-- [[TestTelegramWebhook]] - degree 7, connects to 1 community
+- [[MCPPolicyDecision]] - degree 12, connects to 4 communities
+- [[.evaluate()_1]] - degree 8, connects to 2 communities
+- [[.from_dict()_7]] - degree 5, connects to 2 communities
+- [[.__post_init__()_5]] - degree 3, connects to 2 communities
+- [[.enforce()_1]] - degree 6, connects to 1 community

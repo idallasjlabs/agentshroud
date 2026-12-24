@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-telegram-history.py"
 type: "code"
-community: "Community 502"
+community: "Community 2050"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/Community_2050
 ---
 
 # datetime
@@ -16,4 +16,4 @@ tags:
 - [[export()]] - `references` [EXTRACTED]
 - [[export-telegram-history.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/Community_2050

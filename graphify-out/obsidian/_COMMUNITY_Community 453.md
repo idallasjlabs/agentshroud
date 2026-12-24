@@ -39,7 +39,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 1254]]
 
 ## Top bridge nodes
 - [[TestMCPProxyEndpoint_1]] - degree 12, connects to 1 community

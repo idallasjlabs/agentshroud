@@ -69,9 +69,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 102]]
 
 ## Top bridge nodes
-- [[test_edge_obsidian_vault.py]] - degree 48, connects to 1 community
+- [[test_edge_obsidian_vault.py]] - degree 48, connects to 2 communities
 - [[FakeVault]] - degree 34, connects to 1 community
 - [[_assert_wrapped()]] - degree 5, connects to 1 community

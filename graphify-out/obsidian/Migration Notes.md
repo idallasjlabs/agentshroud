@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 839"
-location: "L1205"
+community: "Community 2072"
+location: "L1209"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_839
+  - community/Community_2072
 ---
 
 # Migration Notes
@@ -17,4 +17,4 @@ tags:
 - [[v0.3.0 → v0.4.0]] - `contains` [EXTRACTED]
 - [[v0.4.0 → v0.5.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_839
+#graphify/document #graphify/EXTRACTED #community/Community_2072

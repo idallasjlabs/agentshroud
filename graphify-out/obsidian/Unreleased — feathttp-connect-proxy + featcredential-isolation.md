@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 1307"
-location: "L945"
+community: "Community 532"
+location: "L949"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1307
+  - community/Community_532
 ---
 
 # [Unreleased] — feat/http-connect-proxy + feat/credential-isolation
@@ -27,4 +27,4 @@ tags:
 - [[Tests]] - `contains` [EXTRACTED]
 - [[Tests_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1307
+#graphify/document #graphify/EXTRACTED #community/Community_532

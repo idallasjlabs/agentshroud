@@ -14,7 +14,7 @@ members: 59
 - [[Minimal compose merge mappings deep-merge, ``!override`` replaces,     ``enviro]] - rationale - gateway/tests/test_edge_network_isolation.py
 - [[Node]] - code - gateway/tests/test_edge_network_isolation.py
 - [[Normalise a compose port (short or long syntax) to host_ippublishedtarget.]] - rationale - gateway/tests/test_edge_network_isolation.py
-- [[Path_33]] - code - gateway/tests/test_edge_network_isolation.py
+- [[Path_34]] - code - gateway/tests/test_edge_network_isolation.py
 - [[SafeLoader]] - code - gateway/tests/test_edge_network_isolation.py
 - [[The signed manifest and vendor profiles must reach the gateway at the path     d]] - rationale - gateway/tests/test_edge_network_isolation.py
 - [[_ComposeLoader]] - code - gateway/tests/test_edge_network_isolation.py

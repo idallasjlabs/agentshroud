@@ -1,11 +1,11 @@
 ---
 type: community
-members: 49
+members: 47
 ---
 
 # Community 100
 
-**Members:** 49 nodes
+**Members:** 47 nodes
 
 ## Members
 - [[._maybe_record_trust_violation()]] - code - gateway/proxy/pipeline.py
@@ -32,7 +32,6 @@ members: 49
 - [[Append to the chain with guaranteed SQLite persistence.          Used exclusivel]] - rationale - gateway/proxy/pipeline.py
 - [[AuditChainEntry]] - code - gateway/proxy/pipeline.py
 - [[Build a TelegramAPIProxy with mocked RBAC and rate limiter.      RBACConfig and]] - rationale - gateway/tests/test_telegram_pipeline.py
-- [[FilterResult]] - code - gateway/security/outbound_filter.py
 - [[PipelineResult]] - code - gateway/proxy/pipeline.py
 - [[PipelineResult_1]] - code - gateway/tests/test_telegram_pipeline.py
 - [[Process an inbound message through the full security pipeline.]] - rationale - gateway/proxy/pipeline.py
@@ -41,7 +40,6 @@ members: 49
 - [[Process an outbound response through the security pipeline.          Thin wrappe]] - rationale - gateway/proxy/pipeline.py
 - [[Record a trust-score violation and propagate cross-bot decay.          Called on]] - rationale - gateway/proxy/pipeline.py
 - [[Record an owner guard-bypass in the tamper-evident chain (SCRUM-95).          Th]] - rationale - gateway/proxy/pipeline.py
-- [[Result of filtering agent response content.]] - rationale - gateway/security/outbound_filter.py
 - [[Result of running a message through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
 - [[TestInboundFallbackToDirectSanitizer]] - code - gateway/tests/test_telegram_pipeline.py
 - [[TestInboundPipelineBlockedNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
@@ -66,17 +64,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 149]]
+- 16 edges to [[_COMMUNITY_Community 19]]
 - 11 edges to [[_COMMUNITY_Community 81]]
 - 9 edges to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 149]]
 - 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 881]]
 - 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 881]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[PipelineResult]] - degree 24, connects to 4 communities
-- [[Any_29]] - degree 14, connects to 4 communities
-- [[AuditChainEntry]] - degree 11, connects to 4 communities
+- [[PipelineResult]] - degree 24, connects to 6 communities
+- [[Any_29]] - degree 14, connects to 6 communities
+- [[AuditChainEntry]] - degree 11, connects to 6 communities
 - [[test_telegram_pipeline.py]] - degree 15, connects to 2 communities
-- [[FilterResult]] - degree 10, connects to 2 communities
+- [[TestOutboundPipelineWired]] - degree 6, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "Community 90"
+community: "Community 183"
 location: "L836"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_183
 ---
 
 # Produce an honest mitigation verdict for a single advisory entry.      Combines
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[triage_entry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_90
+#graphify/rationale #graphify/EXTRACTED #community/Community_183

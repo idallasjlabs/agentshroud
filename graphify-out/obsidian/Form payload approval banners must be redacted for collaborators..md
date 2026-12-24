@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2060"
+community: "Community 43"
 location: "L1237"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2060
+  - community/Community_43
 ---
 
 # Form payload approval banners must be redacted for collaborators.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_egress_approval_banner_is_redacted_form()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2060
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

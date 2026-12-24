@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/tests/test_openclaw_chat_api.py"
+source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "Community 26"
-location: "L27"
+community: "Community 423"
+location: "L268"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/Community_423
 ---
 
 # Path
 
 ## Connections
-- [[AgentTarget]] - `uses` [INFERRED]
-- [[BotConfig]] - `uses` [INFERRED]
-- [[_run_patch()]] - `references` [EXTRACTED]
+- [[._make_monitor()]] - `references` [EXTRACTED]
+- [[KillSwitchConfig]] - `uses` [INFERRED]
+- [[KillSwitchMonitor]] - `uses` [INFERRED]
+- [[ModeRequest]] - `uses` [INFERRED]
+- [[SecurityPipeline]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/Community_423

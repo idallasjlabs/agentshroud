@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[fail()_6]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
+- [[fail()_7]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
 - [[pass()_4]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
 - [[rc_ctx()]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
 - [[test_sunday_prompt_unattended.sh]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh

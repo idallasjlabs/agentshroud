@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 392"
+community: "Community 14"
 location: "L757"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_392
+  - community/Community_14
 ---
 
 # Enable/disable emergency global egress deny.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.set_emergency_block_all()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_392
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

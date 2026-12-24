@@ -12,10 +12,10 @@ tags:
 # Sunday Upgrade 2026-11-22 (DEV run, account `agentshroud-bot`)
 
 ## Connections
-- [[1. Summary line_11]] - `contains` [EXTRACTED]
-- [[2. Environment mapping_12]] - `contains` [EXTRACTED]
-- [[3b. Not updated this run — plan for the week_4]] - `contains` [EXTRACTED]
-- [[7. Rollback_4]] - `contains` [EXTRACTED]
+- [[1. Summary line_12]] - `contains` [EXTRACTED]
+- [[2. Environment mapping_14]] - `contains` [EXTRACTED]
+- [[3b. Not updated this run — plan for the week_5]] - `contains` [EXTRACTED]
+- [[7. Rollback_5]] - `contains` [EXTRACTED]
 - [[Attempt 1 of dev apply (0118-0142) — exit 30, rolled back automatically]] - `contains` [EXTRACTED]
 - [[Attempt 3 of dev apply (0400-0449) — exit 40, rolled back — ROOT CAUSE self-inflicted state downgrade]] - `contains` [EXTRACTED]
 - [[Attempt 4 of dev apply (0504-0600) — exit 0, PASS]] - `contains` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # verify-proxy.sh
 
 ## Connections
-- [[fail()_5]] - `defines` [EXTRACTED]
+- [[fail()_6]] - `defines` [EXTRACTED]
 - [[info()_2]] - `defines` [EXTRACTED]
 - [[pass()_3]] - `defines` [EXTRACTED]
 - [[preflight-check.sh]] - `semantically_similar_to` [INFERRED]

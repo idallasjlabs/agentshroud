@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "Community 148"
+community: "Community 88"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_88
 ---
 
 # _obsidian_url()
@@ -16,4 +16,4 @@ tags:
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[service.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_88

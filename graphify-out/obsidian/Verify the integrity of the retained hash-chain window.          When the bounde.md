@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "rationale"
-community: "Community 149"
+community: "Community 19"
 location: "L272"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_19
 ---
 
 # Verify the integrity of the retained hash-chain window.          When the bounde
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.verify_chain()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_149
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

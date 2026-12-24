@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 848"
+community: "Community 14"
 location: "L476"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_848
+  - community/Community_14
 ---
 
 # Approve a pending egress request.          Args:             request_id: ID of r
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.approve()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_848
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

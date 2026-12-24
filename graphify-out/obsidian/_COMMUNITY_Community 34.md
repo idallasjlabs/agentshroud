@@ -95,13 +95,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_Community 58]]
 - 7 edges to [[_COMMUNITY_Community 1687]]
-- 2 edges to [[_COMMUNITY_Community 97]]
 - 2 edges to [[_COMMUNITY_Community 227]]
 - 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 221]]
 
 ## Top bridge nodes
-- [[DifferentialPIIDetector]] - degree 35, connects to 4 communities
+- [[DifferentialPIIDetector]] - degree 35, connects to 5 communities
 - [[DifferentialPIIConfig]] - degree 25, connects to 2 communities
 - [[differential_pii_detector.py]] - degree 7, connects to 2 communities
 - [[PIIHitSeverity]] - degree 17, connects to 1 community

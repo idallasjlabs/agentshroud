@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 2068
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_collaborator_form_empty_text_with_content_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload empty text should not shadow content filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[7. Recommendations by Severity]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[7.1 Pre-Red Team (Critical)]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[7.2 Short-term (High Priority)]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[7.3 Medium-term (Medium Priority)]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[7.4 Long-term (Low Priority)]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 193]]
 
 ## Top bridge nodes
-- [[.test_collaborator_form_empty_text_with_content_payload_is_normalized()]] - degree 4, connects to 3 communities
+- [[7. Recommendations by Severity]] - degree 6, connects to 1 community

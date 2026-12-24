@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "Community 21"
+community: "Community 82"
 location: "L48"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_21
+  - community/Community_82
 ---
 
 # MCPProxyConfig
@@ -28,4 +28,4 @@ tags:
 - [[StdioConnection]] - `uses` [INFERRED]
 - [[make_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_21
+#graphify/code #graphify/INFERRED #community/Community_82

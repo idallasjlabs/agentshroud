@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/05-behavior.md"
 type: "concept"
-community: "Community 535"
+community: "Community 2043"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_535
+  - community/Community_2043
 ---
 
 # State Machine — Approval Queue Item Lifecycle
@@ -16,4 +16,4 @@ tags:
 - [[FR2 Use Control]] - `conceptually_related_to` [INFERRED]
 - [[Logic Flow — Request Execution]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_535
+#graphify/concept #graphify/EXTRACTED #community/Community_2043

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2202"
+community: "Community 43"
 location: "L620"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2202
+  - community/Community_43
 ---
 
 # Legacy bracket-style block notices should normalize to Protect wording.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_legacy_block_notice_is_normalized_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2202
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

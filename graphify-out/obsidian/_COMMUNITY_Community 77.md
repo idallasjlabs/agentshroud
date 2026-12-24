@@ -1,11 +1,11 @@
 ---
 type: community
-members: 60
+members: 61
 ---
 
 # Community 77
 
-**Members:** 60 nodes
+**Members:** 61 nodes
 
 ## Members
 - [[AGENTSHROUD_HERMES_DISABLE_TELEGRAM]] - code - scripts/sunday-upgrade-apply.sh
@@ -57,6 +57,7 @@ members: 60
 - [[head-guard function extraction (line-number sed)]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
 - [[log()_9]] - code - scripts/sunday-upgrade-apply.sh
 - [[no-baseline case returns success]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[phase_apply build loop calls the guard every iteration]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
 - [[phase_apply()]] - code - scripts/sunday-upgrade-apply.sh
 - [[phase_baseline()]] - code - scripts/sunday-upgrade-apply.sh
 - [[phase_discover()]] - code - scripts/sunday-upgrade-apply.sh
@@ -78,14 +79,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 108]]
-- 5 edges to [[_COMMUNITY_Community 1574]]
+- 4 edges to [[_COMMUNITY_Community 1574]]
 - 3 edges to [[_COMMUNITY_Community 113]]
 - 2 edges to [[_COMMUNITY_Community 86]]
 - 2 edges to [[_COMMUNITY_Community 1114]]
 
 ## Top bridge nodes
 - [[sunday-upgrade-apply.sh]] - degree 56, connects to 4 communities
-- [[phase_apply()]] - degree 26, connects to 1 community
 - [[phase_preflight()]] - degree 13, connects to 1 community
 - [[phase_baseline()]] - degree 13, connects to 1 community
 - [[check_noop_gate()]] - degree 12, connects to 1 community
+- [[_build_one_service()]] - degree 7, connects to 1 community

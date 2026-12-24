@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 1256"
-location: "L573"
+community: "Community 1159"
+location: "L574"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1256
+  - community/Community_1159
 ---
 
 # test_call_llm_stream_yields_sentences()
@@ -17,4 +17,4 @@ tags:
 - [[_openai_delta_lines()]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1256
+#graphify/code #graphify/EXTRACTED #community/Community_1159

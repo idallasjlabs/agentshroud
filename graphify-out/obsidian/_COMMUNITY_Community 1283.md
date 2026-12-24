@@ -63,7 +63,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 1289]]
 - 1 edge to [[_COMMUNITY_Community 654]]
 - 1 edge to [[_COMMUNITY_Community 388]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 193]]
 - 1 edge to [[_COMMUNITY_Community 913]]
 
 ## Top bridge nodes

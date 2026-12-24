@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/main.py"
 type: "code"
 community: "Community 886"
-location: "L4934"
+location: "L4940"
 tags:
   - graphify/code
   - graphify/EXTRACTED

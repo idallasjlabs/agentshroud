@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/reviews/blue-team-audit-v0.7.0.md"
 type: "document"
-community: "Community 225"
+community: "Community 193"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_193
 ---
 
 # AgentShroud v0.7.0 Blue Team Security Audit Report
@@ -30,4 +30,4 @@ tags:
 - [[PromptGuard (Prompt Injection Defense)]] - `references` [EXTRACTED]
 - [[blue-team-audit-v0.7.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_225
+#graphify/document #graphify/EXTRACTED #community/Community_193

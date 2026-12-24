@@ -12,6 +12,8 @@ tags:
 # test_bot_boot_static.sh
 
 ## Connections
+- [[_s26_mode()]] - `defines` [EXTRACTED]
+- [[_s26_seed()]] - `defines` [EXTRACTED]
 - [[check()_9]] - `defines` [EXTRACTED]
 - [[test_bot_boot_static.sh script]] - `contains` [EXTRACTED]
 

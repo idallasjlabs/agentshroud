@@ -1,37 +1,42 @@
 ---
 type: community
-members: 24
+members: 29
 ---
 
 # Community 434
 
-**Members:** 24 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[.__init__()_101]] - code - gateway/security/heuristic_classifier.py
-- [[._classify_heuristic()]] - code - gateway/security/heuristic_classifier.py
-- [[._classify_ml()]] - code - gateway/security/heuristic_classifier.py
-- [[._compute_unicode_anomaly()]] - code - gateway/security/heuristic_classifier.py
-- [[._score_signal()]] - code - gateway/security/heuristic_classifier.py
-- [[._try_load_model()]] - code - gateway/security/heuristic_classifier.py
-- [[.classify()]] - code - gateway/security/heuristic_classifier.py
-- [[.is_injection()]] - code - gateway/security/heuristic_classifier.py
-- [[.is_uncertain()]] - code - gateway/security/heuristic_classifier.py
-- [[.setup_method()_6]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_classification_result_properties()]] - code - gateway/tests/test_heuristic_classifier.py
-- [[ClassificationResult]] - code - gateway/security/heuristic_classifier.py
-- [[Classify text for injection probability.          Args             text Input]] - rationale - gateway/security/heuristic_classifier.py
-- [[Detect unusual Unicode patterns that suggest evasion.]] - rationale - gateway/security/heuristic_classifier.py
-- [[Heuristic injection classifier using multi-signal analysis.      Scoring approac]] - rationale - gateway/security/heuristic_classifier.py
-- [[Heuristic-based classification using multi-signal analysis.]] - rationale - gateway/security/heuristic_classifier.py
-- [[HeuristicClassifier]] - code - gateway/security/heuristic_classifier.py
-- [[Pattern]] - code - gateway/security/heuristic_classifier.py
-- [[Result of injection classification.]] - rationale - gateway/security/heuristic_classifier.py
-- [[Score a single signal pattern. Returns 0.0–1.0.]] - rationale - gateway/security/heuristic_classifier.py
-- [[EXPERIMENTAL Attempt to load a fine-tuned ML model. Returns True on success.]] - rationale - gateway/security/heuristic_classifier.py
-- [[EXPERIMENTAL ML model classification placeholder.]] - rationale - gateway/security/heuristic_classifier.py
-- [[heuristic_classifier.py]] - code - gateway/security/heuristic_classifier.py
-- [[test_heuristic_classifier.py]] - code - gateway/tests/test_heuristic_classifier.py
+- [[Limit param caps the number of returned items.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
+- [[Returns empty result when scanner_result_history is empty.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
+- [[Returns scanner events from app_state.scanner_result_history.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
+- [[Status query param filters by summary.status.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
+- [[client()_15]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_egress_add_remove_rule_and_risk()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_egress_emergency_toggle()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_egress_log_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_egress_pending_endpoint_includes_summary()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_egress_rules_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_privacy_policy_and_audit_endpoints()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_scan_all_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_scanners_history_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_scanners_summary_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_soc_correlation_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_soc_events_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_soc_export_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_soc_export_invalid_format()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_soc_report_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_soc_report_falls_back_to_contributor_logs()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_outbound_quarantine_endpoints()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_quarantine_list_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_quarantine_release_and_discard_flow()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_quarantine_summary_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_soc_egress_endpoints.py]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_soc_scanners_recent_empty()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_soc_scanners_recent_limit()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_soc_scanners_recent_returns_history()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_soc_scanners_recent_status_filter()]] - code - gateway/tests/test_soc_egress_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,18 +46,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 199]]
-- 6 edges to [[_COMMUNITY_Community 148]]
-- 5 edges to [[_COMMUNITY_Community 510]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 1391]]
-- 1 edge to [[_COMMUNITY_Community 1685]]
-- 1 edge to [[_COMMUNITY_Community 1202]]
-- 1 edge to [[_COMMUNITY_Community 1684]]
+- 3 edges to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[HeuristicClassifier]] - degree 32, connects to 8 communities
-- [[ClassificationResult]] - degree 10, connects to 1 community
-- [[test_heuristic_classifier.py]] - degree 3, connects to 1 community
-- [[.setup_method()_6]] - degree 2, connects to 1 community
-- [[.test_classification_result_properties()]] - degree 2, connects to 1 community
+- [[test_soc_egress_endpoints.py]] - degree 25, connects to 1 community
+- [[test_manage_soc_events_endpoint()]] - degree 2, connects to 1 community
+- [[test_manage_soc_report_endpoint()]] - degree 2, connects to 1 community

@@ -1,33 +1,35 @@
 ---
 type: community
-members: 20
+members: 22
 ---
 
 # Community 625
 
-**Members:** 20 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[.test_auto_revert_timer_logic()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_get_module_mode_pinned_modules()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_get_module_mode_respect_global_override()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_module_mode_resolution()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_observatory_mode_state_initialization()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_observatory_mode_validation()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_pinned_modules_validation()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_security_pipeline_set_global_mode()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_security_pipeline_set_global_mode_missing_components()]] - code - gateway/tests/test_observatory_mode.py
-- [[Test Observatory Mode configuration and endpoints.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test SecurityPipeline.set_global_mode method.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test auto-revert timer functionality.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test module mode resolution with pinned modules.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test set_global_mode handles missing components gracefully.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test that get_module_mode respects AGENTSHROUD_MODE env var.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test that observatory mode state is properly initialized.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test that pinned modules always return enforce even in monitor mode.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test validation of observatory mode parameters.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test validation of pinned module names.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[TestObservatoryMode]] - code - gateway/tests/test_observatory_mode.py
+- [[1. Summary line_18]] - document - reports/upgrade-2026-12-06-dev.md
+- [[10. CORRECTION and dev rollout, 2026-12-07]] - document - reports/upgrade-2026-12-06-dev.md
+- [[11. 2026-12-08]] - document - reports/upgrade-2026-12-06-dev.md
+- [[2. Environment mapping_24]] - document - reports/upgrade-2026-12-06-dev.md
+- [[3. Upgrade table_16]] - document - reports/upgrade-2026-12-06-dev.md
+- [[3a. Per-component change report_12]] - document - reports/upgrade-2026-12-06-dev.md
+- [[3b. Not updated this run — plan for the week_7]] - document - reports/upgrade-2026-12-06-dev.md
+- [[4. Security findings_21]] - document - reports/upgrade-2026-12-06-dev.md
+- [[5. Verification evidence_20]] - document - reports/upgrade-2026-12-06-dev.md
+- [[6. Breaking changes  needs human_7]] - document - reports/upgrade-2026-12-06-dev.md
+- [[7. Rollback_15]] - document - reports/upgrade-2026-12-06-dev.md
+- [[8. Time_11]] - document - reports/upgrade-2026-12-06-dev.md
+- [[9. Addendum — follow-up session, 2026-12-06 (after the 0420 close)]] - document - reports/upgrade-2026-12-06-dev.md
+- [[Accepted CRITICALs (no upstream fix), expiry 2026-12-20]] - document - reports/upgrade-2026-12-06-dev.md
+- [[ClamAV — stays on the Debian package, wanted upstream 1.5.5 (or 1.4.7)]] - document - reports/upgrade-2026-12-06-dev.md
+- [[Conduit push — pin 0.58.0, upstream version not checked]] - document - reports/upgrade-2026-12-06-dev.md
+- [[Hermes — 0.23.5 → 0.23.6 (dev)]] - document - reports/upgrade-2026-12-06-dev.md
+- [[OpenClaw — 2026.11.13 → 2026.12.3 (dev)]] - document - reports/upgrade-2026-12-06-dev.md
+- [[Rest of the inventory (sidecar images, base images, lockfiles, GitHub Actions, model IDsSDKs, MCPskills)]] - document - reports/upgrade-2026-12-06-dev.md
+- [[Run history_3]] - document - reports/upgrade-2026-12-06-dev.md
+- [[Sunday Upgrade 2026-12-06 — DEV (agentshroud-bot)]] - document - reports/upgrade-2026-12-06-dev.md
+- [[upgrade-2026-12-06-dev]] - document - reports/upgrade-2026-12-06-dev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +37,3 @@ members: 20
 TABLE source_file, type FROM #community/Community_625
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 423]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 549]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
-
-## Top bridge nodes
-- [[TestObservatoryMode]] - degree 15, connects to 4 communities
-- [[.test_get_module_mode_respect_global_override()]] - degree 3, connects to 1 community
-- [[.test_security_pipeline_set_global_mode()]] - degree 3, connects to 1 community
-- [[.test_security_pipeline_set_global_mode_missing_components()]] - degree 3, connects to 1 community

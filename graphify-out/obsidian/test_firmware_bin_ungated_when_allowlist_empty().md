@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
 community: "Community 990"
-location: "L3671"
+location: "L3672"
 tags:
   - graphify/code
   - graphify/EXTRACTED

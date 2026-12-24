@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 2053
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.test_non_owner_non_http_url_does_not_suppress_separate_bare_domain_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator messages with ftpfile+domain tokens must not queue preflight appro]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.__init__()_119]] - code - gateway/security/outbound_filter.py
+- [[._compile_patterns()_1]] - code - gateway/security/outbound_filter.py
+- [[.get_stats()_17]] - code - gateway/security/outbound_filter.py
+- [[Any_58]] - code - gateway/security/outbound_filter.py
+- [[Compile all filter patterns into regex objects.]] - rationale - gateway/security/outbound_filter.py
+- [[Get filter statistics.]] - rationale - gateway/security/outbound_filter.py
+- [[Initialize the outbound information filter.          Args             config C]] - rationale - gateway/security/outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 881]]
 
 ## Top bridge nodes
-- [[.test_non_owner_non_http_url_does_not_suppress_separate_bare_domain_preflight()]] - degree 7, connects to 2 communities
+- [[.__init__()_119]] - degree 5, connects to 1 community
+- [[._compile_patterns()_1]] - degree 4, connects to 1 community
+- [[.get_stats()_17]] - degree 3, connects to 1 community

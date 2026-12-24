@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/forwarder.py"
 type: "code"
-community: "Community 17"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_110
 ---
 
 # forwarder.py
@@ -16,4 +16,4 @@ tags:
 - [[ForwarderConfig]] - `contains` [EXTRACTED]
 - [[HTTPForwarder]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_110

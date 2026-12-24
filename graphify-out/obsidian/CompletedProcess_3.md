@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_deployment_mode.py"
+source_file: "gateway/tests/test_bots_ssh_exec_wrapper.py"
 type: "code"
-community: "Community 491"
-location: "L23"
+community: "Community 138"
+location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_491
+  - community/Community_138
 ---
 
 # CompletedProcess
 
 ## Connections
-- [[_bash()]] - `references` [EXTRACTED]
+- [[_run_wrapper_capture_bearer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_491
+#graphify/code #graphify/EXTRACTED #community/Community_138

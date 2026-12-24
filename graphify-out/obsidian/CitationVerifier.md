@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "Community 22"
+community: "Community 107"
 location: "L123"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_22
+  - community/Community_107
 ---
 
 # CitationVerifier
@@ -31,7 +31,7 @@ tags:
 - [[KillSwitchAction]] - `uses` [INFERRED]
 - [[KillSwitchError]] - `uses` [INFERRED]
 - [[ModeRequest]] - `uses` [INFERRED]
-- [[Path_50]] - `uses` [INFERRED]
+- [[Path_51]] - `uses` [INFERRED]
 - [[SkillGuardBlocked]] - `uses` [INFERRED]
 - [[TestFetchOutcome]] - `uses` [INFERRED]
 - [[TestHttpxFetcher]] - `uses` [INFERRED]
@@ -55,4 +55,4 @@ tags:
 - [[test_default_allowlist_uses_permanent_egress_domains()]] - `calls` [EXTRACTED]
 - [[test_intel_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_22
+#graphify/code #graphify/INFERRED #community/Community_107

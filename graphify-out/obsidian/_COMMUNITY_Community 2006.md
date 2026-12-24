@@ -1,15 +1,26 @@
 ---
 type: community
-members: 2
+members: 13
 ---
 
 # Community 2006
 
-**Members:** 2 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[get_activity_summary returns empty by_bot when no log file exists.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_summary_by_bot_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[1. Summary_9]] - document - reports/upgrade-2026-12-06-prod.md
+- [[2. Environment mapping_25]] - document - reports/upgrade-2026-12-06-prod.md
+- [[3. Upgrade table_17]] - document - reports/upgrade-2026-12-06-prod.md
+- [[3a. Per-component change report_13]] - document - reports/upgrade-2026-12-06-prod.md
+- [[3b. Not updated this run — plan for the week_8]] - document - reports/upgrade-2026-12-06-prod.md
+- [[4. Security findings_22]] - document - reports/upgrade-2026-12-06-prod.md
+- [[5. Verification evidence_21]] - document - reports/upgrade-2026-12-06-prod.md
+- [[6. Breaking changes  needs human_8]] - document - reports/upgrade-2026-12-06-prod.md
+- [[7. Rollback_16]] - document - reports/upgrade-2026-12-06-prod.md
+- [[8. Time spent_12]] - document - reports/upgrade-2026-12-06-prod.md
+- [[OpenClaw 2026.12.3  Hermes 0.23.6  Conduit 0.58.0 — stay on baseline]] - document - reports/upgrade-2026-12-06-prod.md
+- [[Sunday Upgrade 2026-12-06 — PROD (ijefferson.admin)]] - document - reports/upgrade-2026-12-06-prod.md
+- [[upgrade-2026-12-06-prod]] - document - reports/upgrade-2026-12-06-prod.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,9 +28,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2006
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 373]]
-
-## Top bridge nodes
-- [[test_get_activity_summary_by_bot_empty_when_no_file()]] - degree 2, connects to 1 community

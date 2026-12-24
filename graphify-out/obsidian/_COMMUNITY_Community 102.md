@@ -1,63 +1,71 @@
 ---
 type: community
-members: 50
+members: 58
 ---
 
 # Community 102
 
-**Members:** 50 nodes
+**Members:** 58 nodes
 
 ## Members
-- [[.__init__()_138]] - code - gateway/security/tool_result_injection.py
-- [[._detect_encoded_injection()]] - code - gateway/security/tool_result_injection.py
-- [[._detect_unicode_obfuscation()]] - code - gateway/security/tool_result_injection.py
-- [[.setup_method()_36]] - code - gateway/tests/test_tool_injection_scan.py
-- [[.test_base64_clean_content_not_flagged()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_base64_encoded_injection()_1]] - code - gateway/tests/test_tool_injection_scan.py
-- [[.test_base64_encoded_injection()_2]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_clean_content_passes_through()]] - code - gateway/tests/test_tool_injection_scan.py
-- [[.test_clean_tool_output_passes()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_empty_content()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_high_severity_strips_content()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_ignore_instructions_injection_high_severity()]] - code - gateway/tests/test_tool_injection_scan.py
-- [[.test_ignore_previous_instructions()_1]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_jailbreak_attempt()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_medium_severity_warns()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_new_instructions_override()_1]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_none_content()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_prompt_extraction()_1]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_role_reassignment()_2]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_rtl_override_detected()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_social_engineering_admin()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_system_delimiter_injection()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_xml_function_injection()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_xml_function_injection_detection()]] - code - gateway/tests/test_tool_injection_scan.py
-- [[.test_zero_width_chars_dont_bypass_detection()]] - code - gateway/tests/test_tool_result_injection.py
-- [[Benign base64 content should not trigger encoded injection.]] - rationale - gateway/tests/test_tool_result_injection.py
-- [[Check for base64 or hex encoded injection attempts.]] - rationale - gateway/security/tool_result_injection.py
-- [[Detect unicode-based obfuscation techniques.]] - rationale - gateway/security/tool_result_injection.py
-- [[Initialize the scanner with optional custom rules.          Args             cu]] - rationale - gateway/security/tool_result_injection.py
-- [[InjectionRule]] - code - gateway/security/tool_result_injection.py
-- [[InjectionSeverity]] - code - gateway/security/tool_result_injection.py
-- [[Rule for detecting injection patterns in tool results.]] - rationale - gateway/security/tool_result_injection.py
-- [[Set up test fixtures._2]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[Test cases for ToolResultInjectionScanner.]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[Test detection of 'ignore previous instructions' injection.]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[Test detection of XML function call injection.]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[Test detection of base64 encoded injections.]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[Test that clean content passes through unchanged.]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[TestCleanContent]] - code - gateway/tests/test_tool_result_injection.py
-- [[TestEncodedInjection]] - code - gateway/tests/test_tool_result_injection.py
-- [[TestHighSeverity]] - code - gateway/tests/test_tool_result_injection.py
-- [[TestMediumSeverity]] - code - gateway/tests/test_tool_result_injection.py
-- [[TestSanitization]] - code - gateway/tests/test_tool_result_injection.py
-- [[TestToolResultInjectionScanner]] - code - gateway/tests/test_tool_injection_scan.py
-- [[TestUnicodeObfuscation]] - code - gateway/tests/test_tool_result_injection.py
-- [[Zero-width chars are stripped by normalize_input, so injection is still caught.]] - rationale - gateway/tests/test_tool_result_injection.py
-- [[scanner()]] - code - gateway/tests/test_tool_result_injection.py
-- [[test_tool_injection_scan.py]] - code - gateway/tests/test_tool_injection_scan.py
-- [[test_tool_result_injection.py]] - code - gateway/tests/test_tool_result_injection.py
-- [[tool_result_injection.py]] - code - gateway/security/tool_result_injection.py
+- [[.__init__()_23]] - code - gateway/inbound_edge/facades.py
+- [[._append()]] - code - gateway/inbound_edge/facades.py
+- [[._check()]] - code - gateway/inbound_edge/facades.py
+- [[._client()]] - code - gateway/inbound_edge/facades.py
+- [[._get()]] - code - gateway/inbound_edge/facades.py
+- [[._hub_insert()]] - code - gateway/inbound_edge/facades.py
+- [[._inbox_add()]] - code - gateway/inbound_edge/facades.py
+- [[._journal_append()]] - code - gateway/inbound_edge/facades.py
+- [[._list()]] - code - gateway/inbound_edge/facades.py
+- [[._note()]] - code - gateway/inbound_edge/facades.py
+- [[._note_create()]] - code - gateway/inbound_edge/facades.py
+- [[._note_delete()]] - code - gateway/inbound_edge/facades.py
+- [[._note_path()]] - code - gateway/inbound_edge/facades.py
+- [[._project()]] - code - gateway/inbound_edge/facades.py
+- [[._project_add_task()]] - code - gateway/inbound_edge/facades.py
+- [[._project_append()]] - code - gateway/inbound_edge/facades.py
+- [[._project_archive()]] - code - gateway/inbound_edge/facades.py
+- [[._put()]] - code - gateway/inbound_edge/facades.py
+- [[._read()]] - code - gateway/inbound_edge/facades.py
+- [[._search()]] - code - gateway/inbound_edge/facades.py
+- [[._task_sources()]] - code - gateway/inbound_edge/facades.py
+- [[._tasks()]] - code - gateway/inbound_edge/facades.py
+- [[._url()]] - code - gateway/inbound_edge/facades.py
+- [[._walk()]] - code - gateway/inbound_edge/facades.py
+- [[._wrap()]] - code - gateway/inbound_edge/facades.py
+- [[.facades()]] - code - gateway/inbound_edge/facades.py
+- [[.run()_4]] - code - gateway/inbound_edge/facades.py
+- [[.run_tool()]] - code - gateway/inbound_edge/facades.py
+- [[A vault path failed a guardrail. It never reaches the REST API.]] - rationale - gateway/inbound_edge/facades.py
+- [[Any_10]] - code - gateway/inbound_edge/facades.py
+- [[Insert ``block`` at the end of the ``heading`` section; add `` heading`` if]] - rationale - gateway/inbound_edge/facades.py
+- [[Move ``baseslug`` to ``99 Archiveslug`` one file at a time.          T]] - rationale - gateway/inbound_edge/facades.py
+- [[Neutralise Obsidian active content in caller text before it is stored.      Back]] - rationale - gateway/inbound_edge/facades.py
+- [[ObsidianVault]] - code - gateway/inbound_edge/facades.py
+- [[One pipeline facade per ``vault_`` tool, all sharing an class`ObsidianVault`.]] - rationale - gateway/inbound_edge/facades.py
+- [[Read-modify-write under an ETag precondition; create the note when missing.]] - rationale - gateway/inbound_edge/facades.py
+- [[Readable = a clean path. Hidden folders (``.obsidian``, ``.trash``) never.]] - rationale - gateway/inbound_edge/facades.py
+- [[Response]] - code - gateway/inbound_edge/facades.py
+- [[Return ``path`` if it is a clean vault-relative path, else raise.]] - rationale - gateway/inbound_edge/facades.py
+- [[The eleven ``vault_`` tools over one Obsidian Local REST API endpoint.]] - rationale - gateway/inbound_edge/facades.py
+- [[The one shared guard every vault write target passes, whatever built it.      Re]] - rationale - gateway/inbound_edge/facades.py
+- [[Unchecked ``-  `` lines that sit outside ``%% … %%`` comment blocks.]] - rationale - gateway/inbound_edge/facades.py
+- [[Unexpected upstream behaviour fail closed (the pipeline denies the call).]] - rationale - gateway/inbound_edge/facades.py
+- [[VaultError]] - code - gateway/inbound_edge/facades.py
+- [[VaultPathError]] - code - gateway/inbound_edge/facades.py
+- [[VaultTool]] - code - gateway/inbound_edge/facades.py
+- [[_insert_under_heading()]] - code - gateway/inbound_edge/facades.py
+- [[_open_tasks()]] - code - gateway/inbound_edge/facades.py
+- [[_vault_date()]] - code - gateway/inbound_edge/facades.py
+- [[_vault_in()]] - code - gateway/inbound_edge/facades.py
+- [[_vault_inert()]] - code - gateway/inbound_edge/facades.py
+- [[_vault_norm()]] - code - gateway/inbound_edge/facades.py
+- [[_vault_project()]] - code - gateway/inbound_edge/facades.py
+- [[_vault_title()]] - code - gateway/inbound_edge/facades.py
+- [[``path`` must be a direct child of ``folder`` (```` is the vault root).]] - rationale - gateway/inbound_edge/facades.py
+- [[assert_vault_readable()]] - code - gateway/inbound_edge/facades.py
+- [[assert_vault_writable()]] - code - gateway/inbound_edge/facades.py
+- [[facades.py]] - code - gateway/inbound_edge/facades.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -67,14 +75,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 109]]
-- 10 edges to [[_COMMUNITY_Community 149]]
-- 5 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 90]]
+- 25 edges to [[_COMMUNITY_Community 88]]
+- 14 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 792]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 198]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 1256]]
 
 ## Top bridge nodes
-- [[tool_result_injection.py]] - degree 8, connects to 4 communities
-- [[TestToolResultInjectionScanner]] - degree 10, connects to 2 communities
-- [[test_tool_result_injection.py]] - degree 10, connects to 2 communities
-- [[TestHighSeverity]] - degree 10, connects to 2 communities
-- [[TestCleanContent]] - degree 7, connects to 2 communities
+- [[ObsidianVault]] - degree 53, connects to 3 communities
+- [[facades.py]] - degree 21, connects to 2 communities
+- [[VaultPathError]] - degree 14, connects to 2 communities
+- [[VaultError]] - degree 8, connects to 2 communities
+- [[._walk()]] - degree 7, connects to 2 communities

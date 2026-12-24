@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "Community 436"
+community: "Community 1"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_436
+  - community/Community_1
 ---
 
 # ApprovalMode
@@ -44,4 +44,4 @@ tags:
 - [[test_egress_approval.py]] - `imports` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_436
+#graphify/code #graphify/INFERRED #community/Community_1

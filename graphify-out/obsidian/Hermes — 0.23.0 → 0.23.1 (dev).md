@@ -12,6 +12,6 @@ tags:
 # Hermes — 0.23.0 → 0.23.1 (dev)
 
 ## Connections
-- [[3a. Per-component change report_4]] - `contains` [EXTRACTED]
+- [[3a. Per-component change report_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_251

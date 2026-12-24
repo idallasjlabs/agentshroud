@@ -1,47 +1,64 @@
 ---
 type: community
-members: 34
+members: 51
 ---
 
 # Community 107
 
-**Members:** 34 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[.__init__()_134]] - code - gateway/security/skill_guard.py
-- [[._line_at()]] - code - gateway/security/skill_guard.py
-- [[._scan_opaque_blobs()]] - code - gateway/security/skill_guard.py
-- [[.blocked()]] - code - gateway/security/skill_guard.py
-- [[.extend()]] - code - gateway/security/skill_guard.py
-- [[.recommendation()]] - code - gateway/security/skill_guard.py
-- [[.scan_file()_1]] - code - gateway/security/skill_guard.py
-- [[.scan_skill_tree()]] - code - gateway/security/skill_guard.py
-- [[.severity()]] - code - gateway/security/skill_guard.py
-- [[A single supply-chain finding within a scanned skill artefact.]] - rationale - gateway/security/skill_guard.py
-- [[ALLOW below MEDIUM, FLAG at MEDIUMHIGH, BLOCK at CRITICAL.]] - rationale - gateway/security/skill_guard.py
-- [[Aggregated result of scanning a skill file or an entire skill tree.]] - rationale - gateway/security/skill_guard.py
-- [[CompletedProcess_7]] - code - gateway/tests/test_skill_guard.py
-- [[Finding]] - code - gateway/security/skill_guard.py
-- [[Flag long opaque base64hex runs as probable obfuscated payloads.]] - rationale - gateway/security/skill_guard.py
-- [[Highest severity across all findings (``NONE`` when clean).]] - rationale - gateway/security/skill_guard.py
-- [[Path_24]] - code - gateway/skills/scan.py
-- [[Read every manifest entry under source, failing CLOSED on unreadable files.]] - rationale - gateway/skills/scan.py
-- [[Recommendation]] - code - gateway/security/skill_guard.py
-- [[Scan every file in a skillMCPagent tree and aggregate findings.          ``fil]] - rationale - gateway/security/skill_guard.py
-- [[Scan one skill artefact (``name`` = relative path, ``content`` = text).]] - rationale - gateway/security/skill_guard.py
-- [[Scan skill  MCP  agent-definition payloads for supply-chain risk.      Usage]] - rationale - gateway/security/skill_guard.py
-- [[ScanResult_2]] - code - gateway/security/skill_guard.py
-- [[ScanResult_3]] - code - gateway/skills/scan.py
-- [[ScanResult_4]] - code - gateway/tests/test_skill_guard.py
-- [[SkillGuard]] - code - gateway/security/skill_guard.py
-- [[What the caller should do with the scanned skill.]] - rationale - gateway/security/skill_guard.py
-- [[_Rule]] - code - gateway/security/skill_guard.py
-- [[_build_tree()]] - code - gateway/skills/scan.py
-- [[_c()]] - code - gateway/security/skill_guard.py
-- [[_print_findings()]] - code - gateway/skills/scan.py
-- [[main()_15]] - code - gateway/skills/scan.py
-- [[scan.py]] - code - gateway/skills/scan.py
-- [[skill_guard.py]] - code - gateway/security/skill_guard.py
+- [[.__call__()_3]] - code - gateway/tests/test_citation_verifier.py
+- [[.__init__()_77]] - code - gateway/security/citation_verifier.py
+- [[.__init__()_156]] - code - gateway/tests/test_citation_verifier.py
+- [[._verifier()]] - code - gateway/tests/test_citation_verifier.py
+- [[._verifier()_1]] - code - gateway/tests/test_citation_verifier.py
+- [[._verify_url()]] - code - gateway/security/citation_verifier.py
+- [[.test_allowlisted_live_source_kept()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_dropped_count_is_tamper_evident()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_generated_at_is_preserved()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_host_confusion_urls_rejected_and_never_fetched()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_mixed_valid_and_invalid_keeps_only_valid()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_multiple_valid_citations_all_kept()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_no_candidate_urls_dropped()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_not_ok_on_non_2xx()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_not_ok_without_content()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_off_allowlist_url_dropped_and_not_fetched()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_ok_requires_2xx_and_content()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_report_all_unverified_is_empty()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_report_keeps_verified_and_counts_dropped()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_self_asserted_verified_is_ignored()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_source_without_content_dropped()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_ssrf_unsafe_urls_rejected_before_fetch()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_unparseable_url_dropped()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_unreachable_source_dropped()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_verified_report_persists_with_intact_hashchain()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_wildcard_allowlist_match_kept()]] - code - gateway/tests/test_citation_verifier.py
+- [[.verify_entry()]] - code - gateway/security/citation_verifier.py
+- [[.verify_report()]] - code - gateway/security/citation_verifier.py
+- [[A draft competitive-intel report submitted for citation verification.]] - rationale - gateway/web/api.py
+- [[An unverified competitor claim submitted for citation checking.]] - rationale - gateway/security/citation_verifier.py
+- [[Build a CitationVerifier wired to the production (httpx) fetcher.      Isolated]] - rationale - gateway/web/api.py
+- [[CitationVerifier]] - code - gateway/security/citation_verifier.py
+- [[Deterministic fetcher maps url - (status, sha_or_None). Records calls.]] - rationale - gateway/tests/test_citation_verifier.py
+- [[DraftEntry]] - code - gateway/security/citation_verifier.py
+- [[FetchOutcome_1]] - code - gateway/tests/test_citation_verifier.py
+- [[IntelDraftEntry]] - code - gateway/web/api.py
+- [[IntelDraftRequest]] - code - gateway/web/api.py
+- [[One unverified competitor claim + its candidate source URLs.]] - rationale - gateway/web/api.py
+- [[Re-fetch url and return a Citation iff it is allowlisted + live.          SSRF]] - rationale - gateway/security/citation_verifier.py
+- [[Return a CompetitorEntry with only its valid citations, or None.          None m]] - rationale - gateway/security/citation_verifier.py
+- [[TestFetchOutcome]] - code - gateway/tests/test_citation_verifier.py
+- [[TestVerifyEntry]] - code - gateway/tests/test_citation_verifier.py
+- [[TestVerifyReport]] - code - gateway/tests/test_citation_verifier.py
+- [[Verifies competitor claims against re-fetched, allowlisted sources.]] - rationale - gateway/security/citation_verifier.py
+- [[Verify and persist a draft competitive-intel report (SCRUM-75).      Each draft]] - rationale - gateway/web/api.py
+- [[Verify every draft claim; return a report of only verified claims.          Clai]] - rationale - gateway/security/citation_verifier.py
+- [[_FakeFetcher]] - code - gateway/tests/test_citation_verifier.py
+- [[_intel_verifier()]] - code - gateway/web/api.py
+- [[submit_competitive_intel()]] - code - gateway/web/api.py
+- [[test_citation_verifier.py]] - code - gateway/tests/test_citation_verifier.py
+- [[test_default_allowlist_uses_permanent_egress_domains()]] - code - gateway/tests/test_citation_verifier.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,15 +68,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 221]]
-- 27 edges to [[_COMMUNITY_Community 135]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 33 edges to [[_COMMUNITY_Community 269]]
+- 17 edges to [[_COMMUNITY_Community 22]]
+- 10 edges to [[_COMMUNITY_Community 87]]
+- 8 edges to [[_COMMUNITY_Community 1996]]
+- 5 edges to [[_COMMUNITY_Community 1202]]
+- 2 edges to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[SkillGuard]] - degree 33, connects to 3 communities
-- [[skill_guard.py]] - degree 9, connects to 3 communities
-- [[ScanResult_2]] - degree 32, connects to 2 communities
-- [[Recommendation]] - degree 27, connects to 2 communities
-- [[scan.py]] - degree 8, connects to 2 communities
+- [[CitationVerifier]] - degree 42, connects to 5 communities
+- [[DraftEntry]] - degree 45, connects to 4 communities
+- [[IntelDraftRequest]] - degree 7, connects to 3 communities
+- [[IntelDraftEntry]] - degree 6, connects to 3 communities
+- [[test_citation_verifier.py]] - degree 13, connects to 2 communities

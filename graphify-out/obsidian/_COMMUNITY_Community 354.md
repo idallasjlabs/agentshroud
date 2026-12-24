@@ -1,32 +1,48 @@
 ---
 type: community
-members: 19
+members: 35
 ---
 
 # Community 354
 
-**Members:** 19 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[.setup_method()_28]] - code - gateway/tests/test_security_hardening.py
-- [[.teardown_method()_6]] - code - gateway/tests/test_security_hardening.py
-- [[.test_action_allowed_basic()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_action_denied_high_trust()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_action_unknown_agent()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_failure_decreases_score()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_get_trust()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_get_trust_unknown()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_history()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_register_agent()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_register_idempotent()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_score_never_negative()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_sqlite_persistence()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_success_increases_score()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_trust_escalation_attack()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_trust_level_progression()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_violation_large_decrease()]] - code - gateway/tests/test_security_hardening.py
-- [[TestTrustManager]] - code - gateway/tests/test_security_hardening.py
-- [[Verify you can't jump from UNTRUSTED to FULL in one step.]] - rationale - gateway/tests/test_security_hardening.py
+- [[1. Summary line (current, 1137 on-demand session)]] - document - reports/upgrade-2026-12-21-dev.md
+- [[2. Environment mapping_40]] - document - reports/upgrade-2026-12-21-dev.md
+- [[3. Upgrade table_28]] - document - reports/upgrade-2026-12-21-dev.md
+- [[3a. Per-component change report_27]] - document - reports/upgrade-2026-12-21-dev.md
+- [[3b (added)]] - document - reports/upgrade-2026-12-21-dev.md
+- [[3b. Not updated  still open — plan for the week]] - document - reports/upgrade-2026-12-21-dev.md
+- [[4. Security findings_36]] - document - reports/upgrade-2026-12-21-dev.md
+- [[5. Verification evidence_34]] - document - reports/upgrade-2026-12-21-dev.md
+- [[6. Needs human_12]] - document - reports/upgrade-2026-12-21-dev.md
+- [[7. Rollback instructions_13]] - document - reports/upgrade-2026-12-21-dev.md
+- [[8. Time spent_20]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Advisory triage (arm 2) — 150 UNTRIAGED]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Base images (digest refresh) golang 1.27-trixie, node 22-bookworm-slim  24-trixie-slim, python 3.12-slim  3.13-slim, docker-socket-proxy (dev)]] - document - reports/upgrade-2026-12-21-dev.md
+- [[ClamAV Debian forky 1.4.7, upstream 1.5.5]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Earlier run (0829) summary]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Gate gap — PASS and SOAKED with a dead agent]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Hermes — 1.0.4 → 1.0.8 (dev)]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Local-model routing — every 8002 call returns 404]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Needs human_1]] - document - reports/upgrade-2026-12-21-dev.md
+- [[OpenClaw — 2026.12.12 → 2026.12.17 (dev)]] - document - reports/upgrade-2026-12-21-dev.md
+- [[OpenClaw — 2026.12.17 deployed on dev but not working]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Prod check and handover (added at close)]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Progress log_1]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Python 3.12  Hermes  gateway etc. on prod]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Rollback_1]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Runtime base lines (node 26, python 3.15)]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Session 2 (1137 on-demand) addendum]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Still open (3b addition)]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Sunday Upgrade 2026-12-21 — DEV (agentshroud-bot)]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Time_1]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Verification evidence_2]] - document - reports/upgrade-2026-12-21-dev.md
+- [[Wazuh 4.14.x, wanted 5.0.0]] - document - reports/upgrade-2026-12-21-dev.md
+- [[conduit_push — pin stays 0.58.0, upstream 0.323.0]] - document - reports/upgrade-2026-12-21-dev.md
+- [[cosign 3.1.6 → 3.1.7, syft 1.57.2 → 1.58.0, Dependabot 676 urllib3 =2.8.1, 677 pyyaml =6.0.5 (dev)]] - document - reports/upgrade-2026-12-21-dev.md
+- [[upgrade-2026-12-21-dev]] - document - reports/upgrade-2026-12-21-dev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,18 +50,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_354
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 278]]
-- 5 edges to [[_COMMUNITY_Community 367]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 308]]
-- 1 edge to [[_COMMUNITY_Community 586]]
-
-## Top bridge nodes
-- [[TestTrustManager]] - degree 35, connects to 6 communities
-- [[.test_trust_escalation_attack()]] - degree 4, connects to 2 communities
-- [[.test_trust_level_progression()]] - degree 3, connects to 2 communities
-- [[.setup_method()_28]] - degree 2, connects to 1 community
-- [[.test_sqlite_persistence()]] - degree 2, connects to 1 community

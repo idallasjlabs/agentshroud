@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "rationale"
-community: "Community 167"
+community: "Community 1159"
 location: "L615"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/Community_1159
 ---
 
 # Parse a spoken "<use|tell|ask|switch to> <model|agent>" command.      Returns (k
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_parse_model_switch_command()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_167
+#graphify/rationale #graphify/EXTRACTED #community/Community_1159

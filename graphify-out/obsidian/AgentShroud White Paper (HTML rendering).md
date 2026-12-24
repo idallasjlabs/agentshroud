@@ -1,11 +1,11 @@
 ---
 source_file: "docs/papers/agentshroud-whitepaper.html"
 type: "paper"
-community: "Community 225"
+community: "Community 193"
 tags:
   - graphify/paper
   - graphify/INFERRED
-  - community/Community_225
+  - community/Community_193
 ---
 
 # AgentShroud White Paper (HTML rendering)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud White Paper v1.1 (Feb 2026)]] - `semantically_similar_to` [INFERRED]
 
-#graphify/paper #graphify/INFERRED #community/Community_225
+#graphify/paper #graphify/INFERRED #community/Community_193

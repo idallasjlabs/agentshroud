@@ -44,10 +44,11 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 1154]]
 - 3 edges to [[_COMMUNITY_Community 1317]]
 - 3 edges to [[_COMMUNITY_Community 189]]
-- 2 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[EgressTelegramNotifier]] - degree 24, connects to 4 communities
+- [[EgressTelegramNotifier]] - degree 24, connects to 5 communities
 - [[.answer_callback()]] - degree 4, connects to 1 community
 - [[.edit_decision_message()]] - degree 4, connects to 1 community
 - [[test_egress_telegram_notify.py]] - degree 2, connects to 1 community

@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 2099
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_memory_error_without_error_keyword_is_not_rewritten_for_form_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form message field with embeddingprovider hints but no error keyword should rem]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.check_for_exif()]] - code - gateway/security/metadata_guard.py
+- [[.sanitize_image_metadata()]] - code - gateway/security/metadata_guard.py
+- [[Check if binary data contains EXIF metadata.]] - rationale - gateway/security/metadata_guard.py
+- [[Remove EXIF metadata from image data if present.]] - rationale - gateway/security/metadata_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[.test_memory_error_without_error_keyword_is_not_rewritten_for_form_message_field()]] - degree 4, connects to 3 communities
+- [[.check_for_exif()]] - degree 3, connects to 1 community
+- [[.sanitize_image_metadata()]] - degree 3, connects to 1 community

@@ -15,7 +15,7 @@ tags:
 - [[Common Commands_1]] - `contains` [EXTRACTED]
 - [[Configuration_26]] - `contains` [EXTRACTED]
 - [[Getting a Bear Token]] - `contains` [EXTRACTED]
-- [[Notes_3]] - `contains` [EXTRACTED]
+- [[Notes_4]] - `contains` [EXTRACTED]
 - [[Options]] - `contains` [EXTRACTED]
 - [[SKILL_207]] - `contains` [EXTRACTED]
 

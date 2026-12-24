@@ -1,18 +1,28 @@
 ---
 type: community
-members: 5
+members: 15
 ---
 
 # Community 1391
 
-**Members:** 5 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.test_encoding_bypass_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_url_encoded_payload_normalized()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_zero_width_space_stripped()]] - code - gateway/tests/test_adversarial_injection.py
-- [[Encoding bypass variants — validates InputNormalizer multi-pass decode.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[TestEncodingBypass]] - code - gateway/tests/test_adversarial_injection.py
+- [[Persist a per-user collab mode override set via the SOC dashboard.      Stored u]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime collab mode change for a group.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group creation so it survives container restarts.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group deletion so it survives container restarts.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group membership addition.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group membership removal.]] - rationale - gateway/security/group_config.py
+- [[_load_overrides()]] - code - gateway/security/group_config.py
+- [[_save_overrides()]] - code - gateway/security/group_config.py
+- [[group_config.py]] - code - gateway/security/group_config.py
+- [[persist_group_collab_mode()]] - code - gateway/security/group_config.py
+- [[persist_group_create()]] - code - gateway/security/group_config.py
+- [[persist_group_delete()]] - code - gateway/security/group_config.py
+- [[persist_group_member_add()]] - code - gateway/security/group_config.py
+- [[persist_group_member_remove()]] - code - gateway/security/group_config.py
+- [[persist_user_collab_mode()]] - code - gateway/security/group_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,13 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 199]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 434]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 12 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Community 54]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[TestEncodingBypass]] - degree 8, connects to 3 communities
-- [[.test_encoding_bypass_detection_rate()]] - degree 5, connects to 2 communities
-- [[.test_url_encoded_payload_normalized()]] - degree 2, connects to 1 community
-- [[.test_zero_width_space_stripped()]] - degree 2, connects to 1 community
+- [[group_config.py]] - degree 15, connects to 4 communities
+- [[persist_user_collab_mode()]] - degree 9, connects to 2 communities
+- [[persist_group_member_add()]] - degree 8, connects to 2 communities
+- [[persist_group_member_remove()]] - degree 8, connects to 2 communities
+- [[persist_group_collab_mode()]] - degree 8, connects to 2 communities

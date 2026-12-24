@@ -12,7 +12,7 @@ members: 6
 - [[Commands_3]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
 - [[Cost JSON fields]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
 - [[Install]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
-- [[Notes_5]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
+- [[Notes_6]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
 - [[codexbar-cli]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
 
 ## Live Query (requires Dataview plugin)

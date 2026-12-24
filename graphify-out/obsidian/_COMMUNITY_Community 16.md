@@ -135,36 +135,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 194 edges to [[_COMMUNITY_Community 4]]
+- 195 edges to [[_COMMUNITY_Community 4]]
 - 15 edges to [[_COMMUNITY_Community 61]]
 - 8 edges to [[_COMMUNITY_Community 626]]
-- 6 edges to [[_COMMUNITY_Community 109]]
+- 7 edges to [[_COMMUNITY_Community 627]]
+- 6 edges to [[_COMMUNITY_Community 278]]
 - 6 edges to [[_COMMUNITY_Community 81]]
 - 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 627]]
 - 4 edges to [[_COMMUNITY_Community 1251]]
 - 4 edges to [[_COMMUNITY_Community 1093]]
-- 3 edges to [[_COMMUNITY_Community 706]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 1031]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 2052]]
-- 1 edge to [[_COMMUNITY_Community 2018]]
-- 1 edge to [[_COMMUNITY_Community 2020]]
-- 1 edge to [[_COMMUNITY_Community 2015]]
-- 1 edge to [[_COMMUNITY_Community 2043]]
-- 1 edge to [[_COMMUNITY_Community 2019]]
-- 1 edge to [[_COMMUNITY_Community 2021]]
-- 1 edge to [[_COMMUNITY_Community 2016]]
-- 1 edge to [[_COMMUNITY_Community 2056]]
-- 1 edge to [[_COMMUNITY_Community 2055]]
-- 1 edge to [[_COMMUNITY_Community 2053]]
-- 1 edge to [[_COMMUNITY_Community 2054]]
+- 1 edge to [[_COMMUNITY_Community 2143]]
+- 1 edge to [[_COMMUNITY_Community 2150]]
+- 1 edge to [[_COMMUNITY_Community 2149]]
+- 1 edge to [[_COMMUNITY_Community 2154]]
+- 1 edge to [[_COMMUNITY_Community 2153]]
+- 1 edge to [[_COMMUNITY_Community 2144]]
+- 1 edge to [[_COMMUNITY_Community 2158]]
+- 1 edge to [[_COMMUNITY_Community 2159]]
+- 1 edge to [[_COMMUNITY_Community 2157]]
+- 1 edge to [[_COMMUNITY_Community 2161]]
+- 1 edge to [[_COMMUNITY_Community 2155]]
 - 1 edge to [[_COMMUNITY_Community 2105]]
 
 ## Top bridge nodes
-- [[_wrap_response()]] - degree 234, connects to 20 communities
-- [[test_telegram_proxy_inbound.py]] - degree 30, connects to 13 communities
+- [[_wrap_response()]] - degree 234, connects to 18 communities
+- [[test_telegram_proxy_inbound.py]] - degree 30, connects to 12 communities
 - [[TestProgressiveLockdownUX]] - degree 28, connects to 4 communities
 - [[TestGroupMentionFilter]] - degree 12, connects to 4 communities
 - [[TestPerBotGroupMentionFilter]] - degree 12, connects to 4 communities

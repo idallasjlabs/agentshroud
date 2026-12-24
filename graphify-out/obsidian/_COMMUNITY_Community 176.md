@@ -45,12 +45,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 109]]
-- 5 edges to [[_COMMUNITY_Community 11]]
+- 13 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[test_file_sandbox_message_gate.py]] - degree 12, connects to 2 communities
-- [[TestIsToolCallRequest]] - degree 12, connects to 2 communities
-- [[TestFileSandboxSkippedForPlainMessages]] - degree 9, connects to 2 communities
-- [[TestOwnerBypassContentPatternChecks]] - degree 8, connects to 2 communities
+- [[test_file_sandbox_message_gate.py]] - degree 12, connects to 1 community
+- [[TestIsToolCallRequest]] - degree 12, connects to 1 community
+- [[TestFileSandboxSkippedForPlainMessages]] - degree 9, connects to 1 community
+- [[TestOwnerBypassContentPatternChecks]] - degree 8, connects to 1 community
 - [[session_manager()]] - degree 2, connects to 1 community

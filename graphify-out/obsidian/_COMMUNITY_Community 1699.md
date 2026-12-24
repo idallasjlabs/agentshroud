@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 - 1 edge to [[_COMMUNITY_Community 156]]
 
 ## Top bridge nodes

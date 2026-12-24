@@ -32,13 +32,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 15]]
 - 3 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 436]]
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[hermes_dashboard_ws_proxy()]] - degree 10, connects to 3 communities
 - [[TestHermesDashboardWsProxy]] - degree 11, connects to 2 communities
+- [[hermes_dashboard_ws_proxy()]] - degree 10, connects to 2 communities
 - [[._mock_websocket()]] - degree 8, connects to 1 community
 - [[.test_connects_to_bridge_port_with_ws_scheme_and_query()]] - degree 5, connects to 1 community
 - [[.test_encoded_slash_in_query_value_is_relayed()]] - degree 4, connects to 1 community

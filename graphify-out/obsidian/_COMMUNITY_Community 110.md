@@ -1,46 +1,60 @@
 ---
 type: community
-members: 33
+members: 47
 ---
 
 # Community 110
 
-**Members:** 33 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[Add security headers to all responses (defense-in-depth).      Also catches Pyth]] - rationale - gateway/ingest_api/main.py
-- [[ApprovalDecision]] - code - gateway/ingest_api/models.py
-- [[Catch-all error handler      Never leaks stack traces or internal details to cli]] - rationale - gateway/ingest_api/main.py
-- [[Log all incoming requests      Never logs request bodies (may contain PII).]] - rationale - gateway/ingest_api/main.py
-- [[Reject request bodies larger than 1MB before parsing.      Checks Content-Length]] - rationale - gateway/ingest_api/main.py
-- [[Test ApprovalDecision with valid data]] - rationale - gateway/tests/test_main_simple.py
-- [[Test FastAPI lifespan initialization]] - rationale - gateway/tests/test_main_simple.py
-- [[Test global exception handler]] - rationale - gateway/tests/test_main_simple.py
-- [[Test global exception handler with HTTPException]] - rationale - gateway/tests/test_main_simple.py
-- [[Test request logging middleware]] - rationale - gateway/tests/test_main_simple.py
-- [[User's decision on a pending approval request]] - rationale - gateway/ingest_api/models.py
-- [[global_exception_handler()]] - code - gateway/ingest_api/main.py
-- [[limit_request_body re-injects a fully-read chunked body and calls downstream.]] - rationale - gateway/tests/test_main_simple.py
-- [[limit_request_body rejects chunked bodies over 1MB with 413.]] - rationale - gateway/tests/test_main_simple.py
-- [[limit_request_body returns a clean 400 when the client drops mid-upload.      Wi]] - rationale - gateway/tests/test_main_simple.py
-- [[limit_request_body()]] - code - gateway/ingest_api/main.py
-- [[log_requests()]] - code - gateway/ingest_api/main.py
-- [[security_headers_middleware adds expected security headers.]] - rationale - gateway/tests/test_main_simple.py
-- [[security_headers_middleware re-raises BaseExceptions that are not groups.]] - rationale - gateway/tests/test_main_simple.py
-- [[security_headers_middleware returns 500 when anyio BaseExceptionGroup is raised.]] - rationale - gateway/tests/test_main_simple.py
-- [[security_headers_middleware()]] - code - gateway/ingest_api/main.py
-- [[test_approval_decision_valid()]] - code - gateway/tests/test_main_simple.py
-- [[test_global_exception_handler()]] - code - gateway/tests/test_main_simple.py
-- [[test_global_exception_handler_http_exception()]] - code - gateway/tests/test_main_simple.py
-- [[test_lifespan_initialization()]] - code - gateway/tests/test_main_simple.py
-- [[test_limit_request_body_chunked_body_over_limit_rejected()]] - code - gateway/tests/test_main_simple.py
-- [[test_limit_request_body_chunked_body_within_limit_passes_through()]] - code - gateway/tests/test_main_simple.py
-- [[test_limit_request_body_client_disconnect_returns_clean_response()]] - code - gateway/tests/test_main_simple.py
-- [[test_log_requests_middleware()]] - code - gateway/tests/test_main_simple.py
-- [[test_main_simple.py]] - code - gateway/tests/test_main_simple.py
-- [[test_security_headers_middleware_catches_exception_group()]] - code - gateway/tests/test_main_simple.py
-- [[test_security_headers_middleware_normal_response()]] - code - gateway/tests/test_main_simple.py
-- [[test_security_headers_middleware_reraises_non_group()]] - code - gateway/tests/test_main_simple.py
+- [[.__init__()_40]] - code - gateway/proxy/forwarder.py
+- [[.forward()_1]] - code - gateway/proxy/forwarder.py
+- [[.get_stats()_2]] - code - gateway/proxy/forwarder.py
+- [[.health_check()_1]] - code - gateway/proxy/forwarder.py
+- [[.set_response_handler()]] - code - gateway/proxy/forwarder.py
+- [[.to_dict()_5]] - code - gateway/security/canary.py
+- [[Any_23]] - code - gateway/proxy/forwarder.py
+- [[Any_43]] - code - gateway/security/canary.py
+- [[Canary result should serialize to dict properly.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should detect that fake PII was stripped.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should fail proxy check with unhealthy forwarder.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should fail when no pipeline configured.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should pass proxy check with healthy forwarder.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should pass when pipeline is properly configured.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should verify audit chain integrity.]] - rationale - gateway/tests/test_canary.py
+- [[CanaryCheck]] - code - gateway/security/canary.py
+- [[CanaryResult]] - code - gateway/security/canary.py
+- [[Check if the OpenClaw backend is healthy.]] - rationale - gateway/proxy/forwarder.py
+- [[Configuration for the HTTP forwarder.]] - rationale - gateway/proxy/forwarder.py
+- [[Forward a request to the OpenClaw backend.]] - rationale - gateway/proxy/forwarder.py
+- [[ForwardResult]] - code - gateway/proxy/forwarder.py
+- [[ForwarderConfig]] - code - gateway/proxy/forwarder.py
+- [[Forwards sanitized requests to the OpenClaw backend.      In production, uses ai]] - rationale - gateway/proxy/forwarder.py
+- [[HTTPForwarder]] - code - gateway/proxy/forwarder.py
+- [[Individual canary check result.]] - rationale - gateway/security/canary.py
+- [[Result of forwarding a request.]] - rationale - gateway/proxy/forwarder.py
+- [[Result of running the canary system.]] - rationale - gateway/security/canary.py
+- [[Run the canary verification system.      Args         pipeline SecurityPipelin]] - rationale - gateway/security/canary.py
+- [[Set a mock response handler for testing.]] - rationale - gateway/proxy/forwarder.py
+- [[Verify canary message contains the expected fake PII.]] - rationale - gateway/tests/test_canary.py
+- [[Verify forwarder handles errors gracefully.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[canary.py]] - code - gateway/security/canary.py
+- [[forwarder()_1]] - code - gateway/tests/test_e2e_proxy.py
+- [[forwarder.py]] - code - gateway/proxy/forwarder.py
+- [[healthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[run_canary()]] - code - gateway/security/canary.py
+- [[test_canary.py]] - code - gateway/tests/test_canary.py
+- [[test_canary_fails_without_pipeline()]] - code - gateway/tests/test_canary.py
+- [[test_canary_message_contains_fake_pii()]] - code - gateway/tests/test_canary.py
+- [[test_canary_passes_with_pipeline()]] - code - gateway/tests/test_canary.py
+- [[test_canary_result_serialization()]] - code - gateway/tests/test_canary.py
+- [[test_canary_verifies_audit_chain()]] - code - gateway/tests/test_canary.py
+- [[test_canary_verifies_pii_stripping()]] - code - gateway/tests/test_canary.py
+- [[test_canary_with_healthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[test_canary_with_unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[test_forwarder_error_handling()]] - code - gateway/tests/test_e2e_proxy.py
+- [[unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,16 +64,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 436]]
-- 2 edges to [[_COMMUNITY_Community 1239]]
-- 1 edge to [[_COMMUNITY_Community 489]]
+- 9 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[global_exception_handler()]] - degree 8, connects to 3 communities
-- [[ApprovalDecision]] - degree 6, connects to 3 communities
-- [[test_main_simple.py]] - degree 22, connects to 2 communities
-- [[limit_request_body()]] - degree 8, connects to 2 communities
-- [[security_headers_middleware()]] - degree 8, connects to 2 communities
+- [[run_canary()]] - degree 14, connects to 2 communities
+- [[test_canary.py]] - degree 19, connects to 1 community
+- [[HTTPForwarder]] - degree 15, connects to 1 community
+- [[ForwarderConfig]] - degree 11, connects to 1 community
+- [[test_forwarder_error_handling()]] - degree 5, connects to 1 community

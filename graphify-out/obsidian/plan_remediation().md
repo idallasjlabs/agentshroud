@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 183"
+community: "Community 86"
 location: "L169"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_183
+  - community/Community_86
 ---
 
 # plan_remediation()
@@ -32,4 +32,4 @@ tags:
 - [[test_auto_remediate_cves.py (CVE remediation planner tests)]] - `calls` [EXTRACTED]
 - [[test_real_registry_plan_is_internally_consistent]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_183
+#graphify/code #graphify/INFERRED #community/Community_86

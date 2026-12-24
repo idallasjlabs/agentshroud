@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "Community 67"
+community: "Community 436"
 location: "L431"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_436
 ---
 
 # Get the entry_hash of the most recent event for chain continuation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._get_latest_hash()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_67
+#graphify/rationale #graphify/EXTRACTED #community/Community_436

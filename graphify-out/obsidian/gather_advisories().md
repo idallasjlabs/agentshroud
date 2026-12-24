@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Any_84]] - `references` [EXTRACTED]
 - [[Namespace]] - `references` [EXTRACTED]
-- [[Path_58]] - `calls` [EXTRACTED]
+- [[Path_59]] - `calls` [EXTRACTED]
 - [[Return per-agent advisory lists from snapshot or live GitHub.]] - `rationale_for` [EXTRACTED]
 - [[fetch_advisories()]] - `calls` [EXTRACTED]
 - [[load_snapshot()]] - `calls` [EXTRACTED]

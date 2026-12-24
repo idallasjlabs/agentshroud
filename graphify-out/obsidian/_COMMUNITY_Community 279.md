@@ -1,28 +1,22 @@
 ---
 type: community
-members: 58
+members: 50
 ---
 
 # Community 279
 
-**Members:** 58 nodes
+**Members:** 50 nodes
 
 ## Members
-- [[.test_auto_detect_priority()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_detect_apple()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_detect_docker()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_detect_multiple()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_detect_none()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_detect_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_explicit_apple()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_explicit_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_explicit_podman()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_get_features_apple()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_get_features_docker()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_get_features_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_invalid_runtime()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_missing_features()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_no_runtime_available()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_security_comparison()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_security_options_apple()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_security_options_docker()]] - code - gateway/tests/test_runtime_engines.py
@@ -30,16 +24,15 @@ members: 58
 - [[.test_security_options_unknown()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_warn_missing()]] - code - gateway/tests/test_runtime_engines.py
 - [[A security feature with runtime support info.]] - rationale - gateway/runtime/security.py
+- [[Aggregate security report.]] - rationale - gateway/web/api.py
 - [[Auto-detect which container runtimes are available on this system.]] - rationale - gateway/runtime/__init__.py
 - [[Check system prerequisites for installation.]] - rationale - gateway/web/installer.py
-- [[ContainerEngine]] - code - gateway/runtime/__init__.py
 - [[Full system status including all services and runtime info.]] - rationale - gateway/web/api.py
 - [[Get available runtimes with recommendations.]] - rationale - gateway/web/installer.py
 - [[InstallConfig]] - code - gateway/web/installer.py
 - [[PrerequisiteCheck]] - code - gateway/web/installer.py
 - [[Request_9]] - code - gateway/web/installer.py
 - [[Return a comparison dict {feature_name {runtime supported}}.]] - rationale - gateway/runtime/security.py
-- [[Return an appropriate container engine instance.      Args         preference]] - rationale - gateway/runtime/__init__.py
 - [[Return features NOT available for a given runtime.]] - rationale - gateway/runtime/security.py
 - [[Return features available for a given runtime.]] - rationale - gateway/runtime/security.py
 - [[Return recommended security CLI options for a runtime.]] - rationale - gateway/runtime/security.py
@@ -48,13 +41,11 @@ members: 58
 - [[Serve the installer wizard HTML.]] - rationale - gateway/web/installer.py
 - [[Start the installation process.      This endpoint kicks off the install and ret]] - rationale - gateway/web/installer.py
 - [[TestDetectRuntime]] - code - gateway/tests/test_runtime_engines.py
-- [[TestGetEngine]] - code - gateway/tests/test_runtime_engines.py
 - [[TestSecurityFeatures]] - code - gateway/tests/test_runtime_engines.py
 - [[Validate runtime name to prevent attribute access injection.]] - rationale - gateway/runtime/security.py
 - [[_validate_runtime()]] - code - gateway/runtime/security.py
 - [[check_prerequisites()]] - code - gateway/web/installer.py
 - [[detect_runtime()]] - code - gateway/runtime/__init__.py
-- [[get_engine()]] - code - gateway/runtime/__init__.py
 - [[get_features_for_runtime()]] - code - gateway/runtime/security.py
 - [[get_missing_features()]] - code - gateway/runtime/security.py
 - [[get_runtimes()]] - code - gateway/web/installer.py
@@ -64,6 +55,7 @@ members: 58
 - [[installer.py]] - code - gateway/web/installer.py
 - [[installer_page()]] - code - gateway/web/installer.py
 - [[security.py]] - code - gateway/runtime/security.py
+- [[security_report()]] - code - gateway/web/api.py
 - [[start_install()]] - code - gateway/web/installer.py
 - [[warn_missing_features()]] - code - gateway/runtime/security.py
 
@@ -75,16 +67,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 191]]
-- 10 edges to [[_COMMUNITY_Community 106]]
+- 14 edges to [[_COMMUNITY_Community 191]]
 - 10 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 358]]
-- 3 edges to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 489]]
+- 2 edges to [[_COMMUNITY_Community 427]]
 
 ## Top bridge nodes
-- [[get_engine()]] - degree 16, connects to 5 communities
 - [[TestSecurityFeatures]] - degree 16, connects to 3 communities
 - [[detect_runtime()]] - degree 14, connects to 3 communities
-- [[TestGetEngine]] - degree 12, connects to 3 communities
 - [[TestDetectRuntime]] - degree 11, connects to 3 communities
+- [[get_security_comparison()]] - degree 9, connects to 2 communities
+- [[warn_missing_features()]] - degree 9, connects to 2 communities

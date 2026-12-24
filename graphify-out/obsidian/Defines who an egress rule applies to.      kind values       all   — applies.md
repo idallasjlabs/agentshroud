@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 398"
+community: "Community 14"
 location: "L61"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_398
+  - community/Community_14
 ---
 
 # Defines who an egress rule applies to.      kind values:       "all"   — applies
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[EgressScope]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_398
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

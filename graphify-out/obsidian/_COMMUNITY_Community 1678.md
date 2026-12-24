@@ -1,17 +1,27 @@
 ---
 type: community
-members: 4
+members: 14
 ---
 
 # Community 1678
 
-**Members:** 4 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.test_second_message_after_window_sends_again()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_two_messages_within_window_send_only_one_mirror()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestOwnerMirrorCoalescing]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mirror_to_owner_if_collaborator must coalesce within the window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[1. Summary line_24]] - document - reports/upgrade-2026-12-16-prod.md
+- [[2. Environment mapping_37]] - document - reports/upgrade-2026-12-16-prod.md
+- [[3. Upgrade table (from → to, from the script's `prod gate` line)]] - document - reports/upgrade-2026-12-16-prod.md
+- [[3a. Per-component change report_24]] - document - reports/upgrade-2026-12-16-prod.md
+- [[3b. Not updated this run_14]] - document - reports/upgrade-2026-12-16-prod.md
+- [[4. Security findings_33]] - document - reports/upgrade-2026-12-16-prod.md
+- [[5. Verification evidence_31]] - document - reports/upgrade-2026-12-16-prod.md
+- [[6. Needs human  not done]] - document - reports/upgrade-2026-12-16-prod.md
+- [[7. Rollback_27]] - document - reports/upgrade-2026-12-16-prod.md
+- [[8. Time_18]] - document - reports/upgrade-2026-12-16-prod.md
+- [[Gates (§4 0b)_2]] - document - reports/upgrade-2026-12-16-prod.md
+- [[OpenClaw — stays on 2026.12.12, wanted 2026.12.13]] - document - reports/upgrade-2026-12-16-prod.md
+- [[Sunday Upgrade — PROD catch-up promotion of dev PASS 2026-12-15 (run 2026-12-16)]] - document - reports/upgrade-2026-12-16-prod.md
+- [[upgrade-2026-12-16-prod]] - document - reports/upgrade-2026-12-16-prod.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,15 +29,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1678
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-
-## Top bridge nodes
-- [[TestOwnerMirrorCoalescing]] - degree 8, connects to 3 communities
-- [[.test_two_messages_within_window_send_only_one_mirror()]] - degree 3, connects to 2 communities
-- [[.test_second_message_after_window_sends_again()]] - degree 3, connects to 2 communities

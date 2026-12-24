@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "code"
-community: "Community 1"
+community: "Community 484"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_484
 ---
 
 # test_channel_ownership.py
@@ -19,4 +19,4 @@ tags:
 - [[bypass_auth()]] - `contains` [EXTRACTED]
 - [[client()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_484

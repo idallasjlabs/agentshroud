@@ -1,15 +1,26 @@
 ---
 type: community
-members: 2
+members: 13
 ---
 
 # Community 2009
 
-**Members:** 2 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Real Telegram UIDs (9-10 digits) must NOT be pruned.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_pruner_real_telegram_uids_not_flagged()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[1. Summary_14]] - document - reports/upgrade-2026-12-11-prod.md
+- [[2. Environment mapping_32]] - document - reports/upgrade-2026-12-11-prod.md
+- [[3. Upgrade table_23]] - document - reports/upgrade-2026-12-11-prod.md
+- [[3a. Per-component change report_19]] - document - reports/upgrade-2026-12-11-prod.md
+- [[3b. Not updated this run — plan for the week_11]] - document - reports/upgrade-2026-12-11-prod.md
+- [[4. Security findings_28]] - document - reports/upgrade-2026-12-11-prod.md
+- [[5. Verification evidence_28]] - document - reports/upgrade-2026-12-11-prod.md
+- [[6. Needs human_10]] - document - reports/upgrade-2026-12-11-prod.md
+- [[7. Rollback_23]] - document - reports/upgrade-2026-12-11-prod.md
+- [[8. Time_15]] - document - reports/upgrade-2026-12-11-prod.md
+- [[All components — stay on current prod, wanted the dev-passed set]] - document - reports/upgrade-2026-12-11-prod.md
+- [[Sunday Upgrade 2026-12-11 (catch-up for dev PASS 2026-12-06) — PROD (ijefferson.admin)]] - document - reports/upgrade-2026-12-11-prod.md
+- [[upgrade-2026-12-11-prod]] - document - reports/upgrade-2026-12-11-prod.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,9 +28,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2009
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 373]]
-
-## Top bridge nodes
-- [[test_pruner_real_telegram_uids_not_flagged()]] - degree 2, connects to 1 community

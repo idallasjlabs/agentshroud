@@ -12,6 +12,6 @@ tags:
 # GitHub Actions / lockfiles / sidecars / other images / model IDs + SDKs — not inventoried. Plan: full inventory pass. Target: Mon–Tue.
 
 ## Connections
-- [[3b. Not updated this run — plan for the week_3]] - `contains` [EXTRACTED]
+- [[3b. Not updated this run — plan for the week_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_251

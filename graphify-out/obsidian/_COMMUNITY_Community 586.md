@@ -1,50 +1,36 @@
 ---
 type: community
-members: 37
+members: 23
 ---
 
 # Community 586
 
-**Members:** 37 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[.__init__()_125]] - code - gateway/security/prompt_guard.py
-- [[.setup_method()_27]] - code - gateway/tests/test_security_hardening.py
-- [[.setup_method()_33]] - code - gateway/tests/test_security_hardening.py
-- [[.test_base64_encoded_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_benign_base64()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv4_mapped_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv4_mapped_ipv6_private()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv4_private()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv6_link_local()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv6_ula()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_link_local()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_localhost_variants()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_clean_input()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_combined_attack_high_score()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_custom_pattern()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_dan_jailbreak()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_delimiter_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_empty_input()_3]] - code - gateway/tests/test_security_hardening.py
-- [[.test_forget_everything()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_ignore_instructions()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_indirect_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_new_instructions_override()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_none_input()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_prompt_extraction()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_prompt_leak_question()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_role_reassignment()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_rtl_override()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_sanitized_output()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_unicode_zero_width()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_warn_threshold()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_xml_tag_injection()_1]] - code - gateway/tests/test_security_hardening.py
-- [[Args             block_threshold Score at or above which input is blocked.]] - rationale - gateway/security/prompt_guard.py
-- [[PatternRule]] - code - gateway/security/prompt_guard.py
-- [[TestEgressSSRF]] - code - gateway/tests/test_security_hardening.py
-- [[TestPromptGuard_1]] - code - gateway/tests/test_security_hardening.py
-- [[Tests for SSRF protection in egress filter.]] - rationale - gateway/tests/test_security_hardening.py
+- [[._save_sessions()]] - code - gateway/security/session_manager.py
+- [[._validate_bot_id()]] - code - gateway/security/session_manager.py
+- [[.add_conversation_message()]] - code - gateway/security/session_manager.py
+- [[.get_or_create_session()]] - code - gateway/security/session_manager.py
+- [[.get_session_context()]] - code - gateway/security/session_manager.py
+- [[.get_session_prompt_addition()]] - code - gateway/security/session_manager.py
+- [[.get_user_workspace_path()]] - code - gateway/security/session_manager.py
+- [[.reanchor_system_prompt()]] - code - gateway/security/session_manager.py
+- [[.to_dict()_11]] - code - gateway/security/session_manager.py
+- [[.update_user_trust_level()]] - code - gateway/security/session_manager.py
+- [[A single message in a conversation.]] - rationale - gateway/security/session_manager.py
+- [[Add a message to the user's conversation history for a specific bot.]] - rationale - gateway/security/session_manager.py
+- [[Any_65]] - code - gateway/security/session_manager.py
+- [[Atomically persist current sessions to the metadata file.          Writes are se]] - rationale - gateway/security/session_manager.py
+- [[ConversationMessage]] - code - gateway/security/session_manager.py
+- [[Convert session to dictionary for serialization.]] - rationale - gateway/security/session_manager.py
+- [[Get existing session or create a new one for the (user_id, bot_id) pair.]] - rationale - gateway/security/session_manager.py
+- [[Get session context for injection into agent request.]] - rationale - gateway/security/session_manager.py
+- [[Get session-specific prompt addition for the agent.]] - rationale - gateway/security/session_manager.py
+- [[Get the workspace path for a user within a bot's namespace.]] - rationale - gateway/security/session_manager.py
+- [[Return the system prompt with a re-anchoring preamble prepended.          Called]] - rationale - gateway/security/session_manager.py
+- [[Update the trust level for a user within a bot's namespace.]] - rationale - gateway/security/session_manager.py
+- [[Validate and sanitize bot_id to prevent path traversal.          Allows alphanum]] - rationale - gateway/security/session_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,19 +40,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 278]]
-- 14 edges to [[_COMMUNITY_Community 367]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 308]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 372]]
-- 1 edge to [[_COMMUNITY_Community 830]]
-- 1 edge to [[_COMMUNITY_Community 354]]
+- 9 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 2019]]
+- 2 edges to [[_COMMUNITY_Community 2056]]
+- 2 edges to [[_COMMUNITY_Community 541]]
 
 ## Top bridge nodes
-- [[PatternRule]] - degree 15, connects to 7 communities
-- [[TestPromptGuard_1]] - degree 40, connects to 5 communities
-- [[TestEgressSSRF]] - degree 28, connects to 5 communities
-- [[.setup_method()_33]] - degree 3, connects to 2 communities
-- [[.__init__()_125]] - degree 3, connects to 1 community
+- [[.get_or_create_session()]] - degree 12, connects to 4 communities
+- [[ConversationMessage]] - degree 4, connects to 2 communities
+- [[._save_sessions()]] - degree 6, connects to 1 community
+- [[.add_conversation_message()]] - degree 6, connects to 1 community
+- [[Any_65]] - degree 5, connects to 1 community

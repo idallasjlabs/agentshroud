@@ -1,14 +1,15 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # Community 792
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 ## Members
 - [[.__call__()]] - code - gateway/inbound_edge/edge_app.py
+- [[.__init__()_13]] - code - gateway/inbound_edge/edge_app.py
 - [[.__init__()_16]] - code - gateway/inbound_edge/edge_app.py
 - [[._send_plain()]] - code - gateway/inbound_edge/edge_app.py
 - [[ASGI guard in front of the SDK route allowlist, size cap, no JSON-RPC batches.]] - rationale - gateway/inbound_edge/edge_app.py
@@ -44,12 +45,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 88]]
 - 5 edges to [[_COMMUNITY_Community 544]]
+- 5 edges to [[_COMMUNITY_Community 88]]
 - 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 102]]
 
 ## Top bridge nodes
 - [[test_edge_fuzz.py]] - degree 25, connects to 2 communities
 - [[EdgeGuard]] - degree 12, connects to 2 communities
-- [[test_vault_shellish_text_is_stored_inert_and_never_executes()]] - degree 3, connects to 1 community
-- [[.__init__()_16]] - degree 2, connects to 1 community
+- [[.__init__()_13]] - degree 3, connects to 2 communities
+- [[test_vault_shellish_text_is_stored_inert_and_never_executes()]] - degree 3, connects to 2 communities

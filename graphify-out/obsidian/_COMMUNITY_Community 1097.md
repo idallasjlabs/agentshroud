@@ -1,17 +1,17 @@
 ---
 type: community
-members: 108
+members: 106
 ---
 
 # Community 1097
 
-**Members:** 108 nodes
+**Members:** 106 nodes
 
 ## Members
 - [[._all_not_run_patches()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_all_domains_have_required_fields()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_at_least_one()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_baseline_three_without_daemon_config()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_baseline_at_least_two()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_clean_tools_improve_score()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_compliance_new_keys_present()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_compute_weighted_subscore_full_score()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_compute_weighted_subscore_zero_for_empty_map()]] - code - gateway/tests/test_scanner_integration.py
@@ -26,7 +26,6 @@ members: 108
 - [[.test_scorecard_domain_ids_are_sequential()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_secrets_management_baseline_two()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_standard_basis_present()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_three_when_semgrep_and_precommit_present()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_timestamp_present()_1]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_totals_present()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_version_is_v090()]] - code - gateway/tests/test_scanner_integration.py
@@ -50,7 +49,6 @@ members: 108
 - [[Return docker-compose.yml text for containerized-deployment evidence checks.]] - rationale - gateway/security/scanner_integration.py
 - [[Return scriptssecurity-scan.sh text, or empty string.]] - rationale - gateway/security/scanner_integration.py
 - [[Return weighted sub-score as 0.0–100.0 percentage.]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 11 Secure Development (0-5).      1=Trivy in build, 2=semgrep conf]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 13 Identity & Authentication (0-5). IEC 62443 FR1.      1=API toke]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 14 Access Control & Authorization (0-5). IEC 62443 FR2.      1=rol]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 15 Data Confidentiality & Encryption (0-5). IEC 62443 FR4.      1=]] - rationale - gateway/security/scanner_integration.py
@@ -67,6 +65,7 @@ members: 108
 - [[Score domain 26 Agent Identity & NHI (0-5). OWASP ASI-09, NIST AI Agent Standar]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 27 Memory Integrity (0-5). OWASP ASI-08, MITRE ATLAS.      1=memor]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 28 Inter-Agent Trust & Orchestration Security (0-5). OWASP ASI-03]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 29 AI Model & Supply Chain Integrity (0-5). MITRE ATLAS, OWASP LLM]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 30 AI Observability & Audit Trail (0-5). NIST AI RMF MEASURE, IEC]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 31 Human-in-the-Loop Controls (0-5). NIST AI RMF MANAGE, ISO 42001]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 32 Rogue Agent Containment & Killswitch (0-5). OWASP ASI-03, CSA M]] - rationale - gateway/security/scanner_integration.py
@@ -74,8 +73,7 @@ members: 108
 - [[Score domain 7 Network Segmentation (0-5).      3=Docker network architecture b]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 8 Secrets Management (0-5).      2=Docker secrets + key_vault base]] - rationale - gateway/security/scanner_integration.py
 - [[TestComputeScorecard]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreNetworkSegmentation]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreSecureDevelopment]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreSecretsManagement]] - code - gateway/tests/test_scanner_integration.py
 - [[_app_state_has()]] - code - gateway/security/scanner_integration.py
 - [[_compute_weighted_subscore returns 0.0 for an empty domain map.]] - rationale - gateway/tests/test_scanner_integration.py
 - [[_compute_weighted_subscore returns 100.0 when all domains score 5.]] - rationale - gateway/tests/test_scanner_integration.py
@@ -93,6 +91,7 @@ members: 108
 - [[_score_access_control_authorization()]] - code - gateway/security/scanner_integration.py
 - [[_score_agent_behavior_integrity()]] - code - gateway/security/scanner_integration.py
 - [[_score_agent_identity_nhi()]] - code - gateway/security/scanner_integration.py
+- [[_score_ai_model_supply_chain()]] - code - gateway/security/scanner_integration.py
 - [[_score_ai_observability()]] - code - gateway/security/scanner_integration.py
 - [[_score_container_runtime_isolation()]] - code - gateway/security/scanner_integration.py
 - [[_score_data_confidentiality_encryption()]] - code - gateway/security/scanner_integration.py
@@ -111,7 +110,6 @@ members: 108
 - [[_score_resource_availability()]] - code - gateway/security/scanner_integration.py
 - [[_score_rogue_agent_containment()]] - code - gateway/security/scanner_integration.py
 - [[_score_secrets_management()]] - code - gateway/security/scanner_integration.py
-- [[_score_secure_development()]] - code - gateway/security/scanner_integration.py
 - [[_score_tool_use_safety()]] - code - gateway/security/scanner_integration.py
 - [[_security_scan_sh_text()]] - code - gateway/security/scanner_integration.py
 - [[compute_scorecard()]] - code - gateway/security/scanner_integration.py
@@ -127,19 +125,20 @@ SORT file.name ASC
 ## Connections to other communities
 - 39 edges to [[_COMMUNITY_Community 233]]
 - 10 edges to [[_COMMUNITY_Community 272]]
-- 10 edges to [[_COMMUNITY_Community 254]]
+- 7 edges to [[_COMMUNITY_Community 155]]
+- 6 edges to [[_COMMUNITY_Community 254]]
 - 5 edges to [[_COMMUNITY_Community 490]]
 - 4 edges to [[_COMMUNITY_Community 684]]
-- 4 edges to [[_COMMUNITY_Community 155]]
 - 3 edges to [[_COMMUNITY_Community 580]]
+- 3 edges to [[_COMMUNITY_Community 2069]]
 - 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 277]]
+- 1 edge to [[_COMMUNITY_Community 342]]
 - 1 edge to [[_COMMUNITY_Community 794]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[scanner_integration.py]] - degree 67, connects to 10 communities
-- [[compute_scorecard()]] - degree 61, connects to 8 communities
-- [[Path_19]] - degree 34, connects to 5 communities
+- [[scanner_integration.py]] - degree 67, connects to 11 communities
+- [[compute_scorecard()]] - degree 61, connects to 9 communities
+- [[Path_19]] - degree 34, connects to 6 communities
+- [[_score_ai_model_supply_chain()]] - degree 6, connects to 2 communities
 - [[_app_state_has()]] - degree 23, connects to 1 community
-- [[TestComputeScorecard]] - degree 21, connects to 1 community

@@ -1,26 +1,32 @@
 ---
 type: community
-members: 13
+members: 19
 ---
 
 # Community 793
 
-**Members:** 13 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.test_already_ingested_helper_swallows_read_error()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_ingest_records_even_when_disk_write_fails()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_per_agent_check_error_is_isolated_not_fatal()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_runs_ingest_records_then_skips_next_iteration()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_skips_ingest_when_marked_done_after_wake()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_skips_when_already_ingested_today()]] - code - gateway/tests/test_daily_cve_report.py
-- [[A disk-write failure on the sentinel is swallowed; in-memory guard set.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[A raised per-agent check error is ISOLATED — the ingest still completes.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[After sleeping, if the day is now marked done, the loop skips ingest.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[First iteration ingests + records; second sees dedup and skips.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[If already ingested today, the loop bumps to tomorrow and never ingests.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[TestGhsaIngestScheduler]] - code - gateway/tests/test_daily_cve_report.py
-- [[_already_ingested_ghsa_today returns False on a malformed sentinel.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[PM]] - code - docs/project-map/src/check.mjs
+- [[RAW]] - code - docs/project-map/src/check.mjs
+- [[SHOTS]] - code - docs/project-map/src/check.mjs
+- [[check.mjs]] - code - docs/project-map/src/check.mjs
+- [[chrome]] - code - docs/project-map/src/check.mjs
+- [[connect()]] - code - docs/project-map/src/check.mjs
+- [[errs()]] - code - docs/project-map/src/check.mjs
+- [[ev()]] - code - docs/project-map/src/check.mjs
+- [[events]] - code - docs/project-map/src/check.mjs
+- [[fail()_3]] - code - docs/project-map/src/check.mjs
+- [[load()]] - code - docs/project-map/src/check.mjs
+- [[report]] - code - docs/project-map/src/check.mjs
+- [[send()_1]] - code - docs/project-map/src/check.mjs
+- [[shot()]] - code - docs/project-map/src/check.mjs
+- [[size()]] - code - docs/project-map/src/check.mjs
+- [[sleep()]] - code - docs/project-map/src/check.mjs
+- [[t0]] - code - docs/project-map/src/check.mjs
+- [[theme()]] - code - docs/project-map/src/check.mjs
+- [[waiters]] - code - docs/project-map/src/check.mjs
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,15 +34,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_793
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 342]]
-- 1 edge to [[_COMMUNITY_Community 711]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-
-## Top bridge nodes
-- [[.test_runs_ingest_records_then_skips_next_iteration()]] - degree 4, connects to 2 communities
-- [[TestGhsaIngestScheduler]] - degree 7, connects to 1 community
-- [[.test_per_agent_check_error_is_isolated_not_fatal()]] - degree 3, connects to 1 community
-- [[.test_skips_ingest_when_marked_done_after_wake()]] - degree 3, connects to 1 community
-- [[.test_ingest_records_even_when_disk_write_fails()]] - degree 3, connects to 1 community

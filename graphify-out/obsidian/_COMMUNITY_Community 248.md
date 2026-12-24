@@ -1,36 +1,50 @@
 ---
 type: community
-members: 23
+members: 37
 ---
 
 # Community 248
 
-**Members:** 23 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[.__init__()_215]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[._handler()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.subscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_command_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_command_message_updates_subscription()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_fan_out_filters_and_forwards()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_fan_out_survives_coerce_exception()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_initial_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_initial_subscribe_message_sets_filter()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_initial_timeout_subscribes_to_all()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_inner_timeout_continues_loop()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_keepalive_breaks_on_construction_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_keepalive_sends_pings()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_none_bus_returns_immediately()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_send_event_serializes()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_send_event_swallows_transport_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.unsubscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[SOCWebSocketHandler_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestEventFanOut]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestHandlerRun]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestSendEventAndKeepalive]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_FakeBus]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_spin()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[EgressAllowlistResponse]] - code - gateway/web/management.py
+- [[EgressAllowlistUpdate]] - code - gateway/web/management.py
+- [[Falco runtime security alerts viewer.]] - rationale - gateway/web/management.py
+- [[Get current egress allowlist configuration.]] - rationale - gateway/web/management.py
+- [[Get overall credential health score and status summary.]] - rationale - gateway/web/management.py
+- [[Get status of all managed credentials including age and rotation schedule.]] - rationale - gateway/web/management.py
+- [[Request model for updating egress allowlist.]] - rationale - gateway/web/management.py
+- [[Response model for egress allowlist.]] - rationale - gateway/web/management.py
+- [[Security tools overview — links to all tool-specific dashboards.]] - rationale - gateway/web/management.py
+- [[Serve the SSH hosts page.]] - rationale - gateway/web/management.py
+- [[Serve the approval queue page.]] - rationale - gateway/web/management.py
+- [[Serve the audit log page.]] - rationale - gateway/web/management.py
+- [[Serve the collaborators page (dynamic — fetches live activity data).]] - rationale - gateway/web/management.py
+- [[Serve the emergency kill switch page.]] - rationale - gateway/web/management.py
+- [[Serve the main dashboard page.]] - rationale - gateway/web/management.py
+- [[Serve the main management dashboard.]] - rationale - gateway/web/management.py
+- [[Serve the security modules page (dynamic — fetches live data).]] - rationale - gateway/web/management.py
+- [[Trigger manual rotation for a specific credential (owner only).]] - rationale - gateway/web/management.py
+- [[Update egress allowlist configuration (owner only).]] - rationale - gateway/web/management.py
+- [[Wazuh HIDS alerts and FIM events viewer.]] - rationale - gateway/web/management.py
+- [[approvals()]] - code - gateway/web/management.py
+- [[audit()_1]] - code - gateway/web/management.py
+- [[collaborators()]] - code - gateway/web/management.py
+- [[credentials_health()]] - code - gateway/web/management.py
+- [[credentials_status()]] - code - gateway/web/management.py
+- [[dashboard()]] - code - gateway/web/management.py
+- [[dashboard_main()]] - code - gateway/web/management.py
+- [[falco_dashboard()]] - code - gateway/web/management.py
+- [[get_egress_allowlist()]] - code - gateway/web/management.py
+- [[killswitch()_1]] - code - gateway/web/management.py
+- [[management.py]] - code - gateway/web/management.py
+- [[modules()]] - code - gateway/web/management.py
+- [[rotate_credential()]] - code - gateway/web/management.py
+- [[security_overview()]] - code - gateway/web/management.py
+- [[ssh()]] - code - gateway/web/management.py
+- [[update_egress_allowlist()]] - code - gateway/web/management.py
+- [[wazuh_dashboard()]] - code - gateway/web/management.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,14 +54,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 9]]
-- 12 edges to [[_COMMUNITY_Community 71]]
-- 10 edges to [[_COMMUNITY_Community 109]]
-- 7 edges to [[_COMMUNITY_Community 15]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 457]]
+- 6 edges to [[_COMMUNITY_Community 182]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 489]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[TestHandlerRun]] - degree 14, connects to 3 communities
-- [[SOCWebSocketHandler_1]] - degree 14, connects to 3 communities
-- [[_FakeBus]] - degree 12, connects to 3 communities
-- [[TestSendEventAndKeepalive]] - degree 11, connects to 3 communities
-- [[TestEventFanOut]] - degree 10, connects to 3 communities
+- [[management.py]] - degree 27, connects to 6 communities
+- [[EgressAllowlistUpdate]] - degree 6, connects to 3 communities
+- [[EgressAllowlistResponse]] - degree 6, connects to 3 communities
+- [[rotate_credential()]] - degree 5, connects to 3 communities
+- [[update_egress_allowlist()]] - degree 7, connects to 2 communities

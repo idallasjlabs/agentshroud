@@ -1,11 +1,11 @@
 ---
 type: community
-members: 45
+members: 46
 ---
 
 # Community 276
 
-**Members:** 45 nodes
+**Members:** 46 nodes
 
 ## Members
 - [[0) PRIME DIRECTIVE (NON-NEGOTIABLE)_1]] - document - CLAUDE.md
@@ -31,6 +31,7 @@ members: 45
 - [[Development commands]] - document - CLAUDE.md
 - [[EVERYTHING MEANS EVERYTHING (owner directive 2026-09-15, verbatim intent)]] - document - CLAUDE.md
 - [[GRAPHIFY — QUERY IT FIRST, THEN KEEP IT CURRENT]] - document - CLAUDE.md
+- [[Gotchas that have cost hours (2026 year-end audit, SCRUM-795)]] - document - CLAUDE.md
 - [[Guidance for Claude Code (claude.aicode) when working in this repository._1]] - document - CLAUDE.md
 - [[Hard constraints]] - document - CLAUDE.md
 - [[KNOWLEDGE MAP — READ THIS FIRST_1]] - document - CLAUDE.md

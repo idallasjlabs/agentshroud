@@ -102,10 +102,11 @@ SORT file.name ASC
 - 21 edges to [[_COMMUNITY_Community 24]]
 - 10 edges to [[_COMMUNITY_Community 930]]
 - 6 edges to [[_COMMUNITY_Community 1323]]
-- 3 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[HTTPConnectProxy]] - degree 87, connects to 5 communities
+- [[HTTPConnectProxy]] - degree 87, connects to 6 communities
 - [[test_http_proxy_coverage.py]] - degree 51, connects to 2 communities
 - [[HTTPConnectProxy_1]] - degree 36, connects to 2 communities
 - [[_MockWriter_1]] - degree 36, connects to 1 community

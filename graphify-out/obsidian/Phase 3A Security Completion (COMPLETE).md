@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md"
 type: "document"
-community: "Community 236"
+community: "Community 2046"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_2046
 ---
 
 # Phase 3A: Security Completion (COMPLETE)
@@ -23,4 +23,4 @@ tags:
 - [[PHASE_3A_3B_IMPLEMENTATION]] - `contains` [EXTRACTED]
 - [[Phase 3A & 3B Implementation Summary]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_236
+#graphify/document #graphify/EXTRACTED #community/Community_2046

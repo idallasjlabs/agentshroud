@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
 community: "Community 20"
-location: "L940"
+location: "L938"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

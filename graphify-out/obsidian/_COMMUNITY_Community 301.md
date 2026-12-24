@@ -1,32 +1,48 @@
 ---
 type: community
-members: 19
+members: 35
 ---
 
 # Community 301
 
-**Members:** 19 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[.add_member()]] - code - gateway/security/rbac_config.py
-- [[.create_group()]] - code - gateway/security/rbac_config.py
-- [[.delete_group()]] - code - gateway/security/rbac_config.py
-- [[.get_group()]] - code - gateway/security/rbac_config.py
-- [[.init_auto_groups()]] - code - gateway/security/rbac_config.py
-- [[.list_groups()]] - code - gateway/security/rbac_config.py
-- [[.remove_member()]] - code - gateway/security/rbac_config.py
-- [[A named group of users.]] - rationale - gateway/security/rbac_config.py
-- [[Add a user to a group (auto-groups are updated in-memory only).]] - rationale - gateway/security/rbac_config.py
-- [[Create or replace a custom group and persist it.]] - rationale - gateway/security/rbac_config.py
-- [[Delete a custom group. Returns True if deleted, False if not found.]] - rationale - gateway/security/rbac_config.py
-- [[Derive and reset auto-groups from current RBAC user list, then load custom group]] - rationale - gateway/security/rbac_config.py
-- [[Group]] - code - gateway/security/rbac_config.py
-- [[Read custom groups from disk.]] - rationale - gateway/security/rbac_config.py
-- [[Remove a user from a group (auto-groups are updated in-memory only).]] - rationale - gateway/security/rbac_config.py
-- [[Return group by ID, or None.]] - rationale - gateway/security/rbac_config.py
-- [[Write only custom groups to disk (auto-groups are derived at runtime).]] - rationale - gateway/security/rbac_config.py
-- [[_load_persisted_groups()]] - code - gateway/security/rbac_config.py
-- [[_persist_groups()]] - code - gateway/security/rbac_config.py
+- [[.test_get_module_mode_enforce_override()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_get_module_mode_no_override()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_get_module_mode_with_override()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_monitor_mode_warning_message_format()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_monitor_mode_warnings_all_modules()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_monitor_mode_warnings_no_warnings_in_enforce()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_pii_sanitizer_default_action()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_security_config_all_defaults_enforce()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_security_config_dns_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_egress_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_egress_monitor_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_killswitch_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_mcp_proxy_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_pii_sanitizer_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_prompt_guard_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_subagent_monitor_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_module_config_default_mode()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_module_config_defaults()]] - code - gateway/tests/test_enforce_defaults.py
+- [[Complete security configuration]] - rationale - gateway/ingest_api/config.py
+- [[Security module configuration]] - rationale - gateway/ingest_api/config.py
+- [[SecurityConfig_3]] - code - gateway/ingest_api/config.py
+- [[SecurityModuleConfig]] - code - gateway/ingest_api/config.py
+- [[Test get_module_mode returns enforce when explicitly set.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test get_module_mode returns enforce when no override set.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test get_module_mode returns monitor when AGENTSHROUD_MODE=monitor.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that PII sanitizer defaults to redact action.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that SecurityModuleConfig defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that all core modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that core security modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that monitor mode warnings contain required information.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that no warnings are logged when all modules are in enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that warnings are logged for all core modules in monitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[TestEnforceDefaults]] - code - gateway/tests/test_enforce_defaults.py
+- [[TestSecurityConfigDefaults]] - code - gateway/tests/test_all_modules_enforce.py
+- [[Verify SecurityConfig and SecurityModuleConfig default to enforce.]] - rationale - gateway/tests/test_all_modules_enforce.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,14 +52,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 22 edges to [[_COMMUNITY_Community 278]]
+- 9 edges to [[_COMMUNITY_Community 19]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 489]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 220]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 423]]
 
 ## Top bridge nodes
-- [[Group]] - degree 9, connects to 2 communities
-- [[_persist_groups()]] - degree 8, connects to 2 communities
-- [[.init_auto_groups()]] - degree 4, connects to 1 community
-- [[.create_group()]] - degree 4, connects to 1 community
-- [[_load_persisted_groups()]] - degree 4, connects to 1 community
+- [[SecurityConfig_3]] - degree 30, connects to 7 communities
+- [[SecurityModuleConfig]] - degree 15, connects to 6 communities
+- [[TestSecurityConfigDefaults]] - degree 30, connects to 4 communities
+- [[TestEnforceDefaults]] - degree 15, connects to 1 community
+- [[.test_get_module_mode_no_override()]] - degree 4, connects to 1 community

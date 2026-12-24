@@ -68,14 +68,15 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 852]]
 - 3 edges to [[_COMMUNITY_Community 791]]
 - 3 edges to [[_COMMUNITY_Community 486]]
-- 2 edges to [[_COMMUNITY_Community 97]]
 - 2 edges to [[_COMMUNITY_Community 571]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 1397]]
 - 1 edge to [[_COMMUNITY_Community 1225]]
 - 1 edge to [[_COMMUNITY_Community 897]]
 
 ## Top bridge nodes
-- [[DNSBlocklist]] - degree 59, connects to 12 communities
+- [[DNSBlocklist]] - degree 59, connects to 13 communities
 - [[_BlockNone]] - degree 6, connects to 3 communities
 - [[test_dns_blocklist.py]] - degree 6, connects to 2 communities
 - [[TestBlocklistWildcardsAndAllowlist]] - degree 6, connects to 2 communities

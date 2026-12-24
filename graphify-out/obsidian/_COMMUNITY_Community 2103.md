@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 2103
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_form_message()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form message should keep healthcheck SKILL.md text unchanged when sandbox hint i]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Fallback minimal dashboard when template file is missing.]] - rationale - gateway/soc/router.py
+- [[Serve the unified SOC web dashboard.]] - rationale - gateway/soc/router.py
+- [[_minimal_dashboard_html()]] - code - gateway/soc/router.py
+- [[soc_dashboard()]] - code - gateway/soc/router.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 489]]
 
 ## Top bridge nodes
-- [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_form_message()]] - degree 4, connects to 3 communities
+- [[soc_dashboard()]] - degree 4, connects to 2 communities
+- [[_minimal_dashboard_html()]] - degree 3, connects to 1 community

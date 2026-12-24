@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 436"
-location: "L680"
+community: "Community 1"
+location: "L681"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_436
+  - community/Community_1
 ---
 
 # MCPProxyRequest
@@ -31,4 +31,4 @@ tags:
 - [[main.py_2]] - `contains` [EXTRACTED]
 - [[mcp_proxy_endpoint()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_436
+#graphify/code #graphify/INFERRED #community/Community_1

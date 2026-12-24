@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 27
 ---
 
 # Community 403
 
-**Members:** 28 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[.__init__()_98]] - code - gateway/security/git_guard.py
@@ -34,7 +34,6 @@ members: 28
 - [[Scan pyproject.toml for suspicious build scripts.]] - rationale - gateway/security/git_guard.py
 - [[Scan setup.py for suspicious installation scripts.]] - rationale - gateway/security/git_guard.py
 - [[SecurityFinding]] - code - gateway/security/git_guard.py
-- [[git_guard.py]] - code - gateway/security/git_guard.py
 - [[scan_repository()]] - code - gateway/security/git_guard.py
 
 ## Live Query (requires Dataview plugin)
@@ -45,12 +44,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 278]]
+- 13 edges to [[_COMMUNITY_Community 278]]
 - 2 edges to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[git_guard.py]] - degree 5, connects to 2 communities
+- [[scan_repository()]] - degree 5, connects to 2 communities
+- [[SecurityFinding]] - degree 12, connects to 1 community
 - [[.scan_git_repository()]] - degree 10, connects to 1 community
 - [[._scan_package_json()]] - degree 7, connects to 1 community
 - [[._analyze_script_file()]] - degree 7, connects to 1 community
-- [[._analyze_file_content()]] - degree 7, connects to 1 community

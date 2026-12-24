@@ -12,7 +12,7 @@ tags:
 # run_chain()
 
 ## Connections
-- [[fail()_5]] - `calls` [EXTRACTED]
+- [[fail()_6]] - `calls` [EXTRACTED]
 - [[info()_2]] - `calls` [EXTRACTED]
 - [[pass()_3]] - `calls` [EXTRACTED]
 - [[run_full()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "Community 87"
+community: "Community 269"
 location: "L46"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_87
+  - community/Community_269
 ---
 
 # FetchOutcome
@@ -34,4 +34,4 @@ tags:
 - [[test_citation_verifier.py]] - `imports` [EXTRACTED]
 - [[test_intel_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_87
+#graphify/code #graphify/INFERRED #community/Community_269

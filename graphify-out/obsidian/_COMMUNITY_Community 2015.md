@@ -1,15 +1,25 @@
 ---
 type: community
-members: 2
+members: 12
 ---
 
 # Community 2015
 
-**Members:** 2 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_collaborator_function_calls_payload_text_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator function_calls payload should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[1. Summary line_17]] - document - reports/upgrade-2026-12-02-prod.md
+- [[2. Environment mapping_23]] - document - reports/upgrade-2026-12-02-prod.md
+- [[3. Upgrade table (planned = exactly dev's passed set)]] - document - reports/upgrade-2026-12-02-prod.md
+- [[3a. OpenClaw 2026.11.12 → 2026.11.13 (prod)]] - document - reports/upgrade-2026-12-02-prod.md
+- [[3b. Not updated this run_8]] - document - reports/upgrade-2026-12-02-prod.md
+- [[45. Evidence]] - document - reports/upgrade-2026-12-02-prod.md
+- [[6. Needs human_5]] - document - reports/upgrade-2026-12-02-prod.md
+- [[7. Rollback_14]] - document - reports/upgrade-2026-12-02-prod.md
+- [[8. Time_10]] - document - reports/upgrade-2026-12-02-prod.md
+- [[Gates (§4 0b)]] - document - reports/upgrade-2026-12-02-prod.md
+- [[Sunday Upgrade — PROD catch-up promotion — 2026-12-02]] - document - reports/upgrade-2026-12-02-prod.md
+- [[upgrade-2026-12-02-prod]] - document - reports/upgrade-2026-12-02-prod.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +27,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2015
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-
-## Top bridge nodes
-- [[.test_collaborator_function_calls_payload_text_is_quarantined()]] - degree 7, connects to 2 communities

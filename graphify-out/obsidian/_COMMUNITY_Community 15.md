@@ -1,20 +1,30 @@
 ---
 type: community
-members: 102
+members: 115
 ---
 
 # Community 15
 
-**Members:** 102 nodes
+**Members:** 115 nodes
 
 ## Members
 - [[.__call__()_16]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.__init__()_53]] - code - gateway/proxy/slack_proxy.py
 - [[.__init__()_201]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.__init__()_211]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.__init__()_224]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.consume_relay_token()]] - code - gateway/proxy/slack_proxy.py
+- [[.get_stats()_8]] - code - gateway/proxy/slack_proxy.py
+- [[.handle_event()]] - code - gateway/proxy/slack_proxy.py
+- [[.info_filter_redaction_count()]] - code - gateway/tests/test_slack_proxy_coverage.py
+- [[.mock_forwarder()]] - code - gateway/tests/test_session_isolation.py
+- [[.mock_pipeline()]] - code - gateway/tests/test_session_isolation.py
 - [[.test_already_in_channel_is_idempotent_true()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_cached_corr_without_colon_falls_back_to_channel()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_cached_inbound_corr_skips_history_lookup()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_cant_kick_self_is_idempotent_true()]] - code - gateway/tests/test_slack_proxy_coverage.py
+- [[.test_close_stops_resource_guard()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_close_swallows_stop_errors()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_dm_reply_recovers_inbound_via_conversations_history()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_history_error_records_outbound_without_correlation()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_malformed_json_body_forwards_with_empty_payload()]] - code - gateway/tests/test_slack_proxy_coverage.py
@@ -30,14 +40,13 @@ members: 102
 - [[.test_not_in_channel_is_idempotent_true()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_other_error_returns_false()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_other_error_returns_false()_1]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_owner_recipient_body_preserved()]] - code - gateway/tests/test_email_owner_bypasses_pii.py
 - [[.test_recovery_exception_is_non_fatal()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_redaction_count_access_error_is_non_fatal()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_sanitized_with_redactions()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_sanitized_without_redactions()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_sanitizer_error_fails_open()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_send_owner_endpoint_also_bypasses_pii()]] - code - gateway/tests/test_email_owner_bypasses_pii.py
 - [[.test_slack_error_returns_none()]] - code - gateway/tests/test_slack_proxy_coverage.py
+- [[.test_store_error_returns_empty()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_structured_text_serialized_for_preview()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_success_posts_with_bearer_token()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_success_returns_channel_id_with_sanitized_name()]] - code - gateway/tests/test_slack_proxy_coverage.py
@@ -47,8 +56,6 @@ members: 102
 - [[.test_thread_reply_recovers_inbound_via_conversations_replies()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_tracker_exception_does_not_break_response()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[.test_unknown_content_type_ignored()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_unknown_recipient_body_still_scrubbed()]] - code - gateway/tests/test_email_owner_bypasses_pii.py
-- [[emailsend-owner delegates to email_send and also skips PII for the owner.]] - rationale - gateway/tests/test_email_owner_bypasses_pii.py
 - [[A dict text payload is JSON-serialized before the 80-char preview.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
 - [[AsyncMock]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[Bodies with an unrecognized Content-Type are not parsed at all.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
@@ -57,13 +64,19 @@ members: 102
 - [[Connection failure → {'ok' False, 'error' exc} (no exception leaks).]] - rationale - gateway/tests/test_slack_proxy_coverage.py
 - [[Correlation ID with no '' separator → outbound attributed to channel id.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
 - [[Create a SlackAPIProxy with a fake token and no real secretfile IO.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
+- [[Create a mock forwarder.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a mock security pipeline.]] - rationale - gateway/tests/test_session_isolation.py
 - [[Exception during inbound recovery → swallowed; outbound still recorded.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
+- [[Handle an inbound Slack event payload received via Socket Mode.          Called]] - rationale - gateway/proxy/slack_proxy.py
 - [[Happy path POSTs to slack.comapimethod with injected bot token.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
 - [[History lookup returns ok=False → no inbound record; outbound still         logg]] - rationale - gateway/tests/test_slack_proxy_coverage.py
 - [[Minimal async callable for monkeypatching.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Non-owner channel error reading info_filter_redaction_count is swallowed]] - rationale - gateway/tests/test_slack_proxy_coverage.py
 - [[Non-thread reply → conversations.history lookup; bot and subtype         message]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Owner-allowlisted recipient receives body verbatim; pii_redacted=False.]] - rationale - gateway/tests/test_email_owner_bypasses_pii.py
+- [[Pipeline result whose redaction-count attribute raises on access.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
+- [[Pop and return the real WSS URL for a relay token (one-time use).          Retur]] - rationale - gateway/proxy/slack_proxy.py
+- [[Proxies bot Slack Web API calls through SecurityPipeline.      Outbound flow (bo]] - rationale - gateway/proxy/slack_proxy.py
+- [[SlackAPIProxy]] - code - gateway/proxy/slack_proxy.py
 - [[SlackAPIProxy_2]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[Test WebSocket client connection]] - rationale - gateway/tests/test_approval_queue.py
 - [[Test broadcast handles failed client sends]] - rationale - gateway/tests/test_approval_queue.py
@@ -72,17 +85,17 @@ members: 102
 - [[TestInviteChannelMember]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[TestKickChannelMember]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[TestOutboundTracking]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestOwnerEmailBypassesPii]] - code - gateway/tests/test_email_owner_bypasses_pii.py
 - [[TestProcessToolResult]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestProvisionGroupChannel]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[TestRedactionCountErrorSwallow]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[Thread reply with no cached corr → conversations.replies lookup recovers]] - rationale - gateway/tests/test_slack_proxy_coverage.py
 - [[Tracker errors are non-fatal — Slack response still returned to bot.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Unknown recipient's body is PII-scrubbed before approval queue submission.]] - rationale - gateway/tests/test_email_owner_bypasses_pii.py
 - [[Unparseable JSON body → warning logged, empty payload forwarded (no crash).]] - rationale - gateway/tests/test_slack_proxy_coverage.py
+- [[_RaisingRedactionResult]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[_make_proxy()_3]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[chat.postMessage without channeltext → nothing recorded, no lookups.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
 - [[is_system=True chat.postMessage bypasses the tracker entirely.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
+- [[slack_proxy.py]] - code - gateway/proxy/slack_proxy.py
 - [[test_audit_export_cef()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_audit_export_exporter_raises()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_audit_export_json_dict_payload()]] - code - gateway/tests/test_soc_router_coverage.py
@@ -119,57 +132,54 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 49]]
+- 33 edges to [[_COMMUNITY_Community 49]]
 - 25 edges to [[_COMMUNITY_Community 10]]
+- 14 edges to [[_COMMUNITY_Community 71]]
 - 13 edges to [[_COMMUNITY_Community 149]]
-- 12 edges to [[_COMMUNITY_Community 131]]
 - 12 edges to [[_COMMUNITY_Community 44]]
 - 9 edges to [[_COMMUNITY_Community 29]]
 - 9 edges to [[_COMMUNITY_Community 100]]
+- 7 edges to [[_COMMUNITY_Community 131]]
 - 7 edges to [[_COMMUNITY_Community 336]]
-- 7 edges to [[_COMMUNITY_Community 248]]
-- 6 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 278]]
 - 6 edges to [[_COMMUNITY_Community 93]]
 - 6 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 133]]
+- 5 edges to [[_COMMUNITY_Community 0]]
 - 5 edges to [[_COMMUNITY_Community 1996]]
 - 4 edges to [[_COMMUNITY_Community 63]]
 - 4 edges to [[_COMMUNITY_Community 116]]
 - 4 edges to [[_COMMUNITY_Community 791]]
 - 4 edges to [[_COMMUNITY_Community 886]]
-- 4 edges to [[_COMMUNITY_Community 21]]
 - 4 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 81]]
 - 3 edges to [[_COMMUNITY_Community 484]]
 - 3 edges to [[_COMMUNITY_Community 153]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 3 edges to [[_COMMUNITY_Community 444]]
+- 3 edges to [[_COMMUNITY_Community 2045]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 21]]
 - 3 edges to [[_COMMUNITY_Community 141]]
 - 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 745]]
 - 2 edges to [[_COMMUNITY_Community 1239]]
 - 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 96]]
 - 2 edges to [[_COMMUNITY_Community 596]]
 - 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 432]]
-- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 1242]]
 - 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 1330]]
-- 1 edge to [[_COMMUNITY_Community 1335]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Community 226]]
-- 1 edge to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 1236]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Community 1407]]
 
 ## Top bridge nodes
-- [[AsyncMock]] - degree 239, connects to 43 communities
-- [[TestProcessToolResult]] - degree 9, connects to 4 communities
-- [[_make_proxy()_3]] - degree 34, connects to 1 community
-- [[TestOutboundTracking]] - degree 12, connects to 1 community
-- [[test_slack_proxy_coverage.py]] - degree 10, connects to 1 community
+- [[AsyncMock]] - degree 239, connects to 38 communities
+- [[SlackAPIProxy]] - degree 37, connects to 6 communities
+- [[TestProcessToolResult]] - degree 9, connects to 3 communities
+- [[slack_proxy.py]] - degree 3, connects to 2 communities
+- [[test_websocket_connect()]] - degree 3, connects to 1 community
