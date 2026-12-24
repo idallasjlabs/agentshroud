@@ -1,19 +1,17 @@
 ---
-source_file: "scripts/discover_upstream_versions.py"
+source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "._run"
-location: "L495"
+community: "FakeSources"
+location: "L484"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run
+  - community/FakeSources
 ---
 
 # .conduit_plugin_yaml()
 
 ## Connections
-- [[dot-_run()_2]] - `calls` [EXTRACTED]
-- [[dot-conduit_head()]] - `calls` [EXTRACTED]
-- [[LiveSources]] - `method` [EXTRACTED]
+- [[FakeSources]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run
+#graphify/code #graphify/EXTRACTED #community/FakeSources

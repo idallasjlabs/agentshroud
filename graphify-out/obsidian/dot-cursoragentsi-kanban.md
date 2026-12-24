@@ -12,6 +12,6 @@ tags:
 # .cursor/agents/i-kanban.md
 
 ## Connections
-- [[Skill kanban_3]] - `contains` [EXTRACTED]
+- [[Skill kanban_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/cursor/agents/i-kanbanmd

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/ingest_api/lifespan.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "_DropInvalidHTTPRequestFilter"
-location: "L65"
+community: "test_edge_service_routes.py"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_DropInvalidHTTPRequestFilter
+  - community/test_edge_service_routespy
 ---
 
 # .filter()
 
 ## Connections
-- [[LogRecord]] - `references` [EXTRACTED]
-- [[_DropInvalidHTTPRequestFilter]] - `method` [EXTRACTED]
+- [[ExpectedDenialFilter]] - `method` [EXTRACTED]
+- [[LogRecord_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_DropInvalidHTTPRequestFilter
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

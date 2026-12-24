@@ -12,7 +12,7 @@ tags:
 # .infer_permission_level()
 
 ## Connections
-- [[dot-check_tool_permission()_1]] - `calls` [EXTRACTED]
+- [[dot-check_tool_permission()]] - `calls` [EXTRACTED]
 - [[Infer the permission level needed for a tool based on its name. Checks explicit…]] - `rationale_for` [EXTRACTED]
 - [[MCPPermissionManager]] - `method` [EXTRACTED]
 - [[MCPServerConfig]] - `references` [EXTRACTED]

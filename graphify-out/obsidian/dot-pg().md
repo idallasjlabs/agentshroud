@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[PromptGuard]] - `calls` [EXTRACTED]
 - [[TestNewPatternsV080]] - `method` [EXTRACTED]
-- [[fixture_92]] - `references` [EXTRACTED]
+- [[fixture_139]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PromptGuard

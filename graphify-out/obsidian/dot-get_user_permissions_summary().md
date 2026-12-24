@@ -12,8 +12,8 @@ tags:
 # .get_user_permissions_summary()
 
 ## Connections
-- [[dot-get_user_role()_1]] - `calls` [EXTRACTED]
-- [[Any_59]] - `references` [EXTRACTED]
+- [[dot-get_user_role()_3]] - `calls` [EXTRACTED]
+- [[Any_90]] - `references` [EXTRACTED]
 - [[Get a summary of permissions for a user.]] - `rationale_for` [EXTRACTED]
 - [[RBACManager]] - `method` [EXTRACTED]
 

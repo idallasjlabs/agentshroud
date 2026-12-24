@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/proxy/http_proxy.py"
+source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "HTTPConnectProxy"
-location: "L165"
+community: "LLMProxy"
+location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/LLMProxy
 ---
 
 # .get_stats()
 
 ## Connections
-- [[HTTPConnectProxy]] - `method` [EXTRACTED]
-- [[Return proxy traffic statistics.]] - `rationale_for` [EXTRACTED]
+- [[LLMProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

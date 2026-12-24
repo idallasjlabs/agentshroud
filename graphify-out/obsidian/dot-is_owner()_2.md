@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "FakeRBAC"
-location: "L162"
+community: "TestEdgeKill"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeRBAC
+  - community/TestEdgeKill
 ---
 
 # .is_owner()
 
 ## Connections
-- [[FakeRBAC_1]] - `method` [EXTRACTED]
+- [[FakeCaller_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeRBAC
+#graphify/code #graphify/EXTRACTED #community/TestEdgeKill

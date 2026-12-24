@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/ingest_api/ledger.py"
+source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "test_security_integration.py"
-location: "L347"
+community: "._extract_egress_targets"
+location: "L840"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/_extract_egress_targets
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_87]] - `references` [EXTRACTED]
-- [[DataLedger]] - `method` [EXTRACTED]
-- [[Get aggregate statistics Returns Dictionary with total entries, by source, etc.]] - `rationale_for` [EXTRACTED]
+- [[Any_81]] - `references` [EXTRACTED]
+- [[Get proxy statistics._1]] - `rationale_for` [EXTRACTED]
+- [[MCPProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/_extract_egress_targets

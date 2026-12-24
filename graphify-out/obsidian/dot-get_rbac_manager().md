@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "Role"
+community: "MiddlewareManager"
 location: "L988"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Role
+  - community/MiddlewareManager
 ---
 
 # .get_rbac_manager()
@@ -16,4 +16,4 @@ tags:
 - [[MiddlewareManager]] - `method` [EXTRACTED]
 - [[RBACManager]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Role
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/soc/auth.py"
+source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "soc/router.py"
-location: "L146"
+community: "TestEdgeKill"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/TestEdgeKill
 ---
 
 # .require()
 
 ## Connections
-- [[Action]] - `references` [EXTRACTED]
-- [[Raise 403 if the caller lacks the required permission.]] - `rationale_for` [EXTRACTED]
-- [[Resource]] - `references` [EXTRACTED]
-- [[SCLCaller]] - `method` [EXTRACTED]
+- [[FakeCaller_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/TestEdgeKill

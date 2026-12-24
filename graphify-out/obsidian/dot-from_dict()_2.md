@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "EgressScope"
+community: "EgressApprovalQueue"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressScope
+  - community/EgressApprovalQueue
 ---
 
 # .from_dict()
@@ -16,4 +16,4 @@ tags:
 - [[EgressScope]] - `method` [EXTRACTED]
 - [[override_egress_rule()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressScope
+#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue

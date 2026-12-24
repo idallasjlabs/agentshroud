@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "a2a_policy.py"
+community: "A2APolicyEngine"
 location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/a2a_policypy
+  - community/A2APolicyEngine
 ---
 
 # .evaluate()
 
 ## Connections
-- [[dot-_decide()]] - `calls` [EXTRACTED]
+- [[dot-_decide()_1]] - `calls` [EXTRACTED]
 - [[dot-enforce()_1]] - `calls` [EXTRACTED]
 - [[A2APolicyDecision]] - `references` [EXTRACTED]
 - [[A2APolicyEngine]] - `method` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[_norm()_1]] - `calls` [EXTRACTED]
 - [[record_decision()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/a2a_policypy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

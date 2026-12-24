@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "facades.py"
+community: "test_edge_facades.py"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/test_edge_facadespy
 ---
 
 # .run()
@@ -17,4 +17,4 @@ tags:
 - [[Any_88]] - `references` [EXTRACTED]
 - [[PkeStatus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/facadespy
+#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy

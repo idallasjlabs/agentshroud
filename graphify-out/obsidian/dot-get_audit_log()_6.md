@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/token_validation.py"
+source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "deep_security_test"
-location: "L142"
+community: "FileSandbox"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/FileSandbox
 ---
 
 # .get_audit_log()
 
 ## Connections
-- [[TokenValidator]] - `method` [EXTRACTED]
+- [[dot-get_security_violations()]] - `calls` [EXTRACTED]
+- [[FileOperation]] - `references` [EXTRACTED]
+- [[FileSandbox]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

@@ -1,22 +1,17 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "SecurityPipeline"
-location: "L482"
+community: "test_e2e_proxy.py"
+location: "L427"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/test_e2e_proxypy
 ---
 
 # .process_inbound()
 
 ## Connections
-- [[dot-_maybe_record_trust_violation()]] - `calls` [EXTRACTED]
-- [[dot-_process_inbound_core()]] - `calls` [EXTRACTED]
-- [[Any_16]] - `references` [EXTRACTED]
-- [[PipelineResult]] - `references` [EXTRACTED]
-- [[Process an inbound message through the full security pipeline. Thin wrapper…]] - `rationale_for` [EXTRACTED]
-- [[SecurityPipeline]] - `method` [EXTRACTED]
+- [[_PassInboundPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

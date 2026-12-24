@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "call_pipeline.py"
+community: "EdgeStore"
 location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/EdgeStore
 ---
 
 # .list_tools()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-_authenticate()]] - `calls` [EXTRACTED]
 - [[dot-_count_denial()]] - `calls` [EXTRACTED]
-- [[dot-_record()_1]] - `calls` [EXTRACTED]
+- [[dot-_record()]] - `calls` [EXTRACTED]
 - [[dot-_visible_tools()]] - `calls` [EXTRACTED]
-- [[Any_61]] - `references` [EXTRACTED]
+- [[Any_22]] - `references` [EXTRACTED]
 - [[EdgeCallPipeline]] - `method` [EXTRACTED]
 - [[mcp_tool()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[InspectionResult]] - `method` [EXTRACTED]
 - [[Return the highest threat level from all findings.]] - `rationale_for` [EXTRACTED]
-- [[ThreatLevel_2]] - `references` [EXTRACTED]
+- [[ThreatLevel]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestInjectionDetection

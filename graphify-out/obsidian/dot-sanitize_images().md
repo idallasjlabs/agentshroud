@@ -12,7 +12,7 @@ tags:
 # .sanitize_images()
 
 ## Connections
-- [[dot-sanitize()_4]] - `calls` [EXTRACTED]
+- [[dot-sanitize()_2]] - `calls` [EXTRACTED]
 - [[Remove or warn about markdown images pointing to non-allowlisted domains.]] - `rationale_for` [EXTRACTED]
 - [[ToolResultSanitizer_1]] - `method` [EXTRACTED]
 - [[replace_image()]] - `indirect_call` [INFERRED]

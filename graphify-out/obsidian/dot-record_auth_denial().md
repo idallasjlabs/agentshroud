@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "call_pipeline.py"
+community: "EdgeStore"
 location: "L514"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/EdgeStore
 ---
 
 # .record_auth_denial()
 
 ## Connections
 - [[dot-_count_denial()]] - `calls` [EXTRACTED]
-- [[dot-_record()_1]] - `calls` [EXTRACTED]
-- [[Any_61]] - `references` [EXTRACTED]
+- [[dot-_record()]] - `calls` [EXTRACTED]
+- [[Any_22]] - `references` [EXTRACTED]
 - [[Audit an OAuth-layer refusal of an identified vendor…]] - `rationale_for` [EXTRACTED]
 - [[EdgeCallPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

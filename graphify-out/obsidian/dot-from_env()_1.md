@@ -1,29 +1,20 @@
 ---
-source_file: "gateway/runtime/config.py"
+source_file: "gateway/security/memory_config.py"
 type: "code"
-community: "api.py"
-location: "L36"
+community: "middleware.py"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/middlewarepy
 ---
 
 # .from_env()
 
 ## Connections
-- [[dot-test_from_env_defaults()]] - `calls` [EXTRACTED]
-- [[dot-test_from_env_set()]] - `calls` [EXTRACTED]
-- [[Load configuration from environment variables._1]] - `rationale_for` [EXTRACTED]
-- [[RuntimeConfig]] - `method` [EXTRACTED]
-- [[_get_engine()]] - `calls` [EXTRACTED]
-- [[execute_killswitch()]] - `calls` [EXTRACTED]
-- [[get_status()]] - `calls` [EXTRACTED]
-- [[rebuild()]] - `calls` [EXTRACTED]
-- [[restart_service()]] - `calls` [EXTRACTED]
-- [[rollback_agentshroud()]] - `calls` [EXTRACTED]
-- [[start_service()]] - `calls` [EXTRACTED]
-- [[upgrade_agentshroud()]] - `calls` [EXTRACTED]
-- [[upgrade_bot()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_170]] - `calls` [EXTRACTED]
+- [[dot-test_config_from_env()]] - `calls` [EXTRACTED]
+- [[Create configuration from environment variables.]] - `rationale_for` [EXTRACTED]
+- [[MemorySecurityConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

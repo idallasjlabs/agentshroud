@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/dns_filter.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "code"
-community: "deep_security_test"
-location: "L174"
+community: "SecureBrowser"
+location: "L399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/SecureBrowser
 ---
 
 # .get_audit_log()
 
 ## Connections
-- [[dot-get_flagged_queries()]] - `calls` [EXTRACTED]
-- [[DNSFilter]] - `method` [EXTRACTED]
-- [[DNSQuery]] - `references` [EXTRACTED]
+- [[Return complete audit log_3]] - `rationale_for` [EXTRACTED]
+- [[SecureBrowser_3]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

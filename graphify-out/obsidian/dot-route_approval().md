@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/group_router.py"
 type: "code"
-community: "GroupApprovalRouter"
+community: "ApprovalRequest"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupApprovalRouter
+  - community/ApprovalRequest
 ---
 
 # .route_approval()
@@ -19,4 +19,4 @@ tags:
 - [[GroupApprovalRouter]] - `method` [EXTRACTED]
 - [[Route an approval notification to the appropriate recipients. Routing logic -…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

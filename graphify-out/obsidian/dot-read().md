@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
-location: "L5412"
+community: "_patch_http_connection"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_outboundpy
+  - community/_patch_http_connection
 ---
 
 # .read()
 
 ## Connections
-- [[_FakeResp]] - `method` [EXTRACTED]
+- [[_FakeResponse]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/EXTRACTED #community/_patch_http_connection

@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/runtime/apple_engine.py"
 type: "code"
-community: "facades.py"
-location: "L747"
+community: "AppleContainerEngine"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/AppleContainerEngine
 ---
 
 # .run()
 
 ## Connections
-- [[Any_88]] - `references` [EXTRACTED]
-- [[VaultTool]] - `method` [EXTRACTED]
+- [[AppleContainerEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/facadespy
+#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine

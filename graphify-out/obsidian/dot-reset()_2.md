@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/security/module_stats.py"
 type: "code"
-community: "WebProxy"
-location: "L133"
+community: "test_module_stats.py"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/test_module_statspy
 ---
 
 # .reset()
 
 ## Connections
-- [[RateLimiter_1]] - `method` [EXTRACTED]
+- [[ModuleStatsCollector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/test_module_statspy

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_forward_stream.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "test_forward_stream.py"
-location: "L145"
+community: "test_progressive_lockdown.py"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/test_progressive_lockdownpy
 ---
 
 # .process_inbound()
 
 ## Connections
-- [[_PassthroughPipeline]] - `method` [EXTRACTED]
+- [[FakePipelineResult_1]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

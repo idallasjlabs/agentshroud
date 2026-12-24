@@ -12,7 +12,7 @@ tags:
 # .process_inbound()
 
 ## Connections
-- [[FakePipelineResult_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline_1]] - `method` [EXTRACTED]
+- [[FakePipelineResult]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockingPipeline

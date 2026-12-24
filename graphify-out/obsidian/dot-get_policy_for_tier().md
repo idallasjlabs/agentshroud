@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "EdgeStore"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/EdgeStore
 ---
 
 # .get_policy_for_tier()
 
 ## Connections
 - [[dot-requires_approval()]] - `calls` [EXTRACTED]
-- [[dot-submit_tool_request()_1]] - `calls` [EXTRACTED]
+- [[dot-submit_tool_request()]] - `calls` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
 - [[Get the policy for a risk tier.]] - `rationale_for` [EXTRACTED]
 - [[ToolRiskPolicy]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

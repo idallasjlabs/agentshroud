@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "test_security_integration.py"
+community: "ingest_api/config.py"
 location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/ingest_api/configpy
 ---
 
 # .disabled_client()
@@ -23,7 +23,7 @@ tags:
 - [[RouterConfig]] - `calls` [EXTRACTED]
 - [[SSHConfig]] - `calls` [EXTRACTED]
 - [[TestSSHDisabledEndpoint]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_136]] - `references` [EXTRACTED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[fixture_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

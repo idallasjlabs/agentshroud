@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/router.py"
 type: "code"
 community: "AgentTarget"
-location: "L116"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED

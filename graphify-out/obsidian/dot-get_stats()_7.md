@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/proxy/llm_proxy.py"
+source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "LLMProxy"
-location: "L287"
+community: "PathIsolationManager"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LLMProxy
+  - community/PathIsolationManager
 ---
 
 # .get_stats()
 
 ## Connections
-- [[LLMProxy]] - `method` [EXTRACTED]
+- [[Get statistics about path isolation manager.]] - `rationale_for` [EXTRACTED]
+- [[PathIsolationManager]] - `method` [EXTRACTED]
+- [[any_38]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LLMProxy
+#graphify/code #graphify/EXTRACTED #community/PathIsolationManager

@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/security/trust_manager.py"
+source_file: "gateway/security/progressive_trust_config.py"
 type: "code"
 community: "TrustLevel"
-location: "L289"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,8 @@ tags:
 # .is_tool_allowed()
 
 ## Connections
-- [[dot-get_trust()]] - `calls` [EXTRACTED]
-- [[Per-level tool gate from the progressive trust ladder. Tri-state TrueFalse…]] - `rationale_for` [EXTRACTED]
-- [[TrustManager]] - `method` [EXTRACTED]
+- [[Check if a tool is allowed for the given trust level.]] - `rationale_for` [EXTRACTED]
+- [[ProgressiveTrustConfig]] - `method` [EXTRACTED]
+- [[TrustLevel]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrustLevel

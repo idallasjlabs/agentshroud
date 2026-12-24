@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "ServiceManager"
-location: "L51"
+community: "ApprovalRequest"
+location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/ApprovalRequest
 ---
 
 # .connect()
 
 ## Connections
-- [[_FakeUnixSocket]] - `method` [EXTRACTED]
-- [[request()_1]] - `calls` [EXTRACTED]
+- [[Accept a WebSocket connection and add to connected set Args websocket…]] - `rationale_for` [EXTRACTED]
+- [[ApprovalQueue]] - `method` [EXTRACTED]
+- [[WebSocket_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

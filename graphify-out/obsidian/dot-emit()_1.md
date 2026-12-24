@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[BufferHandler]] - `method` [EXTRACTED]
-- [[LogRecord_1]] - `references` [EXTRACTED]
+- [[LogRecord]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

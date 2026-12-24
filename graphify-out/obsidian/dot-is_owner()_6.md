@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/soc/auth.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L50"
+community: "soc/router.py"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/soc/routerpy
 ---
 
 # .is_owner()
 
 ## Connections
-- [[FakeCaller_1]] - `method` [EXTRACTED]
+- [[SCLCaller]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

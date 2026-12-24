@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/proxy/forwarder.py"
 type: "code"
-community: "SecurityPipeline"
-location: "L1689"
+community: "test_e2e_proxy.py"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/test_e2e_proxypy
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_16]] - `references` [EXTRACTED]
-- [[SecurityPipeline]] - `method` [EXTRACTED]
+- [[Any_26]] - `references` [EXTRACTED]
+- [[HTTPForwarder]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

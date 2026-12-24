@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "test_security_integration.py"
-location: "L76"
+community: "AgentTarget"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/AgentTarget
 ---
 
 # .register_bots()
@@ -15,4 +15,4 @@ tags:
 - [[MultiAgentRouter]] - `method` [EXTRACTED]
 - [[Populate routing targets from the bots registry. Iterates all BotConfig entries…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

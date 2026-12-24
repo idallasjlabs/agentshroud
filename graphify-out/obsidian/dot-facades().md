@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "facades.py"
+community: "ObsidianVault"
 location: "L411"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/ObsidianVault
 ---
 
 # .facades()
@@ -16,4 +16,4 @@ tags:
 - [[VaultTool]] - `calls` [EXTRACTED]
 - [[test_full_oauth_and_tool_calls_with_sdk_client()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/facadespy
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault

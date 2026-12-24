@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_config_validation.py"
+source_file: "gateway/tests/test_approval_hardening.py"
 type: "code"
-community: "TestMinimalConfig"
-location: "L103"
+community: ".config"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMinimalConfig
+  - community/config
 ---
 
 # .config()
 
 ## Connections
-- [[TestMinimalConfig]] - `method` [EXTRACTED]
-- [[_parse_env_file()]] - `calls` [EXTRACTED]
-- [[fixture_5]] - `references` [EXTRACTED]
+- [[ApprovalHardeningConfig]] - `calls` [EXTRACTED]
+- [[Create test configuration.]] - `rationale_for` [EXTRACTED]
+- [[TestApprovalHardening]] - `method` [EXTRACTED]
+- [[fixture_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMinimalConfig
+#graphify/code #graphify/EXTRACTED #community/config

@@ -12,7 +12,7 @@ tags:
 # .put_code()
 
 ## Connections
-- [[Any_40]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[EdgeStore]] - `method` [EXTRACTED]
 - [[_h()]] - `calls` [EXTRACTED]
 

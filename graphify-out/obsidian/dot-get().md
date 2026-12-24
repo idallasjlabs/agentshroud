@@ -12,10 +12,10 @@ tags:
 # .get()
 
 ## Connections
-- [[dot-_path()]] - `calls` [EXTRACTED]
+- [[dot-_path()_1]] - `calls` [EXTRACTED]
 - [[dot-_valid_id()]] - `calls` [EXTRACTED]
 - [[dot-list()]] - `calls` [EXTRACTED]
-- [[Any_9]] - `references` [EXTRACTED]
+- [[Any_12]] - `references` [EXTRACTED]
 - [[ReportStore]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/get

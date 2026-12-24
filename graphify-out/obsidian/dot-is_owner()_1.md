@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/group_rbac.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "GroupRoleResolver"
-location: "L113"
+community: "test_soc_router_coverage.py"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/test_soc_router_coveragepy
 ---
 
 # .is_owner()
 
 ## Connections
-- [[dot-get_role()]] - `calls` [EXTRACTED]
-- [[GroupRoleResolver]] - `method` [EXTRACTED]
-- [[Return True if user_id is the owner in group_chat_id.]] - `rationale_for` [EXTRACTED]
+- [[FakeCaller]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

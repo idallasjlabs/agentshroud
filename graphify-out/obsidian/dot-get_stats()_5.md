@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/proxy/sidecar.py"
+source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "test_e2e_proxy.py"
-location: "L93"
+community: "EgressFilter"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/EgressFilter
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_21]] - `references` [EXTRACTED]
-- [[SidecarScanner]] - `method` [EXTRACTED]
+- [[dot-get_log()]] - `calls` [EXTRACTED]
+- [[dot-get_top_destinations()]] - `calls` [EXTRACTED]
+- [[EgressFilter]] - `method` [EXTRACTED]
+- [[Get summary statistics of egress attempts.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

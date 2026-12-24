@@ -12,7 +12,7 @@ tags:
 # .decode_base64_segments()
 
 ## Connections
-- [[dot-analyze()_2]] - `calls` [EXTRACTED]
+- [[dot-analyze()_1]] - `calls` [EXTRACTED]
 - [[EncodingDetector]] - `method` [EXTRACTED]
 - [[replacer()]] - `indirect_call` [INFERRED]
 

@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/bot_config.py"
 type: "code"
 community: "ingest_api/config.py"
-location: "L81"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED

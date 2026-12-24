@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_forward_routing.py"
+source_file: "gateway/tests/test_forward_stream.py"
 type: "code"
-community: "_TrustCaptor"
-location: "L407"
+community: "test_forward_stream.py"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_TrustCaptor
+  - community/test_forward_streampy
 ---
 
 # .process_inbound()
 
 ## Connections
-- [[_TrustCaptor]] - `method` [EXTRACTED]
+- [[_PassthroughPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_TrustCaptor
+#graphify/code #graphify/EXTRACTED #community/test_forward_streampy

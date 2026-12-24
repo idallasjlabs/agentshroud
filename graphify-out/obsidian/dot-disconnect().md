@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: ".connect"
 location: "L504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/connect
 ---
 
 # .disconnect()
@@ -16,4 +16,4 @@ tags:
 - [[Remove a WebSocket connection from connected set.]] - `rationale_for` [EXTRACTED]
 - [[WebSocket_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/connect

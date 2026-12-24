@@ -16,7 +16,7 @@ tags:
 - [[dot-_get_sanitizer_for_tool()]] - `calls` [EXTRACTED]
 - [[dot-_log_redaction_audit()]] - `calls` [EXTRACTED]
 - [[dot-_reconstruct_result()]] - `calls` [EXTRACTED]
-- [[Any]] - `references` [EXTRACTED]
+- [[Any_1]] - `references` [EXTRACTED]
 - [[RedactionResult]] - `references` [EXTRACTED]
 - [[Sanitize a tool result for PII before it reaches the agent Args tool_name…]] - `rationale_for` [EXTRACTED]
 - [[ToolResultSanitizer]] - `method` [EXTRACTED]

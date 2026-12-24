@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[EncodingDetectingPipeline]] - `method` [EXTRACTED]
-- [[FakePipelineResult_1]] - `calls` [EXTRACTED]
+- [[FakePipelineResult]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockingPipeline

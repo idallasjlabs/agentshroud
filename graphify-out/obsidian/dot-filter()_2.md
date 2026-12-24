@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/security/log_sanitizer.py"
+source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "LogSanitizer"
-location: "L63"
+community: "TestConfigValidation"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LogSanitizer
+  - community/TestConfigValidation
 ---
 
 # .filter()
 
 ## Connections
-- [[dot-_sanitize_text()]] - `calls` [EXTRACTED]
-- [[Filter log record, sanitizing sensitive content.]] - `rationale_for` [EXTRACTED]
 - [[LogRecord_3]] - `references` [EXTRACTED]
-- [[LogSanitizer]] - `method` [EXTRACTED]
+- [[_DropInvalidHTTPRequestFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LogSanitizer
+#graphify/code #graphify/EXTRACTED #community/TestConfigValidation

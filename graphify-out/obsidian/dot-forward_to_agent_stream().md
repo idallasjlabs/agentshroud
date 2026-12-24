@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/router.py"
 type: "code"
 community: "AgentTarget"
-location: "L290"
+location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_build_forward_payload()]] - `calls` [EXTRACTED]
 - [[AgentTarget]] - `references` [EXTRACTED]
-- [[Any_24]] - `references` [EXTRACTED]
+- [[Any_40]] - `references` [EXTRACTED]
 - [[ForwardError]] - `calls` [EXTRACTED]
 - [[MultiAgentRouter]] - `method` [EXTRACTED]
 - [[Stream sanitized content to an OpenAI-compatible agent, yielding text deltas as…]] - `rationale_for` [EXTRACTED]

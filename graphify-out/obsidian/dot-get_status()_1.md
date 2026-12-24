@@ -1,21 +1,20 @@
 ---
-source_file: "gateway/security/killswitch_monitor.py"
+source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "Any"
-location: "L295"
+community: ".get_status"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/get_status
 ---
 
 # .get_status()
 
 ## Connections
-- [[dot-_count_recent_events()]] - `calls` [EXTRACTED]
-- [[dot-_get_system_stats()]] - `calls` [EXTRACTED]
-- [[Any_52]] - `references` [EXTRACTED]
-- [[Get current kill switch monitor status. Returns Dict containing current status…]] - `rationale_for` [EXTRACTED]
-- [[KillSwitchMonitor]] - `method` [EXTRACTED]
+- [[dot-_refresh()]] - `calls` [EXTRACTED]
+- [[dot-all_statuses()]] - `calls` [EXTRACTED]
+- [[ProgressiveLockdown]] - `method` [EXTRACTED]
+- [[Return current lockdown state for a principal (for collabs or owner…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/get_status
