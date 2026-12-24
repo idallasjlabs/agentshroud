@@ -1,0 +1,64 @@
+# Sunday Upgrade 2026-11-08 — PROD run
+
+## 1. Summary
+**BLOCKED (dev handoff gate)** — prod untouched, no pin changed, stack left on its baseline.
+
+Dev's `/Users/Shared/agentshroud-sunday/dev-result-2026-11-08.json` (written 04:48 ET) has `"status": "FAIL"`, `"upgraded": false`. `dev-merge-commit-2026-11-08.txt` does not exist, so dev never merged. Prod start signal absent; CLAUDE.md §4 step 0b and the script's own exit-15 gate both stop the cutover.
+
+## 2. Environment mapping
+- This run: `whoami` = `ijefferson.admin` → PROD. Started 06:00 ET. Branch `main` at `196dfb660a` (= origin/main; no upgrade branch created, nothing to commit).
+- Dev = `agentshroud-bot` account (separate Colima VM); prod cannot inspect it. Dev's own run logs are not readable from this account, so the reason for dev's FAIL is **unverified here**.
+
+## 3. Upgrade table
+| Component | Env | Before | After | Status | Notes |
+|---|---|---|---|---|---|
+| OpenClaw | prod | 2026.10.6 | 2026.10.6 | BLOCKED-awaiting-dev | npm latest now 2026.11.2; dev tested 2026.11.1 |
+| Hermes | prod | 0.22.5 (sha256:9c5561…) | unchanged | BLOCKED-awaiting-dev | latest v0.23.0 (dockerhub); dev pin 0.23.0 sha256:adb789… |
+| AgentShroud | prod | 1.7.0 | 1.7.0 | ALREADY CURRENT (matches dev handoff) | |
+| Conduit push | prod | 0.58.0 @ f56bbb96 | same | ALREADY CURRENT (matches dev handoff pin) | pin only; installed volume version not re-checked this run |
+| All other components (sidecars, images, deps, Actions, ClamAV, model IDs) | prod | — | — | NOT REACHED | inventory/scan phases not run: dev FAIL ended the run early |
+
+Discovery output (2026-11-08 ~06:01 ET, `scripts/discover_upstream_versions.py`):
+```
+openclaw  latest=2026.11.2  (npm:openclaw)
+hermes    latest=v0.23.0  (dockerhub:nousresearch/hermes-agent)
+```
+Prod `docker/versions.env`: OPENCLAW_VERSION=2026.10.6, HERMES_VERSION=0.22.5.
+
+## 3a. Per-component changes
+None applied.
+
+## 3b. Not updated this run — plan for the week
+#### OpenClaw — stays on 2026.10.6, wanted 2026.11.2
+- Why: dev run FAILED (cause not visible from prod); no dev PASS, no merge commit. Dev tested 2026.11.1, now superseded by 2026.11.2.
+- Exposure left open: any advisories fixed in 2026.10.7–2026.11.2 remain on prod; release notes not read this run, so the list is unknown. Gateway-side Arm 2 coverage not re-triaged.
+- Plan: dev session to diagnose its 04:48 FAIL (read `reports/sunday/2026-11-08/` in the bot account) and re-run `bash scripts/sunday-upgrade.sh --force --reason "retry after 11-08 dev FAIL"`; bump to 2026.11.2; then prod promotes.
+- Owner: dev session / owner · Target: Monday 2026-11-09
+- Tracking: no Jira key found (Atlassian tools not used this run)
+
+#### Hermes — stays on 0.22.5, wanted 0.23.0
+- Why / Exposure / Plan: same gate as above. Hermes 0.23.0 image digest sha256:adb789… was in dev's attempted set.
+- Owner: dev session · Target: Monday 2026-11-09
+
+#### Everything else
+Not inventoried or scanned (no CVE/Wazuh review this run). That is a gap, not a clean result.
+
+## 4. Security findings
+Not collected this run. Prod's Trivy/audit phases were skipped once the gate failed.
+
+## 5. Verification evidence
+- `whoami` → `ijefferson.admin`; `date` → Sun Nov 8 06:00:22 EST 2026
+- dev-result JSON: `status: FAIL`, `upgraded: false`, `latest_openclaw_seen: 2026.11.1`, scan 3 images / 0 failed / not enforced
+- `ls /Users/Shared/agentshroud-sunday` → no `dev-merge-commit-2026-11-08.txt`
+- Prod stack was not touched, so no health check was run. Baseline state is whatever it was before the run, not freshly verified here.
+
+## 6. Needs human
+- Dev FAIL on 2026-11-08: cause unknown to prod. Read dev's apply log.
+- OpenClaw is two releases ahead of dev's tested set (2026.11.2 vs 2026.11.1).
+- Note the oddity: the JSON `notes` field says PASS is only written by a full run; status here is FAIL with `upgraded:false`, consistent with a no-op/failed apply.
+
+## 7. Rollback
+Nothing changed on prod; no rollback needed. (Dev merged nothing, so `bash scripts/sunday-rollback.sh 2026-11-08` is not applicable.)
+
+## 8. Time spent
+~5 minutes (06:00–06:06 ET). 90-minute budget not hit. Jira: not updated (no run ticket key in dev handoff; Atlassian MCP not used) — follow-up.
