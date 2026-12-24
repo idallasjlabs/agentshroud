@@ -1,17 +1,17 @@
 ---
-source_file: "docs/reference/PREREQUISITES.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 442"
-location: "L9"
+community: "3. AWS Glue MCP Server"
+location: "L880"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_442
+  - community/3_AWS_Glue_MCP_Server
 ---
 
 # Overview
 
 ## Connections
-- [[AgentShroud Prerequisites]] - `contains` [EXTRACTED]
+- [[3. AWS Glue MCP Server]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_442
+#graphify/document #graphify/EXTRACTED #community/3_AWS_Glue_MCP_Server

@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-atlas/SKILL.md
 
 ## Connections
-- [[Atlas — Curriculum Architect_7]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

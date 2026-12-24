@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/eightd-root-cause-analysis.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Community 387"
-location: "L9"
+community: "3. Codex CLI (TERTIARY Agent)"
+location: "L223"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_387
+  - community/3_Codex_CLI_TERTIARY_Agent
 ---
 
 # Overview
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_5]] - `contains` [EXTRACTED]
+- [[3. Codex CLI (TERTIARY Agent)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_387
+#graphify/document #graphify/EXTRACTED #community/3_Codex_CLI_TERTIARY_Agent

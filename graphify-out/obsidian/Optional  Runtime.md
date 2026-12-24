@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/03 - Configuration/All Environment Variables.md"
 type: "document"
-community: "Community 777"
+community: "All Environment Variables"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_777
+  - community/All_Environment_Variables
 ---
 
 # Optional / Runtime
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Gateway Container (`agentshroud-gateway`)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_777
+#graphify/document #graphify/EXTRACTED #community/All_Environment_Variables

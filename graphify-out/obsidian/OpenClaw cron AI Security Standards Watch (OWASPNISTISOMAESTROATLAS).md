@@ -1,13 +1,13 @@
 ---
 source_file: "docker/bots/openclaw/config/cron/jobs.json"
 type: "code"
-community: "Community 2487"
+community: "OpenClaw cron: AI Security Standards Watch (OWASP/NIST/ISO/MAESTRO/ATLAS)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2487
+  - community/OpenClaw_cron_AI_Security_Standards_Watch_OWASP/NIST/ISO/MAESTRO/ATLAS
 ---
 
 # OpenClaw cron: AI Security Standards Watch (OWASP/NIST/ISO/MAESTRO/ATLAS)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2487
+#graphify/code #graphify/EXTRACTED #community/OpenClaw_cron_AI_Security_Standards_Watch_OWASP/NIST/ISO/MAESTRO/ATLAS

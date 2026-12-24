@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-cr/SKILL.md"
+source_file: ".github/agents/i-sec-defense.agent.md"
 type: "document"
-community: ".agents/skills/i-cr/SKILL.md"
-location: "L39"
+community: "AgentShroud Blue Team Security Auditor"
+location: "L134"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/skills/i-cr/SKILLmd
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Code Review (CR)_7]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

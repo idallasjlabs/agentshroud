@@ -1,17 +1,17 @@
 ---
-source_file: ".github/copilot-instructions.md"
+source_file: "docs/vault/00 - START HERE/Home.md"
 type: "document"
-community: "Community 1766"
-location: "L380"
+community: "AgentShroud — Vault Home"
+location: "L100"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1766
+  - community/AgentShroud__Vault_Home
 ---
 
 # Operations
 
 ## Connections
-- [[11. Hard Guardrails (Non-Negotiables)]] - `contains` [EXTRACTED]
+- [[AgentShroud — Vault Home]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1766
+#graphify/document #graphify/EXTRACTED #community/AgentShroud__Vault_Home

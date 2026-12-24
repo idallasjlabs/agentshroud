@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-bs/README.md
 
 ## Connections
-- [[Branding Specialist (BS)_1]] - `contains` [EXTRACTED]
+- [[Branding Specialist (BS)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Branding_Specialist_BS

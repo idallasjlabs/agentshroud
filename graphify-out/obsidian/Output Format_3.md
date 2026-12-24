@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sav.agent.md"
+source_file: ".cursor/agents/i-sec.md"
 type: "document"
-community: "Community 231"
-location: "L401"
+community: "Skill: Security Review (SEC)"
+location: "L84"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_231
+  - community/Skill_Security_Review_SEC
 ---
 
-# OUTPUT FORMAT
+# Output Format
 
 ## Connections
-- [[System Audit Vault (Obsidian)_3]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_231
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/COPILOT_CLI_SETUP.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 1427"
-location: "L3"
+community: "1. AWS Athena MCP Server"
+location: "L177"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1427
+  - community/1_AWS_Athena_MCP_Server
 ---
 
 # Overview
 
 ## Connections
-- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
+- [[1. AWS Athena MCP Server]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1427
+#graphify/document #graphify/EXTRACTED #community/1_AWS_Athena_MCP_Server

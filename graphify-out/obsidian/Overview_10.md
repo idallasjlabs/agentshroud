@@ -1,18 +1,17 @@
 ---
-source_file: "docs/api/integration-guide.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 1006"
-location: "L4"
+community: "0. AWS API MCP Server (Official)"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1006
+  - community/0_AWS_API_MCP_Server_Official
 ---
 
 # Overview
 
 ## Connections
-- [[AgentShroud v0.9.0]] - `contains` [EXTRACTED]
-- [[AgentShroud v1.3.0]] - `contains` [EXTRACTED]
+- [[0. AWS API MCP Server (Official)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1006
+#graphify/document #graphify/EXTRACTED #community/0_AWS_API_MCP_Server_Official

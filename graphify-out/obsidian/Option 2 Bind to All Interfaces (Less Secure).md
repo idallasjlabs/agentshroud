@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/TAILSCALE_SETUP.md"
 type: "document"
-community: "Community 1228"
+community: "docs/README.md"
 location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1228
+  - community/docs/READMEmd
 ---
 
 # Option 2: Bind to All Interfaces (Less Secure)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Tailscale Access to OpenClaw Control UI]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1228
+#graphify/document #graphify/EXTRACTED #community/docs/READMEmd

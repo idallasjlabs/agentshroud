@@ -1,23 +1,23 @@
 ---
 source_file: ".cursor/agents/oracle.md"
 type: "document"
-community: "Community 1191"
+community: "Oracle — Feedback Analyst"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1191
+  - community/Oracle__Feedback_Analyst
 ---
 
 # Oracle — Feedback Analyst
 
 ## Connections
-- [[Input Requirements_27]] - `contains` [EXTRACTED]
-- [[Output Format_38]] - `contains` [EXTRACTED]
-- [[Persona_21]] - `contains` [EXTRACTED]
-- [[Quality Checklist_24]] - `contains` [EXTRACTED]
-- [[Role_109]] - `contains` [EXTRACTED]
-- [[System Prompt_21]] - `contains` [EXTRACTED]
-- [[oracle_1]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsoracle]] - `contains` [EXTRACTED]
+- [[Input Requirements_38]] - `contains` [EXTRACTED]
+- [[Output Format_49]] - `contains` [EXTRACTED]
+- [[Persona_35]] - `contains` [EXTRACTED]
+- [[Quality Checklist_38]] - `contains` [EXTRACTED]
+- [[Role_91]] - `contains` [EXTRACTED]
+- [[System Prompt_35]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1191
+#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

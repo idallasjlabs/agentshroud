@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/skills/atlas/SKILL.md"
+source_file: ".agents/skills/athena/SKILL.md"
 type: "document"
-community: "Community 653"
+community: "Athena — Knowledge Distiller"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_653
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Output Format
 
 ## Connections
-- [[Atlas — Curriculum Architect_2]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_3]] - `contains` [EXTRACTED]
+- [[show_notes_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_653
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

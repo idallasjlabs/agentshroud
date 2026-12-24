@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-sec.md"
+source_file: ".opencode/agents/sec-defense.md"
 type: "document"
-community: "Skill: Security Review (SEC)"
-location: "L84"
+community: "AgentShroud Blue Team Security Auditor"
+location: "L130"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Security_Review_SEC
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Security Review (SEC)_5]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

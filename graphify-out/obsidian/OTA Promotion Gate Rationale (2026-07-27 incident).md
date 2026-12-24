@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/promote-firmware.sh"
 type: "rationale"
-community: "Community 2041"
+community: "promote-firmware.sh"
 location: "1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2041
+  - community/promote-firmwaresh
 ---
 
 # OTA Promotion Gate Rationale (2026-07-27 incident)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[promote-firmware.sh]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2041
+#graphify/rationale #graphify/EXTRACTED #community/promote-firmwaresh

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/sf/SKILL.md"
+source_file: ".omp/agents/sec-defense.md"
 type: "document"
-community: "Salesforce CLI (`sf`) Agent"
-location: "L129"
+community: "AgentShroud Blue Team Security Auditor"
+location: "L130"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce_CLI_sf_Agent
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # Output Format
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_5]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

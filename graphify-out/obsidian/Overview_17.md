@@ -1,17 +1,17 @@
 ---
-source_file: "docs/security/access-control-matrix.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 136"
-location: "L3"
+community: "5. Zabbix MCP Server"
+location: "L1360"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/5_Zabbix_MCP_Server
 ---
 
 # Overview
 
 ## Connections
-- [[AgentShroud Access Control Matrix]] - `contains` [EXTRACTED]
+- [[5. Zabbix MCP Server]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_136
+#graphify/document #graphify/EXTRACTED #community/5_Zabbix_MCP_Server

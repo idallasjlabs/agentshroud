@@ -1,17 +1,20 @@
 ---
-source_file: ".agents/skills/socrates/SKILL.md"
+source_file: ".omp/agents/daedalus.md"
 type: "document"
-community: "Community 624"
-location: "L40"
+community: "Daedalus — Concept Illustrator"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_624
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Output Format
 
 ## Connections
-- [[Socrates — Dialogue Architect_2]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
+- [[architecture.puml (PlantUML)_6]] - `contains` [EXTRACTED]
+- [[diagramsREADME_6]] - `contains` [EXTRACTED]
+- [[flow.mmd (Mermaid)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_624
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

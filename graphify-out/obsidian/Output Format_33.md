@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-cr.md"
+source_file: ".cursor/agents/vulcan.md"
 type: "document"
-community: "Community 1309"
-location: "L41"
+community: "Vulcan — Subject Matter Auditor"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1309
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Code Review (CR)_2]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1309
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

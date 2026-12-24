@@ -1,23 +1,28 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 8"
+community: "soc/router.py"
 location: "L448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/soc/routerpy
 ---
 
 # override_egress_rule()
 
 ## Connections
-- [[Add or override a specific egress domain rule (CC-10).      Supports optional sc]] - `rationale_for` [EXTRACTED]
+- [[dot-from_dict()_2]] - `calls` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Add or override a specific egress domain rule (CC-10). Supports optional scope…]] - `rationale_for` [EXTRACTED]
+- [[ApprovalMode]] - `uses` [INFERRED]
 - [[EgressRuleOverrideRequest]] - `references` [EXTRACTED]
-- [[EgressScope]] - `calls` [EXTRACTED]
-- [[SCLCaller_1]] - `references` [EXTRACTED]
-- [[_app_state()]] - `calls` [EXTRACTED]
+- [[EgressScope]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
+- [[SCLCaller]] - `uses` [INFERRED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
+- [[post_8]] - `references` [EXTRACTED]
+- [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

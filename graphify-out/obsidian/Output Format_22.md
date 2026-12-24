@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/skills/mnemosyne/SKILL.md"
+source_file: ".opencode/agents/athena.md"
 type: "document"
-community: "Community 1206"
-location: "L25"
+community: "Athena — Knowledge Distiller"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1206
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Output Format
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_2]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_7]] - `contains` [EXTRACTED]
+- [[show_notes_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1206
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

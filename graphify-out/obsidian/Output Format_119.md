@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/sf.md"
+source_file: ".agents/skills/i-sec/SKILL.md"
 type: "document"
-community: "Salesforce CLI (`sf`) Agent"
-location: "L131"
+community: "Skill: Security Review (SEC)"
+location: "L82"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce_CLI_sf_Agent
+  - community/Skill_Security_Review_SEC
 ---
 
 # Output Format
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_6]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

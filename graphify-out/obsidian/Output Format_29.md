@@ -1,18 +1,17 @@
 ---
-source_file: ".cursor/agents/athena.md"
+source_file: "docker/config/hermes/skills/i-cr/SKILL.md"
 type: "document"
-community: "Community 941"
-location: "L28"
+community: "hermes/skills/i-cr/SKILL.md"
+location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_941
+  - community/hermes/skills/i-cr/SKILLmd
 ---
 
 # Output Format
 
 ## Connections
-- [[Athena — Knowledge Distiller_3]] - `contains` [EXTRACTED]
-- [[show_notes_2]] - `contains` [EXTRACTED]
+- [[Skill Code Review (CR)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_941
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd

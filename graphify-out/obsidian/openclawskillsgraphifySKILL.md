@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/graphify/SKILL.md
 
 ## Connections
-- [[graphify_1]] - `contains` [EXTRACTED]
+- [[graphify]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

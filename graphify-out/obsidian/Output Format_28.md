@@ -1,17 +1,20 @@
 ---
-source_file: ".agents/skills/vulcan/SKILL.md"
+source_file: ".opencode/agents/daedalus.md"
 type: "document"
-community: "Community 1160"
+community: "Daedalus — Concept Illustrator"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1160
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Output Format
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_2]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_7]] - `contains` [EXTRACTED]
+- [[architecture.puml (PlantUML)_7]] - `contains` [EXTRACTED]
+- [[diagramsREADME_7]] - `contains` [EXTRACTED]
+- [[flow.mmd (Mermaid)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1160
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

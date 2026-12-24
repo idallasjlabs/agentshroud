@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "Community 9"
+community: "RBACConfig"
 location: "L302"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/RBACConfig
 ---
 
 # Owner is allowed ALL tools in group context.
 
 ## Connections
-- [[.test_owner_allowed_all_tools_in_group()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_owner_allowed_all_tools_in_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

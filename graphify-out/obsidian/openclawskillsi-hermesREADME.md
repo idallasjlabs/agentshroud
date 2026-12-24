@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-hermes/README.md
 
 ## Connections
-- [[Hermes — Podcast Production Orchestrator_1]] - `contains` [EXTRACTED]
+- [[Hermes — Podcast Production Orchestrator]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Hermes__Podcast_Production_Orchestrator

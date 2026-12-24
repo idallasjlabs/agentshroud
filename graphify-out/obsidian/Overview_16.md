@@ -1,17 +1,17 @@
 ---
-source_file: "docs/requirements/use-cases.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 834"
-location: "L4"
+community: "4. AWS Step Functions MCP Server"
+location: "L1105"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_834
+  - community/4_AWS_Step_Functions_MCP_Server
 ---
 
 # Overview
 
 ## Connections
-- [[AgentShroud Security Proxy]] - `contains` [EXTRACTED]
+- [[4. AWS Step Functions MCP Server]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_834
+#graphify/document #graphify/EXTRACTED #community/4_AWS_Step_Functions_MCP_Server

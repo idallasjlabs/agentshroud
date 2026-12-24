@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Community 1327"
+community: "Important Notes"
 location: "L1674"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1327
+  - community/Important_Notes
 ---
 
 # Optional: Automated Security Updates
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Important Notes_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1327
+#graphify/document #graphify/EXTRACTED #community/Important_Notes

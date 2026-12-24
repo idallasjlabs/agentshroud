@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/slack/SKILL.md"
+source_file: "skills/openclaw/healthcheck/SKILL.md"
 type: "document"
-community: "Actions"
-location: "L9"
+community: "Workflow (follow in order)"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Actions
+  - community/Workflow_follow_in_order
 ---
 
 # Overview
 
 ## Connections
-- [[Slack Actions]] - `contains` [EXTRACTED]
+- [[OpenClaw Host Hardening]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Actions
+#graphify/document #graphify/EXTRACTED #community/Workflow_follow_in_order

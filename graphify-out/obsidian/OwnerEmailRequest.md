@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "Community 93"
+community: "forward.py"
 location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/forwardpy
 ---
 
 # OwnerEmailRequest
 
 ## Connections
-- [[BaseModel]] - `inherits` [EXTRACTED]
-- [[RBACConfig_1]] - `uses` [INFERRED]
+- [[BaseModel_13]] - `inherits` [EXTRACTED]
 - [[email_send_owner()]] - `references` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/forwardpy

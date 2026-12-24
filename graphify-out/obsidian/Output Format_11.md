@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/sf.md"
+source_file: ".omp/agents/sf.md"
 type: "document"
-community: "Community 869"
-location: "L131"
+community: "Salesforce CLI (`sf`) Agent"
+location: "L130"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_869
+  - community/Salesforce_CLI_sf_Agent
 ---
 
 # Output Format
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent]] - `contains` [EXTRACTED]
+- [[Salesforce CLI (`sf`) Agent_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_869
+#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent

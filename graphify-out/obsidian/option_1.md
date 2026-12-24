@@ -17,9 +17,9 @@ tags:
 - [[edge_unkill()]] - `references` [EXTRACTED]
 - [[freeze()]] - `references` [EXTRACTED]
 - [[get_events()]] - `references` [EXTRACTED]
-- [[get_logs()_1]] - `references` [EXTRACTED]
-- [[restart_service()_1]] - `references` [EXTRACTED]
-- [[stop_service()_1]] - `references` [EXTRACTED]
+- [[get_logs()_2]] - `references` [EXTRACTED]
+- [[restart_service()_2]] - `references` [EXTRACTED]
+- [[stop_service()_2]] - `references` [EXTRACTED]
 - [[tail()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/cli/mainpy

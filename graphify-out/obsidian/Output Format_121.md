@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sec/SKILL.md"
+source_file: "docker/config/hermes/skills/i-sec/SKILL.md"
 type: "document"
 community: "Skill: Security Review (SEC)"
 location: "L81"

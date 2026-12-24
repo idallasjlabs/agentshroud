@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-sec/SKILL.md
 
 ## Connections
-- [[Skill Security Review (SEC)_7]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

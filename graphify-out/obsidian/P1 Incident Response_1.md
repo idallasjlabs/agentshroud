@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md"
 type: "document"
-community: "Community 340"
+community: "Skills by Category"
 location: "L254"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_340
+  - community/Skills_by_Category
 ---
 
 # P1 Incident Response
 
 ## Connections
-- [[Emergency Procedures_1]] - `contains` [EXTRACTED]
+- [[Emergency Procedures_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_340
+#graphify/document #graphify/EXTRACTED #community/Skills_by_Category

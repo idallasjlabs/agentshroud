@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/healthcheck/SKILL.md"
+source_file: "docs/archive/SESSION-SUMMARY.md"
 type: "document"
-community: "Workflow (follow in order)"
-location: "L8"
+community: "Session Summary - February 14, 2026"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workflow_follow_in_order
+  - community/Session_Summary_-_February_14_2026
 ---
 
 # Overview
 
 ## Connections
-- [[OpenClaw Host Hardening]] - `contains` [EXTRACTED]
+- [[Session Summary - February 14, 2026]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Workflow_follow_in_order
+#graphify/document #graphify/EXTRACTED #community/Session_Summary_-_February_14_2026

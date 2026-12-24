@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/apollo/SKILL.md"
+source_file: ".opencode/agents/apollo.md"
 type: "document"
-community: "Community 800"
-location: "L132"
+community: "Technical Specification"
+location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_800
+  - community/Technical_Specification
 ---
 
 # Output
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Apollo — Audio Systems Producer_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_800
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

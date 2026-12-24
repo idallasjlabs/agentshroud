@@ -1,20 +1,17 @@
 ---
-source_file: ".cursor/agents/daedalus.md"
+source_file: ".agents/agents/vulcan.md"
 type: "document"
-community: "Community 1008"
-location: "L27"
+community: "Vulcan — Subject Matter Auditor"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1008
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Output Format
 
 ## Connections
-- [[Daedalus — Concept Illustrator_3]] - `contains` [EXTRACTED]
-- [[architecture.puml (PlantUML)_2]] - `contains` [EXTRACTED]
-- [[diagramsREADME_2]] - `contains` [EXTRACTED]
-- [[flow.mmd (Mermaid)_2]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1008
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

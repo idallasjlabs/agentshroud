@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/skills/hermes/SKILL.md"
+source_file: ".cursor/agents/athena.md"
 type: "document"
-community: "Community 1198"
-location: "L26"
+community: "Athena — Knowledge Distiller"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1198
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Output Format
 
 ## Connections
-- [[Hermes — Reference Verifier_1]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_4]] - `contains` [EXTRACTED]
+- [[show_notes_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1198
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
