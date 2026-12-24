@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/proxy/telegram_egress_notify.py"
+source_file: "gateway/security/delegation.py"
 type: "code"
-community: "EgressTelegramNotifier"
-location: "L332"
+community: "DelegationPrivilege"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressTelegramNotifier
+  - community/DelegationPrivilege
 ---
 
 # .cleanup_expired()
 
 ## Connections
-- [[EgressTelegramNotifier]] - `method` [EXTRACTED]
-- [[Remove pending requests older than max_age_seconds. Returns count removed.]] - `rationale_for` [EXTRACTED]
+- [[dot-_save()]] - `calls` [EXTRACTED]
+- [[DelegationManager]] - `method` [EXTRACTED]
+- [[Remove expired delegations, persist result. Returns count removed.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressTelegramNotifier
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

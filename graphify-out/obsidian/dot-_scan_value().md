@@ -16,7 +16,7 @@ tags:
 - [[dot-_scan_value()]] - `calls` [EXTRACTED]
 - [[dot-inspect_tool_call()]] - `calls` [EXTRACTED]
 - [[dot-inspect_tool_result()]] - `calls` [EXTRACTED]
-- [[Any_73]] - `references` [EXTRACTED]
+- [[Any_14]] - `references` [EXTRACTED]
 - [[InspectionFinding]] - `references` [EXTRACTED]
 - [[MCPInspector]] - `method` [EXTRACTED]
 - [[Recursively scan a value, appending findings in-place.]] - `rationale_for` [EXTRACTED]

@@ -12,9 +12,9 @@ tags:
 # ._load_config()
 
 ## Connections
-- [[dot-__init__()_37]] - `calls` [EXTRACTED]
+- [[dot-__init__()_65]] - `calls` [EXTRACTED]
 - [[Load security configuration]] - `rationale_for` [EXTRACTED]
 - [[SecureBrowser]] - `method` [EXTRACTED]
-- [[SecurityConfig]] - `calls` [EXTRACTED]
+- [[SecurityConfig_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecureBrowser

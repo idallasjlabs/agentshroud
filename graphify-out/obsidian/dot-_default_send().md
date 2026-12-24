@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/approval_queue/group_router.py"
 type: "code"
-community: "GroupApprovalRouter"
+community: "ApprovalRequest"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupApprovalRouter
+  - community/ApprovalRequest
 ---
 
 # ._default_send()
 
 ## Connections
 - [[dot-test_default_send_stub_returns_ok()]] - `calls` [EXTRACTED]
-- [[Any_47]] - `references` [EXTRACTED]
+- [[Any_52]] - `references` [EXTRACTED]
 - [[GroupApprovalRouter]] - `method` [EXTRACTED]
 - [[No-op send stub — used when no transport is injected.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -12,11 +12,11 @@ tags:
 # ._request()
 
 ## Connections
-- [[dot-delete()_1]] - `calls` [EXTRACTED]
+- [[dot-delete()]] - `calls` [EXTRACTED]
 - [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[dot-post()]] - `calls` [EXTRACTED]
 - [[dot-put()]] - `calls` [EXTRACTED]
-- [[Any_33]] - `references` [EXTRACTED]
+- [[Any_41]] - `references` [EXTRACTED]
 - [[SCLClient]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SCLClient

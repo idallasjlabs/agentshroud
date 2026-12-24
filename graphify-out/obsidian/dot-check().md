@@ -1,22 +1,18 @@
 ---
-source_file: "gateway/security/egress_filter.py"
+source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "._check_impl"
-location: "L149"
+community: "WebProxy"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_check_impl
+  - community/WebProxy
 ---
 
 # .check()
 
 ## Connections
-- [[dot-_check_impl()]] - `calls` [EXTRACTED]
-- [[dot-check_async()]] - `calls` [EXTRACTED]
-- [[EgressAttempt]] - `references` [EXTRACTED]
-- [[EgressFilter]] - `method` [EXTRACTED]
-- [[Public entry — records the decision for the SOC heat-map (SCRUM-80), then…]] - `rationale_for` [EXTRACTED]
-- [[record_decision()]] - `calls` [EXTRACTED]
+- [[Check if request is within rate limit. Returns True if allowed.]] - `rationale_for` [EXTRACTED]
+- [[RateLimiter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_check_impl
+#graphify/code #graphify/EXTRACTED #community/WebProxy

@@ -1,23 +1,22 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "call_pipeline.py"
-location: "L533"
+community: "EgressFilter"
+location: "L454"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/EgressFilter
 ---
 
 # ._record()
 
 ## Connections
-- [[dot-call_tool()]] - `calls` [EXTRACTED]
-- [[dot-list_tools()]] - `calls` [EXTRACTED]
-- [[dot-record_auth_denial()]] - `calls` [EXTRACTED]
-- [[Any_61]] - `references` [EXTRACTED]
-- [[EdgeCallPipeline]] - `method` [EXTRACTED]
-- [[EdgePrincipal]] - `references` [EXTRACTED]
+- [[dot-_check_impl()]] - `calls` [EXTRACTED]
+- [[dot-check_async()]] - `calls` [EXTRACTED]
+- [[EgressAction]] - `references` [EXTRACTED]
+- [[EgressAttempt]] - `calls` [EXTRACTED]
+- [[EgressFilter]] - `method` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

@@ -12,6 +12,6 @@ tags:
 # .agents/skills/i-architecture-review/SKILL.md
 
 ## Connections
-- [[Skill architecture-review_1]] - `contains` [EXTRACTED]
+- [[Skill architecture-review]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/skills/i-architecture-review/SKILLmd

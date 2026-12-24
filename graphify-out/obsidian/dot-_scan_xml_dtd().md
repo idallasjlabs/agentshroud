@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/proxy/web_content_scanner.py"
 type: "code"
-community: "ScanResult"
+community: "WebContentScanner"
 location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ScanResult
+  - community/WebContentScanner
 ---
 
 # ._scan_xml_dtd()
 
 ## Connections
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
 - [[ContentFinding]] - `calls` [EXTRACTED]
 - [[Detect DTDentity constructs that drive XML parser memory-safety bugs. Flags…]] - `rationale_for` [EXTRACTED]
-- [[ScanResult_2]] - `references` [EXTRACTED]
+- [[ScanResult]] - `references` [EXTRACTED]
 - [[WebContentScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ScanResult
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

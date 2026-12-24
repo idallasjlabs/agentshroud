@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "ContainerSnapshot"
+community: "AlertDispatcher"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - community/AlertDispatcher
 ---
 
 # ._send_notification()
@@ -15,7 +15,7 @@ tags:
 - [[dot-_format_alert_message()]] - `calls` [EXTRACTED]
 - [[dot-dispatch()]] - `calls` [EXTRACTED]
 - [[AlertDispatcher]] - `method` [EXTRACTED]
-- [[Any_4]] - `references` [EXTRACTED]
+- [[Any_44]] - `references` [EXTRACTED]
 - [[POST alert to apialerts with bounded retry + backoff. Returns True on first…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/code #graphify/EXTRACTED #community/AlertDispatcher

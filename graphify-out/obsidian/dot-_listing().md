@@ -12,7 +12,7 @@ tags:
 # ._listing()
 
 ## Connections
-- [[dot-__call__()_16]] - `calls` [EXTRACTED]
+- [[dot-__call__()]] - `calls` [EXTRACTED]
 - [[FakeVault]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy

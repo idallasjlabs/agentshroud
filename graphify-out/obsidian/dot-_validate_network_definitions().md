@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-validate_docker_compose_config()]] - `calls` [EXTRACTED]
-- [[Any_66]] - `references` [EXTRACTED]
+- [[Any_69]] - `references` [EXTRACTED]
 - [[NetworkSecurityFinding]] - `calls` [EXTRACTED]
 - [[NetworkValidator]] - `method` [EXTRACTED]
 - [[Validate network definitions in compose file.]] - `rationale_for` [EXTRACTED]

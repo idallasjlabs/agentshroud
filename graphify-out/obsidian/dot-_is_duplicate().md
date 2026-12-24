@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "ContainerSnapshot"
+community: "AlertDispatcher"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - community/AlertDispatcher
 ---
 
 # ._is_duplicate()
@@ -16,4 +16,4 @@ tags:
 - [[AlertDispatcher]] - `method` [EXTRACTED]
 - [[Check if alert was already seen within dedup window.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/code #graphify/EXTRACTED #community/AlertDispatcher

@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
 community: "LLMProxy"
-location: "L419"
+location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,7 +17,7 @@ tags:
 - [[dot-proxy_messages()]] - `calls` [EXTRACTED]
 - [[dot-proxy_messages_streaming()]] - `calls` [EXTRACTED]
 - [[LLMProxy]] - `method` [EXTRACTED]
-- [[_stream()]] - `calls` [EXTRACTED]
+- [[_stream()_1]] - `calls` [EXTRACTED]
 - [[test_normalize_local_model_already_dashed_is_idempotent()]] - `calls` [EXTRACTED]
 - [[test_normalize_local_model_lmstudio_replaces_colon_with_dash()]] - `calls` [EXTRACTED]
 - [[test_normalize_local_model_mlxlm_keeps_colon()]] - `calls` [EXTRACTED]

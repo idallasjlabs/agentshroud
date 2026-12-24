@@ -15,7 +15,7 @@ tags:
 - [[dot-_extract_dict_content()]] - `calls` [EXTRACTED]
 - [[dot-_extract_scannable_content()]] - `calls` [EXTRACTED]
 - [[dot-sanitize_tool_result()]] - `calls` [EXTRACTED]
-- [[Any]] - `references` [EXTRACTED]
+- [[Any_1]] - `references` [EXTRACTED]
 - [[Extract text content from various tool result formats for PII scanning]] - `rationale_for` [EXTRACTED]
 - [[ToolResultSanitizer]] - `method` [EXTRACTED]
 

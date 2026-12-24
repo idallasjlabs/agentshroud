@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/token_validation.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "deep_security_test"
-location: "L151"
+community: "_patch_http_connection"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/_patch_http_connection
 ---
 
 # .close()
 
 ## Connections
-- [[Close the audit-log database connection.]] - `rationale_for` [EXTRACTED]
-- [[TokenValidator]] - `method` [EXTRACTED]
+- [[_FakeUnixSocket]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/_patch_http_connection

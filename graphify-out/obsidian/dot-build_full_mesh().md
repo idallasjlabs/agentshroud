@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "TrustLevel"
+community: "TrustManager"
 location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/TrustManager
 ---
 
 # .build_full_mesh()
@@ -25,4 +25,4 @@ tags:
 - [[TrustDecayPolicy]] - `references` [EXTRACTED]
 - [[lifespan()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/TrustManager

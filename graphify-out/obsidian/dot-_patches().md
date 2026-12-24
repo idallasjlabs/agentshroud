@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "TestStreamingProxyStatusPropagation"
-location: "L801"
+community: "test_main_endpoints.py"
+location: "L957"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestStreamingProxyStatusPropagation
+  - community/test_main_endpointspy
 ---
 
 # ._patches()
@@ -16,4 +16,4 @@ tags:
 - [[dot-test_upstream_400_returns_400_with_body()]] - `calls` [EXTRACTED]
 - [[TestStreamingProxyStatusPropagation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestStreamingProxyStatusPropagation
+#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy

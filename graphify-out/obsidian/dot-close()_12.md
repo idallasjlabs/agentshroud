@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "EdgeStore"
-location: "L126"
+community: "test_http_proxy_coverage.py"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_http_proxy_coveragepy
 ---
 
 # .close()
 
 ## Connections
-- [[EdgeStore]] - `method` [EXTRACTED]
+- [[_CloseRaisesTargetWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

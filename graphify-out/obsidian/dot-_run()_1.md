@@ -1,21 +1,28 @@
 ---
-source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
+source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "TestNvdReportOnly"
-location: "L366"
+community: "._run"
+location: "L434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestNvdReportOnly
+  - community/_run
 ---
 
 # ._run()
 
 ## Connections
-- [[dot-test_known_cves_matched_by_cve_id_not_id()]] - `calls` [EXTRACTED]
-- [[dot-test_never_writes_and_says_so()]] - `calls` [EXTRACTED]
-- [[TestNvdReportOnly]] - `method` [EXTRACTED]
-- [[_no_write()]] - `indirect_call` [INFERRED]
-- [[_sync()]] - `calls` [EXTRACTED]
+- [[dot-conduit_head()_1]] - `calls` [EXTRACTED]
+- [[dot-conduit_plugin_yaml()_1]] - `calls` [EXTRACTED]
+- [[dot-debian_version()_1]] - `calls` [EXTRACTED]
+- [[dot-dependabot_prs()_1]] - `calls` [EXTRACTED]
+- [[dot-github_versions()_1]] - `calls` [EXTRACTED]
+- [[dot-hub_tags()_1]] - `calls` [EXTRACTED]
+- [[dot-url_ok()_1]] - `calls` [EXTRACTED]
+- [[LiveSources]] - `method` [EXTRACTED]
+- [[_call_with_deadline()]] - `indirect_call` [INFERRED]
+- [[_guarded_fetch()]] - `calls` [EXTRACTED]
+- [[_retry()]] - `calls` [EXTRACTED]
+- [[once()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestNvdReportOnly
+#graphify/code #graphify/EXTRACTED #community/_run

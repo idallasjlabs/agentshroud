@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/security/report_store.py"
+source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "ReportStore"
-location: "L232"
+community: "test_edge_obsidian_vault.py"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportStore
+  - community/test_edge_obsidian_vaultpy
 ---
 
 # ._path()
 
 ## Connections
-- [[dot-_persist()]] - `calls` [EXTRACTED]
-- [[dot-delete()]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [EXTRACTED]
-- [[ReportStore]] - `method` [EXTRACTED]
+- [[dot-__call__()]] - `calls` [EXTRACTED]
+- [[FakeVault]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportStore
+#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy

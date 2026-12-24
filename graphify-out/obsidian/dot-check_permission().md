@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_soc_realtime_coverage.py"
+source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
 community: "_FakeRBAC"
-location: "L174"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .check_permission()
 
 ## Connections
-- [[_FakeRBAC]] - `method` [EXTRACTED]
+- [[_FakeRBAC_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_FakeRBAC

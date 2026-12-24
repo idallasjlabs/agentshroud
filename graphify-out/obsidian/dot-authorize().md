@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "EdgeOAuthService"
+community: "OAuthFailure"
 location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/OAuthFailure
 ---
 
 # .authorize()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-_profile()]] - `calls` [EXTRACTED]
 - [[dot-_vendor_of()]] - `calls` [EXTRACTED]
-- [[Any_43]] - `references` [EXTRACTED]
+- [[Any_31]] - `references` [EXTRACTED]
 - [[EdgeOAuthService]] - `method` [EXTRACTED]
 - [[OAuthFailure]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/OAuthFailure

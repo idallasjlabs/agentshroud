@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestAllowlistMode]] - `method` [EXTRACTED]
 - [[WebProxyConfig]] - `calls` [EXTRACTED]
-- [[fixture_142]] - `references` [EXTRACTED]
+- [[fixture_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WebProxy

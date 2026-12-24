@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
 community: "._suppress_qwen3_thinking"
-location: "L448"
+location: "L446"
 tags:
   - graphify/code
   - graphify/EXTRACTED

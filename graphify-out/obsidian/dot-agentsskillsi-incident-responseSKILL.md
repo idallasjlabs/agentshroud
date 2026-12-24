@@ -12,6 +12,6 @@ tags:
 # .agents/skills/i-incident-response/SKILL.md
 
 ## Connections
-- [[Skill incident-response_1]] - `contains` [EXTRACTED]
+- [[Skill incident-response]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/skills/i-incident-response/SKILLmd

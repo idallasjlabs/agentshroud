@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-test_send_request_and_session_reuse()]] - `calls` [EXTRACTED]
 - [[TestHttpSseConnection]] - `method` [EXTRACTED]
-- [[__aenter__()_1]] - `contains` [EXTRACTED]
-- [[__aexit__()_1]] - `contains` [EXTRACTED]
+- [[__aenter__()]] - `contains` [EXTRACTED]
+- [[__aexit__()]] - `contains` [EXTRACTED]
 - [[__init__()_5]] - `contains` [EXTRACTED]
-- [[close()_1]] - `contains` [EXTRACTED]
+- [[close()_3]] - `contains` [EXTRACTED]
 - [[json()]] - `contains` [EXTRACTED]
 - [[post()]] - `contains` [EXTRACTED]
 

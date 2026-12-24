@@ -17,5 +17,6 @@ tags:
 - [[dot-_send_owner_admin_notice()]] - `calls` [EXTRACTED]
 - [[Send a rate-limited activity mirror to the owner chat for collaborator…]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
+- [[_me()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

@@ -12,8 +12,8 @@ tags:
 # ._load()
 
 ## Connections
-- [[dot-__init__()_6]] - `calls` [EXTRACTED]
-- [[dot-from_dict()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_210]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
 - [[DelegationManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

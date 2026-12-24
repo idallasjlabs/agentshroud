@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
-- [[TestKeyLeakDetection]] - `method` [EXTRACTED]
+- [[TestKeyLeakDetection_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecurityPipeline

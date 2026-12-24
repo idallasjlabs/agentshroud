@@ -1,21 +1,21 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "asyncio"
-location: "L9032"
+community: "TestTelegram400Retry"
+location: "L4533"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestTelegram400Retry
 ---
 
 # ._make_proxy()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[dot-test_400_retry_no_loop()]] - `calls` [EXTRACTED]
+- [[dot-test_400_retry_succeeds_when_text_strippable()]] - `calls` [EXTRACTED]
 - [[TelegramAPIProxy]] - `references` [EXTRACTED]
-- [[TestGroupCollaboratorCommandBlock]] - `method` [EXTRACTED]
-- [[fake_notify()]] - `contains` [EXTRACTED]
-- [[fake_notify()_1]] - `indirect_call` [INFERRED]
+- [[TestTelegram400Retry]] - `method` [EXTRACTED]
+- [[_make_sanitizer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/TestTelegram400Retry

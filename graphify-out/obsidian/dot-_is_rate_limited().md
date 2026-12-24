@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "ContainerSnapshot"
+community: "AlertDispatcher"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - community/AlertDispatcher
 ---
 
 # ._is_rate_limited()
@@ -16,4 +16,4 @@ tags:
 - [[AlertDispatcher]] - `method` [EXTRACTED]
 - [[Check if we've exceeded the rate limit.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/code #graphify/EXTRACTED #community/AlertDispatcher

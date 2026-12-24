@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_extract_dict_content()]] - `calls` [EXTRACTED]
 - [[dot-_extract_scannable_content()]] - `calls` [EXTRACTED]
-- [[Any]] - `references` [EXTRACTED]
+- [[Any_1]] - `references` [EXTRACTED]
 - [[Recursively extract string content from dictionary]] - `rationale_for` [EXTRACTED]
 - [[ToolResultSanitizer]] - `method` [EXTRACTED]
 

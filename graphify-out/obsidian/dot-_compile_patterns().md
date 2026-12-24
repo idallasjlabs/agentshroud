@@ -12,9 +12,9 @@ tags:
 # ._compile_patterns()
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
+- [[dot-__init__()_211]] - `calls` [EXTRACTED]
 - [[Compile regex patterns for sensitive data detection.]] - `rationale_for` [EXTRACTED]
 - [[LogSanitizer]] - `method` [EXTRACTED]
-- [[Pattern_2]] - `references` [EXTRACTED]
+- [[Pattern_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LogSanitizer

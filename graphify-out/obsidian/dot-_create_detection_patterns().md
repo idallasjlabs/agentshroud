@@ -15,6 +15,6 @@ tags:
 - [[dot-generate_canary()]] - `calls` [EXTRACTED]
 - [[Create regex patterns to detect the canary in responses. Args base_canary…]] - `rationale_for` [EXTRACTED]
 - [[OutputCanary]] - `method` [EXTRACTED]
-- [[Pattern_6]] - `references` [EXTRACTED]
+- [[Pattern]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/OutputCanary

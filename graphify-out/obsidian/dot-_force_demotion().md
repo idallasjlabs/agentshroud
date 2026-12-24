@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-record_violation()]] - `calls` [EXTRACTED]
 - [[Drop an agent one trust level immediately (severe violations).]] - `rationale_for` [EXTRACTED]
-- [[TrustLevel]] - `calls` [EXTRACTED]
+- [[TrustLevel_1]] - `calls` [EXTRACTED]
 - [[TrustManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrustLevel

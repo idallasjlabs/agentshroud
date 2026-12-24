@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TestMiddlewareIntegration]] - `method` [EXTRACTED]
 - [[Track every MiddlewareManager instantiated in this class and close its sqlite-…]] - `rationale_for` [EXTRACTED]
-- [[fixture_1]] - `references` [EXTRACTED]
+- [[fixture_2]] - `references` [EXTRACTED]
 - [[tracker()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/PIIConfig

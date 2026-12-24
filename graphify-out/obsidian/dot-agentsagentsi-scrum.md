@@ -12,6 +12,6 @@ tags:
 # .agents/agents/i-scrum.md
 
 ## Connections
-- [[Skill scrum]] - `contains` [EXTRACTED]
+- [[Skill scrum_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/agents/i-scrummd

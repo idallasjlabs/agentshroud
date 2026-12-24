@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
 community: "TestNormalizeForSpeech"
-location: "L225"
+location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED

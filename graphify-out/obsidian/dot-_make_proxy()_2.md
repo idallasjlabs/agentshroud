@@ -12,7 +12,7 @@ tags:
 # ._make_proxy()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[TelegramAPIProxy]] - `references` [EXTRACTED]
 - [[TestPerBotGroupMentionFilter]] - `method` [EXTRACTED]
 

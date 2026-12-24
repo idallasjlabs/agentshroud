@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/proxy/url_analyzer.py"
+source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "URLAnalyzer"
-location: "L258"
+community: "EgressFilter"
+location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/EgressFilter
 ---
 
 # ._is_private_ip()
 
 ## Connections
-- [[dot-_is_ssrf()]] - `calls` [EXTRACTED]
-- [[dot-analyze()]] - `calls` [EXTRACTED]
-- [[Check if an IP address is privatereservedloopback.]] - `rationale_for` [EXTRACTED]
-- [[URLAnalyzer]] - `method` [EXTRACTED]
+- [[dot-_check_impl()]] - `calls` [EXTRACTED]
+- [[Check if host is a private, loopback, link-local, or reserved IP. Covers RFC…]] - `rationale_for` [EXTRACTED]
+- [[EgressFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

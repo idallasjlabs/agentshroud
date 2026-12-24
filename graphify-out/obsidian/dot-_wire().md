@@ -22,6 +22,6 @@ tags:
 - [[ObsidianVault]] - `calls` [EXTRACTED]
 - [[TestObsidianVaultWrites]] - `method` [EXTRACTED]
 - [[_profile()_2]] - `calls` [EXTRACTED]
-- [[handler()_8]] - `indirect_call` [INFERRED]
+- [[handler()_10]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_token

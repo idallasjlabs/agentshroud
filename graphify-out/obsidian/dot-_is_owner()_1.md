@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-can_access()]] - `calls` [EXTRACTED]
-- [[dot-is_owner()_3]] - `indirect_call` [INFERRED]
+- [[dot-is_owner()_4]] - `indirect_call` [INFERRED]
 - [[GroupWorkspaceManager]] - `method` [EXTRACTED]
 - [[Return True if user_id is the system owner (oversight override).]] - `rationale_for` [EXTRACTED]
 

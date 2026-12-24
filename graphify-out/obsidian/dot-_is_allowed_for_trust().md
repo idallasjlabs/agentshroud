@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "OutboundInfoFilter"
+community: "outbound_filter.py"
 location: "L448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutboundInfoFilter
+  - community/outbound_filterpy
 ---
 
 # ._is_allowed_for_trust()
 
 ## Connections
-- [[dot-filter_response()_2]] - `calls` [EXTRACTED]
+- [[dot-filter_response()_1]] - `calls` [EXTRACTED]
 - [[Check if a disclosure category is permitted for the user's trust level. Default…]] - `rationale_for` [EXTRACTED]
 - [[InfoCategory]] - `references` [EXTRACTED]
 - [[OutboundInfoFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutboundInfoFilter
+#graphify/code #graphify/EXTRACTED #community/outbound_filterpy

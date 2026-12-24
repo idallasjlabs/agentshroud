@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "FakeClock"
+community: "ProgressiveLockdown"
 location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeClock
+  - community/ProgressiveLockdown
 ---
 
 # .advance()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FakeClock]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeClock
+#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown
