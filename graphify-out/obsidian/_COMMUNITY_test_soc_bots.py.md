@@ -1,11 +1,11 @@
 ---
 type: community
-members: 87
+members: 86
 ---
 
 # test_soc_bots.py
 
-**Members:** 87 nodes
+**Members:** 86 nodes
 
 ## Members
 - [[dot-_make_state_with_bot()]] - code - gateway/tests/test_soc_bots.py
@@ -88,11 +88,10 @@ members: 87
 - [[_make_m6_bot_config()]] - code - gateway/tests/test_soc_bots.py
 - [[_make_m6_caller()]] - code - gateway/tests/test_soc_bots.py
 - [[_make_owner_caller()]] - code - gateway/tests/test_soc_bots.py
-- [[asyncio_49]] - code
+- [[asyncio_59]] - code
 - [[compute_bot_scorecard()]] - code - gateway/security/scanner_integration.py
 - [[get_agent_cves()]] - code - gateway/soc/router.py
 - [[get_config()_1]] - code - gateway/soc/router.py
-- [[get_security_events()]] - code - gateway/soc/router.py
 - [[list_bots()]] - code - gateway/soc/router.py
 - [[test_soc_bots.py]] - code - gateway/tests/test_soc_bots.py
 
@@ -105,20 +104,19 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 48 edges to [[_COMMUNITY_socrouter.py]]
-- 10 edges to [[_COMMUNITY_socmodels.py]]
 - 9 edges to [[_COMMUNITY_AsyncMock]]
-- 6 edges to [[_COMMUNITY_ServiceManager]]
-- 4 edges to [[_COMMUNITY_Role]]
-- 2 edges to [[_COMMUNITY_RBACConfig]]
+- 9 edges to [[_COMMUNITY_Severity_1]]
+- 6 edges to [[_COMMUNITY_socmodels.py]]
+- 3 edges to [[_COMMUNITY_RBACConfig]]
+- 3 edges to [[_COMMUNITY_Role]]
 - 2 edges to [[_COMMUNITY_scanner_integration.py]]
 - 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
-- 1 edge to [[_COMMUNITY_test_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_Any]]
 - 1 edge to [[_COMMUNITY_PrivacyPolicyEnforcer]]
-- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 
 ## Top bridge nodes
-- [[test_soc_bots.py]] - degree 43, connects to 7 communities
+- [[test_soc_bots.py]] - degree 43, connects to 6 communities
 - [[_make_owner_caller()]] - degree 30, connects to 3 communities
 - [[compute_bot_scorecard()]] - degree 21, connects to 3 communities
 - [[dot-test_filters_egress_log_by_bot_id()]] - degree 7, connects to 3 communities
-- [[list_bots()]] - degree 18, connects to 2 communities
+- [[dot-test_filters_events_by_exact_bot_id()]] - degree 7, connects to 3 communities

@@ -19,7 +19,7 @@ members: 15
 - [[Manual Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
 - [[Normal Stop]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
 - [[OOM Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Related Notes_70]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Related Notes_71]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
 - [[Shutdown & Recovery_1]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
 - [[Shutdown Sequence]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
 - [[State After Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md

@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[API Call Structure_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Apollo — Audio Systems Producer_4]] - document - .agents/skills/apollo/SKILL.md
-- [[Audio Quality Settings_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Error Handling_11]] - document - .agents/skills/apollo/SKILL.md
-- [[Input Requirements_73]] - document - .agents/skills/apollo/SKILL.md
-- [[Output_12]] - document - .agents/skills/apollo/SKILL.md
-- [[Primary API Text-to-Dialogue_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Quality Checklist_65]] - document - .agents/skills/apollo/SKILL.md
-- [[Quick Mode Create Podcast API_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Role_265]] - document - .agents/skills/apollo/SKILL.md
-- [[Script Parsing_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Technical Specification_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Voice Configuration_1]] - document - .agents/skills/apollo/SKILL.md
-- [[apolloSKILL]] - document - .agents/skills/apollo/SKILL.md
+- [[dot-ompagentsapollo]] - document - .omp/agents/apollo.md
+- [[API Call Structure_1]] - document - .omp/agents/apollo.md
+- [[Apollo — Audio Systems Producer_1]] - document - .omp/agents/apollo.md
+- [[Audio Quality Settings_1]] - document - .omp/agents/apollo.md
+- [[Error Handling_1]] - document - .omp/agents/apollo.md
+- [[Input Requirements_1]] - document - .omp/agents/apollo.md
+- [[Output_1]] - document - .omp/agents/apollo.md
+- [[Primary API Text-to-Dialogue_1]] - document - .omp/agents/apollo.md
+- [[Quality Checklist_1]] - document - .omp/agents/apollo.md
+- [[Quick Mode Create Podcast API_1]] - document - .omp/agents/apollo.md
+- [[Role_2]] - document - .omp/agents/apollo.md
+- [[Script Parsing_1]] - document - .omp/agents/apollo.md
+- [[Technical Specification_1]] - document - .omp/agents/apollo.md
+- [[Voice Configuration_1]] - document - .omp/agents/apollo.md
 
 ## Live Query (requires Dataview plugin)
 

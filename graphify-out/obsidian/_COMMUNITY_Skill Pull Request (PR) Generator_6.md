@@ -13,7 +13,7 @@ members: 9
 - [[Content Requirements_6]] - document - .omp/agents/i-pr.md
 - [[Header_6]] - document - .omp/agents/i-pr.md
 - [[Objective_6]] - document - .omp/agents/i-pr.md
-- [[Role_64]] - document - .omp/agents/i-pr.md
+- [[Role_78]] - document - .omp/agents/i-pr.md
 - [[Safety_7]] - document - .omp/agents/i-pr.md
 - [[Skill Pull Request (PR) Generator_6]] - document - .omp/agents/i-pr.md
 - [[Technical Detail_6]] - document - .omp/agents/i-pr.md

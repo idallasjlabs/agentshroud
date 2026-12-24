@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[dot-agentsagentsapollo]] - document - .agents/agents/apollo.md
-- [[API Call Structure]] - document - .agents/agents/apollo.md
-- [[Apollo — Audio Systems Producer_3]] - document - .agents/agents/apollo.md
-- [[Audio Quality Settings]] - document - .agents/agents/apollo.md
-- [[Error Handling_10]] - document - .agents/agents/apollo.md
-- [[Input Requirements_72]] - document - .agents/agents/apollo.md
-- [[Output_11]] - document - .agents/agents/apollo.md
-- [[Primary API Text-to-Dialogue]] - document - .agents/agents/apollo.md
-- [[Quality Checklist_64]] - document - .agents/agents/apollo.md
-- [[Quick Mode Create Podcast API]] - document - .agents/agents/apollo.md
-- [[Role_264]] - document - .agents/agents/apollo.md
-- [[Script Parsing]] - document - .agents/agents/apollo.md
-- [[Technical Specification]] - document - .agents/agents/apollo.md
-- [[Voice Configuration]] - document - .agents/agents/apollo.md
+- [[API Call Structure]] - document - .github/agents/i-apollo.agent.md
+- [[Apollo — Audio Systems Producer]] - document - .github/agents/i-apollo.agent.md
+- [[Audio Quality Settings]] - document - .github/agents/i-apollo.agent.md
+- [[Error Handling]] - document - .github/agents/i-apollo.agent.md
+- [[Input Requirements]] - document - .github/agents/i-apollo.agent.md
+- [[Output]] - document - .github/agents/i-apollo.agent.md
+- [[Primary API Text-to-Dialogue]] - document - .github/agents/i-apollo.agent.md
+- [[Quality Checklist]] - document - .github/agents/i-apollo.agent.md
+- [[Quick Mode Create Podcast API]] - document - .github/agents/i-apollo.agent.md
+- [[Role_1]] - document - .github/agents/i-apollo.agent.md
+- [[Script Parsing]] - document - .github/agents/i-apollo.agent.md
+- [[Technical Specification]] - document - .github/agents/i-apollo.agent.md
+- [[Voice Configuration]] - document - .github/agents/i-apollo.agent.md
+- [[i-apollo.agent]] - document - .github/agents/i-apollo.agent.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 63
+members: 62
 ---
 
 # test_anthropic_openai_translator.py
 
-**Members:** 63 nodes
+**Members:** 62 nodes
 
 ## Members
 - [[Anthropic v1messages response → OpenAI v1chatcompletions envelope.]] - rationale - gateway/proxy/anthropic_openai_translator.py
@@ -37,13 +37,12 @@ members: 63
 - [[anthropic_openai_translator.py]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[anthropic_to_openai_request()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[anthropic_to_openai_response()]] - code - gateway/proxy/anthropic_openai_translator.py
-- [[asyncio_82]] - code
-- [[fake_open()_2]] - code - gateway/tests/test_claude_via_openai_path.py
-- [[llm_proxy.py_2]] - code - gateway/proxy/llm_proxy.py
-- [[mock_forward()_6]] - code - gateway/tests/test_claude_via_openai_path.py
+- [[asyncio_5]] - code
+- [[fake_open()]] - code - gateway/tests/test_claude_via_openai_path.py
+- [[llm_proxy.py]] - code - gateway/proxy/llm_proxy.py
+- [[mock_forward()]] - code - gateway/tests/test_claude_via_openai_path.py
 - [[openai_to_anthropic_request()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[openai_to_anthropic_response()]] - code - gateway/proxy/anthropic_openai_translator.py
-- [[source()]] - code - gateway/tests/test_anthropic_openai_translator.py
 - [[test_anthropic_openai_translator.py]] - code - gateway/tests/test_anthropic_openai_translator.py
 - [[test_anthropic_to_openai_response_envelope()]] - code - gateway/tests/test_claude_via_openai_path.py
 - [[test_claude_via_openai_path.py]] - code - gateway/tests/test_claude_via_openai_path.py
@@ -80,22 +79,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_LLMProxy]]
+- 7 edges to [[_COMMUNITY_dot-proxy_messages]]
 - 6 edges to [[_COMMUNITY_test_gemini_openai_translator.py]]
+- 4 edges to [[_COMMUNITY_LLMProxy]]
 - 4 edges to [[_COMMUNITY_is_quota_exhausted]]
 - 2 edges to [[_COMMUNITY_test_llm_proxy.py]]
 - 2 edges to [[_COMMUNITY_main.rs]]
-- 1 edge to [[_COMMUNITY_ForwardRequest]]
 - 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
 - 1 edge to [[_COMMUNITY_is_overloaded]]
-- 1 edge to [[_COMMUNITY_socrouter.py]]
-- 1 edge to [[_COMMUNITY_dot-_suppress_qwen3_thinking]]
 - 1 edge to [[_COMMUNITY_test_proxy_gemini_translation_failure_falls_through_gracefully]]
 - 1 edge to [[_COMMUNITY_test_llm_proxy_failover.py]]
+- 1 edge to [[_COMMUNITY_dot-_suppress_qwen3_thinking]]
 
 ## Top bridge nodes
-- [[llm_proxy.py_2]] - degree 27, connects to 8 communities
-- [[source()]] - degree 4, connects to 3 communities
+- [[llm_proxy.py]] - degree 27, connects to 8 communities
 - [[anthropic_to_openai_request()]] - degree 19, connects to 1 community
 - [[openai_to_anthropic_response()]] - degree 13, connects to 1 community
 - [[anthropic_openai_translator.py]] - degree 12, connects to 1 community
+- [[_collect_sse()]] - degree 9, connects to 1 community

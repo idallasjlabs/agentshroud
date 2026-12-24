@@ -11,7 +11,7 @@ members: 15
 - [[dot-ompagentsi-crpr]] - document - .omp/agents/i-crpr.md
 - [[Guardrails_39]] - document - .omp/agents/i-crpr.md
 - [[Invocation_23]] - document - .omp/agents/i-crpr.md
-- [[Role_261]] - document - .omp/agents/i-crpr.md
+- [[Role_274]] - document - .omp/agents/i-crpr.md
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_6]] - document - .omp/agents/i-crpr.md
 - [[Step 0 — Pre-flight checks_6]] - document - .omp/agents/i-crpr.md
 - [[Step 1 — Check for an in-progress merge_6]] - document - .omp/agents/i-crpr.md

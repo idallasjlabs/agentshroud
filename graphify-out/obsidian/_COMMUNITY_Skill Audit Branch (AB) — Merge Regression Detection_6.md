@@ -15,7 +15,7 @@ members: 15
 - [[Guardrails_38]] - document - .omp/agents/i-ab.md
 - [[Invocation Forms_6]] - document - .omp/agents/i-ab.md
 - [[Jira  PR Comment Format_6]] - document - .omp/agents/i-ab.md
-- [[Role_260]] - document - .omp/agents/i-ab.md
+- [[Role_273]] - document - .omp/agents/i-ab.md
 - [[Skill Audit Branch (AB) — Merge Regression Detection_6]] - document - .omp/agents/i-ab.md
 - [[Step 1 — Verify the script exists_6]] - document - .omp/agents/i-ab.md
 - [[Step 2 — Determine the target_6]] - document - .omp/agents/i-ab.md

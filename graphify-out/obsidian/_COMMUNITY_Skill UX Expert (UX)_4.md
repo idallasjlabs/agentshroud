@@ -9,7 +9,7 @@ members: 31
 
 ## Members
 - [[Alert Prioritization Display_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Anti-Patterns to Flag_11]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Anti-Patterns to Flag_16]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[CLI  TUI UX_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[CLI UX Rules_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[Confirmation Patterns_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
@@ -31,8 +31,8 @@ members: 31
 - [[Nielsen's 10 Heuristics — GSDE&G Application_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[Progressive Disclosure_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[Progressive Form Pattern (for multi-step workflows)_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Role_129]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Rules_12]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Role_138]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Rules_17]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[Site Alarm Acknowledgment Flow_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[Skill UX Expert (UX)_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[Usability Audit Checklist_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md

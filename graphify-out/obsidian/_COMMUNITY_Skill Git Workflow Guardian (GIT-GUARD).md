@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[dot-agentsagentsi-gg]] - document - .agents/agents/i-gg.md
-- [[Branch Naming]] - document - .agents/agents/i-gg.md
-- [[Commit Messages  (Conventional Commits)]] - document - .agents/agents/i-gg.md
-- [[Emergency Hotfix_7]] - document - .agents/agents/i-gg.md
-- [[Mandatory Workflow  (10 steps)]] - document - .agents/agents/i-gg.md
-- [[Protected Branch]] - document - .agents/agents/i-gg.md
-- [[REFUSE These]] - document - .agents/agents/i-gg.md
-- [[Role_45]] - document - .agents/agents/i-gg.md
-- [[Skill Git Workflow Guardian (GIT-GUARD)]] - document - .agents/agents/i-gg.md
+- [[dot-agentsskillsi-ggSKILL]] - document - .agents/skills/i-gg/SKILL.md
+- [[Branch Naming]] - document - .agents/skills/i-gg/SKILL.md
+- [[Commit Messages  (Conventional Commits)]] - document - .agents/skills/i-gg/SKILL.md
+- [[Emergency Hotfix_7]] - document - .agents/skills/i-gg/SKILL.md
+- [[Mandatory Workflow  (10 steps)]] - document - .agents/skills/i-gg/SKILL.md
+- [[Protected Branch]] - document - .agents/skills/i-gg/SKILL.md
+- [[REFUSE These]] - document - .agents/skills/i-gg/SKILL.md
+- [[Role_50]] - document - .agents/skills/i-gg/SKILL.md
+- [[Skill Git Workflow Guardian (GIT-GUARD)]] - document - .agents/skills/i-gg/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +24,9 @@ members: 9
 TABLE source_file, type FROM #community/Skill_Git_Workflow_Guardian_GIT-GUARD
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
+
+## Top bridge nodes
+- [[Skill Git Workflow Guardian (GIT-GUARD)]] - degree 9, connects to 1 community

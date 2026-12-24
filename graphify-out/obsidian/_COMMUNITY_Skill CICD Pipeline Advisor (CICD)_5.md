@@ -13,7 +13,7 @@ members: 7
 - [[GitHub Actions Best Practices_5]] - document - .omp/agents/i-cicd.md
 - [[Quality Gates  (execution order)_5]] - document - .omp/agents/i-cicd.md
 - [[Review Flags  (block the merge)_5]] - document - .omp/agents/i-cicd.md
-- [[Role_102]] - document - .omp/agents/i-cicd.md
+- [[Role_114]] - document - .omp/agents/i-cicd.md
 - [[Skill CICD Pipeline Advisor (CICD)_5]] - document - .omp/agents/i-cicd.md
 
 ## Live Query (requires Dataview plugin)

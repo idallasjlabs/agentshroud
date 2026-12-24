@@ -14,7 +14,7 @@ members: 15
 - [[Guardrails_36]] - document - .github/agents/i-ab.agent.md
 - [[Invocation Forms_5]] - document - .github/agents/i-ab.agent.md
 - [[Jira  PR Comment Format_5]] - document - .github/agents/i-ab.agent.md
-- [[Role_258]] - document - .github/agents/i-ab.agent.md
+- [[Role_271]] - document - .github/agents/i-ab.agent.md
 - [[Skill Audit Branch (AB) — Merge Regression Detection_5]] - document - .github/agents/i-ab.agent.md
 - [[Step 1 — Verify the script exists_5]] - document - .github/agents/i-ab.agent.md
 - [[Step 2 — Determine the target_5]] - document - .github/agents/i-ab.agent.md

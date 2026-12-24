@@ -33,7 +33,7 @@ members: 29
 - [[Secret Accidentally Committed]] - document - .llm_settings/docs/SECURITY_GUIDE.md
 - [[Security Audit]] - document - .llm_settings/docs/SECURITY_GUIDE.md
 - [[Security Guide - Fluence GSDE&G Team]] - document - .llm_settings/docs/SECURITY_GUIDE.md
-- [[Table of Contents_3]] - document - .llm_settings/docs/SECURITY_GUIDE.md
+- [[Table of Contents_2]] - document - .llm_settings/docs/SECURITY_GUIDE.md
 - [[Team Standards]] - document - .llm_settings/docs/SECURITY_GUIDE.md
 - [[Using direnv (Recommended)]] - document - .llm_settings/docs/SECURITY_GUIDE.md
 - [[Using ~.pgpass (Recommended)]] - document - .llm_settings/docs/SECURITY_GUIDE.md

@@ -19,11 +19,11 @@ members: 23
 - [[Key Thresholds]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[Monitor vs. Enforce Mode]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[Outbound (`process_outbound`)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Overview_39]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Overview_41]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[Owner Exemption]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[Owner Exemption — Logging Guarantee]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[Pipeline Stages]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Related_14]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Related_20]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[Stats Counter]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[`AuditChain.append_block()` — Guaranteed Persistence Guarantee]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[`AuditChain`]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md

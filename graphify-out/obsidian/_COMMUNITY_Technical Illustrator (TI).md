@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_118]] - document - docker/config/openclaw/skills/i-ti/README.md
+- [[Purpose_124]] - document - docker/config/openclaw/skills/i-ti/README.md
 - [[Related Skills_82]] - document - docker/config/openclaw/skills/i-ti/README.md
 - [[Technical Illustrator (TI)]] - document - docker/config/openclaw/skills/i-ti/README.md
 - [[Usage_88]] - document - docker/config/openclaw/skills/i-ti/README.md

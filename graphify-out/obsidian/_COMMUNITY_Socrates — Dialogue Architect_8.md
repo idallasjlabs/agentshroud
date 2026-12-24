@@ -15,16 +15,16 @@ members: 18
 - [[Episode Closing (Mandatory for OKE)_5]] - document - .github/agents/i-socrates.agent.md
 - [[Expert Persona_5]] - document - .github/agents/i-socrates.agent.md
 - [[HOST_5]] - document - .github/agents/i-socrates.agent.md
-- [[Input Requirements_62]] - document - .github/agents/i-socrates.agent.md
+- [[Input Requirements_66]] - document - .github/agents/i-socrates.agent.md
 - [[OKE Channel — CPA Exam Prep Dialogue Guidelines_5]] - document - .github/agents/i-socrates.agent.md
-- [[Output Format_95]] - document - .github/agents/i-socrates.agent.md
-- [[Persona_54]] - document - .github/agents/i-socrates.agent.md
-- [[Quality Checklist_54]] - document - .github/agents/i-socrates.agent.md
-- [[Role_224]] - document - .github/agents/i-socrates.agent.md
+- [[Output Format_102]] - document - .github/agents/i-socrates.agent.md
+- [[Persona_55]] - document - .github/agents/i-socrates.agent.md
+- [[Quality Checklist_58]] - document - .github/agents/i-socrates.agent.md
+- [[Role_239]] - document - .github/agents/i-socrates.agent.md
 - [[Socrates — Dialogue Architect_8]] - document - .github/agents/i-socrates.agent.md
 - [[Speaker Definitions_5]] - document - .github/agents/i-socrates.agent.md
-- [[System Prompt_54]] - document - .github/agents/i-socrates.agent.md
-- [[User Prompt Template_22]] - document - .github/agents/i-socrates.agent.md
+- [[System Prompt_55]] - document - .github/agents/i-socrates.agent.md
+- [[User Prompt Template_23]] - document - .github/agents/i-socrates.agent.md
 - [[i-socrates.agent]] - document - .github/agents/i-socrates.agent.md
 
 ## Live Query (requires Dataview plugin)

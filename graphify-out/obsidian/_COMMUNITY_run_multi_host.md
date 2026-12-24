@@ -19,7 +19,7 @@ members: 13
 - [[TestRunMultiHost]] - code - gateway/tests/test_multi_host_test.py
 - [[_boom()]] - code - gateway/tests/test_multi_host_test.py
 - [[_fake_runner()]] - code - gateway/tests/test_multi_host_test.py
-- [[_run()]] - code - gateway/tests/test_multi_host_test.py
+- [[_run()_1]] - code - gateway/tests/test_multi_host_test.py
 - [[run_multi_host()]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)

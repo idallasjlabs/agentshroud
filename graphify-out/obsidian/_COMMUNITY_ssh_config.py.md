@@ -11,11 +11,11 @@ members: 12
 - [[Config Keys Read_1]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 - [[Environment Variables Used_1]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 - [[Imports From  Exports To_1]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Key Classes  Functions_5]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Key Classes  Functions_11]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 - [[Known Issues  Notes_1]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Purpose_6]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Related_6]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Responsibilities_5]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Purpose_13]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Related_12]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Responsibilities_11]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 - [[SSHConfig Fields]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 - [[SSHHostConfig Fields]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 - [[ssh_config.py_1]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md

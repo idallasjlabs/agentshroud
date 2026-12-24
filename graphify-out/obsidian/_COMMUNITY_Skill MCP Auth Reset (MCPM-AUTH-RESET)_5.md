@@ -26,15 +26,15 @@ members: 32
 - [[Option A Default AWS Profile_5]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Option B Named Profile_5]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Related Skills_97]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Role_122]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Role_134]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Security Best Practices_6]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_5]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Step 1 Generate New Personal Access Token_5]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Step 2 Update .env File_5]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Step 3 Verify Authentication_5]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Step 4 Restart Claude Code_5]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Troubleshooting_27]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Usage_97]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Troubleshooting_31]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Usage_100]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Verification Checklist_6]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Verify Authentication_10]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Verify Authentication_11]] - document - .omp/agents/i-mcpm-auth-reset.md

@@ -9,11 +9,11 @@ members: 6
 
 ## Members
 - [[Key Output]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
-- [[Purpose_40]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
-- [[Related Notes_53]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
-- [[Responsibilities_13]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
-- [[proxy_status.py_2]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[Purpose_47]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[Related Notes_54]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[Responsibilities_19]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
 - [[proxy_status.py_1]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[proxy_status.py]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
 
 ## Live Query (requires Dataview plugin)
 

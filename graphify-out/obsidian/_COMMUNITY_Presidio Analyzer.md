@@ -13,8 +13,8 @@ members: 9
 - [[Configured Entities]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
 - [[NLP Backend]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
 - [[Presidio Analyzer]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
-- [[Purpose_20]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
-- [[Related Notes_25]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
+- [[Purpose_27]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
+- [[Related Notes_28]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
 - [[Where Used]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
 - [[presidio-analyzer]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
 

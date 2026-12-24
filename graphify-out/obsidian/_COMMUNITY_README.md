@@ -29,9 +29,9 @@ members: 41
 - [[Example Configurations]] - document - README.md
 - [[Infrastructure & Monitoring]] - document - README.md
 - [[Media]] - document - README.md
-- [[Prerequisites_2]] - document - README.md
+- [[Prerequisites_3]] - document - README.md
 - [[Proxy & Network Layer]] - document - README.md
-- [[Quick Start]] - document - README.md
+- [[Quick Start_1]] - document - README.md
 - [[Quickstart]] - document - README.md
 - [[README]] - document - README.md
 - [[SECURITY]] - document - SECURITY.md

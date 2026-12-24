@@ -8,38 +8,38 @@ members: 32
 **Members:** 32 nodes
 
 ## Members
-- [[1. GitHub MCP Authentication Reset_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[2. Atlassian MCP Authentication Reset_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[3. AWS API MCP Authentication Reset_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Credentials_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Token expired (SSO)_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Unable to locate credentials_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Atlassian OAuth_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Atlassian OAuth flow failed_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Authentication Reset Procedures_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub PAT_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub Bad credentials_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub Docker image not found_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[If Using SSO_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Manual Re-authentication_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Option A Default AWS Profile_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Option B Named Profile_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Related Skills_94]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Role_119]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Security Best Practices_3]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 1 Generate New Personal Access Token_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 2 Update .env File_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 3 Verify Authentication_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 4 Restart Claude Code_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Troubleshooting_24]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Usage_94]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verification Checklist_3]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verify Authentication_4]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verify Authentication_5]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[When Authentication Expires_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[When to Invoke_10]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[hermesskillsi-mcpm-auth-resetSKILL]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
+- [[dot-cursoragentsi-mcpm-auth-reset]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[1. GitHub MCP Authentication Reset_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[2. Atlassian MCP Authentication Reset_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[3. AWS API MCP Authentication Reset_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[AWS Credentials_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[AWS Token expired (SSO)_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[AWS Unable to locate credentials_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Atlassian OAuth_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Atlassian OAuth flow failed_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Authentication Reset Procedures_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[GitHub PAT_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[GitHub Bad credentials_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[GitHub Docker image not found_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[If Using SSO_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Manual Re-authentication_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Option A Default AWS Profile_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Option B Named Profile_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Related Skills_94]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Role_131]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Security Best Practices_3]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Step 1 Generate New Personal Access Token_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Step 2 Update .env File_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Step 3 Verify Authentication_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Step 4 Restart Claude Code_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Troubleshooting_26]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Usage_95]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Verification Checklist_3]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Verify Authentication_4]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Verify Authentication_5]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[When Authentication Expires_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[When to Invoke_10]] - document - .cursor/agents/i-mcpm-auth-reset.md
 
 ## Live Query (requires Dataview plugin)
 

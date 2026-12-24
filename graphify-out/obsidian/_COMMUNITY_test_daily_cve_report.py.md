@@ -44,18 +44,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_daily_cve_report.py]]
-- 6 edges to [[_COMMUNITY_asyncio_5]]
+- 6 edges to [[_COMMUNITY_asyncio_3]]
 - 4 edges to [[_COMMUNITY__make_report]]
 - 3 edges to [[_COMMUNITY__sleep]]
 - 3 edges to [[_COMMUNITY__build_image_targets]]
 - 2 edges to [[_COMMUNITY_dot-test_gives_up_and_marks_sent_after_max_retries]]
 - 2 edges to [[_COMMUNITY_format_upstream_cve_alert]]
 - 2 edges to [[_COMMUNITY_list_cve_agents]]
+- 1 edge to [[_COMMUNITY_dot-test_short_text_passes_through_unchanged]]
 - 1 edge to [[_COMMUNITY_TestUpstreamAlertDedup]]
 - 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
-- 1 edge to [[_COMMUNITY_dot-test_short_text_passes_through_unchanged]]
 - 1 edge to [[_COMMUNITY_sync-cve-registry.py]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_parse_trivy_output]]
 
 ## Top bridge nodes
 - [[test_daily_cve_report.py]] - degree 35, connects to 12 communities

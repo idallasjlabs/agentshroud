@@ -12,8 +12,8 @@ members: 16
 - [[Interface of the default route the kernel would use.]] - rationale - gateway/tests/test_colima_firewall_route.py
 - [[Route repair in dockerscriptscolima-firewall.sh. The script used to delete…]] - rationale - gateway/tests/test_colima_firewall_route.py
 - [[_active()_1]] - code - gateway/tests/test_colima_firewall_route.py
-- [[_run()_15]] - code - gateway/tests/test_colima_firewall_route.py
-- [[fixture_145]] - code
+- [[_run()_14]] - code - gateway/tests/test_colima_firewall_route.py
+- [[fixture_142]] - code
 - [[run()_7]] - code - gateway/tests/test_colima_firewall_route.py
 - [[test_colima_firewall_route.py]] - code - gateway/tests/test_colima_firewall_route.py
 - [[test_healthy_vm_is_left_alone()]] - code - gateway/tests/test_colima_firewall_route.py

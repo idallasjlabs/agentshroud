@@ -12,19 +12,19 @@ members: 19
 - [[Incident Response (SKILL)]] - document - .agents/skills/i-production/SKILL.md
 - [[Production Safety Checklist (PROD-SAFETY)_2]] - document - docker/config/hermes/skills/i-ps/README.md
 - [[Production Safety Checklist (SKILL)]] - document - .agents/skills/i-ps/SKILL.md
-- [[Purpose_127]] - document - .agents/skills/i-qa/README.md
-- [[Purpose_128]] - document - docker/config/hermes/skills/i-ps/README.md
-- [[Purpose_129]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[Purpose_133]] - document - .agents/skills/i-qa/README.md
+- [[Purpose_134]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Purpose_135]] - document - docker/config/hermes/skills/i-qa/README.md
 - [[Quality Assurance (QA)_1]] - document - .agents/skills/i-qa/README.md
 - [[Quality Assurance (QA)_2]] - document - docker/config/hermes/skills/i-qa/README.md
 - [[Quality Assurance (README)]] - document - .agents/skills/i-qa/README.md
 - [[Quality Assurance (SKILL)]] - document - .agents/skills/i-qa/SKILL.md
-- [[Related Skills_103]] - document - .agents/skills/i-qa/README.md
-- [[Related Skills_104]] - document - docker/config/hermes/skills/i-ps/README.md
-- [[Related Skills_105]] - document - docker/config/hermes/skills/i-qa/README.md
-- [[Usage_120]] - document - .agents/skills/i-qa/README.md
-- [[Usage_121]] - document - docker/config/hermes/skills/i-ps/README.md
-- [[Usage_122]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[Related Skills_102]] - document - .agents/skills/i-qa/README.md
+- [[Related Skills_103]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Related Skills_104]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[Usage_117]] - document - .agents/skills/i-qa/README.md
+- [[Usage_118]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Usage_119]] - document - docker/config/hermes/skills/i-qa/README.md
 - [[hermesskillsi-psREADME]] - document - docker/config/hermes/skills/i-ps/README.md
 - [[hermesskillsi-qaREADME]] - document - docker/config/hermes/skills/i-qa/README.md
 

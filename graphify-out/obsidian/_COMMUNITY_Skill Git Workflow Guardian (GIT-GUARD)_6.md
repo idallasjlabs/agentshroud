@@ -15,7 +15,7 @@ members: 9
 - [[Mandatory Workflow  (10 steps)_6]] - document - .omp/agents/i-gg.md
 - [[Protected Branch_6]] - document - .omp/agents/i-gg.md
 - [[REFUSE These_6]] - document - .omp/agents/i-gg.md
-- [[Role_63]] - document - .omp/agents/i-gg.md
+- [[Role_77]] - document - .omp/agents/i-gg.md
 - [[Skill Git Workflow Guardian (GIT-GUARD)_6]] - document - .omp/agents/i-gg.md
 
 ## Live Query (requires Dataview plugin)

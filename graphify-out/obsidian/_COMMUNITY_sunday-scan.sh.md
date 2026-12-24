@@ -22,7 +22,7 @@ members: 71
 - [[_sunday_warn_expiring_acceptances()]] - code - scripts/lib/sunday-scan.sh
 - [[die()_2]] - code - scripts/lib/sunday-scan.sh
 - [[err()_1]] - code - scripts/lib/sunday-scan.sh
-- [[log()_7]] - code - scripts/lib/sunday-scan.sh
+- [[log()_9]] - code - scripts/lib/sunday-scan.sh
 - [[sunday-scan.sh]] - code - scripts/lib/sunday-scan.sh
 - [[sunday-scan.sh script]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_anchor_action()]] - code - scripts/lib/sunday-scan.sh
@@ -78,7 +78,7 @@ members: 71
 - [[sunday_wait_docker()]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_wait_for_dev_signal()]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_write_launcher_status()]] - code - scripts/lib/sunday-scan.sh
-- [[warn()_4]] - code - scripts/lib/sunday-scan.sh
+- [[warn()_5]] - code - scripts/lib/sunday-scan.sh
 
 ## Live Query (requires Dataview plugin)
 

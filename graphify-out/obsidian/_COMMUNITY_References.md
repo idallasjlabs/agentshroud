@@ -12,7 +12,7 @@ members: 5
 - [[Codex CLI]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[Gemini CLI]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[GitHub Copilot CLI]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
-- [[References_4]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
+- [[References_3]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,4 +25,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_AI Tools Configuration Guide]]
 
 ## Top bridge nodes
-- [[References_4]] - degree 5, connects to 1 community
+- [[References_3]] - degree 5, connects to 1 community

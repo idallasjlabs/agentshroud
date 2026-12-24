@@ -12,7 +12,7 @@ members: 6
 - [[Closing Gate]] - document - .agents/skills/i-pca/SKILL.md
 - [[Output Format Rules]] - document - .agents/skills/i-pca/SKILL.md
 - [[Persisted Artifact Mode (opt-in repos only)]] - document - .agents/skills/i-pca/SKILL.md
-- [[Role_106]] - document - .agents/skills/i-pca/SKILL.md
+- [[Role_111]] - document - .agents/skills/i-pca/SKILL.md
 - [[Skill Pre-Change Analysis (PCA)]] - document - .agents/skills/i-pca/SKILL.md
 
 ## Live Query (requires Dataview plugin)

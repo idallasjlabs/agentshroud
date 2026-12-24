@@ -8,7 +8,7 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[PATH_25]] - code - scripts/sunday-upgrade.sh
+- [[PATH_18]] - code - scripts/sunday-upgrade.sh
 - [[SUNDAY_SESSION_ID]] - code - scripts/sunday-upgrade.sh
 - [[_check_dialog()]] - code - scripts/sunday-upgrade.sh
 - [[_notify_on_exit()]] - code - scripts/sunday-upgrade.sh

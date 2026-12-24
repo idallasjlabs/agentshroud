@@ -34,9 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_per_vendor_per_minute]]
 - 1 edge to [[_COMMUNITY_daily_delegations]]
 - 1 edge to [[_COMMUNITY_per_client_per_minute]]
+- 1 edge to [[_COMMUNITY_per_vendor_per_minute]]
 - 1 edge to [[_COMMUNITY_properties_1]]
 
 ## Top bridge nodes

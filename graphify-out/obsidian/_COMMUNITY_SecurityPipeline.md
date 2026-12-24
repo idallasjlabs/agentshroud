@@ -1,57 +1,33 @@
 ---
 type: community
-members: 159
+members: 103
 ---
 
 # SecurityPipeline
 
-**Members:** 159 nodes
+**Members:** 103 nodes
 
 ## Members
-- [[dot-__init__()_52]] - code - gateway/proxy/pipeline.py
-- [[dot-__init__()_53]] - code - gateway/proxy/pipeline.py
-- [[dot-__len__()]] - code - gateway/proxy/pipeline.py
 - [[dot-_blocking_prompt_guard()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-_make_vault_pipeline()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-_maybe_record_trust_violation()]] - code - gateway/proxy/pipeline.py
 - [[dot-_passthrough_pii()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-_passthrough_pii()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-_pipeline()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-_pipeline_with_trust()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-_process_inbound_core()]] - code - gateway/proxy/pipeline.py
-- [[dot-_process_outbound_core()]] - code - gateway/proxy/pipeline.py
 - [[dot-_redacting_pii()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-append()]] - code - gateway/proxy/pipeline.py
-- [[dot-append_block()]] - code - gateway/proxy/pipeline.py
-- [[dot-append_owner_bypass()]] - code - gateway/proxy/pipeline.py
-- [[dot-entries()]] - code - gateway/proxy/pipeline.py
-- [[dot-get_stats()_2]] - code - gateway/proxy/pipeline.py
-- [[dot-last_hash()]] - code - gateway/proxy/pipeline.py
-- [[dot-process_inbound()_2]] - code - gateway/proxy/pipeline.py
-- [[dot-process_outbound()_1]] - code - gateway/proxy/pipeline.py
 - [[dot-set_global_mode()]] - code - gateway/proxy/pipeline.py
-- [[dot-test_append_chain()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_append_owner_bypass_persists_high_severity()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_append_single()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_audit_chain_hash_chained()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_block_clean_message_forwards()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_blocked_request_decays_trust_score()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_blocked_request_propagates_to_cross_bot_peer()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_chain_continuity_preserved_across_wrap()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_clean_message_passes()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_clean_request_does_not_touch_trust_score()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_clean_response_passes_unchanged()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_content_hash_deterministic()]] - code - gateway/tests/test_pipeline_unit.py
+- [[dot-test_clean_response_passes_unchanged()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_context_guard_error_fails_closed()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_critical_injection_blocks()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_default_window_is_10k()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_detector_failure_fails_closed_for_non_owner()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_different_content_different_hash()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_entries_returns_copy()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_envelope_metadata_in_audit_entry()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_full_trust_tool_result_injection_audited_not_blocked()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_generic_key_pattern_audited_but_not_blocked()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_genesis()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_high_injection_blocks()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_high_score_forwards_and_records()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_inbound_block()]] - code - gateway/tests/test_pipeline_unit.py
@@ -60,7 +36,6 @@ members: 159
 - [[dot-test_lockdown_block_is_audited()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_lockdown_score_allows_owner()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_lockdown_score_blocks_non_owner()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_metadata()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_missing_trust_manager_does_not_raise()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_no_context_guard_passes_through()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_no_outbound_filter_does_not_unbind()]] - code - gateway/tests/test_pipeline_unit.py
@@ -71,11 +46,11 @@ members: 159
 - [[dot-test_outbound_block()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_outbound_filter_still_escalates_fabricated_notice()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_outbound_redact_unchanged()]] - code - gateway/tests/test_pipeline_unit.py
+- [[dot-test_outbound_response_is_signed_and_verifiable()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_owner_bypass_audited_at_every_guard()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_owner_bypass_is_recorded_in_audit_chain()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_owner_exempted_block_does_not_decay_trust()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_owner_inbound_query_not_pii_redacted()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_persisted_event_records_true_previous_hash()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_pipeline_raises_with_only_prompt_guard()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_pipeline_raises_without_pii_sanitizer()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_repetition_attack_does_not_block()]] - code - gateway/tests/test_pipeline_unit.py
@@ -86,32 +61,16 @@ members: 159
 - [[dot-test_skip_context_guard_bypasses_step0()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_standard_trust_tool_result_injection_is_blocked()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_stored_key_value_redacted_from_outbound()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_tamper_in_retained_window_detected()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_tool_result_uses_wrap_tool_result()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_untrusted_tool_result_injection_is_blocked()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_unwrapped_chain_must_anchor_at_genesis()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_verify_chain_valid_after_wrap()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_verify_tampered_chain_hash()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_verify_tampered_previous_hash()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_verify_valid()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_warn_zone_forwards()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-test_window_capped_at_max_entries()]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-to_dict()_5]] - code - gateway/proxy/pipeline.py
-- [[dot-total_appended()]] - code - gateway/proxy/pipeline.py
 - [[dot-verify_audit_chain()]] - code - gateway/proxy/pipeline.py
-- [[dot-verify_chain()]] - code - gateway/proxy/pipeline.py
 - [[0.3 ≤ score  0.6 warns but never blocks.]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[A self-consistent window on a forged anchor must fail when the chain never…]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[An entry in the SHA-256 hash chain audit ledger.]] - rationale - gateway/proxy/pipeline.py
-- [[Any_16]] - code
-- [[Append to the chain with guaranteed SQLite persistence. Used exclusively for…]] - rationale - gateway/proxy/pipeline.py
 - [[Attempting to create a pipeline with no PII sanitizer raises RuntimeError.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Audit chain is a hash chain each entry references the previous hash.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[AuditChain]] - code - gateway/proxy/pipeline.py
-- [[AuditChainEntry]] - code - gateway/proxy/pipeline.py
 - [[ContextGuard must run in SecurityPipeline.process_inbound() — A2.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[ContextIntegrityScorer must run in process_inbound() — C21 wiring.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[E2E-10 SecurityPipeline refuses to operate without PII sanitizer.]] - rationale - gateway/tests/test_e2e_watchtower.py
+- [[EnvelopeSigner must attest outbound responses — C46 wiring.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Even with PromptGuard, pipeline refuses to start without PII sanitizer.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[FULL-trust owner response scan runs, detection audited, delivery NOT blocked.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[KeyLeakDetector wiring — stored credential values must never leave the gateway.]] - rationale - gateway/tests/test_pipeline_unit.py
@@ -123,48 +82,33 @@ members: 159
 - [[Owner query must pass through PII sanitisation unchanged; sanitiser not called.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[PII sanitiser mock that simulates two entity redactions.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Pipeline with ContextGuard + ContextIntegrityScorer mocks.]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[PipelineResult]] - code - gateway/proxy/pipeline.py
-- [[Process an inbound message through the full security pipeline.]] - rationale - gateway/proxy/pipeline.py
-- [[Process an inbound message through the full security pipeline. Thin wrapper…]] - rationale - gateway/proxy/pipeline.py
-- [[Process an outbound response through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
-- [[Process an outbound response through the security pipeline. Thin wrapper around…]] - rationale - gateway/proxy/pipeline.py
-- [[Record a trust-score violation and propagate cross-bot decay. Called once,…]] - rationale - gateway/proxy/pipeline.py
-- [[Record an owner guard-bypass in the tamper-evident chain (SCRUM-95). The owner…]] - rationale - gateway/proxy/pipeline.py
 - [[Regression filter_result was possibly-unbound in process_outbound when no…]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[Result of running a message through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
 - [[SCRUM-202 enforcement_action=block must actually block in the pipeline.]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[SHA-256 hash chain for tamper-evident audit logging.]] - rationale - gateway/proxy/pipeline.py
 - [[STANDARD-trust source also blocked — only FULL bypasses the block.]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[ScanResult]] - code - gateway/security/prompt_guard.py
+- [[ScanResult_1]] - code - gateway/security/prompt_guard.py
 - [[SecurityPipeline]] - code - gateway/proxy/pipeline.py
 - [[SecurityPipeline._maybe_record_trust_violation — centralized hook that fires…]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Set global observatory mode for all security modules. Args mode monitor or…]] - rationale - gateway/proxy/pipeline.py
 - [[Step 1.76 PromptGuard tool-result scan must respect user_trust_level.…]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Step 2 PII sanitisation must be skipped for the authenticated owner. Non-owner…]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[TestAuditChain]] - code - gateway/tests/test_pipeline_unit.py
-- [[TestAuditChainBounded]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestContextGuardInPipeline]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestContextIntegrityInPipeline]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestE2E10FailClosed]] - code - gateway/tests/test_e2e_watchtower.py
+- [[TestEnvelopeSignerInPipeline]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestInboundPIIOwnerExemption]] - code - gateway/tests/test_pipeline_unit.py
-- [[TestKeyLeakDetection]] - code - gateway/tests/test_pipeline_unit.py
+- [[TestKeyLeakDetection_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestOutboundFilterResultBinding]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestPIIBlockModeInPipeline]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestPromptGuardToolResultTrustGate]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestTrustViolationRecording]] - code - gateway/tests/test_pipeline_unit.py
-- [[Tests for the SHA-256 hash chain.]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[The fire-and-forget SQLite log must record the entry's actual previous_hash,…]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[The in-memory window must be bounded; full history lives in SQLite.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[UNTRUSTED source tool-result injection scan blocks as before (CVE-2026-31045).]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Unit tests for pipeline components.]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[Verify the integrity of the retained hash-chain window. When the bounded window…]] - rationale - gateway/proxy/pipeline.py
 - [[_FakeAttack]] - code - gateway/tests/test_pipeline_unit.py
 - [[_FakeIntegrityScore]] - code - gateway/tests/test_pipeline_unit.py
 - [[_make_integrity_pipeline()]] - code - gateway/tests/test_pipeline_unit.py
-- [[_make_pipeline()_1]] - code - gateway/tests/test_pipeline_unit.py
+- [[_make_pipeline()_2]] - code - gateway/tests/test_pipeline_unit.py
 - [[_make_signer_pipeline()]] - code - gateway/tests/test_pipeline_unit.py
-- [[append_owner_bypass writes to the hash chain AND persists a HIGH 'owner_bypass'…]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[asyncio_19]] - code
+- [[asyncio_42]] - code
 - [[skip_context_guard=True must prevent ContextGuard from running — used by…]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[test_pipeline_unit.py]] - code - gateway/tests/test_pipeline_unit.py
 
@@ -176,35 +120,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 15 edges to [[_COMMUNITY_PromptGuard]]
-- 13 edges to [[_COMMUNITY_AsyncMock]]
-- 11 edges to [[_COMMUNITY_lifespan.py]]
-- 9 edges to [[_COMMUNITY_EnvelopeSigner]]
-- 9 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
-- 6 edges to [[_COMMUNITY_TrustManager]]
-- 5 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 4 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 4 edges to [[_COMMUNITY_OutboundInfoFilter]]
-- 4 edges to [[_COMMUNITY_TrustLevel]]
-- 3 edges to [[_COMMUNITY_PIIConfig]]
+- 12 edges to [[_COMMUNITY_AuditChain]]
+- 11 edges to [[_COMMUNITY_AsyncMock]]
+- 10 edges to [[_COMMUNITY_PIIConfig]]
+- 10 edges to [[_COMMUNITY_PipelineAction]]
+- 10 edges to [[_COMMUNITY_TrustManager]]
+- 9 edges to [[_COMMUNITY_KeyVault]]
+- 6 edges to [[_COMMUNITY_EnvelopeSigner]]
+- 5 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
+- 5 edges to [[_COMMUNITY_PromptGuard]]
+- 4 edges to [[_COMMUNITY_test_observatory_mode.py]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_prompt_guard.py]]
 - 3 edges to [[_COMMUNITY_DataExfilVolumeGuard]]
-- 3 edges to [[_COMMUNITY_TestObservatoryMode]]
 - 3 edges to [[_COMMUNITY_RateLimitGuard]]
 - 3 edges to [[_COMMUNITY_test_redteam_probes.py]]
-- 3 edges to [[_COMMUNITY_MiddlewareManager]]
-- 2 edges to [[_COMMUNITY_WebProxy]]
-- 2 edges to [[_COMMUNITY_test_telegram_pipeline.py]]
+- 3 edges to [[_COMMUNITY_ToolResultInjectionScanner]]
+- 3 edges to [[_COMMUNITY_OutboundInfoFilter]]
 - 2 edges to [[_COMMUNITY_run]]
-- 2 edges to [[_COMMUNITY_test_clamav_pipeline.py]]
-- 2 edges to [[_COMMUNITY_RBACConfig]]
-- 2 edges to [[_COMMUNITY_socmodels.py]]
-- 1 edge to [[_COMMUNITY_test_observatory_mode.py]]
-- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
+- 2 edges to [[_COMMUNITY_TestSecurityPipelineChainLatency]]
+- 2 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_test_docs_accuracy.py]]
+- 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 1 edge to [[_COMMUNITY_TrustLevel]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
 
 ## Top bridge nodes
-- [[SecurityPipeline]] - degree 83, connects to 18 communities
+- [[SecurityPipeline]] - degree 83, connects to 22 communities
 - [[test_pipeline_unit.py]] - degree 35, connects to 9 communities
-- [[AuditChain]] - degree 43, connects to 3 communities
-- [[TestPIIBlockModeInPipeline]] - degree 12, connects to 3 communities
-- [[dot-_pipeline_with_trust()]] - degree 9, connects to 3 communities
+- [[TestContextGuardInPipeline]] - degree 15, connects to 2 communities
+- [[TestPIIBlockModeInPipeline]] - degree 12, connects to 2 communities
+- [[dot-_pipeline_with_trust()]] - degree 9, connects to 2 communities

@@ -11,7 +11,7 @@ members: 15
 - [[dot-opencodeagentsi-crpr]] - document - .opencode/agents/i-crpr.md
 - [[Guardrails_41]] - document - .opencode/agents/i-crpr.md
 - [[Invocation_24]] - document - .opencode/agents/i-crpr.md
-- [[Role_263]] - document - .opencode/agents/i-crpr.md
+- [[Role_276]] - document - .opencode/agents/i-crpr.md
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_7]] - document - .opencode/agents/i-crpr.md
 - [[Step 0 — Pre-flight checks_7]] - document - .opencode/agents/i-crpr.md
 - [[Step 1 — Check for an in-progress merge_7]] - document - .opencode/agents/i-crpr.md

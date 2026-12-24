@@ -13,7 +13,7 @@ members: 61
 - [[COMPOSE (asb compose command string)]] - code - scripts/asb
 - [[COMPOSE_CMD]] - code - scripts/sunday-upgrade-apply.sh
 - [[HEAD_AT_START]] - code - scripts/sunday-upgrade-apply.sh
-- [[PATH_71]] - code - scripts/sunday-upgrade-apply.sh
+- [[PATH_70]] - code - scripts/sunday-upgrade-apply.sh
 - [[Prove the outcome, never the steps (CLAUDE.md 0.0)]] - rationale - scripts/sunday-upgrade-apply.sh
 - [[S15 asb _preserve_nonempty_secrets restores emptymissing values and keeps new non-empty ones]] - concept - tests/startup_smoke/test_bot_boot_static.sh
 - [[Shared working-tree stability guard]] - rationale - scripts/sunday-upgrade-apply.sh
@@ -55,7 +55,7 @@ members: 61
 - [[die()_3]] - code - scripts/sunday-upgrade-apply.sh
 - [[err()_2]] - code - scripts/sunday-upgrade-apply.sh
 - [[head-guard function extraction (line-number sed)]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[log()_11]] - code - scripts/sunday-upgrade-apply.sh
+- [[log()_10]] - code - scripts/sunday-upgrade-apply.sh
 - [[no-baseline case returns success]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
 - [[phase_apply build loop calls the guard every iteration]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
 - [[phase_apply()]] - code - scripts/sunday-upgrade-apply.sh

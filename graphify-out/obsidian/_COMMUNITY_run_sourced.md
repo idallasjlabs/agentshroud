@@ -8,7 +8,7 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[_mode()]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[_mode()_1]] - code - scripts/smoke.d/test-edge-keygen.sh
 - [[check()_2]] - code - scripts/smoke.d/test-edge-keygen.sh
 - [[ensure_keychain()]] - code - scripts/smoke.d/test-edge-keygen.sh
 - [[get_secret()]] - code - scripts/smoke.d/test-edge-keygen.sh

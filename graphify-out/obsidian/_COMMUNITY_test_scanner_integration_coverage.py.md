@@ -9,7 +9,7 @@ members: 35
 
 ## Members
 - [[dot-test_bare_environment()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_baseline_only()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[dot-test_baseline_only()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_clamd_running_true_with_connectable_socket()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_clean_when_installed_without_report()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_fluent_bit_running_false_without_pidfile()]] - code - gateway/tests/test_scanner_integration_coverage.py
@@ -31,14 +31,14 @@ members: 35
 - [[Replace shutil.which with a controllable name → path mapping.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
 - [[TestAiModelSupplyChain]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestAppStateHas_1]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestComputeScorecard]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestComputeScorecard_1]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestDataConfidentiality]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestIdentityAuth]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestIncidentResponse]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestSocketAndPidProbes]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestTrivySummary]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[fake_path()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[fixture_54]] - code
+- [[fixture_65]] - code
 - [[flags()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[fs()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[test_scanner_integration_coverage.py]] - code - gateway/tests/test_scanner_integration_coverage.py
@@ -58,19 +58,19 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_TestAggregateResults]]
 - 1 edge to [[_COMMUNITY_TestComplianceMaths]]
 - 1 edge to [[_COMMUNITY_TestComputeBotScorecard]]
+- 1 edge to [[_COMMUNITY_TestImageSigningProvenance]]
 - 1 edge to [[_COMMUNITY_TestRegistrySecurity]]
+- 1 edge to [[_COMMUNITY_TestClamavSummary]]
 - 1 edge to [[_COMMUNITY_TestFalcoSummary]]
 - 1 edge to [[_COMMUNITY_TestGetSbom]]
+- 1 edge to [[_COMMUNITY_TestIsFresh_1]]
+- 1 edge to [[_COMMUNITY_TestTextReaders]]
 - 1 edge to [[_COMMUNITY_TestTrivyImageSummaries]]
 - 1 edge to [[_COMMUNITY_TestWazuhSummary]]
 - 1 edge to [[_COMMUNITY_TestAgenticScorers]]
 - 1 edge to [[_COMMUNITY_TestFluentBitSummary]]
 - 1 edge to [[_COMMUNITY_TestLoadLatestJson]]
 - 1 edge to [[_COMMUNITY_TestResourceAvailability]]
-- 1 edge to [[_COMMUNITY_TestImageSigningProvenance]]
-- 1 edge to [[_COMMUNITY_TestClamavSummary]]
-- 1 edge to [[_COMMUNITY_TestIsFresh_1]]
-- 1 edge to [[_COMMUNITY_TestTextReaders]]
 - 1 edge to [[_COMMUNITY_TestAccessControl]]
 - 1 edge to [[_COMMUNITY_TestLoggingMonitoring]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]

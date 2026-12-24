@@ -1,21 +1,21 @@
 ---
 type: community
-members: 100
+members: 96
 ---
 
 # test_http_proxy_coverage.py
 
-**Members:** 100 nodes
+**Members:** 96 nodes
 
 ## Members
-- [[dot-__init__()_129]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[dot-__init__()_130]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[dot-__init__()_131]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[dot-__init__()_132]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-__init__()_124]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-__init__()_125]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-__init__()_126]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-__init__()_127]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-close()_12]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[dot-close()_13]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[dot-close()_14]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[dot-close()_15]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[dot-close()_16]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[dot-drain()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[dot-drain()_1]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[dot-get_extra_info()]] - code - gateway/tests/test_http_proxy_coverage.py
@@ -44,10 +44,10 @@ members: 100
 - [[_MockWriter]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_SocketTransportWriter]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_TimeoutReader]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[__init__()_8]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[__init__()_17]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_allowlist_proxy()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_always_fail()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_boom()_13]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_boom()_26]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_capture_open()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_capture_scans()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_eof_target_connection()]] - code - gateway/tests/test_http_proxy_coverage.py
@@ -64,20 +64,17 @@ members: 100
 - [[_stall()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_uvloop_like_open()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[asyncio.open_connection replacement returning an immediately-EOF stream.]] - rationale - gateway/tests/test_http_proxy_coverage.py
-- [[clamscan runs must never share the default executor with LLM upstream calls…]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[get_extra_info raising must not break the established tunnel.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[log_external_decision raising must not break the CONNECT.]] - rationale - gateway/tests/test_http_proxy_coverage.py
-- [[log_external_decision()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[read()_3]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[read()_4]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[read()_5]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[log_external_decision()_2]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[read()_6]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[read()_7]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[read()_8]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[read()_9]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[readline() always raises TimeoutError — simulates a stalled client.]] - rationale - gateway/tests/test_http_proxy_coverage.py
-- [[start() binds a real loopback server; a client gets a parsed response; stop()…]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[target_writer.close() raising after relay completes must not propagate.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[test_bypass_logging_failure_does_not_block_tunnel()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_bypass_with_egress_filter_lacking_approval_queue()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[test_clamav_scans_use_dedicated_single_thread_executor()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_empty_request_line_returns_nothing()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_handle_client_swallows_generic_exception()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_handle_client_swallows_timeout_and_closes_writer()]] - code - gateway/tests/test_http_proxy_coverage.py
@@ -100,7 +97,6 @@ members: 100
 - [[test_relay_swallows_read_errors()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_relay_swallows_writer_close_failure()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_request_line_timeout_returns_408()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[test_start_serves_and_stop_closes_loopback()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_stop_without_start_is_noop()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_target_without_port_defaults_to_443()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_tunnel_all_attempts_fail_returns_502()]] - code - gateway/tests/test_http_proxy_coverage.py
@@ -118,11 +114,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 37 edges to [[_COMMUNITY_HTTPConnectProxy]]
-- 7 edges to [[_COMMUNITY_WebProxy]]
+- 6 edges to [[_COMMUNITY_WebProxy]]
 - 5 edges to [[_COMMUNITY_dot-_relay]]
+- 1 edge to [[_COMMUNITY_web_proxy.py]]
 
 ## Top bridge nodes
-- [[test_http_proxy_coverage.py]] - degree 55, connects to 3 communities
+- [[test_http_proxy_coverage.py]] - degree 55, connects to 4 communities
 - [[_allowlist_proxy()]] - degree 6, connects to 2 communities
 - [[test_relay_idle_timeout_closes_writer()]] - degree 5, connects to 2 communities
 - [[test_relay_swallows_read_errors()]] - degree 5, connects to 2 communities

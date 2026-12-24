@@ -14,7 +14,7 @@ members: 9
 - [[Mandatory Workflow  (10 steps)_5]] - document - .github/agents/i-gg.agent.md
 - [[Protected Branch_5]] - document - .github/agents/i-gg.agent.md
 - [[REFUSE These_5]] - document - .github/agents/i-gg.agent.md
-- [[Role_60]] - document - .github/agents/i-gg.agent.md
+- [[Role_74]] - document - .github/agents/i-gg.agent.md
 - [[Skill Git Workflow Guardian (GIT-GUARD)_5]] - document - .github/agents/i-gg.agent.md
 - [[i-gg.agent]] - document - .github/agents/i-gg.agent.md
 

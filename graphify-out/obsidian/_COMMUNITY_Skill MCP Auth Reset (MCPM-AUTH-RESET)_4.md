@@ -25,15 +25,15 @@ members: 32
 - [[Option A Default AWS Profile_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Option B Named Profile_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Related Skills_96]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Role_121]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Role_133]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Security Best Practices_5]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Step 1 Generate New Personal Access Token_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Step 2 Update .env File_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Step 3 Verify Authentication_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Step 4 Restart Claude Code_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Troubleshooting_26]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Usage_96]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Troubleshooting_28]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Usage_97]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Verification Checklist_5]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Verify Authentication_8]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Verify Authentication_9]] - document - .github/agents/i-mcpm-auth-reset.agent.md

@@ -20,15 +20,21 @@ members: 62
 - [[_call_proxy()]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[_no_sleep()]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[_slow_read()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[asyncio_84]] - code
+- [[asyncio_9]] - code
 - [[canary()]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[canary()_1]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[close()_5]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[fake_urlopen()_80]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[fake_urlopen()_81]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[fake_urlopen()_82]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[fake_urlopen()_83]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[make_proxy()_1]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[close()_1]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[fake_urlopen()_2]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[fake_urlopen()_3]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[fake_urlopen()_4]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[fake_urlopen()_5]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[make_proxy()]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[mock_forward()_1]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[mock_forward()_2]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[mock_forward()_3]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[mock_forward()_4]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[mock_forward()_5]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[mock_forward()_6]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[mock_forward()_7]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[mock_forward()_8]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[mock_forward()_9]] - code - gateway/tests/test_llm_proxy_failover.py
@@ -38,15 +44,9 @@ members: 62
 - [[mock_forward()_13]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[mock_forward()_14]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[mock_forward()_15]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_16]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_17]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_18]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_19]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_20]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[mock_forward()_21]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[mock_urlopen()]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[mock_urlopen()_1]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[read()_11]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[read()_1]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[test_already_local_request_does_not_failover()]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[test_failover_notification_cooldown()]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[test_failover_notification_distinguishes_translated_vs_not()]] - code - gateway/tests/test_llm_proxy_failover.py
@@ -84,4 +84,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[test_llm_proxy_failover.py]] - degree 27, connects to 2 communities
-- [[make_proxy()_1]] - degree 23, connects to 1 community
+- [[make_proxy()]] - degree 23, connects to 1 community

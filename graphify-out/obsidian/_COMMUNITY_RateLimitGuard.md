@@ -8,14 +8,14 @@ members: 42
 **Members:** 42 nodes
 
 ## Members
-- [[dot-__call__()_3]] - code - gateway/tests/test_rate_limit_guard.py
-- [[dot-__init__()_60]] - code - gateway/security/rate_limit_guard.py
-- [[dot-__init__()_61]] - code - gateway/tests/test_rate_limit_guard.py
+- [[dot-__call__()_7]] - code - gateway/tests/test_rate_limit_guard.py
+- [[dot-__init__()_85]] - code - gateway/security/rate_limit_guard.py
+- [[dot-__init__()_86]] - code - gateway/tests/test_rate_limit_guard.py
 - [[dot-_burst_limit()]] - code - gateway/security/rate_limit_guard.py
 - [[dot-_sustained_limit()]] - code - gateway/security/rate_limit_guard.py
 - [[dot-advance()_1]] - code - gateway/tests/test_rate_limit_guard.py
 - [[dot-check()_2]] - code - gateway/security/rate_limit_guard.py
-- [[dot-get_stats()_3]] - code - gateway/security/rate_limit_guard.py
+- [[dot-get_stats()_4]] - code - gateway/security/rate_limit_guard.py
 - [[Adaptive per-agent  per-tool sliding-window rate limiter with burst detection.]] - rationale - gateway/security/rate_limit_guard.py
 - [[Build a SecurityPipeline with only the guards needed to exercise the…]] - rationale - gateway/tests/test_rate_limit_guard.py
 - [[Configuration for class`RateLimitGuard`. All windows are per (agent_id, tool)…]] - rationale - gateway/security/rate_limit_guard.py
@@ -28,11 +28,11 @@ members: 42
 - [[Structured verdict returned by meth`RateLimitGuard.check`.]] - rationale - gateway/security/rate_limit_guard.py
 - [[Tests for RateLimitGuard — SCRUM-68 WS-B.1 deep-hardening module. Adaptive per-…]] - rationale - gateway/tests/test_rate_limit_guard.py
 - [[__getitem__()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[_make_pipeline()_2]] - code - gateway/tests/test_rate_limit_guard.py
-- [[asyncio_21]] - code
+- [[_make_pipeline()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[asyncio_30]] - code
 - [[clock()]] - code - gateway/tests/test_rate_limit_guard.py
 - [[config-off equivalence absent guard leaves inbound behaviour identical.]] - rationale - gateway/tests/test_rate_limit_guard.py
-- [[fixture_28]] - code
+- [[fixture_51]] - code
 - [[rate_limit_guard.py]] - code - gateway/security/rate_limit_guard.py
 - [[test_burst_clears_after_burst_window()]] - code - gateway/tests/test_rate_limit_guard.py
 - [[test_burst_detection_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
@@ -64,7 +64,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_AsyncMock]]
 
 ## Top bridge nodes
-- [[_make_pipeline()_2]] - degree 6, connects to 2 communities
+- [[_make_pipeline()]] - degree 6, connects to 2 communities
 - [[test_pipeline_no_guard_is_unchanged()]] - degree 5, connects to 2 communities
 - [[RateLimitGuard]] - degree 24, connects to 1 community
 - [[test_rate_limit_guard.py]] - degree 23, connects to 1 community

@@ -8,7 +8,7 @@ members: 45
 **Members:** 45 nodes
 
 ## Members
-- [[dot-__init__()_38]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[dot-__init__()_66]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-_classify_risk()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-_domain_matches()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-_init_browser()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
@@ -19,10 +19,10 @@ members: 45
 - [[dot-_take_screenshot()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-_validate_url()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-click()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[dot-close()_6]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[dot-close()_9]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-extract()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-fill_field()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[dot-get_audit_log()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[dot-get_audit_log()_3]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-navigate()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[CLI interface for SecureBrowser_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[Check if action requires approval Security Approval queue integration_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
@@ -30,8 +30,8 @@ members: 45
 - [[Classify action risk level Security Determines if approval is needed_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[Clean up browser resources_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[Click an element Security Risk classification for destructive actions_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Enum_6]] - code
-- [[Exception_6]] - code
+- [[Enum_10]] - code
+- [[Exception_8]] - code
 - [[Extract data from page Security No credential extraction allowed_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[Fill a single form field Security Risk classification, approval for sensitive…_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[Initialize browser with security settings_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
@@ -47,12 +47,12 @@ members: 45
 - [[SecureBrowser_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[Security configuration for browser automation_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[SecurityConfig_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[SecurityConfig_2]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[SecurityError_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[Take screenshot and save to audit directory_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[Validate URL against allowlistblocklist Security This is the primary URL…_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[hermesskillsi-browserscriptsbrowse.py]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[main()_9]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[main()_14]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 
 ## Live Query (requires Dataview plugin)
 

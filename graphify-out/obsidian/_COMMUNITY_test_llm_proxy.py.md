@@ -1,25 +1,25 @@
 ---
 type: community
-members: 91
+members: 93
 ---
 
 # test_llm_proxy.py
 
-**Members:** 91 nodes
+**Members:** 93 nodes
 
 ## Members
-- [[dot-__aenter__()_5]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-__aexit__()_5]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-__init__()_138]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-__init__()_139]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-__init__()_140]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-__aenter__()_6]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-__aexit__()_6]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-__init__()_131]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-__init__()_132]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-__init__()_133]] - code - gateway/tests/test_llm_proxy.py
 - [[dot-aiter_bytes()_1]] - code - gateway/tests/test_llm_proxy.py
 - [[dot-aread()_1]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-block_credentials()]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-can_use_tool()]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-filter_xml_blocks()]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-block_credentials()_1]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-can_use_tool()_1]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-filter_xml_blocks()_1]] - code - gateway/tests/test_llm_proxy.py
 - [[dot-inject_headers()]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-sanitize()_1]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-sanitize()_3]] - code - gateway/tests/test_llm_proxy.py
 - [[A cloud 400 that is NOT a quota wall must surface as a 400, not a 200.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[A known secret value echoed in a streaming delta must be scrubbed.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Allowed tool blocks must pass through unchanged.]] - rationale - gateway/tests/test_llm_proxy.py
@@ -58,15 +58,16 @@ members: 91
 - [[_make_fake_urlopen()]] - code - gateway/tests/test_llm_proxy.py
 - [[_proxy_with_connect_refused()]] - code - gateway/tests/test_llm_proxy.py
 - [[_run_stream()]] - code - gateway/tests/test_llm_proxy.py
-- [[asyncio_47]] - code
+- [[asyncio_50]] - code
 - [[block_credentials()]] - code - gateway/tests/test_llm_proxy.py
 - [[content_block_start with terminal_tool must be replaced with a text error block.]] - rationale - gateway/tests/test_llm_proxy.py
-- [[fake_open()_1]] - code - gateway/tests/test_llm_proxy.py
-- [[fake_urlopen()_50]] - code - gateway/tests/test_llm_proxy.py
+- [[fake_open()_2]] - code - gateway/tests/test_llm_proxy.py
+- [[fake_urlopen()_13]] - code - gateway/tests/test_llm_proxy.py
+- [[marvin's Rapid-MLX runs with --served-model-name nemotron-3.5-lightning-rapid…]] - rationale - gateway/tests/test_llm_proxy.py
 - [[mlx_lm down (connection refused) → 503 backend_unavailable with start hint.]] - rationale - gateway/tests/test_llm_proxy.py
-- [[mock_forward()_2]] - code - gateway/tests/test_llm_proxy.py
-- [[mock_forward()_3]] - code - gateway/tests/test_llm_proxy.py
-- [[mock_forward()_4]] - code - gateway/tests/test_llm_proxy.py
+- [[mock_forward()_19]] - code - gateway/tests/test_llm_proxy.py
+- [[mock_forward()_20]] - code - gateway/tests/test_llm_proxy.py
+- [[mock_forward()_21]] - code - gateway/tests/test_llm_proxy.py
 - [[test_all_streaming_clients_use_the_shared_connect_timeout_constant()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_backend_unavailable_warning_rate_limited()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_cloud_backend_connect_failure_still_returns_502()]] - code - gateway/tests/test_llm_proxy.py
@@ -89,6 +90,7 @@ members: 91
 - [[test_proxy_messages_strips_openai_local_prefix_and_routes_to_backend()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_proxy_messages_timeout_returns_anthropic_compatible_fallback()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_proxy_messages_timeout_returns_openai_compatible_fallback()]] - code - gateway/tests/test_llm_proxy.py
+- [[test_rapid_mlx_default_model_id_is_served_name_not_weights_path()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_scan_request_data_scans_messages_without_name_error()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_streaming_cloud_non_quota_400_also_propagates()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_streaming_connect_failure_keeps_in_stream_error_frame()]] - code - gateway/tests/test_llm_proxy.py
@@ -108,17 +110,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_LLMProxy]]
-- 3 edges to [[_COMMUNITY_TestStreamingProxyStatusPropagation]]
+- 26 edges to [[_COMMUNITY_LLMProxy]]
+- 4 edges to [[_COMMUNITY_test_main_endpoints.py]]
+- 2 edges to [[_COMMUNITY_dot-proxy_messages]]
 - 2 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
-- 2 edges to [[_COMMUNITY_LLMProxy.proxy_messages (non-streaming)]]
 - 1 edge to [[_COMMUNITY__HeadFakeClient]]
 - 1 edge to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_app]]
 
 ## Top bridge nodes
-- [[StreamHead]] - degree 13, connects to 4 communities
-- [[test_llm_proxy.py]] - degree 43, connects to 3 communities
-- [[_run_stream()]] - degree 10, connects to 2 communities
-- [[test_streaming_connect_failure_keeps_in_stream_error_frame()]] - degree 7, connects to 2 communities
+- [[test_llm_proxy.py]] - degree 44, connects to 4 communities
+- [[StreamHead]] - degree 13, connects to 3 communities
 - [[test_scan_request_data_scans_messages_without_name_error()]] - degree 5, connects to 2 communities
+- [[_run_stream()]] - degree 9, connects to 1 community
+- [[test_proxy_messages_plain_openai_model_substitutes_real_key()]] - degree 8, connects to 1 community

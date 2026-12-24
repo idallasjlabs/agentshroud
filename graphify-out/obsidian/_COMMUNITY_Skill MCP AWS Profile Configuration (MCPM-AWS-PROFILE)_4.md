@@ -13,7 +13,7 @@ members: 36
 - [[Unable to locate credentials_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[AWS Profile Basics_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[AWS SSO Configuration_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Best Practices_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Best Practices_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Check Current Profile_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Configuration Files_10]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Configure New Profile_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
@@ -30,14 +30,14 @@ members: 36
 - [[Option 1 Interactive Configuration_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Option 2 Manual Configuration_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Organization_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Quick Reference_8]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Quick Reference_9]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Related Skills_88]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Role_113]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Role_122]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Scenario Development → Production_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Security_9]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Switch AWS Profile for MCP_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Troubleshooting_15]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Troubleshooting_17]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Use SSO Profile with MCP_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Using AssumeRole for Cross-Account Access_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[View Configured Profiles_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md

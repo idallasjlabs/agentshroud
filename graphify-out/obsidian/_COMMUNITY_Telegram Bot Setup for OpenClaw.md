@@ -22,7 +22,7 @@ members: 15
 - [[Step 2 Configure OpenClaw to Use Telegram]] - document - docs/setup/TELEGRAM_SETUP.md
 - [[Step 3 Start Chatting]] - document - docs/setup/TELEGRAM_SETUP.md
 - [[Telegram Bot Setup for OpenClaw]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Troubleshooting_62]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Troubleshooting_61]] - document - docs/setup/TELEGRAM_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -12,7 +12,7 @@ members: 9
 - [[Content Requirements_5]] - document - .github/agents/i-pr.agent.md
 - [[Header_5]] - document - .github/agents/i-pr.agent.md
 - [[Objective_5]] - document - .github/agents/i-pr.agent.md
-- [[Role_61]] - document - .github/agents/i-pr.agent.md
+- [[Role_75]] - document - .github/agents/i-pr.agent.md
 - [[Safety_6]] - document - .github/agents/i-pr.agent.md
 - [[Skill Pull Request (PR) Generator_5]] - document - .github/agents/i-pr.agent.md
 - [[Technical Detail_5]] - document - .github/agents/i-pr.agent.md

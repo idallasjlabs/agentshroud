@@ -26,11 +26,11 @@ members: 60
 - [[dot-test_write_pin_refuses_an_absent_key()]] - code - gateway/tests/test_auto_remediate_cves.py
 - [[dot-test_write_pin_replaces_only_the_target_line()]] - code - gateway/tests/test_auto_remediate_cves.py
 - [[dot-test_write_pin_round_trips_through_read_pin()]] - code - gateway/tests/test_auto_remediate_cves.py
-- [[dot-to_dict()_14]] - code - scripts/auto_remediate_cves.py
+- [[dot-to_dict()_13]] - code - scripts/auto_remediate_cves.py
 - [[2026.7.1-2' is AgentShroud's own rebuild counter, not upstream semver. An…]] - rationale - gateway/tests/test_auto_remediate_cves.py
 - [[Already-triaged entries are somebody's assessed verdict — a version bump…]] - rationale - gateway/tests/test_auto_remediate_cves.py
 - [[An operator may cap how far forward an unattended job may jump.]] - rationale - gateway/tests/test_auto_remediate_cves.py
-- [[Any_86]] - code
+- [[Any_87]] - code
 - [[Automated CVE remediation — actually patch the advisories, don't just file…]] - rationale - scripts/auto_remediate_cves.py
 - [[Bump the pin, run the gated upgrade, revert the pin if it does not hold.…]] - rationale - scripts/auto_remediate_cves.py
 - [[Import the committed OpenClaw registry.]] - rationale - scripts/auto_remediate_cves.py
@@ -53,14 +53,14 @@ members: 60
 - [[The rollback path a failed deploy must restore the pin verbatim, downstream…]] - rationale - gateway/tests/test_auto_remediate_cves.py
 - [[What a version bump would and would not remediate. Every ``under_review``…]] - rationale - scripts/auto_remediate_cves.py
 - [[Work out the minimum version bump that remediates the most advisories. Only…]] - rationale - scripts/auto_remediate_cves.py
-- [[_entry()]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[_entry()_1]] - code - gateway/tests/test_auto_remediate_cves.py
 - [[_print_plan()]] - code - scripts/auto_remediate_cves.py
-- [[_run()_11]] - code - scripts/auto_remediate_cves.py
+- [[_run()_13]] - code - scripts/auto_remediate_cves.py
 - [[apply_remediation()]] - code - scripts/auto_remediate_cves.py
 - [[auto_remediate_cves.py]] - code - scripts/auto_remediate_cves.py
 - [[fixed_in = pin means the vulnerable code is not present at all. These are mis-…]] - rationale - gateway/tests/test_auto_remediate_cves.py
 - [[load_registry()_1]] - code - scripts/auto_remediate_cves.py
-- [[main()_37]] - code - scripts/auto_remediate_cves.py
+- [[main()_36]] - code - scripts/auto_remediate_cves.py
 - [[parse_version()]] - code - scripts/auto_remediate_cves.py
 - [[plan_remediation()]] - code - scripts/auto_remediate_cves.py
 - [[read_pin()]] - code - scripts/auto_remediate_cves.py

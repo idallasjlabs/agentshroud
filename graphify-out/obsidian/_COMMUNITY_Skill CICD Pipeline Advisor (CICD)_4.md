@@ -12,7 +12,7 @@ members: 7
 - [[GitHub Actions Best Practices_4]] - document - .github/agents/i-cicd.agent.md
 - [[Quality Gates  (execution order)_4]] - document - .github/agents/i-cicd.agent.md
 - [[Review Flags  (block the merge)_4]] - document - .github/agents/i-cicd.agent.md
-- [[Role_100]] - document - .github/agents/i-cicd.agent.md
+- [[Role_112]] - document - .github/agents/i-cicd.agent.md
 - [[Skill CICD Pipeline Advisor (CICD)_4]] - document - .github/agents/i-cicd.agent.md
 - [[i-cicd.agent]] - document - .github/agents/i-cicd.agent.md
 

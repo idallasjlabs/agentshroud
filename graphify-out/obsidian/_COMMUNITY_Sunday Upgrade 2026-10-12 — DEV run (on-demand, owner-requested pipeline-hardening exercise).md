@@ -8,14 +8,14 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[1. Summary line_1]] - document - reports/upgrade-2026-10-12.md
-- [[2. Environment mapping_1]] - document - reports/upgrade-2026-10-12.md
-- [[3. Upgrade table]] - document - reports/upgrade-2026-10-12.md
-- [[4. Security findings_2]] - document - reports/upgrade-2026-10-12.md
-- [[5. Verification evidence_2]] - document - reports/upgrade-2026-10-12.md
-- [[6. Breaking changes  needs human]] - document - reports/upgrade-2026-10-12.md
-- [[7. Rollback instructions_1]] - document - reports/upgrade-2026-10-12.md
-- [[8. Time spent_1]] - document - reports/upgrade-2026-10-12.md
+- [[1. Summary line_7]] - document - reports/upgrade-2026-10-12.md
+- [[2. Environment mapping_16]] - document - reports/upgrade-2026-10-12.md
+- [[3. Upgrade table_10]] - document - reports/upgrade-2026-10-12.md
+- [[4. Security findings_16]] - document - reports/upgrade-2026-10-12.md
+- [[5. Verification evidence_16]] - document - reports/upgrade-2026-10-12.md
+- [[6. Breaking changes  needs human_3]] - document - reports/upgrade-2026-10-12.md
+- [[7. Rollback instructions_2]] - document - reports/upgrade-2026-10-12.md
+- [[8. Time spent_5]] - document - reports/upgrade-2026-10-12.md
 - [[Coverage gateway-side mitigation (owner directive — vendor patch is not the finish line)]] - document - reports/upgrade-2026-10-12.md
 - [[Sunday Upgrade 2026-10-12 — DEV run (on-demand, owner-requested pipeline-hardening exercise)]] - document - reports/upgrade-2026-10-12.md
 

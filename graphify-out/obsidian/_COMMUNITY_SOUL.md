@@ -11,7 +11,7 @@ members: 9
 - [[Current Focus (AgentShroud v1.7.x)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
 - [[Decision-Making Style]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
 - [[How to Represent Isaiah]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
-- [[Identity_4]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
+- [[Identity_7]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
 - [[Long-Term Goals]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
 - [[SOUL]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
 - [[Thinking Style]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md

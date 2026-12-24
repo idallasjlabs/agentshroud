@@ -20,7 +20,7 @@ members: 14
 - [[Step 6 Install the App]] - document - docs/setup-slack.md
 - [[Step 7 Find Your Slack User ID]] - document - docs/setup-slack.md
 - [[Step 9 Rebuild and Start]] - document - docs/setup-slack.md
-- [[Troubleshooting_64]] - document - docs/setup-slack.md
+- [[Troubleshooting_63]] - document - docs/setup-slack.md
 - [[setup-slack]] - document - docs/setup-slack.md
 
 ## Live Query (requires Dataview plugin)

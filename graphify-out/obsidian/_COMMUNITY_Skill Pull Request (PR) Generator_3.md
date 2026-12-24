@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Constraints_4]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Content Requirements_3]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Header_3]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Objective_3]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Role_55]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Safety_4]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Skill Pull Request (PR) Generator_3]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Technical Detail_3]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[hermesskillsi-prSKILL]] - document - docker/config/hermes/skills/i-pr/SKILL.md
+- [[dot-cursoragentsi-pr]] - document - .cursor/agents/i-pr.md
+- [[Constraints_4]] - document - .cursor/agents/i-pr.md
+- [[Content Requirements_3]] - document - .cursor/agents/i-pr.md
+- [[Header_3]] - document - .cursor/agents/i-pr.md
+- [[Objective_3]] - document - .cursor/agents/i-pr.md
+- [[Role_67]] - document - .cursor/agents/i-pr.md
+- [[Safety_4]] - document - .cursor/agents/i-pr.md
+- [[Skill Pull Request (PR) Generator_3]] - document - .cursor/agents/i-pr.md
+- [[Technical Detail_3]] - document - .cursor/agents/i-pr.md
 
 ## Live Query (requires Dataview plugin)
 

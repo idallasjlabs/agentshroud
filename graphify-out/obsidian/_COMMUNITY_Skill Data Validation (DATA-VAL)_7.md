@@ -14,7 +14,7 @@ members: 10
 - [[3. Data Quality Checks_7]] - document - .opencode/agents/i-data.md
 - [[4. Cross-Site Comparison_7]] - document - .opencode/agents/i-data.md
 - [[Critical Cost Control_7]] - document - .opencode/agents/i-data.md
-- [[Role_41]] - document - .opencode/agents/i-data.md
+- [[Role_60]] - document - .opencode/agents/i-data.md
 - [[Skill Data Validation (DATA-VAL)_7]] - document - .opencode/agents/i-data.md
 - [[Test Data Validation Pattern_7]] - document - .opencode/agents/i-data.md
 - [[Validation Layers_7]] - document - .opencode/agents/i-data.md

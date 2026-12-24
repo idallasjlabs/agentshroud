@@ -1,16 +1,15 @@
 ---
 type: community
-members: 106
+members: 104
 ---
 
 # test_voice_gateway.py
 
-**Members:** 106 nodes
+**Members:** 104 nodes
 
 ## Members
 - [[usetellasktalk toswitch to... modelagent - ('model', gateway model…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[voice is the one endpoint reachable over the public internet (Tailscale…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A modelpipeline warm-up failure at startup must NOT down the gateway.…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[A stalemismatched If-None-Match must serve the full new binary (200).]] - rationale - gateway/tests/test_voice_gateway.py
 - [[After a set, the read query reports the tracked level in percent.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Authenticated request but no firmware on disk → 404 (not a 500empty 200).]] - rationale - gateway/tests/test_voice_gateway.py
@@ -28,7 +27,6 @@ members: 106
 - [[Empty allowlist = OTA un-gated any non-empty token is accepted (200).]] - rationale - gateway/tests/test_voice_gateway.py
 - [[External uptime monitors (e.g. UptimeRobot) probe with HEAD; a 405 makes a…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[GET firmwarebin token gate, 200 + quoted SHA-256 ETag, HEAD ETag parity.…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[If the Kokoro pipeline can't be constructed, synthesize() raises RuntimeError.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[If the pipeline raises mid-synthesis, synthesize() raises RuntimeError.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[If-None-Match equal to the current ETag → 304 with no body. This is the whole…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[No agent= param → _DEFAULT_AGENT is used for routing.]] - rationale - gateway/tests/test_voice_gateway.py
@@ -52,8 +50,7 @@ members: 106
 - [[Wire the firmwarebin route to a fake binary + a fixed OTA token allowlist.…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[_GATEWAY_TOKEN is read from the secret file when it exists.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[__call__()]] - code - gateway/tests/test_voice_gateway.py
-- [[_boom()_11]] - code - gateway/tests/test_voice_gateway.py
-- [[_boom()_12]] - code - gateway/tests/test_voice_gateway.py
+- [[_dockerfile_text()]] - code - gateway/tests/test_voice_gateway.py
 - [[_fail_llm()]] - code - gateway/tests/test_voice_gateway.py
 - [[_failing_transcribe()]] - code - gateway/tests/test_voice_gateway.py
 - [[_fake_kokoro_pipeline()]] - code - gateway/tests/test_voice_gateway.py
@@ -66,11 +63,13 @@ members: 106
 - [[_run_disconnect_test()]] - code - gateway/tests/test_voice_gateway.py
 - [[_spy_get_pipeline()]] - code - gateway/tests/test_voice_gateway.py
 - [[fake_get_model()]] - code - gateway/tests/test_voice_gateway.py
-- [[fixture_68]] - code
+- [[fixture_64]] - code
 - [[synthesize() feeds the normalised (no-markdown, no-token) text to Kokoro.…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[synthesize() runs the Kokoro pipeline; when rates match no resampling occurs.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[test_answer_volume_query_returns_tracked_level()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_answer_volume_query_unknown_before_any_set()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_dockerfile_build_fails_if_curated_transformers_still_importable()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_dockerfile_removes_curated_transformers_before_kokoro_preload()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_firmware_bin_304_on_matching_if_none_match()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_firmware_bin_404_when_absent()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_firmware_bin_auth_and_etag()]] - code - gateway/tests/test_voice_gateway.py
@@ -78,7 +77,7 @@ members: 106
 - [[test_firmware_bin_ungated_when_allowlist_empty()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_health_supports_head()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_is_volume_query_forms()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_lifespan_tolerates_warmup_failure()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_kokoro_runtime_uses_non_transformer_english_pipeline()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_load_ota_tokens_sources()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_parse_model_switch_command_forms()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_parse_volume_command_forms()]] - code - gateway/tests/test_voice_gateway.py
@@ -89,7 +88,6 @@ members: 106
 - [[test_stt_uses_local_model_dir_when_env_set()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_token_falls_back_to_env_when_no_file()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_token_loaded_from_secret_file()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_tts_kokoro_pipeline_load_failure_raises()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_tts_kokoro_synthesis_failure_raises()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_tts_resamples_24000_to_16000()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_tts_synthesize_fades_sentence_edges()]] - code - gateway/tests/test_voice_gateway.py
@@ -123,21 +121,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_asyncio_8]]
-- 13 edges to [[_COMMUNITY_mock_stream]]
+- 29 edges to [[_COMMUNITY_asyncio_6]]
+- 23 edges to [[_COMMUNITY_mock_stream]]
 - 10 edges to [[_COMMUNITY_app]]
-- 9 edges to [[_COMMUNITY__call_llm_stream]]
 - 7 edges to [[_COMMUNITY_tts.py]]
 - 5 edges to [[_COMMUNITY_AsyncMock]]
-- 2 edges to [[_COMMUNITY_test_voice_latency_guard.py]]
+- 3 edges to [[_COMMUNITY_server.py]]
 - 2 edges to [[_COMMUNITY_test_voice_stt_model_ab.py]]
+- 2 edges to [[_COMMUNITY_test_tts_kokoro_pipeline_load_failure_raises]]
 - 2 edges to [[_COMMUNITY_test_listen_offset_resumes_partial_upload]]
 - 1 edge to [[_COMMUNITY_dot-_s]]
 - 1 edge to [[_COMMUNITY_TestNormalizeForSpeech]]
-- 1 edge to [[_COMMUNITY_server.py]]
 
 ## Top bridge nodes
-- [[test_voice_gateway.py]] - degree 116, connects to 11 communities
+- [[test_voice_gateway.py]] - degree 120, connects to 10 communities
 - [[test_ws_empty_transcript_goes_idle()]] - degree 5, connects to 3 communities
 - [[_fw_client()]] - degree 8, connects to 1 community
 - [[_run_disconnect_test()]] - degree 5, connects to 1 community

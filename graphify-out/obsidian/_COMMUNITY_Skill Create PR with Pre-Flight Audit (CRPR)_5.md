@@ -10,7 +10,7 @@ members: 15
 ## Members
 - [[Guardrails_37]] - document - .github/agents/i-crpr.agent.md
 - [[Invocation_22]] - document - .github/agents/i-crpr.agent.md
-- [[Role_259]] - document - .github/agents/i-crpr.agent.md
+- [[Role_272]] - document - .github/agents/i-crpr.agent.md
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_5]] - document - .github/agents/i-crpr.agent.md
 - [[Step 0 — Pre-flight checks_5]] - document - .github/agents/i-crpr.agent.md
 - [[Step 1 — Check for an in-progress merge_5]] - document - .github/agents/i-crpr.agent.md

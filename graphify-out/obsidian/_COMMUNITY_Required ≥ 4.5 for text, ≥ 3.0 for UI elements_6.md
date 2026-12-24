@@ -9,7 +9,7 @@ members: 19
 
 ## Members
 - [[dot-ompagentsi-bs]] - document - .omp/agents/i-bs.md
-- [[Anti-Patterns to Flag_52]] - document - .omp/agents/i-bs.md
+- [[Anti-Patterns to Flag_57]] - document - .omp/agents/i-bs.md
 - [[Brand Audit Checklist_6]] - document - .omp/agents/i-bs.md
 - [[Brand System Components_6]] - document - .omp/agents/i-bs.md
 - [[Color Token Definition_6]] - document - .omp/agents/i-bs.md
@@ -21,8 +21,8 @@ members: 19
 - [[HTML  CSS Brand Variables_6]] - document - .omp/agents/i-bs.md
 - [[Patterns by Output Type_6]] - document - .omp/agents/i-bs.md
 - [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_6]] - document - .omp/agents/i-bs.md
-- [[Role_213]] - document - .omp/agents/i-bs.md
-- [[Rules_55]] - document - .omp/agents/i-bs.md
+- [[Role_225]] - document - .omp/agents/i-bs.md
+- [[Rules_60]] - document - .omp/agents/i-bs.md
 - [[Skill Branding Specialist (BS)_6]] - document - .omp/agents/i-bs.md
 - [[Typography Scale_6]] - document - .omp/agents/i-bs.md
 - [[Validate contrast ratio_6]] - document - .omp/agents/i-bs.md

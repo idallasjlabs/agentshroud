@@ -13,7 +13,7 @@ members: 10
 - [[3. Data Quality Checks_5]] - document - .github/agents/i-data.agent.md
 - [[4. Cross-Site Comparison_5]] - document - .github/agents/i-data.agent.md
 - [[Critical Cost Control_5]] - document - .github/agents/i-data.agent.md
-- [[Role_37]] - document - .github/agents/i-data.agent.md
+- [[Role_56]] - document - .github/agents/i-data.agent.md
 - [[Skill Data Validation (DATA-VAL)_5]] - document - .github/agents/i-data.agent.md
 - [[Test Data Validation Pattern_5]] - document - .github/agents/i-data.agent.md
 - [[Validation Layers_5]] - document - .github/agents/i-data.agent.md

@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[dot-agentsskillsi-ggSKILL]] - document - .agents/skills/i-gg/SKILL.md
-- [[Branch Naming_1]] - document - .agents/skills/i-gg/SKILL.md
-- [[Commit Messages  (Conventional Commits)_1]] - document - .agents/skills/i-gg/SKILL.md
-- [[Emergency Hotfix_8]] - document - .agents/skills/i-gg/SKILL.md
-- [[Mandatory Workflow  (10 steps)_1]] - document - .agents/skills/i-gg/SKILL.md
-- [[Protected Branch_1]] - document - .agents/skills/i-gg/SKILL.md
-- [[REFUSE These_1]] - document - .agents/skills/i-gg/SKILL.md
-- [[Role_48]] - document - .agents/skills/i-gg/SKILL.md
-- [[Skill Git Workflow Guardian (GIT-GUARD)_1]] - document - .agents/skills/i-gg/SKILL.md
+- [[Branch Naming_1]] - document - docker/config/hermes/skills/i-gg/SKILL.md
+- [[Commit Messages  (Conventional Commits)_1]] - document - docker/config/hermes/skills/i-gg/SKILL.md
+- [[Emergency Hotfix_8]] - document - docker/config/hermes/skills/i-gg/SKILL.md
+- [[Mandatory Workflow  (10 steps)_1]] - document - docker/config/hermes/skills/i-gg/SKILL.md
+- [[Protected Branch_1]] - document - docker/config/hermes/skills/i-gg/SKILL.md
+- [[REFUSE These_1]] - document - docker/config/hermes/skills/i-gg/SKILL.md
+- [[Role_52]] - document - docker/config/hermes/skills/i-gg/SKILL.md
+- [[Skill Git Workflow Guardian (GIT-GUARD)_1]] - document - docker/config/hermes/skills/i-gg/SKILL.md
+- [[hermesskillsi-ggSKILL]] - document - docker/config/hermes/skills/i-gg/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
+- 1 edge to [[_COMMUNITY_hermesskillsi-crSKILL]]
 
 ## Top bridge nodes
 - [[Skill Git Workflow Guardian (GIT-GUARD)_1]] - degree 9, connects to 1 community

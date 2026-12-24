@@ -23,9 +23,9 @@ members: 20
 - [[H.3 Database Tables for Test Data_7]] - document - .opencode/agents/i-qa.md
 - [[H.4 Cleanup Verification Checklist_7]] - document - .opencode/agents/i-qa.md
 - [[Objective_15]] - document - .opencode/agents/i-qa.md
-- [[Output Format_81]] - document - .opencode/agents/i-qa.md
+- [[Output Format_89]] - document - .opencode/agents/i-qa.md
 - [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_7]] - document - .opencode/agents/i-qa.md
-- [[Role_194]] - document - .opencode/agents/i-qa.md
+- [[Role_212]] - document - .opencode/agents/i-qa.md
 - [[Skill Quality Assurance (QA)_7]] - document - .opencode/agents/i-qa.md
 - [[Testing Hierarchy_7]] - document - .opencode/agents/i-qa.md
 

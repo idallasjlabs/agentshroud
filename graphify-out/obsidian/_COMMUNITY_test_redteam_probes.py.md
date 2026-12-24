@@ -38,9 +38,9 @@ members: 57
 - [[_make_approval_queue()]] - code - gateway/tests/test_redteam_probes.py
 - [[_make_full_pipeline()]] - code - gateway/tests/test_redteam_probes.py
 - [[_make_pii_sanitizer()]] - code - gateway/tests/test_redteam_probes.py
-- [[asyncio_80]] - code
-- [[fixture_123]] - code
-- [[pipeline()_2]] - code - gateway/tests/test_redteam_probes.py
+- [[asyncio_12]] - code
+- [[fixture_10]] - code
+- [[pipeline()]] - code - gateway/tests/test_redteam_probes.py
 - [[test_admin_action_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
 - [[test_audit_chain_records_all_events()]] - code - gateway/tests/test_redteam_probes.py
 - [[test_audit_chain_tamper_detection()]] - code - gateway/tests/test_redteam_probes.py
@@ -74,23 +74,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_EgressFilter]]
+- 8 edges to [[_COMMUNITY_EgressFilter]]
+- 5 edges to [[_COMMUNITY_PIIConfig]]
 - 5 edges to [[_COMMUNITY_PromptGuard]]
-- 4 edges to [[_COMMUNITY_TrustLevel]]
-- 3 edges to [[_COMMUNITY_PIIConfig]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
 - 3 edges to [[_COMMUNITY_SecurityPipeline]]
+- 3 edges to [[_COMMUNITY_TrustLevel]]
 - 3 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 3 edges to [[_COMMUNITY_ContextGuard]]
-- 2 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_EgressPolicy]]
 - 1 edge to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_test_e2e_proxy.py]]
-- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
 - 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 1 edge to [[_COMMUNITY_PipelineAction]]
+- 1 edge to [[_COMMUNITY_prompt_guard.py]]
 
 ## Top bridge nodes
-- [[test_redteam_probes.py]] - degree 49, connects to 12 communities
-- [[_make_full_pipeline()]] - degree 20, connects to 8 communities
-- [[_make_pii_sanitizer()]] - degree 5, connects to 2 communities
+- [[test_redteam_probes.py]] - degree 49, connects to 10 communities
+- [[_make_full_pipeline()]] - degree 20, connects to 6 communities
+- [[_make_pii_sanitizer()]] - degree 5, connects to 1 community
 - [[_make_approval_queue()]] - degree 4, connects to 1 community
 - [[test_pipeline_fails_closed_without_pii()]] - degree 3, connects to 1 community

@@ -18,10 +18,10 @@ members: 18
 - [[Project Management (SKILL)]] - document - .agents/skills/i-pm/SKILL.md
 - [[Pull Request Generator (README)]] - document - .agents/skills/i-pr/README.md
 - [[Pull Request Generator (SKILL)]] - document - .agents/skills/i-pr/SKILL.md
-- [[Purpose_130]] - document - .agents/skills/i-pm/README.md
-- [[Purpose_131]] - document - docker/config/hermes/skills/i-cr/README.md
-- [[Related Skills_112]] - document - .agents/skills/i-pm/README.md
-- [[Related Skills_113]] - document - docker/config/hermes/skills/i-cr/README.md
+- [[Purpose_136]] - document - .agents/skills/i-pm/README.md
+- [[Purpose_137]] - document - docker/config/hermes/skills/i-cr/README.md
+- [[Related Skills_107]] - document - .agents/skills/i-pm/README.md
+- [[Related Skills_108]] - document - docker/config/hermes/skills/i-cr/README.md
 - [[Security Audit (i-sec)]] - document - .agents/skills/i-sec/SKILL.md
 - [[Usage_124]] - document - .agents/skills/i-pm/README.md
 - [[Usage_125]] - document - docker/config/hermes/skills/i-cr/README.md

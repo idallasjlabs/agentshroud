@@ -20,8 +20,8 @@ members: 32
 - [[4. Handle CAPTCHAs Gracefully]] - document - skills/custom/securebrowser/SKILL.md
 - [[5. Never Extract Credentials]] - document - skills/custom/securebrowser/SKILL.md
 - [[Approval Integration]] - document - skills/custom/securebrowser/SKILL.md
-- [[Audit Logging]] - document - skills/custom/securebrowser/SKILL.md
-- [[Best Practices_8]] - document - skills/custom/securebrowser/SKILL.md
+- [[Audit Logging_1]] - document - skills/custom/securebrowser/SKILL.md
+- [[Best Practices_10]] - document - skills/custom/securebrowser/SKILL.md
 - [[Click Element]] - document - skills/custom/securebrowser/SKILL.md
 - [[Core Security Principles]] - document - skills/custom/securebrowser/SKILL.md
 - [[Example Apple ID Creation (Semi-Automated)]] - document - skills/custom/securebrowser/SKILL.md
@@ -32,13 +32,13 @@ members: 32
 - [[Navigate to URL]] - document - skills/custom/securebrowser/SKILL.md
 - [[Risk Levels]] - document - skills/custom/securebrowser/SKILL.md
 - [[SecureBrowser - Enterprise Secure Browser Automation]] - document - skills/custom/securebrowser/SKILL.md
-- [[Security Architecture]] - document - skills/custom/securebrowser/SKILL.md
+- [[Security Architecture_1]] - document - skills/custom/securebrowser/SKILL.md
 - [[Security Configuration]] - document - skills/custom/securebrowser/SKILL.md
 - [[Security Guarantees_1]] - document - skills/custom/securebrowser/SKILL.md
 - [[See Also]] - document - skills/custom/securebrowser/SKILL.md
 - [[Take Screenshot]] - document - skills/custom/securebrowser/SKILL.md
-- [[Troubleshooting_29]] - document - skills/custom/securebrowser/SKILL.md
-- [[Usage_99]] - document - skills/custom/securebrowser/SKILL.md
+- [[Troubleshooting_23]] - document - skills/custom/securebrowser/SKILL.md
+- [[Usage_93]] - document - skills/custom/securebrowser/SKILL.md
 - [[securebrowserSKILL]] - document - skills/custom/securebrowser/SKILL.md
 
 ## Live Query (requires Dataview plugin)

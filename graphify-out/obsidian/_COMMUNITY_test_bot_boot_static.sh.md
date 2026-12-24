@@ -1,14 +1,16 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # test_bot_boot_static.sh
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[check()_8]] - code - tests/startup_smoke/test_bot_boot_static.sh
+- [[_s26_mode()]] - code - tests/startup_smoke/test_bot_boot_static.sh
+- [[_s26_seed()]] - code - tests/startup_smoke/test_bot_boot_static.sh
+- [[check()_5]] - code - tests/startup_smoke/test_bot_boot_static.sh
 - [[test_bot_boot_static.sh]] - code - tests/startup_smoke/test_bot_boot_static.sh
 - [[test_bot_boot_static.sh script]] - code - tests/startup_smoke/test_bot_boot_static.sh
 

@@ -10,13 +10,13 @@ members: 13
 ## Members
 - [[Config Keys Read]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[Environment Variables Used]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Function Details]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Function Details_6]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[Imports From  Exports To]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Key Classes  Functions]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Key Classes  Functions_6]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[Known Issues  Notes]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Purpose]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Related]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Responsibilities]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Purpose_6]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Related_6]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Responsibilities_6]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[forward_to_agent(target, sanitized_content, ledger_id, metadata)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[health_check(target)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[resolve_target(request)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md

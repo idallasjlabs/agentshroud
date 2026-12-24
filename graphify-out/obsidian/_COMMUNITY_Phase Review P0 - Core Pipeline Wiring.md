@@ -14,12 +14,12 @@ members: 25
 - [[4. Risks & Gaps_1]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[5. Merge Readiness Assessment]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Basic Test Infrastructure (⚠️ PARTIAL)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
-- [[Conclusion_2]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Conclusion]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Core Security Pipeline Integration (✅ DELIVERED)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Critical Risks (Must Address Before Merge)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Design Concerns]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Estimated Fix Time 4-6 hours]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
-- [[Executive Summary_10]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Executive Summary_9]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Files Modified (8 files, 167 insertions, 18 deletions)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Medium Risks (Address in Next Phase)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[P0 - Critical Security Gaps (BLOCK MERGE)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md

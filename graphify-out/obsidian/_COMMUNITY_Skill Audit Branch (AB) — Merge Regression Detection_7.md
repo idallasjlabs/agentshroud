@@ -15,7 +15,7 @@ members: 15
 - [[Guardrails_40]] - document - .opencode/agents/i-ab.md
 - [[Invocation Forms_7]] - document - .opencode/agents/i-ab.md
 - [[Jira  PR Comment Format_7]] - document - .opencode/agents/i-ab.md
-- [[Role_262]] - document - .opencode/agents/i-ab.md
+- [[Role_275]] - document - .opencode/agents/i-ab.md
 - [[Skill Audit Branch (AB) — Merge Regression Detection_7]] - document - .opencode/agents/i-ab.md
 - [[Step 1 — Verify the script exists_7]] - document - .opencode/agents/i-ab.md
 - [[Step 2 — Determine the target_7]] - document - .opencode/agents/i-ab.md

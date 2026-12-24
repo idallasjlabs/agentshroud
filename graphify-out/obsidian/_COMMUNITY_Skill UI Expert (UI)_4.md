@@ -9,7 +9,7 @@ members: 27
 
 ## Members
 - [[Accessibility Requirements_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Anti-Patterns to Flag_24]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Anti-Patterns to Flag_29]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[BEM (Block Element Modifier)_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[Breakpoints (mobile-first)_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[Button_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
@@ -29,8 +29,8 @@ members: 27
 - [[Navigation_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[React  Next.js Component Architecture_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[Responsive Layout System_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Role_146]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Rules_25]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Role_157]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Rules_31]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[Skill UI Expert (UI)_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[UI Validation Checklist_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[Utility-First (Tailwind  custom utilities)_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md

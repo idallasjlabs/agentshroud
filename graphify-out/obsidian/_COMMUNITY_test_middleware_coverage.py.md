@@ -23,8 +23,8 @@ members: 21
 - [[TestExtractFilePaths]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestIsOwner]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestSetConfig]] - code - gateway/tests/test_middleware_coverage.py
-- [[_bot()]] - code - gateway/tests/test_middleware_coverage.py
-- [[fixture_95]] - code
+- [[_bot()_2]] - code - gateway/tests/test_middleware_coverage.py
+- [[fixture_120]] - code
 - [[mm()]] - code - gateway/tests/test_middleware_coverage.py
 - [[temp_workspace()_1]] - code - gateway/tests/test_middleware_coverage.py
 - [[test_middleware_coverage.py]] - code - gateway/tests/test_middleware_coverage.py
@@ -39,11 +39,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY__req]]
-- 4 edges to [[_COMMUNITY_PIIConfig]]
+- 4 edges to [[_COMMUNITY__FakeRBAC]]
 - 4 edges to [[_COMMUNITY__tool_req]]
-- 4 edges to [[_COMMUNITY__FakeRBAC_1]]
-- 3 edges to [[_COMMUNITY_UserSessionManager]]
+- 3 edges to [[_COMMUNITY_PIIConfig]]
 - 3 edges to [[_COMMUNITY_MiddlewareManager]]
+- 3 edges to [[_COMMUNITY_UserSessionManager]]
 - 2 edges to [[_COMMUNITY_TestScanToolResult]]
 - 2 edges to [[_COMMUNITY_AsyncMock]]
 - 2 edges to [[_COMMUNITY_MiddlewareResult]]
@@ -54,9 +54,10 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_TestFilterOutboundResponse]]
 - 1 edge to [[_COMMUNITY_TestMultiTurnTracker_1]]
 - 1 edge to [[_COMMUNITY_TestMetadataGuard]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
 
 ## Top bridge nodes
-- [[test_middleware_coverage.py]] - degree 41, connects to 16 communities
+- [[test_middleware_coverage.py]] - degree 41, connects to 17 communities
 - [[TestSetConfig]] - degree 7, connects to 1 community
 - [[mm()]] - degree 4, connects to 1 community
 - [[dot-test_default_bot_and_sanitizer_configured()]] - degree 3, connects to 1 community

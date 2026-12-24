@@ -10,7 +10,7 @@ members: 22
 ## Members
 - [[dot-ompagentsi-ti]] - document - .omp/agents/i-ti.md
 - [[ASCII Art (fallback — no renderer available)_6]] - document - .omp/agents/i-ti.md
-- [[Anti-Patterns to Flag_44]] - document - .omp/agents/i-ti.md
+- [[Anti-Patterns to Flag_49]] - document - .omp/agents/i-ti.md
 - [[Architecture (C4  block) — System boundaries and components_6]] - document - .omp/agents/i-ti.md
 - [[Brand Theme Block (Mermaid)_6]] - document - .omp/agents/i-ti.md
 - [[Core Discipline Understand → Diagram → Validate → Export_6]] - document - .omp/agents/i-ti.md
@@ -23,8 +23,8 @@ members: 22
 - [[Online renderer_6]] - document - .omp/agents/i-ti.md
 - [[Render locally with mmdc_6]] - document - .omp/agents/i-ti.md
 - [[Rendering and Export_6]] - document - .omp/agents/i-ti.md
-- [[Role_177]] - document - .omp/agents/i-ti.md
-- [[Rules_46]] - document - .omp/agents/i-ti.md
+- [[Role_190]] - document - .omp/agents/i-ti.md
+- [[Rules_52]] - document - .omp/agents/i-ti.md
 - [[Sequence — Order of operations between systems_6]] - document - .omp/agents/i-ti.md
 - [[Skill Technical Illustrator (TI)_6]] - document - .omp/agents/i-ti.md
 - [[State Diagram — Job or process lifecycle_6]] - document - .omp/agents/i-ti.md

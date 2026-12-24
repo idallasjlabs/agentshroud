@@ -9,14 +9,14 @@ members: 11
 
 ## Members
 - [[Common Issues]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Configuration Files]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Configuration Files_1]] - document - docs/vault/00 - START HERE/Quick Reference.md
 - [[Environment Variables (required)]] - document - docs/vault/00 - START HERE/Quick Reference.md
 - [[Health Checks_2]] - document - docs/vault/00 - START HERE/Quick Reference.md
 - [[Key Ports]] - document - docs/vault/00 - START HERE/Quick Reference.md
 - [[Kill Switch]] - document - docs/vault/00 - START HERE/Quick Reference.md
 - [[Logs]] - document - docs/vault/00 - START HERE/Quick Reference.md
 - [[Quick Reference — AgentShroud]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Related Notes_9]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Related Notes_11]] - document - docs/vault/00 - START HERE/Quick Reference.md
 - [[Security Mode Toggle]] - document - docs/vault/00 - START HERE/Quick Reference.md
 - [[Start  Stop]] - document - docs/vault/00 - START HERE/Quick Reference.md
 

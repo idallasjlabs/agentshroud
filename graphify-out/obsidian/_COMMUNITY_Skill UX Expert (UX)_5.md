@@ -9,7 +9,7 @@ members: 31
 
 ## Members
 - [[Alert Prioritization Display_5]] - document - .github/agents/i-ux.agent.md
-- [[Anti-Patterns to Flag_12]] - document - .github/agents/i-ux.agent.md
+- [[Anti-Patterns to Flag_17]] - document - .github/agents/i-ux.agent.md
 - [[CLI  TUI UX_5]] - document - .github/agents/i-ux.agent.md
 - [[CLI UX Rules_5]] - document - .github/agents/i-ux.agent.md
 - [[Confirmation Patterns_5]] - document - .github/agents/i-ux.agent.md
@@ -31,8 +31,8 @@ members: 31
 - [[Nielsen's 10 Heuristics — GSDE&G Application_5]] - document - .github/agents/i-ux.agent.md
 - [[Progressive Disclosure_5]] - document - .github/agents/i-ux.agent.md
 - [[Progressive Form Pattern (for multi-step workflows)_5]] - document - .github/agents/i-ux.agent.md
-- [[Role_130]] - document - .github/agents/i-ux.agent.md
-- [[Rules_13]] - document - .github/agents/i-ux.agent.md
+- [[Role_141]] - document - .github/agents/i-ux.agent.md
+- [[Rules_18]] - document - .github/agents/i-ux.agent.md
 - [[Site Alarm Acknowledgment Flow_5]] - document - .github/agents/i-ux.agent.md
 - [[Skill UX Expert (UX)_5]] - document - .github/agents/i-ux.agent.md
 - [[Usability Audit Checklist_5]] - document - .github/agents/i-ux.agent.md

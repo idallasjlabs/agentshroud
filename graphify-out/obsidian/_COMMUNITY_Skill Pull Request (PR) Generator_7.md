@@ -13,7 +13,7 @@ members: 9
 - [[Content Requirements_7]] - document - .opencode/agents/i-pr.md
 - [[Header_7]] - document - .opencode/agents/i-pr.md
 - [[Objective_7]] - document - .opencode/agents/i-pr.md
-- [[Role_67]] - document - .opencode/agents/i-pr.md
+- [[Role_81]] - document - .opencode/agents/i-pr.md
 - [[Safety_8]] - document - .opencode/agents/i-pr.md
 - [[Skill Pull Request (PR) Generator_7]] - document - .opencode/agents/i-pr.md
 - [[Technical Detail_7]] - document - .opencode/agents/i-pr.md

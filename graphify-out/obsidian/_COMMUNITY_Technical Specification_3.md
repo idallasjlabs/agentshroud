@@ -17,7 +17,7 @@ members: 14
 - [[Primary API Text-to-Dialogue_3]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
 - [[Quality Checklist_67]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
 - [[Quick Mode Create Podcast API_3]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Role_267]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
+- [[Role_269]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
 - [[Script Parsing_3]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
 - [[Technical Specification_3]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
 - [[Voice Configuration_3]] - document - docker/config/hermes/skills/i-apollo/SKILL.md

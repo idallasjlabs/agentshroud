@@ -24,9 +24,9 @@ members: 43
 - [[Option B Let's Encrypt Certificate (Production)]] - document - docs/operations/deployment-procedure.md
 - [[Option C Corporate Certificate Authority]] - document - docs/operations/deployment-procedure.md
 - [[Performance Tuning]] - document - docs/operations/deployment-procedure.md
-- [[Port Already in Use_1]] - document - docs/operations/deployment-procedure.md
+- [[Port Already in Use_2]] - document - docs/operations/deployment-procedure.md
 - [[Post-Deployment Validation]] - document - docs/operations/deployment-procedure.md
-- [[Prerequisites_4]] - document - docs/operations/deployment-procedure.md
+- [[Prerequisites_5]] - document - docs/operations/deployment-procedure.md
 - [[Production Hardening]] - document - docs/operations/deployment-procedure.md
 - [[Prometheus Configuration]] - document - docs/operations/deployment-procedure.md
 - [[Proxy Mode (Recommended)_1]] - document - docs/operations/deployment-procedure.md

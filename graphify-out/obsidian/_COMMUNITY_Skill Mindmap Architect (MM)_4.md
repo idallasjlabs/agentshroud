@@ -8,7 +8,7 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_23]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Anti-Patterns to Flag_28]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Brainstorming Session Map_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Core Discipline Frame → Structure → Generate → Validate_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Curriculum Design (with `i-atlas`)_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
@@ -27,8 +27,8 @@ members: 27
 - [[Markmap Source Format_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Outline Template_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Project Planning Map_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Role_144]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Rules_24]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Role_155]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Rules_30]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Skill Mindmap Architect (MM)_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Use Case Patterns_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Validation Checklist_5]] - document - docker/config/openclaw/skills/i-mm/SKILL.md

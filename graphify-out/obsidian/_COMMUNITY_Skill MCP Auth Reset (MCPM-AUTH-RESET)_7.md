@@ -17,7 +17,7 @@ members: 16
 - [[Purpose_146]] - document - .agents/skills/i-mcpm-auth-reset/README.md
 - [[Related Skills_114]] - document - .agents/skills/i-mcpm-auth-reset/README.md
 - [[Related Skills_115]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Role_243]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Role_247]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 - [[Security Best Practices_9]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 - [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 - [[Usage_126]] - document - .agents/skills/i-mcpm-auth-reset/README.md

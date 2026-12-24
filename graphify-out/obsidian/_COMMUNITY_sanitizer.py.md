@@ -10,13 +10,13 @@ members: 16
 ## Members
 - [[Config Keys Read_6]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
 - [[Environment Variables Used_8]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Function Details_25]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Function Details_31]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
 - [[Imports From  Exports To_6]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Key Classes  Functions_28]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Key Classes  Functions_34]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
 - [[Known Issues  Notes_7]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Purpose_149]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Related_32]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Responsibilities_32]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Purpose_167]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Related_38]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[Responsibilities_38]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
 - [[_sanitize_presidio(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
 - [[_sanitize_regex(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
 - [[block_credentials(content, source)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md

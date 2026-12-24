@@ -10,7 +10,7 @@ members: 22
 ## Members
 - [[dot-opencodeagentsi-ti]] - document - .opencode/agents/i-ti.md
 - [[ASCII Art (fallback — no renderer available)_7]] - document - .opencode/agents/i-ti.md
-- [[Anti-Patterns to Flag_45]] - document - .opencode/agents/i-ti.md
+- [[Anti-Patterns to Flag_50]] - document - .opencode/agents/i-ti.md
 - [[Architecture (C4  block) — System boundaries and components_7]] - document - .opencode/agents/i-ti.md
 - [[Brand Theme Block (Mermaid)_7]] - document - .opencode/agents/i-ti.md
 - [[Core Discipline Understand → Diagram → Validate → Export_7]] - document - .opencode/agents/i-ti.md
@@ -23,8 +23,8 @@ members: 22
 - [[Online renderer_7]] - document - .opencode/agents/i-ti.md
 - [[Render locally with mmdc_7]] - document - .opencode/agents/i-ti.md
 - [[Rendering and Export_7]] - document - .opencode/agents/i-ti.md
-- [[Role_178]] - document - .opencode/agents/i-ti.md
-- [[Rules_47]] - document - .opencode/agents/i-ti.md
+- [[Role_191]] - document - .opencode/agents/i-ti.md
+- [[Rules_53]] - document - .opencode/agents/i-ti.md
 - [[Sequence — Order of operations between systems_7]] - document - .opencode/agents/i-ti.md
 - [[Skill Technical Illustrator (TI)_7]] - document - .opencode/agents/i-ti.md
 - [[State Diagram — Job or process lifecycle_7]] - document - .opencode/agents/i-ti.md

@@ -9,7 +9,7 @@ members: 19
 
 ## Members
 - [[dot-opencodeagentsi-bs]] - document - .opencode/agents/i-bs.md
-- [[Anti-Patterns to Flag_53]] - document - .opencode/agents/i-bs.md
+- [[Anti-Patterns to Flag_58]] - document - .opencode/agents/i-bs.md
 - [[Brand Audit Checklist_7]] - document - .opencode/agents/i-bs.md
 - [[Brand System Components_7]] - document - .opencode/agents/i-bs.md
 - [[Color Token Definition_7]] - document - .opencode/agents/i-bs.md
@@ -21,8 +21,8 @@ members: 19
 - [[HTML  CSS Brand Variables_7]] - document - .opencode/agents/i-bs.md
 - [[Patterns by Output Type_7]] - document - .opencode/agents/i-bs.md
 - [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_7]] - document - .opencode/agents/i-bs.md
-- [[Role_216]] - document - .opencode/agents/i-bs.md
-- [[Rules_56]] - document - .opencode/agents/i-bs.md
+- [[Role_228]] - document - .opencode/agents/i-bs.md
+- [[Rules_61]] - document - .opencode/agents/i-bs.md
 - [[Skill Branding Specialist (BS)_7]] - document - .opencode/agents/i-bs.md
 - [[Typography Scale_7]] - document - .opencode/agents/i-bs.md
 - [[Validate contrast ratio_7]] - document - .opencode/agents/i-bs.md
