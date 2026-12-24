@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_env_guard_class.py"
 type: "code"
-community: "test_env_guard_class.py"
+community: "EnvironmentGuard"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_env_guard_classpy
+  - community/EnvironmentGuard
 ---
 
 # .test_multiple_high_yields_high_risk()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestMonitorEnvironmentAccess]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

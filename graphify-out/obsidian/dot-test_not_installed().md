@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "ServiceManager"
-location: "L219"
+community: "test_soc_services_coverage.py"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/test_soc_services_coveragepy
 ---
 
 # .test_not_installed()
 
 ## Connections
-- [[TestCheckFluentBit]] - `method` [EXTRACTED]
+- [[TestCheckClamd]] - `method` [EXTRACTED]
 - [[_patch_exists()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/test_soc_services_coveragepy

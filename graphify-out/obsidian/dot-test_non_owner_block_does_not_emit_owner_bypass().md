@@ -15,7 +15,7 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[TestContextGuardInPipeline]] - `method` [EXTRACTED]
 - [[_FakeAttack]] - `calls` [EXTRACTED]
-- [[_make_pipeline()_1]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
+- [[_make_pipeline()_2]] - `calls` [EXTRACTED]
+- [[asyncio_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecurityPipeline

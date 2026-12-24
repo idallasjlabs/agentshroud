@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "FakeRBAC"
+community: "_make_update"
 location: "L725"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeRBAC
+  - community/_make_update
 ---
 
 # .test_owner_revoke_command_requires_target_user_id()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[Owner revoke without target should return usage guidance.]] - `rationale_for` [EXTRACTED]
-- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
-- [[fake_urlopen()_64]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_14]] - `indirect_call` [INFERRED]
+- [[asyncio_4]] - `references` [EXTRACTED]
+- [[fake_urlopen()_60]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_37]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeRBAC
+#graphify/code #graphify/EXTRACTED #community/_make_update

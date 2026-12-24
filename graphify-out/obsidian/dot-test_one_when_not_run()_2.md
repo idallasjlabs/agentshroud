@@ -12,7 +12,7 @@ tags:
 # .test_one_when_not_run()
 
 ## Connections
-- [[TestScoreMalwareDefense_1]] - `method` [EXTRACTED]
+- [[TestScoreMalwareDefense]] - `method` [EXTRACTED]
 - [[_mock_missing_dir()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_mock_dir_with_files

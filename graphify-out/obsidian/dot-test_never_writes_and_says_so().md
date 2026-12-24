@@ -12,7 +12,7 @@ tags:
 # .test_never_writes_and_says_so()
 
 ## Connections
-- [[dot-_run()_1]] - `calls` [EXTRACTED]
+- [[dot-_run()_2]] - `calls` [EXTRACTED]
 - [[TestNvdReportOnly]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestNvdReportOnly

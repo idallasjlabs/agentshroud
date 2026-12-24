@@ -12,7 +12,7 @@ tags:
 # .test_no_canaries()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
+- [[CanaryConfig_1]] - `calls` [EXTRACTED]
 - [[CanaryTripwire]] - `calls` [EXTRACTED]
 - [[TestCanaryTripwire]] - `method` [EXTRACTED]
 

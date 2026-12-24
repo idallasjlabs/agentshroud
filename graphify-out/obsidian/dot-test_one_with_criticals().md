@@ -12,6 +12,6 @@ tags:
 # .test_one_with_criticals()
 
 ## Connections
-- [[TestScoreVulnerabilityManagement_1]] - `method` [EXTRACTED]
+- [[TestScoreVulnerabilityManagement]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestScoreVulnerabilityManagement

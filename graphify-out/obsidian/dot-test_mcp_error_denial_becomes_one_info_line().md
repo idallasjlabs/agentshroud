@@ -12,7 +12,7 @@ tags:
 # .test_mcp_error_denial_becomes_one_info_line()
 
 ## Connections
-- [[dot-_record()_2]] - `calls` [EXTRACTED]
+- [[dot-_record()_3]] - `calls` [EXTRACTED]
 - [[ExpectedDenialFilter]] - `calls` [EXTRACTED]
 - [[TestExpectedDenialLogging]] - `method` [EXTRACTED]
 

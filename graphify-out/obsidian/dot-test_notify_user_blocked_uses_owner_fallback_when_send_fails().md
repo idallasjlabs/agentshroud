@@ -12,11 +12,11 @@ tags:
 # .test_notify_user_blocked_uses_owner_fallback_when_send_fails()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[Owner block notice should retry with owner-specific fallback when first send…]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
-- [[fake_send()_15]] - `contains` [EXTRACTED]
-- [[fake_send()_14]] - `indirect_call` [INFERRED]
+- [[asyncio_4]] - `references` [EXTRACTED]
+- [[fake_send()_12]] - `contains` [EXTRACTED]
+- [[fake_send()_11]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_proxy

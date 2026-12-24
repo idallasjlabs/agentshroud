@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "PermissionLevel"
+community: "TestRateLimiting"
 location: "L393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PermissionLevel
+  - community/TestRateLimiting
 ---
 
 # .test_no_limit_always_allowed()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestRateLimiting_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PermissionLevel
+#graphify/code #graphify/EXTRACTED #community/TestRateLimiting

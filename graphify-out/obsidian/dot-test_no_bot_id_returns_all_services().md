@@ -16,7 +16,7 @@ tags:
 - [[TestServicesBotFilter]] - `method` [EXTRACTED]
 - [[_make_app_state()]] - `calls` [EXTRACTED]
 - [[_make_owner_caller()]] - `calls` [EXTRACTED]
-- [[asyncio_49]] - `references` [EXTRACTED]
-- [[list_services()_2]] - `calls` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[list_services()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_botspy

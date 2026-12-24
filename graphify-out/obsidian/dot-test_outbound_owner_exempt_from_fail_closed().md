@@ -15,7 +15,7 @@ tags:
 - [[If pipeline crashes, owner messages should still go through.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_46]] - `references` [EXTRACTED]
-- [[process_outbound()_16]] - `contains` [EXTRACTED]
+- [[asyncio_70]] - `references` [EXTRACTED]
+- [[process_outbound()_11]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

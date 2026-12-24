@@ -12,14 +12,14 @@ tags:
 # .test_owner_addcollab_requires_target()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[Owner addcollab without target should return usage guidance.]] - `rationale_for` [EXTRACTED]
-- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
-- [[fake_owner_notice()_5]] - `contains` [EXTRACTED]
-- [[fake_owner_notice()_7]] - `indirect_call` [INFERRED]
+- [[asyncio_4]] - `references` [EXTRACTED]
+- [[fake_owner_notice()_2]] - `contains` [EXTRACTED]
+- [[fake_owner_notice()_4]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/fake_owner_notice

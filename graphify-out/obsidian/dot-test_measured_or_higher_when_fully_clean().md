@@ -12,7 +12,7 @@ tags:
 # .test_measured_or_higher_when_fully_clean()
 
 ## Connections
-- [[TestScoreVulnerabilityManagement]] - `method` [EXTRACTED]
+- [[TestScoreVulnerabilityManagement_1]] - `method` [EXTRACTED]
 - [[_score_vulnerability_management()]] - `calls` [EXTRACTED]
 - [[_trivy_clean()]] - `calls` [EXTRACTED]
 

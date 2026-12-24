@@ -12,6 +12,6 @@ tags:
 # .test_non_owner_cannot_delegate()
 
 ## Connections
-- [[TestAccessControl]] - `method` [EXTRACTED]
+- [[TestAccessControl_2]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

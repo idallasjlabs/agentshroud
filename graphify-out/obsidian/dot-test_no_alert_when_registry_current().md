@@ -15,6 +15,6 @@ tags:
 - [[TestRunUpstreamCveCheck]] - `method` [EXTRACTED]
 - [[_fake_send()_16]] - `contains` [EXTRACTED]
 - [[_fake_send()_8]] - `indirect_call` [INFERRED]
-- [[asyncio_60]] - `references` [EXTRACTED]
+- [[asyncio_66]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

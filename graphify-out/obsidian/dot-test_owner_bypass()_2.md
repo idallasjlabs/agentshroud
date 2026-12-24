@@ -12,7 +12,7 @@ tags:
 # .test_owner_bypass()
 
 ## Connections
-- [[TestContextGuard]] - `method` [EXTRACTED]
+- [[TestContextGuard_1]] - `method` [EXTRACTED]
 - [[_FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[_req()_1]] - `calls` [EXTRACTED]
 

@@ -15,8 +15,8 @@ tags:
 - [[TestMultipartOutboundPipeline]] - `method` [EXTRACTED]
 - [[_make_multipart_body()]] - `calls` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_46]] - `references` [EXTRACTED]
+- [[asyncio_70]] - `references` [EXTRACTED]
 - [[process_outbound must run on multipart caption text.]] - `rationale_for` [EXTRACTED]
-- [[process_outbound()_10]] - `contains` [EXTRACTED]
+- [[process_outbound()_13]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_multipart_body

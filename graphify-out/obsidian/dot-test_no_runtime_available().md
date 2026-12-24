@@ -12,8 +12,8 @@ tags:
 # .test_no_runtime_available()
 
 ## Connections
-- [[TestGetEngine]] - `method` [EXTRACTED]
+- [[TestGetEngine_1]] - `method` [EXTRACTED]
 - [[get_engine()]] - `calls` [EXTRACTED]
-- [[patch]] - `references` [EXTRACTED]
+- [[patch_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/patch

@@ -12,6 +12,6 @@ tags:
 # .test_one_with_infections()
 
 ## Connections
-- [[TestScoreMalwareDefense_1]] - `method` [EXTRACTED]
+- [[TestScoreMalwareDefense]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestScoreMalwareDefense
