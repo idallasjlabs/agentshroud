@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/icloud/README.md"
+source_file: "docs/vault/05 - Dependencies/presidio-analyzer.md"
 type: "document"
-community: "Community 1494"
-location: "L6"
+community: "Presidio Analyzer"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1494
+  - community/Presidio_Analyzer
 ---
 
 # Purpose
 
 ## Connections
-- [[iCloud Data Manager (ICLOUD)]] - `contains` [EXTRACTED]
+- [[Presidio Analyzer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1494
+#graphify/document #graphify/EXTRACTED #community/Presidio_Analyzer

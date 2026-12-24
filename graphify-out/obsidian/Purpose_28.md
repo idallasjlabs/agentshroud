@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/mac-app-discovery/README.md"
+source_file: "docs/vault/02 - Modules/Other/port_manager.py.md"
 type: "document"
-community: "Community 1500"
-location: "L6"
+community: "port_manager.py"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1500
+  - community/port_managerpy
 ---
 
 # Purpose
 
 ## Connections
-- [[macOS System Administrator (MAC)]] - `contains` [EXTRACTED]
+- [[port_manager.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1500
+#graphify/document #graphify/EXTRACTED #community/port_managerpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "BaseModel"
+community: "ApprovalRequest"
 location: "L215"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/BaseModel
+  - community/ApprovalRequest
 ---
 
 # Query ledger entries with pagination and filters Args: page: Page number…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-query()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/BaseModel
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

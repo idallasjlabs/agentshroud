@@ -1,19 +1,21 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "code"
-community: "Community 1239"
+community: "ApprovalRequest"
 location: "L24"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_1239
+  - graphify/INFERRED
+  - community/ApprovalRequest
 ---
 
 # queue()
 
 ## Connections
-- [[ApprovalQueue]] - `calls` [EXTRACTED]
-- [[ApprovalQueueConfig_2]] - `calls` [EXTRACTED]
+- [[ApprovalQueue]] - `uses` [INFERRED]
+- [[ApprovalQueueConfig]] - `uses` [INFERRED]
+- [[fixture_82]] - `references` [EXTRACTED]
 - [[test_approval_stress.py]] - `contains` [EXTRACTED]
+- [[test_full_oauth_and_tool_calls_with_sdk_client()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/ApprovalRequest

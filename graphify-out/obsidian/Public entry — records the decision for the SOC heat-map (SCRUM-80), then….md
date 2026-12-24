@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/egress_filter.py"
+source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "._check_impl"
-location: "L150"
+community: "ToolACLEnforcer"
+location: "L234"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_check_impl
+  - community/ToolACLEnforcer
 ---
 
 # Public entry — records the decision for the SOC heat-map (SCRUM-80), then…
 
 ## Connections
-- [[dot-check()]] - `rationale_for` [EXTRACTED]
+- [[dot-can_use_tool()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_check_impl
+#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer

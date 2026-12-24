@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/audit-specification.md"
 type: "document"
-community: "Community 134"
+community: "AgentShroud Audit Specification"
 location: "L310"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/AgentShroud_Audit_Specification
 ---
 
 # Query API Specification
@@ -17,4 +17,4 @@ tags:
 - [[Chain Verification Query]] - `contains` [EXTRACTED]
 - [[Query Capabilities]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_134
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Audit_Specification

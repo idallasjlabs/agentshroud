@@ -1,17 +1,17 @@
 ---
-source_file: "CLAUDE.md"
+source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 276"
-location: "L359"
+community: "8. Automation Doctrine"
+location: "L276"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/8_Automation_Doctrine
 ---
 
-# Provisioning philosophy
+# Provisioning Philosophy
 
 ## Connections
-- [[5) LANGUAGE & TOOLING STANDARDS]] - `contains` [EXTRACTED]
+- [[8. Automation Doctrine]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/8_Automation_Doctrine

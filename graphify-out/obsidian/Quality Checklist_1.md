@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/athena.md"
+source_file: ".omp/agents/apollo.md"
 type: "document"
-community: "Community 935"
-location: "L151"
+community: "Technical Specification"
+location: "L138"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_935
+  - community/Technical_Specification
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[description of what this does]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_935
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

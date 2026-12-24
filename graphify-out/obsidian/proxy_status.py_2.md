@@ -1,21 +1,19 @@
 ---
-source_file: "docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md"
-type: "document"
-community: "Community 1408"
-location: "L10"
+source_file: "gateway/dashboard/proxy_status.py"
+type: "code"
+community: "ProxyDashboard"
+location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1408
+  - community/ProxyDashboard
 ---
 
 # proxy_status.py
 
 ## Connections
-- [[Key Output]] - `contains` [EXTRACTED]
-- [[Purpose_175]] - `contains` [EXTRACTED]
-- [[Related Notes_15]] - `contains` [EXTRACTED]
-- [[Responsibilities_58]] - `contains` [EXTRACTED]
-- [[proxy_status.py_1]] - `contains` [EXTRACTED]
+- [[ProxyDashboard]] - `contains` [EXTRACTED]
+- [[ProxyStatusReport]] - `contains` [EXTRACTED]
+- [[test_proxy_dashboard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1408
+#graphify/code #graphify/EXTRACTED #community/ProxyDashboard

@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-qa/README.md"
 type: "document"
-community: "Community 641"
+community: "Quality Assurance (SKILL)"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Community_641
+  - community/Quality_Assurance_SKILL
 ---
 
 # Quality Assurance (README)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Quality Assurance (SKILL)]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_641
+#graphify/document #graphify/INFERRED #community/Quality_Assurance_SKILL

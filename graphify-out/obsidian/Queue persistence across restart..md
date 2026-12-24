@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "rationale"
-community: "Community 1239"
+community: "ApprovalRequest"
 location: "L134"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/ApprovalRequest
 ---
 
 # Queue persistence across restart.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestApprovalStorePersistence]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1239
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

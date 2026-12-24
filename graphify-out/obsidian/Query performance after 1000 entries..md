@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "rationale"
-community: "Community 0"
+community: "TestSecurityPipelineChainLatency"
 location: "L152"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/TestSecurityPipelineChainLatency
 ---
 
 # Query performance after 1000 entries.
 
 ## Connections
-- [[.test_query_after_1000_entries()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_query_after_1000_entries()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/TestSecurityPipelineChainLatency

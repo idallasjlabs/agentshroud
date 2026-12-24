@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 30"
-location: "L249"
+community: "LLMProxy"
+location: "L247"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/LLMProxy
 ---
 
 # Proxies LLM API calls (Anthropic, OpenAI, Google) through the security pipeline.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LLMProxy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_30
+#graphify/rationale #graphify/EXTRACTED #community/LLMProxy

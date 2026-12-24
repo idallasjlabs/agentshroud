@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 207"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/EdgeStore
 ---
 
 # Protocol
 
 ## Connections
 - [[Facade]] - `inherits` [EXTRACTED]
-- [[SmtpLike]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

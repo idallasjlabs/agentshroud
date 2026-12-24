@@ -1,21 +1,21 @@
 ---
 source_file: ".agents/skills/i-pm/README.md"
 type: "document"
-community: "Community 685"
+community: "Project Management (SKILL)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_685
+  - community/Project_Management_SKILL
 ---
 
 # Project Management (README)
 
 ## Connections
+- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-pmREADME]] - `contains` [EXTRACTED]
 - [[Project Management (SKILL)]] - `conceptually_related_to` [INFERRED]
-- [[Purpose_18]] - `contains` [EXTRACTED]
-- [[README_18]] - `contains` [EXTRACTED]
-- [[Related Skills_24]] - `contains` [EXTRACTED]
-- [[SKILL_19]] - `contains` [EXTRACTED]
-- [[Usage_24]] - `contains` [EXTRACTED]
+- [[Purpose_136]] - `contains` [EXTRACTED]
+- [[Related Skills_107]] - `contains` [EXTRACTED]
+- [[Usage_124]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_685
+#graphify/document #graphify/EXTRACTED #community/Project_Management_SKILL

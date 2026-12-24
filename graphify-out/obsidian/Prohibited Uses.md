@@ -1,17 +1,17 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1491"
-location: "L74"
+community: "Co-Branding Guidelines"
+location: "L244"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1491
+  - community/Co-Branding_Guidelines
 ---
 
 # Prohibited Uses
 
 ## Connections
-- [[Logo Usage_2]] - `contains` [EXTRACTED]
+- [[Co-Branding Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1491
+#graphify/document #graphify/EXTRACTED #community/Co-Branding_Guidelines

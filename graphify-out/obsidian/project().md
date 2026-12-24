@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "Community 12"
+community: "telegram_proxy.py"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/telegram_proxypy
 ---
 
 # project()
 
 ## Connections
-- [[ProjectConfig]] - `calls` [EXTRACTED]
+- [[ProjectConfig]] - `uses` [INFERRED]
+- [[fixture_37]] - `references` [EXTRACTED]
 - [[test_collaborator_responses.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/telegram_proxypy

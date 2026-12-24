@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 420"
+community: ".agents/skills/i-tw/SKILL.md"
 location: "L96"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_420
+  - community/agents/skills/i-tw/SKILLmd
 ---
 
 # Query the control DB
 
 ## Connections
-- [[SKILL_58]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-twSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_420
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-tw/SKILLmd

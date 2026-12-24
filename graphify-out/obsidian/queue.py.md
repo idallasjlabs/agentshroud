@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "Community 1239"
+community: "ApprovalRequest"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/ApprovalRequest
 ---
 
 # queue.py
@@ -14,12 +14,19 @@ tags:
 ## Connections
 - [[NOTE Called within _lock context]] - `rationale_for` [EXTRACTED]
 - [[ApprovalQueue]] - `contains` [EXTRACTED]
-- [[ApprovalQueueConfig_2]] - `imports` [EXTRACTED]
-- [[ApprovalQueueItem_3]] - `imports` [EXTRACTED]
-- [[ApprovalRequest_3]] - `imports` [EXTRACTED]
-- [[MFAGuard_2]] - `imports` [EXTRACTED]
-- [[config.py]] - `imports_from` [EXTRACTED]
+- [[ApprovalQueueConfig]] - `imports` [EXTRACTED]
+- [[ApprovalQueueItem]] - `imports` [EXTRACTED]
+- [[ApprovalRequest]] - `imports` [EXTRACTED]
+- [[MFAGuard]] - `imports` [EXTRACTED]
+- [[fastapi_1]] - `imports_from` [EXTRACTED]
+- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
+- [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
 - [[mfa_guard.py]] - `imports_from` [EXTRACTED]
-- [[models.py]] - `imports_from` [EXTRACTED]
+- [[test_approval_queue.py]] - `imports_from` [EXTRACTED]
+- [[test_approval_stress.py]] - `imports_from` [EXTRACTED]
+- [[test_mfa_guard.py]] - `imports_from` [EXTRACTED]
+- [[test_security_integration.py]] - `imports_from` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `imports_from` [EXTRACTED]
+- [[test_ssh_write_file_endpoint.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1239
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

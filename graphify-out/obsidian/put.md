@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "management.py"
+community: "EgressFilter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/EgressFilter
 ---
 
 # put
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[update_egress_allowlist()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

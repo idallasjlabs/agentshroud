@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_security_integration.py"
+source_file: "gateway/tests/test_prompt_guard.py"
 type: "code"
-community: "Community 278"
-location: "L65"
+community: "PromptGuard"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/PromptGuard
 ---
 
 # prompt_guard()
 
 ## Connections
-- [[PromptGuard]] - `calls` [EXTRACTED]
-- [[test_security_integration.py]] - `contains` [EXTRACTED]
+- [[Create a PromptGuard instance for testing]] - `rationale_for` [EXTRACTED]
+- [[PromptGuard]] - `uses` [INFERRED]
+- [[fixture_139]] - `references` [EXTRACTED]
+- [[test_prompt_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

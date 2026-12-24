@@ -30,11 +30,11 @@ tags:
 - [[PermissionCheck]] - `imports` [EXTRACTED]
 - [[PermissionLevel]] - `imports` [EXTRACTED]
 - [[ProxyResult]] - `imports` [EXTRACTED]
-- [[ThreatLevel_2]] - `imports` [EXTRACTED]
+- [[ThreatLevel]] - `imports` [EXTRACTED]
 - [[mcp_audit.py]] - `re_exports` [EXTRACTED]
 - [[mcp_config.py_2]] - `re_exports` [EXTRACTED]
 - [[mcp_inspector.py]] - `re_exports` [EXTRACTED]
 - [[mcp_permissions.py]] - `re_exports` [EXTRACTED]
-- [[mcp_proxy.py]] - `re_exports` [EXTRACTED]
+- [[mcp_proxy.py_2]] - `re_exports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

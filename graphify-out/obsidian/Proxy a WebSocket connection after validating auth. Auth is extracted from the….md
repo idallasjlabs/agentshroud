@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/canvas_proxy.py"
 type: "rationale"
 community: "canvas_proxy.py"
-location: "L226"
+location: "L319"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

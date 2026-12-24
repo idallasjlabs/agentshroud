@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "rationale"
-community: "Community 109"
+community: ".__init__"
 location: "L232"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/__init__
 ---
 
 # Public IPs should not be flagged as private.
 
 ## Connections
-- [[.test_public_ip_not_private()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_public_ip_not_private()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_109
+#graphify/rationale #graphify/EXTRACTED #community/__init__

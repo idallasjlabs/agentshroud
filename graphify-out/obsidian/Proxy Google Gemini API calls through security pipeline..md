@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 8"
-location: "L4456"
+community: "Request"
+location: "L4457"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Request
 ---
 
 # Proxy Google Gemini API calls through security pipeline.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[google_api_proxy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_8
+#graphify/rationale #graphify/EXTRACTED #community/Request

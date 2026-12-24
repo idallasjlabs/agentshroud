@@ -1,47 +1,24 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "Community 24"
+community: "web_proxy.py"
 location: "L38"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_24
+  - graphify/EXTRACTED
+  - community/web_proxypy
 ---
 
 # ProxyAction
 
 ## Connections
-- [[Enum]] - `inherits` [EXTRACTED]
-- [[MockDNSVerdict]] - `uses` [INFERRED]
-- [[MockEgressChannel]] - `uses` [INFERRED]
-- [[MockEgressEvent]] - `uses` [INFERRED]
-- [[MockThreatLevel]] - `uses` [INFERRED]
-- [[MockURLResult]] - `uses` [INFERRED]
-- [[TestAllowlistMode]] - `uses` [INFERRED]
-- [[TestAuditChain_1]] - `uses` [INFERRED]
-- [[TestContentTypeFiltering]] - `uses` [INFERRED]
-- [[TestDataExfiltration_1]] - `uses` [INFERRED]
+- [[Enum_4]] - `inherits` [EXTRACTED]
 - [[TestDomainDenylist]] - `uses` [INFERRED]
-- [[TestEncodedPayloads]] - `uses` [INFERRED]
-- [[TestHiddenContent]] - `uses` [INFERRED]
-- [[TestIsDomainAllowed]] - `uses` [INFERRED]
-- [[TestPIIDetection_2]] - `uses` [INFERRED]
-- [[TestPassthroughMode_1]] - `uses` [INFERRED]
-- [[TestPromptInjectionDetection]] - `uses` [INFERRED]
-- [[TestRateLimiting_3]] - `uses` [INFERRED]
-- [[TestResponseSizeLimits]] - `uses` [INFERRED]
-- [[TestSSRFBlocking]] - `uses` [INFERRED]
-- [[TestStats_1]] - `uses` [INFERRED]
-- [[TestWebProxyConfig]] - `uses` [INFERRED]
+- [[TestPassthroughMode]] - `uses` [INFERRED]
 - [[TestWebProxySecurityIntegration]] - `uses` [INFERRED]
-- [[TestZeroWidthAttacks]] - `uses` [INFERRED]
-- [[URLAnalyzer]] - `uses` [INFERRED]
-- [[WebContentScanner]] - `uses` [INFERRED]
-- [[WebProxyConfig]] - `uses` [INFERRED]
-- [[str]] - `inherits` [EXTRACTED]
+- [[str_3]] - `inherits` [EXTRACTED]
 - [[test_web_proxy.py]] - `imports` [EXTRACTED]
 - [[test_web_proxy_security.py]] - `imports` [EXTRACTED]
-- [[web_proxy.py]] - `contains` [EXTRACTED]
+- [[web_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

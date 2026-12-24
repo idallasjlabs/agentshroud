@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "call_pipeline.py"
+community: "GatewayEmailService"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/GatewayEmailService
 ---
 
 # Protocol
 
 ## Connections
-- [[Facade_1]] - `inherits` [EXTRACTED]
+- [[SmtpLike]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/GatewayEmailService
