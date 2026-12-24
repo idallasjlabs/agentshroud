@@ -1,22 +1,21 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 88"
+community: "ObsidianVault"
 location: "L737"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/ObsidianVault
 ---
 
 # VaultTool
 
 ## Connections
-- [[.__init__()_23]] - `method` [EXTRACTED]
-- [[.facades()]] - `calls` [EXTRACTED]
-- [[.run()_4]] - `method` [EXTRACTED]
-- [[EnvelopeSigner_1]] - `uses` [INFERRED]
+- [[dot-__init__()_225]] - `method` [EXTRACTED]
+- [[dot-facades()]] - `calls` [EXTRACTED]
+- [[dot-run()_12]] - `method` [EXTRACTED]
 - [[One pipeline facade per ``vault_`` tool, all sharing an class`ObsidianVault`.]] - `rationale_for` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "call_pipeline.py"
+community: "DelegationPrivilege"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/DelegationPrivilege
 ---
 
 # ValueError
 
 ## Connections
-- [[ProfileError]] - `inherits` [EXTRACTED]
+- [[DelegationError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

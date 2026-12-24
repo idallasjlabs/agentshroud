@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/tmux/scripts/wait-for-text.sh"
 type: "code"
-community: "Community 1747"
+community: "wait-for-text.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1747
+  - community/wait-for-textsh
 ---
 
 # wait-for-text.sh script
@@ -15,4 +15,4 @@ tags:
 - [[usage()_7]] - `calls` [EXTRACTED]
 - [[wait-for-text.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1747
+#graphify/code #graphify/EXTRACTED #community/wait-for-textsh

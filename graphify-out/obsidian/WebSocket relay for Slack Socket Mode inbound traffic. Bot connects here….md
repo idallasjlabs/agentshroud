@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
 community: "_FakeWSConnect"
-location: "L4764"
+location: "L4771"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_token_validation.py"
+source_file: "gateway/tests/test_oauth_security.py"
 type: "code"
-community: "_make_token"
-location: "L38"
+community: "test_security_audit.py"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_token
+  - community/test_security_auditpy
 ---
 
 # validator()
 
 ## Connections
-- [[TokenValidator]] - `uses` [INFERRED]
-- [[fixture_64]] - `references` [EXTRACTED]
-- [[test_token_validation.py]] - `contains` [EXTRACTED]
+- [[OAuthSecurityValidator]] - `uses` [INFERRED]
+- [[fixture_78]] - `references` [EXTRACTED]
+- [[test_oauth_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_token
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

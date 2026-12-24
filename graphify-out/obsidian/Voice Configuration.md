@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/apollo.md"
+source_file: ".github/agents/i-apollo.agent.md"
 type: "document"
-community: "Community 798"
-location: "L24"
+community: "Technical Specification"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_798
+  - community/Technical_Specification
 ---
 
 # Voice Configuration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Technical Specification]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_798
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

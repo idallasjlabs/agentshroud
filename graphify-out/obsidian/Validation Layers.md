@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-data.md"
+source_file: ".agents/skills/i-data/SKILL.md"
 type: "document"
-community: "Community 1039"
-location: "L36"
+community: "Skill: Data Validation (DATA-VAL)"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1039
+  - community/Skill_Data_Validation_DATA-VAL
 ---
 
 # Validation Layers
@@ -18,4 +18,4 @@ tags:
 - [[4. Cross-Site Comparison]] - `contains` [EXTRACTED]
 - [[Skill Data Validation (DATA-VAL)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1039
+#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL

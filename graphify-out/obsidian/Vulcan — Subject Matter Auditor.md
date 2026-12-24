@@ -1,24 +1,25 @@
 ---
-source_file: ".agents/agents/vulcan.md"
+source_file: "docker/config/hermes/skills/i-vulcan/SKILL.md"
 type: "document"
-community: "Community 1109"
-location: "L8"
+community: "Vulcan — Subject Matter Auditor"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1109
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Vulcan — Subject Matter Auditor
 
 ## Connections
-- [[Input Requirements_9]] - `contains` [EXTRACTED]
-- [[Output Format_13]] - `contains` [EXTRACTED]
-- [[Persona_7]] - `contains` [EXTRACTED]
-- [[Quality Checklist_8]] - `contains` [EXTRACTED]
-- [[Role_38]] - `contains` [EXTRACTED]
-- [[System Prompt_7]] - `contains` [EXTRACTED]
-- [[User Prompt Template_3]] - `contains` [EXTRACTED]
-- [[vulcan]] - `contains` [EXTRACTED]
+- [[Input Requirements_19]] - `contains` [EXTRACTED]
+- [[Output Format_30]] - `contains` [EXTRACTED]
+- [[Persona_16]] - `contains` [EXTRACTED]
+- [[Quality Checklist_19]] - `contains` [EXTRACTED]
+- [[Role_53]] - `contains` [EXTRACTED]
+- [[System Prompt_16]] - `contains` [EXTRACTED]
+- [[User Prompt Template_8]] - `contains` [EXTRACTED]
+- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[hermesskillsi-vulcanSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1109
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

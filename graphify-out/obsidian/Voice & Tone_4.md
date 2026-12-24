@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-tw.md"
+source_file: ".cursor/agents/i-tw.md"
 type: "document"
-community: "Community 364"
-location: "L203"
+community: ".cursor/agents/i-tw.md"
+location: "L204"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_364
+  - community/cursor/agents/i-twmd
 ---
 
 # Voice & Tone
 
 ## Connections
-- [[Writing Style Rules_4]] - `contains` [EXTRACTED]
+- [[Writing Style Rules_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_364
+#graphify/document #graphify/EXTRACTED #community/cursor/agents/i-twmd

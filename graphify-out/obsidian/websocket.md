@@ -1,25 +1,17 @@
 ---
-source_file: "gateway/approval_queue/enhanced_queue.py"
+source_file: ""
 type: "code"
-community: "Community 1239"
-location: "L498"
+community: "_FakeWSConnect"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_1239
+  - graphify/EXTRACTED
+  - community/_FakeWSConnect
 ---
 
-# WebSocket
+# websocket
 
 ## Connections
-- [[.connect()]] - `references` [EXTRACTED]
-- [[.disconnect()]] - `references` [EXTRACTED]
-- [[ApprovalQueueConfig_2]] - `uses` [INFERRED]
-- [[ApprovalQueueItem_3]] - `uses` [INFERRED]
-- [[ApprovalRequest_3]] - `uses` [INFERRED]
-- [[ApprovalStore_1]] - `uses` [INFERRED]
-- [[MFAGuard_2]] - `uses` [INFERRED]
-- [[ToolRiskConfig_1]] - `uses` [INFERRED]
-- [[ToolRiskPolicy_1]] - `uses` [INFERRED]
+- [[hermes_dashboard_ws_proxy()]] - `references` [EXTRACTED]
+- [[slack_ws_relay()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/EXTRACTED #community/_FakeWSConnect

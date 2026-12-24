@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-tw.agent.md"
+source_file: ".agents/agents/i-tw.md"
 type: "document"
-community: "Community 361"
-location: "L207"
+community: ".agents/agents/i-tw.md"
+location: "L204"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_361
+  - community/agents/agents/i-twmd
 ---
 
 # Voice & Tone
 
 ## Connections
-- [[Writing Style Rules_3]] - `contains` [EXTRACTED]
+- [[Writing Style Rules_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_361
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-twmd

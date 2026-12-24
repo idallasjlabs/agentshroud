@@ -1,24 +1,24 @@
 ---
 source_file: ".cursor/agents/vulcan.md"
 type: "document"
-community: "Community 1118"
+community: "Vulcan — Subject Matter Auditor"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1118
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Vulcan — Subject Matter Auditor
 
 ## Connections
-- [[Input Requirements_29]] - `contains` [EXTRACTED]
-- [[Output Format_42]] - `contains` [EXTRACTED]
-- [[Persona_23]] - `contains` [EXTRACTED]
-- [[Quality Checklist_26]] - `contains` [EXTRACTED]
-- [[Role_111]] - `contains` [EXTRACTED]
-- [[System Prompt_23]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsvulcan]] - `contains` [EXTRACTED]
+- [[Input Requirements_22]] - `contains` [EXTRACTED]
+- [[Output Format_33]] - `contains` [EXTRACTED]
+- [[Persona_19]] - `contains` [EXTRACTED]
+- [[Quality Checklist_22]] - `contains` [EXTRACTED]
+- [[Role_68]] - `contains` [EXTRACTED]
+- [[System Prompt_19]] - `contains` [EXTRACTED]
 - [[User Prompt Template_11]] - `contains` [EXTRACTED]
-- [[vulcan_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1118
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

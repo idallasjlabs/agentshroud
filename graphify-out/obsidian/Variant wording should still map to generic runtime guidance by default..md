@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2211"
+community: "TestOutboundPipelineIntegration"
 location: "L882"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2211
+  - community/TestOutboundPipelineIntegration
 ---
 
 # Variant wording should still map to generic runtime guidance by default.
 
 ## Connections
-- [[.test_memory_provider_error_variant_is_rewritten_generic()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_memory_provider_error_variant_is_rewritten_generic()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2211
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

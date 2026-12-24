@@ -1,19 +1,24 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 1"
-location: "L1845"
+community: "ingest_api/main.py"
+location: "L1846"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/ingest_api/mainpy
 ---
 
 # wazuh_alerts()
 
 ## Connections
-- [[AuthRequired]] - `references` [EXTRACTED]
+- [[AuthRequired_1]] - `references` [EXTRACTED]
 - [[Return recent Wazuh HIDS alerts with FIM and rootkit summary.]] - `rationale_for` [EXTRACTED]
-- [[main.py_2]] - `contains` [EXTRACTED]
+- [[generate_summary()_3]] - `calls` [EXTRACTED]
+- [[get_1]] - `references` [EXTRACTED]
+- [[get_fim_events()]] - `calls` [EXTRACTED]
+- [[get_rootkit_events()]] - `calls` [EXTRACTED]
+- [[ingest_apimain.py]] - `contains` [EXTRACTED]
+- [[read_alerts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

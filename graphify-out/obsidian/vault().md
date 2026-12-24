@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_key_vault.py"
 type: "code"
-community: "Community 149"
+community: "KeyVault"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/KeyVault
 ---
 
 # vault()
 
 ## Connections
-- [[KeyVault]] - `calls` [EXTRACTED]
+- [[KeyVault]] - `uses` [INFERRED]
+- [[fixture_8]] - `references` [EXTRACTED]
 - [[test_key_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/KeyVault

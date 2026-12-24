@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 53"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/EdgeStore
 ---
 
 # ValueError
 
 ## Connections
-- [[DelegationError]] - `inherits` [EXTRACTED]
 - [[ProfileError]] - `inherits` [EXTRACTED]
-- [[SkillScanError]] - `inherits` [EXTRACTED]
-- [[VaultPathError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

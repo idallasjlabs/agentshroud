@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md"
+source_file: "reports/upgrade-2026-12-15-dev.md"
 type: "document"
-community: "Community 196"
-location: "L166"
+community: "Sunday Upgrade 2026-12-15 — DEV (on-demand, `--force`, no clock window)"
+location: "L122"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_196
+  - community/Sunday_Upgrade_2026-12-15__DEV_on-demand_--force_no_clock_window
 ---
 
 # Verification
 
 ## Connections
-- [[P3 Channel Ownership — Telegram + Email]] - `contains` [EXTRACTED]
+- [[ATTEMPT 3 RESULT (supersedes the ABORTED summary above) — 1553 → 1727 EST]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_196
+#graphify/document #graphify/EXTRACTED #community/Sunday_Upgrade_2026-12-15__DEV_on-demand_--force_no_clock_window

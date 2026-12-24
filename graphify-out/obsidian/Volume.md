@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/05 - Dependencies/playwright.md"
 type: "document"
-community: "Community 1290"
+community: "Playwright"
 location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1290
+  - community/Playwright
 ---
 
 # Volume
 
 ## Connections
-- [[Playwright]] - `contains` [EXTRACTED]
+- [[Playwright_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1290
+#graphify/document #graphify/EXTRACTED #community/Playwright

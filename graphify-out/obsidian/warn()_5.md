@@ -1,30 +1,30 @@
 ---
-source_file: "scripts/sunday-upgrade-apply.sh"
+source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 77"
-location: "L145"
+community: "sunday-scan.sh"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/sunday-scansh
 ---
 
 # warn()
 
 ## Connections
-- [[_agent_selfcheck()]] - `calls` [EXTRACTED]
-- [[_attempt_rollback()]] - `calls` [EXTRACTED]
-- [[_ensure_build_space()]] - `calls` [EXTRACTED]
-- [[_guard_docker_connections()]] - `calls` [EXTRACTED]
-- [[_prune_build_cache()]] - `calls` [EXTRACTED]
-- [[_take_apply_lock()]] - `calls` [EXTRACTED]
-- [[phase_apply()]] - `calls` [EXTRACTED]
-- [[phase_baseline()]] - `calls` [EXTRACTED]
-- [[phase_discover()]] - `calls` [EXTRACTED]
-- [[phase_preflight()]] - `calls` [EXTRACTED]
-- [[phase_verify()]] - `calls` [EXTRACTED]
-- [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
-- [[sunday-upgrade-apply.sh script]] - `calls` [EXTRACTED]
-- [[write_handoff()]] - `calls` [EXTRACTED]
+- [[_sunday_load_ignore_register()]] - `calls` [EXTRACTED]
+- [[_sunday_refresh_db_logged()]] - `calls` [EXTRACTED]
+- [[_sunday_trivy_json()]] - `calls` [EXTRACTED]
+- [[_sunday_warn_expiring_acceptances()]] - `calls` [EXTRACTED]
+- [[sunday-scan.sh]] - `defines` [EXTRACTED]
+- [[sunday_deadline_epoch()]] - `calls` [EXTRACTED]
+- [[sunday_ensure_trivy()]] - `calls` [EXTRACTED]
+- [[sunday_prune_rollback_anchors()]] - `calls` [EXTRACTED]
+- [[sunday_resolve_scan_image()]] - `calls` [EXTRACTED]
+- [[sunday_restore_stack()]] - `calls` [EXTRACTED]
+- [[sunday_run_built_image_gate()]] - `calls` [EXTRACTED]
+- [[sunday_run_scan_gate()]] - `calls` [EXTRACTED]
+- [[sunday_stop_apply()]] - `calls` [EXTRACTED]
+- [[sunday_wait_docker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/sunday-scansh
