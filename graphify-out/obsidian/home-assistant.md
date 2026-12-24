@@ -1,18 +1,20 @@
 ---
-source_file: ".cursor/mcp.json"
+source_file: "opencode.json"
 type: "code"
-community: "Community 505"
-location: "L1"
+community: "mcp"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_505
+  - community/mcp
 ---
 
 # home-assistant
 
 ## Connections
-- [[.llm_settingsmcp-servershome-assistantmcp-ha.sh]] - `references` [EXTRACTED]
-- [[mcp.json]] - `contains` [EXTRACTED]
+- [[command_3]] - `contains` [EXTRACTED]
+- [[enabled_3]] - `contains` [EXTRACTED]
+- [[mcp]] - `contains` [EXTRACTED]
+- [[type_8]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_505
+#graphify/code #graphify/EXTRACTED #community/mcp

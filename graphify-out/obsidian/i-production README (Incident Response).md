@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-production/README.md"
 type: "document"
-community: "Community 1548"
+community: "i-ps SKILL (Production Safety Checklist / PROD-SAFETY)"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Community_1548
+  - community/i-ps_SKILL_Production_Safety_Checklist_/_PROD-SAFETY
 ---
 
 # i-production README (Incident Response)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[i-production SKILL (Incident Response  INCIDENT)]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_1548
+#graphify/document #graphify/INFERRED #community/i-ps_SKILL_Production_Safety_Checklist_/_PROD-SAFETY

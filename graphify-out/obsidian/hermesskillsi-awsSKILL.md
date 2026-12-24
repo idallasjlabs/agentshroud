@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-aws/SKILL.md
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_3]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

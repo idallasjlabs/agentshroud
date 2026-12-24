@@ -12,6 +12,6 @@ tags:
 # HTTP CONNECT proxy server — intercepts all bot outbound traffic. Listens on…
 
 ## Connections
-- [[http_proxy.py_2]] - `rationale_for` [EXTRACTED]
+- [[http_proxy.py]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/WebProxy

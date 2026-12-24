@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/cve-registry-manual-review.md"
 type: "document"
-community: "Community 1773"
+community: "CVE Registry — Manual Review List"
 location: "L195"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1773
+  - community/CVE_Registry__Manual_Review_List
 ---
 
 # Hermes — 7 entries
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CVE Registry — Manual Review List]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1773
+#graphify/document #graphify/EXTRACTED #community/CVE_Registry__Manual_Review_List

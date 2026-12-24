@@ -1,21 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-hermes/README.md"
+source_file: ".agents/skills/hermes/README.md"
 type: "document"
-community: "Community 83"
+community: "Hermes — Podcast Production Orchestrator"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Hermes__Podcast_Production_Orchestrator
 ---
 
 # Hermes — Podcast Production Orchestrator
 
 ## Connections
-- [[Purpose_49]] - `contains` [EXTRACTED]
-- [[README_47]] - `contains` [EXTRACTED]
-- [[README_54]] - `contains` [EXTRACTED]
-- [[Related Skills_67]] - `contains` [EXTRACTED]
-- [[Usage_71]] - `contains` [EXTRACTED]
+- [[Purpose_76]] - `contains` [EXTRACTED]
+- [[Related Skills_34]] - `contains` [EXTRACTED]
+- [[Usage_40]] - `contains` [EXTRACTED]
+- [[hermesREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_83
+#graphify/document #graphify/EXTRACTED #community/Hermes__Podcast_Production_Orchestrator

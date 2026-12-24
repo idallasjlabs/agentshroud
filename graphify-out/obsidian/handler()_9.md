@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_obsidian_vault.py"
+source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "test_edge_obsidian_vault.py"
-location: "L647"
+community: "test_edge_facades.py"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_obsidian_vaultpy
+  - community/test_edge_facadespy
 ---
 
 # handler()
 
 ## Connections
-- [[test_archive_refuses_listed_traversal_names()]] - `contains` [EXTRACTED]
+- [[test_pke_status_summary_and_per_feed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy
+#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 278"
+community: "FileSandbox"
 location: "L588"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/FileSandbox
 ---
 
 # High-entropy DNS queries indicate tunneling.
 
 ## Connections
-- [[.test_dns_tunneling_detection()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_dns_tunneling_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/FileSandbox

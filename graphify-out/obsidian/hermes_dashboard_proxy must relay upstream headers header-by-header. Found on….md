@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
 community: "._run_proxy"
-location: "L432"
+location: "L504"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

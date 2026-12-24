@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/shared_memory.py"
 type: "rationale"
-community: "Community 11"
+community: "RBACConfig"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/RBACConfig
 ---
 
 # High-level shared-memory API wrapping UserSessionManager storage.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SharedMemoryManager]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_11
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

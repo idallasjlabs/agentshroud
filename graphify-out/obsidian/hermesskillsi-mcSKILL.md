@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-mc/SKILL.md
 
 ## Connections
-- [[GSDE&G Development Master Checklist_2]] - `contains` [EXTRACTED]
+- [[GSDE&G Development Master Checklist]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist

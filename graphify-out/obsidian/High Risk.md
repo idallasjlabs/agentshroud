@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-24.md"
 type: "document"
-community: "Community 219"
+community: "1. Accomplishments This Phase"
 location: "L167"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/1_Accomplishments_This_Phase
 ---
 
 # **High Risk**
 
 ## Connections
-- [[4. Risks & Gaps_2]] - `contains` [EXTRACTED]
+- [[4. Risks & Gaps]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_219
+#graphify/document #graphify/EXTRACTED #community/1_Accomplishments_This_Phase

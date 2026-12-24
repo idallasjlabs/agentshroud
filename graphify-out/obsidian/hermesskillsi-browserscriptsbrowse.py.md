@@ -12,12 +12,12 @@ tags:
 # hermes/skills/i-browser/scripts/browse.py
 
 ## Connections
-- [[Enum_6]] - `imports_from` [EXTRACTED]
+- [[Enum_10]] - `imports_from` [EXTRACTED]
 - [[RiskLevel_2]] - `contains` [EXTRACTED]
 - [[SecureBrowser_1]] - `contains` [EXTRACTED]
 - [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…_1]] - `rationale_for` [EXTRACTED]
-- [[SecurityConfig_1]] - `contains` [EXTRACTED]
+- [[SecurityConfig_2]] - `contains` [EXTRACTED]
 - [[SecurityError_1]] - `contains` [EXTRACTED]
-- [[main()_9]] - `contains` [EXTRACTED]
+- [[main()_14]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecureBrowser

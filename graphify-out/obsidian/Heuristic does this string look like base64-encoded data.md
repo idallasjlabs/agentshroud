@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "rationale"
-community: "Community 35"
+community: "URLAnalyzer"
 location: "L326"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/URLAnalyzer
 ---
 
 # Heuristic: does this string look like base64-encoded data?
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_looks_like_base64()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_35
+#graphify/rationale #graphify/EXTRACTED #community/URLAnalyzer

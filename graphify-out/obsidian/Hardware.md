@@ -1,17 +1,17 @@
 ---
-source_file: "docs/TEAM.md"
+source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "Community 659"
-location: "L128"
+community: "Required Software"
+location: "L221"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_659
+  - community/Required_Software
 ---
 
 # Hardware
 
 ## Connections
-- [[Development Environment]] - `contains` [EXTRACTED]
+- [[💻 System Requirements]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_659
+#graphify/document #graphify/EXTRACTED #community/Required_Software

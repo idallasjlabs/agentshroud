@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-mcpm-doctor/SKILL.md
 
 ## Connections
-- [[Skill MCP Doctor (MCPM-DOCTOR)_3]] - `contains` [EXTRACTED]
+- [[Skill MCP Doctor (MCPM-DOCTOR)_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

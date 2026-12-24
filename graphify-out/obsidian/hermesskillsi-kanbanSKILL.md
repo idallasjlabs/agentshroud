@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-kanban/SKILL.md
 
 ## Connections
-- [[Skill kanban_4]] - `contains` [EXTRACTED]
+- [[Skill kanban_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/hermes/skills/i-kanban/SKILLmd

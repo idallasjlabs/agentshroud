@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-mm/SKILL.md
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_3]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

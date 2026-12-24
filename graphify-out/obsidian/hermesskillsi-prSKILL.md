@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-pr/SKILL.md
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_3]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

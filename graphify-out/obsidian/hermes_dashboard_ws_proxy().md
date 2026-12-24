@@ -1,26 +1,29 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 886"
-location: "L4934"
+community: "test_main_endpoints.py"
+location: "L4940"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_886
+  - community/test_main_endpointspy
 ---
 
 # hermes_dashboard_ws_proxy()
 
 ## Connections
-- [[.test_connects_to_bridge_port_with_ws_scheme_and_query()]] - `calls` [EXTRACTED]
-- [[.test_encoded_slash_in_query_value_is_relayed()]] - `calls` [EXTRACTED]
-- [[.test_relays_text_and_bytes_both_directions()]] - `calls` [EXTRACTED]
-- [[.test_traversal_in_path_closes_without_connecting()]] - `calls` [EXTRACTED]
-- [[.test_traversal_in_query_closes_without_connecting()]] - `calls` [EXTRACTED]
-- [[.test_upstream_connect_failure_closes_gracefully()]] - `calls` [EXTRACTED]
-- [[Relay the Hermes dashboard's WebSocket channels (apiws, apipub)     through]] - `rationale_for` [EXTRACTED]
-- [[WebSocket_2]] - `references` [EXTRACTED]
-- [[main.py_2]] - `contains` [EXTRACTED]
+- [[dot-test_connects_to_bridge_port_with_ws_scheme_and_query()]] - `calls` [EXTRACTED]
+- [[dot-test_encoded_slash_in_query_value_is_relayed()]] - `calls` [EXTRACTED]
+- [[dot-test_relays_text_and_bytes_both_directions()]] - `calls` [EXTRACTED]
+- [[dot-test_traversal_in_path_closes_without_connecting()]] - `calls` [EXTRACTED]
+- [[dot-test_traversal_in_query_closes_without_connecting()]] - `calls` [EXTRACTED]
+- [[dot-test_upstream_connect_failure_closes_gracefully()]] - `calls` [EXTRACTED]
+- [[Relay the Hermes dashboard's WebSocket channels (apiws, apipub) through the…]] - `rationale_for` [EXTRACTED]
+- [[_client_to_upstream()]] - `contains` [EXTRACTED]
+- [[_upstream_to_client()]] - `contains` [EXTRACTED]
+- [[ingest_apimain.py]] - `contains` [EXTRACTED]
 - [[test_main_endpoints.py]] - `imports` [EXTRACTED]
+- [[upstream()]] - `indirect_call` [INFERRED]
+- [[websocket]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_886
+#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy

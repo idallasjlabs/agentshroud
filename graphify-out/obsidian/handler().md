@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_facades.py"
+source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L105"
+community: "test_edge_obsidian_vault.py"
+location: "L647"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/test_edge_obsidian_vaultpy
 ---
 
 # handler()
 
 ## Connections
-- [[test_delegate_wraps_task_as_untrusted_and_targets_restricted_profile()]] - `contains` [EXTRACTED]
+- [[test_archive_refuses_listed_traversal_names()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy

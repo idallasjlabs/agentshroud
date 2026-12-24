@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-sec-defense/SKILL.md
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_4]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

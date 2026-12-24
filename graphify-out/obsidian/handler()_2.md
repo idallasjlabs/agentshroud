@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "facades.py"
-location: "L162"
+community: "EnvelopeSigner"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/EnvelopeSigner
 ---
 
 # handler()
 
 ## Connections
-- [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - `contains` [EXTRACTED]
+- [[test_delegate_wraps_task_as_untrusted_and_targets_restricted_profile()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/facadespy
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

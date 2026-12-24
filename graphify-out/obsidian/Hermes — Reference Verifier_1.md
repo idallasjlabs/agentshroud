@@ -1,23 +1,23 @@
 ---
-source_file: ".agents/skills/hermes/SKILL.md"
+source_file: ".agents/agents/hermes.md"
 type: "document"
-community: "Community 1198"
-location: "L6"
+community: "Hermes — Reference Verifier"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1198
+  - community/Hermes__Reference_Verifier
 ---
 
 # Hermes — Reference Verifier
 
 ## Connections
-- [[Input Requirements_15]] - `contains` [EXTRACTED]
-- [[Output Format_17]] - `contains` [EXTRACTED]
-- [[Persona_11]] - `contains` [EXTRACTED]
-- [[Quality Checklist_13]] - `contains` [EXTRACTED]
-- [[Role_43]] - `contains` [EXTRACTED]
-- [[SKILL_8]] - `contains` [EXTRACTED]
-- [[System Prompt_11]] - `contains` [EXTRACTED]
+- [[dot-agentsagentshermes]] - `contains` [EXTRACTED]
+- [[Input Requirements_30]] - `contains` [EXTRACTED]
+- [[Output Format_41]] - `contains` [EXTRACTED]
+- [[Persona_27]] - `contains` [EXTRACTED]
+- [[Quality Checklist_30]] - `contains` [EXTRACTED]
+- [[Role_83]] - `contains` [EXTRACTED]
+- [[System Prompt_27]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1198
+#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier

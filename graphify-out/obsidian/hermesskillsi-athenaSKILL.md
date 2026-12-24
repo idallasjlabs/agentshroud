@@ -12,7 +12,7 @@ tags:
 # hermes/skills/i-athena/SKILL.md
 
 ## Connections
-- [[description of what this does_3]] - `contains` [EXTRACTED]
-- [[Athena — Knowledge Distiller_3]] - `contains` [EXTRACTED]
+- [[description of what this does]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

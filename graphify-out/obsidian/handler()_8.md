@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "_token"
-location: "L566"
+community: "test_edge_facades.py"
+location: "L162"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/_token
+  - graphify/EXTRACTED
+  - community/test_edge_facadespy
 ---
 
 # handler()
 
 ## Connections
-- [[dot-_wire()]] - `indirect_call` [INFERRED]
+- [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/_token
+#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy

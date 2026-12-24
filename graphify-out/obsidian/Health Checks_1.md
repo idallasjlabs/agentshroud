@@ -1,17 +1,26 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Health Checks.md"
 type: "document"
-community: "Community 865"
-location: "L1"
+community: "Health Checks"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_865
+  - community/Health_Checks
 ---
 
-# Health Checks.md
+# Health Checks
 
 ## Connections
-- [[Health Checks_2]] - `contains` [EXTRACTED]
+- [[Approval Queue Health]] - `contains` [EXTRACTED]
+- [[Bot Health Check]] - `contains` [EXTRACTED]
+- [[Container Health Check]] - `contains` [EXTRACTED]
+- [[Gateway Health Endpoints]] - `contains` [EXTRACTED]
+- [[Health Check Intervals (Docker)]] - `contains` [EXTRACTED]
+- [[Health Checks]] - `contains` [EXTRACTED]
+- [[Ledger Health]] - `contains` [EXTRACTED]
+- [[Monitoring Script]] - `contains` [EXTRACTED]
+- [[Related Notes_4]] - `contains` [EXTRACTED]
+- [[Security Health Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_865
+#graphify/document #graphify/EXTRACTED #community/Health_Checks
