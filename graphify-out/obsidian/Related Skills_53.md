@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mcpm-aws-profile.md"
+source_file: "docker/config/hermes/skills/i-mc/README.md"
 type: "document"
-community: "Community 175"
-location: "L348"
+community: "GSDE&G Development Master Checklist (MC)"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/GSDEG_Development_Master_Checklist_MC
 ---
 
 # Related Skills
 
 ## Connections
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_5]] - `contains` [EXTRACTED]
+- [[GSDE&G Development Master Checklist (MC)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_175
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist_MC

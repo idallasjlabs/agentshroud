@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/skills/atlas/README.md"
+source_file: "docker/config/hermes/skills/i-cicd/README.md"
 type: "document"
-community: "Community 1424"
+community: "CI/CD Pipeline Advisor (README)"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1424
+  - community/CI/CD_Pipeline_Advisor_README
 ---
 
 # Related Skills
 
 ## Connections
-- [[Atlas — Curriculum Architect_1]] - `contains` [EXTRACTED]
+- [[CICD Pipeline Advisor (CICD)]] - `contains` [EXTRACTED]
+- [[CICD Pipeline Advisor (README)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1424
+#graphify/document #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_README

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 90"
+community: "ToolChainAnalyzer"
 location: "L129"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/ToolChainAnalyzer
 ---
 
 # Represents a single tool call.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ToolCall]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_90
+#graphify/rationale #graphify/EXTRACTED #community/ToolChainAnalyzer

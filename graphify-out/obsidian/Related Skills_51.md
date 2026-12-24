@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm-doctor.md"
+source_file: "docker/config/hermes/skills/i-apollo/README.md"
 type: "document"
-community: "Community 557"
-location: "L163"
+community: "Apollo — Audio Systems Producer"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_557
+  - community/Apollo__Audio_Systems_Producer
 ---
 
 # Related Skills
 
 ## Connections
-- [[Skill MCP Doctor (MCPM-DOCTOR)_4]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_557
+#graphify/document #graphify/EXTRACTED #community/Apollo__Audio_Systems_Producer

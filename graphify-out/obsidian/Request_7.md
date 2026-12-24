@@ -1,24 +1,19 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: ""
 type: "code"
-community: "Community 489"
-location: "L3248"
+community: "fastapi.md"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_489
+  - graphify/EXTRACTED
+  - community/fastapimd
 ---
 
 # Request
 
 ## Connections
-- [[AuditLogEntry]] - `uses` [INFERRED]
-- [[AuditResult]] - `uses` [INFERRED]
-- [[ContributorManager]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[SCLConfirmationRequired]] - `uses` [INFERRED]
-- [[SCLInterface]] - `uses` [INFERRED]
-- [[ServiceManager]] - `uses` [INFERRED]
-- [[soc_dashboard()]] - `references` [EXTRACTED]
+- [[auth_dep()_1]] - `references` [EXTRACTED]
+- [[decide_approval()]] - `references` [EXTRACTED]
+- [[list_pending_approvals()]] - `references` [EXTRACTED]
+- [[submit_approval_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_489
+#graphify/code #graphify/EXTRACTED #community/fastapimd

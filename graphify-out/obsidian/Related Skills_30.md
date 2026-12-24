@@ -1,18 +1,17 @@
 ---
-source_file: ".agents/skills/i-tdd/README.md"
+source_file: ".agents/skills/aws/README.md"
 type: "document"
-community: "Community 637"
+community: "AWS Cloud Management & FinOps"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_637
+  - community/AWS_Cloud_Management__FinOps
 ---
 
 # Related Skills
 
 ## Connections
-- [[Test-Driven Development (TDD)]] - `contains` [EXTRACTED]
-- [[Test-Driven Development README]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_637
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps

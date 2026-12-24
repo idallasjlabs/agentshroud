@@ -1,23 +1,16 @@
 ---
-source_file: "gateway/tests/test_a2a_integration.py"
+source_file: ""
 type: "code"
-community: "Community 1608"
-location: "L61"
+community: "fastapi.md"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_1608
+  - graphify/EXTRACTED
+  - community/fastapimd
 ---
 
 # Request
 
 ## Connections
-- [[._handle()_1]] - `references` [EXTRACTED]
-- [[A2APolicyConfig]] - `uses` [INFERRED]
-- [[A2APolicyEngine_1]] - `uses` [INFERRED]
-- [[A2AProxy]] - `uses` [INFERRED]
-- [[HermesA2AForwarder]] - `uses` [INFERRED]
-- [[ProgressiveTrustConfig]] - `uses` [INFERRED]
-- [[TrustManager_1]] - `uses` [INFERRED]
+- [[auth_dep()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1608
+#graphify/code #graphify/EXTRACTED #community/fastapimd

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/oracle/README.md"
+source_file: ".agents/skills/i-cicd/README.md"
 type: "document"
-community: "Community 1503"
+community: "CI/CD Pipeline Advisor (CICD)"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1503
+  - community/CI/CD_Pipeline_Advisor_CICD
 ---
 
 # Related Skills
 
 ## Connections
-- [[Oracle — Feedback Analyst_1]] - `contains` [EXTRACTED]
+- [[CICD Pipeline Advisor (CICD)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1503
+#graphify/document #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_CICD

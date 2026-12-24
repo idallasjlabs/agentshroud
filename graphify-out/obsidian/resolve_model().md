@@ -1,18 +1,18 @@
 ---
 source_file: "docker/bots/hermes/resolve_model.py"
 type: "code"
-community: "Community 94"
+community: "test_hermes_model_resolver.py"
 location: "L125"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_94
+  - community/test_hermes_model_resolverpy
 ---
 
 # resolve_model()
 
 ## Connections
-- [[Resolve (model, provider) for Hermes from the container environment.      Preced]] - `rationale_for` [EXTRACTED]
+- [[Resolve (model, provider) for Hermes from the container environment.…]] - `rationale_for` [EXTRACTED]
 - [[_apply_stale_alias_correction()]] - `calls` [EXTRACTED]
 - [[_resolve_from_env()]] - `calls` [EXTRACTED]
 - [[provider_for_model()]] - `calls` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[test_resolve_model_corrects_stale_alias_from_local_model_ref()]] - `calls` [INFERRED]
 - [[test_unknown_mode_treated_as_cloud()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_94
+#graphify/code #graphify/INFERRED #community/test_hermes_model_resolverpy

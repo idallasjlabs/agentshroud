@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/web/installer.py"
+source_file: ""
 type: "code"
-community: "Community 279"
-location: "L55"
+community: "chatbot/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/chatbot/mainpy
 ---
 
 # Request
 
 ## Connections
-- [[installer_page()]] - `references` [EXTRACTED]
+- [[chat()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

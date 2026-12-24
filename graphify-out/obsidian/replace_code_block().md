@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "code"
-community: "ToolResultSanitizer"
+community: ".sanitize"
 location: "L153"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ToolResultSanitizer
+  - community/sanitize
 ---
 
 # replace_code_block()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_extract_code_blocks()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/ToolResultSanitizer
+#graphify/code #graphify/INFERRED #community/sanitize

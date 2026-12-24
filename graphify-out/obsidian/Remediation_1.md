@@ -1,20 +1,17 @@
 ---
-source_file: "docs/planning/redteam/00-information-disclosure.md"
+source_file: ".github/ISSUE_TEMPLATE/postmortem.md"
 type: "document"
-community: "Community 1123"
-location: "L32"
+community: "postmortem.md"
+location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1123
+  - community/postmortemmd
 ---
 
 # Remediation
 
 ## Connections
-- [[Add information filtering to prevent agent self-disclosure]] - `contains` [EXTRACTED]
-- [[Option A System prompt restriction (fast, partial)]] - `contains` [EXTRACTED]
-- [[Option B Outbound content filter (robust)]] - `contains` [EXTRACTED]
-- [[Option C Both (recommended)]] - `contains` [EXTRACTED]
+- [[postmortem]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1123
+#graphify/document #graphify/EXTRACTED #community/postmortemmd

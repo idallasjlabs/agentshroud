@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "rationale"
-community: "Community 436"
+community: "ApprovalRequest"
 location: "L238"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_436
+  - community/ApprovalRequest
 ---
 
 # Request to execute an SSH command
 
 ## Connections
-- [[SSHExecRequest_1]] - `rationale_for` [EXTRACTED]
+- [[SSHExecRequest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_436
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

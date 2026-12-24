@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/git-hooks/README.md"
+source_file: "CONTRIBUTING.md"
 type: "document"
-community: "Git Hooks for Secret Protection"
-location: "L29"
+community: "Contributing to AgentShroud™"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Git_Hooks_for_Secret_Protection
+  - community/Contributing_to_AgentShroud
 ---
 
 # Requirements
 
 ## Connections
-- [[Git Hooks for Secret Protection]] - `contains` [EXTRACTED]
+- [[Pull Request Process]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Git_Hooks_for_Secret_Protection
+#graphify/document #graphify/EXTRACTED #community/Contributing_to_AgentShroud

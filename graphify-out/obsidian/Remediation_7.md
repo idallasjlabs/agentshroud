@@ -1,24 +1,22 @@
 ---
-source_file: "docs/planning/redteam/06-outbound-info-filter.md"
+source_file: "docs/planning/redteam/01-enforce-by-default.md"
 type: "document"
-community: "Community 769"
-location: "L40"
+community: "Flip core security modules from monitor to enforce mode"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_769
+  - community/Flip_core_security_modules_from_monitor_to_enforce_mode
 ---
 
 # Remediation
 
 ## Connections
-- [[Implement gateway-level outbound information filtering module]] - `contains` [EXTRACTED]
-- [[Step 1 Create the Outbound Information Filter module]] - `contains` [EXTRACTED]
-- [[Step 2 Define deny-list patterns]] - `contains` [EXTRACTED]
-- [[Step 3 Implement the filter engine]] - `contains` [EXTRACTED]
-- [[Step 4 Configure per-trust-level disclosure rules]] - `contains` [EXTRACTED]
-- [[Step 5 Add response classification for high-density matches]] - `contains` [EXTRACTED]
-- [[Step 6 Integrate with the PII Sanitizer pipeline]] - `contains` [EXTRACTED]
-- [[Step 7 Add the module to gateway configuration]] - `contains` [EXTRACTED]
+- [[Flip core security modules from monitor to enforce mode]] - `contains` [EXTRACTED]
+- [[Step 1 Change default mode in gateway configuration]] - `contains` [EXTRACTED]
+- [[Step 2 Add a permissive mode flag for development]] - `contains` [EXTRACTED]
+- [[Step 3 Add a startup warning for monitor mode]] - `contains` [EXTRACTED]
+- [[Step 4 Document the risk of monitor mode]] - `contains` [EXTRACTED]
+- [[Step 5 Update docker-compose.yml defaults]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_769
+#graphify/document #graphify/EXTRACTED #community/Flip_core_security_modules_from_monitor_to_enforce_mode

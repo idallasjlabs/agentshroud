@@ -1,20 +1,21 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 90"
+community: "soc/models.py"
 location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/soc/modelspy
 ---
 
 # ResourceUsage
 
 ## Connections
-- [[.test_with_resource_usage()]] - `calls` [EXTRACTED]
-- [[BaseModel]] - `inherits` [EXTRACTED]
-- [[models.py_1]] - `contains` [EXTRACTED]
+- [[dot-test_with_resource_usage()]] - `calls` [EXTRACTED]
+- [[BaseModel_14]] - `inherits` [EXTRACTED]
+- [[TestServiceDescriptor]] - `uses` [INFERRED]
+- [[socmodels.py]] - `contains` [EXTRACTED]
 - [[test_soc_models.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

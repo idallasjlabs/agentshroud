@@ -1,17 +1,18 @@
 ---
-source_file: "docker/config/openclaw/skills/i-browser/README.md"
+source_file: ".agents/skills/i-tdd/README.md"
 type: "document"
-community: "Community 1688"
+community: "Test-Driven Development README"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1688
+  - community/Test-Driven_Development_README
 ---
 
 # Related Skills
 
 ## Connections
-- [[Browser — Secure Browser Automation_9]] - `contains` [EXTRACTED]
+- [[Test-Driven Development (TDD)_1]] - `contains` [EXTRACTED]
+- [[Test-Driven Development README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1688
+#graphify/document #graphify/EXTRACTED #community/Test-Driven_Development_README

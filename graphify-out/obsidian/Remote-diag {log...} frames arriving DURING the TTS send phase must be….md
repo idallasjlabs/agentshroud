@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
 community: "asyncio"
-location: "L2432"
+location: "L2433"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

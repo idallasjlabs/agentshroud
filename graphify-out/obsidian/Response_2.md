@@ -1,17 +1,17 @@
 ---
-source_file: "voice_gateway/server.py"
+source_file: ""
 type: "code"
-community: "Community 1159"
-location: "L377"
+community: "ObsidianVault"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1159
+  - community/ObsidianVault
 ---
 
 # Response
 
 ## Connections
-- [[firmware_bin()]] - `references` [EXTRACTED]
+- [[dot-_check()_1]] - `references` [EXTRACTED]
+- [[dot-_put()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1159
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault
