@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_xml_leak_filter.py"
+source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 356"
-location: "L20"
+community: "OutboundInfoFilter"
+location: "L23"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_356
+  - community/OutboundInfoFilter
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[.setup_method()_38]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_28]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_356
+#graphify/rationale #graphify/EXTRACTED #community/OutboundInfoFilter

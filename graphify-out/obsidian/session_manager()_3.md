@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_security_regressions_v1_2.py"
+source_file: "gateway/tests/test_group_isolation.py"
 type: "code"
-community: "Community 11"
-location: "L46"
+community: "RBACConfig"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/RBACConfig
 ---
 
 # session_manager()
 
 ## Connections
-- [[UserSessionManager]] - `calls` [EXTRACTED]
-- [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
+- [[UserSessionManager]] - `uses` [INFERRED]
+- [[fixture_124]] - `references` [EXTRACTED]
+- [[test_group_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

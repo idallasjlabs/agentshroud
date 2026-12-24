@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "Community 485"
+community: "SessionManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_485
+  - community/SessionManager
 ---
 
 # session_security.py
@@ -15,10 +15,12 @@ tags:
 - [[EventInjectionError]] - `contains` [EXTRACTED]
 - [[RateLimitExceeded]] - `contains` [EXTRACTED]
 - [[Session]] - `contains` [EXTRACTED]
+- [[Session Security Module - Secure session management for MCP gateway. Provides…]] - `rationale_for` [EXTRACTED]
 - [[SessionBindingError]] - `contains` [EXTRACTED]
 - [[SessionError]] - `contains` [EXTRACTED]
 - [[SessionExpired]] - `contains` [EXTRACTED]
 - [[SessionManager]] - `contains` [EXTRACTED]
-- [[test_session_security.py]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[secrets.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_485
+#graphify/code #graphify/EXTRACTED #community/SessionManager

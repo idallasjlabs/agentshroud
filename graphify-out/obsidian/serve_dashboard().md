@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "Community 1"
+community: "test_dashboard.py"
 location: "L453"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/test_dashboardpy
 ---
 
 # serve_dashboard()
 
 ## Connections
-- [[Path_4]] - `calls` [EXTRACTED]
-- [[Request_4]] - `references` [EXTRACTED]
-- [[Serve the dashboard HTML (requires auth via query param or cookie)      On first]] - `rationale_for` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
+- [[Serve the dashboard HTML (requires auth via query param or cookie) On first…]] - `rationale_for` [EXTRACTED]
 - [[dashboard.py]] - `contains` [EXTRACTED]
+- [[get]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

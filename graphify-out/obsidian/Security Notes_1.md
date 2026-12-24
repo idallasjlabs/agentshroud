@@ -1,17 +1,19 @@
 ---
-source_file: "docs/setup/DEVICE_PAIRING.md"
+source_file: "docs/setup/OPENCLAW_SETUP.md"
 type: "document"
-community: "Community 331"
-location: "L443"
+community: "OpenClaw Setup Guide - agentshroud.ai Bot"
+location: "L412"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_331
+  - community/OpenClaw_Setup_Guide_-_agentshroudai_Bot
 ---
 
 # Security Notes
 
 ## Connections
-- [[AgentShroud Device Pairing Management]] - `contains` [EXTRACTED]
+- [[Current Security Posture]] - `contains` [EXTRACTED]
+- [[OpenClaw Setup Guide - agentshroud.ai Bot]] - `contains` [EXTRACTED]
+- [[Recommendations]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_331
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Setup_Guide_-_agentshroudai_Bot

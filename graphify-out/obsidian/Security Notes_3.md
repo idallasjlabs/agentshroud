@@ -1,17 +1,17 @@
 ---
-source_file: "docs/setup/SETUP_API_KEYS.md"
+source_file: "docs/setup/DEVICE_PAIRING.md"
 type: "document"
-community: "Community 288"
-location: "L246"
+community: "AgentShroud Device Pairing Management"
+location: "L443"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/AgentShroud_Device_Pairing_Management
 ---
 
 # Security Notes
 
 ## Connections
-- [[API Keys Setup Guide]] - `contains` [EXTRACTED]
+- [[AgentShroud Device Pairing Management]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_288
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management

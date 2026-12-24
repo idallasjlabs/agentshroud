@@ -1,19 +1,17 @@
 ---
-source_file: "browser-extension/popup.js"
+source_file: "gateway/tests/test_canvas_proxy.py"
 type: "code"
-community: "background.js"
-location: "L15"
+community: "test_canvas_proxy.py"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/backgroundjs
+  - community/test_canvas_proxypy
 ---
 
 # send()
 
 ## Connections
-- [[background.js]] - `references` [EXTRACTED]
-- [[popup.js]] - `contains` [EXTRACTED]
-- [[setStatus()]] - `calls` [EXTRACTED]
+- [[_run_http_capture()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/backgroundjs
+#graphify/code #graphify/EXTRACTED #community/test_canvas_proxypy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_outbound_filter.py"
+source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "Community 2046"
-location: "L23"
+community: "CanaryConfig"
+location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2046
+  - community/CanaryConfig
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[.setup_method()_17]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2046
+#graphify/rationale #graphify/EXTRACTED #community/CanaryConfig

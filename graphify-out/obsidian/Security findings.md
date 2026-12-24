@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-09-25.md"
 type: "document"
-community: "Community 1190"
+community: "Final report"
 location: "L357"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1190
+  - community/Final_report
 ---
 
 # Security findings
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Final report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1190
+#graphify/document #graphify/EXTRACTED #community/Final_report

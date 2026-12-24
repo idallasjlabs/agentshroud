@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/icloud/SKILL.md"
+source_file: "docs/archive/README.md"
 type: "document"
-community: "Community 322"
-location: "L135"
+community: "Quick Navigation"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Quick_Navigation
 ---
 
 # Security
 
 ## Connections
-- [[iCloud Services_1]] - `contains` [EXTRACTED]
+- [[Quick Navigation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_322
+#graphify/document #graphify/EXTRACTED #community/Quick_Navigation

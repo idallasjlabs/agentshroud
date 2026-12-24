@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/i-browser/scripts/browse.py"
 type: "rationale"
-community: "Community 128"
+community: "SecureBrowser"
 location: "L44"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/SecureBrowser
 ---
 
 # Security configuration for browser automation
 
 ## Connections
-- [[SecurityConfig_2]] - `rationale_for` [EXTRACTED]
+- [[SecurityConfig_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_128
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser

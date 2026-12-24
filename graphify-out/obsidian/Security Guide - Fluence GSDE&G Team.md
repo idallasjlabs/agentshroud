@@ -21,7 +21,7 @@ tags:
 - [[Quick Start_9]] - `contains` [EXTRACTED]
 - [[SECURITY_GUIDE]] - `contains` [EXTRACTED]
 - [[Security Audit]] - `contains` [EXTRACTED]
-- [[Table of Contents_3]] - `contains` [EXTRACTED]
+- [[Table of Contents_2]] - `contains` [EXTRACTED]
 - [[Team Standards]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Security_Guide_-_Fluence_GSDEG_Team

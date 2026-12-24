@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 110"
-location: "L377"
+community: "Request"
+location: "L378"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Request
 ---
 
 # security_headers_middleware()
 
 ## Connections
-- [[Add security headers to all responses (defense-in-depth).      Also catches Pyth]] - `rationale_for` [EXTRACTED]
-- [[JSONResponse_1]] - `calls` [EXTRACTED]
-- [[Request_2]] - `references` [EXTRACTED]
-- [[main.py_2]] - `contains` [EXTRACTED]
+- [[Add security headers to all responses (defense-in-depth). Also catches Python…]] - `rationale_for` [EXTRACTED]
+- [[Request_5]] - `references` [EXTRACTED]
+- [[ingest_apimain.py]] - `contains` [EXTRACTED]
+- [[middleware]] - `references` [EXTRACTED]
 - [[test_main_simple.py]] - `imports` [EXTRACTED]
 - [[test_security_headers_middleware_catches_exception_group()]] - `calls` [EXTRACTED]
 - [[test_security_headers_middleware_normal_response()]] - `calls` [EXTRACTED]
 - [[test_security_headers_middleware_reraises_non_group()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Request

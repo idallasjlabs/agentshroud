@@ -1,19 +1,17 @@
 ---
-source_file: "browser-extension/popup.js"
+source_file: "gateway/tests/test_openclaw_chat_api.py"
 type: "code"
-community: "Community 605"
-location: "L15"
+community: "test_canvas_proxy_refuses_openai_surface"
+location: "L179"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_605
+  - graphify/INFERRED
+  - community/test_canvas_proxy_refuses_openai_surface
 ---
 
 # send()
 
 ## Connections
-- [[background.js]] - `references` [EXTRACTED]
-- [[popup.js]] - `contains` [EXTRACTED]
-- [[setStatus()]] - `calls` [EXTRACTED]
+- [[test_canvas_proxy_refuses_openai_surface()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_605
+#graphify/code #graphify/INFERRED #community/test_canvas_proxy_refuses_openai_surface

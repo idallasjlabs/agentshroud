@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/web/management.py"
 type: "rationale"
-community: "Community 5"
+community: "management.py"
 location: "L891"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/managementpy
 ---
 
 # Serve the emergency kill switch page.
 
 ## Connections
-- [[killswitch()_1]] - `rationale_for` [EXTRACTED]
+- [[killswitch()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/managementpy

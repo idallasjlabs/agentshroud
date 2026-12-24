@@ -1,31 +1,31 @@
 ---
 source_file: "skills/custom/securebrowser/SKILL.md"
 type: "document"
-community: "Community 287"
+community: "SecureBrowser - Enterprise Secure Browser Automation"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_287
+  - community/SecureBrowser_-_Enterprise_Secure_Browser_Automation
 ---
 
 # SecureBrowser - Enterprise Secure Browser Automation
 
 ## Connections
-- [[Approval Integration_8]] - `contains` [EXTRACTED]
-- [[Audit Logging_9]] - `contains` [EXTRACTED]
-- [[Best Practices_17]] - `contains` [EXTRACTED]
-- [[Core Security Principles_8]] - `contains` [EXTRACTED]
-- [[Example Apple ID Creation (Semi-Automated)_8]] - `contains` [EXTRACTED]
+- [[Approval Integration]] - `contains` [EXTRACTED]
+- [[Audit Logging_1]] - `contains` [EXTRACTED]
+- [[Best Practices_10]] - `contains` [EXTRACTED]
+- [[Core Security Principles]] - `contains` [EXTRACTED]
+- [[Example Apple ID Creation (Semi-Automated)]] - `contains` [EXTRACTED]
 - [[Integration with AgentShroud]] - `contains` [EXTRACTED]
-- [[Limitations_9]] - `contains` [EXTRACTED]
-- [[Risk Levels_8]] - `contains` [EXTRACTED]
-- [[SKILL_204]] - `contains` [EXTRACTED]
-- [[Security Architecture_10]] - `contains` [EXTRACTED]
-- [[Security Configuration_8]] - `contains` [EXTRACTED]
-- [[Security Guarantees_10]] - `contains` [EXTRACTED]
+- [[Limitations_1]] - `contains` [EXTRACTED]
+- [[Risk Levels]] - `contains` [EXTRACTED]
+- [[Security Architecture_1]] - `contains` [EXTRACTED]
+- [[Security Configuration]] - `contains` [EXTRACTED]
+- [[Security Guarantees_1]] - `contains` [EXTRACTED]
 - [[See Also]] - `contains` [EXTRACTED]
-- [[Troubleshooting_58]] - `contains` [EXTRACTED]
-- [[Usage_145]] - `contains` [EXTRACTED]
+- [[Troubleshooting_23]] - `contains` [EXTRACTED]
+- [[Usage_93]] - `contains` [EXTRACTED]
+- [[securebrowserSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_287
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automation

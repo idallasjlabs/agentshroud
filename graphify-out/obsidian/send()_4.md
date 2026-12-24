@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_canvas_proxy.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
-location: "L181"
+community: "test_canvas_proxy.py"
+location: "L107"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - graphify/INFERRED
+  - community/test_canvas_proxypy
 ---
 
 # send()
 
 ## Connections
-- [[dot-test_events_api_envelope_dispatches_handle_event()]] - `contains` [EXTRACTED]
+- [[_run_http()]] - `indirect_call` [INFERRED]
+- [[_run_http_capture()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/INFERRED #community/test_canvas_proxypy

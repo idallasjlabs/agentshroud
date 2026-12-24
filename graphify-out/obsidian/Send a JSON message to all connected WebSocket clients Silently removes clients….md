@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "test_mfa_guard.py"
+community: "ApprovalRequest"
 location: "L370"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/ApprovalRequest
 ---
 
 # Send a JSON message to all connected WebSocket clients Silently removes clients…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-broadcast()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

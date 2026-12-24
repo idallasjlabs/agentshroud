@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_output_canary.py"
+source_file: "gateway/tests/test_web_proxy_security.py"
 type: "rationale"
-community: "Community 943"
-location: "L21"
+community: "WebProxy"
+location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_943
+  - community/WebProxy
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[.setup_method()_19]] - `rationale_for` [EXTRACTED]
+- [[dot-setUp()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_943
+#graphify/rationale #graphify/EXTRACTED #community/WebProxy

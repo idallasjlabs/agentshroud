@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_tool_injection_scan.py"
+source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "rationale"
-community: "Community 102"
-location: "L24"
+community: "run"
+location: "L20"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/run
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[.setup_method()_36]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_8]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_102
+#graphify/rationale #graphify/EXTRACTED #community/run
