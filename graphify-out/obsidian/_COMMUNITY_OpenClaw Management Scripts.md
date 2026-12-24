@@ -23,7 +23,7 @@ members: 31
 - [[Quick Reference_13]] - document - docker/scripts/README.md
 - [[Security Notes_2]] - document - docker/scripts/README.md
 - [[Telegram bot not responding]] - document - docker/scripts/README.md
-- [[Troubleshooting_30]] - document - docker/scripts/README.md
+- [[Troubleshooting_24]] - document - docker/scripts/README.md
 - [[Updating Telegram Bot Token]] - document - docker/scripts/README.md
 - [[check-status.sh_1]] - document - docker/scripts/README.md
 - [[devices.sh_1]] - document - docker/scripts/README.md

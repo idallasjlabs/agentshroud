@@ -30,7 +30,7 @@ members: 31
 - [[Primary Focus_3]] - document - .llm_settings/scripts/AGENTS.md
 - [[Python Standards_2]] - document - .llm_settings/scripts/AGENTS.md
 - [[Required format_1]] - document - .llm_settings/scripts/AGENTS.md
-- [[Rules_48]] - document - .llm_settings/scripts/AGENTS.md
+- [[Rules_19]] - document - .llm_settings/scripts/AGENTS.md
 - [[Supporting Integrations_1]] - document - .llm_settings/scripts/AGENTS.md
 - [[What You Can Own_1]] - document - .llm_settings/scripts/AGENTS.md
 - [[What You Don't Have_1]] - document - .llm_settings/scripts/AGENTS.md

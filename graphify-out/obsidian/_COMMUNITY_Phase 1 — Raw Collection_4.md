@@ -22,7 +22,7 @@ members: 24
 - [[A. `mac_app_catalog.json` — Machine-readable manifest_5]] - document - .omp/agents/mac-app-discovery.md
 - [[B. `mac_app_catalog.md` — Human-readable catalog_5]] - document - .omp/agents/mac-app-discovery.md
 - [[Discovery Strategy_5]] - document - .omp/agents/mac-app-discovery.md
-- [[Error Handling_7]] - document - .omp/agents/mac-app-discovery.md
+- [[Error Handling_10]] - document - .omp/agents/mac-app-discovery.md
 - [[Future Extensions (for collaborative sharing)_6]] - document - .omp/agents/mac-app-discovery.md
 - [[Mac App Discovery Skill_6]] - document - .omp/agents/mac-app-discovery.md
 - [[Performance Notes_6]] - document - .omp/agents/mac-app-discovery.md

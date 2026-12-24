@@ -12,13 +12,13 @@ members: 14
 - [[Environment Variables Used_10]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[Event Types Emitted by main.py]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[EventBus.emit(event)]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Function Details_45]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Function Details_51]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[Imports From  Exports To_8]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Key Classes  Functions_48]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Key Classes  Functions_54]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[Known Issues  Notes_9]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Purpose_181]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Related_52]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Responsibilities_52]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Purpose_194]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Related_58]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Responsibilities_58]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[event_bus.py_2]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[event_bus.py_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[make_event(event_type, summary, details, severity)]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md

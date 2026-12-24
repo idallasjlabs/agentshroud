@@ -21,7 +21,7 @@ members: 16
 - [[Response body — `ForwardResponse`]] - document - shortcuts/README.md
 - [[Status_11]] - document - shortcuts/README.md
 - [[The `forward` contract (authoritative)]] - document - shortcuts/README.md
-- [[Troubleshooting_60]] - document - shortcuts/README.md
+- [[Troubleshooting_59]] - document - shortcuts/README.md
 - [[iOS  macOS Shortcuts — Relay to AgentShroud]] - document - shortcuts/README.md
 - [[shortcutsREADME]] - document - shortcuts/README.md
 

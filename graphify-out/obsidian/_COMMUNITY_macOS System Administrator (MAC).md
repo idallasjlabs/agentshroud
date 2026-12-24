@@ -8,9 +8,9 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_60]] - document - .agents/skills/mac-app-discovery/README.md
-- [[Related Skills_24]] - document - .agents/skills/mac-app-discovery/README.md
-- [[Usage_30]] - document - .agents/skills/mac-app-discovery/README.md
+- [[Purpose_84]] - document - .agents/skills/mac-app-discovery/README.md
+- [[Related Skills_42]] - document - .agents/skills/mac-app-discovery/README.md
+- [[Usage_48]] - document - .agents/skills/mac-app-discovery/README.md
 - [[mac-app-discoveryREADME]] - document - .agents/skills/mac-app-discovery/README.md
 - [[macOS System Administrator (MAC)_1]] - document - .agents/skills/mac-app-discovery/README.md
 

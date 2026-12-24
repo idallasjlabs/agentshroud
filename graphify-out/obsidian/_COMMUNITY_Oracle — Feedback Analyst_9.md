@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[Oracle — Feedback Analyst_9]] - document - docker/config/hermes/skills/i-oracle/README.md
-- [[Purpose_81]] - document - docker/config/hermes/skills/i-oracle/README.md
-- [[Related Skills_45]] - document - docker/config/hermes/skills/i-oracle/README.md
-- [[Usage_51]] - document - docker/config/hermes/skills/i-oracle/README.md
+- [[Purpose_101]] - document - docker/config/hermes/skills/i-oracle/README.md
+- [[Related Skills_59]] - document - docker/config/hermes/skills/i-oracle/README.md
+- [[Usage_65]] - document - docker/config/hermes/skills/i-oracle/README.md
 - [[hermesskillsi-oracleREADME]] - document - docker/config/hermes/skills/i-oracle/README.md
 
 ## Live Query (requires Dataview plugin)

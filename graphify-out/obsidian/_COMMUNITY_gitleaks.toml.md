@@ -9,9 +9,9 @@ members: 7
 
 ## Members
 - [[Integration_1]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[Purpose_29]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[Related Notes_43]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[Usage_5]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
+- [[Purpose_39]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
+- [[Related Notes_44]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
+- [[Usage_9]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
 - [[What It Checks_1]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
 - [[gitleaks.toml_1]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
 - [[gitleaks.toml]] - document - docs/vault/03 - Configuration/gitleaks.toml.md

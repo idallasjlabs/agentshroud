@@ -21,8 +21,8 @@ members: 33
 - [[A. `mac_app_catalog.json` — Machine-readable manifest]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
 - [[B. `mac_app_catalog.md` — Human-readable catalog]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
 - [[Discovery Strategy]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[Error Handling]] - document - docker/config/hermes/skills/i-mac/SKILL.md
-- [[Error Handling_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[Error Handling_3]] - document - docker/config/hermes/skills/i-mac/SKILL.md
+- [[Error Handling_4]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
 - [[Future Extensions (for collaborative sharing)]] - document - docker/config/hermes/skills/i-mac/SKILL.md
 - [[Future Extensions (for collaborative sharing)_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
 - [[Mac App Discovery Skill]] - document - docker/config/hermes/skills/i-mac/SKILL.md

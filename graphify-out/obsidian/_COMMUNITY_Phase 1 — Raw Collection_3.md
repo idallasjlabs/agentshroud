@@ -21,7 +21,7 @@ members: 24
 - [[A. `mac_app_catalog.json` — Machine-readable manifest_4]] - document - .github/agents/i-mac.agent.md
 - [[B. `mac_app_catalog.md` — Human-readable catalog_4]] - document - .github/agents/i-mac.agent.md
 - [[Discovery Strategy_4]] - document - .github/agents/i-mac.agent.md
-- [[Error Handling_6]] - document - .github/agents/i-mac.agent.md
+- [[Error Handling_9]] - document - .github/agents/i-mac.agent.md
 - [[Future Extensions (for collaborative sharing)_5]] - document - .github/agents/i-mac.agent.md
 - [[Mac App Discovery Skill_5]] - document - .github/agents/i-mac.agent.md
 - [[Performance Notes_5]] - document - .github/agents/i-mac.agent.md

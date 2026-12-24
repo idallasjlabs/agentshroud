@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[dot-agentsskillsi-productionREADME]] - document - .agents/skills/i-production/README.md
-- [[Incident Response (INCIDENT)]] - document - .agents/skills/i-production/README.md
-- [[Purpose_57]] - document - .agents/skills/i-production/README.md
-- [[Related Skills_21]] - document - .agents/skills/i-production/README.md
-- [[Usage_27]] - document - .agents/skills/i-production/README.md
+- [[Incident Response (INCIDENT)]] - document - docker/config/hermes/skills/i-production/README.md
+- [[Purpose_55]] - document - docker/config/hermes/skills/i-production/README.md
+- [[Related Skills_13]] - document - docker/config/hermes/skills/i-production/README.md
+- [[Usage_18]] - document - docker/config/hermes/skills/i-production/README.md
+- [[hermesskillsi-productionREADME]] - document - docker/config/hermes/skills/i-production/README.md
 
 ## Live Query (requires Dataview plugin)
 

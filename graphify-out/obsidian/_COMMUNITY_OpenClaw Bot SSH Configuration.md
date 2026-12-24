@@ -18,7 +18,7 @@ members: 38
 - [[Default Settings (All Hosts)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[From Docker Command Line]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[From OpenClaw Bot (Natural Language)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Next Steps_5]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Next Steps_4]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[OPENCLAW_SSH_SETUP]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[One-Liner to Add to Pi]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[OpenClaw Bot SSH Configuration]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
@@ -40,7 +40,7 @@ members: 38
 - [[Step 2 Test SSH Connection from OpenClaw Bot]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Step 3 Verify from OpenClaw UI or Telegram]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Test Connection]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Troubleshooting_11]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Troubleshooting_10]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Usage Examples_5]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Verification Checklist]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[⚠️ Important Security Notes]] - document - docs/setup/OPENCLAW_SSH_SETUP.md

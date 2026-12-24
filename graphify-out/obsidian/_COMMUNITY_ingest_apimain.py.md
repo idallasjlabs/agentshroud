@@ -1,45 +1,27 @@
 ---
 type: community
-members: 241
+members: 131
 ---
 
 # ingest_api/main.py
 
-**Members:** 241 nodes
+**Members:** 131 nodes
 
 ## Members
-- [[dot-test_client_disconnect_returns_499()]] - code - gateway/tests/test_security_fixes.py
-- [[1Password credential proxy (P2 credential isolation). Reads a secret from…]] - rationale - gateway/ingest_api/main.py
 - [[Add a domain to the local denylist. Authentication required.]] - rationale - gateway/ingest_api/main.py
 - [[Add an egress allowdeny rule.]] - rationale - gateway/ingest_api/main.py
-- [[AppState]] - code - gateway/ingest_api/state.py
-- [[Application state container for the AgentShroud Gateway]] - rationale - gateway/ingest_api/state.py
-- [[Approval system routes. Human approval system endpoints - approve - Submit…]] - rationale - gateway/ingest_api/routes/approval.py
 - [[Approve an egress request (oncesessionpermanent).]] - rationale - gateway/ingest_api/main.py
 - [[Audit feed for private-data access policy violations.]] - rationale - gateway/ingest_api/main.py
-- [[Auth dependency that uses the app state config.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Auth dependency that uses the app state config._1]] - rationale - gateway/ingest_api/routes/forward.py
-- [[Auth dependency that uses the app state config._2]] - rationale - gateway/ingest_api/routes/health.py
-- [[AuthRequired]] - code
 - [[AuthRequired_1]] - code
-- [[BaseModel]] - code
-- [[Build compact egress dashboard snapshot for websocketAPI clients.]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[Build normalized scanner summary for SOCdashboard telemetry.]] - rationale - gateway/ingest_api/main.py
-- [[Build the Telegram bot-token → bot_id registry from configured secrets.]] - rationale - gateway/ingest_api/main.py
 - [[CIS Docker Benchmark checks for this container.]] - rationale - gateway/ingest_api/main.py
-- [[ClientDisconnect mid-body-read must not crash the gateway process.]] - rationale - gateway/tests/test_security_fixes.py
 - [[Comprehensive container security profile — runs all applicable checks.]] - rationale - gateway/ingest_api/main.py
-- [[Consolidated SOC report for dashboardSIEM pull workflows.]] - rationale - gateway/ingest_api/main.py
-- [[Container for application-wide state]] - rationale - gateway/ingest_api/state.py
-- [[Create authentication dependency callable This is a synchronous wrapper that…]] - rationale - gateway/ingest_api/auth.py
-- [[Dashboard and collaborator routes. Dashboard and activity monitoring endpoints…]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[Cross-signal SOC correlation summary.]] - rationale - gateway/ingest_api/main.py
 - [[Deny an egress request (oncesessionpermanent).]] - rationale - gateway/ingest_api/main.py
 - [[Discard (keep quarantined) a blocked message after admin review.]] - rationale - gateway/ingest_api/main.py
 - [[Discard a blocked outbound message after admin review.]] - rationale - gateway/ingest_api/main.py
 - [[Enabledisable emergency block-all for outbound egress.]] - rationale - gateway/ingest_api/main.py
 - [[Export tamper-evident audit events in SOCSIEM formats.]] - rationale - gateway/ingest_api/main.py
-- [[Factory that returns authentication dependency for FastAPI This allows us to…]] - rationale - gateway/ingest_api/auth.py
-- [[Fallback activity summary when tracker data is unavailableempty.]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[Fetch one report (metadata + content). Authentication required.]] - rationale - gateway/ingest_api/main.py
 - [[Forget this' - permanently delete a ledger entry Implements right to erasure.…]] - rationale - gateway/ingest_api/main.py
 - [[Generate comprehensive security health report.]] - rationale - gateway/ingest_api/main.py
@@ -49,10 +31,6 @@ members: 241
 - [[Get permissions summary for a user (admin+ only).]] - rationale - gateway/ingest_api/main.py
 - [[Get permissions summary for the current user.]] - rationale - gateway/ingest_api/main.py
 - [[HTTP CONNECT proxy traffic statistics. Shows allowedblocked counts and recent…]] - rationale - gateway/ingest_api/main.py
-- [[Health check endpoint for the AgentShroud Gateway]] - rationale - gateway/ingest_api/routes/health.py
-- [[Integration tests for POST mcpproxy endpoint (P4 MCP proxy wiring).]] - rationale - gateway/tests/test_mcp_proxy_endpoint.py
-- [[JSON stats for dashboard]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[LLMProxy.get_stats]] - code - gateway/proxy/llm_proxy.py
 - [[List all configured agent targets with health status Authentication required.]] - rationale - gateway/ingest_api/main.py
 - [[List all security modules and their status.]] - rationale - gateway/ingest_api/main.py
 - [[List all users and their roles (admin+ only).]] - rationale - gateway/ingest_api/main.py
@@ -62,35 +40,17 @@ members: 241
 - [[List quarantined blocked outbound messages for admin review.]] - rationale - gateway/ingest_api/main.py
 - [[List recent egress attempts for dashboardSOC triage.]] - rationale - gateway/ingest_api/main.py
 - [[List report metadata (no content), newest first, optionally by bot. Cross-bot…]] - rationale - gateway/ingest_api/main.py
-- [[Load contributor logs from multiple directories with de-dup by filename.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[MCP tool call interception endpoint. Receives an MCP tool call, runs it through…]] - rationale - gateway/ingest_api/main.py
-- [[MCP tool result outbound audit endpoint. Receives a tool result from the bot's…]] - rationale - gateway/ingest_api/main.py
-- [[MCPProxyRequest]] - code - gateway/ingest_api/main.py
-- [[MCPResultRequest]] - code - gateway/ingest_api/main.py
-- [[Message forwarding routes. Core message forwarding endpoints -…]] - rationale - gateway/ingest_api/routes/forward.py
-- [[OpProxyRequest]] - code - gateway/ingest_api/main.py
-- [[Path]] - code
 - [[Persist last scanner result and emit live event-bus telemetry.]] - rationale - gateway/ingest_api/main.py
 - [[Preview egress risk heuristic for domainport combos.]] - rationale - gateway/ingest_api/main.py
-- [[Proxy Telegram Bot API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
 - [[Query SSH audit entries from ledger]] - rationale - gateway/ingest_api/main.py
 - [[Query the data ledger Returns paginated results with optional filters.…]] - rationale - gateway/ingest_api/main.py
 - [[Release a blocked outbound message for adminmanual resend flow.]] - rationale - gateway/ingest_api/main.py
 - [[Release a quarantined message for admin workflow follow-up.]] - rationale - gateway/ingest_api/main.py
 - [[Remove a domain from the local denylist. Authentication required.]] - rationale - gateway/ingest_api/main.py
 - [[Remove an egress rule by domain.]] - rationale - gateway/ingest_api/main.py
-- [[Request]] - code
-- [[Request_1]] - code
-- [[Request body for POST credentialsop-proxy.]] - rationale - gateway/ingest_api/main.py
-- [[Request body for POST mcpproxy — intercept a single MCP tool call.]] - rationale - gateway/ingest_api/main.py
-- [[Request body for POST mcpresult — submit a tool result for outbound audit.]] - rationale - gateway/ingest_api/main.py
-- [[Resolve contributor log directories (ordered, de-duplicated).]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Resolve trusted effective identity and prevent owner spoofing via body.]] - rationale - gateway/ingest_api/main.py
+- [[Response from POST sshwrite_file. success reflects whether the remote write…]] - rationale - gateway/ingest_api/models.py
 - [[Return LLM proxy statistics.]] - rationale - gateway/ingest_api/main.py
-- [[Return True if the recipient is in the allowlist.]] - rationale - gateway/ingest_api/main.py
 - [[Return a paginated list of blocked domains. Authentication required.]] - rationale - gateway/ingest_api/main.py
-- [[Return a short-lived WS-only auth token for cookie-authenticated sessions.…]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Return collaborator data from the shared bot workspace volume. Reads…]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[Return current private-data policy configuration and enforcement state.]] - rationale - gateway/ingest_api/main.py
 - [[Return egress rules and emergency-block status.]] - rationale - gateway/ingest_api/main.py
 - [[Return normalized scanner state + latest results for SOCdashboard views.]] - rationale - gateway/ingest_api/main.py
@@ -105,62 +65,22 @@ members: 241
 - [[Run canary integrity checks.]] - rationale - gateway/ingest_api/main.py
 - [[Run kill switch verification test. Args dry_run If True (default), only…]] - rationale - gateway/ingest_api/main.py
 - [[SOC 2 Trust Service Criteria compliance coverage report. Maps active…]] - rationale - gateway/ingest_api/main.py
+- [[SSHWriteFileResponse]] - code - gateway/ingest_api/models.py
 - [[Scored security health report — grade, per-tool scores, recommendations.…]] - rationale - gateway/ingest_api/main.py
-- [[Serve the dashboard HTML (requires auth via query param or cookie) On first…]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[Summarize inboundoutbound quarantine state for SOCdashboard use.]] - rationale - gateway/ingest_api/main.py
 - [[System Control - Live Dashboard Shows real-time system status with links to…]] - rationale - gateway/ingest_api/main.py
-- [[Test auth dependency with invalid auth scheme]] - rationale - gateway/tests/test_auth.py
-- [[Test auth dependency with invalid token]] - rationale - gateway/tests/test_auth.py
-- [[Test auth dependency with missing Authorization header]] - rationale - gateway/tests/test_auth.py
-- [[Test auth dependency with valid token]] - rationale - gateway/tests/test_auth.py
-- [[Test rate limiter allows requests under limit]] - rationale - gateway/tests/test_auth.py
-- [[Test rate limiter blocks requests over limit]] - rationale - gateway/tests/test_auth.py
-- [[Test rate limiter cleans up old requests]] - rationale - gateway/tests/test_auth.py
-- [[Test rate limiter tracks clients separately]] - rationale - gateway/tests/test_auth.py
-- [[TestTelegramProxyClientDisconnect]] - code - gateway/tests/test_security_fixes.py
-- [[Tests for authentication and rate limiting]] - rationale - gateway/tests/test_auth.py
-- [[Tests for v0.2.0 peer review security fixes Covers - CRITICAL-1 SSH…]] - rationale - gateway/tests/test_security_fixes.py
 - [[Trigger an immediate blocklist refresh from upstream adlists. Authentication…]] - rationale - gateway/ingest_api/main.py
-- [[Validate a WebSocket token (single-use, time-limited).]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Validate and normalize agentuser identity used for policy checks.]] - rationale - gateway/ingest_api/main.py
-- [[WebSocket endpoint for real-time approval notifications Protocol 1. Client…]] - rationale - gateway/ingest_api/routes/approval.py
-- [[WebSocket for real-time activity feed]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[WebSocket stream specialized for egresssecurity dashboard updates.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[When body() raises ClientDisconnect the handler returns 499 without crashing.]] - rationale - gateway/tests/test_security_fixes.py
 - [[Write file content to an allowlisted SSH host via structured transport. Unlike…]] - rationale - gateway/ingest_api/main.py
 - [[_active()]] - code - gateway/ingest_api/main.py
-- [[_build_activity_summary_from_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_build_egress_live_snapshot()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_build_telegram_token_registry()]] - code - gateway/ingest_api/main.py
 - [[_count_by_status()]] - code - gateway/ingest_api/main.py
-- [[_do_op_read()]] - code - gateway/ingest_api/main.py
-- [[_is_imessage_recipient_allowed()]] - code - gateway/ingest_api/main.py
-- [[_load_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_normalize_agent_identity()]] - code - gateway/ingest_api/main.py
-- [[_parse_collaborator_log_dirs()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[_record_scanner_result()]] - code - gateway/ingest_api/main.py
-- [[_refresh_session()]] - code - gateway/ingest_api/main.py
-- [[_resolve_effective_agent_id()]] - code - gateway/ingest_api/main.py
 - [[_scanner_summary()]] - code - gateway/ingest_api/main.py
 - [[_top_reasons()]] - code - gateway/ingest_api/main.py
-- [[_validate_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[activity_websocket()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[add()]] - code - gateway/ingest_api/main.py
 - [[add_blocked_domain()]] - code - gateway/ingest_api/main.py
-- [[approval.py]] - code - gateway/ingest_api/routes/approval.py
-- [[approval_websocket()]] - code - gateway/ingest_api/routes/approval.py
-- [[asyncio_2]] - code
-- [[auth_dep()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[auth_dep()_1]] - code - gateway/ingest_api/routes/forward.py
-- [[auth_dep()_2]] - code - gateway/ingest_api/routes/health.py
 - [[container_security_profile()]] - code - gateway/ingest_api/main.py
-- [[create_auth_dependency()]] - code - gateway/ingest_api/auth.py
-- [[dashboard.py]] - code - gateway/ingest_api/routes/dashboard.py
-- [[dashboard_stats()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[dashboard_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[delete]] - code
 - [[delete_ledger_entry()]] - code - gateway/ingest_api/main.py
-- [[dependency()]] - code - gateway/ingest_api/auth.py
 - [[discard_blocked_message()]] - code - gateway/ingest_api/main.py
 - [[discard_blocked_outbound()]] - code - gateway/ingest_api/main.py
 - [[egress_add_rule()]] - code - gateway/ingest_api/main.py
@@ -172,23 +92,15 @@ members: 241
 - [[egress_remove_rule()]] - code - gateway/ingest_api/main.py
 - [[egress_risk_preview()]] - code - gateway/ingest_api/main.py
 - [[egress_rules()]] - code - gateway/ingest_api/main.py
-- [[egress_websocket()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[falco_alerts()]] - code - gateway/ingest_api/main.py
-- [[fastapi]] - document - docs/vault/05 - Dependencies/fastapi.md
-- [[forward.py]] - code - gateway/ingest_api/routes/forward.py
 - [[full_security_report()]] - code - gateway/ingest_api/main.py
-- [[get]] - code
 - [[get_1]] - code
-- [[get_auth_dependency()]] - code - gateway/ingest_api/auth.py
-- [[get_collaborators()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[get_dns_stats()]] - code - gateway/ingest_api/main.py
 - [[get_ledger_entry()]] - code - gateway/ingest_api/main.py
 - [[get_my_permissions()]] - code - gateway/ingest_api/main.py
 - [[get_report()]] - code - gateway/ingest_api/main.py
 - [[get_soc2_compliance_report()]] - code - gateway/ingest_api/main.py
 - [[get_user_permissions()]] - code - gateway/ingest_api/main.py
-- [[health.py]] - code - gateway/ingest_api/routes/health.py
-- [[ingest_apiauth.py]] - code - gateway/ingest_api/auth.py
 - [[ingest_apimain.py]] - code - gateway/ingest_api/main.py
 - [[killswitch_status()]] - code - gateway/ingest_api/main.py
 - [[list_agents()]] - code - gateway/ingest_api/main.py
@@ -199,16 +111,10 @@ members: 241
 - [[list_security_modules()]] - code - gateway/ingest_api/main.py
 - [[list_users_and_roles()]] - code - gateway/ingest_api/main.py
 - [[llm_proxy_stats()]] - code - gateway/ingest_api/main.py
-- [[mcp_proxy_endpoint()]] - code - gateway/ingest_api/main.py
-- [[mcp_result_endpoint()]] - code - gateway/ingest_api/main.py
-- [[on_event()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[on_event()_1]] - code - gateway/ingest_api/routes/dashboard.py
-- [[op_proxy()]] - code - gateway/ingest_api/main.py
 - [[post]] - code
 - [[privacy_audit()]] - code - gateway/ingest_api/main.py
 - [[privacy_policy_status()]] - code - gateway/ingest_api/main.py
 - [[proxy_status()]] - code - gateway/ingest_api/main.py
-- [[pydantic]] - document - docs/vault/05 - Dependencies/pydantic.md
 - [[quarantine_summary()]] - code - gateway/ingest_api/main.py
 - [[query_ledger()]] - code - gateway/ingest_api/main.py
 - [[refresh_dns_blocklist()]] - code - gateway/ingest_api/main.py
@@ -223,32 +129,16 @@ members: 241
 - [[run_trivy_scan()]] - code - gateway/ingest_api/main.py
 - [[scanner_history()]] - code - gateway/ingest_api/main.py
 - [[security_health_report()]] - code - gateway/ingest_api/main.py
-- [[serve_dashboard()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[soc_correlation()]] - code - gateway/ingest_api/main.py
 - [[soc_events()]] - code - gateway/ingest_api/main.py
 - [[soc_export()]] - code - gateway/ingest_api/main.py
 - [[soc_redirect()]] - code - gateway/ingest_api/main.py
-- [[soc_report()]] - code - gateway/ingest_api/main.py
 - [[ssh_history()]] - code - gateway/ingest_api/main.py
 - [[ssh_hosts()]] - code - gateway/ingest_api/main.py
 - [[ssh_write_file()]] - code - gateway/ingest_api/main.py
-- [[state.py]] - code - gateway/ingest_api/state.py
 - [[system_control()]] - code - gateway/ingest_api/main.py
-- [[telegram_api_proxy()]] - code - gateway/ingest_api/main.py
-- [[test_auth.py]] - code - gateway/tests/test_auth.py
-- [[test_auth_dependency_invalid_scheme()]] - code - gateway/tests/test_auth.py
-- [[test_auth_dependency_invalid_token()]] - code - gateway/tests/test_auth.py
-- [[test_auth_dependency_missing_header()]] - code - gateway/tests/test_auth.py
-- [[test_auth_dependency_valid_token()]] - code - gateway/tests/test_auth.py
-- [[test_mcp_proxy_endpoint.py]] - code - gateway/tests/test_mcp_proxy_endpoint.py
-- [[test_rate_limiter_allows_requests()]] - code - gateway/tests/test_auth.py
-- [[test_rate_limiter_blocks_excess_requests()]] - code - gateway/tests/test_auth.py
-- [[test_rate_limiter_separate_clients()]] - code - gateway/tests/test_auth.py
-- [[test_rate_limiter_window_cleanup()]] - code - gateway/tests/test_auth.py
-- [[test_security_fixes.py]] - code - gateway/tests/test_security_fixes.py
 - [[verify_killswitch()]] - code - gateway/ingest_api/main.py
 - [[wazuh_alerts()]] - code - gateway/ingest_api/main.py
-- [[websocket]] - code
-- [[websocket_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -258,105 +148,81 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_test_main_simple.py]]
-- 24 edges to [[_COMMUNITY_make_event]]
-- 21 edges to [[_COMMUNITY_ForwardRequest]]
-- 20 edges to [[_COMMUNITY_test_dashboard.py]]
-- 16 edges to [[_COMMUNITY_app]]
-- 15 edges to [[_COMMUNITY_socrouter.py]]
-- 14 edges to [[_COMMUNITY_test_security_integration.py]]
-- 14 edges to [[_COMMUNITY_BaseModel]]
-- 13 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 13 edges to [[_COMMUNITY_AgentTarget]]
-- 7 edges to [[_COMMUNITY_PromptGuard]]
-- 7 edges to [[_COMMUNITY_decide_approval]]
-- 6 edges to [[_COMMUNITY_RateLimiter]]
-- 6 edges to [[_COMMUNITY_deep_security_test]]
-- 5 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 5 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 5 edges to [[_COMMUNITY_UserSessionManager]]
-- 5 edges to [[_COMMUNITY_SSHProxy]]
-- 5 edges to [[_COMMUNITY_get_wazuh_summary]]
-- 5 edges to [[_COMMUNITY_test_forward_stream.py]]
-- 4 edges to [[_COMMUNITY_SecurityPipeline]]
-- 4 edges to [[_COMMUNITY_ApprovalRequest]]
-- 4 edges to [[_COMMUNITY_asyncio_3]]
-- 4 edges to [[_COMMUNITY_Role]]
-- 4 edges to [[_COMMUNITY_MCPToolCall]]
-- 4 edges to [[_COMMUNITY_ApprovalMode]]
-- 4 edges to [[_COMMUNITY_api.py]]
-- 3 edges to [[_COMMUNITY_TrustManager]]
-- 3 edges to [[_COMMUNITY_EgressFilter]]
-- 3 edges to [[_COMMUNITY_MiddlewareManager]]
-- 3 edges to [[_COMMUNITY_RBACConfig]]
-- 3 edges to [[_COMMUNITY_FalcoAlertWatcher]]
-- 3 edges to [[_COMMUNITY__is_op_reference_allowed]]
-- 3 edges to [[_COMMUNITY_TestTelegramTokenRegistryRebuildOnMiss]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_test_dashboard_endpoints.py]]
-- 3 edges to [[_COMMUNITY_management.py]]
-- 3 edges to [[_COMMUNITY_version_routes.py]]
-- 2 edges to [[_COMMUNITY_HTTPConnectProxy]]
-- 2 edges to [[_COMMUNITY_AuditExportConfig]]
+- 23 edges to [[_COMMUNITY_Request]]
+- 15 edges to [[_COMMUNITY_mcp_proxy_endpoint]]
+- 13 edges to [[_COMMUNITY_make_event]]
+- 12 edges to [[_COMMUNITY_test_dashboard.py]]
+- 7 edges to [[_COMMUNITY_ApprovalRequest]]
+- 7 edges to [[_COMMUNITY_socrouter.py]]
+- 5 edges to [[_COMMUNITY_fastapi]]
+- 5 edges to [[_COMMUNITY_lifespan.py]]
+- 4 edges to [[_COMMUNITY_test_security_audit.py]]
+- 4 edges to [[_COMMUNITY_TestEgressApprovalQueue]]
+- 4 edges to [[_COMMUNITY_wazuh_client.py]]
+- 3 edges to [[_COMMUNITY_forward.py]]
+- 3 edges to [[_COMMUNITY_test_security_toolchain.py]]
+- 3 edges to [[_COMMUNITY_PipelineAction]]
+- 3 edges to [[_COMMUNITY_app]]
+- 3 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_test_telegram_replay.py]]
-- 2 edges to [[_COMMUNITY_GatewayEmailService]]
+- 2 edges to [[_COMMUNITY_AuditExportConfig]]
 - 2 edges to [[_COMMUNITY_ResourceGuard]]
-- 2 edges to [[_COMMUNITY_AuditExporter]]
+- 2 edges to [[_COMMUNITY_test_collaborator_greeter.py]]
+- 2 edges to [[_COMMUNITY_SSHProxy]]
 - 2 edges to [[_COMMUNITY_FileSandbox]]
+- 2 edges to [[_COMMUNITY_SecurityPipeline]]
+- 2 edges to [[_COMMUNITY_AuditExporter]]
+- 2 edges to [[_COMMUNITY_MCPToolCall]]
+- 2 edges to [[_COMMUNITY_RBACConfig]]
+- 2 edges to [[_COMMUNITY_PromptGuard]]
 - 2 edges to [[_COMMUNITY_AlertTelegramRelay]]
-- 2 edges to [[_COMMUNITY_test_clamav_pipeline.py]]
-- 2 edges to [[_COMMUNITY__get_gmail_app_password]]
-- 2 edges to [[_COMMUNITY_PIIConfig]]
-- 2 edges to [[_COMMUNITY_EdgeOAuthService]]
-- 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 2 edges to [[_COMMUNITY_EdgeStore]]
-- 2 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
-- 2 edges to [[_COMMUNITY_detect_runtime]]
-- 2 edges to [[_COMMUNITY_CompetitiveIntelReport]]
-- 1 edge to [[_COMMUNITY_ContainerSnapshot]]
-- 1 edge to [[_COMMUNITY_GitGuard]]
-- 1 edge to [[_COMMUNITY_ProxyResult]]
-- 1 edge to [[_COMMUNITY_EgressPolicy]]
-- 1 edge to [[_COMMUNITY_test_collaborator_greeter.py]]
-- 1 edge to [[_COMMUNITY_TestAuth]]
-- 1 edge to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
-- 1 edge to [[_COMMUNITY_TestMCPProxyEndpoint]]
+- 2 edges to [[_COMMUNITY_test_main_simple.py]]
+- 2 edges to [[_COMMUNITY__is_op_reference_allowed]]
+- 2 edges to [[_COMMUNITY_test_main_endpoints.py]]
+- 2 edges to [[_COMMUNITY_telegram_api_proxy]]
+- 2 edges to [[_COMMUNITY_test_ssh_endpoints.py]]
+- 2 edges to [[_COMMUNITY_test_dashboard_endpoints.py]]
 - 1 edge to [[_COMMUNITY_EnvironmentGuard]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_ContainerSnapshot]]
+- 1 edge to [[_COMMUNITY_TokenValidator]]
+- 1 edge to [[_COMMUNITY_EgressFilter]]
+- 1 edge to [[_COMMUNITY_GitGuard]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_dot-__init__]]
+- 1 edge to [[_COMMUNITY_MetadataGuard]]
 - 1 edge to [[_COMMUNITY_LogSanitizer]]
-- 1 edge to [[_COMMUNITY_ContextGuard]]
-- 1 edge to [[_COMMUNITY_run]]
-- 1 edge to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 1 edge to [[_COMMUNITY_patch]]
-- 1 edge to [[_COMMUNITY_hermes_dashboard_ws_proxy]]
+- 1 edge to [[_COMMUNITY_Role]]
 - 1 edge to [[_COMMUNITY__FakeWSConnect]]
+- 1 edge to [[_COMMUNITY_run]]
+- 1 edge to [[_COMMUNITY_ToolResultInjectionScanner]]
+- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_test_chat_completions_alias.py]]
+- 1 edge to [[_COMMUNITY_OAuthFailure]]
+- 1 edge to [[_COMMUNITY_pydantic]]
+- 1 edge to [[_COMMUNITY_canvas_proxy.py]]
+- 1 edge to [[_COMMUNITY_test_mcp_proxy.py]]
 - 1 edge to [[_COMMUNITY_dot-test_events_api_envelope_dispatches_handle_event]]
-- 1 edge to [[_COMMUNITY_test_e2e.py]]
+- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
+- 1 edge to [[_COMMUNITY_prompt_guard.py]]
+- 1 edge to [[_COMMUNITY_TrustLevel]]
+- 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_management.py]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_version_routes.py]]
+- 1 edge to [[_COMMUNITY_ProxyResult]]
+- 1 edge to [[_COMMUNITY_test_security_fixes.py]]
+- 1 edge to [[_COMMUNITY_test_soc_egress_endpoints.py]]
+- 1 edge to [[_COMMUNITY_test_v1_models_synthetic.py]]
+- 1 edge to [[_COMMUNITY_test_docs_accuracy.py]]
 - 1 edge to [[_COMMUNITY_test_progressive_lockdown.py]]
 - 1 edge to [[_COMMUNITY_test_report_store.py]]
-- 1 edge to [[_COMMUNITY_WebProxy]]
-- 1 edge to [[_COMMUNITY_dot-_make_proxy]]
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
-- 1 edge to [[_COMMUNITY_test_mfa_guard.py]]
-- 1 edge to [[_COMMUNITY_test_edge_fuzz.py]]
-- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
-- 1 edge to [[_COMMUNITY_test_intel_endpoint.py]]
-- 1 edge to [[_COMMUNITY_test_skill_guard.py]]
-- 1 edge to [[_COMMUNITY_dot-from_source]]
-- 1 edge to [[_COMMUNITY_test_soc_edge.py]]
-- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 1 edge to [[_COMMUNITY_TestVersionRoutes]]
-- 1 edge to [[_COMMUNITY_test_web_api_coverage.py]]
-- 1 edge to [[_COMMUNITY_FastAPI]]
-- 1 edge to [[_COMMUNITY_chatbotmain.py]]
-- 1 edge to [[_COMMUNITY_socmodels.py]]
-- 1 edge to [[_COMMUNITY_Pydantic]]
 
 ## Top bridge nodes
-- [[ingest_apimain.py]] - degree 195, connects to 57 communities
-- [[fastapi]] - degree 32, connects to 24 communities
-- [[state.py]] - degree 40, connects to 20 communities
-- [[pydantic]] - degree 17, connects to 13 communities
-- [[AppState]] - degree 16, connects to 12 communities
+- [[ingest_apimain.py]] - degree 197, connects to 68 communities
+- [[AuthRequired_1]] - degree 66, connects to 5 communities
+- [[post]] - degree 25, connects to 4 communities
+- [[ssh_write_file()]] - degree 8, connects to 3 communities
+- [[list_security_modules()]] - degree 7, connects to 3 communities

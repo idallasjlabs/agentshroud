@@ -1,22 +1,22 @@
 ---
 type: community
-members: 85
+members: 89
 ---
 
 # HTTPConnectProxy
 
-**Members:** 85 nodes
+**Members:** 89 nodes
 
 ## Members
-- [[dot-__init__()_205]] - code - gateway/tests/test_http_proxy.py
-- [[dot-close()_21]] - code - gateway/tests/test_http_proxy.py
-- [[dot-close()_22]] - code - gateway/tests/test_http_proxy.py
+- [[dot-__init__()_138]] - code - gateway/tests/test_http_proxy.py
+- [[dot-close()_17]] - code - gateway/tests/test_http_proxy.py
+- [[dot-close()_18]] - code - gateway/tests/test_http_proxy.py
 - [[dot-drain()_2]] - code - gateway/tests/test_http_proxy.py
 - [[dot-drain()_3]] - code - gateway/tests/test_http_proxy.py
 - [[dot-get_extra_info()_1]] - code - gateway/tests/test_http_proxy.py
-- [[dot-get_stats()_13]] - code - gateway/proxy/http_proxy.py
-- [[dot-start()_1]] - code - gateway/proxy/http_proxy.py
-- [[dot-stop()_10]] - code - gateway/proxy/http_proxy.py
+- [[dot-get_stats()_10]] - code - gateway/proxy/http_proxy.py
+- [[dot-start()]] - code - gateway/proxy/http_proxy.py
+- [[dot-stop()_4]] - code - gateway/proxy/http_proxy.py
 - [[dot-write()_2]] - code - gateway/tests/test_http_proxy.py
 - [[dot-write()_3]] - code - gateway/tests/test_http_proxy.py
 - [[Asyncio HTTP CONNECT proxy server. Intercepts CONNECT tunnel requests,…]] - rationale - gateway/proxy/http_proxy.py
@@ -51,16 +51,18 @@ members: 85
 - [[_open_conn()_6]] - code - gateway/tests/test_http_proxy.py
 - [[_rdns()]] - code - gateway/tests/test_http_proxy.py
 - [[api.telegram.org must NOT be a system bypass domain. Direct CONNECT tunnels to…]] - rationale - gateway/tests/test_http_proxy.py
-- [[asyncio_78]] - code
-- [[check_async()_63]] - code - gateway/tests/test_http_proxy.py
-- [[check_async()_64]] - code - gateway/tests/test_http_proxy.py
-- [[check_async()_65]] - code - gateway/tests/test_http_proxy.py
+- [[asyncio_54]] - code
+- [[check_async()_31]] - code - gateway/tests/test_http_proxy.py
+- [[check_async()_32]] - code - gateway/tests/test_http_proxy.py
+- [[check_async()_33]] - code - gateway/tests/test_http_proxy.py
 - [[clamscan binary missing (sidecar down) - no exception, temp file removed.]] - rationale - gateway/tests/test_http_proxy_coverage.py
-- [[log_external_decision()_1]] - code - gateway/tests/test_http_proxy.py
+- [[clamscan runs must never share the default executor with LLM upstream calls…]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[log_external_decision()_3]] - code - gateway/tests/test_http_proxy.py
 - [[rDNS fails; forward DNS resolves bot hostname to source IP → correct bot_id…]] - rationale - gateway/tests/test_http_proxy.py
 - [[rDNS fails; forward DNS resolves to a DIFFERENT IP → generic label, cached.]] - rationale - gateway/tests/test_http_proxy.py
 - [[rDNS failure + fDNS failure → generic label, cached, no exception.]] - rationale - gateway/tests/test_http_proxy.py
 - [[rDNS returns non-matching hostname; forward DNS matches → correct bot_id cached.]] - rationale - gateway/tests/test_http_proxy.py
+- [[start() binds a real loopback server; a client gets a parsed response; stop()…]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[test_agent_id_for_peer_cached_after_first_lookup()]] - code - gateway/tests/test_http_proxy.py
 - [[test_agent_id_for_peer_forward_dns_hit()]] - code - gateway/tests/test_http_proxy.py
 - [[test_agent_id_for_peer_forward_dns_no_ip_match()]] - code - gateway/tests/test_http_proxy.py
@@ -76,6 +78,7 @@ members: 85
 - [[test_clamav_scan_infected_records_stats()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_clamav_scan_unavailable_degrades_silently()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_clamav_scan_unlink_failure_swallowed()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_clamav_scans_use_dedicated_single_thread_executor()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_connect_blocked_domain_returns_403()]] - code - gateway/tests/test_http_proxy.py
 - [[test_connect_denied_by_egress_filter_returns_403()]] - code - gateway/tests/test_http_proxy.py
 - [[test_connect_system_bypass_domain_skips_policy_checks()]] - code - gateway/tests/test_http_proxy.py
@@ -89,6 +92,7 @@ members: 85
 - [[test_proxy_created_with_default_web_proxy()]] - code - gateway/tests/test_http_proxy.py
 - [[test_proxy_created_with_egress_filter()]] - code - gateway/tests/test_http_proxy.py
 - [[test_ssrf_attempt_returns_403()]] - code - gateway/tests/test_http_proxy.py
+- [[test_start_serves_and_stop_closes_loopback()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[test_stats_structure()]] - code - gateway/tests/test_http_proxy.py
 - [[test_system_bypass_domain_logs_external_decision()]] - code - gateway/tests/test_http_proxy.py
 - [[test_system_bypass_without_egress_filter()]] - code - gateway/tests/test_http_proxy.py
@@ -103,15 +107,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 37 edges to [[_COMMUNITY_test_http_proxy_coverage.py]]
-- 22 edges to [[_COMMUNITY_WebProxy]]
+- 21 edges to [[_COMMUNITY_WebProxy]]
 - 7 edges to [[_COMMUNITY_EgressFilter]]
 - 7 edges to [[_COMMUNITY_dot-_relay]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_web_proxy.py]]
 
 ## Top bridge nodes
-- [[HTTPConnectProxy]] - degree 84, connects to 6 communities
-- [[test_http_proxy.py]] - degree 41, connects to 2 communities
+- [[HTTPConnectProxy]] - degree 84, connects to 5 communities
+- [[test_http_proxy.py]] - degree 41, connects to 3 communities
 - [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - degree 11, connects to 2 communities
 - [[test_connect_system_bypass_domain_skips_policy_checks()]] - degree 10, connects to 2 communities
 - [[test_connect_denied_by_egress_filter_returns_403()]] - degree 9, connects to 2 communities

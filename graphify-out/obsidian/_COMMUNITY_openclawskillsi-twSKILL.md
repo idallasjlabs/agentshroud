@@ -9,7 +9,7 @@ members: 26
 
 ## Members
 - [[API  Function Reference_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Anti-Patterns to Flag_34]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Anti-Patterns to Flag_39]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
 - [[Architecture Decision Record (ADR)_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
 - [[Changelog Entry_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
 - [[Core Discipline Understand → Structure → Write → Validate_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
@@ -23,8 +23,8 @@ members: 26
 - [[If not → escalate to field team via ops-alerts_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
 - [[Query the control DB_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
 - [[README — Entry Point for a Repo or Service_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Role_157]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Rules_35]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Role_168]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
+- [[Rules_41]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
 - [[Runbook — Operational Decision Tree_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
 - [[Skill Technical Writer (TW)_4]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
 - [[Validation Checklist_12]] - document - docker/config/openclaw/skills/i-tw/SKILL.md

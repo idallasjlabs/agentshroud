@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[Configuration  Environment Variables_12]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Function Details_20]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Key Classes  Functions_23]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Purpose_143]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Related_27]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Responsibilities_27]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.check_tool_usage(session_id, agent_id, tool_name, required_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.deregister(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.get_active(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.get_audit_log(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.get_flagged_events(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.kill_agent(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.kill_all(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.register_spawn(session_id, agent_id, parent_id, parent_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Threat Model_14]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[subagent_monitor.py_2]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[subagent_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Configuration  Environment Variables_16]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Function Details_23]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Key Classes  Functions_24]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.__init__(allowed_redirect_uris, require_pkce)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.create_consent_cookie(client_id, scopes, user_id)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.record_state_used(state)  check_state_reuse(state)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.register_known_shared_ids(ids)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.validate_consent_cookie(cookie, client_id, scopes, user_id)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.validate_redirect_uri(uri)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.validate_request(req)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.verify_pkce(verifier, challenge, method)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Purpose_144]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Related_28]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Responsibilities_28]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Threat Model_14]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[oauth_security.py_2]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[oauth_security.py_1]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
 
 ## Live Query (requires Dataview plugin)
 

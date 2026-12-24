@@ -13,9 +13,9 @@ members: 14
 - [[Gateway Container Startup Failures]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
 - [[Gateway Health Check Never Passes]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
 - [[OpenClaw Not Starting]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Related Notes_74]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Startup Errors_2]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
+- [[Related Notes]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
 - [[Startup Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
+- [[Startup Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
 - [[`Could not load Claude OAuth token after retries`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
 - [[`FileNotFoundError No agentshroud.yaml found`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
 - [[`No auth_token found in secret file`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
@@ -34,4 +34,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[Startup Errors_1]] - degree 2, connects to 1 community
+- [[Startup Errors]] - degree 2, connects to 1 community

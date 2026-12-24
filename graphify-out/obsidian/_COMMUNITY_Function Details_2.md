@@ -1,30 +1,31 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Function Details
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Configuration  Environment Variables_11]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Function Details_18]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Key Classes  Functions_21]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Purpose_141]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Related_25]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Responsibilities_25]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Threat Model_12]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[calculate_overall_score(summaries)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[calculate_tool_score(summary)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[format_report(report)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[generate_report(summaries, db_path, save_history)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[get_trend(days, db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[health_report.py_2]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[health_report.py_1]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[init_db(db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[save_to_history(score, grade, details, db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[score_to_grade(score)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Configuration  Environment Variables_15]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Default Limits]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Function Details_21]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Key Classes  Functions_22]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Purpose_142]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Related_26]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.__init__(limits)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.add_alert_callback(callback)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.check_cpu_limit(agent_id)  check_memory_limit(agent_id)  check_disk_write_limit(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.check_resource(agent_id, resource_type, amount)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.cleanup_temp_files(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.get_usage_stats(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.register_temp_file(agent_id, file_path)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.start_request_tracking(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Responsibilities_26]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Threat Model_12]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[resource_guard.py_2]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[resource_guard.py_1]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
 
 ## Live Query (requires Dataview plugin)
 

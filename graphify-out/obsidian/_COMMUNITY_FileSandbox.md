@@ -1,14 +1,14 @@
 ---
 type: community
-members: 161
+members: 104
 ---
 
 # FileSandbox
 
-**Members:** 161 nodes
+**Members:** 104 nodes
 
 ## Members
-- [[dot-__init__()_192]] - code - gateway/security/file_sandbox.py
+- [[dot-__init__()_105]] - code - gateway/security/file_sandbox.py
 - [[dot-_check()]] - code - gateway/security/file_sandbox.py
 - [[dot-_detect_raw_traversal()]] - code - gateway/security/file_sandbox.py
 - [[dot-_is_immutable_file()]] - code - gateway/security/file_sandbox.py
@@ -18,157 +18,100 @@ members: 161
 - [[dot-check_read()]] - code - gateway/security/file_sandbox.py
 - [[dot-check_write()]] - code - gateway/security/file_sandbox.py
 - [[dot-detect_staging_patterns()]] - code - gateway/security/file_sandbox.py
-- [[dot-get_audit_log()_7]] - code - gateway/security/file_sandbox.py
+- [[dot-get_audit_log()_6]] - code - gateway/security/file_sandbox.py
 - [[dot-get_security_violations()]] - code - gateway/security/file_sandbox.py
 - [[dot-get_temp_files()]] - code - gateway/security/file_sandbox.py
-- [[dot-guard()_4]] - code - gateway/tests/test_security_audit.py
-- [[dot-monitor_sandbox()]] - code - gateway/tests/test_security_audit.py
 - [[dot-record_network_activity()]] - code - gateway/security/file_sandbox.py
-- [[dot-sandbox()]] - code - gateway/tests/test_security_audit.py
-- [[dot-sanitizer()_2]] - code - gateway/tests/test_security_audit.py
-- [[dot-sanitizer()_3]] - code - gateway/tests/test_security_audit.py
-- [[dot-scan()_2]] - code - gateway/security/file_sandbox.py
-- [[dot-store()_3]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_absolute_path_to_sensitive_blocked()]] - code - gateway/tests/test_security_audit.py
+- [[dot-scan()_3]] - code - gateway/security/file_sandbox.py
 - [[dot-test_api_key_pattern_detected()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_app_read_allowed()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_audit_has_path()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_basic_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_case_sensitivity()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_context_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[dot-test_credential_file_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_credit_card_detected()]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_credit_card_detected()_1]] - code - gateway/tests/test_file_sandbox.py
 - [[dot-test_default_blocks_sensitive_paths()]] - code - gateway/tests/test_file_sandbox.py
 - [[dot-test_default_has_reasonable_allowed_paths()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_default_mode_is_enforce()_5]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_default_mode_is_enforce()_6]] - code - gateway/tests/test_round2_hardening.py
+- [[dot-test_default_mode_is_enforce()_1]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_default_mode_is_enforce()_2]] - code - gateway/tests/test_round2_hardening.py
 - [[dot-test_dns_tunneling_detection()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_double_encoded_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_egress_monitor_loaded()_1]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_egress_monitor_loaded()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[dot-test_email_detected()]] - code - gateway/tests/test_file_sandbox.py
 - [[dot-test_enforce_blocks_outside_allowed()]] - code - gateway/tests/test_file_sandbox.py
 - [[dot-test_enforce_blocks_sensitive()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_enforce_vs_monitor_contrast()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_env_file_flagged()]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_env_guard_detects_data_access()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[dot-test_etc_passwd_flagged()]] - code - gateway/tests/test_file_sandbox.py
 - [[dot-test_etc_shadow_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_etc_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_file_sandbox_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[dot-test_file_sandbox_mcp_write()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[dot-test_file_sandbox_staging_detection()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_git_guard_detects_credential_patterns()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_keyvault_instantiated_and_seeded_in_lifespan()]] - code - gateway/tests/test_round2_hardening.py
 - [[dot-test_large_write_then_network_flagged()]] - code - gateway/tests/test_file_sandbox.py
 - [[dot-test_large_write_without_network_not_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_monitor_mode_allows_everything()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_monitor_mode_allows_everything()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_llm_stats_endpoint_is_defined()]] - code - gateway/tests/test_round2_hardening.py
+- [[dot-test_monitor_mode_allows_everything()_1]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_no_hardcoded_owner_id_in_lifespan()]] - code - gateway/tests/test_round2_hardening.py
 - [[dot-test_no_pii_clean()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_null_byte_injection_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_path_traversal_blocked()_1]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_pii_in_write_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_proc_meminfo_allowed()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_proc_self_environ_blocked()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_pipeline_scans_outbound_for_key_leaks()]] - code - gateway/tests/test_round2_hardening.py
 - [[dot-test_project_files_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_prompt_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[dot-test_read_logged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_relative_path_resolution()]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_small_writes_not_flagged()]] - code - gateway/tests/test_file_sandbox.py
 - [[dot-test_ssh_private_key_flagged()]] - code - gateway/tests/test_file_sandbox.py
 - [[dot-test_ssn_detected()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_staging_detection()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_symlink_resolution()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_symlink_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_temp_file_tracking()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_tmp_read_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_tmp_read_allowed()_1]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_tmp_write_allowed()_1]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_usr_bin_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_var_log_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_wildcard_pattern_matching()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_windows_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_workspace_read_allowed()_1]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_workspace_write_allowed()_1]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_tmp_read_allowed()_1]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_tmp_write_allowed()]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_v1_endpoint_handles_non_json_upstream_bodies()]] - code - gateway/tests/test_round2_hardening.py
+- [[dot-test_v1_endpoint_is_defined()]] - code - gateway/tests/test_round2_hardening.py
+- [[dot-test_workspace_read_allowed()]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_workspace_write_allowed()]] - code - gateway/tests/test_file_sandbox.py
 - [[dot-test_write_logged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_write_outside_allowed_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_write_pii_detection()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_write_to_app_data_allowed()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_write_to_system_dir_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_write_to_tmp_allowed()]] - code - gateway/tests/test_security_audit.py
-- [[Access to procselfenviron exposes env vars — must be blocked.]] - rationale - gateway/tests/test_security_audit.py
-- [[Agent cannot modify system paths.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to etc system configuration.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to usrbin system binaries.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to varlog system logs.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Allowed read path should pass.]] - rationale - gateway/tests/test_security_audit.py
-- [[Case variations should not bypass protection.]] - rationale - gateway/tests/test_privilege_separation.py
 - [[Check if path is within any allowed pattern.]] - rationale - gateway/security/file_sandbox.py
 - [[Check if path matches any blocked pattern.]] - rationale - gateway/security/file_sandbox.py
 - [[Check if this is an immutable security file by name.]] - rationale - gateway/security/file_sandbox.py
 - [[Detect data staging patterns (collect → compress → exfil).]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Detect data staging patterns.]] - rationale - gateway/tests/test_security_audit.py
 - [[Detect path traversal attempts in raw input before normalization.]] - rationale - gateway/security/file_sandbox.py
 - [[Egress monitoring should be available.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Enhanced pattern matching for file paths.]] - rationale - gateway/security/file_sandbox.py
+- [[Environment guard should monitor data access patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Even blocked paths are allowed in monitor mode (just flagged).]] - rationale - gateway/tests/test_file_sandbox.py
 - [[FileOperation]] - code - gateway/security/file_sandbox.py
 - [[FileSandbox]] - code - gateway/security/file_sandbox.py
-- [[FileSandbox in enforce mode with strict separation.]] - rationale - gateway/tests/test_privilege_separation.py
 - [[FileSandboxConfig]] - code - gateway/security/file_sandbox.py
 - [[FileVerdict]] - code - gateway/security/file_sandbox.py
 - [[Get all flagged operations that indicate security violations.]] - rationale - gateway/security/file_sandbox.py
+- [[Git guard should catch credential patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[High-entropy DNS queries indicate tunneling.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[MCP file writes should go through sandbox.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Middleware manager for request processing tests.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Monitor mode flags but allows — verify difference from enforce.]] - rationale - gateway/tests/test_security_audit.py
-- [[Monitor-mode sandbox for comparison testing.]] - rationale - gateway/tests/test_security_audit.py
 - [[PIIFinding]] - code - gateway/security/file_sandbox.py
 - [[PIIScanResult]] - code - gateway/security/file_sandbox.py
 - [[PIIScanner]] - code - gateway/security/file_sandbox.py
-- [[Path traversal attempts should be blocked.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Reading from app should be allowed.]] - rationale - gateway/tests/test_security_audit.py
-- [[Reading from tmp should be allowed.]] - rationale - gateway/tests/test_security_audit.py
-- [[Relative paths should be resolved properly.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Same path, different modes — enforce blocks, monitor allows.]] - rationale - gateway/tests/test_security_audit.py
-- [[Sandbox with separation of privilege enforcement.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Proxy endpoint must not crash if upstream returns non-JSON body.]] - rationale - gateway/tests/test_round2_hardening.py
 - [[StagingPattern]] - code - gateway/security/file_sandbox.py
-- [[Symlink-based escape attempt blocked.]] - rationale - gateway/tests/test_security_audit.py
-- [[Symlinks should be resolved - symlink to blocked path must be caught.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Test  wildcard patterns work correctly.]] - rationale - gateway/tests/test_privilege_separation.py
 - [[Test detection of data exfiltration patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Test edge cases and potential bypass attempts.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Test file path pattern matching logic.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Test file system sandboxing in enforce mode — blocks unauthorized access.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestEdgeCases]] - code - gateway/tests/test_privilege_separation.py
+- [[TestDRYOwnerChatID]] - code - gateway/tests/test_round2_hardening.py
 - [[TestExfiltrationDetection]] - code - gateway/tests/test_security_audit_advanced.py
 - [[TestFileAudit]] - code - gateway/tests/test_file_sandbox.py
-- [[TestFileSandbox]] - code - gateway/tests/test_security_audit.py
 - [[TestFileSandboxConfig]] - code - gateway/tests/test_file_sandbox.py
 - [[TestFileSandboxDefaultEnforce]] - code - gateway/tests/test_round2_hardening.py
-- [[TestModuleInstantiationInEnforceMode]] - code - gateway/tests/test_all_modules_enforce.py
+- [[TestKeyVaultWired]] - code - gateway/tests/test_round2_hardening.py
+- [[TestLLMProxyEndpoints]] - code - gateway/tests/test_round2_hardening.py
 - [[TestNormalFileOperations]] - code - gateway/tests/test_file_sandbox.py
 - [[TestPIIScanning]] - code - gateway/tests/test_file_sandbox.py
-- [[TestPatternMatching]] - code - gateway/tests/test_privilege_separation.py
 - [[TestSensitivePathBlocking]] - code - gateway/tests/test_file_sandbox.py
 - [[TestStagingPatternDetection]] - code - gateway/tests/test_file_sandbox.py
-- [[TestSystemPathProtection]] - code - gateway/tests/test_privilege_separation.py
+- [[Tests for Round 2 hardening — 9 fixes.]] - rationale - gateway/tests/test_round2_hardening.py
 - [[Tests for file IO sandboxing.]] - rationale - gateway/tests/test_file_sandbox.py
-- [[Verify modules can instantiate and operate in enforce mode.]] - rationale - gateway/tests/test_all_modules_enforce.py
-- [[Writing PII should be flagged even to allowed paths.]] - rationale - gateway/tests/test_security_audit.py
-- [[Writing outside allowed paths must be blocked.]] - rationale - gateway/tests/test_security_audit.py
-- [[Writing to appdata should be allowed.]] - rationale - gateway/tests/test_security_audit.py
-- [[Writing to tmp should be allowed.]] - rationale - gateway/tests/test_security_audit.py
-- [[default_config()_3]] - code - gateway/tests/test_file_sandbox.py
-- [[enforce_config()]] - code - gateway/tests/test_privilege_separation.py
+- [[The llm-proxystats endpoint must exist.]] - rationale - gateway/tests/test_round2_hardening.py
+- [[The v1{path} endpoint must exist (enabled in v0.9.0).]] - rationale - gateway/tests/test_round2_hardening.py
+- [[default_config()_1]] - code - gateway/tests/test_file_sandbox.py
 - [[file_sandbox.py]] - code - gateway/security/file_sandbox.py
-- [[fixture_105]] - code
-- [[fixture_106]] - code
-- [[fixture_107]] - code
-- [[middleware_manager()]] - code - gateway/tests/test_privilege_separation.py
+- [[fixture_59]] - code
 - [[sandbox()]] - code - gateway/tests/test_file_sandbox.py
-- [[strict_config()_2]] - code - gateway/tests/test_file_sandbox.py
+- [[strict_config()]] - code - gateway/tests/test_file_sandbox.py
 - [[strict_sandbox()]] - code - gateway/tests/test_file_sandbox.py
-- [[strict_sandbox()_1]] - code - gateway/tests/test_privilege_separation.py
 - [[t_sandbox()]] - code - gateway/ingest_api/main.py
 - [[test_file_sandbox.py]] - code - gateway/tests/test_file_sandbox.py
-- [[test_privilege_separation.py]] - code - gateway/tests/test_privilege_separation.py
+- [[test_round2_hardening.py]] - code - gateway/tests/test_round2_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -178,38 +121,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_PromptGuard]]
-- 8 edges to [[_COMMUNITY_deep_security_test]]
-- 7 edges to [[_COMMUNITY_run]]
-- 5 edges to [[_COMMUNITY_PIIConfig]]
-- 4 edges to [[_COMMUNITY_GitGuard]]
-- 4 edges to [[_COMMUNITY_lifespan.py]]
-- 4 edges to [[_COMMUNITY_MiddlewareManager]]
-- 4 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 3 edges to [[_COMMUNITY_ContextGuard]]
-- 3 edges to [[_COMMUNITY_EnvironmentGuard]]
-- 2 edges to [[_COMMUNITY_MultiTurnTracker]]
+- 6 edges to [[_COMMUNITY_TestFileSandbox]]
+- 5 edges to [[_COMMUNITY_test_privilege_separation.py]]
+- 5 edges to [[_COMMUNITY_test_security_audit.py]]
+- 5 edges to [[_COMMUNITY_GitGuard]]
+- 4 edges to [[_COMMUNITY_EnvironmentGuard]]
+- 4 edges to [[_COMMUNITY_run]]
+- 4 edges to [[_COMMUNITY_dot-__init__]]
+- 4 edges to [[_COMMUNITY_PathIsolationManager]]
+- 4 edges to [[_COMMUNITY_PromptGuard]]
+- 3 edges to [[_COMMUNITY_middleware.py]]
+- 3 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_web_proxy.py]]
+- 2 edges to [[_COMMUNITY_ResourceGuard]]
 - 2 edges to [[_COMMUNITY_EgressFilter]]
-- 2 edges to [[_COMMUNITY_EgressEvent]]
-- 2 edges to [[_COMMUNITY_BrowserSecurityGuard]]
 - 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_test_round2_hardening.py]]
-- 2 edges to [[_COMMUNITY_ToolChainAnalyzer]]
-- 2 edges to [[_COMMUNITY_OutputCanary]]
-- 1 edge to [[_COMMUNITY_EncryptedStore]]
-- 1 edge to [[_COMMUNITY_TestAgentShroudSourceCodeProtection]]
-- 1 edge to [[_COMMUNITY_TestSecurityPolicyProtection]]
-- 1 edge to [[_COMMUNITY_TestReadAccess]]
-- 1 edge to [[_COMMUNITY_TestPIIDetection]]
-- 1 edge to [[_COMMUNITY_TestConfigurationProtection]]
-- 1 edge to [[_COMMUNITY_TestWorkspaceAccessPreserved]]
-- 1 edge to [[_COMMUNITY_TestSecurityViolationLogging]]
-- 1 edge to [[_COMMUNITY_TestPromptGuard]]
-- 1 edge to [[_COMMUNITY_LogSanitizer]]
+- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_dot-_sanitize_reason]]
 
 ## Top bridge nodes
-- [[TestModuleInstantiationInEnforceMode]] - degree 24, connects to 10 communities
-- [[FileSandboxConfig]] - degree 31, connects to 9 communities
-- [[FileSandbox]] - degree 41, connects to 8 communities
-- [[test_privilege_separation.py]] - degree 17, connects to 8 communities
+- [[FileSandbox]] - degree 41, connects to 11 communities
+- [[FileSandboxConfig]] - degree 31, connects to 11 communities
+- [[test_round2_hardening.py]] - degree 17, connects to 6 communities
 - [[TestExfiltrationDetection]] - degree 14, connects to 5 communities
+- [[file_sandbox.py]] - degree 12, connects to 3 communities

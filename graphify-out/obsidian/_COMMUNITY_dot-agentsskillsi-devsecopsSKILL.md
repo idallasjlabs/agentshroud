@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsskillsi-devsecopsSKILL]] - document - .agents/skills/i-devsecops/SKILL.md
-- [[Skill devsecops_2]] - document - .agents/skills/i-devsecops/SKILL.md
+- [[Skill devsecops_1]] - document - .agents/skills/i-devsecops/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

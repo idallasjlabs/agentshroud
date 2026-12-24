@@ -15,9 +15,9 @@ members: 11
 - [[Environment File Layout]] - document - .llm_settings/docs/MCP_README.md
 - [[Examples_1]] - document - .llm_settings/docs/MCP_README.md
 - [[MCP  OAuth Environment Configuration Guide]] - document - .llm_settings/docs/MCP_README.md
-- [[Overview_6]] - document - .llm_settings/docs/MCP_README.md
-- [[Prerequisites_3]] - document - .llm_settings/docs/MCP_README.md
-- [[Summary_6]] - document - .llm_settings/docs/MCP_README.md
+- [[Overview_4]] - document - .llm_settings/docs/MCP_README.md
+- [[Prerequisites_2]] - document - .llm_settings/docs/MCP_README.md
+- [[Summary_2]] - document - .llm_settings/docs/MCP_README.md
 - [[UV Package Manager (Required for AWS MCP)]] - document - .llm_settings/docs/MCP_README.md
 
 ## Live Query (requires Dataview plugin)

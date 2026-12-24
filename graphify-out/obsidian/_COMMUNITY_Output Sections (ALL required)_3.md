@@ -21,7 +21,7 @@ members: 16
 - [[Output Format Rules_3]] - document - .github/agents/i-pca.agent.md
 - [[Output Sections (ALL required)_3]] - document - .github/agents/i-pca.agent.md
 - [[Persisted Artifact Mode (opt-in repos only)_3]] - document - .github/agents/i-pca.agent.md
-- [[Role_245]] - document - .github/agents/i-pca.agent.md
+- [[Role_262]] - document - .github/agents/i-pca.agent.md
 - [[Skill Pre-Change Analysis (PCA)_3]] - document - .github/agents/i-pca.agent.md
 - [[i-pca.agent]] - document - .github/agents/i-pca.agent.md
 

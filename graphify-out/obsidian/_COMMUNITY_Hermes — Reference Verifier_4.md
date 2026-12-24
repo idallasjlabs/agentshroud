@@ -9,11 +9,11 @@ members: 8
 
 ## Members
 - [[Hermes — Reference Verifier_4]] - document - .github/agents/i-hermes.agent.md
-- [[Input Requirements_38]] - document - .github/agents/i-hermes.agent.md
-- [[Output Format_46]] - document - .github/agents/i-hermes.agent.md
+- [[Input Requirements_41]] - document - .github/agents/i-hermes.agent.md
+- [[Output Format_52]] - document - .github/agents/i-hermes.agent.md
 - [[Persona_38]] - document - .github/agents/i-hermes.agent.md
-- [[Quality Checklist_38]] - document - .github/agents/i-hermes.agent.md
-- [[Role_83]] - document - .github/agents/i-hermes.agent.md
+- [[Quality Checklist_41]] - document - .github/agents/i-hermes.agent.md
+- [[Role_95]] - document - .github/agents/i-hermes.agent.md
 - [[System Prompt_38]] - document - .github/agents/i-hermes.agent.md
 - [[i-hermes.agent]] - document - .github/agents/i-hermes.agent.md
 

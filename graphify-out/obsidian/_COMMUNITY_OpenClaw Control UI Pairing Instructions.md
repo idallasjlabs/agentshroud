@@ -21,7 +21,7 @@ members: 15
 - [[Step 4 Verify Connection]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 - [[Still shows pairing required]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 - [[Token field not visible]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Troubleshooting_61]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Troubleshooting_60]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 - [[✅ Step-by-Step Pairing Process]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 
 ## Live Query (requires Dataview plugin)

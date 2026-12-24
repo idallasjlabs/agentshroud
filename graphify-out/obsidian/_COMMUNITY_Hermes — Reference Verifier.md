@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-agentsagentshermes]] - document - .agents/agents/hermes.md
-- [[Hermes — Reference Verifier]] - document - .agents/agents/hermes.md
-- [[Input Requirements_24]] - document - .agents/agents/hermes.md
-- [[Output Format_32]] - document - .agents/agents/hermes.md
-- [[Persona_24]] - document - .agents/agents/hermes.md
-- [[Quality Checklist_24]] - document - .agents/agents/hermes.md
-- [[Role_69]] - document - .agents/agents/hermes.md
-- [[System Prompt_24]] - document - .agents/agents/hermes.md
+- [[Hermes — Reference Verifier]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Input Requirements_24]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Output Format_35]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Persona_21]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Quality Checklist_24]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Role_71]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[System Prompt_21]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[hermesskillsi-hermesSKILL]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +23,9 @@ members: 8
 TABLE source_file, type FROM #community/Hermes__Reference_Verifier
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_hermesskillsi-crSKILL]]
+
+## Top bridge nodes
+- [[Hermes — Reference Verifier]] - degree 8, connects to 1 community

@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[Mnemosyne — Retention Engineer_8]] - document - .agents/skills/mnemosyne/README.md
-- [[Purpose_61]] - document - .agents/skills/mnemosyne/README.md
-- [[Related Skills_25]] - document - .agents/skills/mnemosyne/README.md
-- [[Usage_31]] - document - .agents/skills/mnemosyne/README.md
+- [[Purpose_85]] - document - .agents/skills/mnemosyne/README.md
+- [[Related Skills_43]] - document - .agents/skills/mnemosyne/README.md
+- [[Usage_49]] - document - .agents/skills/mnemosyne/README.md
 - [[mnemosyneREADME]] - document - .agents/skills/mnemosyne/README.md
 
 ## Live Query (requires Dataview plugin)

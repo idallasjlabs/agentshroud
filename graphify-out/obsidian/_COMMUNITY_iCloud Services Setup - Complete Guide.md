@@ -10,7 +10,7 @@ members: 31
 ## Members
 - [[401 Unauthorized]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[403 Forbidden]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Connection timeout_1]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Connection timeout]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[Notes folder not found]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[Access Notes via IMAP]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[Challenge]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md

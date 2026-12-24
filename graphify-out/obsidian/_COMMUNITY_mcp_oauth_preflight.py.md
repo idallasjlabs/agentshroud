@@ -26,7 +26,7 @@ members: 23
 - [[cmd_oauth()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
 - [[cmd_reachability()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
 - [[getenv_required()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[main()_22]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
+- [[main()_29]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
 - [[mcp_oauth_preflight.py]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
 - [[mcp_oauth_preflight.py Enterprise-safe OAuth + MCP connectivity preflight.…]] - rationale - .llm_settings/scripts/mcp_oauth_preflight.py
 - [[oauth_atlassian()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py

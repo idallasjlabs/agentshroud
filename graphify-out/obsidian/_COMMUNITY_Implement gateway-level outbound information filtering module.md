@@ -24,7 +24,7 @@ members: 17
 - [[Step 5 Add response classification for high-density matches]] - document - docs/planning/redteam/06-outbound-info-filter.md
 - [[Step 6 Integrate with the PII Sanitizer pipeline]] - document - docs/planning/redteam/06-outbound-info-filter.md
 - [[Step 7 Add the module to gateway configuration]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Verification_14]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Verification_15]] - document - docs/planning/redteam/06-outbound-info-filter.md
 
 ## Live Query (requires Dataview plugin)
 

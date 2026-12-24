@@ -8,12 +8,12 @@ members: 49
 **Members:** 49 nodes
 
 ## Members
-- [[dot-__init__()_21]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[dot-__init__()_22]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-__init__()_92]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-__init__()_93]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-get_item()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-send_request()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[dot-stop()_2]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[dot-submit_tool_request()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-stop()_3]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-submit_tool_request()_2]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_approved_decision_allows()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_async_egress_filter_deny_uses_rule_as_reason()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_denied_decision_blocks_with_item_status()]] - code - gateway/tests/test_mcp_proxy_coverage.py
@@ -43,8 +43,8 @@ members: 49
 - [[dot-test_timeout_error()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_tool_not_requiring_approval_allowed()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_unknown_server_returns_error_result()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[dot-wait_for_decision()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[Exception_2]] - code
+- [[dot-wait_for_decision()_2]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[Exception_13]] - code
 - [[FakeApprovalQueue]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[FakeConn]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[Stand-in connection injected into the proxy's pool.]] - rationale - gateway/tests/test_mcp_proxy_coverage.py
@@ -54,9 +54,9 @@ members: 49
 - [[TestExecuteToolCall]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[TestResultProcessingAndLifecycle]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[TestSanitizeAdminPrivateData]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[check_async()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[check_async()_3]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[make_call()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[make_proxy()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[make_proxy()_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,13 +68,13 @@ SORT file.name ASC
 ## Connections to other communities
 - 16 edges to [[_COMMUNITY_test_mcp_proxy.py]]
 - 4 edges to [[_COMMUNITY_MCPToolCall]]
-- 3 edges to [[_COMMUNITY_asyncio_7]]
 - 3 edges to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_MCPAuditTrail]]
+- 3 edges to [[_COMMUNITY_EgressFilter]]
 - 1 edge to [[_COMMUNITY_MCPInspector]]
+- 1 edge to [[_COMMUNITY_MCPAuditTrail]]
 
 ## Top bridge nodes
-- [[make_proxy()]] - degree 34, connects to 3 communities
+- [[make_proxy()_1]] - degree 34, connects to 3 communities
 - [[make_call()]] - degree 22, connects to 2 communities
 - [[FakeApprovalQueue]] - degree 13, connects to 2 communities
 - [[TestResultProcessingAndLifecycle]] - degree 7, connects to 2 communities

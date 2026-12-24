@@ -8,7 +8,7 @@ members: 79
 **Members:** 79 nodes
 
 ## Members
-- [[dot-__init__()_150]] - code - gateway/security/group_workspace.py
+- [[dot-__init__()_147]] - code - gateway/security/group_workspace.py
 - [[dot-_is_owner()_1]] - code - gateway/security/group_workspace.py
 - [[dot-_require_memory()]] - code - gateway/security/group_workspace.py
 - [[dot-append_dm_memory()]] - code - gateway/security/group_workspace.py
@@ -81,11 +81,11 @@ members: 79
 - [[TestNonMemberDenied]] - code - gateway/tests/test_group_workspace_manager.py
 - [[WorkspaceContext]] - code - gateway/security/group_workspace.py
 - [[fixture_85]] - code
-- [[manager()_3]] - code - gateway/tests/test_group_workspace_manager.py
-- [[rbac()_5]] - code - gateway/tests/test_group_workspace_manager.py
-- [[session_manager()_4]] - code - gateway/tests/test_group_workspace_manager.py
-- [[shared_memory()_2]] - code - gateway/tests/test_group_workspace_manager.py
-- [[teams()_3]] - code - gateway/tests/test_group_workspace_manager.py
+- [[manager()_2]] - code - gateway/tests/test_group_workspace_manager.py
+- [[rbac()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[session_manager()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[shared_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[teams()_2]] - code - gateway/tests/test_group_workspace_manager.py
 - [[test_group_workspace_manager.py]] - code - gateway/tests/test_group_workspace_manager.py
 
 ## Live Query (requires Dataview plugin)
@@ -96,15 +96,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_RBACConfig]]
+- 16 edges to [[_COMMUNITY_RBACConfig]]
 - 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
 - 3 edges to [[_COMMUNITY_UserSessionManager]]
-- 3 edges to [[_COMMUNITY_Role]]
-- 1 edge to [[_COMMUNITY_TestPrivateContentDetection]]
+- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
 
 ## Top bridge nodes
-- [[test_group_workspace_manager.py]] - degree 25, connects to 4 communities
 - [[GroupWorkspaceManager]] - degree 30, connects to 3 communities
+- [[test_group_workspace_manager.py]] - degree 25, connects to 3 communities
 - [[TestInboundChokepointWiring]] - degree 11, connects to 1 community
 - [[GroupAccessDenied]] - degree 8, connects to 1 community
 - [[TestDefensiveGuards]] - degree 7, connects to 1 community

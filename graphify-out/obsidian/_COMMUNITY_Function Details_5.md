@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[Configuration  Environment Variables_14]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Function Details_22]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Key Classes  Functions_25]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Purpose_145]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Related_29]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Responsibilities_29]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.__init__(max_session_age, max_sessions_per_ip, rate_limit_window)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.cleanup_expired()]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.create_session(ip, user_agent)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.destroy_session(session_id)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.register_event_source(session_id, source)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.rotate_session(old_session_id, ip, user_agent)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.validate_event(session_id, source, event)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.validate_session(session_id, ip, user_agent)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Threat Model_16]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[session_security.py_2]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[session_security.py_1]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[Configuration  Environment Variables_18]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Function Details_26]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Key Classes  Functions_29]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Purpose_150]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Related_33]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Responsibilities_33]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Threat Model_17]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[calculate_overall_score(summaries)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[calculate_tool_score(summary)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[format_report(report)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[generate_report(summaries, db_path, save_history)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[get_trend(days, db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[health_report.py_2]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[health_report.py_1]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[init_db(db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[save_to_history(score, grade, details, db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[score_to_grade(score)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
 
 ## Live Query (requires Dataview plugin)
 

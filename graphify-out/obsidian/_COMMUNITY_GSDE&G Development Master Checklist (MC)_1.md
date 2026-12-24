@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[GSDE&G Development Master Checklist (MC)_2]] - document - docker/config/hermes/skills/i-mc/README.md
-- [[Purpose_75]] - document - docker/config/hermes/skills/i-mc/README.md
-- [[Related Skills_39]] - document - docker/config/hermes/skills/i-mc/README.md
-- [[Usage_45]] - document - docker/config/hermes/skills/i-mc/README.md
+- [[Purpose_95]] - document - docker/config/hermes/skills/i-mc/README.md
+- [[Related Skills_53]] - document - docker/config/hermes/skills/i-mc/README.md
+- [[Usage_59]] - document - docker/config/hermes/skills/i-mc/README.md
 - [[hermesskillsi-mcREADME]] - document - docker/config/hermes/skills/i-mc/README.md
 
 ## Live Query (requires Dataview plugin)

@@ -9,7 +9,7 @@ members: 26
 
 ## Members
 - [[API  Function Reference_5]] - document - .github/agents/i-tw.agent.md
-- [[Anti-Patterns to Flag_35]] - document - .github/agents/i-tw.agent.md
+- [[Anti-Patterns to Flag_40]] - document - .github/agents/i-tw.agent.md
 - [[Architecture Decision Record (ADR)_5]] - document - .github/agents/i-tw.agent.md
 - [[Changelog Entry_5]] - document - .github/agents/i-tw.agent.md
 - [[Core Discipline Understand → Structure → Write → Validate_5]] - document - .github/agents/i-tw.agent.md
@@ -23,8 +23,8 @@ members: 26
 - [[If not → escalate to field team via ops-alerts_5]] - document - .github/agents/i-tw.agent.md
 - [[Query the control DB_5]] - document - .github/agents/i-tw.agent.md
 - [[README — Entry Point for a Repo or Service_5]] - document - .github/agents/i-tw.agent.md
-- [[Role_158]] - document - .github/agents/i-tw.agent.md
-- [[Rules_36]] - document - .github/agents/i-tw.agent.md
+- [[Role_169]] - document - .github/agents/i-tw.agent.md
+- [[Rules_42]] - document - .github/agents/i-tw.agent.md
 - [[Runbook — Operational Decision Tree_5]] - document - .github/agents/i-tw.agent.md
 - [[Skill Technical Writer (TW)_5]] - document - .github/agents/i-tw.agent.md
 - [[Validation Checklist_13]] - document - .github/agents/i-tw.agent.md

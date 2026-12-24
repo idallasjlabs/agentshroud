@@ -19,7 +19,7 @@ members: 14
 - [[Closing Gate_6]] - document - docker/config/hermes/skills/i-pca/SKILL.md
 - [[Output Format Rules_6]] - document - docker/config/hermes/skills/i-pca/SKILL.md
 - [[Output Sections (ALL required)_6]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[Role_268]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[Role_284]] - document - docker/config/hermes/skills/i-pca/SKILL.md
 - [[Skill Pre-Change Analysis (PCA)_6]] - document - docker/config/hermes/skills/i-pca/SKILL.md
 - [[hermesskillsi-pcaSKILL]] - document - docker/config/hermes/skills/i-pca/SKILL.md
 

@@ -22,7 +22,7 @@ members: 16
 - [[Output Format Rules_2]] - document - .cursor/agents/i-pca.md
 - [[Output Sections (ALL required)_2]] - document - .cursor/agents/i-pca.md
 - [[Persisted Artifact Mode (opt-in repos only)_2]] - document - .cursor/agents/i-pca.md
-- [[Role_244]] - document - .cursor/agents/i-pca.md
+- [[Role_257]] - document - .cursor/agents/i-pca.md
 - [[Skill Pre-Change Analysis (PCA)_2]] - document - .cursor/agents/i-pca.md
 
 ## Live Query (requires Dataview plugin)

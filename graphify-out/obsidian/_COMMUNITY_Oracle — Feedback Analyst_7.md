@@ -9,12 +9,12 @@ members: 8
 
 ## Members
 - [[dot-opencodeagentsoracle]] - document - .opencode/agents/oracle.md
-- [[Input Requirements_46]] - document - .opencode/agents/oracle.md
+- [[Input Requirements_49]] - document - .opencode/agents/oracle.md
 - [[Oracle — Feedback Analyst_7]] - document - .opencode/agents/oracle.md
-- [[Output Format_54]] - document - .opencode/agents/oracle.md
+- [[Output Format_60]] - document - .opencode/agents/oracle.md
 - [[Persona_46]] - document - .opencode/agents/oracle.md
-- [[Quality Checklist_46]] - document - .opencode/agents/oracle.md
-- [[Role_91]] - document - .opencode/agents/oracle.md
+- [[Quality Checklist_49]] - document - .opencode/agents/oracle.md
+- [[Role_103]] - document - .opencode/agents/oracle.md
 - [[System Prompt_46]] - document - .opencode/agents/oracle.md
 
 ## Live Query (requires Dataview plugin)

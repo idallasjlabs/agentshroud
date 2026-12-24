@@ -21,7 +21,7 @@ members: 33
 - [[Gateway `GET status - 200 (0.000s)` every 30 seconds]] - document - docs/runbooks/troubleshooting.md
 - [[Gateway `POST telegram-apibotgetUpdates - 200 (30–32s)`]] - document - docs/runbooks/troubleshooting.md
 - [[Gateway duplicate access log lines for every request]] - document - docs/runbooks/troubleshooting.md
-- [[Getting Help_1]] - document - docs/runbooks/troubleshooting.md
+- [[Getting Help]] - document - docs/runbooks/troubleshooting.md
 - [[Kill Switch Won't Deactivate]] - document - docs/runbooks/troubleshooting.md
 - [[Kill Switch Won't Deactivate Troubleshooting]] - concept - docs/runbooks/troubleshooting.md
 - [[Known Log Messages]] - document - docs/runbooks/troubleshooting.md
@@ -40,7 +40,7 @@ members: 33
 - [[`health-monitor slackdefault health-monitor restarting (reason stale-socket)`]] - document - docs/runbooks/troubleshooting.md
 - [[`openclaw Non-fatal unhandled rejection (continuing) Error A request error occurred`]] - document - docs/runbooks/troubleshooting.md
 - [[`telegram autoSelectFamily=false (config)`  `fetch fallback forcing autoSelectFamily=false + dnsResultOrder=ipv4first`]] - document - docs/runbooks/troubleshooting.md
-- [[troubleshooting_21]] - document - docs/runbooks/troubleshooting.md
+- [[troubleshooting_16]] - document - docs/runbooks/troubleshooting.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,5 +54,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_TELEGRAM_ISSUES]]
 
 ## Top bridge nodes
-- [[troubleshooting_21]] - degree 5, connects to 1 community
+- [[troubleshooting_16]] - degree 5, connects to 1 community
 - [[ContextGuard False Positive Collaborator Block]] - degree 2, connects to 1 community

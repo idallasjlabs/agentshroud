@@ -32,8 +32,8 @@ members: 32
 - [[IEC 62443 Compliance Matrix — AgentShroud]] - document - docs/compliance/iec-62443-matrix.md
 - [[Key Components Referenced (v1.0.0)]] - document - docs/compliance/iec-62443-matrix.md
 - [[Network Security Diagram — Egress Controls]] - concept - docs/diagrams/04-security.md
-- [[Overview_22]] - document - docs/compliance/iec-62443-matrix.md
-- [[Summary_15]] - document - docs/compliance/iec-62443-matrix.md
+- [[Overview_20]] - document - docs/compliance/iec-62443-matrix.md
+- [[Summary_12]] - document - docs/compliance/iec-62443-matrix.md
 - [[agentshroud-openclaw bot container]] - concept - scripts/backup-bot-memory.sh
 - [[backup-bot-memory.sh]] - code - scripts/backup-bot-memory.sh
 - [[backup-bot-memory.sh script]] - code - scripts/backup-bot-memory.sh

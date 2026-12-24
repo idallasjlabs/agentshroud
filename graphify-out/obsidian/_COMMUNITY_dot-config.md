@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[dot-config()_3]] - code - gateway/tests/test_approval_hardening.py
+- [[dot-config()]] - code - gateway/tests/test_approval_hardening.py
 - [[dot-hardening()]] - code - gateway/tests/test_approval_hardening.py
 - [[Create approval hardening instance for testing.]] - rationale - gateway/tests/test_approval_hardening.py
 - [[Create test configuration.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[fixture_55]] - code
+- [[fixture_47]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,5 +27,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_ApprovalHardening]]
 
 ## Top bridge nodes
-- [[dot-config()_3]] - degree 4, connects to 2 communities
+- [[dot-config()]] - degree 4, connects to 2 communities
 - [[dot-hardening()]] - degree 4, connects to 2 communities

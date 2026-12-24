@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-agentsagentsoracle]] - document - .agents/agents/oracle.md
-- [[Input Requirements_26]] - document - .agents/agents/oracle.md
-- [[Oracle — Feedback Analyst]] - document - .agents/agents/oracle.md
-- [[Output Format_34]] - document - .agents/agents/oracle.md
-- [[Persona_26]] - document - .agents/agents/oracle.md
-- [[Quality Checklist_26]] - document - .agents/agents/oracle.md
-- [[Role_71]] - document - .agents/agents/oracle.md
-- [[System Prompt_26]] - document - .agents/agents/oracle.md
+- [[Input Requirements_26]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[Oracle — Feedback Analyst]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[Output Format_37]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[Persona_23]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[Quality Checklist_26]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[Role_73]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[System Prompt_23]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[hermesskillsi-oracleSKILL]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

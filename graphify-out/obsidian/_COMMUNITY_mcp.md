@@ -9,7 +9,7 @@ members: 32
 
 ## Members
 - [[$schema]] - code - opencode.json
-- [[PATH_19]] - code - opencode.json
+- [[PATH_12]] - code - opencode.json
 - [[atlassian-agentshroud]] - code - opencode.json
 - [[autoOpenFile]] - code - opencode.json
 - [[command]] - code - opencode.json

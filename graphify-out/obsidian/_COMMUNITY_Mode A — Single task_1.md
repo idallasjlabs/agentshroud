@@ -14,7 +14,7 @@ members: 27
 - [[Mode A — Single task_2]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
 - [[Mode B — Comprehensive review sweep_4]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
 - [[Reviewers and fixer available to you_2]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Role_139]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Role_146]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
 - [[Skill Hermes Dev Workflow (HDEV)_1]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
 - [[Step 1 — One branch + worktree for the whole sweep_2]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
 - [[Step 1 — Sync and confirm clean state_2]] - document - docker/config/hermes/skills/i-hdev/SKILL.md

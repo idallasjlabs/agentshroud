@@ -25,8 +25,8 @@ members: 25
 - [[MCP Proxy Configuration]] - document - docs/api/integration-guide.md
 - [[MCP Server Integration_2]] - document - docs/api/integration-guide.md
 - [[Monitoring System Integration]] - document - docs/api/integration-guide.md
-- [[Overview_27]] - document - docs/api/api-reference.md
-- [[Overview_28]] - document - docs/api/integration-guide.md
+- [[Overview_25]] - document - docs/api/api-reference.md
+- [[Overview_26]] - document - docs/api/integration-guide.md
 - [[Prometheus Metrics]] - document - docs/api/integration-guide.md
 - [[Service Account Setup]] - document - docs/api/integration-guide.md
 - [[Source of truth_4]] - document - docs/api/api-reference.md
@@ -42,8 +42,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Route map (by router)]]
 - 1 edge to [[_COMMUNITY_OpenSCAP]]
+- 1 edge to [[_COMMUNITY_Route map (by router)]]
 
 ## Top bridge nodes
 - [[Integration Guide]] - degree 9, connects to 1 community

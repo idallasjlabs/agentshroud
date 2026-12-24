@@ -10,7 +10,7 @@ members: 26
 ## Members
 - [[dot-cursoragentsi-tw]] - document - .cursor/agents/i-tw.md
 - [[API  Function Reference_3]] - document - .cursor/agents/i-tw.md
-- [[Anti-Patterns to Flag_33]] - document - .cursor/agents/i-tw.md
+- [[Anti-Patterns to Flag_38]] - document - .cursor/agents/i-tw.md
 - [[Architecture Decision Record (ADR)_3]] - document - .cursor/agents/i-tw.md
 - [[Changelog Entry_3]] - document - .cursor/agents/i-tw.md
 - [[Core Discipline Understand → Structure → Write → Validate_3]] - document - .cursor/agents/i-tw.md
@@ -24,8 +24,8 @@ members: 26
 - [[If not → escalate to field team via ops-alerts_3]] - document - .cursor/agents/i-tw.md
 - [[Query the control DB_3]] - document - .cursor/agents/i-tw.md
 - [[README — Entry Point for a Repo or Service_3]] - document - .cursor/agents/i-tw.md
-- [[Role_155]] - document - .cursor/agents/i-tw.md
-- [[Rules_34]] - document - .cursor/agents/i-tw.md
+- [[Role_167]] - document - .cursor/agents/i-tw.md
+- [[Rules_40]] - document - .cursor/agents/i-tw.md
 - [[Runbook — Operational Decision Tree_3]] - document - .cursor/agents/i-tw.md
 - [[Skill Technical Writer (TW)_3]] - document - .cursor/agents/i-tw.md
 - [[Validation Checklist_11]] - document - .cursor/agents/i-tw.md

@@ -21,7 +21,7 @@ members: 40
 - [[Files Created]] - document - docs/architecture/WORKSPACE_DECISION.md
 - [[Helper Script]] - document - docs/architecture/WORKSPACE_DECISION.md
 - [[Integration with Bot]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Next Steps_4]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Next Steps_3]] - document - docs/architecture/WORKSPACE_DECISION.md
 - [[OpenClaw Workspace Usage Guide]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Problem Container not running]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Problem File not found]] - document - docs/architecture/WORKSPACE_USAGE.md
@@ -29,8 +29,8 @@ members: 40
 - [[Quick Reference_2]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Recommended Structure]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Restore Workspace]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Summary_9]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Troubleshooting_8]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Summary_5]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Troubleshooting_6]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Using the Helper Script]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Via Skills]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Via Telegram_1]] - document - docs/architecture/WORKSPACE_USAGE.md

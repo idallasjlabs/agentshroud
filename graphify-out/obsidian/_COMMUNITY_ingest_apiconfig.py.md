@@ -1,16 +1,29 @@
 ---
 type: community
-members: 186
+members: 196
 ---
 
 # ingest_api/config.py
 
-**Members:** 186 nodes
+**Members:** 196 nodes
 
 ## Members
 - [[NOTE This branch ships hot-reload of the config FILE only. The web config]] - rationale - gateway/ingest_api/config.py
+- [[NOTE `timeout or host.max_session_seconds` treats 0 as falsy (same]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[dot-__init__()_187]] - code - gateway/ingest_api/ledger.py
+- [[dot-_hash_content()]] - code - gateway/ingest_api/ledger.py
+- [[dot-_secret_name_only()]] - code - gateway/ingest_api/bot_config.py
 - [[dot-base_url()]] - code - gateway/ingest_api/bot_config.py
-- [[dot-model_post_init()_1]] - code - gateway/ingest_api/config.py
+- [[dot-close()_21]] - code - gateway/ingest_api/ledger.py
+- [[dot-delete_entry()]] - code - gateway/ingest_api/ledger.py
+- [[dot-disabled_client()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[dot-enforce_retention()]] - code - gateway/ingest_api/ledger.py
+- [[dot-get_stats()_15]] - code - gateway/ingest_api/ledger.py
+- [[dot-initialize()_2]] - code - gateway/ingest_api/ledger.py
+- [[dot-ledger()]] - code - gateway/tests/test_performance.py
+- [[dot-ledger()_1]] - code - gateway/tests/test_performance.py
+- [[dot-model_post_init()]] - code - gateway/ingest_api/config.py
+- [[dot-record()_2]] - code - gateway/ingest_api/ledger.py
 - [[dot-resolved_container_name()]] - code - gateway/ingest_api/bot_config.py
 - [[dot-test_bot_config_has_telegram_token_secret_field()]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[dot-test_bot_config_image_field_present()]] - code - gateway/tests/test_telegram_proxy_multibot.py
@@ -21,80 +34,92 @@ members: 186
 - [[dot-test_openclaw_bot_config_backward_compat()]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[dot-test_proxy_allowed_domains_defaults_to_empty_when_absent()]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[dot-test_proxy_allowed_domains_parsed_from_yaml()]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[dot-validate_default_url()]] - code - gateway/ingest_api/config.py
-- [[dot-validate_targets()]] - code - gateway/ingest_api/config.py
+- [[dot-test_ssh_exec_disabled_returns_503()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[A missing file (mtime -1.0) must not trigger a reload (no reject storm).]] - rationale - gateway/tests/test_config_hot_reload.py
 - [[A structurally-valid YAML that violates the pydantic schema is rejected.]] - rationale - gateway/tests/test_config_hot_reload.py
+- [[Any_71]] - code
+- [[Async SQLite-backed data ledger Records all content forwarded through the…]] - rationale - gateway/ingest_api/ledger.py
+- [[Audit Chain Verification Tests — integrity, tamper detection, concurrency.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Audit chain 1000 entries in  5s.]] - rationale - gateway/tests/test_performance.py
 - [[AuditExportConfig_1]] - code - gateway/ingest_api/config.py
 - [[Background mtime-poll watcher reload the config when the file changes. Polls…]] - rationale - gateway/ingest_api/config.py
-- [[BaseModel_9]] - code
+- [[BaseModel_7]] - code
+- [[BaseModel_8]] - code
 - [[BotConfig]] - code - gateway/ingest_api/bot_config.py
 - [[BotConfig.base_url computes http{hostname}{port}.]] - rationale - gateway/tests/test_config.py
-- [[Both bots must be reachable via the same router without conflict.]] - rationale - gateway/tests/test_router.py
 - [[CI has no real agentshroud.yaml (gitignored, per-deployment secret config) —…]] - rationale - gateway/tests/conftest.py
+- [[Channel ownership configuration (P3 Telegram + email oversight, P5 iMessage)]] - rationale - gateway/ingest_api/config.py
+- [[ChannelsConfig]] - code - gateway/ingest_api/config.py
+- [[Close database connection]] - rationale - gateway/ingest_api/ledger.py
 - [[Complete gateway configuration]] - rationale - gateway/ingest_api/config.py
 - [[Compute the bot's internal base URL from hostname and port.]] - rationale - gateway/ingest_api/bot_config.py
 - [[Configuration for compliance audit export functionality.]] - rationale - gateway/ingest_api/config.py
 - [[Copy only the reloadable-field subset from ``new`` onto ``current`` in place.…]] - rationale - gateway/ingest_api/config.py
 - [[Create a FastAPI TestClient with test configuration Note This doesn't…]] - rationale - gateway/tests/conftest.py
 - [[Create a PIISanitizer instance for testing]] - rationale - gateway/tests/conftest.py
-- [[Create a router configuration for testing]] - rationale - gateway/tests/test_router.py
-- [[Create a router instance for testing]] - rationale - gateway/tests/test_router.py
+- [[Create a new ledger entry Args source Source identifier (shortcut,…]] - rationale - gateway/ingest_api/ledger.py
 - [[Create a test configuration Uses regex fallback for PII (no spaCy model…]] - rationale - gateway/tests/conftest.py
 - [[Create an initialized in-memory ledger for testing Yields the ledger, then…]] - rationale - gateway/tests/conftest.py
+- [[Create database, tables, and run initial cleanup Must be called before using…]] - rationale - gateway/ingest_api/ledger.py
+- [[Data ledger configuration]] - rationale - gateway/ingest_api/config.py
+- [[DataLedger]] - code - gateway/ingest_api/ledger.py
 - [[Declaration for a single bot encapsulated by AgentShroud. Required bot HTTP…]] - rationale - gateway/ingest_api/bot_config.py
+- [[Delete entries older than retention_days Returns Number of entries deleted]] - rationale - gateway/ingest_api/ledger.py
+- [[End-to-end pipeline latency for a single message.]] - rationale - gateway/tests/test_performance.py
 - [[Every GatewayConfig field is classified exactly once, disjointly.]] - rationale - gateway/tests/test_config_hot_reload.py
 - [[Explicit container_name wins over the 'agentshroud-{id}' convention —…]] - rationale - gateway/tests/test_config.py
 - [[File mtime changes but no reloadable field differs — reload still succeeds.]] - rationale - gateway/tests/test_config_hot_reload.py
+- [[Forget this' - permanently delete a ledger entry Implements right to erasure.…_1]] - rationale - gateway/ingest_api/ledger.py
 - [[GatewayConfig]] - code - gateway/ingest_api/config.py
+- [[Get aggregate statistics Returns Dictionary with total entries, by source, etc.]] - rationale - gateway/ingest_api/ledger.py
+- [[LedgerConfig]] - code - gateway/ingest_api/config.py
 - [[Load and validate configuration from agentshroud.yaml Search order 1. Explicit…]] - rationale - gateway/ingest_api/config.py
 - [[Load the real agentshroud.yaml when present (deployment host), else the…]] - rationale - gateway/tests/test_config.py
 - [[Map agentshroud.yaml entity names to Presidiointernal entity names]] - rationale - gateway/ingest_api/config.py
-- [[Multi-agent router configuration]] - rationale - gateway/ingest_api/config.py
 - [[No explicit container_name — derives 'agentshroud-{id}' (openclaw's case).]] - rationale - gateway/tests/test_config.py
 - [[OpenClaw BotConfig must still work without the new fields.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Path_61]] - code
-- [[Path_62]] - code
+- [[Path_59]] - code
+- [[Path_60]] - code
+- [[Performance Baseline Tests — latency and throughput benchmarks.]] - rationale - gateway/tests/test_performance.py
+- [[Re-initializing must not orphan the first aiosqlite connection. aiosqlite…_1]] - rationale - gateway/tests/test_ledger.py
 - [[Re-parse and validate ``config_path``; atomically swap in reloadable fields.…]] - rationale - gateway/ingest_api/config.py
 - [[Resolve the config file path using the same search order as load_config().…]] - rationale - gateway/ingest_api/config.py
 - [[Return Authorization headers with test token]] - rationale - gateway/tests/conftest.py
-- [[Return real container names for all configured bots (e.g. 'agentshroud-…]] - rationale - gateway/web/api.py
 - [[Return the file mtime, or -1.0 if the file is missing (treated as no-op).]] - rationale - gateway/ingest_api/config.py
-- [[RouterConfig]] - code - gateway/ingest_api/config.py
-- [[RouterConfig must accept the Hermes Docker service hostname.]] - rationale - gateway/tests/test_config.py
-- [[RouterConfig should accept single-label Docker service hostnames.]] - rationale - gateway/tests/test_config.py
+- [[SHA-256 hash of content string Args content Text to hash Returns Hexadecimal…]] - rationale - gateway/ingest_api/ledger.py
+- [[Set up app state and provide TestClient._1]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Store configuration Actual database connection created in initialize(). Args…]] - rationale - gateway/ingest_api/ledger.py
 - [[Test PII entity type mapping]] - rationale - gateway/tests/test_config.py
 - [[Test configuration loading and validation]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test forwarding handles HTTP error responses]] - rationale - gateway/tests/test_router.py
-- [[Test forwarding handles timeout exception]] - rationale - gateway/tests/test_router.py
-- [[Test forwarding handles unexpected exceptions]] - rationale - gateway/tests/test_router.py
-- [[Test forwarding to offline agent raises ForwardError]] - rationale - gateway/tests/test_router.py
-- [[Test health check for offline agent]] - rationale - gateway/tests/test_router.py
-- [[Test health check for single target]] - rationale - gateway/tests/test_router.py
-- [[Test health check with healthy agent]] - rationale - gateway/tests/test_router.py
-- [[Test listing all configured targets]] - rationale - gateway/tests/test_router.py
+- [[Test creating a ledger entry]] - rationale - gateway/tests/test_ledger.py
+- [[Test deleting a ledger entry]] - rationale - gateway/tests/test_ledger.py
+- [[Test deleting a non-existent entry]] - rationale - gateway/tests/test_ledger.py
+- [[Test ledger query with source filter]] - rationale - gateway/tests/test_ledger.py
 - [[Test loading configuration from agentshroud.yaml (or the committed example).]] - rationale - gateway/tests/test_config.py
-- [[Test routing to default target]] - rationale - gateway/tests/test_router.py
-- [[Test routing with explicit route_to]] - rationale - gateway/tests/test_router.py
-- [[Test routing with invalid explicit target falls back to default]] - rationale - gateway/tests/test_router.py
+- [[Test paginated ledger query]] - rationale - gateway/tests/test_ledger.py
+- [[Test querying ledger with forwarded_to filter]] - rationale - gateway/tests/test_ledger.py
+- [[Test querying ledger with time range filters]] - rationale - gateway/tests/test_ledger.py
+- [[Test retrieving a ledger entry by ID]] - rationale - gateway/tests/test_ledger.py
+- [[Test stats calculation]] - rationale - gateway/tests/test_ledger.py
+- [[Test that SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[Test that configuration has sensible defaults]] - rationale - gateway/tests/test_config.py
 - [[Test that configuration includes tool result PII settings]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test that load_config() populates bots — from YAML or backward-compat default.]] - rationale - gateway/tests/test_config.py
+- [[TestAuditChainPerformance]] - code - gateway/tests/test_performance.py
 - [[TestConfigurationLoading]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestFullPipelineLatency]] - code - gateway/tests/test_performance.py
 - [[TestMCPProxyConfigLoading]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[TestSSHDisabledEndpoint]] - code - gateway/tests/test_ssh_endpoints.py
 - [[TestTelegramBotConfigTokenSecretField]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[Tests for POST mcpresult endpoint and mcp_proxy_data  proxy_allowed_domains…]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[Tests for POST sshwrite_file — structured (non-shell-string) file writes.…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Tests for SCRUM-89 config hot-reload (config.py). Covers the validated, fail-…]] - rationale - gateway/tests/test_config_hot_reload.py
 - [[Tests for configuration loading]] - rationale - gateway/tests/test_config.py
-- [[Tests for multi-agent router]] - rationale - gateway/tests/test_router.py
+- [[Tests for data ledger]] - rationale - gateway/tests/test_ledger.py
 - [[Tests for multi-bot Telegram token registry in the gateway route handler. Phase…]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
 - [[The real docker container name for this bot — see container_name field.]] - rationale - gateway/ingest_api/bot_config.py
-- [[Validate that default_url uses httphttps and targets an internal Docker host.…]] - rationale - gateway/ingest_api/config.py
-- [[Validate that each target URL uses httphttps and targets an internal Docker…]] - rationale - gateway/ingest_api/config.py
 - [[Verify BotConfig.telegram_token_secret field is present and defaults correctly.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
 - [[When agentshroud.yaml declares hermes, load_config() populates it in bots.]] - rationale - gateway/tests/test_config.py
-- [[_bot_service_names()]] - code - gateway/web/api.py
-- [[_bot_service_names() must use each bot's real container name, not a hardcoded…]] - rationale - gateway/tests/test_config.py
 - [[_default_mtime returns the file mtime, and -1.0 when the file is absent.]] - rationale - gateway/tests/test_config_hot_reload.py
 - [[_default_mtime()]] - code - gateway/ingest_api/config.py
 - [[_drive()]] - code - gateway/tests/test_config_hot_reload.py
@@ -106,90 +131,75 @@ members: 186
 - [[_load()]] - code - gateway/tests/test_config_hot_reload.py
 - [[_load_config()]] - code - gateway/tests/test_config.py
 - [[_on_reload()]] - code - gateway/tests/test_config_hot_reload.py
-- [[_raise_connect()]] - code - gateway/tests/test_router.py
 - [[_write()_3]] - code - gateway/tests/test_config_hot_reload.py
 - [[apply_reloadable_config()]] - code - gateway/ingest_api/config.py
-- [[asyncio_68]] - code
-- [[auth_headers()_1]] - code - gateway/tests/conftest.py
-- [[auth_headers()_2]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[asyncio_77]] - code
+- [[auth_headers()_2]] - code - gateway/tests/conftest.py
+- [[auth_headers()_3]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[auth_headers()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[bot_config.py]] - code - gateway/ingest_api/bot_config.py
 - [[client()_14]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[client()_15]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[config_watcher()]] - code - gateway/ingest_api/config.py
 - [[conftest.py]] - code - gateway/tests/conftest.py
-- [[field_validator_3]] - code
-- [[fixture_108]] - code
+- [[field_validator_2]] - code
 - [[fixture_109]] - code
 - [[fixture_110]] - code
-- [[forward_to_agent builds URL from target.chat_path.]] - rationale - gateway/tests/test_router.py
-- [[health_check builds URL from target.health_path.]] - rationale - gateway/tests/test_router.py
+- [[fixture_111]] - code
+- [[fixture_112]] - code
+- [[fixture_113]] - code
 - [[ingest_apiconfig.py]] - code - gateway/ingest_api/config.py
-- [[json()_2]] - code - gateway/tests/test_router.py
-- [[load_config computes CORS origins from the configured port.]] - rationale - gateway/tests/test_router.py
+- [[ledger()_2]] - code - gateway/tests/test_audit_chain.py
+- [[ledger.py]] - code - gateway/ingest_api/ledger.py
 - [[load_config()]] - code - gateway/ingest_api/config.py
 - [[mcp_proxy_data is an empty dict when section is absent from YAML.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
 - [[mcp_proxy_data is populated from the mcp_proxy YAML section.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
-- [[mock_get()]] - code - gateway/tests/test_router.py
-- [[mock_get()_1]] - code - gateway/tests/test_router.py
-- [[mock_post()_7]] - code - gateway/tests/test_router.py
-- [[mock_post()_8]] - code - gateway/tests/test_router.py
-- [[mock_post()_9]] - code - gateway/tests/test_router.py
-- [[mock_post()_10]] - code - gateway/tests/test_router.py
 - [[proxy_allowed_domains is empty list when proxy section is absent from YAML.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
 - [[proxy_allowed_domains is populated from the proxy.allowed_domains YAML section.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
-- [[raise_for_status()]] - code - gateway/tests/test_router.py
-- [[raise_for_status()_1]] - code - gateway/tests/test_router.py
 - [[reload_config()]] - code - gateway/ingest_api/config.py
 - [[resolve_config_path honors the explicit arg and AGENTSHROUD_CONFIG env.]] - rationale - gateway/tests/test_config_hot_reload.py
 - [[resolve_config_path()]] - code - gateway/ingest_api/config.py
-- [[route_to='hermes' must resolve to the Hermes AgentTarget.]] - rationale - gateway/tests/test_router.py
-- [[router()_1]] - code - gateway/tests/test_router.py
-- [[router_config()]] - code - gateway/tests/test_router.py
-- [[sanitizer()_4]] - code - gateway/tests/conftest.py
+- [[sanitizer()_5]] - code - gateway/tests/conftest.py
+- [[ssh_config()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[test_apply_swaps_only_reloadable_fields()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_audit_chain.py]] - code - gateway/tests/test_audit_chain.py
 - [[test_bot_config_base_url()]] - code - gateway/tests/test_config.py
 - [[test_bot_config_resolved_container_name_defaults_to_agentshroud_id()]] - code - gateway/tests/test_config.py
 - [[test_bot_config_resolved_container_name_uses_explicit_override()]] - code - gateway/tests/test_config.py
-- [[test_bot_service_names_uses_resolved_container_name()]] - code - gateway/tests/test_config.py
 - [[test_client()]] - code - gateway/tests/conftest.py
 - [[test_config()]] - code - gateway/tests/conftest.py
 - [[test_config()_1]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[test_config.py]] - code - gateway/tests/test_config.py
 - [[test_config_defaults()]] - code - gateway/tests/test_config.py
 - [[test_config_hot_reload.py]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_config_with_ssh()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[test_cors_origins_include_configured_port()]] - code - gateway/tests/test_router.py
+- [[test_config_with_ssh()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[test_default_mtime_reads_real_file_and_handles_missing()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_delete_entry()]] - code - gateway/tests/test_ledger.py
+- [[test_delete_nonexistent()]] - code - gateway/tests/test_ledger.py
 - [[test_entity_type_mapping()]] - code - gateway/tests/test_config.py
 - [[test_field_partition_is_disjoint_and_covers_model()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_forward_to_agent_http_error()]] - code - gateway/tests/test_router.py
-- [[test_forward_to_agent_offline()]] - code - gateway/tests/test_router.py
-- [[test_forward_to_agent_timeout()]] - code - gateway/tests/test_router.py
-- [[test_forward_to_agent_unexpected_error()]] - code - gateway/tests/test_router.py
-- [[test_forward_uses_chat_path()]] - code - gateway/tests/test_router.py
-- [[test_health_check_healthy_agent()]] - code - gateway/tests/test_router.py
-- [[test_health_check_offline_agent()]] - code - gateway/tests/test_router.py
-- [[test_health_check_single_target()]] - code - gateway/tests/test_router.py
-- [[test_health_check_uses_health_path()]] - code - gateway/tests/test_router.py
-- [[test_hermes_and_openclaw_coexist()]] - code - gateway/tests/test_router.py
+- [[test_get_entry()]] - code - gateway/tests/test_ledger.py
+- [[test_get_stats()_2]] - code - gateway/tests/test_ledger.py
+- [[test_initialize_is_idempotent()_1]] - code - gateway/tests/test_ledger.py
 - [[test_ledger()]] - code - gateway/tests/conftest.py
-- [[test_list_targets()]] - code - gateway/tests/test_router.py
+- [[test_ledger.py]] - code - gateway/tests/test_ledger.py
 - [[test_load_config()]] - code - gateway/tests/test_config.py
 - [[test_load_config_has_bots()]] - code - gateway/tests/test_config.py
 - [[test_load_config_registers_hermes()]] - code - gateway/tests/test_config.py
 - [[test_mcp_result_endpoint.py]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[test_performance.py]] - code - gateway/tests/test_performance.py
+- [[test_query_ledger()]] - code - gateway/tests/test_ledger.py
+- [[test_query_with_filter()]] - code - gateway/tests/test_ledger.py
+- [[test_query_with_forwarded_to_filter()]] - code - gateway/tests/test_ledger.py
+- [[test_query_with_time_filters()]] - code - gateway/tests/test_ledger.py
+- [[test_record_entry()]] - code - gateway/tests/test_ledger.py
 - [[test_reload_applies_valid_change()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_reload_missing_file_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_reload_no_reloadable_field_changed()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_reload_rejects_invalid_and_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_reload_rejects_schema_violation_and_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_resolve_config_path_explicit_and_env()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_resolve_target_default()]] - code - gateway/tests/test_router.py
-- [[test_resolve_target_explicit()]] - code - gateway/tests/test_router.py
-- [[test_resolve_target_invalid_explicit()]] - code - gateway/tests/test_router.py
-- [[test_resolves_hermes_target()]] - code - gateway/tests/test_router.py
-- [[test_router.py]] - code - gateway/tests/test_router.py
-- [[test_router_config_accepts_docker_service_hostname()]] - code - gateway/tests/test_config.py
-- [[test_router_config_accepts_hermes_hostname()]] - code - gateway/tests/test_config.py
+- [[test_ssh_write_file_endpoint.py]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[test_telegram_proxy_multibot.py]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[test_watcher_ignores_missing_file()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_watcher_reloads_on_mtime_change()]] - code - gateway/tests/test_config_hot_reload.py
@@ -203,50 +213,59 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_test_security_integration.py]]
-- 23 edges to [[_COMMUNITY_AgentTarget]]
-- 19 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 16 edges to [[_COMMUNITY_PIIConfig]]
-- 13 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 11 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 10 edges to [[_COMMUNITY_api.py]]
+- 39 edges to [[_COMMUNITY_PIIConfig]]
+- 28 edges to [[_COMMUNITY_test_ssh_endpoints.py]]
+- 25 edges to [[_COMMUNITY_EdgeStore]]
+- 18 edges to [[_COMMUNITY_lifespan.py]]
+- 16 edges to [[_COMMUNITY_ApprovalRequest]]
+- 14 edges to [[_COMMUNITY_AgentTarget]]
+- 14 edges to [[_COMMUNITY_TestConfigValidation]]
+- 13 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 9 edges to [[_COMMUNITY_test_security_integration.py]]
+- 9 edges to [[_COMMUNITY_api.py]]
 - 9 edges to [[_COMMUNITY_MCPPolicyEngine]]
-- 8 edges to [[_COMMUNITY_lifespan.py]]
-- 6 edges to [[_COMMUNITY_ForwardRequest]]
-- 5 edges to [[_COMMUNITY_TestConfigValidation]]
+- 6 edges to [[_COMMUNITY_asyncio_1]]
+- 5 edges to [[_COMMUNITY__b64]]
+- 4 edges to [[_COMMUNITY_TestSecurityPipelineChainLatency]]
+- 4 edges to [[_COMMUNITY_fastapi]]
+- 4 edges to [[_COMMUNITY_RBACConfig]]
+- 4 edges to [[_COMMUNITY_PromptGuard]]
 - 4 edges to [[_COMMUNITY_socrouter.py]]
-- 4 edges to [[_COMMUNITY_EdgeStore]]
-- 3 edges to [[_COMMUNITY_RBACConfig]]
-- 3 edges to [[_COMMUNITY_PromptGuard]]
+- 4 edges to [[_COMMUNITY_app]]
+- 3 edges to [[_COMMUNITY_TrustManager]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 2 edges to [[_COMMUNITY_ProxyResult]]
-- 2 edges to [[_COMMUNITY_ServiceManager]]
-- 2 edges to [[_COMMUNITY_app]]
-- 2 edges to [[_COMMUNITY_test_web_api_coverage.py]]
-- 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 2 edges to [[_COMMUNITY_Role]]
-- 2 edges to [[_COMMUNITY_test_mfa_guard.py]]
+- 2 edges to [[_COMMUNITY_SSHProxy]]
+- 2 edges to [[_COMMUNITY_telegram_api_proxy]]
+- 2 edges to [[_COMMUNITY__engine]]
+- 2 edges to [[_COMMUNITY_pydantic]]
 - 1 edge to [[_COMMUNITY_TestTelegramTokenRegistry]]
-- 1 edge to [[_COMMUNITY_TestTelegramProxyRouteMultiBot]]
-- 1 edge to [[_COMMUNITY_TestMultiBotContextvarRouting]]
-- 1 edge to [[_COMMUNITY_test_config_validation.py]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_TestTelegramTokenRegistryRebuildOnMiss]]
-- 1 edge to [[_COMMUNITY_LLMProxy]]
+- 1 edge to [[_COMMUNITY_TestTelegramProxyRouteMultiBot]]
+- 1 edge to [[_COMMUNITY_dot-test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint]]
+- 1 edge to [[_COMMUNITY_SecurityPipeline]]
+- 1 edge to [[_COMMUNITY_dot-test_write_file_non_numeric_stdout_falls_back_to_zero_bytes]]
+- 1 edge to [[_COMMUNITY_TestMultiBotContextvarRouting]]
+- 1 edge to [[_COMMUNITY_ServiceManager]]
+- 1 edge to [[_COMMUNITY_dot-proxy_messages]]
 - 1 edge to [[_COMMUNITY__build_image_targets]]
 - 1 edge to [[_COMMUNITY_daily_cve_report.py]]
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
-- 1 edge to [[_COMMUNITY_test_filter_xml_blocks.py]]
-- 1 edge to [[_COMMUNITY_test_mcp_proxy.py]]
-- 1 edge to [[_COMMUNITY_ApprovalRequest]]
+- 1 edge to [[_COMMUNITY_socmodels.py]]
 - 1 edge to [[_COMMUNITY_test_e2e_watchtower.py]]
-- 1 edge to [[_COMMUNITY_call_pipeline.py]]
-- 1 edge to [[_COMMUNITY_test_observatory_mode.py]]
 - 1 edge to [[_COMMUNITY_test_redteam_probes.py]]
+- 1 edge to [[_COMMUNITY_prompt_guard.py]]
+- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
+- 1 edge to [[_COMMUNITY_test_e2e_proxy.py]]
+- 1 edge to [[_COMMUNITY_TrustLevel]]
+- 1 edge to [[_COMMUNITY_test_observatory_mode.py]]
+- 1 edge to [[_COMMUNITY_test_mfa_guard.py]]
+- 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
 - 1 edge to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 1 edge to [[_COMMUNITY_test_mcp_proxy.py]]
 
 ## Top bridge nodes
-- [[ingest_apiconfig.py]] - degree 73, connects to 23 communities
-- [[load_config()]] - degree 51, connects to 13 communities
-- [[test_mcp_result_endpoint.py]] - degree 18, connects to 7 communities
-- [[test_telegram_proxy_multibot.py]] - degree 10, connects to 7 communities
-- [[GatewayConfig]] - degree 48, connects to 6 communities
+- [[ingest_apiconfig.py]] - degree 73, connects to 21 communities
+- [[load_config()]] - degree 51, connects to 15 communities
+- [[test_ssh_write_file_endpoint.py]] - degree 33, connects to 11 communities
+- [[GatewayConfig]] - degree 48, connects to 8 communities
+- [[test_mcp_result_endpoint.py]] - degree 18, connects to 8 communities

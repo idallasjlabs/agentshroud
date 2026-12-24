@@ -10,7 +10,7 @@ members: 26
 ## Members
 - [[dot-ompagentsi-tw]] - document - .omp/agents/i-tw.md
 - [[API  Function Reference_6]] - document - .omp/agents/i-tw.md
-- [[Anti-Patterns to Flag_36]] - document - .omp/agents/i-tw.md
+- [[Anti-Patterns to Flag_41]] - document - .omp/agents/i-tw.md
 - [[Architecture Decision Record (ADR)_6]] - document - .omp/agents/i-tw.md
 - [[Changelog Entry_6]] - document - .omp/agents/i-tw.md
 - [[Core Discipline Understand → Structure → Write → Validate_6]] - document - .omp/agents/i-tw.md
@@ -24,8 +24,8 @@ members: 26
 - [[If not → escalate to field team via ops-alerts_6]] - document - .omp/agents/i-tw.md
 - [[Query the control DB_6]] - document - .omp/agents/i-tw.md
 - [[README — Entry Point for a Repo or Service_6]] - document - .omp/agents/i-tw.md
-- [[Role_159]] - document - .omp/agents/i-tw.md
-- [[Rules_37]] - document - .omp/agents/i-tw.md
+- [[Role_170]] - document - .omp/agents/i-tw.md
+- [[Rules_43]] - document - .omp/agents/i-tw.md
 - [[Runbook — Operational Decision Tree_6]] - document - .omp/agents/i-tw.md
 - [[Skill Technical Writer (TW)_6]] - document - .omp/agents/i-tw.md
 - [[Validation Checklist_14]] - document - .omp/agents/i-tw.md

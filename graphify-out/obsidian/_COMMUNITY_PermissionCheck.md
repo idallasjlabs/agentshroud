@@ -13,7 +13,7 @@ members: 21
 - [[dot-check_all()]] - code - gateway/proxy/mcp_permissions.py
 - [[dot-check_rate_limit()]] - code - gateway/proxy/mcp_permissions.py
 - [[dot-check_tool_parameters()]] - code - gateway/proxy/mcp_permissions.py
-- [[dot-check_tool_permission()_1]] - code - gateway/proxy/mcp_permissions.py
+- [[dot-check_tool_permission()]] - code - gateway/proxy/mcp_permissions.py
 - [[dot-get_trust_level()]] - code - gateway/proxy/mcp_permissions.py
 - [[Audit signal for blocked admin-private tool access attempts.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[Block non-owner tool calls that reference admin-private data pathscontent.]] - rationale - gateway/proxy/mcp_permissions.py
@@ -28,7 +28,7 @@ members: 21
 - [[Result of a permission check.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[Run all permission checks in order. Returns first failure or final success.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[Track rate limit state for a tool+agent combo.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[_walk()_1]] - code - gateway/proxy/mcp_permissions.py
+- [[_walk()]] - code - gateway/proxy/mcp_permissions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,12 +38,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 1 edge to [[_COMMUNITY_PermissionLevel]]
+- 13 edges to [[_COMMUNITY_test_mcp_proxy.py]]
 
 ## Top bridge nodes
-- [[PermissionCheck]] - degree 9, connects to 2 communities
+- [[PermissionCheck]] - degree 9, connects to 1 community
 - [[dot-check_all()]] - degree 7, connects to 1 community
 - [[dot-check_tool_parameters()]] - degree 7, connects to 1 community
-- [[dot-check_tool_permission()_1]] - degree 7, connects to 1 community
+- [[dot-check_tool_permission()]] - degree 7, connects to 1 community
 - [[dot-check_agent_server_access()]] - degree 5, connects to 1 community

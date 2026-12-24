@@ -9,12 +9,12 @@ members: 8
 
 ## Members
 - [[dot-ompagentsmnemosyne]] - document - .omp/agents/mnemosyne.md
-- [[Input Requirements_42]] - document - .omp/agents/mnemosyne.md
+- [[Input Requirements_45]] - document - .omp/agents/mnemosyne.md
 - [[Mnemosyne — Retention Engineer_6]] - document - .omp/agents/mnemosyne.md
-- [[Output Format_50]] - document - .omp/agents/mnemosyne.md
+- [[Output Format_56]] - document - .omp/agents/mnemosyne.md
 - [[Persona_42]] - document - .omp/agents/mnemosyne.md
-- [[Quality Checklist_42]] - document - .omp/agents/mnemosyne.md
-- [[Role_87]] - document - .omp/agents/mnemosyne.md
+- [[Quality Checklist_45]] - document - .omp/agents/mnemosyne.md
+- [[Role_99]] - document - .omp/agents/mnemosyne.md
 - [[System Prompt_42]] - document - .omp/agents/mnemosyne.md
 
 ## Live Query (requires Dataview plugin)

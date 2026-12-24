@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-cursoragentshermes]] - document - .cursor/agents/hermes.md
-- [[Hermes — Reference Verifier_2]] - document - .cursor/agents/hermes.md
-- [[Input Requirements_30]] - document - .cursor/agents/hermes.md
-- [[Output Format_38]] - document - .cursor/agents/hermes.md
-- [[Persona_30]] - document - .cursor/agents/hermes.md
-- [[Quality Checklist_30]] - document - .cursor/agents/hermes.md
-- [[Role_75]] - document - .cursor/agents/hermes.md
-- [[System Prompt_30]] - document - .cursor/agents/hermes.md
+- [[Hermes — Reference Verifier_2]] - document - .agents/skills/hermes/SKILL.md
+- [[Input Requirements_33]] - document - .agents/skills/hermes/SKILL.md
+- [[Output Format_44]] - document - .agents/skills/hermes/SKILL.md
+- [[Persona_30]] - document - .agents/skills/hermes/SKILL.md
+- [[Quality Checklist_33]] - document - .agents/skills/hermes/SKILL.md
+- [[Role_86]] - document - .agents/skills/hermes/SKILL.md
+- [[System Prompt_30]] - document - .agents/skills/hermes/SKILL.md
+- [[hermesSKILL]] - document - .agents/skills/hermes/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

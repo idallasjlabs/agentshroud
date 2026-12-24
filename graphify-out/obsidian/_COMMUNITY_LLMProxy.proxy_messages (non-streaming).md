@@ -45,17 +45,3 @@ members: 30
 TABLE source_file, type FROM #community/LLMProxyproxy_messages_non-streaming
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_LLMProxy]]
-- 4 edges to [[_COMMUNITY__make_proxy_2]]
-- 3 edges to [[_COMMUNITY_start.sh]]
-- 2 edges to [[_COMMUNITY_test_main_simple.py]]
-- 2 edges to [[_COMMUNITY_test_llm_proxy.py]]
-
-## Top bridge nodes
-- [[LLMProxy.proxy_messages (non-streaming)]] - degree 25, connects to 2 communities
-- [[LLMProxy.proxy_messages_streaming]] - degree 17, connects to 2 communities
-- [[LLMProxy._normalize_local_model]] - degree 6, connects to 2 communities
-- [[LLMProxy._local_secondary_failover_request]] - degree 7, connects to 1 community
-- [[LLMProxy._strip_fieldflare_unsupported_fields]] - degree 7, connects to 1 community

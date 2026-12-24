@@ -21,7 +21,7 @@ members: 24
 - [[A. `mac_app_catalog.json` — Machine-readable manifest_2]] - document - .agents/skills/mac-app-discovery/SKILL.md
 - [[B. `mac_app_catalog.md` — Human-readable catalog_2]] - document - .agents/skills/mac-app-discovery/SKILL.md
 - [[Discovery Strategy_2]] - document - .agents/skills/mac-app-discovery/SKILL.md
-- [[Error Handling_4]] - document - .agents/skills/mac-app-discovery/SKILL.md
+- [[Error Handling_7]] - document - .agents/skills/mac-app-discovery/SKILL.md
 - [[Future Extensions (for collaborative sharing)_3]] - document - .agents/skills/mac-app-discovery/SKILL.md
 - [[Mac App Discovery Skill_3]] - document - .agents/skills/mac-app-discovery/SKILL.md
 - [[Performance Notes_3]] - document - .agents/skills/mac-app-discovery/SKILL.md

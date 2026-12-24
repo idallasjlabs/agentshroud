@@ -22,7 +22,7 @@ members: 24
 - [[A. `mac_app_catalog.json` — Machine-readable manifest_3]] - document - .cursor/agents/mac-app-discovery.md
 - [[B. `mac_app_catalog.md` — Human-readable catalog_3]] - document - .cursor/agents/mac-app-discovery.md
 - [[Discovery Strategy_3]] - document - .cursor/agents/mac-app-discovery.md
-- [[Error Handling_5]] - document - .cursor/agents/mac-app-discovery.md
+- [[Error Handling_8]] - document - .cursor/agents/mac-app-discovery.md
 - [[Future Extensions (for collaborative sharing)_4]] - document - .cursor/agents/mac-app-discovery.md
 - [[Mac App Discovery Skill_4]] - document - .cursor/agents/mac-app-discovery.md
 - [[Performance Notes_4]] - document - .cursor/agents/mac-app-discovery.md

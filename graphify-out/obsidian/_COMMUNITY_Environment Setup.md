@@ -10,7 +10,7 @@ members: 4
 ## Members
 - [[API Keys]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[Environment Setup]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
-- [[MCP Servers_1]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
+- [[MCP Servers]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[Required Tools]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 
 ## Live Query (requires Dataview plugin)

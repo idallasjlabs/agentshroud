@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[dot-cursoragentsi-production]] - document - .cursor/agents/i-production.md
-- [[Follow-up (within 48 hours)_2]] - document - .cursor/agents/i-production.md
-- [[Glue Job Rollback_2]] - document - .cursor/agents/i-production.md
-- [[Immediate (within 2 hours)_2]] - document - .cursor/agents/i-production.md
-- [[Incident Response Workflow_2]] - document - .cursor/agents/i-production.md
-- [[Phase 1 ASSESS (Max 5 minutes)_2]] - document - .cursor/agents/i-production.md
-- [[Phase 2 COMMUNICATE (Concurrent with assess)_2]] - document - .cursor/agents/i-production.md
-- [[Phase 3 MITIGATE (Rollback First!)_2]] - document - .cursor/agents/i-production.md
-- [[Post-Incident_2]] - document - .cursor/agents/i-production.md
-- [[Post-Mortem Template_2]] - document - .cursor/agents/i-production.md
-- [[RDS Rollback (Point-in-Time or Snapshot)_2]] - document - .cursor/agents/i-production.md
-- [[Role_232]] - document - .cursor/agents/i-production.md
-- [[S3 Data Rollback_2]] - document - .cursor/agents/i-production.md
-- [[Severity Matrix_2]] - document - .cursor/agents/i-production.md
-- [[Skill Incident Response (INCIDENT)_2]] - document - .cursor/agents/i-production.md
-- [[Step Function Rollback_2]] - document - .cursor/agents/i-production.md
-- [[Zabbix Rollback_2]] - document - .cursor/agents/i-production.md
+- [[Follow-up (within 48 hours)_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Glue Job Rollback_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Immediate (within 2 hours)_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Incident Response Workflow_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Phase 1 ASSESS (Max 5 minutes)_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Phase 2 COMMUNICATE (Concurrent with assess)_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Phase 3 MITIGATE (Rollback First!)_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Post-Incident_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Post-Mortem Template_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[RDS Rollback (Point-in-Time or Snapshot)_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Role_238]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[S3 Data Rollback_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Severity Matrix_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Skill Incident Response (INCIDENT)_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Step Function Rollback_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Zabbix Rollback_2]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[openclawskillsi-productionSKILL]] - document - docker/config/openclaw/skills/i-production/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

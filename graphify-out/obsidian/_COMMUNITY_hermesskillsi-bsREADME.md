@@ -14,18 +14,18 @@ members: 60
 - [[Data Validation (DATA-VAL)_1]] - document - docker/config/hermes/skills/i-data/README.md
 - [[Git Workflow Guardian (GIT-GUARD)_1]] - document - docker/config/hermes/skills/i-gg/README.md
 - [[Hermes — Podcast Production Orchestrator_2]] - document - docker/config/hermes/skills/i-hermes/README.md
-- [[Purpose_157]] - document - docker/config/hermes/skills/i-aws/README.md
-- [[Purpose_158]] - document - docker/config/hermes/skills/i-bs/README.md
-- [[Purpose_159]] - document - docker/config/hermes/skills/i-data/README.md
-- [[Purpose_160]] - document - docker/config/hermes/skills/i-eightd/README.md
-- [[Purpose_161]] - document - docker/config/hermes/skills/i-gg/README.md
-- [[Purpose_162]] - document - docker/config/hermes/skills/i-hermes/README.md
-- [[Purpose_163]] - document - docker/config/hermes/skills/i-mac/README.md
-- [[Purpose_164]] - document - docker/config/hermes/skills/i-sav/README.md
-- [[Purpose_165]] - document - docker/config/hermes/skills/i-sec-offense/README.md
-- [[Purpose_166]] - document - docker/config/hermes/skills/i-sec/README.md
-- [[Purpose_167]] - document - docker/config/hermes/skills/i-tw/README.md
-- [[Purpose_168]] - document - docker/config/hermes/skills/i-vulcan/README.md
+- [[Purpose_153]] - document - docker/config/hermes/skills/i-aws/README.md
+- [[Purpose_154]] - document - docker/config/hermes/skills/i-bs/README.md
+- [[Purpose_155]] - document - docker/config/hermes/skills/i-data/README.md
+- [[Purpose_156]] - document - docker/config/hermes/skills/i-eightd/README.md
+- [[Purpose_157]] - document - docker/config/hermes/skills/i-gg/README.md
+- [[Purpose_158]] - document - docker/config/hermes/skills/i-hermes/README.md
+- [[Purpose_159]] - document - docker/config/hermes/skills/i-mac/README.md
+- [[Purpose_160]] - document - docker/config/hermes/skills/i-sav/README.md
+- [[Purpose_161]] - document - docker/config/hermes/skills/i-sec-offense/README.md
+- [[Purpose_162]] - document - docker/config/hermes/skills/i-sec/README.md
+- [[Purpose_163]] - document - docker/config/hermes/skills/i-tw/README.md
+- [[Purpose_164]] - document - docker/config/hermes/skills/i-vulcan/README.md
 - [[Red Team Adversarial Tester (SEC-OFFENSE)_2]] - document - docker/config/hermes/skills/i-sec-offense/README.md
 - [[Related Skills_116]] - document - docker/config/hermes/skills/i-aws/README.md
 - [[Related Skills_117]] - document - docker/config/hermes/skills/i-bs/README.md
@@ -78,13 +78,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Quality Assurance (SKILL)]]
-- 1 edge to [[_COMMUNITY_Atlas — Curriculum Architect_1]]
-- 1 edge to [[_COMMUNITY_System Audit Documentation_1]]
-- 1 edge to [[_COMMUNITY_Blue Team Security Auditor (SEC-DEFENSE)_1]]
-- 1 edge to [[_COMMUNITY_AgentShroud Red Team Adversarial Tester_3]]
+- 1 edge to [[_COMMUNITY_Atlas — Curriculum Architect]]
+- 1 edge to [[_COMMUNITY_System Audit Documentation]]
+- 1 edge to [[_COMMUNITY_Blue Team Security Auditor (SEC-DEFENSE)]]
+- 1 edge to [[_COMMUNITY_AgentShroud Red Team Adversarial Tester]]
 - 1 edge to [[_COMMUNITY_CICD Pipeline Advisor (README)]]
 - 1 edge to [[_COMMUNITY_Project Management (SKILL)]]
-- 1 edge to [[_COMMUNITY_AgentShroud Blue Team Security Auditor_3]]
+- 1 edge to [[_COMMUNITY_AgentShroud Blue Team Security Auditor]]
 - 1 edge to [[_COMMUNITY_Test-Driven Development README]]
 - 1 edge to [[_COMMUNITY_Technical Illustrator (i-ti)]]
 

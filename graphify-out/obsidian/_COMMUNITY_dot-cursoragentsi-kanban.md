@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-cursoragentsi-kanban]] - document - .cursor/agents/i-kanban.md
-- [[Skill kanban_3]] - document - .cursor/agents/i-kanban.md
+- [[Skill kanban_4]] - document - .cursor/agents/i-kanban.md
 
 ## Live Query (requires Dataview plugin)
 

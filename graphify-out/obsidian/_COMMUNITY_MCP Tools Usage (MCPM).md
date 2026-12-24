@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[MCP Tools Usage (MCPM)_1]] - document - docker/config/hermes/skills/i-mcpm/README.md
-- [[Purpose_79]] - document - docker/config/hermes/skills/i-mcpm/README.md
-- [[Related Skills_43]] - document - docker/config/hermes/skills/i-mcpm/README.md
-- [[Usage_49]] - document - docker/config/hermes/skills/i-mcpm/README.md
+- [[Purpose_99]] - document - docker/config/hermes/skills/i-mcpm/README.md
+- [[Related Skills_57]] - document - docker/config/hermes/skills/i-mcpm/README.md
+- [[Usage_63]] - document - docker/config/hermes/skills/i-mcpm/README.md
 - [[hermesskillsi-mcpmREADME]] - document - docker/config/hermes/skills/i-mcpm/README.md
 
 ## Live Query (requires Dataview plugin)

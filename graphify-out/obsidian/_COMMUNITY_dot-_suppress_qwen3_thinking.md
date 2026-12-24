@@ -30,12 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_LLMProxy]]
+- 10 edges to [[_COMMUNITY_LLMProxy]]
+- 2 edges to [[_COMMUNITY_dot-proxy_messages]]
 - 1 edge to [[_COMMUNITY_test_anthropic_openai_translator.py]]
 
 ## Top bridge nodes
+- [[dot-_suppress_qwen3_thinking()]] - degree 12, connects to 2 communities
 - [[test_llm_proxy_thinking_suppression.py]] - degree 12, connects to 2 communities
-- [[dot-_suppress_qwen3_thinking()]] - degree 12, connects to 1 community
 - [[test_nemotron_alias_gets_reasoning_effort_none_and_text_untouched()]] - degree 4, connects to 1 community
 - [[test_nemotron_normalized_full_path_gets_reasoning_effort_none()]] - degree 4, connects to 1 community
 - [[test_non_qwen_caller_supplied_effort_is_overridden_to_none()]] - degree 4, connects to 1 community

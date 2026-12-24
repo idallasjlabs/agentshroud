@@ -15,13 +15,13 @@ members: 17
 - [[ForwardRequest_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[ForwardResponse_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[Imports From  Exports To_3]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Key Classes  Functions_19]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Key Classes  Functions_27]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[Known Issues  Notes_4]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[Model Details]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Purpose_139]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Purpose_148]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[RedactionDetail_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Related_23]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Responsibilities_23]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Related_31]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Responsibilities_31]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[SSHExecRequest  SSHExecResponse]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[models.py_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[models.py]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md

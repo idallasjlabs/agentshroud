@@ -16,7 +16,7 @@ members: 10
 - [[9) CONFIGURATION FILES_1]] - document - AGENTS.md
 - [[Conda Environment_2]] - document - AGENTS.md
 - [[Goal Codex is a secondarytertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass._1]] - document - AGENTS.md
-- [[Rules_57]] - document - AGENTS.md
+- [[Rules_62]] - document - AGENTS.md
 - [[Testing Agent Workflow_2]] - document - AGENTS.md
 
 ## Live Query (requires Dataview plugin)

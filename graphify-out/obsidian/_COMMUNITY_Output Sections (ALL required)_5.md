@@ -22,7 +22,7 @@ members: 16
 - [[Output Format Rules_5]] - document - .opencode/agents/i-pca.md
 - [[Output Sections (ALL required)_5]] - document - .opencode/agents/i-pca.md
 - [[Persisted Artifact Mode (opt-in repos only)_5]] - document - .opencode/agents/i-pca.md
-- [[Role_247]] - document - .opencode/agents/i-pca.md
+- [[Role_264]] - document - .opencode/agents/i-pca.md
 - [[Skill Pre-Change Analysis (PCA)_5]] - document - .opencode/agents/i-pca.md
 
 ## Live Query (requires Dataview plugin)

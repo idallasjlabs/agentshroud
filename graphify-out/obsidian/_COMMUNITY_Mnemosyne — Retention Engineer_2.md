@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-cursoragentsmnemosyne]] - document - .cursor/agents/mnemosyne.md
-- [[Input Requirements_31]] - document - .cursor/agents/mnemosyne.md
-- [[Mnemosyne — Retention Engineer_2]] - document - .cursor/agents/mnemosyne.md
-- [[Output Format_39]] - document - .cursor/agents/mnemosyne.md
-- [[Persona_31]] - document - .cursor/agents/mnemosyne.md
-- [[Quality Checklist_31]] - document - .cursor/agents/mnemosyne.md
-- [[Role_76]] - document - .cursor/agents/mnemosyne.md
-- [[System Prompt_31]] - document - .cursor/agents/mnemosyne.md
+- [[Input Requirements_34]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[Mnemosyne — Retention Engineer_2]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[Output Format_45]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[Persona_31]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[Quality Checklist_34]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[Role_87]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[System Prompt_31]] - document - .agents/skills/mnemosyne/SKILL.md
+- [[mnemosyneSKILL]] - document - .agents/skills/mnemosyne/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

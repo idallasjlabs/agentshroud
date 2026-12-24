@@ -19,7 +19,7 @@ members: 14
 - [[Closing Gate_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
 - [[Output Format Rules_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
 - [[Output Sections (ALL required)_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[Role_270]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[Role_285]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
 - [[Skill Pre-Change Analysis (PCA)_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
 - [[openclawskillsi-pcaSKILL]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
 

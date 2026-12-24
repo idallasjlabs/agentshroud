@@ -8,16 +8,16 @@ members: 107
 **Members:** 107 nodes
 
 ## Members
-- [[dot-__init__()_113]] - code - gateway/security/mcp_policy.py
-- [[dot-__init__()_114]] - code - gateway/tests/test_mcp_policy.py
-- [[dot-__post_init__()_4]] - code - gateway/security/mcp_policy.py
-- [[dot-_decide()_1]] - code - gateway/security/mcp_policy.py
-- [[dot-_tier_for()_1]] - code - gateway/security/mcp_policy.py
+- [[dot-__init__()_116]] - code - gateway/security/mcp_policy.py
+- [[dot-__init__()_117]] - code - gateway/tests/test_mcp_policy.py
+- [[dot-__post_init__()]] - code - gateway/security/mcp_policy.py
+- [[dot-_decide()]] - code - gateway/security/mcp_policy.py
+- [[dot-_tier_for()]] - code - gateway/security/mcp_policy.py
 - [[dot-allowed()]] - code - gateway/security/mcp_policy.py
 - [[dot-enforce()]] - code - gateway/security/mcp_policy.py
 - [[dot-evaluate()]] - code - gateway/security/mcp_policy.py
-- [[dot-from_dict()_7]] - code - gateway/security/mcp_policy.py
-- [[dot-submit_tool_request()_4]] - code - gateway/tests/test_mcp_policy.py
+- [[dot-from_dict()_4]] - code - gateway/security/mcp_policy.py
+- [[dot-submit_tool_request()_3]] - code - gateway/tests/test_mcp_policy.py
 - [[dot-test_configured_servers_are_allowlisted_by_default()]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
 - [[dot-test_engine_allows_known_server_under_default()]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
 - [[dot-test_engine_denies_unknown_server_under_default()]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
@@ -25,7 +25,7 @@ members: 107
 - [[dot-test_explicit_policy_section_is_not_overridden()]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
 - [[dot-test_missing_section_yields_deny_by_default_policy()]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
 - [[dot-test_no_mcp_section_still_deny_by_default()]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
-- [[dot-wait_for_decision()_4]] - code - gateway/tests/test_mcp_policy.py
+- [[dot-wait_for_decision()_3]] - code - gateway/tests/test_mcp_policy.py
 - [[A REAL EnhancedApprovalQueue + default ToolRiskConfig must NOT let the engine's…]] - rationale - gateway/tests/test_mcp_policy.py
 - [[A config with no mcp_proxy AND no mcp_policy still yields a fail-closed default…]] - rationale - gateway/tests/test_mcp_policy_default_failclosed.py
 - [[A destructive tool the operator forgot to classify is still caught as high-risk…]] - rationale - gateway/tests/test_mcp_policy.py
@@ -38,11 +38,11 @@ members: 107
 - [[A stock config (no mcp_policy) must produce a non-empty, deny-by-default…]] - rationale - gateway/tests/test_mcp_policy_default_failclosed.py
 - [[An empty config denies everything — never a blanket allow.]] - rationale - gateway/tests/test_mcp_policy.py
 - [[An operator-authored mcp_policy section must be honoured verbatim.]] - rationale - gateway/tests/test_mcp_policy_default_failclosed.py
-- [[Any_38]] - code
+- [[Any_45]] - code
 - [[Decides allow  deny  require-approval for MCP tool calls. Usage engine =…]] - rationale - gateway/security/mcp_policy.py
 - [[Declarative MCP security policy. Loaded from the ``mcp_policy`` section of…]] - rationale - gateway/security/mcp_policy.py
 - [[End-to-end the engine wired into MCPProxy with a REAL approval queue must…]] - rationale - gateway/tests/test_mcp_policy.py
-- [[Enum_21]] - code
+- [[Enum_18]] - code
 - [[Evaluate a single MCP tool call. Pure — no IO, no side effects beyond best-…]] - rationale - gateway/security/mcp_policy.py
 - [[Evaluate and resolve the decision to a terminal ALLOWDENY. For…]] - rationale - gateway/security/mcp_policy.py
 - [[Fail-closed intent even on a known server, an obviously destructive tool must…]] - rationale - gateway/tests/test_mcp_policy_default_failclosed.py
@@ -60,7 +60,7 @@ members: 107
 - [[Normalize a servertool reference for robust, evasion-resistant matching.…]] - rationale - gateway/security/mcp_policy.py
 - [[Owner skips the approval gate for high-risk tools, but a denylisted tool is…]] - rationale - gateway/tests/test_mcp_policy.py
 - [[Parse a policy config from a plain dict (e.g. loaded from YAML).]] - rationale - gateway/security/mcp_policy.py
-- [[Path_37]] - code
+- [[Path_34]] - code
 - [[Resolve the risk tier for a tool. Explicit classification (qualified beats…]] - rationale - gateway/security/mcp_policy.py
 - [[TDD — WS-E finding RT-11 (HIGH, deploy) MCP policy engine ships DORMANT.…]] - rationale - gateway/tests/test_mcp_policy_default_failclosed.py
 - [[TestDefaultMcpPolicyIsFailClosed]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
@@ -73,19 +73,19 @@ members: 107
 - [[True only for a terminal ALLOW. REQUIRE_APPROVAL is not allowed on its own —…]] - rationale - gateway/security/mcp_policy.py
 - [[When an operator explicitly opts into default-allow, a non-allowlisted server…]] - rationale - gateway/tests/test_mcp_policy.py
 - [[_FakeApprovalQueue]] - code - gateway/tests/test_mcp_policy.py
-- [[_base_config()_1]] - code - gateway/tests/test_mcp_policy.py
-- [[_boom()_9]] - code - gateway/tests/test_mcp_policy.py
-- [[_boom()_10]] - code - gateway/tests/test_mcp_policy.py
+- [[_base_config()]] - code - gateway/tests/test_mcp_policy.py
+- [[_boom()_11]] - code - gateway/tests/test_mcp_policy.py
+- [[_boom()_12]] - code - gateway/tests/test_mcp_policy.py
 - [[_fake_record()]] - code - gateway/tests/test_mcp_policy.py
 - [[_norm()]] - code - gateway/security/mcp_policy.py
-- [[_run()_3]] - code - gateway/tests/test_mcp_policy.py
-- [[_run()_4]] - code - gateway/tests/test_mcp_policy.py
+- [[_run()_5]] - code - gateway/tests/test_mcp_policy.py
+- [[_run()_6]] - code - gateway/tests/test_mcp_policy.py
 - [[_write()_1]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
-- [[engine()_1]] - code - gateway/tests/test_mcp_policy.py
+- [[engine()]] - code - gateway/tests/test_mcp_policy.py
 - [[evaluate() records the decision for the SOC module heat-map.]] - rationale - gateway/tests/test_mcp_policy.py
-- [[fixture_67]] - code
+- [[fixture_73]] - code
 - [[mcp_policy.py]] - code - gateway/security/mcp_policy.py
-- [[str_11]] - code
+- [[str_9]] - code
 - [[test_allowlisted_server_safe_tool_is_allowed()]] - code - gateway/tests/test_mcp_policy.py
 - [[test_bare_tool_name_risk_tier_applies_across_servers()]] - code - gateway/tests/test_mcp_policy.py
 - [[test_critical_tool_requires_approval()]] - code - gateway/tests/test_mcp_policy.py
@@ -126,7 +126,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_ingest_apiconfig.py]]
 - 8 edges to [[_COMMUNITY_MCPToolCall]]
-- 7 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 7 edges to [[_COMMUNITY_EdgeStore]]
 - 5 edges to [[_COMMUNITY_lifespan.py]]
 - 5 edges to [[_COMMUNITY_RBACConfig]]
 - 4 edges to [[_COMMUNITY_test_mcp_proxy.py]]
@@ -134,7 +134,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[test_mcp_policy.py]] - degree 46, connects to 4 communities
-- [[_run()_4]] - degree 7, connects to 3 communities
+- [[_run()_6]] - degree 7, connects to 3 communities
 - [[MCPPolicyEngine]] - degree 46, connects to 2 communities
 - [[MCPPolicyConfig]] - degree 23, connects to 2 communities
 - [[mcp_policy.py]] - degree 11, connects to 2 communities

@@ -10,7 +10,7 @@ members: 26
 ## Members
 - [[dot-opencodeagentsi-tw]] - document - .opencode/agents/i-tw.md
 - [[API  Function Reference_7]] - document - .opencode/agents/i-tw.md
-- [[Anti-Patterns to Flag_37]] - document - .opencode/agents/i-tw.md
+- [[Anti-Patterns to Flag_42]] - document - .opencode/agents/i-tw.md
 - [[Architecture Decision Record (ADR)_7]] - document - .opencode/agents/i-tw.md
 - [[Changelog Entry_7]] - document - .opencode/agents/i-tw.md
 - [[Core Discipline Understand → Structure → Write → Validate_7]] - document - .opencode/agents/i-tw.md
@@ -24,8 +24,8 @@ members: 26
 - [[If not → escalate to field team via ops-alerts_7]] - document - .opencode/agents/i-tw.md
 - [[Query the control DB_7]] - document - .opencode/agents/i-tw.md
 - [[README — Entry Point for a Repo or Service_7]] - document - .opencode/agents/i-tw.md
-- [[Role_160]] - document - .opencode/agents/i-tw.md
-- [[Rules_38]] - document - .opencode/agents/i-tw.md
+- [[Role_171]] - document - .opencode/agents/i-tw.md
+- [[Rules_44]] - document - .opencode/agents/i-tw.md
 - [[Runbook — Operational Decision Tree_7]] - document - .opencode/agents/i-tw.md
 - [[Skill Technical Writer (TW)_7]] - document - .opencode/agents/i-tw.md
 - [[Validation Checklist_15]] - document - .opencode/agents/i-tw.md

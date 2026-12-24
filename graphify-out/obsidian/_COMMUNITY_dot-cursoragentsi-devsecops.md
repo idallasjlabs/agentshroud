@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-cursoragentsi-devsecops]] - document - .cursor/agents/i-devsecops.md
-- [[Skill devsecops_3]] - document - .cursor/agents/i-devsecops.md
+- [[Skill devsecops_4]] - document - .cursor/agents/i-devsecops.md
 
 ## Live Query (requires Dataview plugin)
 

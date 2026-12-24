@@ -1,16 +1,16 @@
 ---
 type: community
-members: 56
+members: 53
 ---
 
 # EnvelopeSigner
 
-**Members:** 56 nodes
+**Members:** 53 nodes
 
 ## Members
-- [[dot-__init__()_29]] - code - gateway/inbound_edge/facades.py
-- [[dot-__init__()_30]] - code - gateway/inbound_edge/facades.py
-- [[dot-__init__()_31]] - code - gateway/security/instruction_envelope.py
+- [[dot-__init__()_25]] - code - gateway/inbound_edge/facades.py
+- [[dot-__init__()_26]] - code - gateway/inbound_edge/facades.py
+- [[dot-__init__()_27]] - code - gateway/security/instruction_envelope.py
 - [[dot-_compute_signature()]] - code - gateway/security/instruction_envelope.py
 - [[dot-run()_1]] - code - gateway/inbound_edge/facades.py
 - [[dot-sign()]] - code - gateway/security/instruction_envelope.py
@@ -18,7 +18,6 @@ members: 56
 - [[dot-test_different_signers_same_key_verify()]] - code - gateway/tests/test_instruction_envelope.py
 - [[dot-test_envelope_wraps_system_prompt()]] - code - gateway/tests/test_instruction_envelope.py
 - [[dot-test_envelope_wraps_tool_result()]] - code - gateway/tests/test_instruction_envelope.py
-- [[dot-test_outbound_response_is_signed_and_verifiable()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_sign_and_verify_roundtrip()]] - code - gateway/tests/test_instruction_envelope.py
 - [[dot-test_tampered_content_fails()]] - code - gateway/tests/test_instruction_envelope.py
 - [[dot-test_tampered_signature_fails()]] - code - gateway/tests/test_instruction_envelope.py
@@ -29,7 +28,6 @@ members: 56
 - [[Convenience sign a system prompt as issuer='system'.]] - rationale - gateway/security/instruction_envelope.py
 - [[Convenience sign a tool result as issuer='tooltool_name'.]] - rationale - gateway/security/instruction_envelope.py
 - [[EnvelopeSigner]] - code - gateway/security/instruction_envelope.py
-- [[EnvelopeSigner must attest outbound responses — C46 wiring.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Envelopes signed with one key should not verify with a different key.]] - rationale - gateway/tests/test_instruction_envelope.py
 - [[HermesDelegate]] - code - gateway/inbound_edge/facades.py
 - [[InstructionEnvelope]] - code - gateway/security/instruction_envelope.py
@@ -42,14 +40,13 @@ members: 56
 - [[Signed Instruction Envelopes — C46 Wraps instructions and tool results in HMAC-…]] - rationale - gateway/security/instruction_envelope.py
 - [[Signs and verifies InstructionEnvelopes. Usage signer = EnvelopeSigner() env…]] - rationale - gateway/security/instruction_envelope.py
 - [[TestEnvelopeSigner]] - code - gateway/tests/test_instruction_envelope.py
-- [[TestEnvelopeSignerInPipeline]] - code - gateway/tests/test_pipeline_unit.py
 - [[Tests for EnvelopeSigner (C46 — Signed Instruction Envelopes).]] - rationale - gateway/tests/test_instruction_envelope.py
 - [[Two signers sharing the same key can cross-verify envelopes.]] - rationale - gateway/tests/test_instruction_envelope.py
 - [[_defang()]] - code - gateway/security/instruction_envelope.py
 - [[_id()]] - code - gateway/tests/test_untrusted_envelope.py
 - [[date]] - code
-- [[fixture_14]] - code
-- [[handler()]] - code - gateway/tests/test_edge_facades.py
+- [[fixture_21]] - code
+- [[handler()_2]] - code - gateway/tests/test_edge_facades.py
 - [[instruction_envelope.py]] - code - gateway/security/instruction_envelope.py
 - [[sign() + verify() should return True for unmodified content.]] - rationale - gateway/tests/test_instruction_envelope.py
 - [[signer()]] - code - gateway/tests/test_instruction_envelope.py
@@ -73,19 +70,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_facades.py]]
-- 9 edges to [[_COMMUNITY_SecurityPipeline]]
-- 5 edges to [[_COMMUNITY_EdgeStore]]
+- 8 edges to [[_COMMUNITY_ObsidianVault]]
+- 7 edges to [[_COMMUNITY_EdgeStore]]
+- 6 edges to [[_COMMUNITY_test_edge_facades.py]]
+- 6 edges to [[_COMMUNITY_SecurityPipeline]]
 - 5 edges to [[_COMMUNITY_test_edge_fuzz.py]]
 - 4 edges to [[_COMMUNITY_test_edge_obsidian_vault.py]]
-- 4 edges to [[_COMMUNITY_ObsidianVault]]
-- 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
 - 2 edges to [[_COMMUNITY__token]]
 - 2 edges to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[EnvelopeSigner]] - degree 41, connects to 9 communities
+- [[EnvelopeSigner]] - degree 41, connects to 8 communities
+- [[instruction_envelope.py]] - degree 13, connects to 4 communities
 - [[HermesDelegate]] - degree 10, connects to 4 communities
-- [[instruction_envelope.py]] - degree 13, connects to 3 communities
-- [[wrap_untrusted()]] - degree 12, connects to 2 communities
 - [[unwrap_untrusted()]] - degree 10, connects to 2 communities
+- [[InstructionEnvelope]] - degree 12, connects to 1 community

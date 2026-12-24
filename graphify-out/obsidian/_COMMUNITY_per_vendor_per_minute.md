@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[maximum_1]] - code - config/inbound-edge/schema.json
-- [[minimum]] - code - config/inbound-edge/schema.json
+- [[maximum_3]] - code - config/inbound-edge/schema.json
+- [[minimum_2]] - code - config/inbound-edge/schema.json
 - [[per_vendor_per_minute]] - code - config/inbound-edge/schema.json
-- [[type_13]] - code - config/inbound-edge/schema.json
+- [[type_16]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 

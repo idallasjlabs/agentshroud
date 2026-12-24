@@ -8,24 +8,24 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[Configuration  Environment Variables_10]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Default Limits]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Function Details_15]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Key Classes  Functions_16]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Purpose_136]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Related_20]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.__init__(limits)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.add_alert_callback(callback)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.check_cpu_limit(agent_id)  check_memory_limit(agent_id)  check_disk_write_limit(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.check_resource(agent_id, resource_type, amount)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.cleanup_temp_files(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.get_usage_stats(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.register_temp_file(agent_id, file_path)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.start_request_tracking(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Responsibilities_20]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Threat Model_9]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[resource_guard.py_2]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[resource_guard.py_1]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Configuration  Environment Variables_14]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Function Details_20]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Generic Key Patterns Detected]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Key Classes  Functions_21]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyInjector.inject_for_request(url, headers, agent_id, key_name)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyLeakDetector.scan_outbound(text)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyVault.check_value_match(text)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyVault.get_audit_log()]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyVault.get_key(name, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyVault.redact(text)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyVault.rotate_key(name, new_value)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyVault.store_key(name, value, scopes)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Purpose_141]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Related_25]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Responsibilities_25]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Threat Model_11]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[key_vault.py_2]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[key_vault.py_1]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
 
 ## Live Query (requires Dataview plugin)
 

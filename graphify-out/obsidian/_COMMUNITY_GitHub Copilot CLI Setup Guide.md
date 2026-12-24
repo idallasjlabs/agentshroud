@@ -15,7 +15,7 @@ members: 8
 - [[MCP Server Integration_1]] - document - .github/COPILOT_CLI_SETUP.md
 - [[Overview_7]] - document - .github/COPILOT_CLI_SETUP.md
 - [[Questions_2]] - document - .github/COPILOT_CLI_SETUP.md
-- [[References_1]] - document - .github/COPILOT_CLI_SETUP.md
+- [[References]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +33,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Common Workflows]]
 - 1 edge to [[_COMMUNITY_Authentication]]
 - 1 edge to [[_COMMUNITY_Context Management]]
-- 1 edge to [[_COMMUNITY_Troubleshooting_1]]
+- 1 edge to [[_COMMUNITY_Troubleshooting_2]]
 - 1 edge to [[_COMMUNITY_Configuration Files]]
 - 1 edge to [[_COMMUNITY_Custom Agents]]
 

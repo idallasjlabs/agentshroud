@@ -13,7 +13,7 @@ members: 8
 - [[Gemini CLI, Codex CLI, GitHub Copilot CLI]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[MCP Server Configuration for Additional Services]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[MCP_ADDITIONAL_SERVICES]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
-- [[Overview_13]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[Overview_9]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Sources]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Table of Contents]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_5. Zabbix MCP Server]]
 - 1 edge to [[_COMMUNITY_Security Best Practices]]
 - 1 edge to [[_COMMUNITY_Testing MCP Servers]]
-- 1 edge to [[_COMMUNITY_Troubleshooting_3]]
+- 1 edge to [[_COMMUNITY_Troubleshooting_4]]
 - 1 edge to [[_COMMUNITY_0. AWS API MCP Server (Official)]]
 - 1 edge to [[_COMMUNITY_2. AWS RDS MCP Server]]
 - 1 edge to [[_COMMUNITY_3. AWS Glue MCP Server]]
