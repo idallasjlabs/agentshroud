@@ -1,0 +1,39 @@
+# Sunday Upgrade 2026-11-15 — PROD run (ijefferson.admin)
+
+## 1. Summary
+**ABORTED (prod apply exit 50 — compose up failed on missing edge secrets, rollback script failed too).** Stack manually partly restored; needs owner attention.
+
+## 2. Environment
+Prod = account `ijefferson.admin`, checkout ~/Development/agentshroud at origin/main f821dade8f. Dev run (agentshroud-bot) finished earlier.
+
+## 3. Upgrade table
+| Component | Env | Before | After | Status |
+|---|---|---|---|---|
+| OpenClaw | prod | image 1.7.0 (running, 2 days) | target 2026.11.3 | NOT APPLIED |
+| Hermes | prod | running 42h | target 0.23.1 | NOT APPLIED (excluded from recreate) |
+| Gateway, voice, wazuh-agent, mcp-edge | prod | — | — | NOT APPLIED |
+Gates passed before apply: dev-result-2026-11-15.json PASS (images_scanned 4, scans_failed 0); dev-merge-commit-2026-11-15.txt = f821dade8f, ancestor of prod HEAD; check-version-pins-parity.sh PASS. Dev handoff versions == prod versions.env.
+
+## 3b. Not updated this run
+- All components stay on baseline. Why: `docker compose up` failed: `bind source path does not exist: docker/secrets/edge_gateway_token.txt` (and `edge_signing_key.txt`; compose also warned secrets `agentshroud_edge_signing_key`/`agentshroud_edge_gateway_token` do not exist). The new `agentshroud-mcp-edge` service (PR #579) needs these secret files on prod; they are absent.
+- Plan (owner action): provision the two edge secret files from 1Password ("Agent Shroud Bot Credentials" vault) into docker/secrets/ (or make the compose service optional), then `bash scripts/sunday-upgrade-apply.sh --env prod --phase all` / `scripts/sunday-upgrade.sh --force --reason "edge secrets provisioned"`. I did not create secrets myself.
+
+## 4. Security findings
+Not triaged this run (aborted at apply).
+
+## 5. Evidence
+- apply log tail: `ERROR: apply: compose up FAILED` → `rollback script FAILED — STACK MAY BE DEGRADED` → exit 50. The rollback script's compose up hit the same missing edge_signing_key.txt.
+- State after failure: docker-socket-proxy was left `Created` and wazuh-manager `Exited`. I ran `docker start` on both only (no recreate); both came up (health: starting). gateway, hermes-v2, openclaw, voice-gateway, wazuh-agent were still Up/healthy per `docker ps`.
+- A stray duplicate container `2b4a875b6c55_agentshroud-wazuh-manager` (Created) remains from the aborted recreate; not removed. Network agentshroud_agentshroud-dmz was created.
+- Not verified: post-deploy-check.sh, a real request through the gateway. Re-check docker-socket-proxy/wazuh-manager reach healthy.
+
+## 6. Needs human
+- Provision edge secrets (above). Confirm gateway container identity (compose "Recreate" started on it before failing) and that the running gateway is the 1.7.0 baseline.
+- Clean up the stray renamed wazuh-manager container.
+- Jira/push notification: not done.
+
+## 7. Rollback
+Nothing was applied; baseline containers are running. `bash reports/sunday/2026-11-15/rollback.sh` failed for the same secrets reason.
+
+## 8. Time
+Started 06:33 ET, stopped ~06:50 ET; well within 90 minutes.
