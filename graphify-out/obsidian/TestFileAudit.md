@@ -1,24 +1,21 @@
 ---
 source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "Community 52"
+community: "FileSandbox"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/FileSandbox
 ---
 
 # TestFileAudit
 
 ## Connections
-- [[.test_audit_has_path()]] - `method` [EXTRACTED]
-- [[.test_read_logged()]] - `method` [EXTRACTED]
-- [[.test_temp_file_tracking()]] - `method` [EXTRACTED]
-- [[.test_write_logged()]] - `method` [EXTRACTED]
-- [[FileSandbox]] - `uses` [INFERRED]
-- [[FileSandboxConfig]] - `uses` [INFERRED]
-- [[PIIScanner]] - `uses` [INFERRED]
+- [[dot-test_audit_has_path()]] - `method` [EXTRACTED]
+- [[dot-test_read_logged()]] - `method` [EXTRACTED]
+- [[dot-test_temp_file_tracking()]] - `method` [EXTRACTED]
+- [[dot-test_write_logged()]] - `method` [EXTRACTED]
 - [[test_file_sandbox.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

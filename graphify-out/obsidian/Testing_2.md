@@ -2,7 +2,7 @@
 source_file: "CHANGELOG.md"
 type: "document"
 community: "Changelog — AgentShroud™"
-location: "L110"
+location: "L111"
 tags:
   - graphify/document
   - graphify/EXTRACTED

@@ -1,29 +1,22 @@
 ---
 source_file: "gateway/tests/test_group_workspace_manager.py"
 type: "code"
-community: "Community 95"
+community: "GroupWorkspaceManager"
 location: "L213"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_95
+  - graphify/EXTRACTED
+  - community/GroupWorkspaceManager
 ---
 
 # TestDmIsolation
 
 ## Connections
-- [[.test_dm_context_needs_no_membership()]] - `method` [EXTRACTED]
-- [[.test_dm_context_resolves_to_user_namespace()]] - `method` [EXTRACTED]
-- [[.test_dm_workspace_id_differs_from_group()]] - `method` [EXTRACTED]
-- [[.test_dm_write_invisible_from_group()]] - `method` [EXTRACTED]
-- [[.test_group_write_invisible_from_dm()]] - `method` [EXTRACTED]
-- [[GroupAccessDenied]] - `uses` [INFERRED]
-- [[GroupWorkspaceManager]] - `uses` [INFERRED]
-- [[RBACConfig_1]] - `uses` [INFERRED]
-- [[SharedMemoryManager]] - `uses` [INFERRED]
-- [[TeamsConfig]] - `uses` [INFERRED]
-- [[TelegramAPIProxy]] - `uses` [INFERRED]
-- [[UserSessionManager]] - `uses` [INFERRED]
+- [[dot-test_dm_context_needs_no_membership()]] - `method` [EXTRACTED]
+- [[dot-test_dm_context_resolves_to_user_namespace()]] - `method` [EXTRACTED]
+- [[dot-test_dm_workspace_id_differs_from_group()]] - `method` [EXTRACTED]
+- [[dot-test_dm_write_invisible_from_group()]] - `method` [EXTRACTED]
+- [[dot-test_group_write_invisible_from_dm()]] - `method` [EXTRACTED]
 - [[test_group_workspace_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

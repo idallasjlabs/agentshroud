@@ -1,37 +1,21 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "Community 67"
-location: "L488"
+community: "EgressFilter"
+location: "L91"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_67
+  - graphify/EXTRACTED
+  - community/EgressFilter
 ---
 
 # TestMonitorMode
 
 ## Connections
-- [[.test_monitor_mode_logs_but_allows_injection()]] - `method` [EXTRACTED]
-- [[ApprovalQueueConfig_2]] - `uses` [INFERRED]
-- [[ApprovalStore_1]] - `uses` [INFERRED]
-- [[AuditStore_1]] - `uses` [INFERRED]
-- [[CanaryTripwire]] - `uses` [INFERRED]
-- [[EdgeApprovals]] - `uses` [INFERRED]
-- [[EdgeCallPipeline]] - `uses` [INFERRED]
-- [[EdgeDeps]] - `uses` [INFERRED]
-- [[EncodingDetector]] - `uses` [INFERRED]
-- [[EnhancedApprovalQueue]] - `uses` [INFERRED]
-- [[EnvelopeSigner_1]] - `uses` [INFERRED]
-- [[LockdownLevel_1]] - `uses` [INFERRED]
-- [[MFAGuard_2]] - `uses` [INFERRED]
-- [[ObsidianVault]] - `uses` [INFERRED]
-- [[PIIConfig]] - `uses` [INFERRED]
-- [[PIISanitizer]] - `uses` [INFERRED]
-- [[ProgressiveLockdown]] - `uses` [INFERRED]
-- [[PromptGuard]] - `uses` [INFERRED]
-- [[TokenService]] - `uses` [INFERRED]
-- [[ToolRiskConfig_1]] - `uses` [INFERRED]
-- [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
+- [[dot-test_allowed_domain_still_allowed_in_monitor()]] - `method` [EXTRACTED]
+- [[dot-test_unlisted_domain_allowed_in_monitor()]] - `method` [EXTRACTED]
+- [[EgressAction]] - `uses` [INFERRED]
+- [[EgressFilter in monitor mode should allow but log unlisted destinations.]] - `rationale_for` [EXTRACTED]
+- [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

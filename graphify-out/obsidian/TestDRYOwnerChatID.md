@@ -1,24 +1,18 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "Community 278"
+community: "FileSandbox"
 location: "L125"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_278
+  - graphify/EXTRACTED
+  - community/FileSandbox
 ---
 
 # TestDRYOwnerChatID
 
 ## Connections
-- [[.test_no_hardcoded_owner_id_in_lifespan()]] - `method` [EXTRACTED]
-- [[EgressFilterConfig]] - `uses` [INFERRED]
-- [[EnvironmentGuard]] - `uses` [INFERRED]
-- [[FileSandboxConfig]] - `uses` [INFERRED]
-- [[GitGuard]] - `uses` [INFERRED]
-- [[ResourceGuard]] - `uses` [INFERRED]
-- [[TelegramAPIProxy]] - `uses` [INFERRED]
+- [[dot-test_no_hardcoded_owner_id_in_lifespan()]] - `method` [EXTRACTED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

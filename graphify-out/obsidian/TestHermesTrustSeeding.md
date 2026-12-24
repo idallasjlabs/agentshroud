@@ -1,23 +1,20 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "Community 11"
+community: "UserSessionManager"
 location: "L267"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_11
+  - graphify/EXTRACTED
+  - community/UserSessionManager
 ---
 
 # TestHermesTrustSeeding
 
 ## Connections
-- [[.test_hermes_registered_with_standard_trust()]] - `method` [EXTRACTED]
-- [[RT-N3 lifespan.py seeds 'hermes' with STANDARD trust.      Verifies the seeding]] - `rationale_for` [EXTRACTED]
-- [[SharedMemoryManager]] - `uses` [INFERRED]
+- [[dot-test_hermes_registered_with_standard_trust()]] - `method` [EXTRACTED]
+- [[RT-N3 lifespan.py seeds 'hermes' with STANDARD trust. Verifies the seeding…]] - `rationale_for` [EXTRACTED]
 - [[TrustLevel_1]] - `uses` [INFERRED]
-- [[TrustManager_1]] - `uses` [INFERRED]
-- [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

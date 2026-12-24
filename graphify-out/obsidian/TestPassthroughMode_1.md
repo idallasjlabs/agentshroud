@@ -1,26 +1,20 @@
 ---
-source_file: "gateway/tests/test_web_proxy.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "Community 24"
-location: "L407"
+community: "MCPToolCall"
+location: "L645"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_24
+  - graphify/EXTRACTED
+  - community/MCPToolCall
 ---
 
 # TestPassthroughMode
 
 ## Connections
-- [[.test_passthrough_adds_header()]] - `method` [EXTRACTED]
-- [[.test_passthrough_allows_everything()_1]] - `method` [EXTRACTED]
-- [[.test_passthrough_skips_content_scan()]] - `method` [EXTRACTED]
-- [[AuditChain]] - `uses` [INFERRED]
-- [[DomainSettings]] - `uses` [INFERRED]
-- [[ProxyAction]] - `uses` [INFERRED]
-- [[RateLimiter_1]] - `uses` [INFERRED]
-- [[WebProxy_1]] - `uses` [INFERRED]
-- [[WebProxyConfig]] - `uses` [INFERRED]
-- [[test_web_proxy.py]] - `contains` [EXTRACTED]
+- [[dot-test_passthrough_allows_everything()_1]] - `method` [EXTRACTED]
+- [[dot-test_passthrough_still_audits()]] - `method` [EXTRACTED]
+- [[MCPToolCall]] - `uses` [INFERRED]
+- [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall
