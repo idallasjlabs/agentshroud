@@ -1,17 +1,23 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 10"
+community: "test_soc_router_coverage.py"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/test_soc_router_coveragepy
 ---
 
 # _make_service_manager()
 
 ## Connections
+- [[__init__()_13]] - `contains` [EXTRACTED]
+- [[get_logs()_1]] - `contains` [EXTRACTED]
+- [[list_services()]] - `contains` [EXTRACTED]
+- [[restart_service()_1]] - `contains` [EXTRACTED]
+- [[start_service()_1]] - `contains` [EXTRACTED]
+- [[stop_service()_1]] - `contains` [EXTRACTED]
 - [[test_health_healthy_and_degraded()]] - `calls` [EXTRACTED]
 - [[test_list_services_and_bot_filter()]] - `calls` [EXTRACTED]
 - [[test_service_logs()]] - `calls` [EXTRACTED]
@@ -21,5 +27,6 @@ tags:
 - [[test_service_update()]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 - [[test_upgrade_hermes_paths()]] - `calls` [EXTRACTED]
+- [[update_service()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

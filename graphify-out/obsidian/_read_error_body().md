@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "LLMProxy"
-location: "L2217"
+community: ".proxy_messages"
+location: "L2215"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/LLMProxy
+  - community/proxy_messages
 ---
 
 # _read_error_body()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_forward_request()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/LLMProxy
+#graphify/code #graphify/INFERRED #community/proxy_messages

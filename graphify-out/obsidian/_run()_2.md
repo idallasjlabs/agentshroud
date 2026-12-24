@@ -1,20 +1,24 @@
 ---
-source_file: "gateway/tests/test_container_dns_check.py"
+source_file: "gateway/tests/test_setup_store_one_cli.py"
 type: "code"
-community: "Community 804"
-location: "L50"
+community: "test_setup_store_one_cli.py"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_804
+  - community/test_setup_store_one_clipy
 ---
 
 # _run()
 
 ## Connections
-- [[Path_29]] - `references` [EXTRACTED]
-- [[_run_hc()]] - `calls` [EXTRACTED]
-- [[_run_pd()]] - `calls` [EXTRACTED]
-- [[test_container_dns_check.py]] - `contains` [EXTRACTED]
+- [[CompletedProcess_1]] - `references` [EXTRACTED]
+- [[Path_3]] - `references` [EXTRACTED]
+- [[test_empty_value_refuses_and_stores_nothing()]] - `calls` [EXTRACTED]
+- [[test_missing_name_is_a_usage_error()]] - `calls` [EXTRACTED]
+- [[test_never_prints_the_value()]] - `calls` [EXTRACTED]
+- [[test_setup_store_one_cli.py]] - `contains` [EXTRACTED]
+- [[test_stores_only_the_named_secret()]] - `calls` [EXTRACTED]
+- [[test_unknown_name_refuses_and_stores_nothing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_804
+#graphify/code #graphify/EXTRACTED #community/test_setup_store_one_clipy

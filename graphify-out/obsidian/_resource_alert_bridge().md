@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_wiring.py"
 type: "code"
-community: "TestResourceGuardAlertBridge"
+community: "ResourceGuard"
 location: "L65"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestResourceGuardAlertBridge
+  - community/ResourceGuard
 ---
 
 # _resource_alert_bridge()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_build_bridge()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/TestResourceGuardAlertBridge
+#graphify/code #graphify/INFERRED #community/ResourceGuard

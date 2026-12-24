@@ -12,6 +12,6 @@ tags:
 # _no_write()
 
 ## Connections
-- [[dot-_run()_1]] - `indirect_call` [INFERRED]
+- [[dot-_run()_2]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/TestNvdReportOnly

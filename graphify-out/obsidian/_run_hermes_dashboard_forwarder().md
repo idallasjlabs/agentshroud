@@ -12,8 +12,8 @@ tags:
 # _run_hermes_dashboard_forwarder()
 
 ## Connections
-- [[_handle()_3]] - `indirect_call` [INFERRED]
-- [[_pipe()_2]] - `contains` [EXTRACTED]
+- [[_handle()_4]] - `indirect_call` [INFERRED]
+- [[_pipe()_3]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lifespanpy

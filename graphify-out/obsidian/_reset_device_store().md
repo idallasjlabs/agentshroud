@@ -2,7 +2,7 @@
 source_file: "scripts/asb"
 type: "code"
 community: "asb"
-location: "L423"
+location: "L492"
 tags:
   - graphify/code
   - graphify/EXTRACTED

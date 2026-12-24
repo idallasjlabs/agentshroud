@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "Community 939"
+community: "_prepare"
 location: "L468"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/_prepare
 ---
 
 # _prepare()
@@ -21,4 +21,4 @@ tags:
 - [[test_prepare_with_failed_discovery_still_gives_the_session_its_branch()]] - `calls` [EXTRACTED]
 - [[test_prepare_without_origin_main_leaves_the_checkout_alone()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/_prepare

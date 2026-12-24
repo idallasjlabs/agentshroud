@@ -1,25 +1,23 @@
 ---
-source_file: "gateway/tests/test_wazuh_watchdog.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 349"
-location: "L51"
+community: "MCPPolicyEngine"
+location: "L515"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_349
+  - community/MCPPolicyEngine
 ---
 
 # _run()
 
 ## Connections
-- [[.test_all_daemons_dead_is_restarted_after_grace()]] - `calls` [EXTRACTED]
-- [[.test_daemons_it_does_not_require_are_ignored()]] - `calls` [EXTRACTED]
-- [[.test_failed_restart_is_reported_not_claimed()]] - `calls` [EXTRACTED]
-- [[.test_healthy_manager_is_left_alone()]] - `calls` [EXTRACTED]
-- [[.test_keeps_retrying_while_still_down()]] - `calls` [EXTRACTED]
-- [[.test_one_missing_daemon_is_enough()]] - `calls` [EXTRACTED]
-- [[.test_single_miss_within_grace_does_not_restart()]] - `calls` [EXTRACTED]
-- [[Path_49]] - `references` [EXTRACTED]
-- [[test_wazuh_watchdog.py]] - `contains` [EXTRACTED]
+- [[MCPProxy]] - `calls` [EXTRACTED]
+- [[MCPToolCall]] - `calls` [EXTRACTED]
+- [[_base_config()]] - `calls` [EXTRACTED]
+- [[_boom()_12]] - `contains` [EXTRACTED]
+- [[_boom()_11]] - `indirect_call` [INFERRED]
+- [[_real_queue()]] - `calls` [EXTRACTED]
+- [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_349
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

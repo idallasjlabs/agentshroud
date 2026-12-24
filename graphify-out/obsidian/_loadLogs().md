@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "Community 180"
+community: "soc.js"
 location: "L1879"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/socjs
 ---
 
 # _loadLogs()
@@ -16,6 +16,6 @@ tags:
 - [[_get()]] - `calls` [EXTRACTED]
 - [[_replayLogsTab()]] - `calls` [EXTRACTED]
 - [[_showDeviceTokenAlert()]] - `calls` [EXTRACTED]
-- [[soc.js]] - `contains` [EXTRACTED]
+- [[soc.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_180
+#graphify/code #graphify/EXTRACTED #community/socjs

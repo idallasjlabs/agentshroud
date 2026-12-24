@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
 community: "asyncio"
-location: "L2310"
+location: "L2311"
 tags:
   - graphify/code
   - graphify/INFERRED

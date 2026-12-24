@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_colima_firewall_route.py"
+source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "test_colima_firewall_route.py"
-location: "L86"
+community: "multi_host_test.py"
+location: "L239"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_colima_firewall_routepy
+  - graphify/EXTRACTED
+  - community/multi_host_testpy
 ---
 
 # _run()
 
 ## Connections
-- [[run()_7]] - `indirect_call` [INFERRED]
+- [[build_ssh_argv()]] - `calls` [EXTRACTED]
+- [[ssh_runner()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_colima_firewall_routepy
+#graphify/code #graphify/EXTRACTED #community/multi_host_testpy

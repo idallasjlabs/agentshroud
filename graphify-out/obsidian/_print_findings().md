@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/skills/scan.py"
 type: "code"
-community: "Community 107"
+community: "scan.py"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/scanpy
 ---
 
 # _print_findings()
 
 ## Connections
-- [[ScanResult_3]] - `references` [EXTRACTED]
-- [[main()_15]] - `calls` [EXTRACTED]
+- [[ScanResult_2]] - `uses` [INFERRED]
+- [[main()_1]] - `calls` [EXTRACTED]
 - [[scan.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/scanpy

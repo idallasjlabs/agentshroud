@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "Community 107"
+community: "ScanResult"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/ScanResult
 ---
 
 # _Rule
 
 ## Connections
-- [[.__init__()_134]] - `references` [EXTRACTED]
+- [[dot-__init__()_201]] - `references` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/ScanResult

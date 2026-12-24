@@ -1,18 +1,20 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 16"
+community: "._make_proxy"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/_make_proxy
 ---
 
 # _no_real_telegram_network()
 
 ## Connections
-- [[Fail any real urlopen fast unless a test installs its own fake.      Blocked-mes]] - `rationale_for` [EXTRACTED]
+- [[Fail any real urlopen fast unless a test installs its own fake. Blocked-message…]] - `rationale_for` [EXTRACTED]
+- [[_refuse()]] - `indirect_call` [INFERRED]
+- [[fixture_3]] - `references` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

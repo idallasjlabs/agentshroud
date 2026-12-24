@@ -1,17 +1,18 @@
 ---
 source_file: "gateway/tests/test_edge_profiles.py"
 type: "code"
-community: "Community 157"
+community: "_write"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/_write
 ---
 
 # _no_enable_env()
 
 ## Connections
+- [[fixture_56]] - `references` [EXTRACTED]
 - [[test_edge_profiles.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/_write

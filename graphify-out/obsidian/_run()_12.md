@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tools/multi_host_test.py"
+source_file: "gateway/tests/test_container_dns_check.py"
 type: "code"
-community: "multi_host_test.py"
-location: "L239"
+community: "test_container_dns_check.py"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - community/test_container_dns_checkpy
 ---
 
 # _run()
 
 ## Connections
-- [[build_ssh_argv()]] - `calls` [EXTRACTED]
-- [[ssh_runner()]] - `indirect_call` [INFERRED]
+- [[Path_72]] - `references` [EXTRACTED]
+- [[_run_hc()]] - `calls` [EXTRACTED]
+- [[_run_pd()]] - `calls` [EXTRACTED]
+- [[test_container_dns_check.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/test_container_dns_checkpy

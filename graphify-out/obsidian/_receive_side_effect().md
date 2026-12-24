@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
 community: "test_voice_gateway.py"
-location: "L1899"
+location: "L1900"
 tags:
   - graphify/code
   - graphify/INFERRED

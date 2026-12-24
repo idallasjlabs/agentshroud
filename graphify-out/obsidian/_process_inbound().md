@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "Community 93"
+community: "forward.py"
 location: "L386"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/forwardpy
 ---
 
 # _process_inbound()
 
 ## Connections
-- [[ForwardRequest_2]] - `references` [EXTRACTED]
-- [[HTTPException]] - `calls` [INFERRED]
-- [[RBACConfig_1]] - `calls` [EXTRACTED]
-- [[Request_5]] - `references` [EXTRACTED]
-- [[Target resolution + P1 middleware + inbound security pipeline —     shared by th]] - `rationale_for` [EXTRACTED]
-- [[_InboundResult]] - `references` [EXTRACTED]
+- [[ForwardRequest]] - `uses` [INFERRED]
+- [[RBACConfig]] - `calls` [EXTRACTED]
+- [[Request_10]] - `references` [EXTRACTED]
+- [[Target resolution + P1 middleware + inbound security pipeline — shared by the…]] - `rationale_for` [EXTRACTED]
+- [[_InboundResult]] - `calls` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
 - [[forward_content()]] - `calls` [EXTRACTED]
 - [[forward_content_stream()]] - `calls` [EXTRACTED]
+- [[source()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/forwardpy

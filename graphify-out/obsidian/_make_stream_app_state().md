@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_stream.py"
 type: "code"
-community: "Community 93"
+community: "test_forward_stream.py"
 location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/test_forward_streampy
 ---
 
 # _make_stream_app_state()
@@ -14,8 +14,9 @@ tags:
 ## Connections
 - [[AgentTarget]] - `calls` [EXTRACTED]
 - [[AsyncMock]] - `calls` [INFERRED]
-- [[Build a mock app_state whose router streams `sentences_out` as raw     text delt]] - `rationale_for` [EXTRACTED]
+- [[Build a mock app_state whose router streams `sentences_out` as raw text deltas…]] - `rationale_for` [EXTRACTED]
 - [[_PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[_stream()]] - `indirect_call` [INFERRED]
 - [[test_forward_delivered_returns_201()]] - `calls` [EXTRACTED]
 - [[test_forward_stream.py]] - `contains` [EXTRACTED]
 - [[test_forward_stream_503_when_no_pipeline_configured()]] - `calls` [EXTRACTED]
@@ -29,4 +30,4 @@ tags:
 - [[test_forward_stream_unexpected_error_still_emits_done_event()]] - `calls` [EXTRACTED]
 - [[test_forward_undelivered_returns_502_and_still_records_ledger()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/test_forward_streampy

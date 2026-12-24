@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/init-openclaw-config.sh"
 type: "code"
-community: "Community 1675"
-location: "L495"
+community: "init-openclaw-config.sh"
+location: "L497"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1675
+  - community/init-openclaw-configsh
 ---
 
 # _oc_config_set()
@@ -15,4 +15,4 @@ tags:
 - [[init-openclaw-config.sh]] - `defines` [EXTRACTED]
 - [[init-openclaw-config.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1675
+#graphify/code #graphify/EXTRACTED #community/init-openclaw-configsh

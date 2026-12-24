@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 8"
+community: "soc/router.py"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/soc/routerpy
 ---
 
 # _log_audit()
 
 ## Connections
-- [[Any_73]] - `references` [EXTRACTED]
+- [[Any_82]] - `references` [EXTRACTED]
 - [[AuditLogEntry]] - `calls` [EXTRACTED]
-- [[AuditResult_1]] - `references` [EXTRACTED]
-- [[SCLCaller_1]] - `references` [EXTRACTED]
-- [[SCLInterface_1]] - `references` [EXTRACTED]
-- [[_app_state()]] - `calls` [EXTRACTED]
+- [[AuditResult]] - `uses` [INFERRED]
+- [[SCLCaller]] - `uses` [INFERRED]
+- [[SCLInterface]] - `uses` [INFERRED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[_decide_approval()]] - `calls` [EXTRACTED]
 - [[_run_killswitch()]] - `calls` [EXTRACTED]
 - [[add_collaborator()_1]] - `calls` [EXTRACTED]
@@ -38,25 +38,27 @@ tags:
 - [[remove_egress_rule()]] - `calls` [EXTRACTED]
 - [[remove_group_member()]] - `calls` [EXTRACTED]
 - [[rename_group()]] - `calls` [EXTRACTED]
-- [[restart_service()_1]] - `calls` [EXTRACTED]
+- [[restart_service()_3]] - `calls` [EXTRACTED]
 - [[revoke_collaborator()]] - `calls` [EXTRACTED]
 - [[revoke_delegation()]] - `calls` [EXTRACTED]
 - [[revoke_egress_history()]] - `calls` [EXTRACTED]
 - [[rollback_gateway()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
 - [[run_scanner()]] - `calls` [EXTRACTED]
 - [[set_group_mode()]] - `calls` [EXTRACTED]
 - [[set_log_level()]] - `calls` [EXTRACTED]
 - [[set_module_mode()]] - `calls` [EXTRACTED]
 - [[set_user_collab_mode()]] - `calls` [EXTRACTED]
 - [[set_user_role()_1]] - `calls` [EXTRACTED]
-- [[start_service()]] - `calls` [EXTRACTED]
-- [[stop_service()_1]] - `calls` [EXTRACTED]
+- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[start_service()_2]] - `calls` [EXTRACTED]
+- [[stop_service()_3]] - `calls` [EXTRACTED]
+- [[test_log_audit_appends_to_audit_store()]] - `calls` [EXTRACTED]
+- [[test_log_audit_survives_app_state_failure()]] - `calls` [EXTRACTED]
 - [[unpause_collaborator_endpoint()]] - `calls` [EXTRACTED]
 - [[update_display_name()]] - `calls` [EXTRACTED]
-- [[update_service()]] - `calls` [EXTRACTED]
-- [[upgrade_bot()]] - `calls` [EXTRACTED]
+- [[update_service()_2]] - `calls` [EXTRACTED]
+- [[upgrade_bot()_1]] - `calls` [EXTRACTED]
 - [[upgrade_gateway()]] - `calls` [EXTRACTED]
 - [[upgrade_hermes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

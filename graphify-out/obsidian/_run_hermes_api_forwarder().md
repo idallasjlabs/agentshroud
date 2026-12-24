@@ -12,9 +12,9 @@ tags:
 # _run_hermes_api_forwarder()
 
 ## Connections
-- [[_handle()_2]] - `contains` [EXTRACTED]
-- [[_handle()_3]] - `indirect_call` [INFERRED]
-- [[_pipe()_1]] - `contains` [EXTRACTED]
+- [[_handle()_3]] - `contains` [EXTRACTED]
+- [[_handle()_4]] - `indirect_call` [INFERRED]
+- [[_pipe()_2]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lifespanpy

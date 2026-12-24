@@ -1,17 +1,26 @@
 ---
-source_file: "gateway/tests/test_voice_latency_guard.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 167"
-location: "L31"
+community: "mock_stream"
+location: "L1115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/mock_stream
 ---
 
 # _sse_body()
 
 ## Connections
-- [[test_voice_latency_guard.py]] - `contains` [EXTRACTED]
+- [[__aenter__()_5]] - `calls` [EXTRACTED]
+- [[mock_stream()_17]] - `calls` [EXTRACTED]
+- [[mock_stream()_26]] - `calls` [EXTRACTED]
+- [[mock_stream()_27]] - `calls` [EXTRACTED]
+- [[mock_stream()_28]] - `calls` [EXTRACTED]
+- [[test_call_agent_stream_empty_stream_yields_nothing()]] - `calls` [EXTRACTED]
+- [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - `calls` [EXTRACTED]
+- [[test_call_agent_stream_skips_blank_and_comment_lines()]] - `calls` [EXTRACTED]
+- [[test_call_agent_stream_yields_sentences_in_order()]] - `calls` [EXTRACTED]
+- [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/mock_stream
