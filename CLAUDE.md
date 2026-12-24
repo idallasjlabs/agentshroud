@@ -557,6 +557,10 @@ the network, and do NOT alert the owner or the other environment about DNS. Tria
 - Keychain items read over SSH need `-T /usr/bin/security`; `-T ""` fails with exit 36.
 - Portable file mode: `stat -c '%a' f 2>/dev/null || stat -f '%Lp' f` (GNU `stat -f` means filesystem).
 - `tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh` is not in CI: run it by hand after touching `scripts/sunday-upgrade*.sh` or `.trivyignore.yaml`.
+- Secrets permissions: `scripts/asb` relocks `~/.agentshroud/.asb-secrets` to 700/600 on every run (`_lock_ephemeral_secrets`, between `# BEGIN/END lock-down-secrets`). Grant another account read access by listing it in `~/.agentshroud/secrets-readers`; never add a widening `chmod`. Containers read 600 files fine through Colima virtiofs.
+- Linux ACL mask: after `setfacl` grants a named user, `ls -l` shows the mask in the group bits (`-rw-r-----+`); the group still can't read. Check with `getfacl`.
+- Smoke tests must `unset` the environment variables they check (S13 and `BRAVE_API_KEY`, #685), or the result depends on who runs them.
+- A macOS CI job or benchmark "cancelled" with 0 steps means GitHub had no macOS runner, not a failing test. Check `steps` in `gh api repos/<repo>/actions/runs/<id>/jobs`, then rerun.
 
 ### MCP tools available
 
