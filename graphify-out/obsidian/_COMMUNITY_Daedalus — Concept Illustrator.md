@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[dot-agentsagentsdaedalus]] - document - .agents/agents/daedalus.md
-- [[Daedalus — Concept Illustrator]] - document - .agents/agents/daedalus.md
-- [[Input Requirements_8]] - document - .agents/agents/daedalus.md
-- [[Output Format_15]] - document - .agents/agents/daedalus.md
-- [[Persona_8]] - document - .agents/agents/daedalus.md
-- [[Quality Checklist_8]] - document - .agents/agents/daedalus.md
-- [[Role_19]] - document - .agents/agents/daedalus.md
-- [[System Prompt_8]] - document - .agents/agents/daedalus.md
-- [[architecture.puml (PlantUML)]] - document - .agents/agents/daedalus.md
-- [[diagramsREADME]] - document - .agents/agents/daedalus.md
-- [[flow.mmd (Mermaid)]] - document - .agents/agents/daedalus.md
+- [[Daedalus — Concept Illustrator]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Input Requirements_8]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Output Format_18]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Persona_5]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Quality Checklist_8]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Role_29]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[System Prompt_5]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[architecture.puml (PlantUML)]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[diagramsREADME]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[flow.mmd (Mermaid)]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[hermesskillsi-daedalusSKILL]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,57 +1,36 @@
 ---
 type: community
-members: 44
+members: 23
 ---
 
 # Any
 
-**Members:** 44 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-_check_request_rate()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_check_system_resources()_1]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_check_token_usage()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_check_tool_call_rate()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_clean_old_metrics()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_count_recent_events()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_get_system_stats()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_log_heartbeat_result()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_log_verification_result()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_send_anomaly_alert()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_send_heartbeat_alert()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_send_verification_alert()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_docker_available()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_killswitch_mode()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_script_exists()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_script_permissions()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_script_syntax()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-anomaly_detection()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-get_status()_1]] - code - gateway/security/killswitch_monitor.py
-- [[dot-heartbeat_check()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-verify_killswitch()]] - code - gateway/security/killswitch_monitor.py
-- [[Any_52]] - code
-- [[Check if request rate is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Check if system resource usage is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Check if the agent is responding within expected parameters. Returns Dict…]] - rationale - gateway/security/killswitch_monitor.py
-- [[Check if token usage is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Check if tool call rate is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Count events in the last N seconds.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Detect unusual patterns that might indicate rogue behavior. Args tool_calls…]] - rationale - gateway/security/killswitch_monitor.py
-- [[Get current kill switch monitor status. Returns Dict containing current status…]] - rationale - gateway/security/killswitch_monitor.py
-- [[Get current system statistics.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Log heartbeat result to file.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Log verification result to file.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Remove metrics older than cutoff_time.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Send alert for anomaly detection.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Send alert for heartbeat failure.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Send alert for verification failure.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test a specific kill switch mode. Args mode The kill switch mode to test…]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if Docker is available.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script exists.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script has correct permissions.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script has valid syntax.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Verify that the kill switch mechanism works without actually killing. Args…]] - rationale - gateway/security/killswitch_monitor.py
-- [[deque]] - code
+- [[dot-test_bot_id_filter_matches_bot_image()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_bot_id_filter_unknown_bot_returns_all()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_corrupt_report_file_is_skipped()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_critical_report_status_is_critical()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_each_entry_has_image_key()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_ignores_non_image_prefixed_files()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_returns_empty_list_when_dir_missing()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_returns_empty_when_no_image_reports()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_returns_one_entry_per_report_file()]] - code - gateway/tests/test_scanner_integration.py
+- [[A JSON-corrupt file is silently skipped, others are still returned.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Any_63]] - code
+- [[Directory exists but contains only fs scan files — returns .]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Files named trivy-.json (fs scans) are not included.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Path_47]] - code
+- [[Return per-image Trivy scan summaries from saved image reports. Reads reports…]] - rationale - gateway/security/scanner_integration.py
+- [[TestGetTrivyImageSummaries]] - code - gateway/tests/test_scanner_integration.py
+- [[Unknown bot_id with no config match falls through and returns all entries.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Write a fake image report file in the expected filename format.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[_clean_trivy_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[_critical_trivy_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[_write_image_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[bot_id + config param restricts results to that bot's image.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[get_trivy_image_summaries()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,12 +40,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_KillSwitchMonitor]]
-- 1 edge to [[_COMMUNITY_KillSwitchConfig]]
+- 10 edges to [[_COMMUNITY_test_scanner_integration.py]]
+- 3 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
+- 3 edges to [[_COMMUNITY__score_compliance_auditing]]
+- 2 edges to [[_COMMUNITY__score_image_integrity]]
+- 2 edges to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_Any]]
 
 ## Top bridge nodes
-- [[Any_52]] - degree 20, connects to 1 community
-- [[dot-anomaly_detection()]] - degree 11, connects to 1 community
-- [[dot-verify_killswitch()]] - degree 10, connects to 1 community
-- [[dot-_count_recent_events()]] - degree 7, connects to 1 community
-- [[dot-_get_system_stats()]] - degree 7, connects to 1 community
+- [[Any_63]] - degree 16, connects to 4 communities
+- [[get_trivy_image_summaries()]] - degree 14, connects to 3 communities
+- [[_write_image_report()]] - degree 11, connects to 1 community
+- [[TestGetTrivyImageSummaries]] - degree 10, connects to 1 community
+- [[_clean_trivy_report()]] - degree 10, connects to 1 community

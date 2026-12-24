@@ -8,14 +8,14 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[1. Summary line_10]] - document - reports/upgrade-2026-09-20-dev.md
-- [[2. Environment mapping_11]] - document - reports/upgrade-2026-09-20-dev.md
-- [[3. Upgrade table_6]] - document - reports/upgrade-2026-09-20-dev.md
-- [[4. Security findings_11]] - document - reports/upgrade-2026-09-20-dev.md
-- [[5. Verification evidence_10]] - document - reports/upgrade-2026-09-20-dev.md
+- [[1. Summary line_24]] - document - reports/upgrade-2026-09-20-dev.md
+- [[2. Environment mapping_39]] - document - reports/upgrade-2026-09-20-dev.md
+- [[3. Upgrade table_27]] - document - reports/upgrade-2026-09-20-dev.md
+- [[4. Security findings_36]] - document - reports/upgrade-2026-09-20-dev.md
+- [[5. Verification evidence_34]] - document - reports/upgrade-2026-09-20-dev.md
 - [[6. Breaking changes  manual follow-ups_6]] - document - reports/upgrade-2026-09-20-dev.md
-- [[7. Rollback instructions_7]] - document - reports/upgrade-2026-09-20-dev.md
-- [[8. Time spent_7]] - document - reports/upgrade-2026-09-20-dev.md
+- [[7. Rollback instructions_12]] - document - reports/upgrade-2026-09-20-dev.md
+- [[8. Time spent_19]] - document - reports/upgrade-2026-09-20-dev.md
 - [[AgentShroud Weekly Upgrade — 2026-09-20 (DEV run, account agentshroud-bot)]] - document - reports/upgrade-2026-09-20-dev.md
 - [[Appendix Detailed preflighttroubleshooting log]] - document - reports/upgrade-2026-09-20-dev.md
 - [[DockerColima health]] - document - reports/upgrade-2026-09-20-dev.md

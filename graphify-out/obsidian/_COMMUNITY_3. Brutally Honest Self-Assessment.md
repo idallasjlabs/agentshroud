@@ -35,7 +35,7 @@ members: 30
 - [[Tier 1 Critical (directly increases real security)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
 - [[Tier 2 Important (hardens existing security)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
 - [[Tier 3 Nice to Have (adds value but not critical)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
-- [[What This Means_1]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[What This Means_2]] - document - docs/planning/reviews/phase-review-2026-03-03.md
 - [[What Would Change This to NO-GO]] - document - docs/planning/reviews/phase-review-2026-03-03.md
 - [[phase-review-2026-03-03]] - document - docs/planning/reviews/phase-review-2026-03-03.md
 

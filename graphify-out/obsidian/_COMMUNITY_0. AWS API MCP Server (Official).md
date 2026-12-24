@@ -11,10 +11,10 @@ members: 8
 - [[0. AWS API MCP Server (Official)]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Available Tools]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Comparison Official vs Custom MCP Servers]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
-- [[Overview_14]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
-- [[Prerequisites_5]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[Overview_10]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[Prerequisites_4]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Sources_1]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
-- [[Usage Examples_3]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[Usage Examples_2]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Use Cases_1]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 
 ## Live Query (requires Dataview plugin)

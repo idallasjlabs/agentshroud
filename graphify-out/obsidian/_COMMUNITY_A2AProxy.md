@@ -1,19 +1,22 @@
 ---
 type: community
-members: 76
+members: 81
 ---
 
 # A2AProxy
 
-**Members:** 76 nodes
+**Members:** 81 nodes
 
 ## Members
-- [[dot-__init__()_151]] - code - gateway/proxy/a2a_proxy.py
-- [[dot-__init__()_152]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-__init__()_100]] - code - gateway/proxy/a2a_proxy.py
+- [[dot-__init__()_101]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-__init__()_102]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-__init__()_103]] - code - gateway/tests/test_a2a_proxy.py
 - [[dot-_audit()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-_record_trust_violation()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-extract_text_for_pii_scan()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-forward()_2]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-log_event()_1]] - code - gateway/tests/test_a2a_proxy.py
 - [[dot-parse_jsonrpc_request()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-process_agent_card_request()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-process_inbound_request()]] - code - gateway/proxy/a2a_proxy.py
@@ -25,7 +28,7 @@ members: 76
 - [[A2AProxy]] - code - gateway/proxy/a2a_proxy.py
 - [[A2AProxyResult]] - code - gateway/proxy/a2a_proxy.py
 - [[An unparseable request must be rejected through the same…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Any_53]] - code
+- [[Any_34]] - code
 - [[Flatten an A2A Message's `parts` array to plain text for PII scanning. Returns…]] - rationale - gateway/proxy/a2a_proxy.py
 - [[GET .well-knownagent-card.json must pass through with NO authpeer…]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[GET .well-knownagent-card.json — never policy-gated (the A2A spec requires…]] - rationale - gateway/proxy/a2a_proxy.py
@@ -40,15 +43,17 @@ members: 76
 - [[Terminates inbound A2A HTTP requests, enforces policy, forwards. Usage proxy…]] - rationale - gateway/proxy/a2a_proxy.py
 - [[Tests for the A2A (Agent-to-Agent) inbound proxy interceptor (SCRUM-129).…]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[Token comparison must not leak timing information — same guarantee as Hermes's…]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[_Event]] - code - gateway/tests/test_a2a_proxy.py
+- [[_StubAuditStore]] - code - gateway/tests/test_a2a_proxy.py
 - [[_StubForwarder_1]] - code - gateway/tests/test_a2a_proxy.py
 - [[_base_policy_engine()]] - code - gateway/tests/test_a2a_proxy.py
 - [[_jsonrpc()]] - code - gateway/tests/test_a2a_proxy.py
 - [[_redact_message_text()]] - code - gateway/proxy/a2a_proxy.py
 - [[a2a_proxy.py]] - code - gateway/proxy/a2a_proxy.py
-- [[asyncio_51]] - code
-- [[fixture_86]] - code
+- [[asyncio_38]] - code
+- [[fixture_58]] - code
 - [[forwarder()_1]] - code - gateway/tests/test_a2a_proxy.py
-- [[proxy()_1]] - code - gateway/tests/test_a2a_proxy.py
+- [[proxy()_2]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_a2a_proxy.py]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_agent_card_discovery_is_never_policy_gated()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_agent_card_discovery_is_still_audited()]] - code - gateway/tests/test_a2a_proxy.py
@@ -93,17 +98,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_A2APolicyConfig]]
-- 16 edges to [[_COMMUNITY_A2APolicyEngine]]
+- 19 edges to [[_COMMUNITY_A2APolicyConfig]]
+- 18 edges to [[_COMMUNITY_A2APolicyEngine]]
 - 6 edges to [[_COMMUNITY_DifferentialPIIDetector]]
-- 3 edges to [[_COMMUNITY__StubAuditStore]]
-- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 4 edges to [[_COMMUNITY_TrustLevel]]
 - 2 edges to [[_COMMUNITY_test_module_stats.py]]
-- 2 edges to [[_COMMUNITY_a2a_policy.py]]
 
 ## Top bridge nodes
-- [[test_a2a_proxy.py]] - degree 51, connects to 5 communities
-- [[a2a_proxy.py]] - degree 13, connects to 5 communities
+- [[a2a_proxy.py]] - degree 13, connects to 4 communities
 - [[A2AProxy]] - degree 58, connects to 3 communities
+- [[test_a2a_proxy.py]] - degree 51, connects to 3 communities
 - [[_base_policy_engine()]] - degree 10, connects to 2 communities
 - [[test_process_inbound_request_denied_peer_never_reaches_hermes()]] - degree 8, connects to 2 communities

@@ -24,7 +24,7 @@ members: 19
 - [[Summary_27]] - document - reports/upgrade-2026-09-06-prod.md
 - [[Time spent_4]] - document - reports/upgrade-2026-09-06-prod.md
 - [[Upgrade Table_2]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Verification evidence_1]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Verification evidence_2]] - document - reports/upgrade-2026-09-06-prod.md
 - [[Wazuh  SOC_1]] - document - reports/upgrade-2026-09-06-prod.md
 - [[upgrade-2026-09-06-prod]] - document - reports/upgrade-2026-09-06-prod.md
 

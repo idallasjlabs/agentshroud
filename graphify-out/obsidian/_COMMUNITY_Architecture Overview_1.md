@@ -23,7 +23,7 @@ members: 30
 - [[Home_1]] - document - docs/vault/00 - START HERE/Home.md
 - [[Kill Switch Procedure_1]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
 - [[Legend]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
-- [[Quick Reference_14]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Quick Reference_15]] - document - docs/vault/00 - START HERE/Quick Reference.md
 - [[Related Notes_59]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
 - [[Restart Procedure_2]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
 - [[Shutdown & Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
@@ -35,7 +35,7 @@ members: 30
 - [[main.py]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[mcp_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
 - [[openclawskillsi-savSKILL]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
-- [[pipeline.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[pipeline.py]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[router.py_1]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[savSKILL]] - document - .agents/skills/sav/SKILL.md
 
@@ -47,6 +47,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Function Details]]
+- 1 edge to [[_COMMUNITY_canary.py]]
+- 1 edge to [[_COMMUNITY_Gateway Container Startup Failures]]
 - 1 edge to [[_COMMUNITY_router.py]]
 - 1 edge to [[_COMMUNITY_Troubleshooting Matrix]]
 - 1 edge to [[_COMMUNITY_Health Checks]]
@@ -74,7 +77,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_mcp-proxy-wrapper.js_1]]
 - 1 edge to [[_COMMUNITY_agent_isolation.py]]
 - 1 edge to [[_COMMUNITY_alert_dispatcher.py]]
-- 1 edge to [[_COMMUNITY_canary.py]]
 - 1 edge to [[_COMMUNITY_clamav_scanner.py]]
 - 1 edge to [[_COMMUNITY_dns_filter.py]]
 - 1 edge to [[_COMMUNITY_drift_detector.py]]
@@ -82,17 +84,16 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_encrypted_store.py]]
 - 1 edge to [[_COMMUNITY_env_guard.py]]
 - 1 edge to [[_COMMUNITY_input_normalizer.py]]
-- 1 edge to [[_COMMUNITY_prompt_guard.py]]
+- 1 edge to [[_COMMUNITY_prompt_guard.py_1]]
 - 1 edge to [[_COMMUNITY_trust_manager.py]]
 - 1 edge to [[_COMMUNITY_ANTHROPIC_BASE_URL]]
 - 1 edge to [[_COMMUNITY_All Environment Variables]]
 - 1 edge to [[_COMMUNITY_agentshroud-bot]]
-- 1 edge to [[_COMMUNITY_Gateway Container Startup Failures]]
 - 1 edge to [[_COMMUNITY_Shutdown & Recovery]]
 - 1 edge to [[_COMMUNITY_auth.py]]
 - 1 edge to [[_COMMUNITY_event_bus.py]]
 - 1 edge to [[_COMMUNITY_ledger.py]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_middleware.py_1]]
 - 1 edge to [[_COMMUNITY_sanitizer.py]]
 - 1 edge to [[_COMMUNITY_version_routes.py_1]]
 - 1 edge to [[_COMMUNITY_Gateway Python Dependencies (`gatewayrequirements.txt`)]]
@@ -105,12 +106,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_4]]
 - 1 edge to [[_COMMUNITY_REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_6]]
 - 1 edge to [[_COMMUNITY_main.py]]
-- 1 edge to [[_COMMUNITY_Function Details_8]]
 - 1 edge to [[_COMMUNITY_Crash Recovery]]
 
 ## Top bridge nodes
 - [[Data Flow]] - degree 31, connects to 16 communities
 - [[Architecture Overview_2]] - degree 31, connects to 15 communities
 - [[Startup Sequence_1]] - degree 21, connects to 7 communities
-- [[Quick Reference_14]] - degree 8, connects to 3 communities
+- [[Quick Reference_15]] - degree 8, connects to 3 communities
 - [[Shutdown & Recovery]] - degree 8, connects to 2 communities

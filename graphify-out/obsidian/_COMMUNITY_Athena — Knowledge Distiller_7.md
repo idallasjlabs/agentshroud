@@ -11,12 +11,12 @@ members: 12
 - [[dot-opencodeagentsathena]] - document - .opencode/agents/athena.md
 - [[description of what this does_7]] - document - .opencode/agents/athena.md
 - [[Athena — Knowledge Distiller_7]] - document - .opencode/agents/athena.md
-- [[Input Requirements_7]] - document - .opencode/agents/athena.md
-- [[Output Format_14]] - document - .opencode/agents/athena.md
-- [[Persona_7]] - document - .opencode/agents/athena.md
-- [[Quality Checklist_7]] - document - .opencode/agents/athena.md
-- [[Role_18]] - document - .opencode/agents/athena.md
-- [[System Prompt_7]] - document - .opencode/agents/athena.md
+- [[Input Requirements_12]] - document - .opencode/agents/athena.md
+- [[Output Format_22]] - document - .opencode/agents/athena.md
+- [[Persona_9]] - document - .opencode/agents/athena.md
+- [[Quality Checklist_12]] - document - .opencode/agents/athena.md
+- [[Role_33]] - document - .opencode/agents/athena.md
+- [[System Prompt_9]] - document - .opencode/agents/athena.md
 - [[User Prompt Template_7]] - document - .opencode/agents/athena.md
 - [[cheatsheet_7]] - document - .opencode/agents/athena.md
 - [[show_notes_7]] - document - .opencode/agents/athena.md

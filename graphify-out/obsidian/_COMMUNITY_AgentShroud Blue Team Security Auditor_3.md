@@ -8,21 +8,21 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[AgentShroud Blue Team Security Auditor_4]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Audit Procedure_4]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Critical Rules_21]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Heat Map Legend_4]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Infrastructure_17]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Loss Categories_5]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Methodology_4]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Output Format_108]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Phase 1 Code-Level Module Audit_4]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Phase 2 Heat Map Reconstruction_4]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Phase 3 Integration Gap Analysis_4]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Phase 4 Configuration Audit_4]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Phase 5 Steve Hay's Specific Probes_4]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Unsafe Control Actions (UCAs)_4]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[hermesskillsi-sec-defenseSKILL]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
+- [[AgentShroud Blue Team Security Auditor_4]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Audit Procedure_4]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Critical Rules_21]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Heat Map Legend_4]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Infrastructure_17]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Loss Categories_5]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Methodology_4]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Output Format_114]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 1 Code-Level Module Audit_4]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 2 Heat Map Reconstruction_4]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 3 Integration Gap Analysis_4]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 4 Configuration Audit_4]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 5 Steve Hay's Specific Probes_4]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Unsafe Control Actions (UCAs)_4]] - document - .agents/skills/sec-defense/SKILL.md
+- [[sec-defenseSKILL]] - document - .agents/skills/sec-defense/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +30,3 @@ members: 15
 TABLE source_file, type FROM #community/AgentShroud_Blue_Team_Security_Auditor
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_hermesskillsi-bsREADME]]
-
-## Top bridge nodes
-- [[AgentShroud Blue Team Security Auditor_4]] - degree 7, connects to 1 community

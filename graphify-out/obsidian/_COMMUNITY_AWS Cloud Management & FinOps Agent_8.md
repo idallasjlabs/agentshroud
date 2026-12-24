@@ -28,14 +28,14 @@ members: 31
 - [[Modifying the Tagging Standard]] - document - .llm_settings/docs/AWS_AGENT_README.md
 - [[Multi-Account & Future Proofing]] - document - .llm_settings/docs/AWS_AGENT_README.md
 - [[Never Done Automatically]] - document - .llm_settings/docs/AWS_AGENT_README.md
-- [[Prerequisites_10]] - document - .llm_settings/docs/AWS_AGENT_README.md
+- [[Prerequisites_9]] - document - .llm_settings/docs/AWS_AGENT_README.md
 - [[Required IAM Permissions]] - document - .llm_settings/docs/AWS_AGENT_README.md
 - [[Requires Explicit Approval]] - document - .llm_settings/docs/AWS_AGENT_README.md
 - [[Safety Model]] - document - .llm_settings/docs/AWS_AGENT_README.md
 - [[Script Naming Convention]] - document - .llm_settings/docs/AWS_AGENT_README.md
 - [[Tagging Standard_8]] - document - .llm_settings/docs/AWS_AGENT_README.md
 - [[Triggering the Agent]] - document - .llm_settings/docs/AWS_AGENT_README.md
-- [[Troubleshooting_53]] - document - .llm_settings/docs/AWS_AGENT_README.md
+- [[Troubleshooting_35]] - document - .llm_settings/docs/AWS_AGENT_README.md
 - [[Typical Workflows]] - document - .llm_settings/docs/AWS_AGENT_README.md
 - [[Version History]] - document - .llm_settings/docs/AWS_AGENT_README.md
 - [[What This Agent Does]] - document - .llm_settings/docs/AWS_AGENT_README.md

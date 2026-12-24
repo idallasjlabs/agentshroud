@@ -1,25 +1,34 @@
 ---
 type: community
-members: 12
+members: 21
 ---
 
 # _FakeRBAC
 
-**Members:** 12 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-__init__()_42]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-check_permission()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_get_rbac_manager_builds_real_manager()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_is_group_admin_with_teams_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_is_group_admin_without_teams_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_is_owner_delegates_to_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_require_allowed_does_not_raise()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_require_denied_raises_403_with_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_require_denied_without_reason_uses_forbidden()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[Minimal RBAC stand-in with controllable check_permission results.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[TestSCLCaller]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_FakeRBAC]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-__init__()_193]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-check_permission()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-check_tool_permission()_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-get_user_role()_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_context_guard_init_raise_recorded_and_logged()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_mm_fixture_without_failed_guards_attr_is_safe()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_non_critical_guard_failure_not_recorded()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_non_owner_blocked_when_critical_guard_failed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_not_configured_guard_does_not_fail_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_owner_exempt_when_critical_guard_failed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_rbac_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_rbac_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_rbac_pass_logs_role_and_allows()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_rbac_requires_approval()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_tool_permission_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_tool_permission_requires_approval()]] - code - gateway/tests/test_middleware_coverage.py
+- [[A security-critical guard whose constructor RAISES during __init__ must NOT be…]] - rationale - gateway/tests/test_middleware_coverage.py
+- [[Deterministic stand-in for RBACManager.]] - rationale - gateway/tests/test_middleware_coverage.py
+- [[TestCriticalGuardInitFailClosed]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestProcessRequestRBAC]] - code - gateway/tests/test_middleware_coverage.py
+- [[_FakeRBAC_1]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,13 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_socrouter.py]]
-- 4 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
-- 3 edges to [[_COMMUNITY_Role]]
+- 12 edges to [[_COMMUNITY__req]]
+- 4 edges to [[_COMMUNITY_test_middleware_coverage.py]]
+- 3 edges to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY__tool_req]]
 
 ## Top bridge nodes
-- [[TestSCLCaller]] - degree 12, connects to 3 communities
-- [[_FakeRBAC]] - degree 12, connects to 2 communities
-- [[dot-test_is_group_admin_with_teams_config()]] - degree 3, connects to 1 community
-- [[dot-test_is_group_admin_without_teams_config()]] - degree 3, connects to 1 community
-- [[dot-test_is_owner_delegates_to_config()]] - degree 3, connects to 1 community
+- [[_FakeRBAC_1]] - degree 17, connects to 3 communities
+- [[TestCriticalGuardInitFailClosed]] - degree 9, connects to 2 communities
+- [[TestProcessRequestRBAC]] - degree 7, connects to 1 community
+- [[dot-test_owner_exempt_when_critical_guard_failed()]] - degree 3, connects to 1 community
+- [[dot-test_rbac_denied()]] - degree 3, connects to 1 community

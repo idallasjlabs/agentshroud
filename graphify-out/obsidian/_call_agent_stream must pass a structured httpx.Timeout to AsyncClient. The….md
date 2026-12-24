@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "asyncio"
-location: "L1467"
+community: "mock_stream"
+location: "L1468"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/mock_stream
 ---
 
 # _call_agent_stream must pass a structured httpx.Timeout to AsyncClient. The…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_call_agent_uses_structured_timeout()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/mock_stream

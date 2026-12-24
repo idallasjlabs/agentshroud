@@ -15,13 +15,13 @@ members: 17
 - [[Episode Closing_7]] - document - .opencode/agents/atlas.md
 - [[Exam Weight Integration_7]] - document - .opencode/agents/atlas.md
 - [[Gleim Unit Mapping_7]] - document - .opencode/agents/atlas.md
-- [[Input Requirements_71]] - document - .opencode/agents/atlas.md
+- [[Input Requirements_74]] - document - .opencode/agents/atlas.md
 - [[Mandatory Acronym Expansion_7]] - document - .opencode/agents/atlas.md
 - [[OKE Channel — CPA Exam Context_7]] - document - .opencode/agents/atlas.md
-- [[Output Format_104]] - document - .opencode/agents/atlas.md
+- [[Output Format_110]] - document - .opencode/agents/atlas.md
 - [[Persona_63]] - document - .opencode/agents/atlas.md
-- [[Quality Checklist_63]] - document - .opencode/agents/atlas.md
-- [[Role_240]] - document - .opencode/agents/atlas.md
+- [[Quality Checklist_66]] - document - .opencode/agents/atlas.md
+- [[Role_252]] - document - .opencode/agents/atlas.md
 - [[System Prompt_63]] - document - .opencode/agents/atlas.md
 - [[User Prompt Template_31]] - document - .opencode/agents/atlas.md
 - [[User Prompt Template — OKE Channel_7]] - document - .opencode/agents/atlas.md

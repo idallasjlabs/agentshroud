@@ -19,10 +19,10 @@ members: 17
 - [[Location_1]] - document - skills/openclaw/session-logs/SKILL.md
 - [[Search across ALL sessions for a phrase]] - document - skills/openclaw/session-logs/SKILL.md
 - [[Search for keyword in assistant responses]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Structure_1]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Tips_3]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Structure_2]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Tips_4]] - document - skills/openclaw/session-logs/SKILL.md
 - [[Tool usage breakdown]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Trigger_4]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Trigger_7]] - document - skills/openclaw/session-logs/SKILL.md
 - [[session-logs]] - document - skills/openclaw/session-logs/SKILL.md
 - [[session-logsSKILL]] - document - skills/openclaw/session-logs/SKILL.md
 

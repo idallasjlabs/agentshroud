@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_LLM Operating Context — Isaiah Jefferson]]
+- 1 edge to [[_COMMUNITY_LLM Operating Context — Isaiah Jefferson_1]]
 
 ## Top bridge nodes
 - [[4) LANGUAGE & TOOLING STANDARDS]] - degree 3, connects to 1 community

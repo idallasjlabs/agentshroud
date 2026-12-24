@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # asb
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[DOCKER_API_VERSION]] - code - scripts/asb
@@ -15,6 +15,7 @@ members: 14
 - [[_fstrim_colima_datadisk()]] - code - scripts/asb
 - [[_hermes_down()]] - code - scripts/asb
 - [[_hermes_up()]] - code - scripts/asb
+- [[_lock_ephemeral_secrets()]] - code - scripts/asb
 - [[_preserve_nonempty_secrets()]] - code - scripts/asb
 - [[_prune_docker()]] - code - scripts/asb
 - [[_prune_superseded_images()]] - code - scripts/asb

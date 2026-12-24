@@ -9,7 +9,7 @@ members: 4
 
 ## Members
 - [[1. GitHub OAuth (Device Authorization Flow)]] - document - .llm_settings/docs/MCP_README.md
-- [[Notes_7]] - document - .llm_settings/docs/MCP_README.md
+- [[Notes_6]] - document - .llm_settings/docs/MCP_README.md
 - [[Variables_1]] - document - .llm_settings/docs/MCP_README.md
 - [[Where to get them_1]] - document - .llm_settings/docs/MCP_README.md
 

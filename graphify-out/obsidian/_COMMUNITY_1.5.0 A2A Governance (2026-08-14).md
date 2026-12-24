@@ -16,8 +16,8 @@ members: 12
 - [[Known Issues_1]] - document - CHANGELOG.md
 - [[Known issues]] - document - CHANGELOG.md
 - [[Performance Baselines (arm64  macOS  Python 3.13)]] - document - CHANGELOG.md
-- [[Summary_3]] - document - CHANGELOG.md
-- [[Summary_4]] - document - CHANGELOG.md
+- [[Summary]] - document - CHANGELOG.md
+- [[Summary_1]] - document - CHANGELOG.md
 - [[1.0.0 — featv1.0.0 — Fortress (2026-03-31)]] - document - CHANGELOG.md
 - [[1.5.0 A2A Governance (2026-08-14)]] - document - CHANGELOG.md
 

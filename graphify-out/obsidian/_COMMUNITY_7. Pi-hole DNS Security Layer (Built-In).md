@@ -11,7 +11,7 @@ members: 7
 - [[7. Pi-hole DNS Security Layer (Built-In)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[AgentShroud Web Console Integration]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Architecture_2]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Configuration_5]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Configuration_4]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Default Blocklists (Auto-Updated)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Deliverables]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Design Philosophy]] - document - docs/planning/v0.8/v0.8.0-release-plan.md

@@ -14,7 +14,7 @@ members: 7
 - [[Lifecycle]] - document - .llm_settings/WORKFLOW.md
 - [[Multi-Agent Roles]] - document - .llm_settings/WORKFLOW.md
 - [[Testing Agent Workflow_1]] - document - .llm_settings/WORKFLOW.md
-- [[WORKFLOW_2]] - document - .llm_settings/WORKFLOW.md
+- [[WORKFLOW]] - document - .llm_settings/WORKFLOW.md
 
 ## Live Query (requires Dataview plugin)
 

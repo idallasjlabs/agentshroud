@@ -16,7 +16,7 @@ members: 10
 - [[Available MCP Servers_5]] - document - .opencode/agents/i-mcpm.md
 - [[Common Errors_5]] - document - .opencode/agents/i-mcpm.md
 - [[MCP Troubleshooting_5]] - document - .opencode/agents/i-mcpm.md
-- [[Role_42]] - document - .opencode/agents/i-mcpm.md
+- [[Role_61]] - document - .opencode/agents/i-mcpm.md
 - [[Skill MCP Tools Usage (MCP-TOOLS)_5]] - document - .opencode/agents/i-mcpm.md
 
 ## Live Query (requires Dataview plugin)

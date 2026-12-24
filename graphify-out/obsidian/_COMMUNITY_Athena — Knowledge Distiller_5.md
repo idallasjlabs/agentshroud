@@ -10,12 +10,12 @@ members: 12
 ## Members
 - [[description of what this does_5]] - document - .github/agents/i-athena.agent.md
 - [[Athena — Knowledge Distiller_5]] - document - .github/agents/i-athena.agent.md
-- [[Input Requirements_5]] - document - .github/agents/i-athena.agent.md
-- [[Output Format_12]] - document - .github/agents/i-athena.agent.md
-- [[Persona_5]] - document - .github/agents/i-athena.agent.md
-- [[Quality Checklist_5]] - document - .github/agents/i-athena.agent.md
-- [[Role_16]] - document - .github/agents/i-athena.agent.md
-- [[System Prompt_5]] - document - .github/agents/i-athena.agent.md
+- [[Input Requirements_10]] - document - .github/agents/i-athena.agent.md
+- [[Output Format_20]] - document - .github/agents/i-athena.agent.md
+- [[Persona_7]] - document - .github/agents/i-athena.agent.md
+- [[Quality Checklist_10]] - document - .github/agents/i-athena.agent.md
+- [[Role_31]] - document - .github/agents/i-athena.agent.md
+- [[System Prompt_7]] - document - .github/agents/i-athena.agent.md
 - [[User Prompt Template_5]] - document - .github/agents/i-athena.agent.md
 - [[cheatsheet_5]] - document - .github/agents/i-athena.agent.md
 - [[i-athena.agent]] - document - .github/agents/i-athena.agent.md

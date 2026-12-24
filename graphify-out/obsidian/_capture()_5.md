@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_alert_telegram_relay.py"
+source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "AlertTelegramRelay"
-location: "L135"
+community: "ProxyResult"
+location: "L209"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/AlertTelegramRelay
+  - graphify/EXTRACTED
+  - community/ProxyResult
 ---
 
 # _capture()
 
 ## Connections
-- [[test_api_alerts_endpoint_emits_bus_event()]] - `indirect_call` [INFERRED]
+- [[dot-test_body_agent_id_used_without_header()]] - `contains` [EXTRACTED]
+- [[ProxyResult]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AlertTelegramRelay
+#graphify/code #graphify/EXTRACTED #community/ProxyResult

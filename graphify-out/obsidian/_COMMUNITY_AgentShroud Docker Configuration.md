@@ -17,7 +17,7 @@ members: 38
 - [[Cron Failure Alerting (SCRUM-61)]] - document - docker/README.md
 - [[Detection contract]] - document - docker/README.md
 - [[Development_1]] - document - docker/README.md
-- [[Documentation_11]] - document - docker/README.md
+- [[Documentation_10]] - document - docker/README.md
 - [[Exec into Container]] - document - docker/README.md
 - [[Files_2]] - document - docker/README.md
 - [[Hermes  HCI]] - document - docker/README.md
@@ -41,8 +41,8 @@ members: 38
 - [[Startup Warnings Reference]] - document - docker/README.md
 - [[Stop the Stack]] - document - docker/README.md
 - [[Test Chat]] - document - docker/README.md
-- [[Troubleshooting_58]] - document - docker/README.md
-- [[Usage_123]] - document - docker/README.md
+- [[Troubleshooting_57]] - document - docker/README.md
+- [[Usage_122]] - document - docker/README.md
 - [[Verify Security]] - document - docker/README.md
 - [[View Logs]] - document - docker/README.md
 - [[dockerREADME]] - document - docker/README.md

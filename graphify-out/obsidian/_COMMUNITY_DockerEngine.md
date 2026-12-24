@@ -8,7 +8,7 @@ members: 74
 **Members:** 74 nodes
 
 ## Members
-- [[dot-__init__()_9]] - code - gateway/runtime/docker_engine.py
+- [[dot-__init__()_6]] - code - gateway/runtime/docker_engine.py
 - [[dot-_cmd()]] - code - gateway/runtime/docker_engine.py
 - [[dot-_run()]] - code - gateway/runtime/engine.py
 - [[dot-build()]] - code - gateway/runtime/docker_engine.py
@@ -42,7 +42,7 @@ members: 74
 - [[dot-rm()]] - code - gateway/runtime/docker_engine.py
 - [[dot-rm()_1]] - code - gateway/runtime/engine.py
 - [[dot-run()]] - code - gateway/runtime/docker_engine.py
-- [[dot-setup_method()_4]] - code - gateway/tests/test_runtime_engines.py
+- [[dot-setup_method()_2]] - code - gateway/tests/test_runtime_engines.py
 - [[dot-stop()]] - code - gateway/runtime/docker_engine.py
 - [[dot-stop()_1]] - code - gateway/runtime/engine.py
 - [[dot-test_defaults()]] - code - gateway/tests/test_runtime_engines.py
@@ -54,8 +54,8 @@ members: 74
 - [[dot-volume_rm()]] - code - gateway/runtime/docker_engine.py
 - [[dot-volume_rm()_1]] - code - gateway/runtime/engine.py
 - [[ABC]] - code
-- [[Any_1]] - code
-- [[Any_2]] - code
+- [[Any_4]] - code
+- [[Any_5]] - code
 - [[Bring up services from a compose file.]] - rationale - gateway/runtime/engine.py
 - [[Build an image. Returns the image idtag.]] - rationale - gateway/runtime/engine.py
 - [[CompletedProcess]] - code
@@ -91,12 +91,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_patch]]
+- 7 edges to [[_COMMUNITY_patch]]
 - 5 edges to [[_COMMUNITY_AppleContainerEngine]]
 - 5 edges to [[_COMMUNITY_PodmanEngine]]
 - 3 edges to [[_COMMUNITY_test_runtime_engines.py]]
-- 2 edges to [[_COMMUNITY_detect_runtime]]
 - 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_installer.py]]
 
 ## Top bridge nodes
 - [[runtime__init__.py]] - degree 13, connects to 5 communities

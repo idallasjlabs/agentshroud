@@ -10,7 +10,7 @@ members: 4
 ## Members
 - [[3. AWS Glue MCP Server]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Implementation_2]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
-- [[Overview_19]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[Overview_15]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Use Cases_4]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 
 ## Live Query (requires Dataview plugin)

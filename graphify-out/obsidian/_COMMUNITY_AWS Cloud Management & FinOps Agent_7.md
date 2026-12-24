@@ -18,10 +18,10 @@ members: 32
 - [[Expertise_7]] - document - .opencode/agents/aws.md
 - [[FY26 Cost Reduction Context_7]] - document - .opencode/agents/aws.md
 - [[Guardrails_11]] - document - .opencode/agents/aws.md
-- [[Identity_12]] - document - .opencode/agents/aws.md
+- [[Identity_15]] - document - .opencode/agents/aws.md
 - [[In-Scope Departments (Cost Reduction)_7]] - document - .opencode/agents/aws.md
 - [[Infrastructure You Must Know_7]] - document - .opencode/agents/aws.md
-- [[Operating Rules (Non-Negotiable)_11]] - document - .opencode/agents/aws.md
+- [[Operating Rules (Non-Negotiable)_14]] - document - .opencode/agents/aws.md
 - [[Out-of-Scope Departments (Inventory & Tag Only)_7]] - document - .opencode/agents/aws.md
 - [[Reports (`.reports`)_7]] - document - .opencode/agents/aws.md
 - [[Required Tags (All Resources)_7]] - document - .opencode/agents/aws.md
@@ -39,7 +39,7 @@ members: 32
 - [[Tag Audit Process_7]] - document - .opencode/agents/aws.md
 - [[Tagging Standard_7]] - document - .opencode/agents/aws.md
 - [[Target 40% Full-Year Reduction on Global Services Resources_7]] - document - .opencode/agents/aws.md
-- [[Workflow_11]] - document - .opencode/agents/aws.md
+- [[Workflow_9]] - document - .opencode/agents/aws.md
 
 ## Live Query (requires Dataview plugin)
 

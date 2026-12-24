@@ -10,7 +10,7 @@ members: 3
 ## Members
 - [[2) HOW TO WORK IN THIS REPO (SDLC EXPECTATIONS)_1]] - document - .llm_settings/scripts/CLAUDE.md
 - [[Definition of Done (DoD)_2]] - document - .llm_settings/scripts/CLAUDE.md
-- [[Preferred Workflow_2]] - document - .llm_settings/scripts/CLAUDE.md
+- [[Preferred Workflow_1]] - document - .llm_settings/scripts/CLAUDE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_LLM Operating Context — Isaiah Jefferson_1]]
+- 1 edge to [[_COMMUNITY_LLM Operating Context — Isaiah Jefferson]]
 
 ## Top bridge nodes
 - [[2) HOW TO WORK IN THIS REPO (SDLC EXPECTATIONS)_1]] - degree 3, connects to 1 community

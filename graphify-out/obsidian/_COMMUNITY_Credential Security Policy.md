@@ -15,7 +15,7 @@ members: 26
 - [[CREDENTIAL-SECURITY-POLICY]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Credential Security Policy]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Emergency Override]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[FAQ_2]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[FAQ_1]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Implementation Status_1]] - document - browser-extension/README.md
 - [[Implementation Steps]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Implementation Strategy]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
@@ -31,7 +31,7 @@ members: 26
 - [[Step 2 Add Command Restrictions]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Step 3 Update agentshroud.yaml]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Step 4 Test the Protection]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Summary_19]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Summary_16]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[✅ What SHOULD Happen]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[❌ What Should NOT Happen (Blocked)]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 
@@ -43,10 +43,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_SECURITY_VALUE_PROPOSITION]]
 - 1 edge to [[_COMMUNITY_CREDENTIAL-PROTECTION-IMPLEMENTED]]
 - 1 edge to [[_COMMUNITY_ADR-001 Transparent Proxy vs Agent Modification]]
 - 1 edge to [[_COMMUNITY_Browser Extension]]
+- 1 edge to [[_COMMUNITY_SECURITY_VALUE_PROPOSITION]]
 - 1 edge to [[_COMMUNITY_Security Modules (58)]]
 
 ## Top bridge nodes

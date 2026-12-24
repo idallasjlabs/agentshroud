@@ -9,19 +9,19 @@ members: 16
 
 ## Members
 - [[ContainerConfig Defaults]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Environment Variables_11]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Function Details_30]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Environment Variables_12]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Function Details_36]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[Integration Notes]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[IsolationVerifier.generate_compose()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[IsolationVerifier.verify_network_isolation()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[IsolationVerifier.verify_shared_nothing()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[IsolationVerifier.verify_volume_isolation()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Key Classes  Functions_33]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Mode Enforce vs Monitor_7]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Purpose_154]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Related_37]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Responsibilities_37]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Threat Model_17]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Key Classes  Functions_39]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Mode Enforce vs Monitor_8]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Purpose_172]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Related_43]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Responsibilities_43]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Threat Model_20]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[agent_isolation.py_2]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[agent_isolation.py_1]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 

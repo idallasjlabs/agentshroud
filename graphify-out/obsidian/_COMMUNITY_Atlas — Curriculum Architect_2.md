@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[Atlas — Curriculum Architect_2]] - document - docker/config/openclaw/skills/i-atlas/README.md
-- [[Purpose_90]] - document - docker/config/openclaw/skills/i-atlas/README.md
-- [[Related Skills_54]] - document - docker/config/openclaw/skills/i-atlas/README.md
-- [[Usage_60]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[Purpose_106]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[Related Skills_64]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[Usage_70]] - document - docker/config/openclaw/skills/i-atlas/README.md
 - [[openclawskillsi-atlasREADME]] - document - docker/config/openclaw/skills/i-atlas/README.md
 
 ## Live Query (requires Dataview plugin)

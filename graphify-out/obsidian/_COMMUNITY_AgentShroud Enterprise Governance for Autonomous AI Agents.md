@@ -45,8 +45,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_4. Compliance & Standards Alignment]]
-- 1 edge to [[_COMMUNITY_9. Deep Security Hardening (v0.9.0)]]
 - 1 edge to [[_COMMUNITY_OpenSCAP]]
+- 1 edge to [[_COMMUNITY_9. Deep Security Hardening (v0.9.0)]]
 - 1 edge to [[_COMMUNITY_4. Defense-in-Depth Container Security]]
 - 1 edge to [[_COMMUNITY_1. The Problem Unsecured AI Agents]]
 - 1 edge to [[_COMMUNITY_6. Competitive Landscape]]

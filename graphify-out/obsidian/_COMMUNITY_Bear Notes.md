@@ -11,9 +11,9 @@ members: 11
 - [[Apple Notes CLI]] - document - skills/openclaw/apple-notes/SKILL.md
 - [[Bear Notes]] - document - skills/openclaw/bear-notes/SKILL.md
 - [[Common Commands]] - document - skills/openclaw/bear-notes/SKILL.md
-- [[Configuration_1]] - document - skills/openclaw/bear-notes/SKILL.md
+- [[Configuration_2]] - document - skills/openclaw/bear-notes/SKILL.md
 - [[Getting a Bear Token]] - document - skills/openclaw/bear-notes/SKILL.md
-- [[Notes_2]] - document - skills/openclaw/bear-notes/SKILL.md
+- [[Notes_1]] - document - skills/openclaw/bear-notes/SKILL.md
 - [[Options]] - document - skills/openclaw/bear-notes/SKILL.md
 - [[apple-notesSKILL]] - document - skills/openclaw/apple-notes/SKILL.md
 - [[bear-notesSKILL]] - document - skills/openclaw/bear-notes/SKILL.md

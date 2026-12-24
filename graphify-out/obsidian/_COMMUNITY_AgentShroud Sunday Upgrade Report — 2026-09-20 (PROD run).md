@@ -9,7 +9,7 @@ members: 27
 
 ## Members
 - [[0. Dev handoff check (BLOCKING)]] - document - reports/upgrade-2026-09-20-20260920-0802.md
-- [[1. Summary line_6]] - document - reports/upgrade-2026-09-20.md
+- [[1. Summary line_14]] - document - reports/upgrade-2026-09-20.md
 - [[10. Jira tracking]] - document - reports/upgrade-2026-09-20.md
 - [[11. Verification evidence_1]] - document - reports/upgrade-2026-09-20.md
 - [[12. Breaking changes  manual follow-ups_1]] - document - reports/upgrade-2026-09-20.md

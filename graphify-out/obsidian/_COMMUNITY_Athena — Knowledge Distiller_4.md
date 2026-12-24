@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[description of what this does_4]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Athena — Knowledge Distiller_4]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Input Requirements_4]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Output Format_11]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Persona_4]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Quality Checklist_4]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Role_15]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[System Prompt_4]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[User Prompt Template_4]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[cheatsheet_4]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[openclawskillsi-athenaSKILL]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[show_notes_4]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
+- [[dot-cursoragentsathena]] - document - .cursor/agents/athena.md
+- [[description of what this does_4]] - document - .cursor/agents/athena.md
+- [[Athena — Knowledge Distiller_4]] - document - .cursor/agents/athena.md
+- [[Input Requirements_7]] - document - .cursor/agents/athena.md
+- [[Output Format_17]] - document - .cursor/agents/athena.md
+- [[Persona_4]] - document - .cursor/agents/athena.md
+- [[Quality Checklist_7]] - document - .cursor/agents/athena.md
+- [[Role_26]] - document - .cursor/agents/athena.md
+- [[System Prompt_4]] - document - .cursor/agents/athena.md
+- [[User Prompt Template_4]] - document - .cursor/agents/athena.md
+- [[cheatsheet_4]] - document - .cursor/agents/athena.md
+- [[show_notes_4]] - document - .cursor/agents/athena.md
 
 ## Live Query (requires Dataview plugin)
 

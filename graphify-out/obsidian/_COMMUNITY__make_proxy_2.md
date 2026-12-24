@@ -10,7 +10,7 @@ members: 78
 ## Members
 - [[dot-block_credentials()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[dot-filter_xml_blocks()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[dot-sanitize()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[dot-sanitize()_4]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[Anthropic-format tool_use response returns the same shape in local mode.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Cloud mode Anthropic tool_use responses are unmodified (baseline parity).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Exception during secondary dispatch increments failed stat and returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
@@ -54,13 +54,13 @@ members: 78
 - [[_make_proxy()_4]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[_openai_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[_openai_tool_use_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[asyncio_61]] - code
+- [[asyncio_67]] - code
 - [[deepseek-r1 is routed to mlx_lm endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[failover_local_secondary_succeeded stat increments on successful secondary…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[mlx-communitydeepseek-r1 full ID routes to mlx_lm endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[ollama prefix is stripped during proxy_messages dispatch and normalization…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[p99 timeout (TimeoutError on primary local) triggers secondary local model.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[parametrize_23]] - code
+- [[parametrize_26]] - code
 - [[proxy_messages applies the shim only on the Fieldflare route, before forwarding.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[test_cloud_mode_anthropic_tool_use_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[test_deepseek_r1_routes_to_mlxlm()]] - code - gateway/tests/test_llm_proxy_local_parity.py
@@ -96,12 +96,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 33 edges to [[_COMMUNITY_LLMProxy]]
-- 4 edges to [[_COMMUNITY_LLMProxy.proxy_messages (non-streaming)]]
 - 1 edge to [[_COMMUNITY__FakeStreamResponse]]
 
 ## Top bridge nodes
-- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - degree 6, connects to 3 communities
-- [[test_local_oom_triggers_secondary_failover()]] - degree 8, connects to 2 communities
-- [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - degree 7, connects to 2 communities
-- [[test_non_fieldflare_local_route_keeps_fields()]] - degree 7, connects to 2 communities
+- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - degree 5, connects to 2 communities
 - [[_make_proxy()_4]] - degree 27, connects to 1 community
+- [[_openai_ok()]] - degree 13, connects to 1 community
+- [[test_local_oom_triggers_secondary_failover()]] - degree 7, connects to 1 community
+- [[test_local_p99_timeout_triggers_secondary_failover()]] - degree 7, connects to 1 community

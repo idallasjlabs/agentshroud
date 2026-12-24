@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_9]] - document - docker/config/hermes/skills/i-daedalus/README.md
-- [[Purpose_73]] - document - docker/config/hermes/skills/i-daedalus/README.md
-- [[Related Skills_37]] - document - docker/config/hermes/skills/i-daedalus/README.md
-- [[Usage_43]] - document - docker/config/hermes/skills/i-daedalus/README.md
-- [[hermesskillsi-daedalusREADME]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[Daedalus — Concept Illustrator_9]] - document - docker/config/openclaw/skills/i-daedalus/README.md
+- [[Purpose_64]] - document - docker/config/openclaw/skills/i-daedalus/README.md
+- [[Related Skills_22]] - document - docker/config/openclaw/skills/i-daedalus/README.md
+- [[Usage_28]] - document - docker/config/openclaw/skills/i-daedalus/README.md
+- [[openclawskillsi-daedalusREADME]] - document - docker/config/openclaw/skills/i-daedalus/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +20,9 @@ members: 5
 TABLE source_file, type FROM #community/Daedalus__Concept_Illustrator
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_openclawskillsi-crSKILL]]
+
+## Top bridge nodes
+- [[Daedalus — Concept Illustrator_9]] - degree 5, connects to 1 community

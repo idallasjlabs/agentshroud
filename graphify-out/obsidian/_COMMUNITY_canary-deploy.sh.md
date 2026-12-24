@@ -12,7 +12,7 @@ members: 7
 - [[canary-deploy.sh script]] - code - scripts/canary-deploy.sh
 - [[deploy_ref()]] - code - scripts/canary-deploy.sh
 - [[die()_1]] - code - scripts/canary-deploy.sh
-- [[log()_2]] - code - scripts/canary-deploy.sh
+- [[log()_1]] - code - scripts/canary-deploy.sh
 - [[run()_8]] - code - scripts/canary-deploy.sh
 - [[run_in_repo()]] - code - scripts/canary-deploy.sh
 

@@ -1,22 +1,36 @@
 ---
 type: community
-members: 9
+members: 23
 ---
 
 # Any
 
-**Members:** 9 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-get_global_stats()_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[dot-get_session_stats()_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[dot-sanitize_tool_params()]] - code - gateway/security/tool_chain_analyzer.py
-- [[dot-score_reversibility()]] - code - gateway/security/tool_chain_analyzer.py
-- [[Any_11]] - code
-- [[Get global analyzer statistics.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Get statistics for a session._1]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Return a reversibility score for the given tool call (1.0 = safe, 0.1 =…]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Scan tool parameters for injection payloads and return sanitized copy.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[dot-_patch_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_clean_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_critical_on_critical_findings()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_not_run_when_no_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_overall_clean_when_all_clean()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_overall_critical_when_any_critical()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_overall_not_configured_when_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_overall_warning_when_high_only()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_scanners_dict_has_all_tools()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_timestamp_present()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_totals_sum_across_scanners()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_warning_on_failures()]] - code - gateway/tests/test_scanner_integration.py
+- [[Aggregate results from all security scanners into a unified dict. Returns Dict…]] - rationale - gateway/security/scanner_integration.py
+- [[Any_37]] - code
+- [[Return Fluent Bit log collector status. Fluent Bit is a log shipper, not a…]] - rationale - gateway/security/scanner_integration.py
+- [[Return True if fluent-bit pidfile tmpfluent-bit.pid exists with a live PID.]] - rationale - gateway/security/scanner_integration.py
+- [[Return latest OpenSCAP compliance summary from saved reports.]] - rationale - gateway/security/scanner_integration.py
+- [[TestAggregateResults_1]] - code - gateway/tests/test_scanner_integration.py
+- [[TestGetOpenscapSummary]] - code - gateway/tests/test_scanner_integration.py
+- [[_is_fluent_bit_running()]] - code - gateway/security/scanner_integration.py
+- [[aggregate_results()]] - code - gateway/security/scanner_integration.py
+- [[get_fluent_bit_summary()]] - code - gateway/security/scanner_integration.py
+- [[get_openscap_summary()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,14 +40,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_ToolChainAnalyzer]]
-- 2 edges to [[_COMMUNITY_tool_chain_analyzer.py]]
-- 1 edge to [[_COMMUNITY_ChainPattern]]
-- 1 edge to [[_COMMUNITY_dot-analyze_tool_call]]
+- 11 edges to [[_COMMUNITY_test_scanner_integration.py]]
+- 8 edges to [[_COMMUNITY_scanner_integration.py]]
+- 4 edges to [[_COMMUNITY_get_trivy_summary]]
+- 4 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
+- 4 edges to [[_COMMUNITY__score_compliance_auditing]]
+- 3 edges to [[_COMMUNITY__score_image_integrity]]
+- 2 edges to [[_COMMUNITY_get_falco_summary]]
+- 2 edges to [[_COMMUNITY_get_wazuh_summary]]
+- 2 edges to [[_COMMUNITY_compute_scorecard]]
+- 2 edges to [[_COMMUNITY_socrouter.py]]
+- 1 edge to [[_COMMUNITY_get_sbom]]
+- 1 edge to [[_COMMUNITY_test_soc_bots.py]]
+- 1 edge to [[_COMMUNITY_Any_1]]
 
 ## Top bridge nodes
-- [[Any_11]] - degree 6, connects to 2 communities
-- [[dot-sanitize_tool_params()]] - degree 4, connects to 2 communities
-- [[dot-score_reversibility()]] - degree 4, connects to 2 communities
-- [[dot-get_global_stats()_1]] - degree 3, connects to 1 community
-- [[dot-get_session_stats()_1]] - degree 3, connects to 1 community
+- [[Any_37]] - degree 22, connects to 12 communities
+- [[aggregate_results()]] - degree 19, connects to 6 communities
+- [[get_openscap_summary()]] - degree 11, connects to 4 communities
+- [[dot-test_overall_clean_when_all_clean()]] - degree 7, connects to 4 communities
+- [[dot-_patch_all_not_run()]] - degree 10, connects to 3 communities

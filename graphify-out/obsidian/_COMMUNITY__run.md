@@ -1,34 +1,27 @@
 ---
 type: community
-members: 21
+members: 14
 ---
 
 # _run
 
-**Members:** 21 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[dot-test_already_at_pin_is_a_distinct_no_op()]] - code - gateway/tests/test_update_conduit_push.py
-- [[dot-test_failed_install_fails_and_rolls_back()]] - code - gateway/tests/test_update_conduit_push.py
-- [[dot-test_install_that_lands_the_wrong_version_fails_and_rolls_back()]] - code - gateway/tests/test_update_conduit_push.py
-- [[dot-test_installs_only_by_immutable_ref()]] - code - gateway/tests/test_update_conduit_push.py
-- [[dot-test_non_sha_pin_is_refused_before_touching_hermes()]] - code - gateway/tests/test_update_conduit_push.py
-- [[dot-test_pulse_off_passes()]] - code - gateway/tests/test_update_conduit_push.py
-- [[dot-test_pulse_switched_on_is_a_failure()]] - code - gateway/tests/test_update_conduit_push.py
-- [[dot-test_root_owned_install_is_handed_to_hermes_before_installing()]] - code - gateway/tests/test_update_conduit_push.py
-- [[dot-test_script_is_executable_in_git()_1]] - code - gateway/tests/test_update_conduit_push.py
-- [[dot-test_upgrades_to_the_pin_and_reports_from_to()]] - code - gateway/tests/test_update_conduit_push.py
-- [[dot-test_versions_env_pins_conduit_push_to_a_full_sha()]] - code - gateway/tests/test_update_conduit_push.py
-- [[Path_63]] - code
-- [[TestPinIsValidated]] - code - gateway/tests/test_update_conduit_push.py
-- [[TestProvesTheOutcome]] - code - gateway/tests/test_update_conduit_push.py
-- [[TestRepoPin]] - code - gateway/tests/test_update_conduit_push.py
-- [[TestUpgrade]] - code - gateway/tests/test_update_conduit_push.py
-- [[_run()_9]] - code - gateway/tests/test_update_conduit_push.py
-- [[_versions_file()]] - code - gateway/tests/test_update_conduit_push.py
-- [[parametrize_28]] - code
-- [[scriptsupdate-conduit-push.sh — pinned installer for Hermes's conduit_push…]] - rationale - gateway/tests/test_update_conduit_push.py
-- [[test_update_conduit_push.py]] - code - gateway/tests/test_update_conduit_push.py
+- [[dot-test_dry_run_allowed_for_any_user()]] - code - gateway/tests/test_canary_deploy.py
+- [[dot-test_dry_run_changes_nothing_and_previews_actions()]] - code - gateway/tests/test_canary_deploy.py
+- [[dot-test_dry_run_targets_green_ports_not_blue()]] - code - gateway/tests/test_canary_deploy.py
+- [[dot-test_refuses_when_not_green_user()]] - code - gateway/tests/test_canary_deploy.py
+- [[dot-test_tag_fetch_uses_force()]] - code - gateway/tests/test_canary_deploy.py
+- [[dot-test_unknown_arg_rejected()]] - code - gateway/tests/test_canary_deploy.py
+- [[TestDryRun]] - code - gateway/tests/test_canary_deploy.py
+- [[TestGuard]] - code - gateway/tests/test_canary_deploy.py
+- [[Tests for scriptscanary-deploy.sh (SCRUM-62 bluegreen canary). Exercised via…]] - rationale - gateway/tests/test_canary_deploy.py
+- [[_run()]] - code - gateway/tests/test_canary_deploy.py
+- [[test_canary_deploy.py]] - code - gateway/tests/test_canary_deploy.py
+- [[test_help_prints_usage()]] - code - gateway/tests/test_canary_deploy.py
+- [[test_script_exists_and_is_executable()]] - code - gateway/tests/test_canary_deploy.py
+- [[test_syntax_is_valid()]] - code - gateway/tests/test_canary_deploy.py
 
 ## Live Query (requires Dataview plugin)
 

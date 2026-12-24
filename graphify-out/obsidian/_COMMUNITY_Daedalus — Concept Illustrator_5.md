@@ -9,11 +9,11 @@ members: 11
 
 ## Members
 - [[Daedalus — Concept Illustrator_5]] - document - .github/agents/i-daedalus.agent.md
-- [[Input Requirements_13]] - document - .github/agents/i-daedalus.agent.md
-- [[Output Format_20]] - document - .github/agents/i-daedalus.agent.md
+- [[Input Requirements_16]] - document - .github/agents/i-daedalus.agent.md
+- [[Output Format_26]] - document - .github/agents/i-daedalus.agent.md
 - [[Persona_13]] - document - .github/agents/i-daedalus.agent.md
-- [[Quality Checklist_13]] - document - .github/agents/i-daedalus.agent.md
-- [[Role_26]] - document - .github/agents/i-daedalus.agent.md
+- [[Quality Checklist_16]] - document - .github/agents/i-daedalus.agent.md
+- [[Role_41]] - document - .github/agents/i-daedalus.agent.md
 - [[System Prompt_13]] - document - .github/agents/i-daedalus.agent.md
 - [[architecture.puml (PlantUML)_5]] - document - .github/agents/i-daedalus.agent.md
 - [[diagramsREADME_5]] - document - .github/agents/i-daedalus.agent.md

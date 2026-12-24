@@ -10,10 +10,10 @@ members: 6
 ## Members
 - [[3. AWS MCP Server (awslabs.aws-api-mcp-server)]] - document - .llm_settings/docs/MCP_README.md
 - [[Available Tools_1]] - document - .llm_settings/docs/MCP_README.md
-- [[Configuration_7]] - document - .llm_settings/docs/MCP_README.md
+- [[Configuration_5]] - document - .llm_settings/docs/MCP_README.md
 - [[Security Note_2]] - document - .llm_settings/docs/MCP_README.md
 - [[Setup Steps]] - document - .llm_settings/docs/MCP_README.md
-- [[Usage Examples_4]] - document - .llm_settings/docs/MCP_README.md
+- [[Usage Examples_3]] - document - .llm_settings/docs/MCP_README.md
 
 ## Live Query (requires Dataview plugin)
 

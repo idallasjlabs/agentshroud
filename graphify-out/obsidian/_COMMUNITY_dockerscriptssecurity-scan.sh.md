@@ -10,7 +10,7 @@ members: 8
 ## Members
 - [[alert_if_critical()]] - code - docker/scripts/security-scan.sh
 - [[dockerscriptssecurity-scan.sh]] - code - docker/scripts/security-scan.sh
-- [[log()_1]] - code - docker/scripts/security-scan.sh
+- [[log()]] - code - docker/scripts/security-scan.sh
 - [[run_clamav()]] - code - docker/scripts/security-scan.sh
 - [[run_oscap()]] - code - docker/scripts/security-scan.sh
 - [[run_sbom()]] - code - docker/scripts/security-scan.sh

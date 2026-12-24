@@ -20,7 +20,7 @@ members: 16
 - [[Gateway wiring]] - document - browser-extension/README.md
 - [[Privacy Features]] - document - browser-extension/README.md
 - [[Safari_6]] - document - browser-extension/README.md
-- [[Structure_2]] - document - browser-extension/README.md
+- [[Structure_1]] - document - browser-extension/README.md
 - [[Tests_8]] - document - browser-extension/README.md
 - [[browser-extension package.json (Jest test harness)]] - code - browser-extension/package.json
 - [[browser-extensionREADME]] - document - browser-extension/README.md

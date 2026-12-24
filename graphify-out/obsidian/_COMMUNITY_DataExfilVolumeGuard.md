@@ -8,7 +8,7 @@ members: 40
 **Members:** 40 nodes
 
 ## Members
-- [[dot-__init__()_78]] - code - gateway/security/data_exfil_volume_guard.py
+- [[dot-__init__()_96]] - code - gateway/security/data_exfil_volume_guard.py
 - [[dot-_size()]] - code - gateway/security/data_exfil_volume_guard.py
 - [[dot-get_stats()_6]] - code - gateway/security/data_exfil_volume_guard.py
 - [[dot-observe()]] - code - gateway/security/data_exfil_volume_guard.py
@@ -27,8 +27,8 @@ members: 40
 - [[Tiny baselines must not turn ordinary small growth into spikes.]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
 - [[VolumeVerdict]] - code - gateway/security/data_exfil_volume_guard.py
 - [[_SessionState]] - code - gateway/security/data_exfil_volume_guard.py
-- [[_make_pipeline()_3]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[asyncio_27]] - code
+- [[_make_pipeline()_1]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[asyncio_35]] - code
 - [[data_exfil_volume_guard.py]] - code - gateway/security/data_exfil_volume_guard.py
 - [[test_accepts_str_and_bytes()]] - code - gateway/tests/test_data_exfil_volume_guard.py
 - [[test_adaptive_floor_prevents_noise_blocks()]] - code - gateway/tests/test_data_exfil_volume_guard.py
@@ -58,11 +58,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_SecurityPipeline]]
 - 3 edges to [[_COMMUNITY_AsyncMock]]
+- 3 edges to [[_COMMUNITY_SecurityPipeline]]
 
 ## Top bridge nodes
-- [[_make_pipeline()_3]] - degree 6, connects to 2 communities
+- [[_make_pipeline()_1]] - degree 6, connects to 2 communities
 - [[test_pipeline_no_guard_is_unchanged()_1]] - degree 4, connects to 2 communities
 - [[DataExfilVolumeGuard]] - degree 25, connects to 1 community
 - [[test_data_exfil_volume_guard.py]] - degree 23, connects to 1 community

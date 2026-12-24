@@ -52,6 +52,8 @@ members: 80
 - [[Security_28]] - document - CHANGELOG.md
 - [[Security_29]] - document - CHANGELOG.md
 - [[Security_30]] - document - CHANGELOG.md
+- [[Summary_35]] - document - CHANGELOG.md
+- [[Summary_36]] - document - CHANGELOG.md
 - [[Summary_37]] - document - CHANGELOG.md
 - [[Summary_38]] - document - CHANGELOG.md
 - [[Summary_39]] - document - CHANGELOG.md
@@ -67,8 +69,6 @@ members: 80
 - [[Summary_49]] - document - CHANGELOG.md
 - [[Summary_50]] - document - CHANGELOG.md
 - [[Summary_51]] - document - CHANGELOG.md
-- [[Summary_52]] - document - CHANGELOG.md
-- [[Summary_53]] - document - CHANGELOG.md
 - [[Testing_2]] - document - CHANGELOG.md
 - [[0.1.0 - 2026-02-16]] - document - CHANGELOG.md
 - [[0.2.0 - 2026-02-17]] - document - CHANGELOG.md
@@ -101,12 +101,12 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY_0.9.0 — featv0.9.0-soc-team-collab — Sentinel (2026-03-18)]]
 - 6 edges to [[_COMMUNITY_1.5.0 A2A Governance (2026-08-14)]]
 - 1 edge to [[_COMMUNITY_README]]
-- 1 edge to [[_COMMUNITY_Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]]
 - 1 edge to [[_COMMUNITY_Migration Notes]]
+- 1 edge to [[_COMMUNITY_Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]]
 
 ## Top bridge nodes
 - [[Changelog — AgentShroud™]] - degree 27, connects to 5 communities
-- [[Summary_37]] - degree 23, connects to 3 communities
+- [[Summary_35]] - degree 23, connects to 3 communities
 - [[Fixed_5]] - degree 20, connects to 3 communities
 - [[Changed_3]] - degree 10, connects to 3 communities
 - [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - degree 10, connects to 1 community

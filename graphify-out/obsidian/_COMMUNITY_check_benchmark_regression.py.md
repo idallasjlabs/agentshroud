@@ -9,14 +9,14 @@ members: 9
 
 ## Members
 - [[Benchmark regression checker (SCRUM-201). Reads the results JSON written by…]] - rationale - scripts/check_benchmark_regression.py
-- [[Path_17]] - code
+- [[Path_9]] - code
 - [[Return the parsed dict, or None after printing why it could not be loaded.]] - rationale - scripts/check_benchmark_regression.py
 - [[_compare()]] - code - scripts/check_benchmark_regression.py
 - [[_is_number()]] - code - scripts/check_benchmark_regression.py
 - [[_load_json()]] - code - scripts/check_benchmark_regression.py
 - [[check()]] - code - scripts/check_benchmark_regression.py
 - [[check_benchmark_regression.py]] - code - scripts/check_benchmark_regression.py
-- [[main()_14]] - code - scripts/check_benchmark_regression.py
+- [[main()_8]] - code - scripts/check_benchmark_regression.py
 
 ## Live Query (requires Dataview plugin)
 

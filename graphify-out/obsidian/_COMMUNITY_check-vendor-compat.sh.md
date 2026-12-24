@@ -30,7 +30,7 @@ members: 36
 - [[check-vendor-compat.sh script]] - code - scripts/check-vendor-compat.sh
 - [[check_hermes()]] - code - scripts/check-vendor-compat.sh
 - [[check_openclaw()]] - code - scripts/check-vendor-compat.sh
-- [[fail()_1]] - code - scripts/check-vendor-compat.sh
+- [[fail()_2]] - code - scripts/check-vendor-compat.sh
 - [[op-to-keychain.sh]] - code - scripts/op-to-keychain.sh
 - [[op-to-keychain.sh script]] - code - scripts/op-to-keychain.sh
 - [[pass()]] - code - scripts/check-vendor-compat.sh

@@ -10,11 +10,11 @@ members: 11
 ## Members
 - [[dot-ompagentsdaedalus]] - document - .omp/agents/daedalus.md
 - [[Daedalus — Concept Illustrator_6]] - document - .omp/agents/daedalus.md
-- [[Input Requirements_14]] - document - .omp/agents/daedalus.md
-- [[Output Format_21]] - document - .omp/agents/daedalus.md
+- [[Input Requirements_17]] - document - .omp/agents/daedalus.md
+- [[Output Format_27]] - document - .omp/agents/daedalus.md
 - [[Persona_14]] - document - .omp/agents/daedalus.md
-- [[Quality Checklist_14]] - document - .omp/agents/daedalus.md
-- [[Role_27]] - document - .omp/agents/daedalus.md
+- [[Quality Checklist_17]] - document - .omp/agents/daedalus.md
+- [[Role_42]] - document - .omp/agents/daedalus.md
 - [[System Prompt_14]] - document - .omp/agents/daedalus.md
 - [[architecture.puml (PlantUML)_6]] - document - .omp/agents/daedalus.md
 - [[diagramsREADME_6]] - document - .omp/agents/daedalus.md

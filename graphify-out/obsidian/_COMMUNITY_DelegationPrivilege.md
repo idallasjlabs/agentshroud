@@ -8,15 +8,15 @@ members: 70
 **Members:** 70 nodes
 
 ## Members
-- [[dot-__init__()_6]] - code - gateway/security/delegation.py
+- [[dot-__init__()_210]] - code - gateway/security/delegation.py
 - [[dot-_cleanup_expired()]] - code - gateway/security/delegation.py
 - [[dot-_load()]] - code - gateway/security/delegation.py
 - [[dot-_require_owner()]] - code - gateway/security/delegation.py
 - [[dot-_revoke_by_user_privilege()]] - code - gateway/security/delegation.py
 - [[dot-_save()]] - code - gateway/security/delegation.py
-- [[dot-cleanup_expired()]] - code - gateway/security/delegation.py
+- [[dot-cleanup_expired()_3]] - code - gateway/security/delegation.py
 - [[dot-delegate()]] - code - gateway/security/delegation.py
-- [[dot-from_dict()]] - code - gateway/security/delegation.py
+- [[dot-from_dict()_8]] - code - gateway/security/delegation.py
 - [[dot-get_active_delegations()]] - code - gateway/security/delegation.py
 - [[dot-get_delegations_for_user()]] - code - gateway/security/delegation.py
 - [[dot-is_active()]] - code - gateway/security/delegation.py
@@ -45,14 +45,14 @@ members: 70
 - [[dot-test_revoke_all_for_user()]] - code - gateway/tests/test_delegation.py
 - [[dot-test_revoke_removes_delegation()]] - code - gateway/tests/test_delegation.py
 - [[dot-test_revoke_returns_false_when_nothing_to_revoke()]] - code - gateway/tests/test_delegation.py
-- [[dot-to_dict()]] - code - gateway/security/delegation.py
+- [[dot-to_dict()_12]] - code - gateway/security/delegation.py
 - [[A single time-bounded privilege delegation record.]] - rationale - gateway/security/delegation.py
 - [[Create a time-bounded delegation. Args owner_id Must match configured…]] - rationale - gateway/security/delegation.py
 - [[Delegation]] - code - gateway/security/delegation.py
 - [[DelegationError]] - code - gateway/security/delegation.py
 - [[DelegationManager]] - code - gateway/security/delegation.py
 - [[DelegationPrivilege]] - code - gateway/security/delegation.py
-- [[Enum]] - code
+- [[Enum_31]] - code
 - [[In-memory delegation manager (no disk IO).]] - rationale - gateway/tests/test_delegation.py
 - [[Manages owner-away privilege delegations. Thread-safe via file locking for…]] - rationale - gateway/security/delegation.py
 - [[Owner-Away Privilege Delegation (v0.9.0 Tranche 1) Owner can delegate specific…]] - rationale - gateway/security/delegation.py
@@ -64,19 +64,19 @@ members: 70
 - [[Revoke all delegations for a specific user. Returns count removed.]] - rationale - gateway/security/delegation.py
 - [[Revoke an active delegation. Returns True if a matching active delegation was…]] - rationale - gateway/security/delegation.py
 - [[Subset of privileges that can be delegated by the owner.]] - rationale - gateway/security/delegation.py
-- [[TestAccessControl]] - code - gateway/tests/test_delegation.py
+- [[TestAccessControl_2]] - code - gateway/tests/test_delegation.py
 - [[TestDelegateBasic]] - code - gateway/tests/test_delegation.py
 - [[TestIsDelegated]] - code - gateway/tests/test_delegation.py
 - [[TestListAndCleanup]] - code - gateway/tests/test_delegation.py
 - [[TestRedelegation]] - code - gateway/tests/test_delegation.py
 - [[TestRevoke]] - code - gateway/tests/test_delegation.py
-- [[TestSerialization]] - code - gateway/tests/test_delegation.py
+- [[TestSerialization_1]] - code - gateway/tests/test_delegation.py
 - [[Tests for gatewaysecuritydelegation.py — V9-T1 Owner-away privilege…]] - rationale - gateway/tests/test_delegation.py
-- [[ValueError]] - code
+- [[ValueError_2]] - code
 - [[delegation.py]] - code - gateway/security/delegation.py
-- [[fixture_4]] - code
-- [[mgr()]] - code - gateway/tests/test_delegation.py
-- [[str]] - code
+- [[fixture_129]] - code
+- [[mgr()_1]] - code - gateway/tests/test_delegation.py
+- [[str_17]] - code
 - [[test_delegation.py]] - code - gateway/tests/test_delegation.py
 
 ## Live Query (requires Dataview plugin)
@@ -88,9 +88,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_socrouter.py]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_Role]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
 
 ## Top bridge nodes
 - [[DelegationPrivilege]] - degree 22, connects to 3 communities

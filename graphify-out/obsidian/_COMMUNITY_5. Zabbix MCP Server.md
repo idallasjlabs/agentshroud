@@ -10,7 +10,7 @@ members: 4
 ## Members
 - [[5. Zabbix MCP Server]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Implementation_4]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
-- [[Overview_21]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[Overview_17]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Use Cases_6]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 
 ## Live Query (requires Dataview plugin)

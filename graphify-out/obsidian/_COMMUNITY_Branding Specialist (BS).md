@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[dot-agentsskillsi-bsREADME]] - document - .agents/skills/i-bs/README.md
-- [[Branding Specialist (BS)]] - document - .agents/skills/i-bs/README.md
-- [[Purpose_52]] - document - .agents/skills/i-bs/README.md
-- [[Related Skills_16]] - document - .agents/skills/i-bs/README.md
-- [[Usage_22]] - document - .agents/skills/i-bs/README.md
+- [[Branding Specialist (BS)]] - document - docker/config/openclaw/skills/i-bs/README.md
+- [[Purpose_61]] - document - docker/config/openclaw/skills/i-bs/README.md
+- [[Related Skills_19]] - document - docker/config/openclaw/skills/i-bs/README.md
+- [[Usage_25]] - document - docker/config/openclaw/skills/i-bs/README.md
+- [[openclawskillsi-bsREADME]] - document - docker/config/openclaw/skills/i-bs/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +20,9 @@ members: 5
 TABLE source_file, type FROM #community/Branding_Specialist_BS
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_openclawskillsi-crSKILL]]
+
+## Top bridge nodes
+- [[Branding Specialist (BS)]] - degree 5, connects to 1 community

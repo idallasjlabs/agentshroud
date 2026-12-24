@@ -26,7 +26,7 @@ members: 29
 - [[Goal]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Live tracker files]] - document - docs/planning/RELEASE-PLAN.md
 - [[Milestones]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Prerequisites_9]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Prerequisites_10]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Risk Register]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Secure Voice Conversations (ElevenLabs + Twilio)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Status_8]] - document - docs/planning/v0.8/v0.8.0-release-plan.md

@@ -18,14 +18,14 @@ members: 23
 - [[Essential Commands]] - document - docs/archive/README.md
 - [[FUTURE-FEATURES_1]] - document - docs/archive/README.md
 - [[Gateway Authentication]] - document - docs/archive/README.md
-- [[Getting Help_2]] - document - docs/archive/README.md
+- [[Getting Help_1]] - document - docs/archive/README.md
 - [[Important Files]] - document - docs/archive/README.md
 - [[License_5]] - document - docs/archive/README.md
 - [[Our Solution Isolation Layers]] - document - docs/archive/README.md
 - [[Project Philosophy]] - document - docs/archive/README.md
 - [[Quick Reference_17]] - document - docs/archive/README.md
 - [[SECURITY-ANALYSIS_1]] - document - docs/archive/README.md
-- [[SESSION-SUMMARY_1]] - document - docs/archive/README.md
+- [[SESSION-SUMMARY]] - document - docs/archive/README.md
 - [[Service Accounts]] - document - docs/archive/README.md
 - [[Support Channels]] - document - docs/archive/README.md
 - [[The Core Problem]] - document - docs/archive/README.md

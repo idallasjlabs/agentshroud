@@ -8,10 +8,10 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Apollo — Audio Systems Producer_2]] - document - docker/config/openclaw/skills/i-apollo/README.md
-- [[Purpose_88]] - document - docker/config/openclaw/skills/i-apollo/README.md
-- [[Related Skills_52]] - document - docker/config/openclaw/skills/i-apollo/README.md
-- [[Usage_58]] - document - docker/config/openclaw/skills/i-apollo/README.md
+- [[Apollo — Audio Systems Producer_5]] - document - docker/config/openclaw/skills/i-apollo/README.md
+- [[Purpose_104]] - document - docker/config/openclaw/skills/i-apollo/README.md
+- [[Related Skills_62]] - document - docker/config/openclaw/skills/i-apollo/README.md
+- [[Usage_68]] - document - docker/config/openclaw/skills/i-apollo/README.md
 - [[openclawskillsi-apolloREADME]] - document - docker/config/openclaw/skills/i-apollo/README.md
 
 ## Live Query (requires Dataview plugin)

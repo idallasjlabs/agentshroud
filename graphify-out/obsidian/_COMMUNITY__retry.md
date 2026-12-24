@@ -16,7 +16,7 @@ members: 12
 - [[TestRetry]] - code - gateway/tests/test_discover_upstream_versions.py
 - [[Upstream fetches must survive a transient blip. 2026-10-16, dev host marvin…]] - rationale - gateway/tests/test_discover_upstream_versions.py
 - [[_retry()]] - code - scripts/discover_upstream_versions.py
-- [[_run()_2]] - code - scripts/discover_upstream_versions.py
+- [[_run()_3]] - code - scripts/discover_upstream_versions.py
 - [[always_fails()]] - code - gateway/tests/test_discover_upstream_versions.py
 - [[flaky()]] - code - gateway/tests/test_discover_upstream_versions.py
 - [[fn()]] - code - gateway/tests/test_discover_upstream_versions.py
@@ -38,4 +38,4 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[_retry()]] - degree 10, connects to 4 communities
 - [[TestRetry]] - degree 6, connects to 1 community
-- [[_run()_2]] - degree 2, connects to 1 community
+- [[_run()_3]] - degree 2, connects to 1 community

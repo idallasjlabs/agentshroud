@@ -29,11 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_ToolResultSanitizer]]
+- 5 edges to [[_COMMUNITY_ToolResultSanitizer]]
+- 2 edges to [[_COMMUNITY_dot-sanitize]]
 
 ## Top bridge nodes
+- [[dot-sanitize_images()]] - degree 4, connects to 2 communities
 - [[dot-_is_domain_allowed()]] - degree 5, connects to 1 community
 - [[dot-_is_internal_link()]] - degree 4, connects to 1 community
-- [[dot-sanitize_images()]] - degree 4, connects to 1 community
 - [[replace_link()]] - degree 4, connects to 1 community
 - [[dot-_url_has_blocked_patterns()]] - degree 4, connects to 1 community

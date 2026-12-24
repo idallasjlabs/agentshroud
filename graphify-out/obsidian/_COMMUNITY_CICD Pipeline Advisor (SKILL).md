@@ -33,7 +33,7 @@ members: 31
 - [[Production-Specific Review Checklist (blast radius, rollback, Athena cost guard)]] - concept - docker/config/hermes/skills/i-cr/SKILL.md
 - [[Quality Gates  (execution order)_7]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
 - [[Review Flags  (block the merge)_7]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[Role_125]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[Role_127]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
 - [[Skill CICD Pipeline Advisor (CICD)_7]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
 - [[The 400-Line Rule]] - concept - docker/config/hermes/skills/i-cr/SKILL.md
 - [[WCAG AA Contrast Standard]] - concept - docker/config/hermes/skills/i-bs/SKILL.md

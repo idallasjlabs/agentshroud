@@ -18,10 +18,10 @@ members: 32
 - [[Expertise_6]] - document - .omp/agents/aws.md
 - [[FY26 Cost Reduction Context_6]] - document - .omp/agents/aws.md
 - [[Guardrails_10]] - document - .omp/agents/aws.md
-- [[Identity_11]] - document - .omp/agents/aws.md
+- [[Identity_14]] - document - .omp/agents/aws.md
 - [[In-Scope Departments (Cost Reduction)_6]] - document - .omp/agents/aws.md
 - [[Infrastructure You Must Know_6]] - document - .omp/agents/aws.md
-- [[Operating Rules (Non-Negotiable)_10]] - document - .omp/agents/aws.md
+- [[Operating Rules (Non-Negotiable)_13]] - document - .omp/agents/aws.md
 - [[Out-of-Scope Departments (Inventory & Tag Only)_6]] - document - .omp/agents/aws.md
 - [[Reports (`.reports`)_6]] - document - .omp/agents/aws.md
 - [[Required Tags (All Resources)_6]] - document - .omp/agents/aws.md
@@ -39,7 +39,7 @@ members: 32
 - [[Tag Audit Process_6]] - document - .omp/agents/aws.md
 - [[Tagging Standard_6]] - document - .omp/agents/aws.md
 - [[Target 40% Full-Year Reduction on Global Services Resources_6]] - document - .omp/agents/aws.md
-- [[Workflow_10]] - document - .omp/agents/aws.md
+- [[Workflow_8]] - document - .omp/agents/aws.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -14,8 +14,8 @@ members: 27
 - [[AgentShroud User Guide]] - document - docs/user-guide.md
 - [[Commands_2]] - document - docs/user-guide.md
 - [[Dashboard Overview]] - document - docs/user-guide.md
-- [[FAQ_1]] - document - docs/user-guide.md
-- [[Getting Started_1]] - document - docs/user-guide.md
+- [[FAQ]] - document - docs/user-guide.md
+- [[Getting Started_2]] - document - docs/user-guide.md
 - [[Interacting via Telegram]] - document - docs/user-guide.md
 - [[Need Help]] - document - docs/user-guide.md
 - [[Q Can I request the AI to do something on the server]] - document - docs/user-guide.md

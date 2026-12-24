@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_LLM Operating Context — Isaiah Jefferson]]
+- 1 edge to [[_COMMUNITY_LLM Operating Context — Isaiah Jefferson_1]]
 
 ## Top bridge nodes
 - [[copilot-instructions]] - degree 5, connects to 1 community

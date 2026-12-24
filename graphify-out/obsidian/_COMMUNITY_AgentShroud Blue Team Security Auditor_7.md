@@ -16,7 +16,7 @@ members: 15
 - [[Infrastructure_21]] - document - .opencode/agents/sec-defense.md
 - [[Loss Categories_9]] - document - .opencode/agents/sec-defense.md
 - [[Methodology_8]] - document - .opencode/agents/sec-defense.md
-- [[Output Format_112]] - document - .opencode/agents/sec-defense.md
+- [[Output Format_118]] - document - .opencode/agents/sec-defense.md
 - [[Phase 1 Code-Level Module Audit_8]] - document - .opencode/agents/sec-defense.md
 - [[Phase 2 Heat Map Reconstruction_8]] - document - .opencode/agents/sec-defense.md
 - [[Phase 3 Integration Gap Analysis_8]] - document - .opencode/agents/sec-defense.md

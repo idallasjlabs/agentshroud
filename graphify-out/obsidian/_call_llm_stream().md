@@ -1,18 +1,18 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "code"
-community: "Community 167"
+community: "server.py"
 location: "L713"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/serverpy
 ---
 
 # _call_llm_stream()
 
 ## Connections
-- [[Stream conversation history through the gateway's OpenAI-compat     endpoint, yi]] - `rationale_for` [EXTRACTED]
+- [[Stream conversation history through the gateway's OpenAI-compat endpoint,…]] - `rationale_for` [EXTRACTED]
 - [[_effective_voice_model()]] - `calls` [EXTRACTED]
 - [[omlx-keepwarm.sh]] - `semantically_similar_to` [INFERRED]
 - [[server.py]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[test_voice_gateway.py]] - `imports` [EXTRACTED]
 - [[voice_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/serverpy

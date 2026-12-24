@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[2. AWS RDS MCP Server]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
-- [[Configuration_8]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[Configuration_7]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Implementation_1]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
-- [[Overview_18]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[Overview_13]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Use Cases_3]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 
 ## Live Query (requires Dataview plugin)

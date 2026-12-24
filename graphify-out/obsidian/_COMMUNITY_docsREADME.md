@@ -28,8 +28,8 @@ members: 23
 - [[Tailscale ACLs (Recommended)]] - document - docs/setup/TAILSCALE_SETUP.md
 - [[Tailscale Access to OpenClaw Control UI]] - document - docs/setup/TAILSCALE_SETUP.md
 - [[Telegram Bot]] - document - docs/reference/QUICK_REFERENCE.md
-- [[Troubleshooting_52]] - document - docs/reference/QUICK_REFERENCE.md
-- [[Verification_13]] - document - docs/setup/TAILSCALE_SETUP.md
+- [[Troubleshooting_53]] - document - docs/reference/QUICK_REFERENCE.md
+- [[Verification_14]] - document - docs/setup/TAILSCALE_SETUP.md
 - [[docsREADME]] - document - docs/README.md
 
 ## Live Query (requires Dataview plugin)
@@ -41,14 +41,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Tailscale Remote Access Setup]]
-- 1 edge to [[_COMMUNITY_AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist]]
 - 1 edge to [[_COMMUNITY_README]]
-- 1 edge to [[_COMMUNITY_Development Workflow Read-Only Filesystem Strategy]]
+- 1 edge to [[_COMMUNITY_AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist]]
 - 1 edge to [[_COMMUNITY_archiveREADME]]
+- 1 edge to [[_COMMUNITY_Development Workflow Read-Only Filesystem Strategy]]
 - 1 edge to [[_COMMUNITY_Telegram & Gmail Integration Guide]]
 - 1 edge to [[_COMMUNITY_OpenClaw Setup Guide - agentshroud.ai Bot]]
-- 1 edge to [[_COMMUNITY_Google Services Setup - Calendar, Contacts, Keep]]
 - 1 edge to [[_COMMUNITY_AgentShroud Documentation]]
+- 1 edge to [[_COMMUNITY_Google Services Setup - Calendar, Contacts, Keep]]
 - 1 edge to [[_COMMUNITY_iCloud Services Setup - Complete Guide]]
 - 1 edge to [[_COMMUNITY_Apple Services Setup Guide]]
 - 1 edge to [[_COMMUNITY_Phase 3A3B Implementation Verification Results]]

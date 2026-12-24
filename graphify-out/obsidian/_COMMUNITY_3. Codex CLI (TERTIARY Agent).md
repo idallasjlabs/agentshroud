@@ -11,9 +11,9 @@ members: 9
 - [[3. Codex CLI (TERTIARY Agent)]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[Configuration Files_3]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[Configuration Format_2]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
-- [[Documentation_4]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
+- [[Documentation_3]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[How to Configure_2]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
-- [[Overview_12]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
+- [[Overview_6]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[Role in Multi-Agent System_2]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[What Codex CLI CAN Do]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[What Codex CLI CANNOT Do]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md

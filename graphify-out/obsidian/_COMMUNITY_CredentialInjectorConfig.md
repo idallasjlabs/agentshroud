@@ -14,7 +14,7 @@ members: 17
 - [[dot-test_has_credential_false_for_missing()]] - code - gateway/tests/test_credential_injector.py
 - [[dot-test_has_credential_true_for_loaded()]] - code - gateway/tests/test_credential_injector.py
 - [[dot-test_injection_disabled()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_leak_detection_disabled()]] - code - gateway/tests/test_credential_isolation.py
+- [[dot-test_leak_detection_disabled()_1]] - code - gateway/tests/test_credential_isolation.py
 - [[dot-test_strip_headers_removes_conflicting_header()]] - code - gateway/tests/test_credential_injector.py
 - [[Configuration for the credential injector.]] - rationale - gateway/security/credential_injector.py
 - [[Credential Injector — transparent credential injection for outbound requests.…]] - rationale - gateway/security/credential_injector.py
@@ -37,16 +37,16 @@ SORT file.name ASC
 - 8 edges to [[_COMMUNITY_CredentialInjector]]
 - 6 edges to [[_COMMUNITY_test_credential_injector.py]]
 - 3 edges to [[_COMMUNITY_load_all_secret_file_values]]
-- 2 edges to [[_COMMUNITY_TestLeakDetection]]
-- 2 edges to [[_COMMUNITY_TestOAuthInjection]]
 - 2 edges to [[_COMMUNITY_TestCredentialInjector]]
 - 2 edges to [[_COMMUNITY_TestCredentialLeakDetection]]
+- 2 edges to [[_COMMUNITY_TestLeakDetection]]
+- 2 edges to [[_COMMUNITY_TestOAuthInjection]]
 - 1 edge to [[_COMMUNITY_test_credential_isolation.py]]
-- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
 
 ## Top bridge nodes
 - [[CredentialInjectorConfig]] - degree 23, connects to 8 communities
 - [[credential_injector.py]] - degree 7, connects to 4 communities
 - [[TestCredentialInjection]] - degree 11, connects to 2 communities
 - [[CredentialMapping]] - degree 8, connects to 2 communities
-- [[dot-test_leak_detection_disabled()]] - degree 3, connects to 2 communities
+- [[dot-test_leak_detection_disabled()_1]] - degree 3, connects to 2 communities

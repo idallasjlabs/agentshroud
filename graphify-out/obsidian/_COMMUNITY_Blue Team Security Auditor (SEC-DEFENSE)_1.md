@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Blue Team Security Auditor (SEC-DEFENSE)_1]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[Purpose_86]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[Related Skills_50]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[Usage_56]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[hermesskillsi-sec-defenseREADME]] - document - docker/config/hermes/skills/i-sec-defense/README.md
+- [[Blue Team Security Auditor (SEC-DEFENSE)_1]] - document - .agents/skills/sec-defense/README.md
+- [[Purpose_89]] - document - .agents/skills/sec-defense/README.md
+- [[Related Skills_47]] - document - .agents/skills/sec-defense/README.md
+- [[Usage_53]] - document - .agents/skills/sec-defense/README.md
+- [[sec-defenseREADME]] - document - .agents/skills/sec-defense/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +20,3 @@ members: 5
 TABLE source_file, type FROM #community/Blue_Team_Security_Auditor_SEC-DEFENSE
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_hermesskillsi-bsREADME]]
-
-## Top bridge nodes
-- [[Blue Team Security Auditor (SEC-DEFENSE)_1]] - degree 5, connects to 1 community

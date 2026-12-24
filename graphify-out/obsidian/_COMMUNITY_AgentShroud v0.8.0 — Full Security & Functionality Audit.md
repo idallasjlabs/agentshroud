@@ -22,7 +22,7 @@ members: 20
 - [[Key Files to Review]] - document - docs/claude-security-audit-prompt.md
 - [[Known Findings (Blue Team Assessment + Steve Hay's Review)]] - document - docs/claude-security-audit-prompt.md
 - [[Open Findings]] - document - docs/claude-security-audit-prompt.md
-- [[Output Format_78]] - document - docs/claude-security-audit-prompt.md
+- [[Output Format_82]] - document - docs/claude-security-audit-prompt.md
 - [[Steve Hay's Specific Findings]] - document - docs/claude-security-audit-prompt.md
 - [[The 34 Security Modules]] - document - docs/claude-security-audit-prompt.md
 - [[What is AgentShroud_4]] - document - docs/claude-security-audit-prompt.md

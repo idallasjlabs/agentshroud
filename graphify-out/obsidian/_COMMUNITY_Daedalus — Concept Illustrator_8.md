@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_8]] - document - .agents/skills/daedalus/README.md
-- [[Purpose_49]] - document - .agents/skills/daedalus/README.md
-- [[Related Skills_13]] - document - .agents/skills/daedalus/README.md
-- [[Usage_19]] - document - .agents/skills/daedalus/README.md
-- [[daedalusREADME]] - document - .agents/skills/daedalus/README.md
+- [[Daedalus — Concept Illustrator_8]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[Purpose_53]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[Related Skills_11]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[Usage_16]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[hermesskillsi-daedalusREADME]] - document - docker/config/hermes/skills/i-daedalus/README.md
 
 ## Live Query (requires Dataview plugin)
 

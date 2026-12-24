@@ -25,7 +25,7 @@ members: 26
 - [[Mark]] - document - docs/project/legal/USPTO-APPLICATION.md
 - [[Mission Statement (Timestamped Record)]] - document - docs/project/legal/PRIOR-USE.md
 - [[Next Steps Federal Registration]] - document - docs/project/legal/PRIOR-USE.md
-- [[Notes_9]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[Notes_10]] - document - docs/project/legal/USPTO-APPLICATION.md
 - [[Owner_3]] - document - docs/project/legal/USPTO-APPLICATION.md
 - [[PRIOR-USE]] - document - docs/project/legal/PRIOR-USE.md
 - [[Specimen]] - document - docs/project/legal/USPTO-APPLICATION.md

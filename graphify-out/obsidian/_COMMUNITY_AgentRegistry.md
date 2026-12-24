@@ -8,14 +8,14 @@ members: 86
 **Members:** 86 nodes
 
 ## Members
-- [[dot-__init__()_142]] - code - gateway/security/agent_isolation.py
-- [[dot-__init__()_143]] - code - gateway/security/agent_isolation.py
-- [[dot-from_dict()_8]] - code - gateway/security/agent_isolation.py
+- [[dot-__init__()_144]] - code - gateway/security/agent_isolation.py
+- [[dot-__init__()_145]] - code - gateway/security/agent_isolation.py
+- [[dot-from_dict()_6]] - code - gateway/security/agent_isolation.py
 - [[dot-generate_compose()]] - code - gateway/security/agent_isolation.py
 - [[dot-get()_2]] - code - gateway/security/agent_isolation.py
 - [[dot-list_agents()]] - code - gateway/security/agent_isolation.py
 - [[dot-register()]] - code - gateway/security/agent_isolation.py
-- [[dot-setup_method()_16]] - code - gateway/tests/test_security_hardening.py
+- [[dot-setup_method()_19]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_capabilities_not_dropped_flagged()]] - code - gateway/tests/test_agent_isolation.py
 - [[dot-test_compose_contains_all_agents()]] - code - gateway/tests/test_agent_isolation.py
 - [[dot-test_compose_networks_are_internal()]] - code - gateway/tests/test_agent_isolation.py
@@ -52,7 +52,7 @@ members: 86
 - [[dot-test_volume_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_volume_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_writable_root_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-to_dict()_11]] - code - gateway/security/agent_isolation.py
+- [[dot-to_dict()_7]] - code - gateway/security/agent_isolation.py
 - [[dot-unregister()]] - code - gateway/security/agent_isolation.py
 - [[dot-verify_network_isolation()]] - code - gateway/security/agent_isolation.py
 - [[dot-verify_shared_nothing()]] - code - gateway/security/agent_isolation.py
@@ -103,13 +103,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_lifespan.py]]
-- 6 edges to [[_COMMUNITY_ContainerSnapshot]]
+- 7 edges to [[_COMMUNITY_lifespan.py]]
+- 6 edges to [[_COMMUNITY_EgressFilter]]
 - 4 edges to [[_COMMUNITY_RBACConfig]]
-- 2 edges to [[_COMMUNITY_PIIConfig]]
+- 2 edges to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_dot-__init__]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
 - 1 edge to [[_COMMUNITY_parse_clamscan_output]]
-- 1 edge to [[_COMMUNITY_deep_security_test]]
 
 ## Top bridge nodes
 - [[AgentRegistry]] - degree 50, connects to 6 communities

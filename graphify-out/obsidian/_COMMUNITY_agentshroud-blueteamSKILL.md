@@ -23,7 +23,7 @@ members: 29
 - [[Methodology]] - document - skills/custom/agentshroud-blueteam/SKILL.md
 - [[Module Coverage Heat Map Legend (EMAC—)]] - concept - skills/custom/agentshroud-blueteam/SKILL.md
 - [[OpenClaw Built-in Skills]] - document - skills/README.md
-- [[Output Format_71]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Output Format_70]] - document - skills/custom/agentshroud-blueteam/SKILL.md
 - [[Phase 1 Code-Level Module Audit]] - document - skills/custom/agentshroud-blueteam/SKILL.md
 - [[Phase 2 Heat Map Reconstruction]] - document - skills/custom/agentshroud-blueteam/SKILL.md
 - [[Phase 3 Integration Gap Analysis]] - document - skills/custom/agentshroud-blueteam/SKILL.md
@@ -34,7 +34,7 @@ members: 29
 - [[STPA-Sec Methodology_1]] - concept - docker/config/openclaw/skills/i-sec-defense/SKILL.md
 - [[Unsafe Control Actions (UCA-1 through UCA-17)]] - concept - skills/custom/agentshroud-blueteam/references/steve-hay-assessment.md
 - [[Unsafe Control Actions (UCAs)]] - document - skills/custom/agentshroud-blueteam/SKILL.md
-- [[Usage_108]] - document - skills/README.md
+- [[Usage_102]] - document - skills/README.md
 - [[agentshroud-blueteamSKILL]] - document - skills/custom/agentshroud-blueteam/SKILL.md
 - [[skillsREADME]] - document - skills/README.md
 

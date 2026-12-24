@@ -14,14 +14,14 @@ members: 26
 - [[Annually]] - document - docs/reference/PREREQUISITES.md
 - [[Base Images]] - document - docs/reference/PREREQUISITES.md
 - [[Common Issues_2]] - document - docs/reference/PREREQUISITES.md
-- [[Configuration_20]] - document - docs/reference/PREREQUISITES.md
+- [[Configuration_18]] - document - docs/reference/PREREQUISITES.md
 - [[Monthly]] - document - docs/reference/PREREQUISITES.md
 - [[Network Security]] - document - docs/reference/PREREQUISITES.md
-- [[Overview_29]] - document - docs/reference/PREREQUISITES.md
+- [[Overview_27]] - document - docs/reference/PREREQUISITES.md
 - [[Quarterly]] - document - docs/reference/PREREQUISITES.md
 - [[Secrets Management_1]] - document - docs/reference/PREREQUISITES.md
 - [[Software]] - document - docs/reference/PREREQUISITES.md
-- [[Verification_12]] - document - docs/reference/PREREQUISITES.md
+- [[Verification_13]] - document - docs/reference/PREREQUISITES.md
 - [[✅ Setup Checklist_1]] - document - docs/reference/PREREQUISITES.md
 - [[✅ Your Current Setup Status]] - document - docs/reference/PREREQUISITES.md
 - [[🆘 Troubleshooting_1]] - document - docs/reference/PREREQUISITES.md

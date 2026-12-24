@@ -28,7 +28,7 @@ members: 34
 - [[PII Sanitizer (Presidio + regex hybrid)]] - concept - docs/papers/agentshroud-whitepaper.md
 - [[PromptGuard (Prompt Injection Defense)]] - concept - docs/papers/agentshroud-whitepaper.md
 - [[RBAC (Role-Based Access Control)]] - concept - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[Summary_14]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[Summary_10]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
 - [[Trust Manager  Progressive Trust System]] - concept - docs/papers/agentshroud-whitepaper.md
 - [[Verdict ✅ CONDITIONAL GO]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
 - [[Voice Terminal — ESP32-S3-BOX-3 Integration Guide]] - document - docs/integrations/voice-terminal-esp32-s3.md

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 45
+members: 46
 ---
 
 # Applies to: Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)
 
-**Members:** 45 nodes
+**Members:** 46 nodes
 
 ## Members
 - [[0) PRIME DIRECTIVE (NON-NEGOTIABLE)_2]] - document - CLAUDE.md
@@ -20,9 +20,9 @@ members: 45
 - [[5) LANGUAGE & TOOLING STANDARDS]] - document - CLAUDE.md
 - [[6) SECURITY & SAFETY REQUIREMENTS]] - document - CLAUDE.md
 - [[7) AGENTSHROUD-SPECIFIC CONSTRAINTS]] - document - CLAUDE.md
-- [[75 Active Security Modules — No Stubs]] - document - CLAUDE.md
 - [[8) OUTPUT FORMATTING CONTRACT]] - document - CLAUDE.md
 - [[9) GOVERNANCE & DECISION-MAKING]] - document - CLAUDE.md
+- [[94 Active Security Modules — No Stubs]] - document - CLAUDE.md
 - [[Applies to Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)]] - document - CLAUDE.md
 - [[Avoid_2]] - document - CLAUDE.md
 - [[CLAUDE_1]] - document - CLAUDE.md
@@ -31,6 +31,7 @@ members: 45
 - [[Development commands]] - document - CLAUDE.md
 - [[EVERYTHING MEANS EVERYTHING (owner directive 2026-09-15, verbatim intent)]] - document - CLAUDE.md
 - [[GRAPHIFY — QUERY IT FIRST, THEN KEEP IT CURRENT]] - document - CLAUDE.md
+- [[Gotchas that have cost hours (2026 year-end audit, SCRUM-795)]] - document - CLAUDE.md
 - [[Guidance for Claude Code (claude.aicode) when working in this repository._2]] - document - CLAUDE.md
 - [[Hard constraints]] - document - CLAUDE.md
 - [[KNOWLEDGE MAP — READ THIS FIRST_1]] - document - CLAUDE.md
@@ -38,7 +39,7 @@ members: 45
 - [[Key source directories]] - document - CLAUDE.md
 - [[MCP tools available_1]] - document - CLAUDE.md
 - [[Network-looking failures on marvin are NOT DNS until proven (owner rule, 2026-10-24)_1]] - document - CLAUDE.md
-- [[Preferred workflow_1]] - document - CLAUDE.md
+- [[Preferred workflow_2]] - document - CLAUDE.md
 - [[Provisioning philosophy_2]] - document - CLAUDE.md
 - [[Python]] - document - CLAUDE.md
 - [[RULE A — NO STUBS. NO PLACEHOLDERS. NO FAKE GREEN.]] - document - CLAUDE.md

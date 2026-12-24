@@ -19,14 +19,14 @@ members: 25
 - [[Architecture_5]] - document - skills/openclaw/canvas/SKILL.md
 - [[Canvas Host Server (port 18793)]] - concept - skills/openclaw/canvas/SKILL.md
 - [[Canvas Skill]] - document - skills/openclaw/canvas/SKILL.md
-- [[Configuration_21]] - document - skills/openclaw/canvas/SKILL.md
+- [[Configuration_19]] - document - skills/openclaw/canvas/SKILL.md
 - [[Content not updating]] - document - skills/openclaw/canvas/SKILL.md
 - [[Debugging]] - document - skills/openclaw/canvas/SKILL.md
 - [[How It Works]] - document - skills/openclaw/canvas/SKILL.md
 - [[Live Reload]] - document - skills/openclaw/canvas/SKILL.md
 - [[Node App (MaciOSAndroid WebView)]] - concept - skills/openclaw/canvas/SKILL.md
 - [[Node Bridge (port 18790)]] - concept - skills/openclaw/canvas/SKILL.md
-- [[Overview_32]] - document - skills/openclaw/canvas/SKILL.md
+- [[Overview_28]] - document - skills/openclaw/canvas/SKILL.md
 - [[Tailscale Integration]] - document - skills/openclaw/canvas/SKILL.md
 - [[Tips_1]] - document - skills/openclaw/canvas/SKILL.md
 - [[URL Path Structure]] - document - skills/openclaw/canvas/SKILL.md

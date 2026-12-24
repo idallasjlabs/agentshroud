@@ -9,10 +9,10 @@ members: 7
 
 ## Members
 - [[1. Claude Code (PRIMARY Developer)]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
-- [[Configuration Files_5]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
+- [[Configuration Files_4]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[Configuration Format_3]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
-- [[Documentation_6]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
-- [[Overview_16]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
+- [[Documentation_4]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
+- [[Overview_12]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[Role in Multi-Agent System_3]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 - [[Unique Features]] - document - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
 

@@ -11,7 +11,7 @@ members: 6
 - [[Browser Fetch Skill]] - document - skills/custom/browser-fetch/SKILL.md
 - [[Features]] - document - skills/custom/browser-fetch/SKILL.md
 - [[Security_5]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Usage_13]] - document - skills/custom/browser-fetch/SKILL.md
+- [[Usage_22]] - document - skills/custom/browser-fetch/SKILL.md
 - [[Use Cases_2]] - document - skills/custom/browser-fetch/SKILL.md
 - [[browser-fetchSKILL]] - document - skills/custom/browser-fetch/SKILL.md
 

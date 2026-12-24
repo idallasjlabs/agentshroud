@@ -27,7 +27,7 @@ members: 22
 - [[Phase 7 Security Hardening]] - document - CHANGELOG.md
 - [[Phase 8 Polish & Publish]] - document - CHANGELOG.md
 - [[Security_22]] - document - CHANGELOG.md
-- [[Summary_21]] - document - CHANGELOG.md
+- [[Summary_18]] - document - CHANGELOG.md
 - [[Tests_3]] - document - CHANGELOG.md
 - [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - document - CHANGELOG.md
 

@@ -14,18 +14,18 @@ members: 18
 - [[AlertDispatcher.dispatch(alert)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 - [[AlertDispatcher.get_digest(clear)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 - [[Configuration_24]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Environment Variables_5]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Function Details_11]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Key Classes  Functions_12]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Mode Enforce vs Monitor_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Environment Variables_6]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Function Details_17]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Key Classes  Functions_18]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Mode Enforce vs Monitor_2]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 - [[Module-Level Constants_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Operational Notes]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Purpose_132]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Related_16]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Responsibilities_16]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Threat Model_5]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Operational Notes_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Purpose_138]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Related_22]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Responsibilities_22]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Threat Model_8]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[alert_dispatcher.py_2]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 - [[alert_dispatcher.py_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[alert_dispatcher.py]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,4 +38,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[alert_dispatcher.py]] - degree 2, connects to 1 community
+- [[alert_dispatcher.py_1]] - degree 2, connects to 1 community

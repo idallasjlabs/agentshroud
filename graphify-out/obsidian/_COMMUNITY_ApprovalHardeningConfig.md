@@ -34,9 +34,9 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_TestApprovalHardening]]
 - 3 edges to [[_COMMUNITY_ApprovalHardening]]
 - 2 edges to [[_COMMUNITY_run]]
-- 1 edge to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_dot-__init__]]
 - 1 edge to [[_COMMUNITY_dot-config]]
-- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes

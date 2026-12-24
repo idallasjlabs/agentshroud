@@ -35,7 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_SecurityFinding_1]]
+- 1 edge to [[_COMMUNITY_SecurityFinding]]
 - 1 edge to [[_COMMUNITY_Himalaya Email CLI]]
 
 ## Top bridge nodes

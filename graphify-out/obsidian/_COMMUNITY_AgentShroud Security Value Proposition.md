@@ -25,7 +25,7 @@ members: 23
 - [[Phase 3 Plan Reality Check]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 - [[SKIP (Over-Engineering)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 - [[TL;DR - The Honest Answer]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[The Bottom Line_1]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[The Bottom Line]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 - [[The Honest Assessment]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 - [[The Real Security Value]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 - [[What Makes AgentShroud Different]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
@@ -40,8 +40,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_SECURITY_VALUE_PROPOSITION]]
 - 1 edge to [[_COMMUNITY_🎯 High-Value Features (Justify the Effort)]]
+- 1 edge to [[_COMMUNITY_SECURITY_VALUE_PROPOSITION]]
 
 ## Top bridge nodes
 - [[AgentShroud Security Value Proposition]] - degree 11, connects to 2 communities

@@ -15,7 +15,7 @@ members: 15
 - [[Infrastructure_19]] - document - .github/agents/i-sec-defense.agent.md
 - [[Loss Categories_7]] - document - .github/agents/i-sec-defense.agent.md
 - [[Methodology_6]] - document - .github/agents/i-sec-defense.agent.md
-- [[Output Format_110]] - document - .github/agents/i-sec-defense.agent.md
+- [[Output Format_116]] - document - .github/agents/i-sec-defense.agent.md
 - [[Phase 1 Code-Level Module Audit_6]] - document - .github/agents/i-sec-defense.agent.md
 - [[Phase 2 Heat Map Reconstruction_6]] - document - .github/agents/i-sec-defense.agent.md
 - [[Phase 3 Integration Gap Analysis_6]] - document - .github/agents/i-sec-defense.agent.md

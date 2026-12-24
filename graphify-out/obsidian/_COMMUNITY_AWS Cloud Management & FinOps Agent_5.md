@@ -17,10 +17,10 @@ members: 32
 - [[Expertise_5]] - document - .github/agents/i-aws.agent.md
 - [[FY26 Cost Reduction Context_5]] - document - .github/agents/i-aws.agent.md
 - [[Guardrails_9]] - document - .github/agents/i-aws.agent.md
-- [[Identity_10]] - document - .github/agents/i-aws.agent.md
+- [[Identity_13]] - document - .github/agents/i-aws.agent.md
 - [[In-Scope Departments (Cost Reduction)_5]] - document - .github/agents/i-aws.agent.md
 - [[Infrastructure You Must Know_5]] - document - .github/agents/i-aws.agent.md
-- [[Operating Rules (Non-Negotiable)_9]] - document - .github/agents/i-aws.agent.md
+- [[Operating Rules (Non-Negotiable)_12]] - document - .github/agents/i-aws.agent.md
 - [[Out-of-Scope Departments (Inventory & Tag Only)_5]] - document - .github/agents/i-aws.agent.md
 - [[Reports (`.reports`)_5]] - document - .github/agents/i-aws.agent.md
 - [[Required Tags (All Resources)_5]] - document - .github/agents/i-aws.agent.md
@@ -38,7 +38,7 @@ members: 32
 - [[Tag Audit Process_5]] - document - .github/agents/i-aws.agent.md
 - [[Tagging Standard_5]] - document - .github/agents/i-aws.agent.md
 - [[Target 40% Full-Year Reduction on Global Services Resources_5]] - document - .github/agents/i-aws.agent.md
-- [[Workflow_9]] - document - .github/agents/i-aws.agent.md
+- [[Workflow_7]] - document - .github/agents/i-aws.agent.md
 - [[i-aws.agent]] - document - .github/agents/i-aws.agent.md
 
 ## Live Query (requires Dataview plugin)

@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[Athena — Knowledge Distiller_8]] - document - .agents/skills/athena/README.md
-- [[Purpose_45]] - document - .agents/skills/athena/README.md
-- [[Related Skills_9]] - document - .agents/skills/athena/README.md
-- [[Usage_15]] - document - .agents/skills/athena/README.md
+- [[Purpose_62]] - document - .agents/skills/athena/README.md
+- [[Related Skills_20]] - document - .agents/skills/athena/README.md
+- [[Usage_26]] - document - .agents/skills/athena/README.md
 - [[athenaREADME]] - document - .agents/skills/athena/README.md
 
 ## Live Query (requires Dataview plugin)

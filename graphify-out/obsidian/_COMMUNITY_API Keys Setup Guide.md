@@ -20,8 +20,8 @@ members: 29
 - [[Option 2 Use OpenAI GPT-4]] - document - docs/setup/SETUP_API_KEYS.md
 - [[Option A Via Control UI (Recommended)]] - document - docs/setup/SETUP_API_KEYS.md
 - [[Option B Via Command Line]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Overview_26]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Quick Reference_15]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Overview_24]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Quick Reference_16]] - document - docs/setup/SETUP_API_KEYS.md
 - [[SETUP_API_KEYS]] - document - docs/setup/SETUP_API_KEYS.md
 - [[Security Notes_4]] - document - docs/setup/SETUP_API_KEYS.md
 - [[Step 1 Save API Keys to Secret Files]] - document - docs/setup/SETUP_API_KEYS.md
@@ -34,7 +34,7 @@ members: 29
 - [[Summary Checklist]] - document - docs/setup/SETUP_API_KEYS.md
 - [[Test via Control UI]] - document - docs/setup/SETUP_API_KEYS.md
 - [[Test via Telegram]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Troubleshooting_41]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Troubleshooting_43]] - document - docs/setup/SETUP_API_KEYS.md
 - [[Verify OpenAI Key Exists]] - document - docs/setup/SETUP_API_KEYS.md
 - [[View Configured Providers]] - document - docs/setup/SETUP_API_KEYS.md
 

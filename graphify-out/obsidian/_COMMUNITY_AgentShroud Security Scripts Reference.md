@@ -22,7 +22,7 @@ members: 22
 - [[PrometheusGrafana]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[SECURITY_SCRIPTS_REFERENCE]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[Script Permissions]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Troubleshooting_54]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Troubleshooting_55]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[Weekly Compliance Scan (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[killswitch.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[killswitch.sh doesn't confirm]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md

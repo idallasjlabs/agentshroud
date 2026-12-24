@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_LLM Operating Context — Isaiah Jefferson_1]]
+- 1 edge to [[_COMMUNITY_LLM Operating Context — Isaiah Jefferson]]
 
 ## Top bridge nodes
 - [[3) TEST-DRIVEN DEVELOPMENT (DEFAULT EXPECTATION)]] - degree 4, connects to 1 community

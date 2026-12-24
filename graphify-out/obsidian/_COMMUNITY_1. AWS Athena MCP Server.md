@@ -16,7 +16,7 @@ members: 11
 - [[GitHub Copilot CLI (`.githubmcp.json` — repo-level, deployed by `llm-init`)]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Implementation Options]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Option A Custom Python MCP Server]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
-- [[Overview_5]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[Overview_3]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Usage Examples_1]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 - [[Use Cases]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 

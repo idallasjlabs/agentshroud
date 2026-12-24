@@ -15,11 +15,11 @@ members: 16
 - [[Logs_2]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
 - [[Network_1]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
 - [[Ports]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Related Notes_68]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Related Notes_69]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
 - [[Resource Limits_1]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
 - [[Secrets_2]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
 - [[Security Hardening_2]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Summary_33]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Summary_52]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
 - [[Volumes_2]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
 - [[agentshroud-bot_1]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
 - [[agentshroud-bot]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md

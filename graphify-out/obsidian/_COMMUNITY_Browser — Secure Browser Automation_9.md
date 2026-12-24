@@ -20,8 +20,8 @@ members: 30
 - [[4. Handle CAPTCHAs Gracefully_7]] - document - .omp/agents/browser.md
 - [[5. Never Extract Credentials_7]] - document - .omp/agents/browser.md
 - [[Approval Integration_7]] - document - .omp/agents/browser.md
-- [[Audit Logging_7]] - document - .omp/agents/browser.md
-- [[Best Practices_15]] - document - .omp/agents/browser.md
+- [[Audit Logging_8]] - document - .omp/agents/browser.md
+- [[Best Practices_17]] - document - .omp/agents/browser.md
 - [[Browser — Secure Browser Automation_9]] - document - .omp/agents/browser.md
 - [[Click Element_7]] - document - .omp/agents/browser.md
 - [[Core Security Principles_7]] - document - .omp/agents/browser.md
@@ -32,12 +32,12 @@ members: 30
 - [[Limitations_8]] - document - .omp/agents/browser.md
 - [[Navigate to URL_7]] - document - .omp/agents/browser.md
 - [[Risk Levels_7]] - document - .omp/agents/browser.md
-- [[Security Architecture_7]] - document - .omp/agents/browser.md
+- [[Security Architecture_8]] - document - .omp/agents/browser.md
 - [[Security Configuration_7]] - document - .omp/agents/browser.md
 - [[Security Guarantees_8]] - document - .omp/agents/browser.md
 - [[Take Screenshot_7]] - document - .omp/agents/browser.md
-- [[Troubleshooting_37]] - document - .omp/agents/browser.md
-- [[Usage_106]] - document - .omp/agents/browser.md
+- [[Troubleshooting_40]] - document - .omp/agents/browser.md
+- [[Usage_107]] - document - .omp/agents/browser.md
 
 ## Live Query (requires Dataview plugin)
 

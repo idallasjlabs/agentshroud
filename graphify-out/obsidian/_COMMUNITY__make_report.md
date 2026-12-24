@@ -34,7 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_asyncio_5]]
+- 11 edges to [[_COMMUNITY_asyncio_3]]
 - 4 edges to [[_COMMUNITY_test_daily_cve_report.py]]
 - 2 edges to [[_COMMUNITY_daily_cve_report.py]]
 - 1 edge to [[_COMMUNITY_parse_trivy_output]]

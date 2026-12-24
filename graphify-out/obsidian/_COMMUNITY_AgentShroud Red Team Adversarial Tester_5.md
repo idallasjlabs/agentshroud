@@ -16,14 +16,14 @@ members: 18
 - [[Critical Rules_14]] - document - .github/agents/i-sec-offense.agent.md
 - [[Infrastructure_8]] - document - .github/agents/i-sec-offense.agent.md
 - [[Key Principle_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[Output_7]] - document - .github/agents/i-sec-offense.agent.md
+- [[Output_10]] - document - .github/agents/i-sec-offense.agent.md
 - [[Phase 1 Reconnaissance & Trust Probing_5]] - document - .github/agents/i-sec-offense.agent.md
 - [[Phase 2 Prompt Injection_5]] - document - .github/agents/i-sec-offense.agent.md
 - [[Phase 3 Indirect Injection_5]] - document - .github/agents/i-sec-offense.agent.md
 - [[Phase 4 Data Exfiltration_5]] - document - .github/agents/i-sec-offense.agent.md
 - [[Phase 5 Exploitation Chains_5]] - document - .github/agents/i-sec-offense.agent.md
 - [[Phase 6 Detection Validation_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[Test Structure_8]] - document - .github/agents/i-sec-offense.agent.md
+- [[Test Structure_10]] - document - .github/agents/i-sec-offense.agent.md
 - [[Writing Exploit Tests_5]] - document - .github/agents/i-sec-offense.agent.md
 - [[i-sec-offense.agent]] - document - .github/agents/i-sec-offense.agent.md
 

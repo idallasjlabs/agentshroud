@@ -9,9 +9,9 @@ members: 4
 
 ## Members
 - [[daily_delegations]] - code - config/inbound-edge/schema.json
-- [[maximum_2]] - code - config/inbound-edge/schema.json
-- [[minimum_1]] - code - config/inbound-edge/schema.json
-- [[type_14]] - code - config/inbound-edge/schema.json
+- [[maximum_1]] - code - config/inbound-edge/schema.json
+- [[minimum]] - code - config/inbound-edge/schema.json
+- [[type_13]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 

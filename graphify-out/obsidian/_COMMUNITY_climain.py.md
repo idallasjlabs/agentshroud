@@ -11,7 +11,7 @@ members: 64
 - [[Add a collaborator by Telegram user ID.]] - rationale - gateway/cli/main.py
 - [[Add a user to a group.]] - rationale - gateway/cli/main.py
 - [[Aggregate health report.]] - rationale - gateway/cli/main.py
-- [[Any_75]] - code
+- [[Any_77]] - code
 - [[Approve an egress request by ID.]] - rationale - gateway/cli/main.py
 - [[Deny an egress request by ID.]] - rationale - gateway/cli/main.py
 - [[Emergency freeze pause all bot containers.]] - rationale - gateway/cli/main.py
@@ -57,7 +57,7 @@ members: 64
 - [[get_events()]] - code - gateway/cli/main.py
 - [[get_groups()]] - code - gateway/cli/main.py
 - [[get_health()]] - code - gateway/cli/main.py
-- [[get_logs()_1]] - code - gateway/cli/main.py
+- [[get_logs()_2]] - code - gateway/cli/main.py
 - [[get_risk()]] - code - gateway/cli/main.py
 - [[get_services()]] - code - gateway/cli/main.py
 - [[get_users()]] - code - gateway/cli/main.py
@@ -65,12 +65,12 @@ members: 64
 - [[option_1]] - code
 - [[pass_context]] - code
 - [[restart()]] - code - gateway/cli/main.py
-- [[restart_service()_1]] - code - gateway/cli/main.py
-- [[scan()_4]] - code - gateway/cli/main.py
+- [[restart_service()_2]] - code - gateway/cli/main.py
+- [[scan()_3]] - code - gateway/cli/main.py
 - [[set()]] - code - gateway/cli/main.py
 - [[set_mode()_1]] - code - gateway/cli/main.py
 - [[stop()]] - code - gateway/cli/main.py
-- [[stop_service()_1]] - code - gateway/cli/main.py
+- [[stop_service()_2]] - code - gateway/cli/main.py
 - [[tail()_1]] - code - gateway/cli/main.py
 
 ## Live Query (requires Dataview plugin)
@@ -88,7 +88,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[climain.py]] - degree 43, connects to 4 communities
-- [[restart_service()_1]] - degree 8, connects to 2 communities
-- [[stop_service()_1]] - degree 8, connects to 2 communities
+- [[restart_service()_2]] - degree 8, connects to 2 communities
+- [[stop_service()_2]] - degree 8, connects to 2 communities
 - [[tail()_1]] - degree 8, connects to 2 communities
 - [[add_collaborator()]] - degree 7, connects to 2 communities

@@ -8,9 +8,9 @@ members: 82
 **Members:** 82 nodes
 
 ## Members
-- [[dot-__init__()_190]] - code - gateway/security/differential_pii_detector.py
-- [[dot-__init__()_191]] - code - gateway/tests/test_differential_pii_detector.py
-- [[dot-__post_init__()_9]] - code - gateway/security/differential_pii_detector.py
+- [[dot-__init__()_155]] - code - gateway/security/differential_pii_detector.py
+- [[dot-__init__()_156]] - code - gateway/tests/test_differential_pii_detector.py
+- [[dot-__post_init__()_4]] - code - gateway/security/differential_pii_detector.py
 - [[dot-_deduplicate()]] - code - gateway/security/differential_pii_detector.py
 - [[dot-_detect_pii()]] - code - gateway/security/differential_pii_detector.py
 - [[dot-_detect_presidio()]] - code - gateway/security/differential_pii_detector.py
@@ -21,7 +21,7 @@ members: 82
 - [[dot-_scan()]] - code - gateway/security/differential_pii_detector.py
 - [[dot-from_confidence()]] - code - gateway/security/differential_pii_detector.py
 - [[dot-scan_prompt()]] - code - gateway/security/differential_pii_detector.py
-- [[dot-scan_tool_result()_2]] - code - gateway/security/differential_pii_detector.py
+- [[dot-scan_tool_result()_1]] - code - gateway/security/differential_pii_detector.py
 - [[dot-test_bare_city_name_not_flagged_but_street_address_is()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[dot-test_clean_content_no_hits()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[dot-test_core_ssn_unioned_when_presidio_misses_it()]] - code - gateway/tests/test_differential_pii_detector.py
@@ -57,7 +57,7 @@ members: 82
 - [[Email with spaces added to defeat naive regex a l i c e @ e x a m p l e . c o m]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[Exercise the Presidio detection path with an injected fake analyzer. The real…]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[Full scan result for a tool result or prompt.]] - rationale - gateway/security/differential_pii_detector.py
-- [[IntEnum_5]] - code
+- [[IntEnum_4]] - code
 - [[PII split with zero-width space.]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[PIIHit]] - code - gateway/security/differential_pii_detector.py
 - [[PIIHitSeverity]] - code - gateway/security/differential_pii_detector.py
@@ -82,13 +82,13 @@ members: 82
 - [[Use Presidio (entity-restricted) unioned with the core regex. Two guarantees…]] - rationale - gateway/security/differential_pii_detector.py
 - [[_FakeRecognizerResult_1]] - code - gateway/tests/test_differential_pii_detector.py
 - [[_analyze()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[_boom()_14]] - code - gateway/tests/test_differential_pii_detector.py
+- [[_boom()_27]] - code - gateway/tests/test_differential_pii_detector.py
 - [[_collapse_spaced()]] - code - gateway/security/differential_pii_detector.py
 - [[_normalize_adversarial()]] - code - gateway/security/differential_pii_detector.py
 - [[default_config()_2]] - code - gateway/tests/test_differential_pii_detector.py
 - [[detector()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[differential_pii_detector.py]] - code - gateway/security/differential_pii_detector.py
-- [[fixture_103]] - code
+- [[fixture_90]] - code
 - [[test_differential_pii_detector.py]] - code - gateway/tests/test_differential_pii_detector.py
 
 ## Live Query (requires Dataview plugin)

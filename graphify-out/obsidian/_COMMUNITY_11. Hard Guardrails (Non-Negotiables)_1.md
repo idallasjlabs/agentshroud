@@ -11,7 +11,7 @@ members: 5
 - [[11. Hard Guardrails (Non-Negotiables)_1]] - document - .llm_settings/scripts/CLAUDE.md
 - [[Code Quality_1]] - document - .llm_settings/scripts/CLAUDE.md
 - [[Data Engineering_1]] - document - .llm_settings/scripts/CLAUDE.md
-- [[Documentation_10]] - document - .llm_settings/scripts/CLAUDE.md
+- [[Documentation_9]] - document - .llm_settings/scripts/CLAUDE.md
 - [[Operations_2]] - document - .llm_settings/scripts/CLAUDE.md
 
 ## Live Query (requires Dataview plugin)
@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_LLM Operating Context — Isaiah Jefferson_1]]
+- 1 edge to [[_COMMUNITY_LLM Operating Context — Isaiah Jefferson]]
 
 ## Top bridge nodes
 - [[11. Hard Guardrails (Non-Negotiables)_1]] - degree 5, connects to 1 community
