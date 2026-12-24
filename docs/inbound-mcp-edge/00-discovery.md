@@ -25,7 +25,8 @@ discovery was done by reading source directly. Line numbers are against `5cf50ed
 
 | Workflow | What it runs |
 |----------|--------------|
-| `ci.yml` | Test matrix; pip-audit; gitleaks; smoke-static; lint; benchmark; dast (manual); docs-drift |
+| `ci.yml` | Test matrix (ubuntu); pip-audit; gitleaks; smoke-static; lint; dast (manual); docs-drift |
+| `macos.yml` | macOS test (3.11) and arm64 benchmark; push to main, daily, manual (SCRUM-832) |
 | `security-scan.yml` | Cosign keyless signing + SBOM attestation of the **gateway image only** (14-58, push to main); Trivy **filesystem** scan with `exit-code: 0` (71-79); Semgrep 1.177.0 on `gateway/`, new findings only (119-134); pip-audit |
 | `release.yml` | On `v*` tags: tests, builds gateway and openclaw images (push commented out) |
 

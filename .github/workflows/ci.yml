@@ -21,15 +21,12 @@ jobs:
       # cancel the authoritative ubuntu runs.
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        # macOS runs live in macos.yml (SCRUM-832): GitHub's hosted macOS pool
+        # often never assigns a runner, and a cancelled 0-step job here turned
+        # every PR and main red with no test having run. Ubuntu covers both
+        # Pythons and owns the coverage and leak gates.
+        os: [ubuntu-latest]
         python-version: ["3.11", "3.13"]
-        # GitHub's hosted macOS pool is small: runs queued 3 macOS jobs (2 test +
-        # benchmark) and jobs routinely sat unassigned until cancelled. Ubuntu
-        # covers both Pythons and owns the coverage gate; macOS keeps one
-        # platform-parity run on 3.11.
-        exclude:
-          - os: macos-latest
-            python-version: "3.13"
 
     steps:
       - uses: actions/checkout@v7
@@ -223,34 +220,6 @@ jobs:
 
       - name: Lint
         run: flake8 gateway/ --max-line-length 100 --extend-ignore=E501,E203,E226,E228,E231,E304,E402,E704,E712,E741,W291,W293,W503,F401,F541,F811,F821,F824,F841
-
-  benchmark:
-    # Runs after merge (push to main), not on pull requests. GitHub's macOS
-    # runners are scarce: on PRs this job sat queued and was cancelled with no
-    # runner and 0 steps (12-15..12-16, #608/#652/#660), holding merges
-    # for a check that never ran. The arm64/macOS latency baseline (CLAUDE.md
-    # section 7.9) is still enforced on every main commit, so a regression is
-    # caught on the merge that introduced it.
-    if: github.event_name != 'pull_request'
-    runs-on: macos-latest
-    steps:
-      - uses: actions/checkout@v7
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: "3.11"
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r gateway/requirements.txt
-      - name: Run benchmark regression
-        # SCRUM-201: no `|| true`. The harness writes .benchmarks/current.json
-        # itself (mean/P50/P99); the checker exits non-zero on a >20% regression
-        # or on any missing metric. Noise tolerance lives in the 20% threshold
-        # and the best-of-3 batch run, not in swallowing the exit code.
-        run: |
-          python -m pytest gateway/tests/test_benchmark_regression.py -v
-          python scripts/check_benchmark_regression.py
 
   dast:
     name: DAST Scan (Nuclei)
