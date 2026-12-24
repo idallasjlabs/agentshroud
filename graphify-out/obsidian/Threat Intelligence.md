@@ -1,13 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Community 2609"
+community: "Threat Intelligence"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2609
+  - community/Threat_Intelligence
 ---
 
 # Threat Intelligence
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2609
+#graphify/concept #graphify/EXTRACTED #community/Threat_Intelligence

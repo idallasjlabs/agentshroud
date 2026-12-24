@@ -1,32 +1,26 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "Community 109"
+community: "Role"
 location: "L338"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_109
+  - graphify/EXTRACTED
+  - community/Role
 ---
 
 # TestRBACIntegration
 
 ## Connections
-- [[.setup_method()_21]] - `method` [EXTRACTED]
-- [[.teardown_method()_4]] - `method` [EXTRACTED]
-- [[.test_rbac_allows_authorized_access()]] - `method` [EXTRACTED]
-- [[.test_rbac_blocks_unauthorized_access()]] - `method` [EXTRACTED]
-- [[.test_rbac_handles_missing_user_id()]] - `method` [EXTRACTED]
-- [[.test_rbac_initialization_in_middleware()]] - `method` [EXTRACTED]
-- [[Action_1]] - `uses` [INFERRED]
-- [[GroupRegistry]] - `uses` [INFERRED]
+- [[dot-setup_method()_3]] - `method` [EXTRACTED]
+- [[dot-teardown_method()_7]] - `method` [EXTRACTED]
+- [[dot-test_rbac_allows_authorized_access()]] - `method` [EXTRACTED]
+- [[dot-test_rbac_blocks_unauthorized_access()]] - `method` [EXTRACTED]
+- [[dot-test_rbac_handles_missing_user_id()]] - `method` [EXTRACTED]
+- [[dot-test_rbac_initialization_in_middleware()]] - `method` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
-- [[RBACConfig_1]] - `uses` [INFERRED]
-- [[RBACManager_1]] - `uses` [INFERRED]
-- [[Resource_1]] - `uses` [INFERRED]
-- [[Role_1]] - `uses` [INFERRED]
+- [[Role]] - `uses` [INFERRED]
 - [[Test RBAC integration with middleware.]] - `rationale_for` [EXTRACTED]
-- [[ToolTier_1]] - `uses` [INFERRED]
 - [[test_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Role

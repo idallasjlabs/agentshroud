@@ -1,24 +1,19 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "Community 9"
+community: "RBACConfig"
 location: "L140"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_9
+  - graphify/EXTRACTED
+  - community/RBACConfig
 ---
 
 # TestViewerAccess
 
 ## Connections
-- [[.test_viewer_blocked_from_admin_tool()]] - `method` [EXTRACTED]
-- [[.test_viewer_blocked_from_private_tool()]] - `method` [EXTRACTED]
-- [[RBACConfig_1]] - `uses` [INFERRED]
-- [[Role_1]] - `uses` [INFERRED]
-- [[TeamsConfig]] - `uses` [INFERRED]
-- [[ToolACLConfig]] - `uses` [INFERRED]
-- [[ToolACLEnforcer]] - `uses` [INFERRED]
+- [[dot-test_viewer_blocked_from_admin_tool()]] - `method` [EXTRACTED]
+- [[dot-test_viewer_blocked_from_private_tool()]] - `method` [EXTRACTED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

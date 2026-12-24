@@ -1,23 +1,20 @@
 ---
 source_file: "gateway/tests/test_ssh_proxy.py"
 type: "code"
-community: "Community 141"
+community: "test_ssh_endpoints.py"
 location: "L197"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_141
+  - graphify/EXTRACTED
+  - community/test_ssh_endpointspy
 ---
 
 # TestSSHDisabled
 
 ## Connections
-- [[.test_ssh_disabled_config()]] - `method` [EXTRACTED]
+- [[dot-test_ssh_disabled_config()]] - `method` [EXTRACTED]
 - [[SSHConfig]] - `uses` [INFERRED]
-- [[SSHHostConfig]] - `uses` [INFERRED]
-- [[SSHProxy]] - `uses` [INFERRED]
-- [[SSHResult]] - `uses` [INFERRED]
 - [[Test SSH disabled returns 503 (Finding 12)]] - `rationale_for` [EXTRACTED]
 - [[test_ssh_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/test_ssh_endpointspy

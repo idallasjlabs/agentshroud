@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 16"
+community: "asyncio"
 location: "L9103"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/asyncio
 ---
 
 # The addressed bot's own poll records it; counting twice would speed up lockdown.
 
 ## Connections
-- [[.test_command_for_the_other_bot_is_dropped_without_a_strike()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_command_for_the_other_bot_is_dropped_without_a_strike()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

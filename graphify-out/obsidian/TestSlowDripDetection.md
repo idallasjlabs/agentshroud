@@ -1,24 +1,21 @@
 ---
 source_file: "gateway/tests/test_egress_monitor.py"
 type: "code"
-community: "Community 109"
+community: "web_proxy.py"
 location: "L148"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_109
+  - graphify/EXTRACTED
+  - community/web_proxypy
 ---
 
 # TestSlowDripDetection
 
 ## Connections
-- [[.test_normal_multi_channel_not_flagged()]] - `method` [EXTRACTED]
-- [[.test_slow_drip_across_channels()]] - `method` [EXTRACTED]
-- [[AlertSeverity]] - `uses` [INFERRED]
+- [[dot-test_normal_multi_channel_not_flagged()]] - `method` [EXTRACTED]
+- [[dot-test_slow_drip_across_channels()]] - `method` [EXTRACTED]
 - [[EgressChannel]] - `uses` [INFERRED]
 - [[EgressEvent]] - `uses` [INFERRED]
-- [[EgressMonitor]] - `uses` [INFERRED]
-- [[EgressMonitorConfig]] - `uses` [INFERRED]
 - [[test_egress_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

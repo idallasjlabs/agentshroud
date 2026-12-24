@@ -1,23 +1,20 @@
 ---
 source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "Community 52"
+community: "FileSandbox"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/FileSandbox
 ---
 
 # TestStagingPatternDetection
 
 ## Connections
-- [[.test_large_write_then_network_flagged()]] - `method` [EXTRACTED]
-- [[.test_large_write_without_network_not_flagged()]] - `method` [EXTRACTED]
-- [[.test_small_writes_not_flagged()]] - `method` [EXTRACTED]
-- [[FileSandbox]] - `uses` [INFERRED]
-- [[FileSandboxConfig]] - `uses` [INFERRED]
-- [[PIIScanner]] - `uses` [INFERRED]
+- [[dot-test_large_write_then_network_flagged()]] - `method` [EXTRACTED]
+- [[dot-test_large_write_without_network_not_flagged()]] - `method` [EXTRACTED]
+- [[dot-test_small_writes_not_flagged()]] - `method` [EXTRACTED]
 - [[test_file_sandbox.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

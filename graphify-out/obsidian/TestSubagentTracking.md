@@ -1,24 +1,21 @@
 ---
 source_file: "gateway/tests/test_subagent_monitor.py"
 type: "code"
-community: "Community 124"
+community: "SubagentMonitor"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/SubagentMonitor
 ---
 
 # TestSubagentTracking
 
 ## Connections
-- [[.test_deregister_subagent()]] - `method` [EXTRACTED]
-- [[.test_list_active_subagents()]] - `method` [EXTRACTED]
-- [[.test_register_subagent()]] - `method` [EXTRACTED]
-- [[.test_subagent_info_has_spawn_time()]] - `method` [EXTRACTED]
-- [[SubagentEventType]] - `uses` [INFERRED]
-- [[SubagentMonitor]] - `uses` [INFERRED]
-- [[SubagentMonitorConfig]] - `uses` [INFERRED]
+- [[dot-test_deregister_subagent()]] - `method` [EXTRACTED]
+- [[dot-test_list_active_subagents()]] - `method` [EXTRACTED]
+- [[dot-test_register_subagent()]] - `method` [EXTRACTED]
+- [[dot-test_subagent_info_has_spawn_time()]] - `method` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

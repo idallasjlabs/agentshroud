@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "Community 580"
+community: "test_security_toolchain.py"
 location: "L705"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_580
+  - community/test_security_toolchainpy
 ---
 
 # TestWazuhSummary
 
 ## Connections
-- [[.test_summary_clean()_3]] - `method` [EXTRACTED]
-- [[.test_summary_with_rootkit()]] - `method` [EXTRACTED]
-- [[AlertDispatcher]] - `uses` [INFERRED]
+- [[dot-test_summary_clean()_3]] - `method` [EXTRACTED]
+- [[dot-test_summary_with_rootkit()]] - `method` [EXTRACTED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_580
+#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

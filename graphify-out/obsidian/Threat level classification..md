@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "rationale"
-community: "Community 33"
+community: "TestInjectionDetection"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/TestInjectionDetection
 ---
 
 # Threat level classification.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ThreatLevel]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/TestInjectionDetection

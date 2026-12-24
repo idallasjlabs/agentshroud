@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_canary.py"
 type: "rationale"
-community: "test_e2e_proxy.py"
+community: "PIIConfig"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/PIIConfig
 ---
 
 # Tests for the canary verification system.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_canary.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/PIIConfig

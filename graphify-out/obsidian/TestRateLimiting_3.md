@@ -1,26 +1,19 @@
 ---
-source_file: "gateway/tests/test_web_proxy.py"
+source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "Community 24"
-location: "L326"
+community: ".__init__"
+location: "L161"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_24
+  - graphify/EXTRACTED
+  - community/__init__
 ---
 
 # TestRateLimiting
 
 ## Connections
-- [[.test_different_domains_independent()]] - `method` [EXTRACTED]
-- [[.test_rate_limit_blocks_excess()]] - `method` [EXTRACTED]
-- [[.test_rate_limiter_reset()]] - `method` [EXTRACTED]
-- [[AuditChain]] - `uses` [INFERRED]
-- [[DomainSettings]] - `uses` [INFERRED]
-- [[ProxyAction]] - `uses` [INFERRED]
-- [[RateLimiter_1]] - `uses` [INFERRED]
-- [[WebProxy_1]] - `uses` [INFERRED]
-- [[WebProxyConfig]] - `uses` [INFERRED]
-- [[test_web_proxy.py]] - `contains` [EXTRACTED]
+- [[dot-test_burst_queries_flagged()]] - `method` [EXTRACTED]
+- [[dot-test_normal_rate_not_flagged()]] - `method` [EXTRACTED]
+- [[test_dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/__init__

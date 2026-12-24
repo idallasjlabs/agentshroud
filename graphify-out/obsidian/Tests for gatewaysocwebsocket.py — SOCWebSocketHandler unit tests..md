@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_websocket.py"
 type: "rationale"
-community: "soc/models.py"
+community: "_coerce_to_ws_event"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/_coerce_to_ws_event
 ---
 
 # Tests for gateway/soc/websocket.py — SOCWebSocketHandler unit tests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_soc_websocket.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/soc/modelspy
+#graphify/rationale #graphify/EXTRACTED #community/_coerce_to_ws_event

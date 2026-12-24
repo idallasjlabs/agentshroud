@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/bot_config.py"
 type: "rationale"
-community: "Community 26"
+community: "ingest_api/config.py"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/ingest_api/configpy
 ---
 
 # The real docker container name for this bot — see container_name field.
 
 ## Connections
-- [[.resolved_container_name()]] - `rationale_for` [EXTRACTED]
+- [[dot-resolved_container_name()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_26
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy

@@ -1,22 +1,19 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "Community 53"
+community: "DelegationPrivilege"
 location: "L141"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_53
+  - graphify/EXTRACTED
+  - community/DelegationPrivilege
 ---
 
 # TestRedelegation
 
 ## Connections
-- [[.test_redelegate_replaces_existing()]] - `method` [EXTRACTED]
-- [[Delegation]] - `uses` [INFERRED]
-- [[DelegationError]] - `uses` [INFERRED]
-- [[DelegationManager]] - `uses` [INFERRED]
+- [[dot-test_redelegate_replaces_existing()]] - `method` [EXTRACTED]
 - [[DelegationPrivilege]] - `uses` [INFERRED]
 - [[test_delegation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

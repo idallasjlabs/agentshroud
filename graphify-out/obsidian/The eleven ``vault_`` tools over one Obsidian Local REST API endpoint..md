@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "rationale"
-community: "Community 88"
+community: "ObsidianVault"
 location: "L380"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/ObsidianVault
 ---
 
 # The eleven ``vault_*`` tools over one Obsidian Local REST API endpoint.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ObsidianVault]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_88
+#graphify/rationale #graphify/EXTRACTED #community/ObsidianVault

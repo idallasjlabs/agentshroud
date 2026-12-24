@@ -1,26 +1,22 @@
 ---
 source_file: "gateway/tests/test_session_security.py"
 type: "code"
-community: "Community 485"
+community: "SessionManager"
 location: "L110"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_485
+  - graphify/EXTRACTED
+  - community/SessionManager
 ---
 
 # TestRateLimiting
 
 ## Connections
-- [[.test_different_ips_not_rate_limited()]] - `method` [EXTRACTED]
-- [[.test_rate_limit_exceeded()]] - `method` [EXTRACTED]
-- [[.test_rate_limit_resets_after_window()]] - `method` [EXTRACTED]
-- [[EventInjectionError]] - `uses` [INFERRED]
+- [[dot-test_different_ips_not_rate_limited()]] - `method` [EXTRACTED]
+- [[dot-test_rate_limit_exceeded()]] - `method` [EXTRACTED]
+- [[dot-test_rate_limit_resets_after_window()]] - `method` [EXTRACTED]
 - [[RateLimitExceeded]] - `uses` [INFERRED]
-- [[SessionBindingError]] - `uses` [INFERRED]
-- [[SessionError]] - `uses` [INFERRED]
-- [[SessionExpired]] - `uses` [INFERRED]
 - [[SessionManager]] - `uses` [INFERRED]
 - [[test_session_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_485
+#graphify/code #graphify/EXTRACTED #community/SessionManager

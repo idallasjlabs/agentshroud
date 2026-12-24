@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "rationale"
-community: "Community 92"
+community: "TestReadmeAccuracy"
 location: "L35"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/TestReadmeAccuracy
 ---
 
 # This representative sample of modules mentioned in README should exist as code.
 
 ## Connections
-- [[.test_security_modules_listed()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_security_modules_listed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_92
+#graphify/rationale #graphify/EXTRACTED #community/TestReadmeAccuracy

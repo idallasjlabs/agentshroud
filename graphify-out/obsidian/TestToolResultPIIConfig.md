@@ -1,27 +1,22 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "Community 0"
+community: "PIIConfig"
 location: "L26"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_0
+  - graphify/EXTRACTED
+  - community/PIIConfig
 ---
 
 # TestToolResultPIIConfig
 
 ## Connections
-- [[.test_default_config()_6]] - `method` [EXTRACTED]
-- [[.test_tool_specific_config()]] - `method` [EXTRACTED]
-- [[GatewayConfig_1]] - `uses` [INFERRED]
-- [[MiddlewareManager]] - `uses` [INFERRED]
+- [[dot-test_default_config()]] - `method` [EXTRACTED]
+- [[dot-test_tool_specific_config()]] - `method` [EXTRACTED]
 - [[PIIConfig]] - `uses` [INFERRED]
-- [[RedactionDetail]] - `uses` [INFERRED]
-- [[RedactionResult]] - `uses` [INFERRED]
 - [[Test the ToolResultPIIConfig configuration class]] - `rationale_for` [EXTRACTED]
 - [[ToolResultPIIConfig]] - `uses` [INFERRED]
-- [[ToolResultSanitizer]] - `uses` [INFERRED]
 - [[test_tool_result_pii.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

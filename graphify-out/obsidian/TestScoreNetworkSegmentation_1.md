@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_scorecard_scoring.py"
+source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Community 1718"
-location: "L380"
+community: "scanner_integration.py"
+location: "L756"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1718
+  - community/scanner_integrationpy
 ---
 
 # TestScoreNetworkSegmentation
 
 ## Connections
-- [[.test_five_with_icc_disabled_and_validator()]] - `method` [EXTRACTED]
-- [[.test_four_with_icc_disabled()]] - `method` [EXTRACTED]
-- [[.test_three_baseline()]] - `method` [EXTRACTED]
-- [[test_scorecard_scoring.py]] - `contains` [EXTRACTED]
+- [[dot-test_baseline_three_without_daemon_config()]] - `method` [EXTRACTED]
+- [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1718
+#graphify/code #graphify/EXTRACTED #community/scanner_integrationpy

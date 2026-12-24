@@ -1,18 +1,20 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "Community 71"
+community: "_coerce_to_ws_event"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/_coerce_to_ws_event
 ---
 
 # TestWSEvent
 
 ## Connections
-- [[.test_construction()_2]] - `method` [EXTRACTED]
+- [[dot-test_construction()]] - `method` [EXTRACTED]
+- [[WSEvent]] - `uses` [INFERRED]
+- [[WSEventType]] - `uses` [INFERRED]
 - [[test_soc_models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event

@@ -1,31 +1,18 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "Community 19"
+community: "test_ssh_endpoints.py"
 location: "L277"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_19
+  - graphify/EXTRACTED
+  - community/test_ssh_endpointspy
 ---
 
 # TestSSHHosts
 
 ## Connections
-- [[.test_ssh_hosts_list()]] - `method` [EXTRACTED]
-- [[ApprovalQueue]] - `uses` [INFERRED]
-- [[ApprovalQueueConfig_2]] - `uses` [INFERRED]
-- [[DataLedger]] - `uses` [INFERRED]
-- [[GatewayConfig_1]] - `uses` [INFERRED]
-- [[LedgerConfig]] - `uses` [INFERRED]
-- [[MultiAgentRouter]] - `uses` [INFERRED]
-- [[PIIConfig]] - `uses` [INFERRED]
-- [[PIISanitizer]] - `uses` [INFERRED]
-- [[RouterConfig]] - `uses` [INFERRED]
-- [[SSHConfig]] - `uses` [INFERRED]
-- [[SSHHostConfig]] - `uses` [INFERRED]
-- [[SSHProxy]] - `uses` [INFERRED]
-- [[SSHResult]] - `uses` [INFERRED]
+- [[dot-test_ssh_hosts_list()]] - `method` [EXTRACTED]
 - [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/test_ssh_endpointspy

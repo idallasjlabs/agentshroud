@@ -1,22 +1,19 @@
 ---
-source_file: "gateway/tests/test_delegation.py"
+source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "Community 53"
-location: "L192"
+community: "TestMultiBotIsolation"
+location: "L178"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_53
+  - graphify/EXTRACTED
+  - community/TestMultiBotIsolation
 ---
 
 # TestSerialization
 
 ## Connections
-- [[.test_delegation_to_dict_and_back()]] - `method` [EXTRACTED]
-- [[Delegation]] - `uses` [INFERRED]
-- [[DelegationError]] - `uses` [INFERRED]
-- [[DelegationManager]] - `uses` [INFERRED]
-- [[DelegationPrivilege]] - `uses` [INFERRED]
-- [[test_delegation.py]] - `contains` [EXTRACTED]
+- [[dot-test_session_to_dict_and_back()]] - `method` [EXTRACTED]
+- [[UserSession]] - `uses` [INFERRED]
+- [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation

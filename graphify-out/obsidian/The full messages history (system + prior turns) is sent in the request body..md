@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 167"
-location: "L657"
+community: "mock_stream"
+location: "L658"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/mock_stream
 ---
 
 # The full messages history (system + prior turns) is sent in the request body.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_call_llm_stream_sends_full_history()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_167
+#graphify/rationale #graphify/EXTRACTED #community/mock_stream

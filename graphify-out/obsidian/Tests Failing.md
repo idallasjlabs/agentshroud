@@ -1,17 +1,17 @@
 ---
-source_file: "docs/runbooks/troubleshooting.md"
+source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 241"
-location: "L117"
+community: "Troubleshooting"
+location: "L852"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/Troubleshooting
 ---
 
 # Tests Failing
 
 ## Connections
-- [[Common Issues_1]] - `contains` [EXTRACTED]
+- [[Troubleshooting_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_241
+#graphify/document #graphify/EXTRACTED #community/Troubleshooting
