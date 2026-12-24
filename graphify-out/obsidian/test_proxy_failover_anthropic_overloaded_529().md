@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "Community 188"
+community: "test_llm_proxy_failover.py"
 location: "L632"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/test_llm_proxy_failoverpy
 ---
 
 # test_proxy_failover_anthropic_overloaded_529()
@@ -14,7 +14,10 @@ tags:
 ## Connections
 - [[HTTP 529 with an overloaded_error body must trigger local failover.]] - `rationale_for` [EXTRACTED]
 - [[_call_proxy()]] - `calls` [EXTRACTED]
+- [[asyncio_9]] - `references` [EXTRACTED]
 - [[make_proxy()]] - `calls` [EXTRACTED]
+- [[mock_forward()_4]] - `contains` [EXTRACTED]
+- [[mock_forward()_6]] - `indirect_call` [INFERRED]
 - [[test_llm_proxy_failover.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

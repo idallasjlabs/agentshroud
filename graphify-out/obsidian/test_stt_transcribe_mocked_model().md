@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 27"
-location: "L107"
+community: "test_voice_gateway.py"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/test_voice_gatewaypy
 ---
 
 # test_stt_transcribe_mocked_model()
 
 ## Connections
+- [[fake_get_model()]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 - [[transcribe() calls the model and returns joined segment text.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

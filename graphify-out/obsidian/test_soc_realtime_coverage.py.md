@@ -1,26 +1,27 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "Community 71"
+community: "test_soc_realtime_coverage.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/test_soc_realtime_coveragepy
 ---
 
 # test_soc_realtime_coverage.py
 
 ## Connections
-- [[Action_1]] - `imports` [EXTRACTED]
+- [[Action]] - `imports` [EXTRACTED]
+- [[Coverage tests for gatewaysocwebsocket.py, event_adapter.py and auth.py.…]] - `rationale_for` [EXTRACTED]
 - [[PermissionResult]] - `imports` [EXTRACTED]
-- [[RBACConfig_1]] - `imports` [EXTRACTED]
-- [[Resource_1]] - `imports` [EXTRACTED]
-- [[Role_1]] - `imports` [EXTRACTED]
+- [[RBACConfig]] - `imports` [EXTRACTED]
+- [[Resource]] - `imports` [EXTRACTED]
+- [[Role]] - `imports` [EXTRACTED]
 - [[SCLCaller]] - `imports` [EXTRACTED]
 - [[SOCWebSocketHandler]] - `imports` [EXTRACTED]
-- [[SecurityEvent_1]] - `imports` [EXTRACTED]
-- [[Severity_2]] - `imports` [EXTRACTED]
+- [[SecurityEvent]] - `imports` [EXTRACTED]
+- [[Severity_1]] - `imports` [EXTRACTED]
 - [[TestCoerceToWSEventExtra]] - `contains` [EXTRACTED]
 - [[TestCollectRecentEvents]] - `contains` [EXTRACTED]
 - [[TestEventFanOut]] - `contains` [EXTRACTED]
@@ -54,10 +55,16 @@ tags:
 - [[_verify_session_token()]] - `imports` [EXTRACTED]
 - [[clean_auth_env()]] - `contains` [EXTRACTED]
 - [[event_adapter.py]] - `imports_from` [EXTRACTED]
+- [[fastapi_1]] - `imports_from` [EXTRACTED]
 - [[get_caller()]] - `imports` [EXTRACTED]
 - [[issue_session_token()]] - `imports` [EXTRACTED]
 - [[issue_ws_token()]] - `imports` [EXTRACTED]
+- [[rbac.py]] - `imports_from` [EXTRACTED]
+- [[rbac_config.py]] - `imports_from` [EXTRACTED]
 - [[redeem_ws_token()]] - `imports` [EXTRACTED]
+- [[socauth.py]] - `imports_from` [EXTRACTED]
+- [[socmodels.py]] - `imports_from` [EXTRACTED]
+- [[websocket.py]] - `imports_from` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

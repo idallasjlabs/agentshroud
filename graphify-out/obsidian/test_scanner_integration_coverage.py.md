@@ -1,22 +1,23 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 310"
+community: "test_scanner_integration_coverage.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/test_scanner_integration_coveragepy
 ---
 
 # test_scanner_integration_coverage.py
 
 ## Connections
+- [[Coverage tests for gatewaysecurityscanner_integration.py. Exercises the…]] - `rationale_for` [EXTRACTED]
 - [[TestAccessControl_1]] - `contains` [EXTRACTED]
 - [[TestAgenticScorers]] - `contains` [EXTRACTED]
-- [[TestAggregateResults_1]] - `contains` [EXTRACTED]
+- [[TestAggregateResults]] - `contains` [EXTRACTED]
 - [[TestAiModelSupplyChain]] - `contains` [EXTRACTED]
-- [[TestAppStateHas]] - `contains` [EXTRACTED]
+- [[TestAppStateHas_1]] - `contains` [EXTRACTED]
 - [[TestClamavSummary]] - `contains` [EXTRACTED]
 - [[TestComplianceAuditing]] - `contains` [EXTRACTED]
 - [[TestComplianceMaths]] - `contains` [EXTRACTED]
@@ -34,7 +35,7 @@ tags:
 - [[TestImageSigningProvenance]] - `contains` [EXTRACTED]
 - [[TestIncidentResponse]] - `contains` [EXTRACTED]
 - [[TestIsContainerRunning]] - `contains` [EXTRACTED]
-- [[TestIsFresh]] - `contains` [EXTRACTED]
+- [[TestIsFresh_1]] - `contains` [EXTRACTED]
 - [[TestLoadLatestJson_1]] - `contains` [EXTRACTED]
 - [[TestLoggingMonitoring]] - `contains` [EXTRACTED]
 - [[TestMandatoryGates]] - `contains` [EXTRACTED]
@@ -46,7 +47,7 @@ tags:
 - [[TestRuntimeProtectionAndMalware]] - `contains` [EXTRACTED]
 - [[TestSecretsManagement]] - `contains` [EXTRACTED]
 - [[TestSocketAndPidProbes]] - `contains` [EXTRACTED]
-- [[TestSupplyChain]] - `contains` [EXTRACTED]
+- [[TestSupplyChain_1]] - `contains` [EXTRACTED]
 - [[TestTextReaders]] - `contains` [EXTRACTED]
 - [[TestTrivyImageSummaries]] - `contains` [EXTRACTED]
 - [[TestTrivySummary]] - `contains` [EXTRACTED]
@@ -58,6 +59,7 @@ tags:
 - [[_w()]] - `contains` [EXTRACTED]
 - [[flags()]] - `contains` [EXTRACTED]
 - [[fs()]] - `contains` [EXTRACTED]
+- [[scanner_integration.py]] - `imports` [EXTRACTED]
 - [[tools()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy

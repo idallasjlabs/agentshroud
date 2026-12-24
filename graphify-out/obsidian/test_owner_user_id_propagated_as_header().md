@@ -1,18 +1,21 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 27"
-location: "L735"
+community: "mock_stream"
+location: "L736"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/mock_stream
 ---
 
 # test_owner_user_id_propagated_as_header()
 
 ## Connections
-- [[GATEWAY_OWNER_USER_ID is sent as X-AgentShroud-User-Id header (not a body field)]] - `rationale_for` [EXTRACTED]
+- [[GATEWAY_OWNER_USER_ID is sent as X-AgentShroud-User-Id header (not a body…]] - `rationale_for` [EXTRACTED]
+- [[_drain()]] - `contains` [EXTRACTED]
+- [[mock_stream()_25]] - `contains` [EXTRACTED]
+- [[mock_stream()_24]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/mock_stream

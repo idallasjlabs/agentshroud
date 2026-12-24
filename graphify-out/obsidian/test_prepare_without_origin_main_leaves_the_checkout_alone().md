@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "Community 939"
+community: "_prepare"
 location: "L500"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/_prepare
 ---
 
 # test_prepare_without_origin_main_leaves_the_checkout_alone()
@@ -16,4 +16,4 @@ tags:
 - [[_prepare()]] - `calls` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/_prepare

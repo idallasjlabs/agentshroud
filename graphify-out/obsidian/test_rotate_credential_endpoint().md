@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "Community 876"
+community: "test_key_rotation.py"
 location: "L505"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_876
+  - community/test_key_rotationpy
 ---
 
 # test_rotate_credential_endpoint()
 
 ## Connections
 - [[Test the POST managecredentialsrotate{credential_id} endpoint.]] - `rationale_for` [EXTRACTED]
+- [[asyncio_58]] - `references` [EXTRACTED]
 - [[test_key_rotation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_876
+#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy

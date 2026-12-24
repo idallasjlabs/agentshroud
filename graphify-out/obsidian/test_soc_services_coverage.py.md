@@ -1,17 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "Community 41"
+community: "test_soc_services_coverage.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/test_soc_services_coveragepy
 ---
 
 # test_soc_services_coverage.py
 
 ## Connections
+- [[Coverage tests for gatewaysocservices.py — ServiceManager, socket fallbacks,…]] - `rationale_for` [EXTRACTED]
 - [[HealthStatus]] - `imports` [EXTRACTED]
 - [[ServiceManager]] - `imports` [EXTRACTED]
 - [[ServiceStatus]] - `imports` [EXTRACTED]
@@ -20,7 +21,7 @@ tags:
 - [[TestCheckOpenscap]] - `contains` [EXTRACTED]
 - [[TestCheckWazuhAgent]] - `contains` [EXTRACTED]
 - [[TestDescribeService]] - `contains` [EXTRACTED]
-- [[TestGetEngine_1]] - `contains` [EXTRACTED]
+- [[TestGetEngine]] - `contains` [EXTRACTED]
 - [[TestGetLogs]] - `contains` [EXTRACTED]
 - [[TestInspectViaSocket]] - `contains` [EXTRACTED]
 - [[TestKnownServices]] - `contains` [EXTRACTED]
@@ -35,5 +36,7 @@ tags:
 - [[_patch_exists()]] - `contains` [EXTRACTED]
 - [[_patch_http_connection()]] - `contains` [EXTRACTED]
 - [[_patch_open()]] - `contains` [EXTRACTED]
+- [[services.py]] - `imports_from` [EXTRACTED]
+- [[socmodels.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/test_soc_services_coveragepy

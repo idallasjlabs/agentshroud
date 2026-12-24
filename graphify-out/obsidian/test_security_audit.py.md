@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "Community 278"
+community: "test_security_audit.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/test_security_auditpy
 ---
 
 # test_security_audit.py
@@ -30,7 +30,7 @@ tags:
 - [[IsolationStatus]] - `imports` [EXTRACTED]
 - [[KeyVault]] - `imports` [EXTRACTED]
 - [[KeyVaultConfig]] - `imports` [EXTRACTED]
-- [[LogSanitizer_1]] - `imports` [EXTRACTED]
+- [[LogSanitizer]] - `imports` [EXTRACTED]
 - [[MetadataGuard]] - `imports` [EXTRACTED]
 - [[NetworkValidator]] - `imports` [EXTRACTED]
 - [[PIISanitizer]] - `imports` [EXTRACTED]
@@ -42,28 +42,29 @@ tags:
 - [[Session]] - `imports` [EXTRACTED]
 - [[SubagentEvent]] - `imports` [EXTRACTED]
 - [[SubagentMonitor]] - `imports` [EXTRACTED]
-- [[TestAuditTrail_1]] - `contains` [EXTRACTED]
-- [[TestAuth_1]] - `contains` [EXTRACTED]
+- [[TestAuditTrail]] - `contains` [EXTRACTED]
+- [[TestAuth]] - `contains` [EXTRACTED]
 - [[TestContainerSecurity]] - `contains` [EXTRACTED]
-- [[TestContextGuard_1]] - `contains` [EXTRACTED]
+- [[TestContextGuard]] - `contains` [EXTRACTED]
 - [[TestCryptography]] - `contains` [EXTRACTED]
 - [[TestFileSandbox]] - `contains` [EXTRACTED]
 - [[TestLoggingSecurity]] - `contains` [EXTRACTED]
 - [[TestNetworkSecurity]] - `contains` [EXTRACTED]
-- [[TestPIIDetection_1]] - `contains` [EXTRACTED]
-- [[TestPromptGuard]] - `contains` [EXTRACTED]
+- [[TestPIIDetection_2]] - `contains` [EXTRACTED]
+- [[TestPromptGuard_1]] - `contains` [EXTRACTED]
 - [[TestResourceProtection]] - `contains` [EXTRACTED]
-- [[TestSupplyChain_1]] - `contains` [EXTRACTED]
+- [[TestSupplyChain]] - `contains` [EXTRACTED]
 - [[ThreatAssessment]] - `imports` [EXTRACTED]
-- [[TrustManager_1]] - `imports` [EXTRACTED]
+- [[TokenValidator]] - `imports` [EXTRACTED]
+- [[TrustManager]] - `imports` [EXTRACTED]
 - [[clamav_scanner.py]] - `imports_from` [EXTRACTED]
 - [[falco_monitor.py]] - `imports_from` [EXTRACTED]
 - [[health_report.py]] - `imports_from` [EXTRACTED]
 - [[parse_clamscan_output()]] - `imports` [EXTRACTED]
 - [[run_canary()]] - `imports` [EXTRACTED]
-- [[run_clamscan()]] - `imports` [EXTRACTED]
-- [[run_trivy_scan()_1]] - `imports` [EXTRACTED]
-- [[trivy_report.py]] - `imports_from` [EXTRACTED]
+- [[run_clamscan()_1]] - `imports` [EXTRACTED]
+- [[run_trivy_scan()_2]] - `imports` [EXTRACTED]
+- [[trivy_report.py_2]] - `imports_from` [EXTRACTED]
 - [[wazuh_client.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

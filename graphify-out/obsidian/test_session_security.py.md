@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_security.py"
 type: "code"
-community: "Community 485"
+community: "SessionManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_485
+  - community/SessionManager
 ---
 
 # test_session_security.py
@@ -19,7 +19,7 @@ tags:
 - [[TestSessionCreation]] - `contains` [EXTRACTED]
 - [[TestSessionRotation]] - `contains` [EXTRACTED]
 - [[TestSessionValidation]] - `contains` [EXTRACTED]
+- [[Tests for session_security module. TDD Written before implementation.]] - `rationale_for` [EXTRACTED]
 - [[manager()_3]] - `contains` [EXTRACTED]
-- [[session_security.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_485
+#graphify/code #graphify/EXTRACTED #community/SessionManager

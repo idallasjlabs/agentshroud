@@ -1,18 +1,20 @@
 ---
 source_file: "gateway/tests/test_falco_watcher.py"
 type: "code"
-community: "Community 226"
+community: "FalcoAlertWatcher"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_226
+  - community/FalcoAlertWatcher
 ---
 
 # test_stop_halts_run_loop()
 
 ## Connections
-- [[FalcoAlertWatcher]] - `calls` [EXTRACTED]
+- [[FalcoAlertWatcher]] - `uses` [INFERRED]
+- [[asyncio_74]] - `references` [EXTRACTED]
+- [[counting_poll()]] - `indirect_call` [INFERRED]
 - [[test_falco_watcher.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_226
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

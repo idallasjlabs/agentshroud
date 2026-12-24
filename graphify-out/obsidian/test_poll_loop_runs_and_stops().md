@@ -1,21 +1,22 @@
 ---
 source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "code"
-community: "Community 84"
+community: "CronStateMonitor"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/CronStateMonitor
 ---
 
 # test_poll_loop_runs_and_stops()
 
 ## Connections
-- [[CronStateMonitor]] - `calls` [EXTRACTED]
+- [[CronStateMonitor]] - `uses` [INFERRED]
 - [[_DispatchSpy]] - `calls` [EXTRACTED]
 - [[_oc_job()]] - `calls` [EXTRACTED]
 - [[_openclaw_store()]] - `calls` [EXTRACTED]
+- [[asyncio_86]] - `references` [EXTRACTED]
 - [[test_cron_state_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/CronStateMonitor

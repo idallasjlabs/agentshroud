@@ -1,19 +1,21 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "Community 336"
+community: "PipelineAction"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_336
+  - community/PipelineAction
 ---
 
 # test_scan_bytes_clean()
 
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
+- [[_instant_wait_for()]] - `indirect_call` [INFERRED]
+- [[asyncio_49]] - `references` [EXTRACTED]
 - [[scan_bytes()]] - `calls` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_336
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

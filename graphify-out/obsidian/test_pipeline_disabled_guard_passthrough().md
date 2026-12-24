@@ -1,20 +1,21 @@
 ---
 source_file: "gateway/tests/test_rate_limit_guard.py"
 type: "code"
-community: "Community 154"
+community: "RateLimitGuard"
 location: "L274"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/RateLimitGuard
 ---
 
 # test_pipeline_disabled_guard_passthrough()
 
 ## Connections
-- [[RateLimitConfig]] - `calls` [EXTRACTED]
-- [[RateLimitGuard]] - `calls` [EXTRACTED]
-- [[_make_pipeline()_3]] - `calls` [EXTRACTED]
+- [[RateLimitConfig]] - `uses` [INFERRED]
+- [[RateLimitGuard]] - `uses` [INFERRED]
+- [[_make_pipeline()]] - `calls` [EXTRACTED]
+- [[asyncio_30]] - `references` [EXTRACTED]
 - [[test_rate_limit_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_schema.py"
 type: "code"
-community: "Community 255"
+community: "OutputSchemaEnforcer"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/OutputSchemaEnforcer
 ---
 
 # test_output_schema.py
@@ -15,6 +15,8 @@ tags:
 - [[OutputSchemaEnforcer]] - `imports` [EXTRACTED]
 - [[SchemaRule]] - `imports` [EXTRACTED]
 - [[TestOutputSchemaEnforcer]] - `contains` [EXTRACTED]
+- [[Tests for OutputSchemaEnforcer (C25).]] - `rationale_for` [EXTRACTED]
 - [[enforcer()_1]] - `contains` [EXTRACTED]
+- [[output_schema.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer

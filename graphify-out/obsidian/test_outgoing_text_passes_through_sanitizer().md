@@ -1,20 +1,21 @@
 ---
 source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
-community: "Community 46"
+community: "AlertTelegramRelay"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/AlertTelegramRelay
 ---
 
 # test_outgoing_text_passes_through_sanitizer()
 
 ## Connections
-- [[AlertTelegramRelay]] - `calls` [EXTRACTED]
+- [[AlertTelegramRelay]] - `uses` [INFERRED]
 - [[_SendSpy]] - `calls` [EXTRACTED]
 - [[_alert_event()]] - `calls` [EXTRACTED]
+- [[asyncio_64]] - `references` [EXTRACTED]
 - [[test_alert_telegram_relay.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

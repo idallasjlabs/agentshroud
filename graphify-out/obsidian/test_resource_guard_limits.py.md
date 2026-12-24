@@ -1,17 +1,18 @@
 ---
 source_file: "gateway/tests/test_resource_guard_limits.py"
 type: "code"
-community: "Community 147"
+community: "ResourceGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/ResourceGuard
 ---
 
 # test_resource_guard_limits.py
 
 ## Connections
+- [[Behavior tests for ResourceGuard per-agent limit checks and VRAM pre-flight.…]] - `rationale_for` [EXTRACTED]
 - [[ResourceGuard]] - `imports` [EXTRACTED]
 - [[ResourceLimits]] - `imports` [EXTRACTED]
 - [[TestCpuMemoryDiskLimits]] - `contains` [EXTRACTED]
@@ -22,6 +23,7 @@ tags:
 - [[TestVramHeadroom]] - `contains` [EXTRACTED]
 - [[VRAMHeadroomError]] - `imports` [EXTRACTED]
 - [[get_resource_guard()]] - `imports` [EXTRACTED]
-- [[guard()_3]] - `contains` [EXTRACTED]
+- [[guard()_2]] - `contains` [EXTRACTED]
+- [[resource_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

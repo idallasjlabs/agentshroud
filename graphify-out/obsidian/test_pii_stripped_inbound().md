@@ -1,19 +1,20 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "Community 17"
+community: "test_e2e_proxy.py"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/test_e2e_proxypy
 ---
 
 # test_pii_stripped_inbound()
 
 ## Connections
-- [[.process_inbound()_1]] - `calls` [EXTRACTED]
+- [[PipelineAction]] - `uses` [INFERRED]
 - [[Send message with SSN — verify it's redacted before forwarding.]] - `rationale_for` [EXTRACTED]
+- [[asyncio_27]] - `references` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
