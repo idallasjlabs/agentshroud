@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L297"
+community: "DifferentialPIIDetector"
+location: "L277"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - graphify/INFERRED
+  - community/DifferentialPIIDetector
 ---
 
 # _boom()
 
 ## Connections
-- [[test_security_alerts_dispatcher_raises()]] - `contains` [EXTRACTED]
+- [[dot-test_presidio_exception_falls_back_to_regex()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/INFERRED #community/DifferentialPIIDetector

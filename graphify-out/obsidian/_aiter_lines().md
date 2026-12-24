@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_latency_guard.py"
 type: "code"
-community: "test_voice_latency_guard.py"
+community: "server.py"
 location: "L42"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_voice_latency_guardpy
+  - community/serverpy
 ---
 
 # _aiter_lines()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_mock_stream_resp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_voice_latency_guardpy
+#graphify/code #graphify/INFERRED #community/serverpy

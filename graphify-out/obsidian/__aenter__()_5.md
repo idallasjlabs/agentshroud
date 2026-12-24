@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
-location: "L116"
+community: "mock_stream"
+location: "L1485"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/mock_stream
 ---
 
 # __aenter__()
 
 ## Connections
-- [[dot-test_get_wss_url_returns_url_on_success()]] - `contains` [EXTRACTED]
+- [[_mock_stream_resp()_1]] - `calls` [EXTRACTED]
+- [[_sse_body()_1]] - `calls` [EXTRACTED]
+- [[test_call_agent_uses_structured_timeout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/mock_stream

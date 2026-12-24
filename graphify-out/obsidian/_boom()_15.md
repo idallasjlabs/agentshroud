@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_cron_state_monitor.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "CronStateMonitor"
-location: "L154"
+community: "test_soc_router_coverage.py"
+location: "L334"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/CronStateMonitor
+  - graphify/EXTRACTED
+  - community/test_soc_router_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_dispatch_failure_does_not_raise()]] - `indirect_call` [INFERRED]
+- [[test_correlation_unavailable_on_error()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

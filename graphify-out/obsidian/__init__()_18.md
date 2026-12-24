@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
-location: "L169"
+community: "_patch_http_connection"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/_patch_http_connection
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_events_api_envelope_dispatches_handle_event()]] - `contains` [EXTRACTED]
+- [[_patch_http_connection()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/_patch_http_connection

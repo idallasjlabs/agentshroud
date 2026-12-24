@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_dns_canvas_coverage.py"
+source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "make_fake_socket_module"
-location: "L78"
+community: "TestDeterministicPresidioInit"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_fake_socket_module
+  - community/TestDeterministicPresidioInit
 ---
 
 # __init__()
 
 ## Connections
-- [[make_fake_socket_module()]] - `contains` [EXTRACTED]
+- [[dot-test_init_wires_explicit_nlp_engine_when_model_present()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_fake_socket_module
+#graphify/code #graphify/EXTRACTED #community/TestDeterministicPresidioInit

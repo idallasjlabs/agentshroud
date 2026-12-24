@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_shared_memory_write_acl.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "TestWriteFailurePath"
-location: "L245"
+community: "test_tts_kokoro_pipeline_load_failure_raises"
+location: "L86"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestWriteFailurePath
+  - graphify/INFERRED
+  - community/test_tts_kokoro_pipeline_load_failure_raises
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_user_write_io_failure_returns_false()]] - `contains` [EXTRACTED]
+- [[test_lifespan_tolerates_warmup_failure()]] - `indirect_call` [INFERRED]
+- [[test_tts_kokoro_pipeline_load_failure_raises()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWriteFailurePath
+#graphify/code #graphify/INFERRED #community/test_tts_kokoro_pipeline_load_failure_raises

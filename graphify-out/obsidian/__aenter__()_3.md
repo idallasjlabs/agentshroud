@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
-location: "L185"
+community: "._run_proxy"
+location: "L631"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/_run_proxy
 ---
 
 # __aenter__()
 
 ## Connections
-- [[dot-test_events_api_envelope_dispatches_handle_event()]] - `contains` [EXTRACTED]
+- [[dot-test_browser_accept_encoding_is_not_forwarded_upstream()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/_run_proxy

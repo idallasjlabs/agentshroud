@@ -1,12 +1,12 @@
 ---
 source_file: "branding/INDEX.md"
 type: "document"
-community: "Community 1062"
+community: "AgentShroud Branding Assets Index"
 location: "L86"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1062
+  - community/AgentShroud_Branding_Assets_Index
 ---
 
 # 📊 Asset Summary
@@ -18,4 +18,4 @@ tags:
 - [[Logo Formats Available]] - `contains` [EXTRACTED]
 - [[Social Media]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1062
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Branding_Assets_Index

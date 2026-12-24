@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "MCPToolCall"
-location: "L529"
+community: "test_soc_router_coverage.py"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/test_soc_router_coveragepy
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_egress_allows_non_url_tool_call()]] - `contains` [EXTRACTED]
+- [[_make_service_manager()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_gateway_email_service.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: ".test_default_transport_is_smtp_ssl"
-location: "L127"
+community: ".test_short_text_passes_through_unchanged"
+location: "L500"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_default_transport_is_smtp_ssl
+  - community/test_short_text_passes_through_unchanged
 ---
 
 # __exit__()
 
 ## Connections
-- [[dot-test_default_transport_is_smtp_ssl()]] - `contains` [EXTRACTED]
+- [[dot-test_truncates_over_length_text()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_default_transport_is_smtp_ssl
+#graphify/code #graphify/EXTRACTED #community/test_short_text_passes_through_unchanged

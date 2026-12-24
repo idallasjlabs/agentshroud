@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_service_routes.py"
+source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L154"
+community: "._run_proxy"
+location: "L634"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/_run_proxy
 ---
 
 # __aexit__()
 
 ## Connections
-- [[test_telegram_send_posts_card()]] - `contains` [EXTRACTED]
+- [[dot-test_browser_accept_encoding_is_not_forwarded_upstream()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/_run_proxy

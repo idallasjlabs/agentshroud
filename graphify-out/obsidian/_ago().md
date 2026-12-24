@@ -1,18 +1,25 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "Community 1025"
+community: "soc.js"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1025
+  - community/socjs
 ---
 
 # _ago()
 
 ## Connections
+- [[_loadAgents()]] - `calls` [EXTRACTED]
+- [[_loadApprovals()]] - `calls` [EXTRACTED]
+- [[_loadEdge()]] - `calls` [EXTRACTED]
 - [[_loadSecurity()]] - `calls` [EXTRACTED]
+- [[_renderEgressHistory()]] - `calls` [EXTRACTED]
+- [[_renderEgressRules()]] - `calls` [EXTRACTED]
+- [[_renderPendingEgress()]] - `calls` [EXTRACTED]
+- [[_renderScanners()]] - `calls` [EXTRACTED]
 - [[soc.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1025
+#graphify/code #graphify/EXTRACTED #community/socjs

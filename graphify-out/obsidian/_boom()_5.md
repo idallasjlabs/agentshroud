@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "ServiceManager"
-location: "L573"
+community: "TestWriteFailurePath"
+location: "L235"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ServiceManager
+  - graphify/INFERRED
+  - community/TestWriteFailurePath
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_internal_probe_failure_keeps_container_descriptors()]] - `contains` [EXTRACTED]
+- [[dot-test_group_write_io_failure_returns_false()]] - `indirect_call` [INFERRED]
+- [[dot-test_user_write_io_failure_returns_false()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/INFERRED #community/TestWriteFailurePath

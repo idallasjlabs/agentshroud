@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "ServiceManager"
-location: "L513"
+community: "TestFailsLoudly"
+location: "L450"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ServiceManager
+  - graphify/INFERRED
+  - community/TestFailsLoudly
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_falls_back_to_openclaw_only_on_config_load_failure()]] - `contains` [EXTRACTED]
+- [[dot-test_main_exits_nonzero_when_an_agent_fails()]] - `indirect_call` [INFERRED]
+- [[dot-test_nvd_layout_failure_exits_nonzero()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/INFERRED #community/TestFailsLoudly

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "ServiceManager"
-location: "L68"
+community: "test_soc_services_coverage.py"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/test_soc_services_coveragepy
 ---
 
 # __init__()
 
 ## Connections
-- [[_patch_http_connection()]] - `contains` [EXTRACTED]
+- [[dot-test_running_via_socket()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/test_soc_services_coveragepy

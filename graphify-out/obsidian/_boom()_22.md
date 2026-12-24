@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
 community: "test_soc_router_coverage.py"
-location: "L367"
+location: "L1925"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # _boom()
 
 ## Connections
-- [[test_risk_defaults_low_on_error()]] - `contains` [EXTRACTED]
+- [[test_scanners_aggregate_error()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

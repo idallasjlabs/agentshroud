@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: ".test_short_text_passes_through_unchanged"
-location: "L531"
+community: "TestUpstreamAlertDedup"
+location: "L664"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_short_text_passes_through_unchanged
+  - community/TestUpstreamAlertDedup
 ---
 
 # __exit__()
 
 ## Connections
-- [[dot-test_short_text_passes_through_unchanged()]] - `contains` [EXTRACTED]
+- [[dot-test_patched_versions_carried_into_result()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_short_text_passes_through_unchanged
+#graphify/code #graphify/EXTRACTED #community/TestUpstreamAlertDedup

@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
 community: "asyncio"
-location: "L2721"
+location: "L2722"
 tags:
   - graphify/code
   - graphify/EXTRACTED

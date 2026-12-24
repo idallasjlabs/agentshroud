@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_policy.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L376"
+community: "TestKnownServices"
+location: "L513"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/MCPPolicyEngine
+  - graphify/EXTRACTED
+  - community/TestKnownServices
 ---
 
 # _boom()
 
 ## Connections
-- [[_run()_4]] - `indirect_call` [INFERRED]
-- [[test_mcp_proxy_blocks_policy_denied_call()]] - `indirect_call` [INFERRED]
+- [[dot-test_falls_back_to_openclaw_only_on_config_load_failure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/TestKnownServices

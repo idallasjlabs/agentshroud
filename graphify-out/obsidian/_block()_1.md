@@ -1,22 +1,22 @@
 ---
-source_file: "gateway/tests/test_docker_overload_guards.py"
+source_file: "gateway/tests/test_container_dns_check.py"
 type: "code"
-community: "Community 939"
-location: "L35"
+community: "test_container_dns_check.py"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/test_container_dns_checkpy
 ---
 
 # _block()
 
 ## Connections
-- [[Path_32]] - `references` [EXTRACTED]
-- [[_lock_script()]] - `calls` [EXTRACTED]
-- [[_run_apply_guard()]] - `calls` [EXTRACTED]
-- [[test_docker_output_and_exit_code_pass_through()]] - `calls` [EXTRACTED]
-- [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
-- [[test_hung_docker_call_is_stopped()]] - `calls` [EXTRACTED]
+- [[dot-test_never_restarts_anything()]] - `calls` [EXTRACTED]
+- [[dot-test_probe_matches_the_health_check()]] - `calls` [EXTRACTED]
+- [[Path_72]] - `references` [EXTRACTED]
+- [[_run_hc()]] - `calls` [EXTRACTED]
+- [[_run_pd()]] - `calls` [EXTRACTED]
+- [[test_container_dns_check.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/test_container_dns_checkpy

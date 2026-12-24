@@ -1,12 +1,11 @@
 ---
-source_file: "gateway/security/a2a_policy.py"
+source_file: ""
 type: "code"
-community: "Community 300"
-location: "L264"
+community: "_canonicalize_ip_literal"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/_canonicalize_ip_literal
 ---
 
 # _BaseAddress
@@ -14,4 +13,4 @@ tags:
 ## Connections
 - [[_canonicalize_ip_literal()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/EXTRACTED #community/_canonicalize_ip_literal

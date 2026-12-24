@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_policy.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L524"
+community: "_sleep"
+location: "L1598"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - graphify/INFERRED
+  - community/_sleep
 ---
 
 # _boom()
 
 ## Connections
-- [[_run()_4]] - `contains` [EXTRACTED]
+- [[dot-test_per_agent_check_error_is_isolated_not_fatal()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/INFERRED #community/_sleep
