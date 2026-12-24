@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "ToolResultSanitizer"
+community: ".sanitize"
 location: "L229"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/sanitize
 ---
 
 # Sanitize tool result content by filtering markdown links and images. Args:…
 
 ## Connections
-- [[dot-sanitize()_4]] - `rationale_for` [EXTRACTED]
+- [[dot-sanitize()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/rationale #graphify/EXTRACTED #community/sanitize

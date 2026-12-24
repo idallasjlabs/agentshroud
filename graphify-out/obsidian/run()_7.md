@@ -12,8 +12,8 @@ tags:
 # run()
 
 ## Connections
-- [[_run()_15]] - `indirect_call` [INFERRED]
-- [[fixture_145]] - `references` [EXTRACTED]
+- [[_run()_14]] - `indirect_call` [INFERRED]
+- [[fixture_142]] - `references` [EXTRACTED]
 - [[test_colima_firewall_route.py]] - `contains` [EXTRACTED]
 - [[test_healthy_vm_is_left_alone()]] - `calls` [EXTRACTED]
 - [[test_one_failed_request_does_not_move_the_route()]] - `calls` [EXTRACTED]

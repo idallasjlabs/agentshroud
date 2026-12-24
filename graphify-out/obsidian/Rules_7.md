@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-ux.md"
+source_file: ".github/agents/i-tdd.agent.md"
 type: "document"
-community: "Community 229"
-location: "L32"
+community: "Skill: Test-Driven Development (TDD)"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_229
+  - community/Skill_Test-Driven_Development_TDD
 ---
 
 # Rules
 
 ## Connections
-- [[Skill UX Expert (UX)]] - `contains` [EXTRACTED]
+- [[Skill Test-Driven Development (TDD)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_229
+#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 1097"
+community: "scanner_integration.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1097
+  - community/scanner_integrationpy
 ---
 
 # scanner_integration.py
@@ -76,8 +76,12 @@ tags:
 - [[get_trivy_image_summaries()]] - `contains` [EXTRACTED]
 - [[get_trivy_summary()]] - `contains` [EXTRACTED]
 - [[get_wazuh_summary()]] - `contains` [EXTRACTED]
-- [[read_alerts()]] - `imports` [EXTRACTED]
 - [[read_alerts()_1]] - `imports` [EXTRACTED]
+- [[read_alerts()]] - `imports` [EXTRACTED]
+- [[test_scanner_integration.py]] - `imports_from` [EXTRACTED]
+- [[test_scanner_integration_coverage.py]] - `imports` [EXTRACTED]
+- [[test_scorecard_integrity.py]] - `imports_from` [EXTRACTED]
 - [[test_scorecard_scoring.py]] - `imports_from` [EXTRACTED]
+- [[test_soc_bots.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1097
+#graphify/code #graphify/EXTRACTED #community/scanner_integrationpy

@@ -1,26 +1,17 @@
 ---
-source_file: "gateway/security/clamav_scanner.py"
+source_file: "gateway/tests/test_soc_egress_endpoints.py"
 type: "code"
-community: "Community 1323"
-location: "L86"
+community: "test_soc_egress_endpoints.py"
+location: "L474"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1323
+  - community/test_soc_egress_endpointspy
 ---
 
 # run_clamscan()
 
 ## Connections
-- [[._clamav_scan_bytes()]] - `calls` [EXTRACTED]
-- [[.test_clamav_binary_not_found()]] - `calls` [EXTRACTED]
-- [[.test_run_not_found()]] - `calls` [EXTRACTED]
-- [[Any_44]] - `references` [EXTRACTED]
-- [[Run ClamAV scan and return parsed results.      Args         target Directory]] - `rationale_for` [EXTRACTED]
-- [[clamav_scanner.py]] - `contains` [EXTRACTED]
-- [[http_proxy.py]] - `imports` [EXTRACTED]
-- [[parse_clamscan_output()]] - `calls` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[test_security_toolchain.py]] - `imports` [EXTRACTED]
+- [[test_manage_scan_all_endpoint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1323
+#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy

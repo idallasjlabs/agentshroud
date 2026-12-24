@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_filter_xml_blocks.py"
+source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "Community 103"
-location: "L19"
+community: "test_e2e_proxy.py"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/test_e2e_proxypy
 ---
 
 # sanitizer()
 
 ## Connections
-- [[PIIConfig]] - `calls` [EXTRACTED]
-- [[PIISanitizer]] - `calls` [EXTRACTED]
-- [[test_filter_xml_blocks.py]] - `contains` [EXTRACTED]
+- [[PIISanitizer]] - `uses` [INFERRED]
+- [[fixture_42]] - `references` [EXTRACTED]
+- [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

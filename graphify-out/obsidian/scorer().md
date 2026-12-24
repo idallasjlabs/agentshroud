@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_context_integrity.py"
 type: "code"
-community: "Community 802"
+community: "PromptGuard"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_802
+  - community/PromptGuard
 ---
 
 # scorer()
 
 ## Connections
-- [[ContextIntegrityScorer]] - `calls` [EXTRACTED]
+- [[ContextIntegrityScorer]] - `uses` [INFERRED]
+- [[fixture_138]] - `references` [EXTRACTED]
 - [[test_context_integrity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_802
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

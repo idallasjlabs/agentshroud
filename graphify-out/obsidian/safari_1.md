@@ -1,20 +1,20 @@
 ---
-source_file: ".github/mcp.json"
+source_file: ".cursor/mcp.json"
 type: "code"
-community: "Community 521"
+community: ".cursor/mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_521
+  - community/cursor/mcpjson
 ---
 
 # safari
 
 ## Connections
-- [[opthomebrewbinnpx_1]] - `references` [EXTRACTED]
-- [[PATH_1]] - `requires_env` [EXTRACTED]
-- [[mcp.json_1]] - `contains` [EXTRACTED]
-- [[safari-mcp_1]] - `references` [EXTRACTED]
+- [[dot-cursormcp.json]] - `contains` [EXTRACTED]
+- [[opthomebrewbinnpx]] - `references` [EXTRACTED]
+- [[PATH_50]] - `requires_env` [EXTRACTED]
+- [[safari-mcp]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_521
+#graphify/code #graphify/EXTRACTED #community/cursor/mcpjson

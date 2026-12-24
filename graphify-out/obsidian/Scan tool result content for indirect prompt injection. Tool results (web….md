@@ -12,6 +12,6 @@ tags:
 # Scan tool result content for indirect prompt injection. Tool results (web…
 
 ## Connections
-- [[dot-scan_tool_result()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-scan_tool_result()_3]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/PromptGuard

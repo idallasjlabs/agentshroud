@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "rationale"
-community: "Community 344"
+community: "middleware.py"
 location: "L112"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/middlewarepy
 ---
 
 # Save integrity database to disk.
 
 ## Connections
-- [[._save_integrity_database()]] - `rationale_for` [EXTRACTED]
+- [[dot-_save_integrity_database()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_344
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

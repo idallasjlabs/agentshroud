@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/env_guard.py.md"
 type: "document"
-community: "Community 479"
+community: "env_guard.py"
 location: "L75"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_479
+  - community/env_guardpy
 ---
 
 # scrub_output(text)
 
 ## Connections
-- [[Function Details_38]] - `contains` [EXTRACTED]
+- [[Function Details_16]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_479
+#graphify/document #graphify/EXTRACTED #community/env_guardpy

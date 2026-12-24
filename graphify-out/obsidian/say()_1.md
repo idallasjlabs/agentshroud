@@ -1,18 +1,21 @@
 ---
-source_file: "scripts/update-conduit-push.sh"
+source_file: "scripts/launchd/install.sh"
 type: "code"
-community: "Community 1052"
-location: "L36"
+community: "launchd/install.sh"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1052
+  - community/launchd/installsh
 ---
 
 # say()
 
 ## Connections
-- [[update-conduit-push.sh]] - `defines` [EXTRACTED]
-- [[update-conduit-push.sh script]] - `calls` [EXTRACTED]
+- [[act()]] - `calls` [EXTRACTED]
+- [[install.sh script]] - `calls` [EXTRACTED]
+- [[install_agent()]] - `calls` [EXTRACTED]
+- [[install_dev_crontab()]] - `calls` [EXTRACTED]
+- [[launchdinstall.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1052
+#graphify/code #graphify/EXTRACTED #community/launchd/installsh

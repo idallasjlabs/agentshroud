@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 20"
-location: "L1763"
+community: ".proxy_messages"
+location: "L1761"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/proxy_messages
 ---
 
 # Scan inbound user message text for PII and injection.
 
 ## Connections
-- [[._scan_inbound()]] - `rationale_for` [EXTRACTED]
+- [[dot-_scan_inbound()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_20
+#graphify/rationale #graphify/EXTRACTED #community/proxy_messages

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary.py"
 type: "rationale"
-community: "test_e2e_proxy.py"
+community: "PIIConfig"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/PIIConfig
 ---
 
 # Run the canary verification system. Args: pipeline: SecurityPipeline instance…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_canary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/PIIConfig

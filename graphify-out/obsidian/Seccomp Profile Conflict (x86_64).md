@@ -1,11 +1,11 @@
 ---
 source_file: "docs/project/TELEGRAM_ISSUES.md"
 type: "rationale"
-community: "Community 568"
+community: "raspberry-pi.md"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_568
+  - community/raspberry-pimd
 ---
 
 # Seccomp Profile Conflict (x86_64)
@@ -14,4 +14,4 @@ tags:
 - [[ARM64 Seccomp Profile Requirement]] - `conceptually_related_to` [INFERRED]
 - [[TELEGRAM_ISSUES]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_568
+#graphify/rationale #graphify/EXTRACTED #community/raspberry-pimd

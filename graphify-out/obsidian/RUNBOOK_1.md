@@ -16,6 +16,6 @@ tags:
 - [[Colima Troubleshooting Procedures]] - `references` [EXTRACTED]
 - [[Glibc TLS Block Allocation Fix (Container Rebuild)]] - `references` [EXTRACTED]
 - [[Multi-Host Infrastructure (MarvinTrillianPi)]] - `references` [EXTRACTED]
-- [[troubleshooting_21]] - `conceptually_related_to` [INFERRED]
+- [[troubleshooting_16]] - `conceptually_related_to` [INFERRED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Deployment__Troubleshooting_Runbook

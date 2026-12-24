@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-session-prompt.md"
+source_file: ".github/agents/i-ux.agent.md"
 type: "document"
-community: "Community 879"
-location: "L140"
+community: "Skill: UX Expert (UX)"
+location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_879
+  - community/Skill_UX_Expert_UX
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_2]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_879
+#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX

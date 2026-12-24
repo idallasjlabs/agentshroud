@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/tests/test_security_integration.py"
+source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "test_security_integration.py"
-location: "L60"
+community: "ingest_api/config.py"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/ingest_api/configpy
 ---
 
 # sanitizer()
 
 ## Connections
+- [[Create a PIISanitizer instance for testing]] - `rationale_for` [EXTRACTED]
+- [[GatewayConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[fixture_135]] - `references` [EXTRACTED]
-- [[test_security_integration.py]] - `contains` [EXTRACTED]
+- [[conftest.py]] - `contains` [EXTRACTED]
+- [[fixture_109]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

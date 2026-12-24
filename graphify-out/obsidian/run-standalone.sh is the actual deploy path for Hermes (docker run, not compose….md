@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "rationale"
-community: "TestHermesDashboardBridgeReachability"
+community: "UserSessionManager"
 location: "L418"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestHermesDashboardBridgeReachability
+  - community/UserSessionManager
 ---
 
 # run-standalone.sh is the actual deploy path for Hermes (docker run, not compose…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_run_standalone_sets_matching_bridge_port()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestHermesDashboardBridgeReachability
+#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager

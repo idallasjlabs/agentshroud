@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/health_report.py"
 type: "code"
-community: "Community 178"
+community: "generate_report"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/generate_report
 ---
 
 # save_to_history()
 
 ## Connections
-- [[Any_49]] - `references` [EXTRACTED]
-- [[Path_15]] - `references` [EXTRACTED]
-- [[Save a health report to history.      Args         score Overall score.]] - `rationale_for` [EXTRACTED]
+- [[Any_28]] - `references` [EXTRACTED]
+- [[Path_24]] - `references` [EXTRACTED]
+- [[Save a health report to history. Args score Overall score. grade Letter…]] - `rationale_for` [EXTRACTED]
 - [[generate_report()]] - `calls` [EXTRACTED]
 - [[health_report.py]] - `contains` [EXTRACTED]
 - [[init_db()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/generate_report
