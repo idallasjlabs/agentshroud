@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "Community 427"
+community: "SessionContext"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_427
+  - community/SessionContext
 ---
 
 # A single disclosure event in a session.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DisclosureEvent]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_427
+#graphify/rationale #graphify/EXTRACTED #community/SessionContext

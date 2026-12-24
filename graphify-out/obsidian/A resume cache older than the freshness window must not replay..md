@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 56"
-location: "L3510"
+community: "asyncio"
+location: "L3511"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/asyncio
 ---
 
 # A resume cache older than the freshness window must not replay.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_tts_resume_stale_cache_ignored()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_56
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

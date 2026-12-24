@@ -1,20 +1,20 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 276"
+community: "Applies to: Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)"
 location: "L498"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Applies_to_Claude_Code_primary__Gemini_CLI_secondary__Codex_CLI_tertiary
 ---
 
 # 9) GOVERNANCE & DECISION-MAKING
 
 ## Connections
 - [[Applies to Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)]] - `contains` [EXTRACTED]
-- [[When to act]] - `contains` [EXTRACTED]
-- [[When to clarify]] - `contains` [EXTRACTED]
-- [[When to defer]] - `contains` [EXTRACTED]
+- [[When to act_2]] - `contains` [EXTRACTED]
+- [[When to clarify_2]] - `contains` [EXTRACTED]
+- [[When to defer_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/Applies_to_Claude_Code_primary__Gemini_CLI_secondary__Codex_CLI_tertiary

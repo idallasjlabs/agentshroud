@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 109"
+community: "ToolChainAnalyzer"
 location: "L577"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/ToolChainAnalyzer
 ---
 
 # Add a callback function for chain detection alerts.
 
 ## Connections
-- [[.add_alert_callback()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-add_alert_callback()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_109
+#graphify/rationale #graphify/EXTRACTED #community/ToolChainAnalyzer

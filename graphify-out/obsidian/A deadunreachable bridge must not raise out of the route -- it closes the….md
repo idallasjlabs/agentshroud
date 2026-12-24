@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "hermes_dashboard_ws_proxy"
-location: "L642"
+community: "test_main_endpoints.py"
+location: "L798"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/hermes_dashboard_ws_proxy
+  - community/test_main_endpointspy
 ---
 
 # A dead/unreachable bridge must not raise out of the route -- it closes the…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_upstream_connect_failure_closes_gracefully()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy
+#graphify/rationale #graphify/EXTRACTED #community/test_main_endpointspy

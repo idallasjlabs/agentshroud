@@ -1,18 +1,18 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 839"
+community: "Changelog — AgentShroud™"
 location: "L1074"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_839
+  - community/Changelog__AgentShroud
 ---
 
 # Agent Routing (P0)
 
 ## Connections
-- [[Fixed]] - `contains` [EXTRACTED]
-- [[Fixed_18]] - `contains` [EXTRACTED]
+- [[Fixed_5]] - `contains` [EXTRACTED]
+- [[Fixed_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_839
+#graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud

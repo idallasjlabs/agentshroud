@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 8"
+community: "soc/router.py"
 location: "L2525"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/soc/routerpy
 ---
 
 # acknowledge_config_integrity()
 
 ## Connections
-- [[HTTPException]] - `calls` [EXTRACTED]
-- [[Reset the config integrity baseline to the current file state.      Use after a]] - `rationale_for` [EXTRACTED]
-- [[SCLCaller_1]] - `references` [EXTRACTED]
-- [[_app_state()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
+- [[Reset the config integrity baseline to the current file state. Use after a…]] - `rationale_for` [EXTRACTED]
+- [[SCLCaller]] - `uses` [INFERRED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
+- [[post_8]] - `references` [EXTRACTED]
+- [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

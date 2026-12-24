@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "test_main_simple.py"
-location: "L372"
+community: "Request"
+location: "L379"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_main_simplepy
+  - community/Request
 ---
 
 # Add security headers to all responses (defense-in-depth). Also catches Python…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[security_headers_middleware()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_main_simplepy
+#graphify/rationale #graphify/EXTRACTED #community/Request

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/eightd-root-cause-analysis.md"
+source_file: "docker/config/hermes/skills/i-eightd/SKILL.md"
 type: "document"
-community: "Community 380"
-location: "L8"
+community: "The 8D Investigation Process"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_380
+  - community/The_8D_Investigation_Process
 ---
 
 # 8D Root Cause Analysis — Data-Driven Control System Investigation
@@ -15,10 +15,11 @@ tags:
 - [[Agent Interaction Protocol]] - `contains` [EXTRACTED]
 - [[Architecture Context]] - `contains` [EXTRACTED]
 - [[Critical Rules]] - `contains` [EXTRACTED]
-- [[Input Requirements_4]] - `contains` [EXTRACTED]
-- [[Learning System and XML Configuration Parsing]] - `contains` [EXTRACTED]
-- [[Overview]] - `contains` [EXTRACTED]
+- [[Input Requirements_51]] - `contains` [EXTRACTED]
+- [[Learning System (Continuous Improvement)_1]] - `contains` [EXTRACTED]
+- [[Overview_21]] - `contains` [EXTRACTED]
 - [[The 8D Investigation Process]] - `contains` [EXTRACTED]
-- [[eightd-root-cause-analysis]] - `contains` [EXTRACTED]
+- [[XML Configuration File Parsing_1]] - `contains` [EXTRACTED]
+- [[hermesskillsi-eightdSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_380
+#graphify/document #graphify/EXTRACTED #community/The_8D_Investigation_Process

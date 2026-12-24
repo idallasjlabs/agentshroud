@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 61"
+community: "RateLimiter"
 location: "L7863"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/RateLimiter
 ---
 
 # After the rate-limit window expires, collaborator messages go through normally.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestCollaboratorRateLimitRecovery]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_61
+#graphify/rationale #graphify/EXTRACTED #community/RateLimiter

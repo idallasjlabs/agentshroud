@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/himalaya/references/configuration.md"
 type: "document"
-community: "Community 672"
+community: "Himalaya Configuration Reference"
 location: "L161"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_672
+  - community/Himalaya_Configuration_Reference
 ---
 
 # Additional Options
@@ -17,4 +17,4 @@ tags:
 - [[Himalaya Configuration Reference]] - `contains` [EXTRACTED]
 - [[Signature]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_672
+#graphify/document #graphify/EXTRACTED #community/Himalaya_Configuration_Reference

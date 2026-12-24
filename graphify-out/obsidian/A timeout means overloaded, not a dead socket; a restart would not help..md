@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "rationale"
-community: "Community 939"
+community: "test_docker_overload_guards.py"
 location: "L229"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/test_docker_overload_guardspy
 ---
 
 # A timeout means overloaded, not a dead socket; a restart would not help.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_slow_docker_does_not_bounce_colima()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_939
+#graphify/rationale #graphify/EXTRACTED #community/test_docker_overload_guardspy

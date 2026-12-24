@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "rationale"
-community: "Community 403"
+community: "GitGuard"
 location: "L38"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_403
+  - community/GitGuard
 ---
 
 # A security finding in git hooks or install scripts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SecurityFinding]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_403
+#graphify/rationale #graphify/EXTRACTED #community/GitGuard

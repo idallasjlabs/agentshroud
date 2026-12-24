@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "Community 367"
+community: "AgentRegistry"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/AgentRegistry
 ---
 
 # agent_isolation.py
@@ -14,10 +14,14 @@ tags:
 ## Connections
 - [[AgentRegistry]] - `contains` [EXTRACTED]
 - [[ContainerConfig]] - `contains` [EXTRACTED]
-- [[Enum]] - `imports_from` [EXTRACTED]
+- [[Enum_24]] - `imports_from` [EXTRACTED]
 - [[IsolationCheck]] - `contains` [EXTRACTED]
 - [[IsolationStatus]] - `contains` [EXTRACTED]
 - [[IsolationVerifier]] - `contains` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[test_agent_isolation.py]] - `imports_from` [EXTRACTED]
+- [[test_group_isolation.py]] - `imports_from` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_367
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "rationale"
-community: "Community 939"
+community: "_bash"
 location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/_bash
 ---
 
 # A live stand-in for lazydocker, with a chosen number of open sockets.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[viewer()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_939
+#graphify/rationale #graphify/EXTRACTED #community/_bash

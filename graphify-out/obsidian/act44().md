@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-sunday-upgrade-scan.sh"
 type: "code"
-community: "Community 119"
+community: "test-sunday-upgrade-scan.sh"
 location: "L1504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/test-sunday-upgrade-scansh
 ---
 
 # act44()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test-sunday-upgrade-scan.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/test-sunday-upgrade-scansh

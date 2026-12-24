@@ -1,27 +1,27 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/agent_isolation.py.md"
 type: "document"
-community: "Community 716"
+community: "agent_isolation.py"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_716
+  - community/agent_isolationpy
 ---
 
 # agent_isolation.py
 
 ## Connections
 - [[ContainerConfig Defaults]] - `contains` [EXTRACTED]
-- [[Environment Variables_5]] - `contains` [EXTRACTED]
-- [[Function Details_26]] - `contains` [EXTRACTED]
+- [[Environment Variables_12]] - `contains` [EXTRACTED]
+- [[Function Details_36]] - `contains` [EXTRACTED]
 - [[Integration Notes]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_29]] - `contains` [EXTRACTED]
-- [[Mode Enforce vs Monitor]] - `contains` [EXTRACTED]
-- [[Purpose_147]] - `contains` [EXTRACTED]
-- [[Related_33]] - `contains` [EXTRACTED]
-- [[Responsibilities_31]] - `contains` [EXTRACTED]
-- [[Threat Model_2]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_39]] - `contains` [EXTRACTED]
+- [[Mode Enforce vs Monitor_8]] - `contains` [EXTRACTED]
+- [[Purpose_172]] - `contains` [EXTRACTED]
+- [[Related_43]] - `contains` [EXTRACTED]
+- [[Responsibilities_43]] - `contains` [EXTRACTED]
+- [[Threat Model_20]] - `contains` [EXTRACTED]
 - [[agent_isolation.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_716
+#graphify/document #graphify/EXTRACTED #community/agent_isolationpy
