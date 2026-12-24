@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "rationale"
-community: "test_security_integration.py"
-location: "L53"
+community: "TestConfigValidation"
+location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/TestConfigValidation
 ---
 
 # Initialize router Args: config: Router configuration
 
 ## Connections
-- [[dot-__init__()_221]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_236]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/TestConfigValidation

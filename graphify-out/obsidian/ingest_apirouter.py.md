@@ -24,6 +24,7 @@ tags:
 - [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
+- [[test_openclaw_chat_api.py]] - `imports_from` [EXTRACTED]
 - [[test_router.py]] - `imports_from` [EXTRACTED]
 - [[test_router_openai_translation.py]] - `imports_from` [EXTRACTED]
 - [[test_router_streaming.py]] - `imports_from` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-hdev.md"
+source_file: ".agents/agents/i-odev.md"
 type: "document"
-community: "Community 400"
+community: "Mode A — Single task"
 location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_400
+  - community/Mode_A__Single_task
 ---
 
 # Invocation
 
 ## Connections
-- [[Skill Hermes Dev Workflow (HDEV)_2]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_400
+#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

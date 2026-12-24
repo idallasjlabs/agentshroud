@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec-offense.agent.md"
+source_file: ".cursor/agents/sec-offense.md"
 type: "document"
-community: "Community 578"
-location: "L372"
+community: "AgentShroud Red Team Adversarial Tester"
+location: "L369"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_578
+  - community/AgentShroud_Red_Team_Adversarial_Tester
 ---
 
 # Infrastructure
 
 ## Connections
-- [[AgentShroud Red Team Adversarial Tester_3]] - `contains` [EXTRACTED]
+- [[AgentShroud Red Team Adversarial Tester_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_578
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester

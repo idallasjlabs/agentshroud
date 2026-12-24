@@ -1,22 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 221"
+community: "scan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/scanpy
 ---
 
 # IntEnum
 
 ## Connections
-- [[AlertSeverity]] - `inherits` [EXTRACTED]
-- [[BotIncidentSeverity]] - `inherits` [EXTRACTED]
-- [[PIIHitSeverity]] - `inherits` [EXTRACTED]
 - [[Recommendation]] - `inherits` [EXTRACTED]
 - [[Severity]] - `inherits` [EXTRACTED]
-- [[ThreatLevel_1]] - `inherits` [EXTRACTED]
-- [[TrustLevel_1]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/scanpy

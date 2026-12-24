@@ -1,20 +1,20 @@
 ---
-source_file: ".agents/skills/i-production/README.md"
+source_file: "docker/config/hermes/skills/i-production/README.md"
 type: "document"
-community: "Community 1420"
+community: "Incident Response (INCIDENT)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1420
+  - community/Incident_Response_INCIDENT
 ---
 
 # Incident Response (INCIDENT)
 
 ## Connections
-- [[Purpose_20]] - `contains` [EXTRACTED]
-- [[README_20]] - `contains` [EXTRACTED]
-- [[Related Skills_26]] - `contains` [EXTRACTED]
-- [[Usage_26]] - `contains` [EXTRACTED]
+- [[Purpose_55]] - `contains` [EXTRACTED]
+- [[Related Skills_13]] - `contains` [EXTRACTED]
+- [[Usage_18]] - `contains` [EXTRACTED]
+- [[hermesskillsi-productionREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1420
+#graphify/document #graphify/EXTRACTED #community/Incident_Response_INCIDENT

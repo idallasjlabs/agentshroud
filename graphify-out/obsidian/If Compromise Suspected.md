@@ -12,6 +12,6 @@ tags:
 # If Compromise Suspected
 
 ## Connections
-- [[Incident Response_1]] - `contains` [EXTRACTED]
+- [[Incident Response]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Security_Architecture

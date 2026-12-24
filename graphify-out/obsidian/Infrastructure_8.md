@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/sec-defense.md"
+source_file: ".github/agents/i-sec-offense.agent.md"
 type: "document"
-community: "Community 749"
-location: "L151"
+community: "AgentShroud Red Team Adversarial Tester"
+location: "L372"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_749
+  - community/AgentShroud_Red_Team_Adversarial_Tester
 ---
 
 # Infrastructure
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_4]] - `contains` [EXTRACTED]
+- [[AgentShroud Red Team Adversarial Tester_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_749
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester

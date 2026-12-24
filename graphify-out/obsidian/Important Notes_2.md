@@ -1,17 +1,17 @@
 ---
-source_file: "docs/setup/TELEGRAM_SETUP.md"
+source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 720"
-location: "L80"
+community: "1Password Integration"
+location: "L490"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_720
+  - community/1Password_Integration
 ---
 
 # Important Notes
 
 ## Connections
-- [[Security Considerations_1]] - `contains` [EXTRACTED]
+- [[1Password Integration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_720
+#graphify/document #graphify/EXTRACTED #community/1Password_Integration

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AWS Cloud Management & FinOps Agent_8]] - `contains` [EXTRACTED]
 - [[Directory Structure_2]] - `contains` [EXTRACTED]
-- [[Prerequisites_10]] - `contains` [EXTRACTED]
+- [[Prerequisites_9]] - `contains` [EXTRACTED]
 - [[Required IAM Permissions]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

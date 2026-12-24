@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/README.md"
+source_file: "dashboard/README.md"
 type: "document"
-community: "Community 1289"
-location: "L47"
+community: "dashboard/README.md"
+location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1289
+  - community/dashboard/READMEmd
 ---
 
 # Implementation Status
 
 ## Connections
-- [[Utility Scripts]] - `contains` [EXTRACTED]
+- [[AgentShroud Dashboard]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1289
+#graphify/document #graphify/EXTRACTED #community/dashboard/READMEmd

@@ -1,24 +1,21 @@
 ---
 source_file: "gateway/security/context_integrity.py"
 type: "code"
-community: "Community 802"
+community: "PromptGuard"
 location: "L40"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_802
+  - graphify/EXTRACTED
+  - community/PromptGuard
 ---
 
 # IntegrityScore
 
 ## Connections
-- [[.score_context()]] - `references` [EXTRACTED]
-- [[ContextSegment]] - `uses` [INFERRED]
-- [[PromptGuard]] - `uses` [INFERRED]
+- [[dot-score_context()]] - `calls` [EXTRACTED]
 - [[Rolling context integrity score for a session.]] - `rationale_for` [EXTRACTED]
-- [[SystemPromptFingerprint]] - `uses` [INFERRED]
 - [[TestContextIntegrityScorer]] - `uses` [INFERRED]
 - [[context_integrity.py]] - `contains` [EXTRACTED]
 - [[test_context_integrity.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_802
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

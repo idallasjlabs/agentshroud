@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-crpr.md"
+source_file: ".agents/agents/i-hdev.md"
 type: "document"
-community: "Community 736"
-location: "L20"
+community: "Mode A — Single task"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_736
+  - community/Mode_A__Single_task
 ---
 
 # Invocation
 
 ## Connections
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_2]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_736
+#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

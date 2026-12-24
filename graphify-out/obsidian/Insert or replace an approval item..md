@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "rationale"
-community: "Community 1239"
+community: "ApprovalRequest"
 location: "L64"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/ApprovalRequest
 ---
 
 # Insert or replace an approval item.
 
 ## Connections
-- [[.save()]] - `rationale_for` [EXTRACTED]
+- [[dot-save()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1239
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

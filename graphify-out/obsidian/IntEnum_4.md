@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "BrowserSecurityGuard"
+community: "DifferentialPIIDetector"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/DifferentialPIIDetector
 ---
 
 # IntEnum
 
 ## Connections
-- [[ThreatLevel_1]] - `inherits` [EXTRACTED]
+- [[PIIHitSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

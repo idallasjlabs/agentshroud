@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/input_normalizer.py"
 type: "rationale"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "normalize_input"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/normalize_input
 ---
 
 # Input Normalization — pre-process text before security scanning. Strips…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[input_normalizer.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/rationale #graphify/EXTRACTED #community/normalize_input

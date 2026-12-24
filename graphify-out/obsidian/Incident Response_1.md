@@ -1,18 +1,19 @@
 ---
-source_file: "docs/archive/SECURITY.md"
+source_file: "skills/custom/securebrowser/references/security-policies.md"
 type: "document"
-community: "Security Architecture"
-location: "L313"
+community: "SecureBrowser Security Policies"
+location: "L290"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/SecureBrowser_Security_Policies
 ---
 
 # Incident Response
 
 ## Connections
-- [[If Compromise Suspected]] - `contains` [EXTRACTED]
-- [[Security Architecture_9]] - `contains` [EXTRACTED]
+- [[Incident Playbook]] - `contains` [EXTRACTED]
+- [[SecureBrowser Security Policies]] - `contains` [EXTRACTED]
+- [[Security Event Triggers]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Security_Policies

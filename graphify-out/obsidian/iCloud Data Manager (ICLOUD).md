@@ -1,20 +1,20 @@
 ---
-source_file: ".agents/skills/icloud/README.md"
+source_file: "docker/config/hermes/skills/i-icloud/README.md"
 type: "document"
-community: "Community 1494"
+community: "iCloud Data Manager (ICLOUD)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1494
+  - community/iCloud_Data_Manager_ICLOUD
 ---
 
 # iCloud Data Manager (ICLOUD)
 
 ## Connections
-- [[Purpose_27]] - `contains` [EXTRACTED]
-- [[README_27]] - `contains` [EXTRACTED]
-- [[Related Skills_33]] - `contains` [EXTRACTED]
-- [[Usage_33]] - `contains` [EXTRACTED]
+- [[Purpose_54]] - `contains` [EXTRACTED]
+- [[Related Skills_12]] - `contains` [EXTRACTED]
+- [[Usage_17]] - `contains` [EXTRACTED]
+- [[hermesskillsi-icloudREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1494
+#graphify/document #graphify/EXTRACTED #community/iCloud_Data_Manager_ICLOUD

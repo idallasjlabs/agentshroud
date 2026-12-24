@@ -12,6 +12,6 @@ tags:
 # Install Globally (All New Repos)
 
 ## Connections
-- [[Quick Start_1]] - `contains` [EXTRACTED]
+- [[Quick Start]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Git_Hooks_for_Secret_Protection

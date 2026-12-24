@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/README.md"
 type: "document"
-community: "Community 291"
+community: "OpenClaw Management Scripts"
 location: "L136"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_291
+  - community/OpenClaw_Management_Scripts
 ---
 
 # Initial Setup
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Common Tasks]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_291
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Management_Scripts

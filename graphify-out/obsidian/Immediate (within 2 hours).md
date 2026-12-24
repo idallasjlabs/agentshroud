@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-production.md"
+source_file: ".agents/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 644"
-location: "L135"
+community: "Phase 3: MITIGATE (Rollback First!)"
+location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_644
+  - community/Phase_3_MITIGATE_Rollback_First
 ---
 
 # Immediate (within 2 hours)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Post-Incident]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_644
+#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "rationale"
-community: "facades.py"
+community: "ObsidianVault"
 location: "L354"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/ObsidianVault
 ---
 
 # Insert ``block`` at the end of the ``<heading>`` section; add ``## heading`` if…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_insert_under_heading()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/facadespy
+#graphify/rationale #graphify/EXTRACTED #community/ObsidianVault

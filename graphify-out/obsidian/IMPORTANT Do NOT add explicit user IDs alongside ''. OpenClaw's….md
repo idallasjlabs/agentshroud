@@ -2,7 +2,7 @@
 source_file: "docker/config/openclaw/apply-patches.js"
 type: "rationale"
 community: "apply-patches.js"
-location: "L984"
+location: "L1007"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

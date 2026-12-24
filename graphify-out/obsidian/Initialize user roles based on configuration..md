@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "Community 31"
+community: "RBACConfig"
 location: "L86"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/RBACConfig
 ---
 
 # Initialize user roles based on configuration.
 
 ## Connections
-- [[.__post_init__()_8]] - `rationale_for` [EXTRACTED]
+- [[dot-__post_init__()_9]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_31
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig
