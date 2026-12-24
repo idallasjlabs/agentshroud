@@ -1,20 +1,21 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 1"
-location: "L4137"
+community: "ingest_api/main.py"
+location: "L4138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/ingest_api/mainpy
 ---
 
 # get_soc2_compliance_report()
 
 ## Connections
-- [[AuthRequired]] - `references` [EXTRACTED]
-- [[SOC 2 Trust Service Criteria compliance coverage report.      Maps active AgentS]] - `rationale_for` [EXTRACTED]
-- [[_active()]] - `calls` [INFERRED]
-- [[main.py_2]] - `contains` [EXTRACTED]
+- [[AuthRequired_1]] - `references` [EXTRACTED]
+- [[SOC 2 Trust Service Criteria compliance coverage report. Maps active…]] - `rationale_for` [EXTRACTED]
+- [[_active()]] - `contains` [EXTRACTED]
+- [[get_1]] - `references` [EXTRACTED]
+- [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "rationale"
-community: "Community 298"
+community: "test_dashboard.py"
 location: "L71"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/test_dashboardpy
 ---
 
 # GET /dashboard/stats returns JSON stats
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_dashboard_stats_endpoint()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_298
+#graphify/rationale #graphify/EXTRACTED #community/test_dashboardpy

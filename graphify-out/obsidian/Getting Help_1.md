@@ -1,17 +1,19 @@
 ---
-source_file: "docs/runbooks/troubleshooting.md"
+source_file: "docs/archive/README.md"
 type: "document"
-community: "Known Log Messages"
-location: "L519"
+community: "AgentShroud Documentation"
+location: "L238"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Known_Log_Messages
+  - community/AgentShroud_Documentation
 ---
 
 # Getting Help
 
 ## Connections
-- [[Troubleshooting Runbook — AgentShroud]] - `contains` [EXTRACTED]
+- [[AgentShroud Documentation_1]] - `contains` [EXTRACTED]
+- [[Common Issues_3]] - `contains` [EXTRACTED]
+- [[Support Channels]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Known_Log_Messages
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Documentation

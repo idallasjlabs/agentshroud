@@ -12,6 +12,6 @@ tags:
 # GitHub Copilot CLI
 
 ## Connections
-- [[Installation_3]] - `contains` [EXTRACTED]
+- [[Installation_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AI_Tools_Configuration_Summary

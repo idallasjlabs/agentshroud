@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-hdev/SKILL.md"
+source_file: ".cursor/agents/aws.md"
 type: "document"
-community: "Community 114"
-location: "L363"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L390"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Hermes Dev Workflow (HDEV)_1]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_114
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

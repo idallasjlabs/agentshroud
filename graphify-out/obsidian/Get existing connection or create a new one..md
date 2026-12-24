@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "Community 21"
+community: "test_mcp_proxy.py"
 location: "L207"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/test_mcp_proxypy
 ---
 
 # Get existing connection or create a new one.
 
 ## Connections
-- [[.get_or_create()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_or_create()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_21
+#graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxypy

@@ -21,7 +21,7 @@ tags:
 - [[get_egress_pending()_1]] - `references` [EXTRACTED]
 - [[get_egress_rules()]] - `references` [EXTRACTED]
 - [[get_group()]] - `references` [EXTRACTED]
-- [[get_group_memory()]] - `references` [EXTRACTED]
+- [[get_group_memory()_1]] - `references` [EXTRACTED]
 - [[get_health()_1]] - `references` [EXTRACTED]
 - [[get_llm_failover_stats()]] - `references` [EXTRACTED]
 - [[get_modules()]] - `references` [EXTRACTED]
@@ -47,7 +47,7 @@ tags:
 - [[list_delegations()]] - `references` [EXTRACTED]
 - [[list_groups()]] - `references` [EXTRACTED]
 - [[list_pending_approvals()_1]] - `references` [EXTRACTED]
-- [[list_services()_2]] - `references` [EXTRACTED]
+- [[list_services()_3]] - `references` [EXTRACTED]
 - [[list_users()]] - `references` [EXTRACTED]
 - [[soc_dashboard()]] - `references` [EXTRACTED]
 

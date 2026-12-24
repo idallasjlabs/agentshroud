@@ -1,23 +1,26 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 279"
+community: "api.py"
 location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/apipy
 ---
 
 # get_status()
 
 ## Connections
+- [[dot-from_env()]] - `calls` [EXTRACTED]
 - [[Full system status including all services and runtime info.]] - `rationale_for` [EXTRACTED]
+- [[RuntimeConfig]] - `uses` [INFERRED]
 - [[_valid_services()]] - `calls` [EXTRACTED]
-- [[api.py]] - `contains` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
 - [[detect_runtime()]] - `calls` [EXTRACTED]
+- [[get_3]] - `references` [EXTRACTED]
 - [[get_engine()]] - `calls` [EXTRACTED]
 - [[get_security_comparison()]] - `calls` [EXTRACTED]
 - [[warn_missing_features()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/apipy

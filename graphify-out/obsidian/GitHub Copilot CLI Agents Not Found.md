@@ -12,6 +12,6 @@ tags:
 # GitHub Copilot CLI Agents Not Found
 
 ## Connections
-- [[Troubleshooting_47]] - `contains` [EXTRACTED]
+- [[Troubleshooting_13]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AI_Tools_Configuration_Summary

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-release/SKILL.md"
+source_file: ".omp/agents/aws.md"
 type: "document"
-community: "Community 1040"
-location: "L197"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L389"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1040
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Release (i-release)]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1040
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

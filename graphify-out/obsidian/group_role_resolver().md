@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "code"
-community: "Community 662"
+community: "RBACConfig"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/RBACConfig
 ---
 
 # group_role_resolver()
 
 ## Connections
-- [[GroupRoleResolver]] - `calls` [EXTRACTED]
+- [[GroupRoleResolver]] - `uses` [INFERRED]
+- [[fixture_125]] - `references` [EXTRACTED]
 - [[test_group_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_662
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

@@ -1,21 +1,17 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 8"
-location: "L1589"
+community: "test_soc_router_coverage.py"
+location: "L1437"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/test_soc_router_coveragepy
 ---
 
 # get_group_memory()
 
 ## Connections
-- [[Read raw shared memory for a group workspace.]] - `rationale_for` [EXTRACTED]
-- [[SCLCaller_1]] - `references` [EXTRACTED]
-- [[SharedMemoryManager]] - `calls` [EXTRACTED]
-- [[_app_state()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
+- [[test_group_memory_read()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

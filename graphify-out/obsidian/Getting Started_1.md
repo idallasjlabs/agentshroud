@@ -1,20 +1,21 @@
 ---
-source_file: "docs/user-guide.md"
+source_file: ".llm_settings/docs/CONFIGURATION_SUMMARY.md"
 type: "document"
-community: "AgentShroud User Guide"
-location: "L16"
+community: "AI Tools Configuration Summary"
+location: "L250"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_User_Guide
+  - community/AI_Tools_Configuration_Summary
 ---
 
 # Getting Started
 
 ## Connections
-- [[1. Find the Bot]] - `contains` [EXTRACTED]
-- [[2. Verify You're Authorized]] - `contains` [EXTRACTED]
-- [[3. Start Chatting]] - `contains` [EXTRACTED]
-- [[AgentShroud User Guide]] - `contains` [EXTRACTED]
+- [[1. Install Tools]] - `contains` [EXTRACTED]
+- [[2. Authenticate]] - `contains` [EXTRACTED]
+- [[3. Verify Configuration]] - `contains` [EXTRACTED]
+- [[4. Review Role Definitions]] - `contains` [EXTRACTED]
+- [[AI Tools Configuration Summary]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_User_Guide
+#graphify/document #graphify/EXTRACTED #community/AI_Tools_Configuration_Summary

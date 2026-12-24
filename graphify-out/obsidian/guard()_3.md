@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_resource_guard_limits.py"
+source_file: "gateway/tests/test_browser_security.py"
 type: "code"
-community: "Community 147"
-location: "L30"
+community: "BrowserSecurityGuard"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/BrowserSecurityGuard
 ---
 
 # guard()
 
 ## Connections
-- [[ResourceGuard]] - `calls` [EXTRACTED]
-- [[ResourceLimits]] - `calls` [EXTRACTED]
-- [[test_resource_guard_limits.py]] - `contains` [EXTRACTED]
+- [[BrowserSecurityGuard]] - `uses` [INFERRED]
+- [[fixture_43]] - `references` [EXTRACTED]
+- [[test_browser_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

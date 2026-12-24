@@ -1,19 +1,17 @@
 ---
-source_file: "docs/archive/README.md"
+source_file: "docs/archive/CONNECTION-GUIDE.md"
 type: "document"
-community: "AgentShroud Documentation"
-location: "L238"
+community: "AgentShroud Control UI Connection Guide"
+location: "L175"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Documentation
+  - community/AgentShroud_Control_UI_Connection_Guide
 ---
 
 # Getting Help
 
 ## Connections
-- [[AgentShroud Documentation_1]] - `contains` [EXTRACTED]
-- [[Common Issues_3]] - `contains` [EXTRACTED]
-- [[Support Channels]] - `contains` [EXTRACTED]
+- [[AgentShroud Control UI Connection Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Documentation
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Control_UI_Connection_Guide

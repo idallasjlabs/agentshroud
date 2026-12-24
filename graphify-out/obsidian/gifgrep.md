@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/gifgrep/SKILL.md"
 type: "document"
-community: "Community 2025"
+community: "gifgrep/SKILL.md"
 location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2025
+  - community/gifgrep/SKILLmd
 ---
 
 # gifgrep
 
 ## Connections
-- [[SKILL_218]] - `contains` [EXTRACTED]
+- [[gifgrepSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2025
+#graphify/document #graphify/EXTRACTED #community/gifgrep/SKILLmd

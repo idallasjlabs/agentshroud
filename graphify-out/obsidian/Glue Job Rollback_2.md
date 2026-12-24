@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-production.md"
+source_file: "docker/config/openclaw/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 656"
-location: "L62"
+community: "Phase 3: MITIGATE (Rollback First!)"
+location: "L59"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_656
+  - community/Phase_3_MITIGATE_Rollback_First
 ---
 
 # Glue Job Rollback
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 3 MITIGATE (Rollback First!)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_656
+#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/aws.md"
+source_file: ".opencode/agents/aws.md"
 type: "document"
-community: "Community 209"
-location: "L390"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L389"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_209
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Guardrails
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_2]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_209
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

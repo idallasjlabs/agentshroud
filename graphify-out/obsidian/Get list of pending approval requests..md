@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 392"
+community: "EgressApprovalQueue"
 location: "L587"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_392
+  - community/EgressApprovalQueue
 ---
 
 # Get list of pending approval requests.
 
 ## Connections
-- [[.get_pending_requests()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_pending_requests()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_392
+#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue

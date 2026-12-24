@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "rationale"
-community: "Community 60"
+community: "test_security_fixes.py"
 location: "L384"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/test_security_fixespy
 ---
 
 # GET /status should return current version
 
 ## Connections
-- [[.test_status_returns_current_version()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_status_returns_current_version()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_60
+#graphify/rationale #graphify/EXTRACTED #community/test_security_fixespy

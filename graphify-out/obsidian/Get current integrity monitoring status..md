@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "rationale"
-community: "Community 344"
+community: "middleware.py"
 location: "L331"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/middlewarepy
 ---
 
 # Get current integrity monitoring status.
 
 ## Connections
-- [[.get_integrity_status()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_integrity_status()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_344
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

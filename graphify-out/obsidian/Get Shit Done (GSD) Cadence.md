@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/agentic-os.md"
 type: "document"
-community: "Community 168"
+community: "AgentShroud Agentic OS"
 location: "L584"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/AgentShroud_Agentic_OS
 ---
 
 # "Get Shit Done" (GSD) Cadence
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[8. Governance Model]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_168
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Agentic_OS

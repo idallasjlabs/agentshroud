@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "rationale"
-community: "Community 423"
+community: "KillSwitchMonitor"
 location: "L469"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/KillSwitchMonitor
 ---
 
 # Get current system statistics.
 
 ## Connections
-- [[._get_system_stats()]] - `rationale_for` [EXTRACTED]
+- [[dot-_get_system_stats()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_423
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

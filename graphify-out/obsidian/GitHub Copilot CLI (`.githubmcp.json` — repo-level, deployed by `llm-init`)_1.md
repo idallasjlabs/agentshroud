@@ -12,6 +12,6 @@ tags:
 # GitHub Copilot CLI (`.github/mcp.json` — repo-level, deployed by `llm-init`)
 
 ## Connections
-- [[Configuration_9]] - `contains` [EXTRACTED]
+- [[Configuration_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Configuration

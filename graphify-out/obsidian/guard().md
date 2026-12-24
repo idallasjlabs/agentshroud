@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_browser_security.py"
+source_file: "gateway/tests/test_env_guard_class.py"
 type: "code"
-community: "Community 220"
-location: "L26"
+community: "EnvironmentGuard"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_220
+  - community/EnvironmentGuard
 ---
 
 # guard()
 
 ## Connections
-- [[BrowserSecurityGuard]] - `calls` [EXTRACTED]
-- [[test_browser_security.py]] - `contains` [EXTRACTED]
+- [[EnvironmentGuard]] - `uses` [INFERRED]
+- [[fixture_9]] - `references` [EXTRACTED]
+- [[test_env_guard_class.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_220
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

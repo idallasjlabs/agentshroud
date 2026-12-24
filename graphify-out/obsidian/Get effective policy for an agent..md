@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "Community 308"
+community: "EgressFilter"
 location: "L146"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_308
+  - community/EgressFilter
 ---
 
 # Get effective policy for an agent.
 
 ## Connections
-- [[.get_policy()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_policy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_308
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilter

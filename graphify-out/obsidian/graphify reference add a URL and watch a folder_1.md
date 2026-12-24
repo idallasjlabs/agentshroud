@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/graphify/references/add-watch.md"
+source_file: ".agents/skills/graphify/references/add-watch.md"
 type: "document"
-community: "Community 449"
+community: "graphify reference: extra exports and benchmark"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_449
+  - community/graphify_reference_extra_exports_and_benchmark
 ---
 
 # graphify reference: add a URL and watch a folder
 
 ## Connections
+- [[dot-agentsskillsgraphifyreferencesadd-watch]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
 - [[For --watch_1]] - `contains` [EXTRACTED]
 - [[For graphify add_1]] - `contains` [EXTRACTED]
-- [[add-watch_1]] - `contains` [EXTRACTED]
-- [[query_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_449
+#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

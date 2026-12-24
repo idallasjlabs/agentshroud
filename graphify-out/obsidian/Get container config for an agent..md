@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "rationale"
-community: "Community 367"
+community: "AgentRegistry"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/AgentRegistry
 ---
 
 # Get container config for an agent.
 
 ## Connections
-- [[.get()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-get()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_367
+#graphify/rationale #graphify/EXTRACTED #community/AgentRegistry

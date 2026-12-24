@@ -1,20 +1,22 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 8"
+community: "soc/router.py"
 location: "L2733"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/soc/routerpy
 ---
 
 # get_sbom()
 
 ## Connections
-- [[JSONResponse_1]] - `calls` [EXTRACTED]
-- [[Return the latest Software Bill of Materials (SBOM) in SPDX JSON format.      Ge]] - `rationale_for` [EXTRACTED]
-- [[SCLCaller_1]] - `references` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
+- [[Return the latest Software Bill of Materials (SBOM) in SPDX JSON format.…]] - `rationale_for` [EXTRACTED]
+- [[SCLCaller]] - `uses` [INFERRED]
+- [[get_10]] - `references` [EXTRACTED]
+- [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

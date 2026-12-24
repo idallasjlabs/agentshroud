@@ -1,22 +1,17 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 22"
-location: "L871"
+community: "test_soc_router_coverage.py"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/test_soc_router_coveragepy
 ---
 
 # get_logs()
 
 ## Connections
-- [[HTTPException]] - `calls` [INFERRED]
-- [[Retrieve container logs with optional filtering.]] - `rationale_for` [EXTRACTED]
-- [[_bot_service_names()]] - `calls` [EXTRACTED]
-- [[_get_engine()]] - `calls` [EXTRACTED]
-- [[_validate_service_name()]] - `calls` [EXTRACTED]
-- [[api.py]] - `contains` [EXTRACTED]
+- [[_make_service_manager()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

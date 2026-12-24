@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-cicd.md"
+source_file: ".agents/skills/i-cicd/SKILL.md"
 type: "document"
-community: "Community 1308"
-location: "L24"
+community: "Skill: CI/CD Pipeline Advisor (CICD)"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1308
+  - community/Skill_CI/CD_Pipeline_Advisor_CICD
 ---
 
 # GitHub Actions Best Practices
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill CICD Pipeline Advisor (CICD)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1308
+#graphify/document #graphify/EXTRACTED #community/Skill_CI/CD_Pipeline_Advisor_CICD

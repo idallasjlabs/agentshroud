@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
 community: "ingest_api/main.py"
-location: "L888"
+location: "L895"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

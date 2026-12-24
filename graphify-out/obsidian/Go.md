@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/xurl/SKILL.md"
 type: "document"
-community: "Community 200"
+community: "xurl — Agent Skill Reference"
 location: "L59"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/xurl__Agent_Skill_Reference
 ---
 
 # Go
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Installation_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_200
+#graphify/document #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference

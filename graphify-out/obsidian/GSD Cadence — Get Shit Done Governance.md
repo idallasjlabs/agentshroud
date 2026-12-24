@@ -1,12 +1,12 @@
 ---
 source_file: "docs/governance/GSD_CADENCE.md"
 type: "document"
-community: "Community 612"
+community: "Multi-Agent Role Matrix"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_612
+  - community/Multi-Agent_Role_Matrix
 ---
 
 # GSD Cadence — Get Shit Done Governance
@@ -18,4 +18,4 @@ tags:
 - [[Rule 2 — Approval Tag for High-Severity Changes]] - `contains` [EXTRACTED]
 - [[Rule 3 — Weekly Kaizen + Monthly Chaos Drill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_612
+#graphify/document #graphify/EXTRACTED #community/Multi-Agent_Role_Matrix

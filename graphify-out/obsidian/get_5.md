@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "detect_runtime"
+community: "fastapi.md"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/detect_runtime
+  - community/fastapimd
 ---
 
 # get
 
 ## Connections
-- [[check_prerequisites()]] - `references` [EXTRACTED]
-- [[get_runtimes()]] - `references` [EXTRACTED]
-- [[installer_page()]] - `references` [EXTRACTED]
+- [[list_pending_approvals()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/detect_runtime
+#graphify/code #graphify/EXTRACTED #community/fastapimd
