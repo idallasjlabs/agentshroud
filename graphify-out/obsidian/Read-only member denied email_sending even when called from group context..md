@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "Community 9"
+community: "TestReadOnlyMemberGroupContext"
 location: "L163"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/TestReadOnlyMemberGroupContext
 ---
 
 # Read-only member denied email_sending even when called from group context.
 
 ## Connections
-- [[.test_readonly_denied_email_sending_in_group()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_readonly_denied_email_sending_in_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/TestReadOnlyMemberGroupContext

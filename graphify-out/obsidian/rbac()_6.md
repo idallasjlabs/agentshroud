@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_tool_acl.py"
+source_file: "gateway/tests/test_privacy_policy.py"
 type: "code"
-community: "Community 9"
-location: "L41"
+community: "PrivacyPolicyEnforcer"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/PrivacyPolicyEnforcer
 ---
 
 # rbac()
 
 ## Connections
 - [[_make_rbac()_1]] - `calls` [EXTRACTED]
-- [[test_tool_acl.py]] - `contains` [EXTRACTED]
+- [[fixture_144]] - `references` [EXTRACTED]
+- [[test_privacy_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

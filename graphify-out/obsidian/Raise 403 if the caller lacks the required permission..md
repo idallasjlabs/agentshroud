@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "rationale"
-community: "Community 489"
+community: "soc/router.py"
 location: "L147"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_489
+  - community/soc/routerpy
 ---
 
 # Raise 403 if the caller lacks the required permission.
 
 ## Connections
-- [[.require()]] - `rationale_for` [EXTRACTED]
+- [[dot-require()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_489
+#graphify/rationale #graphify/EXTRACTED #community/soc/routerpy

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/governance/AGENT_ROLES.md"
+source_file: "docs/archive/SECURITY-ANALYSIS.md"
 type: "document"
-community: "Multi-Agent Role Matrix"
-location: "L81"
+community: "AgentShroud Security Analysis & Hardening"
+location: "L492"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Multi-Agent_Role_Matrix
+  - community/AgentShroud_Security_Analysis__Hardening
 ---
 
 # References
 
 ## Connections
-- [[Multi-Agent Role Matrix]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Analysis & Hardening]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Multi-Agent_Role_Matrix
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Analysis__Hardening

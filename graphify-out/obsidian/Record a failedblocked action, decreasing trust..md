@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "Community 6"
+community: "TrustLevel"
 location: "L218"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/TrustLevel
 ---
 
 # Record a failed/blocked action, decreasing trust.
 
 ## Connections
-- [[.record_failure()]] - `rationale_for` [EXTRACTED]
+- [[dot-record_failure()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/TrustLevel

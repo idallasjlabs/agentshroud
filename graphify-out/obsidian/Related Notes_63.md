@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/07 - Errors & Troubleshooting/Startup Errors.md"
+source_file: "docs/vault/00 - START HERE/System Overview.md"
 type: "document"
-community: "Community 796"
-location: "L161"
+community: "AgentShroud — System Overview"
+location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_796
+  - community/AgentShroud__System_Overview
 ---
 
 # Related Notes
 
 ## Connections
-- [[Startup Errors_2]] - `contains` [EXTRACTED]
+- [[AgentShroud — System Overview]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_796
+#graphify/document #graphify/EXTRACTED #community/AgentShroud__System_Overview

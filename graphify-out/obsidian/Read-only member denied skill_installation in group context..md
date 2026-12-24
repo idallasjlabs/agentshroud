@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "Community 9"
+community: "TestReadOnlyMemberGroupContext"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/TestReadOnlyMemberGroupContext
 ---
 
 # Read-only member denied skill_installation in group context.
 
 ## Connections
-- [[.test_readonly_denied_skill_installation_in_group()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_readonly_denied_skill_installation_in_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/TestReadOnlyMemberGroupContext

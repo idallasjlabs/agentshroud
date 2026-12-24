@@ -1,27 +1,32 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "Community 9"
+community: "Role"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Role
 ---
 
 # rbac.py
 
 ## Connections
-- [[Action_1]] - `contains` [EXTRACTED]
-- [[Enum]] - `imports_from` [EXTRACTED]
+- [[Action]] - `contains` [EXTRACTED]
+- [[Enum_32]] - `imports_from` [EXTRACTED]
 - [[PermissionResult]] - `contains` [EXTRACTED]
-- [[RBACConfig_1]] - `imports` [EXTRACTED]
-- [[RBACManager_1]] - `contains` [EXTRACTED]
-- [[Resource_1]] - `contains` [EXTRACTED]
-- [[Role_1]] - `imports` [EXTRACTED]
-- [[ToolTier_2]] - `imports` [EXTRACTED]
-- [[auth.py_1]] - `imports_from` [EXTRACTED]
+- [[RBAC Manager - Role-Based Access Control Core Implements role-based access…]] - `rationale_for` [EXTRACTED]
+- [[RBACConfig]] - `imports` [EXTRACTED]
+- [[RBACManager]] - `contains` [EXTRACTED]
+- [[Resource]] - `contains` [EXTRACTED]
+- [[Role]] - `imports` [EXTRACTED]
+- [[ToolTier]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
-- [[router.py_1]] - `imports_from` [EXTRACTED]
+- [[socauth.py]] - `imports_from` [EXTRACTED]
+- [[socrouter.py]] - `imports_from` [EXTRACTED]
+- [[test_rbac.py]] - `imports_from` [EXTRACTED]
+- [[test_soc_edge.py]] - `imports_from` [EXTRACTED]
+- [[test_soc_realtime_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Role

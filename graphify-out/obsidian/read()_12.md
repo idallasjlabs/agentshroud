@@ -1,18 +1,17 @@
 ---
-source_file: "tests/startup_smoke/test_wire_llm_settings.js"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "test_wire_llm_settings.js"
-location: "L57"
+community: ".test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice"
+location: "L7836"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_wire_llm_settingsjs
+  - community/test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice
 ---
 
 # read()
 
 ## Connections
-- [[readHermesMcpServers()]] - `calls` [EXTRACTED]
-- [[test_wire_llm_settings.js]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_82]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_wire_llm_settingsjs
+#graphify/code #graphify/EXTRACTED #community/test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/09 - Diagrams/Full System Flowchart.md"
+source_file: "docs/vault/01 - Architecture/Shutdown & Recovery.md"
 type: "document"
-community: "Community 1410"
-location: "L129"
+community: "Shutdown & Recovery"
+location: "L192"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1410
+  - community/Shutdown__Recovery
 ---
 
 # Related Notes
 
 ## Connections
-- [[Full System Flowchart_1]] - `contains` [EXTRACTED]
+- [[Shutdown & Recovery_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1410
+#graphify/document #graphify/EXTRACTED #community/Shutdown__Recovery

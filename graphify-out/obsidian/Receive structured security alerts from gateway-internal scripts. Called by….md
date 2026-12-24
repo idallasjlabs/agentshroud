@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "test_main_simple.py"
-location: "L1707"
+community: "Request"
+location: "L1714"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_main_simplepy
+  - community/Request
 ---
 
 # Receive structured security alerts from gateway-internal scripts. Called by…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[receive_security_alert()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_main_simplepy
+#graphify/rationale #graphify/EXTRACTED #community/Request

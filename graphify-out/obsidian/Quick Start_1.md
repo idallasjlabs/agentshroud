@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/nano-pdf/SKILL.md"
+source_file: "README.md"
 type: "document"
-community: "Community 1738"
-location: "L29"
+community: "README.md"
+location: "L432"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1738
+  - community/READMEmd
 ---
 
-# Quick start
+# Quick Start
 
 ## Connections
-- [[nano-pdf]] - `contains` [EXTRACTED]
+- [[Documentation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1738
+#graphify/document #graphify/EXTRACTED #community/READMEmd

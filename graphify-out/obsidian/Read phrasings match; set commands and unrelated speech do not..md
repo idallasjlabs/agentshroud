@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 27"
-location: "L2659"
+community: "test_voice_gateway.py"
+location: "L2660"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/test_voice_gatewaypy
 ---
 
 # Read phrasings match; set commands and unrelated speech do not.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_is_volume_query_forms()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_27
+#graphify/rationale #graphify/EXTRACTED #community/test_voice_gatewaypy

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md"
+source_file: ".llm_settings/docs/CONFIGURATION_SUMMARY.md"
 type: "document"
-community: "Community 172"
-location: "L319"
+community: "AI Tools Configuration Summary"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/AI_Tools_Configuration_Summary
 ---
 
 # Quick Reference
 
 ## Connections
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_6]] - `contains` [EXTRACTED]
+- [[AI Tools Configuration Summary]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_172
+#graphify/document #graphify/EXTRACTED #community/AI_Tools_Configuration_Summary

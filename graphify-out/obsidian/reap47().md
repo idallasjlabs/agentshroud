@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-sunday-upgrade-scan.sh"
 type: "code"
-community: "Community 119"
+community: "test-sunday-upgrade-scan.sh"
 location: "L1631"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/test-sunday-upgrade-scansh
 ---
 
 # reap47()
@@ -15,4 +15,4 @@ tags:
 - [[test-sunday-upgrade-scan.sh]] - `defines` [EXTRACTED]
 - [[test-sunday-upgrade-scan.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/test-sunday-upgrade-scansh

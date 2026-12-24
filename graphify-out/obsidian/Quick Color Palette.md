@@ -1,12 +1,12 @@
 ---
 source_file: "branding/QUICK-REFERENCE.md"
 type: "document"
-community: "Community 782"
+community: "AgentShroud Brand Quick Reference"
 location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_782
+  - community/AgentShroud_Brand_Quick_Reference
 ---
 
 # Quick Color Palette
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Brand Quick Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_782
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Quick_Reference

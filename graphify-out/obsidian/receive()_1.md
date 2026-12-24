@@ -2,16 +2,17 @@
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
 community: "_run_asgi"
-location: "L871"
+location: "L569"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/_run_asgi
 ---
 
 # receive()
 
 ## Connections
-- [[dot-test_generic_exception_and_failing_close_swallowed()]] - `contains` [EXTRACTED]
+- [[dot-test_generic_exception_and_failing_close_swallowed()]] - `indirect_call` [INFERRED]
+- [[_run_asgi()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_asgi
+#graphify/code #graphify/INFERRED #community/_run_asgi

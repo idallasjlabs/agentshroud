@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 43"
+community: "asyncio"
 location: "L738"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/asyncio
 ---
 
 # Raw model capability errors should be rewritten to actionable guidance.
 
 ## Connections
-- [[.test_ollama_tools_unsupported_error_is_sanitized()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_ollama_tools_unsupported_error_is_sanitized()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

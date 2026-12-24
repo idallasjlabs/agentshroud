@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_wiring.py"
 type: "rationale"
-community: "TestResourceGuardAlertBridge"
+community: "ResourceGuard"
 location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestResourceGuardAlertBridge
+  - community/ResourceGuard
 ---
 
 # Recreate the lifespan bridge closure verbatim from…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_build_bridge()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestResourceGuardAlertBridge
+#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard

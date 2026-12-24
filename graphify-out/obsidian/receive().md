@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_dns_canvas_coverage.py"
+source_file: "gateway/tests/test_openclaw_chat_api.py"
 type: "code"
-community: "_run_asgi"
-location: "L569"
+community: "test_canvas_proxy_refuses_openai_surface"
+location: "L176"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/_run_asgi
+  - community/test_canvas_proxy_refuses_openai_surface
 ---
 
 # receive()
 
 ## Connections
-- [[dot-test_generic_exception_and_failing_close_swallowed()]] - `indirect_call` [INFERRED]
-- [[_run_asgi()]] - `indirect_call` [INFERRED]
+- [[test_canvas_proxy_refuses_openai_surface()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/_run_asgi
+#graphify/code #graphify/INFERRED #community/test_canvas_proxy_refuses_openai_surface

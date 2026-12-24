@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy_coverage.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
-location: "L698"
+community: "TestUpstreamAlertDedup"
+location: "L658"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/TestUpstreamAlertDedup
 ---
 
 # read()
 
 ## Connections
-- [[test_relay_and_scan_read_error_scans_partial_buffer()]] - `contains` [EXTRACTED]
+- [[dot-test_patched_versions_carried_into_result()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/TestUpstreamAlertDedup

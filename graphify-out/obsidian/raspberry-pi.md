@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/raspberry-pi.md"
 type: "document"
-community: "Community 568"
+community: "raspberry-pi.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_568
+  - community/raspberry-pimd
 ---
 
 # raspberry-pi.md
@@ -20,4 +20,4 @@ tags:
 - [[Tailscale Remote Access (Pi)]] - `references` [EXTRACTED]
 - [[agentshroud.yaml Configuration File]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_568
+#graphify/document #graphify/EXTRACTED #community/raspberry-pimd

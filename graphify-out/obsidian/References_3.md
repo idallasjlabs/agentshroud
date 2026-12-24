@@ -1,17 +1,21 @@
 ---
-source_file: "docs/papers/agentshroud-ieee-paper.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Community 222"
-location: "L329"
+community: "References"
+location: "L674"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/References
 ---
 
 # References
 
 ## Connections
-- [[AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]] - `contains` [EXTRACTED]
+- [[AI Tools Configuration Guide]] - `contains` [EXTRACTED]
+- [[Claude Code_1]] - `contains` [EXTRACTED]
+- [[Codex CLI]] - `contains` [EXTRACTED]
+- [[Gemini CLI]] - `contains` [EXTRACTED]
+- [[GitHub Copilot CLI]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_222
+#graphify/document #graphify/EXTRACTED #community/References

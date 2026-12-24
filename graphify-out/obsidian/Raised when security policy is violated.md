@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/browser/scripts/browse.py"
 type: "rationale"
-community: "Community 125"
+community: "SecureBrowser"
 location: "L405"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/SecureBrowser
 ---
 
 # Raised when security policy is violated
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SecurityError]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_125
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser

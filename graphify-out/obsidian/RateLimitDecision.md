@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/rate_limit_guard.py"
 type: "code"
-community: "Community 154"
+community: "RateLimitGuard"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/RateLimitGuard
 ---
 
 # RateLimitDecision
 
 ## Connections
-- [[.check()_6]] - `references` [EXTRACTED]
+- [[dot-check()_2]] - `calls` [EXTRACTED]
 - [[Structured verdict returned by meth`RateLimitGuard.check`.]] - `rationale_for` [EXTRACTED]
 - [[rate_limit_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

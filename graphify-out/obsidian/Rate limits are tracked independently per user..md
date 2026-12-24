@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "rationale"
-community: "Community 9"
+community: "ToolACLEnforcer"
 location: "L285"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/ToolACLEnforcer
 ---
 
 # Rate limits are tracked independently per user.
 
 ## Connections
-- [[.test_per_user_isolation()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_per_user_isolation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer

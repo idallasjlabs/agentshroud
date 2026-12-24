@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "rationale"
-community: "Community 36"
+community: "TrustManager"
 location: "L281"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/TrustManager
 ---
 
 # Recursive BFS propagation up to max_propagation_depth hops.
 
 ## Connections
-- [[._propagate()]] - `rationale_for` [EXTRACTED]
+- [[dot-_propagate()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_36
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

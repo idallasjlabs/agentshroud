@@ -1,43 +1,25 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "Community 107"
+community: "scan.py"
 location: "L86"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_107
+  - graphify/EXTRACTED
+  - community/scanpy
 ---
 
 # Recommendation
 
 ## Connections
-- [[.recommendation()]] - `references` [EXTRACTED]
-- [[CompletedProcess_7]] - `uses` [INFERRED]
+- [[dot-recommendation()]] - `references` [EXTRACTED]
 - [[IntEnum]] - `inherits` [EXTRACTED]
-- [[Path_24]] - `uses` [INFERRED]
-- [[Path_45]] - `uses` [INFERRED]
-- [[ScanResult_3]] - `uses` [INFERRED]
-- [[ScanResult_4]] - `uses` [INFERRED]
-- [[SkillGuard_1]] - `uses` [INFERRED]
 - [[TestAggregation]] - `uses` [INFERRED]
 - [[TestCleanSkill]] - `uses` [INFERRED]
-- [[TestClient]] - `uses` [INFERRED]
-- [[TestExecOfDownload]] - `uses` [INFERRED]
-- [[TestExfiltration]] - `uses` [INFERRED]
-- [[TestKnownMalicious]] - `uses` [INFERRED]
-- [[TestObfuscation]] - `uses` [INFERRED]
-- [[TestOversizedUnscannable]] - `uses` [INFERRED]
-- [[TestPathTraversal]] - `uses` [INFERRED]
-- [[TestPrivilegeEscalation_1]] - `uses` [INFERRED]
-- [[TestReloadIntegration]] - `uses` [INFERRED]
-- [[TestScanEntrypoint]] - `uses` [INFERRED]
-- [[TestScanEntrypointInProcess]] - `uses` [INFERRED]
-- [[TestSecretAccess]] - `uses` [INFERRED]
-- [[TestSyncScriptPreflight]] - `uses` [INFERRED]
 - [[What the caller should do with the scanned skill.]] - `rationale_for` [EXTRACTED]
+- [[main()_1]] - `uses` [INFERRED]
 - [[scan.py]] - `imports` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 - [[test_skill_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/scanpy

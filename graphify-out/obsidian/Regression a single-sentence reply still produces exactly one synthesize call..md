@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 56"
-location: "L1409"
+community: "mock_stream"
+location: "L1410"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/mock_stream
 ---
 
 # Regression: a single-sentence reply still produces exactly one synthesize call.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_one_sentence_reply_unchanged()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_56
+#graphify/rationale #graphify/EXTRACTED #community/mock_stream

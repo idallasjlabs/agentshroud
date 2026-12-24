@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/apollo/SKILL.md"
+source_file: ".omp/agents/apollo.md"
 type: "document"
-community: "Community 800"
-location: "L86"
+community: "Technical Specification"
+location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_800
+  - community/Technical_Specification
 ---
 
 # Quick Mode: Create Podcast API
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Technical Specification_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_800
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

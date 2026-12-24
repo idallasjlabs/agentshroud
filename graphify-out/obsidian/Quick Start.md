@@ -1,17 +1,19 @@
 ---
-source_file: "skills/openclaw/model-usage/SKILL.md"
+source_file: ".llm_settings/git-hooks/README.md"
 type: "document"
-community: "Community 1208"
-location: "L33"
+community: "Git Hooks for Secret Protection"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1208
+  - community/Git_Hooks_for_Secret_Protection
 ---
 
-# Quick start
+# Quick Start
 
 ## Connections
-- [[Model usage]] - `contains` [EXTRACTED]
+- [[Git Hooks for Secret Protection]] - `contains` [EXTRACTED]
+- [[Install Globally (All New Repos)]] - `contains` [EXTRACTED]
+- [[Install to Current Repo]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1208
+#graphify/document #graphify/EXTRACTED #community/Git_Hooks_for_Secret_Protection

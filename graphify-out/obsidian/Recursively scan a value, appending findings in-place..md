@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "rationale"
-community: "Community 1254"
+community: "MCPInspector"
 location: "L235"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1254
+  - community/MCPInspector
 ---
 
 # Recursively scan a value, appending findings in-place.
 
 ## Connections
-- [[._scan_value()]] - `rationale_for` [EXTRACTED]
+- [[dot-_scan_value()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1254
+#graphify/rationale #graphify/EXTRACTED #community/MCPInspector
