@@ -12,6 +12,6 @@ tags:
 # Encrypted Memory Store — AES-256-GCM encryption for data at rest. Provides…
 
 ## Connections
-- [[encrypted_store.py]] - `rationale_for` [EXTRACTED]
+- [[encrypted_store.py_2]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/EncryptedStore

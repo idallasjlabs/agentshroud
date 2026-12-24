@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "Community 924"
-location: "L80"
+community: "TestEmailSend"
+location: "L122"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_924
+  - community/TestEmailSend
 ---
 
 # Endpoint returns 401 without auth override.
 
 ## Connections
-- [[.test_requires_auth()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_requires_auth()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_924
+#graphify/rationale #graphify/EXTRACTED #community/TestEmailSend

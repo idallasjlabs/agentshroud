@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "Community 42"
+community: "EgressFilter"
 location: "L588"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/EgressFilter
 ---
 
 # EgressPolicy default allows port 465 (SMTPS).
 
 ## Connections
-- [[.test_default_policy_allows_smtps()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_default_policy_allows_smtps()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_42
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilter

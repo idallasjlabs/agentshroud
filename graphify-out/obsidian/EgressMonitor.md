@@ -1,43 +1,30 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "Community 109"
+community: "web_proxy.py"
 location: "L85"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_109
+  - graphify/EXTRACTED
+  - community/web_proxypy
 ---
 
 # EgressMonitor
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_61]] - `calls` [EXTRACTED]
-- [[.__init__()_92]] - `method` [EXTRACTED]
-- [[.check_anomalies()]] - `method` [EXTRACTED]
-- [[.daily_summary()]] - `method` [EXTRACTED]
-- [[.get_events()_1]] - `method` [EXTRACTED]
-- [[.record()_1]] - `method` [EXTRACTED]
-- [[Action]] - `uses` [INFERRED]
-- [[Any_18]] - `uses` [INFERRED]
-- [[Exception_2]] - `uses` [INFERRED]
-- [[LogSanitizer]] - `uses` [INFERRED]
+- [[dot-__init__()_170]] - `calls` [EXTRACTED]
+- [[dot-__init__()_53]] - `calls` [EXTRACTED]
+- [[dot-__init__()_29]] - `method` [EXTRACTED]
+- [[dot-check_anomalies()]] - `method` [EXTRACTED]
+- [[dot-daily_summary()]] - `method` [EXTRACTED]
+- [[dot-get_events()]] - `method` [EXTRACTED]
+- [[dot-record()]] - `method` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
-- [[MiddlewareResult]] - `uses` [INFERRED]
-- [[RBACManager]] - `uses` [INFERRED]
-- [[Resource]] - `uses` [INFERRED]
-- [[TestAlertGeneration]] - `uses` [INFERRED]
-- [[TestAnomalyDetection]] - `uses` [INFERRED]
-- [[TestDailySummary]] - `uses` [INFERRED]
-- [[TestEgressMonitorConfig]] - `uses` [INFERRED]
-- [[TestEventRecording]] - `uses` [INFERRED]
-- [[TestSlowDripDetection]] - `uses` [INFERRED]
-- [[ToolTier]] - `uses` [INFERRED]
+- [[WebProxy]] - `uses` [INFERRED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
-- [[monitor()]] - `calls` [EXTRACTED]
+- [[monitor()]] - `uses` [INFERRED]
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]
-- [[web_proxy.py]] - `imports` [EXTRACTED]
+- [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

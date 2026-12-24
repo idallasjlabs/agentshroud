@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/ingest_api/event_bus.py"
+source_file: "gateway/security/audit_store.py"
 type: "code"
-community: "make_event"
-location: "L35"
+community: "AuditEvent"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/AuditEvent
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_32]] - `references` [EXTRACTED]
-- [[GatewayEvent]] - `method` [EXTRACTED]
+- [[AuditEvent]] - `method` [EXTRACTED]
+- [[Convert to dictionary representation.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/AuditEvent

@@ -1,26 +1,27 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "Community 93"
+community: "forward.py"
 location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/forwardpy
 ---
 
 # email_send()
 
 ## Connections
-- [[ApprovalRequest_3]] - `calls` [EXTRACTED]
-- [[AuthRequired_3]] - `references` [EXTRACTED]
-- [[Email send gateway (P3 channel ownership).      The bot submits email send requ]] - `rationale_for` [EXTRACTED]
-- [[EmailSendRequest_1]] - `references` [EXTRACTED]
-- [[EmailSendResponse]] - `calls` [EXTRACTED]
-- [[HTTPException]] - `calls` [INFERRED]
-- [[Request_5]] - `references` [EXTRACTED]
+- [[ApprovalRequest]] - `uses` [INFERRED]
+- [[AuthRequired_4]] - `references` [EXTRACTED]
+- [[Email send gateway (P3 channel ownership). The bot submits email send requests…]] - `rationale_for` [EXTRACTED]
+- [[EmailSendRequest]] - `uses` [INFERRED]
+- [[EmailSendResponse]] - `uses` [INFERRED]
+- [[Request_10]] - `references` [EXTRACTED]
+- [[_get_gmail_app_password()]] - `indirect_call` [INFERRED]
 - [[_is_email_recipient_allowed()]] - `calls` [EXTRACTED]
 - [[email_send_owner()]] - `calls` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
+- [[post_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/forwardpy

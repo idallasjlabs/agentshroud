@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "ForwardRequest"
-location: "L299"
+community: "forward.py"
+location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/forwardpy
 ---
 
 # .validate_base64()
 
 ## Connections
 - [[SSHWriteFileRequest]] - `method` [EXTRACTED]
-- [[field_validator_1]] - `references` [EXTRACTED]
+- [[field_validator_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ForwardRequest
+#graphify/code #graphify/EXTRACTED #community/forwardpy

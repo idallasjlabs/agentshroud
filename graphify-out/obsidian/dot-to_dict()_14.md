@@ -1,19 +1,17 @@
 ---
-source_file: "scripts/auto_remediate_cves.py"
+source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "plan_remediation"
-location: "L153"
+community: ".from_source"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/from_source
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_86]] - `references` [EXTRACTED]
-- [[RemediationPlan]] - `method` [EXTRACTED]
-- [[Serialise for the unattended run's audit trail.]] - `rationale_for` [EXTRACTED]
+- [[ManifestEntry]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/plan_remediation
+#graphify/code #graphify/EXTRACTED #community/from_source

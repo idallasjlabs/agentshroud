@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "Community 767"
+community: "AgentShroud — Master Feature List (Everything Ever Mentioned)"
 location: "L271"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_767
+  - community/AgentShroud__Master_Feature_List_Everything_Ever_Mentioned
 ---
 
 # E. Full Documentation
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[v1.0.0 — Fortress (Polish + Public Release)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_767
+#graphify/document #graphify/EXTRACTED #community/AgentShroud__Master_Feature_List_Everything_Ever_Mentioned

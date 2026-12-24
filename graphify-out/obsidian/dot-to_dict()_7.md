@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/canary.py"
+source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "test_e2e_proxy.py"
-location: "L50"
+community: "AgentRegistry"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/AgentRegistry
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_22]] - `references` [EXTRACTED]
-- [[CanaryResult]] - `method` [EXTRACTED]
+- [[AgentRegistry]] - `method` [EXTRACTED]
+- [[Serialize registry to dict.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

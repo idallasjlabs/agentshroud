@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_output_schema.py"
 type: "code"
-community: "Community 255"
+community: "OutputSchemaEnforcer"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/OutputSchemaEnforcer
 ---
 
 # enforcer()
 
 ## Connections
-- [[OutputSchemaEnforcer]] - `calls` [EXTRACTED]
+- [[OutputSchemaEnforcer]] - `uses` [INFERRED]
+- [[fixture_71]] - `references` [EXTRACTED]
 - [[test_output_schema.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer

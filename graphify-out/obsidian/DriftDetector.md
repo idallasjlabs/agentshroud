@@ -1,77 +1,40 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "Community 278"
+community: "ContainerSnapshot"
 location: "L59"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_278
+  - graphify/EXTRACTED
+  - community/ContainerSnapshot
 ---
 
 # DriftDetector
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_89]] - `method` [EXTRACTED]
-- [[._init_db()_1]] - `method` [EXTRACTED]
-- [[.acknowledge_alert()]] - `method` [EXTRACTED]
-- [[.check_drift()]] - `method` [EXTRACTED]
-- [[.close()_12]] - `method` [EXTRACTED]
-- [[.get_alerts()]] - `method` [EXTRACTED]
-- [[.get_baseline()]] - `method` [EXTRACTED]
-- [[.set_baseline()]] - `method` [EXTRACTED]
-- [[.setup_method()_30]] - `calls` [EXTRACTED]
-- [[.test_drift_detector_baseline()]] - `calls` [EXTRACTED]
-- [[.test_drift_detector_concurrent_writes()]] - `calls` [INFERRED]
-- [[.test_drift_detector_detects_change()]] - `calls` [EXTRACTED]
-- [[.test_drift_no_false_positive()]] - `calls` [EXTRACTED]
-- [[.test_simultaneous_baseline_and_config_change()]] - `calls` [EXTRACTED]
-- [[Action]] - `uses` [INFERRED]
-- [[Any_18]] - `uses` [INFERRED]
+- [[dot-__init__()_170]] - `calls` [EXTRACTED]
+- [[dot-__init__()_19]] - `method` [EXTRACTED]
+- [[dot-_init_db()_1]] - `method` [EXTRACTED]
+- [[dot-acknowledge_alert()]] - `method` [EXTRACTED]
+- [[dot-check_drift()]] - `method` [EXTRACTED]
+- [[dot-close()_2]] - `method` [EXTRACTED]
+- [[dot-get_alerts()]] - `method` [EXTRACTED]
+- [[dot-get_baseline()]] - `method` [EXTRACTED]
+- [[dot-set_baseline()]] - `method` [EXTRACTED]
+- [[dot-setup_method()_5]] - `calls` [EXTRACTED]
+- [[dot-test_drift_detector_baseline()]] - `calls` [EXTRACTED]
+- [[dot-test_drift_detector_concurrent_writes()]] - `calls` [INFERRED]
+- [[dot-test_drift_detector_detects_change()]] - `calls` [EXTRACTED]
+- [[dot-test_drift_no_false_positive()]] - `calls` [EXTRACTED]
+- [[dot-test_simultaneous_baseline_and_config_change()]] - `calls` [EXTRACTED]
 - [[Detect configuration drift from known-good baselines.]] - `rationale_for` [EXTRACTED]
-- [[Exception_2]] - `uses` [INFERRED]
-- [[LogSanitizer]] - `uses` [INFERRED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
-- [[MiddlewareResult]] - `uses` [INFERRED]
-- [[RBACManager]] - `uses` [INFERRED]
-- [[Resource]] - `uses` [INFERRED]
-- [[TestAgentIsolation]] - `uses` [INFERRED]
-- [[TestAuditTrail_1]] - `uses` [INFERRED]
-- [[TestAuth_1]] - `uses` [INFERRED]
+- [[TestAuditTrail]] - `uses` [INFERRED]
 - [[TestConcurrency_1]] - `uses` [INFERRED]
-- [[TestContainerSecurity]] - `uses` [INFERRED]
-- [[TestContextGuard_1]] - `uses` [INFERRED]
-- [[TestCryptography]] - `uses` [INFERRED]
-- [[TestDependencySecurity]] - `uses` [INFERRED]
-- [[TestDoSPrevention]] - `uses` [INFERRED]
 - [[TestDriftDetector]] - `uses` [INFERRED]
 - [[TestDriftDetectorHardened]] - `uses` [INFERRED]
-- [[TestEgressFilter]] - `uses` [INFERRED]
-- [[TestEgressSSRF]] - `uses` [INFERRED]
-- [[TestEncryptedStore]] - `uses` [INFERRED]
-- [[TestExfiltrationDetection]] - `uses` [INFERRED]
-- [[TestFileSandbox]] - `uses` [INFERRED]
-- [[TestHTTPSecurity]] - `uses` [INFERRED]
-- [[TestInfoLeakage]] - `uses` [INFERRED]
-- [[TestLoggingSecurity]] - `uses` [INFERRED]
-- [[TestMCPSecurity]] - `uses` [INFERRED]
-- [[TestNetworkSecurity]] - `uses` [INFERRED]
-- [[TestPIIDetection_1]] - `uses` [INFERRED]
-- [[TestPrivilegeEscalation]] - `uses` [INFERRED]
-- [[TestPromptGuard]] - `uses` [INFERRED]
-- [[TestPromptGuard_1]] - `uses` [INFERRED]
-- [[TestPromptGuardEvasion]] - `uses` [INFERRED]
-- [[TestResourceProtection]] - `uses` [INFERRED]
-- [[TestSecureZero]] - `uses` [INFERRED]
-- [[TestSupplyChain_1]] - `uses` [INFERRED]
-- [[TestTimingAttacks]] - `uses` [INFERRED]
-- [[TestTrustManager]] - `uses` [INFERRED]
-- [[TestTrustManagerHardened]] - `uses` [INFERRED]
-- [[TestWebSecurity]] - `uses` [INFERRED]
-- [[ToolTier]] - `uses` [INFERRED]
 - [[drift_detector.py]] - `contains` [EXTRACTED]
-- [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_drift_detection_in_pipeline()]] - `calls` [EXTRACTED]
@@ -79,4 +42,4 @@ tags:
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot

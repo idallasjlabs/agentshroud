@@ -1,21 +1,23 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 90"
+community: "soc/models.py"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/soc/modelspy
 ---
 
 # EgressStatus
 
 ## Connections
-- [[Enum]] - `inherits` [EXTRACTED]
-- [[models.py_1]] - `contains` [EXTRACTED]
-- [[str]] - `inherits` [EXTRACTED]
+- [[Enum_41]] - `inherits` [EXTRACTED]
+- [[TestEgressRequest]] - `uses` [INFERRED]
+- [[TestEgressRequestModel]] - `uses` [INFERRED]
+- [[socmodels.py]] - `contains` [EXTRACTED]
+- [[str_24]] - `inherits` [EXTRACTED]
 - [[test_soc_egress.py]] - `imports` [EXTRACTED]
 - [[test_soc_models.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

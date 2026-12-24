@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "Community 109"
+community: "web_proxy.py"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/web_proxypy
 ---
 
 # EgressSummary
 
 ## Connections
-- [[.daily_summary()]] - `references` [EXTRACTED]
+- [[dot-daily_summary()]] - `calls` [EXTRACTED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

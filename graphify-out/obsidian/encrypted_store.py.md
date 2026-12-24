@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/encrypted_store.py"
-type: "code"
-community: "Community 7"
+source_file: "docs/vault/02 - Modules/Security Modules/encrypted_store.py.md"
+type: "document"
+community: "encrypted_store.py"
 location: "L1"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/encrypted_storepy
 ---
 
-# encrypted_store.py
+# encrypted_store.py.md
 
 ## Connections
-- [[EncryptedStore]] - `contains` [EXTRACTED]
-- [[_secure_zero()]] - `contains` [EXTRACTED]
+- [[Data Flow]] - `references` [EXTRACTED]
+- [[encrypted_store.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/document #graphify/EXTRACTED #community/encrypted_storepy

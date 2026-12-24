@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "rationale"
-community: "Community 996"
+community: "prompt_guard.py"
 location: "L195"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_996
+  - community/prompt_guardpy
 ---
 
 # Empty prompt should still register and verify cleanly.
 
 ## Connections
-- [[.test_empty_prompt()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_empty_prompt()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_996
+#graphify/rationale #graphify/EXTRACTED #community/prompt_guardpy

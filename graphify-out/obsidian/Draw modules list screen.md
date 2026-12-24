@@ -1,17 +1,17 @@
 ---
 source_file: "src/interfaces/text_control_center.py"
 type: "rationale"
-community: "Community 337"
+community: "ControlCenter"
 location: "L247"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_337
+  - community/ControlCenter
 ---
 
 # Draw modules list screen
 
 ## Connections
-- [[.draw_modules()]] - `rationale_for` [EXTRACTED]
+- [[dot-draw_modules()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_337
+#graphify/rationale #graphify/EXTRACTED #community/ControlCenter

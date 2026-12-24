@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "WebProxyResult"
-location: "L75"
+community: "plan_remediation"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxyResult
+  - community/plan_remediation
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_74]] - `references` [EXTRACTED]
-- [[WebProxyResult]] - `method` [EXTRACTED]
+- [[Any_87]] - `references` [EXTRACTED]
+- [[RemediationPlan]] - `method` [EXTRACTED]
+- [[Serialise for the unattended run's audit trail.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxyResult
+#graphify/code #graphify/EXTRACTED #community/plan_remediation

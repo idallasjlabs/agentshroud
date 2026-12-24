@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "TestConfigValidation"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/TestConfigValidation
 ---
 
 # .validate_targets()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[RouterConfig]] - `method` [EXTRACTED]
 - [[Validate that each target URL uses httphttps and targets an internal Docker…]] - `rationale_for` [EXTRACTED]
-- [[field_validator_3]] - `references` [EXTRACTED]
+- [[field_validator_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/TestConfigValidation

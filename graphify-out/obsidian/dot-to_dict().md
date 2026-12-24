@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/delegation.py"
+source_file: "gateway/security/canary.py"
 type: "code"
-community: "DelegationPrivilege"
-location: "L73"
+community: "PIIConfig"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/PIIConfig
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Delegation]] - `method` [EXTRACTED]
+- [[Any]] - `references` [EXTRACTED]
+- [[CanaryResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

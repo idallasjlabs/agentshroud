@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "Community 93"
+community: "ApprovalRequest"
 location: "L367"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/ApprovalRequest
 ---
 
 # EmailSendResponse
 
 ## Connections
-- [[BaseModel]] - `inherits` [EXTRACTED]
+- [[BaseModel_6]] - `inherits` [EXTRACTED]
 - [[Response from POST emailsend.]] - `rationale_for` [EXTRACTED]
-- [[email_send()]] - `calls` [EXTRACTED]
+- [[email_send()]] - `uses` [INFERRED]
 - [[forward.py]] - `imports` [EXTRACTED]
-- [[models.py]] - `contains` [EXTRACTED]
+- [[ingest_apimodels.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestAuth"
+community: "TrustManager"
 location: "L526"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/TrustManager
 ---
 
 # .test_violation_drops_trust_significantly()
@@ -16,4 +16,4 @@ tags:
 - [[TestPrivilegeEscalation_1]] - `method` [EXTRACTED]
 - [[TrustManager]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/EXTRACTED #community/TrustManager

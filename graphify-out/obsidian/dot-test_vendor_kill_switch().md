@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestT4AuthN]] - `method` [EXTRACTED]
-- [[_text()_1]] - `calls` [EXTRACTED]
+- [[_text()_2]] - `calls` [EXTRACTED]
 - [[_token()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_token

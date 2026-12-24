@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/ingest_api/version_routes.py"
 type: "code"
-community: "Community 753"
+community: "version_routes.py"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/version_routespy
 ---
 
 # downgrade_version()
 
 ## Connections
-- [[Any_20]] - `references` [EXTRACTED]
+- [[Any_78]] - `references` [EXTRACTED]
 - [[Downgrade to a previous version. Requires approval_id unless dry_run.]] - `rationale_for` [EXTRACTED]
-- [[HTTPException]] - `calls` [INFERRED]
 - [[VersionRequest]] - `references` [EXTRACTED]
 - [[downgrade()]] - `calls` [EXTRACTED]
+- [[post_7]] - `references` [EXTRACTED]
 - [[version_routes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_753
+#graphify/code #graphify/EXTRACTED #community/version_routespy

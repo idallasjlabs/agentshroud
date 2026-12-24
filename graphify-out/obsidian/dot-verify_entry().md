@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: ".verify_entry"
+community: "DraftEntry"
 location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/verify_entry
+  - community/DraftEntry
 ---
 
 # .verify_entry()
@@ -19,4 +19,4 @@ tags:
 - [[DraftEntry]] - `references` [EXTRACTED]
 - [[Return a CompetitorEntry with only its valid citations, or None. None means the…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/verify_entry
+#graphify/code #graphify/EXTRACTED #community/DraftEntry

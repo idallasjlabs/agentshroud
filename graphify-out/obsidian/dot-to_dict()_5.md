@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "SecurityPipeline"
-location: "L88"
+community: "EgressApprovalQueue"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/EgressApprovalQueue
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_16]] - `references` [EXTRACTED]
-- [[PipelineResult]] - `method` [EXTRACTED]
+- [[EgressScope]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue

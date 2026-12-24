@@ -1,17 +1,18 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/egress_filter.py.md"
 type: "document"
-community: "Community 774"
+community: "egress_filter.py"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_774
+  - community/egress_filterpy
 ---
 
 # egress_filter.py.md
 
 ## Connections
+- [[Data Flow]] - `references` [EXTRACTED]
 - [[egress_filter.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_774
+#graphify/document #graphify/EXTRACTED #community/egress_filterpy

@@ -1,38 +1,29 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "Community 278"
+community: "web_proxy.py"
 location: "L25"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/web_proxypy
 ---
 
 # EgressChannel
 
 ## Connections
-- [[.get_events()_1]] - `references` [EXTRACTED]
-- [[Enum]] - `inherits` [EXTRACTED]
+- [[dot-get_events()]] - `references` [EXTRACTED]
+- [[Enum_5]] - `inherits` [EXTRACTED]
 - [[TestAlertGeneration]] - `uses` [INFERRED]
 - [[TestAnomalyDetection]] - `uses` [INFERRED]
-- [[TestConcurrency_1]] - `uses` [INFERRED]
 - [[TestDailySummary]] - `uses` [INFERRED]
-- [[TestDependencySecurity]] - `uses` [INFERRED]
-- [[TestDoSPrevention]] - `uses` [INFERRED]
-- [[TestEgressMonitorConfig]] - `uses` [INFERRED]
 - [[TestEventRecording]] - `uses` [INFERRED]
 - [[TestExfiltrationDetection]] - `uses` [INFERRED]
-- [[TestHTTPSecurity]] - `uses` [INFERRED]
-- [[TestInfoLeakage]] - `uses` [INFERRED]
-- [[TestMCPSecurity]] - `uses` [INFERRED]
-- [[TestPrivilegeEscalation]] - `uses` [INFERRED]
 - [[TestSlowDripDetection]] - `uses` [INFERRED]
-- [[TestTimingAttacks]] - `uses` [INFERRED]
-- [[TestWebSecurity]] - `uses` [INFERRED]
+- [[WebProxy]] - `uses` [INFERRED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
-- [[str]] - `inherits` [EXTRACTED]
+- [[str_4]] - `inherits` [EXTRACTED]
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]
-- [[web_proxy.py]] - `imports` [EXTRACTED]
+- [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/web_proxypy

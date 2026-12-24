@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "Community 22"
+community: "api.py"
 location: "L413"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/apipy
 ---
 
 # Emergency kill switch: freeze, shutdown, or disconnect.
 
 ## Connections
-- [[killswitch()]] - `rationale_for` [EXTRACTED]
+- [[killswitch()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_22
+#graphify/rationale #graphify/EXTRACTED #community/apipy

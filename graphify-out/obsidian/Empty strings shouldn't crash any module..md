@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 278"
+community: "PromptGuard"
 location: "L338"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/PromptGuard
 ---
 
 # Empty strings shouldn't crash any module.
 
 ## Connections
-- [[.test_empty_inputs_everywhere()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_empty_inputs_everywhere()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
