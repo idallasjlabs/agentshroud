@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/config.py"
+community: "mcp_proxy_endpoint"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/mcp_proxy_endpoint
 ---
 
 # BaseModel
 
 ## Connections
-- [[BotConfig]] - `inherits` [EXTRACTED]
+- [[MCPProxyRequest]] - `inherits` [EXTRACTED]
+- [[MCPResultRequest]] - `inherits` [EXTRACTED]
+- [[OpProxyRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/mcp_proxy_endpoint

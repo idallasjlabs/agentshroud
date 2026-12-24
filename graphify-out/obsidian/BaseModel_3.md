@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ForwardRequest"
+community: "management.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/managementpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[OwnerEmailRequest]] - `inherits` [EXTRACTED]
+- [[EgressAllowlistResponse]] - `inherits` [EXTRACTED]
+- [[EgressAllowlistUpdate]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ForwardRequest
+#graphify/code #graphify/EXTRACTED #community/managementpy

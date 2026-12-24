@@ -1,16 +1,16 @@
 ---
 source_file: "docs/vault/09 - Diagrams/Network Topology.md"
 type: "rationale"
-community: "Community 1355"
+community: "Network Topology"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1355
+  - community/Network_Topology
 ---
 
 # Bot Network Isolation Design
 
 ## Connections
-- [[Network Topology_2]] - `rationale_for` [EXTRACTED]
+- [[Network Topology]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1355
+#graphify/rationale #graphify/EXTRACTED #community/Network_Topology

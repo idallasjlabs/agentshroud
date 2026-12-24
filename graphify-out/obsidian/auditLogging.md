@@ -1,17 +1,17 @@
 ---
 source_file: "skills/custom/browser-fetch/skill.json"
 type: "code"
-community: "Community 801"
+community: "skill.json"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_801
+  - community/skilljson
 ---
 
 # auditLogging
 
 ## Connections
-- [[security]] - `contains` [EXTRACTED]
+- [[security_31]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_801
+#graphify/code #graphify/EXTRACTED #community/skilljson

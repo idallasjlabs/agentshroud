@@ -1,17 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "management.py"
+community: "api.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/apipy
 ---
 
 # BaseModel
 
 ## Connections
-- [[EgressAllowlistResponse]] - `inherits` [EXTRACTED]
-- [[EgressAllowlistUpdate]] - `inherits` [EXTRACTED]
+- [[ConfigUpdate]] - `inherits` [EXTRACTED]
+- [[IntelDraftEntry]] - `inherits` [EXTRACTED]
+- [[IntelDraftRequest]] - `inherits` [EXTRACTED]
+- [[KillSwitchAction]] - `inherits` [EXTRACTED]
+- [[ModeRequest]] - `inherits` [EXTRACTED]
+- [[UpdateRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/apipy

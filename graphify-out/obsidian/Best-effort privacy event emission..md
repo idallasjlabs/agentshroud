@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "Community 33"
+community: "._extract_egress_targets"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/_extract_egress_targets
 ---
 
 # Best-effort privacy event emission.
 
 ## Connections
-- [[._emit_privacy_event()]] - `rationale_for` [EXTRACTED]
+- [[dot-_emit_privacy_event()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/_extract_egress_targets

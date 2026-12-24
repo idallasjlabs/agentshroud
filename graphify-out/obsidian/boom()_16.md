@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_fuzz.py"
+source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "test_edge_fuzz.py"
-location: "L125"
+community: "TestIsContainerRunning"
+location: "L175"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_edge_fuzzpy
+  - community/TestIsContainerRunning
 ---
 
 # boom()
 
 ## Connections
-- [[no_exec()]] - `indirect_call` [INFERRED]
+- [[dot-test_containerized_fallback_evidence()]] - `indirect_call` [INFERRED]
+- [[dot-test_socket_error_returns_false()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_edge_fuzzpy
+#graphify/code #graphify/INFERRED #community/TestIsContainerRunning

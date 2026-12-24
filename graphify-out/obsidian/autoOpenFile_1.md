@@ -1,12 +1,12 @@
 ---
-source_file: ".github/mcp.json"
+source_file: ".cursor/mcp.json"
 type: "code"
-community: "Community 521"
+community: ".cursor/mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_521
+  - community/cursor/mcpjson
 ---
 
 # autoOpenFile
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[xmind_1]] - `requires_env` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_521
+#graphify/code #graphify/EXTRACTED #community/cursor/mcpjson

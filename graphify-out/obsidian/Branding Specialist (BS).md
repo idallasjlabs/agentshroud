@@ -1,20 +1,21 @@
 ---
-source_file: ".agents/skills/i-bs/README.md"
+source_file: "docker/config/openclaw/skills/i-bs/README.md"
 type: "document"
-community: "Community 1412"
+community: "Branding Specialist (BS)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1412
+  - community/Branding_Specialist_BS
 ---
 
 # Branding Specialist (BS)
 
 ## Connections
-- [[Purpose_8]] - `contains` [EXTRACTED]
-- [[README_8]] - `contains` [EXTRACTED]
-- [[Related Skills_11]] - `contains` [EXTRACTED]
-- [[Usage_13]] - `contains` [EXTRACTED]
+- [[Purpose_61]] - `contains` [EXTRACTED]
+- [[Related Skills_19]] - `contains` [EXTRACTED]
+- [[Usage_25]] - `contains` [EXTRACTED]
+- [[openclawskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1412
+#graphify/document #graphify/EXTRACTED #community/Branding_Specialist_BS

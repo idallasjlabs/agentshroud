@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-bs/README.md"
+source_file: ".agents/skills/i-bs/README.md"
 type: "document"
-community: "Community 83"
+community: "Branding Specialist (BS)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Branding_Specialist_BS
 ---
 
 # Branding Specialist (BS)
 
 ## Connections
-- [[Purpose_42]] - `contains` [EXTRACTED]
-- [[README_47]] - `contains` [EXTRACTED]
-- [[Related Skills_60]] - `contains` [EXTRACTED]
-- [[Usage_64]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[Purpose_77]] - `contains` [EXTRACTED]
+- [[Related Skills_35]] - `contains` [EXTRACTED]
+- [[Usage_41]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_83
+#graphify/document #graphify/EXTRACTED #community/Branding_Specialist_BS

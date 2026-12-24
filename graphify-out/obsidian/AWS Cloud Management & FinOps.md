@@ -1,20 +1,20 @@
 ---
 source_file: ".agents/skills/aws/README.md"
 type: "document"
-community: "Community 1425"
+community: "AWS Cloud Management & FinOps"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1425
+  - community/AWS_Cloud_Management__FinOps
 ---
 
 # AWS Cloud Management & FinOps
 
 ## Connections
-- [[Purpose_3]] - `contains` [EXTRACTED]
-- [[README_3]] - `contains` [EXTRACTED]
-- [[Related Skills_6]] - `contains` [EXTRACTED]
-- [[Usage_6]] - `contains` [EXTRACTED]
+- [[Purpose_72]] - `contains` [EXTRACTED]
+- [[Related Skills_30]] - `contains` [EXTRACTED]
+- [[Usage_36]] - `contains` [EXTRACTED]
+- [[awsREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1425
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps

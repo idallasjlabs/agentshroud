@@ -1,26 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "._verify_url"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/_verify_url
 ---
 
 # BaseModel
 
 ## Connections
-- [[ApprovalQueueConfig]] - `inherits` [EXTRACTED]
-- [[AuditExportConfig_1]] - `inherits` [EXTRACTED]
-- [[ChannelsConfig]] - `inherits` [EXTRACTED]
-- [[GatewayConfig]] - `inherits` [EXTRACTED]
-- [[LedgerConfig]] - `inherits` [EXTRACTED]
-- [[PIIConfig]] - `inherits` [EXTRACTED]
-- [[RouterConfig]] - `inherits` [EXTRACTED]
-- [[SecurityConfig_4]] - `inherits` [EXTRACTED]
-- [[SecurityModuleConfig]] - `inherits` [EXTRACTED]
-- [[ToolRiskConfig]] - `inherits` [EXTRACTED]
-- [[ToolRiskPolicy]] - `inherits` [EXTRACTED]
+- [[Citation]] - `inherits` [EXTRACTED]
+- [[CompetitiveIntelReport]] - `inherits` [EXTRACTED]
+- [[CompetitorEntry]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/_verify_url

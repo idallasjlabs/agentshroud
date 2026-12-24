@@ -1,17 +1,18 @@
 ---
 source_file: "gateway/tests/test_dashboard_endpoints.py"
 type: "code"
-community: "Community 452"
+community: "test_dashboard_endpoints.py"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_452
+  - community/test_dashboard_endpointspy
 ---
 
 # auth_headers()
 
 ## Connections
+- [[fixture_91]] - `references` [EXTRACTED]
 - [[test_dashboard_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_452
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

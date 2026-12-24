@@ -1,24 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/models.py"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/ingest_api/configpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[AuditLogEntry]] - `inherits` [EXTRACTED]
-- [[ContributorRecord]] - `inherits` [EXTRACTED]
-- [[EgressRequest]] - `inherits` [EXTRACTED]
-- [[ResourceUsage_1]] - `inherits` [EXTRACTED]
-- [[SCLConfirmationRequired]] - `inherits` [EXTRACTED]
-- [[SCLError]] - `inherits` [EXTRACTED]
-- [[SecurityEvent]] - `inherits` [EXTRACTED]
-- [[ServiceDescriptor]] - `inherits` [EXTRACTED]
-- [[WSEvent]] - `inherits` [EXTRACTED]
+- [[ApprovalQueueConfig]] - `inherits` [EXTRACTED]
+- [[AuditExportConfig_1]] - `inherits` [EXTRACTED]
+- [[ChannelsConfig]] - `inherits` [EXTRACTED]
+- [[GatewayConfig]] - `inherits` [EXTRACTED]
+- [[LedgerConfig]] - `inherits` [EXTRACTED]
+- [[PIIConfig]] - `inherits` [EXTRACTED]
+- [[RouterConfig]] - `inherits` [EXTRACTED]
+- [[SecurityConfig]] - `inherits` [EXTRACTED]
+- [[SecurityModuleConfig]] - `inherits` [EXTRACTED]
+- [[ToolRiskConfig]] - `inherits` [EXTRACTED]
+- [[ToolRiskPolicy]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

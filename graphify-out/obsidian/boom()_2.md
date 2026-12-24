@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_session_manager.py"
+source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "TestAtomicRegistryWrites"
-location: "L384"
+community: "Path"
+location: "L505"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/TestAtomicRegistryWrites
+  - graphify/EXTRACTED
+  - community/Path
 ---
 
 # boom()
 
 ## Connections
-- [[dot-test_atomic_save_never_leaves_partial_registry_on_crash()]] - `indirect_call` [INFERRED]
+- [[dot-test_main_unreadable_file_fails_closed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestAtomicRegistryWrites
+#graphify/code #graphify/EXTRACTED #community/Path

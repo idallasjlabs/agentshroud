@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_scanner_integration_coverage.py"
+source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "TestIsContainerRunning"
-location: "L861"
+community: "TestMultiBotIsolation"
+location: "L384"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestIsContainerRunning
+  - graphify/INFERRED
+  - community/TestMultiBotIsolation
 ---
 
 # boom()
 
 ## Connections
-- [[dot-test_containerized_fallback_evidence()]] - `contains` [EXTRACTED]
+- [[dot-test_atomic_save_never_leaves_partial_registry_on_crash()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestIsContainerRunning
+#graphify/code #graphify/INFERRED #community/TestMultiBotIsolation

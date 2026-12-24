@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/blucli/SKILL.md"
 type: "document"
-community: "Community 1959"
+community: "blucli/SKILL.md"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1959
+  - community/blucli/SKILLmd
 ---
 
 # blucli (blu)
 
 ## Connections
-- [[SKILL_209]] - `contains` [EXTRACTED]
+- [[blucliSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1959
+#graphify/document #graphify/EXTRACTED #community/blucli/SKILLmd

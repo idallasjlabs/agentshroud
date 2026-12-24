@@ -1,11 +1,11 @@
 ---
 source_file: "docs/vault/00 - START HERE/System Overview.md"
 type: "rationale"
-community: "Community 730"
+community: "AgentShroud — System Overview"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_730
+  - community/AgentShroud__System_Overview
 ---
 
 # Audit ledger (hash-verifiable chain)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Security Perimeter]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_730
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud__System_Overview

@@ -1,22 +1,22 @@
 ---
 source_file: "skills/openclaw/bear-notes/SKILL.md"
 type: "document"
-community: "Community 1136"
+community: "Bear Notes"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1136
+  - community/Bear_Notes
 ---
 
 # Bear Notes
 
 ## Connections
-- [[Common Commands_1]] - `contains` [EXTRACTED]
-- [[Configuration_26]] - `contains` [EXTRACTED]
+- [[Common Commands]] - `contains` [EXTRACTED]
+- [[Configuration_2]] - `contains` [EXTRACTED]
 - [[Getting a Bear Token]] - `contains` [EXTRACTED]
-- [[Notes_3]] - `contains` [EXTRACTED]
+- [[Notes_1]] - `contains` [EXTRACTED]
 - [[Options]] - `contains` [EXTRACTED]
-- [[SKILL_207]] - `contains` [EXTRACTED]
+- [[bear-notesSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1136
+#graphify/document #graphify/EXTRACTED #community/Bear_Notes

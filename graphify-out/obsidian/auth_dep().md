@@ -1,27 +1,20 @@
 ---
-source_file: "gateway/ingest_api/main.py"
+source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "Community 1"
-location: "L197"
+community: "test_dashboard.py"
+location: "L385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/test_dashboardpy
 ---
 
 # auth_dep()
 
 ## Connections
-- [[Authentication dependency for protected endpoints]] - `rationale_for` [EXTRACTED]
-- [[HTTPException]] - `calls` [EXTRACTED]
-- [[Request_2]] - `references` [EXTRACTED]
+- [[Auth dependency that uses the app state config.]] - `rationale_for` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
 - [[create_auth_dependency()]] - `calls` [EXTRACTED]
-- [[main.py_2]] - `contains` [EXTRACTED]
-- [[test_channel_ownership.py]] - `imports` [EXTRACTED]
-- [[test_email_owner_bypasses_pii.py]] - `imports` [EXTRACTED]
-- [[test_forward_stream.py]] - `imports` [EXTRACTED]
-- [[test_gateway_email_service.py]] - `imports` [EXTRACTED]
-- [[test_main_endpoints.py]] - `imports` [EXTRACTED]
-- [[test_op_proxy.py]] - `imports` [EXTRACTED]
+- [[dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

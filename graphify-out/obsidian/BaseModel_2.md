@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupConfig"
+community: "test_ssh_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupConfig
+  - community/test_ssh_endpointspy
 ---
 
 # BaseModel
 
 ## Connections
-- [[GroupConfig]] - `inherits` [EXTRACTED]
-- [[ProjectConfig]] - `inherits` [EXTRACTED]
-- [[TeamsConfig]] - `inherits` [EXTRACTED]
+- [[SSHConfig]] - `inherits` [EXTRACTED]
+- [[SSHHostConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupConfig
+#graphify/code #graphify/EXTRACTED #community/test_ssh_endpointspy

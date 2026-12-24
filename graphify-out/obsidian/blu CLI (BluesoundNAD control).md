@@ -1,16 +1,16 @@
 ---
 source_file: "skills/openclaw/blucli/SKILL.md"
 type: "concept"
-community: "Community 1959"
+community: "blucli/SKILL.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1959
+  - community/blucli/SKILLmd
 ---
 
 # blu CLI (Bluesound/NAD control)
 
 ## Connections
-- [[SKILL_209]] - `implements` [EXTRACTED]
+- [[blucliSKILL]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1959
+#graphify/concept #graphify/EXTRACTED #community/blucli/SKILLmd
