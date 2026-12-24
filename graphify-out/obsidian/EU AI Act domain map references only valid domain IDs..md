@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "rationale"
-community: "Community 1097"
+community: "compute_scorecard"
 location: "L944"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1097
+  - community/compute_scorecard
 ---
 
 # EU AI Act domain map references only valid domain IDs.
 
 ## Connections
-- [[.test_eu_ai_act_domain_map_valid()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_eu_ai_act_domain_map_valid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1097
+#graphify/rationale #graphify/EXTRACTED #community/compute_scorecard

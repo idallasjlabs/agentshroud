@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AI Tools Configuration Guide]] - `contains` [EXTRACTED]
 - [[API Keys]] - `contains` [EXTRACTED]
-- [[MCP Servers_1]] - `contains` [EXTRACTED]
+- [[MCP Servers]] - `contains` [EXTRACTED]
 - [[Required Tools]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Environment_Setup

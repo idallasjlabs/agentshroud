@@ -1,17 +1,16 @@
 ---
-source_file: "firmware/voice-terminal/test/test_playback_state/stubs/bsp/esp-bsp.h"
+source_file: ""
 type: "code"
-community: "Community 1610"
-location: "L17"
+community: "app_main.c"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1610
+  - community/app_mainc
 ---
 
 # esp_err_t
 
 ## Connections
-- [[bsp_iot_button_create()]] - `references` [EXTRACTED]
+- [[wakeword_init()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1610
+#graphify/code #graphify/EXTRACTED #community/app_mainc

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_main_simple.py"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_main_simplepy
+  - community/AgentTarget
 ---
 
 # Exception
 
 ## Connections
-- [[global_exception_handler()]] - `references` [EXTRACTED]
+- [[ForwardError]] - `inherits` [EXTRACTED]
+- [[RouterError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_main_simplepy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

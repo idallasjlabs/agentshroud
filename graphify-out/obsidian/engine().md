@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_a2a_policy.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 45"
-location: "L50"
+community: "MCPPolicyEngine"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/MCPPolicyEngine
 ---
 
 # engine()
 
 ## Connections
-- [[A2APolicyEngine_2]] - `references` [EXTRACTED]
+- [[MCPPolicyEngine]] - `uses` [INFERRED]
 - [[_base_config()]] - `calls` [EXTRACTED]
-- [[test_a2a_policy.py]] - `contains` [EXTRACTED]
+- [[fixture_73]] - `references` [EXTRACTED]
+- [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

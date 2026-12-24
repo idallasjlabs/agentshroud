@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_ctx"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_ctx
+  - community/SecureBrowser
 ---
 
 # Exception
 
 ## Connections
-- [[ApprovalDenied]] - `inherits` [EXTRACTED]
-- [[ApprovalPending]] - `inherits` [EXTRACTED]
+- [[SecurityError_2]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_ctx
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

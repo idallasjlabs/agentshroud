@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolACLEnforcer"
+community: "LockdownLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/LockdownLevel
 ---
 
 # Enum
 
 ## Connections
-- [[TrustLevel_1]] - `inherits` [EXTRACTED]
-- [[ViolationType]] - `inherits` [EXTRACTED]
-- [[progressive_trust_config.py]] - `imports_from` [EXTRACTED]
+- [[LockdownLevel]] - `inherits` [EXTRACTED]
+- [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/LockdownLevel

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/incident-response.md"
 type: "document"
-community: "Community 304"
+community: "AgentShroud Incident Response Plan"
 location: "L581"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_304
+  - community/AgentShroud_Incident_Response_Plan
 ---
 
 # External Contacts
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Contact Information]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_304
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Incident_Response_Plan

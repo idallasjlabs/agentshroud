@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "SecureBrowser"
+community: "TestInjectionDetection"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/TestInjectionDetection
 ---
 
 # Enum
 
 ## Connections
-- [[RiskLevel_4]] - `inherits` [EXTRACTED]
-- [[securebrowserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
+- [[FindingType]] - `inherits` [EXTRACTED]
+- [[ThreatLevel]] - `inherits` [EXTRACTED]
+- [[mcp_inspector.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/TestInjectionDetection

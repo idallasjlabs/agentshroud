@@ -1,23 +1,23 @@
 ---
 source_file: "scripts/export-bot-conversations.py"
 type: "code"
-community: "Community 502"
+community: "export-bot-conversations.py"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/export-bot-conversationspy
 ---
 
 # export_openclaw()
 
 ## Connections
-- [[Path_54]] - `references` [EXTRACTED]
+- [[Path_48]] - `references` [EXTRACTED]
 - [[_docker_read_file()]] - `calls` [EXTRACTED]
 - [[_extract_text()]] - `calls` [EXTRACTED]
 - [[agentshroud-openclaw bot container]] - `references` [EXTRACTED]
-- [[datetime_7]] - `references` [EXTRACTED]
+- [[datetime_5]] - `references` [EXTRACTED]
 - [[export-bot-conversations.py]] - `contains` [EXTRACTED]
-- [[main()_20]] - `calls` [EXTRACTED]
+- [[main()_25]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

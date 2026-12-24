@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/middleware.py.md"
 type: "document"
-community: "Community 660"
+community: "middleware.py"
 location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_660
+  - community/middlewarepy
 ---
 
 # Extended v0.8.0 Modules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Security Modules Initialized]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_660
+#graphify/document #graphify/EXTRACTED #community/middlewarepy

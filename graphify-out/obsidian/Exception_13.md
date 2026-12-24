@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "make_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/make_proxy
 ---
 
 # Exception
 
 ## Connections
-- [[TokenRejected]] - `inherits` [EXTRACTED]
+- [[dot-__init__()_93]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/make_proxy

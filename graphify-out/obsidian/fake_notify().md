@@ -12,6 +12,6 @@ tags:
 # fake_notify()
 
 ## Connections
-- [[dot-_make_proxy()_5]] - `contains` [EXTRACTED]
+- [[dot-_make_proxy()_4]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

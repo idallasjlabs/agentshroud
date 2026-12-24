@@ -1,17 +1,17 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: ""
 type: "code"
-community: "Community 707"
-location: "L12"
+community: "WebContentScanner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_707
+  - community/WebContentScanner
 ---
 
-# enum
+# Enum
 
 ## Connections
-- [[support]] - `contains` [EXTRACTED]
+- [[FindingSeverity]] - `inherits` [EXTRACTED]
+- [[web_content_scanner.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_707
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

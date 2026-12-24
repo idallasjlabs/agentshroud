@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_hot_reload.py"
 type: "rationale"
-community: "Community 585"
+community: "ingest_api/config.py"
 location: "L71"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/ingest_api/configpy
 ---
 
 # Every GatewayConfig field is classified exactly once, disjointly.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_field_partition_is_disjoint_and_covers_model()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_585
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy

@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_cli_coverage.py"
+source_file: ""
 type: "code"
-community: "Community 270"
-location: "L49"
+community: "EdgeStore"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_270
+  - graphify/EXTRACTED
+  - community/EdgeStore
 ---
 
 # Exception
 
 ## Connections
-- [[SCLClient]] - `uses` [INFERRED]
-- [[_patch_urlopen()]] - `references` [EXTRACTED]
+- [[ApprovalDenied]] - `inherits` [EXTRACTED]
+- [[ApprovalPending]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_270
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_group_rbac.py"
+source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "Community 9"
-location: "L99"
+community: "ToolACLEnforcer"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/ToolACLEnforcer
 ---
 
 # enforcer()
 
 ## Connections
-- [[ToolACLEnforcer]] - `calls` [EXTRACTED]
-- [[test_group_rbac.py]] - `contains` [EXTRACTED]
+- [[ToolACLConfig]] - `uses` [INFERRED]
+- [[ToolACLEnforcer]] - `uses` [INFERRED]
+- [[fixture_27]] - `references` [EXTRACTED]
+- [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "SecureBrowser"
+community: "prompt_guard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/prompt_guardpy
 ---
 
 # Enum
 
 ## Connections
-- [[RiskLevel_3]] - `inherits` [EXTRACTED]
-- [[openclawskillsi-browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
+- [[ThreatAction]] - `inherits` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/prompt_guardpy

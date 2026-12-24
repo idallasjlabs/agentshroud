@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: "skills/custom/securebrowser/SKILL.md"
 type: "document"
-community: "Community 260"
-location: "L203"
+community: "SecureBrowser - Enterprise Secure Browser Automation"
+location: "L196"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/SecureBrowser_-_Enterprise_Secure_Browser_Automation
 ---
 
 # Example: Apple ID Creation (Semi-Automated)
 
 ## Connections
-- [[Browser — Secure Browser Automation]] - `contains` [EXTRACTED]
+- [[SecureBrowser - Enterprise Secure Browser Automation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_260
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automation

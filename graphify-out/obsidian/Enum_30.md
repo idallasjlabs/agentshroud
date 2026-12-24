@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "TestWebProxySecurityIntegration"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/TestWebProxySecurityIntegration
 ---
 
 # Enum
 
 ## Connections
-- [[InjectionAction]] - `inherits` [EXTRACTED]
-- [[InjectionSeverity]] - `inherits` [EXTRACTED]
-- [[tool_result_injection.py]] - `imports_from` [EXTRACTED]
+- [[MockEgressChannel]] - `inherits` [EXTRACTED]
+- [[MockThreatLevel]] - `inherits` [EXTRACTED]
+- [[test_web_proxy_security.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

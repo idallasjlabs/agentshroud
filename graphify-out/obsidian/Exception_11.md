@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_make_token"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_token
+  - community/SecureBrowser
 ---
 
 # Exception
 
 ## Connections
-- [[TokenError]] - `inherits` [EXTRACTED]
+- [[SecurityError_3]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_token
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

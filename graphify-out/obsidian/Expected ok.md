@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/agents/i-tw.md"
+source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 360"
-location: "L116"
+community: "hermes/skills/i-cr/SKILL.md"
+location: "L113"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_360
+  - community/hermes/skills/i-cr/SKILLmd
 ---
 
 # Expected: "ok"
 
 ## Connections
-- [[i-tw]] - `contains` [EXTRACTED]
+- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[hermesskillsi-twSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_360
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd

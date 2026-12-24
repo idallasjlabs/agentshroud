@@ -1,18 +1,17 @@
 ---
-source_file: "docker/tests/test-op-auth.sh"
+source_file: "docs/project-map/src/check.mjs"
 type: "code"
-community: "Community 1710"
-location: "L14"
+community: "check.mjs"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1710
+  - community/checkmjs
 ---
 
 # fail()
 
 ## Connections
-- [[test-op-auth.sh]] - `defines` [EXTRACTED]
-- [[test-op-auth.sh script]] - `calls` [EXTRACTED]
+- [[check.mjs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1710
+#graphify/code #graphify/EXTRACTED #community/checkmjs

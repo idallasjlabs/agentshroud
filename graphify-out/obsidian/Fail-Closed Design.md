@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md"
 type: "document"
-community: "Community 823"
+community: "mcp-proxy-wrapper.js"
 location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_823
+  - community/mcp-proxy-wrapperjs
 ---
 
 # Fail-Closed Design
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Key Behavior]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_823
+#graphify/document #graphify/EXTRACTED #community/mcp-proxy-wrapperjs

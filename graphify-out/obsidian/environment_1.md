@@ -1,18 +1,20 @@
 ---
 source_file: "opencode.json"
 type: "code"
-community: "Community 143"
-location: "L40"
+community: "mcp"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/mcp
 ---
 
 # environment
 
 ## Connections
-- [[PATH_6]] - `contains` [EXTRACTED]
-- [[safari_5]] - `contains` [EXTRACTED]
+- [[PATH_12]] - `contains` [EXTRACTED]
+- [[autoOpenFile]] - `contains` [EXTRACTED]
+- [[outputPath]] - `contains` [EXTRACTED]
+- [[xmind]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/mcp

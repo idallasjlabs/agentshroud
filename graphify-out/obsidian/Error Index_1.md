@@ -1,26 +1,26 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Error Index.md"
 type: "document"
-community: "Community 1002"
-location: "L9"
+community: "Architecture Overview.md"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1002
+  - community/Architecture_Overviewmd
 ---
 
-# Error Index
+# Error Index.md
 
 ## Connections
-- [[Auth Errors_2]] - `contains` [EXTRACTED]
-- [[Container Errors_2]] - `contains` [EXTRACTED]
-- [[Egress Filter Errors_2]] - `contains` [EXTRACTED]
+- [[dot-agentsagentssav]] - `references` [EXTRACTED]
+- [[dot-cursoragentssav]] - `references` [EXTRACTED]
+- [[dot-ompagentssav]] - `references` [EXTRACTED]
+- [[dot-opencodeagentssav]] - `references` [EXTRACTED]
 - [[Error Index]] - `contains` [EXTRACTED]
-- [[HTTP Status Codes]] - `contains` [EXTRACTED]
-- [[MCP Proxy Errors]] - `contains` [EXTRACTED]
-- [[PII Pipeline Errors]] - `contains` [EXTRACTED]
-- [[Prompt Injection Blocks]] - `contains` [EXTRACTED]
-- [[Related Notes_58]] - `contains` [EXTRACTED]
-- [[Startup Errors]] - `contains` [EXTRACTED]
+- [[Quick Reference_15]] - `references` [EXTRACTED]
+- [[i-sav SKILL (System Audit Vault, Obsidian)]] - `references` [EXTRACTED]
+- [[i-sav.agent]] - `references` [EXTRACTED]
+- [[openclawskillsi-savSKILL]] - `references` [EXTRACTED]
+- [[savSKILL]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1002
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd

@@ -1,17 +1,18 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: ""
 type: "code"
-community: "Community 1495"
-location: "L36"
+community: "multi_turn_tracker.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1495
+  - community/multi_turn_trackerpy
 ---
 
-# enum
+# Enum
 
 ## Connections
-- [[additionalProperties_2]] - `contains` [EXTRACTED]
+- [[AlertLevel]] - `inherits` [EXTRACTED]
+- [[DisclosureCategory]] - `inherits` [EXTRACTED]
+- [[multi_turn_tracker.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1495
+#graphify/code #graphify/EXTRACTED #community/multi_turn_trackerpy

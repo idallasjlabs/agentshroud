@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/mac-app-discovery.md"
+source_file: ".omp/agents/apollo.md"
 type: "document"
-community: "Community 395"
-location: "L341"
+community: "Technical Specification"
+location: "L122"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_395
+  - community/Technical_Specification
 ---
 
 # Error Handling
 
 ## Connections
-- [[Mac App Discovery Skill]] - `contains` [EXTRACTED]
+- [[Technical Specification_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_395
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

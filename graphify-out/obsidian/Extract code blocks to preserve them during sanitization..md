@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "Community 85"
+community: ".sanitize"
 location: "L146"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/sanitize
 ---
 
 # Extract code blocks to preserve them during sanitization.
 
 ## Connections
-- [[._extract_code_blocks()]] - `rationale_for` [EXTRACTED]
+- [[dot-_extract_code_blocks()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_85
+#graphify/rationale #graphify/EXTRACTED #community/sanitize

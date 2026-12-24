@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "multi_turn_tracker.py"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_turn_trackerpy
+  - community/SecureBrowser
 ---
 
 # Enum
 
 ## Connections
-- [[AlertLevel]] - `inherits` [EXTRACTED]
-- [[DisclosureCategory]] - `inherits` [EXTRACTED]
-- [[multi_turn_tracker.py]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_2]] - `inherits` [EXTRACTED]
+- [[hermesskillsi-browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_turn_trackerpy
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

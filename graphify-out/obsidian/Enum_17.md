@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyRotationManager"
+community: "KeyRotationConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/KeyRotationConfig
 ---
 
 # Enum
@@ -14,4 +14,4 @@ tags:
 - [[RotationStatus]] - `inherits` [EXTRACTED]
 - [[key_rotation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig

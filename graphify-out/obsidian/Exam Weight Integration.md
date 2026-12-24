@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/atlas.md"
+source_file: "docker/config/hermes/skills/i-atlas/SKILL.md"
 type: "document"
-community: "Community 643"
-location: "L135"
+community: "Atlas — Curriculum Architect"
+location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_643
+  - community/Atlas__Curriculum_Architect
 ---
 
 # Exam Weight Integration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OKE Channel — CPA Exam Context]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_643
+#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

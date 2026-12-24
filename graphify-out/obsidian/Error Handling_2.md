@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/apollo/SKILL.md"
+source_file: ".opencode/agents/apollo.md"
 type: "document"
-community: "Community 800"
-location: "L121"
+community: "Technical Specification"
+location: "L122"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_800
+  - community/Technical_Specification
 ---
 
 # Error Handling
 
 ## Connections
-- [[Technical Specification_1]] - `contains` [EXTRACTED]
+- [[Technical Specification_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_800
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

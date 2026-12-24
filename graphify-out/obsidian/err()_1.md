@@ -1,31 +1,19 @@
 ---
-source_file: "scripts/sunday-upgrade-apply.sh"
+source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 77"
-location: "L146"
+community: "sunday-scan.sh"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/sunday-scansh
 ---
 
 # err()
 
 ## Connections
-- [[_agent_selfcheck()]] - `calls` [EXTRACTED]
-- [[_assert_head_unchanged()]] - `calls` [EXTRACTED]
-- [[_attempt_rollback()]] - `calls` [EXTRACTED]
-- [[_container_is_up()]] - `calls` [EXTRACTED]
-- [[_ensure_build_space()]] - `calls` [EXTRACTED]
-- [[_take_apply_lock()]] - `calls` [EXTRACTED]
-- [[check_noop_gate()]] - `calls` [EXTRACTED]
-- [[die()_2]] - `calls` [EXTRACTED]
-- [[head-guard function extraction (line-number sed)]] - `references` [EXTRACTED]
-- [[phase_apply()]] - `calls` [EXTRACTED]
-- [[phase_baseline()]] - `calls` [EXTRACTED]
-- [[phase_preflight()]] - `calls` [EXTRACTED]
-- [[phase_verify()]] - `calls` [EXTRACTED]
-- [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
-- [[sunday-upgrade-apply.sh script]] - `calls` [EXTRACTED]
+- [[_sunday_trivy_json()]] - `calls` [EXTRACTED]
+- [[sunday-scan.sh]] - `defines` [EXTRACTED]
+- [[sunday_run_built_image_gate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/sunday-scansh

@@ -1,20 +1,16 @@
 ---
-source_file: "firmware/voice-terminal/main/audio.c"
+source_file: ""
 type: "code"
-community: "Community 164"
-location: "L41"
+community: "iot_button_register_cb"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_164
+  - community/iot_button_register_cb
 ---
 
 # esp_err_t
 
 ## Connections
-- [[audio_init()]] - `references` [EXTRACTED]
-- [[audio_play()]] - `references` [EXTRACTED]
-- [[audio_preinit()]] - `references` [EXTRACTED]
-- [[audio_set_volume()]] - `references` [EXTRACTED]
+- [[bsp_iot_button_create()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_164
+#graphify/code #graphify/EXTRACTED #community/iot_button_register_cb

@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-09-06-20260906-0808.md"
 type: "document"
-community: "Community 506"
+community: "SecurityFinding"
 location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_506
+  - community/SecurityFinding
 ---
 
 # Environment Mapping
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Weekly Upgrade — 2026-09-06]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_506
+#graphify/document #graphify/EXTRACTED #community/SecurityFinding

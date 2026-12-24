@@ -1,18 +1,17 @@
 ---
-source_file: "docs/planning/reviews/phase-review-p0-2026-02-23.md"
+source_file: "docs/security/threat-model.md"
 type: "document"
-community: "Community 469"
-location: "L6"
+community: "AgentShroud Threat Model (STRIDE Analysis)"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_469
+  - community/AgentShroud_Threat_Model_STRIDE_Analysis
 ---
 
 # Executive Summary
 
 ## Connections
-- [[Phase Review P0 - Core Pipeline Wiring]] - `contains` [EXTRACTED]
-- [[Phase Review P0 — Core Pipeline Wiring]] - `contains` [EXTRACTED]
+- [[AgentShroud Threat Model (STRIDE Analysis)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_469
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Threat_Model_STRIDE_Analysis

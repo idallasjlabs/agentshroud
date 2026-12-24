@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "Community 2405"
+community: "EnhancedApprovalQueue.submit"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2405
+  - community/EnhancedApprovalQueuesubmit
 ---
 
 # EnhancedApprovalQueue.submit
 
-#graphify/code #graphify/EXTRACTED #community/Community_2405
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueuesubmit

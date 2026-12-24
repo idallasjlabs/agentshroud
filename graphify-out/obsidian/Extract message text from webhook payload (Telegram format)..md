@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "rationale"
-community: "Community 432"
+community: "UserSessionManager"
 location: "L341"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_432
+  - community/UserSessionManager
 ---
 
 # Extract message text from webhook payload (Telegram format).
 
 ## Connections
-- [[._extract_message()]] - `rationale_for` [EXTRACTED]
+- [[dot-_extract_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_432
+#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager

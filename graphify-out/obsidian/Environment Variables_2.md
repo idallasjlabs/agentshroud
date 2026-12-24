@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md"
+source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 823"
-location: "L43"
+community: "AgentShroud Setup Guide"
+location: "L698"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_823
+  - community/AgentShroud_Setup_Guide
 ---
 
 # Environment Variables
 
 ## Connections
-- [[mcp-proxy-wrapper.js_2]] - `contains` [EXTRACTED]
+- [[Multi-Instance Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_823
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Setup_Guide

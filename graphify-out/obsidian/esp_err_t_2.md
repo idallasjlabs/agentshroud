@@ -1,17 +1,17 @@
 ---
-source_file: "firmware/voice-terminal/main/wakeword.c"
+source_file: ""
 type: "code"
-community: "Community 164"
-location: "L178"
+community: "ota.c"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_164
+  - community/otac
 ---
 
 # esp_err_t
 
 ## Connections
-- [[wakeword_init()]] - `references` [EXTRACTED]
+- [[_http_event_handler()]] - `references` [EXTRACTED]
+- [[ota_check()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_164
+#graphify/code #graphify/EXTRACTED #community/otac
