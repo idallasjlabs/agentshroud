@@ -1,21 +1,23 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "code"
-community: "Community 881"
+community: "outbound_filter.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_881
+  - community/outbound_filterpy
 ---
 
 # test_outbound_filter.py
 
 ## Connections
+- [[Comprehensive tests for the Outbound Information Filter Tests all filtering…]] - `rationale_for` [EXTRACTED]
 - [[InfoCategory]] - `imports` [EXTRACTED]
 - [[OutboundInfoFilter]] - `imports` [EXTRACTED]
 - [[TestFabricatedSecurityNotice]] - `contains` [EXTRACTED]
-- [[TestIntegration]] - `contains` [EXTRACTED]
+- [[TestIntegration_1]] - `contains` [EXTRACTED]
 - [[TestOutboundInfoFilter]] - `contains` [EXTRACTED]
+- [[outbound_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_881
+#graphify/code #graphify/EXTRACTED #community/outbound_filterpy

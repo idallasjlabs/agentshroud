@@ -1,17 +1,18 @@
 ---
 source_file: "gateway/tests/test_hermes_cron_seed.py"
 type: "code"
-community: "Community 430"
+community: "test_hermes_cron_seed.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_430
+  - community/test_hermes_cron_seedpy
 ---
 
 # test_hermes_cron_seed.py
 
 ## Connections
+- [[Validate that init-config.sh cron jobs and jobs.yaml stay in sync. Prevents…]] - `rationale_for` [EXTRACTED]
 - [[_injectable_providers()]] - `contains` [EXTRACTED]
 - [[_parse_cron_names_from_sh()]] - `contains` [EXTRACTED]
 - [[_parse_job_names_from_yaml()]] - `contains` [EXTRACTED]
@@ -28,4 +29,4 @@ tags:
 - [[test_seed_cron_supports_optional_model_and_provider_args()]] - `contains` [EXTRACTED]
 - [[test_stability_report_job_present()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_430
+#graphify/code #graphify/EXTRACTED #community/test_hermes_cron_seedpy

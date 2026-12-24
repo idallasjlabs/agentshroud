@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "Community 87"
+community: "make_httpx_fetcher"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/make_httpx_fetcher
 ---
 
 # test_intel_endpoint.py
@@ -17,12 +17,16 @@ tags:
 - [[TestHttpxFetcher]] - `contains` [EXTRACTED]
 - [[TestSubmitAuth]] - `contains` [EXTRACTED]
 - [[TestSubmitEndpoint]] - `contains` [EXTRACTED]
+- [[Tests for POST apiintelreports — verified competitive-intel submission…]] - `rationale_for` [EXTRACTED]
 - [[_FakeFetcher_1]] - `contains` [EXTRACTED]
 - [[_StreamResp]] - `contains` [EXTRACTED]
 - [[_draft()]] - `contains` [EXTRACTED]
 - [[_inject_fetcher()]] - `contains` [EXTRACTED]
-- [[client()_8]] - `contains` [EXTRACTED]
+- [[api.py_2]] - `imports_from` [EXTRACTED]
+- [[citation_verifier.py]] - `imports_from` [EXTRACTED]
+- [[client()_12]] - `contains` [EXTRACTED]
+- [[fastapi_1]] - `imports_from` [EXTRACTED]
 - [[make_httpx_fetcher()]] - `imports` [EXTRACTED]
-- [[require_auth()_1]] - `imports` [EXTRACTED]
+- [[require_auth()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher

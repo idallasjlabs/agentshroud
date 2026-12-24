@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "Community 21"
+community: "test_mcp_proxy.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/test_mcp_proxypy
 ---
 
 # test_mcp_proxy_coverage.py
 
 ## Connections
 - [[ConnectionPool]] - `imports` [EXTRACTED]
+- [[Coverage tests for gatewayproxymcp_proxy.py. Targets the branches not…]] - `rationale_for` [EXTRACTED]
 - [[FakeApprovalQueue]] - `contains` [EXTRACTED]
 - [[FakeConn]] - `contains` [EXTRACTED]
 - [[FakeProcess]] - `contains` [EXTRACTED]
@@ -44,5 +45,10 @@ tags:
 - [[make_call()]] - `contains` [EXTRACTED]
 - [[make_config()]] - `contains` [EXTRACTED]
 - [[make_proxy()_1]] - `contains` [EXTRACTED]
+- [[mcp_audit.py]] - `imports_from` [EXTRACTED]
+- [[mcp_config.py_2]] - `imports_from` [EXTRACTED]
+- [[mcp_inspector.py]] - `imports_from` [EXTRACTED]
+- [[mcp_permissions.py]] - `imports_from` [EXTRACTED]
+- [[mcp_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

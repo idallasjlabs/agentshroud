@@ -1,18 +1,18 @@
 ---
 source_file: "tests/startup_smoke/test_openclaw_readiness_retry.sh"
 type: "code"
-community: "Community 1754"
+community: "test_openclaw_readiness_retry.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1754
+  - community/test_openclaw_readiness_retrysh
 ---
 
 # test_openclaw_readiness_retry.sh
 
 ## Connections
-- [[check()_16]] - `defines` [EXTRACTED]
+- [[check()_14]] - `defines` [EXTRACTED]
 - [[test_openclaw_readiness_retry.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1754
+#graphify/code #graphify/EXTRACTED #community/test_openclaw_readiness_retrysh

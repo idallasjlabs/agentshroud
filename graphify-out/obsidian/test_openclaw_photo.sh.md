@@ -1,18 +1,18 @@
 ---
 source_file: "tests/startup_smoke/test_openclaw_photo.sh"
 type: "code"
-community: "Community 1753"
+community: "test_openclaw_photo.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1753
+  - community/test_openclaw_photosh
 ---
 
 # test_openclaw_photo.sh
 
 ## Connections
-- [[check()_15]] - `defines` [EXTRACTED]
+- [[check()_13]] - `defines` [EXTRACTED]
 - [[test_openclaw_photo.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1753
+#graphify/code #graphify/EXTRACTED #community/test_openclaw_photosh

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 30"
+community: "test_llm_proxy.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/test_llm_proxypy
 ---
 
 # test_llm_proxy.py
@@ -45,6 +45,7 @@ tags:
 - [[test_proxy_messages_strips_openai_local_prefix_and_routes_to_backend()]] - `contains` [EXTRACTED]
 - [[test_proxy_messages_timeout_returns_anthropic_compatible_fallback()]] - `contains` [EXTRACTED]
 - [[test_proxy_messages_timeout_returns_openai_compatible_fallback()]] - `contains` [EXTRACTED]
+- [[test_rapid_mlx_default_model_id_is_served_name_not_weights_path()]] - `contains` [EXTRACTED]
 - [[test_scan_request_data_scans_messages_without_name_error()]] - `contains` [EXTRACTED]
 - [[test_streaming_cloud_non_quota_400_also_propagates()]] - `contains` [EXTRACTED]
 - [[test_streaming_connect_failure_keeps_in_stream_error_frame()]] - `contains` [EXTRACTED]
@@ -56,4 +57,4 @@ tags:
 - [[test_streaming_with_head_reports_200_then_chunks()]] - `contains` [EXTRACTED]
 - [[test_streaming_with_head_reports_upstream_400_and_body()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

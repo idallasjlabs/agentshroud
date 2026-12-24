@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "Community 74"
+community: "test_edge_obsidian_vault.py"
 location: "L441"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/test_edge_obsidian_vaultpy
 ---
 
 # test_inbox_add_appends_wrapped_text()
@@ -15,8 +15,8 @@ tags:
 - [[FakeVault]] - `calls` [EXTRACTED]
 - [[_assert_wrapped()]] - `calls` [EXTRACTED]
 - [[_base_files()]] - `calls` [EXTRACTED]
-- [[_run()_3]] - `calls` [EXTRACTED]
+- [[_run()_4]] - `calls` [EXTRACTED]
 - [[_vault()]] - `calls` [EXTRACTED]
 - [[test_edge_obsidian_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy
