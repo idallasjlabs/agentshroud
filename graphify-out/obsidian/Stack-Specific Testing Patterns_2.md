@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-tdd.md"
+source_file: ".github/agents/i-tdd.agent.md"
 type: "document"
-community: "Community 880"
-location: "L47"
+community: "Skill: Test-Driven Development (TDD)"
+location: "L50"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_880
+  - community/Skill_Test-Driven_Development_TDD
 ---
 
 # Stack-Specific Testing Patterns
@@ -19,4 +19,4 @@ tags:
 - [[Step Function Input Validation_2]] - `contains` [EXTRACTED]
 - [[Zabbix API  →  `unittest.mock`_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_880
+#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

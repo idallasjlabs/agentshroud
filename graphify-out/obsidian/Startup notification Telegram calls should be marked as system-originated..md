@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "Community 208"
+community: "TestConfigValidation"
 location: "L409"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_208
+  - community/TestConfigValidation
 ---
 
 # Startup notification Telegram calls should be marked as system-originated.
 
 ## Connections
-- [[.test_startup_telegram_calls_use_system_header()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_startup_telegram_calls_use_system_header()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_208
+#graphify/rationale #graphify/EXTRACTED #community/TestConfigValidation

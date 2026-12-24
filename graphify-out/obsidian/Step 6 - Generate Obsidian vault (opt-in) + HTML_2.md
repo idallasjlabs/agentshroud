@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/graphify.md"
+source_file: ".agents/skills/graphify/SKILL.md"
 type: "document"
-community: "Community 464"
-location: "L263"
+community: "What You Must Do When Invoked"
+location: "L261"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_464
+  - community/What_You_Must_Do_When_Invoked
 ---
 
 # Step 6 - Generate Obsidian vault (opt-in) + HTML
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What You Must Do When Invoked_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_464
+#graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

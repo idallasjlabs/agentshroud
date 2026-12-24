@@ -1,17 +1,20 @@
 ---
-source_file: ".agents/skills/graphify/SKILL.md"
+source_file: "docker/config/hermes/skills/graphify/SKILL.md"
 type: "document"
-community: "Community 558"
+community: "What You Must Do When Invoked"
 location: "L146"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_558
+  - community/What_You_Must_Do_When_Invoked
 ---
 
 # Step 3 - Extract entities and relationships
 
 ## Connections
+- [[Part A - Structural extraction for code files_2]] - `contains` [EXTRACTED]
+- [[Part B - Semantic extraction (parallel subagents)_2]] - `contains` [EXTRACTED]
+- [[Part C - Merge AST + semantic into final extraction_2]] - `contains` [EXTRACTED]
 - [[What You Must Do When Invoked_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_558
+#graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/i-odev/SKILL.md"
 type: "document"
-community: "Community 329"
+community: "Mode A — Single task"
 location: "L384"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_329
+  - community/Mode_A__Single_task
 ---
 
 # Step 2 — Work through directories one at a time
 
 ## Connections
-- [[Mode B — Comprehensive review sweep_17]] - `contains` [EXTRACTED]
+- [[Mode B — Comprehensive review sweep_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_329
+#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

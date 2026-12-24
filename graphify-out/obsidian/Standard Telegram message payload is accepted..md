@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "Community 924"
+community: "app"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_924
+  - community/app
 ---
 
 # Standard Telegram message payload is accepted.
 
 ## Connections
-- [[.test_valid_payload_returns_200()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_valid_payload_returns_200()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_924
+#graphify/rationale #graphify/EXTRACTED #community/app

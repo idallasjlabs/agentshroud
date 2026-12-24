@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_citation_verifier.py"
 type: "rationale"
-community: "Community 87"
+community: "_FakeStreamResponse"
 location: "L317"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/_FakeStreamResponse
 ---
 
 # Stand-in for the object httpx.stream() yields as a context manager.
 
 ## Connections
-- [[_FakeStreamResponse]] - `rationale_for` [EXTRACTED]
+- [[_FakeStreamResponse_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_87
+#graphify/rationale #graphify/EXTRACTED #community/_FakeStreamResponse

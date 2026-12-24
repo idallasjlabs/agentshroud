@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/PAIRING_INSTRUCTIONS.md"
 type: "document"
-community: "Community 785"
+community: "OpenClaw Control UI Pairing Instructions"
 location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_785
+  - community/OpenClaw_Control_UI_Pairing_Instructions
 ---
 
 # Step 4: Verify Connection
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[✅ Step-by-Step Pairing Process]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_785
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Control_UI_Pairing_Instructions

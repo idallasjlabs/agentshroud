@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "Community 1557"
+community: "._extract_egress_targets"
 location: "L102"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1557
+  - community/_extract_egress_targets
 ---
 
 # Start the MCP server process.
 
 ## Connections
-- [[.start()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-start()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1557
+#graphify/rationale #graphify/EXTRACTED #community/_extract_egress_targets

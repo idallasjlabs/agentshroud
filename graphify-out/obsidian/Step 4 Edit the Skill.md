@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/skill-creator/SKILL.md"
 type: "document"
-community: "Community 293"
+community: "Skill Creation Process"
 location: "L294"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Skill_Creation_Process
 ---
 
 # Step 4: Edit the Skill
@@ -17,4 +17,4 @@ tags:
 - [[Start with Reusable Skill Contents]] - `contains` [EXTRACTED]
 - [[Update SKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_293
+#graphify/document #graphify/EXTRACTED #community/Skill_Creation_Process
