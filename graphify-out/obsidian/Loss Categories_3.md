@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec-defense.agent.md"
+source_file: "docker/config/openclaw/skills/i-sec-defense/SKILL.md"
 type: "document"
-community: "Community 732"
-location: "L19"
+community: "AgentShroud Blue Team Security Auditor"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_732
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # Loss Categories
 
 ## Connections
-- [[Methodology_3]] - `contains` [EXTRACTED]
+- [[Methodology_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_732
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

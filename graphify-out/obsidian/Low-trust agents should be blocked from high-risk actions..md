@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 278"
+community: "test_security_audit.py"
 location: "L429"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/test_security_auditpy
 ---
 
 # Low-trust agents should be blocked from high-risk actions.
 
 ## Connections
-- [[.test_trust_level_enforcement()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_trust_level_enforcement()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

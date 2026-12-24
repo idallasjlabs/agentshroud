@@ -1,23 +1,24 @@
 ---
-source_file: "scripts/migrate-cve-registry-ghsa.py"
+source_file: "gateway/inbound_edge/descriptors.py"
 type: "code"
-community: "Community 292"
-location: "L516"
+community: "test_edge_service_routes.py"
+location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_292
+  - community/test_edge_service_routespy
 ---
 
 # main()
 
 ## Connections
-- [[build_id_plan()]] - `calls` [EXTRACTED]
-- [[compute_stats()]] - `calls` [EXTRACTED]
-- [[gather_advisories()]] - `calls` [EXTRACTED]
-- [[load_registry()_1]] - `calls` [EXTRACTED]
-- [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
-- [[render_manual_review()]] - `calls` [EXTRACTED]
-- [[rewrite_registry_text()]] - `calls` [EXTRACTED]
+- [[_keychain_has()]] - `calls` [EXTRACTED]
+- [[_keychain_read()]] - `calls` [EXTRACTED]
+- [[_keychain_store()]] - `calls` [EXTRACTED]
+- [[build_manifest()]] - `calls` [EXTRACTED]
+- [[canonical_bytes()]] - `calls` [EXTRACTED]
+- [[descriptors.py]] - `contains` [EXTRACTED]
+- [[test_cli_verify_ok_and_bad_stdin()]] - `calls` [EXTRACTED]
+- [[verify_descriptors()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_292
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

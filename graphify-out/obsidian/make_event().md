@@ -1,33 +1,35 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "Community 298"
+community: "make_event"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/make_event
 ---
 
 # make_event()
 
 ## Connections
-- [[._alert()]] - `calls` [EXTRACTED]
-- [[._emit_privacy_event()]] - `calls` [EXTRACTED]
-- [[._emit_quarantine_event()]] - `calls` [EXTRACTED]
-- [[._record()]] - `calls` [EXTRACTED]
-- [[._record()_2]] - `calls` [EXTRACTED]
-- [[.approve()]] - `calls` [EXTRACTED]
-- [[.check_async()]] - `calls` [EXTRACTED]
-- [[.deny()]] - `calls` [EXTRACTED]
-- [[.request_approval()]] - `calls` [EXTRACTED]
-- [[.test_edge_gateway_event_is_forwarded()]] - `calls` [EXTRACTED]
-- [[.test_fan_out_honours_edge_subscription()]] - `calls` [EXTRACTED]
-- [[.test_unmapped_gateway_event_still_dropped()]] - `calls` [EXTRACTED]
-- [[Any_16]] - `references` [EXTRACTED]
-- [[GatewayEvent]] - `references` [EXTRACTED]
+- [[dot-_alert()]] - `calls` [EXTRACTED]
+- [[dot-_emit_privacy_event()]] - `calls` [EXTRACTED]
+- [[dot-_emit_quarantine_event()]] - `calls` [EXTRACTED]
+- [[dot-_record()]] - `calls` [EXTRACTED]
+- [[dot-_record()_1]] - `calls` [EXTRACTED]
+- [[dot-approve()]] - `calls` [EXTRACTED]
+- [[dot-check_async()]] - `calls` [EXTRACTED]
+- [[dot-deny()]] - `calls` [EXTRACTED]
+- [[dot-request_approval()]] - `calls` [EXTRACTED]
+- [[dot-test_edge_gateway_event_is_forwarded()]] - `calls` [EXTRACTED]
+- [[dot-test_fan_out_honours_edge_subscription()]] - `calls` [EXTRACTED]
+- [[dot-test_unmapped_gateway_event_still_dropped()]] - `calls` [EXTRACTED]
+- [[Any_67]] - `references` [EXTRACTED]
+- [[GatewayEvent]] - `calls` [EXTRACTED]
 - [[Helper to create a GatewayEvent with current timestamp]] - `rationale_for` [EXTRACTED]
 - [[_alert_event()]] - `calls` [EXTRACTED]
+- [[_event_stream()]] - `calls` [EXTRACTED]
+- [[_execute_and_record()]] - `calls` [EXTRACTED]
 - [[_record_scanner_result()]] - `calls` [EXTRACTED]
 - [[activity_websocket()]] - `calls` [EXTRACTED]
 - [[approval.py]] - `imports` [EXTRACTED]
@@ -46,8 +48,8 @@ tags:
 - [[event_bus.py]] - `contains` [EXTRACTED]
 - [[forward.py]] - `imports` [EXTRACTED]
 - [[forward_content()]] - `calls` [EXTRACTED]
-- [[main.py_2]] - `imports` [EXTRACTED]
-- [[mcp_proxy.py]] - `imports` [EXTRACTED]
+- [[ingest_apimain.py]] - `imports` [EXTRACTED]
+- [[mcp_proxy.py_2]] - `imports` [EXTRACTED]
 - [[receive_security_alert()]] - `calls` [EXTRACTED]
 - [[release_blocked_message()]] - `calls` [EXTRACTED]
 - [[release_blocked_outbound()]] - `calls` [EXTRACTED]
@@ -78,4 +80,4 @@ tags:
 - [[test_ws_egress_receives_privacy_event()]] - `calls` [EXTRACTED]
 - [[test_ws_egress_receives_scanner_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/EXTRACTED #community/make_event

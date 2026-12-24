@@ -1,26 +1,16 @@
 ---
-source_file: "gateway/ingest_api/lifespan.py"
+source_file: ""
 type: "code"
-community: "Community 97"
-location: "L65"
+community: "test_edge_service_routes.py"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_97
+  - graphify/EXTRACTED
+  - community/test_edge_service_routespy
 ---
 
 # LogRecord
 
 ## Connections
-- [[.filter()_1]] - `references` [EXTRACTED]
-- [[AlertTelegramRelay]] - `uses` [INFERRED]
-- [[DataLedger]] - `uses` [INFERRED]
-- [[EventBus]] - `uses` [INFERRED]
-- [[GroupRegistry]] - `uses` [INFERRED]
-- [[MiddlewareManager]] - `uses` [INFERRED]
-- [[MultiAgentRouter]] - `uses` [INFERRED]
-- [[PIISanitizer]] - `uses` [INFERRED]
-- [[RBACConfig_1]] - `uses` [INFERRED]
-- [[UserSessionManager]] - `uses` [INFERRED]
+- [[dot-filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

@@ -1,26 +1,25 @@
 ---
-source_file: "scripts/triage-cve-mitigations.py"
+source_file: "scripts/generate_branding_assets.py"
 type: "code"
-community: "Community 90"
-location: "L1254"
+community: "generate_branding_assets.py"
+location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/generate_branding_assetspy
 ---
 
 # main()
 
 ## Connections
-- [[CLI entry point.      Args         argv Optional argv override (for tests).]] - `rationale_for` [EXTRACTED]
-- [[_rel()]] - `calls` [EXTRACTED]
-- [[gap_report_path()]] - `calls` [EXTRACTED]
-- [[render_gap_report()]] - `calls` [EXTRACTED]
-- [[rewrite_registry_text()_1]] - `calls` [EXTRACTED]
-- [[summarize()]] - `calls` [EXTRACTED]
-- [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
-- [[triage_agent()]] - `calls` [EXTRACTED]
-- [[triage_agent_full()]] - `calls` [EXTRACTED]
-- [[untriageable_reason()]] - `calls` [EXTRACTED]
+- [[generate_branding_assets.py]] - `contains` [EXTRACTED]
+- [[generate_email()]] - `calls` [EXTRACTED]
+- [[generate_favicons()]] - `calls` [EXTRACTED]
+- [[generate_feature_icons()]] - `calls` [EXTRACTED]
+- [[generate_icon_sizes()]] - `calls` [EXTRACTED]
+- [[generate_presentation()]] - `calls` [EXTRACTED]
+- [[generate_social()]] - `calls` [EXTRACTED]
+- [[generate_svg_logos()]] - `calls` [EXTRACTED]
+- [[generate_variants()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy

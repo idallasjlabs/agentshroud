@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_session_security.py"
 type: "code"
-community: "Community 485"
+community: "SessionManager"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_485
+  - community/SessionManager
 ---
 
 # manager()
 
 ## Connections
-- [[SessionManager]] - `calls` [EXTRACTED]
+- [[SessionManager]] - `uses` [INFERRED]
+- [[fixture_92]] - `references` [EXTRACTED]
 - [[test_session_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_485
+#graphify/code #graphify/EXTRACTED #community/SessionManager

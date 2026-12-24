@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/apple-reminders/SKILL.md"
 type: "document"
-community: "Community 836"
+community: "Apple Reminders CLI (remindctl)"
 location: "L70"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_836
+  - community/Apple_Reminders_CLI_remindctl
 ---
 
 # Manage Lists
 
 ## Connections
-- [[Common Commands]] - `contains` [EXTRACTED]
+- [[Common Commands_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_836
+#graphify/document #graphify/EXTRACTED #community/Apple_Reminders_CLI_remindctl

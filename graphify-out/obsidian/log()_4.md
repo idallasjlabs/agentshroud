@@ -1,23 +1,18 @@
 ---
-source_file: "docker/scripts/security-scan.sh"
+source_file: "docker/wazuh/services.d/wazuh-watchdog/run"
 type: "code"
-community: "Community 1195"
-location: "L18"
+community: "run"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1195
+  - community/run
 ---
 
 # log()
 
 ## Connections
-- [[alert_if_critical()]] - `calls` [EXTRACTED]
-- [[run_clamav()]] - `calls` [EXTRACTED]
-- [[run_oscap()]] - `calls` [EXTRACTED]
-- [[run_sbom()]] - `calls` [EXTRACTED]
-- [[run_trivy()]] - `calls` [EXTRACTED]
-- [[security-scan.sh]] - `defines` [EXTRACTED]
-- [[security-scan.sh script]] - `calls` [EXTRACTED]
+- [[run_2]] - `defines` [EXTRACTED]
+- [[run script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1195
+#graphify/code #graphify/EXTRACTED #community/run

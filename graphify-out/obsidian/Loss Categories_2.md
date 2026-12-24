@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/sec-defense.md"
+source_file: "docker/config/hermes/skills/i-sec-defense/SKILL.md"
 type: "document"
-community: "Community 738"
-location: "L16"
+community: "AgentShroud Blue Team Security Auditor"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_738
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # Loss Categories
 
 ## Connections
-- [[Methodology_2]] - `contains` [EXTRACTED]
+- [[Methodology_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_738
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

@@ -1,18 +1,19 @@
 ---
-source_file: "scripts/gemini-review.py"
+source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 1437"
-location: "L83"
+community: "discover_upstream_versions.py"
+location: "L1348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1437
+  - community/discover_upstream_versionspy
 ---
 
 # main()
 
 ## Connections
-- [[call_gemini()]] - `calls` [EXTRACTED]
-- [[gemini-review.py]] - `contains` [EXTRACTED]
+- [[discover()]] - `calls` [EXTRACTED]
+- [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
+- [[run_inventory()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1437
+#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy

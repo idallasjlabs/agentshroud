@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "Community 271"
+community: "LLMProxy.proxy_messages (non-streaming)"
 location: "L127-L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/LLMProxyproxy_messages_non-streaming
 ---
 
 # LOCAL_MODEL_ROUTES
@@ -16,4 +16,4 @@ tags:
 - [[LLMProxy.proxy_messages (non-streaming)]] - `references` [EXTRACTED]
 - [[LLMProxy.proxy_messages_streaming]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_271
+#graphify/code #graphify/EXTRACTED #community/LLMProxyproxy_messages_non-streaming

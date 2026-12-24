@@ -1,23 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/descriptors.py"
+source_file: "docker/bots/hermes/docker_proxy_relay.py"
 type: "code"
-community: "Community 544"
-location: "L432"
+community: "_handle"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/_handle
 ---
 
 # main()
 
 ## Connections
-- [[_keychain_has()]] - `calls` [EXTRACTED]
-- [[_keychain_read()]] - `calls` [EXTRACTED]
-- [[_keychain_store()]] - `calls` [EXTRACTED]
-- [[build_manifest()]] - `calls` [EXTRACTED]
-- [[canonical_bytes()]] - `calls` [EXTRACTED]
-- [[descriptors.py]] - `contains` [EXTRACTED]
-- [[verify_descriptors()]] - `calls` [EXTRACTED]
+- [[_handle()_1]] - `indirect_call` [INFERRED]
+- [[docker_proxy_relay.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_544
+#graphify/code #graphify/EXTRACTED #community/_handle

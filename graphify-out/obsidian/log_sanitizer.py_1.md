@@ -1,17 +1,25 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md"
 type: "document"
-community: "Community 842"
-location: "L1"
+community: "log_sanitizer.py"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_842
+  - community/log_sanitizerpy
 ---
 
-# log_sanitizer.py.md
+# log_sanitizer.py
 
 ## Connections
-- [[log_sanitizer.py_2]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_3]] - `contains` [EXTRACTED]
+- [[Function Details_4]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_4]] - `contains` [EXTRACTED]
+- [[Pattern Taxonomy]] - `contains` [EXTRACTED]
+- [[Purpose_4]] - `contains` [EXTRACTED]
+- [[Related_4]] - `contains` [EXTRACTED]
+- [[Responsibilities_4]] - `contains` [EXTRACTED]
+- [[Threat Model_1]] - `contains` [EXTRACTED]
+- [[log_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_842
+#graphify/document #graphify/EXTRACTED #community/log_sanitizerpy

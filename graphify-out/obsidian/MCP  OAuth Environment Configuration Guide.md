@@ -24,8 +24,8 @@ tags:
 - [[9. Gmail (workspace-mcp, many accounts)]] - `contains` [EXTRACTED]
 - [[Environment File Layout]] - `contains` [EXTRACTED]
 - [[MCP_README]] - `contains` [EXTRACTED]
-- [[Overview_6]] - `contains` [EXTRACTED]
-- [[Prerequisites_3]] - `contains` [EXTRACTED]
-- [[Summary_6]] - `contains` [EXTRACTED]
+- [[Overview_4]] - `contains` [EXTRACTED]
+- [[Prerequisites_2]] - `contains` [EXTRACTED]
+- [[Summary_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide

@@ -1,18 +1,18 @@
 ---
-source_file: "docker/scripts/security-report.sh"
+source_file: "docker/scripts/security-scheduler.sh"
 type: "code"
-community: "Community 1744"
-location: "L18"
+community: "security-scheduler.sh"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1744
+  - community/security-schedulersh
 ---
 
 # log()
 
 ## Connections
-- [[security-report.sh]] - `defines` [EXTRACTED]
-- [[security-report.sh script]] - `calls` [EXTRACTED]
+- [[security-scheduler.sh]] - `defines` [EXTRACTED]
+- [[security-scheduler.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1744
+#graphify/code #graphify/EXTRACTED #community/security-schedulersh

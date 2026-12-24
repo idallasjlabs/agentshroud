@@ -1,18 +1,16 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: ""
 type: "code"
-community: "Community 544"
-location: "L72"
+community: "test_dashboard_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/test_dashboard_endpointspy
 ---
 
 # LogRecord
 
 ## Connections
-- [[.filter()]] - `references` [EXTRACTED]
-- [[TokenRejected]] - `uses` [INFERRED]
+- [[dot-emit()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_544
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

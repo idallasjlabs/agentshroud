@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_key_rotation_internals.py"
+source_file: "gateway/tests/test_group_workspace_manager.py"
 type: "code"
-community: "Community 457"
-location: "L31"
+community: "GroupWorkspaceManager"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_457
+  - community/GroupWorkspaceManager
 ---
 
 # manager()
 
 ## Connections
-- [[KeyRotationConfig_1]] - `calls` [EXTRACTED]
-- [[KeyRotationManager]] - `calls` [EXTRACTED]
-- [[test_key_rotation_internals.py]] - `contains` [EXTRACTED]
+- [[GroupWorkspaceManager]] - `uses` [INFERRED]
+- [[fixture_85]] - `references` [EXTRACTED]
+- [[test_group_workspace_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_457
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

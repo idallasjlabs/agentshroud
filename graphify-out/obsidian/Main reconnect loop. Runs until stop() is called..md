@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/slack_socket_client.py"
 type: "rationale"
-community: "Community 133"
+community: ".test_events_api_envelope_dispatches_handle_event"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # Main reconnect loop. Runs until stop() is called.
 
 ## Connections
-- [[.run()_5]] - `rationale_for` [EXTRACTED]
+- [[dot-run()_13]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_133
+#graphify/rationale #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

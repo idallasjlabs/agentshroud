@@ -1,25 +1,23 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
+source_file: "skills/openclaw/openai-image-gen/scripts/gen.py"
 type: "code"
-community: "Community 126"
-location: "L409"
+community: "gen.py"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/genpy
 ---
 
 # main()
 
 ## Connections
-- [[._take_screenshot()_1]] - `calls` [EXTRACTED]
-- [[.click()_1]] - `calls` [EXTRACTED]
-- [[.close()_1]] - `calls` [EXTRACTED]
-- [[.extract()_1]] - `calls` [EXTRACTED]
-- [[.fill_field()_1]] - `calls` [EXTRACTED]
-- [[.navigate()_1]] - `calls` [EXTRACTED]
-- [[CLI interface for SecureBrowser_1]] - `rationale_for` [EXTRACTED]
-- [[SecureBrowser_1]] - `calls` [EXTRACTED]
-- [[browse.py_1]] - `contains` [EXTRACTED]
+- [[default_out_dir()]] - `calls` [EXTRACTED]
+- [[gen.py]] - `contains` [EXTRACTED]
+- [[get_model_defaults()]] - `calls` [EXTRACTED]
+- [[pick_prompts()]] - `calls` [EXTRACTED]
+- [[request_images()]] - `calls` [EXTRACTED]
+- [[slugify()]] - `calls` [EXTRACTED]
+- [[write_gallery()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/genpy

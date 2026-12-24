@@ -1,20 +1,21 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "code"
-community: "Community 298"
+community: "fastapi.md"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/fastapimd
 ---
 
 # list_pending_approvals()
 
 ## Connections
-- [[AuthRequired_1]] - `references` [EXTRACTED]
-- [[List all pending approval requests      Authentication required.]] - `rationale_for` [EXTRACTED]
-- [[Request_3]] - `references` [EXTRACTED]
+- [[AuthRequired_2]] - `references` [EXTRACTED]
+- [[List all pending approval requests Authentication required.]] - `rationale_for` [EXTRACTED]
+- [[Request_7]] - `references` [EXTRACTED]
 - [[approval.py]] - `contains` [EXTRACTED]
+- [[get_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/EXTRACTED #community/fastapimd

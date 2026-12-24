@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "Community 278"
+community: "TrustManager"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/TrustManager
 ---
 
 # Manage progressive trust for agents.
 
 ## Connections
-- [[TrustManager_1]] - `rationale_for` [EXTRACTED]
+- [[TrustManager]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

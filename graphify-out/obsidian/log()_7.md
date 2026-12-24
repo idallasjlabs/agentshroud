@@ -1,22 +1,18 @@
 ---
-source_file: "scripts/lib/sunday-scan.sh"
+source_file: "docker/scripts/security-report.sh"
 type: "code"
-community: "Community 664"
-location: "L76"
+community: "security-report.sh"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_664
+  - community/security-reportsh
 ---
 
 # log()
 
 ## Connections
-- [[_sunday_load_ignore_register()]] - `calls` [EXTRACTED]
-- [[_sunday_refresh_db_logged()]] - `calls` [EXTRACTED]
-- [[sunday-scan.sh]] - `defines` [EXTRACTED]
-- [[sunday_prune_rollback_anchors()]] - `calls` [EXTRACTED]
-- [[sunday_run_built_image_gate()]] - `calls` [EXTRACTED]
-- [[sunday_run_scan_gate()]] - `calls` [EXTRACTED]
+- [[security-report.sh]] - `defines` [EXTRACTED]
+- [[security-report.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_664
+#graphify/code #graphify/EXTRACTED #community/security-reportsh

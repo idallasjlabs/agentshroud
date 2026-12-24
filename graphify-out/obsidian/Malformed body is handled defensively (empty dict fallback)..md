@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "Community 924"
+community: "app"
 location: "L94"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_924
+  - community/app
 ---
 
 # Malformed body is handled defensively (empty dict fallback).
 
 ## Connections
-- [[.test_non_json_body_returns_200()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_non_json_body_returns_200()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_924
+#graphify/rationale #graphify/EXTRACTED #community/app

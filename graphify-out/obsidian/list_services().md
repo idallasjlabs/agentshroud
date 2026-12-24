@@ -1,25 +1,17 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 8"
-location: "L570"
+community: "test_soc_router_coverage.py"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/test_soc_router_coveragepy
 ---
 
 # list_services()
 
 ## Connections
-- [[.test_filters_services_by_bot_image()]] - `calls` [EXTRACTED]
-- [[.test_no_bot_id_returns_all_services()]] - `calls` [EXTRACTED]
-- [[SCLCaller_1]] - `references` [EXTRACTED]
-- [[ServiceManager]] - `calls` [EXTRACTED]
-- [[_app_state()]] - `calls` [EXTRACTED]
-- [[_local_agent_health()]] - `calls` [EXTRACTED]
-- [[get_health()_1]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
-- [[test_soc_bots.py]] - `imports` [EXTRACTED]
+- [[_make_service_manager()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

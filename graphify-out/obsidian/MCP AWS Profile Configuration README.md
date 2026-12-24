@@ -1,21 +1,21 @@
 ---
 source_file: ".agents/skills/i-mcpm-aws-profile/README.md"
 type: "document"
-community: "Community 1452"
+community: "MCP AWS Profile Configuration README"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1452
+  - community/MCP_AWS_Profile_Configuration_README
 ---
 
 # MCP AWS Profile Configuration README
 
 ## Connections
+- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-mcpm-aws-profileREADME]] - `contains` [EXTRACTED]
 - [[MCP AWS Profile Configuration Skill]] - `references` [INFERRED]
-- [[Purpose_15]] - `contains` [EXTRACTED]
-- [[README_15]] - `contains` [EXTRACTED]
-- [[Related Skills_19]] - `contains` [EXTRACTED]
-- [[SKILL_19]] - `contains` [EXTRACTED]
-- [[Usage_21]] - `contains` [EXTRACTED]
+- [[Purpose_32]] - `contains` [EXTRACTED]
+- [[Related Skills_1]] - `contains` [EXTRACTED]
+- [[Usage_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1452
+#graphify/document #graphify/EXTRACTED #community/MCP_AWS_Profile_Configuration_README

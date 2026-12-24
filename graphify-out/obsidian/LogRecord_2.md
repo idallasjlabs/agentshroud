@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/security/log_sanitizer.py"
+source_file: ""
 type: "code"
-community: "Community 78"
-location: "L63"
+community: "LogSanitizer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/LogSanitizer
 ---
 
 # LogRecord
 
 ## Connections
-- [[.filter()_2]] - `references` [EXTRACTED]
+- [[dot-filter()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/LogSanitizer

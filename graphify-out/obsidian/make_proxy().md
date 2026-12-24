@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "Community 188"
+community: "test_llm_proxy_failover.py"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/test_llm_proxy_failoverpy
 ---
 
 # make_proxy()
 
 ## Connections
 - [[LLMProxy]] - `calls` [EXTRACTED]
-- [[LLMProxy_1]] - `references` [EXTRACTED]
 - [[test_already_local_request_does_not_failover()]] - `calls` [EXTRACTED]
 - [[test_failover_notification_cooldown()]] - `calls` [EXTRACTED]
 - [[test_failover_notification_distinguishes_translated_vs_not()]] - `calls` [EXTRACTED]
@@ -37,4 +36,4 @@ tags:
 - [[test_proxy_normal_200_passthrough_untouched()]] - `calls` [EXTRACTED]
 - [[test_proxy_post_retry_429_now_failovers()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

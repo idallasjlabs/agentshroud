@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-mcpm-doctor/SKILL.md"
 type: "document"
-community: "Community 2084"
+community: "MCP Doctor README"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Community_2084
+  - community/MCP_Doctor_README
 ---
 
 # MCP Doctor Skill
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[MCP Doctor README]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_2084
+#graphify/document #graphify/INFERRED #community/MCP_Doctor_README

@@ -1,17 +1,19 @@
 ---
-source_file: "scripts/list_registry_ghsa_ids.py"
+source_file: "scripts/export-telegram-history.py"
 type: "code"
-community: "Community 1940"
-location: "L32"
+community: "export-bot-conversations.py"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1940
+  - community/export-bot-conversationspy
 ---
 
 # main()
 
 ## Connections
-- [[list_registry_ghsa_ids.py]] - `contains` [EXTRACTED]
+- [[_parse_since()_1]] - `calls` [EXTRACTED]
+- [[export()]] - `calls` [EXTRACTED]
+- [[export-telegram-history.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1940
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

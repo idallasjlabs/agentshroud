@@ -1,20 +1,18 @@
 ---
-source_file: "scripts/generate-job-schedule.py"
+source_file: "src/interfaces/text_control_center.py"
 type: "code"
-community: "Community 1263"
-location: "L259"
+community: "ControlCenter"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1263
+  - community/ControlCenter
 ---
 
 # main()
 
 ## Connections
-- [[generate-job-schedule.py]] - `contains` [EXTRACTED]
-- [[load_hermes_jobs()]] - `calls` [EXTRACTED]
-- [[load_openclaw_jobs()]] - `calls` [EXTRACTED]
-- [[render_html()]] - `calls` [EXTRACTED]
+- [[ControlCenter]] - `calls` [EXTRACTED]
+- [[text_control_center.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1263
+#graphify/code #graphify/EXTRACTED #community/ControlCenter

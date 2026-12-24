@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/log_sanitizer.py"
-type: "code"
-community: "Community 512"
+source_file: "docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md"
+type: "document"
+community: "log_sanitizer.py"
 location: "L1"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_512
+  - community/log_sanitizerpy
 ---
 
-# log_sanitizer.py
+# log_sanitizer.py.md
 
 ## Connections
-- [[LogSanitizer_1]] - `contains` [EXTRACTED]
-- [[install_log_sanitizer()]] - `contains` [EXTRACTED]
+- [[log_sanitizer.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_512
+#graphify/document #graphify/EXTRACTED #community/log_sanitizerpy

@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "Community 1452"
+community: "MCP AWS Profile Configuration README"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Community_1452
+  - community/MCP_AWS_Profile_Configuration_README
 ---
 
 # MCP AWS Profile Configuration Skill
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[MCP AWS Profile Configuration README]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_1452
+#graphify/document #graphify/INFERRED #community/MCP_AWS_Profile_Configuration_README

@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/web/dashboard_endpoints.py"
+source_file: ""
 type: "code"
-community: "Community 452"
-location: "L175"
+community: "TestConfigValidation"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_452
+  - community/TestConfigValidation
 ---
 
 # LogRecord
 
 ## Connections
-- [[.emit()_1]] - `references` [EXTRACTED]
+- [[dot-filter()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_452
+#graphify/code #graphify/EXTRACTED #community/TestConfigValidation

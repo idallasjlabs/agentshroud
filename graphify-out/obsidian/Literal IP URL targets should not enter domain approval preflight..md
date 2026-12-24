@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 2055"
+community: "asyncio"
 location: "L6558"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2055
+  - community/asyncio
 ---
 
 # Literal IP URL targets should not enter domain approval preflight.
 
 ## Connections
-- [[.test_non_owner_ip_url_does_not_queue_egress_preflight()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_non_owner_ip_url_does_not_queue_egress_preflight()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2055
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

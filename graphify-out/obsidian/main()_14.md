@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/proxy/dns_forwarder.py"
+source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
 type: "code"
-community: "Community 1012"
-location: "L309"
+community: "SecureBrowser"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1012
+  - community/SecureBrowser
 ---
 
 # main()
 
 ## Connections
-- [[dns_forwarder.py]] - `contains` [EXTRACTED]
-- [[start_dns_forwarder()]] - `calls` [EXTRACTED]
+- [[CLI interface for SecureBrowser_1]] - `rationale_for` [EXTRACTED]
+- [[SecureBrowser_1]] - `calls` [EXTRACTED]
+- [[hermesskillsi-browserscriptsbrowse.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1012
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

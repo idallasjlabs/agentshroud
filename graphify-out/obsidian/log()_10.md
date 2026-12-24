@@ -1,17 +1,35 @@
 ---
-source_file: "tests/startup_smoke/test_sunday_upgrade_head_guard.sh"
+source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 1543"
-location: "L44"
+community: "sunday-upgrade-apply.sh"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1543
+  - community/sunday-upgrade-applysh
 ---
 
 # log()
 
 ## Connections
-- [[test_sunday_upgrade_head_guard.sh]] - `defines` [EXTRACTED]
+- [[_agent_selfcheck()]] - `calls` [EXTRACTED]
+- [[_assert_agent_version()]] - `calls` [EXTRACTED]
+- [[_attempt_rollback()]] - `calls` [EXTRACTED]
+- [[_build_one_service()]] - `calls` [EXTRACTED]
+- [[_guard_docker_connections()]] - `calls` [EXTRACTED]
+- [[_prune_build_cache()]] - `calls` [EXTRACTED]
+- [[_record_head()]] - `calls` [EXTRACTED]
+- [[_wait_for_docker()]] - `calls` [EXTRACTED]
+- [[check_noop_gate()]] - `calls` [EXTRACTED]
+- [[head-guard function extraction (line-number sed)]] - `references` [EXTRACTED]
+- [[phase_apply()]] - `calls` [EXTRACTED]
+- [[phase_baseline()]] - `calls` [EXTRACTED]
+- [[phase_discover()]] - `calls` [EXTRACTED]
+- [[phase_preflight()]] - `calls` [EXTRACTED]
+- [[phase_scan()]] - `calls` [EXTRACTED]
+- [[phase_verify()]] - `calls` [EXTRACTED]
+- [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
+- [[sunday-upgrade-apply.sh script]] - `calls` [EXTRACTED]
+- [[write_handoff()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1543
+#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh

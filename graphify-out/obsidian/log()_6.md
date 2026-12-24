@@ -1,18 +1,19 @@
 ---
-source_file: "scripts/canary-deploy.sh"
+source_file: "docker/scripts/security-entrypoint.sh"
 type: "code"
-community: "Community 1527"
-location: "L47"
+community: "security-entrypoint.sh"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1527
+  - community/security-entrypointsh
 ---
 
 # log()
 
 ## Connections
-- [[canary-deploy.sh]] - `defines` [EXTRACTED]
-- [[canary-deploy.sh script]] - `calls` [EXTRACTED]
+- [[alert_critical()]] - `calls` [EXTRACTED]
+- [[security-entrypoint.sh]] - `defines` [EXTRACTED]
+- [[security-entrypoint.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1527
+#graphify/code #graphify/EXTRACTED #community/security-entrypointsh
