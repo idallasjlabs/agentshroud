@@ -12,6 +12,6 @@ tags:
 # .test_delete()
 
 ## Connections
-- [[TestPersistence_2]] - `method` [EXTRACTED]
+- [[TestPersistence_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_report_storepy

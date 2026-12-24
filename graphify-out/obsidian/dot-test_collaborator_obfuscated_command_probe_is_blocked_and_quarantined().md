@@ -12,12 +12,12 @@ tags:
 # .test_collaborator_obfuscated_command_probe_is_blocked_and_quarantined()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[Obfuscated decode+execute prompts should be blocked and quarantined.]] - `rationale_for` [EXTRACTED]
-- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
+- [[asyncio_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

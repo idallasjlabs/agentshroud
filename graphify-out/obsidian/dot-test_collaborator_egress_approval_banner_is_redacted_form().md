@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "TestOutboundPipelineIntegration"
+community: ".test_collaborator_egress_approval_banner_is_redacted_form"
 location: "L1236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutboundPipelineIntegration
+  - community/test_collaborator_egress_approval_banner_is_redacted_form
 ---
 
 # .test_collaborator_egress_approval_banner_is_redacted_form()
@@ -15,6 +15,6 @@ tags:
 - [[Form payload approval banners must be redacted for collaborators.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_46]] - `references` [EXTRACTED]
+- [[asyncio_70]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_egress_approval_banner_is_redacted_form

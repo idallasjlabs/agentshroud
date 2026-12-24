@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
+source_file: "gateway/tests/test_canary_tripwire.py"
 type: "code"
-community: "ToolResultSanitizerConfig"
-location: "L33"
+community: "CanaryTripwire"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultSanitizerConfig
+  - community/CanaryTripwire
 ---
 
 # .test_custom_config()
 
 ## Connections
-- [[Test custom configuration.]] - `rationale_for` [EXTRACTED]
-- [[TestToolResultSanitizerConfig]] - `method` [EXTRACTED]
-- [[ToolResultSanitizerConfig]] - `calls` [EXTRACTED]
+- [[CanaryConfig_1]] - `calls` [EXTRACTED]
+- [[CanaryTripwire]] - `calls` [EXTRACTED]
+- [[TestCanaryTripwire]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizerConfig
+#graphify/code #graphify/EXTRACTED #community/CanaryTripwire

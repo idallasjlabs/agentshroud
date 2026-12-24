@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[PIIConfig]] - `calls` [EXTRACTED]
 - [[TestSetConfig]] - `method` [EXTRACTED]
-- [[_bot()]] - `calls` [EXTRACTED]
+- [[_bot()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy

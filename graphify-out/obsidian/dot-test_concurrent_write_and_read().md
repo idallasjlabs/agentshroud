@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Concurrent writes and reads don't conflict.]] - `rationale_for` [EXTRACTED]
 - [[TestConcurrentWrites]] - `method` [EXTRACTED]
-- [[asyncio_22]] - `references` [EXTRACTED]
-- [[read()_2]] - `contains` [EXTRACTED]
+- [[asyncio_32]] - `references` [EXTRACTED]
+- [[read()_5]] - `contains` [EXTRACTED]
 - [[write()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

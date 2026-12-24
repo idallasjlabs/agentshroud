@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_collaborator_empty_text_with_content_payload_is_normalized_json"
+community: "TestOutboundPipelineIntegration"
 location: "L1159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_empty_text_with_content_payload_is_normalized_json
+  - community/TestOutboundPipelineIntegration
 ---
 
 # .test_collaborator_empty_text_with_content_payload_is_normalized_json()
@@ -15,6 +15,6 @@ tags:
 - [[Empty text field must not bypass filtering when content contains tool payload.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_46]] - `references` [EXTRACTED]
+- [[asyncio_70]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_empty_text_with_content_payload_is_normalized_json
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

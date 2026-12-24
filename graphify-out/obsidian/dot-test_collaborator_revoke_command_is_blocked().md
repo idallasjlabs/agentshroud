@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[Collaborator revoke command must be blocked and quarantined.]] - `rationale_for` [EXTRACTED]
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
+- [[asyncio_4]] - `references` [EXTRACTED]
 - [[fake_notify()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

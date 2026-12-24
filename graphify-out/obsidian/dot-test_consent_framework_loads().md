@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestAuth"
+community: "test_security_audit.py"
 location: "L454"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/test_security_auditpy
 ---
 
 # .test_consent_framework_loads()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAuth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

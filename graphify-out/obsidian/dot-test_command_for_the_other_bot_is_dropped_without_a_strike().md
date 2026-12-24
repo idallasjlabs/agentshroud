@@ -16,6 +16,6 @@ tags:
 - [[dot-_send()]] - `calls` [EXTRACTED]
 - [[TestGroupCollaboratorCommandBlock]] - `method` [EXTRACTED]
 - [[The addressed bot's own poll records it; counting twice would speed up lockdown.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
+- [[asyncio_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

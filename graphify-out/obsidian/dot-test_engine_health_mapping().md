@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "ServiceManager"
+community: "test_soc_services_coverage.py"
 location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/test_soc_services_coveragepy
 ---
 
 # .test_engine_health_mapping()
@@ -15,4 +15,4 @@ tags:
 - [[TestStatusMappings]] - `method` [EXTRACTED]
 - [[parametrize_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/test_soc_services_coveragepy

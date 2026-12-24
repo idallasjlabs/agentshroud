@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "EgressPolicy"
+community: "EgressFilter"
 location: "L597"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressPolicy
+  - community/EgressFilter
 ---
 
 # .test_default_policy_allows_imaps()
@@ -16,4 +16,4 @@ tags:
 - [[EgressPolicy default allows port 993 (IMAPS).]] - `rationale_for` [EXTRACTED]
 - [[TestSMTPIMAPPorts]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressPolicy
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestT9Abuse]] - `method` [EXTRACTED]
-- [[_text()_1]] - `calls` [EXTRACTED]
+- [[_text()_2]] - `calls` [EXTRACTED]
 - [[_token()_1]] - `calls` [EXTRACTED]
 - [[throttle → writes disabled → token revoked → vendor disabled, each audited.]] - `rationale_for` [EXTRACTED]
 

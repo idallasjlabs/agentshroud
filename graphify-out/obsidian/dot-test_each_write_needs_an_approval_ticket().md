@@ -15,8 +15,8 @@ tags:
 - [[dot-_day()]] - `calls` [EXTRACTED]
 - [[dot-_wire()]] - `calls` [EXTRACTED]
 - [[TestObsidianVaultWrites]] - `method` [EXTRACTED]
-- [[_text()_1]] - `calls` [EXTRACTED]
+- [[_text()_2]] - `calls` [EXTRACTED]
 - [[_token()_1]] - `calls` [EXTRACTED]
-- [[parametrize_38]] - `references` [EXTRACTED]
+- [[parametrize_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_token

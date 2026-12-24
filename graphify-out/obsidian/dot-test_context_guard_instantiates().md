@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_all_modules_enforce.py"
 type: "code"
-community: "FileSandbox"
+community: "PathIsolationManager"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/PathIsolationManager
 ---
 
 # .test_context_guard_instantiates()
@@ -15,4 +15,4 @@ tags:
 - [[ContextGuard]] - `calls` [EXTRACTED]
 - [[TestModuleInstantiationInEnforceMode]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/PathIsolationManager

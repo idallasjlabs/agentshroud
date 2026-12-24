@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_observatory_mode.py"
+source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "TestGetMode"
-location: "L80"
+community: "FileSandbox"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestGetMode
+  - community/FileSandbox
 ---
 
 # .test_default_mode_is_enforce()
 
 ## Connections
-- [[TestGetMode]] - `method` [EXTRACTED]
+- [[TestFileSandboxConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestGetMode
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

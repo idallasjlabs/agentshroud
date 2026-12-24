@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "EdgeStore"
+community: "TestEnrollment"
 location: "L273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/TestEnrollment
 ---
 
 # .test_enrollment_code_single_use_and_vendor_bound()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestEnrollment]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/TestEnrollment

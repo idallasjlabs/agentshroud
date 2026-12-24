@@ -12,6 +12,6 @@ tags:
 # .test_duration_zero_rejected()
 
 ## Connections
-- [[TestAccessControl]] - `method` [EXTRACTED]
+- [[TestAccessControl_2]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

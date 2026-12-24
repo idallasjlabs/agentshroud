@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_round2_hardening.py"
+source_file: "gateway/tests/test_egress_monitor.py"
 type: "code"
-community: "GitGuard"
-location: "L62"
+community: "web_proxy.py"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/web_proxypy
 ---
 
 # .test_default_mode_is_enforce()
 
 ## Connections
-- [[GitGuard]] - `calls` [EXTRACTED]
-- [[TestGitGuardDefaultEnforce]] - `method` [EXTRACTED]
+- [[Default mode is enforce after v0.8.0 enforcement hardening.]] - `rationale_for` [EXTRACTED]
+- [[TestEgressMonitorConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

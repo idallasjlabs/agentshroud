@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "code"
-community: "OutputCanary"
+community: "TestOutputCanary"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputCanary
+  - community/TestOutputCanary
 ---
 
 # .test_detection_patterns_creation()
@@ -15,4 +15,4 @@ tags:
 - [[Test that detection patterns are created correctly.]] - `rationale_for` [EXTRACTED]
 - [[TestOutputCanary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputCanary
+#graphify/code #graphify/EXTRACTED #community/TestOutputCanary

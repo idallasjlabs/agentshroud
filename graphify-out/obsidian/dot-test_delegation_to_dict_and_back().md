@@ -12,7 +12,7 @@ tags:
 # .test_delegation_to_dict_and_back()
 
 ## Connections
-- [[dot-from_dict()]] - `calls` [EXTRACTED]
-- [[TestSerialization]] - `method` [EXTRACTED]
+- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
+- [[TestSerialization_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

@@ -18,8 +18,8 @@ tags:
 - [[MCPProxy]] - `calls` [EXTRACTED]
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[TestProxyInterception]] - `method` [EXTRACTED]
-- [[__init__()_13]] - `contains` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
-- [[check_async()_61]] - `contains` [EXTRACTED]
+- [[__init__()_23]] - `contains` [EXTRACTED]
+- [[asyncio_73]] - `references` [EXTRACTED]
+- [[check_async()_38]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPToolCall

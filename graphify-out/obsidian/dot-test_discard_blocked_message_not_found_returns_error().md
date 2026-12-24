@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestQuarantineEndpoints]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[auth_dep()_4]] - `indirect_call` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[auth_dep()_3]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/app
