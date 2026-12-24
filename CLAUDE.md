@@ -550,6 +550,19 @@ the network, and do NOT alert the owner or the other environment about DNS. Tria
    resolve while the daemon is healthy. Call it "suspected" and ask the owner before
    alerting anyone.
 
+### Closeout gotchas (2026-12 year-end audit)
+
+- **Secrets permissions:** `scripts/asb` locks `~/.agentshroud/.asb-secrets` to 700/600 on every run
+  (`_lock_ephemeral_secrets`, between the `# BEGIN/END lock-down-secrets` markers). To let another account
+  read the secrets, list it in `~/.agentshroud/secrets-readers` (one per line). Never add a `chmod` that
+  widens these modes; containers read 600 files fine through Colima virtiofs.
+- **Linux ACL mask:** after `setfacl` grants a named user read access, `ls -l` shows the ACL mask in the
+  group bits (e.g. `-rw-r-----+`). That doesn't mean the group can read the file; check with `getfacl`.
+- **Smoke tests must clear the environment variables they depend on** (e.g. `unset BRAVE_API_KEY` at the top of the check),
+  or they pass or fail depending on whoever runs them (S13, fixed in #685).
+- **macOS CI job "cancelled" with 0 steps** means GitHub had no macOS runner free, not a failing test.
+  Rerun it; check `steps` in `gh api .../actions/runs/<id>/jobs` before calling it a test failure.
+
 ### MCP tools available
 
 | MCP Server | Capabilities |
