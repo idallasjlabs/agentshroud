@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 1155"
+community: "TestIsContainerRunning"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1155
+  - community/TestIsContainerRunning
 ---
 
 # _FakeResp
 
 ## Connections
-- [[.__init__()_210]] - `method` [EXTRACTED]
-- [[._patch_http()]] - `calls` [EXTRACTED]
-- [[.read()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_233]] - `method` [EXTRACTED]
+- [[dot-_patch_http()]] - `calls` [EXTRACTED]
+- [[dot-read()_2]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1155
+#graphify/code #graphify/EXTRACTED #community/TestIsContainerRunning

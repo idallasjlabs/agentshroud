@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "Community 93"
+community: "forward.py"
 location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/forwardpy
 ---
 
 # _InboundResult
 
 ## Connections
-- [[Everything the post-routing forwarding steps (blocking or streaming)     need, o]] - `rationale_for` [EXTRACTED]
-- [[RBACConfig_1]] - `uses` [INFERRED]
-- [[_process_inbound()]] - `references` [EXTRACTED]
+- [[AgentTarget]] - `uses` [INFERRED]
+- [[Everything the post-routing forwarding steps (blocking or streaming) need, once…]] - `rationale_for` [EXTRACTED]
+- [[_process_inbound()]] - `calls` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/forwardpy

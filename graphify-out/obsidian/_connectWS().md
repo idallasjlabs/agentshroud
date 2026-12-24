@@ -1,20 +1,21 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "Community 1329"
+community: "soc.js"
 location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1329
+  - community/socjs
 ---
 
 # _connectWS()
 
 ## Connections
+- [[_handleWSEvent()]] - `calls` [EXTRACTED]
 - [[_post()]] - `calls` [EXTRACTED]
 - [[_setWSStatus()]] - `calls` [EXTRACTED]
 - [[_showLoginModal()]] - `calls` [EXTRACTED]
 - [[soc.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1329
+#graphify/code #graphify/EXTRACTED #community/socjs

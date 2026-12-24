@@ -10,7 +10,7 @@ members: 6
 ## Members
 - [[dot-test_allowed()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_blocked()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_conversion_error_path()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-test_conversion_error_path()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_sanitized()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestFromPipelineResult]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[blocked()]] - code - gateway/tests/test_soc_realtime_coverage.py
@@ -24,7 +24,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
-- 1 edge to [[_COMMUNITY_socmodels.py]]
+- 1 edge to [[_COMMUNITY_Severity_1]]
 
 ## Top bridge nodes
 - [[TestFromPipelineResult]] - degree 6, connects to 2 communities

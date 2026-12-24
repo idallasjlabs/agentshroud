@@ -9,7 +9,7 @@ members: 4
 
 ## Members
 - [[fail()_5]] - code - docker/tests/test-get-credential.sh
-- [[pass()_4]] - code - docker/tests/test-get-credential.sh
+- [[pass()_3]] - code - docker/tests/test-get-credential.sh
 - [[test-get-credential.sh]] - code - docker/tests/test-get-credential.sh
 - [[test-get-credential.sh script]] - code - docker/tests/test-get-credential.sh
 

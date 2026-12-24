@@ -12,8 +12,8 @@ members: 6
 - [[dot-test_user_write_io_failure_returns_false()]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[If the underlying session store raises, the authorized write reports failure…]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 - [[TestWriteFailurePath]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[_boom()_5]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[_boom()_6]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[_boom()_7]] - code - gateway/tests/test_shared_memory_write_acl.py
 
 ## Live Query (requires Dataview plugin)
 

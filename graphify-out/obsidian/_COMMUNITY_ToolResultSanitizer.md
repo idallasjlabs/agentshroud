@@ -1,27 +1,40 @@
 ---
 type: community
-members: 14
+members: 27
 ---
 
 # ToolResultSanitizer
 
-**Members:** 14 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[dot-__init__()_235]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[dot-_extract_code_blocks()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[dot-_restore_code_blocks()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[dot-sanitize()_4]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[dot-sanitize_links()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[dot-__init__()_150]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[dot-setup_method()_20]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[dot-test_convenience_function()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[dot-test_custom_config()_3]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[dot-test_default_config()_7]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[dot-test_performance_with_large_content()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[dot-test_realistic_web_scraping_result()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_warn_mode()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Configuration for tool result markdown sanitization.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
+- [[Convenience function to sanitize tool result content. Args content Content to…]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
 - [[Enhanced markdown sanitizer with configurable domain allowlist.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Extract code blocks to preserve them during sanitization.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Remove or warn about markdown links pointing to non-allowlisted domains.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Restore code blocks after sanitization.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Sanitize tool result content by filtering markdown links and images. Args…]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
+- [[Integration tests for the sanitizer.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Set up test fixtures._3]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test ToolResultSanitizerConfig.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test custom configuration.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test default configuration values._5]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test performance with large content.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test sanitizing a realistic web scraping result.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test the convenience sanitize_tool_result function.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test warn mode that marks but preserves external content.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[TestIntegration]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[TestToolResultSanitizerConfig]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[ToolResultSanitizer_1]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[replace_code_block()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[ToolResultSanitizerConfig]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[sanitize_tool_result()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[test_tool_result_sanitizer_enhanced.py]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[tool_result_sanitizer_enhanced.py]] - code - gateway/security/tool_result_sanitizer_enhanced.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +44,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_ToolResultSanitizerConfig]]
-- 7 edges to [[_COMMUNITY_dot-_is_domain_allowed]]
-- 2 edges to [[_COMMUNITY_TestToolResultSanitizer]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_dot-setup_method]]
-- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 6 edges to [[_COMMUNITY_TestToolResultSanitizer]]
+- 5 edges to [[_COMMUNITY_dot-_is_domain_allowed]]
+- 4 edges to [[_COMMUNITY_dot-sanitize]]
+- 3 edges to [[_COMMUNITY_middleware.py]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
-- [[ToolResultSanitizer_1]] - degree 22, connects to 6 communities
-- [[dot-test_warn_mode()]] - degree 4, connects to 2 communities
-- [[dot-sanitize()_4]] - degree 6, connects to 1 community
-- [[dot-sanitize_links()]] - degree 4, connects to 1 community
-- [[dot-__init__()_235]] - degree 2, connects to 1 community
+- [[ToolResultSanitizer_1]] - degree 22, connects to 5 communities
+- [[ToolResultSanitizerConfig]] - degree 17, connects to 3 communities
+- [[test_tool_result_sanitizer_enhanced.py]] - degree 7, connects to 1 community
+- [[tool_result_sanitizer_enhanced.py]] - degree 5, connects to 1 community
+- [[dot-setup_method()_20]] - degree 4, connects to 1 community

@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/ingest_api/lifespan.py"
+source_file: "gateway/inbound_edge/routes.py"
 type: "code"
-community: "lifespan.py"
-location: "L2341"
+community: "test_edge_service_routes.py"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/test_edge_service_routespy
 ---
 
 # _handle()
 
 ## Connections
 - [[_pipe()_1]] - `calls` [EXTRACTED]
-- [[_run_hermes_api_forwarder()]] - `contains` [EXTRACTED]
+- [[_serve()]] - `indirect_call` [INFERRED]
+- [[start_edge_forwarder()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

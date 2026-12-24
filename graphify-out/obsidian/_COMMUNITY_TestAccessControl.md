@@ -10,7 +10,7 @@ members: 3
 ## Members
 - [[dot-test_full_stack_with_review_evidence()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_missing_rbac_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestAccessControl_2]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestAccessControl_1]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,5 +24,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY__w]]
 
 ## Top bridge nodes
-- [[TestAccessControl_2]] - degree 3, connects to 1 community
+- [[TestAccessControl_1]] - degree 3, connects to 1 community
 - [[dot-test_full_stack_with_review_evidence()]] - degree 2, connects to 1 community

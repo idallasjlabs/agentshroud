@@ -9,7 +9,7 @@ members: 3
 
 ## Members
 - [[dot-test_all_pillars_scores_five()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_baseline_only()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[dot-test_baseline_only()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestLoggingMonitoring]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)

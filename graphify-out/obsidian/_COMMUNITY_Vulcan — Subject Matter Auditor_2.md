@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[dot-cursoragentsvulcan]] - document - .cursor/agents/vulcan.md
-- [[Input Requirements_18]] - document - .cursor/agents/vulcan.md
-- [[Output Format_26]] - document - .cursor/agents/vulcan.md
-- [[Persona_18]] - document - .cursor/agents/vulcan.md
-- [[Quality Checklist_18]] - document - .cursor/agents/vulcan.md
-- [[Role_53]] - document - .cursor/agents/vulcan.md
-- [[System Prompt_18]] - document - .cursor/agents/vulcan.md
-- [[User Prompt Template_10]] - document - .cursor/agents/vulcan.md
-- [[Vulcan — Subject Matter Auditor_2]] - document - .cursor/agents/vulcan.md
+- [[Input Requirements_21]] - document - .agents/skills/vulcan/SKILL.md
+- [[Output Format_32]] - document - .agents/skills/vulcan/SKILL.md
+- [[Persona_18]] - document - .agents/skills/vulcan/SKILL.md
+- [[Quality Checklist_21]] - document - .agents/skills/vulcan/SKILL.md
+- [[Role_65]] - document - .agents/skills/vulcan/SKILL.md
+- [[System Prompt_18]] - document - .agents/skills/vulcan/SKILL.md
+- [[User Prompt Template_10]] - document - .agents/skills/vulcan/SKILL.md
+- [[Vulcan — Subject Matter Auditor_2]] - document - .agents/skills/vulcan/SKILL.md
+- [[vulcanSKILL]] - document - .agents/skills/vulcan/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

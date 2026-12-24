@@ -19,10 +19,10 @@ members: 22
 - [[Installation_5]] - document - docs/integrations/voice-terminal-esp32-s3.md
 - [[Physical button (top button — BSP_BUTTON_MAIN)]] - document - docs/integrations/voice-terminal-esp32-s3.md
 - [[Prerequisites_11]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Security notes_7]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Security notes_6]] - document - docs/integrations/voice-terminal-esp32-s3.md
 - [[Success pattern — `docker logs agentshroud-voice-gateway`]] - document - docs/integrations/voice-terminal-esp32-s3.md
 - [[Tap to talk]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Troubleshooting_55]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Troubleshooting_52]] - document - docs/integrations/voice-terminal-esp32-s3.md
 - [[Updating the firmware (OTA — the normal deploy path)]] - document - docs/integrations/voice-terminal-esp32-s3.md
 - [[Usage_111]] - document - docs/integrations/voice-terminal-esp32-s3.md
 - [[Voice Terminal — ESP32-S3-BOX-3 (Optional AgentShroud Add-On)]] - document - docs/integrations/voice-terminal-esp32-s3.md

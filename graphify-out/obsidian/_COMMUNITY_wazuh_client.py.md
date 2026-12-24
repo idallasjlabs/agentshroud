@@ -1,29 +1,34 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # wazuh_client.py
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Configuration  Environment Variables_18]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Function Details_32]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Key Classes  Functions_35]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Key Rule ID Sets]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Purpose_156]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Related_39]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Responsibilities_39]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Threat Model_19]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Wazuh Level to Severity Mapping]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[generate_summary(alerts)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[get_fim_events(alerts)  get_rootkit_events(alerts)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[level_to_severity(level)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[parse_alert(raw)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[read_alerts(alert_dir, since)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[wazuh_client.py_2]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[wazuh_client.py_1]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[dot-test_get_fim_events()]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_get_rootkit_events()]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_level_to_severity()]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_parse_empty()]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_parse_fim_event()]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_parse_rootkit_event()]] - code - gateway/tests/test_security_toolchain.py
+- [[Any_42]] - code
+- [[Filter alerts to file integrity monitoring events only. Args alerts List of…]] - rationale - gateway/security/wazuh_client.py
+- [[Filter alerts to rootkit detection events only. Args alerts List of parsed…]] - rationale - gateway/security/wazuh_client.py
+- [[Map Wazuh alert level to severity string. Args level Wazuh alert level…]] - rationale - gateway/security/wazuh_client.py
+- [[Parse a single Wazuh alert. Args raw Raw Wazuh alert JSON. Returns Parsed…]] - rationale - gateway/security/wazuh_client.py
+- [[Path_30]] - code
+- [[Read Wazuh alerts from the alert directory. Args alert_dir Directory…]] - rationale - gateway/security/wazuh_client.py
+- [[TestWazuhParser]] - code - gateway/tests/test_security_toolchain.py
+- [[datetime_2]] - code
+- [[get_fim_events()]] - code - gateway/security/wazuh_client.py
+- [[get_rootkit_events()]] - code - gateway/security/wazuh_client.py
+- [[level_to_severity()]] - code - gateway/security/wazuh_client.py
+- [[parse_alert()]] - code - gateway/security/wazuh_client.py
+- [[read_alerts()]] - code - gateway/security/wazuh_client.py
+- [[wazuh_client.py]] - code - gateway/security/wazuh_client.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +36,19 @@ members: 16
 TABLE source_file, type FROM #community/wazuh_clientpy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 6 edges to [[_COMMUNITY_test_security_toolchain.py]]
+- 5 edges to [[_COMMUNITY_scanner_integration.py]]
+- 4 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_get_falco_summary]]
+- 1 edge to [[_COMMUNITY_get_wazuh_summary]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+
+## Top bridge nodes
+- [[wazuh_client.py]] - degree 11, connects to 5 communities
+- [[read_alerts()]] - degree 10, connects to 4 communities
+- [[get_fim_events()]] - degree 7, connects to 3 communities
+- [[get_rootkit_events()]] - degree 7, connects to 3 communities
+- [[TestWazuhParser]] - degree 7, connects to 1 community

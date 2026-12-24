@@ -1,23 +1,21 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 1558"
-location: "L815"
+community: "_HeadFakeClient"
+location: "L834"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1558
+  - community/_HeadFakeClient
 ---
 
 # _HeadFakeClient
 
 ## Connections
-- [[.__aenter__()_4]] - `method` [EXTRACTED]
-- [[.__aexit__()_4]] - `method` [EXTRACTED]
-- [[.__init__()_197]] - `method` [EXTRACTED]
-- [[.stream()]] - `method` [EXTRACTED]
-- [[LLMProxy]] - `uses` [INFERRED]
-- [[StreamHead]] - `uses` [INFERRED]
+- [[dot-__aenter__()_4]] - `method` [EXTRACTED]
+- [[dot-__aexit__()_4]] - `method` [EXTRACTED]
+- [[dot-__init__()_80]] - `method` [EXTRACTED]
+- [[dot-stream()_1]] - `method` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1558
+#graphify/code #graphify/EXTRACTED #community/_HeadFakeClient

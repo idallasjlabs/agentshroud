@@ -1,26 +1,19 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "Community 227"
+community: "A2AProxy"
 location: "L445"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_227
+  - graphify/EXTRACTED
+  - community/A2AProxy
 ---
 
 # _Event
 
 ## Connections
-- [[.__init__()_153]] - `method` [EXTRACTED]
-- [[.log_event()_1]] - `calls` [EXTRACTED]
-- [[A2AMethod]] - `uses` [INFERRED]
-- [[A2APolicyConfig]] - `uses` [INFERRED]
-- [[A2APolicyEngine_1]] - `uses` [INFERRED]
-- [[A2AProxy]] - `uses` [INFERRED]
-- [[A2AProxyResult]] - `uses` [INFERRED]
-- [[DifferentialPIIConfig]] - `uses` [INFERRED]
-- [[DifferentialPIIDetector]] - `uses` [INFERRED]
-- [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
+- [[dot-__init__()_101]] - `method` [EXTRACTED]
+- [[dot-log_event()_1]] - `calls` [EXTRACTED]
+- [[_StubAuditStore]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_227
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

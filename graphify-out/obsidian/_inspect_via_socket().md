@@ -1,20 +1,21 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "Community 90"
+community: "ServiceManager"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/ServiceManager
 ---
 
 # _inspect_via_socket()
 
 ## Connections
-- [[._describe_service()]] - `calls` [EXTRACTED]
-- [[Any_74]] - `references` [EXTRACTED]
+- [[dot-_describe_service()]] - `calls` [EXTRACTED]
+- [[Any_13]] - `references` [EXTRACTED]
 - [[Query Docker daemon directly via Unix socket — no CLI needed.]] - `rationale_for` [EXTRACTED]
+- [[connect()]] - `contains` [EXTRACTED]
 - [[services.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

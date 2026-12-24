@@ -9,10 +9,10 @@ members: 8
 
 ## Members
 - [[dot-test_aws_key_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_clean_content_passes()]] - code - gateway/tests/test_credential_injector.py
+- [[dot-test_clean_content_passes()_1]] - code - gateway/tests/test_credential_injector.py
 - [[dot-test_github_token_detected()]] - code - gateway/tests/test_credential_injector.py
 - [[dot-test_jwt_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_leak_detection_disabled()_1]] - code - gateway/tests/test_credential_injector.py
+- [[dot-test_leak_detection_disabled()]] - code - gateway/tests/test_credential_injector.py
 - [[dot-test_openai_key_detected()]] - code - gateway/tests/test_credential_injector.py
 - [[dot-test_slack_token_detected()]] - code - gateway/tests/test_credential_injector.py
 - [[TestLeakDetection]] - code - gateway/tests/test_credential_injector.py
@@ -31,4 +31,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[TestLeakDetection]] - degree 10, connects to 3 communities
-- [[dot-test_leak_detection_disabled()_1]] - degree 2, connects to 1 community
+- [[dot-test_leak_detection_disabled()]] - degree 2, connects to 1 community

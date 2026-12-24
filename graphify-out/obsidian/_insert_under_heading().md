@@ -1,19 +1,20 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 88"
+community: "ObsidianVault"
 location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/ObsidianVault
 ---
 
 # _insert_under_heading()
 
 ## Connections
-- [[._hub_insert()]] - `calls` [EXTRACTED]
-- [[Insert ``block`` at the end of the ``heading`` section; add `` heading`` if]] - `rationale_for` [EXTRACTED]
+- [[dot-_hub_insert()]] - `calls` [EXTRACTED]
+- [[Insert ``block`` at the end of the ``heading`` section; add `` heading`` if…]] - `rationale_for` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
+- [[test_insert_under_heading_variants()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault

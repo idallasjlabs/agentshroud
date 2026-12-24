@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "rationale"
-community: "Community 1097"
+community: "compute_scorecard"
 location: "L968"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1097
+  - community/compute_scorecard
 ---
 
 # _compute_weighted_subscore returns 0.0 for an empty domain map.
 
 ## Connections
-- [[.test_compute_weighted_subscore_zero_for_empty_map()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_compute_weighted_subscore_zero_for_empty_map()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1097
+#graphify/rationale #graphify/EXTRACTED #community/compute_scorecard

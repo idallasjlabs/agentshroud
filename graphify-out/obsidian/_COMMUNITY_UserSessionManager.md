@@ -1,17 +1,22 @@
 ---
 type: community
-members: 120
+members: 171
 ---
 
 # UserSessionManager
 
-**Members:** 120 nodes
+**Members:** 171 nodes
 
 ## Members
-- [[dot-__init__()_10]] - code - gateway/proxy/webhook_receiver.py
-- [[dot-__init__()_11]] - code - gateway/security/session_manager.py
+- [[dot-__init__()_152]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-__init__()_153]] - code - gateway/security/session_manager.py
 - [[dot-_can_create_directory()]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-_extract_message()]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-_extract_user_id()_1]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-_extract_username()]] - code - gateway/proxy/webhook_receiver.py
 - [[dot-_load_sessions()]] - code - gateway/security/session_manager.py
+- [[dot-_prepare_session_payload()]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-_replace_message()]] - code - gateway/proxy/webhook_receiver.py
 - [[dot-_save_sessions()]] - code - gateway/security/session_manager.py
 - [[dot-_session_key()]] - code - gateway/security/session_manager.py
 - [[dot-_validate_bot_id()]] - code - gateway/security/session_manager.py
@@ -20,20 +25,33 @@ members: 120
 - [[dot-can_user_access_session()]] - code - gateway/security/session_manager.py
 - [[dot-get_or_create_group_session()]] - code - gateway/security/session_manager.py
 - [[dot-get_or_create_session()]] - code - gateway/security/session_manager.py
+- [[dot-get_session_context()]] - code - gateway/security/session_manager.py
 - [[dot-get_session_prompt_addition()]] - code - gateway/security/session_manager.py
+- [[dot-get_stats()_11]] - code - gateway/proxy/webhook_receiver.py
 - [[dot-get_user_workspace_path()]] - code - gateway/security/session_manager.py
 - [[dot-list_sessions_for_user()]] - code - gateway/security/session_manager.py
 - [[dot-middleware_manager()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-mock_forwarder()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-mock_pipeline()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-process_webhook()]] - code - gateway/proxy/webhook_receiver.py
 - [[dot-session_manager()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-session_manager()_1]] - code - gateway/tests/test_session_isolation.py
 - [[dot-temp_workspace()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-temp_workspace()_1]] - code - gateway/tests/test_session_isolation.py
 - [[dot-temp_workspace()_2]] - code - gateway/tests/test_session_isolation.py
 - [[dot-temp_workspace()_3]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_bot_agent_ids_are_namespace_separated_from_user_ids()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[dot-test_complete_user_isolation()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-test_conversation_history_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_extract_user_id_slack()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_extract_user_id_slack_missing_event()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_extract_user_id_telegram_unchanged()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_extract_username_slack()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_extract_username_slack_fallback_to_user_id()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_hermes_dashboard_forwarder_bind_address_is_documented()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[dot-test_hermes_dashboard_stays_loopback_and_gateway_uses_the_bridge_port()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[dot-test_hermes_registered_with_standard_trust()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[dot-test_hermes_violation_does_not_affect_openclaw_trust()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[dot-test_memory_file_isolation()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-test_middleware_cross_session_blocking()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-test_middleware_file_path_isolation()]] - code - gateway/tests/test_session_isolation.py
@@ -43,8 +61,10 @@ members: 120
 - [[dot-test_middleware_session_context_injection()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-test_middleware_user_identification()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-test_multi_turn_block_reason_hides_score()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_openclaw_violation_does_not_affect_hermes_trust()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[dot-test_owner_access_control()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-test_owner_admin_access()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_run_standalone_sets_matching_bridge_port()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[dot-test_session_context_generation()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-test_session_creation()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-test_session_isolation_directories()]] - code - gateway/tests/test_session_isolation.py
@@ -58,7 +78,10 @@ members: 120
 - [[dot-update_user_trust_level()]] - code - gateway/security/session_manager.py
 - [[A single message in a conversation.]] - rationale - gateway/security/session_manager.py
 - [[Add a message to the user's conversation history for a specific bot.]] - rationale - gateway/security/session_manager.py
+- [[Any_59]] - code
 - [[Atomically persist current sessions to the metadata file. Writes are serialized…]] - rationale - gateway/security/session_manager.py
+- [[BT-M1 The Hermes TCP dashboard forwarder (port 9119) binds on 0.0.0.0. This is…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[BT-M1 Verify the forwarder bind address — currently 0.0.0.0 (accepted risk).]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Blocked multi-turn sessions should not disclose scoring details.]] - rationale - gateway/tests/test_session_isolation.py
 - [[Check if a user can access another user's session.]] - rationale - gateway/security/session_manager.py
 - [[Check if we can create the given directory path.]] - rationale - gateway/proxy/webhook_receiver.py
@@ -73,19 +96,34 @@ members: 120
 - [[Create a temporary workspace._1]] - rationale - gateway/tests/test_session_isolation.py
 - [[Create middleware manager with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
 - [[End-to-end integration tests for session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Extract display name from webhook payload.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Extract message text from webhook payload (Telegram format).]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Extract user ID from webhook payload based on source platform.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Finding RT-N1RT-N2 TrustManager uses shared in-memory DB keyed by agent_id.…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Get existing session or create a new one for the (user_id, bot_id) pair. Each…]] - rationale - gateway/security/session_manager.py
 - [[Get or create a shared workspace + MEMORY.md for a group.]] - rationale - gateway/security/session_manager.py
+- [[Get session context for injection into agent request.]] - rationale - gateway/security/session_manager.py
 - [[Get session-specific prompt addition for the agent.]] - rationale - gateway/security/session_manager.py
 - [[Get the workspace path for a user within a bot's namespace.]] - rationale - gateway/security/session_manager.py
 - [[GroupSession]] - code - gateway/security/session_manager.py
+- [[Hermes's dashboard binds 127.0.0.1 inside its own container (vendor hermes-…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Initialize session manager. Args base_workspace Base directory for user…]] - rationale - gateway/security/session_manager.py
 - [[Input normalization should strip zero-width obfuscation before guards run.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Isolated temporary workspace for session manager.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[List session keys that the requesting user is allowed to see. Returns the full…]] - rationale - gateway/security/session_manager.py
 - [[Load existing sessions from metadata file. Handles both the new…]] - rationale - gateway/security/session_manager.py
 - [[Manages per-user, per-bot session isolation. Sessions are keyed by (user_id,…]] - rationale - gateway/security/session_manager.py
-- [[Path_2]] - code
-- [[Path_3]] - code
+- [[Path_44]] - code
+- [[Path_45]] - code
+- [[Prepare payload with session context injection.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Process an incoming webhook through the security pipeline.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[RT-N1 (reverse) Hermes violation must not demote OpenClaw.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[RT-N1 Recording a violation against openclaw MUST NOT change hermes trust.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[RT-N2 Bot agent IDs ('openclaw', 'hermes') are separate from user IDs. A…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[RT-N3 After seeding, hermes trust level is STANDARD (matching lifespan.py).]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[RT-N3 lifespan.py seeds 'hermes' with STANDARD trust. Verifies the seeding…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Receives webhooks and routes them through the security pipeline. In production,…]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Replace message text in payload with sanitized version.]] - rationale - gateway/proxy/webhook_receiver.py
 - [[Represents a shared workspace + memory for a group.]] - rationale - gateway/security/session_manager.py
 - [[Return the cache key string for a (user_id, bot_id) pair.]] - rationale - gateway/security/session_manager.py
 - [[Session Manager - Per-User Session Isolation Implements per-user session…]] - rationale - gateway/security/session_manager.py
@@ -114,19 +152,32 @@ members: 120
 - [[Test that user sessions are created properly.]] - rationale - gateway/tests/test_session_isolation.py
 - [[Test that users can access their own workspace.]] - rationale - gateway/tests/test_session_isolation.py
 - [[Test the UserSessionManager for per-user isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[TestCrossBotTrustPivot]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestHermesDashboardBridgeReachability]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestHermesDashboardForwarderBinding]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestHermesTrustSeeding]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[TestMiddlewareSessionEnforcement]] - code - gateway/tests/test_session_isolation.py
 - [[TestSessionIsolationEndToEnd]] - code - gateway/tests/test_session_isolation.py
 - [[TestUserSessionManager]] - code - gateway/tests/test_session_isolation.py
 - [[TestWebhookReceiverIntegration]] - code - gateway/tests/test_session_isolation.py
+- [[TestWebhookReceiverSlackExtraction]] - code - gateway/tests/test_slack_proxy.py
 - [[Update the trust level for a user within a bot's namespace.]] - rationale - gateway/security/session_manager.py
 - [[UserSessionManager]] - code - gateway/security/session_manager.py
 - [[Validate and sanitize bot_id to prevent path traversal. Allows alphanumeric…]] - rationale - gateway/security/session_manager.py
 - [[Validate and sanitize user_id to prevent path traversal. Only allows…]] - rationale - gateway/security/session_manager.py
 - [[WebhookReceiver]] - code - gateway/proxy/webhook_receiver.py
-- [[asyncio_5]] - code
-- [[fixture_8]] - code
+- [[asyncio_60]] - code
+- [[fixture_88]] - code
+- [[fixture_89]] - code
+- [[run-standalone.sh is the actual deploy path for Hermes (docker run, not compose…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[session_manager()_2]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[session_manager.py]] - code - gateway/security/session_manager.py
+- [[smm()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[test_security_regressions_v1_2.py]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[test_session_isolation.py]] - code - gateway/tests/test_session_isolation.py
+- [[tmp_workspace()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[trust_manager()_5]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[v1.2.0 Security Regression Tests Every test in this file corresponds to a…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[webhook_receiver.py]] - code - gateway/proxy/webhook_receiver.py
 
 ## Live Query (requires Dataview plugin)
@@ -138,30 +189,32 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 17 edges to [[_COMMUNITY_RBACConfig]]
-- 11 edges to [[_COMMUNITY_test_session_manager.py]]
-- 8 edges to [[_COMMUNITY_dot-process_webhook]]
+- 16 edges to [[_COMMUNITY_TestMultiBotIsolation]]
 - 7 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 5 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 6 edges to [[_COMMUNITY_lifespan.py]]
 - 4 edges to [[_COMMUNITY_MiddlewareManager]]
-- 3 edges to [[_COMMUNITY_TestAtomicRegistryWrites]]
-- 3 edges to [[_COMMUNITY_TestMultiBotIsolation]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_PIIConfig]]
+- 4 edges to [[_COMMUNITY_TrustLevel]]
+- 3 edges to [[_COMMUNITY_forward.py]]
+- 3 edges to [[_COMMUNITY_middleware.py]]
 - 3 edges to [[_COMMUNITY_test_file_sandbox_message_gate.py]]
 - 3 edges to [[_COMMUNITY_GroupWorkspaceManager]]
 - 3 edges to [[_COMMUNITY_test_middleware_coverage.py]]
+- 2 edges to [[_COMMUNITY_AsyncMock]]
+- 2 edges to [[_COMMUNITY__make_proxy_1]]
 - 2 edges to [[_COMMUNITY_run]]
 - 2 edges to [[_COMMUNITY_Role]]
-- 2 edges to [[_COMMUNITY_AsyncMock]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_TestHermesEgressAllowlist]]
+- 1 edge to [[_COMMUNITY_TestBotIdIsolationInSharedMemory]]
+- 1 edge to [[_COMMUNITY_TestSessionPathSeparation]]
 - 1 edge to [[_COMMUNITY_test_collaborator_tracker.py]]
-- 1 edge to [[_COMMUNITY__make_proxy_1]]
-- 1 edge to [[_COMMUNITY_ForwardRequest]]
 - 1 edge to [[_COMMUNITY_test_webhook_receiver_passes_agent_id_as_bot_id]]
-- 1 edge to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_dot-__init__]]
+- 1 edge to [[_COMMUNITY_socrouter.py]]
 
 ## Top bridge nodes
-- [[UserSessionManager]] - degree 64, connects to 13 communities
-- [[WebhookReceiver]] - degree 30, connects to 8 communities
-- [[session_manager.py]] - degree 19, connects to 8 communities
+- [[UserSessionManager]] - degree 64, connects to 10 communities
+- [[session_manager.py]] - degree 19, connects to 7 communities
+- [[WebhookReceiver]] - degree 30, connects to 6 communities
+- [[test_security_regressions_v1_2.py]] - degree 19, connects to 6 communities
 - [[test_session_isolation.py]] - degree 12, connects to 3 communities
-- [[webhook_receiver.py]] - degree 7, connects to 3 communities

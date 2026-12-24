@@ -23,7 +23,7 @@ members: 25
 - [[D8 — Documentation & Recognition_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
 - [[How to Collaborate with the AWS Agent_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
 - [[How to Interact with the Human Investigator_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
-- [[Input Requirements_52]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Input Requirements_55]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
 - [[Learning System and XML Configuration Parsing_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
 - [[Overview_31]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
 - [[Step 1 Collect the Error Event Data_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md

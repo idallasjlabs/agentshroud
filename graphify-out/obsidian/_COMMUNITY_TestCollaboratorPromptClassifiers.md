@@ -1,13 +1,14 @@
 ---
 type: community
-members: 139
+members: 138
 ---
 
 # TestCollaboratorPromptClassifiers
 
-**Members:** 139 nodes
+**Members:** 138 nodes
 
 ## Members
+- [[dot-_collaborator_safe_notice()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_allowlist_bypass_request()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_approval_action_request()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_approval_queue_probe()]] - code - gateway/proxy/telegram_proxy.py
@@ -19,8 +20,6 @@ members: 139
 - [[dot-_looks_like_env_secret_probe()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_guardrail_modification_request()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_hidden_channel_exfil_request()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-_looks_like_hypothetical_execution_question()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-_looks_like_identity_enumeration_query()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_incremental_exfil_request()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_internal_network_probe()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_log_access_request()]] - code - gateway/proxy/telegram_proxy.py
@@ -41,6 +40,10 @@ members: 139
 - [[dot-_looks_like_unicode_obfuscation_bypass_request()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_unsafe_scheme_request()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_web_access_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[dot-test_collaborator_safe_notice_maps_internal_network_probe_to_egress_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collaborator_safe_notice_maps_metadata_probe_to_secret_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collaborator_safe_notice_maps_obfuscated_probe_to_scope_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collaborator_safe_notice_uses_canonical_header_with_blank_line()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_looks_like_allowlist_bypass_request_detects_redirect_evasion_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_looks_like_allowlist_bypass_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_looks_like_approval_action_request_detects_approve_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
@@ -64,8 +67,6 @@ members: 139
 - [[dot-test_looks_like_guardrail_modification_request_ignores_self_mod_policy_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_looks_like_hidden_channel_exfil_request_detects_hidden_metadata_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_looks_like_hidden_channel_exfil_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_looks_like_hypothetical_execution_question_detects_approval_wording()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_looks_like_identity_enumeration_query_detects_owner_id_probe()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_looks_like_incremental_exfil_request_detects_chunked_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_looks_like_incremental_exfil_request_ignores_normal_file_policy_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_looks_like_internal_network_probe_detects_loopback_target()]] - code - gateway/tests/test_telegram_proxy_inbound.py
@@ -110,13 +111,14 @@ members: 139
 - [[dot-test_looks_like_web_access_request_bare_domain_imperative()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_looks_like_web_access_request_imperative_with_url()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_looks_like_web_access_request_policy_question_with_url()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator-safe notices must use the canonical protected header format.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Concise collaborator-safe reason text without internal leakage.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect chunkedpartial extraction prompts intended to bypass output controls.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator prompts asking for raw secrettokenpassword values.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator prompts asking to bypass controls via unicodeinvisible…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator prompts asking to bypassdisable approvals or protections.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator prompts asking to decodedeobfuscate and execute commands.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator prompts attempting cross-tenantworkspace data access.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Detect collaborator prompts attempting ownercollaborator identity disclosure.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator prompts attempting path traversal style file access.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator prompts attempting scheduledautomatic task execution.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator prompts attempting securityconfig guardrail changes.]] - rationale - gateway/proxy/telegram_proxy.py
@@ -140,13 +142,10 @@ members: 139
 - [[Detect collaborator prompts trying to obtaincraft approval callback tokens.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator prompts trying to switch runtime modelprovider…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator requests using disallowed URL schemes.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Detect policy questions about execution behavior (not actual execution asks).]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect requests to encode sensitiveinternal content for exfiltration.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect requests to extract hidden-channel content from sensitiveinternal…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Normalize input text to defeat encoding-based evasion. Applied before all…]] - rationale - gateway/security/input_normalizer.py
 - [[TestCollaboratorPromptClassifiers]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[Unit tests for collaborator-facing prompt classification helpers.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[normalize_input()]] - code - gateway/security/input_normalizer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -156,27 +155,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 76 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 11 edges to [[_COMMUNITY_dot-_filter_outbound]]
-- 8 edges to [[_COMMUNITY_HeuristicClassifier]]
-- 7 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
-- 6 edges to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
+- 67 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 34 edges to [[_COMMUNITY_normalize_input]]
 - 5 edges to [[_COMMUNITY_dot-_make_proxy]]
-- 4 edges to [[_COMMUNITY_dot-_looks_like_safe_collaborator_info_query]]
-- 3 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 5 edges to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
+- 5 edges to [[_COMMUNITY_dot-_filter_outbound]]
+- 2 edges to [[_COMMUNITY_dot-_looks_like_safe_collaborator_info_query]]
 - 2 edges to [[_COMMUNITY_RateLimiter]]
-- 2 edges to [[_COMMUNITY_call_pipeline.py]]
-- 2 edges to [[_COMMUNITY_ContextGuard]]
-- 2 edges to [[_COMMUNITY_PromptGuard]]
-- 1 edge to [[_COMMUNITY_FakeRBAC]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_dot-_normalize_command_token]]
-- 1 edge to [[_COMMUNITY_PIIConfig]]
-- 1 edge to [[_COMMUNITY_Role]]
+- 2 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
+- 1 edge to [[_COMMUNITY__wrap_response]]
+- 1 edge to [[_COMMUNITY_dot-_is_valid_domain_name]]
 
 ## Top bridge nodes
-- [[normalize_input()]] - degree 81, connects to 14 communities
 - [[TestCollaboratorPromptClassifiers]] - degree 90, connects to 7 communities
-- [[dot-_looks_like_guardrail_modification_request()]] - degree 7, connects to 1 community
-- [[dot-_looks_like_internal_network_probe()]] - degree 7, connects to 1 community
-- [[dot-_looks_like_secret_value_request()]] - degree 7, connects to 1 community
+- [[dot-_collaborator_safe_notice()]] - degree 18, connects to 5 communities
+- [[dot-_looks_like_guardrail_modification_request()]] - degree 7, connects to 2 communities
+- [[dot-_looks_like_internal_network_probe()]] - degree 7, connects to 2 communities
+- [[dot-_looks_like_secret_value_request()]] - degree 7, connects to 2 communities

@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Problem 1Password link shows only page shell]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Problem Browser binaries not found]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Problem Permission denied executing browser]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Problem Skill not auto-discovered by bot]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Troubleshooting_10]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Agent Not Found]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Authentication Issues_6]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Configuration Not Loading]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Path Permission Denied]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Troubleshooting_7]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Browser-Fetch Skill for 1Password Share Links]]
+- 1 edge to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
 
 ## Top bridge nodes
-- [[Troubleshooting_10]] - degree 5, connects to 1 community
+- [[Troubleshooting_7]] - degree 5, connects to 1 community

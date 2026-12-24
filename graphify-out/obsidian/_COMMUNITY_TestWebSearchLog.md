@@ -20,8 +20,8 @@ members: 14
 - [[Tests for _trigger_web_search_log and raw web_search JSON outbound handling.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[_trigger_web_search_log calls log_external_decision with Brave domain and query.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[_trigger_web_search_log returns silently when egress_filter is None.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[log_external_decision()_2]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[log_external_decision()_3]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[log_external_decision()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[log_external_decision()_1]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +32,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY__make_sanitizer]]
-- 5 edges to [[_COMMUNITY_asyncio_9]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 5 edges to [[_COMMUNITY_asyncio_4]]
 - 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 
 ## Top bridge nodes
 - [[TestWebSearchLog]] - degree 8, connects to 2 communities

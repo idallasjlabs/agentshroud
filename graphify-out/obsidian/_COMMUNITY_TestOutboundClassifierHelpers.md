@@ -1,14 +1,15 @@
 ---
 type: community
-members: 52
+members: 54
 ---
 
 # TestOutboundClassifierHelpers
 
-**Members:** 52 nodes
+**Members:** 54 nodes
 
 ## Members
 - [[dot-_apply_outbound_status_notices()]] - code - gateway/proxy/telegram_proxy.py
+- [[dot-_check_collaborator_leakage()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_contains_critical_collaborator_leakage()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_contains_high_risk_collaborator_leakage()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_contains_internal_approval_banner()]] - code - gateway/proxy/telegram_proxy.py
@@ -53,6 +54,7 @@ members: 52
 - [[Inline-keyboard callback tokens must always match (egress_allow_always_uuid).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[Map internal statuspolicy texts to user-safe replacement notices. Pure helper…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Our own protected notices must never be double-filtered.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Return a safe-notice replacement when protected content would leak. Critical…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[TestInternalBannerMatcher]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[TestOutboundClassifierHelpers]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[The canonical 🌐 Egress Request header from TelegramEgressNotifier must match.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
@@ -69,16 +71,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 7 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
-- 6 edges to [[_COMMUNITY_dot-_filter_outbound]]
+- 11 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 7 edges to [[_COMMUNITY_normalize_input]]
 - 3 edges to [[_COMMUNITY_dot-_extract_first_egress_target]]
+- 3 edges to [[_COMMUNITY_dot-_is_valid_domain_name]]
 - 3 edges to [[_COMMUNITY_MiddlewareResult]]
 - 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 2 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 2 edges to [[_COMMUNITY_dot-_filter_outbound]]
 
 ## Top bridge nodes
-- [[dot-_contains_high_risk_collaborator_leakage()]] - degree 11, connects to 4 communities
+- [[dot-_apply_outbound_status_notices()]] - degree 9, connects to 5 communities
+- [[dot-_check_collaborator_leakage()]] - degree 8, connects to 4 communities
 - [[TestOutboundClassifierHelpers]] - degree 24, connects to 3 communities
-- [[dot-_apply_outbound_status_notices()]] - degree 9, connects to 3 communities
-- [[dot-_contains_critical_collaborator_leakage()]] - degree 6, connects to 3 communities
+- [[dot-_contains_high_risk_collaborator_leakage()]] - degree 11, connects to 3 communities
 - [[dot-_looks_like_filename_reference()]] - degree 6, connects to 3 communities

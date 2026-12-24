@@ -33,8 +33,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_CredentialInjectorConfig]]
 - 2 edges to [[_COMMUNITY_CredentialInjector]]
+- 2 edges to [[_COMMUNITY_CredentialInjectorConfig]]
 - 1 edge to [[_COMMUNITY_test_credential_injector.py]]
 
 ## Top bridge nodes

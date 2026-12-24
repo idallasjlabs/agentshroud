@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "code"
-community: "Community 544"
+community: "test_edge_service_routes.py"
 location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/test_edge_service_routespy
 ---
 
 # _keychain_store()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[_keychain_has()]] - `calls` [EXTRACTED]
 - [[descriptors.py]] - `contains` [EXTRACTED]
-- [[main()_12]] - `calls` [EXTRACTED]
+- [[main()_27]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_544
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

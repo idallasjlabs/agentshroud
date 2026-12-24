@@ -31,7 +31,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY__make_sanitizer]]
-- 4 edges to [[_COMMUNITY_asyncio_9]]
+- 4 edges to [[_COMMUNITY_asyncio_4]]
 - 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 

@@ -25,10 +25,10 @@ members: 32
 - [[Device Hierarchy_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[How to Collaborate with the AWS Agent]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[How to Interact with the Human Investigator]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Input Requirements_48]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Input Requirements_51]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[Knowledge Base Schema_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[Learning System (Continuous Improvement)_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Overview_23]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Overview_21]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[Pattern Matching for New Incidents_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[Step 1 Collect the Error Event Data]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[Step 2 Collect ALL Data in the Time Window]] - document - docker/config/hermes/skills/i-eightd/SKILL.md

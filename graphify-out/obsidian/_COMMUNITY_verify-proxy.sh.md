@@ -9,8 +9,8 @@ members: 20
 
 ## Members
 - [[check()_15]] - code - scripts/preflight-check.sh
-- [[fail()_6]] - code - scripts/tailscale-check.sh
-- [[fail()_7]] - code - scripts/verify-proxy.sh
+- [[fail()_7]] - code - scripts/tailscale-check.sh
+- [[fail()_8]] - code - scripts/verify-proxy.sh
 - [[info()_2]] - code - scripts/verify-proxy.sh
 - [[infra-check.sh]] - code - scripts/infra-check.sh
 - [[infra-check.sh script]] - code - scripts/infra-check.sh
@@ -27,7 +27,7 @@ members: 20
 - [[tailscale-check.sh script]] - code - scripts/tailscale-check.sh
 - [[verify-proxy.sh]] - code - scripts/verify-proxy.sh
 - [[verify-proxy.sh script]] - code - scripts/verify-proxy.sh
-- [[warn()_5]] - code - scripts/tailscale-check.sh
+- [[warn()_4]] - code - scripts/tailscale-check.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "rationale"
-community: "Community 30"
-location: "L733"
+community: ".proxy_messages"
+location: "L752"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/proxy_messages
 ---
 
 # _is_connect_error matches connection-level failures only.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_is_connect_error_classification()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_30
+#graphify/rationale #graphify/EXTRACTED #community/proxy_messages

@@ -9,7 +9,7 @@ members: 20
 
 ## Members
 - [[_deliver_utterance()]] - code - firmware/voice-terminal/main/app_main.c
-- [[_on_event()_1]] - code - firmware/voice-terminal/main/ws_client.c
+- [[_on_event()]] - code - firmware/voice-terminal/main/ws_client.c
 - [[esp_err_t_5]] - code
 - [[esp_event_base_t_1]] - code
 - [[rlog_task()]] - code - firmware/voice-terminal/main/app_main.c

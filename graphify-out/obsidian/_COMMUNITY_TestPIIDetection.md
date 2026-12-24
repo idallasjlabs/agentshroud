@@ -1,13 +1,14 @@
 ---
 type: community
-members: 41
+members: 42
 ---
 
 # TestPIIDetection
 
-**Members:** 41 nodes
+**Members:** 42 nodes
 
 ## Members
+- [[dot-sanitizer()_3]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_credit_card_amex()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_credit_card_no_dashes()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_credit_card_visa()]] - code - gateway/tests/test_security_audit.py
@@ -44,11 +45,11 @@ members: 41
 - [[SSN without dashes 123456789 — Presidio+spaCy only (regex needs dashes).]] - rationale - gateway/tests/test_security_audit.py
 - [[Standard email address.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test PII sanitization — works with Presidio (Python ≤3.13) or regex fallback…]] - rationale - gateway/tests/test_security_audit.py
-- [[TestPIIDetection]] - code - gateway/tests/test_security_audit.py
+- [[TestPIIDetection_2]] - code - gateway/tests/test_security_audit.py
 - [[US phone (555) 867-5309.]] - rationale - gateway/tests/test_security_audit.py
 - [[Visa card 4111-1111-1111-1111.]] - rationale - gateway/tests/test_security_audit.py
 - [[ZIP codes should not be flagged as SSNphoneCC.]] - rationale - gateway/tests/test_security_audit.py
-- [[asyncio_24]] - code
+- [[asyncio_33]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,9 +59,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_FileSandbox]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
+- 3 edges to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_TestFileSandbox]]
 
 ## Top bridge nodes
-- [[TestPIIDetection]] - degree 23, connects to 3 communities
+- [[TestPIIDetection_2]] - degree 23, connects to 2 communities
+- [[dot-sanitizer()_3]] - degree 4, connects to 2 communities

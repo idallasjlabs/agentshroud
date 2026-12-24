@@ -1,17 +1,17 @@
 ---
 source_file: "scripts/soak_status.py"
 type: "code"
-community: "Community 1288"
+community: "classify"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1288
+  - community/classify
 ---
 
 # _is_benign_skip
 
 ## Connections
 - [[OpenClaw isHeartbeatContentEffectivelyEmpty benign skip]] - `references` [EXTRACTED]
-- [[classify()_1]] - `calls` [EXTRACTED]
+- [[classify()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1288
+#graphify/code #graphify/EXTRACTED #community/classify

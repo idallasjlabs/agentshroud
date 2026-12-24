@@ -14,8 +14,8 @@ members: 34
 - [[dot-test_deception_detection_downplaying_language()]] - code - gateway/tests/test_approval_hardening.py
 - [[dot-test_deception_detection_misleading_description()]] - code - gateway/tests/test_approval_hardening.py
 - [[dot-test_format_parameters_with_highlighting()]] - code - gateway/tests/test_approval_hardening.py
-- [[dot-test_get_stats()]] - code - gateway/tests/test_approval_hardening.py
-- [[dot-test_initialization()_3]] - code - gateway/tests/test_approval_hardening.py
+- [[dot-test_get_stats()_2]] - code - gateway/tests/test_approval_hardening.py
+- [[dot-test_initialization()_5]] - code - gateway/tests/test_approval_hardening.py
 - [[dot-test_normalize_description_handles_empty()]] - code - gateway/tests/test_approval_hardening.py
 - [[dot-test_normalize_description_removes_misleading_phrases()]] - code - gateway/tests/test_approval_hardening.py
 - [[dot-test_parameter_fingerprinting_consistency()]] - code - gateway/tests/test_approval_hardening.py
@@ -55,8 +55,8 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_ApprovalHardeningConfig]]
 - 3 edges to [[_COMMUNITY_patch_2]]
 - 2 edges to [[_COMMUNITY_dot-config]]
-- 1 edge to [[_COMMUNITY_test_approval_hardening.py]]
 - 1 edge to [[_COMMUNITY_ApprovalHardening]]
+- 1 edge to [[_COMMUNITY_test_approval_hardening.py]]
 
 ## Top bridge nodes
 - [[TestApprovalHardening]] - degree 31, connects to 6 communities

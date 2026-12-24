@@ -27,8 +27,8 @@ members: 24
 - [[When _inbound_bot_token is set, _active_send_token() returns it.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
 - [[Without contextvar, _send_telegram_text uses self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
 - [[_send_telegram_text uses the inbound contextvar token, not self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[fake_urlopen()_76]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[fake_urlopen()_77]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[fake_urlopen()_79]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[fake_urlopen()_80]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[impl_capture()]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[run()_4]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[run()_5]] - code - gateway/tests/test_telegram_proxy_multibot.py
@@ -41,9 +41,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY_AsyncMock]]
 - 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 
 ## Top bridge nodes
 - [[TestMultiBotContextvarRouting]] - degree 12, connects to 2 communities

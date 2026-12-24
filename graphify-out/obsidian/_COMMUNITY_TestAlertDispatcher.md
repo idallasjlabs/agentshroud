@@ -13,7 +13,7 @@ members: 13
 - [[dot-test_critical_alert_notified()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_dedup()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_get_digest()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_get_stats()_2]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_get_stats()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_high_alert_notified()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_log_to_jsonl()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_low_alert_buffered()]] - code - gateway/tests/test_security_toolchain.py
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ContainerSnapshot]]
+- 2 edges to [[_COMMUNITY_AlertDispatcher]]
 - 1 edge to [[_COMMUNITY_test_security_toolchain.py]]
 
 ## Top bridge nodes

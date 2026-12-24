@@ -1,28 +1,22 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "Community 248"
+community: "_FakeBus"
 location: "L604"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_248
+  - graphify/EXTRACTED
+  - community/_FakeBus
 ---
 
 # _FakeBus
 
 ## Connections
-- [[.__init__()_215]] - `method` [EXTRACTED]
-- [[.subscribe()_1]] - `method` [EXTRACTED]
-- [[.test_fan_out_filters_and_forwards()]] - `calls` [EXTRACTED]
-- [[.test_fan_out_survives_coerce_exception()]] - `calls` [EXTRACTED]
-- [[.unsubscribe()_1]] - `method` [EXTRACTED]
-- [[Action_1]] - `uses` [INFERRED]
-- [[PermissionResult]] - `uses` [INFERRED]
-- [[RBACConfig_1]] - `uses` [INFERRED]
-- [[Resource_1]] - `uses` [INFERRED]
-- [[Role_1]] - `uses` [INFERRED]
-- [[SOCWebSocketHandler]] - `uses` [INFERRED]
+- [[dot-__init__()_20]] - `method` [EXTRACTED]
+- [[dot-subscribe()]] - `method` [EXTRACTED]
+- [[dot-test_fan_out_filters_and_forwards()]] - `calls` [EXTRACTED]
+- [[dot-test_fan_out_survives_coerce_exception()]] - `calls` [EXTRACTED]
+- [[dot-unsubscribe()]] - `method` [EXTRACTED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/_FakeBus

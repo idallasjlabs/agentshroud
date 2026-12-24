@@ -9,12 +9,12 @@ members: 9
 
 ## Members
 - [[dot-opencodeagentsvulcan]] - document - .opencode/agents/vulcan.md
-- [[Input Requirements_23]] - document - .opencode/agents/vulcan.md
-- [[Output Format_31]] - document - .opencode/agents/vulcan.md
-- [[Persona_23]] - document - .opencode/agents/vulcan.md
-- [[Quality Checklist_23]] - document - .opencode/agents/vulcan.md
-- [[Role_68]] - document - .opencode/agents/vulcan.md
-- [[System Prompt_23]] - document - .opencode/agents/vulcan.md
+- [[Input Requirements_29]] - document - .opencode/agents/vulcan.md
+- [[Output Format_40]] - document - .opencode/agents/vulcan.md
+- [[Persona_26]] - document - .opencode/agents/vulcan.md
+- [[Quality Checklist_29]] - document - .opencode/agents/vulcan.md
+- [[Role_82]] - document - .opencode/agents/vulcan.md
+- [[System Prompt_26]] - document - .opencode/agents/vulcan.md
 - [[User Prompt Template_15]] - document - .opencode/agents/vulcan.md
 - [[Vulcan — Subject Matter Auditor_7]] - document - .opencode/agents/vulcan.md
 

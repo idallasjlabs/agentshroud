@@ -1,17 +1,17 @@
 ---
 type: community
-members: 30
+members: 33
 ---
 
 # TestToolResultSanitizer
 
-**Members:** 30 nodes
+**Members:** 33 nodes
 
 ## Members
 - [[dot-test_blocked_pattern_detection()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_code_blocks_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_domain_matching_patterns()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[dot-test_edge_cases()_3]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[dot-test_edge_cases()_4]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_empty_alt_text_handling()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_empty_or_none_input()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_external_domain_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
@@ -19,6 +19,7 @@ members: 30
 - [[dot-test_internal_links_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_is_domain_allowed()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_legitimate_links_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[dot-test_logging()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_malicious_image_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_malicious_link_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_mixed_content_sanitization()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
@@ -34,10 +35,12 @@ members: 30
 - [[Test stripping of links to non-allowlisted domains.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test stripping of malicious markdown images.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test stripping of malicious markdown links.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test that appropriate logging occurs.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test that code blocks with URLs are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test that internalrelative links are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test that legitimate links are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[TestToolResultSanitizer_1]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[patch_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,10 +50,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ToolResultSanitizerConfig]]
-- 2 edges to [[_COMMUNITY_ToolResultSanitizer]]
-- 1 edge to [[_COMMUNITY_dot-test_logging]]
-- 1 edge to [[_COMMUNITY_dot-setup_method]]
+- 6 edges to [[_COMMUNITY_ToolResultSanitizer]]
 
 ## Top bridge nodes
-- [[TestToolResultSanitizer_1]] - degree 22, connects to 4 communities
+- [[TestToolResultSanitizer_1]] - degree 22, connects to 1 community

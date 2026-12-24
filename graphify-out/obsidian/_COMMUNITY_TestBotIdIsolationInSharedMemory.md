@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_UserSessionManager]]
 
 ## Top bridge nodes
 - [[TestBotIdIsolationInSharedMemory]] - degree 6, connects to 1 community

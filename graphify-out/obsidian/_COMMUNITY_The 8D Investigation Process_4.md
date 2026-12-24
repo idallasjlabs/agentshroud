@@ -24,9 +24,9 @@ members: 25
 - [[D8 — Documentation & Recognition_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
 - [[How to Collaborate with the AWS Agent_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
 - [[How to Interact with the Human Investigator_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Input Requirements_53]] - document - .cursor/agents/eightd-root-cause-analysis.md
+- [[Input Requirements_56]] - document - .cursor/agents/eightd-root-cause-analysis.md
 - [[Learning System and XML Configuration Parsing_2]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Overview_33]] - document - .cursor/agents/eightd-root-cause-analysis.md
+- [[Overview_32]] - document - .cursor/agents/eightd-root-cause-analysis.md
 - [[Step 1 Collect the Error Event Data_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
 - [[Step 2 Collect ALL Data in the Time Window_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
 - [[Step 3 Collect Alarms and Events_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
