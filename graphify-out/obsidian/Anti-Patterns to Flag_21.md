@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-tw.md"
+source_file: ".agents/skills/i-ui/SKILL.md"
 type: "document"
-community: "Community 362"
+community: "Skill: UI Expert (UI)"
 location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_362
+  - community/Skill_UI_Expert_UI
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Technical Writer (TW)_2]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_362
+#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI

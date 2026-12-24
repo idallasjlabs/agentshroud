@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/agentic-os.md"
 type: "document"
-community: "Community 168"
+community: "AgentShroud Agentic OS"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/AgentShroud_Agentic_OS
 ---
 
 # AgentShroud Agentic OS
@@ -28,7 +28,7 @@ tags:
 - [[9. Human-in-the-Loop Controls]] - `contains` [EXTRACTED]
 - [[AI-Native Development Framework]] - `contains` [EXTRACTED]
 - [[Appendix A File Structure Reference]] - `contains` [EXTRACTED]
-- [[Table of Contents]] - `contains` [EXTRACTED]
+- [[Table of Contents_1]] - `contains` [EXTRACTED]
 - [[agentic-os]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_168
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Agentic_OS

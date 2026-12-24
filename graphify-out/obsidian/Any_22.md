@@ -1,19 +1,25 @@
 ---
-source_file: "gateway/proxy/canvas_proxy.py"
+source_file: ""
 type: "code"
-community: "Community 540"
-location: "L157"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_540
+  - community/EdgeStore
 ---
 
 # Any
 
 ## Connections
-- [[_handle_http()]] - `references` [EXTRACTED]
-- [[_handle_websocket()]] - `references` [EXTRACTED]
-- [[canvas_proxy_app()]] - `references` [EXTRACTED]
+- [[dot-_count_denial()]] - `references` [EXTRACTED]
+- [[dot-_p0()]] - `references` [EXTRACTED]
+- [[dot-_record()]] - `references` [EXTRACTED]
+- [[dot-_scrub()]] - `references` [EXTRACTED]
+- [[dot-call_tool()]] - `references` [EXTRACTED]
+- [[dot-list_tools()]] - `references` [EXTRACTED]
+- [[dot-record_auth_denial()]] - `references` [EXTRACTED]
+- [[dot-run()_2]] - `references` [EXTRACTED]
+- [[_result()]] - `references` [EXTRACTED]
+- [[_string_leaves()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_540
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

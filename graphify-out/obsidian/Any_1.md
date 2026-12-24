@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/approval_queue/group_router.py"
+source_file: ""
 type: "code"
-community: "Community 348"
-location: "L49"
+community: "PIIConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_348
+  - community/PIIConfig
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_4]] - `references` [EXTRACTED]
-- [[._default_send()]] - `references` [EXTRACTED]
-- [[ApprovalRequest_3]] - `uses` [INFERRED]
+- [[dot-__init__()_1]] - `references` [EXTRACTED]
+- [[dot-_extract_dict_content()]] - `references` [EXTRACTED]
+- [[dot-_extract_scannable_content()]] - `references` [EXTRACTED]
+- [[dot-_reconstruct_result()]] - `references` [EXTRACTED]
+- [[dot-sanitize_tool_result()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_348
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

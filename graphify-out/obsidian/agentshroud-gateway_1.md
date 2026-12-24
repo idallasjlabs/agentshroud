@@ -1,31 +1,18 @@
 ---
 source_file: "docs/vault/06 - Containers & Services/agentshroud-gateway.md"
 type: "document"
-community: "Community 698"
-location: "L9"
+community: "agentshroud-gateway"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_698
+  - community/agentshroud-gateway
 ---
 
-# agentshroud-gateway
+# agentshroud-gateway.md
 
 ## Connections
-- [[Container Properties_1]] - `contains` [EXTRACTED]
-- [[Environment Variables_17]] - `contains` [EXTRACTED]
-- [[Health Check_2]] - `contains` [EXTRACTED]
-- [[Key Endpoints_1]] - `contains` [EXTRACTED]
-- [[Logs_3]] - `contains` [EXTRACTED]
-- [[Networks_1]] - `contains` [EXTRACTED]
-- [[Ports_1]] - `contains` [EXTRACTED]
-- [[Related Notes_52]] - `contains` [EXTRACTED]
-- [[Resource Limits_1]] - `contains` [EXTRACTED]
-- [[Secrets_3]] - `contains` [EXTRACTED]
-- [[Security Hardening_4]] - `contains` [EXTRACTED]
-- [[Summary_47]] - `contains` [EXTRACTED]
-- [[Volumes_2]] - `contains` [EXTRACTED]
-- [[agentshroud-gateway]] - `contains` [EXTRACTED]
-- [[tmpfs Mounts_1]] - `contains` [EXTRACTED]
+- [[Architecture Overview_2]] - `references` [EXTRACTED]
+- [[agentshroud-gateway_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_698
+#graphify/document #graphify/EXTRACTED #community/agentshroud-gateway

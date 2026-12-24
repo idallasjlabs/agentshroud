@@ -1,33 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/service.py"
+source_file: ""
 type: "code"
-community: "Community 148"
-location: "L171"
+community: "ServiceManager"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_148
+  - graphify/EXTRACTED
+  - community/ServiceManager
 ---
 
 # Any
 
 ## Connections
-- [[CanaryTripwire]] - `uses` [INFERRED]
-- [[EdgeApprovals]] - `uses` [INFERRED]
-- [[EdgeCallPipeline]] - `uses` [INFERRED]
-- [[EdgeDeps]] - `uses` [INFERRED]
-- [[EdgeOAuthService]] - `uses` [INFERRED]
-- [[EncodingDetector]] - `uses` [INFERRED]
-- [[EnvelopeSigner_1]] - `uses` [INFERRED]
-- [[HermesDelegate]] - `uses` [INFERRED]
-- [[HeuristicClassifier]] - `uses` [INFERRED]
-- [[LabSearch]] - `uses` [INFERRED]
-- [[ObsidianVault]] - `uses` [INFERRED]
-- [[PIISanitizer]] - `uses` [INFERRED]
-- [[PkeStatus]] - `uses` [INFERRED]
-- [[PromptGuard]] - `uses` [INFERRED]
-- [[TokenService]] - `uses` [INFERRED]
-- [[VendorProfile_2]] - `uses` [INFERRED]
-- [[build_edge_service()]] - `references` [EXTRACTED]
+- [[dot-__init__()_22]] - `references` [EXTRACTED]
+- [[dot-_describe_service()]] - `references` [EXTRACTED]
+- [[dot-_get_engine()]] - `references` [EXTRACTED]
+- [[_inspect_via_socket()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

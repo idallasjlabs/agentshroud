@@ -1,19 +1,16 @@
 ---
-source_file: "gateway/cli/main.py"
+source_file: ""
 type: "code"
-community: "Community 72"
-location: "L40"
+community: "DockerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/DockerEngine
 ---
 
 # Any
 
 ## Connections
-- [[SCLClient]] - `uses` [INFERRED]
-- [[_edge_result()]] - `references` [EXTRACTED]
-- [[_output()]] - `references` [EXTRACTED]
+- [[dot-inspect()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

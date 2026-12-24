@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[CONNECTION-GUIDE]] - `contains` [EXTRACTED]
-- [[Getting Help]] - `contains` [EXTRACTED]
+- [[Getting Help_2]] - `contains` [EXTRACTED]
 - [[Manual Connection Test]] - `contains` [EXTRACTED]
 - [[Quick Fix Connect to Gateway]] - `contains` [EXTRACTED]
 - [[Success Checklist]] - `contains` [EXTRACTED]
-- [[Troubleshooting_3]] - `contains` [EXTRACTED]
+- [[Troubleshooting_64]] - `contains` [EXTRACTED]
 - [[Using CLI Instead of Web UI]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Control_UI_Connection_Guide

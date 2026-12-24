@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/All Dependencies.md"
 type: "document"
-community: "Community 636"
+community: "Gateway Python Dependencies (`gateway/requirements.txt`)"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_636
+  - community/Gateway_Python_Dependencies_gateway/requirementstxt
 ---
 
 # All Dependencies
@@ -16,6 +16,6 @@ tags:
 - [[Bot  Docker Container Dependencies]] - `contains` [EXTRACTED]
 - [[Dependency Notes]] - `contains` [EXTRACTED]
 - [[Gateway Python Dependencies (`gatewayrequirements.txt`)]] - `contains` [EXTRACTED]
-- [[Related Notes_38]] - `contains` [EXTRACTED]
+- [[Related Notes_66]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_636
+#graphify/document #graphify/EXTRACTED #community/Gateway_Python_Dependencies_gateway/requirementstxt

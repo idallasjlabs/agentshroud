@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/ingest_api/ledger.py"
+source_file: ""
 type: "code"
-community: "Community 436"
-location: "L347"
+community: "._scan_for_canary"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_436
+  - graphify/EXTRACTED
+  - community/_scan_for_canary
 ---
 
 # Any
 
 ## Connections
-- [[.get_stats()_1]] - `references` [EXTRACTED]
-- [[LedgerConfig]] - `uses` [INFERRED]
-- [[LedgerEntry_1]] - `uses` [INFERRED]
-- [[LedgerQueryResponse_1]] - `uses` [INFERRED]
+- [[dot-_scan_for_canary()]] - `references` [EXTRACTED]
+- [[dot-get_status()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_436
+#graphify/code #graphify/EXTRACTED #community/_scan_for_canary

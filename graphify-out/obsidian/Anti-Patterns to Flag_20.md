@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-ti.md"
+source_file: ".agents/skills/i-mm/SKILL.md"
 type: "document"
-community: "Community 439"
-location: "L224"
+community: "Skill: Mindmap Architect (MM)"
+location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_439
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_2]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_439
+#graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

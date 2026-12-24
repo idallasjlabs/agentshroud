@@ -1,22 +1,22 @@
 ---
 source_file: "docs/vault/05 - Dependencies/aiosqlite.md"
 type: "document"
-community: "Community 1279"
+community: "aiosqlite"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1279
+  - community/aiosqlite
 ---
 
 # aiosqlite
 
 ## Connections
 - [[Database Files]] - `contains` [EXTRACTED]
-- [[Purpose_184]] - `contains` [EXTRACTED]
-- [[Related Notes_39]] - `contains` [EXTRACTED]
+- [[Purpose_48]] - `contains` [EXTRACTED]
+- [[Related Notes_55]] - `contains` [EXTRACTED]
 - [[WAL Mode]] - `contains` [EXTRACTED]
-- [[Where Used]] - `contains` [EXTRACTED]
+- [[Where Used_2]] - `contains` [EXTRACTED]
 - [[aiosqlite]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1279
+#graphify/document #graphify/EXTRACTED #community/aiosqlite

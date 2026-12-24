@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-sec.md"
+source_file: ".omp/agents/i-ux.md"
 type: "document"
-community: "Community 878"
-location: "L100"
+community: "Skill: UX Expert (UX)"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_878
+  - community/Skill_UX_Expert_UX
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Security Review (SEC)_2]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_878
+#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX

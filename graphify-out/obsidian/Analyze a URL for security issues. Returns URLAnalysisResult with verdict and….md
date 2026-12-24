@@ -12,6 +12,6 @@ tags:
 # Analyze a URL for security issues. Returns URLAnalysisResult with verdict and…
 
 ## Connections
-- [[dot-analyze()]] - `rationale_for` [EXTRACTED]
+- [[dot-analyze()_2]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/URLAnalyzer

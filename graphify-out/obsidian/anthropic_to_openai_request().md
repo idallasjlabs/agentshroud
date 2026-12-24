@@ -1,23 +1,24 @@
 ---
 source_file: "gateway/proxy/anthropic_openai_translator.py"
 type: "code"
-community: "Community 69"
+community: "test_anthropic_openai_translator.py"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/test_anthropic_openai_translatorpy
 ---
 
 # anthropic_to_openai_request()
 
 ## Connections
-- [[._failover_request()]] - `calls` [EXTRACTED]
-- [[._local_secondary_failover_request()]] - `calls` [EXTRACTED]
-- [[Translate an Anthropic Messages request body to OpenAI chat completions format.]] - `rationale_for` [EXTRACTED]
+- [[dot-_failover_request()]] - `calls` [EXTRACTED]
+- [[dot-_local_secondary_failover_request()]] - `calls` [EXTRACTED]
+- [[Translate an Anthropic Messages request body to OpenAI chat completions format.…]] - `rationale_for` [EXTRACTED]
 - [[_anthropic_content_to_openai()]] - `calls` [EXTRACTED]
 - [[_anthropic_system_to_openai()]] - `calls` [EXTRACTED]
 - [[_random_msg_id()_1]] - `calls` [EXTRACTED]
+- [[_stream()_1]] - `calls` [EXTRACTED]
 - [[anthropic_openai_translator.py]] - `contains` [EXTRACTED]
 - [[llm_proxy.py]] - `imports` [EXTRACTED]
 - [[test_anthropic_openai_translator.py]] - `imports` [EXTRACTED]
@@ -31,4 +32,4 @@ tags:
 - [[test_translator_tool_result_becomes_tool_role_message()]] - `calls` [EXTRACTED]
 - [[test_translator_tool_use_blocks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy

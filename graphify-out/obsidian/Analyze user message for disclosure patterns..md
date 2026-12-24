@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "Community 427"
+community: "SessionContext"
 location: "L213"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_427
+  - community/SessionContext
 ---
 
 # Analyze user message for disclosure patterns.
 
 ## Connections
-- [[._analyze_user_message()]] - `rationale_for` [EXTRACTED]
+- [[dot-_analyze_user_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_427
+#graphify/rationale #graphify/EXTRACTED #community/SessionContext

@@ -13,16 +13,16 @@ tags:
 
 ## Connections
 - [[Comparison Traditional Setup vs. Our Approach]] - `contains` [EXTRACTED]
-- [[Conclusion]] - `contains` [EXTRACTED]
+- [[Conclusion_2]] - `contains` [EXTRACTED]
 - [[Critical Vulnerabilities Identified in OpenClaw (2026)]] - `contains` [EXTRACTED]
 - [[Future Security Enhancements]] - `contains` [EXTRACTED]
 - [[Monitoring & Incident Response]] - `contains` [EXTRACTED]
 - [[Our Security Architecture]] - `contains` [EXTRACTED]
-- [[Overview]] - `contains` [EXTRACTED]
-- [[References]] - `contains` [EXTRACTED]
+- [[Overview_42]] - `contains` [EXTRACTED]
+- [[References_7]] - `contains` [EXTRACTED]
 - [[Residual Risks & Limitations]] - `contains` [EXTRACTED]
 - [[SECURITY-ANALYSIS]] - `contains` [EXTRACTED]
-- [[Security Checklist]] - `contains` [EXTRACTED]
+- [[Security Checklist_2]] - `contains` [EXTRACTED]
 - [[Threat Model & Attack Surface]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Analysis__Hardening

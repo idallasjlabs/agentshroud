@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/dns_blocklist.py"
 type: "rationale"
-community: "test_dns_canvas_coverage.py"
+community: "DNSBlocklist"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/DNSBlocklist
 ---
 
 # AgentShroud DNS Blocklist — Pi-hole-compatible domain blocking for the gateway.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dns_blocklist.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

@@ -1,30 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/oauth_service.py"
+source_file: ""
 type: "code"
-community: "Community 198"
-location: "L67"
+community: "test_telegram_replay.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/test_telegram_replaypy
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_25]] - `references` [EXTRACTED]
-- [[._issue()]] - `references` [EXTRACTED]
-- [[.authorize()_1]] - `references` [EXTRACTED]
-- [[.consent_view()]] - `references` [EXTRACTED]
-- [[.exchange_authorization_code()_1]] - `references` [EXTRACTED]
-- [[.exchange_refresh_token()_1]] - `references` [EXTRACTED]
-- [[.get_client()_1]] - `references` [EXTRACTED]
-- [[.load_access_token()_1]] - `references` [EXTRACTED]
-- [[.load_authorization_code()_1]] - `references` [EXTRACTED]
-- [[.load_refresh_token()_1]] - `references` [EXTRACTED]
-- [[.register_client()_1]] - `references` [EXTRACTED]
-- [[TokenRejected]] - `uses` [INFERRED]
-- [[TokenService]] - `uses` [INFERRED]
-- [[VendorProfile_2]] - `uses` [INFERRED]
+- [[dot-pull_undelivered()]] - `references` [EXTRACTED]
+- [[dot-record_inbound()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy

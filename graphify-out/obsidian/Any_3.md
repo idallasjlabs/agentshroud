@@ -1,21 +1,24 @@
 ---
-source_file: "gateway/cli/client.py"
+source_file: ""
 type: "code"
-community: "Community 270"
-location: "L23"
+community: "AuditChain"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_270
+  - community/AuditChain
 ---
 
 # Any
 
 ## Connections
-- [[._request()]] - `references` [EXTRACTED]
-- [[.delete()]] - `references` [EXTRACTED]
-- [[.get()_2]] - `references` [EXTRACTED]
-- [[.post()_2]] - `references` [EXTRACTED]
-- [[.put()]] - `references` [EXTRACTED]
+- [[dot-_process_inbound_core()]] - `references` [EXTRACTED]
+- [[dot-_process_outbound_core()]] - `references` [EXTRACTED]
+- [[dot-append()]] - `references` [EXTRACTED]
+- [[dot-append_block()]] - `references` [EXTRACTED]
+- [[dot-append_owner_bypass()]] - `references` [EXTRACTED]
+- [[dot-get_stats()]] - `references` [EXTRACTED]
+- [[dot-process_inbound()]] - `references` [EXTRACTED]
+- [[dot-process_outbound()]] - `references` [EXTRACTED]
+- [[dot-to_dict()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_270
+#graphify/code #graphify/EXTRACTED #community/AuditChain

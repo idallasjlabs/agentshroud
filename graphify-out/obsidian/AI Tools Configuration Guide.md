@@ -23,7 +23,7 @@ tags:
 - [[Multi-Agent Development Setup - Properly Configured]] - `contains` [EXTRACTED]
 - [[Multi-Agent Hierarchy]] - `contains` [EXTRACTED]
 - [[Questions_1]] - `contains` [EXTRACTED]
-- [[References_4]] - `contains` [EXTRACTED]
+- [[References_3]] - `contains` [EXTRACTED]
 - [[Tool Comparison Matrix]] - `contains` [EXTRACTED]
 - [[Verification Steps]] - `contains` [EXTRACTED]
 - [[⚠️ CRITICAL Different Tools, Different Capabilities]] - `contains` [EXTRACTED]

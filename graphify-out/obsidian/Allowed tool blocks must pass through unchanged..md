@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "rationale"
-community: "Community 30"
-location: "L572"
+community: "test_llm_proxy.py"
+location: "L591"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/test_llm_proxypy
 ---
 
 # Allowed tool blocks must pass through unchanged.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_streaming_tool_acl_allows_permitted_tool()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_30
+#graphify/rationale #graphify/EXTRACTED #community/test_llm_proxypy

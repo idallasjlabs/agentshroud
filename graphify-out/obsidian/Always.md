@@ -12,6 +12,6 @@ tags:
 # Always
 
 ## Connections
-- [[Best Practices_18]] - `contains` [EXTRACTED]
+- [[Best Practices_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AI_Tools_Configuration_Summary

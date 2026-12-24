@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/routes.py"
+source_file: ""
 type: "code"
-community: "Community 198"
-location: "L43"
+community: ".get"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_198
+  - graphify/EXTRACTED
+  - community/get
 ---
 
 # Any
 
 ## Connections
-- [[OAuthFailure]] - `uses` [INFERRED]
-- [[_methods()]] - `references` [EXTRACTED]
+- [[dot-get()]] - `references` [EXTRACTED]
+- [[dot-list()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/get

@@ -1,25 +1,20 @@
 ---
-source_file: "gateway/proxy/webhook_receiver.py"
+source_file: ""
 type: "code"
-community: "Community 432"
-location: "L99"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_432
+  - community/A2AProxy
 ---
 
 # Any
 
 ## Connections
-- [[._extract_message()]] - `references` [EXTRACTED]
-- [[._extract_user_id()_1]] - `references` [EXTRACTED]
-- [[._extract_username()]] - `references` [EXTRACTED]
-- [[._prepare_session_payload()]] - `references` [EXTRACTED]
-- [[._replace_message()]] - `references` [EXTRACTED]
-- [[.get_stats()_11]] - `references` [EXTRACTED]
-- [[.process_webhook()]] - `references` [EXTRACTED]
-- [[RBACConfig_1]] - `uses` [INFERRED]
-- [[UserSessionManager]] - `uses` [INFERRED]
+- [[dot-__init__()_100]] - `references` [EXTRACTED]
+- [[dot-extract_text_for_pii_scan()]] - `references` [EXTRACTED]
+- [[dot-parse_jsonrpc_request()]] - `references` [EXTRACTED]
+- [[dot-process_inbound_request()]] - `references` [EXTRACTED]
+- [[_redact_message_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_432
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

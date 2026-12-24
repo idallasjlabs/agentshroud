@@ -12,6 +12,6 @@ tags:
 # agentshroud-blueteam/references/steve-hay-plan.md
 
 ## Connections
-- [[plan_2]] - `contains` [EXTRACTED]
+- [[plan_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/references/steve-hay-planmd

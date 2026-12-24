@@ -1,20 +1,20 @@
 ---
 source_file: "docs/diagrams/README.md"
 type: "document"
-community: "Community 1429"
+community: "AgentShroud — Diagram Library"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1429
+  - community/AgentShroud__Diagram_Library
 ---
 
 # AgentShroud — Diagram Library
 
 ## Connections
 - [[Diagrams Not Yet Implemented]] - `contains` [EXTRACTED]
-- [[Index]] - `contains` [EXTRACTED]
+- [[Index_1]] - `contains` [EXTRACTED]
 - [[Priority Reading Order]] - `contains` [EXTRACTED]
-- [[README_120]] - `contains` [EXTRACTED]
+- [[diagramsREADME_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1429
+#graphify/document #graphify/EXTRACTED #community/AgentShroud__Diagram_Library

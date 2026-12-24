@@ -1,13 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Community 2599"
+community: "AgentShroud (security proxy)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2599
+  - community/AgentShroud_security_proxy
 ---
 
 # AgentShroud (security proxy)
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2599
+#graphify/concept #graphify/EXTRACTED #community/AgentShroud_security_proxy

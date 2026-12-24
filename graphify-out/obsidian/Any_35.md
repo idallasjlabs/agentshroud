@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/runtime/apple_engine.py"
+source_file: ""
 type: "code"
-community: "Community 106"
-location: "L149"
+community: "MCPAuditTrail"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_106
+  - graphify/EXTRACTED
+  - community/MCPAuditTrail
 ---
 
 # Any
 
 ## Connections
-- [[.inspect()]] - `references` [EXTRACTED]
-- [[ContainerEngine_2]] - `uses` [INFERRED]
-- [[ContainerInfo_2]] - `uses` [INFERRED]
+- [[dot-generate_report()]] - `references` [EXTRACTED]
+- [[dot-log_tool_call()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail

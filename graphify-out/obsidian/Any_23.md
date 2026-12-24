@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/proxy/forwarder.py"
+source_file: ""
 type: "code"
-community: "Community 17"
-location: "L152"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/EdgeStore
 ---
 
 # Any
 
 ## Connections
-- [[.get_stats()_2]] - `references` [EXTRACTED]
+- [[_decode()]] - `references` [EXTRACTED]
+- [[verify_signature_only()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

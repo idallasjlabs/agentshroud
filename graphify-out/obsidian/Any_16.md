@@ -1,20 +1,16 @@
 ---
-source_file: "gateway/ingest_api/event_bus.py"
+source_file: ""
 type: "code"
-community: "Community 298"
-location: "L35"
+community: "TokenValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/TokenValidator
 ---
 
 # Any
 
 ## Connections
-- [[.get_recent()]] - `references` [EXTRACTED]
-- [[.get_stats()]] - `references` [EXTRACTED]
-- [[.to_dict()]] - `references` [EXTRACTED]
-- [[make_event()]] - `references` [EXTRACTED]
+- [[dot-_decode_token()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/EXTRACTED #community/TokenValidator

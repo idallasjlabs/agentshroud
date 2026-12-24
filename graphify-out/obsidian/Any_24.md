@@ -1,18 +1,16 @@
 ---
-source_file: "gateway/proxy/llm_proxy.py"
+source_file: ""
 type: "code"
-community: "Community 20"
-location: "L1341"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/EdgeStore
 ---
 
 # Any
 
 ## Connections
-- [[._filter_streaming_event()]] - `references` [EXTRACTED]
-- [[.proxy_messages_streaming()]] - `references` [EXTRACTED]
+- [[build_edge_service()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

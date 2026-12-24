@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "Community 484"
+community: "TestEmailSend"
 location: "L307"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_484
+  - community/TestEmailSend
 ---
 
 # All responses include an ISO 8601 timestamp.
 
 ## Connections
-- [[.test_response_has_timestamp()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_response_has_timestamp()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_484
+#graphify/rationale #graphify/EXTRACTED #community/TestEmailSend

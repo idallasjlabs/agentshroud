@@ -1,26 +1,20 @@
 ---
-source_file: "gateway/security/approval_hardening.py"
+source_file: ""
 type: "code"
-community: "Community 243"
-location: "L119"
+community: "wazuh_client.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/wazuh_clientpy
 ---
 
 # Any
 
 ## Connections
-- [[._check_description_parameter_mismatch()]] - `references` [EXTRACTED]
-- [[._check_parameter_obfuscation()]] - `references` [EXTRACTED]
-- [[._check_repeat_request_patterns()]] - `references` [EXTRACTED]
-- [[._create_parameter_fingerprint()]] - `references` [EXTRACTED]
-- [[._format_parameters_with_highlighting()]] - `references` [EXTRACTED]
-- [[.analyze_request()]] - `references` [EXTRACTED]
-- [[.format_hardened_message()]] - `references` [EXTRACTED]
-- [[.get_stats()_13]] - `references` [EXTRACTED]
-- [[.is_request_in_cooldown()]] - `references` [EXTRACTED]
-- [[.record_denied_request()]] - `references` [EXTRACTED]
+- [[generate_summary()_3]] - `references` [EXTRACTED]
+- [[get_fim_events()]] - `references` [EXTRACTED]
+- [[get_rootkit_events()]] - `references` [EXTRACTED]
+- [[parse_alert()]] - `references` [EXTRACTED]
+- [[read_alerts()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_243
+#graphify/code #graphify/EXTRACTED #community/wazuh_clientpy

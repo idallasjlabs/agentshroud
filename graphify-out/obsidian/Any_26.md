@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/proxy/mcp_config.py"
+source_file: ""
 type: "code"
-community: "Community 82"
-location: "L98"
+community: "test_e2e_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/test_e2e_proxypy
 ---
 
 # Any
 
 ## Connections
-- [[.from_dict()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

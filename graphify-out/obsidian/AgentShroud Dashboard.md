@@ -1,21 +1,21 @@
 ---
 source_file: "dashboard/README.md"
 type: "document"
-community: "Community 480"
+community: "dashboard/README.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_480
+  - community/dashboard/READMEmd
 ---
 
 # AgentShroud Dashboard
 
 ## Connections
 - [[Components (to be implemented in Week 2)]] - `contains` [EXTRACTED]
-- [[Features_1]] - `contains` [EXTRACTED]
-- [[Implementation Status_1]] - `contains` [EXTRACTED]
-- [[README_40]] - `contains` [EXTRACTED]
-- [[Tech Stack]] - `contains` [EXTRACTED]
+- [[Features_3]] - `contains` [EXTRACTED]
+- [[Implementation Status_3]] - `contains` [EXTRACTED]
+- [[Tech Stack_1]] - `contains` [EXTRACTED]
+- [[dashboardREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_480
+#graphify/document #graphify/EXTRACTED #community/dashboard/READMEmd

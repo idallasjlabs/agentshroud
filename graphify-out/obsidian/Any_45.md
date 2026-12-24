@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/security/context_integrity.py"
+source_file: ""
 type: "code"
-community: "Community 802"
-location: "L64"
+community: "MCPPolicyEngine"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_802
+  - graphify/EXTRACTED
+  - community/MCPPolicyEngine
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_82]] - `references` [EXTRACTED]
-- [[ContextSegment]] - `uses` [INFERRED]
-- [[PromptGuard]] - `uses` [INFERRED]
-- [[SystemPromptFingerprint]] - `uses` [INFERRED]
+- [[dot-enforce()]] - `references` [EXTRACTED]
+- [[dot-evaluate()]] - `references` [EXTRACTED]
+- [[dot-from_dict()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_802
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

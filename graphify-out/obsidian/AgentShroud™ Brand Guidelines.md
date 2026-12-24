@@ -1,26 +1,26 @@
 ---
 source_file: "BRAND.md"
 type: "document"
-community: "Community 910"
+community: "AgentShroud™ Brand Guidelines"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_910
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # AgentShroud™ Brand Guidelines
 
 ## Connections
 - [[BRAND]] - `contains` [EXTRACTED]
-- [[Brand Identity]] - `contains` [EXTRACTED]
+- [[Brand Identity_1]] - `contains` [EXTRACTED]
 - [[Colors]] - `contains` [EXTRACTED]
 - [[Communication Templates]] - `contains` [EXTRACTED]
 - [[Key Messaging]] - `contains` [EXTRACTED]
-- [[License]] - `contains` [EXTRACTED]
-- [[Logo Usage]] - `contains` [EXTRACTED]
+- [[License_7]] - `contains` [EXTRACTED]
+- [[Logo Usage_1]] - `contains` [EXTRACTED]
 - [[Social Handles]] - `contains` [EXTRACTED]
 - [[Trademark]] - `contains` [EXTRACTED]
-- [[Voice & Tone_6]] - `contains` [EXTRACTED]
+- [[Voice & Tone_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_910
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines
