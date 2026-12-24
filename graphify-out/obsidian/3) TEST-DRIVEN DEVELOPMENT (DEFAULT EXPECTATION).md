@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Data Pipeline Reality (Allowed Supplements)]] - `contains` [EXTRACTED]
-- [[LLM Operating Context — Isaiah Jefferson_1]] - `contains` [EXTRACTED]
+- [[LLM Operating Context — Isaiah Jefferson]] - `contains` [EXTRACTED]
 - [[Red → Green → Refactor]] - `contains` [EXTRACTED]
 - [[Test Quality Rules]] - `contains` [EXTRACTED]
 

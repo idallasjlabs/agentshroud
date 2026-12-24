@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Definition of Done (DoD)_2]] - `contains` [EXTRACTED]
-- [[LLM Operating Context — Isaiah Jefferson_1]] - `contains` [EXTRACTED]
-- [[Preferred Workflow_2]] - `contains` [EXTRACTED]
+- [[LLM Operating Context — Isaiah Jefferson]] - `contains` [EXTRACTED]
+- [[Preferred Workflow_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/2_HOW_TO_WORK_IN_THIS_REPO_SDLC_EXPECTATIONS

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[MCP Servers Expanded]] - `contains` [EXTRACTED]
 - [[Skills Renamed (all 58)]] - `contains` [EXTRACTED]
-- [[Summary_2]] - `contains` [EXTRACTED]
+- [[Summary_25]] - `contains` [EXTRACTED]
 - [[Three-Way Config Sync]] - `contains` [EXTRACTED]
 - [[Upgrade Log]] - `contains` [EXTRACTED]
 - [[`llm-init` Flag Changes]] - `contains` [EXTRACTED]
