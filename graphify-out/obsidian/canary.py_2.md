@@ -1,27 +1,27 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/canary.py.md"
 type: "document"
-community: "Community 841"
+community: "canary.py"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_841
+  - community/canarypy
 ---
 
 # canary.py
 
 ## Connections
 - [[Canary Checks]] - `contains` [EXTRACTED]
-- [[Environment Variables_7]] - `contains` [EXTRACTED]
-- [[Function Details_29]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_32]] - `contains` [EXTRACTED]
-- [[Mode Enforce vs Monitor_2]] - `contains` [EXTRACTED]
-- [[Operational Notes_1]] - `contains` [EXTRACTED]
-- [[Purpose_150]] - `contains` [EXTRACTED]
-- [[Related_36]] - `contains` [EXTRACTED]
-- [[Responsibilities_34]] - `contains` [EXTRACTED]
-- [[Threat Model_5]] - `contains` [EXTRACTED]
+- [[Environment Variables]] - `contains` [EXTRACTED]
+- [[Function Details_3]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_3]] - `contains` [EXTRACTED]
+- [[Mode Enforce vs Monitor]] - `contains` [EXTRACTED]
+- [[Operational Notes]] - `contains` [EXTRACTED]
+- [[Purpose_3]] - `contains` [EXTRACTED]
+- [[Related_3]] - `contains` [EXTRACTED]
+- [[Responsibilities_3]] - `contains` [EXTRACTED]
+- [[Threat Model]] - `contains` [EXTRACTED]
 - [[canary.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_841
+#graphify/document #graphify/EXTRACTED #community/canarypy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "rationale"
-community: "Community 109"
+community: "Role"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Role
 ---
 
 # Check if a user has permission to perform an action on a resource.
 
 ## Connections
-- [[.check_permission()]] - `rationale_for` [EXTRACTED]
+- [[dot-check_permission()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_109
+#graphify/rationale #graphify/EXTRACTED #community/Role

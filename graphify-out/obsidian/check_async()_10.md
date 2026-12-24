@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_embedded_web_fetch_json_queues_approval_when_available"
-location: "L2580"
+community: ".test_raw_web_fetch_json_approval_strips_trailing_punctuation"
+location: "L2811"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_embedded_web_fetch_json_queues_approval_when_available
+  - community/test_raw_web_fetch_json_approval_strips_trailing_punctuation
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_embedded_web_fetch_json_queues_approval_when_available()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_approval_strips_trailing_punctuation()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_embedded_web_fetch_json_queues_approval_when_available
+#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_approval_strips_trailing_punctuation

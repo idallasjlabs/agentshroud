@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "Community 308"
+community: "EgressFilter"
 location: "L80"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_308
+  - community/EgressFilter
 ---
 
 # Check if port is allowed.
 
 ## Connections
-- [[.matches_port()]] - `rationale_for` [EXTRACTED]
+- [[dot-matches_port()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_308
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilter

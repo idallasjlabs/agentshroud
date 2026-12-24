@@ -12,7 +12,7 @@ tags:
 # browser-extension/package.json
 
 ## Connections
-- [[description_13]] - `contains` [EXTRACTED]
+- [[description_11]] - `contains` [EXTRACTED]
 - [[devDependencies]] - `contains` [EXTRACTED]
 - [[jest_2]] - `imports` [EXTRACTED]
 - [[jest_1]] - `contains` [EXTRACTED]

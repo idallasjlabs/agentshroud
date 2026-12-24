@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "FakeRBAC"
-location: "L6530"
+community: "HTTPConnectProxy"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeRBAC
+  - community/HTTPConnectProxy
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_non_owner_email_only_text_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
+- [[test_connect_denied_by_egress_filter_returns_403()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeRBAC
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "rationale"
 community: "test_forward_stream.py"
-location: "L780"
+location: "L788"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

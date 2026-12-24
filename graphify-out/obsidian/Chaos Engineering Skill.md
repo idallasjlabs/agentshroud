@@ -1,13 +1,13 @@
 ---
 source_file: ".agents/skills/i-chaos-engineering/SKILL.md"
 type: "document"
-community: "Community 2373"
+community: "Chaos Engineering Skill"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2373
+  - community/Chaos_Engineering_Skill
 ---
 
 # Chaos Engineering Skill
 
-#graphify/document #graphify/EXTRACTED #community/Community_2373
+#graphify/document #graphify/EXTRACTED #community/Chaos_Engineering_Skill

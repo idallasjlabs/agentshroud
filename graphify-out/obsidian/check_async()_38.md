@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "FakeRBAC"
-location: "L6356"
+community: "MCPToolCall"
+location: "L532"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeRBAC
+  - community/MCPToolCall
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_non_owner_numeric_tld_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
+- [[dot-test_egress_allows_non_url_tool_call()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeRBAC
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

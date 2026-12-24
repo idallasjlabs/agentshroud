@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "TestOutboundPipelineIntegration"
-location: "L3335"
+community: "_wrap_response"
+location: "L5925"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutboundPipelineIntegration
+  - community/_wrap_response
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_raw_web_fetch_json_non_standard_port_does_not_queue_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_non_owner_preflight_cooldown_is_scheme_port_scoped()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

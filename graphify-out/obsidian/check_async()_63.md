@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "HTTPConnectProxy"
-location: "L198"
+community: "_wrap_response"
+location: "L6142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/_wrap_response
 ---
 
 # check_async()
 
 ## Connections
-- [[test_connect_denied_by_egress_filter_returns_403()]] - `contains` [EXTRACTED]
+- [[dot-test_non_owner_userinfo_url_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

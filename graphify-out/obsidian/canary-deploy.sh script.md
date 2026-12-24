@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/canary-deploy.sh"
 type: "code"
-community: "Community 1527"
+community: "canary-deploy.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1527
+  - community/canary-deploysh
 ---
 
 # canary-deploy.sh script
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[canary-deploy.sh]] - `contains` [EXTRACTED]
 - [[deploy_ref()]] - `calls` [EXTRACTED]
-- [[die()]] - `calls` [EXTRACTED]
-- [[log()_6]] - `calls` [EXTRACTED]
-- [[run()_4]] - `calls` [EXTRACTED]
+- [[die()_1]] - `calls` [EXTRACTED]
+- [[log()_1]] - `calls` [EXTRACTED]
+- [[run()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1527
+#graphify/code #graphify/EXTRACTED #community/canary-deploysh

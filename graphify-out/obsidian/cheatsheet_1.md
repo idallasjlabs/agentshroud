@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/athena/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-athena/SKILL.md"
 type: "document"
-community: "Community 940"
+community: "Athena — Knowledge Distiller"
 location: "L80"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_940
+  - community/Athena__Knowledge_Distiller
 ---
 
 # cheatsheet.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[description of what this does_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_940
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

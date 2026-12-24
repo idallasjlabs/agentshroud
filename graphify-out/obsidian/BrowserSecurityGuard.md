@@ -1,47 +1,33 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "Community 109"
+community: "BrowserSecurityGuard"
 location: "L95"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_109
+  - graphify/EXTRACTED
+  - community/BrowserSecurityGuard
 ---
 
 # BrowserSecurityGuard
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_61]] - `calls` [EXTRACTED]
-- [[.__init__()_75]] - `method` [EXTRACTED]
-- [[.analyze_content()]] - `method` [EXTRACTED]
-- [[.analyze_screenshot()]] - `method` [EXTRACTED]
-- [[.can_enter_credentials()]] - `method` [EXTRACTED]
-- [[.check_url_reputation()]] - `method` [EXTRACTED]
-- [[.register_screenshot_hook()]] - `method` [EXTRACTED]
-- [[.test_browser_security_guard_instantiates()]] - `calls` [EXTRACTED]
-- [[Action]] - `uses` [INFERRED]
-- [[Any_18]] - `uses` [INFERRED]
-- [[Exception_2]] - `uses` [INFERRED]
-- [[LogSanitizer]] - `uses` [INFERRED]
+- [[dot-__init__()_170]] - `calls` [EXTRACTED]
+- [[dot-__init__()_53]] - `calls` [EXTRACTED]
+- [[dot-__init__()_72]] - `method` [EXTRACTED]
+- [[dot-analyze_content()]] - `method` [EXTRACTED]
+- [[dot-analyze_screenshot()]] - `method` [EXTRACTED]
+- [[dot-can_enter_credentials()]] - `method` [EXTRACTED]
+- [[dot-check_url_reputation()]] - `method` [EXTRACTED]
+- [[dot-register_screenshot_hook()]] - `method` [EXTRACTED]
+- [[dot-test_browser_security_guard_instantiates()]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
-- [[MiddlewareResult]] - `uses` [INFERRED]
-- [[RBACManager]] - `uses` [INFERRED]
-- [[Resource]] - `uses` [INFERRED]
-- [[TestCredentialProtection]] - `uses` [INFERRED]
-- [[TestGetModuleModeEnforceDefault]] - `uses` [INFERRED]
-- [[TestModuleConfigDefaults]] - `uses` [INFERRED]
 - [[TestModuleInstantiationInEnforceMode]] - `uses` [INFERRED]
-- [[TestScreenshotAnalysis]] - `uses` [INFERRED]
-- [[TestSecurityConfigDefaults]] - `uses` [INFERRED]
-- [[TestSocialEngineeringDetection]] - `uses` [INFERRED]
-- [[TestURLReputation]] - `uses` [INFERRED]
-- [[ToolTier]] - `uses` [INFERRED]
+- [[WebProxy]] - `uses` [INFERRED]
 - [[browser_security.py]] - `contains` [EXTRACTED]
-- [[guard()]] - `calls` [EXTRACTED]
+- [[guard()_3]] - `uses` [INFERRED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[web_proxy.py]] - `imports` [EXTRACTED]
+- [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

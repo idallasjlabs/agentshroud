@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 260"
-location: "L297"
+community: "SecureBrowser Skill"
+location: "L310"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/SecureBrowser_Skill
 ---
 
 # "CAPTCHA detected"
 
 ## Connections
-- [[Troubleshooting]] - `contains` [EXTRACTED]
+- [[Troubleshooting_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_260
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Skill

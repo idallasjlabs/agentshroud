@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "Community 9"
+community: "RBACConfig"
 location: "L170"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/RBACConfig
 ---
 
 # Check if user is the owner (any platform).
 
 ## Connections
-- [[.is_owner()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-is_owner()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

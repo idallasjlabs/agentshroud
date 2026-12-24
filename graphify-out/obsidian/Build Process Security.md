@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Secure Multi-Stage Docker Build]] - `contains` [EXTRACTED]
-- [[Security Architecture_9]] - `contains` [EXTRACTED]
-- [[What This Means_2]] - `contains` [EXTRACTED]
+- [[Security Architecture]] - `contains` [EXTRACTED]
+- [[What This Means_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Security_Architecture

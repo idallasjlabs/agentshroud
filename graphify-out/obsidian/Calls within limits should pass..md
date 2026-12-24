@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "rationale"
-community: "Community 9"
+community: "ToolACLEnforcer"
 location: "L272"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/ToolACLEnforcer
 ---
 
 # Calls within limits should pass.
 
 ## Connections
-- [[.test_under_threshold_passes()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_under_threshold_passes()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer

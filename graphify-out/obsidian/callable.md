@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/security/multi_turn_tracker.py"
+source_file: ""
 type: "code"
-community: "Community 109"
-location: "L445"
+community: "ToolChainAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/ToolChainAnalyzer
 ---
 
 # callable
 
 ## Connections
-- [[.add_alert_callback()]] - `references` [EXTRACTED]
+- [[dot-add_alert_callback()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

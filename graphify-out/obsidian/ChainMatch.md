@@ -1,26 +1,23 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Community 90"
+community: "ToolChainAnalyzer"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/ToolChainAnalyzer
 ---
 
 # ChainMatch
 
 ## Connections
-- [[._detect_chain_patterns()]] - `references` [EXTRACTED]
-- [[._trigger_alert()_1]] - `references` [EXTRACTED]
-- [[.analyze_tool_call()]] - `references` [EXTRACTED]
+- [[dot-_detect_chain_patterns()]] - `calls` [EXTRACTED]
+- [[dot-_trigger_alert()]] - `references` [EXTRACTED]
+- [[dot-analyze_tool_call()]] - `references` [EXTRACTED]
 - [[A detected suspicious chain.]] - `rationale_for` [EXTRACTED]
-- [[TestParamSanitization]] - `uses` [INFERRED]
-- [[TestReversibilityScoring]] - `uses` [INFERRED]
-- [[TestShellBleedPatterns]] - `uses` [INFERRED]
-- [[TestToolChainAnalyzer_1]] - `uses` [INFERRED]
+- [[TestToolChainAnalyzer]] - `uses` [INFERRED]
 - [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

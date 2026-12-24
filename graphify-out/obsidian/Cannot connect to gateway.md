@@ -12,6 +12,6 @@ tags:
 # "Cannot connect to gateway"
 
 ## Connections
-- [[Troubleshooting_3]] - `contains` [EXTRACTED]
+- [[Troubleshooting_64]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Control_UI_Connection_Guide

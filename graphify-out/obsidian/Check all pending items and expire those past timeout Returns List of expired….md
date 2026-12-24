@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "test_mfa_guard.py"
+community: "ApprovalRequest"
 location: "L304"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/ApprovalRequest
 ---
 
 # Check all pending items and expire those past timeout Returns: List of expired…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_expire_stale()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

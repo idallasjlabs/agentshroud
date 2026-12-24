@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "Community 97"
+community: "run"
 location: "L249"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/run
 ---
 
 # Calculate similarity between text and protected content.
 
 ## Connections
-- [[._calculate_similarity()]] - `rationale_for` [EXTRACTED]
+- [[dot-_calculate_similarity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_97
+#graphify/rationale #graphify/EXTRACTED #community/run

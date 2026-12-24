@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_config.py"
 type: "rationale"
-community: "Community 5"
+community: "EgressFilter"
 location: "L347"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/EgressFilter
 ---
 
 # Check if a domain matches the denylist.
 
 ## Connections
-- [[.is_denylisted()]] - `rationale_for` [EXTRACTED]
+- [[dot-is_denylisted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilter

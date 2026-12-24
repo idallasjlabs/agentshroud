@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 1256"
-location: "L551"
+community: "mock_stream"
+location: "L552"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1256
+  - community/mock_stream
 ---
 
 # Build OpenAI-shaped streaming SSE lines for a sequence of content deltas.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_openai_delta_lines()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1256
+#graphify/rationale #graphify/EXTRACTED #community/mock_stream

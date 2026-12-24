@@ -1,19 +1,19 @@
 ---
 source_file: "scripts/gemini-review.py"
 type: "code"
-community: "Community 1437"
+community: "gemini-review.py"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1437
+  - community/gemini-reviewpy
 ---
 
 # call_gemini()
 
 ## Connections
-- [[Call Gemini API and return the review text and exit code.      Returns]] - `rationale_for` [EXTRACTED]
+- [[Call Gemini API and return the review text and exit code. Returns tuple…]] - `rationale_for` [EXTRACTED]
 - [[gemini-review.py]] - `contains` [EXTRACTED]
-- [[main()_23]] - `calls` [EXTRACTED]
+- [[main()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1437
+#graphify/code #graphify/EXTRACTED #community/gemini-reviewpy

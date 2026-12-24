@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "rationale"
-community: "Community 52"
+community: "FileSandbox"
 location: "L328"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/FileSandbox
 ---
 
 # Check if path matches any blocked pattern.
 
 ## Connections
-- [[._matches_blocked()]] - `rationale_for` [EXTRACTED]
+- [[dot-_matches_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_52
+#graphify/rationale #graphify/EXTRACTED #community/FileSandbox
