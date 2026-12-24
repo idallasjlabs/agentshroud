@@ -1,12 +1,11 @@
 ---
-source_file: "scripts/discover_upstream_versions.py"
+source_file: ""
 type: "code"
-community: "Community 48"
-location: "L215"
+community: "_guarded_fetch"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/_guarded_fetch
 ---
 
 # _T
@@ -16,4 +15,4 @@ tags:
 - [[_guarded_fetch()]] - `references` [EXTRACTED]
 - [[_retry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/_guarded_fetch

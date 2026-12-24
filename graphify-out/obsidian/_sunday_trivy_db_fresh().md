@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 664"
+community: "sunday-scan.sh"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_664
+  - community/sunday-scansh
 ---
 
 # _sunday_trivy_db_fresh()
@@ -15,4 +15,4 @@ tags:
 - [[sunday-scan.sh]] - `defines` [EXTRACTED]
 - [[sunday_refresh_trivy_db()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_664
+#graphify/code #graphify/EXTRACTED #community/sunday-scansh

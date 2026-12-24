@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "Community 180"
+community: "soc.js"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/socjs
 ---
 
 # _ts()
@@ -14,6 +14,9 @@ tags:
 ## Connections
 - [[_appendLogLine()]] - `calls` [EXTRACTED]
 - [[_edgeTime()]] - `calls` [EXTRACTED]
+- [[_renderOverviewFeed()]] - `calls` [EXTRACTED]
+- [[_renderSecurityTable()]] - `calls` [EXTRACTED]
+- [[_replayLogsTab()]] - `calls` [EXTRACTED]
 - [[soc.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_180
+#graphify/code #graphify/EXTRACTED #community/socjs

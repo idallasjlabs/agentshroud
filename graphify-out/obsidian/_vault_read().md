@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "code"
-community: "Community 544"
+community: "test_edge_service_routes.py"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/test_edge_service_routespy
 ---
 
 # _vault_read()
 
 ## Connections
-- [[Any_7]] - `references` [EXTRACTED]
+- [[Any_65]] - `references` [EXTRACTED]
 - [[descriptors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_544
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 88"
+community: "ObsidianVault"
 location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/ObsidianVault
 ---
 
 # _vault_norm()
 
 ## Connections
-- [[._walk()]] - `calls` [EXTRACTED]
-- [[Any_10]] - `references` [EXTRACTED]
+- [[dot-_walk()]] - `calls` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
 - [[Return ``path`` if it is a clean vault-relative path, else raise.]] - `rationale_for` [EXTRACTED]
 - [[VaultPathError]] - `calls` [EXTRACTED]
 - [[_vault_in()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[assert_vault_writable()]] - `calls` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault

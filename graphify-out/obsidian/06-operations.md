@@ -1,12 +1,12 @@
 ---
 source_file: "docs/diagrams/06-operations.md"
 type: "document"
-community: "Community 1370"
+community: "06-operations.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1370
+  - community/06-operationsmd
 ---
 
 # 06-operations.md
@@ -17,4 +17,4 @@ tags:
 - [[Monitoring & Observability Map]] - `conceptually_related_to` [EXTRACTED]
 - [[Runbook  Decision Tree — On-Call Logic]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1370
+#graphify/document #graphify/EXTRACTED #community/06-operationsmd

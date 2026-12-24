@@ -1,17 +1,18 @@
 ---
 source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "Community 74"
+community: "test_edge_obsidian_vault.py"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/test_edge_obsidian_vaultpy
 ---
 
 # _vault()
 
 ## Connections
+- [[ObsidianVault]] - `calls` [EXTRACTED]
 - [[test_append_conflict_fails_closed()]] - `calls` [EXTRACTED]
 - [[test_archive_limits()]] - `calls` [EXTRACTED]
 - [[test_archive_moves_every_file_but_sync()]] - `calls` [EXTRACTED]
@@ -41,4 +42,4 @@ tags:
 - [[test_upstream_error_fails_closed()]] - `calls` [EXTRACTED]
 - [[test_write_guard_blocks_a_buggy_builder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy

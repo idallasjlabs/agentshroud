@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[Goal Codex is a secondarytertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass._1]] - `contains` [EXTRACTED]
-- [[Rules_57]] - `contains` [EXTRACTED]
+- [[Rules_62]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Goal_Codex_is_a_secondary/tertiary_agent_used_for_test_augmentation_validation_and_safe_refactors_AFTER_tests_pass

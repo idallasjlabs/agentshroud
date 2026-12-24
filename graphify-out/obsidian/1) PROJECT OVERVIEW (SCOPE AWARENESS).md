@@ -12,7 +12,7 @@ tags:
 # 1) PROJECT OVERVIEW (SCOPE AWARENESS)
 
 ## Connections
-- [[LLM Operating Context — Isaiah Jefferson_1]] - `contains` [EXTRACTED]
+- [[LLM Operating Context — Isaiah Jefferson]] - `contains` [EXTRACTED]
 - [[Primary Focus_2]] - `contains` [EXTRACTED]
 - [[Supporting  Optional Integrations (ONLY when explicitly requested)]] - `contains` [EXTRACTED]
 

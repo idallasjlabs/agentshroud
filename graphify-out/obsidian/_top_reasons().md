@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/main.py"
 type: "code"
 community: "ingest_api/main.py"
-location: "L2231"
+location: "L2238"
 tags:
   - graphify/code
   - graphify/EXTRACTED

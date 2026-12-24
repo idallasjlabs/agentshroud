@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[_docker_exec_bot()]] - `contains` [EXTRACTED]
-- [[connect()_6]] - `contains` [EXTRACTED]
+- [[connect()_5]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

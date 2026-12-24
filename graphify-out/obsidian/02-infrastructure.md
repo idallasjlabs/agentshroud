@@ -1,12 +1,12 @@
 ---
 source_file: "docs/diagrams/02-infrastructure.md"
 type: "document"
-community: "Community 646"
+community: "02-infrastructure.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_646
+  - community/02-infrastructuremd
 ---
 
 # 02-infrastructure.md
@@ -17,4 +17,4 @@ tags:
 - [[Infrastructure Diagram — Hosting & Servers]] - `conceptually_related_to` [EXTRACTED]
 - [[Network Topology Diagram]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_646
+#graphify/document #graphify/EXTRACTED #community/02-infrastructuremd

@@ -1,17 +1,17 @@
 ---
 source_file: "docker/bots/hermes/patch_telegram_do_request.py"
 type: "code"
-community: "Community 1662"
+community: "_Instr"
 location: "L90"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_1662
+  - graphify/INFERRED
+  - community/_Instr
 ---
 
 # _wrapped()
 
 ## Connections
-- [[patch_telegram_do_request.py]] - `contains` [EXTRACTED]
+- [[patch_telegram_do_request.py]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1662
+#graphify/code #graphify/INFERRED #community/_Instr

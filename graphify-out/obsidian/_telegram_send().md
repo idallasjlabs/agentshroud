@@ -1,18 +1,20 @@
 ---
-source_file: "docker/bots/hermes/start.sh"
+source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "Community 885"
-location: "L98"
+community: "EdgeStore"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_885
+  - community/EdgeStore
 ---
 
 # _telegram_send()
 
 ## Connections
-- [[start.sh]] - `defines` [EXTRACTED]
-- [[start.sh script]] - `calls` [EXTRACTED]
+- [[card()]] - `calls` [EXTRACTED]
+- [[notify()]] - `calls` [EXTRACTED]
+- [[service.py]] - `contains` [EXTRACTED]
+- [[test_telegram_send_posts_card()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_885
+#graphify/code #graphify/EXTRACTED #community/EdgeStore
