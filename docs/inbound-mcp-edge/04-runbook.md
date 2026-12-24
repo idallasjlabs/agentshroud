@@ -135,7 +135,7 @@ Forged/replayed tokens, unlisted tools and schema abuse (H1–H3) cannot be driv
 4. `asb up`, then confirm the gateway log lists the `vault_*` tools in `Inbound MCP Edge ready: … tools=[…]`.
 5. Reachability check from inside the gateway (no key needed; the plugin's `/` answers without auth): `docker exec agentshroud-gateway python -c "import httpx;print(httpx.get('http://host.docker.internal:27123/', trust_env=False).status_code)"` → `200`.
 
-**Pilot (reads first):** the tracked profile ships `daily_vault_writes: 0`, so every vault write is refused by budget before an approval card is even sent.
+**Pilot (reads first):** the tracked profile shipped `daily_vault_writes: 0`, so every vault write was refused by budget before an approval card was even sent. Since 2026-12-24 it ships `25` (owner decision after the read pilot); set it back to `0` to refuse all vault writes again.
 1. In the Claude connector's tool permissions, set `vault_search` to *ask before use* and every other `vault_*` tool to *never*.
 2. In Duet: "Use AgentShroud vault_search to find notes about AgentShroud." Confirm in the audit trail that the call arrived as `vendor=claude-duet tool=vault_search outcome=ok`. If no audit row appears, Duet did not call the connector: stop and record it.
 3. Repeat from claude.ai chat and from the iPhone/iPad app.
