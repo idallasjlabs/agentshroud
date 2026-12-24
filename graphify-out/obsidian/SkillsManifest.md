@@ -1,34 +1,31 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "Community 91"
+community: ".from_source"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/from_source
 ---
 
 # SkillsManifest
 
 ## Connections
-- [[.by_name()]] - `method` [EXTRACTED]
-- [[.from_source()]] - `method` [EXTRACTED]
-- [[.to_dict()_14]] - `method` [EXTRACTED]
-- [[.to_json()]] - `method` [EXTRACTED]
+- [[dot-by_name()]] - `method` [EXTRACTED]
+- [[dot-from_source()]] - `method` [EXTRACTED]
+- [[dot-to_dict()_15]] - `method` [EXTRACTED]
+- [[dot-to_json()]] - `method` [EXTRACTED]
 - [[In-memory representation of the skillsagentsMCP manifest.]] - `rationale_for` [EXTRACTED]
-- [[Path_24]] - `uses` [INFERRED]
-- [[Path_46]] - `uses` [INFERRED]
-- [[ScanResult_3]] - `uses` [INFERRED]
-- [[TestClient_1]] - `uses` [INFERRED]
 - [[TestDeployDryRun]] - `uses` [INFERRED]
 - [[TestDeployManifest]] - `uses` [INFERRED]
-- [[TestManifestEntry]] - `uses` [INFERRED]
 - [[TestPlanDeploy]] - `uses` [INFERRED]
 - [[TestSkillsManifest]] - `uses` [INFERRED]
 - [[TestSkillsReloadEndpoint]] - `uses` [INFERRED]
 - [[TestValidateManifest]] - `uses` [INFERRED]
-- [[api.py]] - `imports` [EXTRACTED]
+- [[_build_tree()]] - `uses` [INFERRED]
+- [[_skills_reload_impl()]] - `uses` [INFERRED]
+- [[api.py_2]] - `imports` [EXTRACTED]
 - [[deploy_manifest()]] - `references` [EXTRACTED]
 - [[manifest.py]] - `contains` [EXTRACTED]
 - [[plan_deploy()]] - `references` [EXTRACTED]
@@ -36,4 +33,4 @@ tags:
 - [[test_skills_manifest_sync.py]] - `imports` [EXTRACTED]
 - [[validate_manifest()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/from_source

@@ -1,31 +1,17 @@
 ---
-source_file: "gateway/soc/models.py"
-type: "code"
-community: "Community 71"
-location: "L31"
+source_file: "docs/planning/redteam/00-information-disclosure.md"
+type: "document"
+community: "Add information filtering to prevent agent self-disclosure"
+location: "L3"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Add_information_filtering_to_prevent_agent_self-disclosure
 ---
 
 # Severity
 
 ## Connections
-- [[Any_72]] - `uses` [INFERRED]
-- [[Enum]] - `inherits` [EXTRACTED]
-- [[SOCWebSocketHandler]] - `uses` [INFERRED]
-- [[SecurityEvent]] - `uses` [INFERRED]
-- [[Severity_1]] - `uses` [INFERRED]
-- [[WSEvent_1]] - `uses` [INFERRED]
-- [[WebSocket_6]] - `uses` [INFERRED]
-- [[event_adapter.py]] - `imports` [EXTRACTED]
-- [[models.py_1]] - `contains` [EXTRACTED]
-- [[str]] - `inherits` [EXTRACTED]
-- [[test_soc_bots.py]] - `imports` [EXTRACTED]
-- [[test_soc_models.py]] - `imports` [EXTRACTED]
-- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
-- [[test_soc_websocket.py]] - `imports` [EXTRACTED]
-- [[websocket.py]] - `imports` [EXTRACTED]
+- [[Add information filtering to prevent agent self-disclosure]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/document #graphify/EXTRACTED #community/Add_information_filtering_to_prevent_agent_self-disclosure

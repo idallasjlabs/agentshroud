@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/athena/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-athena/SKILL.md"
 type: "document"
-community: "Community 940"
+community: "Athena — Knowledge Distiller"
 location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_940
+  - community/Athena__Knowledge_Distiller
 ---
 
 # show_notes.md
 
 ## Connections
-- [[Output Format_14]] - `contains` [EXTRACTED]
+- [[Output Format_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_940
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

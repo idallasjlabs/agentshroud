@@ -1,21 +1,22 @@
 ---
-source_file: ".cursor/agents/i-data.md"
+source_file: "docker/config/openclaw/skills/i-data/SKILL.md"
 type: "document"
-community: "Community 1047"
-location: "L8"
+community: "Skill: Data Validation (DATA-VAL)"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1047
+  - community/Skill_Data_Validation_DATA-VAL
 ---
 
 # Skill: Data Validation (DATA-VAL)
 
 ## Connections
 - [[Critical Cost Control_2]] - `contains` [EXTRACTED]
-- [[Role_86]] - `contains` [EXTRACTED]
+- [[Role_39]] - `contains` [EXTRACTED]
 - [[Test Data Validation Pattern_2]] - `contains` [EXTRACTED]
 - [[Validation Layers_2]] - `contains` [EXTRACTED]
-- [[i-data_1]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-dataSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1047
+#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL

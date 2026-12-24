@@ -1,24 +1,21 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 22"
+community: "api.py"
 location: "L961"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/apipy
 ---
 
 # SkillGuardBlocked
 
 ## Connections
-- [[.__init__()_230]] - `method` [EXTRACTED]
-- [[CitationVerifier]] - `uses` [INFERRED]
-- [[DraftEntry]] - `uses` [INFERRED]
-- [[Exception]] - `inherits` [EXTRACTED]
-- [[IntelReportStore]] - `uses` [INFERRED]
+- [[dot-__init__()_98]] - `method` [EXTRACTED]
+- [[Exception_14]] - `inherits` [EXTRACTED]
 - [[Raised when SkillGuard blocks a dangerous skill tree before deploy.]] - `rationale_for` [EXTRACTED]
 - [[_skills_reload_impl()]] - `calls` [EXTRACTED]
-- [[api.py]] - `contains` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/apipy

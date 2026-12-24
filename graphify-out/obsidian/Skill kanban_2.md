@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-kanban.md"
+source_file: "docker/config/hermes/skills/i-kanban/SKILL.md"
 type: "document"
-community: "Community 1843"
-location: "L8"
+community: "hermes/skills/i-kanban/SKILL.md"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1843
+  - community/hermes/skills/i-kanban/SKILLmd
 ---
 
 # Skill: kanban
 
 ## Connections
-- [[i-kanban_1]] - `contains` [EXTRACTED]
+- [[hermesskillsi-kanbanSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1843
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-kanban/SKILLmd

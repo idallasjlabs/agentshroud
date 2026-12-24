@@ -1,25 +1,25 @@
 ---
-source_file: ".agents/agents/i-mcpm-auth-reset.md"
+source_file: "docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md"
 type: "document"
-community: "Community 203"
-location: "L8"
+community: "Skill: MCP Auth Reset (MCPM-AUTH-RESET)"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_203
+  - community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
 ---
 
 # Skill: MCP Auth Reset (MCPM-AUTH-RESET)
 
 ## Connections
 - [[Authentication Reset Procedures]] - `contains` [EXTRACTED]
-- [[Related Skills]] - `contains` [EXTRACTED]
-- [[Role_16]] - `contains` [EXTRACTED]
-- [[Security Best Practices]] - `contains` [EXTRACTED]
-- [[Troubleshooting_1]] - `contains` [EXTRACTED]
-- [[Usage_2]] - `contains` [EXTRACTED]
-- [[Verification Checklist]] - `contains` [EXTRACTED]
-- [[When to Invoke]] - `contains` [EXTRACTED]
-- [[i-mcpm-auth-reset]] - `contains` [EXTRACTED]
+- [[Related Skills_92]] - `contains` [EXTRACTED]
+- [[Role_126]] - `contains` [EXTRACTED]
+- [[Security Best Practices_1]] - `contains` [EXTRACTED]
+- [[Troubleshooting_21]] - `contains` [EXTRACTED]
+- [[Usage_92]] - `contains` [EXTRACTED]
+- [[Verification Checklist_1]] - `contains` [EXTRACTED]
+- [[When to Invoke_8]] - `contains` [EXTRACTED]
+- [[openclawskillsi-mcpm-auth-resetSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_203
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET

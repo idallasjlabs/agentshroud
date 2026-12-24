@@ -1,20 +1,21 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 8"
+community: "soc_dashboard"
 location: "L3248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/soc_dashboard
 ---
 
 # soc_dashboard()
 
 ## Connections
-- [[Request_7]] - `references` [EXTRACTED]
+- [[Request_2]] - `references` [EXTRACTED]
 - [[Serve the unified SOC web dashboard.]] - `rationale_for` [EXTRACTED]
 - [[_minimal_dashboard_html()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
+- [[get_10]] - `references` [EXTRACTED]
+- [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/soc_dashboard

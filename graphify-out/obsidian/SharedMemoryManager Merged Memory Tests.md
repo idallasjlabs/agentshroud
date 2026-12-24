@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory.py"
 type: "code"
-community: "Community 2228"
+community: "SharedMemoryManager Merged Memory Tests"
 location: "line 133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2228
+  - community/SharedMemoryManager_Merged_Memory_Tests
 ---
 
 # SharedMemoryManager Merged Memory Tests
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SharedMemoryManager Topic-Scoped Memory Tests]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2228
+#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager_Merged_Memory_Tests

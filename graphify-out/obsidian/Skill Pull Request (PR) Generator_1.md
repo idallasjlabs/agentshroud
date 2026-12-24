@@ -1,22 +1,22 @@
 ---
-source_file: ".agents/skills/i-pr/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-pr/SKILL.md"
 type: "document"
-community: "Community 1277"
-location: "L6"
+community: "Skill: Pull Request (PR) Generator"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1277
+  - community/Skill_Pull_Request_PR_Generator
 ---
 
 # Skill: Pull Request (PR) Generator
 
 ## Connections
-- [[Constraints_1]] - `contains` [EXTRACTED]
+- [[Constraints_2]] - `contains` [EXTRACTED]
 - [[Content Requirements_1]] - `contains` [EXTRACTED]
-- [[Objective_2]] - `contains` [EXTRACTED]
-- [[Role_60]] - `contains` [EXTRACTED]
-- [[SKILL_19]] - `contains` [EXTRACTED]
-- [[SKILL_41]] - `contains` [EXTRACTED]
+- [[Objective_1]] - `contains` [EXTRACTED]
+- [[Role_55]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-prSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1277
+#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

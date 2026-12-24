@@ -1,17 +1,17 @@
 ---
 source_file: ".cursor/agents/i-bdd.md"
 type: "document"
-community: "Community 1833"
+community: ".cursor/agents/i-bdd.md"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1833
+  - community/cursor/agents/i-bddmd
 ---
 
 # Skill: bdd
 
 ## Connections
-- [[i-bdd_1]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsi-bdd]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1833
+#graphify/document #graphify/EXTRACTED #community/cursor/agents/i-bddmd

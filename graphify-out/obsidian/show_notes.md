@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/athena.md"
+source_file: "docker/config/hermes/skills/i-athena/SKILL.md"
 type: "document"
-community: "Community 935"
-location: "L30"
+community: "Athena — Knowledge Distiller"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_935
+  - community/Athena__Knowledge_Distiller
 ---
 
 # show_notes.md
 
 ## Connections
-- [[Output Format]] - `contains` [EXTRACTED]
+- [[Output Format_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_935
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

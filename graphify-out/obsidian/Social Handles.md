@@ -1,12 +1,12 @@
 ---
 source_file: "BRAND.md"
 type: "document"
-community: "Community 910"
+community: "AgentShroud™ Brand Guidelines"
 location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_910
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # Social Handles
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_910
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

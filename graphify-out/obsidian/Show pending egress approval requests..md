@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "rationale"
-community: "Community 72"
+community: "cli/main.py"
 location: "L187"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/cli/mainpy
 ---
 
 # Show pending egress approval requests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_egress_pending()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_72
+#graphify/rationale #graphify/EXTRACTED #community/cli/mainpy

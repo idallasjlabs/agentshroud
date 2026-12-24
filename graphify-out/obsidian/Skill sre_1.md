@@ -1,18 +1,17 @@
 ---
-source_file: ".agents/skills/i-sre/SKILL.md"
+source_file: ".agents/agents/i-sre.md"
 type: "document"
-community: "Community 98"
-location: "L6"
+community: ".agents/agents/i-sre.md"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/agents/agents/i-sremd
 ---
 
 # Skill: sre
 
 ## Connections
-- [[SKILL_19]] - `contains` [EXTRACTED]
-- [[SKILL_53]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-sre]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_98
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-sremd

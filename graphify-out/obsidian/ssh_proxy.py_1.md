@@ -1,23 +1,23 @@
 ---
 source_file: "docs/vault/02 - Modules/Other/ssh_proxy.py.md"
 type: "document"
-community: "Community 1140"
+community: "ssh_proxy.py"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1140
+  - community/ssh_proxypy
 ---
 
 # ssh_proxy.py
 
 ## Connections
-- [[Configured Hosts_1]] - `contains` [EXTRACTED]
+- [[Configured Hosts]] - `contains` [EXTRACTED]
 - [[Key Class `SSHProxy`]] - `contains` [EXTRACTED]
-- [[Purpose_125]] - `contains` [EXTRACTED]
-- [[Related Notes_11]] - `contains` [EXTRACTED]
-- [[Responsibilities_10]] - `contains` [EXTRACTED]
-- [[Security Notes_5]] - `contains` [EXTRACTED]
+- [[Purpose_22]] - `contains` [EXTRACTED]
+- [[Related Notes_22]] - `contains` [EXTRACTED]
+- [[Responsibilities_17]] - `contains` [EXTRACTED]
+- [[Security Notes]] - `contains` [EXTRACTED]
 - [[ssh_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1140
+#graphify/document #graphify/EXTRACTED #community/ssh_proxypy

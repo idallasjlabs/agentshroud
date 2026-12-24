@@ -1,18 +1,17 @@
 ---
-source_file: ".agents/skills/i-sdlc/SKILL.md"
+source_file: ".agents/agents/i-sdlc.md"
 type: "document"
-community: "Community 98"
-location: "L6"
+community: ".agents/agents/i-sdlc.md"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/agents/agents/i-sdlcmd
 ---
 
 # Skill: sdlc
 
 ## Connections
-- [[SKILL_19]] - `contains` [EXTRACTED]
-- [[SKILL_49]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-sdlc]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_98
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-sdlcmd

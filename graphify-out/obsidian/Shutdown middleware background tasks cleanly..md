@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "rationale"
-community: "Community 109"
+community: "MiddlewareManager"
 location: "L1439"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/MiddlewareManager
 ---
 
 # Shutdown middleware background tasks cleanly.
 
 ## Connections
-- [[.close()_8]] - `rationale_for` [EXTRACTED]
+- [[dot-close()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_109
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

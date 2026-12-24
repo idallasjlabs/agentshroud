@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "rationale"
-community: "Community 19"
+community: "test_ssh_endpoints.py"
 location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/test_ssh_endpointspy
 ---
 
 # Source code uses StrictHostKeyChecking=yes
 
 ## Connections
-- [[.test_strict_host_key_checking_in_source()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_strict_host_key_checking_in_source()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/test_ssh_endpointspy

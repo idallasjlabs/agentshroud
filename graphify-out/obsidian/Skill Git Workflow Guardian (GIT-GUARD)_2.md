@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-gg.md"
+source_file: "docker/config/openclaw/skills/i-gg/SKILL.md"
 type: "document"
-community: "Community 1115"
-location: "L8"
+community: "Skill: Git Workflow Guardian (GIT-GUARD)"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1115
+  - community/Skill_Git_Workflow_Guardian_GIT-GUARD
 ---
 
 # Skill: Git Workflow Guardian (GIT-GUARD)
@@ -14,11 +14,12 @@ tags:
 ## Connections
 - [[Branch Naming_2]] - `contains` [EXTRACTED]
 - [[Commit Messages  (Conventional Commits)_2]] - `contains` [EXTRACTED]
-- [[Emergency Hotfix_4]] - `contains` [EXTRACTED]
+- [[Emergency Hotfix_9]] - `contains` [EXTRACTED]
 - [[Mandatory Workflow  (10 steps)_2]] - `contains` [EXTRACTED]
 - [[Protected Branch_2]] - `contains` [EXTRACTED]
 - [[REFUSE These_2]] - `contains` [EXTRACTED]
-- [[Role_87]] - `contains` [EXTRACTED]
-- [[i-gg_1]] - `contains` [EXTRACTED]
+- [[Role_54]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-ggSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1115
+#graphify/document #graphify/EXTRACTED #community/Skill_Git_Workflow_Guardian_GIT-GUARD

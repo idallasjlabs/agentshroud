@@ -1,23 +1,23 @@
 ---
-source_file: ".agents/skills/i-qa/SKILL.md"
+source_file: "docker/config/hermes/skills/i-qa/SKILL.md"
 type: "document"
-community: "Community 603"
-location: "L8"
+community: "Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_603
+  - community/Production_Testing_Procedures____NO_SEPARATE_DEV_ENVIRONMENT
 ---
 
 # Skill: Quality Assurance (QA)
 
 ## Connections
-- [[Objective_3]] - `contains` [EXTRACTED]
-- [[Output Format_20]] - `contains` [EXTRACTED]
+- [[Objective_9]] - `contains` [EXTRACTED]
+- [[Output Format_80]] - `contains` [EXTRACTED]
 - [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_1]] - `contains` [EXTRACTED]
-- [[Role_63]] - `contains` [EXTRACTED]
-- [[SKILL_19]] - `contains` [EXTRACTED]
-- [[SKILL_45]] - `contains` [EXTRACTED]
+- [[Role_196]] - `contains` [EXTRACTED]
 - [[Testing Hierarchy_1]] - `contains` [EXTRACTED]
+- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[hermesskillsi-qaSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_603
+#graphify/document #graphify/EXTRACTED #community/Production_Testing_Procedures____NO_SEPARATE_DEV_ENVIRONMENT

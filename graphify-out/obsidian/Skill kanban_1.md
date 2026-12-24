@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/skills/i-kanban/SKILL.md"
 type: "document"
-community: "Community 2082"
+community: ".agents/skills/i-kanban/SKILL.md"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2082
+  - community/agents/skills/i-kanban/SKILLmd
 ---
 
 # Skill: kanban
 
 ## Connections
-- [[SKILL_30]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-kanbanSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2082
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-kanban/SKILLmd

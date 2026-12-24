@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/setup-https-proxy.js"
 type: "code"
-community: "Community 2547"
+community: "setup-https-proxy patchUndiciForProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2547
+  - community/setup-https-proxy_patchUndiciForProxy
 ---
 
 # setup-https-proxy patchUndiciForProxy()
 
-#graphify/code #graphify/EXTRACTED #community/Community_2547
+#graphify/code #graphify/EXTRACTED #community/setup-https-proxy_patchUndiciForProxy

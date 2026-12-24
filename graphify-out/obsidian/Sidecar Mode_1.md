@@ -1,13 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Community 2607"
+community: "Sidecar Mode"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2607
+  - community/Sidecar_Mode
 ---
 
 # Sidecar Mode
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2607
+#graphify/concept #graphify/EXTRACTED #community/Sidecar_Mode

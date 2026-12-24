@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/skills/i-cd/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-cd/SKILL.md"
 type: "document"
-community: "Community 1826"
-location: "L6"
+community: "openclaw/skills/i-cr/SKILL.md"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1826
+  - community/openclaw/skills/i-cr/SKILLmd
 ---
 
 # Skill: cd
 
 ## Connections
-- [[SKILL_14]] - `contains` [EXTRACTED]
+- [[openclawskillsi-cdSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1826
+#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd

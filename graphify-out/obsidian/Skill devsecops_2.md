@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-devsecops.md"
+source_file: "docker/config/hermes/skills/i-devsecops/SKILL.md"
 type: "document"
-community: "Community 1839"
-location: "L8"
+community: "hermes/skills/i-devsecops/SKILL.md"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1839
+  - community/hermes/skills/i-devsecops/SKILLmd
 ---
 
 # Skill: devsecops
 
 ## Connections
-- [[i-devsecops_1]] - `contains` [EXTRACTED]
+- [[hermesskillsi-devsecopsSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1839
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-devsecops/SKILLmd

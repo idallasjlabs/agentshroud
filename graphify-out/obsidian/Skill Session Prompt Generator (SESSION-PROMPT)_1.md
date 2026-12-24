@@ -1,22 +1,22 @@
 ---
-source_file: ".agents/skills/i-session-prompt/SKILL.md"
+source_file: ".cursor/agents/i-session-prompt.md"
 type: "document"
-community: "Community 979"
-location: "L6"
+community: "Workflow: Survey → Draft → Inject → Confirm"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_979
+  - community/Workflow_Survey__Draft__Inject__Confirm
 ---
 
 # Skill: Session Prompt Generator (SESSION-PROMPT)
 
 ## Connections
+- [[dot-cursoragentsi-session-prompt]] - `contains` [EXTRACTED]
 - [[Re-injection Command (for reference)_1]] - `contains` [EXTRACTED]
-- [[Role_66]] - `contains` [EXTRACTED]
-- [[Rules_10]] - `contains` [EXTRACTED]
-- [[SKILL_52]] - `contains` [EXTRACTED]
+- [[Role_8]] - `contains` [EXTRACTED]
+- [[Rules_2]] - `contains` [EXTRACTED]
 - [[Trigger_1]] - `contains` [EXTRACTED]
 - [[Workflow Survey → Draft → Inject → Confirm_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_979
+#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm

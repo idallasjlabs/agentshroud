@@ -1,20 +1,20 @@
 ---
 source_file: ".cursor/agents/i-mcpm.md"
 type: "document"
-community: "Community 1048"
+community: "Available MCP Servers"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1048
+  - community/Available_MCP_Servers
 ---
 
 # Skill: MCP Tools Usage (MCP-TOOLS)
 
 ## Connections
+- [[dot-cursoragentsi-mcpm]] - `contains` [EXTRACTED]
 - [[Available MCP Servers_2]] - `contains` [EXTRACTED]
 - [[MCP Troubleshooting_2]] - `contains` [EXTRACTED]
-- [[Role_92]] - `contains` [EXTRACTED]
-- [[i-mcpm_1]] - `contains` [EXTRACTED]
+- [[Role_49]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1048
+#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers

@@ -1,23 +1,24 @@
 ---
-source_file: ".cursor/agents/i-bs.md"
+source_file: "docker/config/openclaw/skills/i-bs/SKILL.md"
 type: "document"
-community: "Community 546"
-location: "L8"
+community: "Required: ≥ 4.5 for text, ≥ 3.0 for UI elements"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_546
+  - community/Required__45_for_text__30_for_UI_elements
 ---
 
 # Skill: Branding Specialist (BS)
 
 ## Connections
-- [[Anti-Patterns to Flag_16]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_53]] - `contains` [EXTRACTED]
 - [[Brand System Components_2]] - `contains` [EXTRACTED]
 - [[Core Discipline Audit → Define → Apply → Enforce_2]] - `contains` [EXTRACTED]
 - [[Patterns by Output Type_2]] - `contains` [EXTRACTED]
-- [[Role_82]] - `contains` [EXTRACTED]
-- [[Rules_16]] - `contains` [EXTRACTED]
-- [[i-bs_1]] - `contains` [EXTRACTED]
+- [[Role_204]] - `contains` [EXTRACTED]
+- [[Rules_56]] - `contains` [EXTRACTED]
+- [[openclawskillsi-bsSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_546
+#graphify/document #graphify/EXTRACTED #community/Required__45_for_text__30_for_UI_elements

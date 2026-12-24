@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-pm/SKILL.md"
+source_file: "docker/config/hermes/skills/i-pm/SKILL.md"
 type: "document"
-community: "Community 640"
-location: "L6"
+community: "Skill: Project Management (PM)"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_640
+  - community/Skill_Project_Management_PM
 ---
 
 # Skill: Project Management (PM)
@@ -15,10 +15,10 @@ tags:
 - [[Continuity Files_1]] - `contains` [EXTRACTED]
 - [[Project Roadmap_1]] - `contains` [EXTRACTED]
 - [[Risk Management_1]] - `contains` [EXTRACTED]
-- [[Role_59]] - `contains` [EXTRACTED]
-- [[SKILL_19]] - `contains` [EXTRACTED]
-- [[SKILL_40]] - `contains` [EXTRACTED]
+- [[Role_203]] - `contains` [EXTRACTED]
 - [[Status Reporting_1]] - `contains` [EXTRACTED]
 - [[Task Coordination_1]] - `contains` [EXTRACTED]
+- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[hermesskillsi-pmSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_640
+#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM

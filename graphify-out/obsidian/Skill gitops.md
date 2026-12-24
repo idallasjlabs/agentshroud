@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/agents/i-gitops.md"
+source_file: "docker/config/hermes/skills/i-gitops/SKILL.md"
 type: "document"
-community: "Community 1787"
-location: "L8"
+community: "hermes/skills/i-cr/SKILL.md"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1787
+  - community/hermes/skills/i-cr/SKILLmd
 ---
 
 # Skill: gitops
 
 ## Connections
-- [[i-gitops]] - `contains` [EXTRACTED]
+- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[hermesskillsi-gitopsSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1787
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd

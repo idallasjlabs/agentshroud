@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_instruction_envelope.py"
 type: "rationale"
-community: "Community 88"
+community: "EnvelopeSigner"
 location: "L19"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/EnvelopeSigner
 ---
 
 # sign() + verify() should return True for unmodified content.
 
 ## Connections
-- [[.test_sign_and_verify_roundtrip()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_sign_and_verify_roundtrip()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_88
+#graphify/rationale #graphify/EXTRACTED #community/EnvelopeSigner

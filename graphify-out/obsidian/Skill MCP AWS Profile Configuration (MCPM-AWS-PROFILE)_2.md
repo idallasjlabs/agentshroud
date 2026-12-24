@@ -1,30 +1,30 @@
 ---
-source_file: ".cursor/agents/i-mcpm-aws-profile.md"
+source_file: ".agents/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "Community 166"
+community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_166
+  - community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
 ---
 
 # Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)
 
 ## Connections
+- [[dot-agentsagentsi-mcpm-aws-profile]] - `contains` [EXTRACTED]
 - [[AWS Profile Basics_2]] - `contains` [EXTRACTED]
 - [[AWS SSO Configuration_2]] - `contains` [EXTRACTED]
-- [[Best Practices_5]] - `contains` [EXTRACTED]
-- [[Configuration Files_2]] - `contains` [EXTRACTED]
+- [[Best Practices_4]] - `contains` [EXTRACTED]
+- [[Configuration Files_8]] - `contains` [EXTRACTED]
 - [[Configure New Profile_2]] - `contains` [EXTRACTED]
 - [[List Available Profiles_2]] - `contains` [EXTRACTED]
 - [[Multi-Account AWS Access_2]] - `contains` [EXTRACTED]
-- [[Quick Reference_2]] - `contains` [EXTRACTED]
-- [[Related Skills_44]] - `contains` [EXTRACTED]
-- [[Role_90]] - `contains` [EXTRACTED]
+- [[Quick Reference_7]] - `contains` [EXTRACTED]
+- [[Related Skills_86]] - `contains` [EXTRACTED]
+- [[Role_120]] - `contains` [EXTRACTED]
 - [[Switch AWS Profile for MCP_2]] - `contains` [EXTRACTED]
-- [[Troubleshooting_10]] - `contains` [EXTRACTED]
-- [[When to Invoke_7]] - `contains` [EXTRACTED]
-- [[i-mcpm-aws-profile_1]] - `contains` [EXTRACTED]
+- [[Troubleshooting_14]] - `contains` [EXTRACTED]
+- [[When to Invoke_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_166
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
