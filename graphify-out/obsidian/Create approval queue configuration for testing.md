@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "rationale"
-community: "Community 1239"
+community: "ApprovalRequest"
 location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/ApprovalRequest
 ---
 
 # Create approval queue configuration for testing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[queue_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1239
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

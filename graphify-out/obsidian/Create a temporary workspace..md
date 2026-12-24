@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 752"
+community: "UserSessionManager"
 location: "L351"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_752
+  - community/UserSessionManager
 ---
 
 # Create a temporary workspace.
 
 ## Connections
-- [[.temp_workspace()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-temp_workspace()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_752
+#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager

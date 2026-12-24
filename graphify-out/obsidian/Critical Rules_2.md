@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/sec-offense.md"
+source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
 type: "document"
-community: "Community 576"
-location: "L378"
+community: "agentshroud-blueteam/SKILL.md"
+location: "L142"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_576
+  - community/agentshroud-blueteam/SKILLmd
 ---
 
 # Critical Rules
 
 ## Connections
-- [[AgentShroud Red Team Adversarial Tester]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_576
+#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd

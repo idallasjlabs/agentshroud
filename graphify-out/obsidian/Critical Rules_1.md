@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/sec-defense.md"
+source_file: "docker/config/openclaw/skills/i-eightd/SKILL.md"
 type: "document"
-community: "Community 725"
-location: "L144"
+community: "The 8D Investigation Process"
+location: "L578"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_725
+  - community/The_8D_Investigation_Process
 ---
 
 # Critical Rules
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_725
+#graphify/document #graphify/EXTRACTED #community/The_8D_Investigation_Process

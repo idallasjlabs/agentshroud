@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/daily-operations.md"
 type: "document"
-community: "Community 568"
+community: "raspberry-pi.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_568
+  - community/raspberry-pimd
 ---
 
 # daily-operations.md
@@ -16,4 +16,4 @@ tags:
 - [[Daily Operations Runbook — AgentShroud]] - `contains` [EXTRACTED]
 - [[backup-restore]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_568
+#graphify/document #graphify/EXTRACTED #community/raspberry-pimd

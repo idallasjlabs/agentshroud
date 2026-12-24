@@ -1,20 +1,20 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 663"
+community: "properties"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_663
+  - community/properties
 ---
 
 # daily_vault_writes
 
 ## Connections
 - [[maximum_5]] - `contains` [EXTRACTED]
-- [[minimum_5]] - `contains` [EXTRACTED]
-- [[properties_2]] - `contains` [EXTRACTED]
-- [[type_20]] - `contains` [EXTRACTED]
+- [[minimum_4]] - `contains` [EXTRACTED]
+- [[properties_1]] - `contains` [EXTRACTED]
+- [[type_18]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_663
+#graphify/code #graphify/EXTRACTED #community/properties

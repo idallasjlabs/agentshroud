@@ -1,23 +1,23 @@
 ---
-source_file: ".cursor/agents/daedalus.md"
+source_file: ".agents/skills/daedalus/SKILL.md"
 type: "document"
-community: "Community 1008"
-location: "L8"
+community: "Daedalus — Concept Illustrator"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1008
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Daedalus — Concept Illustrator
 
 ## Connections
-- [[Input Requirements_23]] - `contains` [EXTRACTED]
-- [[Output Format_31]] - `contains` [EXTRACTED]
-- [[Persona_18]] - `contains` [EXTRACTED]
-- [[Quality Checklist_21]] - `contains` [EXTRACTED]
-- [[Role_79]] - `contains` [EXTRACTED]
-- [[System Prompt_18]] - `contains` [EXTRACTED]
-- [[daedalus_1]] - `contains` [EXTRACTED]
+- [[Input Requirements_14]] - `contains` [EXTRACTED]
+- [[Output Format_24]] - `contains` [EXTRACTED]
+- [[Persona_11]] - `contains` [EXTRACTED]
+- [[Quality Checklist_14]] - `contains` [EXTRACTED]
+- [[Role_35]] - `contains` [EXTRACTED]
+- [[System Prompt_11]] - `contains` [EXTRACTED]
+- [[daedalusSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1008
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

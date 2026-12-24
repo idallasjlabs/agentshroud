@@ -12,6 +12,6 @@ tags:
 # daedalus/README.md
 
 ## Connections
-- [[Daedalus — Concept Illustrator_8]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_10]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_config.py"
 type: "rationale"
-community: "Community 1662"
+community: "EgressFilter"
 location: "L291"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1662
+  - community/EgressFilter
 ---
 
 # Create config from environment variables and AGENTSHROUD_MODE.
 
 ## Connections
-- [[.from_environment()]] - `rationale_for` [EXTRACTED]
+- [[dot-from_environment()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1662
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilter

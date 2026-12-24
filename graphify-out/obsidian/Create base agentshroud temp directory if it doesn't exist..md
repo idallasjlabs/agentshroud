@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "Community 109"
+community: "PathIsolationManager"
 location: "L74"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/PathIsolationManager
 ---
 
 # Create base agentshroud temp directory if it doesn't exist.
 
 ## Connections
-- [[._ensure_base_directory()]] - `rationale_for` [EXTRACTED]
+- [[dot-_ensure_base_directory()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_109
+#graphify/rationale #graphify/EXTRACTED #community/PathIsolationManager

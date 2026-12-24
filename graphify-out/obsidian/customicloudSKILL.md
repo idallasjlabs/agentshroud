@@ -12,6 +12,6 @@ tags:
 # custom/icloud/SKILL.md
 
 ## Connections
-- [[iCloud Services_9]] - `contains` [EXTRACTED]
+- [[iCloud Services_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/iCloud_Services

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "rationale"
-community: "Community 19"
+community: "ingest_api/config.py"
 location: "L174"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/ingest_api/configpy
 ---
 
 # Create a PIISanitizer instance for testing
 
 ## Connections
-- [[sanitizer()]] - `rationale_for` [EXTRACTED]
+- [[sanitizer()_5]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy

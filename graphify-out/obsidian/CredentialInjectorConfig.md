@@ -12,7 +12,7 @@ tags:
 # CredentialInjectorConfig
 
 ## Connections
-- [[dot-__init__()_236]] - `calls` [EXTRACTED]
+- [[dot-__init__()_192]] - `calls` [EXTRACTED]
 - [[dot-_make_anthropic_injector()]] - `calls` [EXTRACTED]
 - [[dot-injector()]] - `calls` [EXTRACTED]
 - [[dot-injector()_1]] - `calls` [EXTRACTED]
@@ -20,8 +20,8 @@ tags:
 - [[dot-test_anthropic_default_strips_x_api_key()]] - `calls` [EXTRACTED]
 - [[dot-test_get_all_loaded_values_method()]] - `calls` [EXTRACTED]
 - [[dot-test_injection_disabled()]] - `calls` [EXTRACTED]
-- [[dot-test_leak_detection_disabled()_1]] - `calls` [EXTRACTED]
 - [[dot-test_leak_detection_disabled()]] - `calls` [EXTRACTED]
+- [[dot-test_leak_detection_disabled()_1]] - `calls` [EXTRACTED]
 - [[dot-test_no_injection_when_disabled()]] - `calls` [EXTRACTED]
 - [[dot-test_strip_headers_removes_conflicting_header()]] - `calls` [EXTRACTED]
 - [[Configuration for the credential injector.]] - `rationale_for` [EXTRACTED]

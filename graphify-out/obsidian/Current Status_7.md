@@ -1,17 +1,17 @@
 ---
-source_file: "docs/requirements/README.md"
+source_file: "docs/project/README.md"
 type: "document"
-community: "Community 1664"
+community: "Project Documentation"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1664
+  - community/Project_Documentation
 ---
 
 # Current Status
 
 ## Connections
-- [[Requirements Documentation]] - `contains` [EXTRACTED]
+- [[Project Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1664
+#graphify/document #graphify/EXTRACTED #community/Project_Documentation

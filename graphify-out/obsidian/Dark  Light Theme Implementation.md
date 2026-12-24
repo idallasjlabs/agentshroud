@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-ui.md"
+source_file: ".agents/skills/i-ui/SKILL.md"
 type: "document"
-community: "Community 313"
-location: "L272"
+community: "Skill: UI Expert (UI)"
+location: "L270"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_313
+  - community/Skill_UI_Expert_UI
 ---
 
 # Dark / Light Theme Implementation
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill UI Expert (UI)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_313
+#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI

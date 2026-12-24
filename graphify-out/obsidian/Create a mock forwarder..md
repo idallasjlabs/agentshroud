@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 432"
+community: "UserSessionManager"
 location: "L266"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_432
+  - community/UserSessionManager
 ---
 
 # Create a mock forwarder.
 
 ## Connections
-- [[.mock_forwarder()]] - `rationale_for` [EXTRACTED]
+- [[dot-mock_forwarder()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_432
+#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
