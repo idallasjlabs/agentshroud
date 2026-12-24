@@ -1,20 +1,20 @@
 ---
 source_file: "docker/config/hermes/skills/i-mcpm/README.md"
 type: "document"
-community: "Community 1439"
+community: "MCP Tools Usage (MCPM)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1439
+  - community/MCP_Tools_Usage_MCPM
 ---
 
 # MCP Tools Usage (MCPM)
 
 ## Connections
-- [[Purpose_56]] - `contains` [EXTRACTED]
-- [[README_61]] - `contains` [EXTRACTED]
-- [[Related Skills_77]] - `contains` [EXTRACTED]
-- [[Usage_79]] - `contains` [EXTRACTED]
+- [[Purpose_99]] - `contains` [EXTRACTED]
+- [[Related Skills_57]] - `contains` [EXTRACTED]
+- [[Usage_63]] - `contains` [EXTRACTED]
+- [[hermesskillsi-mcpmREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1439
+#graphify/document #graphify/EXTRACTED #community/MCP_Tools_Usage_MCPM

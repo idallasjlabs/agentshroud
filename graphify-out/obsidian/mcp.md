@@ -1,23 +1,23 @@
 ---
 source_file: "opencode.json"
 type: "code"
-community: "Community 143"
+community: "mcp"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/mcp
 ---
 
 # mcp
 
 ## Connections
-- [[atlassian-agentshroud_5]] - `contains` [EXTRACTED]
-- [[devonthink_5]] - `contains` [EXTRACTED]
-- [[github-agentshroud_5]] - `contains` [EXTRACTED]
-- [[home-assistant_5]] - `contains` [EXTRACTED]
+- [[atlassian-agentshroud]] - `contains` [EXTRACTED]
+- [[devonthink]] - `contains` [EXTRACTED]
+- [[github-agentshroud]] - `contains` [EXTRACTED]
+- [[home-assistant]] - `contains` [EXTRACTED]
 - [[opencode.json]] - `contains` [EXTRACTED]
-- [[safari_5]] - `contains` [EXTRACTED]
-- [[xmind_5]] - `contains` [EXTRACTED]
+- [[safari]] - `contains` [EXTRACTED]
+- [[xmind]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/mcp

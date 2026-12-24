@@ -1,18 +1,18 @@
 ---
 source_file: "docker/README.md"
 type: "concept"
-community: "Community 654"
+community: "AgentShroud Docker Configuration"
 location: "docker/README.md:234"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_654
+  - community/AgentShroud_Docker_Configuration
 ---
 
 # MFA for High-Risk Approvals — IEC 62443 FR1 (SCRUM-93)
 
 ## Connections
 - [[AgentShroud Docker Configuration]] - `contains` [EXTRACTED]
-- [[README_41]] - `references` [EXTRACTED]
+- [[dockerREADME]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_654
+#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration

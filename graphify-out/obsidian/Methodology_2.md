@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/sec-defense.md"
+source_file: "docker/config/openclaw/skills/i-sec-defense/SKILL.md"
 type: "document"
-community: "Community 738"
-location: "L12"
+community: "AgentShroud Blue Team Security Auditor"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_738
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # Methodology
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AgentShroud Blue Team Security Auditor_2]] - `contains` [EXTRACTED]
 - [[Heat Map Legend_2]] - `contains` [EXTRACTED]
-- [[Loss Categories_2]] - `contains` [EXTRACTED]
+- [[Loss Categories_3]] - `contains` [EXTRACTED]
 - [[Unsafe Control Actions (UCAs)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_738
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

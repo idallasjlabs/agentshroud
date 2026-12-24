@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_fuzz.py"
+source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "test_edge_fuzz.py"
-location: "L218"
+community: "test_edge_service_routes.py"
+location: "L198"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_edge_fuzzpy
+  - community/test_edge_service_routespy
 ---
 
 # method()
 
 ## Connections
-- [[__getattr__()]] - `indirect_call` [INFERRED]
+- [[dot-__getattr__()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_edge_fuzzpy
+#graphify/code #graphify/INFERRED #community/test_edge_service_routespy

@@ -1,17 +1,17 @@
 ---
-source_file: "CLAUDE.md"
+source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 276"
-location: "L553"
+community: "LLM Operating Context — Isaiah Jefferson"
+location: "L667"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/LLM_Operating_Context__Isaiah_Jefferson
 ---
 
-# MCP tools available
+# MCP Tools Available
 
 ## Connections
-- [[10) CLAUDE CODE OPERATIONAL RULES]] - `contains` [EXTRACTED]
+- [[7) CLAUDE CODE OPERATIONAL RULES]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/LLM_Operating_Context__Isaiah_Jefferson

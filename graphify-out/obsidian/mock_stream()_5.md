@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
 community: "AgentTarget"
-location: "L266"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[_mock_stream_response()]] - `calls` [EXTRACTED]
-- [[test_stream_ignores_lines_without_data_prefix()]] - `contains` [EXTRACTED]
+- [[_sse_lines()]] - `calls` [EXTRACTED]
+- [[test_stream_payload_sets_stream_true()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentTarget

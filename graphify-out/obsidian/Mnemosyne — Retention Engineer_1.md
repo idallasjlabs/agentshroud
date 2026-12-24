@@ -1,20 +1,23 @@
 ---
-source_file: ".agents/skills/mnemosyne/README.md"
+source_file: ".agents/agents/mnemosyne.md"
 type: "document"
-community: "Community 1501"
-location: "L1"
+community: "Mnemosyne — Retention Engineer"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1501
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Mnemosyne — Retention Engineer
 
 ## Connections
-- [[Purpose_29]] - `contains` [EXTRACTED]
-- [[README_29]] - `contains` [EXTRACTED]
-- [[Related Skills_35]] - `contains` [EXTRACTED]
-- [[Usage_35]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsmnemosyne]] - `contains` [EXTRACTED]
+- [[Input Requirements_31]] - `contains` [EXTRACTED]
+- [[Output Format_42]] - `contains` [EXTRACTED]
+- [[Persona_28]] - `contains` [EXTRACTED]
+- [[Quality Checklist_31]] - `contains` [EXTRACTED]
+- [[Role_84]] - `contains` [EXTRACTED]
+- [[System Prompt_28]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1501
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "rationale"
-community: "Community 12"
+community: "RBACConfig"
 location: "L190"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/RBACConfig
 ---
 
 # Merge group_overrides.json additions into the in-memory TeamsConfig.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_apply_persisted_overrides()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_12
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

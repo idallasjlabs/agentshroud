@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "rationale"
-community: "PIIConfig"
+community: "middleware.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/middlewarepy
 ---
 
 # Middleware Manager - P1 Security Hardening Orchestrates security modules for…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[middleware.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIConfig
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

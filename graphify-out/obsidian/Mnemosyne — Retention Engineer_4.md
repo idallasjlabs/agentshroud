@@ -1,23 +1,23 @@
 ---
-source_file: ".github/agents/i-mnemosyne.agent.md"
+source_file: "docker/config/openclaw/skills/i-mnemosyne/SKILL.md"
 type: "document"
-community: "Community 1177"
-location: "L11"
+community: "Mnemosyne — Retention Engineer"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1177
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Mnemosyne — Retention Engineer
 
 ## Connections
-- [[Input Requirements_36]] - `contains` [EXTRACTED]
-- [[Output Format_49]] - `contains` [EXTRACTED]
-- [[Persona_28]] - `contains` [EXTRACTED]
-- [[Quality Checklist_32]] - `contains` [EXTRACTED]
-- [[Role_130]] - `contains` [EXTRACTED]
-- [[System Prompt_28]] - `contains` [EXTRACTED]
-- [[i-mnemosyne.agent]] - `contains` [EXTRACTED]
+- [[Input Requirements_39]] - `contains` [EXTRACTED]
+- [[Output Format_50]] - `contains` [EXTRACTED]
+- [[Persona_36]] - `contains` [EXTRACTED]
+- [[Quality Checklist_39]] - `contains` [EXTRACTED]
+- [[Role_92]] - `contains` [EXTRACTED]
+- [[System Prompt_36]] - `contains` [EXTRACTED]
+- [[openclawskillsi-mnemosyneSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1177
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

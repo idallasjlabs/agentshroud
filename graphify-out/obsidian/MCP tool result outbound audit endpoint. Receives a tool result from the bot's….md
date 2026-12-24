@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "ingest_api/main.py"
-location: "L812"
+community: "mcp_proxy_endpoint"
+location: "L819"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/mcp_proxy_endpoint
 ---
 
 # MCP tool result outbound audit endpoint. Receives a tool result from the bot's…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mcp_result_endpoint()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/mcp_proxy_endpoint

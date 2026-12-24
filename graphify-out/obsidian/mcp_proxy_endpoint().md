@@ -1,27 +1,26 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 1"
-location: "L716"
+community: "mcp_proxy_endpoint"
+location: "L717"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/mcp_proxy_endpoint
 ---
 
 # mcp_proxy_endpoint()
 
 ## Connections
-- [[ApprovalRequest_3]] - `calls` [EXTRACTED]
-- [[AuthRequired]] - `references` [EXTRACTED]
-- [[HTTPException]] - `calls` [EXTRACTED]
-- [[JSONResponse_1]] - `calls` [EXTRACTED]
-- [[MCP tool call interception endpoint.      Receives an MCP tool call, runs it thr]] - `rationale_for` [EXTRACTED]
+- [[ApprovalRequest]] - `uses` [INFERRED]
+- [[AuthRequired_1]] - `references` [EXTRACTED]
+- [[MCP tool call interception endpoint. Receives an MCP tool call, runs it through…]] - `rationale_for` [EXTRACTED]
 - [[MCPProxyRequest]] - `references` [EXTRACTED]
-- [[MCPToolCall]] - `calls` [EXTRACTED]
-- [[Request_2]] - `references` [EXTRACTED]
+- [[MCPToolCall]] - `uses` [INFERRED]
+- [[Request_5]] - `references` [EXTRACTED]
 - [[_is_imessage_recipient_allowed()]] - `calls` [EXTRACTED]
 - [[_resolve_effective_agent_id()]] - `calls` [EXTRACTED]
-- [[main.py_2]] - `contains` [EXTRACTED]
+- [[ingest_apimain.py]] - `contains` [EXTRACTED]
+- [[post]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/mcp_proxy_endpoint

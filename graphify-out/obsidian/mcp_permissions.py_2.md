@@ -1,24 +1,24 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md"
 type: "document"
-community: "Community 712"
+community: "Function Details"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_712
+  - community/Function_Details
 ---
 
 # mcp_permissions.py
 
 ## Connections
-- [[Configuration  Environment Variables_5]] - `contains` [EXTRACTED]
-- [[Function Details_11]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_14]] - `contains` [EXTRACTED]
-- [[Purpose_132]] - `contains` [EXTRACTED]
-- [[Related_17]] - `contains` [EXTRACTED]
-- [[Responsibilities_16]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_20]] - `contains` [EXTRACTED]
+- [[Function Details_33]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_36]] - `contains` [EXTRACTED]
+- [[Purpose_169]] - `contains` [EXTRACTED]
+- [[Related_40]] - `contains` [EXTRACTED]
+- [[Responsibilities_40]] - `contains` [EXTRACTED]
 - [[Trust Level Reference]] - `contains` [EXTRACTED]
 - [[mcp_permissions.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_712
+#graphify/document #graphify/EXTRACTED #community/Function_Details

@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Environment Setup"
-location: "L602"
+community: "Configuration Files"
+location: "L70"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Environment_Setup
+  - community/Configuration_Files
 ---
 
 # MCP Servers
 
 ## Connections
-- [[Environment Setup]] - `contains` [EXTRACTED]
+- [[Configuration Files_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Environment_Setup
+#graphify/document #graphify/EXTRACTED #community/Configuration_Files

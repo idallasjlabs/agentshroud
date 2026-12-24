@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/09 - Diagrams/Security Pipeline Flow.md"
 type: "document"
-community: "Community 1448"
+community: "Security Pipeline Flow"
 location: "L108"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1448
+  - community/Security_Pipeline_Flow
 ---
 
 # Monitor Mode
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Security Pipeline Flow_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1448
+#graphify/document #graphify/EXTRACTED #community/Security_Pipeline_Flow

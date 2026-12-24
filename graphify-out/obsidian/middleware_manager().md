@@ -1,19 +1,20 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "code"
-community: "Community 3"
+community: "test_privilege_separation.py"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/test_privilege_separationpy
 ---
 
 # middleware_manager()
 
 ## Connections
 - [[Middleware manager for request processing tests.]] - `rationale_for` [EXTRACTED]
-- [[MiddlewareManager]] - `calls` [EXTRACTED]
+- [[MiddlewareManager]] - `uses` [INFERRED]
+- [[fixture_87]] - `references` [EXTRACTED]
 - [[test_privilege_separation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy

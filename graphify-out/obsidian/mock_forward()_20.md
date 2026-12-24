@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_llm_proxy_failover.py"
+source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "test_llm_proxy_failover.py"
-location: "L671"
+community: "test_llm_proxy.py"
+location: "L707"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxy_failoverpy
+  - community/test_llm_proxypy
 ---
 
 # mock_forward()
 
 ## Connections
-- [[test_proxy_normal_200_passthrough_untouched()]] - `contains` [EXTRACTED]
+- [[test_backend_unavailable_warning_rate_limited()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

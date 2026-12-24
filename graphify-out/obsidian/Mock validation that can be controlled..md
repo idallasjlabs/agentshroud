@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "rationale"
-community: "Community 299"
+community: "test_key_rotation.py"
 location: "L36"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/test_key_rotationpy
 ---
 
 # Mock validation that can be controlled.
 
 ## Connections
-- [[.validate()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-validate()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_299
+#graphify/rationale #graphify/EXTRACTED #community/test_key_rotationpy

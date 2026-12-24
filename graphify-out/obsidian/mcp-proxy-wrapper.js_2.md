@@ -1,26 +1,26 @@
 ---
 source_file: "docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md"
 type: "document"
-community: "Community 823"
+community: "mcp-proxy-wrapper.js"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_823
+  - community/mcp-proxy-wrapperjs
 ---
 
 # mcp-proxy-wrapper.js
 
 ## Connections
-- [[Environment Variables_2]] - `contains` [EXTRACTED]
+- [[Environment Variables_18]] - `contains` [EXTRACTED]
 - [[Fail-Closed Patch]] - `contains` [EXTRACTED]
 - [[Gateway Communication]] - `contains` [EXTRACTED]
-- [[How It Works_1]] - `contains` [EXTRACTED]
+- [[How It Works_4]] - `contains` [EXTRACTED]
 - [[Key Behavior]] - `contains` [EXTRACTED]
 - [[Process Architecture]] - `contains` [EXTRACTED]
-- [[Purpose_122]] - `contains` [EXTRACTED]
-- [[Related Notes_8]] - `contains` [EXTRACTED]
-- [[Usage_139]] - `contains` [EXTRACTED]
+- [[Purpose_195]] - `contains` [EXTRACTED]
+- [[Related Notes_74]] - `contains` [EXTRACTED]
+- [[Usage_147]] - `contains` [EXTRACTED]
 - [[mcp-proxy-wrapper.js_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_823
+#graphify/document #graphify/EXTRACTED #community/mcp-proxy-wrapperjs

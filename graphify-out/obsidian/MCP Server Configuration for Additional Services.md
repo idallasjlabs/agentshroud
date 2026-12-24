@@ -20,11 +20,11 @@ tags:
 - [[5. Zabbix MCP Server]] - `contains` [EXTRACTED]
 - [[Configuration by AI Tool]] - `contains` [EXTRACTED]
 - [[MCP_ADDITIONAL_SERVICES]] - `contains` [EXTRACTED]
-- [[Overview_13]] - `contains` [EXTRACTED]
+- [[Overview_9]] - `contains` [EXTRACTED]
 - [[Security Best Practices]] - `contains` [EXTRACTED]
 - [[Sources]] - `contains` [EXTRACTED]
 - [[Table of Contents]] - `contains` [EXTRACTED]
 - [[Testing MCP Servers]] - `contains` [EXTRACTED]
-- [[Troubleshooting_19]] - `contains` [EXTRACTED]
+- [[Troubleshooting_12]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/MCP_Server_Configuration_for_Additional_Services

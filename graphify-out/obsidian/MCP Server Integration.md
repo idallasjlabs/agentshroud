@@ -1,17 +1,20 @@
 ---
-source_file: ".github/COPILOT_CLI_SETUP.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Community 1427"
-location: "L369"
+community: "AI Tools Configuration Guide"
+location: "L611"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1427
+  - community/AI_Tools_Configuration_Guide
 ---
 
 # MCP Server Integration
 
 ## Connections
-- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
+- [[AI Tools Configuration Guide]] - `contains` [EXTRACTED]
+- [[AWS MCP Server Setup]] - `contains` [EXTRACTED]
+- [[Claude Code MCP Skills]] - `contains` [EXTRACTED]
+- [[Configured MCP Servers]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1427
+#graphify/document #graphify/EXTRACTED #community/AI_Tools_Configuration_Guide
