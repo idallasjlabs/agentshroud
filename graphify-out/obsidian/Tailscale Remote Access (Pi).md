@@ -1,11 +1,11 @@
 ---
 source_file: "docs/operations/raspberry-pi.md"
 type: "concept"
-community: "Community 568"
+community: "raspberry-pi.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_568
+  - community/raspberry-pimd
 ---
 
 # Tailscale Remote Access (Pi)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[raspberry-pi]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_568
+#graphify/concept #graphify/EXTRACTED #community/raspberry-pimd

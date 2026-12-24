@@ -1,11 +1,11 @@
 ---
 source_file: "firmware/voice-terminal/SETUP.md"
 type: "rationale"
-community: "Community 616"
+community: "Currently Unmitigable Residual Class"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_616
+  - community/Currently_Unmitigable_Residual_Class
 ---
 
 # Tailscale Funnel Exposure (supersedes on-device client)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Voice Gateway Service (STTTTS on marvin)]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_616
+#graphify/rationale #graphify/EXTRACTED #community/Currently_Unmitigable_Residual_Class

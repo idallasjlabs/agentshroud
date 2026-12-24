@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_multi_turn_tracker.py"
+source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 90"
-location: "L361"
+community: "ToolChainAnalyzer"
+location: "L384"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/ToolChainAnalyzer
 ---
 
 # Test cleanup of old sessions.
 
 ## Connections
-- [[.test_session_cleanup()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_session_cleanup()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_90
+#graphify/rationale #graphify/EXTRACTED #community/ToolChainAnalyzer

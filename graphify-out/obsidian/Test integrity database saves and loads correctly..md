@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "Community 344"
+community: "middleware.py"
 location: "L169"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/middlewarepy
 ---
 
 # Test integrity database saves and loads correctly.
 
 ## Connections
-- [[.test_integrity_database_persistence()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_integrity_database_persistence()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_344
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

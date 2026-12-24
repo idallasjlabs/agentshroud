@@ -1,17 +1,17 @@
 ---
-source_file: "docs/setup/HERMES_SETUP.md"
+source_file: ".llm_settings/docs/SECURITY_GUIDE.md"
 type: "document"
-community: "Hermes Agent — Connection Setup"
-location: "L11"
+community: "Security Guide - Fluence GSDE&G Team"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hermes_Agent__Connection_Setup
+  - community/Security_Guide_-_Fluence_GSDEG_Team
 ---
 
 # Table of Contents
 
 ## Connections
-- [[Hermes Agent — Connection Setup]] - `contains` [EXTRACTED]
+- [[Security Guide - Fluence GSDE&G Team]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hermes_Agent__Connection_Setup
+#graphify/document #graphify/EXTRACTED #community/Security_Guide_-_Fluence_GSDEG_Team

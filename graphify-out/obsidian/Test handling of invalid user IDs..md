@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "Community 109"
+community: "Role"
 location: "L418"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Role
 ---
 
 # Test handling of invalid user IDs.
 
 ## Connections
-- [[.test_invalid_user_id()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_invalid_user_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_109
+#graphify/rationale #graphify/EXTRACTED #community/Role

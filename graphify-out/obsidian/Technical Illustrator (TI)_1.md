@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-ti/README.md"
+source_file: ".agents/skills/i-ti/README.md"
 type: "document"
-community: "Community 977"
+community: "Technical Illustrator (i-ti)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_977
+  - community/Technical_Illustrator_i-ti
 ---
 
 # Technical Illustrator (TI)
 
 ## Connections
-- [[Purpose_71]] - `contains` [EXTRACTED]
-- [[README_76]] - `contains` [EXTRACTED]
-- [[Related Skills_92]] - `contains` [EXTRACTED]
-- [[Usage_94]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-tiREADME]] - `contains` [EXTRACTED]
+- [[Purpose_187]] - `contains` [EXTRACTED]
+- [[Related Skills_128]] - `contains` [EXTRACTED]
+- [[Usage_140]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_977
+#graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_i-ti

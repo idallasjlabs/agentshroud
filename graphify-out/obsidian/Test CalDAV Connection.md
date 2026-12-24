@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/ICLOUD-SERVICES-SETUP.md"
 type: "document"
-community: "Community 256"
+community: "iCloud Services Setup - Complete Guide"
 location: "L97"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/iCloud_Services_Setup_-_Complete_Guide
 ---
 
 # Test CalDAV Connection
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[📅 iCloud Calendar (CalDAV)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_256
+#graphify/document #graphify/EXTRACTED #community/iCloud_Services_Setup_-_Complete_Guide

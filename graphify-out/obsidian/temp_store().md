@@ -1,19 +1,20 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "Community 1239"
+community: "EdgeStore"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/EdgeStore
 ---
 
 # temp_store()
 
 ## Connections
-- [[ApprovalStore_1]] - `calls` [EXTRACTED]
+- [[ApprovalStore]] - `uses` [INFERRED]
 - [[Create a temporary SQLite store for testing.]] - `rationale_for` [EXTRACTED]
+- [[fixture_33]] - `references` [EXTRACTED]
 - [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1239
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

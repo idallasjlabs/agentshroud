@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/aws.md"
+source_file: "docker/config/hermes/skills/i-aws/SKILL.md"
 type: "document"
-community: "Community 202"
-location: "L155"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L153"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Target: 40% Full-Year Reduction on Global Services Resources
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FY26 Cost Reduction Context]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_202
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

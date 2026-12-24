@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "rationale"
-community: "Community 120"
+community: "run"
 location: "L200"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/run
 ---
 
 # Test fuzzy matching against protected content.
 
 ## Connections
-- [[.test_fuzzy_matching()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_fuzzy_matching()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_120
+#graphify/rationale #graphify/EXTRACTED #community/run

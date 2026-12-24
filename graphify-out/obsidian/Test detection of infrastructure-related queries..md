@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "rationale"
-community: "Community 90"
+community: "TestMultiTurnTracker"
 location: "L89"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/TestMultiTurnTracker
 ---
 
 # Test detection of infrastructure-related queries.
 
 ## Connections
-- [[.test_infrastructure_detection()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_infrastructure_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_90
+#graphify/rationale #graphify/EXTRACTED #community/TestMultiTurnTracker

@@ -2,7 +2,7 @@
 source_file: "gateway/ingest_api/main.py"
 type: "code"
 community: "ResourceGuard"
-location: "L3598"
+location: "L3605"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,23 +1,23 @@
 ---
 source_file: "docs/reference/TAILSCALE_COMMANDS.md"
 type: "document"
-community: "Community 1022"
+community: "Tailscale Remote Access Setup"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1022
+  - community/Tailscale_Remote_Access_Setup
 ---
 
 # Tailscale Remote Access Setup
 
 ## Connections
 - [[Access OpenClaw Dashboard Remotely]] - `contains` [EXTRACTED]
-- [[Current Status_6]] - `contains` [EXTRACTED]
-- [[Next Steps_4]] - `contains` [EXTRACTED]
+- [[Current Status]] - `contains` [EXTRACTED]
+- [[Next Steps_1]] - `contains` [EXTRACTED]
 - [[Security Tailscale ACLs]] - `contains` [EXTRACTED]
 - [[Stop Tailscale Serve]] - `contains` [EXTRACTED]
 - [[TAILSCALE_COMMANDS]] - `contains` [EXTRACTED]
 - [[Verify Tailscale Serve Status]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1022
+#graphify/document #graphify/EXTRACTED #community/Tailscale_Remote_Access_Setup
