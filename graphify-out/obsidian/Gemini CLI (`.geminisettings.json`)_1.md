@@ -12,6 +12,6 @@ tags:
 # Gemini CLI (`.gemini/settings.json`)
 
 ## Connections
-- [[Configuration_9]] - `contains` [EXTRACTED]
+- [[Configuration_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Configuration

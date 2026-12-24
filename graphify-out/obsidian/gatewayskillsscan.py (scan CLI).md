@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/skills/scan.py"
 type: "code"
-community: "Community 2714"
+community: "gateway/skills/scan.py (scan CLI)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2714
+  - community/gateway/skills/scanpy_scan_CLI
 ---
 
 # gateway/skills/scan.py (scan CLI)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2714
+#graphify/code #graphify/EXTRACTED #community/gateway/skills/scanpy_scan_CLI

@@ -1,20 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/input_normalizer.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/browser_security.py.md"
 type: "document"
-community: "Community 780"
-location: "L38"
+community: "browser_security.py"
+location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_780
+  - community/browser_securitypy
 ---
 
 # Function Details
 
 ## Connections
-- [[detect_base64_payloads(text)]] - `contains` [EXTRACTED]
-- [[input_normalizer.py_2]] - `contains` [EXTRACTED]
-- [[normalize_input(text)]] - `contains` [EXTRACTED]
-- [[strip_markdown_exfil(text)]] - `contains` [EXTRACTED]
+- [[BrowserSecurityGuard.analyze_content(content)]] - `contains` [EXTRACTED]
+- [[BrowserSecurityGuard.analyze_screenshot(image_data)]] - `contains` [EXTRACTED]
+- [[BrowserSecurityGuard.can_enter_credentials(url)]] - `contains` [EXTRACTED]
+- [[BrowserSecurityGuard.check_url_reputation(url)]] - `contains` [EXTRACTED]
+- [[BrowserSecurityGuard.register_screenshot_hook(hook)]] - `contains` [EXTRACTED]
+- [[browser_security.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_780
+#graphify/document #graphify/EXTRACTED #community/browser_securitypy

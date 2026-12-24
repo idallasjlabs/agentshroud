@@ -1,24 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/apple_engine.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/encrypted_store.py.md"
 type: "document"
-community: "Community 713"
-location: "L29"
+community: "encrypted_store.py"
+location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_713
+  - community/encrypted_storepy
 ---
 
 # Function Details
 
 ## Connections
-- [[AppleContainerEngine.compose_up(file, detach)  compose_down(file)]] - `contains` [EXTRACTED]
-- [[AppleContainerEngine.health_check()]] - `contains` [EXTRACTED]
-- [[AppleContainerEngine.inspect(name)]] - `contains` [EXTRACTED]
-- [[AppleContainerEngine.network_create  network_rm  volume_create  volume_rm]] - `contains` [EXTRACTED]
-- [[AppleContainerEngine.pause(name)  unpause(name)]] - `contains` [EXTRACTED]
-- [[AppleContainerEngine.ps(all)]] - `contains` [EXTRACTED]
-- [[AppleContainerEngine.run(image, name, , ports, volumes, env, privileged, caps, seccomp, detach, ...)]] - `contains` [EXTRACTED]
-- [[apple_engine.py_2]] - `contains` [EXTRACTED]
+- [[EncryptedStore.__init__(master_secret, secret_path, iterations, key_id)]] - `contains` [EXTRACTED]
+- [[EncryptedStore.decrypt(blob)]] - `contains` [EXTRACTED]
+- [[EncryptedStore.encrypt(data)]] - `contains` [EXTRACTED]
+- [[EncryptedStore.rotate(blobs, new_secret, new_key_id)]] - `contains` [EXTRACTED]
+- [[_secure_zero(buffer)]] - `contains` [EXTRACTED]
+- [[encrypted_store.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_713
+#graphify/document #graphify/EXTRACTED #community/encrypted_storepy

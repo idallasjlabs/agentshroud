@@ -1,21 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/ledger.py.md"
+source_file: "docs/vault/02 - Modules/Runtime/security.py.md"
 type: "document"
-community: "Community 703"
-location: "L39"
+community: "security.py"
+location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_703
+  - community/securitypy
 ---
 
 # Function Details
 
 ## Connections
-- [[enforce_retention()]] - `contains` [EXTRACTED]
-- [[initialize()]] - `contains` [EXTRACTED]
-- [[ledger.py_2]] - `contains` [EXTRACTED]
-- [[query(page, page_size, source, since, until, forwarded_to)]] - `contains` [EXTRACTED]
-- [[record(source, content, original_content, sanitized, redaction_count, redaction_types, forwarded_to, content_type, metadata)]] - `contains` [EXTRACTED]
+- [[_validate_runtime(runtime)]] - `contains` [EXTRACTED]
+- [[get_features_for_runtime(runtime)]] - `contains` [EXTRACTED]
+- [[get_missing_features(runtime)]] - `contains` [EXTRACTED]
+- [[get_security_options(runtime)]] - `contains` [EXTRACTED]
+- [[security.py_1]] - `contains` [EXTRACTED]
+- [[warn_missing_features(runtime)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_703
+#graphify/document #graphify/EXTRACTED #community/securitypy

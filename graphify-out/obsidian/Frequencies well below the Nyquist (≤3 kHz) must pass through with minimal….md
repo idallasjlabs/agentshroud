@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
 community: "tts.py"
-location: "L2031"
+location: "L2032"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

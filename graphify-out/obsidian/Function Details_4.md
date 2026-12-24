@@ -1,22 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/sanitizer.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md"
 type: "document"
-community: "Community 704"
-location: "L38"
+community: "log_sanitizer.py"
+location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_704
+  - community/log_sanitizerpy
 ---
 
 # Function Details
 
 ## Connections
-- [[_sanitize_presidio(content)]] - `contains` [EXTRACTED]
-- [[_sanitize_regex(content)]] - `contains` [EXTRACTED]
-- [[block_credentials(content, source)]] - `contains` [EXTRACTED]
-- [[filter_xml_blocks(content)]] - `contains` [EXTRACTED]
-- [[sanitize(content)]] - `contains` [EXTRACTED]
-- [[sanitizer.py_2]] - `contains` [EXTRACTED]
+- [[LogSanitizer._sanitize_text(text)]] - `contains` [EXTRACTED]
+- [[LogSanitizer.filter(record)]] - `contains` [EXTRACTED]
+- [[get_sanitizer_stats()]] - `contains` [EXTRACTED]
+- [[install_log_sanitizer()_1]] - `contains` [EXTRACTED]
+- [[log_sanitizer.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_704
+#graphify/document #graphify/EXTRACTED #community/log_sanitizerpy

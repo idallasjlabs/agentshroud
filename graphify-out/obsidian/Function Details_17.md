@@ -1,23 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md"
 type: "document"
-community: "Community 761"
-location: "L33"
+community: "alert_dispatcher.py"
+location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_761
+  - community/alert_dispatcherpy
 ---
 
 # Function Details
 
 ## Connections
-- [[WebContentScanner._scan_encoded_payloads(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner._scan_hidden_content(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner._scan_pii(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner._scan_prompt_injection(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner._scan_zero_width(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner.scan(content, content_type)]] - `contains` [EXTRACTED]
-- [[web_content_scanner.py_2]] - `contains` [EXTRACTED]
+- [[AlertDispatcher._send_notification(alert)]] - `contains` [EXTRACTED]
+- [[AlertDispatcher.cleanup_seen()]] - `contains` [EXTRACTED]
+- [[AlertDispatcher.dispatch(alert)]] - `contains` [EXTRACTED]
+- [[AlertDispatcher.get_digest(clear)]] - `contains` [EXTRACTED]
+- [[alert_dispatcher.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_761
+#graphify/document #graphify/EXTRACTED #community/alert_dispatcherpy

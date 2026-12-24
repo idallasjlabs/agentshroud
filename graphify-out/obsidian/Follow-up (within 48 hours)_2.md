@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-production.md"
+source_file: "docker/config/openclaw/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 656"
-location: "L140"
+community: "Phase 3: MITIGATE (Rollback First!)"
+location: "L137"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_656
+  - community/Phase_3_MITIGATE_Rollback_First
 ---
 
 # Follow-up (within 48 hours)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Post-Incident_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_656
+#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

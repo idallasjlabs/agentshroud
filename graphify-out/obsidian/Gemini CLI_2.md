@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/CONFIGURATION_SUMMARY.md"
+source_file: "skills/openclaw/gemini/SKILL.md"
 type: "document"
-community: "AI Tools Configuration Summary"
-location: "L192"
+community: "gemini/SKILL.md"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Tools_Configuration_Summary
+  - community/gemini/SKILLmd
 ---
 
 # Gemini CLI
 
 ## Connections
-- [[Installation_3]] - `contains` [EXTRACTED]
+- [[geminiSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Tools_Configuration_Summary
+#graphify/document #graphify/EXTRACTED #community/gemini/SKILLmd

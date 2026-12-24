@@ -1,23 +1,24 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "Community 19"
+community: "test_security_integration.py"
 location: "L37"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_19
+  - graphify/INFERRED
+  - community/test_security_integrationpy
 ---
 
 # full_pipeline_config()
 
 ## Connections
-- [[ApprovalQueueConfig_2]] - `calls` [EXTRACTED]
+- [[ApprovalQueueConfig]] - `uses` [INFERRED]
 - [[Config with all security modules enabled.]] - `rationale_for` [EXTRACTED]
-- [[GatewayConfig_1]] - `calls` [EXTRACTED]
-- [[LedgerConfig]] - `calls` [EXTRACTED]
-- [[PIIConfig]] - `calls` [EXTRACTED]
-- [[RouterConfig]] - `calls` [EXTRACTED]
+- [[GatewayConfig]] - `uses` [INFERRED]
+- [[LedgerConfig]] - `uses` [INFERRED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[RouterConfig]] - `uses` [INFERRED]
+- [[fixture_76]] - `references` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/INFERRED #community/test_security_integrationpy

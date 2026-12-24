@@ -1,21 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md"
 type: "document"
-community: "Community 842"
-location: "L37"
+community: "telegram_proxy.py"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_842
+  - community/telegram_proxypy
 ---
 
 # Function Details
 
 ## Connections
-- [[LogSanitizer._sanitize_text(text)]] - `contains` [EXTRACTED]
-- [[LogSanitizer.filter(record)]] - `contains` [EXTRACTED]
-- [[get_sanitizer_stats()]] - `contains` [EXTRACTED]
-- [[install_log_sanitizer()_1]] - `contains` [EXTRACTED]
-- [[log_sanitizer.py_2]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy._filter_inbound_updates(response_data)]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy._filter_outbound(body, content_type)]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy._forward_to_telegram(url, body, content_type)]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy.get_stats()]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy.proxy_request(bot_token, method, body, content_type)]] - `contains` [EXTRACTED]
+- [[telegram_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_842
+#graphify/document #graphify/EXTRACTED #community/telegram_proxypy

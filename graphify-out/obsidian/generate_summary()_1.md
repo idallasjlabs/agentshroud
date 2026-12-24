@@ -1,23 +1,21 @@
 ---
-source_file: "gateway/security/falco_monitor.py"
+source_file: "gateway/security/clamav_scanner.py"
 type: "code"
-community: "Community 580"
-location: "L268"
+community: "PipelineAction"
+location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_580
+  - community/PipelineAction
 ---
 
 # generate_summary()
 
 ## Connections
 - [[Any_48]] - `references` [EXTRACTED]
-- [[Generate a summary dict suitable for the health report.      Args         alert]] - `rationale_for` [EXTRACTED]
-- [[categorize_alerts()]] - `calls` [EXTRACTED]
-- [[falco_monitor.py]] - `contains` [EXTRACTED]
-- [[is_agentshroud_rule()]] - `calls` [EXTRACTED]
+- [[Generate a summary dict suitable for the health report. Args report Parsed…_1]] - `rationale_for` [EXTRACTED]
+- [[clamav_scanner.py]] - `contains` [EXTRACTED]
 - [[scanner_integration.py]] - `imports` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_580
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

@@ -1,22 +1,20 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/trust_manager.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/input_normalizer.py.md"
 type: "document"
-community: "Community 619"
-location: "L44"
+community: "input_normalizer.py"
+location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_619
+  - community/input_normalizerpy
 ---
 
 # Function Details
 
 ## Connections
-- [[TrustManager._apply_decay(score, last_action_time)]] - `contains` [EXTRACTED]
-- [[TrustManager._update_score(agent_id, delta, event_type, details)]] - `contains` [EXTRACTED]
-- [[TrustManager.get_history(agent_id, limit)]] - `contains` [EXTRACTED]
-- [[TrustManager.get_trust(agent_id)]] - `contains` [EXTRACTED]
-- [[TrustManager.is_action_allowed(agent_id, action)]] - `contains` [EXTRACTED]
-- [[trust_manager.py_2]] - `contains` [EXTRACTED]
+- [[detect_base64_payloads(text)]] - `contains` [EXTRACTED]
+- [[input_normalizer.py_2]] - `contains` [EXTRACTED]
+- [[normalize_input(text)]] - `contains` [EXTRACTED]
+- [[strip_markdown_exfil(text)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_619
+#graphify/document #graphify/EXTRACTED #community/input_normalizerpy

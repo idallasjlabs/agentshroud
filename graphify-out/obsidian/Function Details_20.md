@@ -1,19 +1,25 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/compose_generator.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/key_vault.py.md"
 type: "document"
-community: "Community 907"
-location: "L33"
+community: "Function Details"
+location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_907
+  - community/Function_Details
 ---
 
 # Function Details
 
 ## Connections
-- [[compose_generator.py_2]] - `contains` [EXTRACTED]
-- [[generate_apple_script(services)]] - `contains` [EXTRACTED]
-- [[generate_compose(services, runtime)]] - `contains` [EXTRACTED]
+- [[KeyInjector.inject_for_request(url, headers, agent_id, key_name)]] - `contains` [EXTRACTED]
+- [[KeyLeakDetector.scan_outbound(text)]] - `contains` [EXTRACTED]
+- [[KeyVault.check_value_match(text)]] - `contains` [EXTRACTED]
+- [[KeyVault.get_audit_log()]] - `contains` [EXTRACTED]
+- [[KeyVault.get_key(name, agent_id)]] - `contains` [EXTRACTED]
+- [[KeyVault.redact(text)]] - `contains` [EXTRACTED]
+- [[KeyVault.rotate_key(name, new_value)]] - `contains` [EXTRACTED]
+- [[KeyVault.store_key(name, value, scopes)]] - `contains` [EXTRACTED]
+- [[key_vault.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_907
+#graphify/document #graphify/EXTRACTED #community/Function_Details

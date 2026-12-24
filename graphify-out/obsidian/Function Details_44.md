@@ -1,25 +1,23 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/oauth_security.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md"
 type: "document"
-community: "Community 771"
-location: "L38"
+community: "web_content_scanner.py"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_771
+  - community/web_content_scannerpy
 ---
 
 # Function Details
 
 ## Connections
-- [[OAuthSecurityValidator.__init__(allowed_redirect_uris, require_pkce)]] - `contains` [EXTRACTED]
-- [[OAuthSecurityValidator.create_consent_cookie(client_id, scopes, user_id)]] - `contains` [EXTRACTED]
-- [[OAuthSecurityValidator.record_state_used(state)  check_state_reuse(state)]] - `contains` [EXTRACTED]
-- [[OAuthSecurityValidator.register_known_shared_ids(ids)]] - `contains` [EXTRACTED]
-- [[OAuthSecurityValidator.validate_consent_cookie(cookie, client_id, scopes, user_id)]] - `contains` [EXTRACTED]
-- [[OAuthSecurityValidator.validate_redirect_uri(uri)]] - `contains` [EXTRACTED]
-- [[OAuthSecurityValidator.validate_request(req)]] - `contains` [EXTRACTED]
-- [[OAuthSecurityValidator.verify_pkce(verifier, challenge, method)]] - `contains` [EXTRACTED]
-- [[oauth_security.py_2]] - `contains` [EXTRACTED]
+- [[WebContentScanner._scan_encoded_payloads(content, result)]] - `contains` [EXTRACTED]
+- [[WebContentScanner._scan_hidden_content(content, result)]] - `contains` [EXTRACTED]
+- [[WebContentScanner._scan_pii(content, result)]] - `contains` [EXTRACTED]
+- [[WebContentScanner._scan_prompt_injection(content, result)]] - `contains` [EXTRACTED]
+- [[WebContentScanner._scan_zero_width(content, result)]] - `contains` [EXTRACTED]
+- [[WebContentScanner.scan(content, content_type)]] - `contains` [EXTRACTED]
+- [[web_content_scanner.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_771
+#graphify/document #graphify/EXTRACTED #community/web_content_scannerpy

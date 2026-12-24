@@ -1,17 +1,17 @@
 ---
 source_file: "docs/operations/raspberry-pi.md"
 type: "document"
-community: "Community 597"
+community: "Deploying AgentShroud on Raspberry Pi (aarch64)"
 location: "L95"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_597
+  - community/Deploying_AgentShroud_on_Raspberry_Pi_aarch64
 ---
 
 # From Git (tracking main)
 
 ## Connections
-- [[Updating to Latest Release_2]] - `contains` [EXTRACTED]
+- [[Updating to Latest Release]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_597
+#graphify/document #graphify/EXTRACTED #community/Deploying_AgentShroud_on_Raspberry_Pi_aarch64

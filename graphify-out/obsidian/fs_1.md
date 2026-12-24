@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/browse.js"
+source_file: ".agents/skills/browser/browse.js"
 type: "code"
-community: "Community 1362"
+community: "browser/browse.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1362
+  - community/browser/browsejs
 ---
 
 # fs
 
 ## Connections
-- [[browse.js_1]] - `contains` [EXTRACTED]
+- [[browserbrowse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1362
+#graphify/code #graphify/EXTRACTED #community/browser/browsejs

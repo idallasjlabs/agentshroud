@@ -1,11 +1,11 @@
 ---
 source_file: "docs/vault/09 - Diagrams/Dependency Graph.md"
 type: "concept"
-community: "Community 504"
+community: "Features"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_504
+  - community/Features
 ---
 
 # Gateway Startup Initialization Order
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dependency Graph]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_504
+#graphify/concept #graphify/EXTRACTED #community/Features

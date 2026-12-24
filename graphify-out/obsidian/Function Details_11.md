@@ -1,24 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/forwarder.py.md"
 type: "document"
-community: "Community 712"
-location: "L34"
+community: "forwarder.py"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_712
+  - community/forwarderpy
 ---
 
 # Function Details
 
 ## Connections
-- [[MCPPermissionManager.check_agent_server_access(agent_id, server_name)]] - `contains` [EXTRACTED]
-- [[MCPPermissionManager.check_all(agent_id, server_name, tool_name)]] - `contains` [EXTRACTED]
-- [[MCPPermissionManager.check_rate_limit(agent_id, server_name, tool_name)]] - `contains` [EXTRACTED]
-- [[MCPPermissionManager.check_tool_permission(agent_id, server_name, tool_name)]] - `contains` [EXTRACTED]
-- [[MCPPermissionManager.get_trust_level(agent_id)]] - `contains` [EXTRACTED]
-- [[MCPPermissionManager.infer_permission_level(tool_name, server_config)]] - `contains` [EXTRACTED]
-- [[MCPPermissionManager.set_trust_level(agent_id, level)]] - `contains` [EXTRACTED]
-- [[mcp_permissions.py_2]] - `contains` [EXTRACTED]
+- [[HTTPForwarder.forward(path, body, headers, method)]] - `contains` [EXTRACTED]
+- [[HTTPForwarder.get_stats()]] - `contains` [EXTRACTED]
+- [[HTTPForwarder.health_check()]] - `contains` [EXTRACTED]
+- [[HTTPForwarder.set_response_handler(handler)]] - `contains` [EXTRACTED]
+- [[forwarder.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_712
+#graphify/document #graphify/EXTRACTED #community/forwarderpy

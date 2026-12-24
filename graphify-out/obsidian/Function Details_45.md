@@ -1,21 +1,23 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/prompt_guard.py.md"
+source_file: "docs/vault/02 - Modules/Runtime/docker_engine.py.md"
 type: "document"
-community: "Community 679"
-location: "L41"
+community: "docker_engine.py"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_679
+  - community/docker_enginepy
 ---
 
 # Function Details
 
 ## Connections
-- [[PromptGuard.__init__(block_threshold, warn_threshold, custom_patterns)]] - `contains` [EXTRACTED]
-- [[PromptGuard._check_encoded_content(text)]] - `contains` [EXTRACTED]
-- [[PromptGuard._check_unicode_tricks(text)]] - `contains` [EXTRACTED]
-- [[PromptGuard.scan(text)]] - `contains` [EXTRACTED]
-- [[prompt_guard.py_2]] - `contains` [EXTRACTED]
+- [[DockerEngine._cmd(args, kwargs)]] - `contains` [EXTRACTED]
+- [[DockerEngine.compose_up(file, detach)]] - `contains` [EXTRACTED]
+- [[DockerEngine.health_check()]] - `contains` [EXTRACTED]
+- [[DockerEngine.inspect(name)]] - `contains` [EXTRACTED]
+- [[DockerEngine.ps(all)]] - `contains` [EXTRACTED]
+- [[DockerEngine.run(image, name, , ports, volumes, networks, env, privileged, caps, seccomp, detach, read_only, no_new_privileges)]] - `contains` [EXTRACTED]
+- [[docker_engine.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_679
+#graphify/document #graphify/EXTRACTED #community/docker_enginepy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "Community 208"
+community: "TestConfigValidation"
 location: "L149"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_208
+  - community/TestConfigValidation
 ---
 
 # GatewayConfig validation behavior.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestConfigValidation]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_208
+#graphify/rationale #graphify/EXTRACTED #community/TestConfigValidation

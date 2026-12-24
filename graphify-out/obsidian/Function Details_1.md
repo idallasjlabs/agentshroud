@@ -1,19 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/event_bus.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md"
 type: "document"
-community: "Community 808"
-location: "L36"
+community: "url_analyzer.py"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_808
+  - community/url_analyzerpy
 ---
 
 # Function Details
 
 ## Connections
-- [[EventBus.emit(event)]] - `contains` [EXTRACTED]
-- [[event_bus.py_2]] - `contains` [EXTRACTED]
-- [[make_event(event_type, summary, details, severity)]] - `contains` [EXTRACTED]
+- [[URLAnalyzer._check_base64(parsed, result)]] - `contains` [EXTRACTED]
+- [[URLAnalyzer._is_private_ip(ip_str)]] - `contains` [EXTRACTED]
+- [[URLAnalyzer._is_ssrf(hostname)]] - `contains` [EXTRACTED]
+- [[URLAnalyzer.analyze(url)]] - `contains` [EXTRACTED]
+- [[URLAnalyzer.analyze_and_pin(url)]] - `contains` [EXTRACTED]
+- [[url_analyzer.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_808
+#graphify/document #graphify/EXTRACTED #community/url_analyzerpy

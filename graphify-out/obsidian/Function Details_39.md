@@ -1,22 +1,23 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/falco_monitor.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md"
 type: "document"
-community: "Community 776"
-location: "L38"
+community: "mcp_audit.py"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_776
+  - community/mcp_auditpy
 ---
 
 # Function Details
 
 ## Connections
-- [[categorize_alerts(alerts)]] - `contains` [EXTRACTED]
-- [[falco_monitor.py_2]] - `contains` [EXTRACTED]
-- [[generate_summary(alerts)]] - `contains` [EXTRACTED]
-- [[is_agentshroud_rule(rule_name)]] - `contains` [EXTRACTED]
-- [[parse_alert(raw)]] - `contains` [EXTRACTED]
-- [[read_alerts(alert_dir, since, agentshroud_only)]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail.generate_report()]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail.log_tool_call(agent_id, server_name, tool_name, parameters, findings_count, threat_level, blocked, block_reason, pii_redacted, call_id)]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail.log_tool_result(call_id, agent_id, server_name, tool_name, success, error_message, result_summary, findings_count, threat_level, pii_redacted)]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail.start_call(call_id)]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail.verify_chain()]] - `contains` [EXTRACTED]
+- [[Query Methods]] - `contains` [EXTRACTED]
+- [[mcp_audit.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_776
+#graphify/document #graphify/EXTRACTED #community/mcp_auditpy

@@ -1,25 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/resource_guard.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/egress_config.py.md"
 type: "document"
-community: "Community 617"
-location: "L37"
+community: "egress_config.py"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_617
+  - community/egress_configpy
 ---
 
 # Function Details
 
 ## Connections
-- [[ResourceGuard.__init__(limits)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.add_alert_callback(callback)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.check_cpu_limit(agent_id)  check_memory_limit(agent_id)  check_disk_write_limit(agent_id)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.check_resource(agent_id, resource_type, amount)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.cleanup_temp_files(agent_id)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.get_usage_stats(agent_id)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.register_temp_file(agent_id, file_path)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.start_request_tracking(agent_id)]] - `contains` [EXTRACTED]
-- [[resource_guard.py_2]] - `contains` [EXTRACTED]
+- [[EgressFilterConfig._matches_any_pattern(domain, patterns)]] - `contains` [EXTRACTED]
+- [[EgressFilterConfig.from_environment()]] - `contains` [EXTRACTED]
+- [[EgressFilterConfig.get_effective_allowlist(agent_id)]] - `contains` [EXTRACTED]
+- [[EgressFilterConfig.is_denylisted(domain)]] - `contains` [EXTRACTED]
+- [[egress_config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_617
+#graphify/document #graphify/EXTRACTED #community/egress_configpy

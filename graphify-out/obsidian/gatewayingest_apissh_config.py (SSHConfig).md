@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/ingest_api/ssh_config.py"
 type: "code"
-community: "Community 2649"
+community: "gateway/ingest_api/ssh_config.py (SSHConfig)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2649
+  - community/gateway/ingest_api/ssh_configpy_SSHConfig
 ---
 
 # gateway/ingest_api/ssh_config.py (SSHConfig)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2649
+#graphify/code #graphify/EXTRACTED #community/gateway/ingest_api/ssh_configpy_SSHConfig

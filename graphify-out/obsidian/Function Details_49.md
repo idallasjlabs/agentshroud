@@ -1,21 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/trivy_report.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/falco_monitor.py.md"
 type: "document"
-community: "Community 843"
-location: "L37"
+community: "falco_monitor.py"
+location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_843
+  - community/falco_monitorpy
 ---
 
 # Function Details
 
 ## Connections
-- [[generate_summary(report)_1]] - `contains` [EXTRACTED]
-- [[parse_trivy_output(raw)]] - `contains` [EXTRACTED]
-- [[run_trivy_scan(target, scan_type, severity, timeout, trivy_bin)]] - `contains` [EXTRACTED]
-- [[save_report(report, log_dir)_1]] - `contains` [EXTRACTED]
-- [[trivy_report.py_2]] - `contains` [EXTRACTED]
+- [[categorize_alerts(alerts)]] - `contains` [EXTRACTED]
+- [[falco_monitor.py_2]] - `contains` [EXTRACTED]
+- [[generate_summary(alerts)_1]] - `contains` [EXTRACTED]
+- [[is_agentshroud_rule(rule_name)]] - `contains` [EXTRACTED]
+- [[parse_alert(raw)_1]] - `contains` [EXTRACTED]
+- [[read_alerts(alert_dir, since, agentshroud_only)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_843
+#graphify/document #graphify/EXTRACTED #community/falco_monitorpy

@@ -1,21 +1,24 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/auth.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md"
 type: "document"
-community: "Community 702"
-location: "L33"
+community: "Function Details"
+location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_702
+  - community/Function_Details
 ---
 
 # Function Details
 
 ## Connections
-- [[RateLimiter.check(client_id)]] - `contains` [EXTRACTED]
-- [[auth.py_3]] - `contains` [EXTRACTED]
-- [[create_auth_dependency(config)]] - `contains` [EXTRACTED]
-- [[get_auth_dependency(config)]] - `contains` [EXTRACTED]
-- [[verify_token(token, expected_token)]] - `contains` [EXTRACTED]
+- [[ConnectionPool.get_or_create(server_name, config)]] - `contains` [EXTRACTED]
+- [[MCPProxy._execute_tool_call(tool_call, sanitized_params)]] - `contains` [EXTRACTED]
+- [[MCPProxy.check_approval_required(tool_call)]] - `contains` [EXTRACTED]
+- [[MCPProxy.get_stats()]] - `contains` [EXTRACTED]
+- [[MCPProxy.process_tool_call(tool_call, execute)]] - `contains` [EXTRACTED]
+- [[MCPProxy.process_tool_result(tool_result, agent_id)]] - `contains` [EXTRACTED]
+- [[StdioConnection.send_request(method, params)]] - `contains` [EXTRACTED]
+- [[mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_702
+#graphify/document #graphify/EXTRACTED #community/Function_Details

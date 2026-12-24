@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/README.md"
 type: "document"
-community: "Community 504"
+community: "Features"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_504
+  - community/Features
 ---
 
 # Gateway Layer
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[Features_4]] - `contains` [EXTRACTED]
 - [[Implementation Status_2]] - `contains` [EXTRACTED]
-- [[README_127]] - `contains` [EXTRACTED]
-- [[Setup_8]] - `contains` [EXTRACTED]
-- [[Structure_1]] - `contains` [EXTRACTED]
-- [[Tech Stack_1]] - `contains` [EXTRACTED]
+- [[Setup_11]] - `contains` [EXTRACTED]
+- [[Structure]] - `contains` [EXTRACTED]
+- [[Tech Stack]] - `contains` [EXTRACTED]
+- [[gatewayREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_504
+#graphify/document #graphify/EXTRACTED #community/Features

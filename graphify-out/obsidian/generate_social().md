@@ -1,21 +1,22 @@
 ---
 source_file: "scripts/generate_branding_assets.py"
 type: "code"
-community: "Community 573"
+community: "generate_branding_assets.py"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_573
+  - community/generate_branding_assetspy
 ---
 
 # generate_social()
 
 ## Connections
+- [[branded_banner()]] - `contains` [EXTRACTED]
 - [[ensure()]] - `calls` [EXTRACTED]
 - [[generate_branding_assets.py]] - `contains` [EXTRACTED]
 - [[icon_on_canvas()]] - `calls` [EXTRACTED]
-- [[main()_25]] - `calls` [EXTRACTED]
-- [[save()_1]] - `calls` [EXTRACTED]
+- [[main()_30]] - `calls` [EXTRACTED]
+- [[save()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_573
+#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy

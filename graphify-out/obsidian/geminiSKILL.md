@@ -12,6 +12,6 @@ tags:
 # gemini/SKILL.md
 
 ## Connections
-- [[Gemini CLI_1]] - `contains` [EXTRACTED]
+- [[Gemini CLI_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/gemini/SKILLmd

@@ -1,24 +1,25 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/podman_engine.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/session_security.py.md"
 type: "document"
-community: "Community 715"
-location: "L29"
+community: "Function Details"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_715
+  - community/Function_Details
 ---
 
 # Function Details
 
 ## Connections
-- [[PodmanEngine.__init__(cli)]] - `contains` [EXTRACTED]
-- [[PodmanEngine._detect_compose()]] - `contains` [EXTRACTED]
-- [[PodmanEngine.compose_up(file, detach)  compose_down(file)]] - `contains` [EXTRACTED]
-- [[PodmanEngine.generate_systemd(name)]] - `contains` [EXTRACTED]
-- [[PodmanEngine.health_check()]] - `contains` [EXTRACTED]
-- [[PodmanEngine.ps(all)]] - `contains` [EXTRACTED]
-- [[PodmanEngine.run(image, name, , volumes, ...)]] - `contains` [EXTRACTED]
-- [[podman_engine.py_2]] - `contains` [EXTRACTED]
+- [[SessionManager.__init__(max_session_age, max_sessions_per_ip, rate_limit_window)]] - `contains` [EXTRACTED]
+- [[SessionManager.cleanup_expired()]] - `contains` [EXTRACTED]
+- [[SessionManager.create_session(ip, user_agent)]] - `contains` [EXTRACTED]
+- [[SessionManager.destroy_session(session_id)]] - `contains` [EXTRACTED]
+- [[SessionManager.register_event_source(session_id, source)]] - `contains` [EXTRACTED]
+- [[SessionManager.rotate_session(old_session_id, ip, user_agent)]] - `contains` [EXTRACTED]
+- [[SessionManager.validate_event(session_id, source, event)]] - `contains` [EXTRACTED]
+- [[SessionManager.validate_session(session_id, ip, user_agent)]] - `contains` [EXTRACTED]
+- [[session_security.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_715
+#graphify/document #graphify/EXTRACTED #community/Function_Details

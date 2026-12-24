@@ -1,22 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/ledger.py.md"
 type: "document"
-community: "Community 677"
-location: "L36"
+community: "ledger.py"
+location: "L39"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_677
+  - community/ledgerpy
 ---
 
 # Function Details
 
 ## Connections
-- [[clamav_scanner.py_2]] - `contains` [EXTRACTED]
-- [[generate_summary(report)]] - `contains` [EXTRACTED]
-- [[parse_clamscan_output(output, returncode)]] - `contains` [EXTRACTED]
-- [[run_clamscan(target, recursive, timeout, clamscan_bin, exclude_patterns)]] - `contains` [EXTRACTED]
-- [[save_report(report, log_dir)]] - `contains` [EXTRACTED]
-- [[update_virus_db(freshclam_bin, timeout)]] - `contains` [EXTRACTED]
+- [[enforce_retention()]] - `contains` [EXTRACTED]
+- [[initialize()]] - `contains` [EXTRACTED]
+- [[ledger.py_2]] - `contains` [EXTRACTED]
+- [[query(page, page_size, source, since, until, forwarded_to)]] - `contains` [EXTRACTED]
+- [[record(source, content, original_content, sanitized, redaction_count, redaction_types, forwarded_to, content_type, metadata)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_677
+#graphify/document #graphify/EXTRACTED #community/ledgerpy

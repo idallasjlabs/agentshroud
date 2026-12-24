@@ -1,24 +1,26 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "Community 93"
+community: "forward.py"
 location: "L863"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/forwardpy
 ---
 
 # forward_content_stream()
 
 ## Connections
-- [[AuthRequired_3]] - `references` [EXTRACTED]
-- [[ForwardRequest_2]] - `references` [EXTRACTED]
-- [[HTTPException]] - `calls` [INFERRED]
-- [[Request_5]] - `references` [EXTRACTED]
-- [[Streaming variant of forward for OpenAI-compat agents (Hermes).      Same inbou]] - `rationale_for` [EXTRACTED]
+- [[AuthRequired_4]] - `references` [EXTRACTED]
+- [[ForwardError]] - `uses` [INFERRED]
+- [[ForwardRequest]] - `uses` [INFERRED]
+- [[Request_10]] - `references` [EXTRACTED]
+- [[Streaming variant of forward for OpenAI-compat agents (Hermes). Same inbound…]] - `rationale_for` [EXTRACTED]
+- [[_event_stream()]] - `contains` [EXTRACTED]
 - [[_process_inbound()]] - `calls` [EXTRACTED]
 - [[_resolve_user_trust_level()]] - `calls` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
+- [[post_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/forwardpy

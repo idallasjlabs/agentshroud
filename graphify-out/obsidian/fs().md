@@ -1,18 +1,20 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 310"
+community: "test_scanner_integration_coverage.py"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/test_scanner_integration_coveragepy
 ---
 
 # fs()
 
 ## Connections
-- [[Redirect every Path(...) constructed inside the module into a sandbox.      Abso]] - `rationale_for` [EXTRACTED]
+- [[Redirect every Path(...) constructed inside the module into a sandbox. Absolute…]] - `rationale_for` [EXTRACTED]
+- [[fake_path()]] - `indirect_call` [INFERRED]
+- [[fixture_65]] - `references` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy

@@ -1,20 +1,23 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_config.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/env_guard.py.md"
 type: "document"
-community: "Community 968"
-location: "L30"
+community: "env_guard.py"
+location: "L47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_968
+  - community/env_guardpy
 ---
 
 # Function Details
 
 ## Connections
-- [[WebProxyConfig.get_domain_settings(domain)]] - `contains` [EXTRACTED]
-- [[WebProxyConfig.is_domain_allowed(domain)]] - `contains` [EXTRACTED]
-- [[WebProxyConfig.is_domain_denied(domain)]] - `contains` [EXTRACTED]
-- [[web_config.py_2]] - `contains` [EXTRACTED]
+- [[EnvironmentGuard.check_command_execution(command, agent_id)]] - `contains` [EXTRACTED]
+- [[EnvironmentGuard.check_file_access(file_path, agent_id)]] - `contains` [EXTRACTED]
+- [[EnvironmentGuard.monitor_environment_access(agent_id)]] - `contains` [EXTRACTED]
+- [[EnvironmentGuard.scrub_command_output(output, command)]] - `contains` [EXTRACTED]
+- [[check_command(cmd)]] - `contains` [EXTRACTED]
+- [[env_guard.py_2]] - `contains` [EXTRACTED]
+- [[scrub_output(text)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_968
+#graphify/document #graphify/EXTRACTED #community/env_guardpy

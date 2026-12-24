@@ -1,23 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/env_guard.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/wazuh_client.py.md"
 type: "document"
-community: "Community 479"
-location: "L47"
+community: "wazuh_client.py"
+location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_479
+  - community/wazuh_clientpy
 ---
 
 # Function Details
 
 ## Connections
-- [[EnvironmentGuard.check_command_execution(command, agent_id)]] - `contains` [EXTRACTED]
-- [[EnvironmentGuard.check_file_access(file_path, agent_id)]] - `contains` [EXTRACTED]
-- [[EnvironmentGuard.monitor_environment_access(agent_id)]] - `contains` [EXTRACTED]
-- [[EnvironmentGuard.scrub_command_output(output, command)]] - `contains` [EXTRACTED]
-- [[check_command(cmd)]] - `contains` [EXTRACTED]
-- [[env_guard.py_2]] - `contains` [EXTRACTED]
-- [[scrub_output(text)]] - `contains` [EXTRACTED]
+- [[generate_summary(alerts)]] - `contains` [EXTRACTED]
+- [[get_fim_events(alerts)  get_rootkit_events(alerts)]] - `contains` [EXTRACTED]
+- [[level_to_severity(level)]] - `contains` [EXTRACTED]
+- [[parse_alert(raw)]] - `contains` [EXTRACTED]
+- [[read_alerts(alert_dir, since)]] - `contains` [EXTRACTED]
+- [[wazuh_client.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_479
+#graphify/document #graphify/EXTRACTED #community/wazuh_clientpy

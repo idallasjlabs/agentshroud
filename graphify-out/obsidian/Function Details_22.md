@@ -1,23 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/docker_engine.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/trust_manager.py.md"
 type: "document"
-community: "Community 763"
-location: "L28"
+community: "trust_manager.py"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_763
+  - community/trust_managerpy
 ---
 
 # Function Details
 
 ## Connections
-- [[DockerEngine._cmd(args, kwargs)]] - `contains` [EXTRACTED]
-- [[DockerEngine.compose_up(file, detach)]] - `contains` [EXTRACTED]
-- [[DockerEngine.health_check()]] - `contains` [EXTRACTED]
-- [[DockerEngine.inspect(name)]] - `contains` [EXTRACTED]
-- [[DockerEngine.ps(all)]] - `contains` [EXTRACTED]
-- [[DockerEngine.run(image, name, , ports, volumes, networks, env, privileged, caps, seccomp, detach, read_only, no_new_privileges)]] - `contains` [EXTRACTED]
-- [[docker_engine.py_2]] - `contains` [EXTRACTED]
+- [[TrustManager._apply_decay(score, last_action_time)]] - `contains` [EXTRACTED]
+- [[TrustManager._update_score(agent_id, delta, event_type, details)]] - `contains` [EXTRACTED]
+- [[TrustManager.get_history(agent_id, limit)]] - `contains` [EXTRACTED]
+- [[TrustManager.get_trust(agent_id)]] - `contains` [EXTRACTED]
+- [[TrustManager.is_action_allowed(agent_id, action)]] - `contains` [EXTRACTED]
+- [[trust_manager.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_763
+#graphify/document #graphify/EXTRACTED #community/trust_managerpy
