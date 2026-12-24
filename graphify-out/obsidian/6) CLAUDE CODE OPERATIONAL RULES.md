@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Background Tasks]] - `contains` [EXTRACTED]
-- [[LLM Operating Context — Isaiah Jefferson_1]] - `contains` [EXTRACTED]
+- [[LLM Operating Context — Isaiah Jefferson]] - `contains` [EXTRACTED]
 - [[MCP Tools (External Integrations)]] - `contains` [EXTRACTED]
 - [[Planning]] - `contains` [EXTRACTED]
 - [[Skills]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Community 1283"
+community: "README.md"
 location: "L187"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1283
+  - community/READMEmd
 ---
 
 # 75 Security Modules
@@ -17,7 +17,7 @@ tags:
 - [[Core Security Pipeline]] - `contains` [EXTRACTED]
 - [[Infrastructure & Monitoring]] - `contains` [EXTRACTED]
 - [[Proxy & Network Layer]] - `contains` [EXTRACTED]
-- [[README_37]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
 - [[Supporting Infrastructure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1283
+#graphify/document #graphify/EXTRACTED #community/READMEmd

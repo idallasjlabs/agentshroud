@@ -12,6 +12,6 @@ tags:
 # 7) DATA PLATFORM GUARDRAILS
 
 ## Connections
-- [[LLM Operating Context — Isaiah Jefferson_1]] - `contains` [EXTRACTED]
+- [[LLM Operating Context — Isaiah Jefferson]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/LLM_Operating_Context__Isaiah_Jefferson

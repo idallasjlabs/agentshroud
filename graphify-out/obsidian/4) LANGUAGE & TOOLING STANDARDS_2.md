@@ -12,7 +12,7 @@ tags:
 # 4) LANGUAGE & TOOLING STANDARDS
 
 ## Connections
-- [[LLM Operating Context — Isaiah Jefferson_1]] - `contains` [EXTRACTED]
+- [[LLM Operating Context — Isaiah Jefferson]] - `contains` [EXTRACTED]
 - [[Next.js  UI Standards (when applicable)]] - `contains` [EXTRACTED]
 - [[Python Standards_1]] - `contains` [EXTRACTED]
 
