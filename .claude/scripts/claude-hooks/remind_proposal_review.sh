@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# remind_proposal_review.sh — PostToolUse hook (EditTool, WriteTool)
+# remind_proposal_review.sh — PostToolUse hook (Edit, Write)
 #
 # Prints a non-blocking checklist after every file modification reminding
 # the team to review the CHANGE PROPOSAL before committing.

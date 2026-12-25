@@ -100,10 +100,10 @@ sre, tdd, ti, tw, ui, ux, value-stream-mapping, vulcan
   "model": "opusplan",
   "hooks": {
     "PreToolUse": [{
-      "matcher": "tools:BashTool",
+      "matcher": "Bash",
       "hooks": [{
         "type": "command",
-        "command": ".claude/scripts/claude-hooks/warn_dangerous_bash.sh"
+        "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/scripts/claude-hooks/warn_dangerous_bash.sh"
       }]
     }]
   }
@@ -619,7 +619,7 @@ All AI tools in this repository have access to three MCP servers:
 | **github** | Repos, PRs, issues, code search | GitHub token |
 | **atlassian-fluence** | Jira — fluenceenergy.atlassian.net | API token (`JIRA_FLUENCE_TOKEN`) |
 | **atlassian-agentshroud** | Jira — agentshroudai.atlassian.net | API token (`JIRA_TOKEN`) |
-| **atlassian-idallasj** | Jira — idallasj.atlassian.net | OAuth 2.0 |
+| **atlassian-idallasj** | Jira — idallasjlabs.atlassian.net | OAuth 2.0 |
 | **awslabs.aws-api-mcp-server** | All AWS CLI commands (readonly by default) | AWS credentials |
 | **xmind** | Mind map generation → `~/Desktop/*.xmind` | None |
 | **safari** | Browser automation via Safari | None (local) |
@@ -641,7 +641,7 @@ uvx --version
   "mcpServers": {
     "awslabs.aws-api-mcp-server": {
       "command": "/opt/homebrew/bin/uvx",
-      "args": ["awslabs.aws-api-mcp-server@latest", "--readonly"],
+      "args": ["awslabs.aws-api-mcp-server@1.6.2", "--readonly"],
       "env": {
         "AWS_PROFILE": "${AWS_PROFILE:-default}",
         "AWS_REGION": "${AWS_REGION:-us-east-1}"

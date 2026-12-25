@@ -60,7 +60,7 @@ grep -q "GITHUB_PERSONAL_ACCESS_TOKEN=" .llm_settings/mcp-servers/github/.env &&
 which npx
 
 # Test Atlassian MCP connection
-echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"test","version":"1.0.0"}}}' | npx -y mcp-remote https://mcp.atlassian.com/v1/mcp
+echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"test","version":"1.0.0"}}}' | npx -y mcp-remote@0.19.0 https://mcp.atlassian.com/v1/mcp
 ```
 
 ### 4. Test AWS API MCP Server
@@ -72,7 +72,7 @@ which uvx
 aws sts get-caller-identity
 
 # Check AWS MCP server
-uvx awslabs.aws-api-mcp-server@latest --help
+uvx awslabs.aws-api-mcp-server@1.6.2 --help
 ```
 
 ## Common Issues & Fixes

@@ -1,5 +1,11 @@
 {
   "mcpServers": {
+    "github-labs": {
+      "command": ".llm_settings/mcp-servers/github/labs/github-mcp-wrapper.sh",
+      "args": [],
+      "timeout": 60000,
+      "trust": false
+    },
     "github-agentshroud": {
       "command": ".llm_settings/mcp-servers/github/agentshroud/github-mcp-wrapper.sh",
       "args": [],
@@ -12,11 +18,17 @@
       "timeout": 1800000,
       "trust": false
     },
+    "atlassian-labs": {
+      "command": ".llm_settings/mcp-servers/atlassian/labs/mcp-atlassian.sh",
+      "args": [],
+      "timeout": 1800000,
+      "trust": false
+    },
     "xmind": {
       "command": "/opt/homebrew/bin/npx",
       "args": [
         "-y",
-        "xmind-generator-mcp"
+        "xmind-generator-mcp@0.1.2"
       ],
       "env": {
         "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin",
@@ -30,7 +42,7 @@
       "command": "/opt/homebrew/bin/npx",
       "args": [
         "-y",
-        "safari-mcp"
+        "safari-mcp@2.25.0"
       ],
       "env": {
         "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"

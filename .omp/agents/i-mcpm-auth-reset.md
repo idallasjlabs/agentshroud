@@ -103,7 +103,7 @@ rm ~/.claude/mcp/atlassian-oauth-token.json 2>/dev/null
 #### Verify Authentication
 ```bash
 # Test Atlassian MCP connection
-echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"test","version":"1.0.0"}}}' | npx -y mcp-remote https://mcp.atlassian.com/v1/mcp
+echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"test","version":"1.0.0"}}}' | npx -y mcp-remote@0.19.0 https://mcp.atlassian.com/v1/mcp
 
 # Expected: Initialization response with server capabilities
 ```
@@ -172,7 +172,7 @@ aws sts get-caller-identity --profile your-sso-profile
 **Cause:** GitHub MCP server image not pulled
 **Fix:**
 ```bash
-docker pull ghcr.io/github/github-mcp-server:latest
+docker pull ghcr.io/github/github-mcp-server:v2.3.0
 ```
 
 ### Atlassian: "OAuth flow failed"

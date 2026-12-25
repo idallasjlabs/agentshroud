@@ -18,7 +18,7 @@ else
     echo "⚠️  $PGPASS_FILE already exists"
 
     # Check permissions
-    PERMS=$(stat -f "%OLp" "$PGPASS_FILE" 2>/dev/null || stat -c "%a" "$PGPASS_FILE" 2>/dev/null)
+    PERMS=$(stat -c "%a" "$PGPASS_FILE" 2>/dev/null || stat -f "%OLp" "$PGPASS_FILE" 2>/dev/null)
     if [ "$PERMS" != "600" ]; then
         echo "⚠️  Fixing permissions (was $PERMS, should be 600)"
         chmod 600 "$PGPASS_FILE"

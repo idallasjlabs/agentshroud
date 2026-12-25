@@ -191,7 +191,7 @@ The server is pre-configured in `.mcp.json`:
     "awslabs.aws-api-mcp-server": {
       "command": "/opt/homebrew/bin/uvx",
       "args": [
-        "awslabs.aws-api-mcp-server@latest",
+        "awslabs.aws-api-mcp-server@1.6.2",
         "--readonly"
       ],
       "env": {
@@ -230,7 +230,7 @@ The server is pre-configured in `.mcp.json`:
 4. **Verify the server starts:**
    ```bash
    # Test uvx can run the server
-   /opt/homebrew/bin/uvx awslabs.aws-api-mcp-server@latest --readonly --help
+   /opt/homebrew/bin/uvx awslabs.aws-api-mcp-server@1.6.2 --readonly --help
    ```
 
 5. **Restart Claude Code** and run `/mcp` to verify the AWS server is connected.
@@ -464,11 +464,10 @@ llm-init --mcp all .         # included in all (never in --mcp fluence)
    user, or publish the app — in "Testing" status tokens expire after 7 days.
 2. **Store the client** (never in a repo or config file):
    ```bash
-   security add-generic-password -U -T "" -s "Google Workspace MCP" -a "client-id"     -w "<id>"
-   security add-generic-password -U -T "" -s "Google Workspace MCP" -a "client-secret" -w "<secret>"
+   bash .llm_settings/scripts/security/setup-keychain.sh "Google Workspace MCP"   # macOS: prompts for id + secret
    ```
-   (or `GOOGLE_OAUTH_CLIENT_ID` / `GOOGLE_OAUTH_CLIENT_SECRET` env vars, or 1Password
-   `op://Personal/Google Workspace MCP/client-id|client-secret`; resolution is handled by
+   On Linux, store the same service/accounts with `secret-tool` (see `setup-linux-keyring.sh`).
+   (or `GOOGLE_OAUTH_CLIENT_ID` / `GOOGLE_OAUTH_CLIENT_SECRET` env vars; resolution is handled by
    `scripts/security/resolve-cred.sh`).
 3. **List your accounts** — one alias per line (lowercase letters, digits, `-`), non-secret:
    `~/.config/llm-settings/gmail-accounts` (override with `LLM_INIT_GMAIL_ACCOUNTS`).

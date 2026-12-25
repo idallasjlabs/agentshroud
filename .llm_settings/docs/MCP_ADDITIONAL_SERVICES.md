@@ -75,7 +75,7 @@ irm https://astral.sh/uv/install.ps1 | iex
     "awslabs.aws-api-mcp-server": {
       "command": "/opt/homebrew/bin/uvx",
       "args": [
-        "awslabs.aws-api-mcp-server@latest",
+        "awslabs.aws-api-mcp-server@1.6.2",
         "--readonly"
       ],
       "env": {
@@ -94,7 +94,7 @@ irm https://astral.sh/uv/install.ps1 | iex
   "mcpServers": {
     "awslabs.aws-api-mcp-server": {
       "command": "/opt/homebrew/bin/uvx",
-      "args": ["awslabs.aws-api-mcp-server@latest", "--readonly"],
+      "args": ["awslabs.aws-api-mcp-server@1.6.2", "--readonly"],
       "env": {
         "AWS_PROFILE": "default",
         "AWS_REGION": "us-east-1"
@@ -108,7 +108,7 @@ irm https://astral.sh/uv/install.ps1 | iex
 ```toml
 [mcp_servers.awslabs-aws-api-mcp-server]
 command = "/opt/homebrew/bin/uvx"
-args = ["awslabs.aws-api-mcp-server@latest", "--readonly"]
+args = ["awslabs.aws-api-mcp-server@1.6.2", "--readonly"]
 
 [mcp_servers.awslabs-aws-api-mcp-server.env]
 AWS_PROFILE = "default"
@@ -121,7 +121,7 @@ AWS_REGION = "us-east-1"
   "mcpServers": {
     "awslabs.aws-api-mcp-server": {
       "command": "/opt/homebrew/bin/uvx",
-      "args": ["awslabs.aws-api-mcp-server@latest", "--readonly"],
+      "args": ["awslabs.aws-api-mcp-server@1.6.2", "--readonly"],
       "env": {
         "AWS_PROFILE": "default",
         "AWS_REGION": "us-east-1"
