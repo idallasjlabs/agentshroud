@@ -4374,6 +4374,31 @@ async def llm_api_proxy(request: Request, path: str):
     # The bot sets X-AgentShroud-User-Id on every request (owner or collaborator Telegram ID).
     user_id = headers.get("x-agentshroud-user-id", "unknown")
 
+    # Image generation goes to the local FLUX server, never to a cloud LLM.
+    # Hermes (image_gen.openai.base_url) and OpenClaw (models.providers.openai)
+    # both point their OpenAI image clients at gateway:8080/v1.
+    if request.method == "POST" and path.rstrip("/") == "images/generations":
+        from starlette.responses import Response
+
+        status_code, resp_headers, resp_body = await llm_proxy.proxy_image_generation(
+            body, user_id=user_id
+        )
+        return Response(
+            content=resp_body,
+            status_code=status_code,
+            media_type=resp_headers.get("content-type", "application/json"),
+        )
+    if path.rstrip("/") in ("images/edits", "images/variations"):
+        return JSONResponse(
+            status_code=501,
+            content={
+                "error": {
+                    "message": "image editing is not available: the local FLUX server only generates",
+                    "type": "invalid_request_error",
+                }
+            },
+        )
+
     # Detect streaming request — stream directly to avoid buffering the entire SSE response,
     # which would cause OpenClaw's 60s HTTP fetch timeout to fire before the first byte arrives.
     is_streaming_request = False
