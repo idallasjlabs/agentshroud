@@ -304,6 +304,35 @@ const ROSTER_ENV = { OPENCLAW_MAIN_MODEL: 'openai-local/test-model' };
   assert('A12d: mode-derived provider still registered', !!providers.ollama);
 }
 
+// A13: image generation → local FLUX via the gateway (owner directive 2026-12-25).
+// The litellm (OpenAI-compatible) provider points at gateway:8080/v1 with the
+// provider-scoped private-network opt-in (never the global browser.ssrfPolicy
+// switch); the default image model is litellm/flux1-schnell with NO fallbacks, so
+// a cloud image default (openai/gpt-image-2, google/gemini) is replaced and never tried.
+{
+  const cfg = runPatches({}, {
+    ...baseConfig(),
+    agents: { defaults: { mediaModels: { image: { primary: 'openai/gpt-image-2', fallbacks: ['google/gemini-3.1-flash-image'] } } } },
+  });
+  const p = ((cfg.models || {}).providers || {}).litellm || {};
+  const img = (((cfg.agents || {}).defaults || {}).mediaModels || {}).image || {};
+  assert('A13a: litellm image provider → gateway', p.baseUrl === 'http://gateway:8080/v1', p.baseUrl);
+  assert('A13b: placeholder key', p.apiKey === 'local', p.apiKey); // pragma: allowlist secret
+  assert('A13c: schema-valid api', p.api === 'openai-completions', p.api);
+  assert('A13d: private network allowed for this provider only', p.request && p.request.allowPrivateNetwork === true);
+  assert('A13e: global browser SSRF opt-in NOT set',
+    !(cfg.browser && cfg.browser.ssrfPolicy && (cfg.browser.ssrfPolicy.dangerouslyAllowPrivateNetwork || cfg.browser.ssrfPolicy.allowPrivateNetwork)));
+  assert('A13f: default image model is FLUX', img.primary === 'litellm/flux1-schnell', img.primary);
+  assert('A13g: no cloud fallbacks', Array.isArray(img.fallbacks) && img.fallbacks.length === 0, JSON.stringify(img.fallbacks));
+  assert('A13h: image timeout covers FLUX retries', img.timeoutMs >= 400000, String(img.timeoutMs));
+  assert('A13i: openai provider not repointed', !((cfg.models || {}).providers || {}).openai);
+  const again = runPatches({}, cfg);
+  assert('A13j: idempotent', JSON.stringify(again.models.providers.litellm) === JSON.stringify(p)
+    && JSON.stringify(again.agents.defaults.mediaModels.image) === JSON.stringify(img));
+  const custom = runPatches({ AGENTSHROUD_IMAGE_GEN_BASE_URL: 'http://gateway:9080/v1' }, baseConfig());
+  assert('A13k: base URL override', custom.models.providers.litellm.baseUrl === 'http://gateway:9080/v1');
+}
+
 // ── Summary ────────────────────────────────────────────────────────────────
 
 console.log(`\n${pass + fail} assertions: ${pass} passed, ${fail} failed\n`);

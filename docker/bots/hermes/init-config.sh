@@ -65,6 +65,64 @@ else
     echo "[hermes-init] config.yaml already exists and is current — skipping"
 fi
 
+# BEGIN image-gen flux
+# Image generation → local FLUX.1-schnell (owner directive 2026-12-25). Hermes'
+# OpenAI image plugin posts to gateway:8080/v1/images/generations; the gateway
+# forwards to the FLUX server on the host (gateway/proxy/llm_proxy.py), clamps
+# sizes and retries FLUX's 503s. No cloud image provider (FAL, OpenAI) is used.
+# Enforced on every boot because config.yaml is only seeded once from the template.
+_IMG_PY="${INIT_HERMES_PY:-/opt/hermes/.venv/bin/python3}"
+[ -x "${_IMG_PY%% *}" ] || _IMG_PY="python3"
+if IMG_CFG="${DATA_DIR}/config.yaml" \
+   IMG_BASE_URL="${AGENTSHROUD_IMAGE_GEN_BASE_URL:-http://gateway:8080/v1}" \
+   "${_IMG_PY}" - <<'IMGPYEOF'
+import os, sys
+
+sys.path.insert(0, "/opt/hermes")
+try:
+    import hermes_yaml as Y  # Hermes venv: ruamel-backed YAML 1.1
+except ImportError:
+    import yaml as Y  # PyYAML (tests / older images)
+
+path = os.environ["IMG_CFG"]
+cfg = {}
+if os.path.exists(path):
+    with open(path) as f:
+        cfg = Y.safe_load(f.read()) or {}
+want_openai = {"base_url": os.environ["IMG_BASE_URL"], "key_env": "FLUX_API_KEY", "model": "flux1-schnell"}
+img = cfg.get("image_gen") if isinstance(cfg.get("image_gen"), dict) else {}
+cur_openai = img.get("openai") if isinstance(img.get("openai"), dict) else {}
+merged_openai = {**cur_openai, **want_openai}
+merged_openai.pop("provider", None)  # a named endpoint would override base_url
+merged = {**img, "provider": "openai", "openai": merged_openai}
+merged.pop("model", None)  # image_gen.model is a FAL id; openai.model wins
+if merged == img:
+    print("UNCHANGED")
+    sys.exit(0)
+cfg["image_gen"] = merged
+tmp = "%s.tmp.%d" % (path, os.getpid())
+with open(tmp, "w") as f:
+    f.write(Y.safe_dump(cfg, sort_keys=False))
+# Keep the file's owner and mode: this runs as root at boot and Hermes runs as
+# uid 10000, so a root-owned 0600 replacement would lock Hermes out of its config.
+if os.path.exists(path):
+    st = os.stat(path)
+    mode, uid, gid = st.st_mode & 0o777, st.st_uid, st.st_gid
+else:
+    mode, uid, gid = 0o600, 10000, 10000
+os.chmod(tmp, mode)
+if os.geteuid() == 0:
+    os.chown(tmp, uid, gid)
+os.replace(tmp, path)
+print("CHANGED")
+IMGPYEOF
+then
+    echo "[hermes-init] ✓ image_gen → local FLUX (flux1-schnell via gateway)"
+else
+    echo "[hermes-init] WARN: could not set image_gen to local FLUX" >&2
+fi
+# END image-gen flux
+
 # SOUL.md — bot identity file.
 # Source of truth is the synced persona ~/.llm_settings/agents/hermes-soul.md
 # (baked to ${DEFAULTS_DIR}/agents/hermes-soul.md by sync-llm-settings.sh). This is

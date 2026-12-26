@@ -66,6 +66,82 @@ MLXLM_API_BASE = os.environ.get("MLXLM_API_BASE") or "http://host.docker.interna
 # OpenAI-compatible (/v1/chat/completions, /v1/models), no auth. Default local
 # model as of 2026-08 — see docs/planning/LOCAL_LLM_REVIEW.md.
 FIELDFLARE_API_BASE = os.environ.get("FIELDFLARE_API_BASE") or "http://host.docker.internal:8238"
+# Local FLUX.1-schnell image server (local-llms repo, scripts/flux_server.py).
+# OpenAI Images API shape on /v1/images/generations; the key is the literal
+# "local" (not a secret). Agents call gateway:8080/v1/images/generations and the
+# gateway forwards here, so no agent needs an egress rule to the host. FLUX loads
+# ~20 GB on demand and answers 503 when marvin is short on memory: retry, back off.
+FLUX_API_BASE = os.environ.get("FLUX_API_BASE") or "http://host.docker.internal:8239"
+FLUX_API_KEY = os.environ.get("FLUX_API_KEY") or "local"
+FLUX_MODEL = "flux1-schnell"
+FLUX_MAX_SIDE = 1024
+FLUX_MAX_ATTEMPTS = 4
+FLUX_RETRY_DELAYS_SECONDS = (15, 30, 60)
+FLUX_RETRY_AFTER_CAP_SECONDS = 120
+FLUX_REQUEST_TIMEOUT_SECONDS = 300.0
+_FLUX_FORWARDED_FIELDS = ("prompt", "size", "response_format", "seed")
+
+
+def clamp_flux_size(size: str) -> str:
+    """Map an OpenAI ``size`` to one FLUX accepts (multiples of 64, max side 1024).
+
+    Agents ask for OpenAI sizes such as 1536x1024; FLUX rejects those with 400.
+    Keep the aspect ratio, scale the long side down to 1024 and round each side to
+    the nearest multiple of 64. ``auto``/empty pass through; garbage → 1024x1024.
+    """
+    size = (size or "").strip().lower()
+    if size in ("", "auto"):
+        return "auto"
+    m = re.fullmatch(r"(\d+)x(\d+)", size)
+    if not m:
+        return f"{FLUX_MAX_SIDE}x{FLUX_MAX_SIDE}"
+    width, height = int(m.group(1)), int(m.group(2))
+    if width <= 0 or height <= 0:
+        return f"{FLUX_MAX_SIDE}x{FLUX_MAX_SIDE}"
+    scale = min(1.0, FLUX_MAX_SIDE / max(width, height))
+
+    def _side(v: int) -> int:
+        snapped = int(v * scale / 64 + 0.5) * 64
+        return max(64, min(FLUX_MAX_SIDE, snapped))
+
+    return f"{_side(width)}x{_side(height)}"
+
+
+def build_flux_request(body: bytes | None) -> bytes:
+    """Rewrite an OpenAI image request for FLUX; raise ValueError when unusable.
+
+    Forces ``model`` to flux1-schnell and ``n`` to 1 (one ~70 s image per call),
+    clamps ``size``, and drops fields FLUX does not know (quality, background...).
+    """
+    try:
+        data = json.loads(body or b"")
+    except (json.JSONDecodeError, UnicodeDecodeError) as exc:
+        raise ValueError("request body must be JSON") from exc
+    if not isinstance(data, dict):
+        raise ValueError("request body must be a JSON object")
+    prompt = data.get("prompt")
+    if not isinstance(prompt, str) or not prompt.strip():
+        raise ValueError("prompt is required")
+    out: dict[str, Any] = {"model": FLUX_MODEL}
+    for key in _FLUX_FORWARDED_FIELDS:
+        if key in data and data[key] is not None:
+            out[key] = data[key]
+    out["size"] = clamp_flux_size(str(out.get("size", "")))
+    out["n"] = 1
+    return json.dumps(out).encode()
+
+
+def _openai_error(message: str, err_type: str = "invalid_request_error") -> bytes:
+    return json.dumps({"error": {"message": message, "type": err_type}}).encode()
+
+
+def _retry_after_seconds(value: str | None, default: float) -> float:
+    try:
+        return max(0.0, min(float(value), FLUX_RETRY_AFTER_CAP_SECONDS)) if value else default
+    except ValueError:
+        return default
+
+
 # Rapid-MLX — tool-call server (agentshroud_mlx project), 8-bit KV cache for
 # faster large-context prefill than plain LM Studio serving of the same base
 # model. No auth. Added 2026-08-18 after gemma-4-12B-it-4bit (via oMLX)
@@ -967,6 +1043,88 @@ class LLMProxy:
             logger.debug("Local LLM backend unreachable (%s): %s", base_url, exc)
         body = json.dumps({"error": {"type": "backend_unavailable", "message": hint}}).encode()
         return 503, {"content-type": "application/json"}, body
+
+    async def proxy_image_generation(
+        self,
+        body: bytes | None,
+        user_id: str = "unknown",
+        *,
+        transport: Any = None,
+        sleep: Any = asyncio.sleep,
+    ) -> tuple[int, dict[str, str], bytes]:
+        """Forward POST /v1/images/generations to the local FLUX server.
+
+        Returns ``(status, headers, body)`` in OpenAI Images shape. 503 ("try again
+        later": FLUX is short on memory) is retried with backoff up to
+        FLUX_MAX_ATTEMPTS; other statuses are returned as-is. The audit record
+        carries sizes and status only, never the prompt text.
+        """
+        import httpx
+
+        json_headers = {"content-type": "application/json"}
+        try:
+            payload = build_flux_request(body)
+        except ValueError as exc:
+            return 400, json_headers, _openai_error(str(exc))
+
+        url = f"{FLUX_API_BASE.rstrip('/')}/v1/images/generations"
+        headers = {"Authorization": f"Bearer {FLUX_API_KEY}", **json_headers}
+        status, resp_headers, resp_body = 502, json_headers, b""
+        attempts = 0
+        started = time.monotonic()
+        async with httpx.AsyncClient(
+            transport=transport,
+            timeout=httpx.Timeout(
+                FLUX_REQUEST_TIMEOUT_SECONDS, connect=LLM_CONNECT_TIMEOUT_SECONDS
+            ),
+            trust_env=False,
+        ) as client:
+            while attempts < FLUX_MAX_ATTEMPTS:
+                attempts += 1
+                try:
+                    resp = await client.post(url, content=payload, headers=headers)
+                except httpx.HTTPError as exc:
+                    logger.warning("FLUX image request failed: %s", exc)
+                    status, resp_headers = 502, json_headers
+                    resp_body = _openai_error(
+                        f"local FLUX image server unreachable at {FLUX_API_BASE}", "server_error"
+                    )
+                    break
+                status = resp.status_code
+                resp_headers = {
+                    "content-type": resp.headers.get("content-type", "application/json")
+                }
+                resp_body = resp.content
+                if status != 503 or attempts >= FLUX_MAX_ATTEMPTS:
+                    break
+                default = FLUX_RETRY_DELAYS_SECONDS[
+                    min(attempts - 1, len(FLUX_RETRY_DELAYS_SECONDS) - 1)
+                ]
+                delay = _retry_after_seconds(resp.headers.get("retry-after"), default)
+                logger.info(
+                    "FLUX busy (503), retry %d/%d in %ss", attempts, FLUX_MAX_ATTEMPTS, delay
+                )
+                await sleep(delay)
+
+        if getattr(self, "audit_chain", None) is not None:
+            try:
+                sent = json.loads(payload)
+                self.audit_chain.append(
+                    f"image_generation {FLUX_MODEL} size={sent.get('size')} status={status}",
+                    direction="image_generation",
+                    metadata={
+                        "user_id": user_id,
+                        "model": FLUX_MODEL,
+                        "size": sent.get("size"),
+                        "prompt_chars": len(sent.get("prompt", "")),
+                        "status": status,
+                        "attempts": attempts,
+                        "elapsed_s": round(time.monotonic() - started, 1),
+                    },
+                )
+            except Exception as exc:  # audit must never break the response
+                logger.warning("FLUX audit append failed: %s", exc)
+        return status, resp_headers, resp_body
 
     async def proxy_messages(
         self,
