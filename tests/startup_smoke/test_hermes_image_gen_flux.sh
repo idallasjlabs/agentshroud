@@ -12,7 +12,8 @@
 #   F2. a FAL/OpenAI cloud setup is replaced (provider, base_url, model, named endpoint).
 #   F3. unrelated keys (model, web, telegram) are preserved.
 #   F4. idempotent: a second run reports UNCHANGED and leaves the file byte-identical.
-#   F5. AGENTSHROUD_IMAGE_GEN_BASE_URL overrides the base URL.
+#   F5. AGENTSHROUD_IMAGE_GEN_BASE_URL overrides the base URL; a new file is 0600.
+#   F7. an existing file keeps its mode (and, as root, its owner: Hermes runs as uid 10000).
 #   F6. the template ships the same settings.
 #
 # Run: bash tests/startup_smoke/test_hermes_image_gen_flux.sh
@@ -51,13 +52,14 @@ get() {  # $1 = file, $2 = python expression over cfg
 echo "F1: no image_gen"
 mkdir -p "$WORKDIR/a"
 printf 'model:\n  default: "claude-haiku-4-5-20251001"\nweb:\n  search_backend: "ddgs"\n' > "$WORKDIR/a/config.yaml"
+chmod 640 "$WORKDIR/a/config.yaml"
 out="$(run_block "$WORKDIR/a")"
 check "reports success" "$([[ "$out" == *"image_gen → local FLUX"* ]] && echo true || echo false)"
 check "provider openai" "$([[ "$(get "$WORKDIR/a/config.yaml" "cfg['image_gen']['provider']")" == openai ]] && echo true || echo false)"
 check "base_url gateway" "$([[ "$(get "$WORKDIR/a/config.yaml" "cfg['image_gen']['openai']['base_url']")" == http://gateway:8080/v1 ]] && echo true || echo false)"
 check "model flux1-schnell" "$([[ "$(get "$WORKDIR/a/config.yaml" "cfg['image_gen']['openai']['model']")" == flux1-schnell ]] && echo true || echo false)"
 check "key_env FLUX_API_KEY" "$([[ "$(get "$WORKDIR/a/config.yaml" "cfg['image_gen']['openai']['key_env']")" == FLUX_API_KEY ]] && echo true || echo false)"
-check "file mode 600" "$([[ "$(stat -c '%a' "$WORKDIR/a/config.yaml" 2>/dev/null || stat -f '%Lp' "$WORKDIR/a/config.yaml")" == 600 ]] && echo true || echo false)"
+check "existing file mode kept (640)" "$([[ "$(stat -c '%a' "$WORKDIR/a/config.yaml" 2>/dev/null || stat -f '%Lp' "$WORKDIR/a/config.yaml")" == 640 ]] && echo true || echo false)"
 
 echo "F2/F3: cloud provider replaced, other keys kept"
 mkdir -p "$WORKDIR/b"
@@ -90,8 +92,8 @@ check "second run unchanged" "$([[ "$before" == "$(cksum < "$WORKDIR/b/config.ya
 
 echo "F5: base URL override"
 mkdir -p "$WORKDIR/c"
-: > "$WORKDIR/c/config.yaml"
 AGENTSHROUD_IMAGE_GEN_BASE_URL="http://gateway:9080/v1" run_block "$WORKDIR/c" >/dev/null
+check "new file mode 600" "$([[ "$(stat -c '%a' "$WORKDIR/c/config.yaml" 2>/dev/null || stat -f '%Lp' "$WORKDIR/c/config.yaml")" == 600 ]] && echo true || echo false)"
 check "override honoured" "$([[ "$(get "$WORKDIR/c/config.yaml" "cfg['image_gen']['openai']['base_url']")" == http://gateway:9080/v1 ]] && echo true || echo false)"
 
 echo "F6: template"

@@ -371,19 +371,24 @@ if (ROSTER_KEYED) {
 }
 
 // Patch 0d: image generation → local FLUX.1-schnell via the AgentShroud gateway
-// (owner directive 2026-12-25). The OpenAI image client posts to
-// gateway:8080/v1/images/generations; the gateway forwards to the host FLUX server
-// (:8239), clamps sizes to its 1024 max and retries its 503 "try again later"
-// (gateway/proxy/llm_proxy.py). gateway is a private address, so this provider
-// gets OpenClaw's provider-scoped request.allowPrivateNetwork opt-in — NEVER the
-// global browser.ssrfPolicy switch, which would open every private host to the
-// browser tool. "local" is FLUX's placeholder key, not a credential. Nothing else
-// uses models.providers.openai here (no OpenAI chat models are configured), so
-// this also replaces any cloud OpenAI image default.
+// (owner directive 2026-12-25). The gateway forwards POST
+// gateway:8080/v1/images/generations to the host FLUX server (:8239), clamps sizes
+// to its 1024 max and retries its 503 "try again later" (gateway/proxy/llm_proxy.py).
+//
+// Provider: OpenClaw's OpenAI-compatible "litellm" image provider, NOT "openai".
+// gateway is a private address and OpenClaw's SSRF guard blocks private image
+// endpoints. The litellm provider honours the provider-scoped
+// models.providers.litellm.request.allowPrivateNetwork opt-in; OpenClaw
+// 2026.12.17's openai image runtime ignores the scoped opt-in (it passes an
+// explicit false) and only honours the GLOBAL browser.ssrfPolicy switch, which
+// would open every private host to the browser tool. Never set that switch.
+//
+// fallbacks: [] — an explicit empty list stops OpenClaw auto-detecting cloud image
+// providers (it tried google/gemini and openai/gpt-image-2 after a FLUX failure on
+// dev, 2026-12-26). "local" is FLUX's placeholder key, not a credential.
 {
   const IMAGE_BASE_URL = (process.env.AGENTSHROUD_IMAGE_GEN_BASE_URL || 'http://gateway:8080/v1').replace(/\/+$/, '');
-  const currentOpenAI = config.models.providers.openai || {};
-  const desiredOpenAI = {
+  const desiredImageProvider = {
     baseUrl: IMAGE_BASE_URL,
     api: 'openai-completions',
     apiKey: 'local', // pragma: allowlist secret
@@ -391,12 +396,12 @@ if (ROSTER_KEYED) {
     request: { allowPrivateNetwork: true },
     models: [],
   };
-  if (JSON.stringify(currentOpenAI) !== JSON.stringify(desiredOpenAI)) {
-    config.models.providers.openai = desiredOpenAI;
+  if (JSON.stringify(config.models.providers.litellm || {}) !== JSON.stringify(desiredImageProvider)) {
+    config.models.providers.litellm = desiredImageProvider;
     changed = true;
   }
   config.agents.defaults.mediaModels = config.agents.defaults.mediaModels || {};
-  const desiredImage = { primary: 'openai/flux1-schnell', timeoutMs: 420000 };
+  const desiredImage = { primary: 'litellm/flux1-schnell', timeoutMs: 420000, fallbacks: [] };
   if (JSON.stringify(config.agents.defaults.mediaModels.image || {}) !== JSON.stringify(desiredImage)) {
     config.agents.defaults.mediaModels.image = desiredImage;
     changed = true;

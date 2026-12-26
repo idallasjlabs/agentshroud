@@ -103,7 +103,16 @@ cfg["image_gen"] = merged
 tmp = "%s.tmp.%d" % (path, os.getpid())
 with open(tmp, "w") as f:
     f.write(Y.safe_dump(cfg, sort_keys=False))
-os.chmod(tmp, 0o600)
+# Keep the file's owner and mode: this runs as root at boot and Hermes runs as
+# uid 10000, so a root-owned 0600 replacement would lock Hermes out of its config.
+if os.path.exists(path):
+    st = os.stat(path)
+    mode, uid, gid = st.st_mode & 0o777, st.st_uid, st.st_gid
+else:
+    mode, uid, gid = 0o600, 10000, 10000
+os.chmod(tmp, mode)
+if os.geteuid() == 0:
+    os.chown(tmp, uid, gid)
 os.replace(tmp, path)
 print("CHANGED")
 IMGPYEOF
