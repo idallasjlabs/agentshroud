@@ -333,6 +333,22 @@ const ROSTER_ENV = { OPENCLAW_MAIN_MODEL: 'openai-local/test-model' };
   assert('A13k: base URL override', custom.models.providers.litellm.baseUrl === 'http://gateway:9080/v1');
 }
 
+// A14: local provider timeout and context window fit the slower Qwen4 model on
+// :8002 (2026-12-27: about 41 tok/s output, about 815 tok/s prefill). A
+// 262144-token history needs over 300 s just to prefill, so OpenClaw must
+// compact by 131072 tokens and allow 600 s per request.
+{
+  const cfg = runPatches({ AGENTSHROUD_MODEL_MODE: 'local' }, baseConfig());
+  const p = ((cfg.models && cfg.models.providers) || {}).ollama || {};
+  const m = (p.models || [])[0] || {};
+  assert('A14a: local provider timeout is 600 s', p.timeoutSeconds === 600, String(p.timeoutSeconds));
+  assert('A14b: local model contextWindow is 131072', m.contextWindow === 131072, String(m.contextWindow));
+  const multi = runPatches({ AGENTSHROUD_MODEL_MODE: 'local-multi' }, baseConfig());
+  const mp = Object.entries((multi.models && multi.models.providers) || {})
+    .filter(([k, x]) => k !== 'litellm' && x && x.timeoutSeconds).map(([, x]) => x)[0] || {};
+  assert('A14c: local-multi timeout stays 1800 s', mp.timeoutSeconds === 1800, String(mp.timeoutSeconds));
+}
+
 // ── Summary ────────────────────────────────────────────────────────────────
 
 console.log(`\n${pass + fail} assertions: ${pass} passed, ${fail} failed\n`);

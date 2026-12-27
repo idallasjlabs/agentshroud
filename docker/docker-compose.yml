@@ -320,7 +320,7 @@ services:
   # is the real control here, not an app-level password. Only wazuh-agent is
   # on this network, so there is exactly one thing that can ever enroll.
   wazuh-manager:
-    image: wazuh/wazuh-manager:4.14.11
+    image: wazuh/wazuh-manager:4.14.12
     container_name: agentshroud-wazuh-manager
     hostname: wazuh-manager
     restart: unless-stopped
@@ -469,7 +469,7 @@ services:
     # Digest-pinned (was floating :latest — flagged by the 2026-08-30 Sunday
     # upgrade run; content-identical to the v0.5.0 that was already running).
     # Validated on dev per the Sunday handoff contract (dev-result PASS 9/9).
-    image: tecnativa/docker-socket-proxy@sha256:2cfd6b651b35e7721f16a1c7920e2892ba1d24f534c66395881e3777b6335774
+    image: tecnativa/docker-socket-proxy@sha256:db498882be4d6725fecebfe4654e69738ace919c783702d7116dd650aeeda57a
     container_name: agentshroud-docker-socket-proxy
     hostname: docker-socket-proxy
     restart: unless-stopped
