@@ -244,7 +244,13 @@ const currentProvider = config.models.providers[PROVIDER_KEY] || {};
 // Reasoning (deepseek-r1-*): 16384 — smaller model, 16K is sufficient.
 // Coding: 32768 — match anchor's old value; not yet re-verified against the
 //   qwen3-coder-30b-a3b fallback's real capacity.
-const ANCHOR_CONTEXT_WINDOW = 262144;
+// 2026-12-27: anchor lowered 262144 -> 131072. local-llms moved :8002 to
+//   Qwen4-35B-A3B (served id unchanged; /v1/models max_model_len 483191) for
+//   prompt-injection resistance. Measured on marvin: ~41 tok/s output, ~815
+//   tok/s prefill, so a 262144-token history needs >300 s just to prefill.
+//   This is OpenClaw's compaction budget, not the model's limit: compacting at
+//   131072 keeps a full-history request near 160 s of prefill.
+const ANCHOR_CONTEXT_WINDOW = 131072;
 const REASONING_CONTEXT_WINDOW = 16384;
 const CODING_CONTEXT_WINDOW = 32768;
 
@@ -279,7 +285,10 @@ if (MODEL_MODE === 'local-multi') {
 }
 // Provider timeout: 1800s for local-multi — qwen3-14b at 40960 ctx takes 2-5 min prefill
 // before the first token. 600s killed requests during that prefill window.
-const PROVIDER_TIMEOUT_SECONDS = MODEL_MODE === 'local-multi' ? 1800 : 300;
+// Single-model mode: 600s (was 300s until 2026-12-27). With Qwen4 on :8002, a
+// 131072-token prefill (~160 s) plus an 8192-token reply at ~41 tok/s (~200 s)
+// exceeds 300s; 600s covers both with headroom.
+const PROVIDER_TIMEOUT_SECONDS = MODEL_MODE === 'local-multi' ? 1800 : 600;
 const desiredProvider = {
   baseUrl: OLLAMA_BASE_URL,
   api: OLLAMA_PROVIDER_API,
