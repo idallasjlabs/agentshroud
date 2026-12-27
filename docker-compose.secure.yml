@@ -99,7 +99,7 @@ services:
     # Pinned to latest stable as of 2026-09-06 (not :latest — see
     # https://hub.docker.com/r/wazuh/wazuh-agent/tags for newer stable tags;
     # avoid 5.0.0-beta* pre-releases).
-    image: wazuh/wazuh-agent:4.14.7
+    image: wazuh/wazuh-agent:4.14.12
     volumes:
       - openclaw-workspace:/host/workspace:ro
       - ./docker/wazuh/ossec.conf:/var/ossec/etc/ossec.conf:ro
