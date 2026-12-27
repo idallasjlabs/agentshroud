@@ -32,6 +32,21 @@ web:
   extract_backend: ""
 
 # =============================================================================
+# Image Generation — local FLUX.1-schnell via the AgentShroud gateway
+# =============================================================================
+# The OpenAI image plugin posts to gateway:8080/v1/images/generations; the
+# gateway forwards to the host's FLUX server (:8239), clamps sizes to FLUX's
+# 1024 max and retries its 503 "try again later". FLUX_API_KEY=local is set in
+# compose (a placeholder, not a credential). init-config.sh re-enforces this
+# block on every boot, so existing config.yaml files get it too.
+image_gen:
+  provider: "openai"
+  openai:
+    base_url: "http://gateway:8080/v1"
+    key_env: "FLUX_API_KEY"
+    model: "flux1-schnell"
+
+# =============================================================================
 # Terminal Tool Configuration
 # =============================================================================
 terminal:
