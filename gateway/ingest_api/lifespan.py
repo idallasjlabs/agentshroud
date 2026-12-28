@@ -1564,6 +1564,8 @@ async def lifespan(app: FastAPI):
                 app_state.cron_state_monitor = CronStateMonitor(
                     stores=_stores,
                     dispatch_fn=app_state.alert_dispatcher.dispatch,
+                    # SCRUM-860: append-only, size-capped run history.
+                    history_dir=os.environ.get("AGENTSHROUD_CRON_HISTORY_DIR") or None,
                 )
                 app_state.cron_state_monitor.start()
                 logger.info("CronStateMonitor started for stores: %s", list(_stores))
