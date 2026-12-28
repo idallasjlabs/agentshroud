@@ -10,16 +10,44 @@
 #
 # No secret is stored on disk: the API key is read from the running gateway
 # container's environment at execution time. If the container is down, the
-# ping is skipped silently (nothing to keep warm for anyway).
+# ping is skipped (nothing to keep warm for anyway).
+#
+# Run log (SCRUM-860): every run appends one dated start line and one result
+# line (ok / failed / skipped / timed_out + reason) to
+# ~/Library/Logs/agentshroud-omlx-keepwarm.log, capped at 1 MiB plus one
+# older copy (scripts/lib/runlog.sh). The key is never logged. The crontab
+# line below can keep sending stdout to /dev/null: the log is written here.
 #
 # Install (user crontab):
 #   */4 * * * * /Users/ijefferson.admin/Development/agentshroud/scripts/omlx-keepwarm.sh >/dev/null 2>&1
 
-KEY=$(/usr/local/bin/docker exec agentshroud-gateway printenv OMLX_API_KEY 2>/dev/null \
-      || docker exec agentshroud-gateway printenv OMLX_API_KEY 2>/dev/null)
-[ -z "$KEY" ] && exit 0
+. "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/lib/runlog.sh"
+runlog_start omlx-keepwarm
 
-curl -s -m 30 -o /dev/null -X POST http://localhost:8000/v1/chat/completions \
+if [ -n "${KEEPWARM_DOCKER:-}" ]; then
+  KEY=$("$KEEPWARM_DOCKER" exec agentshroud-gateway printenv OMLX_API_KEY 2>/dev/null)
+else
+  KEY=$(/usr/local/bin/docker exec agentshroud-gateway printenv OMLX_API_KEY 2>/dev/null \
+        || docker exec agentshroud-gateway printenv OMLX_API_KEY 2>/dev/null)
+fi
+if [ -z "$KEY" ]; then
+  runlog_result skipped "gateway container not running or OMLX_API_KEY unset"
+  exit 0
+fi
+
+code=$(curl -s -m 30 -o /dev/null -w '%{http_code}' -X POST http://localhost:8000/v1/chat/completions \
   -H "Authorization: Bearer $KEY" \
   -H "Content-Type: application/json" \
-  -d '{"model":"gemma-4-12B-it-4bit","messages":[{"role":"user","content":"hi"}],"max_tokens":1}'
+  -d '{"model":"gemma-4-12B-it-4bit","messages":[{"role":"user","content":"hi"}],"max_tokens":1}')
+rc=$?
+unset KEY
+if [ "$rc" -eq 28 ]; then
+  runlog_result timed_out "no reply within 30 s (curl exit 28)"
+elif [ "$rc" -ne 0 ]; then
+  runlog_result failed "curl exit $rc"
+elif [ "$code" = 200 ]; then
+  runlog_result ok "HTTP 200"
+else
+  runlog_result failed "HTTP $code"
+fi
+exit 0

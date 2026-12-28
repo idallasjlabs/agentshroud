@@ -15,7 +15,7 @@
 #
 # The account picks the role (`whoami`):
 #   ijefferson.admin  prod — copy com.agentshroud.{sunday-upgrade,colima-
-#                     autostart,memory-backup}.plist into ~/Library/LaunchAgents, archive any
+#                     autostart,memory-backup,lmstudio-guard}.plist into ~/Library/LaunchAgents, archive any
 #                     other file there carrying the same Label, and
 #                     bootout/bootstrap a job only when its file changed or it
 #                     is not loaded.
@@ -149,6 +149,7 @@ case "$user" in
     install_agent com.agentshroud.sunday-upgrade.plist 1
     install_agent com.agentshroud.colima-autostart.plist 1
     install_agent com.agentshroud.memory-backup.plist 1
+    install_agent com.agentshroud.lmstudio-guard.plist 1
     ;;
   agentshroud-bot)
     say "role: dev ($user)"

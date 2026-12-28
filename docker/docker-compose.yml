@@ -89,6 +89,11 @@ services:
       - wazuh-alerts:/var/ossec/logs/alerts:ro
       - falco-alerts:/var/log/falco
       - clamav-db:/var/lib/clamav
+      # Cron run history (SCRUM-860): CronStateMonitor appends each bot cron
+      # run (start + result, 1 MiB cap + one older copy) here, so the host can
+      # audit runs that jobs.json forgets. A dedicated directory only, never
+      # the whole ~/Library/Logs. Override the host side for non-macOS hosts.
+      - ${AGENTSHROUD_CRON_HISTORY_HOST_DIR:-${HOME}/Library/Logs/agentshroud-cron}:/var/log/agentshroud-cron
     secrets:
       - gateway_password
       - telegram_bot_token
@@ -116,6 +121,7 @@ services:
       - PYTHONDONTWRITEBYTECODE=1
       - PYTHONPYCACHEPREFIX=/tmp/pycache
       - AGENTSHROUD_EGRESS_APPROVAL_ALL=false
+      - AGENTSHROUD_CRON_HISTORY_DIR=/var/log/agentshroud-cron
       # AGENTSHROUD_ALLOWED_IPS and AGENTSHROUD_ALLOWED_PORTS are supplied by
       # env_file: .env above.  They must NOT appear here — compose environment:
       # entries override env_file and would shadow the populated values with

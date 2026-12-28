@@ -292,3 +292,121 @@ class TestAdversarial:
         t2 = mon.start()
         assert t1 is t2
         await mon.stop()
+
+
+class TestRunHistory:
+    """SCRUM-860: append-only, size-capped run history per bot.
+
+    jobs.json keeps only the last run; the monitor already sees every run
+    advance, so it appends one start line (stamped with the run's own time)
+    and one result line per run to <history_dir>/agentshroud-cron-<bot>.log.
+    """
+
+    def _mon(self, tmp_path, store, **kw):
+        hist = tmp_path / "hist"
+        mon = CronStateMonitor({"hermes": store}, _DispatchSpy(), history_dir=str(hist), **kw)
+        return mon, hist / "agentshroud-cron-hermes.log"
+
+    def test_each_run_is_logged_once_with_start_and_result(self, tmp_path):
+        store = _hermes_store(tmp_path, [_hermes_job(name="Feed Refresh")])
+        mon, log = self._mon(tmp_path, store)
+        mon.check()
+        mon.check()  # same run seen again: nothing new
+        lines = log.read_text().splitlines()
+        assert len(lines) == 2
+        assert lines[0].startswith("2026-07-10T14:02:16+0000 ")
+        assert lines[0].endswith('job="Feed Refresh" id=h1 start')
+        assert 'job="Feed Refresh" id=h1 result=ok reason="last_status=ok"' in lines[1]
+
+    def test_new_run_appends_and_failures_carry_the_error(self, tmp_path):
+        store = _hermes_store(tmp_path, [_hermes_job(name="Daily Brief")])
+        mon, log = self._mon(tmp_path, store)
+        mon.check()
+        job = _hermes_job(name="Daily Brief", status="error", error="model_not_found")
+        job["last_run_at"] = "2026-07-11T14:02:16+00:00"
+        _hermes_store(tmp_path, [job])
+        mon.check()
+        lines = log.read_text().splitlines()
+        assert len(lines) == 4
+        assert lines[2].startswith("2026-07-11T14:02:16+0000 ")
+        assert lines[3].endswith('result=failed reason="model_not_found"')
+
+    def test_status_mapping(self, tmp_path):
+        jobs = []
+        for i, st in enumerate(["timeout", "skipped", "weird"]):
+            j = _hermes_job(job_id=f"h{i}", name=f"j{i}", status=st)
+            jobs.append(j)
+        mon, log = self._mon(tmp_path, _hermes_store(tmp_path, jobs))
+        mon.check()
+        text = log.read_text()
+        assert "id=h0 result=timed_out" in text
+        assert "id=h1 result=skipped" in text
+        assert 'id=h2 result=failed reason="unknown last_status=weird"' in text
+
+    def test_disabled_and_never_run_jobs_write_nothing(self, tmp_path):
+        never = _hermes_job(job_id="h2", name="new job")
+        never["last_run_at"] = None
+        never["last_status"] = None
+        store = _hermes_store(tmp_path, [_hermes_job(enabled=False), never])
+        mon, log = self._mon(tmp_path, store)
+        mon.check()
+        assert not log.exists() or log.read_text() == ""
+
+    def test_restart_does_not_duplicate(self, tmp_path):
+        store = _hermes_store(tmp_path, [_hermes_job(name="Feed Curator")])
+        mon, log = self._mon(tmp_path, store)
+        mon.check()
+        mon2, _ = self._mon(tmp_path, store)  # gateway restart: fresh monitor
+        mon2.check()
+        assert len(log.read_text().splitlines()) == 2
+
+    def test_bot_controlled_text_cannot_forge_lines_or_leak_tokens(self, tmp_path):
+        job = _hermes_job(
+            name='evil"\n2026-01-01T00:00:00+0000 job="x" id=y result=ok',
+            status="error",
+            error="401 Authorization: Bearer sk-abcdefghijklmnop1234\nkey=hunter2hunter2",
+        )
+        mon, log = self._mon(tmp_path, _hermes_store(tmp_path, [job]))
+        mon.check()
+        text = log.read_text()
+        assert len(text.splitlines()) == 2
+        assert "sk-abcdefghijklmnop1234" not in text and "hunter2hunter2" not in text
+        assert "<REDACTED>" in text
+
+    def test_size_cap_keeps_one_older_copy(self, tmp_path):
+        mon, log = self._mon(tmp_path, _hermes_store(tmp_path, []), history_max_bytes=300)
+        for day in range(1, 29):
+            j = _hermes_job(name="Breaking AI News")
+            j["last_run_at"] = f"2026-07-{day:02d}T14:02:16+00:00"
+            _hermes_store(tmp_path, [j])
+            mon.check()
+        assert log.stat().st_size <= 600
+        assert (log.parent / (log.name + ".1")).exists()
+        assert not (log.parent / (log.name + ".2")).exists()
+        assert "2026-07-28T14:02:16" in log.read_text()
+
+    def test_unwritable_history_never_breaks_alerting(self, tmp_path):
+        blocker = tmp_path / "file-not-dir"
+        blocker.write_text("x")
+        spy = _DispatchSpy()
+        store = _hermes_store(tmp_path, [_hermes_job(status="error", error="boom")])
+        mon = CronStateMonitor({"hermes": store}, spy, history_dir=str(blocker / "sub"))
+        mon.check()
+        assert len(spy.alerts) == 1
+
+    def test_no_history_dir_means_no_files(self, tmp_path):
+        store = _hermes_store(tmp_path, [_hermes_job()])
+        mon = CronStateMonitor({"hermes": store}, _DispatchSpy())
+        mon.check()
+        assert sorted(p.name for p in tmp_path.iterdir()) == ["hermes-jobs.json"]
+
+    def test_openclaw_epoch_ms_run_time_is_converted(self, tmp_path):
+        hist = tmp_path / "hist"
+        mon = CronStateMonitor(
+            {"openclaw": _openclaw_store(tmp_path, [_oc_job()])},
+            _DispatchSpy(),
+            history_dir=str(hist),
+        )
+        mon.check()
+        first = (hist / "agentshroud-cron-openclaw.log").read_text().splitlines()[0]
+        assert first.startswith("2026-02-22T16:16:59+0000 ")
