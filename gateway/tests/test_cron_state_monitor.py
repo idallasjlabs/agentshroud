@@ -410,3 +410,18 @@ class TestRunHistory:
         mon.check()
         first = (hist / "agentshroud-cron-openclaw.log").read_text().splitlines()[0]
         assert first.startswith("2026-02-22T16:16:59+0000 ")
+
+    def test_bot_name_cannot_escape_history_dir(self, tmp_path):
+        hist = tmp_path / "hist"
+        store = _hermes_store(tmp_path, [_hermes_job()])
+        mon = CronStateMonitor({"../../evil": store}, _DispatchSpy(), history_dir=str(hist))
+        mon.check()
+        assert sorted(p.name for p in hist.iterdir() if not p.name.startswith(".")) == [
+            "agentshroud-cron-evil.log"
+        ]
+        assert not (tmp_path / "evil.log").exists()
+
+    def test_history_path_rejects_escape(self, tmp_path):
+        mon = CronStateMonitor({}, _DispatchSpy(), history_dir=str(tmp_path / "h"))
+        with pytest.raises(ValueError):
+            mon._history_path("../outside.log")

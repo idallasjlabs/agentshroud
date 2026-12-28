@@ -52,6 +52,7 @@ import re
 import tempfile
 from dataclasses import dataclass
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Any, Callable
 
 logger = logging.getLogger("agentshroud.security.cron_state_monitor")
@@ -263,23 +264,30 @@ class CronStateMonitor:
         except Exception as exc:
             logger.debug("cron run history not written for %s/%s: %s", job.bot, job.job_id, exc)
 
+    def _history_path(self, name: str) -> Path:
+        """Resolve ``name`` inside the history directory (CWE-22 guard)."""
+        base = Path(self._history_dir).resolve()
+        target = (base / name).resolve()
+        if target.parent != base:
+            raise ValueError(f"history path escapes {base}: {name!r}")
+        return target
+
     def _append_history(self, bot: str, text: str) -> None:
-        os.makedirs(self._history_dir, exist_ok=True)
-        slug = re.sub(r"[^A-Za-z0-9._-]", "", bot) or "bot"
-        path = os.path.join(self._history_dir, f"agentshroud-cron-{slug}.log")
+        Path(self._history_dir).mkdir(parents=True, exist_ok=True)
+        slug = re.sub(r"[^A-Za-z0-9_-]", "", bot) or "bot"
+        path = self._history_path(f"agentshroud-cron-{slug}.log")
         try:
-            if os.path.getsize(path) >= self._history_max:
-                os.replace(path, path + ".1")
+            if path.stat().st_size >= self._history_max:
+                path.replace(path.with_name(path.name + ".1"))
         except FileNotFoundError:
             pass
-        with open(path, "a", encoding="utf-8") as fh:
+        with path.open("a", encoding="utf-8") as fh:
             fh.write(text)
 
     def _load_history_state(self) -> dict[str, str]:
         if self._history_seen is None:
             try:
-                with open(os.path.join(self._history_dir, _HISTORY_STATE), encoding="utf-8") as fh:
-                    raw = json.load(fh)
+                raw = json.loads(self._history_path(_HISTORY_STATE).read_text(encoding="utf-8"))
                 self._history_seen = (
                     {str(k): str(v) for k, v in raw.items()} if isinstance(raw, dict) else {}
                 )
@@ -291,7 +299,7 @@ class CronStateMonitor:
         fd, tmp = tempfile.mkstemp(dir=self._history_dir, prefix=".cron-history-")
         with os.fdopen(fd, "w", encoding="utf-8") as fh:
             json.dump(seen, fh)
-        os.replace(tmp, os.path.join(self._history_dir, _HISTORY_STATE))
+        os.replace(tmp, self._history_path(_HISTORY_STATE))
 
     def _evaluate(self, job: JobState, new_this_pass: int, overflow: list[JobState]) -> int:
         """Evaluate one job.  Returns 1 if a NEW episode was alerted.
