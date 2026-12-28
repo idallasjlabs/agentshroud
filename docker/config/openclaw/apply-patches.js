@@ -244,7 +244,13 @@ const currentProvider = config.models.providers[PROVIDER_KEY] || {};
 // Reasoning (deepseek-r1-*): 16384 — smaller model, 16K is sufficient.
 // Coding: 32768 — match anchor's old value; not yet re-verified against the
 //   qwen3-coder-30b-a3b fallback's real capacity.
-const ANCHOR_CONTEXT_WINDOW = 262144;
+// 2026-12-27: anchor lowered 262144 -> 131072. local-llms moved :8002 to
+//   Qwen4-35B-A3B (served id unchanged; /v1/models max_model_len 483191) for
+//   prompt-injection resistance. Measured on marvin: ~41 tok/s output, ~815
+//   tok/s prefill, so a 262144-token history needs >300 s just to prefill.
+//   This is OpenClaw's compaction budget, not the model's limit: compacting at
+//   131072 keeps a full-history request near 160 s of prefill.
+const ANCHOR_CONTEXT_WINDOW = 131072;
 const REASONING_CONTEXT_WINDOW = 16384;
 const CODING_CONTEXT_WINDOW = 32768;
 
@@ -279,7 +285,10 @@ if (MODEL_MODE === 'local-multi') {
 }
 // Provider timeout: 1800s for local-multi — qwen3-14b at 40960 ctx takes 2-5 min prefill
 // before the first token. 600s killed requests during that prefill window.
-const PROVIDER_TIMEOUT_SECONDS = MODEL_MODE === 'local-multi' ? 1800 : 300;
+// Single-model mode: 600s (was 300s until 2026-12-27). With Qwen4 on :8002, a
+// 131072-token prefill (~160 s) plus an 8192-token reply at ~41 tok/s (~200 s)
+// exceeds 300s; 600s covers both with headroom.
+const PROVIDER_TIMEOUT_SECONDS = MODEL_MODE === 'local-multi' ? 1800 : 600;
 const desiredProvider = {
   baseUrl: OLLAMA_BASE_URL,
   api: OLLAMA_PROVIDER_API,
@@ -368,6 +377,44 @@ const ROSTER_KEYED =
 if (ROSTER_KEYED) {
   if ('list' in config.agents) changed = true;
   config.agents.list = Object.entries(config.agents.entries).map(([id, entry]) => ({ ...entry, id }));
+}
+
+// Patch 0d: image generation → local FLUX.1-schnell via the AgentShroud gateway
+// (owner directive 2026-12-25). The gateway forwards POST
+// gateway:8080/v1/images/generations to the host FLUX server (:8239), clamps sizes
+// to its 1024 max and retries its 503 "try again later" (gateway/proxy/llm_proxy.py).
+//
+// Provider: OpenClaw's OpenAI-compatible "litellm" image provider, NOT "openai".
+// gateway is a private address and OpenClaw's SSRF guard blocks private image
+// endpoints. The litellm provider honours the provider-scoped
+// models.providers.litellm.request.allowPrivateNetwork opt-in; OpenClaw
+// 2026.12.17's openai image runtime ignores the scoped opt-in (it passes an
+// explicit false) and only honours the GLOBAL browser.ssrfPolicy switch, which
+// would open every private host to the browser tool. Never set that switch.
+//
+// fallbacks: [] — an explicit empty list stops OpenClaw auto-detecting cloud image
+// providers (it tried google/gemini and openai/gpt-image-2 after a FLUX failure on
+// dev, 2026-12-26). "local" is FLUX's placeholder key, not a credential.
+{
+  const IMAGE_BASE_URL = (process.env.AGENTSHROUD_IMAGE_GEN_BASE_URL || 'http://gateway:8080/v1').replace(/\/+$/, '');
+  const desiredImageProvider = {
+    baseUrl: IMAGE_BASE_URL,
+    api: 'openai-completions',
+    apiKey: 'local', // pragma: allowlist secret
+    timeoutSeconds: 420,
+    request: { allowPrivateNetwork: true },
+    models: [],
+  };
+  if (JSON.stringify(config.models.providers.litellm || {}) !== JSON.stringify(desiredImageProvider)) {
+    config.models.providers.litellm = desiredImageProvider;
+    changed = true;
+  }
+  config.agents.defaults.mediaModels = config.agents.defaults.mediaModels || {};
+  const desiredImage = { primary: 'litellm/flux1-schnell', timeoutMs: 420000, fallbacks: [] };
+  if (JSON.stringify(config.agents.defaults.mediaModels.image || {}) !== JSON.stringify(desiredImage)) {
+    config.agents.defaults.mediaModels.image = desiredImage;
+    changed = true;
+  }
 }
 
 // Patch 1: agents.list
