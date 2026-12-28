@@ -382,7 +382,10 @@ def test_every_registry_meets_the_layer_rule() -> None:
 def test_layer_rule_rejects_claims_without_assessment() -> None:
     base = {"id": "X-1", "defense_layers": ["egress_filter"], "status": "under_review"}
     assert _defense_layer_violations([base]) != []
-    assert _defense_layer_violations([{**base, "status": "fully_mitigated", "defense_layers": []}]) != []
+    assert (
+        _defense_layer_violations([{**base, "status": "fully_mitigated", "defense_layers": []}])
+        != []
+    )
     assert _defense_layer_violations([{**base, "defense_layers": "egress_filter"}]) != []
     assert _defense_layer_violations([{**base, "status": "fully_mitigated"}]) == []
 
