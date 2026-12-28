@@ -147,6 +147,11 @@ jobs:
       - name: Run Sunday-upgrade unattended-prompt guard
         run: bash tests/startup_smoke/test_sunday_prompt_unattended.sh
 
+      - name: Run Hermes image-gen (local FLUX) init block test
+        run: |
+          python3 -c "import yaml" 2>/dev/null || python3 -m pip install --quiet pyyaml
+          bash tests/startup_smoke/test_hermes_image_gen_flux.sh
+
   soul-freshness:
     name: SOUL.md Freshness Check
     runs-on: ubuntu-latest

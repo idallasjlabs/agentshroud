@@ -107,3 +107,55 @@ def test_v1_messages_still_goes_through_proxy(client):
     # by the metadata shim (the shim only fires on GET + path "models/…").
     body = resp.text
     assert '"type":"model"' not in body[:120] or '"id":"claude-opus-4-6"' not in body[:120]
+
+
+# --- POST /v1/images/generations → local FLUX (llm_proxy.proxy_image_generation) ---
+
+
+def test_v1_images_generations_routes_to_flux_not_llm(client):
+    from gateway.ingest_api import main as main_module
+
+    lp = main_module.app_state.llm_proxy
+    lp.proxy_image_generation = AsyncMock(
+        return_value=(200, {"content-type": "application/json"}, b'{"data":[{"b64_json":"AA=="}]}')
+    )
+    resp = client.post(
+        "/v1/images/generations",
+        content=json.dumps({"prompt": "a fox", "size": "1536x1024"}),
+        headers={"Content-Type": "application/json", "X-AgentShroud-User-Id": "42"},
+    )
+    assert resp.status_code == 200
+    assert resp.json()["data"][0]["b64_json"] == "AA=="
+    lp.proxy_image_generation.assert_awaited_once()
+    args, kwargs = lp.proxy_image_generation.await_args
+    assert json.loads(args[0])["prompt"] == "a fox"
+    assert kwargs["user_id"] == "42"
+    lp.proxy_messages.assert_not_awaited()
+
+
+def test_v1_images_generations_passes_flux_503_through(client):
+    from gateway.ingest_api import main as main_module
+
+    lp = main_module.app_state.llm_proxy
+    lp.proxy_image_generation = AsyncMock(
+        return_value=(
+            503,
+            {"content-type": "application/json"},
+            b'{"error":{"message":"try again later"}}',
+        )
+    )
+    resp = client.post("/v1/images/generations", content=json.dumps({"prompt": "x"}))
+    assert resp.status_code == 503
+    assert "try again later" in resp.text
+
+
+def test_v1_images_edits_is_refused_and_never_reaches_llm(client):
+    from gateway.ingest_api import main as main_module
+
+    lp = main_module.app_state.llm_proxy
+    lp.proxy_image_generation = AsyncMock()
+    resp = client.post("/v1/images/edits", content=b"--x--")
+    assert resp.status_code == 501
+    assert "error" in resp.json()
+    lp.proxy_image_generation.assert_not_awaited()
+    lp.proxy_messages.assert_not_awaited()
