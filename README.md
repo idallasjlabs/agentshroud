@@ -487,6 +487,8 @@ cd agentshroud
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r gateway/requirements.txt
+# Or match the gateway image exactly (hash-pinned lock, SCRUM-845):
+# pip install --require-hashes -r gateway/requirements.lock
 
 # Run tests
 pytest gateway/tests/ -v --tb=short
