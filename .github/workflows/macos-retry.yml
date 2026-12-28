@@ -46,7 +46,16 @@ jobs:
             echo "No job was left without a runner; nothing to retry."
             exit 0
           fi
-          for id in $ids; do
-            echo "Job ${id} got no runner; rerunning it."
-            gh run rerun --job "$id" --repo "$REPO"
-          done
+          # One rerun call only: the first rerun starts a new attempt, and a run
+          # in progress refuses a second rerun ("job ... cannot be rerun", run
+          # 52306483622). With no real failure, --failed reruns exactly the
+          # no-runner jobs; with a real failure present, rerun only the first
+          # no-runner job so the real failure is not retried.
+          if [ "$ran_and_failed" -eq 0 ]; then
+            echo "Rerunning the no-runner job(s): $(echo $ids)"
+            gh run rerun "$RUN_ID" --failed --repo "$REPO"
+          else
+            first=$(printf '%s\n' "$ids" | head -1)
+            echo "Rerunning no-runner job ${first} only; the real failure stays red."
+            gh run rerun --job "$first" --repo "$REPO"
+          fi
