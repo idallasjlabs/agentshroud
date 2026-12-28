@@ -1186,8 +1186,12 @@ sunday_run_summary() {
 #   answers it: on 2026-11-29 all five dev fires sat 170 minutes each on the
 #   --add-dir folder-trust dialog. Accepts `tmux capture-pane -p` text or the
 #   raw pipe-pane bytes (cursor moves become spaces, other escapes go). A modal
-#   is recognised by its footer ("Enter to confirm" / "Esc to cancel"), never
-#   by question words alone: the session's own mission echo mentions prompts.
+#   is recognised by its footer ("Enter to confirm" / "Esc to cancel", or the
+#   multi-select "space to select" / "esc to reject all"), never by question
+#   words alone: the session's own mission echo mentions prompts. A working
+#   session's own footer says "esc to interrupt", which matches none of them.
+#   2026-12-27: prod's 06:00 fire sat 170 minutes on the project-MCP approval
+#   dialog, whose lowercase multi-select footer the first two missed (SCRUM-842).
 sunday_blocking_dialog() {
   local esc bel text note
   esc="$(printf '\033')"; bel="$(printf '\007')"
@@ -1195,11 +1199,11 @@ sunday_blocking_dialog() {
       -e "s#${esc}\][^${bel}]*${bel}##g" \
       -e "s#${esc}\[[0-9;?<>=\$]*[ -/]*[@-~]##g" \
       -e "s#${esc}[@-_]##g" | LC_ALL=C tr -d '\r' | LC_ALL=C tr -s ' ')"
-  printf '%s\n' "$text" | grep -qE 'Enter to confirm|Esc to cancel' || return 1
+  printf '%s\n' "$text" | grep -qE 'Enter to confirm|Esc to cancel|space to select|esc to reject all' || return 1
   note="$(printf '%s\n' "$text" \
-    | grep -m1 -iE 'Adding a new directory|Do you trust|trust this folder|Is this a (directory|folder)|Do you want to|Allow ' \
+    | grep -m1 -iE 'new MCP servers? found|Adding a new directory|Do you trust|trust this folder|Is this a (directory|folder)|Do you want to|Allow ' \
     | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//')"
-  [ -n "$note" ] || note="$(printf '%s\n' "$text" | grep -m1 -E 'Enter to confirm|Esc to cancel' | sed -e 's/^[[:space:]]*//')"
+  [ -n "$note" ] || note="$(printf '%s\n' "$text" | grep -m1 -E 'Enter to confirm|Esc to cancel|space to select|esc to reject all' | sed -e 's/^[[:space:]]*//')"
   printf '%s\n' "$note"
   return 0
 }

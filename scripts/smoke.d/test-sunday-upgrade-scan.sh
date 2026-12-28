@@ -1204,6 +1204,27 @@ check "T33: a tool permission prompt is blocking, noted by its question" \
 o33d="$(d33 "")"; rc33d=$?
 check "T33: an empty pane is not blocking" \
     "$([ "$rc33d" -eq 1 ] && echo true || echo false)" "rc=$rc33d"
+# 2026-12-27: prod's 06:00 fire sat 170 minutes on the project-MCP approval
+# dialog (#692 added two servers to .mcp.json). Its footer is lowercase
+# "space to select · esc to reject all", which the Enter/Esc footer check
+# missed. FIX33_MCP is that dialog from reports/upgrade-run-2026-12-27.log,
+# only its 80-wide rule shortened (SCRUM-842).
+FIX33_MCP=$'\0337\033[r\0338\033[?25h\033[?25l\033[?2004h\033[?2031h\033[?1004h\033[<u\033[>5u\033[>4;2m\r\r\n'
+FIX33_MCP+=$'\033[38;5;220m────────\r\r\n'
+FIX33_MCP+=$'  \033[1m2 new MCP servers found in this project\r\r\n'
+FIX33_MCP+=$'  \033[0;38;5;248mSelect any you wish to enable.\r\r\n\r\n'
+FIX33_MCP+=$'  \033[mMCP servers may execute code or access system resources. All tool calls\r\r\n'
+FIX33_MCP+=$'  require approval. Learn more in the \033]8;id=c415zw;https://code.claude.com/docs/en/mcp\007MCP documentation\033]8;;\007.\r\r\n\r\n'
+FIX33_MCP+=$'  \033[38;5;153m❯ \033[38;5;114m[✔] \033[38;5;153mgithub-labs\r\r\n'
+FIX33_MCP+=$'    \033[38;5;114m[✔] \033[matlassian-labs\r\r\n'
+FIX33_MCP+=$'\033[8G\033[1mEnable selected\r\r\n\r\n'
+FIX33_MCP+=$'  \033[0;38;5;248mspace to select · esc to reject all\r\r\n'
+FIX33_MCP+=$'\033[m\033[3G\033[5A\033[>0q\033[?u\033]7501;?\007\033[c\033[?2026$p\033[c\n'
+o33e="$(d33 "$FIX33_MCP")"; rc33e=$?
+check "T33: the 2026-12-27 project-MCP approval dialog (raw tmux bytes) is blocking" \
+    "$([ "$rc33e" -eq 0 ] && echo true || echo false)" "rc=$rc33e"
+check "T33: the MCP dialog's note names it" \
+    "$([ "$o33e" = "2 new MCP servers found in this project" ] && echo true || echo false)" "got=[$o33e]"
 
 # ── T34: the launcher wiring for the dialog check and the handoff dir ───────
 _l34="$(grep -v '^[[:space:]]*#' "$LAUNCHER")"
