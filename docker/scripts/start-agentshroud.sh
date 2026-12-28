@@ -375,12 +375,17 @@ if command -v openclaw >/dev/null 2>&1; then
     fi
 (
     set +e +o pipefail
+    # SCRUM-857: a pending `openclaw doctor --fix` migration kept the gateway
+    # down ~6 min on 2026-12-28; the old 120 s wait gave up and this pass
+    # changed nothing. Wait up to 15 min (override: AGENTSHROUD_CRON_GW_WAIT_MAX).
+    _CRON_GW_WAIT_MAX="${AGENTSHROUD_CRON_GW_WAIT_MAX:-900}"
     _gw_wait=0
-    while [ "${_gw_wait}" -lt 120 ]; do
+    while [ "${_gw_wait}" -lt "${_CRON_GW_WAIT_MAX}" ]; do
         curl -fsS --max-time 3 -o /dev/null "http://127.0.0.1:18789/" 2>/dev/null && break
         sleep 5
         _gw_wait=$(( _gw_wait + 5 ))
     done
+    echo "[${_cron_tag}] gateway wait: ${_gw_wait}s (limit ${_CRON_GW_WAIT_MAX}s)"
     _ids="$(openclaw cron list --json --all 2>/dev/null | python3 -c 'import json,sys; d=json.load(sys.stdin); [print(j["id"]) for j in d.get("jobs",[])]' 2>/dev/null)"
     if [ -z "${_ids}" ]; then
         echo "[${_cron_tag}] WARN: could not list cron jobs (gateway not ready in time?) -- nothing changed"

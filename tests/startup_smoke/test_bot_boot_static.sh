@@ -490,6 +490,15 @@ check "S27: run-standalone.sh (Hermes) passes the image_gen key_env (${_s27_tmpl
     "$([[ -n "$_s27_tmpl_key" ]] && grep -qE -- "-e ${_s27_tmpl_key}=" "$hermes_run_sh" && echo true || echo false)" \
     "no '-e ${_s27_tmpl_key}=' in run-standalone.sh"
 
+# S28: the env-split cron pass (prod disables every OpenClaw cron job) waits
+# long enough for a slow boot. 2026-12-28: a pending `openclaw doctor --fix`
+# migration took ~6 min, the old 120 s wait gave up, and the pass changed
+# nothing (SCRUM-857). The wait must cover at least 10 minutes.
+_s28_limit="$(grep -E '_CRON_GW_WAIT_MAX=' "$start_sh" | head -1 | sed -E 's/.*_CRON_GW_WAIT_MAX="?\$\{[A-Z_]+:-([0-9]+)\}"?.*/\1/; s/.*_CRON_GW_WAIT_MAX="?([0-9]+)"?.*/\1/' || true)"
+check "S28: start-agentshroud.sh cron pass waits >= 600 s for the gateway (got ${_s28_limit:-none})" \
+    "$([[ "${_s28_limit:-0}" =~ ^[0-9]+$ ]] && (( _s28_limit >= 600 )) && grep -q '_gw_wait}" -lt "${_CRON_GW_WAIT_MAX}"' "$start_sh" && echo true || echo false)" \
+    "cron gateway wait is missing, not wired, or under 600 s"
+
 # ── Summary ────────────────────────────────────────────────────────────────
 echo ""
 total=$(( pass + fail ))
