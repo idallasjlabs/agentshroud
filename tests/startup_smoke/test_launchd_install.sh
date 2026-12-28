@@ -18,6 +18,7 @@ REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 INSTALL="$REPO_ROOT/scripts/launchd/install.sh"
 COLIMA_SRC="$REPO_ROOT/scripts/launchd/com.agentshroud.colima-autostart.plist"
 SUNDAY_SRC="$REPO_ROOT/scripts/launchd/com.agentshroud.sunday-upgrade.plist"
+BACKUP_SRC="$REPO_ROOT/scripts/launchd/com.agentshroud.memory-backup.plist"
 fail=0
 ok()  { echo "  OK : $*"; }
 bad() { echo "  FAIL: $*" >&2; fail=1; }
@@ -64,6 +65,20 @@ elif grep -q '<string>/Users/ijefferson.admin/Library/Logs/colima-autostart.log<
   ok "colima plist logs under the account's own ~/Library/Logs"
 else
   bad "colima plist log path not under ~/Library/Logs"
+fi
+# SCRUM-854: StartInterval restarts its clock on every load and does not
+# catch up after sleep; the 08:23 login reload on 2026-12-28 skipped the 09:18
+# backup. The memory backup must use wall-clock StartCalendarInterval.
+if [ -f "$BACKUP_SRC" ] && grep -q '<key>StartCalendarInterval</key>' "$BACKUP_SRC" \
+   && ! grep -q '<key>StartInterval</key>' "$BACKUP_SRC"; then
+  ok "memory-backup plist is tracked and uses StartCalendarInterval, not StartInterval"
+else
+  bad "memory-backup plist missing from scripts/launchd or still uses StartInterval"
+fi
+if [ -f "$BACKUP_SRC" ] && [ "$(/usr/libexec/PlistBuddy -c 'Print :StartCalendarInterval' "$BACKUP_SRC" 2>/dev/null | grep -c 'Hour = ')" = 6 ]; then
+  ok "memory-backup fires six times a day (every 4 hours)"
+else
+  bad "memory-backup plist does not list six calendar fires"
 fi
 if grep -q 'no --cpu/--memory/--disk here' "$COLIMA_SRC"; then
   ok "colima plist keeps the no-sizing-flags note"
@@ -128,6 +143,10 @@ fi
   && ok "same-Label stale copy moved to ~/Library/LaunchAgents-archive" || bad "stale copy not archived"
 grep -q "bootstrap gui/[0-9]* $PS" "$PH/.state/launchctl.log" \
   && ok "bootstrapped from the canonical path" || bad "no bootstrap of $PS: $(cat "$PH/.state/launchctl.log")"
+PB="$PH/Library/LaunchAgents/com.agentshroud.memory-backup.plist"
+[ -f "$PB" ] && cmp -s "$PB" <(sed "s|/Users/ijefferson.admin|$PH|g" "$BACKUP_SRC") \
+  && grep -qx 'com.agentshroud.memory-backup' "$PH/.state/loaded" \
+  && ok "memory-backup plist installed from the repo and loaded" || bad "memory-backup plist not installed or not loaded on prod"
 grep -qx 'com.agentshroud.colima-autostart' "$PH/.state/loaded" \
   && ok "colima-autostart loaded too" || bad "colima-autostart not loaded"
 [ ! -f "$PH/.state/crontab" ] && ok "prod crontab untouched" || bad "installer wrote a crontab on prod"
