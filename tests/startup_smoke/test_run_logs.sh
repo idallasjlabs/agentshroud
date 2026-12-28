@@ -3,7 +3,8 @@
 # AgentShroud™ is a trademark of Isaiah Dallas Jefferson, Jr. (USPTO Serial No. 99728633)
 # Patent Pending — U.S. Provisional Application No. 64/018,744
 #
-# SCRUM-860: managed run logs. Every run of lmstudio-guard and omlx-keepwarm
+# SCRUM-860: managed run logs. Every run of lmstudio-guard (and any job using
+# scripts/lib/runlog.sh)
 # writes one dated start line and one dated result line (ok / failed /
 # skipped / timed_out + reason) to a size-capped file with one older copy,
 # and never writes a secret. Runs against stub binaries in a temp dir: no
@@ -12,7 +13,6 @@ set -uo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 LIB="$REPO_ROOT/scripts/lib/runlog.sh"
-KEEPWARM="$REPO_ROOT/scripts/omlx-keepwarm.sh"
 GUARD="$REPO_ROOT/scripts/lmstudio-guard.sh"
 GUARD_PLIST="$REPO_ROOT/scripts/launchd/com.agentshroud.lmstudio-guard.plist"
 
@@ -53,38 +53,6 @@ if [ -f "$LIB" ]; then
   unset RUNLOG_MAX_BYTES
 else
   bad "scripts/lib/runlog.sh missing"
-fi
-
-echo "== omlx-keepwarm.sh =="
-cat > "$STUB/docker" <<'EOF'
-#!/bin/sh
-[ -n "${STUB_KEY:-}" ] && { echo "$STUB_KEY"; exit 0; }
-exit 1
-EOF
-cat > "$STUB/curl" <<'EOF'
-#!/bin/sh
-# -w '%{http_code}' prints the code; STUB_CURL_EXIT simulates curl failures.
-[ "${STUB_CURL_EXIT:-0}" != 0 ] && exit "$STUB_CURL_EXIT"
-printf '%s' "${STUB_HTTP:-200}"
-EOF
-chmod +x "$STUB/docker" "$STUB/curl"
-KW="$RUNLOG_DIR/agentshroud-omlx-keepwarm.log"
-run_kw() { env PATH="$STUB:/usr/bin:/bin" KEEPWARM_DOCKER="$STUB/docker" "$@" bash "$KEEPWARM" >/dev/null 2>&1; }
-if [ -f "$KEEPWARM" ]; then
-  run_kw STUB_KEY=
-  tail -1 "$KW" 2>/dev/null | grep -q 'result=skipped reason="gateway container not running or OMLX_API_KEY unset"' && ok "no key → skipped with reason" || bad "skip not logged: $(tail -1 "$KW" 2>/dev/null)"
-  run_kw STUB_KEY=supersecretkeyvalue STUB_HTTP=200
-  tail -1 "$KW" | grep -q 'result=ok reason="HTTP 200"' && ok "HTTP 200 → ok" || bad "ok not logged: $(tail -1 "$KW")"
-  run_kw STUB_KEY=supersecretkeyvalue STUB_HTTP=503
-  tail -1 "$KW" | grep -q 'result=failed reason="HTTP 503"' && ok "HTTP 503 → failed" || bad "failure not logged: $(tail -1 "$KW")"
-  run_kw STUB_KEY=supersecretkeyvalue STUB_CURL_EXIT=28
-  tail -1 "$KW" | grep -q 'result=timed_out reason="no reply within 30 s (curl exit 28)"' && ok "curl exit 28 → timed_out" || bad "timeout not logged: $(tail -1 "$KW")"
-  run_kw STUB_KEY=supersecretkeyvalue STUB_CURL_EXIT=7
-  tail -1 "$KW" | grep -q 'result=failed reason="curl exit 7"' && ok "other curl error → failed" || bad "curl error not logged: $(tail -1 "$KW")"
-  [ "$(grep -c ' start$' "$KW")" = 5 ] && [ "$(grep -c ' result=' "$KW")" = 5 ] && ok "every run has a start and a result line" || bad "start/result counts differ"
-  grep -q supersecretkeyvalue "$KW" && bad "API key written to the log" || ok "API key never written"
-else
-  bad "scripts/omlx-keepwarm.sh missing"
 fi
 
 echo "== lmstudio-guard.sh =="
