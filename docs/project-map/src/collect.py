@@ -414,7 +414,8 @@ for f in sorted(x for x in FILES if x.startswith('.github/workflows/')):
     trig = ', '.join(on) if isinstance(on, (dict, list)) else str(on)
     jobs = ', '.join(w.get('jobs', {}))
     cid = 'wf-' + os.path.basename(f).rsplit('.', 1)[0]
-    C(cid, w.get('name', f), 'workflow', {'wf-ci': 'Runs the tests, lint, secret scan, benchmarks and docs checks on every push and pull request.',
+    C(cid, w.get('name', f), 'workflow', {'wf-ci': 'Runs the tests, lint, secret scan and docs checks on every push and pull request.',
+                                         'wf-macos': 'Runs the tests on macOS and the performance benchmark after each merge to main, daily, or on demand.',
                                          'wf-security-scan': 'Signs images and scans them and the code for vulnerabilities on every push and pull request.',
                                          'wf-release': 'Builds a release when a version tag is pushed. Pushing images to a registry is switched off.',
                                          'wf-pages': 'Publishes the project website.', 'wf-update-cve-page': 'Every day, syncs the CVE list and updates the public CVE page.',
