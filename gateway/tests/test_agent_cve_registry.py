@@ -18,7 +18,11 @@ Covers:
 
 from __future__ import annotations
 
+import importlib.util
 import re
+import sys
+from pathlib import Path
+from typing import Any
 
 import pytest
 
@@ -347,10 +351,76 @@ def test_hermes_all_cvss_are_numeric() -> None:
         assert 0.0 <= cve["cvss"] <= 10.0, f"{cve['id']} cvss out of range"
 
 
+def _defense_layer_violations(entries: list[dict[str, Any]]) -> list[str]:
+    """Rule every registry entry must meet (SCRUM-800).
+
+    defense_layers is always a list. An assessed entry (any status except
+    under_review) names at least one layer. An under_review entry names none:
+    nobody has assessed it yet, so listing a layer would claim a defense that
+    was never checked. The old rule (every entry non-empty) failed on every
+    honest entry the daily sync wrote, and the only way to pass it was to fake
+    layers.
+    """
+    bad = []
+    for cve in entries:
+        layers = cve["defense_layers"]
+        if not isinstance(layers, list):
+            bad.append(f"{cve['id']} defense_layers not list")
+        elif cve["status"] == "under_review":
+            if layers:
+                bad.append(f"{cve['id']} is under_review but claims layers {layers}")
+        elif not layers:
+            bad.append(f"{cve['id']} is {cve['status']} with no defense_layers")
+    return bad
+
+
+def test_every_registry_meets_the_layer_rule() -> None:
+    for agent, entries in _AGENT_CVE_REGISTRIES.items():
+        assert _defense_layer_violations(entries) == [], agent
+
+
+def test_layer_rule_rejects_claims_without_assessment() -> None:
+    base = {"id": "X-1", "defense_layers": ["egress_filter"], "status": "under_review"}
+    assert _defense_layer_violations([base]) != []
+    assert (
+        _defense_layer_violations([{**base, "status": "fully_mitigated", "defense_layers": []}])
+        != []
+    )
+    assert _defense_layer_violations([{**base, "defense_layers": "egress_filter"}]) != []
+    assert _defense_layer_violations([{**base, "status": "fully_mitigated"}]) == []
+
+
 def test_hermes_all_defense_layers_are_lists() -> None:
-    for cve in _HERMES_CVE_REGISTRY:
-        assert isinstance(cve["defense_layers"], list), f"{cve['id']} defense_layers not list"
-        assert len(cve["defense_layers"]) > 0, f"{cve['id']} defense_layers empty"
+    assert _defense_layer_violations(_HERMES_CVE_REGISTRY) == []
+
+
+def _load_sync_script():
+    name = "scripts._sync_cve_registry"
+    if name not in sys.modules:
+        path = Path(__file__).resolve().parents[2] / "scripts" / "sync-cve-registry.py"
+        spec = importlib.util.spec_from_file_location(name, path)
+        assert spec is not None
+        mod = importlib.util.module_from_spec(spec)
+        sys.modules[name] = mod
+        spec.loader.exec_module(mod)  # type: ignore[union-attr]
+    return sys.modules[name]
+
+
+def test_fresh_sync_entry_passes_the_registry_layer_rule() -> None:
+    """SCRUM-800: the daily sync writes a new advisory as under_review with no
+    defense layers (it claims nothing it has not assessed). The registry test
+    failed on exactly that entry (ASH-HERMES-018) every day from 12-16."""
+    sync = _load_sync_script()
+    adv = {
+        "ghsa_id": "GHSA-zzzz-zzzz-zzzz",
+        "cve_id": None,
+        "summary": "synthetic advisory",
+        "severity": "high",
+        "published_at": "2026-12-27T00:00:00Z",
+    }
+    new = sync.process_ghsa_advisories([adv], list(_HERMES_CVE_REGISTRY), "ASH-HERMES")
+    assert len(new) == 1 and new[0]["status"] == "under_review"
+    assert _defense_layer_violations(list(_HERMES_CVE_REGISTRY) + new) == []
 
 
 def test_hermes_by_status_totals_match() -> None:
