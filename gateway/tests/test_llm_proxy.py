@@ -945,3 +945,212 @@ async def test_streaming_connect_failure_keeps_in_stream_error_frame():
     assert isinstance(items[0], StreamHead)
     assert items[0].status == 200
     assert b"backend_unavailable" in b"".join(items[1:])
+
+
+# ---------------------------------------------------------------------------
+# Local FLUX image generation (POST /v1/images/generations → FLUX on :8239)
+# ---------------------------------------------------------------------------
+import httpx as _httpx_mod  # noqa: E402
+
+
+@pytest.mark.parametrize(
+    "size,expected",
+    [
+        ("1024x1024", "1024x1024"),
+        ("512x768", "512x768"),
+        ("1536x1024", "1024x704"),  # OpenAI landscape → max side 1024, multiple of 64
+        ("1024x1536", "704x1024"),  # OpenAI portrait
+        ("2048x2048", "1024x1024"),
+        ("3840x2160", "1024x576"),
+        ("100x100", "128x128"),  # rounded up to the nearest multiple of 64
+        ("auto", "auto"),
+        ("", "auto"),
+        ("banana", "1024x1024"),
+        ("0x512", "1024x1024"),
+    ],
+)
+def test_clamp_flux_size(size, expected):
+    assert llm_proxy_module.clamp_flux_size(size) == expected
+
+
+def test_build_flux_request_forces_model_n_and_drops_unknown_fields():
+    body = json.dumps(
+        {
+            "model": "gpt-image-2-medium",
+            "prompt": "a red fox",
+            "size": "1536x1024",
+            "n": 4,
+            "quality": "high",
+            "background": "transparent",
+            "response_format": "b64_json",
+            "seed": 7,
+        }
+    ).encode()
+    out = json.loads(llm_proxy_module.build_flux_request(body))
+    assert out == {
+        "model": "flux1-schnell",
+        "prompt": "a red fox",
+        "size": "1024x704",
+        "n": 1,
+        "response_format": "b64_json",
+        "seed": 7,
+    }
+
+
+@pytest.mark.parametrize(
+    "body", [b"not json", b"[]", b'{"size": "1024x1024"}', b'{"prompt": "   "}']
+)
+def test_build_flux_request_rejects_bad_bodies(body):
+    with pytest.raises(ValueError):
+        llm_proxy_module.build_flux_request(body)
+
+
+def _flux_transport(responses, seen):
+    """MockTransport returning queued (status, body, headers) tuples in order."""
+    queue = list(responses)
+
+    def handler(request: _httpx_mod.Request) -> _httpx_mod.Response:
+        seen.append(request)
+        status, payload, headers = queue.pop(0)
+        return _httpx_mod.Response(status, content=payload, headers=headers)
+
+    return _httpx_mod.MockTransport(handler)
+
+
+_OK_IMAGE = json.dumps({"created": 1, "data": [{"b64_json": "iVBORw0KGgo="}]}).encode()
+
+
+@pytest.mark.asyncio
+async def test_proxy_image_generation_forwards_with_local_key_and_clamped_size(monkeypatch):
+    monkeypatch.setattr(llm_proxy_module, "FLUX_API_BASE", "http://flux.test:8239")
+    monkeypatch.setattr(llm_proxy_module, "FLUX_API_KEY", "local")
+    seen: list = []
+    proxy = LLMProxy.__new__(LLMProxy)
+    proxy.audit_chain = None
+    status, headers, body = await proxy.proxy_image_generation(
+        json.dumps({"prompt": "a fox", "size": "1536x1024", "model": "x"}).encode(),
+        user_id="u1",
+        transport=_flux_transport([(200, _OK_IMAGE, {"content-type": "application/json"})], seen),
+        sleep=AsyncMock(),
+    )
+    assert status == 200
+    assert json.loads(body)["data"][0]["b64_json"] == "iVBORw0KGgo="
+    assert headers["content-type"] == "application/json"
+    assert len(seen) == 1
+    req = seen[0]
+    assert str(req.url) == "http://flux.test:8239/v1/images/generations"
+    assert req.headers["authorization"] == "Bearer local"
+    sent = json.loads(req.content)
+    assert sent["size"] == "1024x704" and sent["model"] == "flux1-schnell"
+
+
+@pytest.mark.asyncio
+async def test_proxy_image_generation_retries_503_then_succeeds(monkeypatch):
+    monkeypatch.setattr(llm_proxy_module, "FLUX_API_BASE", "http://flux.test:8239")
+    seen: list = []
+    sleep = AsyncMock()
+    proxy = LLMProxy.__new__(LLMProxy)
+    proxy.audit_chain = None
+    busy = json.dumps({"error": {"message": "try again later"}}).encode()
+    status, _, body = await proxy.proxy_image_generation(
+        json.dumps({"prompt": "a fox"}).encode(),
+        user_id="u1",
+        transport=_flux_transport(
+            [
+                (503, busy, {"retry-after": "5"}),
+                (503, busy, {}),
+                (200, _OK_IMAGE, {"content-type": "application/json"}),
+            ],
+            seen,
+        ),
+        sleep=sleep,
+    )
+    assert status == 200
+    assert len(seen) == 3
+    delays = [c.args[0] for c in sleep.await_args_list]
+    assert delays[0] == 5  # Retry-After honoured
+    assert delays[1] == llm_proxy_module.FLUX_RETRY_DELAYS_SECONDS[1]
+
+
+@pytest.mark.asyncio
+async def test_proxy_image_generation_gives_up_after_max_attempts_with_503(monkeypatch):
+    monkeypatch.setattr(llm_proxy_module, "FLUX_API_BASE", "http://flux.test:8239")
+    seen: list = []
+    proxy = LLMProxy.__new__(LLMProxy)
+    proxy.audit_chain = None
+    busy = json.dumps({"error": {"message": "try again later"}}).encode()
+    n = llm_proxy_module.FLUX_MAX_ATTEMPTS
+    status, _, body = await proxy.proxy_image_generation(
+        json.dumps({"prompt": "a fox"}).encode(),
+        user_id="u1",
+        transport=_flux_transport([(503, busy, {})] * n, seen),
+        sleep=AsyncMock(),
+    )
+    assert status == 503
+    assert len(seen) == n
+    assert "try again later" in body.decode()
+
+
+@pytest.mark.asyncio
+async def test_proxy_image_generation_does_not_retry_400(monkeypatch):
+    monkeypatch.setattr(llm_proxy_module, "FLUX_API_BASE", "http://flux.test:8239")
+    seen: list = []
+    proxy = LLMProxy.__new__(LLMProxy)
+    proxy.audit_chain = None
+    status, _, _ = await proxy.proxy_image_generation(
+        json.dumps({"prompt": "a fox"}).encode(),
+        user_id="u1",
+        transport=_flux_transport([(400, b'{"error":{"message":"bad"}}', {})], seen),
+        sleep=AsyncMock(),
+    )
+    assert status == 400 and len(seen) == 1
+
+
+@pytest.mark.asyncio
+async def test_proxy_image_generation_bad_body_returns_400_without_upstream_call():
+    seen: list = []
+    proxy = LLMProxy.__new__(LLMProxy)
+    proxy.audit_chain = None
+    status, _, body = await proxy.proxy_image_generation(
+        b"not json", user_id="u1", transport=_flux_transport([], seen), sleep=AsyncMock()
+    )
+    assert status == 400 and seen == []
+    assert "error" in json.loads(body)
+
+
+@pytest.mark.asyncio
+async def test_proxy_image_generation_unreachable_returns_502(monkeypatch):
+    monkeypatch.setattr(llm_proxy_module, "FLUX_API_BASE", "http://flux.test:8239")
+
+    def handler(request):
+        raise _httpx_mod.ConnectError("refused", request=request)
+
+    proxy = LLMProxy.__new__(LLMProxy)
+    proxy.audit_chain = None
+    status, _, body = await proxy.proxy_image_generation(
+        json.dumps({"prompt": "a fox"}).encode(),
+        user_id="u1",
+        transport=_httpx_mod.MockTransport(handler),
+        sleep=AsyncMock(),
+    )
+    assert status == 502
+    assert "FLUX" in json.loads(body)["error"]["message"]
+
+
+@pytest.mark.asyncio
+async def test_proxy_image_generation_audits_without_prompt_text(monkeypatch):
+    monkeypatch.setattr(llm_proxy_module, "FLUX_API_BASE", "http://flux.test:8239")
+    chain = MagicMock()
+    proxy = LLMProxy.__new__(LLMProxy)
+    proxy.audit_chain = chain
+    await proxy.proxy_image_generation(
+        json.dumps({"prompt": "secret plan for a fox"}).encode(),
+        user_id="u1",
+        transport=_flux_transport([(200, _OK_IMAGE, {})], []),
+        sleep=AsyncMock(),
+    )
+    chain.append.assert_called_once()
+    args, kwargs = chain.append.call_args
+    assert kwargs["direction"] == "image_generation"
+    assert "secret plan" not in json.dumps([args, kwargs], default=str)
+    assert kwargs["metadata"]["status"] == 200 and kwargs["metadata"]["user_id"] == "u1"
