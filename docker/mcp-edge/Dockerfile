@@ -35,15 +35,16 @@ RUN pip install --only-binary=:all: --prefix=/install -c requirements.lock \
         "mcp==2.3.0" \
         "pyjwt[crypto]==2.15.1" \
         "cryptography==50.0.2" \
-        "httpx==0.28.1" \
+        "httpx==0.29.0" \
         "aiosqlite==0.22.1" \
         "uvicorn==0.54.0" \
         "starlette==1.7.0" \
         "jsonschema==4.26.0" \
-        "pyyaml==6.0.3" \
+        "pyyaml==6.0.5" \
     && python -m pip freeze --path /install/lib/python3.13/site-packages \
        | tr 'A-Z_.' 'a-z--' > /build/installed.txt \
-    && grep -E '^[a-z0-9]' requirements.lock | tr 'A-Z_.' 'a-z--' > /build/locked.txt \
+    && grep -E '^[A-Za-z0-9]' requirements.lock | sed -E 's/[[:space:];\\].*//' \
+       | tr 'A-Z_.' 'a-z--' > /build/locked.txt \
     && unlocked="$(grep -vxF -f /build/locked.txt /build/installed.txt || true)" \
     && if [ -n "$unlocked" ]; then \
          echo "mcp-edge: installed packages not pinned by gateway/requirements.lock:" >&2; \

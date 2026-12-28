@@ -31,8 +31,11 @@ idna>=3.22
 # starlette (via fastapi): PYSEC-2026-161/248/249/2280/2281 — fixed in 1.3.1
 starlette>=1.7.0
 
-# filelock (via tldextract): CVE-2026-112907..112939 — fixed in 4.2.1
-filelock>=4.2.1
+# filelock (via tldextract): CVE-2026-112907..112939 — fixed in 4.2.1;
+# CVE-2026-144333..144404 (lock-directory races) — fixed in 4.3.0
+filelock>=4.3.0
+# opentelemetry-api (via fastapi/mcp): CVE-2026-126360 (traceparent ReDoS) — fixed in 1.45.2
+opentelemetry-api>=1.45.2
 # certifi (via httpx/requests): 2 advisories — fixed in 2026.10.18
 certifi>=2026.11.20
 

@@ -3721,7 +3721,8 @@ def _dockerfile_text() -> str:
 
 def test_dockerfile_removes_curated_transformers_before_kokoro_preload():
     text = _dockerfile_text()
-    req = text.index("-r requirements.txt")
+    # Dependencies install from the hash-pinned lock since SCRUM-845.
+    req = text.index("-r requirements.lock")
     preload = text.index("from kokoro import KPipeline")
     uninstall = text.find("pip uninstall")
     assert uninstall != -1, "voice_gateway/Dockerfile must uninstall the curated-transformers stack"
