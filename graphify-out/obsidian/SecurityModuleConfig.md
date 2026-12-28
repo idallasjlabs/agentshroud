@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 301"
+community: "Community 19"
 location: "L128"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_301
+  - community/Community_19
 ---
 
 # SecurityModuleConfig
@@ -28,4 +28,4 @@ tags:
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_enforce_defaults.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_301
+#graphify/code #graphify/INFERRED #community/Community_19

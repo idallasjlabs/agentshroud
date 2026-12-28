@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "Community 183"
+community: "Community 7"
 location: "L131"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_7
 ---
 
 # Per-agent gap report path.      This used to be the single constant ``_GAP_REPOR
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gap_report_path()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_183
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

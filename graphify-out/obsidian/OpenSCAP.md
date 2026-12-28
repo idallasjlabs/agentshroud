@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/openscap.md"
 type: "document"
-community: "Community 417"
+community: "Community 549"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_417
+  - community/Community_549
 ---
 
 # OpenSCAP
@@ -22,4 +22,4 @@ tags:
 - [[What It Checks_1]] - `contains` [EXTRACTED]
 - [[openscap]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_417
+#graphify/document #graphify/EXTRACTED #community/Community_549

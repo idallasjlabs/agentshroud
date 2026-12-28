@@ -29,8 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 714]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[TestSSRFBlocking]] - degree 18, connects to 2 communities
+- [[TestSSRFBlocking]] - degree 18, connects to 4 communities

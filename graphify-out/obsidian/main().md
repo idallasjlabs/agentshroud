@@ -2,7 +2,7 @@
 source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
 community: "Community 125"
-location: "L409"
+location: "L459"
 tags:
   - graphify/code
   - graphify/EXTRACTED

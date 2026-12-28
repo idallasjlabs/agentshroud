@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "code"
-community: "Community 450"
+community: "Community 70"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_450
+  - community/Community_70
 ---
 
 # test_xml_dtd_control.py
@@ -18,4 +18,4 @@ tags:
 - [[TestTriageClassLevelCoverage]] - `contains` [EXTRACTED]
 - [[WebContentScanner]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_450
+#graphify/code #graphify/EXTRACTED #community/Community_70

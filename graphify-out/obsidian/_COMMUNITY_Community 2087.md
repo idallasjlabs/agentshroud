@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2087
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[8. Red Team Readiness Assessment]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[8.1 Attack Surface Hardening]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[8.2 Monitoring & Detection]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[8.3 Resilience Testing]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[get_activity(bot_id=...) returns only entries matching that bot_id.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_filters_by_bot_id()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 193]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[8. Red Team Readiness Assessment]] - degree 5, connects to 1 community
+- [[test_get_activity_filters_by_bot_id()]] - degree 2, connects to 1 community

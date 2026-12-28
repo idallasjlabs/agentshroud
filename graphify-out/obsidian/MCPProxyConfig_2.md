@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "Community 1254"
+community: "Community 1236"
 location: "L230"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1254
+  - community/Community_1236
 ---
 
 # MCPProxyConfig
@@ -21,4 +21,4 @@ tags:
 - [[MCPServerConfig]] - `uses` [INFERRED]
 - [[MCPTransport]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1254
+#graphify/code #graphify/INFERRED #community/Community_1236

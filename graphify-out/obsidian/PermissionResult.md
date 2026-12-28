@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "Community 278"
+community: "Community 1"
 location: "L23"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/Community_1
 ---
 
 # PermissionResult
@@ -17,7 +17,7 @@ tags:
 - [[.check_tool_permission()_1]] - `references` [EXTRACTED]
 - [[.list_users_and_roles()]] - `references` [EXTRACTED]
 - [[.set_user_role()]] - `references` [EXTRACTED]
-- [[Any_79]] - `uses` [INFERRED]
+- [[Any_80]] - `uses` [INFERRED]
 - [[RBACConfig_1]] - `uses` [INFERRED]
 - [[Result of permission check.]] - `rationale_for` [EXTRACTED]
 - [[Role_1]] - `uses` [INFERRED]
@@ -46,4 +46,4 @@ tags:
 - [[rbac.py]] - `contains` [EXTRACTED]
 - [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/Community_1

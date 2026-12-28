@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 148"
+community: "Community 1239"
 location: "L170"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_148
+  - community/Community_1239
 ---
 
 # EdgeCallPipeline
@@ -61,4 +61,4 @@ tags:
 - [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_148
+#graphify/code #graphify/INFERRED #community/Community_1239

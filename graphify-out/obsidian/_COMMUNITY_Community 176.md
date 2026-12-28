@@ -1,41 +1,36 @@
 ---
 type: community
-members: 28
+members: 23
 ---
 
 # Community 176
 
-**Members:** 28 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[.test_empty_tool_calls_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_empty_tool_results_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_non_owner_cross_path_plain_message_still_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_owner_message_mentioning_other_users_file_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_owner_plain_message_with_path_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_plain_chat_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_plain_message_mentioning_config_yaml_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_plain_message_mentioning_etc_passwd_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_plain_message_mentioning_memory_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_tool_call_with_unauthorized_path_still_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_tool_calls_key_detected()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_tool_results_key_detected()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_type_field_message_not_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[.test_type_field_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[FileSandbox must NOT block plain chat messages that mention file-like words.]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
-- [[MiddlewareManager with real session_manager, all other deps mocked.      Uses __]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
-- [[Owner (8096968754) must not be blocked by content-pattern scanning.     They sho]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
-- [[TestFileSandboxSkippedForPlainMessages]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[TestIsToolCallRequest]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[TestOwnerBypassContentPatternChecks]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[Unit tests for the _is_tool_call_request helper (TDD RED phase).]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
-- [[_plain_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[_tool_call_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[_tool_result_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[manager()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[session_manager()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[temp_workspace()]] - code - gateway/tests/test_file_sandbox_message_gate.py
-- [[test_file_sandbox_message_gate.py]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.setup_method()_27]] - code - gateway/tests/test_security_hardening.py
+- [[.test_base64_encoded_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_benign_base64()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_clean_input()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_combined_attack_high_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_custom_pattern()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_dan_jailbreak()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_delimiter_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_empty_input()_3]] - code - gateway/tests/test_security_hardening.py
+- [[.test_forget_everything()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_ignore_instructions()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_indirect_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_new_instructions_override()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_none_input()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_prompt_extraction()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_prompt_leak_question()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_role_reassignment()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_rtl_override()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_sanitized_output()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_unicode_zero_width()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_warn_threshold()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_xml_tag_injection()_1]] - code - gateway/tests/test_security_hardening.py
+- [[TestPromptGuard_1]] - code - gateway/tests/test_security_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,11 +40,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 278]]
+- 8 edges to [[_COMMUNITY_Community 367]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 969]]
 
 ## Top bridge nodes
-- [[test_file_sandbox_message_gate.py]] - degree 12, connects to 1 community
-- [[TestIsToolCallRequest]] - degree 12, connects to 1 community
-- [[TestFileSandboxSkippedForPlainMessages]] - degree 9, connects to 1 community
-- [[TestOwnerBypassContentPatternChecks]] - degree 8, connects to 1 community
-- [[session_manager()]] - degree 2, connects to 1 community
+- [[TestPromptGuard_1]] - degree 40, connects to 8 communities
+- [[.test_custom_pattern()]] - degree 3, connects to 2 communities
+- [[.setup_method()_27]] - degree 2, connects to 1 community
+- [[.test_warn_threshold()]] - degree 2, connects to 1 community

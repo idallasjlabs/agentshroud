@@ -1,16 +1,15 @@
 ---
 type: community
-members: 38
+members: 30
 ---
 
 # Community 654
 
-**Members:** 38 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[AgentShroud Docker Configuration]] - document - docker/README.md
 - [[Architecture_1]] - document - docker/README.md
-- [[Check Status_1]] - document - docker/README.md
 - [[Container Runtime Support (SCRUM-92)]] - document - docker/README.md
 - [[Container Stack]] - document - docker/README.md
 - [[Core Configuration]] - document - docker/README.md
@@ -20,14 +19,12 @@ members: 38
 - [[Documentation_4]] - document - docker/README.md
 - [[Exec into Container]] - document - docker/README.md
 - [[Files]] - document - docker/README.md
-- [[Hermes  HCI]] - document - docker/README.md
 - [[MFA for High-Risk Approvals — IEC 62443 FR1 (SCRUM-93)]] - concept - docker/README.md
 - [[MFA for High-Risk Approvals — IEC 62443 FR1 · SCRUM-93]] - document - docker/README.md
 - [[Multi-Bot Shared Report Store (SCRUM-79)]] - document - docker/README.md
 - [[Network DMZ — IEC 62443 FR5 (Restricted Data Flow) · SCRUM-93]] - document - docker/README.md
 - [[Network DMZ — IEC 62443 FR5 (SCRUM-93)]] - concept - docker/README.md
 - [[Next Steps (Phase 4+)]] - document - docker/README.md
-- [[Port Reference]] - document - docker/README.md
 - [[Progressive-Trust Enforcement Mode (SCRUM-78)]] - document - docker/README.md
 - [[Quick Start_1]] - document - docker/README.md
 - [[README_41]] - document - docker/README.md
@@ -38,14 +35,9 @@ members: 38
 - [[Secrets_1]] - document - docker/README.md
 - [[Security Features (Deferred to Phase 5+)]] - document - docker/README.md
 - [[Security Features (Implemented)]] - document - docker/README.md
-- [[Start the Stack]] - document - docker/README.md
 - [[Startup Warnings Reference]] - document - docker/README.md
-- [[Stop the Stack_1]] - document - docker/README.md
-- [[Test Chat]] - document - docker/README.md
 - [[Troubleshooting_26]] - document - docker/README.md
-- [[Usage_56]] - document - docker/README.md
 - [[Verify Security]] - document - docker/README.md
-- [[View Logs]] - document - docker/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,6 +49,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 1283]]
 - 1 edge to [[_COMMUNITY_Community 923]]
+- 1 edge to [[_COMMUNITY_Community 1306]]
 
 ## Top bridge nodes
 - [[README_41]] - degree 8, connects to 2 communities
+- [[AgentShroud Docker Configuration]] - degree 19, connects to 1 community

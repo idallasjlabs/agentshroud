@@ -1,42 +1,47 @@
 ---
 type: community
-members: 29
+members: 34
 ---
 
 # Community 87
 
-**Members:** 29 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[.__enter__()]] - code - gateway/tests/test_citation_verifier.py
-- [[.__enter__()_3]] - code - gateway/tests/test_intel_endpoint.py
-- [[.__exit__()]] - code - gateway/tests/test_citation_verifier.py
-- [[.__exit__()_3]] - code - gateway/tests/test_intel_endpoint.py
-- [[.__init__()_157]] - code - gateway/tests/test_citation_verifier.py
-- [[.__init__()_190]] - code - gateway/tests/test_intel_endpoint.py
-- [[._patch_stream()]] - code - gateway/tests/test_citation_verifier.py
-- [[.iter_bytes()]] - code - gateway/tests/test_citation_verifier.py
-- [[.iter_bytes()_1]] - code - gateway/tests/test_intel_endpoint.py
-- [[.test_2xx_with_body_hashes_content()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_2xx_with_body_is_proven()]] - code - gateway/tests/test_intel_endpoint.py
-- [[.test_byte_budget_caps_reads()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_empty_body_is_not_proven()]] - code - gateway/tests/test_intel_endpoint.py
-- [[.test_empty_body_yields_no_hash()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_network_error_maps_to_599()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_network_error_maps_to_599()_1]] - code - gateway/tests/test_intel_endpoint.py
-- [[.test_non_2xx_status_passed_through()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_oversize_body_is_capped()]] - code - gateway/tests/test_intel_endpoint.py
-- [[.test_redirect_is_not_proven()]] - code - gateway/tests/test_intel_endpoint.py
-- [[.test_secure_stream_kwargs_are_pinned()]] - code - gateway/tests/test_citation_verifier.py
-- [[Fake httpx.stream context manager yielding a body in chunks.]] - rationale - gateway/tests/test_intel_endpoint.py
-- [[Patch httpx.stream; return a list that records the call kwargs.]] - rationale - gateway/tests/test_citation_verifier.py
-- [[Production fetcher stream the URL and hash the body as proof-of-source.      SE]] - rationale - gateway/security/citation_verifier.py
-- [[Stand-in for the object httpx.stream() yields as a context manager.]] - rationale - gateway/tests/test_citation_verifier.py
-- [[TestHttpxFetcher]] - code - gateway/tests/test_intel_endpoint.py
-- [[TestMakeHttpxFetcher]] - code - gateway/tests/test_citation_verifier.py
-- [[_FakeStreamResponse]] - code - gateway/tests/test_citation_verifier.py
-- [[_StreamResp]] - code - gateway/tests/test_intel_endpoint.py
-- [[make_httpx_fetcher()]] - code - gateway/security/citation_verifier.py
+- [[.__init__()_134]] - code - gateway/security/skill_guard.py
+- [[._line_at()]] - code - gateway/security/skill_guard.py
+- [[._scan_opaque_blobs()]] - code - gateway/security/skill_guard.py
+- [[.blocked()]] - code - gateway/security/skill_guard.py
+- [[.extend()]] - code - gateway/security/skill_guard.py
+- [[.recommendation()]] - code - gateway/security/skill_guard.py
+- [[.scan_file()_1]] - code - gateway/security/skill_guard.py
+- [[.scan_skill_tree()]] - code - gateway/security/skill_guard.py
+- [[.severity()]] - code - gateway/security/skill_guard.py
+- [[A single supply-chain finding within a scanned skill artefact.]] - rationale - gateway/security/skill_guard.py
+- [[ALLOW below MEDIUM, FLAG at MEDIUMHIGH, BLOCK at CRITICAL.]] - rationale - gateway/security/skill_guard.py
+- [[Aggregated result of scanning a skill file or an entire skill tree.]] - rationale - gateway/security/skill_guard.py
+- [[CompletedProcess_8]] - code - gateway/tests/test_skill_guard.py
+- [[Finding]] - code - gateway/security/skill_guard.py
+- [[Flag long opaque base64hex runs as probable obfuscated payloads.]] - rationale - gateway/security/skill_guard.py
+- [[Highest severity across all findings (``NONE`` when clean).]] - rationale - gateway/security/skill_guard.py
+- [[Path_24]] - code - gateway/skills/scan.py
+- [[Read every manifest entry under source, failing CLOSED on unreadable files.]] - rationale - gateway/skills/scan.py
+- [[Recommendation]] - code - gateway/security/skill_guard.py
+- [[Scan every file in a skillMCPagent tree and aggregate findings.          ``fil]] - rationale - gateway/security/skill_guard.py
+- [[Scan one skill artefact (``name`` = relative path, ``content`` = text).]] - rationale - gateway/security/skill_guard.py
+- [[Scan skill  MCP  agent-definition payloads for supply-chain risk.      Usage]] - rationale - gateway/security/skill_guard.py
+- [[ScanResult_2]] - code - gateway/security/skill_guard.py
+- [[ScanResult_3]] - code - gateway/skills/scan.py
+- [[ScanResult_4]] - code - gateway/tests/test_skill_guard.py
+- [[SkillGuard]] - code - gateway/security/skill_guard.py
+- [[What the caller should do with the scanned skill.]] - rationale - gateway/security/skill_guard.py
+- [[_Rule]] - code - gateway/security/skill_guard.py
+- [[_build_tree()]] - code - gateway/skills/scan.py
+- [[_c()]] - code - gateway/security/skill_guard.py
+- [[_print_findings()]] - code - gateway/skills/scan.py
+- [[main()_15]] - code - gateway/skills/scan.py
+- [[scan.py]] - code - gateway/skills/scan.py
+- [[skill_guard.py]] - code - gateway/security/skill_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,14 +51,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 269]]
-- 10 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 1202]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 39 edges to [[_COMMUNITY_Community 221]]
+- 27 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[make_httpx_fetcher()]] - degree 18, connects to 4 communities
-- [[_StreamResp]] - degree 12, connects to 3 communities
-- [[TestHttpxFetcher]] - degree 8, connects to 3 communities
-- [[_FakeStreamResponse]] - degree 16, connects to 2 communities
-- [[TestMakeHttpxFetcher]] - degree 13, connects to 2 communities
+- [[SkillGuard]] - degree 33, connects to 3 communities
+- [[skill_guard.py]] - degree 9, connects to 3 communities
+- [[ScanResult_2]] - degree 32, connects to 2 communities
+- [[Recommendation]] - degree 27, connects to 2 communities
+- [[scan.py]] - degree 8, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 115
+members: 99
 ---
 
 # Community 95
 
-**Members:** 115 nodes
+**Members:** 99 nodes
 
 ## Members
 - [[.__init__()_100]] - code - gateway/security/group_workspace.py
@@ -38,15 +38,12 @@ members: 115
 - [[.test_dm_context_resolves_to_user_namespace()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_dm_workspace_id_differs_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_dm_write_invisible_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_empty_author_is_denied()]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[.test_enabled_default_true()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_group_a_write_invisible_from_group_b()_1]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_group_keyed_by_raw_chat_id()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_group_write_invisible_from_dm()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_group_write_io_failure_returns_false()]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[.test_manager_is_wired()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_member_allowed_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_authorized()]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[.test_member_can_access_group_workspace()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_member_contextvar_preserved()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_member_of_a_cannot_read_group_b_memory()]] - code - gateway/tests/test_group_workspace_manager.py
@@ -54,7 +51,6 @@ members: 115
 - [[.test_member_resolves_to_shared_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_members_share_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_memory_helpers_require_shared_memory()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_missing_rbac_is_denied()]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[.test_no_rbac_owner_check_is_false()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_no_teams_config_fails_closed()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_non_member_blocked_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
@@ -68,9 +64,7 @@ members: 115
 - [[.test_system_owner_can_access_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_two_members_of_same_group_share_one_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[.test_unknown_group_denied()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_user_write_io_failure_returns_false()]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[.test_workspace_ids_are_distinct_per_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[An emptyNone author is never authorized.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 - [[Append a timestamped entry to the group shared memory file.          Authorizati]] - rationale - gateway/security/shared_memory.py
 - [[Append content to user's private memory file.          Authorization (RT-5, WS-E]] - rationale - gateway/security/shared_memory.py
 - [[Append to a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
@@ -81,8 +75,6 @@ members: 115
 - [[GroupAccessDenied]] - code - gateway/security/group_workspace.py
 - [[GroupWorkspaceManager]] - code - gateway/security/group_workspace.py
 - [[High-level shared-memory API wrapping UserSessionManager storage.]] - rationale - gateway/security/shared_memory.py
-- [[If the underlying session store raises, the authorized write reports         fai]] - rationale - gateway/tests/test_shared_memory_write_acl.py
-- [[No RBAC principal → cannot authorize → deny (fail-closed).]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 - [[Raised when a user is not permitted to access a group workspace.      Subclasses]] - rationale - gateway/security/group_workspace.py
 - [[Read a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
 - [[Read a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
@@ -99,7 +91,6 @@ members: 115
 - [[Return memory from groups whose focus_topics match the query text.          For]] - rationale - gateway/security/shared_memory.py
 - [[SharedMemoryManager]] - code - gateway/security/shared_memory.py
 - [[Simulate the chokepoint a non-member's active group id is cleared.]] - rationale - gateway/tests/test_group_workspace_manager.py
-- [[TestAuthorizationHelper]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[TestConfigGate]] - code - gateway/tests/test_group_workspace_manager.py
 - [[TestCrossGroupIsolation]] - code - gateway/tests/test_group_workspace_manager.py
 - [[TestDefensiveGuards]] - code - gateway/tests/test_group_workspace_manager.py
@@ -107,22 +98,15 @@ members: 115
 - [[TestInboundChokepointWiring]] - code - gateway/tests/test_group_workspace_manager.py
 - [[TestMembersShareGroupWorkspace]] - code - gateway/tests/test_group_workspace_manager.py
 - [[TestNonMemberDenied]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestWriteFailurePath]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[WorkspaceContext]] - code - gateway/security/group_workspace.py
 - [[group_workspace.py]] - code - gateway/security/group_workspace.py
 - [[manager()_1]] - code - gateway/tests/test_group_workspace_manager.py
 - [[rbac()_2]] - code - gateway/tests/test_group_workspace_manager.py
-- [[rbac()_5]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[session_manager()_2]] - code - gateway/tests/test_group_workspace_manager.py
-- [[session_manager()_4]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[shared_memory()]] - code - gateway/tests/test_group_isolation.py
 - [[shared_memory()_1]] - code - gateway/tests/test_group_workspace_manager.py
 - [[shared_memory()_2]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[smm()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[smm()_1]] - code - gateway/tests/test_shared_memory.py
 - [[teams()_4]] - code - gateway/tests/test_group_workspace_manager.py
 - [[test_group_workspace_manager.py]] - code - gateway/tests/test_group_workspace_manager.py
-- [[test_shared_memory_write_acl.py]] - code - gateway/tests/test_shared_memory_write_acl.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -132,21 +116,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 37 edges to [[_COMMUNITY_Community 278]]
-- 25 edges to [[_COMMUNITY_Community 12]]
+- 23 edges to [[_COMMUNITY_Community 13]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 9]]
 - 11 edges to [[_COMMUNITY_Community 81]]
 - 9 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 367]]
 - 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 2011]]
-- 2 edges to [[_COMMUNITY_Community 2051]]
 - 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 1096]]
 - 1 edge to [[_COMMUNITY_Community 856]]
+- 1 edge to [[_COMMUNITY_Community 1252]]
 
 ## Top bridge nodes
-- [[SharedMemoryManager]] - degree 56, connects to 7 communities
+- [[SharedMemoryManager]] - degree 56, connects to 8 communities
 - [[GroupWorkspaceManager]] - degree 38, connects to 5 communities
-- [[test_shared_memory_write_acl.py]] - degree 11, connects to 4 communities
-- [[test_group_workspace_manager.py]] - degree 19, connects to 3 communities
-- [[TestInboundChokepointWiring]] - degree 17, connects to 3 communities
+- [[test_group_workspace_manager.py]] - degree 19, connects to 4 communities
+- [[TestInboundChokepointWiring]] - degree 17, connects to 4 communities
+- [[TestNonMemberDenied]] - degree 14, connects to 4 communities

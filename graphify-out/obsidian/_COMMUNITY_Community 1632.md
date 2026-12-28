@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 1632
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[daily_delegations]] - code - config/inbound-edge/schema.json
-- [[maximum_4]] - code - config/inbound-edge/schema.json
-- [[minimum_4]] - code - config/inbound-edge/schema.json
-- [[type_19]] - code - config/inbound-edge/schema.json
+- [[._get_hmac_key()]] - code - gateway/security/prompt_guard.py
+- [[.register_system_prompt()]] - code - gateway/security/prompt_guard.py
+- [[.verify_system_prompt()]] - code - gateway/security/prompt_guard.py
+- [[Compute and return an HMAC-SHA256 fingerprint for the system prompt.]] - rationale - gateway/security/prompt_guard.py
+- [[Return HMAC key env var preferred, session-scoped random fallback.]] - rationale - gateway/security/prompt_guard.py
+- [[Return True if prompt_text matches the stored HMAC fingerprint.]] - rationale - gateway/security/prompt_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 663]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 802]]
 
 ## Top bridge nodes
-- [[daily_delegations]] - degree 4, connects to 1 community
+- [[.register_system_prompt()]] - degree 4, connects to 2 communities
+- [[.verify_system_prompt()]] - degree 4, connects to 2 communities
+- [[._get_hmac_key()]] - degree 4, connects to 1 community

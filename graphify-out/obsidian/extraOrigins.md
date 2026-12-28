@@ -2,7 +2,7 @@
 source_file: "docker/config/openclaw/apply-patches.js"
 type: "code"
 community: "Community 215"
-location: "L796"
+location: "L843"
 tags:
   - graphify/code
   - graphify/EXTRACTED

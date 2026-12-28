@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "code"
-community: "Community 198"
+community: "Community 88"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/Community_88
 ---
 
 # ProfileError
@@ -19,4 +19,4 @@ tags:
 - [[load_profiles()]] - `calls` [EXTRACTED]
 - [[profiles.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/Community_88

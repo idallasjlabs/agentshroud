@@ -17,6 +17,5 @@ tags:
 - [[autoOpenFile_1]] - `requires_env` [EXTRACTED]
 - [[mcp.json_1]] - `contains` [EXTRACTED]
 - [[outputPath_1]] - `requires_env` [EXTRACTED]
-- [[xmind-generator-mcp_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_521

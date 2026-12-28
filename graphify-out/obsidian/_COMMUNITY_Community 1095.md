@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Community 1095
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.test_clean_content_no_injection()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_data_exfil_instruction_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ignore_instructions_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_adds_security_headers()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_role_override_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_system_delimiter_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_tool_invocation_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[TestPromptInjectionDetection]] - code - gateway/tests/test_web_proxy.py
+- [[._scan_for_canary()]] - code - gateway/security/output_canary.py
+- [[.check_response()]] - code - gateway/security/output_canary.py
+- [[.get_status()_1]] - code - gateway/security/output_canary.py
+- [[Any_59]] - code - gateway/security/output_canary.py
+- [[CanaryResult_2]] - code - gateway/security/output_canary.py
+- [[Check if response contains the session's canary (prompt leakage detected).]] - rationale - gateway/security/output_canary.py
+- [[Result of checking a response for canary presence.]] - rationale - gateway/security/output_canary.py
+- [[Return canary status for dashboard.          Args             session_id Sessi]] - rationale - gateway/security/output_canary.py
+- [[Scan response text for a specific canary.          Args             session_id]] - rationale - gateway/security/output_canary.py
+- [[output_canary.py]] - code - gateway/security/output_canary.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,8 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 943]]
 
 ## Top bridge nodes
-- [[TestPromptInjectionDetection]] - degree 14, connects to 2 communities
+- [[output_canary.py]] - degree 3, connects to 2 communities
+- [[._scan_for_canary()]] - degree 5, connects to 1 community
+- [[.check_response()]] - degree 4, connects to 1 community
+- [[.get_status()_1]] - degree 3, connects to 1 community

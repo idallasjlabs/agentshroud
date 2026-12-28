@@ -47,15 +47,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 233]]
-- 5 edges to [[_COMMUNITY_Community 1097]]
+- 11 edges to [[_COMMUNITY_Community 233]]
+- 6 edges to [[_COMMUNITY_Community 684]]
+- 4 edges to [[_COMMUNITY_Community 1097]]
 - 4 edges to [[_COMMUNITY_Community 272]]
-- 3 edges to [[_COMMUNITY_Community 254]]
-- 2 edges to [[_COMMUNITY_Community 684]]
+- 1 edge to [[_COMMUNITY_Community 2069]]
+- 1 edge to [[_COMMUNITY_Community 254]]
 
 ## Top bridge nodes
-- [[get_clamav_summary()]] - degree 13, connects to 4 communities
+- [[get_clamav_summary()]] - degree 13, connects to 5 communities
+- [[get_trivy_image_summaries()]] - degree 14, connects to 4 communities
 - [[Path_43]] - degree 18, connects to 3 communities
-- [[get_trivy_image_summaries()]] - degree 14, connects to 3 communities
 - [[_write_image_report()]] - degree 11, connects to 1 community
 - [[_clean_trivy_report()]] - degree 10, connects to 1 community

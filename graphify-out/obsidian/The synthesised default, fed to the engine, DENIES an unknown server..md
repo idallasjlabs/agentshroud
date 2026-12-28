@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy_default_failclosed.py"
 type: "rationale"
-community: "Community 220"
+community: "Community 28"
 location: "L92"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_220
+  - community/Community_28
 ---
 
 # The synthesised default, fed to the engine, DENIES an unknown server.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_engine_denies_unknown_server_under_default()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_220
+#graphify/rationale #graphify/EXTRACTED #community/Community_28

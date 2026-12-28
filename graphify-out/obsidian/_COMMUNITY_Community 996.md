@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Community 996
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.guard()_3]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_empty_prompt()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_explicit_key_used()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_register_and_verify()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_tamper_detected()]] - code - gateway/tests/test_prompt_guard.py
-- [[Empty prompt should still register and verify cleanly.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Explicit key parameter should override session key.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[TestSystemPromptHMAC]] - code - gateway/tests/test_prompt_guard.py
-- [[Verifying a tampered prompt should return False.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[register_system_prompt + verify_system_prompt should succeed.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[.setup_method()_33]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv4_mapped_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv4_mapped_ipv6_private()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv4_private()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv6_link_local()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv6_ula()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_link_local()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_localhost_variants()]] - code - gateway/tests/test_security_hardening.py
+- [[TestEgressSSRF]] - code - gateway/tests/test_security_hardening.py
+- [[Tests for SSRF protection in egress filter.]] - rationale - gateway/tests/test_security_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 802]]
-- 1 edge to [[_COMMUNITY_Community 390]]
+- 7 edges to [[_COMMUNITY_Community 367]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 969]]
 
 ## Top bridge nodes
-- [[TestSystemPromptHMAC]] - degree 9, connects to 4 communities
-- [[.guard()_3]] - degree 2, connects to 1 community
+- [[TestEgressSSRF]] - degree 28, connects to 8 communities
+- [[.setup_method()_33]] - degree 3, connects to 2 communities

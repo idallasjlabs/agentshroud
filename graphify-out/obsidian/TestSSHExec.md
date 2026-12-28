@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "Community 549"
+community: "Community 38"
 location: "L103"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_549
+  - community/Community_38
 ---
 
 # TestSSHExec
@@ -38,4 +38,4 @@ tags:
 - [[SSHResult]] - `uses` [INFERRED]
 - [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_549
+#graphify/code #graphify/INFERRED #community/Community_38

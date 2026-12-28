@@ -1,34 +1,21 @@
 ---
 type: community
-members: 37
+members: 24
 ---
 
 # Community 46
 
-**Members:** 37 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.__call__()_1]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[.__call__()_2]] - code - gateway/tests/test_alert_telegram_relay.py
-- [[.__init__()_27]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[.__init__()_155]] - code - gateway/tests/test_alert_telegram_relay.py
-- [[._clean_tool()]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[._coerce()]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[._dedup_key()]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[._handle()]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[._spawn_send()]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[.flush()]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[Accept GatewayEvent objects or plain dicts from legacy emitters.]] - rationale - gateway/ingest_api/alert_telegram_relay.py
 - [[AlertTelegramRelay]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[Any_15]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[Await in-flight sends (testshutdown helper).]] - rationale - gateway/ingest_api/alert_telegram_relay.py
-- [[Regression (SCRUM-61) apialerts used to call event_bus.publish(),     a metho]] - rationale - gateway/tests/test_alert_telegram_relay.py
 - [[Subscribe to the gateway EventBus; relay security alerts to Telegram.]] - rationale - gateway/ingest_api/alert_telegram_relay.py
 - [[_SendSpy]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[_alert_event()]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[alert_telegram_relay.py]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[test_alert_telegram_relay.py]] - code - gateway/tests/test_alert_telegram_relay.py
-- [[test_api_alerts_endpoint_emits_bus_event()]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[test_async_sanitizer_supported()]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[test_critical_alert_relayed_to_owner()]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[test_dedup_key_includes_source()]] - code - gateway/tests/test_alert_telegram_relay.py
@@ -54,14 +41,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 7 edges to [[_COMMUNITY_Community 1242]]
+- 5 edges to [[_COMMUNITY_Community 585]]
+- 4 edges to [[_COMMUNITY_Community 444]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 2052]]
 
 ## Top bridge nodes
-- [[AlertTelegramRelay]] - degree 33, connects to 4 communities
+- [[AlertTelegramRelay]] - degree 33, connects to 3 communities
 - [[test_alert_telegram_relay.py]] - degree 23, connects to 2 communities
 - [[_SendSpy]] - degree 21, connects to 1 community
 - [[_alert_event()]] - degree 16, connects to 1 community

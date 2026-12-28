@@ -1,39 +1,26 @@
 ---
 type: community
-members: 26
+members: 13
 ---
 
 # Community 510
 
-**Members:** 26 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.__init__()_142]] - code - gateway/security/trust_manager.py
-- [[._apply_decay()]] - code - gateway/security/trust_manager.py
-- [[._force_demotion()]] - code - gateway/security/trust_manager.py
-- [[._init_db()_2]] - code - gateway/security/trust_manager.py
-- [[._promotion_allowed()]] - code - gateway/security/trust_manager.py
-- [[._score_to_level()]] - code - gateway/security/trust_manager.py
-- [[._update_score()]] - code - gateway/security/trust_manager.py
-- [[.get_trust()]] - code - gateway/security/trust_manager.py
-- [[.is_action_allowed()]] - code - gateway/security/trust_manager.py
-- [[.is_tool_allowed()_1]] - code - gateway/security/trust_manager.py
-- [[.record_failure()]] - code - gateway/security/trust_manager.py
-- [[.record_success()]] - code - gateway/security/trust_manager.py
-- [[.record_violation()]] - code - gateway/security/trust_manager.py
-- [[.register_agent()]] - code - gateway/security/trust_manager.py
-- [[Apply time-based decay to score.]] - rationale - gateway/security/trust_manager.py
-- [[Check if an agent's trust level allows a given action.]] - rationale - gateway/security/trust_manager.py
-- [[Check the progressive ladder's threshold for promotion to target_level.]] - rationale - gateway/security/trust_manager.py
-- [[Convert score to trust level based on thresholds.]] - rationale - gateway/security/trust_manager.py
-- [[Drop an agent one trust level immediately (severe violations).]] - rationale - gateway/security/trust_manager.py
-- [[Get current trust level and score for an agent.]] - rationale - gateway/security/trust_manager.py
-- [[Per-level tool gate from the progressive trust ladder.          Tri-state True]] - rationale - gateway/security/trust_manager.py
-- [[Record a failedblocked action, decreasing trust.]] - rationale - gateway/security/trust_manager.py
-- [[Record a security violation, significantly decreasing trust.          With a pro]] - rationale - gateway/security/trust_manager.py
-- [[Record a successful action, increasing trust.]] - rationale - gateway/security/trust_manager.py
-- [[Register a new agent with initial trust.]] - rationale - gateway/security/trust_manager.py
-- [[TrustLevel_1]] - code - gateway/security/trust_manager.py
+- [[.generate_compose()]] - code - gateway/security/agent_isolation.py
+- [[.get()_3]] - code - gateway/security/agent_isolation.py
+- [[.list_agents()]] - code - gateway/security/agent_isolation.py
+- [[.verify_network_isolation()]] - code - gateway/security/agent_isolation.py
+- [[.verify_shared_nothing()]] - code - gateway/security/agent_isolation.py
+- [[.verify_volume_isolation()]] - code - gateway/security/agent_isolation.py
+- [[Full shared-nothing verification network + volume + security settings.]] - rationale - gateway/security/agent_isolation.py
+- [[Generate Docker Compose config for all registered agents.]] - rationale - gateway/security/agent_isolation.py
+- [[Get container config for an agent.]] - rationale - gateway/security/agent_isolation.py
+- [[IsolationCheck]] - code - gateway/security/agent_isolation.py
+- [[List all registered agent IDs.]] - rationale - gateway/security/agent_isolation.py
+- [[Verify that each agent has its own network namespace.]] - rationale - gateway/security/agent_isolation.py
+- [[Verify that each agent has its own volume (no shared filesystems).]] - rationale - gateway/security/agent_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,19 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 6]]
-- 18 edges to [[_COMMUNITY_Community 19]]
-- 11 edges to [[_COMMUNITY_Community 367]]
-- 9 edges to [[_COMMUNITY_Community 969]]
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 1157]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 367]]
 
 ## Top bridge nodes
-- [[TrustLevel_1]] - degree 62, connects to 9 communities
-- [[.__init__()_142]] - degree 5, connects to 3 communities
-- [[.record_violation()]] - degree 6, connects to 2 communities
-- [[._update_score()]] - degree 9, connects to 1 community
-- [[.get_trust()]] - degree 7, connects to 1 community
+- [[.get()_3]] - degree 7, connects to 1 community
+- [[.verify_shared_nothing()]] - degree 7, connects to 1 community
+- [[.list_agents()]] - degree 6, connects to 1 community
+- [[.verify_network_isolation()]] - degree 6, connects to 1 community
+- [[.verify_volume_isolation()]] - degree 6, connects to 1 community

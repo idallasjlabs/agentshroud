@@ -1,59 +1,39 @@
 ---
 type: community
-members: 46
+members: 26
 ---
 
 # Community 135
 
-**Members:** 46 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[.test_agent_response_analysis()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_alert_callbacks()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_basic_message_tracking()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_blocked_session_behavior()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_credential_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_cumulative_scoring()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_disabled_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_edge_cases()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_file_reference_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_global_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_infrastructure_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_initialization()_1]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_pii_fragment_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_repeated_query_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_sequential_extraction_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_blocking()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_cleanup()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_reset()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_system_info_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_threshold_warnings()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_tool_name_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[Test alert callback functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test analysis of agent responses for potential leaks.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test basic message tracking functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test behavior of blocked sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test cases for MultiTurnTracker class.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test cleanup of old sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of PII fragment patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of credential-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of file reference patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of infrastructure-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of repeated queries with different phrasing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of sequential extraction patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of system information queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of tool inventory queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test edge cases and error conditions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test getting global statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test getting session statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test proper initialization of MultiTurnTracker.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test session reset functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that disabled tracker doesn't track or score.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that scores accumulate across turns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that sessions get blocked at high scores.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test threshold-based warning system.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[TestMultiTurnTracker_1]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[log_file()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_collaborator_entry_has_is_owner_false()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_collaborator_tracker.py]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_correlation_id_absent_when_not_provided()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_correlation_id_included_when_provided()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_ignores_non_numeric_timestamps()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_respects_limit()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_respects_since()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_returns_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_returns_entries_newest_first()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_message_preview_newlines_normalized()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_message_preview_truncated()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_multiple_entries_appended()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_owner_correlation_id_is_stored()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_record_activity_mirror_handles_delimiter_chars_in_username()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_record_activity_mirror_is_single_line_for_multiline_message()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_record_activity_mirrors_to_contributor_daily_log()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_records_known_collaborator()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_summary_counts()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_summary_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_summary_handles_non_numeric_timestamps()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_summary_last_activity_is_latest_timestamp()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_unknown_user_is_skipped()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_unknown_user_recorded_when_dynamic_tracking_enabled()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_username_is_normalized_for_log_safety()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[tracker()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,9 +43,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 2106]]
+- 1 edge to [[_COMMUNITY_Community 2087]]
+- 1 edge to [[_COMMUNITY_Community 2101]]
+- 1 edge to [[_COMMUNITY_Community 2099]]
+- 1 edge to [[_COMMUNITY_Community 2111]]
+- 1 edge to [[_COMMUNITY_Community 2114]]
+- 1 edge to [[_COMMUNITY_Community 2104]]
+- 1 edge to [[_COMMUNITY_Community 2103]]
+- 1 edge to [[_COMMUNITY_Community 2107]]
+- 1 edge to [[_COMMUNITY_Community 2079]]
+- 1 edge to [[_COMMUNITY_Community 2070]]
+- 1 edge to [[_COMMUNITY_Community 2108]]
+- 1 edge to [[_COMMUNITY_Community 2102]]
 
 ## Top bridge nodes
-- [[TestMultiTurnTracker_1]] - degree 27, connects to 2 communities
-- [[.test_disabled_tracker()]] - degree 3, connects to 1 community
+- [[test_collaborator_tracker.py]] - degree 40, connects to 15 communities
+- [[tracker()]] - degree 2, connects to 1 community
+- [[test_unknown_user_recorded_when_dynamic_tracking_enabled()]] - degree 2, connects to 1 community

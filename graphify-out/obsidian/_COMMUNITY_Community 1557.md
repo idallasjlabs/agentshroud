@@ -31,8 +31,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 585]]
+- 3 edges to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
 - [[test_openclaw_chat_api.py]] - degree 15, connects to 2 communities

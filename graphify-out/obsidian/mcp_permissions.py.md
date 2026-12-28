@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "Community 1254"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1254
+  - community/Community_33
 ---
 
 # mcp_permissions.py
@@ -25,4 +25,4 @@ tags:
 - [[mcp_config.py]] - `imports_from` [EXTRACTED]
 - [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1254
+#graphify/code #graphify/EXTRACTED #community/Community_33

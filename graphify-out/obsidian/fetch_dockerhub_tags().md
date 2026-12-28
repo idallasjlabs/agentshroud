@@ -12,7 +12,7 @@ tags:
 # fetch_dockerhub_tags()
 
 ## Connections
-- [[Any_83]] - `references` [EXTRACTED]
+- [[Any_84]] - `references` [EXTRACTED]
 - [[Tag records for a Docker Hub repository, newest first (via curl).      curl, not]] - `rationale_for` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-21]] - `references` [EXTRACTED]

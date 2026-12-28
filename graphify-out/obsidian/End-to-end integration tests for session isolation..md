@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 71"
+community: "Community 13"
 location: "L492"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_13
 ---
 
 # End-to-end integration tests for session isolation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSessionIsolationEndToEnd]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_71
+#graphify/rationale #graphify/EXTRACTED #community/Community_13

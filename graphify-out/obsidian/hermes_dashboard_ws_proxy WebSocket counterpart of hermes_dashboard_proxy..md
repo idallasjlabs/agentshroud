@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "Community 886"
+community: "Community 44"
 location: "L673"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_886
+  - community/Community_44
 ---
 
 # hermes_dashboard_ws_proxy: WebSocket counterpart of hermes_dashboard_proxy.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestHermesDashboardWsProxy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_886
+#graphify/rationale #graphify/EXTRACTED #community/Community_44

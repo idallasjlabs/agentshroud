@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 2048"
+community: "Community 104"
 location: "L32"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2048
+  - community/Community_104
 ---
 
 # Test filter initializes with custom configuration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_initialization_with_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2048
+#graphify/rationale #graphify/EXTRACTED #community/Community_104

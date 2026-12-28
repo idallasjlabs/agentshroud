@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Community 1252
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[8. Docker System Pruning]] - document - docs/runbooks/colima-docker-guide.md
-- [[Check what would be removed (dry run)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Nuclear prune (removes everything including volumes)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Prune from inside Colima VM (use when host-side prune hangs)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Reclaim space from dangling layers in overlay2]] - document - docs/runbooks/colima-docker-guide.md
-- [[Safe prune (removes only stopped containers + unused images + build cache)]] - document - docs/runbooks/colima-docker-guide.md
+- [[.test_clean_text_not_flagged()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_collaborator_gets_filtered_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_api_key_pattern()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_bearer_token()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_private_section_header()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_owner_gets_unfiltered_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_strip_private_content_redacts_api_key()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_strip_private_section()]] - code - gateway/tests/test_shared_memory.py
+- [[TestPrivateContentDetection]] - code - gateway/tests/test_shared_memory.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 194]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[8. Docker System Pruning]] - degree 6, connects to 1 community
+- [[TestPrivateContentDetection]] - degree 13, connects to 4 communities

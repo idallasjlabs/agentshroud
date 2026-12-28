@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: "Community 2124"
+community: "Community 40"
 location: "L210"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2124
+  - community/Community_40
 ---
 
 # Test that already isolated paths are not double-rewritten.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_already_isolated_paths_not_rewritten()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2124
+#graphify/rationale #graphify/EXTRACTED #community/Community_40

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 56
+members: 57
 ---
 
 # Community 11
 
-**Members:** 56 nodes
+**Members:** 57 nodes
 
 ## Members
 - [[.test_ai_security_research_domains_in_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
@@ -61,6 +61,7 @@ members: 56
 - [[Verify that Hermes-specific egress destinations are in the canonical allowlist.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[run-standalone.sh is the actual deploy path for Hermes (docker run, not]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[session_manager()_3]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[smm()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[test_security_regressions_v1_2.py]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[tmp_workspace()_1]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[trust_manager()_5]] - code - gateway/tests/test_security_regressions_v1_2.py
@@ -73,10 +74,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 278]]
+- 9 edges to [[_COMMUNITY_Community 13]]
 - 9 edges to [[_COMMUNITY_Community 95]]
-- 9 edges to [[_COMMUNITY_Community 19]]
-- 8 edges to [[_COMMUNITY_Community 510]]
+- 9 edges to [[_COMMUNITY_Community 969]]
+- 8 edges to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
 - [[test_security_regressions_v1_2.py]] - degree 15, connects to 4 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 140"
+community: "Community 278"
 location: "L533"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_278
 ---
 
 # Allowed read path should pass.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_proc_meminfo_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_140
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

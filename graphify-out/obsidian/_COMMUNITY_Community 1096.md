@@ -1,30 +1,23 @@
 ---
 type: community
-members: 17
+members: 10
 ---
 
 # Community 1096
 
-**Members:** 17 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[._format_alert_message()]] - code - gateway/security/alert_dispatcher.py
-- [[._is_duplicate()]] - code - gateway/security/alert_dispatcher.py
-- [[._is_rate_limited()]] - code - gateway/security/alert_dispatcher.py
-- [[._log_alert()]] - code - gateway/security/alert_dispatcher.py
-- [[._send_notification()]] - code - gateway/security/alert_dispatcher.py
-- [[.dispatch()]] - code - gateway/security/alert_dispatcher.py
-- [[.get_digest()]] - code - gateway/security/alert_dispatcher.py
-- [[.get_stats()_12]] - code - gateway/security/alert_dispatcher.py
-- [[Any_41]] - code - gateway/security/alert_dispatcher.py
-- [[Append alert to JSONL log file.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Check if alert was already seen within dedup window.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Check if we've exceeded the rate limit.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Dispatch an alert based on severity.          Args             alert Alert dic]] - rationale - gateway/security/alert_dispatcher.py
-- [[Format alert as human-readable message.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Get buffered alerts for daily digest.          Args             clear Clear bu]] - rationale - gateway/security/alert_dispatcher.py
-- [[Get dispatcher statistics.]] - rationale - gateway/security/alert_dispatcher.py
-- [[POST alert to apialerts with bounded retry + backoff.          Returns True on]] - rationale - gateway/security/alert_dispatcher.py
+- [[.test_group_write_invisible_from_user_dm()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_merged_memory_separates_group_and_dm()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_user_dm_write_invisible_from_group()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_user_dm_write_invisible_from_other_group()]] - code - gateway/tests/test_group_isolation.py
+- [[Content written to a group must not appear in any user's private DM memory.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Content written to a user DM must not appear in any group memory.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Group workspace content must not leak into any user's DM workspace.]] - rationale - gateway/tests/test_group_isolation.py
+- [[TestGroupMemoryInvisibleFromDM]] - code - gateway/tests/test_group_isolation.py
+- [[User DM content must not leak into a group the user is NOT a member of.]] - rationale - gateway/tests/test_group_isolation.py
+- [[get_merged_memory_for_user returns group section and private section separately.]] - rationale - gateway/tests/test_group_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,11 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 367]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[.dispatch()]] - degree 7, connects to 1 community
-- [[._send_notification()]] - degree 5, connects to 1 community
-- [[._log_alert()]] - degree 4, connects to 1 community
-- [[._format_alert_message()]] - degree 4, connects to 1 community
-- [[._is_duplicate()]] - degree 3, connects to 1 community
+- [[TestGroupMemoryInvisibleFromDM]] - degree 12, connects to 5 communities

@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Community 1336
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[6. Firmware]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
-- [[6.1 Toolchain + board support]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
-- [[6.2 Roaming WiFi (join first reachable, skip captive portals)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
-- [[6.3 Join the tailnet (MicroLink)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
-- [[6.4 Connect to the Voice Gateway]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
-- [[6.5 Audio + display state machine]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[._run_proxy()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_browser_accept_encoding_is_not_forwarded_upstream()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_decoded_body_drops_upstream_encoding_and_recomputes_length()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_multiple_set_cookie_headers_are_not_folded()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_undecoded_upstream_encoding_keeps_its_header()]] - code - gateway/tests/test_main_endpoints.py
+- [[Same Brotli bug as the Control UI proxy (marvin 2026-12-22) the         browser]] - rationale - gateway/tests/test_main_endpoints.py
+- [[TestHermesDashboardProxyHeaders]] - code - gateway/tests/test_main_endpoints.py
+- [[hermes_dashboard_proxy must relay upstream headers header-by-header.      Found]] - rationale - gateway/tests/test_main_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 471]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[6. Firmware]] - degree 6, connects to 1 community
+- [[TestHermesDashboardProxyHeaders]] - degree 9, connects to 2 communities

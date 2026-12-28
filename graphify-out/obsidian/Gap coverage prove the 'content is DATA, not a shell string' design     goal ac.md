@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "rationale"
-community: "Community 60"
+community: "Community 38"
 location: "L592"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_38
 ---
 
 # Gap coverage: prove the 'content is DATA, not a shell string' design     goal ac
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSSHWriteFileShellMetacharacterContentRoundTrip]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_60
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

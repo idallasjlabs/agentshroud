@@ -1,29 +1,22 @@
 ---
 type: community
-members: 16
+members: 9
 ---
 
 # Community 1242
 
-**Members:** 16 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[._allowed_networks()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[._mock_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_client_disconnect_returns_499()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_miss_debounced_within_rebuild_interval()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_miss_rebuilds_and_recovers_when_secret_becomes_available()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_miss_still_rejected_after_rebuild_if_truly_unknown()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[A genuinely-unregistered token must not be falsely accepted by the         rebui]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[A token missing from a stale cached registry is picked up on retry         once]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Build the Telegram bot-token → bot_id registry from configured secrets.]] - rationale - gateway/ingest_api/main.py
-- [[Proxy Telegram Bot API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
-- [[Repeated misses within the debounce window must not re-read secrets         on e]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[TestTelegramTokenRegistryRebuildOnMiss]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[The token registry is built lazily on the first telegram-api{path} request]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[When body() raises ClientDisconnect the handler returns 499 without crashing.]] - rationale - gateway/tests/test_security_fixes.py
-- [[_build_telegram_token_registry()]] - code - gateway/ingest_api/main.py
-- [[telegram_api_proxy()]] - code - gateway/ingest_api/main.py
+- [[.__call__()_1]] - code - gateway/ingest_api/alert_telegram_relay.py
+- [[.__init__()_27]] - code - gateway/ingest_api/alert_telegram_relay.py
+- [[._clean_tool()]] - code - gateway/ingest_api/alert_telegram_relay.py
+- [[._coerce()]] - code - gateway/ingest_api/alert_telegram_relay.py
+- [[._dedup_key()]] - code - gateway/ingest_api/alert_telegram_relay.py
+- [[._handle()]] - code - gateway/ingest_api/alert_telegram_relay.py
+- [[._spawn_send()]] - code - gateway/ingest_api/alert_telegram_relay.py
+- [[Accept GatewayEvent objects or plain dicts from legacy emitters.]] - rationale - gateway/ingest_api/alert_telegram_relay.py
+- [[Any_15]] - code - gateway/ingest_api/alert_telegram_relay.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 7 edges to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[telegram_api_proxy()]] - degree 12, connects to 4 communities
-- [[TestTelegramTokenRegistryRebuildOnMiss]] - degree 9, connects to 2 communities
-- [[.test_client_disconnect_returns_499()]] - degree 4, connects to 2 communities
-- [[._mock_request()]] - degree 5, connects to 1 community
-- [[_build_telegram_token_registry()]] - degree 3, connects to 1 community
+- [[._handle()]] - degree 7, connects to 1 community
+- [[._coerce()]] - degree 4, connects to 1 community
+- [[.__call__()_1]] - degree 3, connects to 1 community
+- [[._clean_tool()]] - degree 3, connects to 1 community
+- [[.__init__()_27]] - degree 2, connects to 1 community

@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 1709
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_deception_detection_misleading_description()]] - code - gateway/tests/test_approval_hardening.py
-- [[Test detection of misleading descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[.test_daily_fs_scan_skips_security_log_tree()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_no_skip_dirs_flag_when_omitted()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_skip_dirs_added_to_command()]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestTrivySkipDirs]] - code - gateway/tests/test_daily_cve_report.py
+- [[The daily fs scan of  must exclude varlogsecurity (trivy's own         cache]] - rationale - gateway/tests/test_daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 513]]
 
 ## Top bridge nodes
-- [[.test_deception_detection_misleading_description()]] - degree 2, connects to 1 community
+- [[TestTrivySkipDirs]] - degree 4, connects to 1 community

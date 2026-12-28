@@ -31,10 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 278]]
+- 5 edges to [[_COMMUNITY_Community 0]]
 - 3 edges to [[_COMMUNITY_Community 914]]
 - 1 edge to [[_COMMUNITY_Community 423]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 199]]
 
 ## Top bridge nodes
 - [[.analyze_message()]] - degree 11, connects to 4 communities

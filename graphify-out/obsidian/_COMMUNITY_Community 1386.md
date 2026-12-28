@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Community 1386
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Layer 1 Pattern Matching]] - document - docs/security/security-architecture.md
-- [[Layer 2 Unicode Normalization]] - document - docs/security/security-architecture.md
-- [[Layer 3 Multi-Layer Decoding]] - document - docs/security/security-architecture.md
-- [[Multi-Layer Detection Strategy]] - document - docs/security/security-architecture.md
-- [[Prompt Injection Defense]] - document - docs/security/security-architecture.md
+- [[.test_clean_result_passes_through()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_credit_card_detected()_1]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_credit_card_redacted()_1]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_email_detected_but_low_threat()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_pii_in_tool_result_redacted()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_ssn_detected_in_params()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_ssn_redacted_in_params()]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestPIIDetection]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 171]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 1236]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 228]]
+- 1 edge to [[_COMMUNITY_Community 305]]
 
 ## Top bridge nodes
-- [[Prompt Injection Defense]] - degree 2, connects to 1 community
+- [[TestPIIDetection]] - degree 21, connects to 5 communities

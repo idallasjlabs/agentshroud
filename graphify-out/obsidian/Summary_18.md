@@ -2,7 +2,7 @@
 source_file: "CHANGELOG.md"
 type: "document"
 community: "Community 532"
-location: "L951"
+location: "L966"
 tags:
   - graphify/document
   - graphify/EXTRACTED

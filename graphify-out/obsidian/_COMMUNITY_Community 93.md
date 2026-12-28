@@ -1,11 +1,11 @@
 ---
 type: community
-members: 51
+members: 41
 ---
 
 # Community 93
 
-**Members:** 51 nodes
+**Members:** 41 nodes
 
 ## Members
 - [[.__init__()_182]] - code - gateway/tests/test_forward_stream.py
@@ -13,12 +13,10 @@ members: 51
 - [[.process_outbound()_5]] - code - gateway/tests/test_forward_stream.py
 - [[.process_outbound()_6]] - code - gateway/tests/test_forward_stream.py
 - [[2-sentence sliding window over `sentences` each window (previous +     current,]] - rationale - gateway/ingest_api/routes/forward.py
-- [[AgentTarget_2]] - code - gateway/ingest_api/routes/forward.py
 - [[Buffer streamed text deltas and yield each complete sentence as soon as     its]] - rationale - gateway/ingest_api/routes/forward.py
 - [[Build a mock app_state whose router streams `sentences_out` as raw     text delt]] - rationale - gateway/tests/test_forward_stream.py
 - [[Mock pipeline that blocks any window containing the word 'secret'.]] - rationale - gateway/tests/test_forward_stream.py
 - [[Mock pipeline whose process_outbound returns the window text unchanged     — ver]] - rationale - gateway/tests/test_forward_stream.py
-- [[Resolve the outbound trust level for `request`, shared by the blocking     and s]] - rationale - gateway/ingest_api/routes/forward.py
 - [[_BlockingPipeline]] - code - gateway/tests/test_forward_stream.py
 - [[_PassthroughPipeline]] - code - gateway/tests/test_forward_stream.py
 - [[_aiter()]] - code - gateway/tests/test_forward_stream.py
@@ -27,10 +25,7 @@ members: 51
 - [[_parse_sse_events()]] - code - gateway/tests/test_forward_stream.py
 - [[_post_forward()]] - code - gateway/tests/test_forward_stream.py
 - [[_post_stream()]] - code - gateway/tests/test_forward_stream.py
-- [[_request()]] - code - gateway/tests/test_forward_stream.py
-- [[_resolve_user_trust_level()]] - code - gateway/ingest_api/routes/forward.py
 - [[_sentences_from_deltas()]] - code - gateway/ingest_api/routes/forward.py
-- [[_target()]] - code - gateway/tests/test_forward_stream.py
 - [[test_filtered_stream_blocked_final_sentence_yields_nothing()]] - code - gateway/tests/test_forward_stream.py
 - [[test_filtered_stream_blocked_window_releases_nothing_for_that_window()]] - code - gateway/tests/test_forward_stream.py
 - [[test_filtered_stream_redaction_applies_to_released_sentence()]] - code - gateway/tests/test_forward_stream.py
@@ -50,11 +45,6 @@ members: 51
 - [[test_forward_stream_returns_early_response_when_queued_for_approval()]] - code - gateway/tests/test_forward_stream.py
 - [[test_forward_stream_unexpected_error_still_emits_done_event()]] - code - gateway/tests/test_forward_stream.py
 - [[test_forward_undelivered_returns_502_and_still_records_ledger()]] - code - gateway/tests/test_forward_stream.py
-- [[test_resolve_trust_level_maps_trust_score_to_tier()]] - code - gateway/tests/test_forward_stream.py
-- [[test_resolve_trust_level_no_trust_info_for_target_defaults_untrusted()]] - code - gateway/tests/test_forward_stream.py
-- [[test_resolve_trust_level_no_trust_manager_defaults_untrusted()]] - code - gateway/tests/test_forward_stream.py
-- [[test_resolve_trust_level_non_owner_user_id_does_not_upgrade()]] - code - gateway/tests/test_forward_stream.py
-- [[test_resolve_trust_level_owner_user_id_upgrades_to_full()]] - code - gateway/tests/test_forward_stream.py
 - [[test_sentences_from_deltas_empty_stream_yields_nothing()]] - code - gateway/tests/test_forward_stream.py
 - [[test_sentences_from_deltas_flushes_trailing_fragment_without_punctuation()]] - code - gateway/tests/test_forward_stream.py
 - [[test_sentences_from_deltas_single_delta_full_sentence()]] - code - gateway/tests/test_forward_stream.py
@@ -68,12 +58,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 373]]
+- 11 edges to [[_COMMUNITY_Community 373]]
+- 10 edges to [[_COMMUNITY_Community 2]]
 - 6 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 123]]
+- 3 edges to [[_COMMUNITY_Community 123]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
 - [[test_forward_stream.py]] - degree 44, connects to 4 communities

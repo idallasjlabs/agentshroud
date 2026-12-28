@@ -12,7 +12,7 @@ tags:
 # test_hermes_chown_coverage.sh script
 
 ## Connections
-- [[check()_11]] - `calls` [EXTRACTED]
+- [[check()_12]] - `calls` [EXTRACTED]
 - [[test_hermes_chown_coverage.sh]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1750

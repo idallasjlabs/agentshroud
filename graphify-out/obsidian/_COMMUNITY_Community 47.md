@@ -85,15 +85,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_Community 1239]]
-- 14 edges to [[_COMMUNITY_Community 67]]
-- 7 edges to [[_COMMUNITY_Community 148]]
-- 5 edges to [[_COMMUNITY_Community 544]]
+- 53 edges to [[_COMMUNITY_Community 1239]]
+- 5 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 544]]
 
 ## Top bridge nodes
-- [[MFAGuard_2]] - degree 73, connects to 4 communities
-- [[test_mfa_guard.py]] - degree 56, connects to 1 community
-- [[_queue()]] - degree 11, connects to 1 community
+- [[MFAGuard_2]] - degree 73, connects to 3 communities
+- [[test_mfa_guard.py]] - degree 56, connects to 2 communities
+- [[_queue()]] - degree 11, connects to 2 communities
 - [[_submit_high_risk()]] - degree 9, connects to 1 community
 - [[_submit_tool_call()]] - degree 8, connects to 1 community

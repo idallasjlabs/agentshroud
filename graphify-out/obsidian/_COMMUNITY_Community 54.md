@@ -1,11 +1,11 @@
 ---
 type: community
-members: 69
+members: 82
 ---
 
 # Community 54
 
-**Members:** 69 nodes
+**Members:** 82 nodes
 
 ## Members
 - [[._handle_addtogroup_command()]] - code - gateway/proxy/telegram_proxy.py
@@ -14,7 +14,6 @@ members: 69
 - [[._handle_projects_command()]] - code - gateway/proxy/telegram_proxy.py
 - [[._handle_rmfromgroup_command()]] - code - gateway/proxy/telegram_proxy.py
 - [[._handle_setmode_command()]] - code - gateway/proxy/telegram_proxy.py
-- [[._mirror_to_owner_if_collaborator()]] - code - gateway/proxy/telegram_proxy.py
 - [[._send_owner_admin_notice()]] - code - gateway/proxy/telegram_proxy.py
 - [[.matches_topic()]] - code - gateway/security/group_config.py
 - [[.normalise_topics()]] - code - gateway/security/group_config.py
@@ -49,9 +48,14 @@ members: 69
 - [[Handle projects — list accessible projects.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Handle rmfromgroup user_id group_id (owner or group admin).]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Handle setmode group_iduser_id local_onlyproject_scopedfull_access (owne]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Persist a per-user collab mode override set via the SOC dashboard.      Stored u]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime collab mode change for a group.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group creation so it survives container restarts.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group deletion so it survives container restarts.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group membership addition.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group membership removal.]] - rationale - gateway/security/group_config.py
 - [[ProjectConfig]] - code - gateway/security/group_config.py
 - [[Return True if any focus_topic appears in the text (case-insensitive).]] - rationale - gateway/security/group_config.py
-- [[Send a rate-limited activity mirror to the owner chat for collaborator messages.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Send deterministic owner admin notice without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[TestBuildProjectContextInjection]] - code - gateway/tests/test_collaborator_responses.py
 - [[TestConstantMessages]] - code - gateway/tests/test_collaborator_responses.py
@@ -61,6 +65,8 @@ members: 69
 - [[TestFormatProjectsList]] - code - gateway/tests/test_collaborator_responses.py
 - [[TestMutationFormatters]] - code - gateway/tests/test_collaborator_responses.py
 - [[_ipv4_first_getaddrinfo()]] - code - gateway/proxy/telegram_proxy.py
+- [[_load_overrides()]] - code - gateway/security/group_config.py
+- [[_save_overrides()]] - code - gateway/security/group_config.py
 - [[build_project_context_injection()]] - code - gateway/proxy/collaborator_responses.py
 - [[collaborator_responses.py]] - code - gateway/proxy/collaborator_responses.py
 - [[format_addtogroup_success()]] - code - gateway/proxy/collaborator_responses.py
@@ -73,6 +79,13 @@ members: 69
 - [[format_rmfromgroup_success()]] - code - gateway/proxy/collaborator_responses.py
 - [[format_setmode_success()]] - code - gateway/proxy/collaborator_responses.py
 - [[format_unknown_group()]] - code - gateway/proxy/collaborator_responses.py
+- [[group_config.py]] - code - gateway/security/group_config.py
+- [[persist_group_collab_mode()]] - code - gateway/security/group_config.py
+- [[persist_group_create()]] - code - gateway/security/group_config.py
+- [[persist_group_delete()]] - code - gateway/security/group_config.py
+- [[persist_group_member_add()]] - code - gateway/security/group_config.py
+- [[persist_group_member_remove()]] - code - gateway/security/group_config.py
+- [[persist_user_collab_mode()]] - code - gateway/security/group_config.py
 - [[project()]] - code - gateway/tests/test_collaborator_responses.py
 - [[teams()]] - code - gateway/tests/test_collaborator_responses.py
 - [[telegram_proxy.py]] - code - gateway/proxy/telegram_proxy.py
@@ -86,25 +99,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 12]]
-- 18 edges to [[_COMMUNITY_Community 81]]
-- 8 edges to [[_COMMUNITY_Community 1391]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 75]]
+- 23 edges to [[_COMMUNITY_Community 81]]
+- 16 edges to [[_COMMUNITY_Community 12]]
+- 12 edges to [[_COMMUNITY_Community 8]]
+- 11 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 489]]
 - 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 585]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 226]]
-- 1 edge to [[_COMMUNITY_Community 374]]
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 372]]
+- 1 edge to [[_COMMUNITY_Community 987]]
 
 ## Top bridge nodes
-- [[telegram_proxy.py]] - degree 30, connects to 12 communities
-- [[ProjectConfig]] - degree 17, connects to 3 communities
-- [[._send_owner_admin_notice()]] - degree 12, connects to 3 communities
+- [[telegram_proxy.py]] - degree 30, connects to 10 communities
+- [[group_config.py]] - degree 15, connects to 4 communities
+- [[test_collaborator_responses.py]] - degree 23, connects to 2 communities
+- [[ProjectConfig]] - degree 17, connects to 2 communities
 - [[collaborator_responses.py]] - degree 15, connects to 2 communities
-- [[._handle_addtogroup_command()]] - degree 7, connects to 2 communities

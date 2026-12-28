@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/slack_proxy.py"
 type: "rationale"
-community: "Community 131"
+community: "Community 745"
 location: "L464"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_745
 ---
 
 # Invite a Slack user to a channel. Returns True on success.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.invite_channel_member()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_131
+#graphify/rationale #graphify/EXTRACTED #community/Community_745

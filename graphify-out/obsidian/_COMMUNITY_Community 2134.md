@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_cleanup_abandoned_directories()]] - code - gateway/tests/test_path_isolation.py
-- [[Test cleanup of abandoned user directories.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Sync TestClient for WebSocket tests]] - rationale - gateway/tests/test_dashboard.py
+- [[sync_client()]] - code - gateway/tests/test_dashboard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 298]]
 
 ## Top bridge nodes
-- [[.test_cleanup_abandoned_directories()]] - degree 2, connects to 1 community
+- [[sync_client()]] - degree 2, connects to 1 community

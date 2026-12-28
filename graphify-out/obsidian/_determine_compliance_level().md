@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 1097"
+community: "Community 2069"
 location: "L2349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1097
+  - community/Community_2069
 ---
 
 # _determine_compliance_level()
@@ -16,4 +16,4 @@ tags:
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1097
+#graphify/code #graphify/EXTRACTED #community/Community_2069

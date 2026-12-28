@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "rationale"
-community: "Community 969"
+community: "Community 1006"
 location: "L151"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_969
+  - community/Community_1006
 ---
 
 # Agent should be demoted on violations.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_demotion_on_violations()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_969
+#graphify/rationale #graphify/EXTRACTED #community/Community_1006

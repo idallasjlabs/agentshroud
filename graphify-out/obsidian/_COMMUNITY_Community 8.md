@@ -1,16 +1,20 @@
 ---
 type: community
-members: 147
+members: 146
 ---
 
 # Community 8
 
-**Members:** 147 nodes
+**Members:** 146 nodes
 
 ## Members
+- [[.to_dict()_12]] - code - gateway/security/soc_correlation.py
 - [[Add or override a specific egress domain rule (CC-10).      Supports optional sc]] - rationale - gateway/soc/router.py
+- [[Any_67]] - code - gateway/security/soc_correlation.py
 - [[Change the root log level at runtime without restart (CC-44).]] - rationale - gateway/soc/router.py
 - [[Clear shared memory for a group workspace (owner only).]] - rationale - gateway/soc/router.py
+- [[Container name → health, or its status when not running.      Empty when the con]] - rationale - gateway/soc/router.py
+- [[CorrelationSummary]] - code - gateway/security/soc_correlation.py
 - [[Create a new group at runtime (owner only).]] - rationale - gateway/soc/router.py
 - [[Create a time-bounded privilege delegation (owner only).]] - rationale - gateway/soc/router.py
 - [[Delete a group at runtime (owner only).]] - rationale - gateway/soc/router.py
@@ -18,7 +22,6 @@ members: 147
 - [[Get tool allowdeny lists for a user or group entity.]] - rationale - gateway/soc/router.py
 - [[HTTPException]] - code - gateway/soc/router.py
 - [[In-place openclaw upgrade runs npm install -g inside the bot container.      No]] - rationale - gateway/soc/router.py
-- [[Inbound MCP Edge state for the Command Center; ``enabled false`` when off.]] - rationale - gateway/soc/router.py
 - [[JSONResponse_1]] - code - gateway/soc/router.py
 - [[Launch security-scan.sh for the given scanner and discard the handle (fire-and-f]] - rationale - gateway/soc/router.py
 - [[Lift a kill. Lifting a kill that does not exist is a 404, never a silent ok.]] - rationale - gateway/soc/router.py
@@ -29,9 +32,6 @@ members: 147
 - [[Open a one-time enrollment window for a vendor and return its code once.      Th]] - rationale - gateway/soc/router.py
 - [[Operator-ready risk summary with plain-English bullets and per-user risk map (V9]] - rationale - gateway/soc/router.py
 - [[Pause a contributor's bot access without removing their record.]] - rationale - gateway/soc/router.py
-- [[Proxy Google Gemini API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
-- [[Proxy bot Slack Web API calls through SecurityPipeline.      Restricted to the i]] - rationale - gateway/ingest_api/main.py
-- [[Proxy native Ollama API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
 - [[Pull the latest Hermes Agent image and restart the container.      Unlike OpenCl]] - rationale - gateway/soc/router.py
 - [[Pull the latest image for a container and restart it.]] - rationale - gateway/soc/router.py
 - [[Query GitHub releases API. Returns {tag_name ..., html_url ...} or {error]] - rationale - gateway/soc/router.py
@@ -68,6 +68,7 @@ members: 147
 - [[_file_hash()]] - code - gateway/soc/router.py
 - [[_kill_present()]] - code - gateway/soc/router.py
 - [[_launch_scan_background()]] - code - gateway/soc/router.py
+- [[_local_agent_health()]] - code - gateway/soc/router.py
 - [[_log_audit()]] - code - gateway/soc/router.py
 - [[_module_stats_snapshot()]] - code - gateway/soc/router.py
 - [[_not_found()]] - code - gateway/soc/router.py
@@ -82,6 +83,7 @@ members: 147
 - [[add_group_member()_1]] - code - gateway/soc/router.py
 - [[approve_egress()]] - code - gateway/soc/router.py
 - [[approve_request()]] - code - gateway/soc/router.py
+- [[build_correlation_summary()]] - code - gateway/security/soc_correlation.py
 - [[clear_group_memory()]] - code - gateway/soc/router.py
 - [[create_delegation()]] - code - gateway/soc/router.py
 - [[create_group()]] - code - gateway/soc/router.py
@@ -94,7 +96,6 @@ members: 147
 - [[emergency_block_egress()]] - code - gateway/soc/router.py
 - [[export_audit()]] - code - gateway/soc/router.py
 - [[get_collaborator_activity()]] - code - gateway/soc/router.py
-- [[get_edge_status()]] - code - gateway/soc/router.py
 - [[get_egress_log()]] - code - gateway/soc/router.py
 - [[get_egress_rules()]] - code - gateway/soc/router.py
 - [[get_group()]] - code - gateway/soc/router.py
@@ -116,7 +117,6 @@ members: 147
 - [[get_trivy_results()]] - code - gateway/soc/router.py
 - [[get_updates()]] - code - gateway/soc/router.py
 - [[get_user()]] - code - gateway/soc/router.py
-- [[google_api_proxy()]] - code - gateway/ingest_api/main.py
 - [[killswitch_disconnect()]] - code - gateway/soc/router.py
 - [[killswitch_freeze()]] - code - gateway/soc/router.py
 - [[killswitch_shutdown()]] - code - gateway/soc/router.py
@@ -125,7 +125,6 @@ members: 147
 - [[list_pending_approvals()_1]] - code - gateway/soc/router.py
 - [[list_services()]] - code - gateway/soc/router.py
 - [[list_users()]] - code - gateway/soc/router.py
-- [[ollama_api_proxy()]] - code - gateway/ingest_api/main.py
 - [[override_egress_rule()]] - code - gateway/soc/router.py
 - [[pause_collaborator_endpoint()]] - code - gateway/soc/router.py
 - [[rebuild_all_services()]] - code - gateway/soc/router.py
@@ -144,7 +143,7 @@ members: 147
 - [[set_module_mode()]] - code - gateway/soc/router.py
 - [[set_user_collab_mode()]] - code - gateway/soc/router.py
 - [[set_user_role()_1]] - code - gateway/soc/router.py
-- [[slack_api_proxy()]] - code - gateway/ingest_api/main.py
+- [[soc_correlation.py]] - code - gateway/security/soc_correlation.py
 - [[start_service()]] - code - gateway/soc/router.py
 - [[stop_service()_1]] - code - gateway/soc/router.py
 - [[trigger_cve_report()]] - code - gateway/soc/router.py
@@ -164,44 +163,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 82 edges to [[_COMMUNITY_Community 489]]
-- 52 edges to [[_COMMUNITY_Community 1]]
+- 118 edges to [[_COMMUNITY_Community 489]]
+- 62 edges to [[_COMMUNITY_Community 1]]
 - 31 edges to [[_COMMUNITY_Community 29]]
-- 18 edges to [[_COMMUNITY_Community 1539]]
-- 15 edges to [[_COMMUNITY_Community 41]]
-- 13 edges to [[_COMMUNITY_Community 22]]
-- 12 edges to [[_COMMUNITY_Community 1391]]
-- 8 edges to [[_COMMUNITY_Community 278]]
-- 8 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 71]]
+- 12 edges to [[_COMMUNITY_Community 54]]
+- 12 edges to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 585]]
 - 4 edges to [[_COMMUNITY_Community 373]]
 - 4 edges to [[_COMMUNITY_Community 392]]
 - 4 edges to [[_COMMUNITY_Community 855]]
 - 3 edges to [[_COMMUNITY_Community 63]]
 - 3 edges to [[_COMMUNITY_Community 753]]
 - 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 254]]
-- 2 edges to [[_COMMUNITY_Community 220]]
-- 2 edges to [[_COMMUNITY_Community 1242]]
+- 2 edges to [[_COMMUNITY_Community 38]]
 - 2 edges to [[_COMMUNITY_Community 14]]
 - 2 edges to [[_COMMUNITY_Community 12]]
 - 2 edges to [[_COMMUNITY_Community 252]]
+- 2 edges to [[_COMMUNITY_Community 684]]
 - 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 2103]]
-- 2 edges to [[_COMMUNITY_Community 1996]]
-- 2 edges to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 198]]
+- 1 edge to [[_COMMUNITY_Community 1239]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 1310]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 342]]
+- 1 edge to [[_COMMUNITY_Community 513]]
+- 1 edge to [[_COMMUNITY_Community 254]]
 - 1 edge to [[_COMMUNITY_Community 233]]
-- 1 edge to [[_COMMUNITY_Community 1097]]
+- 1 edge to [[_COMMUNITY_Community 2069]]
+- 1 edge to [[_COMMUNITY_Community 292]]
 - 1 edge to [[_COMMUNITY_Community 2077]]
 - 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
+- 1 edge to [[_COMMUNITY_Community 1406]]
+- 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[router.py_1]] - degree 187, connects to 27 communities
-- [[HTTPException]] - degree 106, connects to 12 communities
-- [[JSONResponse_1]] - degree 37, connects to 5 communities
-- [[SCLCaller_1]] - degree 95, connects to 4 communities
+- [[router.py_1]] - degree 187, connects to 24 communities
+- [[HTTPException]] - degree 106, connects to 15 communities
+- [[build_correlation_summary()]] - degree 13, connects to 3 communities
 - [[create_group()]] - degree 9, connects to 3 communities
+- [[SCLCaller_1]] - degree 95, connects to 2 communities

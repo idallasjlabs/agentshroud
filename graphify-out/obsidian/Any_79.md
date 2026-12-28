@@ -1,23 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_realtime_coverage.py"
+source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 278"
-location: "L726"
+community: "Community 1415"
+location: "L516"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_278
+  - graphify/EXTRACTED
+  - community/Community_1415
 ---
 
 # Any
 
 ## Connections
-- [[._handler()]] - `references` [EXTRACTED]
-- [[Action_1]] - `uses` [INFERRED]
-- [[PermissionResult]] - `uses` [INFERRED]
-- [[RBACConfig_1]] - `uses` [INFERRED]
-- [[Resource_1]] - `uses` [INFERRED]
-- [[Role_1]] - `uses` [INFERRED]
-- [[SOCWebSocketHandler]] - `uses` [INFERRED]
+- [[_stub_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/Community_1415

@@ -15,6 +15,5 @@ tags:
 - [[opthomebrewbinnpx_4]] - `references` [EXTRACTED]
 - [[PATH_4]] - `requires_env` [EXTRACTED]
 - [[mcp.json_3]] - `contains` [EXTRACTED]
-- [[safari-mcp_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_524

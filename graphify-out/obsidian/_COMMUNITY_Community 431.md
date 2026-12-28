@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 431
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[.setUp()_1]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_billion_laughs_detected()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_case_insensitive()_3]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_detected_in_svg()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_detected_when_mislabelled_as_text()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_doctype_internal_subset_detected()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_entity_declaration_detected()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_external_dtd_reference_detected()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_json_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_plain_html_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_plain_xml_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[A document with no DTD is untouched — this must not break feeds.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[An attacker controls the Content-Type header, so sniff the body.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[Entity declarations carry both XXE and billion-laughs.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[HTML5's bare !DOCTYPE html has no internal subset and is harmless.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[No internal subset, but still pulls a remote DTD.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[TestDangerousXMLDetection]] - code - gateway/tests/test_xml_dtd_control.py
-- [[The '' block inside DOCTYPE is what xmlParseInternalSubset parses.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[.effective_rootless()]] - code - gateway/runtime/config.py
+- [[.from_dict()_1]] - code - gateway/runtime/config.py
+- [[.from_env()]] - code - gateway/runtime/config.py
+- [[.test_effective_rootless_docker()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_effective_rootless_override()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_effective_rootless_podman()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_from_dict()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_from_env_defaults()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_from_env_set()]] - code - gateway/tests/test_runtime_engines.py
+- [[Configuration for container runtime selection and behavior.      Loaded from env]] - rationale - gateway/runtime/config.py
+- [[Load configuration from environment variables.]] - rationale - gateway/runtime/config.py
+- [[Load from a config dictionary (e.g. from YAML).]] - rationale - gateway/runtime/config.py
+- [[Resolve rootless setting based on runtime.]] - rationale - gateway/runtime/config.py
+- [[RuntimeConfig]] - code - gateway/runtime/config.py
+- [[TestRuntimeConfig]] - code - gateway/tests/test_runtime_engines.py
+- [[config.py_1]] - code - gateway/runtime/config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,9 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 450]]
-- 2 edges to [[_COMMUNITY_Community 70]]
+- 4 edges to [[_COMMUNITY_Community 191]]
+- 2 edges to [[_COMMUNITY_Community 1662]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 101]]
 
 ## Top bridge nodes
-- [[TestDangerousXMLDetection]] - degree 14, connects to 2 communities
-- [[.setUp()_1]] - degree 2, connects to 1 community
+- [[TestRuntimeConfig]] - degree 12, connects to 3 communities
+- [[RuntimeConfig]] - degree 10, connects to 2 communities
+- [[.from_env()]] - degree 3, connects to 1 community
+- [[.from_dict()_1]] - degree 3, connects to 1 community
+- [[config.py_1]] - degree 2, connects to 1 community

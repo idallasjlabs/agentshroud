@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "code"
-community: "Community 706"
+community: "Community 88"
 location: "L398"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_706
+  - community/Community_88
 ---
 
 # _keychain_has()
@@ -16,4 +16,4 @@ tags:
 - [[descriptors.py]] - `contains` [EXTRACTED]
 - [[main()_12]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_706
+#graphify/code #graphify/EXTRACTED #community/Community_88

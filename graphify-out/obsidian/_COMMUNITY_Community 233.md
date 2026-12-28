@@ -1,17 +1,17 @@
 ---
 type: community
-members: 68
+members: 64
 ---
 
 # Community 233
 
-**Members:** 68 nodes
+**Members:** 64 nodes
 
 ## Members
 - [[._patch_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_baseline_three_when_openscap_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_baseline_three_without_daemon_config()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_capped_at_five()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_clean_tools_improve_score()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_defined_when_all_passing_no_report_on_disk()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_defined_when_oscap_binary_present()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_five_when_openscap_clean()]] - code - gateway/tests/test_scanner_integration.py
@@ -37,9 +37,7 @@ members: 68
 - [[.test_zero_when_no_sbom_no_trivy()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_zero_when_not_run()]] - code - gateway/tests/test_scanner_integration.py
 - [[Aggregate results from all security scanners into a unified dict.      Returns]] - rationale - gateway/security/scanner_integration.py
-- [[Any_64]] - code - gateway/security/scanner_integration.py
-- [[Any_77]] - code - gateway/tests/test_scanner_integration.py
-- [[Return Fluent Bit log collector status.      Fluent Bit is a log shipper, not a]] - rationale - gateway/security/scanner_integration.py
+- [[Any_78]] - code - gateway/tests/test_scanner_integration.py
 - [[Score domain 10 Compliance Auditing (0-5).      0=not run, 2=has failures, 3=ze]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 12 Incident Response (0-5).      1=SOC exists, 2=Falco running, 3=]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 1 Image Integrity (0-5).      1=SBOM exists, 2=Trivy ran, 3=zero c]] - rationale - gateway/security/scanner_integration.py
@@ -52,7 +50,6 @@ members: 68
 - [[TestScoreImageIntegrity]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreIncidentResponse]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreLoggingMonitoring]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreNetworkSegmentation]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreRuntimeProtection]] - code - gateway/tests/test_scanner_integration.py
 - [[_clamav_clean()]] - code - gateway/tests/test_scanner_integration.py
 - [[_clamav_infected()]] - code - gateway/tests/test_scanner_integration.py
@@ -74,7 +71,6 @@ members: 68
 - [[_wazuh_clean()]] - code - gateway/tests/test_scanner_integration.py
 - [[_wazuh_not_run()]] - code - gateway/tests/test_scanner_integration.py
 - [[aggregate_results()]] - code - gateway/security/scanner_integration.py
-- [[get_fluent_bit_summary()]] - code - gateway/security/scanner_integration.py
 - [[test_scanner_integration.py]] - code - gateway/tests/test_scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
@@ -85,19 +81,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 1097]]
-- 13 edges to [[_COMMUNITY_Community 155]]
-- 13 edges to [[_COMMUNITY_Community 490]]
-- 9 edges to [[_COMMUNITY_Community 254]]
-- 8 edges to [[_COMMUNITY_Community 272]]
-- 7 edges to [[_COMMUNITY_Community 684]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 2069]]
+- 18 edges to [[_COMMUNITY_Community 1097]]
+- 18 edges to [[_COMMUNITY_Community 2069]]
+- 15 edges to [[_COMMUNITY_Community 684]]
+- 11 edges to [[_COMMUNITY_Community 490]]
+- 9 edges to [[_COMMUNITY_Community 155]]
+- 6 edges to [[_COMMUNITY_Community 272]]
+- 4 edges to [[_COMMUNITY_Community 254]]
 - 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
 - [[test_scanner_integration.py]] - degree 61, connects to 7 communities
-- [[Any_64]] - degree 22, connects to 7 communities
-- [[aggregate_results()]] - degree 19, connects to 7 communities
-- [[_score_image_integrity()]] - degree 10, connects to 2 communities
-- [[_score_compliance_auditing()]] - degree 10, connects to 2 communities
+- [[aggregate_results()]] - degree 19, connects to 6 communities
+- [[_score_image_integrity()]] - degree 10, connects to 3 communities
+- [[_score_compliance_auditing()]] - degree 10, connects to 3 communities
+- [[_score_incident_response()]] - degree 10, connects to 3 communities

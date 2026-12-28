@@ -1,21 +1,17 @@
 ---
-source_file: ""
+source_file: "voice_gateway/tts.py"
 type: "code"
-community: "Community 299"
+community: "Community 844"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_844
 ---
 
 # Any
 
 ## Connections
-- [[._execute_tool_call()]] - `references` [EXTRACTED]
-- [[._extract_egress_targets()]] - `references` [EXTRACTED]
-- [[._sanitize_admin_private_data()]] - `references` [EXTRACTED]
-- [[.get_stats()_19]] - `references` [EXTRACTED]
-- [[.send_request()_1]] - `references` [EXTRACTED]
-- [[.send_request()_2]] - `references` [EXTRACTED]
+- [[_get_pipeline()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_844

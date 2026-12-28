@@ -19,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[.test_healthcheck_skill_error_is_rewritten_for_json_caption_field()]] - degree 4, connects to 1 community
+- [[.test_healthcheck_skill_error_is_rewritten_for_json_caption_field()]] - degree 4, connects to 3 communities

@@ -1,13 +1,16 @@
 ---
 type: community
-members: 18
+members: 23
 ---
 
 # Community 855
 
-**Members:** 18 nodes
+**Members:** 23 nodes
 
 ## Members
+- [[.test_minimal_construction()]] - code - gateway/tests/test_soc_models.py
+- [[.test_optional_fields_default_none()]] - code - gateway/tests/test_soc_models.py
+- [[.test_severity_ordering()_1]] - code - gateway/tests/test_soc_models.py
 - [[Any_72]] - code - gateway/soc/event_adapter.py
 - [[Best-effort conversion of arbitrary event dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
 - [[Best-effort mapping of arbitrary severity strings to Severity enum.]] - rationale - gateway/soc/event_adapter.py
@@ -17,7 +20,9 @@ members: 18
 - [[Convert an AnomalyAlert (from EgressMonitorSOCCorrelation) to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
 - [[Convert an EgressAttempt or egress dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
 - [[SecurityEvent]] - code - gateway/soc/event_adapter.py
+- [[SecurityEvent_1]] - code - gateway/soc/models.py
 - [[Severity_1]] - code - gateway/soc/event_adapter.py
+- [[TestSecurityEvent]] - code - gateway/tests/test_soc_models.py
 - [[_map_severity()]] - code - gateway/soc/event_adapter.py
 - [[collect_recent_events()]] - code - gateway/soc/event_adapter.py
 - [[event_adapter.py]] - code - gateway/soc/event_adapter.py
@@ -35,14 +40,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 71]]
+- 8 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 29]]
 - 4 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 489]]
 
 ## Top bridge nodes
-- [[event_adapter.py]] - degree 11, connects to 3 communities
-- [[Any_72]] - degree 9, connects to 2 communities
+- [[SecurityEvent_1]] - degree 19, connects to 4 communities
+- [[event_adapter.py]] - degree 11, connects to 2 communities
 - [[collect_recent_events()]] - degree 9, connects to 2 communities
-- [[SecurityEvent]] - degree 8, connects to 2 communities
-- [[from_dict()]] - degree 8, connects to 2 communities
+- [[Any_72]] - degree 9, connects to 1 community
+- [[SecurityEvent]] - degree 8, connects to 1 community

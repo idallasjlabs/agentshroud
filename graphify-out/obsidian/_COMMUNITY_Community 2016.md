@@ -1,25 +1,17 @@
 ---
 type: community
-members: 12
+members: 4
 ---
 
 # Community 2016
 
-**Members:** 12 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_member_allowed_read_write_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_member_allowed_web_search_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_member_denied_gmail_private_tool_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_member_denied_high_risk_tools_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_member_denied_ssh_private_tool_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[Regular member (non-owner group role) is denied high-risk tools that require app]] - rationale - gateway/tests/test_group_rbac.py
-- [[Regular member IS allowed readwrite in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Regular member IS allowed web_search in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Regular member denied gmail (private tool) even in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Regular member denied ssh (private tool) in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Regular members can use medium-risk tools but not privateadmin tools.]] - rationale - gateway/tests/test_group_rbac.py
-- [[TestMemberGroupContext]] - code - gateway/tests/test_group_rbac.py
+- [[.record_segment()]] - code - gateway/security/context_guard.py
+- [[.tag_segment()]] - code - gateway/security/context_guard.py
+- [[Create a provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
+- [[Tag a segment and append it to the session's provenance log.]] - rationale - gateway/security/context_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 662]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 802]]
+- 2 edges to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[TestMemberGroupContext]] - degree 13, connects to 4 communities
+- [[.tag_segment()]] - degree 4, connects to 2 communities
+- [[.record_segment()]] - degree 4, connects to 2 communities

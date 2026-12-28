@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/smoke.d/test-skills-sync.sh"
+source_file: "scripts/smoke.d/test-memory-backup.sh"
 type: "code"
-community: "Community 1523"
-location: "L38"
+community: "Community 2021"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1523
+  - community/Community_2021
 ---
 
 # check()
 
 ## Connections
-- [[test-skills-sync.sh]] - `defines` [EXTRACTED]
-- [[test-skills-sync.sh script]] - `calls` [EXTRACTED]
+- [[test-memory-backup.sh]] - `defines` [EXTRACTED]
+- [[test-memory-backup.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1523
+#graphify/code #graphify/EXTRACTED #community/Community_2021

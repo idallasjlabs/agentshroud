@@ -2,7 +2,7 @@
 source_file: "CHANGELOG.md"
 type: "document"
 community: "Community 532"
-location: "L949"
+location: "L964"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Added]] - `contains` [EXTRACTED]
-- [[Added_11]] - `contains` [EXTRACTED]
 - [[Added_12]] - `contains` [EXTRACTED]
+- [[Added_11]] - `contains` [EXTRACTED]
 - [[Changed]] - `contains` [EXTRACTED]
 - [[Changed_7]] - `contains` [EXTRACTED]
 - [[Changelog — AgentShroud™]] - `contains` [EXTRACTED]

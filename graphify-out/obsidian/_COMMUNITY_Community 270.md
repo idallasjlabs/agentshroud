@@ -61,14 +61,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 273]]
+- 12 edges to [[_COMMUNITY_Community 273]]
+- 5 edges to [[_COMMUNITY_Community 72]]
 - 5 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 2052]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 2021]]
+- 1 edge to [[_COMMUNITY_Community 1680]]
 
 ## Top bridge nodes
-- [[SCLClient]] - degree 59, connects to 5 communities
+- [[SCLClient]] - degree 59, connects to 4 communities
 - [[.get()_2]] - degree 14, connects to 1 community
 - [[_patch_urlopen()]] - degree 11, connects to 1 community
 - [[TestSCLClientRequest]] - degree 10, connects to 1 community

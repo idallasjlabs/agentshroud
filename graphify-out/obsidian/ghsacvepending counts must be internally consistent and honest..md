@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "rationale"
 community: "Community 37"
-location: "L276"
+location: "L280"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

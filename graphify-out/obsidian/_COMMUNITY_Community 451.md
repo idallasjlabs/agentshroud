@@ -44,9 +44,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 585]]
 
 ## Top bridge nodes
-- [[PromptProtection]] - degree 20, connects to 4 communities
+- [[PromptProtection]] - degree 20, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "Community 886"
+community: "Community 44"
 location: "L744"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_886
+  - community/Community_44
 ---
 
 # Upstream URL must be ws:// (not http://) at the bridge port, with         the cl
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_connects_to_bridge_port_with_ws_scheme_and_query()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_886
+#graphify/rationale #graphify/EXTRACTED #community/Community_44

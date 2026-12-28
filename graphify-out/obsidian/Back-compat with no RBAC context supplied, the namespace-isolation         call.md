@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "rationale"
-community: "Community 2011"
+community: "Community 13"
 location: "L150"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2011
+  - community/Community_13
 ---
 
 # Back-compat: with no RBAC context supplied, the namespace-isolation         call
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_legacy_no_rbac_write_still_appends()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2011
+#graphify/rationale #graphify/EXTRACTED #community/Community_13

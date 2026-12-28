@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2079
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[4. Configuration Security Assessment]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[4.1 Default Configuration Analysis]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[4.2 Global Mode Override Testing]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[4.3 Module-Specific Configuration]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[record_activity without bot_id stores bot_id=None in the entry.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_record_activity_stores_bot_id_none_when_omitted()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 193]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[4. Configuration Security Assessment]] - degree 5, connects to 1 community
+- [[test_record_activity_stores_bot_id_none_when_omitted()]] - degree 2, connects to 1 community

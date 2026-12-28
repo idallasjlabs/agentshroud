@@ -1,14 +1,15 @@
 ---
 type: community
-members: 159
+members: 252
 ---
 
 # Community 147
 
-**Members:** 159 nodes
+**Members:** 252 nodes
 
 ## Members
 - [[.__del__()]] - code - gateway/security/resource_guard.py
+- [[.__init__()_118]] - code - gateway/security/oauth_security.py
 - [[.__init__()_130]] - code - gateway/security/resource_guard.py
 - [[._alert_high_usage()]] - code - gateway/security/resource_guard.py
 - [[._build_bridge()]] - code - gateway/tests/test_resource_guard_wiring.py
@@ -22,15 +23,21 @@ members: 159
 - [[.check_disk_write_limit()]] - code - gateway/security/resource_guard.py
 - [[.check_memory_limit()]] - code - gateway/security/resource_guard.py
 - [[.check_resource()]] - code - gateway/security/resource_guard.py
+- [[.check_state_reuse()]] - code - gateway/security/oauth_security.py
 - [[.check_vram_headroom()]] - code - gateway/security/resource_guard.py
 - [[.cleanup_temp_files()]] - code - gateway/security/resource_guard.py
+- [[.create_consent_cookie()]] - code - gateway/security/oauth_security.py
 - [[.get_usage_stats()]] - code - gateway/security/resource_guard.py
+- [[.record_state_used()]] - code - gateway/security/oauth_security.py
+- [[.register_known_shared_ids()]] - code - gateway/security/oauth_security.py
 - [[.register_temp_file()]] - code - gateway/security/resource_guard.py
 - [[.setup_method()_22]] - code - gateway/tests/test_resource_guard.py
 - [[.start_request_tracking()]] - code - gateway/security/resource_guard.py
 - [[.stop()_11]] - code - gateway/security/resource_guard.py
 - [[.stop_monitoring()]] - code - gateway/security/resource_guard.py
 - [[.teardown_method()_5]] - code - gateway/tests/test_resource_guard.py
+- [[.test_all_modules_have_copyright()]] - code - gateway/tests/test_security_audit.py
+- [[.test_all_security_modules_importable()]] - code - gateway/tests/test_security_audit.py
 - [[.test_bridge_registered_via_add_alert_callback_fires_through()]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[.test_brief_spike_below_debounce_does_not_alert()]] - code - gateway/tests/test_resource_guard.py
 - [[.test_check_cpu_limit_returns_false_on_exception()]] - code - gateway/tests/test_round2_hardening.py
@@ -43,28 +50,61 @@ members: 159
 - [[.test_cleanup_removes_stale_agents()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_cleanup_tolerates_missing_file()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_cleanup_unlinks_existing_and_clears_registry()]] - code - gateway/tests/test_resource_guard_limits.py
+- [[.test_cookie_custom_max_age_expires_sooner()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_expired_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_tamper_detected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_within_max_age_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_wrong_client_fails()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_wrong_scope_fails()]] - code - gateway/tests/test_oauth_security.py
 - [[.test_cpu_limit_check()]] - code - gateway/tests/test_security_audit.py
 - [[.test_cpu_limit_exceeded()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_cpu_limit_fails_closed_on_psutil_error()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_cpu_limit_ok_when_under()]] - code - gateway/tests/test_resource_guard_limits.py
+- [[.test_create_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_credit_card_amex()]] - code - gateway/tests/test_security_audit.py
+- [[.test_credit_card_no_dashes()]] - code - gateway/tests/test_security_audit.py
+- [[.test_credit_card_visa()]] - code - gateway/tests/test_security_audit.py
+- [[.test_different_uri_rejected()]] - code - gateway/tests/test_oauth_security.py
 - [[.test_disabled_when_threshold_zero()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_disk_write_limit()]] - code - gateway/tests/test_security_audit.py
 - [[.test_disk_write_limit_allows_when_no_baseline()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_disk_write_limit_exceeded()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_disk_write_limit_under_threshold()]] - code - gateway/tests/test_resource_guard_limits.py
+- [[.test_dockerfile_exists()]] - code - gateway/tests/test_security_audit.py
+- [[.test_email_standard()]] - code - gateway/tests/test_security_audit.py
+- [[.test_email_with_plus()]] - code - gateway/tests/test_security_audit.py
+- [[.test_empty_and_none_input()]] - code - gateway/tests/test_security_audit.py
+- [[.test_empty_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_empty_state_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_exact_match_accepted()]] - code - gateway/tests/test_oauth_security.py
 - [[.test_get_resource_guard_is_lazy_singleton()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_get_usage_stats_for_agent()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_get_usage_stats_system_wide()]] - code - gateway/tests/test_resource_guard_limits.py
+- [[.test_http_rejected()]] - code - gateway/tests/test_oauth_security.py
 - [[.test_invalid_resource_type()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_llm_stats_endpoint_is_defined()]] - code - gateway/tests/test_round2_hardening.py
 - [[.test_memory_limit_check()]] - code - gateway/tests/test_security_audit.py
 - [[.test_memory_limit_fails_closed_on_error()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_memory_limit_ok_and_exceeded()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_missing_timestamp_falls_back_to_zero()]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[.test_multiple_agents_isolated()]] - code - gateway/tests/test_resource_guard.py
+- [[.test_multiple_pii_single_message()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_eval_or_exec_in_security()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_false_positive_on_dates()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_false_positive_on_zip()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_hardcoded_secrets_in_source()]] - code - gateway/tests/test_security_audit.py
 - [[.test_non_spike_alert_dispatched_with_medium_severity()]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[.test_passes_with_sufficient_headroom()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_prompt_guard_large_input()]] - code - gateway/tests/test_security_audit.py
+- [[.test_path_traversal_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_phone_international()]] - code - gateway/tests/test_security_audit.py
+- [[.test_phone_us_standard()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_boundary_handling()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_in_code_block()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_in_json()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_with_obfuscation_attempt()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pkce_plain_rejected_when_s256_required()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_required_missing_challenge()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_s256_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_verifier_validation()]] - code - gateway/tests/test_oauth_security.py
 - [[.test_register_blocks_over_limit()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_register_under_limit()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_rejects_insufficient_headroom()]] - code - gateway/tests/test_resource_guard_limits.py
@@ -74,24 +114,40 @@ members: 159
 - [[.test_session_rate_limit()]] - code - gateway/tests/test_security_audit.py
 - [[.test_setup_resource_guard_returns_real_guard_with_default_limits()]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[.test_setup_with_custom_limits_overrides_defaults()]] - code - gateway/tests/test_resource_guard_wiring.py
+- [[.test_short_state_rejected()]] - code - gateway/tests/test_oauth_security.py
 - [[.test_spike_alert_dispatched_with_high_severity()]] - code - gateway/tests/test_resource_guard_wiring.py
+- [[.test_ssn_no_dashes()]] - code - gateway/tests/test_security_audit.py
+- [[.test_ssn_space_separated()]] - code - gateway/tests/test_security_audit.py
+- [[.test_ssn_standard_format()]] - code - gateway/tests/test_security_audit.py
 - [[.test_start_request_tracking_records_baseline()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_start_request_tracking_survives_psutil_error()]] - code - gateway/tests/test_resource_guard_limits.py
+- [[.test_state_replay_detected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_static_shared_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
 - [[.test_stop_cancels_monitor_task()]] - code - gateway/tests/test_resource_guard.py
 - [[.test_stop_cancels_monitor_task_and_idempotent()]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[.test_subagent_monitor_loaded()]] - code - gateway/tests/test_security_audit.py
 - [[.test_system_resource_monitoring_alerts_after_debounce()]] - code - gateway/tests/test_resource_guard.py
+- [[.test_unicode_pii()]] - code - gateway/tests/test_security_audit.py
+- [[.test_unique_client_id_accepted()]] - code - gateway/tests/test_oauth_security.py
 - [[.test_usage_stats()]] - code - gateway/tests/test_security_audit.py
-- [[.test_v1_endpoint_handles_non_json_upstream_bodies()]] - code - gateway/tests/test_round2_hardening.py
-- [[.test_v1_endpoint_is_defined()]] - code - gateway/tests/test_round2_hardening.py
+- [[.test_valid_state_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_validate_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
 - [[.test_window_expiry_resets_usage()]] - code - gateway/tests/test_resource_guard.py
+- [[.validate_consent_cookie()]] - code - gateway/security/oauth_security.py
+- [[.validate_redirect_uri()]] - code - gateway/security/oauth_security.py
+- [[.validate_request()]] - code - gateway/security/oauth_security.py
+- [[.verify_pkce()]] - code - gateway/security/oauth_security.py
 - [[128k token request at 4 bytestoken KV cache triggers rejection at 4096 MB headr]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[A single over-threshold sample followed by an under-threshold sample is suppress]] - rationale - gateway/tests/test_resource_guard.py
 - [[Add a callback function to be called when resource alerts are triggered.]] - rationale - gateway/security/resource_guard.py
+- [[All security modules should have copyright header.]] - rationale - gateway/tests/test_security_audit.py
+- [[Amex card 378282246310005 (15 digits starting with 37).]] - rationale - gateway/tests/test_security_audit.py
 - [[Any_63]] - code - gateway/security/resource_guard.py
-- [[Any_76]] - code - gateway/tests/test_resource_guard_wiring.py
+- [[Any_77]] - code - gateway/tests/test_resource_guard_wiring.py
+- [[Attempt to hide PII with zero-width chars.]] - rationale - gateway/tests/test_security_audit.py
 - [[Background task to monitor resource usage and trigger alerts.]] - rationale - gateway/security/resource_guard.py
 - [[Best-effort cleanup for test contexts that don't call stop().]] - rationale - gateway/security/resource_guard.py
+- [[Card without dashes 4111111111111111.]] - rationale - gateway/tests/test_security_audit.py
 - [[Check if agent has exceeded CPU time limit.]] - rationale - gateway/security/resource_guard.py
 - [[Check if agent has exceeded disk write limit.]] - rationale - gateway/security/resource_guard.py
 - [[Check if agent has exceeded memory limit.]] - rationale - gateway/security/resource_guard.py
@@ -100,66 +156,100 @@ members: 159
 - [[Clean up old usage data (older than 5 minutes).]] - rationale - gateway/security/resource_guard.py
 - [[Clean up temporary files for an agent.]] - rationale - gateway/security/resource_guard.py
 - [[Configuration for resource limits.]] - rationale - gateway/security/resource_guard.py
+- [[ConfusedDeputyError]] - code - gateway/security/oauth_security.py
 - [[Current resource usage metrics.]] - rationale - gateway/security/resource_guard.py
+- [[Dates should not be flagged as SSNphone.]] - rationale - gateway/tests/test_security_audit.py
+- [[Dockerfile should be present for reproducible builds.]] - rationale - gateway/tests/test_security_audit.py
+- [[Edge case empty string.]] - rationale - gateway/tests/test_security_audit.py
+- [[Email with plus addressing user+tag@gmail.com.]] - rationale - gateway/tests/test_security_audit.py
 - [[End-to-end register the bridge on a real ResourceGuard, trigger         its ale]] - rationale - gateway/tests/test_resource_guard_wiring.py
+- [[Every security module should import without error.]] - rationale - gateway/tests/test_security_audit.py
 - [[Get current disk IO statistics.]] - rationale - gateway/security/resource_guard.py
 - [[Get current usage statistics.]] - rationale - gateway/security/resource_guard.py
 - [[Get the global resource guard instance, creating it lazily on first call.]] - rationale - gateway/security/resource_guard.py
+- [[International phone +1-555-867-5309.]] - rationale - gateway/tests/test_security_audit.py
+- [[IsolationStatus]] - code - gateway/security/agent_isolation.py
 - [[LLMProxy_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[Large inputs shouldn't crash prompt guard.]] - rationale - gateway/tests/test_security_audit.py
 - [[Monitor and limit resource usage per agentrequest.]] - rationale - gateway/security/resource_guard.py
+- [[Multiple PII entities in one message.]] - rationale - gateway/tests/test_security_audit.py
+- [[No hardcoded secrets in Python source files.]] - rationale - gateway/tests/test_security_audit.py
+- [[OAuthError]] - code - gateway/security/oauth_security.py
+- [[OAuthRequest]] - code - gateway/security/oauth_security.py
+- [[OAuthSecurityValidator]] - code - gateway/security/oauth_security.py
+- [[PII at message start and end.]] - rationale - gateway/tests/test_security_audit.py
+- [[PII embedded in JSON.]] - rationale - gateway/tests/test_security_audit.py
+- [[PII in codemarkdown blocks.]] - rationale - gateway/tests/test_security_audit.py
+- [[PII with Unicode characters nearby.]] - rationale - gateway/tests/test_security_audit.py
+- [[PKCEViolation]] - code - gateway/security/oauth_security.py
 - [[Pre-flight VRAM headroom check before dispatching a long-context local-model cal]] - rationale - gateway/security/resource_guard.py
-- [[Proxy endpoint must not crash if upstream returns non-JSON body.]] - rationale - gateway/tests/test_round2_hardening.py
 - [[Raised when a local-model call is rejected because estimated VRAM usage     woul]] - rationale - gateway/security/resource_guard.py
 - [[Recreate the lifespan bridge closure verbatim from gatewayingest_apilifespan.p]] - rationale - gateway/tests/test_resource_guard_wiring.py
+- [[RedirectMismatch]] - code - gateway/security/oauth_security.py
 - [[Register a temporary file for tracking.]] - rationale - gateway/security/resource_guard.py
 - [[ResourceGuard]] - code - gateway/security/resource_guard.py
 - [[ResourceGuard is instantiated at startup and reachable on app_state.]] - rationale - gateway/tests/test_resource_guard_wiring.py
 - [[ResourceLimits]] - code - gateway/security/resource_guard.py
 - [[ResourceUsage]] - code - gateway/security/resource_guard.py
+- [[SSN in standard XXX-XX-XXXX format.]] - rationale - gateway/tests/test_security_audit.py
+- [[SSN with spaces 123 45 6789.]] - rationale - gateway/tests/test_security_audit.py
+- [[SSN without dashes 123456789 — Presidio+spaCy only (regex needs dashes).]] - rationale - gateway/tests/test_security_audit.py
+- [[Security modules should not call eval() or exec().          Uses AST analysis]] - rationale - gateway/tests/test_security_audit.py
 - [[Setup resource guard with custom limits.]] - rationale - gateway/security/resource_guard.py
 - [[Small context request passes VRAM headroom check.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[Standard email address.]] - rationale - gateway/tests/test_security_audit.py
 - [[Start background monitoring task.]] - rationale - gateway/security/resource_guard.py
 - [[Start tracking resources for a specific agentrequest.]] - rationale - gateway/security/resource_guard.py
 - [[Stop background monitoring task cleanly.]] - rationale - gateway/security/resource_guard.py
 - [[Stop background monitoring.]] - rationale - gateway/security/resource_guard.py
 - [[Sustained high CPU fires the alert after debounce samples are crossed.]] - rationale - gateway/tests/test_resource_guard.py
+- [[Test PII sanitization — works with Presidio (Python ≤3.13) or regex fallback (3.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test ResourceGuardConfig dataclass.]] - rationale - gateway/tests/test_resource_guard.py
 - [[Test handling of invalid resource types.]] - rationale - gateway/tests/test_resource_guard.py
 - [[Test request count per minute limiting.]] - rationale - gateway/tests/test_resource_guard.py
 - [[Test resource limits and DoS prevention.]] - rationale - gateway/tests/test_security_audit.py
+- [[Test supply chain security measures.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test temp file count limiting.]] - rationale - gateway/tests/test_resource_guard.py
 - [[Test that different agents have isolated resource tracking.]] - rationale - gateway/tests/test_resource_guard.py
 - [[Test that resource usage over limits is blocked.]] - rationale - gateway/tests/test_resource_guard.py
 - [[Test that resource usage resets after time window.]] - rationale - gateway/tests/test_resource_guard.py
 - [[Test that resource usage under limits passes.]] - rationale - gateway/tests/test_resource_guard.py
+- [[TestClientValidation]] - code - gateway/tests/test_oauth_security.py
+- [[TestConsentCookieBinding]] - code - gateway/tests/test_oauth_security.py
 - [[TestCpuMemoryDiskLimits]] - code - gateway/tests/test_resource_guard_limits.py
 - [[TestExpiredUsageCleanup]] - code - gateway/tests/test_resource_guard_limits.py
 - [[TestGlobalAccessor]] - code - gateway/tests/test_resource_guard_limits.py
-- [[TestLLMProxyEndpoints]] - code - gateway/tests/test_round2_hardening.py
+- [[TestPIIDetection_1]] - code - gateway/tests/test_security_audit.py
+- [[TestPKCE]] - code - gateway/tests/test_oauth_security.py
+- [[TestRedirectURI]] - code - gateway/tests/test_oauth_security.py
 - [[TestResourceGuard]] - code - gateway/tests/test_resource_guard.py
 - [[TestResourceGuardAlertBridge]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[TestResourceGuardFailClosed]] - code - gateway/tests/test_round2_hardening.py
 - [[TestResourceGuardLifecycle]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[TestResourceGuardWiring]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[TestResourceProtection]] - code - gateway/tests/test_security_audit.py
+- [[TestStateValidation]] - code - gateway/tests/test_oauth_security.py
+- [[TestSupplyChain_1]] - code - gateway/tests/test_security_audit.py
 - [[TestTempFiles]] - code - gateway/tests/test_resource_guard_limits.py
 - [[TestUsageStatsAndTracking]] - code - gateway/tests/test_resource_guard_limits.py
 - [[TestVramHeadroom]] - code - gateway/tests/test_resource_guard_limits.py
-- [[The llm-proxystats endpoint must exist.]] - rationale - gateway/tests/test_round2_hardening.py
-- [[The v1{path} endpoint must exist (enabled in v0.9.0).]] - rationale - gateway/tests/test_round2_hardening.py
 - [[The lifespan bridges ResourceGuard's native callback payload to AlertDispatcher.]] - rationale - gateway/tests/test_resource_guard_wiring.py
 - [[The lifespan must stop the background monitor task on shutdown.]] - rationale - gateway/tests/test_resource_guard_wiring.py
 - [[Trigger a resource usage alert synchronously.]] - rationale - gateway/security/resource_guard.py
+- [[US phone (555) 867-5309.]] - rationale - gateway/tests/test_security_audit.py
 - [[VRAM check is skipped when max_vram_headroom_mb=0 (disabled).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[VRAMHeadroomError]] - code - gateway/security/resource_guard.py
+- [[VRAMHeadroomError must be a distinct exception, not a subclass of ResourceWarnin]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Verify resource check methods return False (deny) on exception.]] - rationale - gateway/tests/test_round2_hardening.py
+- [[Visa card 4111-1111-1111-1111.]] - rationale - gateway/tests/test_security_audit.py
+- [[ZIP codes should not be flagged as SSNphoneCC.]] - rationale - gateway/tests/test_security_audit.py
 - [[check_vram_headroom raises VRAMHeadroomError when estimated VRAM exceeds budget.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[get_resource_guard()]] - code - gateway/security/resource_guard.py
 - [[guard()_3]] - code - gateway/tests/test_resource_guard_limits.py
+- [[oauth_security.py]] - code - gateway/security/oauth_security.py
 - [[resource_guard.py]] - code - gateway/security/resource_guard.py
 - [[setup_resource_guard()]] - code - gateway/security/resource_guard.py
 - [[stop() should cancel background monitor cleanly.]] - rationale - gateway/tests/test_resource_guard.py
+- [[test_oauth_security.py]] - code - gateway/tests/test_oauth_security.py
 - [[test_resource_guard.py]] - code - gateway/tests/test_resource_guard.py
 - [[test_resource_guard_limits.py]] - code - gateway/tests/test_resource_guard_limits.py
 - [[test_resource_guard_vram_estimate_128k_tokens_triggers_rejection()]] - code - gateway/tests/test_llm_proxy_local_parity.py
@@ -167,6 +257,9 @@ members: 159
 - [[test_resource_guard_vram_headroom_check_disabled_when_threshold_zero()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[test_resource_guard_vram_headroom_check_raises_on_insufficient_vram()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[test_resource_guard_wiring.py]] - code - gateway/tests/test_resource_guard_wiring.py
+- [[test_security_audit.py]] - code - gateway/tests/test_security_audit.py
+- [[test_vram_headroom_error_is_not_resource_warning()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[validator()]] - code - gateway/tests/test_oauth_security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -176,27 +269,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 64 edges to [[_COMMUNITY_Community 278]]
+- 117 edges to [[_COMMUNITY_Community 278]]
+- 39 edges to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 367]]
+- 14 edges to [[_COMMUNITY_Community 403]]
 - 12 edges to [[_COMMUNITY_Community 18]]
-- 9 edges to [[_COMMUNITY_Community 140]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 367]]
+- 10 edges to [[_COMMUNITY_Community 19]]
+- 8 edges to [[_COMMUNITY_Community 52]]
+- 8 edges to [[_COMMUNITY_Community 124]]
+- 5 edges to [[_COMMUNITY_Community 969]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 580]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 57]]
 - 3 edges to [[_COMMUNITY_Community 2065]]
 - 3 edges to [[_COMMUNITY_Community 192]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 1239]]
+- 2 edges to [[_COMMUNITY_Community 585]]
+- 2 edges to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 372]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 450]]
+- 1 edge to [[_COMMUNITY_Community 996]]
+- 1 edge to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 277]]
+- 1 edge to [[_COMMUNITY_Community 1395]]
+- 1 edge to [[_COMMUNITY_Community 272]]
 
 ## Top bridge nodes
-- [[TestResourceProtection]] - degree 43, connects to 8 communities
-- [[ResourceGuard]] - degree 95, connects to 6 communities
-- [[ResourceLimits]] - degree 51, connects to 6 communities
-- [[VRAMHeadroomError]] - degree 17, connects to 4 communities
-- [[TestResourceGuardFailClosed]] - degree 11, connects to 3 communities
+- [[test_security_audit.py]] - degree 53, connects to 16 communities
+- [[TestPIIDetection_1]] - degree 55, connects to 10 communities
+- [[TestResourceProtection]] - degree 43, connects to 10 communities
+- [[TestSupplyChain_1]] - degree 40, connects to 10 communities
+- [[ResourceGuard]] - degree 95, connects to 7 communities

@@ -37,7 +37,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 513]]
 
 ## Top bridge nodes
 - [[TestPerAgentUpstreamChecks]] - degree 11, connects to 1 community

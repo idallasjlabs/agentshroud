@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "rationale"
-community: "Community 549"
+community: "Community 38"
 location: "L404"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_549
+  - community/Community_38
 ---
 
 # Execute a command on a remote host via SSH.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.execute()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_549
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

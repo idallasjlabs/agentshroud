@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 450
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[._triage()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_finding_severity_is_critical()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_libxml2_dtd_uaf_classifies_as_xxe_not_dos()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_unrelated_classes_unchanged()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_web_proxy_blocks_on_dangerous_xml()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_xxe_class_is_covered_by_the_gateway_control()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[FindingSeverity]] - code - gateway/proxy/web_content_scanner.py
-- [[It calls itself DoS; the generic DOS profile is containment-only.          Left]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[Proves enforcement, not just detection.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[TestDangerousXMLIsBlockedNotFlagged]] - code - gateway/tests/test_xml_dtd_control.py
-- [[TestTriageClassLevelCoverage]] - code - gateway/tests/test_xml_dtd_control.py
-- [[The distinction this whole control rests on.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[The durable statement is at the CLASS level, not per-CVE.      A register entry]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[The new rule runs first, so prove it does not swallow neighbours.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[test_xml_dtd_control.py]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_allowed_domain()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_allowed_ip()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_allowed_specific_ip()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_denied_domain()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_denied_ip()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_denied_port()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_empty_ports_allows_all()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_log()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_stats()_2]] - code - gateway/tests/test_security_hardening.py
+- [[.test_url_parsing()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_url_port_extraction()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_wildcard_base_domain()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_wildcard_domain()]] - code - gateway/tests/test_security_hardening.py
+- [[TestEgressFilter]] - code - gateway/tests/test_security_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +31,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 431]]
+- 7 edges to [[_COMMUNITY_Community 367]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 969]]
 
 ## Top bridge nodes
-- [[FindingSeverity]] - degree 7, connects to 3 communities
-- [[test_xml_dtd_control.py]] - degree 5, connects to 2 communities
-- [[TestTriageClassLevelCoverage]] - degree 8, connects to 1 community
-- [[TestDangerousXMLIsBlockedNotFlagged]] - degree 6, connects to 1 community
-- [[.test_finding_severity_is_critical()]] - degree 2, connects to 1 community
+- [[TestEgressFilter]] - degree 34, connects to 8 communities
+- [[.test_empty_ports_allows_all()]] - degree 3, connects to 2 communities

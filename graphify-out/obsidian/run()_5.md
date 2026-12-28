@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_multibot.py"
+source_file: "scripts/smoke.d/test-memory-backup.sh"
 type: "code"
-community: "TestMultiBotContextvarRouting"
-location: "L284"
+community: "Community 2021"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultiBotContextvarRouting
+  - community/Community_2021
 ---
 
 # run()
 
 ## Connections
-- [[dot-test_proxy_request_resets_contextvar_after_return()]] - `contains` [EXTRACTED]
-- [[AsyncMock]] - `calls` [INFERRED]
+- [[test-memory-backup.sh]] - `defines` [EXTRACTED]
+- [[test-memory-backup.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiBotContextvarRouting
+#graphify/code #graphify/EXTRACTED #community/Community_2021

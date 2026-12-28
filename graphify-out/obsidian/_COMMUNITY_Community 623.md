@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 623
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_status_response_model()]] - code - gateway/tests/test_enhanced_status.py
-- [[.test_status_response_monitor_mode()]] - code - gateway/tests/test_enhanced_status.py
-- [[.test_status_response_optional_fields()]] - code - gateway/tests/test_enhanced_status.py
-- [[AuthRequired_4]] - code - gateway/ingest_api/routes/health.py
-- [[Detailed health check endpoint — authentication required.      Returns full syst]] - rationale - gateway/ingest_api/routes/health.py
-- [[Health check response with v0.8.0 security dashboard data]] - rationale - gateway/ingest_api/models.py
-- [[StatusResponse]] - code - gateway/ingest_api/models.py
-- [[Test enhanced status endpoint with observatory mode and egress info.]] - rationale - gateway/tests/test_enhanced_status.py
-- [[Test status response in monitor mode.]] - rationale - gateway/tests/test_enhanced_status.py
-- [[Test that StatusResponse model accepts new fields.]] - rationale - gateway/tests/test_enhanced_status.py
-- [[Test that new fields are optional (backward compat).]] - rationale - gateway/tests/test_enhanced_status.py
-- [[TestEnhancedStatus]] - code - gateway/tests/test_enhanced_status.py
-- [[health_check_detail()]] - code - gateway/ingest_api/routes/health.py
-- [[test_enhanced_status.py]] - code - gateway/tests/test_enhanced_status.py
+- [[Emergency Hotfix_3]] - document - .agents/skills/i-mc/SKILL.md
+- [[GSDE&G Development Master Checklist_1]] - document - .agents/skills/i-mc/SKILL.md
+- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_1]] - document - .agents/skills/i-mc/SKILL.md
+- [[Phase 2 · TDD  → `tddSKILL.md`_1]] - document - .agents/skills/i-mc/SKILL.md
+- [[Phase 3 · QA  → `qaSKILL.md`_1]] - document - .agents/skills/i-mc/SKILL.md
+- [[Phase 4 · Code Review  → `crSKILL.md`_1]] - document - .agents/skills/i-mc/SKILL.md
+- [[Phase 5 · Pull Request  → `prSKILL.md`_1]] - document - .agents/skills/i-mc/SKILL.md
+- [[Phase 6 · CI  → `cicdSKILL.md`_1]] - document - .agents/skills/i-mc/SKILL.md
+- [[Phase 7 · Deploy  → `psSKILL.md`_1]] - document - .agents/skills/i-mc/SKILL.md
+- [[Quick Commands_1]] - document - .agents/skills/i-mc/SKILL.md
+- [[SKILL_31]] - document - .agents/skills/i-mc/SKILL.md
+- [[Skill Index_1]] - document - .agents/skills/i-mc/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[StatusResponse]] - degree 10, connects to 2 communities
-- [[health_check_detail()]] - degree 4, connects to 1 community
+- [[GSDE&G Development Master Checklist_1]] - degree 12, connects to 1 community

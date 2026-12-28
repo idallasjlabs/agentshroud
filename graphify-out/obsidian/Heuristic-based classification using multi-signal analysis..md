@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/heuristic_classifier.py"
 type: "rationale"
-community: "Community 88"
+community: "Community 199"
 location: "L179"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_199
 ---
 
 # Heuristic-based classification using multi-signal analysis.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._classify_heuristic()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_88
+#graphify/rationale #graphify/EXTRACTED #community/Community_199

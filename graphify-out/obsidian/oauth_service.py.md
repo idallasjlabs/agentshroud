@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "Community 148"
+community: "Community 198"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_198
 ---
 
 # oauth_service.py
@@ -20,4 +20,4 @@ tags:
 - [[VendorProfile_2]] - `imports` [EXTRACTED]
 - [[derive_seal_key()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_198

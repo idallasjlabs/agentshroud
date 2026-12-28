@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "Community 220"
+community: "Community 38"
 location: "L271"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_220
+  - community/Community_38
 ---
 
 # TestMCPProxyConfigLoading
@@ -24,4 +24,4 @@ tags:
 - [[RouterConfig]] - `uses` [INFERRED]
 - [[test_mcp_result_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_220
+#graphify/code #graphify/INFERRED #community/Community_38

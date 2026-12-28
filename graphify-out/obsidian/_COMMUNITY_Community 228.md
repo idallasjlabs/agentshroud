@@ -41,7 +41,7 @@ members: 34
 - [[Record the start time of a tool call for duration tracking.]] - rationale - gateway/proxy/mcp_audit.py
 - [[TestAuditTrailBounded]] - code - gateway/tests/test_mcp_proxy.py
 - [[Verify integrity of the retained MCP audit hash-chain window.          Anchors a]] - rationale - gateway/proxy/mcp_audit.py
-- [[audit()]] - code - gateway/tests/test_mcp_proxy.py
+- [[mcp_audit.py]] - code - gateway/proxy/mcp_audit.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,20 +51,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 33]]
-- 15 edges to [[_COMMUNITY_Community 1254]]
-- 12 edges to [[_COMMUNITY_Community 21]]
-- 9 edges to [[_COMMUNITY_Community 1236]]
-- 6 edges to [[_COMMUNITY_Community 305]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 1010]]
+- 34 edges to [[_COMMUNITY_Community 33]]
+- 29 edges to [[_COMMUNITY_Community 1236]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 305]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 1256]]
 - 1 edge to [[_COMMUNITY_Community 423]]
+- 1 edge to [[_COMMUNITY_Community 1407]]
 - 1 edge to [[_COMMUNITY_Community 989]]
-- 1 edge to [[_COMMUNITY_Community 2058]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 1010]]
+- 1 edge to [[_COMMUNITY_Community 1356]]
+- 1 edge to [[_COMMUNITY_Community 1386]]
 
 ## Top bridge nodes
-- [[MCPAuditTrail]] - degree 87, connects to 10 communities
-- [[TestAuditTrailBounded]] - degree 20, connects to 7 communities
+- [[MCPAuditTrail]] - degree 87, connects to 11 communities
+- [[TestAuditTrailBounded]] - degree 20, connects to 4 communities
 - [[MCPAuditEntry]] - degree 11, connects to 1 community
-- [[audit()]] - degree 2, connects to 1 community
+- [[mcp_audit.py]] - degree 4, connects to 1 community

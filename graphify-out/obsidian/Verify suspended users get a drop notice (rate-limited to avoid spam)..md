@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "rationale"
-community: "Community 226"
+community: "Community 122"
 location: "L261"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_226
+  - community/Community_122
 ---
 
 # Verify suspended users get a drop notice (rate-limited to avoid spam).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSuspendedDropNotice]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_226
+#graphify/rationale #graphify/EXTRACTED #community/Community_122

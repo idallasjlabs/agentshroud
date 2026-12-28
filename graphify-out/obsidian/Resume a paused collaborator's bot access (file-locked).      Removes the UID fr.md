@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "Community 31"
+community: "Community 81"
 location: "L515"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_81
 ---
 
 # Resume a paused collaborator's bot access (file-locked).      Removes the UID fr
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[unpause_collaborator()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_31
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "rationale"
-community: "Community 226"
+community: "Community 122"
 location: "L309"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_226
+  - community/Community_122
 ---
 
 # Owner messages must never be blocked by the suspension logic.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_owner_messages_pass_despite_collab_suspension()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_226
+#graphify/rationale #graphify/EXTRACTED #community/Community_122

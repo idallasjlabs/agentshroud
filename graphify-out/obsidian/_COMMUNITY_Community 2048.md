@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[.test_initialization_with_config()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_monitor_mode()]] - code - gateway/tests/test_outbound_filter.py
-- [[Test filter initializes with custom configuration.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Test that monitor mode logs but doesn't redact.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[.test_second_message_after_window_sends_again()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_two_messages_within_window_send_only_one_mirror()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOwnerMirrorCoalescing]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mirror_to_owner_if_collaborator must coalesce within the window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +21,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 881]]
-- 2 edges to [[_COMMUNITY_Community 104]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[.test_initialization_with_config()]] - degree 3, connects to 2 communities
-- [[.test_monitor_mode()]] - degree 3, connects to 2 communities
+- [[TestOwnerMirrorCoalescing]] - degree 8, connects to 3 communities
+- [[.test_two_messages_within_window_send_only_one_mirror()]] - degree 3, connects to 2 communities
+- [[.test_second_message_after_window_sends_again()]] - degree 3, connects to 2 communities

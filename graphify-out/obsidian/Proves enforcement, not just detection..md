@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "rationale"
-community: "Community 450"
+community: "Community 70"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_450
+  - community/Community_70
 ---
 
 # Proves enforcement, not just detection.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_web_proxy_blocks_on_dangerous_xml()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_450
+#graphify/rationale #graphify/EXTRACTED #community/Community_70

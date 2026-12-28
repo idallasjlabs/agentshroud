@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "Community 19"
+community: "Community 38"
 location: "L354"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/Community_38
 ---
 
 # TestSSHRequireApprovalFalse
@@ -30,4 +30,4 @@ tags:
 - [[Test require_approval=false executes directly (Finding 5)]] - `rationale_for` [EXTRACTED]
 - [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/Community_38

@@ -1,77 +1,65 @@
 ---
 type: community
-members: 64
+members: 52
 ---
 
 # Community 52
 
-**Members:** 64 nodes
+**Members:** 52 nodes
 
 ## Members
-- [[._check()_1]] - code - gateway/security/file_sandbox.py
-- [[._detect_raw_traversal()]] - code - gateway/security/file_sandbox.py
-- [[._is_immutable_file()]] - code - gateway/security/file_sandbox.py
-- [[._match_pattern()]] - code - gateway/security/file_sandbox.py
-- [[._matches_allowed_paths()]] - code - gateway/security/file_sandbox.py
-- [[._matches_blocked()]] - code - gateway/security/file_sandbox.py
-- [[.check_read()]] - code - gateway/security/file_sandbox.py
-- [[.check_write()]] - code - gateway/security/file_sandbox.py
-- [[.detect_staging_patterns()]] - code - gateway/security/file_sandbox.py
-- [[.get_audit_log()_4]] - code - gateway/security/file_sandbox.py
-- [[.get_security_violations()]] - code - gateway/security/file_sandbox.py
-- [[.scan()_3]] - code - gateway/security/file_sandbox.py
-- [[.test_api_key_pattern_detected()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_audit_has_path()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_credential_file_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_credit_card_detected()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_default_blocks_sensitive_paths()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_default_has_reasonable_allowed_paths()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_default_mode_is_enforce()_2]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_email_detected()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_enforce_blocks_outside_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_enforce_blocks_sensitive()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_env_file_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_etc_passwd_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_etc_shadow_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_large_write_then_network_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_large_write_without_network_not_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_no_pii_clean()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_pii_in_write_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_project_files_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_read_logged()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_small_writes_not_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_ssh_private_key_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_ssn_detected()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_temp_file_tracking()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_tmp_read_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_tmp_write_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_workspace_read_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_workspace_write_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[.test_write_logged()]] - code - gateway/tests/test_file_sandbox.py
-- [[Check if path is within any allowed pattern.]] - rationale - gateway/security/file_sandbox.py
-- [[Check if path matches any blocked pattern.]] - rationale - gateway/security/file_sandbox.py
-- [[Check if this is an immutable security file by name.]] - rationale - gateway/security/file_sandbox.py
-- [[Detect path traversal attempts in raw input before normalization.]] - rationale - gateway/security/file_sandbox.py
-- [[Enhanced pattern matching for file paths.]] - rationale - gateway/security/file_sandbox.py
-- [[FileOperation]] - code - gateway/security/file_sandbox.py
-- [[FileVerdict]] - code - gateway/security/file_sandbox.py
-- [[Get all flagged operations that indicate security violations.]] - rationale - gateway/security/file_sandbox.py
-- [[PIIFinding]] - code - gateway/security/file_sandbox.py
-- [[PIIScanResult]] - code - gateway/security/file_sandbox.py
-- [[PIIScanner]] - code - gateway/security/file_sandbox.py
-- [[StagingPattern]] - code - gateway/security/file_sandbox.py
-- [[TestFileAudit]] - code - gateway/tests/test_file_sandbox.py
-- [[TestFileSandboxConfig]] - code - gateway/tests/test_file_sandbox.py
-- [[TestNormalFileOperations]] - code - gateway/tests/test_file_sandbox.py
-- [[TestPIIScanning]] - code - gateway/tests/test_file_sandbox.py
-- [[TestSensitivePathBlocking]] - code - gateway/tests/test_file_sandbox.py
-- [[TestStagingPatternDetection]] - code - gateway/tests/test_file_sandbox.py
-- [[default_config()_3]] - code - gateway/tests/test_file_sandbox.py
-- [[file_sandbox.py]] - code - gateway/security/file_sandbox.py
-- [[sandbox()]] - code - gateway/tests/test_file_sandbox.py
-- [[strict_config()_1]] - code - gateway/tests/test_file_sandbox.py
-- [[strict_sandbox()]] - code - gateway/tests/test_file_sandbox.py
-- [[test_file_sandbox.py]] - code - gateway/tests/test_file_sandbox.py
+- [[.__init__()_105]] - code - gateway/security/key_vault.py
+- [[.__init__()_106]] - code - gateway/security/key_vault.py
+- [[._agent_in_scope()]] - code - gateway/security/key_vault.py
+- [[._log_audit()]] - code - gateway/security/key_vault.py
+- [[.check_value_match()]] - code - gateway/security/key_vault.py
+- [[.delete_key()]] - code - gateway/security/key_vault.py
+- [[.get_audit_log()_5]] - code - gateway/security/key_vault.py
+- [[.get_key()]] - code - gateway/security/key_vault.py
+- [[.inject_for_request()]] - code - gateway/security/key_vault.py
+- [[.list_keys()]] - code - gateway/security/key_vault.py
+- [[.redact()]] - code - gateway/security/key_vault.py
+- [[.rotate_key()]] - code - gateway/security/key_vault.py
+- [[.scan_outbound()]] - code - gateway/security/key_vault.py
+- [[.store_key()]] - code - gateway/security/key_vault.py
+- [[.test_default_config()_2]] - code - gateway/tests/test_key_vault.py
+- [[.test_delete_key()]] - code - gateway/tests/test_key_vault.py
+- [[.test_inject_auth_header()]] - code - gateway/tests/test_key_vault.py
+- [[.test_inject_fails_for_unscoped()]] - code - gateway/tests/test_key_vault.py
+- [[.test_inject_preserves_existing_headers()]] - code - gateway/tests/test_key_vault.py
+- [[.test_key_not_found()]] - code - gateway/tests/test_key_vault.py
+- [[.test_key_redacted_from_string()]] - code - gateway/tests/test_key_vault.py
+- [[.test_key_vault_init()]] - code - gateway/tests/test_security_audit.py
+- [[.test_list_keys_no_values()]] - code - gateway/tests/test_key_vault.py
+- [[.test_multiple_keys_redacted()]] - code - gateway/tests/test_key_vault.py
+- [[.test_no_keys_unchanged()]] - code - gateway/tests/test_key_vault.py
+- [[.test_old_key_in_redaction_after_rotation()]] - code - gateway/tests/test_key_vault.py
+- [[.test_partial_key_redacted()]] - code - gateway/tests/test_key_vault.py
+- [[.test_rotate_key()]] - code - gateway/tests/test_key_vault.py
+- [[.test_rotate_nonexistent_raises()]] - code - gateway/tests/test_key_vault.py
+- [[.test_rotation_logged()]] - code - gateway/tests/test_key_vault.py
+- [[.test_scope_enforcement_logged()]] - code - gateway/tests/test_key_vault.py
+- [[.test_scoped_agent_can_access()]] - code - gateway/tests/test_key_vault.py
+- [[.test_store_and_retrieve()]] - code - gateway/tests/test_key_vault.py
+- [[.test_unscoped_agent_denied()]] - code - gateway/tests/test_key_vault.py
+- [[.test_wildcard_scope_allows_all()]] - code - gateway/tests/test_key_vault.py
+- [[Check if any stored key values appear in text. Returns matching key names.]] - rationale - gateway/security/key_vault.py
+- [[KeyAuditEvent]] - code - gateway/security/key_vault.py
+- [[KeyEntry]] - code - gateway/security/key_vault.py
+- [[KeyInjector]] - code - gateway/security/key_vault.py
+- [[KeyVault]] - code - gateway/security/key_vault.py
+- [[KeyVaultConfig]] - code - gateway/security/key_vault.py
+- [[LeakScanResult]] - code - gateway/security/key_vault.py
+- [[TestKeyInjection]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyRedaction]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyRotation]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyScoping]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyStorage]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyVaultConfig]] - code - gateway/tests/test_key_vault.py
+- [[config()]] - code - gateway/tests/test_key_vault.py
+- [[key_vault.py]] - code - gateway/security/key_vault.py
+- [[test_key_vault.py]] - code - gateway/tests/test_key_vault.py
+- [[vault()]] - code - gateway/tests/test_key_vault.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,11 +69,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_Community 278]]
+- 42 edges to [[_COMMUNITY_Community 149]]
+- 19 edges to [[_COMMUNITY_Community 278]]
+- 8 edges to [[_COMMUNITY_Community 147]]
+- 4 edges to [[_COMMUNITY_Community 585]]
+- 4 edges to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[PIIScanner]] - degree 15, connects to 1 community
-- [[test_file_sandbox.py]] - degree 13, connects to 1 community
-- [[TestSensitivePathBlocking]] - degree 11, connects to 1 community
-- [[TestNormalFileOperations]] - degree 10, connects to 1 community
-- [[TestPIIScanning]] - degree 10, connects to 1 community
+- [[KeyVault]] - degree 55, connects to 5 communities
+- [[KeyVaultConfig]] - degree 43, connects to 5 communities
+- [[KeyInjector]] - degree 14, connects to 1 community
+- [[test_key_vault.py]] - degree 13, connects to 1 community
+- [[TestKeyStorage]] - degree 9, connects to 1 community

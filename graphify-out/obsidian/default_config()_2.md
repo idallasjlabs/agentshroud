@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_monitor.py"
 type: "code"
-community: "Community 372"
+community: "Community 278"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_372
+  - community/Community_278
 ---
 
 # default_config()
@@ -15,4 +15,4 @@ tags:
 - [[EgressMonitorConfig]] - `calls` [EXTRACTED]
 - [[test_egress_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_372
+#graphify/code #graphify/EXTRACTED #community/Community_278

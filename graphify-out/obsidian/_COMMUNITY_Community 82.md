@@ -1,36 +1,49 @@
 ---
 type: community
-members: 23
+members: 36
 ---
 
 # Community 82
 
-**Members:** 23 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[.from_dict()]] - code - gateway/proxy/mcp_config.py
-- [[.test_allowed_agent()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_denied_agent()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_disabled_server()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_not_in_allowlist()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_passthrough_process_tool_result()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_passthrough_with_execute()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_trust_sufficient_for_server()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_trust_too_low_for_server()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_unknown_server_default_allow()]] - code - gateway/tests/test_mcp_permissions.py
-- [[Any_26]] - code - gateway/proxy/mcp_config.py
-- [[Configuration for a specific MCP tool.]] - rationale - gateway/proxy/mcp_config.py
-- [[MCPProxy_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[MCPProxyConfig]] - code - gateway/proxy/mcp_config.py
-- [[MCPProxyConfig_3]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[MCPToolConfig]] - code - gateway/proxy/mcp_config.py
-- [[Parse config from a dictionary (e.g. loaded from YAML).]] - rationale - gateway/proxy/mcp_config.py
-- [[TestPassthrough]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[TestServerAccess]] - code - gateway/tests/test_mcp_permissions.py
-- [[Top-level MCP proxy configuration.]] - rationale - gateway/proxy/mcp_config.py
-- [[config()_2]] - code - gateway/tests/test_mcp_permissions.py
-- [[config()_3]] - code - gateway/tests/test_mcp_proxy.py
-- [[make_config()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.analyze_content()]] - code - gateway/security/browser_security.py
+- [[.analyze_screenshot()]] - code - gateway/security/browser_security.py
+- [[.can_enter_credentials()]] - code - gateway/security/browser_security.py
+- [[.check_url_reputation()]] - code - gateway/security/browser_security.py
+- [[.test_data_uri_blocked()]] - code - gateway/tests/test_browser_security.py
+- [[.test_excessive_subdomains()]] - code - gateway/tests/test_browser_security.py
+- [[.test_fake_captcha()]] - code - gateway/tests/test_browser_security.py
+- [[.test_fake_dialog_detected()]] - code - gateway/tests/test_browser_security.py
+- [[.test_fake_windows_alert()]] - code - gateway/tests/test_browser_security.py
+- [[.test_homograph_attack()]] - code - gateway/tests/test_browser_security.py
+- [[.test_hook_can_flag_threat()]] - code - gateway/tests/test_browser_security.py
+- [[.test_http_blocked()]] - code - gateway/tests/test_browser_security.py
+- [[.test_https_allowed()]] - code - gateway/tests/test_browser_security.py
+- [[.test_ip_address_url()]] - code - gateway/tests/test_browser_security.py
+- [[.test_ip_blocked_for_credentials()]] - code - gateway/tests/test_browser_security.py
+- [[.test_known_phishing_pattern()]] - code - gateway/tests/test_browser_security.py
+- [[.test_legitimate_url()]] - code - gateway/tests/test_browser_security.py
+- [[.test_localhost_allowed()]] - code - gateway/tests/test_browser_security.py
+- [[.test_multiple_threats_aggregated()]] - code - gateway/tests/test_browser_security.py
+- [[.test_no_hook_returns_none_threat()]] - code - gateway/tests/test_browser_security.py
+- [[.test_safe_content_passes()]] - code - gateway/tests/test_browser_security.py
+- [[.test_screenshot_hook_registered()]] - code - gateway/tests/test_browser_security.py
+- [[.test_suspicious_domain_blocked()]] - code - gateway/tests/test_browser_security.py
+- [[.test_suspicious_subdomain()]] - code - gateway/tests/test_browser_security.py
+- [[.test_tech_support_scam()]] - code - gateway/tests/test_browser_security.py
+- [[.test_urgent_action_required()]] - code - gateway/tests/test_browser_security.py
+- [[CredentialEntryBlocked]] - code - gateway/security/browser_security.py
+- [[TestCredentialProtection]] - code - gateway/tests/test_browser_security.py
+- [[TestScreenshotAnalysis]] - code - gateway/tests/test_browser_security.py
+- [[TestSocialEngineeringDetection]] - code - gateway/tests/test_browser_security.py
+- [[TestURLReputation]] - code - gateway/tests/test_browser_security.py
+- [[ThreatAssessment]] - code - gateway/security/browser_security.py
+- [[ThreatLevel_1]] - code - gateway/security/browser_security.py
+- [[browser_security.py]] - code - gateway/security/browser_security.py
+- [[guard()]] - code - gateway/tests/test_browser_security.py
+- [[test_browser_security.py]] - code - gateway/tests/test_browser_security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,23 +53,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 44 edges to [[_COMMUNITY_Community 33]]
-- 30 edges to [[_COMMUNITY_Community 21]]
-- 27 edges to [[_COMMUNITY_Community 1236]]
-- 26 edges to [[_COMMUNITY_Community 79]]
-- 21 edges to [[_COMMUNITY_Community 1254]]
-- 13 edges to [[_COMMUNITY_Community 305]]
-- 10 edges to [[_COMMUNITY_Community 1010]]
-- 5 edges to [[_COMMUNITY_Community 228]]
-- 2 edges to [[_COMMUNITY_Community 989]]
-- 2 edges to [[_COMMUNITY_Community 2058]]
-- 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 10 edges to [[_COMMUNITY_Community 278]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 1239]]
+- 1 edge to [[_COMMUNITY_Community 221]]
 
 ## Top bridge nodes
-- [[MCPProxyConfig]] - degree 86, connects to 12 communities
-- [[MCPToolConfig]] - degree 59, connects to 10 communities
-- [[MCPProxy_1]] - degree 17, connects to 8 communities
-- [[TestPassthrough]] - degree 17, connects to 8 communities
-- [[MCPProxyConfig_3]] - degree 15, connects to 8 communities
+- [[browser_security.py]] - degree 7, connects to 3 communities
+- [[ThreatAssessment]] - degree 22, connects to 2 communities
+- [[TestSocialEngineeringDetection]] - degree 12, connects to 1 community
+- [[TestURLReputation]] - degree 12, connects to 1 community
+- [[TestCredentialProtection]] - degree 10, connects to 1 community

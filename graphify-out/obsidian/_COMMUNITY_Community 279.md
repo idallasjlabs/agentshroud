@@ -1,11 +1,11 @@
 ---
 type: community
-members: 50
+members: 48
 ---
 
 # Community 279
 
-**Members:** 50 nodes
+**Members:** 48 nodes
 
 ## Members
 - [[.test_detect_apple()]] - code - gateway/tests/test_runtime_engines.py
@@ -24,7 +24,6 @@ members: 50
 - [[.test_security_options_unknown()]] - code - gateway/tests/test_runtime_engines.py
 - [[.test_warn_missing()]] - code - gateway/tests/test_runtime_engines.py
 - [[A security feature with runtime support info.]] - rationale - gateway/runtime/security.py
-- [[Aggregate security report.]] - rationale - gateway/web/api.py
 - [[Auto-detect which container runtimes are available on this system.]] - rationale - gateway/runtime/__init__.py
 - [[Check system prerequisites for installation.]] - rationale - gateway/web/installer.py
 - [[Full system status including all services and runtime info.]] - rationale - gateway/web/api.py
@@ -55,7 +54,6 @@ members: 50
 - [[installer.py]] - code - gateway/web/installer.py
 - [[installer_page()]] - code - gateway/web/installer.py
 - [[security.py]] - code - gateway/runtime/security.py
-- [[security_report()]] - code - gateway/web/api.py
 - [[start_install()]] - code - gateway/web/installer.py
 - [[warn_missing_features()]] - code - gateway/runtime/security.py
 
@@ -68,10 +66,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_Community 191]]
-- 10 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 106]]
+- 8 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 106]]
 - 2 edges to [[_COMMUNITY_Community 489]]
-- 2 edges to [[_COMMUNITY_Community 427]]
+- 2 edges to [[_COMMUNITY_Community 101]]
 
 ## Top bridge nodes
 - [[TestSecurityFeatures]] - degree 16, connects to 3 communities

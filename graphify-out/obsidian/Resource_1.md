@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "Community 278"
+community: "Community 1"
 location: "L48"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/Community_1
 ---
 
 # Resource
@@ -16,7 +16,7 @@ tags:
 - [[.check_permission()]] - `references` [EXTRACTED]
 - [[Action]] - `uses` [INFERRED]
 - [[Any_18]] - `uses` [INFERRED]
-- [[Any_79]] - `uses` [INFERRED]
+- [[Any_80]] - `uses` [INFERRED]
 - [[AuthRequired]] - `uses` [INFERRED]
 - [[Enum]] - `inherits` [EXTRACTED]
 - [[Exception_1]] - `uses` [INFERRED]
@@ -85,4 +85,4 @@ tags:
 - [[test_soc_edge.py]] - `imports` [EXTRACTED]
 - [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/Community_1

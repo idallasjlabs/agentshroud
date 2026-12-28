@@ -19,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[.test_collaborator_agent_failed_prefix_is_normalized_form()]] - degree 4, connects to 1 community
+- [[.test_collaborator_agent_failed_prefix_is_normalized_form()]] - degree 4, connects to 3 communities

@@ -27,14 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 1254]]
-- 2 edges to [[_COMMUNITY_Community 82]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 1236]]
+- 2 edges to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 228]]
-- 1 edge to [[_COMMUNITY_Community 1010]]
-- 1 edge to [[_COMMUNITY_Community 1236]]
-- 1 edge to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 305]]
 
 ## Top bridge nodes
-- [[TestAuditTrail]] - degree 23, connects to 8 communities
+- [[TestAuditTrail]] - degree 23, connects to 5 communities

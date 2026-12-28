@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "Community 148"
+community: "Community 1239"
 location: "L63"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_148
+  - community/Community_1239
 ---
 
 # ApprovalContext
@@ -43,4 +43,4 @@ tags:
 - [[render_card()]] - `references` [EXTRACTED]
 - [[test_edge_approvals.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_148
+#graphify/code #graphify/INFERRED #community/Community_1239

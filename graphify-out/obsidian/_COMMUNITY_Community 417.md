@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # Community 417
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
 - [[1Password Integration]] - document - docs/api/integration-guide.md
+- [[API Reference]] - document - docs/api/api-reference.md
+- [[AgentShroud v0.9.0]] - document - docs/api/integration-guide.md
+- [[AgentShroud v1.3.0]] - document - docs/api/api-reference.md
+- [[Authentication_1]] - document - docs/api/api-reference.md
 - [[CICD Pipeline Integration]] - document - docs/api/integration-guide.md
-- [[Configuration_8]] - document - docs/api/integration-guide.md
 - [[Docker Security Scanning]] - document - docs/api/integration-guide.md
+- [[Error responses]] - document - docs/api/api-reference.md
+- [[Example `GET managehealth`]] - document - docs/api/api-reference.md
+- [[Example `POST manageegress{request_id}approve`]] - document - docs/api/api-reference.md
 - [[Generic AI Agent Integration]] - document - docs/api/integration-guide.md
 - [[GitHub Actions Integration]] - document - docs/api/integration-guide.md
 - [[HTTP Proxy Mode]] - document - docs/api/integration-guide.md
-- [[Installation in Gateway]] - document - docs/vault/05 - Dependencies/openscap.md
 - [[Integration Guide]] - document - docs/api/integration-guide.md
-- [[Integration Point]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Integration Testing]] - document - docs/api/integration-guide.md
-- [[Key Commands]] - document - docs/vault/05 - Dependencies/openscap.md
 - [[MCP Proxy Configuration]] - document - docs/api/integration-guide.md
 - [[MCP Server Integration_1]] - document - docs/api/integration-guide.md
 - [[Monitoring System Integration]] - document - docs/api/integration-guide.md
-- [[OpenClaw Integration (Primary Target)]] - document - docs/api/integration-guide.md
-- [[OpenSCAP]] - document - docs/vault/05 - Dependencies/openscap.md
+- [[Overview_9]] - document - docs/api/api-reference.md
+- [[Overview_10]] - document - docs/api/integration-guide.md
 - [[Prometheus Metrics]] - document - docs/api/integration-guide.md
-- [[Purpose_189]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Related Notes_44]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Relationship to Other Security Tools]] - document - docs/vault/05 - Dependencies/openscap.md
 - [[Service Account Setup]] - document - docs/api/integration-guide.md
+- [[Source of truth]] - document - docs/api/api-reference.md
 - [[Webhook Alerts]] - document - docs/api/integration-guide.md
-- [[What It Checks_1]] - document - docs/vault/05 - Dependencies/openscap.md
+- [[api-reference]] - document - docs/api/api-reference.md
 - [[integration-guide]] - document - docs/api/integration-guide.md
-- [[openscap]] - document - docs/vault/05 - Dependencies/openscap.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,9 +42,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1006]]
-- 1 edge to [[_COMMUNITY_Community 371]]
+- 1 edge to [[_COMMUNITY_Community 1135]]
+- 1 edge to [[_COMMUNITY_Community 549]]
 
 ## Top bridge nodes
 - [[Integration Guide]] - degree 9, connects to 1 community
-- [[OpenClaw Integration (Primary Target)]] - degree 4, connects to 1 community
+- [[API Reference]] - degree 8, connects to 1 community

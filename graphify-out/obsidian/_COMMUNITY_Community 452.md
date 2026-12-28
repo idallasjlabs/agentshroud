@@ -19,7 +19,7 @@ members: 44
 - [[Alert]] - code - gateway/web/dashboard_endpoints.py
 - [[Alert counts by severity.]] - rationale - gateway/web/dashboard_endpoints.py
 - [[AlertStore]] - code - gateway/web/dashboard_endpoints.py
-- [[Any_81]] - code - gateway/web/dashboard_endpoints.py
+- [[Any_82]] - code - gateway/web/dashboard_endpoints.py
 - [[LogBuffer]] - code - gateway/web/dashboard_endpoints.py
 - [[LogRecord_3]] - code - gateway/web/dashboard_endpoints.py
 - [[Recent securityaudit log entries.      Optional ``bot=`` query parameter restr]] - rationale - gateway/web/dashboard_endpoints.py
@@ -61,7 +61,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 585]]
 
 ## Top bridge nodes
 - [[AlertStore]] - degree 8, connects to 1 community

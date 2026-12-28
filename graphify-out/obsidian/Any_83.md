@@ -1,35 +1,19 @@
 ---
-source_file: "scripts/discover_upstream_versions.py"
+source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 39"
-location: "L178"
+community: "Community 86"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_86
 ---
 
 # Any
 
 ## Connections
-- [[.dependabot_prs()_1]] - `references` [EXTRACTED]
-- [[.hub_tags()_1]] - `references` [EXTRACTED]
-- [[_agent_rows()]] - `references` [EXTRACTED]
-- [[_apply_row()]] - `references` [EXTRACTED]
-- [[_arg_rows()]] - `references` [EXTRACTED]
-- [[_conduit_row()]] - `references` [EXTRACTED]
-- [[_digest_for_tag()]] - `references` [EXTRACTED]
-- [[_image_rows()]] - `references` [EXTRACTED]
-- [[_report_rows()]] - `references` [EXTRACTED]
-- [[_retry()]] - `references` [EXTRACTED]
-- [[_row()]] - `references` [EXTRACTED]
-- [[_wazuh_row()]] - `references` [EXTRACTED]
-- [[apply_and_commit()]] - `references` [EXTRACTED]
-- [[apply_inventory()]] - `references` [EXTRACTED]
-- [[build_inventory()]] - `references` [EXTRACTED]
-- [[discover()]] - `references` [EXTRACTED]
-- [[fetch_dockerhub_tags()]] - `references` [EXTRACTED]
-- [[merge_green_dependabot()]] - `references` [EXTRACTED]
-- [[render_markdown()]] - `references` [EXTRACTED]
+- [[.to_dict()_15]] - `references` [EXTRACTED]
+- [[load_registry()]] - `references` [EXTRACTED]
+- [[plan_remediation()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_86

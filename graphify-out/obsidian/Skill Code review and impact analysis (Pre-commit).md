@@ -12,6 +12,7 @@ tags:
 # Skill: Code review and impact analysis (Pre-commit)
 
 ## Connections
+- [[Dead-code audit mode]] - `contains` [EXTRACTED]
 - [[Owned testing types]] - `contains` [EXTRACTED]
 - [[SKILL_18]] - `contains` [EXTRACTED]
 - [[Steps]] - `contains` [EXTRACTED]

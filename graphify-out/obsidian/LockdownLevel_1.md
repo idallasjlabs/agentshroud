@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "Community 226"
+community: "Community 1239"
 location: "L44"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_226
+  - community/Community_1239
 ---
 
 # LockdownLevel
@@ -74,4 +74,4 @@ tags:
 - [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
 - [[test_soc_edge.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_226
+#graphify/code #graphify/INFERRED #community/Community_1239

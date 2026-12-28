@@ -52,17 +52,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 1097]]
-- 8 edges to [[_COMMUNITY_Community 233]]
+- 8 edges to [[_COMMUNITY_Community 1097]]
+- 6 edges to [[_COMMUNITY_Community 233]]
 - 6 edges to [[_COMMUNITY_Community 580]]
 - 4 edges to [[_COMMUNITY_Community 490]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 254]]
+- 3 edges to [[_COMMUNITY_Community 684]]
+- 2 edges to [[_COMMUNITY_Community 585]]
+- 2 edges to [[_COMMUNITY_Community 2069]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
+- [[get_wazuh_summary()]] - degree 14, connects to 5 communities
+- [[get_falco_summary()]] - degree 13, connects to 4 communities
 - [[generate_summary()_3]] - degree 12, connects to 4 communities
-- [[get_wazuh_summary()]] - degree 14, connects to 3 communities
-- [[get_falco_summary()]] - degree 13, connects to 2 communities
-- [[wazuh_client.py]] - degree 10, connects to 2 communities
+- [[wazuh_client.py]] - degree 10, connects to 3 communities
 - [[TestWazuhParser]] - degree 8, connects to 2 communities

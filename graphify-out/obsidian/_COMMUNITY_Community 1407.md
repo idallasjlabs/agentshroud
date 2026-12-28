@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 1407
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[TestClient with a stubbed proxy IP that passes the network allowlist.]] - rationale - gateway/tests/test_v1_models_synthetic.py
-- [[client()_19]] - code - gateway/tests/test_v1_models_synthetic.py
-- [[test_v1_messages_still_goes_through_proxy()]] - code - gateway/tests/test_v1_models_synthetic.py
-- [[test_v1_models_get_returns_synthetic_200()]] - code - gateway/tests/test_v1_models_synthetic.py
-- [[test_v1_models_post_still_goes_through_proxy()]] - code - gateway/tests/test_v1_models_synthetic.py
-- [[test_v1_models_synthetic.py]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[.test_blocked_entries()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_failed_entries()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_filter_by_agent()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_filter_by_server()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_filter_by_tool()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_generate_report()]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestAuditQueries]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 1236]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 228]]
+- 1 edge to [[_COMMUNITY_Community 305]]
 
 ## Top bridge nodes
-- [[client()_19]] - degree 3, connects to 1 community
+- [[TestAuditQueries]] - degree 20, connects to 5 communities

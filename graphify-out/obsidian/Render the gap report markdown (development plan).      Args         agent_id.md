@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "Community 183"
+community: "Community 7"
 location: "L1173"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_7
 ---
 
 # Render the gap report markdown (development plan).      Args:         agent_id:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[render_gap_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_183
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

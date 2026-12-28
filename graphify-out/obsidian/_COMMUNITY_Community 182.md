@@ -61,20 +61,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 457]]
-- 18 edges to [[_COMMUNITY_Community 620]]
-- 15 edges to [[_COMMUNITY_Community 23]]
+- 26 edges to [[_COMMUNITY_Community 481]]
+- 19 edges to [[_COMMUNITY_Community 620]]
 - 12 edges to [[_COMMUNITY_Community 299]]
+- 9 edges to [[_COMMUNITY_Community 23]]
 - 6 edges to [[_COMMUNITY_Community 248]]
-- 3 edges to [[_COMMUNITY_Community 481]]
-- 3 edges to [[_COMMUNITY_Community 2070]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 5 edges to [[_COMMUNITY_Community 457]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[KeyRotationConfig_1]] - degree 44, connects to 7 communities
-- [[RotationStatus]] - degree 20, connects to 7 communities
-- [[CredentialValidator]] - degree 21, connects to 6 communities
+- [[KeyRotationConfig_1]] - degree 44, connects to 6 communities
+- [[CredentialValidator]] - degree 21, connects to 5 communities
+- [[RotationStatus]] - degree 20, connects to 5 communities
+- [[CredentialRotationPolicy_1]] - degree 24, connects to 4 communities
 - [[test_key_rotation.py]] - degree 16, connects to 4 communities
-- [[key_rotation.py]] - degree 10, connects to 4 communities

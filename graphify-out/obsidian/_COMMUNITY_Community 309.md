@@ -1,15 +1,14 @@
 ---
 type: community
-members: 28
+members: 27
 ---
 
 # Community 309
 
-**Members:** 28 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[._has_fabricated_match()]] - code - gateway/tests/test_outbound_filter.py
-- [[.setup_method()_18]] - code - gateway/tests/test_outbound_filter.py
 - [[.test_blocked_unauthorized_command()]] - code - gateway/tests/test_outbound_filter.py
 - [[.test_blocking_suspicious_code_execution()]] - code - gateway/tests/test_outbound_filter.py
 - [[.test_case_insensitive()_1]] - code - gateway/tests/test_outbound_filter.py
@@ -45,8 +44,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 881]]
+- 2 edges to [[_COMMUNITY_Community 881]]
+- 2 edges to [[_COMMUNITY_Community 149]]
 
 ## Top bridge nodes
-- [[TestFabricatedSecurityNotice]] - degree 19, connects to 1 community
-- [[.setup_method()_18]] - degree 2, connects to 1 community
+- [[TestFabricatedSecurityNotice]] - degree 19, connects to 2 communities

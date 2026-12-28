@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "Community 510"
+community: "Community 6"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_510
+  - community/Community_6
 ---
 
 # TrustLevel
@@ -75,4 +75,4 @@ tags:
 - [[test_trust_manager.py]] - `imports` [EXTRACTED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_510
+#graphify/code #graphify/INFERRED #community/Community_6

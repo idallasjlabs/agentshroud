@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "code"
 community: "Community 37"
-location: "L143"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED

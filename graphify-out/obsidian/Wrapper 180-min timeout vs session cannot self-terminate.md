@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-26.md"
 type: "concept"
-community: "Community 108"
+community: "Community 351"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_351
 ---
 
 # Wrapper 180-min timeout vs session cannot self-terminate
@@ -14,4 +14,4 @@ tags:
 - [[Same-day reinvocation verify-only, no rebuild]] - `semantically_similar_to` [INFERRED]
 - [[upgrade-2026-09-26]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_108
+#graphify/concept #graphify/EXTRACTED #community/Community_351

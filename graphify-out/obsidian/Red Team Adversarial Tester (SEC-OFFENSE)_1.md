@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-sec-offense/README.md"
 type: "document"
-community: "Community 83"
+community: "Community 1690"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_1690
 ---
 
 # Red Team Adversarial Tester (SEC-OFFENSE)
@@ -18,4 +18,4 @@ tags:
 - [[Related Skills_88]] - `contains` [EXTRACTED]
 - [[Usage_90]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_83
+#graphify/document #graphify/EXTRACTED #community/Community_1690

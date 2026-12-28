@@ -2,7 +2,7 @@
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
 community: "Community 1497"
-location: "L1432"
+location: "L1436"
 tags:
   - graphify/code
   - graphify/EXTRACTED

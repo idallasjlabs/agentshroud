@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "code"
-community: "Community 549"
+community: "Community 38"
 location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_549
+  - community/Community_38
 ---
 
 # SSHResult
@@ -38,4 +38,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_549
+#graphify/code #graphify/INFERRED #community/Community_38

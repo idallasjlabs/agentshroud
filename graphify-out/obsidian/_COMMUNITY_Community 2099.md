@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2099
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.check_for_exif()]] - code - gateway/security/metadata_guard.py
-- [[.sanitize_image_metadata()]] - code - gateway/security/metadata_guard.py
-- [[Check if binary data contains EXIF metadata.]] - rationale - gateway/security/metadata_guard.py
-- [[Remove EXIF metadata from image data if present.]] - rationale - gateway/security/metadata_guard.py
+- [[get_activity_summary returns a by_bot breakdown keyed by bot_id.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_summary_includes_by_bot()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,8 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[.check_for_exif()]] - degree 3, connects to 1 community
-- [[.sanitize_image_metadata()]] - degree 3, connects to 1 community
+- [[test_get_activity_summary_includes_by_bot()]] - degree 2, connects to 1 community

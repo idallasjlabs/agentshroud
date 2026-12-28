@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "Community 2101"
+community: "Community 40"
 location: "L234"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2101
+  - community/Community_40
 ---
 
 # Clean up a user's isolated directory.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._cleanup_user_directory()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2101
+#graphify/rationale #graphify/EXTRACTED #community/Community_40

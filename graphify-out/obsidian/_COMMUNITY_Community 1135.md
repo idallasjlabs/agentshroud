@@ -28,7 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1006]]
+- 1 edge to [[_COMMUNITY_Community 417]]
 
 ## Top bridge nodes
 - [[Route map (by router)]] - degree 11, connects to 1 community

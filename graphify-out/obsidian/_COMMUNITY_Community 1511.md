@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Community 1511
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.test_apply_writes_registry_and_gap()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_dry_run_writes_nothing()_1]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_gap_report_reflects_full_registry_not_just_this_runs_delta()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_unknown_agent_errors()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[TestMain_1]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_audit_chain_valid()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_blocked_request_audited()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_no_audit_chain_no_crash()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_request_audited()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_response_audited()]] - code - gateway/tests/test_web_proxy.py
+- [[Proxy works without an audit chain.]] - rationale - gateway/tests/test_web_proxy.py
+- [[TestAuditChain_1]] - code - gateway/tests/test_web_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,13 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 459]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 714]]
 
 ## Top bridge nodes
-- [[TestMain_1]] - degree 6, connects to 2 communities
-- [[.test_apply_writes_registry_and_gap()]] - degree 3, connects to 2 communities
-- [[.test_gap_report_reflects_full_registry_not_just_this_runs_delta()]] - degree 3, connects to 2 communities
-- [[.test_dry_run_writes_nothing()_1]] - degree 2, connects to 1 community
-- [[.test_unknown_agent_errors()]] - degree 2, connects to 1 community
+- [[TestAuditChain_1]] - degree 12, connects to 4 communities
+- [[.test_no_audit_chain_no_crash()]] - degree 3, connects to 1 community

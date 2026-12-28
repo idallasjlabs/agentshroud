@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 688"
-location: "L882"
+community: "Community 839"
+location: "L897"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_688
+  - community/Community_839
 ---
 
 # [Unreleased] — feat/v0.8.0-enforcement-hardening (session 3 — 2026-03-15)
@@ -23,4 +23,4 @@ tags:
 - [[Tests_2]] - `contains` [EXTRACTED]
 - [[Tranche Status]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_688
+#graphify/document #graphify/EXTRACTED #community/Community_839

@@ -1,21 +1,15 @@
 ---
 type: community
-members: 8
+members: 2
 ---
 
 # Community 2052
 
-**Members:** 8 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_env_token_and_url_used()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_explicit_args_win()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_gateway_password_fallback()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_missing_token_raises_value_error()]] - code - gateway/tests/test_cli_coverage.py
-- [[Build SCLClient from args or environment variables.]] - rationale - gateway/cli/client.py
-- [[TestClientFromEnv]] - code - gateway/tests/test_cli_coverage.py
-- [[client.py]] - code - gateway/cli/client.py
-- [[client_from_env()]] - code - gateway/cli/client.py
+- [[.flush()]] - code - gateway/ingest_api/alert_telegram_relay.py
+- [[Await in-flight sends (testshutdown helper).]] - rationale - gateway/ingest_api/alert_telegram_relay.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 270]]
-- 2 edges to [[_COMMUNITY_Community 273]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[client_from_env()]] - degree 9, connects to 2 communities
-- [[TestClientFromEnv]] - degree 6, connects to 2 communities
-- [[client.py]] - degree 3, connects to 2 communities
+- [[.flush()]] - degree 2, connects to 1 community

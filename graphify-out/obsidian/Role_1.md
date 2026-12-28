@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "Community 71"
+community: "Community 1"
 location: "L25"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_71
+  - community/Community_1
 ---
 
 # Role
@@ -17,7 +17,7 @@ tags:
 - [[.set_user_role()_1]] - `references` [EXTRACTED]
 - [[Action_1]] - `uses` [INFERRED]
 - [[Any_61]] - `uses` [INFERRED]
-- [[Any_79]] - `uses` [INFERRED]
+- [[Any_80]] - `uses` [INFERRED]
 - [[AuthRequired]] - `uses` [INFERRED]
 - [[Enum]] - `inherits` [EXTRACTED]
 - [[Exception_1]] - `uses` [INFERRED]
@@ -140,4 +140,4 @@ tags:
 - [[test_tool_acl.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_71
+#graphify/code #graphify/INFERRED #community/Community_1

@@ -48,9 +48,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 22 edges to [[_COMMUNITY_Community 42]]
 - 20 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 252]]
+- 3 edges to [[_COMMUNITY_Community 367]]
 - 2 edges to [[_COMMUNITY_Community 1]]
 - 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
 - [[FakeAuditStore]] - degree 11, connects to 4 communities

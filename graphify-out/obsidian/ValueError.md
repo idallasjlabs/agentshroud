@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 198"
+community: "Community 88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/Community_88
 ---
 
 # ValueError
@@ -16,4 +16,4 @@ tags:
 - [[SkillScanError]] - `inherits` [EXTRACTED]
 - [[VaultPathError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/Community_88

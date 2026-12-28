@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
 community: "Community 30"
-location: "L246"
+location: "L322"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -40,6 +40,7 @@ tags:
 - [[._suppress_qwen3_thinking()]] - `method` [EXTRACTED]
 - [[._widen_optional_tool_param_types()]] - `method` [EXTRACTED]
 - [[.get_stats()_4]] - `method` [EXTRACTED]
+- [[.proxy_image_generation()]] - `method` [EXTRACTED]
 - [[.proxy_messages()]] - `method` [EXTRACTED]
 - [[.proxy_messages_streaming()]] - `method` [EXTRACTED]
 - [[LLMProxy_1]] - `uses` [INFERRED]

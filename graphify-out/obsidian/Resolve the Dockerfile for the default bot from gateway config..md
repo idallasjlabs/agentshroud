@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "Community 220"
+community: "Community 22"
 location: "L496"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_220
+  - community/Community_22
 ---
 
 # Resolve the Dockerfile for the default bot from gateway config.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_get_default_bot_dockerfile()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_220
+#graphify/rationale #graphify/EXTRACTED #community/Community_22

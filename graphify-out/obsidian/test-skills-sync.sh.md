@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PYTHONPATH]] - `defines` [EXTRACTED]
 - [[SKILLGUARD_TEST_DEST_ROOT]] - `defines` [EXTRACTED]
-- [[check()_6]] - `defines` [EXTRACTED]
+- [[check()_7]] - `defines` [EXTRACTED]
 - [[test-skills-sync.sh script]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1523

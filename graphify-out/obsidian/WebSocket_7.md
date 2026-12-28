@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 22"
+community: "Community 107"
 location: "L905"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_22
+  - community/Community_107
 ---
 
 # WebSocket
@@ -18,4 +18,4 @@ tags:
 - [[ws_logs()]] - `references` [EXTRACTED]
 - [[ws_updates()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_22
+#graphify/code #graphify/INFERRED #community/Community_107

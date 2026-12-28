@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 627"
+community: "Community 459"
 location: "L8703"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_627
+  - community/Community_459
 ---
 
 # proxy_request returns 502 sentinel when file download raises.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_proxy_request_file_download_error_returns_502()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_627
+#graphify/rationale #graphify/EXTRACTED #community/Community_459

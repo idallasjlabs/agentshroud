@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2104
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.add_alert_callback()]] - code - gateway/security/multi_turn_tracker.py
-- [[Add a callback function for alerts.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[callable]] - code - gateway/security/multi_turn_tracker.py
+- [[Real Telegram UIDs (9-10 digits) must NOT be pruned.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_pruner_real_telegram_uids_not_flagged()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[.add_alert_callback()]] - degree 3, connects to 1 community
+- [[test_pruner_real_telegram_uids_not_flagged()]] - degree 2, connects to 1 community

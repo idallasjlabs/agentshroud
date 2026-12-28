@@ -184,6 +184,7 @@ tags:
 - [[test_main_endpoints.py]] - `imports_from` [EXTRACTED]
 - [[test_progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 - [[test_report_store.py]] - `imports_from` [EXTRACTED]
+- [[test_v1_models_synthetic.py]] - `imports_from` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 - [[verify_killswitch()]] - `contains` [EXTRACTED]
 - [[version_routes.py]] - `imports_from` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_pipeline.py"
 type: "code"
-community: "Community 100"
+community: "Community 81"
 location: "L156"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_100
+  - community/Community_81
 ---
 
 # TestInboundPipelineExceptionNonOwner
@@ -18,4 +18,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_telegram_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_100
+#graphify/code #graphify/INFERRED #community/Community_81

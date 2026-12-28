@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_enforce.py"
 type: "rationale"
-community: "Community 1310"
+community: "Community 5"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1310
+  - community/Community_5
 ---
 
 # Test denylist wildcard matching.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_denylist_wildcards()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1310
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

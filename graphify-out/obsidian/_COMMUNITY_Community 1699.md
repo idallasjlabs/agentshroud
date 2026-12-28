@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 1699
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.hardening()]] - code - gateway/tests/test_approval_hardening.py
-- [[Create approval hardening instance for testing.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[check()_15]] - code - tests/startup_smoke/test_hermes_image_gen_flux.sh
+- [[get()_1]] - code - tests/startup_smoke/test_hermes_image_gen_flux.sh
+- [[run_block()_1]] - code - tests/startup_smoke/test_hermes_image_gen_flux.sh
+- [[test_hermes_image_gen_flux.sh]] - code - tests/startup_smoke/test_hermes_image_gen_flux.sh
+- [[test_hermes_image_gen_flux.sh script]] - code - tests/startup_smoke/test_hermes_image_gen_flux.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +20,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_1699
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 156]]
-
-## Top bridge nodes
-- [[.hardening()]] - degree 3, connects to 2 communities

@@ -2,7 +2,7 @@
 source_file: "docs/project-map/src/collect.py"
 type: "code"
 community: "Community 1684"
-location: "L784"
+location: "L785"
 tags:
   - graphify/code
   - graphify/EXTRACTED

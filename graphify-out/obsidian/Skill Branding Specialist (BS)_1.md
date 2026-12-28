@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-bs/SKILL.md"
 type: "document"
-community: "Community 638"
+community: "Community 98"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_638
+  - community/Community_98
 ---
 
 # Skill: Branding Specialist (BS)
@@ -21,4 +21,4 @@ tags:
 - [[SKILL_13]] - `contains` [EXTRACTED]
 - [[SKILL_19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_638
+#graphify/document #graphify/EXTRACTED #community/Community_98

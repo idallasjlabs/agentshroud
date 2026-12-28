@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_hermes_edge_delegate_profile.sh"
+source_file: "tests/startup_smoke/test_hermes_cron_html_email.sh"
 type: "code"
-community: "Community 1531"
-location: "L34"
+community: "Community 1751"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1531
+  - community/Community_1751
 ---
 
 # check()
 
 ## Connections
-- [[test_hermes_edge_delegate_profile.sh]] - `defines` [EXTRACTED]
-- [[test_hermes_edge_delegate_profile.sh script]] - `calls` [EXTRACTED]
+- [[test_hermes_cron_html_email.sh]] - `defines` [EXTRACTED]
+- [[test_hermes_cron_html_email.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1531
+#graphify/code #graphify/EXTRACTED #community/Community_1751
