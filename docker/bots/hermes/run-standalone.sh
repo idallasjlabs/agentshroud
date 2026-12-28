@@ -303,6 +303,11 @@ cmd_up() {
   # labels — tag it explicitly so scripts/post-deploy-check.sh can resolve
   # the real container by label instead of a hardcoded name, the same
   # principle as the compose-label lookup above in _wait_for_gateway_healthy.
+  # Image generation: config.yaml image_gen (key_env FLUX_API_KEY) -> gateway:8080/v1
+  # -> local FLUX server. Compose's hermes environment never reaches this
+  # `docker run` container, so the variable must be passed here. "local" is the
+  # FLUX server's fixed placeholder, not a credential; the gateway sets its own key.
+  _FLUX_PLACEHOLDER_KEY="local"  # pragma: allowlist secret
   docker run -d \
     --name "$CONTAINER" \
     --hostname "$CONTAINER" \
@@ -341,6 +346,8 @@ cmd_up() {
     -e AGENTSHROUD_EDGE_CANARIES \
     -e TZ="${HERMES_TZ:-America/New_York}" \
     -e SEARXNG_URL="${SEARXNG_URL:-http://searxng-local:8080}" \
+    -e FLUX_API_KEY="${_FLUX_PLACEHOLDER_KEY}" \
+    -e AGENTSHROUD_IMAGE_GEN_BASE_URL="${AGENTSHROUD_IMAGE_GEN_BASE_URL:-http://gateway:8080/v1}" \
     -e API_SERVER_ENABLED="1" \
     -e API_SERVER_HOST="0.0.0.0" \
     -e API_SERVER_PORT="8642" \

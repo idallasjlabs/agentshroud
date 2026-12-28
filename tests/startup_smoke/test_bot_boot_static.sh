@@ -480,6 +480,16 @@ check "S26: secrets-readers grants read to listed accounts only, skips invalid/u
 chmod -R u+rwx "$_s26_dir" 2>/dev/null || true
 rm -rf "$_s26_dir" "$_s26_home"
 
+# S27: Hermes is started by run-standalone.sh (`docker run`), not compose, so
+# compose's hermes environment never reaches it. config.yaml's image_gen block
+# names key_env FLUX_API_KEY; without that variable in the container, Hermes's
+# image plugin has no key and image generation fails (dev, 2026-12-28, after
+# PR #694 set it only in docker-compose.yml).
+_s27_tmpl_key="$(grep -E '^[[:space:]]*key_env:' "$REPO/docker/config/hermes/config.yaml.tmpl" | head -1 | sed -E 's/.*key_env:[[:space:]]*"?([A-Z_]+)"?.*/\1/')"
+check "S27: run-standalone.sh (Hermes) passes the image_gen key_env (${_s27_tmpl_key:-none}) into the container" \
+    "$([[ -n "$_s27_tmpl_key" ]] && grep -qE -- "-e ${_s27_tmpl_key}=" "$hermes_run_sh" && echo true || echo false)" \
+    "no '-e ${_s27_tmpl_key}=' in run-standalone.sh"
+
 # ── Summary ────────────────────────────────────────────────────────────────
 echo ""
 total=$(( pass + fail ))
