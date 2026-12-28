@@ -1,6 +1,6 @@
 # Backup & Restore Runbook — AgentShroud
 
-> Last updated: 2026-02-18
+> Last updated: 2026-12-28
 
 ## What to Back Up
 
@@ -11,6 +11,7 @@
 | Source code | GitHub repo | Every push | High (already in git) |
 | Secrets | 1Password | On rotation | **Critical** (managed by 1Password) |
 | Database (if any) | `data/*.db` | Daily | High |
+| OpenClaw bot memory (workspace) | `memory-backups/` (prod) | Every 4 hours, automated | High |
 
 ## Backup Procedure
 
@@ -22,6 +23,23 @@ Add to crontab (`crontab -e`):
 # Daily backup at 02:00 UTC (create scripts/backup.sh from the manual procedure below)
 0 2 * * * /home/agentshroud-bot/Development/agentshroud/scripts/backup.sh
 ```
+
+### Bot memory (automated, prod)
+
+`scripts/backup-bot-memory.sh` archives the OpenClaw workspace (MEMORY.md,
+USER.md, TOOLS.md, HEARTBEAT.md, `memory/` daily logs, and the collaborator
+workspace) from the running `agentshroud-openclaw` container.
+
+- **Schedule:** launchd job `com.agentshroud.memory-backup` at 00, 04, 08, 12,
+  16 and 20 h (`scripts/launchd/com.agentshroud.memory-backup.plist`, installed
+  by `scripts/launchd/install.sh`). It runs by the wall clock, so a login
+  reload or sleep does not skip a run (SCRUM-854).
+- **Keeps (SCRUM-848):** the newest 6 four-hourly archives in
+  `memory-backups/`, one daily for 14 days in `memory-backups/daily/`, and the
+  same dailies on the NAS at `/Volumes/Backups/container-backups/agentshroud-memory`.
+- **Log:** `memory-backups/backup.log`, one `Backup OK` line per run.
+- **Exit codes:** 0 written (or `SKIP` when the container is not running),
+  1 archive failed, 3 archive written but the NAS copy failed (`OFFSITE FAILED`).
 
 ### Manual Backup
 
@@ -135,6 +153,8 @@ If the Pi is completely lost:
 | Daily backups | 7 days | Local `backups/` |
 | Weekly backups | 4 weeks | Off-site |
 | Monthly backups | 6 months | Off-site |
+| Bot memory, 4-hourly | newest 6 | Local `memory-backups/` |
+| Bot memory, daily | 14 days | Local `memory-backups/daily/` and NAS |
 
 Clean up old backups:
 ```bash
