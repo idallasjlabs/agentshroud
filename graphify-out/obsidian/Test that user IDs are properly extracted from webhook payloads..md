@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 432"
+community: "Community 13"
 location: "L279"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_432
+  - community/Community_13
 ---
 
 # Test that user IDs are properly extracted from webhook payloads.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_webhook_user_id_extraction()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_432
+#graphify/rationale #graphify/EXTRACTED #community/Community_13

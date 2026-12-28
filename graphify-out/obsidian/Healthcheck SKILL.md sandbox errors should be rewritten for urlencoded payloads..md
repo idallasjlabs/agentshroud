@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 43"
+community: "Community 2273"
 location: "L1744"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_2273
 ---
 
 # Healthcheck SKILL.md sandbox errors should be rewritten for urlencoded payloads.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_healthcheck_skill_sandbox_error_is_rewritten_for_form_payload()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/Community_2273

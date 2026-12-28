@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "rationale"
-community: "Community 2103"
+community: "Community 489"
 location: "L3249"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2103
+  - community/Community_489
 ---
 
 # Serve the unified SOC web dashboard.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[soc_dashboard()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2103
+#graphify/rationale #graphify/EXTRACTED #community/Community_489

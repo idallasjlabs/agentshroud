@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "Community 1010"
+community: "Community 79"
 location: "L165"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1010
+  - community/Community_79
 ---
 
 # PrivateRedactionEvent
@@ -20,4 +20,4 @@ tags:
 - [[RBACConfig_1]] - `uses` [INFERRED]
 - [[mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1010
+#graphify/code #graphify/INFERRED #community/Community_79

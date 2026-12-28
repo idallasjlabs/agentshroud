@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "Community 220"
+community: "Community 28"
 location: "L51"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_220
+  - community/Community_28
 ---
 
 # MCPPolicyAction
@@ -28,4 +28,4 @@ tags:
 - [[test_mcp_policy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_policy_default_failclosed.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_220
+#graphify/code #graphify/INFERRED #community/Community_28

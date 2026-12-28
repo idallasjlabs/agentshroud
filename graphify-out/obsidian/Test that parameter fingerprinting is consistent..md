@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "Community 1690"
+community: "Community 156"
 location: "L344"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1690
+  - community/Community_156
 ---
 
 # Test that parameter fingerprinting is consistent.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_parameter_fingerprinting_consistency()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1690
+#graphify/rationale #graphify/EXTRACTED #community/Community_156

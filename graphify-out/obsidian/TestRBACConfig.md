@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "Community 278"
+community: "Community 1"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/Community_1
 ---
 
 # TestRBACConfig
@@ -28,4 +28,4 @@ tags:
 - [[ToolTier_1]] - `uses` [INFERRED]
 - [[test_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/Community_1

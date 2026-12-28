@@ -1,11 +1,11 @@
 ---
 type: community
-members: 52
+members: 53
 ---
 
 # Community 714
 
-**Members:** 52 nodes
+**Members:** 53 nodes
 
 ## Members
 - [[.__init__()_226]] - code - gateway/tests/test_web_proxy_security.py
@@ -40,6 +40,7 @@ members: 52
 - [[MockEgressEvent]] - code - gateway/tests/test_web_proxy_security.py
 - [[MockThreatLevel]] - code - gateway/tests/test_web_proxy_security.py
 - [[MockURLResult]] - code - gateway/tests/test_web_proxy_security.py
+- [[ProxyAction]] - code - gateway/proxy/web_proxy.py
 - [[Record an audit entry in the hash chain.]] - rationale - gateway/proxy/web_proxy.py
 - [[Result of proxying a web request.]] - rationale - gateway/proxy/web_proxy.py
 - [[Scan a response body for prompt injection, PII, and hidden content.          Thi]] - rationale - gateway/proxy/web_proxy.py
@@ -69,15 +70,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 372]]
+- 19 edges to [[_COMMUNITY_Community 24]]
+- 12 edges to [[_COMMUNITY_Community 68]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 792]]
+- 1 edge to [[_COMMUNITY_Community 1511]]
+- 1 edge to [[_COMMUNITY_Community 857]]
 
 ## Top bridge nodes
+- [[ProxyAction]] - degree 31, connects to 8 communities
 - [[WebProxyResult]] - degree 16, connects to 4 communities
 - [[Any_33]] - degree 6, connects to 3 communities
 - [[test_web_proxy_security.py]] - degree 10, connects to 2 communities
 - [[.scan_response()]] - degree 5, connects to 2 communities
-- [[MockThreatLevel]] - degree 5, connects to 2 communities

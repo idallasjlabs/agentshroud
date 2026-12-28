@@ -59,8 +59,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 1239]]
 
 ## Top bridge nodes
 - [[SecurityError_1]] - degree 7, connects to 1 community

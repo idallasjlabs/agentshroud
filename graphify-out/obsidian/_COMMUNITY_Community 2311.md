@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.opencodeagentsi-kanban]] - document - .opencode/agents/i-kanban.md
-- [[Skill kanban_6]] - document - .opencode/agents/i-kanban.md
+- [[.test_info_filter_redaction_escalates_to_block_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Any outbound info-filter redaction should be blocked for collaborators.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,11 @@ members: 2
 TABLE source_file, type FROM #community/Community_2311
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+
+## Top bridge nodes
+- [[.test_info_filter_redaction_escalates_to_block_for_non_owner()]] - degree 4, connects to 3 communities

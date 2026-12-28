@@ -1,19 +1,25 @@
 ---
-source_file: "gateway/tests/test_resource_guard_wiring.py"
+source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "code"
-community: "Community 147"
-location: "L62"
+community: "Community 76"
+location: "L81"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_147
+  - graphify/EXTRACTED
+  - community/Community_76
 ---
 
 # Any
 
 ## Connections
-- [[._build_bridge()]] - `references` [EXTRACTED]
-- [[ResourceGuard]] - `uses` [INFERRED]
-- [[ResourceLimits]] - `uses` [INFERRED]
+- [[_Override]] - `references` [EXTRACTED]
+- [[_compose()]] - `references` [EXTRACTED]
+- [[_environment()]] - `references` [EXTRACTED]
+- [[_load()_1]] - `references` [EXTRACTED]
+- [[_merge()]] - `references` [EXTRACTED]
+- [[_networks()]] - `references` [EXTRACTED]
+- [[_published()]] - `references` [EXTRACTED]
+- [[_strip()]] - `references` [EXTRACTED]
+- [[_subnets()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_76

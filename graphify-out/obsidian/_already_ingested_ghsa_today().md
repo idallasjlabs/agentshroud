@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "Community 342"
+community: "Community 103"
 location: "L997"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/Community_103
 ---
 
 # _already_ingested_ghsa_today()
@@ -17,4 +17,4 @@ tags:
 - [[datetime_3]] - `references` [EXTRACTED]
 - [[ghsa_ingest_scheduler()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_342
+#graphify/code #graphify/EXTRACTED #community/Community_103

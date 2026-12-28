@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 1663
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[API Key Security]] - document - docs/security/security-architecture.md
-- [[Approval Queue Workflow]] - document - docs/security/security-architecture.md
-- [[Authentication and Authorization Framework]] - document - docs/security/security-architecture.md
-- [[Trust Level Progression]] - document - docs/security/security-architecture.md
+- [[Common Scenarios]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Scenario 1 New BrowserComputer]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Scenario 2 Safari Private Window]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Scenario 3 Multiple Computers]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Scenario 4 LostStolen Device]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Scenario 5 Clear All Devices (Nuclear Option)]] - document - docs/setup/DEVICE_PAIRING.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 331]]
 
 ## Top bridge nodes
-- [[Authentication and Authorization Framework]] - degree 4, connects to 1 community
+- [[Common Scenarios]] - degree 6, connects to 1 community

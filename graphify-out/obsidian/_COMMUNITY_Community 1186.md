@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 1186
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.export_leakage_report()]] - code - gateway/security/env_guard.py
-- [[.get_leakage_summary()]] - code - gateway/security/env_guard.py
-- [[.monitor_environment_access()]] - code - gateway/security/env_guard.py
-- [[Any_47]] - code - gateway/security/env_guard.py
-- [[Export leakage findings to a report file.]] - rationale - gateway/security/env_guard.py
-- [[Get summary of all detected leakages.]] - rationale - gateway/security/env_guard.py
-- [[Monitor an agent's environment access attempts.          Args             agent]] - rationale - gateway/security/env_guard.py
+- [[Dead-code audit mode_1]] - document - .agents/skills/i-cr/SKILL.md
+- [[Feedback Guidelines_1]] - document - .agents/skills/i-cr/SKILL.md
+- [[Ground Rules & Safety Constraints_1]] - document - .agents/skills/i-cr/SKILL.md
+- [[Output Format_18]] - document - .agents/skills/i-cr/SKILL.md
+- [[Production-Specific Review Checks_1]] - document - .agents/skills/i-cr/SKILL.md
+- [[Review Principles_1]] - document - .agents/skills/i-cr/SKILL.md
+- [[Role_47]] - document - .agents/skills/i-cr/SKILL.md
+- [[Skill Code Review (CR)_1]] - document - .agents/skills/i-cr/SKILL.md
+- [[Step-by-Step Execution Plan_1]] - document - .agents/skills/i-cr/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[.get_leakage_summary()]] - degree 4, connects to 1 community
-- [[.monitor_environment_access()]] - degree 3, connects to 1 community
-- [[.export_leakage_report()]] - degree 3, connects to 1 community
+- [[Skill Code Review (CR)_1]] - degree 7, connects to 1 community

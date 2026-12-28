@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "Community 269"
+community: "Community 107"
 location: "L71"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_269
+  - community/Community_107
 ---
 
 # Fetcher
@@ -18,4 +18,4 @@ tags:
 - [[CompetitorEntry_1]] - `uses` [INFERRED]
 - [[make_httpx_fetcher()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_269
+#graphify/code #graphify/INFERRED #community/Community_107

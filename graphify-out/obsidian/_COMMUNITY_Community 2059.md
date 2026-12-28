@@ -25,7 +25,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 541]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
 - [[TestAccessControl_2]] - degree 9, connects to 2 communities

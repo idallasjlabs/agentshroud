@@ -1,17 +1,16 @@
 ---
 type: community
-members: 51
+members: 38
 ---
 
 # Community 21
 
-**Members:** 51 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[.__init__()_48]] - code - gateway/proxy/mcp_proxy.py
+- [[.__init__()_202]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.__init__()_203]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.get_item()_2]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.remove()]] - code - gateway/proxy/mcp_proxy.py
 - [[.submit_tool_request()_4]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_approved_decision_allows()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_async_egress_filter_deny_uses_rule_as_reason()]] - code - gateway/tests/test_mcp_proxy_coverage.py
@@ -23,42 +22,30 @@ members: 51
 - [[.test_execution_redacts_admin_private_content()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_execution_with_none_content_skips_result_inspection()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_generic_exception()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_get_or_create_by_transport_and_caching()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_get_stats_after_allowed_call()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_get_stats_zero_and_after_calls()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_no_patterns_returns_unchanged()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_no_queue_allows_by_default()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_owner_bypasses_redaction()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_process_tool_call_blocks_on_denial()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_process_tool_result_handles_none_content()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_process_tool_result_redacts_private_data()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_redacts_nested_dict_list_tuple()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_sanitized_params_preferred_over_originals()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_server_error_response()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_server_error_response_without_message()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_shutdown_stops_all_connections()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_stop_all_clears_pool()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_successful_execution_with_result_inspection()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_sync_egress_filter_deny_blocks()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_timeout_error()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_tool_not_requiring_approval_allowed()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_unknown_server_returns_error_result()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.wait_for_decision()_4]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[ConnectionPool]] - code - gateway/proxy/mcp_proxy.py
 - [[FakeApprovalQueue]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[FakeConn]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[Pool of connections to MCP servers.]] - rationale - gateway/proxy/mcp_proxy.py
 - [[Stand-in connection injected into the proxy's pool.]] - rationale - gateway/tests/test_mcp_proxy_coverage.py
 - [[TestApprovalQueue]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[TestConnectionPool]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[TestEgressFilterPaths]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[TestEmitPrivacyEvent]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[TestExecuteToolCall]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[TestResultProcessingAndLifecycle]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[TestSanitizeAdminPrivateData]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[make_call()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[make_proxy()_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[test_mcp_proxy_coverage.py]] - code - gateway/tests/test_mcp_proxy_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,20 +55,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 1236]]
-- 30 edges to [[_COMMUNITY_Community 82]]
-- 26 edges to [[_COMMUNITY_Community 1254]]
-- 22 edges to [[_COMMUNITY_Community 33]]
-- 16 edges to [[_COMMUNITY_Community 305]]
-- 12 edges to [[_COMMUNITY_Community 228]]
-- 12 edges to [[_COMMUNITY_Community 79]]
-- 10 edges to [[_COMMUNITY_Community 1010]]
+- 54 edges to [[_COMMUNITY_Community 1236]]
+- 15 edges to [[_COMMUNITY_Community 33]]
+- 9 edges to [[_COMMUNITY_Community 79]]
+- 6 edges to [[_COMMUNITY_Community 305]]
+- 5 edges to [[_COMMUNITY_Community 228]]
 - 3 edges to [[_COMMUNITY_Community 42]]
 - 3 edges to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[FakeApprovalQueue]] - degree 27, connects to 9 communities
-- [[test_mcp_proxy_coverage.py]] - degree 32, connects to 8 communities
-- [[FakeConn]] - degree 30, connects to 8 communities
-- [[TestExecuteToolCall]] - degree 24, connects to 8 communities
-- [[TestApprovalQueue]] - degree 21, connects to 8 communities
+- [[FakeApprovalQueue]] - degree 27, connects to 6 communities
+- [[make_proxy()_1]] - degree 35, connects to 5 communities
+- [[FakeConn]] - degree 30, connects to 5 communities
+- [[TestExecuteToolCall]] - degree 24, connects to 5 communities
+- [[TestApprovalQueue]] - degree 21, connects to 5 communities

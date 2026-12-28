@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 1097"
+community: "Community 2069"
 location: "L2396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1097
+  - community/Community_2069
 ---
 
 # compute_scorecard()
@@ -74,4 +74,4 @@ tags:
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 - [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1097
+#graphify/code #graphify/EXTRACTED #community/Community_2069

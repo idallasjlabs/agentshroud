@@ -2,7 +2,7 @@
 source_file: ".agents/skills/i-code-reviewer/SKILL.md"
 type: "document"
 community: "Community 1620"
-location: "L20"
+location: "L59"
 tags:
   - graphify/document
   - graphify/EXTRACTED

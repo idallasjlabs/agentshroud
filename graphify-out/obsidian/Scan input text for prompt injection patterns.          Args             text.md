@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "rationale"
-community: "Community 19"
+community: "Community 149"
 location: "L706"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_149
 ---
 
 # Scan input text for prompt injection patterns.          Args:             text:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.scan()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/Community_149

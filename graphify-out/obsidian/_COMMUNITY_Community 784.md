@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 784
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Approval Queue Control]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
-- [[Approval Queue — Core Security Value]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[DEVICE_PAIRING]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Defense in Depth (Bot Instructions + Gateway + Audit Log)]] - rationale - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
-- [[Four-Layer Access Security Model (Password  Pairing  Allowlist  Approval)]] - rationale - docs/setup/DEVICE_PAIRING.md
-- [[MVP Recommendation (Option A)]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Multi-Layer .gitignore Secret Protection]] - rationale - docs/security/SECURITY_VERIFICATION.md
-- [[Multi-UserMulti-Tenant Threat Model (Reversal Driver)]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[SECURITY-IMPLEMENTATION-VERIFICATION]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
-- [[SECURITY-POLICY-FINAL]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[SECURITY_VALUE_PROPOSITION]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[SECURITY_VERIFICATION]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Ultra-Conservative Credential Display Policy]] - rationale - docs/security/SECURITY-POLICY-FINAL.md
+- [[.__call__()_14]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.__init__()_206]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.advance()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_blocks_inside_window_still_escalate()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_decay_off_by_default_blocks_never_age_out()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_level_of_reflects_decay_without_new_blocks()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_old_blocks_age_out_when_window_set()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_realert_after_full_decay()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_rejects_non_positive_window()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_suspension_is_sticky_under_decay()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[FakeClock]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestDecay]] - code - gateway/tests/test_progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,20 +29,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 242]]
-- 1 edge to [[_COMMUNITY_Community 421]]
-- 1 edge to [[_COMMUNITY_Community 526]]
-- 1 edge to [[_COMMUNITY_Community 631]]
-- 1 edge to [[_COMMUNITY_Community 171]]
-- 1 edge to [[_COMMUNITY_Community 480]]
-- 1 edge to [[_COMMUNITY_Community 319]]
-- 1 edge to [[_COMMUNITY_Community 527]]
-- 1 edge to [[_COMMUNITY_Community 821]]
-- 1 edge to [[_COMMUNITY_Community 331]]
+- 9 edges to [[_COMMUNITY_Community 226]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 301]]
+- 2 edges to [[_COMMUNITY_Community 1239]]
+- 2 edges to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[SECURITY_VALUE_PROPOSITION]] - degree 7, connects to 3 communities
-- [[SECURITY-POLICY-FINAL]] - degree 4, connects to 3 communities
-- [[SECURITY-IMPLEMENTATION-VERIFICATION]] - degree 4, connects to 1 community
-- [[SECURITY_VERIFICATION]] - degree 3, connects to 1 community
-- [[DEVICE_PAIRING]] - degree 3, connects to 1 community
+- [[FakeClock]] - degree 14, connects to 5 communities
+- [[TestDecay]] - degree 12, connects to 5 communities
+- [[.test_decay_off_by_default_blocks_never_age_out()]] - degree 4, connects to 1 community
+- [[.test_old_blocks_age_out_when_window_set()]] - degree 4, connects to 1 community
+- [[.test_blocks_inside_window_still_escalate()]] - degree 4, connects to 1 community

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_risk_classification()]] - code - gateway/tests/test_outbound_filter.py
-- [[Test response risk level classification.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Owner messages are now recorded with is_owner=True (not silently dropped).]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_owner_is_recorded_with_is_owner_flag()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[.test_risk_classification()]] - degree 2, connects to 1 community
+- [[test_owner_is_recorded_with_is_owner_flag()]] - degree 2, connects to 1 community

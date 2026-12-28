@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "Community 924"
+community: "Community 28"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_924
+  - community/Community_28
 ---
 
 # MCPPolicyDecision
@@ -25,4 +25,4 @@ tags:
 - [[mcp_policy.py]] - `contains` [EXTRACTED]
 - [[test_mcp_policy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_924
+#graphify/code #graphify/EXTRACTED #community/Community_28

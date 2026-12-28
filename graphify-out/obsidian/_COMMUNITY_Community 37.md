@@ -1,11 +1,11 @@
 ---
 type: community
-members: 85
+members: 93
 ---
 
 # Community 37
 
-**Members:** 85 nodes
+**Members:** 93 nodes
 
 ## Members
 - [[A real CVE always came from a GHSA advisory, so cve_id implies ghsa_id.]] - rationale - gateway/tests/test_agent_cve_registry.py
@@ -13,6 +13,7 @@ members: 85
 - [[ASH-HERMES-001 through 014 came from a hand audit (7 app-level, 7 found in     t]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[An agent with no version source must be refused, never verdicted.      Emitting]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[Any_40]] - code - gateway/security/agent_cve_registry.py
+- [[Any_75]] - code - gateway/tests/test_agent_cve_registry.py
 - [[Backward compatibility the default openclaw run must still exit 0.]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[CRITICAL GUARD no entry `id` may look like a real CVE id.      This is the load]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[CompletedProcess_1]] - code - gateway/tests/test_agent_cve_registry.py
@@ -23,12 +24,16 @@ members: 85
 - [[Hermes has no NATIVE GHSA advisory feed (nousresearchhermes-agent publishes]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[Import the triage script by path.      It must be registered in sys.modules befo]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[Return a summary of the advisory registry for the specified agent.      Counts a]] - rationale - gateway/security/agent_cve_registry.py
+- [[Rule every registry entry must meet (SCRUM-800).      defense_layers is always a]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[SCRUM-800 the daily sync writes a new advisory as under_review with no     defe]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[Same integrity guard as test_no_entry_id_looks_like_a_cve, extended to     the s]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[Synthetic ids are unique and numbered 1..N in list order for each agent.]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[The first curated OpenClaw entry (Feishu media download) survives migration.]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[The migration produced a real (non-zero) verified GHSA match set.]] - rationale - gateway/tests/test_agent_cve_registry.py
 - [[_all_entries()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[_defense_layer_violations()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[_hermes_by_title()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[_load_sync_script()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[_load_triage_module()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[_run_triage()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[cve_id must be either None or a real-looking CVE id — never junk.]] - rationale - gateway/tests/test_agent_cve_registry.py
@@ -50,7 +55,9 @@ members: 85
 - [[test_empty_bot_id_raises_key_error()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_entry_with_cve_id_also_has_ghsa_id()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_every_entry_id_is_synthetic_ash_ref()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_every_registry_meets_the_layer_rule()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_every_security_tool_entry_id_is_synthetic_ash_ref()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_fresh_sync_entry_passes_the_registry_layer_rule()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_gap_reports_are_per_agent()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_ghsa_id_field_only_holds_real_looking_ghsa_ids()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_all_cves_have_required_fields()]] - code - gateway/tests/test_agent_cve_registry.py
@@ -72,6 +79,7 @@ members: 85
 - [[test_hermes_symlink_entry_upstream_fix()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_verified_ids_are_never_fabricated()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_hermes_wechat_adapter_fully_mitigated()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_layer_rule_rejects_claims_without_assessment()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_no_entry_id_looks_like_a_cve()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_no_security_tool_entry_id_looks_like_a_cve()]] - code - gateway/tests/test_agent_cve_registry.py
 - [[test_openclaw_all_cves_have_required_fields()]] - code - gateway/tests/test_agent_cve_registry.py
@@ -103,10 +111,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 711]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 103]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
 - [[get_agent_cve_summary()]] - degree 26, connects to 4 communities
-- [[test_agent_cve_registry.py]] - degree 66, connects to 1 community
+- [[test_agent_cve_registry.py]] - degree 71, connects to 1 community

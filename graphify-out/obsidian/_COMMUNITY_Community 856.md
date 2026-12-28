@@ -29,10 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 367]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 367]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[TestGroupMemoryNamespaceIsolation]] - degree 13, connects to 4 communities
+- [[TestGroupMemoryNamespaceIsolation]] - degree 13, connects to 5 communities

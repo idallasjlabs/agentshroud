@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2103
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Fallback minimal dashboard when template file is missing.]] - rationale - gateway/soc/router.py
-- [[Serve the unified SOC web dashboard.]] - rationale - gateway/soc/router.py
-- [[_minimal_dashboard_html()]] - code - gateway/soc/router.py
-- [[soc_dashboard()]] - code - gateway/soc/router.py
+- [[IDs  10000 should be treated as test fixtures by the pruner heuristic.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_pruner_short_numeric_ids_are_test_fixtures()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[soc_dashboard()]] - degree 4, connects to 2 communities
-- [[_minimal_dashboard_html()]] - degree 3, connects to 1 community
+- [[test_pruner_short_numeric_ids_are_test_fixtures()]] - degree 2, connects to 1 community

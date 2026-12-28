@@ -40,7 +40,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_Community 182]]
 - 5 edges to [[_COMMUNITY_Community 620]]
-- 4 edges to [[_COMMUNITY_Community 457]]
+- 4 edges to [[_COMMUNITY_Community 481]]
 
 ## Top bridge nodes
 - [[MockValidator]] - degree 14, connects to 3 communities

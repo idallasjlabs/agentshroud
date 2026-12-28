@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_filter_xml_blocks.py"
 type: "rationale"
-community: "Community 103"
+community: "Community 19"
 location: "L178"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_19
 ---
 
 # Regular HTML-like tags that are NOT in the block list are not removed.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_does_not_filter_regular_html_tags()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_103
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

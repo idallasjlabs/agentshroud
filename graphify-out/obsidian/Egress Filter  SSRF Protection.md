@@ -1,11 +1,11 @@
 ---
 source_file: "docs/papers/agentshroud-whitepaper.md"
 type: "concept"
-community: "Community 193"
+community: "Community 225"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_225
 ---
 
 # Egress Filter / SSRF Protection
@@ -18,4 +18,4 @@ tags:
 - [[enforcement-audit-script.py (P0P1P2 module smoke test)]] - `implements` [EXTRACTED]
 - [[v0.8.0 Feature Interactive Egress Firewall + Observatory Mode]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_193
+#graphify/concept #graphify/EXTRACTED #community/Community_225

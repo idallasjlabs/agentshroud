@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[API Reference]] - document - docs/api/api-reference.md
-- [[AgentShroud v0.9.0]] - document - docs/api/integration-guide.md
-- [[AgentShroud v1.3.0]] - document - docs/api/api-reference.md
-- [[Authentication_1]] - document - docs/api/api-reference.md
-- [[Error responses]] - document - docs/api/api-reference.md
-- [[Example `GET managehealth`]] - document - docs/api/api-reference.md
-- [[Example `POST manageegress{request_id}approve`]] - document - docs/api/api-reference.md
-- [[Overview_9]] - document - docs/api/api-reference.md
-- [[Overview_10]] - document - docs/api/integration-guide.md
-- [[Source of truth]] - document - docs/api/api-reference.md
-- [[api-reference]] - document - docs/api/api-reference.md
+- [[.test_demotion_on_violations()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_failure_decreases_score()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_promotion_on_threshold()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_score_floor_at_zero()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_success_increases_score()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_violation_severe_penalty()]] - code - gateway/tests/test_trust_manager.py
+- [[Agent should be demoted on violations.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Agent should be promoted when score crosses threshold.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Score should not go below 0.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test earning and losing trust.]] - rationale - gateway/tests/test_trust_manager.py
+- [[TestTrustProgression]] - code - gateway/tests/test_trust_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 417]]
-- 1 edge to [[_COMMUNITY_Community 1135]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 969]]
 
 ## Top bridge nodes
-- [[API Reference]] - degree 8, connects to 1 community
-- [[AgentShroud v1.3.0]] - degree 4, connects to 1 community
-- [[AgentShroud v0.9.0]] - degree 2, connects to 1 community
+- [[TestTrustProgression]] - degree 11, connects to 2 communities

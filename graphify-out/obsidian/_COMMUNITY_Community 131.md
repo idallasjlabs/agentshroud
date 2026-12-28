@@ -1,27 +1,39 @@
 ---
 type: community
-members: 14
+members: 26
 ---
 
 # Community 131
 
-**Members:** 14 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[._call_slack_api()]] - code - gateway/proxy/slack_proxy.py
-- [[._intercept_connections_open()]] - code - gateway/proxy/slack_proxy.py
-- [[._is_owner_channel()]] - code - gateway/proxy/slack_proxy.py
-- [[.invite_channel_member()]] - code - gateway/proxy/slack_proxy.py
-- [[.kick_channel_member()]] - code - gateway/proxy/slack_proxy.py
-- [[.provision_group_channel()]] - code - gateway/proxy/slack_proxy.py
-- [[.proxy_outbound()]] - code - gateway/proxy/slack_proxy.py
-- [[Create a Slack channel for a group. Returns channel_id or None on failure.]] - rationale - gateway/proxy/slack_proxy.py
-- [[Intercept apps.connections.open rewrite the returned WSS URL to route         t]] - rationale - gateway/proxy/slack_proxy.py
-- [[Invite a Slack user to a channel. Returns True on success.]] - rationale - gateway/proxy/slack_proxy.py
-- [[POST to httpsslack.comapimethod with the bot token.]] - rationale - gateway/proxy/slack_proxy.py
-- [[Proxy a bot Slack Web API call through the security pipeline.          For messa]] - rationale - gateway/proxy/slack_proxy.py
-- [[Remove a Slack user from a channel. Returns True on success.]] - rationale - gateway/proxy/slack_proxy.py
-- [[Return True if channel is a DM with the configured owner.          In Slack, DM]] - rationale - gateway/proxy/slack_proxy.py
+- [[._load_custom_patterns()]] - code - gateway/security/tool_chain_analyzer.py
+- [[.analyzer()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.analyzer()_2]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_delete_file_mostly_irreversible()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_legitimate_file_path_passes()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_read_file_fully_reversible()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_reversibility_below_threshold_has_reasoning()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_shell_bleed_bypass_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_unknown_tool_defaults_low()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[Actions to take on suspicious chains.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ChainAction]] - code - gateway/security/tool_chain_analyzer.py
+- [[Create a ToolChainAnalyzer instance for testing.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Create a mock alert callback for testing._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[How reversible an action is (1.0 = fully reversible, 0.0 = irreversible).]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Load custom patterns from configuration.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ParamScanResult]] - code - gateway/security/tool_chain_analyzer.py
+- [[Result of scanning tool parameters for injection patterns.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ReversibilityScore]] - code - gateway/security/tool_chain_analyzer.py
+- [[Risk levels for tool call chains.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[RiskLevel_4]] - code - gateway/security/tool_chain_analyzer.py
+- [[TestReversibilityScoring]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[TestShellBleedPatterns]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[Verify expanded _PARAM_INJECTION_PATTERNS catch piped-interpreter and     heredo]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[mock_alert_callback()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[test_tool_chain_analyzer.py]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[tool_chain_analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +43,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 15]]
+- 8 edges to [[_COMMUNITY_Community 186]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 1391]]
+- 5 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 463]]
 
 ## Top bridge nodes
-- [[._call_slack_api()]] - degree 7, connects to 1 community
-- [[.proxy_outbound()]] - degree 5, connects to 1 community
-- [[._intercept_connections_open()]] - degree 4, connects to 1 community
-- [[._is_owner_channel()]] - degree 3, connects to 1 community
-- [[.provision_group_channel()]] - degree 3, connects to 1 community
+- [[test_tool_chain_analyzer.py]] - degree 12, connects to 4 communities
+- [[RiskLevel_4]] - degree 10, connects to 4 communities
+- [[ChainAction]] - degree 10, connects to 4 communities
+- [[ParamScanResult]] - degree 8, connects to 4 communities
+- [[ReversibilityScore]] - degree 8, connects to 4 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 148"
+community: "Community 1239"
 location: "L114"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_148
+  - community/Community_1239
 ---
 
 # _Denied
@@ -29,4 +29,4 @@ tags:
 - [[_write_budget()]] - `calls` [EXTRACTED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_148
+#graphify/code #graphify/INFERRED #community/Community_1239

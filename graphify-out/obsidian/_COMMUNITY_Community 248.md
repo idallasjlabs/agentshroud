@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 35
 ---
 
 # Community 248
 
-**Members:** 37 nodes
+**Members:** 35 nodes
 
 ## Members
 - [[EgressAllowlistResponse]] - code - gateway/web/management.py
@@ -26,7 +26,6 @@ members: 37
 - [[Serve the main management dashboard.]] - rationale - gateway/web/management.py
 - [[Serve the security modules page (dynamic — fetches live data).]] - rationale - gateway/web/management.py
 - [[Trigger manual rotation for a specific credential (owner only).]] - rationale - gateway/web/management.py
-- [[Update egress allowlist configuration (owner only).]] - rationale - gateway/web/management.py
 - [[Wazuh HIDS alerts and FIM events viewer.]] - rationale - gateway/web/management.py
 - [[approvals()]] - code - gateway/web/management.py
 - [[audit()_1]] - code - gateway/web/management.py
@@ -43,7 +42,6 @@ members: 37
 - [[rotate_credential()]] - code - gateway/web/management.py
 - [[security_overview()]] - code - gateway/web/management.py
 - [[ssh()]] - code - gateway/web/management.py
-- [[update_egress_allowlist()]] - code - gateway/web/management.py
 - [[wazuh_dashboard()]] - code - gateway/web/management.py
 
 ## Live Query (requires Dataview plugin)
@@ -54,18 +52,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 457]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 481]]
 - 6 edges to [[_COMMUNITY_Community 182]]
-- 3 edges to [[_COMMUNITY_Community 22]]
 - 2 edges to [[_COMMUNITY_Community 489]]
-- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 107]]
 - 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
 - [[management.py]] - degree 27, connects to 6 communities
-- [[EgressAllowlistUpdate]] - degree 6, connects to 3 communities
+- [[EgressAllowlistUpdate]] - degree 6, connects to 4 communities
 - [[EgressAllowlistResponse]] - degree 6, connects to 3 communities
 - [[rotate_credential()]] - degree 5, connects to 3 communities
-- [[update_egress_allowlist()]] - degree 7, connects to 2 communities
+- [[credentials_status()]] - degree 4, connects to 2 communities

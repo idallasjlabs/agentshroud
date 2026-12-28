@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "Community 463"
+community: "Community 38"
 location: "L397"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_463
+  - community/Community_38
 ---
 
 # Best-effort JSONL persistence for queue lifecycle events.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._append_audit_event()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_463
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

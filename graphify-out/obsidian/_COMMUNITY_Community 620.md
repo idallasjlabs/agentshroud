@@ -1,23 +1,23 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # Community 620
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 ## Members
 - [[.age_days()]] - code - gateway/security/key_rotation.py
 - [[.is_in_grace_period()]] - code - gateway/security/key_rotation.py
 - [[.manager()]] - code - gateway/tests/test_key_rotation.py
+- [[.register_credential()]] - code - gateway/security/key_rotation.py
 - [[.sample_credential()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_age_calculation()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_get_credential_status()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_get_health_score_all_healthy()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_get_health_score_mixed_states()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_grace_period_tracking()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_not_due_without_force_is_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
 - [[.test_register_credential()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_should_warn()]] - code - gateway/tests/test_key_rotation.py
 - [[Age of credential in days.]] - rationale - gateway/security/key_rotation.py
@@ -25,6 +25,7 @@ members: 27
 - [[Create a sample credential for testing.]] - rationale - gateway/tests/test_key_rotation.py
 - [[CredentialInfo]] - code - gateway/security/key_rotation.py
 - [[Information about a managed credential.]] - rationale - gateway/security/key_rotation.py
+- [[Register a credential for rotation management.]] - rationale - gateway/security/key_rotation.py
 - [[Test credential age calculation.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test credential registration.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test credential status reporting.]] - rationale - gateway/tests/test_key_rotation.py
@@ -44,16 +45,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 182]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 457]]
+- 19 edges to [[_COMMUNITY_Community 182]]
+- 8 edges to [[_COMMUNITY_Community 481]]
+- 5 edges to [[_COMMUNITY_Community 23]]
 - 5 edges to [[_COMMUNITY_Community 299]]
-- 1 edge to [[_COMMUNITY_Community 481]]
-- 1 edge to [[_COMMUNITY_Community 2070]]
+- 3 edges to [[_COMMUNITY_Community 457]]
 
 ## Top bridge nodes
-- [[CredentialInfo]] - degree 35, connects to 6 communities
+- [[CredentialInfo]] - degree 35, connects to 5 communities
 - [[TestKeyRotationManager]] - degree 15, connects to 3 communities
+- [[.register_credential()]] - degree 5, connects to 3 communities
 - [[.manager()]] - degree 4, connects to 2 communities
 - [[.test_should_warn()]] - degree 4, connects to 1 community
-- [[.test_age_calculation()]] - degree 3, connects to 1 community

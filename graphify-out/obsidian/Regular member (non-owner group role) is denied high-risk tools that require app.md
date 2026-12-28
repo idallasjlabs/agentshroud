@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "Community 2016"
+community: "Community 9"
 location: "L274"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2016
+  - community/Community_9
 ---
 
 # Regular member (non-owner group role) is denied high-risk tools that require app
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_member_denied_high_risk_tools_in_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2016
+#graphify/rationale #graphify/EXTRACTED #community/Community_9

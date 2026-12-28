@@ -1,60 +1,40 @@
 ---
 type: community
-members: 47
+members: 27
 ---
 
 # Community 110
 
-**Members:** 47 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.__init__()_40]] - code - gateway/proxy/forwarder.py
-- [[.forward()_1]] - code - gateway/proxy/forwarder.py
-- [[.get_stats()_2]] - code - gateway/proxy/forwarder.py
-- [[.health_check()_1]] - code - gateway/proxy/forwarder.py
-- [[.set_response_handler()]] - code - gateway/proxy/forwarder.py
-- [[.to_dict()_5]] - code - gateway/security/canary.py
-- [[Any_23]] - code - gateway/proxy/forwarder.py
-- [[Any_43]] - code - gateway/security/canary.py
-- [[Canary result should serialize to dict properly.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should detect that fake PII was stripped.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should fail proxy check with unhealthy forwarder.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should fail when no pipeline configured.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should pass proxy check with healthy forwarder.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should pass when pipeline is properly configured.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should verify audit chain integrity.]] - rationale - gateway/tests/test_canary.py
-- [[CanaryCheck]] - code - gateway/security/canary.py
-- [[CanaryResult]] - code - gateway/security/canary.py
-- [[Check if the OpenClaw backend is healthy.]] - rationale - gateway/proxy/forwarder.py
-- [[Configuration for the HTTP forwarder.]] - rationale - gateway/proxy/forwarder.py
-- [[Forward a request to the OpenClaw backend.]] - rationale - gateway/proxy/forwarder.py
-- [[ForwardResult]] - code - gateway/proxy/forwarder.py
-- [[ForwarderConfig]] - code - gateway/proxy/forwarder.py
-- [[Forwards sanitized requests to the OpenClaw backend.      In production, uses ai]] - rationale - gateway/proxy/forwarder.py
-- [[HTTPForwarder]] - code - gateway/proxy/forwarder.py
-- [[Individual canary check result.]] - rationale - gateway/security/canary.py
-- [[Result of forwarding a request.]] - rationale - gateway/proxy/forwarder.py
-- [[Result of running the canary system.]] - rationale - gateway/security/canary.py
-- [[Run the canary verification system.      Args         pipeline SecurityPipelin]] - rationale - gateway/security/canary.py
-- [[Set a mock response handler for testing.]] - rationale - gateway/proxy/forwarder.py
-- [[Verify canary message contains the expected fake PII.]] - rationale - gateway/tests/test_canary.py
-- [[Verify forwarder handles errors gracefully.]] - rationale - gateway/tests/test_e2e_proxy.py
-- [[canary.py]] - code - gateway/security/canary.py
-- [[forwarder()_1]] - code - gateway/tests/test_e2e_proxy.py
-- [[forwarder.py]] - code - gateway/proxy/forwarder.py
-- [[healthy_forwarder()]] - code - gateway/tests/test_canary.py
-- [[run_canary()]] - code - gateway/security/canary.py
-- [[test_canary.py]] - code - gateway/tests/test_canary.py
-- [[test_canary_fails_without_pipeline()]] - code - gateway/tests/test_canary.py
-- [[test_canary_message_contains_fake_pii()]] - code - gateway/tests/test_canary.py
-- [[test_canary_passes_with_pipeline()]] - code - gateway/tests/test_canary.py
-- [[test_canary_result_serialization()]] - code - gateway/tests/test_canary.py
-- [[test_canary_verifies_audit_chain()]] - code - gateway/tests/test_canary.py
-- [[test_canary_verifies_pii_stripping()]] - code - gateway/tests/test_canary.py
-- [[test_canary_with_healthy_forwarder()]] - code - gateway/tests/test_canary.py
-- [[test_canary_with_unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
-- [[test_forwarder_error_handling()]] - code - gateway/tests/test_e2e_proxy.py
-- [[unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[.__init__()_181]] - code - gateway/tests/test_forward_routing.py
+- [[._post_forward()]] - code - gateway/tests/test_forward_routing.py
+- [[.process_inbound()_3]] - code - gateway/tests/test_forward_routing.py
+- [[.process_outbound()_3]] - code - gateway/tests/test_forward_routing.py
+- [[.test_blocked_outbound_replaced_with_policy_notice()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_empty_user_id_does_not_elevate_trust()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_no_user_id_does_not_elevate_trust()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_non_owner_user_id_does_not_elevate_trust()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_owner_id_without_trusted_header_does_not_elevate_trust()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_owner_user_id_elevates_trust_to_full()]] - code - gateway/tests/test_forward_routing.py
+- [[A collaborator's user_id must NOT trigger the owner elevation.]] - rationale - gateway/tests/test_forward_routing.py
+- [[An empty string user_id must not match the owner.]] - rationale - gateway/tests/test_forward_routing.py
+- [[Inbound passes; outbound returns blocked=True with the original text intact.]] - rationale - gateway/tests/test_forward_routing.py
+- [[Minimal app_state for owner-trust tests.]] - rationale - gateway/tests/test_forward_routing.py
+- [[Pipeline mock that records the user_trust_level passed to process_outbound.]] - rationale - gateway/tests/test_forward_routing.py
+- [[Regression forward returned out_result.sanitized_message without checking]] - rationale - gateway/tests/test_forward_routing.py
+- [[Requests with no user_id must not be elevated to FULL.]] - rationale - gateway/tests/test_forward_routing.py
+- [[SCRUM-46 verify forward.py elevates trust to FULL for the owner's user_id.]] - rationale - gateway/tests/test_forward_routing.py
+- [[TestOutboundBlockedNotDelivered]] - code - gateway/tests/test_forward_routing.py
+- [[TestOwnerTrustElevation]] - code - gateway/tests/test_forward_routing.py
+- [[WS-E SCRUM-7374 a spoofed owner user_id in the body WITHOUT the         truste]] - rationale - gateway/tests/test_forward_routing.py
+- [[When request.user_id matches _owner_user_id (with the trusted header),         p]] - rationale - gateway/tests/test_forward_routing.py
+- [[_BlockedOutboundPipeline]] - code - gateway/tests/test_forward_routing.py
+- [[_TrustCaptor]] - code - gateway/tests/test_forward_routing.py
+- [[_make_trust_app_state()]] - code - gateway/tests/test_forward_routing.py
+- [[test_example_openclaw_hostname_matches_compose_container_hostname()]] - code - gateway/tests/test_forward_routing.py
+- [[test_forward_routing.py]] - code - gateway/tests/test_forward_routing.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,14 +44,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 96]]
+- 5 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 
 ## Top bridge nodes
-- [[run_canary()]] - degree 14, connects to 2 communities
-- [[test_canary.py]] - degree 19, connects to 1 community
-- [[HTTPForwarder]] - degree 15, connects to 1 community
-- [[ForwarderConfig]] - degree 11, connects to 1 community
-- [[test_forwarder_error_handling()]] - degree 5, connects to 1 community
+- [[test_forward_routing.py]] - degree 13, connects to 4 communities
+- [[_TrustCaptor]] - degree 13, connects to 3 communities
+- [[TestOwnerTrustElevation]] - degree 10, connects to 2 communities
+- [[_BlockedOutboundPipeline]] - degree 7, connects to 2 communities
+- [[_make_trust_app_state()]] - degree 6, connects to 2 communities

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2106
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.get_stats()_18]] - code - gateway/security/path_isolation.py
-- [[Get statistics about path isolation manager.]] - rationale - gateway/security/path_isolation.py
-- [[any]] - code - gateway/security/path_isolation.py
+- [[Short numeric UIDs ( 7 digits) must be silently dropped before any write.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_fixture_uid_writes_blocked()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[.get_stats()_18]] - degree 3, connects to 1 community
+- [[test_fixture_uid_writes_blocked()]] - degree 3, connects to 2 communities

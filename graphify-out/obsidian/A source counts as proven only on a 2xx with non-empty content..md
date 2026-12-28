@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "rationale"
-community: "Community 269"
+community: "Community 107"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_269
+  - community/Community_107
 ---
 
 # A source counts as proven only on a 2xx with non-empty content.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.ok()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_269
+#graphify/rationale #graphify/EXTRACTED #community/Community_107

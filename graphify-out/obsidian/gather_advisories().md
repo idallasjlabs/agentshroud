@@ -12,7 +12,7 @@ tags:
 # gather_advisories()
 
 ## Connections
-- [[Any_84]] - `references` [EXTRACTED]
+- [[Any_85]] - `references` [EXTRACTED]
 - [[Namespace]] - `references` [EXTRACTED]
 - [[Path_59]] - `calls` [EXTRACTED]
 - [[Return per-agent advisory lists from snapshot or live GitHub.]] - `rationale_for` [EXTRACTED]

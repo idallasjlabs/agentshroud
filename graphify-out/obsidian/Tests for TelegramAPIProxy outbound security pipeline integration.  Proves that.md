@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 1091"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1091
+  - community/Community_19
 ---
 
 # Tests for TelegramAPIProxy outbound security pipeline integration.  Proves that
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_telegram_proxy_outbound.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1091
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

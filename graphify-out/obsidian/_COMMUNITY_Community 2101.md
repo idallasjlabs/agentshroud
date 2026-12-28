@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2101
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[._cleanup_user_directory()]] - code - gateway/security/path_isolation.py
-- [[.end_user_session()]] - code - gateway/security/path_isolation.py
-- [[Clean up a user's isolated directory.]] - rationale - gateway/security/path_isolation.py
-- [[End a user session and optionally clean up their isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[get_activity_summary returns empty by_bot when no log file exists.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_summary_by_bot_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 1680]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[._cleanup_user_directory()]] - degree 4, connects to 2 communities
-- [[.end_user_session()]] - degree 3, connects to 1 community
+- [[test_get_activity_summary_by_bot_empty_when_no_file()]] - degree 2, connects to 1 community

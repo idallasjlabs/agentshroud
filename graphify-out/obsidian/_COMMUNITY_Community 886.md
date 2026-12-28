@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 886
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[._mock_websocket()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_connects_to_bridge_port_with_ws_scheme_and_query()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_encoded_slash_in_query_value_is_relayed()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_relays_text_and_bytes_both_directions()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_traversal_in_path_closes_without_connecting()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_traversal_in_query_closes_without_connecting()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_upstream_connect_failure_closes_gracefully()]] - code - gateway/tests/test_main_endpoints.py
-- [[A deadunreachable bridge must not raise out of the route --         it closes t]] - rationale - gateway/tests/test_main_endpoints.py
-- [[Relay the Hermes dashboard's WebSocket channels (apiws, apipub)     through]] - rationale - gateway/ingest_api/main.py
-- [[TestHermesDashboardWsProxy]] - code - gateway/tests/test_main_endpoints.py
-- [[Upstream URL must be ws (not http) at the bridge port, with         the cl]] - rationale - gateway/tests/test_main_endpoints.py
-- [[hermes_dashboard_ws_proxy()]] - code - gateway/ingest_api/main.py
-- [[hermes_dashboard_ws_proxy WebSocket counterpart of hermes_dashboard_proxy.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[.process_inbound()_6]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_attach_lockdown_replaces_instance()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_falco_critical_escalates_instance_shared_with_telegram()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_proxy_falls_back_to_private_instance_when_standalone()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_proxy_uses_injected_instance()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[FakePipelineResult]] - code - gateway/tests/test_progressive_lockdown.py
+- [[PassthroughPipeline]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TelegramAPIProxy_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestLifespanWiring]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestTelegramProxyInjection]] - code - gateway/tests/test_progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 8 edges to [[_COMMUNITY_Community 226]]
+- 8 edges to [[_COMMUNITY_Community 122]]
+- 6 edges to [[_COMMUNITY_Community 301]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 1239]]
 
 ## Top bridge nodes
-- [[TestHermesDashboardWsProxy]] - degree 11, connects to 2 communities
-- [[hermes_dashboard_ws_proxy()]] - degree 10, connects to 2 communities
-- [[._mock_websocket()]] - degree 8, connects to 1 community
-- [[.test_connects_to_bridge_port_with_ws_scheme_and_query()]] - degree 5, connects to 1 community
-- [[.test_encoded_slash_in_query_value_is_relayed()]] - degree 4, connects to 1 community
+- [[PassthroughPipeline]] - degree 11, connects to 5 communities
+- [[TelegramAPIProxy_1]] - degree 11, connects to 5 communities
+- [[TestTelegramProxyInjection]] - degree 8, connects to 5 communities
+- [[TestLifespanWiring]] - degree 7, connects to 5 communities
+- [[FakePipelineResult]] - degree 6, connects to 5 communities

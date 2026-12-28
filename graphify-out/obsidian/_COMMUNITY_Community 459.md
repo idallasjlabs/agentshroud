@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 459
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.test_confidence_is_bounded()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_low_confidence_partial_stays_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_mitigation_narrative_nonempty_when_applied()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_not_source_fixed_full_class_is_fully_mitigated_without_source_fix()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_not_source_fixed_partial_class_is_partially_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_source_fixed_full_class_is_fully_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_source_fixed_partial_class_upgrades_to_fully()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_uncovered_class_not_source_fixed_is_gap()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_uncovered_class_source_fixed_uses_source_fix()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_unknown_class_not_source_fixed_stays_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[A version guaranteed newer than the real pinned RUNNING_VERSION, for     tests t]] - rationale - gateway/tests/test_triage_cve_mitigations.py
-- [[TestTriageEntry]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[_entry()_1]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[_not_yet_fixed()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[test_triage_cve_mitigations.py]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_forward_file_download_aborts_at_size_limit()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_oversized_document_update_is_dropped()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_proxy_request_api_path_still_json_parsed()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_proxy_request_file_download_error_returns_502()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_proxy_request_file_prefix_returns_binary_sentinel()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_within_limit_document_update_passes()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Inbound update with document.file_size  limit must be dropped (CVE-2026-32049).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Inbound update with document.file_size within limit must pass (CVE-2026-32049).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestFileDownload]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Tests for _forward_file_download() and proxy_request() binary path.      Regress]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[_forward_file_download must raise when streamed bytes exceed limit (CVE-2026-320]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[proxy_request returns 502 sentinel when file download raises.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[proxy_request with path_prefix='file' returns _raw_body sentinel (no JSON parse]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[proxy_request without file prefix still JSON-parses the response.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +31,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 1511]]
-- 3 edges to [[_COMMUNITY_Community 1306]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 1419]]
+- 11 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[test_triage_cve_mitigations.py]] - degree 12, connects to 5 communities
-- [[_entry()_1]] - degree 15, connects to 3 communities
-- [[_not_yet_fixed()]] - degree 9, connects to 2 communities
-- [[TestTriageEntry]] - degree 12, connects to 1 community
-- [[.test_not_source_fixed_full_class_is_fully_mitigated_without_source_fix()]] - degree 4, connects to 1 community
+- [[TestFileDownload]] - degree 12, connects to 5 communities
+- [[.test_oversized_document_update_is_dropped()]] - degree 6, connects to 2 communities
+- [[.test_within_limit_document_update_passes()]] - degree 6, connects to 2 communities
+- [[.test_forward_file_download_aborts_at_size_limit()]] - degree 4, connects to 2 communities
+- [[.test_proxy_request_file_prefix_returns_binary_sentinel()]] - degree 3, connects to 1 community

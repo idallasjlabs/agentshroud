@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "rationale"
-community: "Community 278"
+community: "Community 1096"
 location: "L172"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Community_1096
 ---
 
 # get_merged_memory_for_user returns group section and private section separately.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_merged_memory_separates_group_and_dm()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/Community_1096

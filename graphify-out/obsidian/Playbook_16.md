@@ -2,7 +2,7 @@
 source_file: ".github/agents/i-code-reviewer.agent.md"
 type: "document"
 community: "Community 1589"
-location: "L41"
+location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED

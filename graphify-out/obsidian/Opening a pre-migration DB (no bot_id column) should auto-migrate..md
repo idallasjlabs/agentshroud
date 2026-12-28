@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "Community 436"
+community: "Community 78"
 location: "L347"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_436
+  - community/Community_78
 ---
 
 # Opening a pre-migration DB (no bot_id column) should auto-migrate.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_migration_adds_bot_id_column()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_436
+#graphify/rationale #graphify/EXTRACTED #community/Community_78

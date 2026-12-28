@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "Community 752"
+community: "Community 91"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_752
+  - community/Community_91
 ---
 
 # ManifestEntry
@@ -28,4 +28,4 @@ tags:
 - [[manifest.py]] - `contains` [EXTRACTED]
 - [[test_skills_manifest_sync.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_752
+#graphify/code #graphify/INFERRED #community/Community_91

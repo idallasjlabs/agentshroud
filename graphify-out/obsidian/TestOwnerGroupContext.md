@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "code"
-community: "Community 662"
+community: "Community 9"
 location: "L298"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_662
+  - community/Community_9
 ---
 
 # TestOwnerGroupContext
@@ -23,4 +23,4 @@ tags:
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[test_group_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_662
+#graphify/code #graphify/INFERRED #community/Community_9

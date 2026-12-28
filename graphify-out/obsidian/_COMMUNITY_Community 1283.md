@@ -1,11 +1,11 @@
 ---
 type: community
-members: 42
+members: 34
 ---
 
 # Community 1283
 
-**Members:** 42 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[1. Clone]] - document - README.md
@@ -13,30 +13,22 @@ members: 42
 - [[3. Start the stack]] - document - README.md
 - [[4. Verify]] - document - README.md
 - [[5. (Optional) Voice Terminal — ESP32-S3-BOX-3]] - document - README.md
-- [[75 Security Modules]] - document - README.md
 - [[Acknowledgments]] - document - README.md
-- [[Agent Containment]] - document - README.md
 - [[AgentShroud vs Unprotected Agent]] - document - README.md
 - [[Architecture]] - document - README.md
-- [[CHANGELOG]] - document - CHANGELOG.md
 - [[CONTRIBUTING]] - document - CONTRIBUTING.md
-- [[Content & Context Guards]] - document - README.md
 - [[Control Centers]] - document - README.md
 - [[Core Objectives]] - document - README.md
-- [[Core Security Pipeline]] - document - README.md
 - [[Development]] - document - README.md
 - [[Development Resources]] - document - README.md
 - [[Documentation_1]] - document - README.md
 - [[Example Configurations]] - document - README.md
-- [[Infrastructure & Monitoring]] - document - README.md
 - [[Media]] - document - README.md
 - [[Prerequisites]] - document - README.md
-- [[Proxy & Network Layer]] - document - README.md
 - [[Quick Start]] - document - README.md
 - [[Quickstart]] - document - README.md
 - [[README_37]] - document - README.md
 - [[SECURITY]] - document - SECURITY.md
-- [[Supporting Infrastructure]] - document - README.md
 - [[Technical Documentation]] - document - README.md
 - [[Terminal Control Center]] - document - README.md
 - [[Web Control Center]] - document - README.md
@@ -63,11 +55,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 1289]]
 - 1 edge to [[_COMMUNITY_Community 654]]
 - 1 edge to [[_COMMUNITY_Community 388]]
-- 1 edge to [[_COMMUNITY_Community 193]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 1394]]
 - 1 edge to [[_COMMUNITY_Community 913]]
 
 ## Top bridge nodes
-- [[README_37]] - degree 20, connects to 3 communities
+- [[README_37]] - degree 20, connects to 5 communities
 - [[CONTRIBUTING]] - degree 3, connects to 1 community
 - [[SECURITY]] - degree 3, connects to 1 community
-- [[CHANGELOG]] - degree 2, connects to 1 community

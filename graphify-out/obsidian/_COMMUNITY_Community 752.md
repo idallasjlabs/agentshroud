@@ -1,33 +1,25 @@
 ---
 type: community
-members: 20
+members: 12
 ---
 
 # Community 752
 
-**Members:** 20 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.by_name()]] - code - gateway/skills/manifest.py
-- [[.client()_7]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_hash_changes_when_content_changes()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_hash_is_sha256_of_content()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_reload_requires_auth()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_reload_returns_200_with_skills_list()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_reload_returns_500_on_source_missing()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_serialise_roundtrip()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.to_dict()_13]] - code - gateway/skills/manifest.py
-- [[.to_dict()_14]] - code - gateway/skills/manifest.py
-- [[.to_json()]] - code - gateway/skills/manifest.py
-- [[A single item in the skills manifest.]] - rationale - gateway/skills/manifest.py
-- [[In-memory representation of the skillsagentsMCP manifest.]] - rationale - gateway/skills/manifest.py
-- [[ManifestEntry]] - code - gateway/skills/manifest.py
-- [[SkillsManifest]] - code - gateway/skills/manifest.py
-- [[TestClient_1]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[TestManifestEntry]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[TestSkillsReloadEndpoint]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[_sha256()_1]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[test_skills_manifest_sync.py]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[._make_monitor()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_dry_run_true_does_not_kill()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_duration_is_non_negative()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_overall_status_is_valid_value()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_result_has_required_fields()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_script_exists_test_is_present()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_verification_log_written()]] - code - gateway/tests/test_observatory_mode.py
+- [[Automated verification that verify_killswitch() returns required fields.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Path_41]] - code - gateway/tests/test_observatory_mode.py
+- [[TestKillSwitchVerification]] - code - gateway/tests/test_observatory_mode.py
+- [[dry_run=True must never trigger actual kill switch execution.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[verify_killswitch() must write a log entry for auditability.]] - rationale - gateway/tests/test_observatory_mode.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 91]]
-- 5 edges to [[_COMMUNITY_Community 2057]]
-- 3 edges to [[_COMMUNITY_Community 221]]
-- 2 edges to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
+- 6 edges to [[_COMMUNITY_Community 423]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 1996]]
+- 1 edge to [[_COMMUNITY_Community 1406]]
 
 ## Top bridge nodes
-- [[SkillsManifest]] - degree 23, connects to 5 communities
-- [[test_skills_manifest_sync.py]] - degree 16, connects to 3 communities
-- [[ManifestEntry]] - degree 15, connects to 3 communities
-- [[TestSkillsReloadEndpoint]] - degree 8, connects to 1 community
-- [[TestManifestEntry]] - degree 7, connects to 1 community
+- [[TestKillSwitchVerification]] - degree 13, connects to 4 communities
+- [[Path_41]] - degree 5, connects to 3 communities
+- [[._make_monitor()]] - degree 10, connects to 1 community

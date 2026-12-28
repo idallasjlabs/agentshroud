@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Community 1097"
+community: "Community 2069"
 location: "L866"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1097
+  - community/Community_2069
 ---
 
 # TestComputeScorecard
@@ -34,4 +34,4 @@ tags:
 - [[.test_version_is_v090()]] - `method` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1097
+#graphify/code #graphify/EXTRACTED #community/Community_2069

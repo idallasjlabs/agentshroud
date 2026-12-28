@@ -1,19 +1,17 @@
 ---
 type: community
-members: 33
+members: 31
 ---
 
 # Community 227
 
-**Members:** 33 nodes
+**Members:** 31 nodes
 
 ## Members
 - [[.__init__()_35]] - code - gateway/proxy/a2a_proxy.py
 - [[.__init__()_153]] - code - gateway/tests/test_a2a_proxy.py
 - [[._audit()]] - code - gateway/proxy/a2a_proxy.py
-- [[._decide()]] - code - gateway/security/a2a_policy.py
 - [[._record_trust_violation()]] - code - gateway/proxy/a2a_proxy.py
-- [[._tier_for()]] - code - gateway/security/a2a_policy.py
 - [[.extract_text_for_pii_scan()]] - code - gateway/proxy/a2a_proxy.py
 - [[.forward()]] - code - gateway/proxy/a2a_proxy.py
 - [[.log_event()_1]] - code - gateway/tests/test_a2a_proxy.py
@@ -50,12 +48,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 1608]]
+- 21 edges to [[_COMMUNITY_Community 1608]]
 - 15 edges to [[_COMMUNITY_Community 58]]
-- 8 edges to [[_COMMUNITY_Community 45]]
+- 6 edges to [[_COMMUNITY_Community 45]]
 - 5 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 300]]
-- 2 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 300]]
+- 2 edges to [[_COMMUNITY_Community 7]]
 - 2 edges to [[_COMMUNITY_Community 252]]
 - 2 edges to [[_COMMUNITY_Community 65]]
 - 2 edges to [[_COMMUNITY_Community 34]]
@@ -65,4 +63,4 @@ SORT file.name ASC
 - [[A2AProxyResult]] - degree 15, connects to 3 communities
 - [[_Event]] - degree 10, connects to 3 communities
 - [[a2a_proxy.py]] - degree 9, connects to 3 communities
-- [[._decide()]] - degree 6, connects to 3 communities
+- [[Any_21]] - degree 8, connects to 2 communities

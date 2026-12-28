@@ -12,7 +12,7 @@ tags:
 # test_openclaw_readiness_retry.sh
 
 ## Connections
-- [[check()_16]] - `defines` [EXTRACTED]
+- [[check()_18]] - `defines` [EXTRACTED]
 - [[test_openclaw_readiness_retry.sh script]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1754

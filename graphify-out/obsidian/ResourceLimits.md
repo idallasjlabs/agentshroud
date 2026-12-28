@@ -22,7 +22,7 @@ tags:
 - [[.test_setup_with_custom_limits_overrides_defaults()]] - `calls` [EXTRACTED]
 - [[.test_stop_cancels_monitor_task()]] - `calls` [EXTRACTED]
 - [[.test_usage_stats()]] - `calls` [EXTRACTED]
-- [[Any_76]] - `uses` [INFERRED]
+- [[Any_77]] - `uses` [INFERRED]
 - [[Configuration for resource limits.]] - `rationale_for` [EXTRACTED]
 - [[LLMProxy_2]] - `uses` [INFERRED]
 - [[TestAuditTrail_1]] - `uses` [INFERRED]

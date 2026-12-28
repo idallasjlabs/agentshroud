@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "Community 269"
+community: "Community 107"
 location: "L95"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_269
+  - community/Community_107
 ---
 
 # CompetitiveIntelReport
@@ -47,4 +47,4 @@ tags:
 - [[test_citation_verifier.py]] - `imports` [EXTRACTED]
 - [[test_intel_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_269
+#graphify/code #graphify/INFERRED #community/Community_107

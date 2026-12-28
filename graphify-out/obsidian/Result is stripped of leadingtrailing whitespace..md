@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_filter_xml_blocks.py"
 type: "rationale"
-community: "Community 103"
+community: "Community 19"
 location: "L160"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_19
 ---
 
 # Result is stripped of leading/trailing whitespace.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_strips_leading_trailing_whitespace()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_103
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Community 1356
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.__init__()_5]] - code - gateway/approval_queue/queue.py
-- [[._load_pending_store()]] - code - gateway/approval_queue/queue.py
-- [[ApprovalQueueConfig_1]] - code - gateway/approval_queue/queue.py
-- [[Initialize approval queue          Args             config Approval queue conf]] - rationale - gateway/approval_queue/queue.py
-- [[Load queue items from store file when present.]] - rationale - gateway/approval_queue/queue.py
-- [[MFAGuard_1]] - code - gateway/approval_queue/queue.py
+- [[.test_deeply_nested_pii()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_empty_params()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_list_params()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_no_pii_scan()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_none_values_in_params()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_tool_result_none_content()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_tool_result_string_content()]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestInspectorEdgeCases]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1239]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 1236]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 228]]
+- 1 edge to [[_COMMUNITY_Community 305]]
 
 ## Top bridge nodes
-- [[.__init__()_5]] - degree 5, connects to 1 community
-- [[._load_pending_store()]] - degree 3, connects to 1 community
+- [[TestInspectorEdgeCases]] - degree 21, connects to 5 communities

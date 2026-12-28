@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 35
 ---
 
 # Community 277
 
-**Members:** 31 nodes
+**Members:** 35 nodes
 
 ## Members
 - [[.test_custom_prefix()]] - code - gateway/tests/test_security_toolchain.py
@@ -27,8 +27,10 @@ members: 31
 - [[.test_summary_error()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_summary_top_cves_ids()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_summary_warning_high_only()]] - code - gateway/tests/test_security_toolchain.py
+- [[Any_70]] - code - gateway/security/trivy_report.py
 - [[Custom report_prefix is used verbatim.]] - rationale - gateway/tests/test_security_toolchain.py
 - [[Default report_prefix produces a 'trivy-' filename.]] - rationale - gateway/tests/test_security_toolchain.py
+- [[Generate a summary dict suitable for the health report.      Args         repor_1]] - rationale - gateway/security/trivy_report.py
 - [[Parse raw Trivy JSON output into a structured summary.      Args         raw R]] - rationale - gateway/security/trivy_report.py
 - [[Path_21]] - code - gateway/security/trivy_report.py
 - [[Save a Trivy report to the log directory.      Args         report Parsed repo]] - rationale - gateway/security/trivy_report.py
@@ -36,9 +38,11 @@ members: 31
 - [[TestTrivyParser]] - code - gateway/tests/test_security_toolchain.py
 - [[TestTrivySaveReport]] - code - gateway/tests/test_security_toolchain.py
 - [[TestTrivySummary_1]] - code - gateway/tests/test_security_toolchain.py
+- [[generate_summary()_2]] - code - gateway/security/trivy_report.py
 - [[parse_trivy_output()]] - code - gateway/security/trivy_report.py
 - [[save_report creates the log directory if it does not exist.]] - rationale - gateway/tests/test_security_toolchain.py
 - [[save_report()_1]] - code - gateway/security/trivy_report.py
+- [[trivy_report.py]] - code - gateway/security/trivy_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,16 +52,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 580]]
-- 4 edges to [[_COMMUNITY_Community 342]]
+- 6 edges to [[_COMMUNITY_Community 580]]
+- 4 edges to [[_COMMUNITY_Community 513]]
 - 3 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 103]]
+- 3 edges to [[_COMMUNITY_Community 1395]]
+- 1 edge to [[_COMMUNITY_Community 585]]
 - 1 edge to [[_COMMUNITY_Community 1158]]
-- 1 edge to [[_COMMUNITY_Community 1395]]
+- 1 edge to [[_COMMUNITY_Community 1097]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
-- [[parse_trivy_output()]] - degree 23, connects to 4 communities
+- [[trivy_report.py]] - degree 8, connects to 5 communities
+- [[generate_summary()_2]] - degree 8, connects to 4 communities
 - [[save_report()_1]] - degree 11, connects to 3 communities
+- [[parse_trivy_output()]] - degree 23, connects to 2 communities
 - [[TestTrivyParser]] - degree 12, connects to 2 communities
-- [[TestTrivySummary_1]] - degree 7, connects to 2 communities
-- [[TestTrivySaveReport]] - degree 6, connects to 2 communities

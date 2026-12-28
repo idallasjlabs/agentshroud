@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "rationale"
-community: "Community 226"
+community: "Community 2017"
 location: "L337"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_226
+  - community/Community_2017
 ---
 
 # Return current lockdown state for a principal (for /collabs or owner inspection)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_status()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_226
+#graphify/rationale #graphify/EXTRACTED #community/Community_2017

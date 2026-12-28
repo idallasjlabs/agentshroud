@@ -44,7 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 278]]
+- 8 edges to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
 - [[TestXMLLeakFilter]] - degree 9, connects to 1 community

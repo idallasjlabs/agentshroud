@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_openclaw_photo.sh"
+source_file: "tests/startup_smoke/test_hermes_image_gen_flux.sh"
 type: "code"
-community: "Community 1753"
-location: "L10"
+community: "Community 1699"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1753
+  - community/Community_1699
 ---
 
 # check()
 
 ## Connections
-- [[test_openclaw_photo.sh]] - `defines` [EXTRACTED]
-- [[test_openclaw_photo.sh script]] - `calls` [EXTRACTED]
+- [[test_hermes_image_gen_flux.sh]] - `defines` [EXTRACTED]
+- [[test_hermes_image_gen_flux.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1753
+#graphify/code #graphify/EXTRACTED #community/Community_1699

@@ -12,7 +12,7 @@ tags:
 # apply_inventory()
 
 ## Connections
-- [[Any_83]] - `references` [EXTRACTED]
+- [[Any_84]] - `references` [EXTRACTED]
 - [[Path_54]] - `references` [EXTRACTED]
 - [[Write every BEHIND row's edits, without committing.]] - `rationale_for` [EXTRACTED]
 - [[_apply_row()]] - `calls` [EXTRACTED]

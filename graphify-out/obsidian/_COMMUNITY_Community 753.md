@@ -33,7 +33,7 @@ members: 76
 - [[.test_valid_version()]] - code - gateway/tests/test_agentshroud_manager.py
 - [[.test_with_env_var()]] - code - gateway/tests/test_agentshroud_manager.py
 - [[Any_20]] - code - gateway/ingest_api/version_routes.py
-- [[Any_80]] - code - gateway/tools/agentshroud_manager.py
+- [[Any_81]] - code - gateway/tools/agentshroud_manager.py
 - [[Check the currently installed OpenClaw version.]] - rationale - gateway/tools/agentshroud_manager.py
 - [[Connection_2]] - code - gateway/tools/agentshroud_manager.py
 - [[Create a temporary database for testing.]] - rationale - gateway/tests/test_agentshroud_manager.py

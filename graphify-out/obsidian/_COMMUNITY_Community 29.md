@@ -1,11 +1,11 @@
 ---
 type: community
-members: 97
+members: 92
 ---
 
 # Community 29
 
-**Members:** 97 nodes
+**Members:** 92 nodes
 
 ## Members
 - [[._make_state_with_bot()]] - code - gateway/tests/test_soc_bots.py
@@ -33,7 +33,6 @@ members: 97
 - [[.test_formula_high_penalty()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_formula_medium_penalty()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_known_bot_returns_cve_summary()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_minimal_construction()]] - code - gateway/tests/test_soc_models.py
 - [[.test_missing_bot_returns_empty_image()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_no_bot_id_calls_global_scorecard()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_no_bot_id_defaults_to_openclaw()]] - code - gateway/tests/test_soc_bots.py
@@ -44,7 +43,6 @@ members: 97
 - [[.test_no_bot_id_returns_full_history()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_no_bot_id_returns_global_config()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_no_scan_data_defaults_zeros()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_optional_fields_default_none()]] - code - gateway/tests/test_soc_models.py
 - [[.test_result_structure_has_required_keys()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_returns_default_when_config_is_none()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_returns_default_when_no_bots_config()]] - code - gateway/tests/test_soc_bots.py
@@ -55,7 +53,6 @@ members: 97
 - [[.test_score_clamped_to_zero()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_security_events_filters_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_security_events_nonexistent_bot_returns_empty_not_404()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_severity_ordering()_1]] - code - gateway/tests/test_soc_models.py
 - [[.test_single_bot_returns_list_of_one()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_unknown_bot_id_returns_error()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_unknown_bot_returns_error()]] - code - gateway/tests/test_soc_bots.py
@@ -70,7 +67,6 @@ members: 97
 - [[Return egress decision history (approvedenytimeout) (CC-40).]] - rationale - gateway/soc/router.py
 - [[Return the list of registered bots. Falls back to backward-compat OpenClaw defau]] - rationale - gateway/soc/router.py
 - [[Return the tracked advisory registry for the wrapped AI agent.      When bot_id]] - rationale - gateway/soc/router.py
-- [[SecurityEvent_1]] - code - gateway/soc/models.py
 - [[TestAgentCvesBotId]] - code - gateway/tests/test_soc_bots.py
 - [[TestBotSelectorFrontend]] - code - gateway/tests/test_soc_bots.py
 - [[TestCollaboratorActivityBotFilter]] - code - gateway/tests/test_soc_bots.py
@@ -82,7 +78,6 @@ members: 97
 - [[TestListBots]] - code - gateway/tests/test_soc_bots.py
 - [[TestScannersBotId]] - code - gateway/tests/test_soc_bots.py
 - [[TestScorecardBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestSecurityEvent]] - code - gateway/tests/test_soc_models.py
 - [[TestSecurityEventsBotFilter]] - code - gateway/tests/test_soc_bots.py
 - [[TestServicesBotFilter]] - code - gateway/tests/test_soc_bots.py
 - [[Unified scanner aggregation Trivy, Falco, ClamAV, Wazuh, OpenSCAP.      Returns]] - rationale - gateway/soc/router.py
@@ -115,19 +110,21 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 31 edges to [[_COMMUNITY_Community 8]]
-- 18 edges to [[_COMMUNITY_Community 71]]
-- 14 edges to [[_COMMUNITY_Community 278]]
-- 10 edges to [[_COMMUNITY_Community 855]]
+- 30 edges to [[_COMMUNITY_Community 1]]
 - 9 edges to [[_COMMUNITY_Community 15]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 489]]
-- 2 edges to [[_COMMUNITY_Community 1097]]
-- 2 edges to [[_COMMUNITY_Community 233]]
+- 5 edges to [[_COMMUNITY_Community 855]]
+- 3 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 489]]
+- 2 edges to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 1097]]
+- 1 edge to [[_COMMUNITY_Community 684]]
+- 1 edge to [[_COMMUNITY_Community 233]]
+- 1 edge to [[_COMMUNITY_Community 2069]]
 
 ## Top bridge nodes
-- [[test_soc_bots.py]] - degree 38, connects to 5 communities
-- [[SecurityEvent_1]] - degree 19, connects to 4 communities
+- [[test_soc_bots.py]] - degree 38, connects to 6 communities
 - [[compute_bot_scorecard()]] - degree 21, connects to 3 communities
+- [[.test_filters_egress_log_by_bot_id()]] - degree 6, connects to 3 communities
 - [[_make_owner_caller()]] - degree 29, connects to 2 communities
-- [[TestComputeBotScorecard_1]] - degree 19, connects to 2 communities
+- [[get_security_events()]] - degree 9, connects to 2 communities

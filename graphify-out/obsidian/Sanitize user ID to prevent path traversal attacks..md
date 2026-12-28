@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "Community 2064"
+community: "Community 40"
 location: "L111"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2064
+  - community/Community_40
 ---
 
 # Sanitize user ID to prevent path traversal attacks.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._sanitize_user_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2064
+#graphify/rationale #graphify/EXTRACTED #community/Community_40

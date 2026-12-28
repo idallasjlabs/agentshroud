@@ -1,19 +1,19 @@
 ---
-source_file: "scripts/auto_remediate_cves.py"
+source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "Community 86"
-location: "L153"
+community: "Community 452"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_452
 ---
 
 # Any
 
 ## Connections
-- [[.to_dict()_15]] - `references` [EXTRACTED]
-- [[load_registry()]] - `references` [EXTRACTED]
-- [[plan_remediation()]] - `references` [EXTRACTED]
+- [[.recent()]] - `references` [EXTRACTED]
+- [[.tail()]] - `references` [EXTRACTED]
+- [[_check_host()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_452

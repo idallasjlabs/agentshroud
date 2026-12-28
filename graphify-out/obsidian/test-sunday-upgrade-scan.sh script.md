@@ -12,7 +12,7 @@ tags:
 # test-sunday-upgrade-scan.sh script
 
 ## Connections
-- [[check()_7]] - `calls` [EXTRACTED]
+- [[check()_8]] - `calls` [EXTRACTED]
 - [[dev_gate()]] - `calls` [EXTRACTED]
 - [[lib30()]] - `calls` [EXTRACTED]
 - [[lib_call()]] - `calls` [EXTRACTED]

@@ -1,27 +1,17 @@
 ---
 type: community
-members: 14
+members: 4
 ---
 
 # Community 1729
 
-**Members:** 14 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_false_on_empty_string()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_false_on_non_string()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_no_false_positive_on_domain_mention()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_no_false_positive_on_generic_llm_response()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_true_on_callback_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_true_on_deny_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_true_on_real_egress_banner_header()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Common LLM prose with 'risk', 'tool', 'id' must NOT trigger the matcher.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Generic 'domain' mention without the egress emoji must not trigger.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Inline-keyboard callback tokens must always match (egress_allow_always_uuid).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestInternalBannerMatcher]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[The canonical 🌐 Egress Request header from TelegramEgressNotifier must match.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[_contains_internal_approval_banner must only fire on real egress banners.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[egress_deny_ callback token must match.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[daily_calls]] - code - config/inbound-edge/schema.json
+- [[maximum_3]] - code - config/inbound-edge/schema.json
+- [[minimum_3]] - code - config/inbound-edge/schema.json
+- [[type_18]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,10 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 1091]]
+- 1 edge to [[_COMMUNITY_Community 663]]
 
 ## Top bridge nodes
-- [[TestInternalBannerMatcher]] - degree 13, connects to 4 communities
+- [[daily_calls]] - degree 4, connects to 1 community

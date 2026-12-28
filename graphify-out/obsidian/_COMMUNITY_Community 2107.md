@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2107
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.add_alert_callback()_2]] - code - gateway/security/tool_chain_analyzer.py
-- [[Add a callback function for chain detection alerts.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[callable_1]] - code - gateway/security/tool_chain_analyzer.py
+- [[10-digit real UID must still be written to JSONL and markdown.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_real_uid_writes_unblocked()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[.add_alert_callback()_2]] - degree 3, connects to 1 community
+- [[test_real_uid_writes_unblocked()]] - degree 3, connects to 2 communities

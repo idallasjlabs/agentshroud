@@ -1,19 +1,15 @@
 ---
 type: community
-members: 6
+members: 2
 ---
 
 # Community 2064
 
-**Members:** 6 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[._check_cross_user_access()]] - code - gateway/security/path_isolation.py
-- [[._sanitize_user_id()]] - code - gateway/security/path_isolation.py
-- [[.cleanup_abandoned_directories()]] - code - gateway/security/path_isolation.py
-- [[Check if path is trying to access another user's isolated namespace.          Re]] - rationale - gateway/security/path_isolation.py
-- [[Clean up abandoned user directories based on max age.]] - rationale - gateway/security/path_isolation.py
-- [[Sanitize user ID to prevent path traversal attacks.]] - rationale - gateway/security/path_isolation.py
+- [[.test_format_parameters_with_highlighting()]] - code - gateway/tests/test_approval_hardening.py
+- [[Test parameter formatting with risk highlighting.]] - rationale - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 1680]]
+- 1 edge to [[_COMMUNITY_Community 156]]
 
 ## Top bridge nodes
-- [[._sanitize_user_id()]] - degree 5, connects to 2 communities
-- [[._check_cross_user_access()]] - degree 4, connects to 2 communities
-- [[.cleanup_abandoned_directories()]] - degree 3, connects to 1 community
+- [[.test_format_parameters_with_highlighting()]] - degree 2, connects to 1 community

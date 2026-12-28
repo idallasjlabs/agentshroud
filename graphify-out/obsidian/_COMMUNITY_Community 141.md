@@ -1,45 +1,37 @@
 ---
 type: community
-members: 32
+members: 24
 ---
 
 # Community 141
 
-**Members:** 32 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.test_execute_nonzero_exit()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_execute_success()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_execute_timeout()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_execute_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_is_auto_approved_no()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_is_auto_approved_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_is_auto_approved_yes()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_auto_approve_exact_only()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_allowed()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_backslash_n_injection()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_carriage_return_injection()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_denied()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_dollar_brace_injection()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_dollar_var_injection()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_global_denied()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_injection_blocked_and()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_injection_blocked_backticks()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_injection_blocked_dollar_paren()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_injection_blocked_or()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_injection_blocked_pipe()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_injection_blocked_semicolon()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_newline_injection()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_not_in_allowlist()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_empty_command()]] - code - gateway/tests/test_ssh_proxy.py
-- [[Auto-approve must be exact match, not prefix (Finding 3)]] - rationale - gateway/tests/test_ssh_proxy.py
-- [[SSHProxy_1]] - code - gateway/tests/test_ssh_proxy.py
-- [[Test newline-based injection attempts (Finding 11)]] - rationale - gateway/tests/test_ssh_proxy.py
-- [[TestExecute]] - code - gateway/tests/test_ssh_proxy.py
-- [[TestInjectionNewline]] - code - gateway/tests/test_ssh_proxy.py
-- [[TestIsAutoApproved]] - code - gateway/tests/test_ssh_proxy.py
-- [[TestValidateCommand]] - code - gateway/tests/test_ssh_proxy.py
+- [[._add_disclosure_event()]] - code - gateway/security/multi_turn_tracker.py
+- [[._analyze_agent_response()]] - code - gateway/security/multi_turn_tracker.py
+- [[._analyze_user_message()]] - code - gateway/security/multi_turn_tracker.py
+- [[._check_thresholds()]] - code - gateway/security/multi_turn_tracker.py
+- [[._cleanup_old_sessions()]] - code - gateway/security/multi_turn_tracker.py
+- [[._normalize_query()]] - code - gateway/security/multi_turn_tracker.py
+- [[._score_message_patterns()]] - code - gateway/security/multi_turn_tracker.py
+- [[._score_response_patterns()]] - code - gateway/security/multi_turn_tracker.py
+- [[._trigger_alert()]] - code - gateway/security/multi_turn_tracker.py
+- [[.track_message()]] - code - gateway/security/multi_turn_tracker.py
+- [[A single disclosure event in a session.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Add a disclosure event to the session.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Analyze agent response for potential information leaks.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Analyze user message for disclosure patterns.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Check session score against thresholds and take action.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Context tracking for a single session.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[DisclosureEvent]] - code - gateway/security/multi_turn_tracker.py
+- [[Normalize query for repeated query detection.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Remove old sessions to prevent memory bloat.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Score agent response for potential leaks.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Score message based on disclosure patterns.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[SessionContext_1]] - code - gateway/security/multi_turn_tracker.py
+- [[Track a message and response pair for disclosure analysis.          Args]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Trigger alert callbacks.]] - rationale - gateway/security/multi_turn_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,14 +41,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 549]]
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 15]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[SSHProxy_1]] - degree 30, connects to 3 communities
-- [[TestValidateCommand]] - degree 17, connects to 3 communities
-- [[TestInjectionNewline]] - degree 12, connects to 3 communities
-- [[TestExecute]] - degree 9, connects to 3 communities
-- [[TestIsAutoApproved]] - degree 8, connects to 3 communities
+- [[._add_disclosure_event()]] - degree 8, connects to 2 communities
+- [[._trigger_alert()]] - degree 5, connects to 2 communities
+- [[SessionContext_1]] - degree 10, connects to 1 community
+- [[.track_message()]] - degree 7, connects to 1 community
+- [[._analyze_user_message()]] - degree 7, connects to 1 community

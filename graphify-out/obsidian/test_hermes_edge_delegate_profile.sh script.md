@@ -12,7 +12,7 @@ tags:
 # test_hermes_edge_delegate_profile.sh script
 
 ## Connections
-- [[check()_13]] - `calls` [EXTRACTED]
+- [[check()_14]] - `calls` [EXTRACTED]
 - [[run_block()]] - `calls` [EXTRACTED]
 - [[test_hermes_edge_delegate_profile.sh]] - `contains` [EXTRACTED]
 

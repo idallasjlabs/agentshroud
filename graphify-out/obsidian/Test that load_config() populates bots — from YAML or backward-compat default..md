@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config.py"
 type: "rationale"
-community: "Community 444"
+community: "Community 38"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_444
+  - community/Community_38
 ---
 
 # Test that load_config() populates bots — from YAML or backward-compat default.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_load_config_has_bots()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_444
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

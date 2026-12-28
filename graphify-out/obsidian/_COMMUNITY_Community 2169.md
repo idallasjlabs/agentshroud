@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_json_without_content_type_empty_text_with_message_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass message filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_internal_url_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that internal URLs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 
 ## Top bridge nodes
-- [[.test_json_without_content_type_empty_text_with_message_is_still_filtered()]] - degree 4, connects to 1 community
+- [[.test_internal_url_filtering()]] - degree 2, connects to 1 community

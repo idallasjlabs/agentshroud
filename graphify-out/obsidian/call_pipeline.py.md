@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 148"
+community: "Community 1239"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_1239
 ---
 
 # call_pipeline.py
@@ -39,4 +39,4 @@ tags:
 - [[normalize_input()]] - `imports` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_1239

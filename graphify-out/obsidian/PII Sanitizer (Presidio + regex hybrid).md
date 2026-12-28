@@ -1,11 +1,11 @@
 ---
 source_file: "docs/papers/agentshroud-whitepaper.md"
 type: "concept"
-community: "Community 193"
+community: "Community 225"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_225
 ---
 
 # PII Sanitizer (Presidio + regex hybrid)
@@ -17,4 +17,4 @@ tags:
 - [[Voice Terminal — ESP32-S3-BOX-3 Integration Guide]] - `references` [EXTRACTED]
 - [[enforcement-audit-script.py (P0P1P2 module smoke test)]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_193
+#graphify/concept #graphify/EXTRACTED #community/Community_225

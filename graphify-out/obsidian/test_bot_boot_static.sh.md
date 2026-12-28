@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[_s26_mode()]] - `defines` [EXTRACTED]
 - [[_s26_seed()]] - `defines` [EXTRACTED]
-- [[check()_9]] - `defines` [EXTRACTED]
+- [[check()_10]] - `defines` [EXTRACTED]
 - [[test_bot_boot_static.sh script]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1749

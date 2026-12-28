@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2108
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[6. Test Coverage Analysis]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[6.1 Enforcement Test Coverage]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[6.2 Attack Simulation Coverage]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[UIDs matching test_user prefix must be silently dropped.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_test_user_prefix_blocked()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 193]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[6. Test Coverage Analysis]] - degree 3, connects to 1 community
+- [[test_test_user_prefix_blocked()]] - degree 3, connects to 2 communities

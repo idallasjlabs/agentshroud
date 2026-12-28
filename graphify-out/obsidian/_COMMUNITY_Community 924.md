@@ -1,30 +1,24 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 924
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.__post_init__()_5]] - code - gateway/security/mcp_policy.py
-- [[._decide()_1]] - code - gateway/security/mcp_policy.py
-- [[._tier_for()_1]] - code - gateway/security/mcp_policy.py
-- [[.allowed()_1]] - code - gateway/security/mcp_policy.py
-- [[.enforce()_1]] - code - gateway/security/mcp_policy.py
-- [[.evaluate()_1]] - code - gateway/security/mcp_policy.py
-- [[.from_dict()_7]] - code - gateway/security/mcp_policy.py
-- [[Any_53]] - code - gateway/security/mcp_policy.py
-- [[Evaluate a single MCP tool call. Pure — no IO, no side effects         beyond b]] - rationale - gateway/security/mcp_policy.py
-- [[Evaluate and resolve the decision to a terminal ALLOWDENY.          For REQUIRE]] - rationale - gateway/security/mcp_policy.py
-- [[MCPPolicyDecision]] - code - gateway/security/mcp_policy.py
-- [[Normalize a servertool reference for robust, evasion-resistant matching.      A]] - rationale - gateway/security/mcp_policy.py
-- [[Parse a policy config from a plain dict (e.g. loaded from YAML)._1]] - rationale - gateway/security/mcp_policy.py
-- [[Resolve the risk tier for a tool.          Explicit classification (qualified be]] - rationale - gateway/security/mcp_policy.py
-- [[The result of evaluating a single MCP tool call against the policy.]] - rationale - gateway/security/mcp_policy.py
-- [[True only for a terminal ALLOW.          REQUIRE_APPROVAL is not allowed on it]] - rationale - gateway/security/mcp_policy.py
-- [[_norm()_1]] - code - gateway/security/mcp_policy.py
+- [[._setup_proxy_with_capture()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_collab_notified_at_alert_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_collab_notified_at_escalated_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_collab_notified_at_suspended_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_collab_notified_only_once_per_level()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_no_collab_notice_below_alert()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_owner_also_notified_on_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[Owner should receive an escalation notice on the 3rd block.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[TestCollabLockdownNotifications]] - code - gateway/tests/test_progressive_lockdown.py
+- [[The 4th block stays at ALERT but must NOT fire a second notification.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[Verify _quarantine_blocked_message sends threshold warnings to the collaborator.]] - rationale - gateway/tests/test_progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,16 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 220]]
-- 3 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 1662]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 301]]
 - 1 edge to [[_COMMUNITY_Community 1239]]
-- 1 edge to [[_COMMUNITY_Community 252]]
+- 1 edge to [[_COMMUNITY_Community 226]]
 
 ## Top bridge nodes
-- [[MCPPolicyDecision]] - degree 12, connects to 4 communities
-- [[.evaluate()_1]] - degree 8, connects to 2 communities
-- [[.from_dict()_7]] - degree 5, connects to 2 communities
-- [[.__post_init__()_5]] - degree 3, connects to 2 communities
-- [[.enforce()_1]] - degree 6, connects to 1 community
+- [[TestCollabLockdownNotifications]] - degree 13, connects to 5 communities
+- [[._setup_proxy_with_capture()]] - degree 8, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "rationale"
-community: "Community 2"
+community: "Community 38"
 location: "L444"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_38
 ---
 
 # Return all configured agent targets          Returns:             List of AgentT
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.list_targets()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

@@ -13,7 +13,9 @@ tags:
 
 ## Connections
 - [[_all_entries()]] - `contains` [EXTRACTED]
+- [[_defense_layer_violations()]] - `contains` [EXTRACTED]
 - [[_hermes_by_title()]] - `contains` [EXTRACTED]
+- [[_load_sync_script()]] - `contains` [EXTRACTED]
 - [[_load_triage_module()]] - `contains` [EXTRACTED]
 - [[_run_triage()]] - `contains` [EXTRACTED]
 - [[get_agent_cve_summary()]] - `imports` [EXTRACTED]
@@ -33,7 +35,9 @@ tags:
 - [[test_empty_bot_id_raises_key_error()]] - `contains` [EXTRACTED]
 - [[test_entry_with_cve_id_also_has_ghsa_id()]] - `contains` [EXTRACTED]
 - [[test_every_entry_id_is_synthetic_ash_ref()]] - `contains` [EXTRACTED]
+- [[test_every_registry_meets_the_layer_rule()]] - `contains` [EXTRACTED]
 - [[test_every_security_tool_entry_id_is_synthetic_ash_ref()]] - `contains` [EXTRACTED]
+- [[test_fresh_sync_entry_passes_the_registry_layer_rule()]] - `contains` [EXTRACTED]
 - [[test_gap_reports_are_per_agent()]] - `contains` [EXTRACTED]
 - [[test_ghsa_id_field_only_holds_real_looking_ghsa_ids()]] - `contains` [EXTRACTED]
 - [[test_hermes_all_cves_have_required_fields()]] - `contains` [EXTRACTED]
@@ -55,6 +59,7 @@ tags:
 - [[test_hermes_symlink_entry_upstream_fix()]] - `contains` [EXTRACTED]
 - [[test_hermes_verified_ids_are_never_fabricated()]] - `contains` [EXTRACTED]
 - [[test_hermes_wechat_adapter_fully_mitigated()]] - `contains` [EXTRACTED]
+- [[test_layer_rule_rejects_claims_without_assessment()]] - `contains` [EXTRACTED]
 - [[test_list_cve_agents_is_list_of_str()]] - `contains` [EXTRACTED]
 - [[test_list_cve_agents_returns_wrapped_agents_and_security_tools()]] - `contains` [EXTRACTED]
 - [[test_no_entry_id_looks_like_a_cve()]] - `contains` [EXTRACTED]

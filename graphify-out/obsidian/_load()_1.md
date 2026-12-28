@@ -12,7 +12,7 @@ tags:
 # _load()
 
 ## Connections
-- [[Any_75]] - `references` [EXTRACTED]
+- [[Any_76]] - `references` [EXTRACTED]
 - [[Path_34]] - `references` [EXTRACTED]
 - [[_compose()]] - `calls` [EXTRACTED]
 - [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]

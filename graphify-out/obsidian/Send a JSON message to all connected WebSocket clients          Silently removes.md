@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "Community 463"
+community: "Community 38"
 location: "L370"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_463
+  - community/Community_38
 ---
 
 # Send a JSON message to all connected WebSocket clients          Silently removes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.broadcast()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_463
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

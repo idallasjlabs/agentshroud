@@ -12,7 +12,7 @@ tags:
 # _apply_row()
 
 ## Connections
-- [[Any_83]] - `references` [EXTRACTED]
+- [[Any_84]] - `references` [EXTRACTED]
 - [[Path_54]] - `references` [EXTRACTED]
 - [[Write one BEHIND row's edits; mark it UPDATED. A row whose edit no     longer ma]] - `rationale_for` [EXTRACTED]
 - [[apply_and_commit()]] - `calls` [EXTRACTED]

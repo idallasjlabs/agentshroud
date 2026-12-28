@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "Community 1010"
+community: "Community 79"
 location: "L378"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1010
+  - community/Community_79
 ---
 
 # PermissionLevel
@@ -18,4 +18,4 @@ tags:
 - [[PermissionLevel]] - `uses` [INFERRED]
 - [[RBACConfig_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1010
+#graphify/code #graphify/INFERRED #community/Community_79

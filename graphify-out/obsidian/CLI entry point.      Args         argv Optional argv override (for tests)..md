@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "Community 183"
+community: "Community 7"
 location: "L1255"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_7
 ---
 
 # CLI entry point.      Args:         argv: Optional argv override (for tests).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[main()_30]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_183
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

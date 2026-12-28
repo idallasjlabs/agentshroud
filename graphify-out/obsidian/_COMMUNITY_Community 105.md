@@ -1,28 +1,37 @@
 ---
 type: community
-members: 44
+members: 53
 ---
 
 # Community 105
 
-**Members:** 44 nodes
+**Members:** 53 nodes
 
 ## Members
+- [[.proxy_image_generation()]] - code - gateway/proxy/llm_proxy.py
 - [[Extract the system instruction as plain text (camelCase or snake_case key).]] - rationale - gateway/proxy/gemini_openai_translator.py
 - [[Flatten a Gemini parts list to plain text (text parts only).]] - rationale - gateway/proxy/gemini_openai_translator.py
 - [[Flatten an OpenAI message's content (string or content-block list) to     Gemini]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Forward POST v1imagesgenerations to the local FLUX server.          Returns `]] - rationale - gateway/proxy/llm_proxy.py
+- [[Map an OpenAI ``size`` to one FLUX accepts (multiples of 64, max side 1024).]] - rationale - gateway/proxy/llm_proxy.py
 - [[Return a reason string if this Gemini request cannot be failed over.      Return]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Rewrite an OpenAI image request for FLUX; raise ValueError when unusable.      F]] - rationale - gateway/proxy/llm_proxy.py
 - [[Translate a Gemini generateContent request body to OpenAI chat format.      Retu]] - rationale - gateway/proxy/gemini_openai_translator.py
 - [[Translate a Gemini generateContent response to OpenAI chatcompletions     shape]] - rationale - gateway/proxy/gemini_openai_translator.py
 - [[Translate an Ollama OpenAI-compat response to Gemini candidates format.      The]] - rationale - gateway/proxy/gemini_openai_translator.py
 - [[Translate an OpenAI chatcompletions request body to Gemini's     generateConten]] - rationale - gateway/proxy/gemini_openai_translator.py
 - [[_openai_content_to_parts()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[_openai_error()]] - code - gateway/proxy/llm_proxy.py
 - [[_parts_to_text()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[_retry_after_seconds()]] - code - gateway/proxy/llm_proxy.py
 - [[_system_instruction_text()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[build_flux_request()]] - code - gateway/proxy/llm_proxy.py
+- [[clamp_flux_size()]] - code - gateway/proxy/llm_proxy.py
 - [[gemini_failover_unsupported_reason()]] - code - gateway/proxy/gemini_openai_translator.py
 - [[gemini_openai_translator.py]] - code - gateway/proxy/gemini_openai_translator.py
 - [[gemini_to_openai_request()]] - code - gateway/proxy/gemini_openai_translator.py
 - [[gemini_to_openai_response()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[llm_proxy.py]] - code - gateway/proxy/llm_proxy.py
 - [[openai_to_gemini_request()]] - code - gateway/proxy/gemini_openai_translator.py
 - [[openai_to_gemini_response (existing failover direction) and     gemini_to_openai]] - rationale - gateway/tests/test_gemini_openai_translator.py
 - [[openai_to_gemini_response()]] - code - gateway/proxy/gemini_openai_translator.py
@@ -61,12 +70,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 20]]
+- 7 edges to [[_COMMUNITY_Community 20]]
 - 5 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 355]]
+- 1 edge to [[_COMMUNITY_Community 477]]
+- 1 edge to [[_COMMUNITY_Community 1226]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[gemini_to_openai_request()]] - degree 15, connects to 2 communities
-- [[openai_to_gemini_request()]] - degree 12, connects to 2 communities
-- [[gemini_failover_unsupported_reason()]] - degree 10, connects to 2 communities
-- [[gemini_to_openai_response()]] - degree 10, connects to 2 communities
-- [[openai_to_gemini_response()]] - degree 9, connects to 2 communities
+- [[llm_proxy.py]] - degree 21, connects to 7 communities
+- [[.proxy_image_generation()]] - degree 6, connects to 2 communities
+- [[gemini_to_openai_request()]] - degree 15, connects to 1 community
+- [[openai_to_gemini_request()]] - degree 12, connects to 1 community
+- [[gemini_failover_unsupported_reason()]] - degree 10, connects to 1 community

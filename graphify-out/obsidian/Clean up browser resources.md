@@ -2,7 +2,7 @@
 source_file: ".agents/skills/browser/scripts/browse.py"
 type: "rationale"
 community: "Community 125"
-location: "L380"
+location: "L431"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

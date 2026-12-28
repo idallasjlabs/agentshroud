@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-mcpm/SKILL.md"
 type: "document"
-community: "Community 1834"
+community: "Community 333"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1834
+  - community/Community_333
 ---
 
 # Skill: MCP Tools Usage (MCP-TOOLS)
@@ -19,4 +19,4 @@ tags:
 - [[SKILL_89]] - `contains` [EXTRACTED]
 - [[SKILL_108]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1834
+#graphify/document #graphify/EXTRACTED #community/Community_333

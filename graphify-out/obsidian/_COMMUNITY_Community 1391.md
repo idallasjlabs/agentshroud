@@ -1,28 +1,21 @@
 ---
 type: community
-members: 15
+members: 8
 ---
 
 # Community 1391
 
-**Members:** 15 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Persist a per-user collab mode override set via the SOC dashboard.      Stored u]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime collab mode change for a group.]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime group creation so it survives container restarts.]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime group deletion so it survives container restarts.]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime group membership addition.]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime group membership removal.]] - rationale - gateway/security/group_config.py
-- [[_load_overrides()]] - code - gateway/security/group_config.py
-- [[_save_overrides()]] - code - gateway/security/group_config.py
-- [[group_config.py]] - code - gateway/security/group_config.py
-- [[persist_group_collab_mode()]] - code - gateway/security/group_config.py
-- [[persist_group_create()]] - code - gateway/security/group_config.py
-- [[persist_group_delete()]] - code - gateway/security/group_config.py
-- [[persist_group_member_add()]] - code - gateway/security/group_config.py
-- [[persist_group_member_remove()]] - code - gateway/security/group_config.py
-- [[persist_user_collab_mode()]] - code - gateway/security/group_config.py
+- [[.analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_clean_params_pass()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_multiple_params_scanned()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_param_path_traversal_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_param_sql_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_param_template_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_sanitization_returns_cleaned()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[TestParamSanitization]] - code - gateway/tests/test_tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 8]]
-- 8 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 
 ## Top bridge nodes
-- [[group_config.py]] - degree 15, connects to 4 communities
-- [[persist_user_collab_mode()]] - degree 9, connects to 2 communities
-- [[persist_group_member_add()]] - degree 8, connects to 2 communities
-- [[persist_group_member_remove()]] - degree 8, connects to 2 communities
-- [[persist_group_collab_mode()]] - degree 8, connects to 2 communities
+- [[TestParamSanitization]] - degree 14, connects to 3 communities
+- [[.analyzer()]] - degree 2, connects to 1 community

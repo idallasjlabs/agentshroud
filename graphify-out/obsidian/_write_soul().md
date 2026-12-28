@@ -2,7 +2,7 @@
 source_file: "docker/bots/hermes/init-config.sh"
 type: "code"
 community: "Community 1492"
-location: "L96"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 886"
-location: "L4940"
+community: "Community 44"
+location: "L4965"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_886
+  - community/Community_44
 ---
 
 # hermes_dashboard_ws_proxy()
@@ -23,4 +23,4 @@ tags:
 - [[main.py_2]] - `contains` [EXTRACTED]
 - [[test_main_endpoints.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_886
+#graphify/code #graphify/EXTRACTED #community/Community_44

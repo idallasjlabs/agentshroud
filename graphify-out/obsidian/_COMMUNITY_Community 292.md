@@ -10,7 +10,7 @@ members: 30
 ## Members
 - [[.__init__()_233]] - code - scripts/migrate-cve-registry-ghsa.py
 - [[.confident()]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[Any_84]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[Any_85]] - code - scripts/migrate-cve-registry-ghsa.py
 - [[Compute the per-entry rewrite plan and manual-review buckets.      Returns]] - rationale - scripts/migrate-cve-registry-ghsa.py
 - [[Counter]] - code - scripts/migrate-cve-registry-ghsa.py
 - [[Fetch every published GitHub Security Advisory for repo (cursor-paginated).]] - rationale - scripts/migrate-cve-registry-ghsa.py
@@ -48,7 +48,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
 - [[Counter]] - degree 4, connects to 2 communities

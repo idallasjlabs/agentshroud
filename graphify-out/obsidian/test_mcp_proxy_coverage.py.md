@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "Community 21"
+community: "Community 1236"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_1236
 ---
 
 # test_mcp_proxy_coverage.py
@@ -45,4 +45,4 @@ tags:
 - [[make_config()]] - `contains` [EXTRACTED]
 - [[make_proxy()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_1236

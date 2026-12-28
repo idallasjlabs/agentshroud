@@ -1,20 +1,15 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # Community 2054
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[._create_detection_patterns()]] - code - gateway/security/output_canary.py
-- [[._create_invisible_canary()]] - code - gateway/security/output_canary.py
-- [[.generate_canary()]] - code - gateway/security/output_canary.py
-- [[Create an invisible version of the canary using various techniques.          Arg]] - rationale - gateway/security/output_canary.py
-- [[Create regex patterns to detect the canary in responses.          Args]] - rationale - gateway/security/output_canary.py
-- [[Generate and store a canary for this session.          Args             session]] - rationale - gateway/security/output_canary.py
-- [[Pattern_2]] - code - gateway/security/output_canary.py
+- [[.test_parameter_obfuscation_detection_base64()]] - code - gateway/tests/test_approval_hardening.py
+- [[Test detection of base64-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 156]]
 
 ## Top bridge nodes
-- [[.generate_canary()]] - degree 4, connects to 1 community
-- [[._create_detection_patterns()]] - degree 4, connects to 1 community
-- [[._create_invisible_canary()]] - degree 3, connects to 1 community
+- [[.test_parameter_obfuscation_detection_base64()]] - degree 2, connects to 1 community

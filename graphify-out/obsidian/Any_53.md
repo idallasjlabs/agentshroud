@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "Community 924"
+community: "Community 28"
 location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_924
+  - community/Community_28
 ---
 
 # Any
@@ -17,4 +17,4 @@ tags:
 - [[.from_dict()_7]] - `references` [EXTRACTED]
 - [[RBACConfig_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_924
+#graphify/code #graphify/EXTRACTED #community/Community_28

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "Community 252"
+community: "Community 367"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_252
+  - community/Community_367
 ---
 
 # EgressAction
@@ -58,4 +58,4 @@ tags:
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_252
+#graphify/code #graphify/INFERRED #community/Community_367

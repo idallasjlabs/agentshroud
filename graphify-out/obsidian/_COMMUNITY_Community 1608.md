@@ -1,11 +1,11 @@
 ---
 type: community
-members: 47
+members: 46
 ---
 
 # Community 1608
 
-**Members:** 47 nodes
+**Members:** 46 nodes
 
 ## Members
 - [[.__init__()_36]] - code - gateway/proxy/a2a_proxy.py
@@ -53,7 +53,6 @@ members: 47
 - [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - code - gateway/tests/test_a2a_trust_scoring.py
 - [[test_task_ownership_violation_records_a2a_violation_type()]] - code - gateway/tests/test_a2a_trust_scoring.py
 - [[trust_manager is an optional dependency — a proxy built without one     (e.g. be]] - rationale - gateway/tests/test_a2a_trust_scoring.py
-- [[trust_manager()]] - code - gateway/tests/test_a2a_integration.py
 - [[trust_manager()_1]] - code - gateway/tests/test_a2a_trust_scoring.py
 
 ## Live Query (requires Dataview plugin)
@@ -64,13 +63,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 227]]
-- 17 edges to [[_COMMUNITY_Community 6]]
+- 21 edges to [[_COMMUNITY_Community 227]]
 - 16 edges to [[_COMMUNITY_Community 58]]
+- 16 edges to [[_COMMUNITY_Community 6]]
 - 16 edges to [[_COMMUNITY_Community 45]]
 - 10 edges to [[_COMMUNITY_Community 65]]
-- 8 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 300]]
+- 8 edges to [[_COMMUNITY_Community 969]]
+- 7 edges to [[_COMMUNITY_Community 300]]
 
 ## Top bridge nodes
 - [[A2APolicyEngine_1]] - degree 54, connects to 5 communities

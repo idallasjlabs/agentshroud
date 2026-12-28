@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-atlas/README.md"
 type: "document"
-community: "Community 83"
+community: "Community 1681"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_1681
 ---
 
 # Atlas — Curriculum Architect
@@ -18,4 +18,4 @@ tags:
 - [[Related Skills_57]] - `contains` [EXTRACTED]
 - [[Usage_60]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_83
+#graphify/document #graphify/EXTRACTED #community/Community_1681

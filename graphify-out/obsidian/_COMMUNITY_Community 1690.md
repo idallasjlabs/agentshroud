@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 1690
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_parameter_fingerprinting_consistency()]] - code - gateway/tests/test_approval_hardening.py
-- [[Test that parameter fingerprinting is consistent.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Purpose_67]] - document - docker/config/hermes/skills/i-sec-offense/README.md
+- [[README_72]] - document - docker/config/hermes/skills/i-sec-offense/README.md
+- [[Red Team Adversarial Tester (SEC-OFFENSE)_1]] - document - docker/config/hermes/skills/i-sec-offense/README.md
+- [[Related Skills_88]] - document - docker/config/hermes/skills/i-sec-offense/README.md
+- [[Usage_90]] - document - docker/config/hermes/skills/i-sec-offense/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[.test_parameter_fingerprinting_consistency()]] - degree 2, connects to 1 community
+- [[Red Team Adversarial Tester (SEC-OFFENSE)_1]] - degree 5, connects to 1 community

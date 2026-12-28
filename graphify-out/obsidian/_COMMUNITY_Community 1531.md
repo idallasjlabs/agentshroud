@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[check()_13]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[check()_14]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
 - [[run_block()]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
 - [[test_hermes_edge_delegate_profile.sh]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
 - [[test_hermes_edge_delegate_profile.sh script]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh

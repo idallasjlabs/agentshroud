@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/health.py"
 type: "rationale"
-community: "Community 623"
+community: "Community 585"
 location: "L40"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_623
+  - community/Community_585
 ---
 
 # Detailed health check endpoint — authentication required.      Returns full syst
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[health_check_detail()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_623
+#graphify/rationale #graphify/EXTRACTED #community/Community_585

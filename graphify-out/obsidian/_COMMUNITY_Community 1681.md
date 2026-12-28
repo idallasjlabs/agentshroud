@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Blue Team Security Auditor (SEC-DEFENSE)_1]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[Purpose_66]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[README_71]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[Related Skills_87]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[Usage_89]] - document - docker/config/hermes/skills/i-sec-defense/README.md
+- [[Atlas — Curriculum Architect_7]] - document - docker/config/hermes/skills/i-atlas/README.md
+- [[Purpose_39]] - document - docker/config/hermes/skills/i-atlas/README.md
+- [[README_44]] - document - docker/config/hermes/skills/i-atlas/README.md
+- [[Related Skills_57]] - document - docker/config/hermes/skills/i-atlas/README.md
+- [[Usage_60]] - document - docker/config/hermes/skills/i-atlas/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,4 +25,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[Blue Team Security Auditor (SEC-DEFENSE)_1]] - degree 5, connects to 1 community
+- [[Atlas — Curriculum Architect_7]] - degree 5, connects to 1 community

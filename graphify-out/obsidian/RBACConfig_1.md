@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "Community 278"
+community: "Community 1"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/Community_1
 ---
 
 # RBACConfig
@@ -41,7 +41,7 @@ tags:
 - [[Any_34]] - `uses` [INFERRED]
 - [[Any_53]] - `uses` [INFERRED]
 - [[Any_61]] - `uses` [INFERRED]
-- [[Any_79]] - `uses` [INFERRED]
+- [[Any_80]] - `uses` [INFERRED]
 - [[AuditChain]] - `uses` [INFERRED]
 - [[AuditChainEntry]] - `uses` [INFERRED]
 - [[AuthRequired_3]] - `uses` [INFERRED]
@@ -234,4 +234,4 @@ tags:
 - [[websocket.py]] - `imports` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/Community_1

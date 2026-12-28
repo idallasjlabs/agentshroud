@@ -1,20 +1,15 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # Community 2053
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.__init__()_119]] - code - gateway/security/outbound_filter.py
-- [[._compile_patterns()_1]] - code - gateway/security/outbound_filter.py
-- [[.get_stats()_17]] - code - gateway/security/outbound_filter.py
-- [[Any_58]] - code - gateway/security/outbound_filter.py
-- [[Compile all filter patterns into regex objects.]] - rationale - gateway/security/outbound_filter.py
-- [[Get filter statistics.]] - rationale - gateway/security/outbound_filter.py
-- [[Initialize the outbound information filter.          Args             config C]] - rationale - gateway/security/outbound_filter.py
+- [[.test_deception_detection_destructive_command_not_indicated()]] - code - gateway/tests/test_approval_hardening.py
+- [[Test detection of destructive commands not indicated in description.]] - rationale - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 881]]
+- 1 edge to [[_COMMUNITY_Community 156]]
 
 ## Top bridge nodes
-- [[.__init__()_119]] - degree 5, connects to 1 community
-- [[._compile_patterns()_1]] - degree 4, connects to 1 community
-- [[.get_stats()_17]] - degree 3, connects to 1 community
+- [[.test_deception_detection_destructive_command_not_indicated()]] - degree 2, connects to 1 community

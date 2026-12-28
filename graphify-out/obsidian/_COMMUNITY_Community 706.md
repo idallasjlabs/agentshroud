@@ -1,34 +1,25 @@
 ---
 type: community
-members: 21
+members: 12
 ---
 
 # Community 706
 
-**Members:** 21 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Any_7]] - code - gateway/inbound_edge/descriptors.py
-- [[Canonical JSON sorted keys, no insignificant whitespace, UTF-8.]] - rationale - gateway/inbound_edge/descriptors.py
-- [[DescriptorIntegrityError]] - code - gateway/inbound_edge/descriptors.py
-- [[Ed25519PublicKey]] - code - gateway/inbound_edge/descriptors.py
-- [[Startup check against the manifest, signature and key committed under config.]] - rationale - gateway/inbound_edge/descriptors.py
-- [[The served descriptors do not match the signed manifest. Refuse to start.]] - rationale - gateway/inbound_edge/descriptors.py
-- [[Verify the manifest signature, then that ``descriptors`` match it exactly.]] - rationale - gateway/inbound_edge/descriptors.py
-- [[_keychain_has()]] - code - gateway/inbound_edge/descriptors.py
-- [[_keychain_read()]] - code - gateway/inbound_edge/descriptors.py
-- [[_keychain_store()]] - code - gateway/inbound_edge/descriptors.py
-- [[_load_public_key()]] - code - gateway/inbound_edge/descriptors.py
-- [[_text()]] - code - gateway/inbound_edge/descriptors.py
-- [[_vault_read()]] - code - gateway/inbound_edge/descriptors.py
-- [[_vault_write()]] - code - gateway/inbound_edge/descriptors.py
-- [[build_manifest()]] - code - gateway/inbound_edge/descriptors.py
-- [[canonical_bytes()]] - code - gateway/inbound_edge/descriptors.py
-- [[descriptor_hash()]] - code - gateway/inbound_edge/descriptors.py
-- [[descriptors.py]] - code - gateway/inbound_edge/descriptors.py
-- [[main()_12]] - code - gateway/inbound_edge/descriptors.py
-- [[verify_descriptors()]] - code - gateway/inbound_edge/descriptors.py
-- [[verify_shipped_descriptors()]] - code - gateway/inbound_edge/descriptors.py
+- [[Cloud & FinOps_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Content & Communication_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Core Development_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Data Operations_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Investigation_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[MCP Tools_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Production Safety_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Reference_2]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[SecureClaw (Project-Specific)_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Skills by Category_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[System Utilities_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Workflow_9]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,14 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 148]]
-- 3 edges to [[_COMMUNITY_Community 544]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 340]]
 
 ## Top bridge nodes
-- [[descriptors.py]] - degree 17, connects to 3 communities
-- [[verify_shipped_descriptors()]] - degree 8, connects to 2 communities
-- [[canonical_bytes()]] - degree 10, connects to 1 community
-- [[DescriptorIntegrityError]] - degree 6, connects to 1 community
+- [[Skills by Category_1]] - degree 12, connects to 1 community

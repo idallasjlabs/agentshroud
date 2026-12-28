@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "rationale"
-community: "Community 2051"
+community: "Community 13"
 location: "L167"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2051
+  - community/Community_13
 ---
 
 # A non-owner author cannot write into another user's private memory.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_foreign_writer_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2051
+#graphify/rationale #graphify/EXTRACTED #community/Community_13

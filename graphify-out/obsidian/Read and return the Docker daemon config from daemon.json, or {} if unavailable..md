@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "Community 1097"
+community: "Community 684"
 location: "L1086"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1097
+  - community/Community_684
 ---
 
 # Read and return the Docker daemon config from daemon.json, or {} if unavailable.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_read_docker_daemon_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1097
+#graphify/rationale #graphify/EXTRACTED #community/Community_684

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_s26_seed()]] - `calls` [EXTRACTED]
-- [[check()_9]] - `calls` [EXTRACTED]
+- [[check()_10]] - `calls` [EXTRACTED]
 - [[test_bot_boot_static.sh]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1749

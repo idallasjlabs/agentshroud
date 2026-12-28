@@ -1,18 +1,21 @@
 ---
 type: community
-members: 61
+members: 64
 ---
 
 # Community 53
 
-**Members:** 61 nodes
+**Members:** 64 nodes
 
 ## Members
+- [[.__init__()_86]] - code - gateway/security/delegation.py
+- [[._load()]] - code - gateway/security/delegation.py
 - [[._require_owner()]] - code - gateway/security/delegation.py
 - [[._revoke_by_user_privilege()]] - code - gateway/security/delegation.py
 - [[._save()]] - code - gateway/security/delegation.py
 - [[.cleanup_expired()_1]] - code - gateway/security/delegation.py
 - [[.delegate()]] - code - gateway/security/delegation.py
+- [[.from_dict()_4]] - code - gateway/security/delegation.py
 - [[.get_active_delegations()]] - code - gateway/security/delegation.py
 - [[.get_delegations_for_user()]] - code - gateway/security/delegation.py
 - [[.is_active()]] - code - gateway/security/delegation.py
@@ -78,19 +81,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 7]]
 - 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 1662]]
-- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 585]]
 - 2 edges to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 198]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[DelegationPrivilege]] - degree 25, connects to 5 communities
-- [[DelegationManager]] - degree 25, connects to 3 communities
-- [[Delegation]] - degree 17, connects to 1 community
+- [[DelegationPrivilege]] - degree 25, connects to 6 communities
+- [[DelegationManager]] - degree 25, connects to 1 community
 - [[DelegationError]] - degree 14, connects to 1 community
 - [[delegation.py]] - degree 5, connects to 1 community
+- [[.from_dict()_4]] - degree 3, connects to 1 community

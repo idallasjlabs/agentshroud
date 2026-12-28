@@ -1,11 +1,11 @@
 ---
 type: community
-members: 54
+members: 53
 ---
 
 # Community 69
 
-**Members:** 54 nodes
+**Members:** 53 nodes
 
 ## Members
 - [[Anthropic v1messages response → OpenAI v1chatcompletions envelope.]] - rationale - gateway/proxy/anthropic_openai_translator.py
@@ -32,7 +32,6 @@ members: 54
 - [[anthropic_openai_translator.py]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[anthropic_to_openai_request()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[anthropic_to_openai_response()]] - code - gateway/proxy/anthropic_openai_translator.py
-- [[llm_proxy.py]] - code - gateway/proxy/llm_proxy.py
 - [[openai_to_anthropic_request()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[openai_to_anthropic_response()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[test_anthropic_openai_translator.py]] - code - gateway/tests/test_anthropic_openai_translator.py
@@ -71,19 +70,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 20]]
 - 5 edges to [[_COMMUNITY_Community 105]]
-- 4 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 20]]
 - 2 edges to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 355]]
-- 1 edge to [[_COMMUNITY_Community 477]]
-- 1 edge to [[_COMMUNITY_Community 1226]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[llm_proxy.py]] - degree 17, connects to 7 communities
-- [[anthropic_to_openai_request()]] - degree 18, connects to 1 community
-- [[openai_to_anthropic_response()]] - degree 13, connects to 1 community
+- [[anthropic_to_openai_request()]] - degree 18, connects to 2 communities
+- [[openai_to_anthropic_response()]] - degree 13, connects to 2 communities
+- [[anthropic_to_openai_response()]] - degree 7, connects to 2 communities
+- [[openai_to_anthropic_request()]] - degree 6, connects to 2 communities
 - [[anthropic_openai_translator.py]] - degree 8, connects to 1 community
-- [[anthropic_to_openai_response()]] - degree 7, connects to 1 community

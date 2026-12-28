@@ -12,6 +12,7 @@ tags:
 # Skill: Code Review (CR)
 
 ## Connections
+- [[Dead-code audit mode_3]] - `contains` [EXTRACTED]
 - [[Feedback Guidelines_4]] - `contains` [EXTRACTED]
 - [[Output Format_61]] - `contains` [EXTRACTED]
 - [[Production-Specific Review Checks_4]] - `contains` [EXTRACTED]

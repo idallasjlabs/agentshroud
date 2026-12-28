@@ -10,7 +10,7 @@ members: 5
 ## Members
 - [[_s26_mode()]] - code - tests/startup_smoke/test_bot_boot_static.sh
 - [[_s26_seed()]] - code - tests/startup_smoke/test_bot_boot_static.sh
-- [[check()_9]] - code - tests/startup_smoke/test_bot_boot_static.sh
+- [[check()_10]] - code - tests/startup_smoke/test_bot_boot_static.sh
 - [[test_bot_boot_static.sh]] - code - tests/startup_smoke/test_bot_boot_static.sh
 - [[test_bot_boot_static.sh script]] - code - tests/startup_smoke/test_bot_boot_static.sh
 

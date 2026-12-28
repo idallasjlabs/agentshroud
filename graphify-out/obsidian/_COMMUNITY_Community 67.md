@@ -1,19 +1,15 @@
 ---
 type: community
-members: 73
+members: 59
 ---
 
 # Community 67
 
-**Members:** 73 nodes
+**Members:** 59 nodes
 
 ## Members
-- [[.__call__()_10]] - code - gateway/tests/test_edge_pipeline.py
-- [[.__init__()_176]] - code - gateway/tests/test_edge_pipeline.py
-- [[.__init__()_177]] - code - gateway/tests/test_edge_pipeline.py
 - [[._day()]] - code - gateway/tests/test_edge_pipeline.py
 - [[._wire()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.run()_12]] - code - gateway/tests/test_edge_pipeline.py
 - [[.test_api_key_scrubbed()]] - code - gateway/tests/test_edge_pipeline.py
 - [[.test_approved_write_executes_once()]] - code - gateway/tests/test_edge_pipeline.py
 - [[.test_auth_denial_is_audited_and_counted()]] - code - gateway/tests/test_edge_pipeline.py
@@ -57,18 +53,10 @@ members: 73
 - [[.test_vendor_kill_switch()]] - code - gateway/tests/test_edge_pipeline.py
 - [[.test_write_without_approval_never_executes()]] - code - gateway/tests/test_edge_pipeline.py
 - [[.test_writes_disabled_at_escalated()]] - code - gateway/tests/test_edge_pipeline.py
-- [[Clock_1]] - code - gateway/tests/test_edge_pipeline.py
 - [[Edge calls must not inherit the pipeline's owner exemption.]] - rationale - gateway/tests/test_edge_pipeline.py
-- [[EdgeDeps]] - code - gateway/inbound_edge/call_pipeline.py
-- [[FakeFacade]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestAuditRecord]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestCommandCenterStats]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestMonitorMode]] - code - gateway/tests/test_edge_pipeline.py
 - [[TestObsidianVaultWrites]] - code - gateway/tests/test_edge_pipeline.py
 - [[TestT1ToolAbuse]] - code - gateway/tests/test_edge_pipeline.py
 - [[TestT2Exfiltration]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestT3Writes]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestT4AuthN]] - code - gateway/tests/test_edge_pipeline.py
 - [[TestT9Abuse]] - code - gateway/tests/test_edge_pipeline.py
 - [[TestToolListing]] - code - gateway/tests/test_edge_pipeline.py
 - [[The real ObsidianVault facade behind the real pipeline (fake REST API, no networ]] - rationale - gateway/tests/test_edge_pipeline.py
@@ -76,9 +64,7 @@ members: 73
 - [[_profile()_1]] - code - gateway/tests/test_edge_pipeline.py
 - [[_text()_1]] - code - gateway/tests/test_edge_pipeline.py
 - [[_token()_1]] - code - gateway/tests/test_edge_pipeline.py
-- [[edge()_1]] - code - gateway/tests/test_edge_pipeline.py
 - [[test_edge_benchmark.py]] - code - gateway/tests/test_edge_benchmark.py
-- [[test_edge_pipeline.py]] - code - gateway/tests/test_edge_pipeline.py
 - [[test_edge_read_call_latency()]] - code - gateway/tests/test_edge_benchmark.py
 - [[throttle → writes disabled → token revoked → vendor disabled, each audited.]] - rationale - gateway/tests/test_edge_pipeline.py
 
@@ -90,22 +76,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 70 edges to [[_COMMUNITY_Community 19]]
-- 56 edges to [[_COMMUNITY_Community 1239]]
-- 53 edges to [[_COMMUNITY_Community 148]]
-- 28 edges to [[_COMMUNITY_Community 226]]
-- 20 edges to [[_COMMUNITY_Community 88]]
-- 14 edges to [[_COMMUNITY_Community 102]]
-- 14 edges to [[_COMMUNITY_Community 436]]
-- 14 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 544]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 2909]]
-- 1 edge to [[_COMMUNITY_Community 198]]
+- 65 edges to [[_COMMUNITY_Community 1239]]
+- 25 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 102]]
+- 6 edges to [[_COMMUNITY_Community 149]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 226]]
 
 ## Top bridge nodes
-- [[test_edge_pipeline.py]] - degree 39, connects to 11 communities
-- [[TestObsidianVaultWrites]] - degree 29, connects to 8 communities
-- [[TestToolListing]] - degree 28, connects to 8 communities
-- [[TestT1ToolAbuse]] - degree 27, connects to 8 communities
-- [[TestT9Abuse]] - degree 27, connects to 8 communities
+- [[TestObsidianVaultWrites]] - degree 29, connects to 7 communities
+- [[TestToolListing]] - degree 28, connects to 7 communities
+- [[TestT1ToolAbuse]] - degree 27, connects to 7 communities
+- [[TestT9Abuse]] - degree 27, connects to 7 communities
+- [[TestT2Exfiltration]] - degree 25, connects to 7 communities

@@ -1,24 +1,76 @@
 ---
 type: community
-members: 12
+members: 64
 ---
 
 # Community 51
 
-**Members:** 12 nodes
+**Members:** 64 nodes
 
 ## Members
+- [[.test_collaborator_caption_tool_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_form_caption_tool_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_form_empty_text_with_message_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_html_code_markup_is_stripped_and_parse_mode_removed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_legacy_protected_prefix_is_normalized_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_legacy_protected_prefix_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_llm_timeout_error_is_normalized_to_protected_unavailable_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_multiturn_block_text_is_normalized_to_protected_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contextvar_takes_precedence_over_default()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_default_is_openclaw_when_not_injected()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_markdown_exfil_link_scrubbed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_outbound_pipeline_called_when_available()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_error_is_rewritten_for_form_content_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_json_caption_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_html_parse_mode_preserved_without_redaction_placeholders()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_injected_default_overrides_openclaw()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_json_caption_sanitized_in_place()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_json_without_content_type_empty_text_with_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_llm_timeout_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_hyphen_variant_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_is_rewritten_to_generic_runtime_guidance()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_variant_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_plain_no_reply_token_is_rewritten_to_wait_message()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_approval_prunes_expired_cooldown_entries()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_approval_queue_is_cooldown_deduped()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_punycode_domain_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_uppercase_http_scheme_queues_port_80_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_userinfo_url_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_raw_web_search_json_collaborator_safe_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_raw_web_search_json_owner_message()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_web_search_log_called_with_correct_params()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_urlencoded_without_content_type_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_web_search_no_egress_filter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_web_search_query_truncation()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Caption-only payloads should not bypass collaborator leak normalization.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[Collaborator chat raw web_search JSON produces a safe notice.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Owner chat raw web_search JSON produces 'Switch to tool-capable model' message.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator multi-turn disclosure block prose should be normalized.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator outbound HTML codepre markup should be stripped to plain text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Cooldown cache should prune expired entries when size exceeds threshold.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Embedding provider wording variants should rewrite for urlencoded payloads.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Embeddingprovider errors without explicit memory command context should be gene]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form caption field should be filtered the same as textdraftmessage fields.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload empty text should not shadow message filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload legacy 'Protected' wording should normalize to canonical protected]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload timeout rewrites should also map to protected unavailable notice fo]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form-encoded sendMessage bodies must also be scanned by the pipeline.          R]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Healthcheck sandbox SKILL.md errors should rewrite when form payload uses conten]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Hyphen-separated embedding-provider wording should rewrite for form payloads.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON caption field should keep healthcheck SKILL.md text unchanged when sandbox]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Legacy 'Protected by AgentShroud' wording should normalize to canonical protecte]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Markdown exfil links are stripped from form bodies (parity with JSON).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type + empty text must not bypass draft filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type must not bypass form draft leak filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Owner HTML formatting should preserve parse_mode.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Pipeline-sanitized sendPhoto captions must replace the caption itself.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Plain NO_REPLY text should still be normalized to deterministic wait guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[PunycodeIDN domains should be rejected from approval queue.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[Queries longer than 200 chars are truncated in the SOC log reason.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestWebSearchLog]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Tests for _trigger_web_search_log and raw web_search JSON outbound handling.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[_trigger_web_search_log calls log_external_decision with Brave domain and query.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Raw timeout errors should be rewritten to deterministic retry guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Repeated identical web_fetch leaks should not spam approval queue.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TelegramAPIProxy_3]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestDefaultBotId]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[URLs with credentials should not be queued for web-fetch approvals.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Uppercase HTTP schemes should normalize and queue on port 80.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_active_bot_id returns the constructor-injected default when no contextvar is se]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[_trigger_web_search_log returns silently when egress_filter is None.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
@@ -29,15 +81,119 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 62 edges to [[_COMMUNITY_Community 50]]
+- 60 edges to [[_COMMUNITY_Community 43]]
+- 10 edges to [[_COMMUNITY_Community 19]]
+- 10 edges to [[_COMMUNITY_Community 456]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 1405]]
+- 2 edges to [[_COMMUNITY_Community 2048]]
+- 1 edge to [[_COMMUNITY_Community 2170]]
+- 1 edge to [[_COMMUNITY_Community 2194]]
+- 1 edge to [[_COMMUNITY_Community 2282]]
+- 1 edge to [[_COMMUNITY_Community 2152]]
+- 1 edge to [[_COMMUNITY_Community 2296]]
+- 1 edge to [[_COMMUNITY_Community 2305]]
+- 1 edge to [[_COMMUNITY_Community 2308]]
+- 1 edge to [[_COMMUNITY_Community 2311]]
+- 1 edge to [[_COMMUNITY_Community 2315]]
+- 1 edge to [[_COMMUNITY_Community 2316]]
+- 1 edge to [[_COMMUNITY_Community 2317]]
+- 1 edge to [[_COMMUNITY_Community 2318]]
+- 1 edge to [[_COMMUNITY_Community 2197]]
+- 1 edge to [[_COMMUNITY_Community 2326]]
+- 1 edge to [[_COMMUNITY_Community 2333]]
+- 1 edge to [[_COMMUNITY_Community 2337]]
+- 1 edge to [[_COMMUNITY_Community 2201]]
+- 1 edge to [[_COMMUNITY_Community 2338]]
+- 1 edge to [[_COMMUNITY_Community 2189]]
+- 1 edge to [[_COMMUNITY_Community 2339]]
+- 1 edge to [[_COMMUNITY_Community 2340]]
+- 1 edge to [[_COMMUNITY_Community 2341]]
+- 1 edge to [[_COMMUNITY_Community 2342]]
+- 1 edge to [[_COMMUNITY_Community 2343]]
+- 1 edge to [[_COMMUNITY_Community 2344]]
+- 1 edge to [[_COMMUNITY_Community 2345]]
+- 1 edge to [[_COMMUNITY_Community 2346]]
+- 1 edge to [[_COMMUNITY_Community 2349]]
+- 1 edge to [[_COMMUNITY_Community 2352]]
+- 1 edge to [[_COMMUNITY_Community 2353]]
+- 1 edge to [[_COMMUNITY_Community 2354]]
+- 1 edge to [[_COMMUNITY_Community 2216]]
+- 1 edge to [[_COMMUNITY_Community 2193]]
+- 1 edge to [[_COMMUNITY_Community 2195]]
+- 1 edge to [[_COMMUNITY_Community 2196]]
+- 1 edge to [[_COMMUNITY_Community 2198]]
+- 1 edge to [[_COMMUNITY_Community 2199]]
+- 1 edge to [[_COMMUNITY_Community 2200]]
+- 1 edge to [[_COMMUNITY_Community 2202]]
+- 1 edge to [[_COMMUNITY_Community 2203]]
+- 1 edge to [[_COMMUNITY_Community 2204]]
+- 1 edge to [[_COMMUNITY_Community 2073]]
+- 1 edge to [[_COMMUNITY_Community 2205]]
+- 1 edge to [[_COMMUNITY_Community 2061]]
+- 1 edge to [[_COMMUNITY_Community 2206]]
+- 1 edge to [[_COMMUNITY_Community 2063]]
+- 1 edge to [[_COMMUNITY_Community 2100]]
+- 1 edge to [[_COMMUNITY_Community 2207]]
+- 1 edge to [[_COMMUNITY_Community 2208]]
+- 1 edge to [[_COMMUNITY_Community 2209]]
+- 1 edge to [[_COMMUNITY_Community 2210]]
+- 1 edge to [[_COMMUNITY_Community 2211]]
+- 1 edge to [[_COMMUNITY_Community 2212]]
+- 1 edge to [[_COMMUNITY_Community 2213]]
+- 1 edge to [[_COMMUNITY_Community 2214]]
+- 1 edge to [[_COMMUNITY_Community 2215]]
+- 1 edge to [[_COMMUNITY_Community 2217]]
+- 1 edge to [[_COMMUNITY_Community 2270]]
+- 1 edge to [[_COMMUNITY_Community 2271]]
+- 1 edge to [[_COMMUNITY_Community 2113]]
+- 1 edge to [[_COMMUNITY_Community 2272]]
+- 1 edge to [[_COMMUNITY_Community 2273]]
+- 1 edge to [[_COMMUNITY_Community 2274]]
+- 1 edge to [[_COMMUNITY_Community 2275]]
+- 1 edge to [[_COMMUNITY_Community 2276]]
+- 1 edge to [[_COMMUNITY_Community 2277]]
+- 1 edge to [[_COMMUNITY_Community 2280]]
+- 1 edge to [[_COMMUNITY_Community 2109]]
+- 1 edge to [[_COMMUNITY_Community 2281]]
+- 1 edge to [[_COMMUNITY_Community 2283]]
+- 1 edge to [[_COMMUNITY_Community 2146]]
+- 1 edge to [[_COMMUNITY_Community 2284]]
+- 1 edge to [[_COMMUNITY_Community 2285]]
+- 1 edge to [[_COMMUNITY_Community 2286]]
+- 1 edge to [[_COMMUNITY_Community 2287]]
+- 1 edge to [[_COMMUNITY_Community 2288]]
+- 1 edge to [[_COMMUNITY_Community 2289]]
+- 1 edge to [[_COMMUNITY_Community 2290]]
+- 1 edge to [[_COMMUNITY_Community 2291]]
+- 1 edge to [[_COMMUNITY_Community 2292]]
+- 1 edge to [[_COMMUNITY_Community 2293]]
+- 1 edge to [[_COMMUNITY_Community 2294]]
+- 1 edge to [[_COMMUNITY_Community 2295]]
+- 1 edge to [[_COMMUNITY_Community 2151]]
+- 1 edge to [[_COMMUNITY_Community 2297]]
+- 1 edge to [[_COMMUNITY_Community 2301]]
+- 1 edge to [[_COMMUNITY_Community 2302]]
+- 1 edge to [[_COMMUNITY_Community 2303]]
+- 1 edge to [[_COMMUNITY_Community 2304]]
+- 1 edge to [[_COMMUNITY_Community 2306]]
+- 1 edge to [[_COMMUNITY_Community 2307]]
+- 1 edge to [[_COMMUNITY_Community 2309]]
+- 1 edge to [[_COMMUNITY_Community 2163]]
+- 1 edge to [[_COMMUNITY_Community 2310]]
+- 1 edge to [[_COMMUNITY_Community 2312]]
+- 1 edge to [[_COMMUNITY_Community 2313]]
+- 1 edge to [[_COMMUNITY_Community 2314]]
+- 1 edge to [[_COMMUNITY_Community 2191]]
+- 1 edge to [[_COMMUNITY_Community 1094]]
+- 1 edge to [[_COMMUNITY_Community 1419]]
 - 1 edge to [[_COMMUNITY_Community 1091]]
 
 ## Top bridge nodes
-- [[TestWebSearchLog]] - degree 11, connects to 4 communities
-- [[.test_web_search_log_called_with_correct_params()]] - degree 4, connects to 1 community
-- [[.test_web_search_no_egress_filter()]] - degree 4, connects to 1 community
-- [[.test_web_search_query_truncation()]] - degree 4, connects to 1 community
-- [[.test_raw_web_search_json_owner_message()]] - degree 4, connects to 1 community
+- [[TelegramAPIProxy_3]] - degree 220, connects to 109 communities
+- [[TestDefaultBotId]] - degree 9, connects to 3 communities
+- [[.test_form_outbound_pipeline_called_when_available()]] - degree 4, connects to 2 communities
+- [[.test_plain_no_reply_token_is_rewritten_to_wait_message()]] - degree 4, connects to 2 communities
+- [[.test_collaborator_legacy_protected_prefix_is_normalized_json()]] - degree 4, connects to 2 communities

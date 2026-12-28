@@ -1,11 +1,11 @@
 ---
 type: community
-members: 42
+members: 44
 ---
 
 # Community 125
 
-**Members:** 42 nodes
+**Members:** 44 nodes
 
 ## Members
 - [[.__init__()]] - code - .agents/skills/browser/scripts/browse.py
@@ -20,6 +20,7 @@ members: 42
 - [[._validate_url()]] - code - .agents/skills/browser/scripts/browse.py
 - [[.click()]] - code - .agents/skills/browser/scripts/browse.py
 - [[.close()]] - code - .agents/skills/browser/scripts/browse.py
+- [[.detect_captcha()]] - code - .agents/skills/browser/scripts/browse.py
 - [[.extract()]] - code - .agents/skills/browser/scripts/browse.py
 - [[.fill_field()]] - code - .agents/skills/browser/scripts/browse.py
 - [[.get_audit_log()]] - code - .agents/skills/browser/scripts/browse.py
@@ -30,6 +31,7 @@ members: 42
 - [[Classify action risk level          Security Determines if approval is needed]] - rationale - .agents/skills/browser/scripts/browse.py
 - [[Clean up browser resources]] - rationale - .agents/skills/browser/scripts/browse.py
 - [[Click an element          Security Risk classification for destructive actions]] - rationale - .agents/skills/browser/scripts/browse.py
+- [[Detect if CAPTCHA is present on page]] - rationale - .agents/skills/browser/scripts/browse.py
 - [[Extract data from page          Security No credential extraction allowed]] - rationale - .agents/skills/browser/scripts/browse.py
 - [[Fill a single form field          Security Risk classification, approval for se]] - rationale - .agents/skills/browser/scripts/browse.py
 - [[Initialize browser with security settings]] - rationale - .agents/skills/browser/scripts/browse.py
@@ -59,8 +61,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 1239]]
 
 ## Top bridge nodes
 - [[SecurityError]] - degree 7, connects to 1 community

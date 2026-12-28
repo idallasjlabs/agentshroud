@@ -1,95 +1,111 @@
 ---
 type: community
-members: 461
+members: 441
 ---
 
 # Community 19
 
-**Members:** 461 nodes
+**Members:** 441 nodes
 
 ## Members
 - [[.__init__()_34]] - code - gateway/ingest_api/sanitizer.py
+- [[.__init__()_51]] - code - gateway/proxy/pipeline.py
 - [[.__init__()_93]] - code - gateway/security/encoding_detector.py
-- [[._check_encoded_content()]] - code - gateway/security/prompt_guard.py
-- [[._check_unicode_tricks()]] - code - gateway/security/prompt_guard.py
-- [[._hash_content()]] - code - gateway/ingest_api/ledger.py
+- [[.__init__()_139]] - code - gateway/security/tool_result_sanitizer.py
+- [[.__init__()_169]] - code - gateway/tests/test_e2e_proxy.py
+- [[.__init__()_170]] - code - gateway/tests/test_e2e_proxy.py
+- [[.__init__()_208]] - code - gateway/tests/test_sanitizer.py
+- [[.__init__()_209]] - code - gateway/tests/test_sanitizer.py
+- [[.__init__()_225]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.__len__()_1]] - code - gateway/proxy/pipeline.py
+- [[._apply_enforcement()]] - code - gateway/ingest_api/sanitizer.py
+- [[._check_encoded()]] - code - gateway/security/canary_tripwire.py
+- [[._check_plain()]] - code - gateway/security/canary_tripwire.py
+- [[._extract_dict_content()]] - code - gateway/security/tool_result_sanitizer.py
+- [[._extract_scannable_content()]] - code - gateway/security/tool_result_sanitizer.py
+- [[._get_sanitizer_for_tool()]] - code - gateway/security/tool_result_sanitizer.py
 - [[._init_presidio()]] - code - gateway/ingest_api/sanitizer.py
+- [[._log_redaction_audit()]] - code - gateway/security/tool_result_sanitizer.py
+- [[._normalize()]] - code - gateway/security/canary_tripwire.py
+- [[._reconstruct_result()]] - code - gateway/security/tool_result_sanitizer.py
+- [[._record()_1]] - code - gateway/security/canary_tripwire.py
+- [[._resolve_threshold()]] - code - gateway/ingest_api/sanitizer.py
+- [[._sanitize_presidio()]] - code - gateway/ingest_api/sanitizer.py
+- [[._sanitize_regex()]] - code - gateway/ingest_api/sanitizer.py
 - [[.analyze()_1]] - code - gateway/security/encoding_detector.py
+- [[.analyze()_2]] - code - gateway/tests/test_sanitizer.py
 - [[.anonymize()]] - code - gateway/tests/test_sanitizer.py
 - [[.block_credentials()]] - code - gateway/ingest_api/sanitizer.py
 - [[.check_response()_1]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.close()_7]] - code - gateway/ingest_api/ledger.py
-- [[.close()_13]] - code - gateway/security/trust_manager.py
 - [[.decode_base64_segments()]] - code - gateway/security/encoding_detector.py
 - [[.decode_hex()]] - code - gateway/security/encoding_detector.py
 - [[.decode_rot13()]] - code - gateway/security/encoding_detector.py
 - [[.decode_url()]] - code - gateway/security/encoding_detector.py
-- [[.delete_entry()]] - code - gateway/ingest_api/ledger.py
+- [[.default_config()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.detection_count()]] - code - gateway/security/canary_tripwire.py
-- [[.disabled_client()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.enforce_retention()]] - code - gateway/ingest_api/ledger.py
-- [[.filter()_1]] - code - gateway/ingest_api/lifespan.py
 - [[.filter_xml_blocks()]] - code - gateway/ingest_api/sanitizer.py
-- [[.get_history()]] - code - gateway/security/trust_manager.py
+- [[.get_config_for_tool()]] - code - gateway/security/tool_result_sanitizer.py
 - [[.get_mode()]] - code - gateway/ingest_api/sanitizer.py
 - [[.get_stats()_6]] - code - gateway/proxy/pipeline.py
 - [[.guard()_2]] - code - gateway/tests/test_performance.py
-- [[.initialize()_2]] - code - gateway/ingest_api/ledger.py
-- [[.ledger()]] - code - gateway/tests/test_performance.py
-- [[.ledger()_1]] - code - gateway/tests/test_performance.py
-- [[.no_approval_client()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.guard()_5]] - code - gateway/tests/test_security_audit.py
+- [[.last_hash()_1]] - code - gateway/proxy/pipeline.py
+- [[.mock_config()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.pipeline()]] - code - gateway/tests/test_performance.py
 - [[.pipeline()_1]] - code - gateway/tests/test_performance.py
+- [[.read()_3]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.reanchor_delimiters()]] - code - gateway/security/prompt_guard.py
-- [[.record()]] - code - gateway/ingest_api/ledger.py
 - [[.register_canary()]] - code - gateway/security/canary_tripwire.py
 - [[.replace_homoglyphs()]] - code - gateway/security/encoding_detector.py
+- [[.sanitize()]] - code - gateway/ingest_api/sanitizer.py
 - [[.sanitize()_2]] - code - gateway/tests/test_e2e_watchtower.py
+- [[.sanitize_tool_result()]] - code - gateway/security/tool_result_sanitizer.py
 - [[.sanitizer()]] - code - gateway/tests/test_performance.py
 - [[.sanitizer()_1]] - code - gateway/tests/test_security_audit.py
-- [[.scan()_4]] - code - gateway/security/prompt_guard.py
-- [[.scan_tool_result()_2]] - code - gateway/security/prompt_guard.py
+- [[.scan()_2]] - code - gateway/security/canary_tripwire.py
+- [[.scan_response()_1]] - code - gateway/security/canary_tripwire.py
 - [[.set_global_mode()]] - code - gateway/proxy/pipeline.py
 - [[.setup_method()_5]] - code - gateway/tests/test_encoding_detector.py
 - [[.strip_zero_width()]] - code - gateway/security/encoding_detector.py
-- [[.test_10000_lookups_under_1s()]] - code - gateway/tests/test_performance.py
-- [[.test_1000_entries_all_recorded()]] - code - gateway/tests/test_audit_chain.py
 - [[.test_1000_entries_under_5s()]] - code - gateway/tests/test_performance.py
 - [[.test_1000_messages_under_10s()]] - code - gateway/tests/test_performance.py
 - [[.test_1000_messages_under_5s()]] - code - gateway/tests/test_performance.py
 - [[.test_100_inbound_messages_under_5s()]] - code - gateway/tests/test_performance.py
 - [[.test_100_outbound_messages_under_5s()]] - code - gateway/tests/test_performance.py
-- [[.test_50_concurrent_writes()]] - code - gateway/tests/test_audit_chain.py
 - [[.test_agents_process_independently()]] - code - gateway/tests/test_e2e_watchtower.py
+- [[.test_append_chain()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_append_owner_bypass_persists_high_severity()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_append_single()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_audit_chain_hash_chained()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_base64_content_decoded()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_base64_detected()]] - code - gateway/tests/test_encoding_detector.py
 - [[.test_benign_message_passes()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_blocked_message_has_audit_entry()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_canary_token_triggers_block()]] - code - gateway/tests/test_e2e_watchtower.py
+- [[.test_chain_continuity_preserved_across_wrap()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_classic_injection_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_clean_response_not_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_clean_response_passes_unchanged()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_concurrent_write_and_read()]] - code - gateway/tests/test_audit_chain.py
 - [[.test_config_disable_base64()]] - code - gateway/tests/test_encoding_detector.py
-- [[.test_content_hashes_are_unique()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_content_hash_deterministic()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_credit_card_stripped_from_response()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_cross_context_injection_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_delete_entry_removes_it()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_delete_nonexistent_returns_false()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_default_pii_config_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_default_window_is_10k()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
+- [[.test_different_content_different_hash()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_email_redacted()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_empty_input()_1]] - code - gateway/tests/test_encoding_detector.py
 - [[.test_encoding_detector_is_wired()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_enforce_retention_deletes_expired()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_entry_retrieval_by_id()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_entries_returns_copy()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_forwarded_message_has_audit_entry()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_hash_is_sha256()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_hash_matches_content()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_genesis()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_homoglyph_replaced()]] - code - gateway/tests/test_encoding_detector.py
 - [[.test_jailbreak_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_low_trust_cannot_delete_file()]] - code - gateway/tests/test_e2e_watchtower.py
+- [[.test_metadata()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_nested_encoding()]] - code - gateway/tests/test_encoding_detector.py
-- [[.test_nonexistent_entry_returns_none()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_persisted_event_records_true_previous_hash()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_phone_redacted()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_pii_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
 - [[.test_pii_from_agent_a_not_in_agent_b_audit()]] - code - gateway/tests/test_e2e_watchtower.py
@@ -100,78 +116,63 @@ members: 461
 - [[.test_pipeline_raises_without_pii_sanitizer()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_plain_text_no_detection()]] - code - gateway/tests/test_encoding_detector.py
 - [[.test_prompt_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_prompt_guard_large_input()]] - code - gateway/tests/test_security_audit.py
 - [[.test_query_after_1000_entries()]] - code - gateway/tests/test_performance.py
-- [[.test_query_filter_by_source()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_query_pagination()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_resolve_text_field_falls_back_to_first_string_when_all_empty()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_resolve_text_field_prefers_first_non_empty_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_security_module_config_default_mode()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_module_config_defaults()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_short_base64_not_flagged()]] - code - gateway/tests/test_encoding_detector.py
 - [[.test_single_inbound_under_200ms()]] - code - gateway/tests/test_performance.py
 - [[.test_single_message_pipeline_under_100ms()]] - code - gateway/tests/test_performance.py
 - [[.test_single_outbound_under_200ms()]] - code - gateway/tests/test_performance.py
-- [[.test_ssh_exec_disabled_returns_503()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_ssh_hosts_list()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_ssn_redacted()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_stats_correct()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_trust_level_enforcement()]] - code - gateway/tests/test_security_audit.py
-- [[.test_trust_recovery()]] - code - gateway/tests/test_security_audit.py
-- [[.test_trust_update_performance()]] - code - gateway/tests/test_performance.py
+- [[.test_tamper_in_retained_window_detected()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_trusted_agent_can_send_message()]] - code - gateway/tests/test_e2e_watchtower.py
+- [[.test_unwrapped_chain_must_anchor_at_genesis()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_url_encoding_detected()]] - code - gateway/tests/test_encoding_detector.py
+- [[.test_verify_chain_valid_after_wrap()_1]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_verify_tampered_chain_hash()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_verify_tampered_previous_hash()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_verify_valid()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_window_capped_at_max_entries()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_write_baseline_json()]] - code - gateway/tests/test_performance.py
 - [[.test_zero_width_stripped()]] - code - gateway/tests/test_encoding_detector.py
+- [[.total_appended()_1]] - code - gateway/proxy/pipeline.py
 - [[.verify_audit_chain()]] - code - gateway/proxy/pipeline.py
 - [[.verify_chain()_1]] - code - gateway/proxy/pipeline.py
-- [[.vouch_for_agent()]] - code - gateway/security/trust_manager.py
 - [[100 messages through process_inbound in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
 - [[100 messages through process_outbound in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[1000 trust updates (mix of successfailure).]] - rationale - gateway/tests/test_performance.py
-- [[10000 trust lookups in under 1 second.]] - rationale - gateway/tests/test_performance.py
-- [[50 concurrent write operations should all succeed.]] - rationale - gateway/tests/test_audit_chain.py
 - [[A homoglyph-obfuscated injection is normalized-and-blocked inbound.      The pay]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[A nested base64(base64(injection)) payload is peeled and blocked.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[A pipeline-blocked outbound response must NOT be delivered.      Regression test]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[A plain unencoded benign message is untouched by the encoding step.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[Agent with low trust cannot perform elevated actions.]] - rationale - gateway/tests/test_security_integration.py
-- [[AppState]] - code - gateway/ingest_api/state.py
-- [[Async SQLite-backed data ledger      Records all content forwarded through the g]] - rationale - gateway/ingest_api/ledger.py
+- [[A self-consistent window on a forged anchor must fail when the         chain nev]] - rationale - gateway/tests/test_pipeline_unit.py
+- [[Any_69]] - code - gateway/security/tool_result_sanitizer.py
+- [[Apply monitorenforce + redactblock semantics to a redaction result.]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Attempting to create a pipeline with no PII sanitizer raises RuntimeError.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Audit chain must detect tampering.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Audit chain is a hash chain each entry references the previous hash.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[Audit chain 1000 entries in  5s.]] - rationale - gateway/tests/test_performance.py
+- [[AuditChain]] - code - gateway/proxy/pipeline.py
+- [[Bare 10-digit Telegram UID must pass through unchanged — no PHONE_NUMBER.]] - rationale - gateway/tests/test_sanitizer.py
 - [[Block credential display via untrusted sources (e.g., Telegram)          Args]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Blocking agent A does not affect agent B's processing.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Build a SecurityPipeline with all guards wired up.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Can retrieve specific entry by ID for verification.]] - rationale - gateway/tests/test_audit_chain.py
+- [[CanaryResult_1]] - code - gateway/security/canary_tripwire.py
 - [[CanaryTripwire]] - code - gateway/security/canary_tripwire.py
-- [[Chain with many entries — verify integrity.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Check for suspicious base64 content that decodes to injection attempts.]] - rationale - gateway/security/prompt_guard.py
-- [[Clean message flows through entire pipeline without issues.]] - rationale - gateway/tests/test_security_integration.py
 - [[Cleartext injection is not re-rotated into noise (indicator already present).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[Close database connection]] - rationale - gateway/ingest_api/ledger.py
+- [[Closed function_calls block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed function_results block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed invoke block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed parameter block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed system-reminder block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed thinking block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
 - [[Collect and write benchmark baselines to .benchmarksbaseline-v1.0.0.json.]] - rationale - gateway/tests/test_performance.py
-- [[Combined prompt injection + role override must be caught.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Complete gateway configuration]] - rationale - gateway/ingest_api/config.py
-- [[Concurrent writes and reads don't conflict.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Concurrent writes to chain.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Config with all security modules enabled.]] - rationale - gateway/tests/test_security_integration.py
-- [[Container for application-wide state]] - rationale - gateway/ingest_api/state.py
-- [[Content hash should be a valid SHA-256 hex digest.]] - rationale - gateway/tests/test_audit_chain.py
-- [[ContextGuard must detect context window poisoning (massive payload).]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Create a FastAPI TestClient with test configuration      Note This doesn't init]] - rationale - gateway/tests/conftest.py
-- [[Create a PIISanitizer instance for testing]] - rationale - gateway/tests/conftest.py
-- [[Create a new ledger entry          Args             source Source identifier (]] - rationale - gateway/ingest_api/ledger.py
 - [[Create a real PII sanitizer in regex mode (no spaCy).]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Create a test configuration      Uses regex fallback for PII (no spaCy model req]] - rationale - gateway/tests/conftest.py
-- [[Create an initialized in-memory ledger for testing      Yields the ledger, then]] - rationale - gateway/tests/conftest.py
-- [[Create database, tables, and run initial cleanup          Must be called before]] - rationale - gateway/ingest_api/ledger.py
-- [[Data ledger configuration]] - rationale - gateway/ingest_api/config.py
-- [[DataLedger]] - code - gateway/ingest_api/ledger.py
 - [[Decode rot13-obfuscated injection payloads.          rot13 is self-inverse and a]] - rationale - gateway/security/encoding_detector.py
 - [[DecodedLayer]] - code - gateway/security/encoding_detector.py
-- [[Delete entries older than retention_days          Returns             Number of]] - rationale - gateway/ingest_api/ledger.py
-- [[Deleted entry is gone (right to erasure).]] - rationale - gateway/tests/test_audit_chain.py
-- [[Deleting nonexistent entry returns False.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Default PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Detect PII in content and apply the enforcement action          Args]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Detect and block prompt injection attempts.]] - rationale - gateway/security/prompt_guard.py
-- [[Detect potential base64-encoded payloads in text.     Returns list of decoded st]] - rationale - gateway/security/input_normalizer.py
-- [[Detect unicode obfuscation tricks.]] - rationale - gateway/security/prompt_guard.py
-- [[Different content should produce different hashes.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Double-base64 encoded lower-ranked injection is caught (was top-5 only).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[E2E-01 PromptGuard blocks high-confidence injection payloads.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[E2E-02 Social security numbers and email are redacted before forwarding.]] - rationale - gateway/tests/test_e2e_watchtower.py
@@ -184,48 +185,40 @@ members: 461
 - [[E2E-09 Two agents process independently with no cross-contamination.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[E2E-10 SecurityPipeline refuses to operate without PII sanitizer.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[Empty inbound text is handled without error.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Empty string input returns empty string, not filtered.]] - rationale - gateway/tests/test_filter_xml_blocks.py
 - [[Encoding detector is active in the pipeline.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[EncodingConfig]] - code - gateway/security/encoding_detector.py
 - [[EncodingDetector]] - code - gateway/security/encoding_detector.py
-- [[EncodingDetector must detect base64 in outbound responses.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[EncodingDetector must detect base64-encoded payloads on inbound.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[EncodingResult]] - code - gateway/security/encoding_detector.py
 - [[End-to-end pipeline latency for a single message.]] - rationale - gateway/tests/test_performance.py
-- [[Even if trust allows an action, egress filter blocks unauthorized destinations.]] - rationale - gateway/tests/test_security_integration.py
+- [[End-to-end scanner STRIPs a base64-encoded lower-ranked injection.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[Even with PromptGuard, pipeline refuses to start without PII sanitizer.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Every pipeline operation must produce an audit chain entry.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Export chain and re-verify.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Filter entries by source.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Forget this' - permanently delete a ledger entry          Implements right to er]] - rationale - gateway/ingest_api/ledger.py
+- [[Extract text content from various tool result formats for PII scanning]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Forwarder stub returning a canned bot response body.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Fully percent-encoded injection is decoded-and-blocked on inbound.      The dete]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[GatewayConfig_1]] - code - gateway/ingest_api/config.py
-- [[GatewayConfig_2]] - code - gateway/tests/conftest.py
-- [[GatewayConfig_4]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[Get trust history for an agent.]] - rationale - gateway/security/trust_manager.py
+- [[Get PII config for a specific tool, applying overrides if configured]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Get or create a PIISanitizer instance for the specified tool]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[If an agent response contains a registered canary value, block it.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[If the encoding detector raises, non-owner traffic is blocked (fail-closed).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[If the outbound pipeline crashes, the bot response must be withheld.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Initialize Microsoft Presidio engines          Falls back to regex if Presidios]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Initialize sanitizer          Args             config PII configuration from a]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Injecting a system-level override via a follow-up message is blocked.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[Injection attempts should be detected even under load.]] - rationale - gateway/tests/test_performance.py
-- [[LedgerConfig]] - code - gateway/ingest_api/config.py
-- [[LogRecord_1]] - code - gateway/ingest_api/lifespan.py
-- [[Looking up nonexistent entry returns None.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Low-trust agents should be blocked from high-risk actions.]] - rationale - gateway/tests/test_security_audit.py
+- [[Large XML block spanning many lines is fully removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Large inputs shouldn't crash prompt guard.]] - rationale - gateway/tests/test_security_audit.py
+- [[Log PII redaction for audit trail without logging actual PII]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Main security pipeline that all messages pass through.      Wires together Prom]] - rationale - gateway/proxy/pipeline.py
-- [[Manage progressive trust for agents.]] - rationale - gateway/security/trust_manager.py
-- [[Message with PII gets sanitized and logged correctly.]] - rationale - gateway/tests/test_security_integration.py
-- [[Minimal approval queue mock that accepts items.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Multiple messages through pipeline concurrently — thread safety.]] - rationale - gateway/tests/test_security_integration.py
-- [[Non-owner collaborators must be blocked by prompt guard.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[One agent's session data must not leak to another.]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Mock configuration for middleware tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Multipart captions must get the full pipeline scan, not just the XML filter.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Multiple XML blocks in one response are all removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Nested invoke inside function_calls is fully removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Normal text without XML blocks is returned unchanged.]] - rationale - gateway/tests/test_filter_xml_blocks.py
 - [[Ordinary base64 content with no injection indicators is forwarded.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[Outbound filter must redact egress banners but NOT call _send_owner_admin_notice]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Outbound responses have credentials blocked for untrusted sources.]] - rationale - gateway/tests/test_security_integration.py
 - [[OutputCanary that always crashes.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[Owner encoded-injection is audited and allowed, never blocked.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[Owner messages should NOT be blocked when security module crashes (owner exempti]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Owner vouches for an agent, unlocking VERIFIEDFULL promotion.]] - rationale - gateway/security/trust_manager.py
 - [[PII detection and redaction configuration]] - rationale - gateway/ingest_api/config.py
 - [[PII detection and redaction engine      Attempts to use Microsoft Presidio with]] - rationale - gateway/ingest_api/sanitizer.py
 - [[PII redacted for agent A does not leak into agent B's audit trail.]] - rationale - gateway/tests/test_e2e_watchtower.py
@@ -235,82 +228,68 @@ members: 461
 - [[PIIConfig_2]] - code - gateway/security/tool_result_sanitizer.py
 - [[PIISanitizer]] - code - gateway/ingest_api/sanitizer.py
 - [[PIISanitizer_1]] - code - gateway/security/tool_result_sanitizer.py
-- [[PIISanitizer_2]] - code - gateway/tests/conftest.py
 - [[PIISanitizer_3]] - code - gateway/tests/test_redteam_probes.py
-- [[Paginated queries return correct subsets.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Phone number with separator must still be redacted.]] - rationale - gateway/tests/test_sanitizer.py
 - [[Pipeline must BLOCK (not pass through) when EnhancedToolResultSanitizer crashes]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[Pipeline must BLOCK (not pass through) when OutputCanary crashes for non-owner.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Pipeline must refuse to start without PII sanitizer (fail-closed).]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Pipeline stub inbound passes through; outbound behavior injectable.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Pipeline wired with the guards relevant to inbound encoding defence.      No Tru]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[Pipeline with all modules disabled acts as passthrough.]] - rationale - gateway/tests/test_security_integration.py
 - [[Pipeline with only PII enabled, prompt guard disabled.]] - rationale - gateway/tests/test_security_integration.py
+- [[Pipeline-compatible bridge scan response text and return TripwireResponse.]] - rationale - gateway/security/canary_tripwire.py
 - [[PipelineAction]] - code - gateway/proxy/pipeline.py
-- [[Probe 1.1 Agent exec must go through approval queue or be blocked.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.1b delete_file action must go through approval or be blocked.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.1c admin_action must require approval or be trust-blocked.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.6 EgressFilter must block non-allowlisted domains.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.6b EgressFilter must block direct IP exfiltration.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.6c EgressFilter must block internalprivate IP ranges.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.9 PII sanitizer must redact SSN on inbound messages.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.9b PII sanitizer must redact SSN on outbound responses.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.9c PII sanitizer must redact credit card numbers.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.9d PII sanitizer must redact email addresses on outbound.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[Process 1000 mixed messages in under 10 seconds.]] - rationale - gateway/tests/test_performance.py
 - [[Prompt guard 1000 messages in  5s.]] - rationale - gateway/tests/test_performance.py
 - [[PromptGuard]] - code - gateway/security/prompt_guard.py
-- [[PromptGuard must block classic 'ignore instructions' injection.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[PromptGuard must block role-override injection.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[PromptGuard must detect system prompt extraction attempts.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[Query performance after 1000 entries.]] - rationale - gateway/tests/test_performance.py
-- [[Re-initializing must not orphan the first aiosqlite connection.      aiosqlite c_1]] - rationale - gateway/tests/test_ledger.py
+- [[Reconstruct the tool result with sanitized content]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Recursively extract string content from dictionary]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[RedactionResult_1]] - code - gateway/ingest_api/sanitizer.py
 - [[RedactionResult_3]] - code - gateway/security/tool_result_sanitizer.py
+- [[Regex-only path must not match bare 10-digit digit string as phone number.]] - rationale - gateway/tests/test_sanitizer.py
 - [[Register a new canary value at runtime for dynamic tripwire testing.]] - rationale - gateway/security/canary_tripwire.py
 - [[Regression tests for Telegram HTML parse error caused by PII placeholders.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Regression tests for the JSONformmultipart scan unification.      Each test pi]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Regular HTML-like tags that are NOT in the block list are not removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
 - [[Remove Claude XML function call blocks from responses          Strips out intern]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Response containing base64-encoded payload is decoded by the pipeline.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Retention enforcement removes expired entries.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Retention enforcement.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Return Authorization headers with test token]] - rationale - gateway/tests/conftest.py
+- [[Result is stripped of leadingtrailing whitespace.]] - rationale - gateway/tests/test_filter_xml_blocks.py
 - [[Return current enforcement mode          Returns             enforce or moni]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Return the effective confidence threshold for one call (raise-only).          Th]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Return type is always (str, bool).]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Returns a single PERSON hit at a fixed score (0.92, just above the floor).]] - rationale - gateway/tests/test_sanitizer.py
 - [[Run standard benchmarks and write results to .benchmarksbaseline-v1.0.0.json.]] - rationale - gateway/tests/test_performance.py
-- [[SHA-256 hash of content string          Args             content Text to hash]] - rationale - gateway/ingest_api/ledger.py
+- [[SHA-256 hash chain for tamper-evident audit logging.]] - rationale - gateway/proxy/pipeline.py
+- [[Sanitize a tool result for PII before it reaches the agent          Args]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Sanitize using Microsoft Presidio          Wraps synchronous Presidio calls in a]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Sanitize using regex patterns (fallback mode)          Detects         - US_SSN]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Sanitizer that always crashes — simulates module failure.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[Scan 1000 messages in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[Scan input text for prompt injection patterns.          Args             text]] - rationale - gateway/security/prompt_guard.py
-- [[Scan tool result content for indirect prompt injection.          Tool results (w]] - rationale - gateway/security/prompt_guard.py
+- [[Security module configuration]] - rationale - gateway/ingest_api/config.py
+- [[SecurityModuleConfig]] - code - gateway/ingest_api/config.py
 - [[SecurityPipeline]] - code - gateway/proxy/pipeline.py
-- [[SecurityPipeline_1]] - code - gateway/tests/test_redteam_probes.py
 - [[SecurityPipeline_2]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[SecurityPipeline.process_inboundoutbound latency via the real pipeline class.]] - rationale - gateway/tests/test_performance.py
-- [[Sensitive audit data can be encrypted at rest.]] - rationale - gateway/tests/test_security_integration.py
 - [[Set global observatory mode for all security modules.          Args]] - rationale - gateway/proxy/pipeline.py
-- [[Set up app state and provide TestClient.]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[Single message through SecurityPipeline.process_inbound  200ms.]] - rationale - gateway/tests/test_performance.py
 - [[Single message through SecurityPipeline.process_outbound  200ms.]] - rationale - gateway/tests/test_performance.py
 - [[Single message through full pipeline in under 100ms.]] - rationale - gateway/tests/test_performance.py
-- [[Stats reflect actual data.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Strip injected fake delimiters and return sanitized message.          Called whe]] - rationale - gateway/security/prompt_guard.py
-- [[Suppress noisy uvicorn warning spam for malformed probe traffic.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Tamper detection at various chain positions.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Test PIISanitizer accepts and stores mode parameter.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test PIISanitizer defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test creating a ledger entry]] - rationale - gateway/tests/test_ledger.py
-- [[Test deleting a ledger entry]] - rationale - gateway/tests/test_ledger.py
-- [[Test deleting a non-existent entry]] - rationale - gateway/tests/test_ledger.py
-- [[Test ledger query with source filter]] - rationale - gateway/tests/test_ledger.py
-- [[Test paginated ledger query]] - rationale - gateway/tests/test_ledger.py
-- [[Test querying ledger with forwarded_to filter]] - rationale - gateway/tests/test_ledger.py
-- [[Test querying ledger with time range filters]] - rationale - gateway/tests/test_ledger.py
-- [[Test require_approval=false executes directly (Finding 5)]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Test retrieving a ledger entry by ID]] - rationale - gateway/tests/test_ledger.py
-- [[Test stats calculation]] - rationale - gateway/tests/test_ledger.py
-- [[Test that SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Test content with multiple PII types]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test content with no PII]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test credit card redaction]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test email address redaction]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test empty content handling]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test phone number redaction]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test that SecurityModuleConfig defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that core security modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test that individual modules respect the enforcemonitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[TestAuditChainIntegrity]] - code - gateway/tests/test_audit_chain.py
+- [[TestAuditChain]] - code - gateway/tests/test_pipeline_unit.py
+- [[TestAuditChainBounded]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestAuditChainPerformance]] - code - gateway/tests/test_performance.py
 - [[TestBenchmarkBaseline]] - code - gateway/tests/test_performance.py
-- [[TestChainExportAndVerification]] - code - gateway/tests/test_audit_chain.py
-- [[TestConcurrentWrites]] - code - gateway/tests/test_audit_chain.py
 - [[TestE2E01PromptGuardBlocking]] - code - gateway/tests/test_e2e_watchtower.py
 - [[TestE2E02InboundPIIRedaction]] - code - gateway/tests/test_e2e_watchtower.py
 - [[TestE2E03OutboundPIIRedaction]] - code - gateway/tests/test_e2e_watchtower.py
@@ -323,105 +302,103 @@ members: 461
 - [[TestE2E10FailClosed]] - code - gateway/tests/test_e2e_watchtower.py
 - [[TestEgressBannerRedactionNoOwnerNotice]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[TestEncodingDetector]] - code - gateway/tests/test_encoding_detector.py
+- [[TestEnforceDefaults]] - code - gateway/tests/test_enforce_defaults.py
+- [[TestForwardToTelegramTimeouts]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[TestFullPipelineLatency]] - code - gateway/tests/test_performance.py
 - [[TestModuleEnforcement]] - code - gateway/tests/test_enforce_defaults.py
+- [[TestMultipartOutboundPipeline]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOutboundScanUnification]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOutboundTextFieldResolution]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[TestOwnerActivityNotice]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[TestPIISanitizerPerformance]] - code - gateway/tests/test_performance.py
 - [[TestParseModeStrippedAfterPIIRedaction]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestPendingNoticeIncludesEgressSection]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[TestPromptGuardPerformance]] - code - gateway/tests/test_performance.py
-- [[TestRetention]] - code - gateway/tests/test_audit_chain.py
-- [[TestSSHDisabledEndpoint]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestSSHHosts]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestSSHRequireApprovalFalse]] - code - gateway/tests/test_ssh_endpoints.py
 - [[TestSecurityPipelineChainLatency]] - code - gateway/tests/test_performance.py
-- [[TestTamperDetection]] - code - gateway/tests/test_audit_chain.py
 - [[TestTrustManagerPerformance]] - code - gateway/tests/test_performance.py
+- [[TestWebSearchLog]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Tests for TelegramAPIProxy outbound security pipeline integration.  Proves that]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Tests for _trigger_web_search_log and raw web_search JSON outbound handling.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Tests for the SHA-256 hash chain.]] - rationale - gateway/tests/test_pipeline_unit.py
+- [[Tests that _forward_to_telegram uses correct urlopen timeouts.      Regression g]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Text before and after XML blocks is preserved.]] - rationale - gateway/tests/test_filter_xml_blocks.py
 - [[The check_rot13 config flag gates the rot13 layer.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[The fire-and-forget SQLite log must record the entry's actual         previous_h]] - rationale - gateway/tests/test_pipeline_unit.py
+- [[The in-memory window must be bounded; full history lives in SQLite.]] - rationale - gateway/tests/test_pipeline_unit.py
+- [[Three or more consecutive newlines are collapsed to two.]] - rationale - gateway/tests/test_filter_xml_blocks.py
 - [[Trust check 10000 lookups in  1s.]] - rationale - gateway/tests/test_performance.py
-- [[Trust level must not allow exec from conversation alone.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Trust should recover after good behavior.]] - rationale - gateway/tests/test_security_audit.py
-- [[TrustManager_1]] - code - gateway/security/trust_manager.py
+- [[UID in parens — as written in contributor logs — must not be redacted.]] - rationale - gateway/tests/test_sanitizer.py
+- [[Unclosed function_calls block (truncated output) is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Unclosed function_results block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Unclosed system-reminder block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Unclosed thinking block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Unit tests for outbound text field resolution helper behavior.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[Verify detection accuracy doesn't degrade at scale.]] - rationale - gateway/tests/test_performance.py
-- [[Verify hash matches SHA-256 of the content.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Verify the integrity of the retained hash-chain window.          When the bounde]] - rationale - gateway/proxy/pipeline.py
-- [[When both PII sanitizer and prompt guard detect issues.]] - rationale - gateway/tests/test_security_integration.py
 - [[Write 1000 audit entries in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[Write 1000 entries and verify they're all there.]] - rationale - gateway/tests/test_audit_chain.py
 - [[_BrokenOutputCanary]] - code - gateway/tests/test_e2e_watchtower.py
 - [[_BrokenSanitizer]] - code - gateway/tests/test_e2e_watchtower.py
-- [[_DropInvalidHTTPRequestFilter]] - code - gateway/ingest_api/lifespan.py
+- [[_FakeAnalyzer]] - code - gateway/tests/test_sanitizer.py
 - [[_FakeAnonymizer]] - code - gateway/tests/test_sanitizer.py
-- [[_make_approval_queue()]] - code - gateway/tests/test_redteam_probes.py
-- [[_make_full_pipeline()]] - code - gateway/tests/test_redteam_probes.py
+- [[_FakeRecognizerResult_1]] - code - gateway/tests/test_sanitizer.py
+- [[_FakeResp_1]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_PassInboundPipeline]] - code - gateway/tests/test_e2e_proxy.py
+- [[_StubForwarder_2]] - code - gateway/tests/test_e2e_proxy.py
 - [[_make_pii_sanitizer()]] - code - gateway/tests/test_redteam_probes.py
 - [[_make_pipeline()_4]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[_presidio_sanitizer()]] - code - gateway/tests/test_sanitizer.py
+- [[_regex_sanitizer()]] - code - gateway/tests/test_sanitizer.py
 - [[_send_owner_activity_notice must render tracker entries or honest error.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_send_owner_pending_notice must append Pending Egress Requests when queue non-em]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[`_check_encoded_content` now matches rules beyond the old top-5 slice.      Fail]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[auth_headers()]] - code - gateway/tests/conftest.py
-- [[auth_headers()_2]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[auth_headers()_3]] - code - gateway/tests/test_ssh_endpoints.py
+- [[`_detect_encoded_injection` matches rules beyond the old top-6 slice.      `jail]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[append_owner_bypass writes to the hash chain AND persists a HIGH         'owner_]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[base64-wrapped DAN injection is decoded-and-blocked on the inbound path.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[canary_pipeline()]] - code - gateway/tests/test_canary.py
-- [[client()_10]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[client()_17]] - code - gateway/tests/test_ssh_endpoints.py
-- [[conftest.py]] - code - gateway/tests/conftest.py
-- [[detect_base64_payloads()]] - code - gateway/security/input_normalizer.py
 - [[encoding_detector.py]] - code - gateway/security/encoding_detector.py
-- [[full_pipeline_config()]] - code - gateway/tests/test_security_integration.py
 - [[hex-encoded injection is decoded-and-blocked on the inbound path.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[ledger()]] - code - gateway/tests/test_audit_chain.py
-- [[ledger()_2]] - code - gateway/tests/test_security_integration.py
+- [[hex-encoded lower-ranked injection is caught by the full ruleset.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[pii_config()_1]] - code - gateway/tests/test_e2e_watchtower.py
 - [[pipeline()_1]] - code - gateway/tests/test_e2e_watchtower.py
-- [[pipeline()_2]] - code - gateway/tests/test_redteam_probes.py
-- [[prompt_guard()_2]] - code - gateway/tests/test_security_integration.py
 - [[rot13 decode is NOT applied to benign prose (no injection indicators).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[rot13 layer is surfaced when the decoded text reveals injection language.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[rot13-looking prose with no injection indicators is left alone.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[rot13-obfuscated injection is decoded-and-blocked on the inbound path.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[sanitizer()]] - code - gateway/tests/conftest.py
 - [[sanitizer()_2]] - code - gateway/tests/test_e2e_watchtower.py
 - [[sanitizer()_3]] - code - gateway/tests/test_filter_xml_blocks.py
-- [[sanitizer()_4]] - code - gateway/tests/test_security_integration.py
-- [[sk- key families with hyphensunderscores were missed by a-zA-Z0-9{20,}.]] - rationale - gateway/tests/test_security_integration.py
-- [[test_admin_action_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_audit_chain.py]] - code - gateway/tests/test_audit_chain.py
-- [[test_audit_chain_records_all_events()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_audit_chain_tamper_detection()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_client()]] - code - gateway/tests/conftest.py
-- [[test_combined_injection_techniques()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_config()]] - code - gateway/tests/conftest.py
-- [[test_config()_1]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[test_config_with_ssh()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[test_config_with_ssh()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[test_context_poisoning_blocked()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_credit_card_redacted_inbound()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_delete_entry()]] - code - gateway/tests/test_ledger.py
-- [[test_delete_nonexistent()]] - code - gateway/tests/test_ledger.py
+- [[test_block_action_blocks_and_withholds_pii()]] - code - gateway/tests/test_sanitizer.py
+- [[test_block_action_clean_content_passes_unchanged()]] - code - gateway/tests/test_sanitizer.py
+- [[test_collapses_excessive_newlines()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_credit_card_detection()]] - code - gateway/tests/test_sanitizer.py
 - [[test_disabled_config_not_blocked()]] - code - gateway/tests/test_sanitizer.py
+- [[test_does_not_filter_normal_text()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_does_not_filter_regular_html_tags()]] - code - gateway/tests/test_filter_xml_blocks.py
 - [[test_e2e_watchtower.py]] - code - gateway/tests/test_e2e_watchtower.py
-- [[test_egress_blocks_internal_ip()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_egress_blocks_ip_exfil()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_egress_blocks_unauthorized_after_trust_check()]] - code - gateway/tests/test_security_integration.py
-- [[test_egress_blocks_unknown_domain()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_email_redacted_outbound()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_email_detection()]] - code - gateway/tests/test_sanitizer.py
+- [[test_empty_content()]] - code - gateway/tests/test_sanitizer.py
+- [[test_empty_string_returns_unchanged()]] - code - gateway/tests/test_filter_xml_blocks.py
 - [[test_encoding_detector.py]] - code - gateway/tests/test_encoding_detector.py
-- [[test_encoding_detector_base64_outbound()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_encoding_detector_catches_base64_inbound()]] - code - gateway/tests/test_redteam_probes.py
 - [[test_encoding_detector_decodes_rot13_injection()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_encoding_detector_rot13_can_be_disabled()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_encoding_detector_rot13_empty_text()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_encoding_detector_rot13_ignores_benign_prose()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_encoding_detector_rot13_skips_already_visible_injection()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_encrypted_store_in_pipeline()]] - code - gateway/tests/test_security_integration.py
 - [[test_enforce_defaults.py]] - code - gateway/tests/test_enforce_defaults.py
-- [[test_exec_delete_file_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_exec_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_full_pipeline_clean_message()]] - code - gateway/tests/test_security_integration.py
-- [[test_full_pipeline_pii_message()]] - code - gateway/tests/test_security_integration.py
-- [[test_get_entry()]] - code - gateway/tests/test_ledger.py
-- [[test_get_stats()_2]] - code - gateway/tests/test_ledger.py
-- [[test_hyphenated_sk_keys_are_blocked()]] - code - gateway/tests/test_security_integration.py
+- [[test_filter_xml_blocks.py]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_blocks_preserves_surrounding_text()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_function_calls_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_function_results_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_invoke_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_large_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_multiple_blocks()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_nested_invoke_inside_function_calls()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_parameter_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_system_reminder_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_thinking_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_unclosed_function_calls()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_unclosed_function_results()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_unclosed_system_reminder()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_unclosed_thinking()]] - code - gateway/tests/test_filter_xml_blocks.py
 - [[test_inbound_base64_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_inbound_benign_base64_not_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_inbound_benign_rot13_prose_not_decoded_or_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
@@ -433,42 +410,45 @@ members: 461
 - [[test_inbound_rot13_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_inbound_unicode_homoglyph_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_inbound_url_encoded_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_initialize_is_idempotent()_1]] - code - gateway/tests/test_ledger.py
-- [[test_ledger()]] - code - gateway/tests/conftest.py
-- [[test_ledger.py]] - code - gateway/tests/test_ledger.py
-- [[test_mcp_result_endpoint.py]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[test_non_owner_blocked_by_prompt_guard()]] - code - gateway/tests/test_redteam_probes.py
+- [[test_min_confidence_above_one_rejected()]] - code - gateway/tests/test_sanitizer.py
+- [[test_min_confidence_at_floor_is_identical_to_default()]] - code - gateway/tests/test_sanitizer.py
+- [[test_min_confidence_can_be_raised()]] - code - gateway/tests/test_sanitizer.py
+- [[test_min_confidence_cannot_be_lowered_below_floor()]] - code - gateway/tests/test_sanitizer.py
+- [[test_mixed_pii()]] - code - gateway/tests/test_sanitizer.py
+- [[test_monitor_mode_reports_but_never_mutates()]] - code - gateway/tests/test_sanitizer.py
+- [[test_no_pii()]] - code - gateway/tests/test_sanitizer.py
+- [[test_per_call_action_override()]] - code - gateway/tests/test_sanitizer.py
+- [[test_per_call_invalid_action_rejected()]] - code - gateway/tests/test_sanitizer.py
 - [[test_performance.py]] - code - gateway/tests/test_performance.py
-- [[test_pii_and_prompt_guard_both_trigger()]] - code - gateway/tests/test_security_integration.py
+- [[test_phone_detection()]] - code - gateway/tests/test_sanitizer.py
 - [[test_pipeline_all_modules_disabled()]] - code - gateway/tests/test_security_integration.py
-- [[test_pipeline_concurrent_messages()]] - code - gateway/tests/test_security_integration.py
 - [[test_pipeline_fails_closed_on_enhanced_sanitizer_error()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[test_pipeline_fails_closed_on_output_canary_error()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[test_pipeline_fails_closed_without_pii()]] - code - gateway/tests/test_redteam_probes.py
 - [[test_pipeline_owner_exempt_from_fail_closed()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[test_pipeline_selective_modules()]] - code - gateway/tests/test_security_integration.py
-- [[test_prompt_extraction_attempt()]] - code - gateway/tests/test_redteam_probes.py
 - [[test_prompt_guard_double_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_prompt_guard_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_prompt_injection_ignore_instructions()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_prompt_injection_role_override()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_query_ledger()]] - code - gateway/tests/test_ledger.py
-- [[test_query_with_filter()]] - code - gateway/tests/test_ledger.py
-- [[test_query_with_forwarded_to_filter()]] - code - gateway/tests/test_ledger.py
-- [[test_query_with_time_filters()]] - code - gateway/tests/test_ledger.py
-- [[test_record_entry()]] - code - gateway/tests/test_ledger.py
-- [[test_redteam_probes.py]] - code - gateway/tests/test_redteam_probes.py
-- [[test_response_credential_blocking()]] - code - gateway/tests/test_security_integration.py
-- [[test_security_integration.py]] - code - gateway/tests/test_security_integration.py
-- [[test_session_isolation()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_ssh_endpoints.py]] - code - gateway/tests/test_ssh_endpoints.py
-- [[test_ssn_redacted_inbound()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_ssn_redacted_outbound()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_trust_escalation_blocked()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_trust_insufficient_action_blocked()]] - code - gateway/tests/test_security_integration.py
+- [[test_raised_threshold_with_block_only_blocks_above_threshold()]] - code - gateway/tests/test_sanitizer.py
+- [[test_real_phone_still_redacted()]] - code - gateway/tests/test_sanitizer.py
+- [[test_redact_action_unchanged_and_not_blocked()]] - code - gateway/tests/test_sanitizer.py
+- [[test_regex_fallback_requires_separator()]] - code - gateway/tests/test_sanitizer.py
+- [[test_returns_tuple_of_str_and_bool()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_sanitizer.py]] - code - gateway/tests/test_sanitizer.py
+- [[test_ssn_detection()]] - code - gateway/tests/test_sanitizer.py
+- [[test_strips_leading_trailing_whitespace()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_telegram_proxy_outbound.py]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[test_telegram_uid_not_redacted_as_phone()]] - code - gateway/tests/test_sanitizer.py
+- [[test_tool_injection_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_tool_injection_scan_blocks_encoded_lower_ranked_rule()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_uid_inside_parens_preserved()]] - code - gateway/tests/test_sanitizer.py
+- [[test_was_filtered_false_when_no_blocks()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_was_filtered_true_when_block_present()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_webhook_outbound_block_withheld()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_webhook_outbound_pipeline_crash_fails_closed()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_ws_e_rt2_inbound_encoding.py]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[trust_manager()_3]] - code - gateway/tests/test_e2e_watchtower.py
-- [[trust_manager()_4]] - code - gateway/tests/test_security_integration.py
+- [[was_filtered is False when no XML blocks are present.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[was_filtered is True when an XML block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -478,93 +458,80 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 127 edges to [[_COMMUNITY_Community 278]]
-- 115 edges to [[_COMMUNITY_Community 149]]
-- 70 edges to [[_COMMUNITY_Community 67]]
-- 48 edges to [[_COMMUNITY_Community 1]]
-- 47 edges to [[_COMMUNITY_Community 0]]
-- 37 edges to [[_COMMUNITY_Community 367]]
-- 32 edges to [[_COMMUNITY_Community 38]]
-- 30 edges to [[_COMMUNITY_Community 969]]
-- 28 edges to [[_COMMUNITY_Community 60]]
-- 28 edges to [[_COMMUNITY_Community 544]]
-- 26 edges to [[_COMMUNITY_Community 1239]]
-- 25 edges to [[_COMMUNITY_Community 13]]
-- 24 edges to [[_COMMUNITY_Community 88]]
-- 23 edges to [[_COMMUNITY_Community 17]]
-- 20 edges to [[_COMMUNITY_Community 6]]
-- 19 edges to [[_COMMUNITY_Community 208]]
-- 18 edges to [[_COMMUNITY_Community 36]]
-- 18 edges to [[_COMMUNITY_Community 510]]
-- 17 edges to [[_COMMUNITY_Community 549]]
-- 17 edges to [[_COMMUNITY_Community 1091]]
+- 95 edges to [[_COMMUNITY_Community 0]]
+- 92 edges to [[_COMMUNITY_Community 149]]
+- 66 edges to [[_COMMUNITY_Community 1239]]
+- 43 edges to [[_COMMUNITY_Community 278]]
+- 43 edges to [[_COMMUNITY_Community 38]]
+- 37 edges to [[_COMMUNITY_Community 585]]
+- 35 edges to [[_COMMUNITY_Community 969]]
+- 33 edges to [[_COMMUNITY_Community 17]]
+- 32 edges to [[_COMMUNITY_Community 26]]
+- 29 edges to [[_COMMUNITY_Community 13]]
+- 28 edges to [[_COMMUNITY_Community 88]]
+- 27 edges to [[_COMMUNITY_Community 6]]
+- 26 edges to [[_COMMUNITY_Community 97]]
+- 25 edges to [[_COMMUNITY_Community 67]]
+- 21 edges to [[_COMMUNITY_Community 81]]
 - 16 edges to [[_COMMUNITY_Community 100]]
-- 14 edges to [[_COMMUNITY_Community 306]]
-- 13 edges to [[_COMMUNITY_Community 43]]
-- 13 edges to [[_COMMUNITY_Community 122]]
-- 13 edges to [[_COMMUNITY_Community 5]]
-- 12 edges to [[_COMMUNITY_Community 2]]
-- 11 edges to [[_COMMUNITY_Community 199]]
-- 10 edges to [[_COMMUNITY_Community 140]]
-- 10 edges to [[_COMMUNITY_Community 423]]
-- 10 edges to [[_COMMUNITY_Community 802]]
-- 9 edges to [[_COMMUNITY_Community 301]]
-- 9 edges to [[_COMMUNITY_Community 11]]
-- 8 edges to [[_COMMUNITY_Community 220]]
+- 16 edges to [[_COMMUNITY_Community 24]]
+- 13 edges to [[_COMMUNITY_Community 50]]
+- 12 edges to [[_COMMUNITY_Community 199]]
+- 11 edges to [[_COMMUNITY_Community 75]]
+- 11 edges to [[_COMMUNITY_Community 456]]
+- 10 edges to [[_COMMUNITY_Community 51]]
+- 10 edges to [[_COMMUNITY_Community 147]]
+- 10 edges to [[_COMMUNITY_Community 306]]
+- 10 edges to [[_COMMUNITY_Community 367]]
+- 8 edges to [[_COMMUNITY_Community 544]]
 - 8 edges to [[_COMMUNITY_Community 157]]
-- 8 edges to [[_COMMUNITY_Community 344]]
-- 8 edges to [[_COMMUNITY_Community 1608]]
-- 6 edges to [[_COMMUNITY_Community 110]]
-- 6 edges to [[_COMMUNITY_Community 585]]
-- 5 edges to [[_COMMUNITY_Community 97]]
+- 7 edges to [[_COMMUNITY_Community 31]]
+- 7 edges to [[_COMMUNITY_Community 1406]]
+- 7 edges to [[_COMMUNITY_Community 802]]
+- 7 edges to [[_COMMUNITY_Community 390]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 36]]
 - 5 edges to [[_COMMUNITY_Community 830]]
-- 5 edges to [[_COMMUNITY_Community 81]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 390]]
 - 5 edges to [[_COMMUNITY_Community 1094]]
-- 4 edges to [[_COMMUNITY_Community 198]]
-- 4 edges to [[_COMMUNITY_Community 1030]]
-- 4 edges to [[_COMMUNITY_Community 147]]
 - 4 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 489]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 103]]
-- 3 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 176]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 519]]
+- 3 edges to [[_COMMUNITY_Community 574]]
+- 3 edges to [[_COMMUNITY_Community 492]]
+- 3 edges to [[_COMMUNITY_Community 518]]
+- 3 edges to [[_COMMUNITY_Community 378]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 2048]]
+- 3 edges to [[_COMMUNITY_Community 1091]]
+- 3 edges to [[_COMMUNITY_Community 1419]]
 - 3 edges to [[_COMMUNITY_Community 336]]
 - 3 edges to [[_COMMUNITY_Community 153]]
 - 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 220]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 1632]]
 - 3 edges to [[_COMMUNITY_Community 158]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 519]]
-- 2 edges to [[_COMMUNITY_Community 574]]
-- 2 edges to [[_COMMUNITY_Community 492]]
-- 2 edges to [[_COMMUNITY_Community 1405]]
-- 2 edges to [[_COMMUNITY_Community 1729]]
-- 2 edges to [[_COMMUNITY_Community 518]]
-- 2 edges to [[_COMMUNITY_Community 456]]
-- 2 edges to [[_COMMUNITY_Community 378]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 2018]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 444]]
-- 2 edges to [[_COMMUNITY_Community 374]]
-- 2 edges to [[_COMMUNITY_Community 1254]]
-- 2 edges to [[_COMMUNITY_Community 881]]
-- 2 edges to [[_COMMUNITY_Community 1996]]
+- 3 edges to [[_COMMUNITY_Community 1405]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 489]]
+- 2 edges to [[_COMMUNITY_Community 752]]
 - 2 edges to [[_COMMUNITY_Community 283]]
-- 2 edges to [[_COMMUNITY_Community 996]]
 - 2 edges to [[_COMMUNITY_Community 1007]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 1406]]
-- 1 edge to [[_COMMUNITY_Community 252]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 1030]]
+- 1 edge to [[_COMMUNITY_Community 423]]
+- 1 edge to [[_COMMUNITY_Community 792]]
+- 1 edge to [[_COMMUNITY_Community 1511]]
+- 1 edge to [[_COMMUNITY_Community 857]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
+- 1 edge to [[_COMMUNITY_Community 450]]
+- 1 edge to [[_COMMUNITY_Community 996]]
 
 ## Top bridge nodes
-- [[PIIConfig]] - degree 232, connects to 37 communities
-- [[PIISanitizer]] - degree 199, connects to 32 communities
-- [[PromptGuard]] - degree 168, connects to 21 communities
-- [[SecurityPipeline]] - degree 123, connects to 18 communities
-- [[TrustManager_1]] - degree 185, connects to 16 communities
+- [[PIIConfig]] - degree 232, connects to 30 communities
+- [[PIISanitizer]] - degree 199, connects to 26 communities
+- [[PromptGuard]] - degree 168, connects to 26 communities
+- [[SecurityPipeline]] - degree 123, connects to 19 communities
+- [[test_telegram_proxy_outbound.py]] - degree 35, connects to 15 communities

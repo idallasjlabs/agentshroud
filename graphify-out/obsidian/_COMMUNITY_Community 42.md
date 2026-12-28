@@ -1,15 +1,13 @@
 ---
 type: community
-members: 98
+members: 97
 ---
 
 # Community 42
 
-**Members:** 98 nodes
+**Members:** 97 nodes
 
 ## Members
-- [[.set_agent_policy()]] - code - gateway/security/egress_filter.py
-- [[.setup_method()_33]] - code - gateway/tests/test_security_hardening.py
 - [[.test_agent_specific_policy()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_allowed_cidr()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_allowed_domain_passes()]] - code - gateway/tests/test_egress_filter.py
@@ -25,6 +23,7 @@ members: 98
 - [[.test_default_policy_allows_smtps()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_denied_domain_overrides_allow()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_deny_has_details()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_egress_filter_blocks_mcp_exfil()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_egress_filter_loaded()]] - code - gateway/tests/test_security_audit.py
 - [[.test_emits_egress_event_to_event_bus()]] - code - gateway/tests/test_egress_filter.py
 - [[.test_full_url()]] - code - gateway/tests/test_egress_filter.py
@@ -57,6 +56,7 @@ members: 98
 - [[An expired timed approval should be evicted and the domain denied.]] - rationale - gateway/tests/test_egress_filter.py
 - [[CIDR in policy allowlist should match.]] - rationale - gateway/tests/test_egress_filter.py
 - [[Create an EgressFilter with a simple config.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Egress filter should be available for MCP network calls.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Egress policy for an agent or global default.]] - rationale - gateway/security/egress_filter.py
 - [[EgressAttempt stores the right fields.]] - rationale - gateway/tests/test_egress_filter.py
 - [[EgressFilter_2]] - code - gateway/tests/test_egress_filter.py
@@ -77,7 +77,6 @@ members: 98
 - [[Ports 465 (SMTPS), 587 (SMTP submission), 993 (IMAPS) must be allowed     by the]] - rationale - gateway/tests/test_egress_filter.py
 - [[Private IPs are blocked by default to prevent SSRF.]] - rationale - gateway/tests/test_egress_filter.py
 - [[Private IPs pass if explicitly in the EgressPolicy allowlist (SSRF check).]] - rationale - gateway/tests/test_egress_filter.py
-- [[Set a per-agent egress policy.]] - rationale - gateway/security/egress_filter.py
 - [[TestEgressAttempt]] - code - gateway/tests/test_egress_filter.py
 - [[TestEgressPolicy]] - code - gateway/tests/test_egress_filter.py
 - [[TestEnforceMode]] - code - gateway/tests/test_egress_filter.py
@@ -115,22 +114,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_Community 5]]
+- 46 edges to [[_COMMUNITY_Community 5]]
+- 23 edges to [[_COMMUNITY_Community 278]]
 - 22 edges to [[_COMMUNITY_Community 308]]
-- 21 edges to [[_COMMUNITY_Community 278]]
+- 18 edges to [[_COMMUNITY_Community 367]]
 - 12 edges to [[_COMMUNITY_Community 14]]
-- 12 edges to [[_COMMUNITY_Community 252]]
-- 12 edges to [[_COMMUNITY_Community 367]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 140]]
+- 4 edges to [[_COMMUNITY_Community 147]]
+- 3 edges to [[_COMMUNITY_Community 19]]
 - 3 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 585]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 450]]
+- 2 edges to [[_COMMUNITY_Community 996]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Community 969]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[EgressPolicy]] - degree 99, connects to 10 communities
+- [[EgressPolicy]] - degree 99, connects to 16 communities
 - [[test_egress_filter.py]] - degree 29, connects to 4 communities
 - [[EgressFilter_2]] - degree 21, connects to 4 communities
 - [[TestEnforceMode]] - degree 15, connects to 4 communities
