@@ -1,0 +1,52 @@
+name: macOS parity retry
+
+# SCRUM-853: GitHub's hosted macOS pool sometimes never assigns a runner. The
+# job then ends "cancelled" with 0 steps (runs 51815574327, 52151857373,
+# 52160315348), the arm64 benchmark goes unchecked for that commit, and the red
+# mark hides whether anything real failed. A run cannot rerun itself while it
+# is still in progress, so this separate workflow reruns it once it completes.
+#
+# It reruns ONLY when a job got no runner (0 steps), at most up to attempt 3.
+# A job that ran and failed (steps > 0) is a real failure and is left red.
+
+on:
+  workflow_run:
+    workflows: ["macOS parity"]
+    types: [completed]
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  retry-unassigned:
+    if: >-
+      github.event.workflow_run.conclusion != 'success' &&
+      github.event.workflow_run.run_attempt < 3
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Rerun jobs that never got a macOS runner
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+        run: |
+          jobs=$(gh api "repos/${REPO}/actions/runs/${RUN_ID}/attempts/${ATTEMPT}/jobs" \
+            --jq '.jobs[] | "\(.id)\t\(.name)\t\(.conclusion)\t\(.steps | length)"')
+          echo "attempt ${ATTEMPT} jobs (id, name, conclusion, steps):"
+          printf '%s\n' "$jobs"
+          ran_and_failed=$(printf '%s\n' "$jobs" | awk -F'\t' '$3 == "failure" && $4 > 0' | wc -l)
+          if [ "$ran_and_failed" -gt 0 ]; then
+            echo "::warning::${ran_and_failed} job(s) ran and failed: a real failure, not retried."
+          fi
+          ids=$(printf '%s\n' "$jobs" | awk -F'\t' '$3 != "success" && $3 != "skipped" && $4 == 0 {print $1}')
+          if [ -z "$ids" ]; then
+            echo "No job was left without a runner; nothing to retry."
+            exit 0
+          fi
+          for id in $ids; do
+            echo "Job ${id} got no runner; rerunning it."
+            gh run rerun --job "$id" --repo "$REPO"
+          done
