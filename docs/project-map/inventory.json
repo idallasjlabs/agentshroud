@@ -1,6 +1,6 @@
 {
- "snapshot": "2026-12-28, commit 99f7e59d3a",
- "commit": "99f7e59d3a",
+ "snapshot": "2026-12-28, commit dfce6f9e9f",
+ "commit": "dfce6f9e9f",
  "commit_date": "2026-12-28",
  "repo": "agentshroud",
  "purpose": "AgentShroud is a security proxy that sits between autonomous AI agents (OpenClaw, Hermes, and hosted assistants such as Claude) and everything they touch. Every message, AI request, web call, command and tool call is checked, logged and allowed, held for the owner’s approval, or blocked, without changing how the agents work.",
@@ -567,7 +567,7 @@
    "plain_description": "An early chat service with a persona; nothing in the current stack starts it.",
    "technical_description": "chatbot/main.py \"Phase 3 MVP\". Not a service in docker/docker-compose.yml and not referenced by scripts/asb.",
    "attributes": {
-    "tracked_files": 4
+    "tracked_files": 5
    },
    "sources": [
     "chatbot/main.py:2"
@@ -587,7 +587,7 @@
    "technical_description": "Installed in gateway/Dockerfile (Debian package, version follows the base image); signatures in volume clamav-db; /manage/scan/clamav.",
    "attributes": {},
    "sources": [
-    "gateway/Dockerfile:218"
+    "gateway/Dockerfile:223"
    ],
    "tag": ""
   },
@@ -633,13 +633,13 @@
    "id": "colima",
    "name": "Colima VM",
    "type": "vm",
-   "version": "8 CPU / 10GiB / 120GiB disk",
+   "version": "8 CPU / 12GiB / 120GiB disk",
    "host": "marvin",
    "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The Linux virtual machine on marvin where Docker and all the containers run.",
-   "technical_description": "colima list: Running aarch64 8 10GiB 120GiB.",
+   "technical_description": "colima list: Running aarch64 8 12GiB 120GiB.",
    "attributes": {},
    "sources": [
     "command: colima list"
@@ -733,7 +733,7 @@
    "plain_description": "Deploy, post-deploy checks, emergency rollback and canary deploys.",
    "technical_description": "scripts/deploy*.sh, post-deploy-check.sh, emergency-rollback.sh, canary-*.sh, update-agentshroud.sh, check-vendor-compat.sh.",
    "attributes": {
-    "tracked_files": 14
+    "tracked_files": 15
    },
    "sources": [
     "scripts/post-deploy-check.sh",
@@ -1319,7 +1319,7 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A dedicated Tailscale node that publishes only the MCP edge to the internet, so the gateway itself is never public.",
-   "technical_description": "tailscale/tailscale container on edge-ingress + edge-egress networks; serve config docker/edge-funnel/serve.json proxies /mcp, /.well-known/, /authorize, /token, /register to agentshroud-mcp-edge:8443. Profile edge-funnel. Live: Up 14 hours (healthy) (tailscale/tailscale:v1.106.6).",
+   "technical_description": "tailscale/tailscale container on edge-ingress + edge-egress networks; serve config docker/edge-funnel/serve.json proxies /mcp, /.well-known/, /authorize, /token, /register to agentshroud-mcp-edge:8443. Profile edge-funnel. Live: Up 7 hours (healthy) (tailscale/tailscale:v1.106.6).",
    "attributes": {
     "tracked_files": 1
    },
@@ -1420,7 +1420,7 @@
    "technical_description": "Installed in the gateway image (gateway/Dockerfile ARG FALCO_VERSION); used at run time by the gateway’s scan and verify routes, not during the image build.",
    "attributes": {},
    "sources": [
-    "gateway/Dockerfile:364"
+    "gateway/Dockerfile:369"
    ],
    "tag": ""
   },
@@ -1472,7 +1472,7 @@
    "technical_description": "Installed in the gateway image (gateway/Dockerfile ARG FLUENT_BIT_VERSION); used at run time by the gateway’s scan and verify routes, not during the image build.",
    "attributes": {},
    "sources": [
-    "gateway/Dockerfile:344"
+    "gateway/Dockerfile:349"
    ],
    "tag": ""
   },
@@ -1523,7 +1523,7 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The security checkpoint. Every message, AI request, web call and tool call from the agents passes through it to be checked, logged and allowed or blocked.",
-   "technical_description": "FastAPI app gateway/ingest_api/main.py run by uvicorn; ports 127.0.0.1:8080:8080, 127.0.0.1:18789:18789, 127.0.0.1:9119:9119, 127.0.0.1:8642:8642, 127.0.0.1:8443:8443. Networks internal, isolated, dmz. Falco, ClamAV and Fluent Bit run inside this container. Live: Up 14 hours (healthy) (agentshroud-gateway:1.7.0).",
+   "technical_description": "FastAPI app gateway/ingest_api/main.py run by uvicorn; ports 127.0.0.1:8080:8080, 127.0.0.1:18789:18789, 127.0.0.1:9119:9119, 127.0.0.1:8642:8642, 127.0.0.1:8443:8443. Networks internal, isolated, dmz. Falco, ClamAV and Fluent Bit run inside this container. Live: Up 7 hours (healthy) (agentshroud-gateway:1.7.0).",
    "attributes": {
     "ports": "127.0.0.1:8080:8080, 127.0.0.1:18789:18789, 127.0.0.1:9119:9119, 127.0.0.1:8642:8642, 127.0.0.1:8443:8443",
     "python": "3.13-slim (digest pinned)",
@@ -1601,9 +1601,9 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A pre-built map of every code symbol so people and agents can answer questions without re-reading the code.",
-   "technical_description": "graphify-out/ (committed, ~57990 files); refreshed with /graphify . --update --obsidian.",
+   "technical_description": "graphify-out/ (committed, ~58056 files); refreshed with /graphify . --update --obsidian.",
    "attributes": {
-    "tracked_files": 57990
+    "tracked_files": 58056
    },
    "sources": [
     "graphify-out/GRAPH_REPORT.md",
@@ -1794,7 +1794,7 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The second AI agent, kept fully separate from OpenClaw. It runs scheduled research and report jobs, the Daily Brief, and backs the Conduit app.",
-   "technical_description": "Built FROM the Nous Research hermes-agent image pinned by digest (HERMES_IMAGE) plus AgentShroud layers; API :8642, dashboard :9119; compose profile hermes/full; container agentshroud-hermes-v2. Live: Up 14 hours (healthy) (b75220189266).",
+   "technical_description": "Built FROM the Nous Research hermes-agent image pinned by digest (HERMES_IMAGE) plus AgentShroud layers; API :8642, dashboard :9119; compose profile hermes/full; container agentshroud-hermes-v2. Live: Up 7 hours (healthy) (b75220189266).",
    "attributes": {
     "tracked_files": 35
    },
@@ -2422,7 +2422,7 @@
    "plain_description": "macOS jobs that start Colima at boot and start the Sunday upgrade every Sunday morning.",
    "technical_description": "scripts/launchd/com.agentshroud.sunday-upgrade.plist (Hour 6, Minute 0) and com.agentshroud.colima-autostart.plist.",
    "attributes": {
-    "tracked_files": 3
+    "tracked_files": 4
    },
    "sources": [
     "scripts/launchd/com.agentshroud.sunday-upgrade.plist:32"
@@ -2460,7 +2460,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:40"
+    "gateway/requirements.txt:43"
    ],
    "tag": "lib"
   },
@@ -2511,7 +2511,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:37"
+    "gateway/requirements.txt:40"
    ],
    "tag": "lib"
   },
@@ -2545,7 +2545,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:73"
+    "gateway/requirements.txt:76"
    ],
    "tag": "lib"
   },
@@ -2570,7 +2570,7 @@
    "id": "lib-filelock",
    "name": "filelock",
    "type": "library",
-   "version": ">=4.2.1",
+   "version": ">=4.3.0",
    "host": "gateway image",
    "status": "installed",
    "zone": "personal",
@@ -2579,7 +2579,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:35"
+    "gateway/requirements.txt:36"
    ],
    "tag": "lib"
   },
@@ -2596,7 +2596,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:64"
+    "gateway/requirements.txt:67"
    ],
    "tag": "lib"
   },
@@ -2613,7 +2613,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:69"
+    "gateway/requirements.txt:72"
    ],
    "tag": "lib"
   },
@@ -2647,7 +2647,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:60"
+    "gateway/requirements.txt:63"
    ],
    "tag": "lib"
   },
@@ -2664,7 +2664,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:58"
+    "gateway/requirements.txt:61"
    ],
    "tag": "lib"
   },
@@ -2682,6 +2682,23 @@
    "attributes": {},
    "sources": [
     "gateway/requirements.txt:24"
+   ],
+   "tag": "lib"
+  },
+  {
+   "id": "lib-opentelemetry-api",
+   "name": "opentelemetry-api",
+   "type": "library",
+   "version": ">=1.45.2",
+   "host": "gateway image",
+   "status": "installed",
+   "zone": "personal",
+   "confidence": "verified",
+   "plain_description": "A Python package the gateway needs.",
+   "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
+   "attributes": {},
+   "sources": [
+    "gateway/requirements.txt:38"
    ],
    "tag": "lib"
   },
@@ -2732,7 +2749,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:72"
+    "gateway/requirements.txt:75"
    ],
    "tag": "lib"
   },
@@ -2783,7 +2800,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:59"
+    "gateway/requirements.txt:62"
    ],
    "tag": "lib"
   },
@@ -2800,7 +2817,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:67"
+    "gateway/requirements.txt:70"
    ],
    "tag": "lib"
   },
@@ -2817,7 +2834,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:68"
+    "gateway/requirements.txt:71"
    ],
    "tag": "lib"
   },
@@ -2834,7 +2851,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:75"
+    "gateway/requirements.txt:78"
    ],
    "tag": "lib"
   },
@@ -2851,7 +2868,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:74"
+    "gateway/requirements.txt:77"
    ],
    "tag": "lib"
   },
@@ -2868,7 +2885,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:63"
+    "gateway/requirements.txt:66"
    ],
    "tag": "lib"
   },
@@ -2885,7 +2902,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:54"
+    "gateway/requirements.txt:57"
    ],
    "tag": "lib"
   },
@@ -2987,7 +3004,7 @@
    "technical_description": "gateway/requirements.txt (exact pins in gateway/requirements.lock).",
    "attributes": {},
    "sources": [
-    "gateway/requirements.txt:51"
+    "gateway/requirements.txt:54"
    ],
    "tag": "lib"
   },
@@ -3094,7 +3111,7 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The internet-facing doorway for hosted AI agents. It only speaks the MCP protocol and checks sign-in; every decision is made by the gateway.",
-   "technical_description": "gateway/inbound_edge/edge_app.py (create_app) in its own image; OAuth/JWT via edge_jwt.py + oauth_service.py; forwards calls to the gateway /rpc with edge_gateway_token. Networks dmz + edge-ingress. Live: Up 14 hours (healthy) (afb5213a781b).",
+   "technical_description": "gateway/inbound_edge/edge_app.py (create_app) in its own image; OAuth/JWT via edge_jwt.py + oauth_service.py; forwards calls to the gateway /rpc with edge_gateway_token. Networks dmz + edge-ingress. Live: Up 7 hours (healthy) (afb5213a781b).",
    "attributes": {
     "tracked_files": 1
    },
@@ -3368,7 +3385,7 @@
    "technical_description": "Installed in the gateway image (gateway/Dockerfile ARG OP_CLI_MIN_VERSION); used at run time by the gateway’s scan and verify routes, not during the image build.",
    "attributes": {},
    "sources": [
-    "gateway/Dockerfile:199"
+    "gateway/Dockerfile:204"
    ],
    "tag": "scanner"
   },
@@ -3401,7 +3418,7 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The main AI agent. It chats on Telegram and Slack, runs skills and scheduled jobs, and can only reach the outside world through the gateway.",
-   "technical_description": "Node 24 image docker/bots/openclaw/Dockerfile with OpenClaw 2026.12.21 patched by apply-patches.js; OpenAI-compatible /v1/chat/completions on :18789; only on the isolated network. Startup script docker/scripts/start-agentshroud.sh. Live: Up 14 hours (healthy) (agentshroud-openclaw:1.7.0).",
+   "technical_description": "Node 24 image docker/bots/openclaw/Dockerfile with OpenClaw 2026.12.21 patched by apply-patches.js; OpenAI-compatible /v1/chat/completions on :18789; only on the isolated network. Startup script docker/scripts/start-agentshroud.sh. Live: Up 7 hours (healthy) (agentshroud-openclaw:1.7.0).",
    "attributes": {
     "tracked_files": 12
    },
@@ -12921,7 +12938,7 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Lets the agents start helper containers without giving them full control of Docker.",
-   "technical_description": "tecnativa/docker-socket-proxy pinned by digest; isolated network only. Live: Up 14 hours (healthy) (2cfd6b651b35).",
+   "technical_description": "tecnativa/docker-socket-proxy pinned by digest; isolated network only. Live: Up 7 hours (healthy) (2cfd6b651b35).",
    "attributes": {
     "tracked_files": 1
    },
@@ -13022,7 +13039,7 @@
    "technical_description": "Installed in the gateway image (gateway/Dockerfile ARG SYFT_VERSION); used at run time by the gateway’s scan and verify routes, not during the image build.",
    "attributes": {},
    "sources": [
-    "gateway/Dockerfile:275"
+    "gateway/Dockerfile:280"
    ],
    "tag": "scanner"
   },
@@ -13117,7 +13134,7 @@
    "technical_description": "Installed in the gateway image (gateway/Dockerfile ARG TRIVY_VERSION); used at run time by the gateway’s scan and verify routes, not during the image build.",
    "attributes": {},
    "sources": [
-    "gateway/Dockerfile:289"
+    "gateway/Dockerfile:294"
    ],
    "tag": "scanner"
   },
@@ -13169,9 +13186,9 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Turns speech from the voice terminal into text, passes it to an agent, and speaks the reply back.",
-   "technical_description": "voice_gateway/server.py (FastAPI) with faster-whisper speech-to-text and Kokoro text-to-speech; listens 127.0.0.1:8765; reaches agents through the gateway. Python 3.12 base image (others use 3.13). Image has no version tag. Live: Up 14 hours (healthy) (agentshroud-voice-gateway).",
+   "technical_description": "voice_gateway/server.py (FastAPI) with faster-whisper speech-to-text and Kokoro text-to-speech; listens 127.0.0.1:8765; reaches agents through the gateway. Python 3.12 base image (others use 3.13). Image has no version tag. Live: Up 7 hours (healthy) (agentshroud-voice-gateway).",
    "attributes": {
-    "tracked_files": 7
+    "tracked_files": 8
    },
    "sources": [
     "docker/docker-compose.yml:889",
@@ -13615,7 +13632,7 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Watches files and logs and reports to the Wazuh manager. It runs in its own container so it can drop root rights safely.",
-   "technical_description": "docker/wazuh-agent/Dockerfile (WAZUH_VERSION 4.14.12); split out of the gateway on 2026-09-06. Live: Up 14 hours (healthy) (agentshroud-wazuh-agent:1.7.0).",
+   "technical_description": "docker/wazuh-agent/Dockerfile (WAZUH_VERSION 4.14.12); split out of the gateway on 2026-09-06. Live: Up 7 hours (healthy) (agentshroud-wazuh-agent:1.7.0).",
    "attributes": {
     "tracked_files": 1
    },
@@ -13635,7 +13652,7 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Collects security events from the agents and the gateway and raises alerts.",
-   "technical_description": "wazuh/wazuh-manager image; isolated network. Live: Up 14 hours (healthy) (wazuh/wazuh-manager:4.14.11). Needs `wazuh-control start` after a VM restart (reported).",
+   "technical_description": "wazuh/wazuh-manager image; isolated network. Live: Up 7 hours (healthy) (wazuh/wazuh-manager:4.14.11). Needs `wazuh-control start` after a VM restart (reported).",
    "attributes": {},
    "sources": [
     "docker/docker-compose.yml:322",
@@ -13697,6 +13714,25 @@
    },
    "sources": [
     ".github/workflows/macos.yml"
+   ],
+   "tag": ""
+  },
+  {
+   "id": "wf-macos-retry",
+   "name": "macOS parity retry",
+   "type": "workflow",
+   "version": "not versioned",
+   "host": "GitHub Actions",
+   "status": "configured",
+   "zone": "personal",
+   "confidence": "verified",
+   "plain_description": "A GitHub Actions workflow.",
+   "technical_description": "Triggers: workflow_run. Jobs: retry-unassigned.",
+   "attributes": {
+    "tracked_files": 1
+   },
+   "sources": [
+    ".github/workflows/macos-retry.yml"
    ],
    "tag": ""
   },
@@ -15491,7 +15527,15 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:35"
+   "source": "gateway/requirements.txt:36"
+  },
+  {
+   "from": "gateway",
+   "to": "lib-opentelemetry-api",
+   "type": "depends-on",
+   "label": "Python package",
+   "confidence": "verified",
+   "source": "gateway/requirements.txt:38"
   },
   {
    "from": "gateway",
@@ -15499,7 +15543,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:37"
+   "source": "gateway/requirements.txt:40"
   },
   {
    "from": "gateway",
@@ -15507,7 +15551,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:40"
+   "source": "gateway/requirements.txt:43"
   },
   {
    "from": "gateway",
@@ -15515,7 +15559,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:51"
+   "source": "gateway/requirements.txt:54"
   },
   {
    "from": "gateway",
@@ -15523,7 +15567,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:54"
+   "source": "gateway/requirements.txt:57"
   },
   {
    "from": "gateway",
@@ -15531,7 +15575,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:58"
+   "source": "gateway/requirements.txt:61"
   },
   {
    "from": "gateway",
@@ -15539,7 +15583,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:59"
+   "source": "gateway/requirements.txt:62"
   },
   {
    "from": "gateway",
@@ -15547,7 +15591,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:60"
+   "source": "gateway/requirements.txt:63"
   },
   {
    "from": "gateway",
@@ -15555,7 +15599,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:63"
+   "source": "gateway/requirements.txt:66"
   },
   {
    "from": "gateway",
@@ -15563,7 +15607,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:64"
+   "source": "gateway/requirements.txt:67"
   },
   {
    "from": "gateway",
@@ -15571,7 +15615,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:67"
+   "source": "gateway/requirements.txt:70"
   },
   {
    "from": "gateway",
@@ -15579,7 +15623,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:68"
+   "source": "gateway/requirements.txt:71"
   },
   {
    "from": "gateway",
@@ -15587,7 +15631,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:69"
+   "source": "gateway/requirements.txt:72"
   },
   {
    "from": "gateway",
@@ -15595,7 +15639,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:72"
+   "source": "gateway/requirements.txt:75"
   },
   {
    "from": "gateway",
@@ -15603,7 +15647,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:73"
+   "source": "gateway/requirements.txt:76"
   },
   {
    "from": "gateway",
@@ -15611,7 +15655,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:74"
+   "source": "gateway/requirements.txt:77"
   },
   {
    "from": "gateway",
@@ -15619,7 +15663,7 @@
    "type": "depends-on",
    "label": "Python package",
    "confidence": "verified",
-   "source": "gateway/requirements.txt:75"
+   "source": "gateway/requirements.txt:78"
   },
   {
    "from": "rt-get",
@@ -20712,18 +20756,18 @@
  "live": {
   "docker_ok": true,
   "containers": {
-   "agentshroud-openclaw": "Up 14 hours (healthy)",
-   "agentshroud-gateway": "Up 14 hours (healthy)",
-   "librechat-meilisearch": "Up 14 hours",
-   "searxng-local": "Up 14 hours",
-   "agentshroud-hermes-v2": "Up 14 hours (healthy)",
-   "agentshroud-wazuh-agent": "Up 14 hours (healthy)",
-   "agentshroud-voice-gateway": "Up 14 hours (healthy)",
-   "agentshroud-mcp-edge": "Up 14 hours (healthy)",
-   "agentshroud-docker-socket-proxy": "Up 14 hours (healthy)",
-   "agentshroud-edge-funnel": "Up 14 hours (healthy)",
-   "agentshroud-wazuh-manager": "Up 14 hours (healthy)",
-   "librechat-mongodb": "Up 14 hours"
+   "agentshroud-openclaw": "Up 7 hours (healthy)",
+   "agentshroud-gateway": "Up 7 hours (healthy)",
+   "librechat-meilisearch": "Up 7 hours",
+   "searxng-local": "Up 7 hours",
+   "agentshroud-hermes-v2": "Up 7 hours (healthy)",
+   "agentshroud-wazuh-agent": "Up 7 hours (healthy)",
+   "agentshroud-voice-gateway": "Up 7 hours (healthy)",
+   "agentshroud-mcp-edge": "Up 7 hours (healthy)",
+   "agentshroud-docker-socket-proxy": "Up 7 hours (healthy)",
+   "agentshroud-edge-funnel": "Up 7 hours (healthy)",
+   "agentshroud-wazuh-manager": "Up 7 hours (healthy)",
+   "librechat-mongodb": "Up 7 hours"
   },
   "funnel_ports": [
    "443"
