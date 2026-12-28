@@ -95,6 +95,7 @@
   "alt-compose": "doc",
   "wf-ci": "check",
   "wf-security-scan": "scan",
+  "wf-macos": "check",
   "wf-release": "rocket",
   "wf-pages": "globe",
   "wf-update-cve-page": "clock",
@@ -455,6 +456,7 @@
    "items": [
     "wf-ci",
     "wf-security-scan",
+    "wf-macos",
     "wf-release",
     "wf-update-cve-page",
     "sunday-launcher",

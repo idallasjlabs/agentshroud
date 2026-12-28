@@ -1,7 +1,7 @@
 {
- "snapshot": "2026-12-23, commit 5c4808d710",
- "commit": "5c4808d710",
- "commit_date": "2026-12-23",
+ "snapshot": "2026-12-28, commit 99f7e59d3a",
+ "commit": "99f7e59d3a",
+ "commit_date": "2026-12-28",
  "repo": "agentshroud",
  "purpose": "AgentShroud is a security proxy that sits between autonomous AI agents (OpenClaw, Hermes, and hosted assistants such as Claude) and everything they touch. Every message, AI request, web call, command and tool call is checked, logged and allowed, held for the owner’s approval, or blocked, without changing how the agents work.",
  "components": [
@@ -633,13 +633,13 @@
    "id": "colima",
    "name": "Colima VM",
    "type": "vm",
-   "version": "4 CPU / 12GiB / 120GiB disk",
+   "version": "8 CPU / 10GiB / 120GiB disk",
    "host": "marvin",
    "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The Linux virtual machine on marvin where Docker and all the containers run.",
-   "technical_description": "colima list: Running aarch64 4 12GiB 120GiB.",
+   "technical_description": "colima list: Running aarch64 8 10GiB 120GiB.",
    "attributes": {},
    "sources": [
     "command: colima list"
@@ -1315,16 +1315,16 @@
    "type": "container",
    "version": "v1.106.6",
    "host": "marvin · Docker",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A dedicated Tailscale node that publishes only the MCP edge to the internet, so the gateway itself is never public.",
-   "technical_description": "tailscale/tailscale container on edge-ingress + edge-egress networks; serve config docker/edge-funnel/serve.json proxies /mcp, /.well-known/, /authorize, /token, /register to agentshroud-mcp-edge:8443. Profile edge-funnel. Live: not in docker ps -a.",
+   "technical_description": "tailscale/tailscale container on edge-ingress + edge-egress networks; serve config docker/edge-funnel/serve.json proxies /mcp, /.well-known/, /authorize, /token, /register to agentshroud-mcp-edge:8443. Profile edge-funnel. Live: Up 14 hours (healthy) (tailscale/tailscale:v1.106.6).",
    "attributes": {
     "tracked_files": 1
    },
    "sources": [
-    "docker/docker-compose.yml:1098",
+    "docker/docker-compose.yml:1104",
     "docker/edge-funnel/serve.json",
     "command: docker ps"
    ],
@@ -1447,7 +1447,7 @@
    "type": "model",
    "version": "version unknown",
    "host": "marvin :8238",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "An AI model server running on marvin itself, used when the cloud is unavailable or for local-only jobs.",
@@ -1519,11 +1519,11 @@
    "type": "container",
    "version": "1.7.0",
    "host": "marvin · Docker",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The security checkpoint. Every message, AI request, web call and tool call from the agents passes through it to be checked, logged and allowed or blocked.",
-   "technical_description": "FastAPI app gateway/ingest_api/main.py run by uvicorn; ports 127.0.0.1:8080:8080, 127.0.0.1:18789:18789, 127.0.0.1:9119:9119, 127.0.0.1:8642:8642, 127.0.0.1:8443:8443. Networks internal, isolated, dmz. Falco, ClamAV and Fluent Bit run inside this container. Live: not in docker ps -a.",
+   "technical_description": "FastAPI app gateway/ingest_api/main.py run by uvicorn; ports 127.0.0.1:8080:8080, 127.0.0.1:18789:18789, 127.0.0.1:9119:9119, 127.0.0.1:8642:8642, 127.0.0.1:8443:8443. Networks internal, isolated, dmz. Falco, ClamAV and Fluent Bit run inside this container. Live: Up 14 hours (healthy) (agentshroud-gateway:1.7.0).",
    "attributes": {
     "ports": "127.0.0.1:8080:8080, 127.0.0.1:18789:18789, 127.0.0.1:9119:9119, 127.0.0.1:8642:8642, 127.0.0.1:8443:8443",
     "python": "3.13-slim (digest pinned)",
@@ -1601,9 +1601,9 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A pre-built map of every code symbol so people and agents can answer questions without re-reading the code.",
-   "technical_description": "graphify-out/ (committed, ~57479 files); refreshed with /graphify . --update --obsidian.",
+   "technical_description": "graphify-out/ (committed, ~57990 files); refreshed with /graphify . --update --obsidian.",
    "attributes": {
-    "tracked_files": 57479
+    "tracked_files": 57990
    },
    "sources": [
     "graphify-out/GRAPH_REPORT.md",
@@ -1788,18 +1788,18 @@
    "id": "hermes",
    "name": "Hermes Agent",
    "type": "agent",
-   "version": "Hermes 1.0.8 (image 1.7.0)",
+   "version": "Hermes 1.1.1 (image 1.7.0)",
    "host": "marvin · Docker",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The second AI agent, kept fully separate from OpenClaw. It runs scheduled research and report jobs, the Daily Brief, and backs the Conduit app.",
-   "technical_description": "Built FROM the Nous Research hermes-agent image pinned by digest (HERMES_IMAGE) plus AgentShroud layers; API :8642, dashboard :9119; compose profile hermes/full; container agentshroud-hermes-v2. Live: not in docker ps -a.",
+   "technical_description": "Built FROM the Nous Research hermes-agent image pinned by digest (HERMES_IMAGE) plus AgentShroud layers; API :8642, dashboard :9119; compose profile hermes/full; container agentshroud-hermes-v2. Live: Up 14 hours (healthy) (b75220189266).",
    "attributes": {
     "tracked_files": 35
    },
    "sources": [
-    "docker/docker-compose.yml:722",
+    "docker/docker-compose.yml:725",
     "docker/versions.env",
     "command: docker ps"
    ],
@@ -1818,7 +1818,7 @@
    "technical_description": "HTTP and websocket /hermes-dashboard/{path} in main.py -> hermes:9119; published on Funnel :443 / and /hermes.",
    "attributes": {},
    "sources": [
-    "gateway/ingest_api/main.py:4871"
+    "gateway/ingest_api/main.py:4896"
    ],
    "tag": ""
   },
@@ -3006,7 +3006,7 @@
     "tracked_files": 5
    },
    "sources": [
-    "gateway/proxy/llm_proxy.py:246",
+    "gateway/proxy/llm_proxy.py:322",
     "gateway/ingest_api/main.py:4319"
    ],
    "tag": ""
@@ -3036,7 +3036,7 @@
    "type": "model",
    "version": "version unknown",
    "host": "marvin :1234",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "An AI model server running on marvin itself, used when the cloud is unavailable or for local-only jobs.",
@@ -3074,7 +3074,7 @@
    "status": "configured",
    "zone": "personal",
    "confidence": "verified",
-   "plain_description": "The connected tools the coding assistants can use here: github-agentshroud, atlassian-agentshroud, xmind, safari, home-assistant, devonthink.",
+   "plain_description": "The connected tools the coding assistants can use here: github-labs, github-agentshroud, atlassian-agentshroud, atlassian-labs, xmind, safari, home-assistant, devonthink.",
    "technical_description": "Repo .mcp.json; the wrapper scripts it points to under .llm_settings/mcp-servers/ are not in the repo.",
    "attributes": {
     "tracked_files": 3
@@ -3090,16 +3090,16 @@
    "type": "container",
    "version": "1.7.0",
    "host": "marvin · Docker",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The internet-facing doorway for hosted AI agents. It only speaks the MCP protocol and checks sign-in; every decision is made by the gateway.",
-   "technical_description": "gateway/inbound_edge/edge_app.py (create_app) in its own image; OAuth/JWT via edge_jwt.py + oauth_service.py; forwards calls to the gateway /rpc with edge_gateway_token. Networks dmz + edge-ingress. Live: not in docker ps -a.",
+   "technical_description": "gateway/inbound_edge/edge_app.py (create_app) in its own image; OAuth/JWT via edge_jwt.py + oauth_service.py; forwards calls to the gateway /rpc with edge_gateway_token. Networks dmz + edge-ingress. Live: Up 14 hours (healthy) (afb5213a781b).",
    "attributes": {
     "tracked_files": 1
    },
    "sources": [
-    "docker/docker-compose.yml:1026",
+    "docker/docker-compose.yml:1032",
     "gateway/inbound_edge/edge_app.py:479",
     "command: docker ps"
    ],
@@ -3156,7 +3156,7 @@
    "technical_description": "bridge 10.254.112.0/24, internal=False.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1271"
+    "docker/docker-compose.yml:1277"
    ],
    "tag": "dnet"
   },
@@ -3173,7 +3173,7 @@
    "technical_description": "bridge 10.254.113.0/24, internal=True.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1252"
+    "docker/docker-compose.yml:1258"
    ],
    "tag": "dnet"
   },
@@ -3190,7 +3190,7 @@
    "technical_description": "bridge 10.254.115.0/24, internal=False.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1266"
+    "docker/docker-compose.yml:1272"
    ],
    "tag": "dnet"
   },
@@ -3207,7 +3207,7 @@
    "technical_description": "bridge 10.254.114.0/24, internal=True.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1259"
+    "docker/docker-compose.yml:1265"
    ],
    "tag": "dnet"
   },
@@ -3224,7 +3224,7 @@
    "technical_description": "bridge 10.254.110.0/24, internal=False.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1234"
+    "docker/docker-compose.yml:1240"
    ],
    "tag": "dnet"
   },
@@ -3241,7 +3241,7 @@
    "technical_description": "bridge 10.254.111.0/24, internal=True.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1240"
+    "docker/docker-compose.yml:1246"
    ],
    "tag": "dnet"
   },
@@ -3306,7 +3306,7 @@
    "type": "model",
    "version": "version unknown",
    "host": "marvin :11434",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "An AI model server running on marvin itself, used when the cloud is unavailable or for local-only jobs.",
@@ -3324,14 +3324,14 @@
    "type": "model",
    "version": "version unknown",
    "host": "marvin :8000",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "An AI model server running on marvin itself, used when the cloud is unavailable or for local-only jobs.",
    "technical_description": "host.docker.internal:8000 (OMLX_API_BASE in gateway/proxy/llm_proxy.py). Status from listening ports (lsof).",
    "attributes": {},
    "sources": [
-    "gateway/proxy/llm_proxy.py:96",
+    "gateway/proxy/llm_proxy.py:172",
     "command: lsof -iTCP -sTCP:LISTEN"
    ],
    "tag": ""
@@ -3395,18 +3395,18 @@
    "id": "openclaw",
    "name": "OpenClaw",
    "type": "agent",
-   "version": "OpenClaw 2026.12.17 (image 1.7.0)",
+   "version": "OpenClaw 2026.12.21 (image 1.7.0)",
    "host": "marvin · Docker",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "The main AI agent. It chats on Telegram and Slack, runs skills and scheduled jobs, and can only reach the outside world through the gateway.",
-   "technical_description": "Node 24 image docker/bots/openclaw/Dockerfile with OpenClaw 2026.12.17 patched by apply-patches.js; OpenAI-compatible /v1/chat/completions on :18789; only on the isolated network. Startup script docker/scripts/start-agentshroud.sh. Live: not in docker ps -a.",
+   "technical_description": "Node 24 image docker/bots/openclaw/Dockerfile with OpenClaw 2026.12.21 patched by apply-patches.js; OpenAI-compatible /v1/chat/completions on :18789; only on the isolated network. Startup script docker/scripts/start-agentshroud.sh. Live: Up 14 hours (healthy) (agentshroud-openclaw:1.7.0).",
    "attributes": {
     "tracked_files": 12
    },
    "sources": [
-    "docker/docker-compose.yml:531",
+    "docker/docker-compose.yml:534",
     "docker/versions.env",
     "agentshroud.yaml.example:158",
     "command: docker ps"
@@ -3684,14 +3684,14 @@
    "type": "model",
    "version": "version unknown",
    "host": "marvin :8002",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "An AI model server running on marvin itself, used when the cloud is unavailable or for local-only jobs.",
    "technical_description": "host.docker.internal:8002 (RAPID_MLX_API_BASE in gateway/proxy/llm_proxy.py). Status from listening ports (lsof).",
    "attributes": {},
    "sources": [
-    "gateway/proxy/llm_proxy.py:82",
+    "gateway/proxy/llm_proxy.py:158",
     "command: lsof -iTCP -sTCP:LISTEN"
    ],
    "tag": ""
@@ -3797,7 +3797,7 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A git tag made on main before every production deploy, so it can be rolled back.",
-   "technical_description": "Tags pre-deploy-<UTC>; latest: pre-deploy-20261218T1549Z.",
+   "technical_description": "Tags pre-deploy-<UTC>; latest: pre-deploy-20261227T1902Z.",
    "attributes": {},
    "sources": [
     "command: git tag -l pre-deploy-*"
@@ -5011,12 +5011,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4541",
+   "technical_description": "gateway/ingest_api/main.py:4566",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4541"
+    "gateway/ingest_api/main.py:4566"
    ],
    "tag": "route"
   },
@@ -8222,12 +8222,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4939",
+   "technical_description": "gateway/ingest_api/main.py:4964",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4939"
+    "gateway/ingest_api/main.py:4964"
    ],
    "tag": "route"
   },
@@ -8241,12 +8241,12 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A web address the gateway or MCP edge answers.",
-   "technical_description": "gateway/ingest_api/main.py:4769",
+   "technical_description": "gateway/ingest_api/main.py:4794",
    "attributes": {
     "file": "gateway/ingest_api/main.py"
    },
    "sources": [
-    "gateway/ingest_api/main.py:4769"
+    "gateway/ingest_api/main.py:4794"
    ],
    "tag": "route"
   },
@@ -9549,7 +9549,7 @@
    "type": "external",
    "version": "not versioned",
    "host": "marvin · Docker (other project)",
-   "status": "unknown",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "A private search engine on marvin used by the edge’s lab_search tool.",
@@ -11362,7 +11362,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file 1password_bot_email.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1172"
+    "docker/docker-compose.yml:1178"
    ],
    "tag": "secret"
   },
@@ -11379,7 +11379,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file 1password_bot_master_password.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1174"
+    "docker/docker-compose.yml:1180"
    ],
    "tag": "secret"
   },
@@ -11396,7 +11396,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file 1password_bot_secret_key.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1176"
+    "docker/docker-compose.yml:1182"
    ],
    "tag": "secret"
   },
@@ -11432,7 +11432,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file anthropic_oauth_token.txt; mounted into: gateway, openclaw, hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1166"
+    "docker/docker-compose.yml:1172"
    ],
    "tag": "secret"
   },
@@ -11449,7 +11449,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file brave_api_key.txt; mounted into: hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1192"
+    "docker/docker-compose.yml:1198"
    ],
    "tag": "secret"
   },
@@ -11466,7 +11466,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file edge_funnel_authkey.txt; mounted into: agentshroud-edge-funnel.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1211"
+    "docker/docker-compose.yml:1217"
    ],
    "tag": "secret"
   },
@@ -11483,7 +11483,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file edge_gateway_token.txt; mounted into: gateway, agentshroud-mcp-edge.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1208"
+    "docker/docker-compose.yml:1214"
    ],
    "tag": "secret"
   },
@@ -11500,7 +11500,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file edge_signing_key.txt; mounted into: gateway.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1206"
+    "docker/docker-compose.yml:1212"
    ],
    "tag": "secret"
   },
@@ -11517,7 +11517,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file gateway_healthchecks_url.txt; mounted into: gateway.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1200"
+    "docker/docker-compose.yml:1206"
    ],
    "tag": "secret"
   },
@@ -11534,7 +11534,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file gateway_password.txt; mounted into: gateway, openclaw, hermes, voice-gateway.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1162"
+    "docker/docker-compose.yml:1168"
    ],
    "tag": "secret"
   },
@@ -11551,7 +11551,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file github_pat.txt; mounted into: hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1196"
+    "docker/docker-compose.yml:1202"
    ],
    "tag": "secret"
   },
@@ -11568,7 +11568,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file google_api_key.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1170"
+    "docker/docker-compose.yml:1176"
    ],
    "tag": "secret"
   },
@@ -11585,7 +11585,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file hermes_api_key.txt; mounted into: gateway, hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1194"
+    "docker/docker-compose.yml:1200"
    ],
    "tag": "secret"
   },
@@ -11602,7 +11602,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file hermes_healthchecks_url.txt; mounted into: hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1198"
+    "docker/docker-compose.yml:1204"
    ],
    "tag": "secret"
   },
@@ -11619,7 +11619,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file hermes_telegram_bot_token.txt; mounted into: gateway, hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1186"
+    "docker/docker-compose.yml:1192"
    ],
    "tag": "secret"
   },
@@ -11636,7 +11636,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file obsidian_api_key.txt; mounted into: gateway.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1214"
+    "docker/docker-compose.yml:1220"
    ],
    "tag": "secret"
   },
@@ -11653,7 +11653,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file openai_api_key.txt; mounted into: gateway, openclaw, hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1168"
+    "docker/docker-compose.yml:1174"
    ],
    "tag": "secret"
   },
@@ -11670,7 +11670,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file openclaw_healthchecks_url.txt; mounted into: openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1202"
+    "docker/docker-compose.yml:1208"
    ],
    "tag": "secret"
   },
@@ -11687,7 +11687,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file slack_app_token.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1184"
+    "docker/docker-compose.yml:1190"
    ],
    "tag": "secret"
   },
@@ -11704,7 +11704,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file slack_app_token_hermes.txt; mounted into: hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1190"
+    "docker/docker-compose.yml:1196"
    ],
    "tag": "secret"
   },
@@ -11721,7 +11721,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file slack_bot_token.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1180"
+    "docker/docker-compose.yml:1186"
    ],
    "tag": "secret"
   },
@@ -11738,7 +11738,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file slack_bot_token_hermes.txt; mounted into: hermes.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1188"
+    "docker/docker-compose.yml:1194"
    ],
    "tag": "secret"
   },
@@ -11755,7 +11755,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file slack_signing_secret.txt; mounted into: gateway.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1182"
+    "docker/docker-compose.yml:1188"
    ],
    "tag": "secret"
   },
@@ -11772,7 +11772,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file telegram_bot_token_production.txt; mounted into: gateway, openclaw.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1178"
+    "docker/docker-compose.yml:1184"
    ],
    "tag": "secret"
   },
@@ -11789,7 +11789,7 @@
    "technical_description": "Declared in docker/docker-compose.yml secrets:, file voice_gateway_token.txt; mounted into: voice-gateway.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1164"
+    "docker/docker-compose.yml:1170"
    ],
    "tag": "secret"
   },
@@ -12834,7 +12834,7 @@
     "tracked_files": 1
    },
    "sources": [
-    "gateway/ingest_api/main.py:4724"
+    "gateway/ingest_api/main.py:4749"
    ],
    "tag": ""
   },
@@ -12884,7 +12884,7 @@
    "plain_description": "Quick checks that a freshly started stack works.",
    "technical_description": "tests/startup_smoke + scripts/smoke.d.",
    "attributes": {
-    "tracked_files": 17
+    "tracked_files": 18
    },
    "sources": [
     "tests/startup_smoke/"
@@ -12917,16 +12917,16 @@
    "type": "container",
    "version": "digest pinned",
    "host": "marvin · Docker",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Lets the agents start helper containers without giving them full control of Docker.",
-   "technical_description": "tecnativa/docker-socket-proxy pinned by digest; isolated network only. Live: not in docker ps -a.",
+   "technical_description": "tecnativa/docker-socket-proxy pinned by digest; isolated network only. Live: Up 14 hours (healthy) (2cfd6b651b35).",
    "attributes": {
     "tracked_files": 1
    },
    "sources": [
-    "docker/docker-compose.yml:465",
+    "docker/docker-compose.yml:468",
     "command: docker ps"
    ],
    "tag": ""
@@ -13039,7 +13039,7 @@
    "technical_description": "tailscale serve publishes gateway and helper ports tailnet-only; Funnel is on for: 443. Script: scripts/tailscale-serve.sh.",
    "attributes": {
     "funnel_ports": "443",
-    "tailnet_https_ports": "443, 1234, 3001, 3080, 5001, 5678, 8000, 8002, 8080, 8082, 8090, 8238, 8490, 8581, 8582, 8642, 8765, 8888, 9119, 18789, 19999"
+    "tailnet_https_ports": "443, 1234, 3001, 3080, 5001, 5678, 8000, 8002, 8080, 8082, 8090, 8238, 8239, 8490, 8581, 8582, 8642, 8765, 8888, 9119, 18789, 19999"
    },
    "sources": [
     "command: tailscale serve status --json",
@@ -13060,8 +13060,8 @@
    "technical_description": "Two distinct bot tokens: telegram_bot_token (OpenClaw) and hermes_telegram_bot_token (Hermes).",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:531",
-    "docker/docker-compose.yml:722"
+    "docker/docker-compose.yml:534",
+    "docker/docker-compose.yml:725"
    ],
    "tag": ""
   },
@@ -13100,7 +13100,7 @@
    },
    "sources": [
     "gateway/proxy/telegram_proxy.py:4",
-    "gateway/ingest_api/main.py:4597"
+    "gateway/ingest_api/main.py:4622"
    ],
    "tag": ""
   },
@@ -13150,7 +13150,7 @@
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "One file that pins the versions of AgentShroud, OpenClaw, Hermes and the Conduit relay.",
-   "technical_description": "AGENTSHROUD_VERSION=1.7.0, OPENCLAW_VERSION=2026.12.17, HERMES_VERSION=1.0.8, CONDUIT_PUSH_REPO=kaishi00/hermes-conduit-notifier, CONDUIT_PUSH_REF=f56bbb963f001c58a83fb02909eb8b44173ed668, CONDUIT_PUSH_VERSION=0.58.0",
+   "technical_description": "AGENTSHROUD_VERSION=1.7.0, OPENCLAW_VERSION=2026.12.21, HERMES_VERSION=1.1.1, CONDUIT_PUSH_REPO=kaishi00/hermes-conduit-notifier, CONDUIT_PUSH_REF=f56bbb963f001c58a83fb02909eb8b44173ed668, CONDUIT_PUSH_VERSION=0.58.0",
    "attributes": {
     "tracked_files": 1
    },
@@ -13165,16 +13165,16 @@
    "type": "container",
    "version": "image not tagged",
    "host": "marvin · Docker",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Turns speech from the voice terminal into text, passes it to an agent, and speaks the reply back.",
-   "technical_description": "voice_gateway/server.py (FastAPI) with faster-whisper speech-to-text and Kokoro text-to-speech; listens 127.0.0.1:8765; reaches agents through the gateway. Python 3.12 base image (others use 3.13). Image has no version tag. Live: not in docker ps -a.",
+   "technical_description": "voice_gateway/server.py (FastAPI) with faster-whisper speech-to-text and Kokoro text-to-speech; listens 127.0.0.1:8765; reaches agents through the gateway. Python 3.12 base image (others use 3.13). Image has no version tag. Live: Up 14 hours (healthy) (agentshroud-voice-gateway).",
    "attributes": {
     "tracked_files": 7
    },
    "sources": [
-    "docker/docker-compose.yml:883",
+    "docker/docker-compose.yml:889",
     "voice_gateway/server.py:20",
     "command: docker ps"
    ],
@@ -13193,7 +13193,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1295"
+    "docker/docker-compose.yml:1301"
    ],
    "tag": "volume"
   },
@@ -13210,7 +13210,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1331"
+    "docker/docker-compose.yml:1337"
    ],
    "tag": "volume"
   },
@@ -13227,7 +13227,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1289"
+    "docker/docker-compose.yml:1295"
    ],
    "tag": "volume"
   },
@@ -13244,7 +13244,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1293"
+    "docker/docker-compose.yml:1299"
    ],
    "tag": "volume"
   },
@@ -13261,7 +13261,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1291"
+    "docker/docker-compose.yml:1297"
    ],
    "tag": "volume"
   },
@@ -13278,7 +13278,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1327"
+    "docker/docker-compose.yml:1333"
    ],
    "tag": "volume"
   },
@@ -13295,7 +13295,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1287"
+    "docker/docker-compose.yml:1293"
    ],
    "tag": "volume"
   },
@@ -13312,7 +13312,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1325"
+    "docker/docker-compose.yml:1331"
    ],
    "tag": "volume"
   },
@@ -13329,7 +13329,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1283"
+    "docker/docker-compose.yml:1289"
    ],
    "tag": "volume"
   },
@@ -13346,7 +13346,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1333"
+    "docker/docker-compose.yml:1339"
    ],
    "tag": "volume"
   },
@@ -13363,7 +13363,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1329"
+    "docker/docker-compose.yml:1335"
    ],
    "tag": "volume"
   },
@@ -13380,7 +13380,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1297"
+    "docker/docker-compose.yml:1303"
    ],
    "tag": "volume"
   },
@@ -13397,7 +13397,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1299"
+    "docker/docker-compose.yml:1305"
    ],
    "tag": "volume"
   },
@@ -13414,7 +13414,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1303"
+    "docker/docker-compose.yml:1309"
    ],
    "tag": "volume"
   },
@@ -13431,7 +13431,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1301"
+    "docker/docker-compose.yml:1307"
    ],
    "tag": "volume"
   },
@@ -13448,7 +13448,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1315"
+    "docker/docker-compose.yml:1321"
    ],
    "tag": "volume"
   },
@@ -13465,7 +13465,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1317"
+    "docker/docker-compose.yml:1323"
    ],
    "tag": "volume"
   },
@@ -13482,7 +13482,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1323"
+    "docker/docker-compose.yml:1329"
    ],
    "tag": "volume"
   },
@@ -13499,7 +13499,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1305"
+    "docker/docker-compose.yml:1311"
    ],
    "tag": "volume"
   },
@@ -13516,7 +13516,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1313"
+    "docker/docker-compose.yml:1319"
    ],
    "tag": "volume"
   },
@@ -13533,7 +13533,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1307"
+    "docker/docker-compose.yml:1313"
    ],
    "tag": "volume"
   },
@@ -13550,7 +13550,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1309"
+    "docker/docker-compose.yml:1315"
    ],
    "tag": "volume"
   },
@@ -13567,7 +13567,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1321"
+    "docker/docker-compose.yml:1327"
    ],
    "tag": "volume"
   },
@@ -13584,7 +13584,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1311"
+    "docker/docker-compose.yml:1317"
    ],
    "tag": "volume"
   },
@@ -13601,7 +13601,7 @@
    "technical_description": "Named volume in docker/docker-compose.yml.",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:1319"
+    "docker/docker-compose.yml:1325"
    ],
    "tag": "volume"
   },
@@ -13611,16 +13611,16 @@
    "type": "container",
    "version": "1.7.0",
    "host": "marvin · Docker",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Watches files and logs and reports to the Wazuh manager. It runs in its own container so it can drop root rights safely.",
-   "technical_description": "docker/wazuh-agent/Dockerfile (WAZUH_VERSION 4.14.11); split out of the gateway on 2026-09-06. Live: not in docker ps -a.",
+   "technical_description": "docker/wazuh-agent/Dockerfile (WAZUH_VERSION 4.14.12); split out of the gateway on 2026-09-06. Live: Up 14 hours (healthy) (agentshroud-wazuh-agent:1.7.0).",
    "attributes": {
     "tracked_files": 1
    },
    "sources": [
-    "docker/docker-compose.yml:378",
+    "docker/docker-compose.yml:381",
     "command: docker ps"
    ],
    "tag": ""
@@ -13629,16 +13629,16 @@
    "id": "wazuh-mgr",
    "name": "Wazuh manager",
    "type": "container",
-   "version": "4.14.11",
+   "version": "4.14.12",
    "host": "marvin · Docker",
-   "status": "stopped",
+   "status": "running",
    "zone": "personal",
    "confidence": "verified",
    "plain_description": "Collects security events from the agents and the gateway and raises alerts.",
-   "technical_description": "wazuh/wazuh-manager image; isolated network. Live: not in docker ps -a. Needs `wazuh-control start` after a VM restart (reported).",
+   "technical_description": "wazuh/wazuh-manager image; isolated network. Live: Up 14 hours (healthy) (wazuh/wazuh-manager:4.14.11). Needs `wazuh-control start` after a VM restart (reported).",
    "attributes": {},
    "sources": [
-    "docker/docker-compose.yml:319",
+    "docker/docker-compose.yml:322",
     "command: docker ps"
    ],
    "tag": ""
@@ -13671,13 +13671,32 @@
    "status": "configured",
    "zone": "personal",
    "confidence": "verified",
-   "plain_description": "Runs the tests, lint, secret scan, benchmarks and docs checks on every push and pull request.",
-   "technical_description": "Triggers: push, pull_request. Jobs: test, security-scan, gitleaks, smoke-static, soul-freshness, lint, benchmark, dast, docs-drift.",
+   "plain_description": "Runs the tests, lint, secret scan and docs checks on every push and pull request.",
+   "technical_description": "Triggers: push, pull_request. Jobs: test, security-scan, gitleaks, smoke-static, soul-freshness, lint, dast, docs-drift.",
    "attributes": {
     "tracked_files": 13
    },
    "sources": [
     ".github/workflows/ci.yml"
+   ],
+   "tag": ""
+  },
+  {
+   "id": "wf-macos",
+   "name": "macOS parity",
+   "type": "workflow",
+   "version": "not versioned",
+   "host": "GitHub Actions",
+   "status": "configured",
+   "zone": "personal",
+   "confidence": "verified",
+   "plain_description": "Runs the tests on macOS and the performance benchmark after each merge to main, daily, or on demand.",
+   "technical_description": "Triggers: push, schedule, workflow_dispatch. Jobs: test-macos, benchmark.",
+   "attributes": {
+    "tracked_files": 1
+   },
+   "sources": [
+    ".github/workflows/macos.yml"
    ],
    "tag": ""
   },
@@ -14008,7 +14027,7 @@
    "type": "uses",
    "label": "chats with the bots",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "owner",
@@ -14192,7 +14211,7 @@
    "type": "authenticates-with",
    "label": "joins Tailscale",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1098"
+   "source": "docker/docker-compose.yml:1104"
   },
   {
    "from": "mcp-edge",
@@ -14216,7 +14235,7 @@
    "type": "authenticates-with",
    "label": "proves itself to the gateway",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1026"
+   "source": "docker/docker-compose.yml:1032"
   },
   {
    "from": "edge-auth",
@@ -14240,7 +14259,7 @@
    "type": "authenticates-with",
    "label": "device token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:883"
+   "source": "docker/docker-compose.yml:889"
   },
   {
    "from": "voice-gw",
@@ -14248,7 +14267,7 @@
    "type": "authenticates-with",
    "label": "gateway token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:883"
+   "source": "docker/docker-compose.yml:889"
   },
   {
    "from": "gw-app",
@@ -16296,7 +16315,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4939"
+   "source": "gateway/ingest_api/main.py:4964"
   },
   {
    "from": "rt-get-history",
@@ -16392,7 +16411,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4541"
+   "source": "gateway/ingest_api/main.py:4566"
   },
   {
    "from": "rt-get-llm-failover",
@@ -17160,7 +17179,7 @@
    "type": "served-by",
    "label": "answered by this part",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4769"
+   "source": "gateway/ingest_api/main.py:4794"
   },
   {
    "from": "rt-get-soc",
@@ -17736,7 +17755,7 @@
    "type": "proxies-to",
    "label": "local model failover",
    "confidence": "verified",
-   "source": "gateway/proxy/llm_proxy.py:82"
+   "source": "gateway/proxy/llm_proxy.py:158"
   },
   {
    "from": "llm-proxy",
@@ -17744,7 +17763,7 @@
    "type": "proxies-to",
    "label": "local model failover",
    "confidence": "verified",
-   "source": "gateway/proxy/llm_proxy.py:96"
+   "source": "gateway/proxy/llm_proxy.py:172"
   },
   {
    "from": "llm-proxy",
@@ -17776,7 +17795,7 @@
    "type": "writes",
    "label": "failover events",
    "confidence": "inferred",
-   "source": "gateway/proxy/llm_proxy.py:278"
+   "source": "gateway/proxy/llm_proxy.py:354"
   },
   {
    "from": "mcp-proxy",
@@ -17984,7 +18003,7 @@
    "type": "proxies-to",
    "label": "Hermes dashboard :9119",
    "confidence": "verified",
-   "source": "gateway/ingest_api/main.py:4844"
+   "source": "gateway/ingest_api/main.py:4869"
   },
   {
    "from": "canvas",
@@ -18080,7 +18099,7 @@
    "type": "calls-model",
    "label": "all AI requests go through the gateway /v1",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18096,7 +18115,7 @@
    "type": "proxies-to",
    "label": "web traffic through the gateway",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:583"
+   "source": "docker/docker-compose.yml:586"
   },
   {
    "from": "openclaw",
@@ -18120,7 +18139,7 @@
    "type": "calls",
    "label": "helper containers",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18128,7 +18147,7 @@
    "type": "calls",
    "label": "alive pings",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:577"
+   "source": "docker/docker-compose.yml:580"
   },
   {
    "from": "openclaw",
@@ -18136,7 +18155,7 @@
    "type": "depends-on",
    "label": "compose depends_on",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18152,7 +18171,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18168,7 +18187,7 @@
    "type": "calls-model",
    "label": "all AI requests go through the gateway /v1",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -18184,7 +18203,7 @@
    "type": "proxies-to",
    "label": "web traffic through the gateway",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:583"
+   "source": "docker/docker-compose.yml:586"
   },
   {
    "from": "hermes",
@@ -18208,7 +18227,7 @@
    "type": "calls",
    "label": "helper containers",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -18216,7 +18235,7 @@
    "type": "calls",
    "label": "alive pings",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:761"
+   "source": "docker/docker-compose.yml:764"
   },
   {
    "from": "hermes",
@@ -18224,7 +18243,7 @@
    "type": "depends-on",
    "label": "compose depends_on",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -18240,7 +18259,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -18896,7 +18915,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/gateway_password",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18904,7 +18923,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/telegram_bot_token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18912,7 +18931,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/slack_bot_token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18920,7 +18939,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/slack_app_token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18928,7 +18947,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/anthropic_oauth_token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18936,7 +18955,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/openai_api_key",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18944,7 +18963,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/google_api_key",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18952,7 +18971,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/1password_bot_email",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18960,7 +18979,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/1password_bot_master_password",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18968,7 +18987,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/1password_bot_secret_key",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -18976,7 +18995,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/openclaw_healthchecks_url",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "hermes",
@@ -18984,7 +19003,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/hermes_telegram_bot_token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -18992,7 +19011,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/slack_bot_token_hermes",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -19000,7 +19019,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/slack_app_token_hermes",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -19008,7 +19027,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/brave_api_key",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -19016,7 +19035,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/anthropic_oauth_token",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -19024,7 +19043,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/openai_api_key",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -19032,7 +19051,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/hermes_api_key",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -19040,7 +19059,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/github_pat",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -19048,7 +19067,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/hermes_healthchecks_url",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -19056,7 +19075,7 @@
    "type": "authenticates-with",
    "label": "mounted at /run/secrets/gateway_password",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "gateway",
@@ -19160,7 +19179,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/etc",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:319"
+   "source": "docker/docker-compose.yml:322"
   },
   {
    "from": "wazuh-mgr",
@@ -19168,7 +19187,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/logs",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:319"
+   "source": "docker/docker-compose.yml:322"
   },
   {
    "from": "wazuh-mgr",
@@ -19176,7 +19195,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/queue",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:319"
+   "source": "docker/docker-compose.yml:322"
   },
   {
    "from": "wazuh-mgr",
@@ -19184,7 +19203,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/var/multigroups",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:319"
+   "source": "docker/docker-compose.yml:322"
   },
   {
    "from": "wazuh-mgr",
@@ -19192,7 +19211,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/integrations",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:319"
+   "source": "docker/docker-compose.yml:322"
   },
   {
    "from": "wazuh-mgr",
@@ -19200,7 +19219,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/active-response/bin",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:319"
+   "source": "docker/docker-compose.yml:322"
   },
   {
    "from": "wazuh-mgr",
@@ -19208,7 +19227,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/agentless",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:319"
+   "source": "docker/docker-compose.yml:322"
   },
   {
    "from": "wazuh-mgr",
@@ -19216,7 +19235,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/wodles",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:319"
+   "source": "docker/docker-compose.yml:322"
   },
   {
    "from": "wazuh-mgr",
@@ -19224,7 +19243,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/stats",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:319"
+   "source": "docker/docker-compose.yml:322"
   },
   {
    "from": "wazuh-mgr",
@@ -19232,7 +19251,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/api/configuration",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:319"
+   "source": "docker/docker-compose.yml:322"
   },
   {
    "from": "wazuh-mgr",
@@ -19240,7 +19259,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:319"
+   "source": "docker/docker-compose.yml:322"
   },
   {
    "from": "wazuh-agent",
@@ -19248,7 +19267,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/log/security",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:378"
+   "source": "docker/docker-compose.yml:381"
   },
   {
    "from": "wazuh-agent",
@@ -19256,7 +19275,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/log/falco",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:378"
+   "source": "docker/docker-compose.yml:381"
   },
   {
    "from": "wazuh-agent",
@@ -19264,7 +19283,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/logs/alerts",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:378"
+   "source": "docker/docker-compose.yml:381"
   },
   {
    "from": "wazuh-agent",
@@ -19272,7 +19291,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/etc",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:378"
+   "source": "docker/docker-compose.yml:381"
   },
   {
    "from": "wazuh-agent",
@@ -19280,7 +19299,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:378"
+   "source": "docker/docker-compose.yml:381"
   },
   {
    "from": "sock-proxy",
@@ -19288,7 +19307,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:465"
+   "source": "docker/docker-compose.yml:468"
   },
   {
    "from": "openclaw",
@@ -19296,7 +19315,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/.openclaw",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -19304,7 +19323,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/.agentshroud",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -19312,7 +19331,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/agentshroud/workspace",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -19320,7 +19339,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/agentshroud/gateway-data",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -19328,7 +19347,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/.ssh",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -19336,7 +19355,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/.npm-global",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -19344,7 +19363,7 @@
    "type": "stores-data-in",
    "label": "mounted at /home/node/.cache/ms-playwright",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -19352,7 +19371,7 @@
    "type": "stores-data-in",
    "label": "mounted at /app/memory-backups",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -19360,7 +19379,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/ossec/logs/alerts",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "openclaw",
@@ -19368,7 +19387,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:531"
+   "source": "docker/docker-compose.yml:534"
   },
   {
    "from": "hermes",
@@ -19376,7 +19395,7 @@
    "type": "stores-data-in",
    "label": "mounted at /opt/data",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -19384,7 +19403,7 @@
    "type": "stores-data-in",
    "label": "mounted at /data/gateway",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "hermes",
@@ -19392,7 +19411,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:722"
+   "source": "docker/docker-compose.yml:725"
   },
   {
    "from": "voice-gw",
@@ -19400,7 +19419,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:883"
+   "source": "docker/docker-compose.yml:889"
   },
   {
    "from": "voice-gw",
@@ -19408,7 +19427,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:883"
+   "source": "docker/docker-compose.yml:889"
   },
   {
    "from": "mcp-edge",
@@ -19416,7 +19435,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1026"
+   "source": "docker/docker-compose.yml:1032"
   },
   {
    "from": "mcp-edge",
@@ -19424,7 +19443,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1026"
+   "source": "docker/docker-compose.yml:1032"
   },
   {
    "from": "edge-funnel",
@@ -19432,7 +19451,7 @@
    "type": "stores-data-in",
    "label": "mounted at /var/lib/tailscale",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1098"
+   "source": "docker/docker-compose.yml:1104"
   },
   {
    "from": "edge-funnel",
@@ -19440,7 +19459,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1098"
+   "source": "docker/docker-compose.yml:1104"
   },
   {
    "from": "edge-funnel",
@@ -19448,7 +19467,7 @@
    "type": "connects-over",
    "label": "Docker network",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1098"
+   "source": "docker/docker-compose.yml:1104"
   },
   {
    "from": "ledger",
@@ -19504,7 +19523,7 @@
    "type": "sends-to",
    "label": "security events",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:378"
+   "source": "docker/docker-compose.yml:381"
   },
   {
    "from": "wazuh-agent",
@@ -19512,7 +19531,7 @@
    "type": "watches",
    "label": "files and logs",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:378"
+   "source": "docker/docker-compose.yml:381"
   },
   {
    "from": "gateway",
@@ -19528,7 +19547,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1026"
+   "source": "docker/docker-compose.yml:1032"
   },
   {
    "from": "edge-funnel",
@@ -19536,7 +19555,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:1098"
+   "source": "docker/docker-compose.yml:1104"
   },
   {
    "from": "voice-gw",
@@ -19544,7 +19563,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:883"
+   "source": "docker/docker-compose.yml:889"
   },
   {
    "from": "sock-proxy",
@@ -19552,7 +19571,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:465"
+   "source": "docker/docker-compose.yml:468"
   },
   {
    "from": "wazuh-mgr",
@@ -19560,7 +19579,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:319"
+   "source": "docker/docker-compose.yml:322"
   },
   {
    "from": "wazuh-agent",
@@ -19568,7 +19587,7 @@
    "type": "runs-on",
    "label": "part of the production stack",
    "confidence": "verified",
-   "source": "docker/docker-compose.yml:378"
+   "source": "docker/docker-compose.yml:381"
   },
   {
    "from": "gh-mcp",
@@ -19640,7 +19659,7 @@
    "type": "runs-on",
    "label": "host process",
    "confidence": "verified",
-   "source": "gateway/proxy/llm_proxy.py:82"
+   "source": "gateway/proxy/llm_proxy.py:158"
   },
   {
    "from": "omlx",
@@ -19648,7 +19667,7 @@
    "type": "runs-on",
    "label": "host process",
    "confidence": "verified",
-   "source": "gateway/proxy/llm_proxy.py:96"
+   "source": "gateway/proxy/llm_proxy.py:172"
   },
   {
    "from": "obsidian",
@@ -19768,7 +19787,7 @@
    "type": "tests",
    "label": "pytest on 3.11 and 3.13, coverage gate 84%",
    "confidence": "verified",
-   "source": ".github/workflows/ci.yml:80"
+   "source": ".github/workflows/ci.yml:77"
   },
   {
    "from": "wf-ci",
@@ -20693,14 +20712,18 @@
  "live": {
   "docker_ok": true,
   "containers": {
-   "agentshroud-dev-gateway": "Up 3 hours (healthy)",
-   "agentshroud-dev-hermes-v2": "Up 3 hours (healthy)",
-   "agentshroud-dev-openclaw": "Up 3 hours (healthy)",
-   "agentshroud-dev-wazuh-agent": "Up 3 hours (healthy)",
-   "agentshroud-dev-voice-gateway": "Up 3 hours (healthy)",
-   "agentshroud-dev-mcp-edge": "Up 3 hours (healthy)",
-   "agentshroud-dev-wazuh-manager": "Up 3 hours (healthy)",
-   "agentshroud-dev-docker-socket-proxy": "Up 3 hours (healthy)"
+   "agentshroud-openclaw": "Up 14 hours (healthy)",
+   "agentshroud-gateway": "Up 14 hours (healthy)",
+   "librechat-meilisearch": "Up 14 hours",
+   "searxng-local": "Up 14 hours",
+   "agentshroud-hermes-v2": "Up 14 hours (healthy)",
+   "agentshroud-wazuh-agent": "Up 14 hours (healthy)",
+   "agentshroud-voice-gateway": "Up 14 hours (healthy)",
+   "agentshroud-mcp-edge": "Up 14 hours (healthy)",
+   "agentshroud-docker-socket-proxy": "Up 14 hours (healthy)",
+   "agentshroud-edge-funnel": "Up 14 hours (healthy)",
+   "agentshroud-wazuh-manager": "Up 14 hours (healthy)",
+   "librechat-mongodb": "Up 14 hours"
   },
   "funnel_ports": [
    "443"
