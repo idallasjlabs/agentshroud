@@ -3,7 +3,8 @@
 # Stage 2: Runtime - Non-root user, minimal image
 
 # === Builder Stage ===
-FROM python:3.13-slim AS builder
+# Same digest as gateway/Dockerfile (SCRUM-846); the Sunday upgrade bumps both.
+FROM python:3.13-slim@sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f AS builder
 
 WORKDIR /build
 
@@ -21,7 +22,7 @@ RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
 RUN /install/bin/python -m spacy download en_core_web_lg || echo "spaCy model download failed, will use regex fallback"
 
 # === Runtime Stage ===
-FROM python:3.13-slim
+FROM python:3.13-slim@sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f
 
 WORKDIR /app
 
