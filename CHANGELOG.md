@@ -28,6 +28,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Command Center**: Connection column on Agents; declared deployment mode and drift on Agents and
   Inbound Edge.
 - **Claude Duet pilot runbook** (`docs/inbound-mcp-edge/04-runbook.md` §1a).
+- **Local image generation** (#694, SCRUM-835): Hermes and OpenClaw generate images with the local
+  FLUX.1-schnell server through the gateway (`POST /v1/images/generations` → `FLUX_API_BASE`, default
+  `http://host.docker.internal:8239`). The gateway forces `flux1-schnell` and `n=1`, shrinks sizes to FLUX's
+  limit, retries FLUX's 503 with backoff, and audits size and status only (the prompt as a character count).
+  `/v1/images/edits` and `/variations` return 501 instead of falling through to a cloud path. OpenClaw uses
+  the `litellm` provider with the per-provider private-network opt-in; the global SSRF switch stays off.
+  No new egress rule.
 
 ### Changed
 
@@ -35,6 +42,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   checks silently), and when a local agent runs in `cloud` mode.
 - OpenAI Dots profile: `connection: chat-bridge`, read-only. An enabled chat-bridge vendor refuses to load
   until the Slack/Teams bridge (SCRUM-220) exists.
+- OpenClaw local provider (#696): request timeout 300 s → 600 s and context window 262144 → 131072 in
+  single-model mode. Prod runs `local-multi`, which keeps its own 1800 s timeout.
+
+### Known issues
+
+- **SCRUM-851:** on prod (2026-12-27), when the FLUX server returned 500, OpenClaw ignored
+  `fallbacks: []` and sent the image prompt to Google and then OpenAI, which succeeded. Until it is fixed,
+  OpenClaw image requests can leave the host when FLUX is down.
 
 ### Fixed
 
