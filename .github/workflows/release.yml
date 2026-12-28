@@ -157,3 +157,42 @@ jobs:
           gh release create "${{ github.ref_name }}" \
             --title "AgentShroud™ ${{ github.ref_name }}" \
             --notes-file /tmp/release-notes.md
+
+      # Every release carries an SBOM of the tagged tree (SCRUM-847). v1.7.0
+      # shipped with no assets at all. syft reads the committed locks
+      # (gateway/voice_gateway/chatbot requirements.lock, cli/Cargo.lock,
+      # package-lock.json), so the SBOM lists real pinned components.
+      # syft 1.58 only catalogs Python pins in files named *requirements*.txt;
+      # it skips requirements.lock (checked 2026-12-28: 0 packages vs 202). Copy
+      # each lock to requirements.lock.txt in the runner's checkout only.
+      - name: Expose the hashed Python locks to syft
+        run: |
+          for f in */requirements.lock; do
+            [ -f "$f" ] && cp "$f" "$f.txt" && echo "exposed $f"
+          done
+
+      - name: Generate SBOM (SPDX JSON) of the tagged tree
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
+        with:
+          path: .
+          format: spdx-json
+          output-file: agentshroud-${{ github.ref_name }}-sbom.spdx.json
+          upload-artifact: false
+          upload-release-assets: false
+
+      # Prove the outcome: an SBOM with no Python packages means the locks were
+      # not seen, which is the failure this step exists to catch.
+      - name: Check the SBOM is not empty, then attach it to the release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          f="agentshroud-${{ github.ref_name }}-sbom.spdx.json"
+          total=$(jq '.packages | length' "$f")
+          py=$(jq '[.packages[] | select((.externalRefs // [])[] | .referenceLocator | startswith("pkg:pypi/"))] | length' "$f")
+          echo "SBOM packages: ${total} total, ${py} Python"
+          if [ "${py}" -eq 0 ]; then
+            echo "::error::SBOM lists no Python packages; the requirements locks were not read" >&2
+            exit 1
+          fi
+          gh release upload "${{ github.ref_name }}" "$f" --clobber
+          gh release view "${{ github.ref_name }}" --json assets -q '.assets[].name' | grep -qxF "$f"
