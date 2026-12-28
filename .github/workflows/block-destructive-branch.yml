@@ -12,12 +12,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check for blocked branches
+        # head_ref is attacker-controlled (the PR's branch name): pass it through
+        # env, never expand it inside the script (SCRUM-849, GitHub script-injection guidance).
+        env:
+          SOURCE: ${{ github.head_ref }}
         run: |
           BLOCKED_BRANCHES=(
             "final/network-lockdown"
             "release/v0.9.0"
           )
-          SOURCE="${{ github.head_ref }}"
           for blocked in "${BLOCKED_BRANCHES[@]}"; do
             if [ "$SOURCE" = "$blocked" ]; then
               echo "::error::Branch '$blocked' is blocked from merging into main (flagged as destructive)"

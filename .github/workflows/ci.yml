@@ -130,7 +130,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: "20"
+          node-version: "24"  # Node 20 reached end of life 2026-04-30 (SCRUM-849)
 
       - name: Run startup smoke tests
         run: node tests/startup_smoke/test_apply_patches.js
