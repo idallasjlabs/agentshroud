@@ -176,9 +176,14 @@ RUN apt-get update \
     g++ \
     && rm -rf /var/lib/apt/lists/*
 
-# Copy requirements and install Python dependencies
-COPY gateway/requirements.txt .
-RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
+# Install Python dependencies from the compiled, hash-pinned lock (SCRUM-845).
+# requirements.txt states intent; requirements.lock is what the image gets, so
+# two builds of the same commit install the same versions and a tampered wheel
+# fails --require-hashes. Regenerate with:
+#   uv pip compile gateway/requirements.txt --universal --python-version 3.11 \
+#     --generate-hashes -o gateway/requirements.lock
+COPY gateway/requirements.lock .
+RUN pip install --no-cache-dir --require-hashes --prefix=/install -r requirements.lock
 
 # === Runtime Stage ===
 # SCRUM-101: digest refreshed 2026-07-14 to latest patched python:3.13-slim (clears base OS CVEs).

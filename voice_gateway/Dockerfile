@@ -49,8 +49,14 @@ RUN apt-get update -qq && \
         curl \
     && rm -rf /var/lib/apt/lists/*
 
-COPY voice_gateway/requirements.txt .
-# torch is installed FIRST from PyTorch's CPU index, before requirements.txt.
+COPY voice_gateway/requirements.lock .
+# Dependencies come from the compiled, hash-pinned lock (SCRUM-845). It pins
+# torch==<ver>+cpu from PyTorch's CPU index (--extra-index-url below), so the
+# CUDA stack described next is never resolved; --require-hashes also covers the
+# extra index, so a same-named package elsewhere cannot substitute. Regenerate:
+#   uv pip compile voice_gateway/requirements.txt --universal --python-version 3.12 \
+#     --generate-hashes --torch-backend cpu --emit-index-url -o voice_gateway/requirements.lock
+# History: torch used to be installed FIRST from PyTorch's CPU index, before requirements.txt.
 # kokoro declares a bare `torch` dependency, and on linux/aarch64 the default
 # PyPI wheel drags in the CUDA stack even though this service runs CPU-only on
 # Colima. Measured from the 2026-09-24 build log:
@@ -80,9 +86,8 @@ COPY voice_gateway/requirements.txt .
 RUN set -e; \
     ok=0; \
     for attempt in 1 2 3; do \
-        if pip install --no-cache-dir --retries 10 --timeout 60 \
-               --index-url https://download.pytorch.org/whl/cpu torch \
-           && pip install --no-cache-dir --retries 10 --timeout 60 -r requirements.txt; then \
+        if pip install --no-cache-dir --retries 10 --timeout 60 --require-hashes \
+               --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.lock; then \
             ok=1; break; \
         fi; \
         echo "[voice-gateway] pip install attempt ${attempt}/3 failed — retrying in $((attempt * 15))s"; \

@@ -205,6 +205,7 @@ weeks of no-op upgrades went unnoticed.
 Build a complete table of every upgradable thing in the repo. Include, at minimum:
 - Container images in every compose file (gateway, Hermes, LibreChat, MongoDB/Meilisearch/RAG or whatever LibreChat depends on, docker-socket-proxy, sandbox base images, searxng, voice gateway, OpenClaw, monitoring/sidecars).
 - Language dependencies: `package.json`/lockfiles, `pyproject.toml`/`requirements*.txt`/`uv.lock`, `go.mod`, etc. for every agent, component, and utility in the repo.
+  The gateway and voice-gateway images install ONLY from their hash-pinned `requirements.lock` (SCRUM-845), so a bump in `requirements.txt` changes nothing until the lock is recompiled. Every Sunday recompile `gateway/requirements.lock`, `voice_gateway/requirements.lock` and `chatbot/requirements.lock` with the exact command in each image's Dockerfile comment (add `--upgrade`), and run `cargo update` in `cli/`; report each lock's from → to package versions. A lock left untouched is not "already latest".
 - Base images in any local `Dockerfile`s.
 - Agent definitions, skills, MCP servers, plugins, and Claude Code / Hermes config that pin versions.
 - Git submodules or vendored code.

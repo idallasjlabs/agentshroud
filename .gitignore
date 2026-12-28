@@ -182,6 +182,9 @@ logs/
 *.lock
 !poetry.lock
 !gateway/requirements.lock
+!voice_gateway/requirements.lock
+!chatbot/requirements.lock
+!cli/Cargo.lock
 !Pipfile.lock
 !package-lock.json
 # Core dumps
