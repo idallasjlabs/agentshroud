@@ -28,13 +28,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Command Center**: Connection column on Agents; declared deployment mode and drift on Agents and
   Inbound Edge.
 - **Claude Duet pilot runbook** (`docs/inbound-mcp-edge/04-runbook.md` §1a).
-- **Local image generation** (#694, SCRUM-835): Hermes and OpenClaw generate images with the local
+- **Local image generation** (#694, #706, SCRUM-839): Hermes and OpenClaw generate images with the local
   FLUX.1-schnell server through the gateway (`POST /v1/images/generations` → `FLUX_API_BASE`, default
   `http://host.docker.internal:8239`). The gateway forces `flux1-schnell` and `n=1`, shrinks sizes to FLUX's
   limit, retries FLUX's 503 with backoff, and audits size and status only (the prompt as a character count).
   `/v1/images/edits` and `/variations` return 501 instead of falling through to a cloud path. OpenClaw uses
   the `litellm` provider with the per-provider private-network opt-in; the global SSRF switch stays off.
-  No new egress rule.
+  No new egress rule. The standalone Hermes container receives `FLUX_API_KEY` (#706).
+- **Release SBOM** (#702, SCRUM-847): every release attaches a checked SPDX SBOM; the job fails when the
+  SBOM lists no Python packages (the hashed `requirements.lock` files are exposed to syft as `*.txt`).
+- **macOS no-runner retry** (#708, #711, SCRUM-853): `.github/workflows/macos-retry.yml` reruns macOS parity
+  jobs that GitHub cancelled with 0 steps (no runner), one rerun call per attempt, up to attempt 3; a job
+  that ran and failed is never retried.
 
 ### Changed
 
@@ -44,6 +49,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   until the Slack/Teams bridge (SCRUM-220) exists.
 - OpenClaw local provider (#696): request timeout 300 s → 600 s and context window 262144 → 131072 in
   single-model mode. Prod runs `local-multi`, which keeps its own 1800 s timeout.
+- Gateway and voice images install from hash-pinned `requirements.lock` files (`pip install --require-hashes`);
+  `filelock` 4.7.0 and `opentelemetry-api` 1.46.2 for advisories found by the new audit (#701, SCRUM-845).
+- Gateway and agentshroud base images are pinned by digest (#707, SCRUM-846).
+- OpenClaw memory backup keeps 6 four-hourly archives, 14 dailies and a NAS copy (#703, SCRUM-848), and runs
+  at fixed clock times from a tracked launchd plist installed by `scripts/launchd/install.sh` (#712, SCRUM-854).
+- `.trivyignore.yaml`: CVE-2026-145924 removed (fixed in trixie-security); the other five exceptions re-checked
+  and renewed to 2027-01-21 with owner approval (#705, SCRUM-844).
+- CI runs on Node 24; `block-destructive-branch.yml` passes `head_ref` through `env:` (#704, SCRUM-849).
 
 ### Known issues
 
@@ -53,6 +66,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Daily CVE Sync was red since 2026-12-17: the registry test refused fresh `under_review` advisories with
+  empty `defense_layers`, which the sync writes on purpose. The rule is now explicit and tested (#697, SCRUM-800).
+- The Sunday upgrade launcher hung 170 minutes on Claude Code's "new MCP servers" dialog (2026-12-27); it now
+  recognises the dialog and exits in about 20 s (#699, SCRUM-842).
+- OpenClaw's prod cron-disable pass gave up after 120 s on a slow boot; it now waits up to 15 minutes
+  (`AGENTSHROUD_CRON_GW_WAIT_MAX`, default 900) and logs the wait (#710, SCRUM-857).
+- The memory backup skipped runs after a login reload or sleep (`StartInterval` restarts on load); now
+  `StartCalendarInterval` (#712, SCRUM-854).
+- Dev pke feed defaults pointed at a dead address; moved to the new feed site (#704, SCRUM-849).
+- `cross-spawn` 7.0.6 → 7.1.2 in the browser-extension lockfile (1 critical, 2 high; test-only) (#700, SCRUM-843).
 - Control UI proxy served Brotli bytes with no `Content-Encoding` when the browser sent `Accept-Encoding: br`, so the page rendered as garbage. The canvas and ingest proxies now pass only encodings they can label (#681, SCRUM-791).
 - `asb` relaxed `~/.agentshroud/.asb-secrets` to 755/644 on every run. It now keeps the folder 0700 and files 0600, granting the bot account read access by ACL only (`ASB_SECRETS_READ_ACL_USER`, default `agentshroud-bot`; optional extra readers in `~/.agentshroud/secrets-readers`) (#682, #683).
 - Smoke test S13 (Hermes feedbin `brave_api_key`) passed or failed depending on whether the caller's shell exported `BRAVE_API_KEY`; it now unsets it first (#685).
