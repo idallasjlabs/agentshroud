@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "rationale"
-community: "Community 65"
+community: "DNSFilterConfig"
 location: "L207"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/DNSFilterConfig
 ---
 
 # Poll Falco alert files until stopped.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.run()_9]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_65
+#graphify/rationale #graphify/EXTRACTED #community/DNSFilterConfig

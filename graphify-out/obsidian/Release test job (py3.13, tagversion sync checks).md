@@ -13,6 +13,5 @@ tags:
 
 ## Connections
 - [[Release Docker build & tag job]] - `references` [EXTRACTED]
-- [[sync-version.sh]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1614

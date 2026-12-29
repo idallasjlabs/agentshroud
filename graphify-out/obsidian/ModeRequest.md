@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 1406"
+community: "Community 1996"
 location: "L218"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1406
+  - community/Community_1996
 ---
 
 # ModeRequest
@@ -57,7 +57,5 @@ tags:
 - [[TestWsUpdates]] - `uses` [INFERRED]
 - [[api.py]] - `contains` [EXTRACTED]
 - [[set_mode()_1]] - `references` [EXTRACTED]
-- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
-- [[test_web_api_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1406
+#graphify/code #graphify/INFERRED #community/Community_1996

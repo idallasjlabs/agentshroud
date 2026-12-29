@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 4"
+community: "TelegramAPIProxy"
 location: "L1448"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/TelegramAPIProxy
 ---
 
 # Punctuation-obfuscated blocked commands should still be quarantined.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_blocked_command_with_punctuation_is_quarantined()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_4
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

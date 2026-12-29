@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 1199"
+community: "Available MCP Servers"
 location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1199
+  - community/Available_MCP_Servers
 ---
 
 # Phase 1: Pi Preparation (Prerequisites)
@@ -15,4 +15,4 @@ tags:
 - [[1.4 Implementation Plan]] - `contains` [EXTRACTED]
 - [[Implementation Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1199
+#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers

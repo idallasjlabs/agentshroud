@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "Community 54"
+community: "ResourceGuard"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/ResourceGuard
 ---
 
 # ProjectConfig
@@ -24,10 +24,8 @@ tags:
 - [[TestFormatGroupsList]] - `uses` [INFERRED]
 - [[TestFormatProjectsList]] - `uses` [INFERRED]
 - [[TestMutationFormatters]] - `uses` [INFERRED]
-- [[collaborator_responses.py]] - `imports` [EXTRACTED]
 - [[group_config.py]] - `contains` [EXTRACTED]
 - [[project()]] - `calls` [EXTRACTED]
 - [[teams()]] - `calls` [EXTRACTED]
-- [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

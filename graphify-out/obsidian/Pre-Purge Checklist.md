@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/history-purge-plan.md"
 type: "document"
-community: "Community 1024"
+community: "Command Details"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1024
+  - community/Command_Details
 ---
 
 # Pre-Purge Checklist
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Git History Purge Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1024
+#graphify/document #graphify/EXTRACTED #community/Command_Details

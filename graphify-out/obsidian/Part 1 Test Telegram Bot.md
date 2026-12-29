@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/TELEGRAM_GMAIL_SETUP.md"
 type: "document"
-community: "Community 177"
+community: "openclaw/workspace/jira_dev_ticket.py"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/openclaw/workspace/jira_dev_ticketpy
 ---
 
 # Part 1: Test Telegram Bot
@@ -17,4 +17,4 @@ tags:
 - [[Test Now]] - `contains` [EXTRACTED]
 - [[✅ Current Status]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_177
+#graphify/document #graphify/EXTRACTED #community/openclaw/workspace/jira_dev_ticketpy

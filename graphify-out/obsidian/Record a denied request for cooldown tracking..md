@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Community 1661"
+community: "Canvas Skill"
 location: "L372"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1661
+  - community/Canvas_Skill
 ---
 
 # Record a denied request for cooldown tracking.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.record_denied_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1661
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

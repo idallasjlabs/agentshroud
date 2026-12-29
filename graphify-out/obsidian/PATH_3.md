@@ -1,24 +1,17 @@
 ---
-source_file: "gateway/ingest_api/config.py"
+source_file: "tests/startup_smoke/test_wire_llm_settings.js"
 type: "code"
-community: "Community 585"
-location: "L380"
+community: "OpenClaw Host Hardening"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/OpenClaw_Host_Hardening
 ---
 
-# Path
+# path
 
 ## Connections
-- [[.model_post_init()]] - `calls` [EXTRACTED]
-- [[BotConfig]] - `uses` [INFERRED]
-- [[SSHConfig]] - `uses` [INFERRED]
-- [[_default_mtime()]] - `references` [EXTRACTED]
-- [[config_watcher()]] - `references` [EXTRACTED]
-- [[load_config()]] - `references` [EXTRACTED]
-- [[reload_config()]] - `references` [EXTRACTED]
-- [[resolve_config_path()]] - `references` [EXTRACTED]
+- [[test_wire_llm_settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/EXTRACTED #community/OpenClaw_Host_Hardening

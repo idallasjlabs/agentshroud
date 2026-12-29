@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # OutputCanary
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_120]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_117]] - `method` [EXTRACTED]
 - [[._create_detection_patterns()]] - `method` [EXTRACTED]
 - [[._create_invisible_canary()]] - `method` [EXTRACTED]
 - [[._scan_for_canary()]] - `method` [EXTRACTED]
@@ -40,9 +40,6 @@ tags:
 - [[TestOutputCanary]] - `uses` [INFERRED]
 - [[TestSecurityConfigDefaults]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[output_canary.py]] - `contains` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_output_canary.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

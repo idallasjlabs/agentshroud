@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/newsletter-chat-front-ends-search-infra.txt"
 type: "document"
-community: "Community 185"
+community: "Local-Model Job Quality Matrix"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Local-Model_Job_Quality_Matrix
 ---
 
 # Prompt: Newsletter — Chat Front-Ends & Search Infra
@@ -15,4 +15,4 @@ tags:
 - [[Strict Sequential 4-Query Search Protocol]] - `implements` [EXTRACTED]
 - [[append_finding.py Finding-Append Script]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_185
+#graphify/document #graphify/EXTRACTED #community/Local-Model_Job_Quality_Matrix

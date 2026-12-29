@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "Community 299"
+community: "AgentShroud Operations Cheat Sheet"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/AgentShroud_Operations_Cheat_Sheet
 ---
 
 # MockValidator
 
 ## Connections
-- [[.__init__()_193]] - `method` [EXTRACTED]
+- [[.__init__()_190]] - `method` [EXTRACTED]
 - [[.setup_manager_with_credential()]] - `calls` [EXTRACTED]
 - [[.test_check_and_rotate_due_credentials()]] - `calls` [EXTRACTED]
 - [[.test_register_validator()]] - `calls` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[RotationStatus]] - `uses` [INFERRED]
 - [[test_key_rotation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Operations_Cheat_Sheet

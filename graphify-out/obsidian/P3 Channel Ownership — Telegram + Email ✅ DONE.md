@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/SECURITY_PLAN.md"
 type: "document"
-community: "Community 528"
+community: "Skill: MCP Doctor (MCPM-DOCTOR)"
 location: "L202"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_528
+  - community/Skill_MCP_Doctor_MCPM-DOCTOR
 ---
 
 # P3: Channel Ownership — Telegram + Email ✅ DONE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Roadmap_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_528
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

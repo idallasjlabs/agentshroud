@@ -1,17 +1,17 @@
 ---
-source_file: ".github/COPILOT_CLI_SETUP.md"
+source_file: "docs/architecture/PHASE3_REQUIREMENTS.md"
 type: "document"
-community: "Community 1427"
-location: "L430"
+community: "TestParanoidConfig"
+location: "L387"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1427
+  - community/TestParanoidConfig
 ---
 
 # References
 
 ## Connections
-- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
+- [[Phase 3 Requirements Working Chat Container]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1427
+#graphify/document #graphify/EXTRACTED #community/TestParanoidConfig

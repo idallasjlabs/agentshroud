@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/OPENCLAW_SSH_SETUP.md"
 type: "document"
-community: "Community 195"
+community: "OpenClaw Bot SSH Configuration"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/OpenClaw_Bot_SSH_Configuration
 ---
 
 # OpenClaw Bot SSH Configuration
@@ -16,13 +16,13 @@ tags:
 - [[Backup and Recovery]] - `contains` [EXTRACTED]
 - [[Next Steps_8]] - `contains` [EXTRACTED]
 - [[OPENCLAW_SSH_SETUP]] - `contains` [EXTRACTED]
-- [[Quick Reference_12]] - `contains` [EXTRACTED]
+- [[Quick Reference_4]] - `contains` [EXTRACTED]
 - [[SSH Configuration Details]] - `contains` [EXTRACTED]
 - [[SSH Key Generated]] - `contains` [EXTRACTED]
 - [[Security Considerations]] - `contains` [EXTRACTED]
 - [[Setup Instructions]] - `contains` [EXTRACTED]
-- [[Troubleshooting_50]] - `contains` [EXTRACTED]
+- [[Troubleshooting_17]] - `contains` [EXTRACTED]
 - [[Usage Examples_1]] - `contains` [EXTRACTED]
-- [[Verification Checklist_8]] - `contains` [EXTRACTED]
+- [[Verification Checklist]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_195
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Bot_SSH_Configuration

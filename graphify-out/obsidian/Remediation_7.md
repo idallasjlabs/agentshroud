@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/06-outbound-info-filter.md"
 type: "document"
-community: "Community 769"
+community: "Output Sections (ALL required)"
 location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_769
+  - community/Output_Sections_ALL_required
 ---
 
 # Remediation
@@ -21,4 +21,4 @@ tags:
 - [[Step 6 Integrate with the PII Sanitizer pipeline]] - `contains` [EXTRACTED]
 - [[Step 7 Add the module to gateway configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_769
+#graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required

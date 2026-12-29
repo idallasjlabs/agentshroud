@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "Community 450"
+community: "A2AMethod"
 location: "L65"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_450
+  - community/A2AMethod
 ---
 
 # MemoryIntegrityConfig
 
 ## Connections
-- [[.__init__()_111]] - `references` [EXTRACTED]
+- [[.__init__()_108]] - `references` [EXTRACTED]
 - [[MemoryIntegrityConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_450
+#graphify/code #graphify/INFERRED #community/A2AMethod

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_schema.py"
 type: "rationale"
-community: "Community 255"
+community: "ModuleStatsCollector"
 location: "L72"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/ModuleStatsCollector
 ---
 
 # Register the built-in default schema.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._register_default_schema()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_255
+#graphify/rationale #graphify/EXTRACTED #community/ModuleStatsCollector

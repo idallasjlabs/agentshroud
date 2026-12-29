@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/PHASE3_REQUIREMENTS.md"
 type: "document"
-community: "Community 476"
+community: "TestParanoidConfig"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_476
+  - community/TestParanoidConfig
 ---
 
 # Phase 3 Requirements: Working Chat Container
@@ -19,8 +19,8 @@ tags:
 - [[Part 2 Phase 3 Feature Scope]] - `contains` [EXTRACTED]
 - [[Part 3 Security Requirements for Base Container]] - `contains` [EXTRACTED]
 - [[Part 4 Implementation Checklist]] - `contains` [EXTRACTED]
-- [[References_1]] - `contains` [EXTRACTED]
+- [[References]] - `contains` [EXTRACTED]
 - [[Success Criteria_1]] - `contains` [EXTRACTED]
 - [[Timeline_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_476
+#graphify/document #graphify/EXTRACTED #community/TestParanoidConfig

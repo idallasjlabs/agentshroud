@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cron_state_monitor.py"
 type: "rationale"
-community: "Community 84"
+community: "GroupApprovalRouter"
 location: "L161"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/GroupApprovalRouter
 ---
 
 # Read one bot's cron store; tolerate absence/corruption.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.parse_store()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_84
+#graphify/rationale #graphify/EXTRACTED #community/GroupApprovalRouter

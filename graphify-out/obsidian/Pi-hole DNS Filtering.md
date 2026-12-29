@@ -1,11 +1,11 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "concept"
-community: "Community 507"
+community: "Function Details"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_507
+  - community/Function_Details
 ---
 
 # Pi-hole DNS Filtering
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DNS-Layer Enforcement]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_507
+#graphify/concept #graphify/EXTRACTED #community/Function_Details

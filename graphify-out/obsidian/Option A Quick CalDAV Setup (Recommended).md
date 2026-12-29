@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/GOOGLE-SERVICES-SETUP.md"
 type: "document"
-community: "Community 197"
+community: "TestMultilingualInjection"
 location: "L402"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/TestMultilingualInjection
 ---
 
 # Option A: Quick CalDAV Setup (Recommended)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[🎯 Next Steps_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_197
+#graphify/document #graphify/EXTRACTED #community/TestMultilingualInjection

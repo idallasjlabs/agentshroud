@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "code"
-community: "Community 5"
+community: "test_daily_cve_report.py"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_5
+  - community/test_daily_cve_reportpy
 ---
 
 # PIISanitizer
@@ -26,4 +26,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[_make_pii_sanitizer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_5
+#graphify/code #graphify/INFERRED #community/test_daily_cve_reportpy

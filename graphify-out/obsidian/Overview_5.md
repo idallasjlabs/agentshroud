@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/eightd-root-cause-analysis.md"
+source_file: "docs/reference/BROWSER_FETCH_SKILL.md"
 type: "document"
-community: "Community 386"
+community: "i-icloud SKILL — iCloud Services"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_386
+  - community/i-icloud_SKILL__iCloud_Services
 ---
 
 # Overview
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_4]] - `contains` [EXTRACTED]
+- [[Browser-Fetch Skill for 1Password Share Links]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_386
+#graphify/document #graphify/EXTRACTED #community/i-icloud_SKILL__iCloud_Services

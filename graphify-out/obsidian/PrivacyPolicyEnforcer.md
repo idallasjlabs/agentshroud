@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/privacy_policy.py"
 type: "code"
-community: "Community 55"
+community: "EgressFilterConfig"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/EgressFilterConfig
 ---
 
 # PrivacyPolicyEnforcer
 
 ## Connections
-- [[.__init__()_123]] - `method` [EXTRACTED]
+- [[.__init__()_120]] - `method` [EXTRACTED]
 - [[._get_role_value()]] - `method` [EXTRACTED]
 - [[._user_in_allowed_groups()]] - `method` [EXTRACTED]
 - [[.contains_private_data()]] - `method` [EXTRACTED]
@@ -35,8 +35,6 @@ tags:
 - [[TestServiceAccessControl]] - `uses` [INFERRED]
 - [[enforcer()_2]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[privacy_policy.py]] - `contains` [EXTRACTED]
-- [[test_privacy_policy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

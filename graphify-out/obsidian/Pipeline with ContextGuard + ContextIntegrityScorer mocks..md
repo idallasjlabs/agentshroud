@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "Community 149"
+community: "AgentShroud Security Architecture"
 location: "L388"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Pipeline with ContextGuard + ContextIntegrityScorer mocks.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_make_integrity_pipeline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_149
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

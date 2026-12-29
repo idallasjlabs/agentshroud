@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-bot-conversations.py"
 type: "rationale"
-community: "Community 502"
+community: "check_upstream_cves()"
 location: "L61"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/check_upstream_cves
 ---
 
 # Read a file out of a container via `exec cat` rather than `docker cp` —     on t
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_docker_read_file()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_502
+#graphify/rationale #graphify/EXTRACTED #community/check_upstream_cves

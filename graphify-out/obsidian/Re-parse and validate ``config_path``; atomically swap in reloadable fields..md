@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "rationale"
-community: "Community 585"
+community: "FetchOutcome"
 location: "L748"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/FetchOutcome
 ---
 
 # Re-parse and validate ``config_path``; atomically swap in reloadable fields.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[reload_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_585
+#graphify/rationale #graphify/EXTRACTED #community/FetchOutcome

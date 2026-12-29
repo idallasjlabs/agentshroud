@@ -1,17 +1,17 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Community 1283"
+community: "system-requirements.md"
 location: "L512"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1283
+  - community/system-requirementsmd
 ---
 
 # Media
 
 ## Connections
-- [[README_37]] - `contains` [EXTRACTED]
+- [[README_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1283
+#graphify/document #graphify/EXTRACTED #community/system-requirementsmd

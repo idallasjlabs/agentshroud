@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 917"
+community: "Daedalus — Concept Illustrator"
 location: "L362"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_917
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Production (background daemon)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Step 6 Deploy AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_917
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

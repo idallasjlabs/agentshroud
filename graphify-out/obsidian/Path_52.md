@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 22"
+community: "ServiceManager"
 location: "L969"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/ServiceManager
 ---
 
 # Path
@@ -21,4 +21,4 @@ tags:
 - [[get_config()_1]] - `calls` [EXTRACTED]
 - [[update_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

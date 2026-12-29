@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "code"
-community: "Community 57"
+community: "Canvas Skill"
 location: "L49"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_57
+  - graphify/INFERRED
+  - community/Canvas_Skill
 ---
 
 # NetworkValidator
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_61]] - `calls` [EXTRACTED]
-- [[.__init__()_117]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_58]] - `calls` [EXTRACTED]
+- [[.__init__()_114]] - `method` [EXTRACTED]
 - [[._parse_service_network_config()]] - `method` [EXTRACTED]
 - [[._validate_container_runtime_config()]] - `method` [EXTRACTED]
 - [[._validate_dns_configuration()]] - `method` [EXTRACTED]
@@ -57,13 +57,7 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[Validate container network isolation and security.]] - `rationale_for` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[network_validator.py]] - `contains` [EXTRACTED]
-- [[test_network_validator.py]] - `imports` [EXTRACTED]
-- [[test_network_validator_gate.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[validate_network_security()]] - `references` [EXTRACTED]
-- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

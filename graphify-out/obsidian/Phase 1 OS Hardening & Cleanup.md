@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Community 1702"
+community: "MCP Server: safari"
 location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1702
+  - community/MCP_Server_safari
 ---
 
 # Phase 1: OS Hardening & Cleanup
@@ -17,4 +17,4 @@ tags:
 - [[Snap Cleanup (Free Resources)]] - `contains` [EXTRACTED]
 - [[System Updates]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1702
+#graphify/document #graphify/EXTRACTED #community/MCP_Server_safari

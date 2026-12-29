@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "Community 24"
+community: "EgressPolicy"
 location: "L95"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_24
+  - community/EgressPolicy
 ---
 
 # RateLimiter
 
 ## Connections
-- [[.__init__()_60]] - `method` [EXTRACTED]
-- [[.__init__()_61]] - `calls` [EXTRACTED]
+- [[.__init__()_57]] - `method` [EXTRACTED]
+- [[.__init__()_58]] - `calls` [EXTRACTED]
 - [[.check()_1]] - `method` [EXTRACTED]
 - [[.reset()]] - `method` [EXTRACTED]
 - [[.test_rate_limiter_reset()]] - `calls` [EXTRACTED]
@@ -38,7 +38,6 @@ tags:
 - [[URLAnalyzer]] - `uses` [INFERRED]
 - [[WebContentScanner]] - `uses` [INFERRED]
 - [[WebProxyConfig]] - `uses` [INFERRED]
-- [[test_web_proxy.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_24
+#graphify/code #graphify/INFERRED #community/EgressPolicy

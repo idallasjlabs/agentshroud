@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_pipeline.py"
 type: "code"
-community: "Community 101"
+community: "SSHProxy"
 location: "L22"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_101
+  - community/SSHProxy
 ---
 
 # PipelineResult
@@ -17,4 +17,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[_make_pipeline_result()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_101
+#graphify/code #graphify/INFERRED #community/SSHProxy

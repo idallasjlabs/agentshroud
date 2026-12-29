@@ -1,12 +1,12 @@
 ---
 source_file: "docs/api/integration-guide.md"
 type: "document"
-community: "Community 417"
+community: "OpenClaw Skill Metadata Schema (frontmatter conv"
 location: "L395"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_417
+  - community/OpenClaw_Skill_Metadata_Schema_frontmatter_conv
 ---
 
 # Prometheus Metrics
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Monitoring System Integration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_417
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Skill_Metadata_Schema_frontmatter_conv

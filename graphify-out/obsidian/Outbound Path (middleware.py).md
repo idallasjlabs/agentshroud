@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/v0.8.0-wiring-audit.md"
 type: "document"
-community: "Community 600"
+community: "Browser Extension"
 location: "L168"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_600
+  - community/Browser_Extension
 ---
 
 # Outbound Path (middleware.py)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[✅ CONFIRMED WIRED AND WORKING]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_600
+#graphify/document #graphify/EXTRACTED #community/Browser_Extension

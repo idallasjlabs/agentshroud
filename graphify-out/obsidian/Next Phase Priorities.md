@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-p0-2026-02-23.md"
 type: "document"
-community: "Community 642"
+community: "AgentShroud Security Assessment — v0.8.0"
 location: "L182"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_642
+  - community/AgentShroud_Security_Assessment__v080
 ---
 
 # Next Phase Priorities
@@ -15,4 +15,4 @@ tags:
 - [[6. Recommendations]] - `contains` [EXTRACTED]
 - [[Recommendation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_642
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Assessment__v080

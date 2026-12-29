@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 41"
+community: "wazuh_client.py"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_41
+  - community/wazuh_clientpy
 ---
 
 # PermissionError
@@ -20,4 +20,4 @@ tags:
 - [[GroupAccessDenied]] - `inherits` [EXTRACTED]
 - [[test_approvals_mfa_required_is_403()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_41
+#graphify/code #graphify/INFERRED #community/wazuh_clientpy

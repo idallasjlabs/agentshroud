@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/audit-specification.md"
 type: "document"
-community: "Community 134"
+community: "MCPPermissionManager"
 location: "L308"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/MCPPermissionManager
 ---
 
 # Query Capabilities
@@ -17,4 +17,4 @@ tags:
 - [[Query Response Format]] - `contains` [EXTRACTED]
 - [[Real-Time Event Streaming]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_134
+#graphify/document #graphify/EXTRACTED #community/MCPPermissionManager

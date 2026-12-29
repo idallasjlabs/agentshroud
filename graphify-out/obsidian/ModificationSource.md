@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "Community 344"
+community: "A2AMethod"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/A2AMethod
 ---
 
 # ModificationSource
@@ -23,6 +23,5 @@ tags:
 - [[TestMemoryLifecycleManager]] - `uses` [INFERRED]
 - [[TestMemorySecurityIntegration]] - `uses` [INFERRED]
 - [[memory_integrity.py]] - `contains` [EXTRACTED]
-- [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/A2AMethod

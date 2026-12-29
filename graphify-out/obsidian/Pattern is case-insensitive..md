@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 309"
+community: "EgressApprovalQueue"
 location: "L569"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/EgressApprovalQueue
 ---
 
 # Pattern is case-insensitive.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_case_insensitive()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_309
+#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/WORKSPACE_USAGE.md"
 type: "document"
-community: "Community 169"
+community: "AgentShroud Agentic OS"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/AgentShroud_Agentic_OS
 ---
 
 # OpenClaw Workspace Usage Guide
@@ -14,16 +14,16 @@ tags:
 ## Connections
 - [[Advanced Direct Docker Commands]] - `contains` [EXTRACTED]
 - [[Backup and Restore]] - `contains` [EXTRACTED]
-- [[Common Workflows_1]] - `contains` [EXTRACTED]
+- [[Common Workflows]] - `contains` [EXTRACTED]
 - [[File Permissions]] - `contains` [EXTRACTED]
 - [[Integration with Bot]] - `contains` [EXTRACTED]
-- [[Quick Reference_9]] - `contains` [EXTRACTED]
-- [[Summary_25]] - `contains` [EXTRACTED]
-- [[Troubleshooting_37]] - `contains` [EXTRACTED]
+- [[Quick Reference_1]] - `contains` [EXTRACTED]
+- [[Summary_2]] - `contains` [EXTRACTED]
+- [[Troubleshooting_4]] - `contains` [EXTRACTED]
 - [[WORKSPACE_USAGE]] - `contains` [EXTRACTED]
 - [[What is the Workspace]] - `contains` [EXTRACTED]
 - [[Why Docker Volume vs Bind Mount]] - `contains` [EXTRACTED]
 - [[Workspace Organization Tips]] - `contains` [EXTRACTED]
 - [[Workspace Size]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_169
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Agentic_OS

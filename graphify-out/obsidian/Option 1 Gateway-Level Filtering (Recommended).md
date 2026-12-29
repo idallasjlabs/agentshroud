@@ -1,18 +1,18 @@
 ---
 source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
 type: "document"
-community: "Community 421"
+community: "Skill: Mindmap Architect (MM)"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_421
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # Option 1: Gateway-Level Filtering (Recommended)
 
 ## Connections
-- [[Implementation Status]] - `contains` [EXTRACTED]
+- [[Implementation Status_1]] - `contains` [EXTRACTED]
 - [[Implementation Strategy_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_421
+#graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

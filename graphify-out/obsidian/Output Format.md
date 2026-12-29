@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/sav.md"
+source_file: "docs/claude-security-audit-prompt.md"
 type: "document"
-community: "Community 230"
-location: "L398"
+community: "sanitizer.py"
+location: "L266"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/sanitizerpy
 ---
 
-# OUTPUT FORMAT
+# Output Format
 
 ## Connections
-- [[System Audit Vault (Obsidian)]] - `contains` [EXTRACTED]
+- [[AgentShroud v0.8.0 — Full Security & Functionality Audit]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_230
+#graphify/document #graphify/EXTRACTED #community/sanitizerpy

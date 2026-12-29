@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "Community 149"
+community: "AgentShroud Security Architecture"
 location: "L755"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Owner query must pass through PII sanitisation unchanged; sanitiser not called.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_owner_inbound_query_not_pii_redacted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_149
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

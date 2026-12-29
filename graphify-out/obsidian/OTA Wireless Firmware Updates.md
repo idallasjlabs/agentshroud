@@ -1,16 +1,13 @@
 ---
 source_file: "firmware/voice-terminal/SETUP.md"
 type: "concept"
-community: "Community 1138"
+community: "3. AWS API MCP Authentication Reset"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1138
+  - community/3_AWS_API_MCP_Authentication_Reset
 ---
 
 # OTA Wireless Firmware Updates
 
-## Connections
-- [[ESP32-S3-BOX-3 Voice Terminal]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_1138
+#graphify/concept #graphify/EXTRACTED #community/3_AWS_API_MCP_Authentication_Reset

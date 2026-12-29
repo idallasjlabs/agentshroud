@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/version_routes.py"
 type: "rationale"
-community: "Community 753"
+community: "trivy_report.py"
 location: "L45"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/trivy_reportpy
 ---
 
 # Request for rollback operation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[RollbackRequest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_753
+#graphify/rationale #graphify/EXTRACTED #community/trivy_reportpy

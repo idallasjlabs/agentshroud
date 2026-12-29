@@ -1,11 +1,11 @@
 ---
 source_file: "docs/governance/BRANCH_PROTECTION.md"
 type: "concept"
-community: "Community 2049"
+community: "OpenClaw Bot Container"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_2049
+  - community/OpenClaw_Bot_Container
 ---
 
 # Required status checks: test, lint, smoke-static
@@ -15,4 +15,4 @@ tags:
 - [[GitHub Branch Protection — main (docsgovernanceBRANCH_PROTECTION.md)]] - `conceptually_related_to` [EXTRACTED]
 - [[Test Strategy (docsgovernanceTEST_STRATEGY.md)]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_2049
+#graphify/concept #graphify/INFERRED #community/OpenClaw_Bot_Container

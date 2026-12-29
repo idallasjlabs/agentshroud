@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "Community 19"
+community: "Canvas Skill"
 location: "L207"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/Canvas_Skill
 ---
 
 # RedactionResult
@@ -36,8 +36,5 @@ tags:
 - [[ToolResultPIIConfig]] - `uses` [INFERRED]
 - [[ToolResultSanitizer]] - `uses` [INFERRED]
 - [[models.py]] - `contains` [EXTRACTED]
-- [[sanitizer.py]] - `imports` [EXTRACTED]
-- [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
-- [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "rationale"
-community: "Community 103"
+community: "triage-cve-mitigations.py"
 location: "L779"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/triage-cve-mitigationspy
 ---
 
 # Per-agent GHSA ids already alerted. Unreadable state means alert again, never si
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_load_alerted_ghsa()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_103
+#graphify/rationale #graphify/EXTRACTED #community/triage-cve-mitigationspy

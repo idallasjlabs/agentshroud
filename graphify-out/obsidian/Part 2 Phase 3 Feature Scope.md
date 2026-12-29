@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/PHASE3_REQUIREMENTS.md"
 type: "document"
-community: "Community 476"
+community: "TestParanoidConfig"
 location: "L99"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_476
+  - community/TestParanoidConfig
 ---
 
 # Part 2: Phase 3 Feature Scope
@@ -16,4 +16,4 @@ tags:
 - [[MUST HAVE (Phase 3 - Minimum Viable Chat)]] - `contains` [EXTRACTED]
 - [[Phase 3 Requirements Working Chat Container]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_476
+#graphify/document #graphify/EXTRACTED #community/TestParanoidConfig

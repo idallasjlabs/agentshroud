@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1147"
+community: "Known Log Messages"
 location: "L667"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1147
+  - community/Known_Log_Messages
 ---
 
 # Multi-Instance Setup
@@ -17,4 +17,4 @@ tags:
 - [[Mac Studio Example]] - `contains` [EXTRACTED]
 - [[Port Auto-Detection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1147
+#graphify/document #graphify/EXTRACTED #community/Known_Log_Messages

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "Community 881"
+community: "EgressApprovalQueue"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_881
+  - community/EgressApprovalQueue
 ---
 
 # OutboundInfoFilter
 
 ## Connections
-- [[.__init__()_119]] - `method` [EXTRACTED]
+- [[.__init__()_116]] - `method` [EXTRACTED]
 - [[._classify_response_risk()]] - `method` [EXTRACTED]
 - [[._compile_patterns()_1]] - `method` [EXTRACTED]
 - [[._is_allowed_for_trust()]] - `method` [EXTRACTED]
@@ -45,9 +45,6 @@ tags:
 - [[_FakeAttack]] - `uses` [INFERRED]
 - [[_FakeIntegrityScore]] - `uses` [INFERRED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[outbound_filter.py]] - `contains` [EXTRACTED]
-- [[test_outbound_filter.py]] - `imports` [EXTRACTED]
-- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_881
+#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue

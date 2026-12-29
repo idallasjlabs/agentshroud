@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-03-05-r3.md"
 type: "document"
-community: "Community 901"
+community: "TestScanParameterAllowlists"
 location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_901
+  - community/TestScanParameterAllowlists
 ---
 
 # Prior Findings — Verification
@@ -17,4 +17,4 @@ tags:
 - [[R1 Findings (all verified fixed in R2)]] - `contains` [EXTRACTED]
 - [[R2 Findings (all verified fixed)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_901
+#graphify/document #graphify/EXTRACTED #community/TestScanParameterAllowlists

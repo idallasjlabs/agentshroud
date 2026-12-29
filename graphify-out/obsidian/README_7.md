@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/hermes/README.md"
+source_file: "docs/README.md"
 type: "document"
-community: "Community 1493"
+community: "lvgl_kawaii_face.c"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1493
+  - community/lvgl_kawaii_facec
 ---
 
 # README.md
 
 ## Connections
-- [[Hermes — Podcast Production Orchestrator]] - `contains` [EXTRACTED]
+- [[AgentShroud Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1493
+#graphify/document #graphify/EXTRACTED #community/lvgl_kawaii_facec

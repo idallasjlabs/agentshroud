@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/resolve_model.py"
 type: "rationale"
-community: "Community 94"
+community: "test_http_proxy.py"
 location: "L131"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/test_http_proxypy
 ---
 
 # Resolve (model, provider) for Hermes from the container environment.      Preced
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[resolve_model()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_94
+#graphify/rationale #graphify/EXTRACTED #community/test_http_proxypy

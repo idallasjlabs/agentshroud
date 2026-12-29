@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/nano-pdf/SKILL.md"
+source_file: "docker/README.md"
 type: "document"
-community: "Community 1738"
-location: "L29"
+community: "Mode A — Single task"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1738
+  - community/Mode_A__Single_task
 ---
 
-# Quick start
+# Quick Start
 
 ## Connections
-- [[nano-pdf]] - `contains` [EXTRACTED]
+- [[AgentShroud Docker Configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1738
+#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

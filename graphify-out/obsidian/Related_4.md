@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/main.py.md"
+source_file: "gateway/README.md"
 type: "document"
-community: "Community 405"
-location: "L464"
+community: ".test_gives_up_and_marks_sent_after_max_retries("
+location: "L131"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_405
+  - community/test_gives_up_and_marks_sent_after_max_retries
 ---
 
 # Related
 
 ## Connections
-- [[main.py_4]] - `contains` [EXTRACTED]
+- [[Gateway Layer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_405
+#graphify/document #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries

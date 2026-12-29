@@ -1,16 +1,13 @@
 ---
 source_file: "docker/DOCKER-VPN-NETWORKING.md"
 type: "concept"
-community: "Community 1235"
+community: "Turbo Fieldfare (MLX inference backend)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1235
+  - community/Turbo_Fieldfare_MLX_inference_backend
 ---
 
 # Python IPv6 Fallback Red Herring (ENETUNREACH masking ETIMEDOUT)
 
-## Connections
-- [[DOCKER-VPN-NETWORKING]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_1235
+#graphify/concept #graphify/EXTRACTED #community/Turbo_Fieldfare_MLX_inference_backend

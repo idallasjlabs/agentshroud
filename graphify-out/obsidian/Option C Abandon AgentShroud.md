@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION.md"
 type: "document"
-community: "Community 527"
+community: "AgentShroud Schema Documentation"
 location: "L340"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_527
+  - community/AgentShroud_Schema_Documentation
 ---
 
 # Option C: Abandon AgentShroud
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What Should You Do Next]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_527
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Schema_Documentation

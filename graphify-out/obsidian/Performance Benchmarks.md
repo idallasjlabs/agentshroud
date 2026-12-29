@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.9/release-notes-v0.9.0.md"
 type: "document"
-community: "Community 184"
+community: "apply-patches.js"
 location: "L148"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/apply-patchesjs
 ---
 
 # Performance Benchmarks
@@ -17,4 +17,4 @@ tags:
 - [[Security Module Performance]] - `contains` [EXTRACTED]
 - [[Throughput Improvements]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_184
+#graphify/document #graphify/EXTRACTED #community/apply-patchesjs

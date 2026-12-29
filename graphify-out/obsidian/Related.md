@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/adr/ADR-009-enforce-by-default.md"
+source_file: "docs/api/integration-guide.md"
 type: "document"
-community: "Community 934"
-location: "L97"
+community: "OpenClaw Skill Metadata Schema (frontmatter conv"
+location: "L688"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_934
+  - community/OpenClaw_Skill_Metadata_Schema_frontmatter_conv
 ---
 
 # Related
 
 ## Connections
-- [[ADR-009 Enforce-by-Default Security Philosophy]] - `contains` [EXTRACTED]
+- [[Integration Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_934
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Skill_Metadata_Schema_frontmatter_conv

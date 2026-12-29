@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "Community 198"
+community: "_t()"
 location: "L73"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_198
+  - community/_t
 ---
 
 # PendingApproval
@@ -19,4 +19,4 @@ tags:
 - [[ToolRiskPolicy_1]] - `uses` [INFERRED]
 - [[approvals.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_198
+#graphify/code #graphify/INFERRED #community/_t

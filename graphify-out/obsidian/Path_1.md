@@ -1,21 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/profiles.py"
+source_file: "skills/custom/browser-fetch/browser-fetch.js"
 type: "code"
-community: "Community 752"
-location: "L97"
+community: "TestAlreadyCheckedUpstreamToday"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_752
+  - community/TestAlreadyCheckedUpstreamToday
 ---
 
-# Path
+# path
 
 ## Connections
-- [[PIIConfig]] - `uses` [INFERRED]
-- [[_parse()]] - `references` [EXTRACTED]
-- [[load_profiles()]] - `references` [EXTRACTED]
-- [[test_command_center_has_agents_and_edge_tabs()]] - `calls` [EXTRACTED]
-- [[test_command_center_shows_deployment_and_connection()]] - `calls` [EXTRACTED]
+- [[browser-fetch.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_752
+#graphify/code #graphify/EXTRACTED #community/TestAlreadyCheckedUpstreamToday

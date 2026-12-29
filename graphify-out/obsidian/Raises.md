@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "Community 544"
+community: "main.rs"
 location: "L193"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_544
+  - community/mainrs
 ---
 
 # Raises
 
 ## Connections
 - [[.__getattr__()]] - `method` [EXTRACTED]
-- [[.__init__()_178]] - `method` [EXTRACTED]
+- [[.__init__()_175]] - `method` [EXTRACTED]
 - [[EdgeGuard]] - `uses` [INFERRED]
 - [[EdgeSettings]] - `uses` [INFERRED]
 - [[GatewayBackedProvider]] - `uses` [INFERRED]
@@ -25,4 +25,4 @@ tags:
 - [[test_edge_service_routes.py]] - `contains` [EXTRACTED]
 - [[test_rpc_error_mapping()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_544
+#graphify/code #graphify/INFERRED #community/mainrs

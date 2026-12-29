@@ -1,17 +1,13 @@
 ---
 source_file: "docs/runbooks/RUNBOOK.md"
 type: "concept"
-community: "Community 925"
+community: "HTTP_PROXY / HTTPS_PROXY"
 tags:
   - graphify/concept
-  - graphify/INFERRED
-  - community/Community_925
+  - graphify/EXTRACTED
+  - community/HTTP_PROXY_/_HTTPS_PROXY
 ---
 
 # Multi-Host Infrastructure (Marvin/Trillian/Pi)
 
-## Connections
-- [[RUNBOOK]] - `references` [EXTRACTED]
-- [[raspberry-pi]] - `conceptually_related_to` [INFERRED]
-
-#graphify/concept #graphify/INFERRED #community/Community_925
+#graphify/concept #graphify/EXTRACTED #community/HTTP_PROXY_/_HTTPS_PROXY

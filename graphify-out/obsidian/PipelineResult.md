@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "Community 101"
+community: "SSHProxy"
 location: "L51"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_101
+  - community/SSHProxy
 ---
 
 # PipelineResult
@@ -35,6 +35,5 @@ tags:
 - [[ViolationType]] - `uses` [INFERRED]
 - [[_make_pipeline_result()]] - `calls` [EXTRACTED]
 - [[pipeline.py]] - `contains` [EXTRACTED]
-- [[test_telegram_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_101
+#graphify/code #graphify/INFERRED #community/SSHProxy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 43"
+community: "GroupRoleResolver"
 location: "L3666"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/GroupRoleResolver
 ---
 
 # Non-JSON HTTPError payloads should still produce a safe fallback dict.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_forward_to_telegram_handles_http_error_non_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/GroupRoleResolver

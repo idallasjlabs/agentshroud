@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-mc/README.md"
+source_file: "docs/planning/README.md"
 type: "document"
-community: "Community 1417"
+community: ".agents/skills/i-kanban/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1417
+  - community/agents/skills/i-kanban/SKILLmd
 ---
 
 # README.md
 
 ## Connections
-- [[GSDE&G Development Master Checklist (MC)]] - `contains` [EXTRACTED]
+- [[`docsplanning` — Index]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1417
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-kanban/SKILLmd

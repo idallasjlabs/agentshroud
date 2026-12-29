@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-09-data-lineage.png"
 type: "concept"
-community: "Community 224"
+community: "apply-patches.js (OpenClaw)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/apply-patchesjs_OpenClaw
 ---
 
 # PII Redaction (Presidio-style pattern matching: PHONE_NUMBER, EMAIL_ADDRESS, SSN, etc.)
@@ -16,4 +16,4 @@ tags:
 - [[PII redaction result (hash only in ledger, never persisted raw)]] - `semantically_similar_to` [INFERRED]
 - [[SHA-256 content hashing (original_content_hash + sanitized content_hash)]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_224
+#graphify/concept #graphify/EXTRACTED #community/apply-patchesjs_OpenClaw

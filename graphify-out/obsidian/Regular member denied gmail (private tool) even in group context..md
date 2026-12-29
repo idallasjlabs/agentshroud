@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "Community 662"
+community: "SOCWebSocketHandler"
 location: "L254"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/SOCWebSocketHandler
 ---
 
 # Regular member denied gmail (private tool) even in group context.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_member_denied_gmail_private_tool_in_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_662
+#graphify/rationale #graphify/EXTRACTED #community/SOCWebSocketHandler

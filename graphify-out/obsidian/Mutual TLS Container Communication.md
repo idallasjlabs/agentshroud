@@ -1,17 +1,16 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "concept"
-community: "Community 507"
+community: "Function Details"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_507
+  - community/Function_Details
 ---
 
 # Mutual TLS Container Communication
 
 ## Connections
-- [[agentshroud-ieee-paper]] - `references` [EXTRACTED]
 - [[step-ca Private Certificate Authority]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_507
+#graphify/concept #graphify/EXTRACTED #community/Function_Details

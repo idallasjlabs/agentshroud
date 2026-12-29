@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "rationale"
-community: "Community 10"
+community: "ApprovalRequest"
 location: "L783"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/ApprovalRequest
 ---
 
 # Mock container engine + two configured bots for the shared kill switch.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ks_engine()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_10
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

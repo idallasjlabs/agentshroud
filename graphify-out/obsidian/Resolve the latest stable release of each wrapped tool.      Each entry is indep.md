@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "rationale"
-community: "Community 589"
+community: "Shutdown & Recovery"
 location: "L319"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_589
+  - community/Shutdown__Recovery
 ---
 
 # Resolve the latest stable release of each wrapped tool.      Each entry is indep
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[discover()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_589
+#graphify/rationale #graphify/EXTRACTED #community/Shutdown__Recovery

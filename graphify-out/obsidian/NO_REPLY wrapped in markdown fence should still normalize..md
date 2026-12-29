@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 43"
+community: "Awesome-List PR Templates"
 location: "L492"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Awesome-List_PR_Templates
 ---
 
 # NO_REPLY wrapped in markdown fence should still normalize.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_plain_no_reply_token_in_markdown_fence_is_rewritten()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/Awesome-List_PR_Templates

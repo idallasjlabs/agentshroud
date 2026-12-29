@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/installer.py"
 type: "code"
-community: "Community 279"
+community: "TestBuildCollaboratorSafeInfoResponse"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/TestBuildCollaboratorSafeInfoResponse
 ---
 
 # Request
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[installer_page()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/TestBuildCollaboratorSafeInfoResponse

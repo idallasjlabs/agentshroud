@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/01-enforce-by-default.md"
 type: "document"
-community: "Community 961"
+community: "TestBotIdIsolationInSharedMemory"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_961
+  - community/TestBotIdIsolationInSharedMemory
 ---
 
 # Remediation
@@ -19,4 +19,4 @@ tags:
 - [[Step 4 Document the risk of monitor mode]] - `contains` [EXTRACTED]
 - [[Step 5 Update docker-compose.yml defaults]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_961
+#graphify/document #graphify/EXTRACTED #community/TestBotIdIsolationInSharedMemory

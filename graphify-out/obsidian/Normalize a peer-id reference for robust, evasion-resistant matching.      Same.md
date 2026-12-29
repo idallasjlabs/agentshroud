@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "rationale"
-community: "Community 300"
+community: "wakeword.c"
 location: "L166"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/wakewordc
 ---
 
 # Normalize a peer-id reference for robust, evasion-resistant matching.      Same
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_norm()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_300
+#graphify/rationale #graphify/EXTRACTED #community/wakewordc

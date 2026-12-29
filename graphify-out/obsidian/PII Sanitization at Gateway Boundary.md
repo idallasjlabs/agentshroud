@@ -1,16 +1,13 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "rationale"
-community: "Community 171"
+community: ".test_collaborator_service_control_request_is_bl"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/test_collaborator_service_control_request_is_bl
 ---
 
 # PII Sanitization at Gateway Boundary
 
-## Connections
-- [[AgentShroud Security Architecture]] - `references` [EXTRACTED]
-
-#graphify/rationale #graphify/EXTRACTED #community/Community_171
+#graphify/rationale #graphify/EXTRACTED #community/test_collaborator_service_control_request_is_bl

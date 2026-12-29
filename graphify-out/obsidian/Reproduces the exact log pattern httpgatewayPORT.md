@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 111"
+community: "test_approval_queue.py"
 location: "L306"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/test_approval_queuepy
 ---
 
 # Reproduces the exact log pattern: http://gateway:[PORT]
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_port_inline_colon()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_111
+#graphify/rationale #graphify/EXTRACTED #community/test_approval_queuepy

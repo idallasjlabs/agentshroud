@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/agentshroud-blueteam/references/module-inventory.md"
 type: "document"
-community: "Community 1265"
+community: "iCloud Data Manager (ICLOUD)"
 location: "L65"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1265
+  - community/iCloud_Data_Manager_ICLOUD
 ---
 
 # Pipeline Integration Points
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Module Inventory]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1265
+#graphify/document #graphify/EXTRACTED #community/iCloud_Data_Manager_ICLOUD

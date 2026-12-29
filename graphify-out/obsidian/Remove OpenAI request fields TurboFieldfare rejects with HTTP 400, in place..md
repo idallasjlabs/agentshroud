@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 20"
+community: "OutboundInfoFilter"
 location: "L626"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/OutboundInfoFilter
 ---
 
 # Remove OpenAI request fields TurboFieldfare rejects with HTTP 400, in place.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._strip_fieldflare_unsupported_fields()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_20
+#graphify/rationale #graphify/EXTRACTED #community/OutboundInfoFilter

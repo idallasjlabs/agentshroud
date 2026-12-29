@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/pipeline.py.md"
 type: "document"
-community: "Community 422"
+community: "test_sanitizer.py"
 location: "L250"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_422
+  - community/test_sanitizerpy
 ---
 
 # Owner Exemption
 
 ## Connections
-- [[Configuration_15]] - `contains` [EXTRACTED]
+- [[Configuration_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_422
+#graphify/document #graphify/EXTRACTED #community/test_sanitizerpy

@@ -1,17 +1,17 @@
 ---
 source_file: "docker/scripts/README.md"
 type: "document"
-community: "Community 291"
+community: "CredentialInjector"
 location: "L249"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_291
+  - community/CredentialInjector
 ---
 
 # "Missing auth" for API providers
 
 ## Connections
-- [[Troubleshooting_36]] - `contains` [EXTRACTED]
+- [[Troubleshooting_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_291
+#graphify/document #graphify/EXTRACTED #community/CredentialInjector

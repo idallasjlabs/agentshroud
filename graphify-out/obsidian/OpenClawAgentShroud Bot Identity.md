@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/agents/openclaw-identity.md"
 type: "document"
-community: "Community 647"
+community: "ADR-005: SHA-256 Hash Chain Audit Integrity"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_647
+  - community/ADR-005_SHA-256_Hash_Chain_Audit_Integrity
 ---
 
 # OpenClaw/AgentShroud Bot Identity
@@ -19,4 +19,4 @@ tags:
 - [[raspberrypi (per openclaw-identity.md)]] - `references` [EXTRACTED]
 - [[trillian (per openclaw-identity.md)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_647
+#graphify/document #graphify/EXTRACTED #community/ADR-005_SHA-256_Hash_Chain_Audit_Integrity

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_workspace.py"
 type: "rationale"
-community: "Community 95"
+community: "Enum"
 location: "L81"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Enum
 ---
 
 # Resolve and access-control shared group workspaces.      Args:         teams_con
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GroupWorkspaceManager]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_95
+#graphify/rationale #graphify/EXTRACTED #community/Enum

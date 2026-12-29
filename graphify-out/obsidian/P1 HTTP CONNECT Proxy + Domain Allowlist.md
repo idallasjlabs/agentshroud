@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md"
 type: "document"
-community: "Community 196"
+community: "TestApprovalHardening"
 location: "L76"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_196
+  - community/TestApprovalHardening
 ---
 
 # P1: HTTP CONNECT Proxy + Domain Allowlist
@@ -19,4 +19,4 @@ tags:
 - [[Verification_10]] - `contains` [EXTRACTED]
 - [[What Exists]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_196
+#graphify/document #graphify/EXTRACTED #community/TestApprovalHardening

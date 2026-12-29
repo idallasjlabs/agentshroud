@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md"
 type: "document"
-community: "Community 1164"
+community: "Competitive Security Matrix — AgentShroud vs AI "
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1164
+  - community/Competitive_Security_Matrix__AgentShroud_vs_AI_
 ---
 
 # OPENCLAW_SANDBOX_MODE
@@ -20,4 +20,4 @@ tags:
 - [[Set In_4]] - `contains` [EXTRACTED]
 - [[Values_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1164
+#graphify/document #graphify/EXTRACTED #community/Competitive_Security_Matrix__AgentShroud_vs_AI_

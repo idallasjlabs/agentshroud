@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "rationale"
-community: "Community 34"
+community: "TestCollaboratorPromptClassifiers"
 location: "L318"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/TestCollaboratorPromptClassifiers
 ---
 
 # PII split with zero-width space.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_zero_width_space_injection_caught()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers

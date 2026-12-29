@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/README.md"
 type: "document"
-community: "Community 291"
+community: "CredentialInjector"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_291
+  - community/CredentialInjector
 ---
 
 # OpenClaw Management Scripts
@@ -15,10 +15,10 @@ tags:
 - [[Common Tasks]] - `contains` [EXTRACTED]
 - [[Direct Docker Commands]] - `contains` [EXTRACTED]
 - [[File Locations_1]] - `contains` [EXTRACTED]
-- [[Quick Reference_8]] - `contains` [EXTRACTED]
-- [[README_116]] - `contains` [EXTRACTED]
+- [[Quick Reference]] - `contains` [EXTRACTED]
+- [[README_6]] - `contains` [EXTRACTED]
 - [[Security Notes]] - `contains` [EXTRACTED]
-- [[Troubleshooting_36]] - `contains` [EXTRACTED]
+- [[Troubleshooting_3]] - `contains` [EXTRACTED]
 - [[check-status.sh_1]] - `contains` [EXTRACTED]
 - [[devices.sh_1]] - `contains` [EXTRACTED]
 - [[dockerscripts README]] - `contains` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[set-model.sh_1]] - `contains` [EXTRACTED]
 - [[telegram.sh_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_291
+#graphify/document #graphify/EXTRACTED #community/CredentialInjector

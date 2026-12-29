@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 118"
+community: "test_hermes_model_resolver.py"
 location: "L228"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/test_hermes_model_resolverpy
 ---
 
 # Navigate
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CLI Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_118
+#graphify/document #graphify/EXTRACTED #community/test_hermes_model_resolverpy

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/recovery/RECOVERY_PLAN.md"
 type: "document"
-community: "Community 768"
+community: "graphify reference: extra exports and benchmark"
 location: "L339"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_768
+  - community/graphify_reference_extra_exports_and_benchmark
 ---
 
 # PHASE 4: CLEANUP & v0.4.0 RELEASE
@@ -19,4 +19,4 @@ tags:
 - [[4.5 Deploy to Production]] - `contains` [EXTRACTED]
 - [[AgentShroud Recovery Plan v0.4.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_768
+#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/recovery/RECOVERY_PLAN.md"
 type: "document"
-community: "Community 768"
+community: "1. GitHub MCP Authentication Reset"
 location: "L183"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_768
+  - community/1_GitHub_MCP_Authentication_Reset
 ---
 
 # PHASE 2: USER ACTIONS REQUIRED
@@ -17,4 +17,4 @@ tags:
 - [[2.3 Verify Both Working]] - `contains` [EXTRACTED]
 - [[AgentShroud Recovery Plan v0.4.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_768
+#graphify/document #graphify/EXTRACTED #community/1_GitHub_MCP_Authentication_Reset
