@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: "skills/custom/securebrowser/SKILL.md"
 type: "document"
-community: "Community 260"
-location: "L291"
+community: "_FakeUpstreamWS"
+location: "L325"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/_FakeUpstreamWS
 ---
 
 # "Rate limit exceeded"
 
 ## Connections
-- [[Troubleshooting]] - `contains` [EXTRACTED]
+- [[Troubleshooting_25]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_260
+#graphify/document #graphify/EXTRACTED #community/_FakeUpstreamWS

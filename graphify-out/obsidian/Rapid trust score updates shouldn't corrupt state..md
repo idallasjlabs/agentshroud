@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 278"
+community: "TestNewPatternsV080"
 location: "L219"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/TestNewPatternsV080
 ---
 
 # Rapid trust score updates shouldn't corrupt state.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_trust_manager_rapid_updates()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/TestNewPatternsV080

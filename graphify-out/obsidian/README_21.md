@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-ps/README.md"
+source_file: "src/interfaces/README.md"
 type: "document"
-community: "Community 1421"
+community: "Mode B — Comprehensive review sweep"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1421
+  - community/Mode_B__Comprehensive_review_sweep
 ---
 
 # README.md
 
 ## Connections
-- [[Production Safety Checklist (PROD-SAFETY)]] - `contains` [EXTRACTED]
+- [[AgentShroud Text Interfaces]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1421
+#graphify/document #graphify/EXTRACTED #community/Mode_B__Comprehensive_review_sweep

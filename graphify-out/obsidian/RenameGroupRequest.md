@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 489"
+community: "GSDE&G Skills Reference Guide"
 location: "L1360"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_489
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # RenameGroupRequest
@@ -23,4 +23,4 @@ tags:
 - [[rename_group()]] - `references` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_489
+#graphify/code #graphify/INFERRED #community/GSDEG_Skills_Reference_Guide

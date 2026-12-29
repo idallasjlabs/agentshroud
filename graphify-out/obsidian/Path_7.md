@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/deploy.sh"
+source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "Community 2040"
-location: "L12"
+community: "test_security_integration.py"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2040
+  - community/test_security_integrationpy
 ---
 
-# PATH
+# Path
 
 ## Connections
-- [[deploy.sh]] - `defines` [EXTRACTED]
+- [[.__init__()_66]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2040
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

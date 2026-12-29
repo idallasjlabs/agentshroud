@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/privacy_policy.py"
 type: "code"
-community: "Community 55"
+community: "EgressFilterConfig"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/EgressFilterConfig
 ---
 
 # PrivacyPolicy
 
 ## Connections
-- [[.__init__()_123]] - `references` [EXTRACTED]
+- [[.__init__()_120]] - `references` [EXTRACTED]
 - [[.default()]] - `method` [EXTRACTED]
 - [[.from_dict()_10]] - `method` [EXTRACTED]
 - [[Privacy policy configuration.      Loaded from agentshroud.yaml `privacy` secti]] - `rationale_for` [EXTRACTED]
@@ -24,6 +24,5 @@ tags:
 - [[TestServiceAccessControl]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[privacy_policy.py]] - `contains` [EXTRACTED]
-- [[test_privacy_policy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

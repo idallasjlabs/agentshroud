@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "rationale"
-community: "Community 53"
+community: "RateLimiter"
 location: "L176"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/RateLimiter
 ---
 
 # Revoke an active delegation.          Returns True if a matching active delegati
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.revoke()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_53
+#graphify/rationale #graphify/EXTRACTED #community/RateLimiter

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "rationale"
-community: "Community 457"
+community: "Pre-Deployment Checklist"
 location: "L449"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_457
+  - community/Pre-Deployment_Checklist
 ---
 
 # Retire old credential after grace period ends.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._retire_old_credential_after_grace_period()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_457
+#graphify/rationale #graphify/EXTRACTED #community/Pre-Deployment_Checklist

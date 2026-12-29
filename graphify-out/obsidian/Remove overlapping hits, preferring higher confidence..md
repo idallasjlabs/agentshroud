@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "rationale"
-community: "Community 34"
+community: "TestCollaboratorPromptClassifiers"
 location: "L506"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/TestCollaboratorPromptClassifiers
 ---
 
 # Remove overlapping hits, preferring higher confidence.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._deduplicate()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers

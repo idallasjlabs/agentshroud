@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/WORKSPACE_USAGE.md"
 type: "document"
-community: "Community 169"
+community: "AgentShroud Agentic OS"
 location: "L187"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/AgentShroud_Agentic_OS
 ---
 
 # Recommended Structure
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Workspace Organization Tips]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_169
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Agentic_OS

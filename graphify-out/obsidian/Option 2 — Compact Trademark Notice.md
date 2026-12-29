@@ -1,16 +1,13 @@
 ---
 source_file: "docs/project/legal/COMMUNICATION-TEMPLATES.md"
 type: "concept"
-community: "Community 1253"
+community: "AgentShroud Hermes — System Identity"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1253
+  - community/AgentShroud_Hermes__System_Identity
 ---
 
 # Option 2 — Compact Trademark Notice
 
-## Connections
-- [[COMMUNICATION-TEMPLATES]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_1253
+#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Hermes__System_Identity

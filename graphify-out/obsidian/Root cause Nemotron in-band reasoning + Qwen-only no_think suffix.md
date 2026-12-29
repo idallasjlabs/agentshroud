@@ -1,12 +1,12 @@
 ---
 source_file: "INCIDENT-2026-10-16-conduit-and-stability.md"
 type: "concept"
-community: "Community 271"
+community: "PromptProtection"
 location: "157"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/PromptProtection
 ---
 
 # Root cause: Nemotron in-band reasoning + Qwen-only /no_think suffix
@@ -15,4 +15,4 @@ tags:
 - [[LLMProxy._suppress_qwen3_thinking]] - `references` [EXTRACTED]
 - [[Rapid-MLX host.docker.internal trusted-hosts fix (local-llms repo)]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_271
+#graphify/concept #graphify/EXTRACTED #community/PromptProtection

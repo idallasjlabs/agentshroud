@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "rationale"
-community: "Community 30"
+community: "WebProxyConfig"
 location: "L292"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/WebProxyConfig
 ---
 
 # Regression 2026-08-07: a plain (non-Claude, non-Gemini, non-local)     OpenAI-mo
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_proxy_messages_plain_openai_model_substitutes_real_key()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_30
+#graphify/rationale #graphify/EXTRACTED #community/WebProxyConfig

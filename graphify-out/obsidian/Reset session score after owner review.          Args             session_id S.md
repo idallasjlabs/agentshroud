@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L376"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # Reset session score after owner review.          Args:             session_id: S
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.reset_session()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

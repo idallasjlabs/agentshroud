@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "Community 2077"
+community: "GSDE&G Skills Reference Guide"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2077
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # Resource
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.require()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2077
+#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

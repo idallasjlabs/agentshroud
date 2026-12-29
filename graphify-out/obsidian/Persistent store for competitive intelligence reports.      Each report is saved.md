@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "rationale"
-community: "Community 269"
+community: "Release Notes - AgentShroud v0.9.0"
 location: "L195"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_269
+  - community/Release_Notes_-_AgentShroud_v090
 ---
 
 # Persistent store for competitive intelligence reports.      Each report is saved
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[IntelReportStore]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_269
+#graphify/rationale #graphify/EXTRACTED #community/Release_Notes_-_AgentShroud_v090

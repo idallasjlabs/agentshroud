@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "rationale"
-community: "Community 662"
+community: "setup-https-proxy.js"
 location: "L147"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/setup-https-proxyjs
 ---
 
 # Remove a user's role entry from a group (falls back to READ_ONLY).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.remove_role()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_662
+#graphify/rationale #graphify/EXTRACTED #community/setup-https-proxyjs

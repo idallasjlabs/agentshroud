@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "Community 1097"
+community: "TestOpProxyEndpoint"
 location: "L417"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1097
+  - community/TestOpProxyEndpoint
 ---
 
 # Return docker-compose.yml text for containerized-deployment evidence checks.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_read_compose_text()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1097
+#graphify/rationale #graphify/EXTRACTED #community/TestOpProxyEndpoint

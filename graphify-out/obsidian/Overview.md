@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/agents/eightd-root-cause-analysis.md"
+source_file: "docs/api/integration-guide.md"
 type: "document"
-community: "Community 380"
-location: "L10"
+community: "OpenClaw Skill Metadata Schema (frontmatter conv"
+location: "L4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_380
+  - community/OpenClaw_Skill_Metadata_Schema_frontmatter_conv
 ---
 
 # Overview
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation]] - `contains` [EXTRACTED]
+- [[AgentShroud v0.9.0]] - `contains` [EXTRACTED]
+- [[AgentShroud v1.3.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_380
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Skill_Metadata_Schema_frontmatter_conv

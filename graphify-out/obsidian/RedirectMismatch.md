@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/oauth_security.py"
 type: "code"
-community: "Community 42"
+community: "TestNewPatternsV080"
 location: "L39"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_42
+  - community/TestNewPatternsV080
 ---
 
 # RedirectMismatch
@@ -32,6 +32,5 @@ tags:
 - [[TestStateValidation]] - `uses` [INFERRED]
 - [[TestSupplyChain_1]] - `uses` [INFERRED]
 - [[oauth_security.py]] - `contains` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_42
+#graphify/code #graphify/INFERRED #community/TestNewPatternsV080

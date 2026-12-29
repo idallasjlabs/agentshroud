@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-eightd.agent.md"
+source_file: "docs/compliance/iec-62443-matrix.md"
 type: "document"
-community: "Community 382"
-location: "L13"
+community: "REQUIRED NOTES — PRODUCE EVERY ONE OF THESE"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_382
+  - community/REQUIRED_NOTES__PRODUCE_EVERY_ONE_OF_THESE
 ---
 
 # Overview
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_3]] - `contains` [EXTRACTED]
+- [[IEC 62443 Compliance Matrix — AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_382
+#graphify/document #graphify/EXTRACTED #community/REQUIRED_NOTES__PRODUCE_EVERY_ONE_OF_THESE

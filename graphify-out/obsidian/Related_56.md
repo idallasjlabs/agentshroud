@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/trivy_report.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/oauth_security.py.md"
 type: "document"
-community: "Community 843"
-location: "L73"
+community: "AgentShroud System Architecture Document (SAD)"
+location: "L82"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_843
+  - community/AgentShroud_System_Architecture_Document_SAD
 ---
 
 # Related
 
 ## Connections
-- [[trivy_report.py_2]] - `contains` [EXTRACTED]
+- [[oauth_security.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_843
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_System_Architecture_Document_SAD

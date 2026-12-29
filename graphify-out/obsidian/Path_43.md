@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_openclaw_chat_api.py"
 type: "code"
-community: "Community 585"
+community: "TestOpenAPIContract"
 location: "L27"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_585
+  - community/TestOpenAPIContract
 ---
 
 # Path
@@ -16,4 +16,4 @@ tags:
 - [[BotConfig]] - `uses` [INFERRED]
 - [[_run_patch()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_585
+#graphify/code #graphify/INFERRED #community/TestOpenAPIContract

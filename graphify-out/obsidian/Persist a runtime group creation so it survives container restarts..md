@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "rationale"
-community: "Community 12"
+community: "Security Module Inventory"
 location: "L310"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Security_Module_Inventory
 ---
 
 # Persist a runtime group creation so it survives container restarts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[persist_group_create()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_12
+#graphify/rationale #graphify/EXTRACTED #community/Security_Module_Inventory

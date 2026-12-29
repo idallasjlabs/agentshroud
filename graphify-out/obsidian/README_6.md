@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/eightd-root-cause-analysis/README.md"
+source_file: "docker/scripts/README.md"
 type: "document"
-community: "Community 1487"
+community: "CredentialInjector"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1487
+  - community/CredentialInjector
 ---
 
 # README.md
 
 ## Connections
-- [[8D Root Cause Analysis]] - `contains` [EXTRACTED]
+- [[OpenClaw Management Scripts]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1487
+#graphify/document #graphify/EXTRACTED #community/CredentialInjector

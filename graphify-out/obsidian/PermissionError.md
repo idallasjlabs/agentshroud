@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 41"
+community: "Crash Recovery"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_41
+  - community/Crash_Recovery
 ---
 
 # PermissionError
@@ -20,4 +20,4 @@ tags:
 - [[GroupAccessDenied]] - `inherits` [EXTRACTED]
 - [[test_approvals_mfa_required_is_403()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_41
+#graphify/code #graphify/INFERRED #community/Crash_Recovery

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "Community 19"
+community: "Quick Reference Commands"
 location: "L178"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Quick_Reference_Commands
 ---
 
 # Return the effective confidence threshold for one call (raise-only).          Th
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._resolve_threshold()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "rationale"
-community: "Community 183"
+community: "export-bot-conversations.py"
 location: "L72"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/export-bot-conversationspy
 ---
 
 # Parse a dotted numeric version to a comparable tuple.      A trailing ``-N`` on
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[parse_version()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_183
+#graphify/rationale #graphify/EXTRACTED #community/export-bot-conversationspy

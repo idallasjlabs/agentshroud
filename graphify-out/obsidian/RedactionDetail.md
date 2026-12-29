@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "Community 19"
+community: "The 8D Investigation Process"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/The_8D_Investigation_Process
 ---
 
 # RedactionDetail
@@ -30,7 +30,5 @@ tags:
 - [[TestToolResultPIIConfig]] - `uses` [INFERRED]
 - [[TestToolResultSanitizer]] - `uses` [INFERRED]
 - [[models.py]] - `contains` [EXTRACTED]
-- [[sanitizer.py]] - `imports` [EXTRACTED]
-- [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/The_8D_Investigation_Process

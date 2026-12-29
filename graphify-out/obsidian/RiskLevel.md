@@ -1,22 +1,22 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "Community 125"
-location: "L38"
+community: "test_security_audit.py"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/test_security_auditpy
 ---
 
 # RiskLevel
 
 ## Connections
-- [[._classify_risk()]] - `references` [EXTRACTED]
-- [[._log_action()]] - `references` [EXTRACTED]
-- [[._requires_approval()]] - `references` [EXTRACTED]
+- [[._assess_risk()]] - `references` [EXTRACTED]
 - [[Enum]] - `inherits` [EXTRACTED]
-- [[Risk classification for browser actions]] - `rationale_for` [EXTRACTED]
-- [[browse.py]] - `contains` [EXTRACTED]
+- [[Risk assessment levels for egress requests.]] - `rationale_for` [EXTRACTED]
+- [[TestEgressApprovalAPI]] - `uses` [INFERRED]
+- [[TestEgressApprovalQueue]] - `uses` [INFERRED]
+- [[egress_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

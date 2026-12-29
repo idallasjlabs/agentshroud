@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2341"
+community: "GroupRoleResolver"
 location: "L375"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2341
+  - community/GroupRoleResolver
 ---
 
 # Outbound markdown exfil links should be stripped before delivery.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_markdown_exfil_link_scrubbed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2341
+#graphify/rationale #graphify/EXTRACTED #community/GroupRoleResolver

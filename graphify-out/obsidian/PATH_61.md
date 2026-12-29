@@ -1,19 +1,19 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "Community 64"
-location: "L580"
+community: "StdioConnection"
+location: "L637"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/StdioConnection
 ---
 
 # Path
 
 ## Connections
-- [[main()_29]] - `calls` [EXTRACTED]
+- [[main()_26]] - `calls` [EXTRACTED]
 - [[run_ghsa_sync()]] - `references` [EXTRACTED]
 - [[sync_agent_ghsa()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/StdioConnection

@@ -1,17 +1,20 @@
 ---
-source_file: ".agents/skills/apollo/README.md"
+source_file: "branding/README.md"
 type: "document"
-community: "Community 1422"
+community: "Dockerfile — Gateway"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1422
+  - community/Dockerfile__Gateway
 ---
 
 # README.md
 
 ## Connections
-- [[Apollo — Audio Systems Producer_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue — 1583f0]] - `references` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
+- [[AgentShroud MerchandiseStationery Mockup]] - `references` [AMBIGUOUS]
+- [[AgentShroud Primary Logo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1422
+#graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway

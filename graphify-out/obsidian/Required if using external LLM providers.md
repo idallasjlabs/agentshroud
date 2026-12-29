@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md"
 type: "document"
-community: "Community 974"
+community: "Socrates — Dialogue Architect"
 location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_974
+  - community/Socrates__Dialogue_Architect
 ---
 
 # Required if using external LLM providers
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Collaborator Setup Checklist]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_974
+#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

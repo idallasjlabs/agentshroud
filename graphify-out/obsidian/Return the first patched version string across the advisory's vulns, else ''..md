@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "Community 64"
-location: "L432"
+community: "StdioConnection"
+location: "L489"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/StdioConnection
 ---
 
 # Return the first patched version string across the advisory's vulns, else ''.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_ghsa_patched_version()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_64
+#graphify/rationale #graphify/EXTRACTED #community/StdioConnection

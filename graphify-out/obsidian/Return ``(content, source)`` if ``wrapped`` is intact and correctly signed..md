@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "rationale"
-community: "Community 102"
+community: "._run_and_read()"
 location: "L152"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/_run_and_read
 ---
 
 # Return ``(content, source)`` if ``wrapped`` is intact and correctly signed.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[unwrap_untrusted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_102
+#graphify/rationale #graphify/EXTRACTED #community/_run_and_read

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "rationale"
-community: "Community 2017"
+community: ".mcp.json"
 location: "L362"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2017
+  - community/mcpjson
 ---
 
 # Return lockdown status for all tracked principals.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.all_statuses()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2017
+#graphify/rationale #graphify/EXTRACTED #community/mcpjson

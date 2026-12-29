@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "Community 38"
+community: "TestEgressTelegramNotify"
 location: "L17"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_38
+  - community/TestEgressTelegramNotify
 ---
 
 # Path
@@ -16,4 +16,4 @@ tags:
 - [[RouterConfig]] - `uses` [INFERRED]
 - [[_parse_env_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/INFERRED #community/TestEgressTelegramNotify

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/eightd-root-cause-analysis.md"
+source_file: "docs/architecture/deployment-diagram.md"
 type: "document"
-community: "Community 383"
-location: "L10"
+community: "Skill: Project Management (PM)"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_383
+  - community/Skill_Project_Management_PM
 ---
 
 # Overview
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_2]] - `contains` [EXTRACTED]
+- [[AgentShroud Deployment Architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_383
+#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM

@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "Community 147"
+community: "ProxyDashboard"
 location: "L85"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_147
+  - graphify/INFERRED
+  - community/ProxyDashboard
 ---
 
 # ResourceGuard
 
 ## Connections
 - [[.__del__()]] - `method` [EXTRACTED]
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_130]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_127]] - `method` [EXTRACTED]
 - [[._alert_high_usage()]] - `method` [EXTRACTED]
 - [[._check_system_resources()_1]] - `method` [EXTRACTED]
 - [[._cleanup_expired_usage()]] - `method` [EXTRACTED]
@@ -94,18 +94,11 @@ tags:
 - [[get_resource_guard()]] - `references` [EXTRACTED]
 - [[guard()_3]] - `calls` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[resource_guard.py]] - `contains` [EXTRACTED]
 - [[setup_resource_guard()]] - `references` [EXTRACTED]
-- [[test_llm_proxy_local_parity.py]] - `imports` [EXTRACTED]
-- [[test_resource_guard.py]] - `imports` [EXTRACTED]
-- [[test_resource_guard_limits.py]] - `imports` [EXTRACTED]
 - [[test_resource_guard_vram_estimate_128k_tokens_triggers_rejection()]] - `calls` [EXTRACTED]
 - [[test_resource_guard_vram_headroom_check_allows_small_context()]] - `calls` [EXTRACTED]
 - [[test_resource_guard_vram_headroom_check_disabled_when_threshold_zero()]] - `calls` [EXTRACTED]
 - [[test_resource_guard_vram_headroom_check_raises_on_insufficient_vram()]] - `calls` [EXTRACTED]
-- [[test_resource_guard_wiring.py]] - `imports` [EXTRACTED]
-- [[test_round2_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/INFERRED #community/ProxyDashboard

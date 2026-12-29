@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/model-usage/SKILL.md"
+source_file: "README.md"
 type: "document"
-community: "Community 1208"
-location: "L33"
+community: "Press Kit"
+location: "L432"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1208
+  - community/Press_Kit
 ---
 
-# Quick start
+# Quick Start
 
 ## Connections
-- [[Model usage]] - `contains` [EXTRACTED]
+- [[Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1208
+#graphify/document #graphify/EXTRACTED #community/Press_Kit

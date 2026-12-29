@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "Community 91"
+community: "02-infrastructure.md"
 location: "L149"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_91
+  - community/02-infrastructuremd
 ---
 
 # PlannedAction
@@ -26,6 +26,5 @@ tags:
 - [[deploy_manifest()]] - `references` [EXTRACTED]
 - [[manifest.py]] - `contains` [EXTRACTED]
 - [[plan_deploy()]] - `references` [EXTRACTED]
-- [[test_skills_manifest_sync.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_91
+#graphify/code #graphify/INFERRED #community/02-infrastructuremd

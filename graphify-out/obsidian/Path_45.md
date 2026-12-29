@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 667"
+community: "mcp-proxy-wrapper.js"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_667
+  - community/mcp-proxy-wrapperjs
 ---
 
 # Path
@@ -15,4 +15,4 @@ tags:
 - [[_age()_1]] - `references` [EXTRACTED]
 - [[_w()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_667
+#graphify/code #graphify/EXTRACTED #community/mcp-proxy-wrapperjs

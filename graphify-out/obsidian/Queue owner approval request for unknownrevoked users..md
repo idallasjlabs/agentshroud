@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 54"
+community: "DNSBlocklist"
 location: "L912"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/DNSBlocklist
 ---
 
 # Queue owner approval request for unknown/revoked users.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._queue_collaborator_access_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_54
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

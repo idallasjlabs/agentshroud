@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "Community 436"
+community: "test_ptt_state.c"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_436
+  - community/test_ptt_statec
 ---
 
 # Represents a single audit event.      The ``bot_id`` field identifies which bot
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AuditEvent_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_436
+#graphify/rationale #graphify/EXTRACTED #community/test_ptt_statec

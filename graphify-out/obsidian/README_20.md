@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-production/README.md"
+source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 1420"
+community: "test_hermes_model_resolver.py"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1420
+  - community/test_hermes_model_resolverpy
 ---
 
 # README.md
 
 ## Connections
-- [[Incident Response (INCIDENT)]] - `contains` [EXTRACTED]
+- [[SecureBrowser Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1420
+#graphify/document #graphify/EXTRACTED #community/test_hermes_model_resolverpy

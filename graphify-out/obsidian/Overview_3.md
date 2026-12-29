@@ -1,17 +1,17 @@
 ---
-source_file: ".github/COPILOT_CLI_SETUP.md"
+source_file: "docs/architecture/per-agent-isolation.md"
 type: "document"
-community: "Community 1427"
+community: "Skill: Data Validation (DATA-VAL)"
 location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1427
+  - community/Skill_Data_Validation_DATA-VAL
 ---
 
 # Overview
 
 ## Connections
-- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
+- [[Per-Agent Container Isolation Architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1427
+#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL

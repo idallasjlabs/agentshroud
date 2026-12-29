@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "Community 489"
+community: "GSDE&G Skills Reference Guide"
 location: "L138"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_489
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # SCLCaller
 
 ## Connections
-- [[.__init__()_144]] - `method` [EXTRACTED]
+- [[.__init__()_141]] - `method` [EXTRACTED]
 - [[.is_group_admin()_1]] - `method` [EXTRACTED]
 - [[.is_owner()_2]] - `method` [EXTRACTED]
 - [[.require()]] - `method` [EXTRACTED]
@@ -59,8 +59,5 @@ tags:
 - [[_resolve_caller()]] - `references` [EXTRACTED]
 - [[auth.py_1]] - `contains` [EXTRACTED]
 - [[get_caller()]] - `references` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
-- [[test_soc_bots.py]] - `imports` [EXTRACTED]
-- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_489
+#graphify/code #graphify/INFERRED #community/GSDEG_Skills_Reference_Guide

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Community 1512"
+community: "Test handling 1-hour time-limited approval callb"
 location: "L1470"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1512
+  - community/Test_handling_1-hour_time-limited_approval_callb
 ---
 
 # Phase 10: Validation Checklist
@@ -18,4 +18,4 @@ tags:
 - [[Performance Test]] - `contains` [EXTRACTED]
 - [[System Verification]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1512
+#graphify/document #graphify/EXTRACTED #community/Test_handling_1-hour_time-limited_approval_callb

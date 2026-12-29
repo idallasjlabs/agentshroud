@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "Community 54"
+community: "gen.py"
 location: "L288"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/genpy
 ---
 
 # Remove a user from a group (auto-groups are updated in-memory only).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.remove_member()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_54
+#graphify/rationale #graphify/EXTRACTED #community/genpy

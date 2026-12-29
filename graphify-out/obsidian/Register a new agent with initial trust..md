@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "Community 969"
+community: "SSHProxy"
 location: "L153"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_969
+  - community/SSHProxy
 ---
 
 # Register a new agent with initial trust.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.register_agent()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_969
+#graphify/rationale #graphify/EXTRACTED #community/SSHProxy

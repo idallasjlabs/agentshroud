@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 51"
+community: "GroupRoleResolver"
 location: "L262"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/GroupRoleResolver
 ---
 
 # Owner form messages still pass through when the pipeline crashes.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_form_outbound_owner_exempt_from_fail_closed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_51
+#graphify/rationale #graphify/EXTRACTED #community/GroupRoleResolver

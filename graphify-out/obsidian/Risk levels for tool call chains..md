@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 131"
+community: "TelegramAPIProxy"
 location: "L89"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/TelegramAPIProxy
 ---
 
 # Risk levels for tool call chains.
 
 ## Connections
-- [[RiskLevel_4]] - `rationale_for` [EXTRACTED]
+- [[RiskLevel_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_131
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

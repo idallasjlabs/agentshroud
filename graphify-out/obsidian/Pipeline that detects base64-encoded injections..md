@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 61"
+community: "Browser — Secure Browser Automation"
 location: "L121"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Pipeline that detects base64-encoded injections.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[EncodingDetectingPipeline]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_61
+#graphify/rationale #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

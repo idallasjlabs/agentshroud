@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/__init__.py"
 type: "rationale"
-community: "Community 106"
+community: "Blue Team Security Assessment — AgentShroud v0.8"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Blue_Team_Security_Assessment__AgentShroud_v08
 ---
 
 # Return an appropriate container engine instance.      Args:         preference:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_engine()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_106
+#graphify/rationale #graphify/EXTRACTED #community/Blue_Team_Security_Assessment__AgentShroud_v08

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1520"
+community: ".agents/skills/i-agile/SKILL.md"
 location: "L775"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1520
+  - community/agents/skills/i-agile/SKILLmd
 ---
 
 # Rollback If Needed
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Updating]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1520
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-agile/SKILLmd

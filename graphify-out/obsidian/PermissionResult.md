@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "Community 1"
+community: "lifespan.py"
 location: "L23"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1
+  - community/lifespanpy
 ---
 
 # PermissionResult
 
 ## Connections
-- [[.__init__()_214]] - `calls` [EXTRACTED]
+- [[.__init__()_211]] - `calls` [EXTRACTED]
 - [[.check_permission()]] - `references` [EXTRACTED]
 - [[.check_tool_permission()_1]] - `references` [EXTRACTED]
 - [[.list_users_and_roles()]] - `references` [EXTRACTED]
@@ -44,6 +44,5 @@ tags:
 - [[_FakeBus]] - `uses` [INFERRED]
 - [[_FakeRBAC_2]] - `uses` [INFERRED]
 - [[rbac.py]] - `contains` [EXTRACTED]
-- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1
+#graphify/code #graphify/INFERRED #community/lifespanpy

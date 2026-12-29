@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "rationale"
-community: "Community 97"
+community: "KeyVault"
 location: "L117"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/KeyVault
 ---
 
 # Return a health snapshot suitable for /status/detail.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_health()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_97
+#graphify/rationale #graphify/EXTRACTED #community/KeyVault

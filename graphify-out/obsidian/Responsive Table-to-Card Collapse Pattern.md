@@ -1,11 +1,11 @@
 ---
 source_file: "docs/job-schedule.html"
 type: "concept"
-community: "Community 237"
+community: "Telegram & Gmail Integration Guide"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_237
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # Responsive Table-to-Card Collapse Pattern
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Job Schedule Dashboard]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_237
+#graphify/concept #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

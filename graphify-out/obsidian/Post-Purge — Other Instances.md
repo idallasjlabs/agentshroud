@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/history-purge-plan.md"
 type: "document"
-community: "Community 1024"
+community: "Command Details"
 location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1024
+  - community/Command_Details
 ---
 
 # Post-Purge — Other Instances
@@ -17,4 +17,4 @@ tags:
 - [[Pi]] - `contains` [EXTRACTED]
 - [[Trillian (when back online)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1024
+#graphify/document #graphify/EXTRACTED #community/Command_Details

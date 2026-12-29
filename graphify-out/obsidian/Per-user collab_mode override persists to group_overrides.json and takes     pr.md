@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_config.py"
 type: "rationale"
-community: "Community 12"
+community: "Security Module Inventory"
 location: "L228"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Security_Module_Inventory
 ---
 
 # Per-user collab_mode override: persists to group_overrides.json and takes     pr
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestUserCollabModeOverride]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_12
+#graphify/rationale #graphify/EXTRACTED #community/Security_Module_Inventory

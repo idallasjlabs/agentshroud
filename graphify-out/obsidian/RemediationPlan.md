@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 86"
+community: "export-bot-conversations.py"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/export-bot-conversationspy
 ---
 
 # RemediationPlan
@@ -19,4 +19,4 @@ tags:
 - [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
 - [[plan_remediation()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

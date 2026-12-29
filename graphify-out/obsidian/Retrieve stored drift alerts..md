@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "rationale"
-community: "Community 278"
+community: "AgentShroud Phase 3 - Quick Start Guide"
 location: "L273"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
 ---
 
 # Retrieve stored drift alerts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_alerts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide

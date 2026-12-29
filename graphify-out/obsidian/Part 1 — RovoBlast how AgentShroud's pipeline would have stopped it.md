@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/attack-teardowns-rovoblast-cross-turn.md"
 type: "document"
-community: "Community 1436"
+community: "run-as-root.sh"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1436
+  - community/run-as-rootsh
 ---
 
 # Part 1 — RovoBlast: how AgentShroud's pipeline would have stopped it
@@ -17,4 +17,4 @@ tags:
 - [[What actually happened]] - `contains` [EXTRACTED]
 - [[Where AgentShroud's pipeline breaks each stage]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1436
+#graphify/document #graphify/EXTRACTED #community/run-as-rootsh

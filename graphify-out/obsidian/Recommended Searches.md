@@ -1,12 +1,12 @@
 ---
 source_file: "docs/USPTO_TRADEMARK_APPLICATION.md"
 type: "document"
-community: "Community 928"
+community: "Daedalus — Concept Illustrator"
 location: "L213"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_928
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Recommended Searches
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SECTION 6 PRIOR SEARCH RESULTS]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_928
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

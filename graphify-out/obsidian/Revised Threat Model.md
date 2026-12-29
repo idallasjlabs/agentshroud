@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md"
 type: "document"
-community: "Community 319"
+community: "test_cli_coverage.py"
 location: "L161"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_319
+  - community/test_cli_coveragepy
 ---
 
 # Revised Threat Model
@@ -19,4 +19,4 @@ tags:
 - [[Scenario 3 Prompt Injection → System Compromise]] - `contains` [EXTRACTED]
 - [[Scenario 4 Supply Chain Attack (Malicious Skill)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_319
+#graphify/document #graphify/EXTRACTED #community/test_cli_coveragepy

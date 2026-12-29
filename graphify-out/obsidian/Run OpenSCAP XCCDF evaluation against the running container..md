@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 675"
+community: "TrustManager"
 location: "L2627"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_675
+  - community/TrustManager
 ---
 
 # Run OpenSCAP XCCDF evaluation against the running container.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_openscap_scan()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_675
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

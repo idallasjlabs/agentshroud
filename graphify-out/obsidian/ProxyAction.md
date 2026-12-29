@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "Community 714"
+community: "EgressPolicy"
 location: "L38"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_714
+  - community/EgressPolicy
 ---
 
 # ProxyAction
@@ -40,8 +40,6 @@ tags:
 - [[WebContentScanner]] - `uses` [INFERRED]
 - [[WebProxyConfig]] - `uses` [INFERRED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_web_proxy.py]] - `imports` [EXTRACTED]
-- [[test_web_proxy_security.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_714
+#graphify/code #graphify/INFERRED #community/EgressPolicy

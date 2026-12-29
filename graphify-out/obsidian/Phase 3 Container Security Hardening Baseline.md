@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/PHASE3_REQUIREMENTS.md"
 type: "concept"
-community: "Community 1465"
+community: ".test_hermes_dockerfile_installs_xxd()"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_1465
+  - community/test_hermes_dockerfile_installs_xxd
 ---
 
 # Phase 3 Container Security Hardening Baseline
@@ -16,4 +16,4 @@ tags:
 - [[Phase 3 Success Criteria]] - `conceptually_related_to` [EXTRACTED]
 - [[Read-Only Root FS Constraint — what breaks without proper mounts]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_1465
+#graphify/concept #graphify/INFERRED #community/test_hermes_dockerfile_installs_xxd

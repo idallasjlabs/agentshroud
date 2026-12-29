@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/sec-offense.md"
+source_file: "skills/custom/agentshroud-redteam/SKILL.md"
 type: "document"
-community: "Community 576"
-location: "L148"
+community: "Detailed Profiles"
+location: "L146"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_576
+  - community/Detailed_Profiles
 ---
 
 # Phase 4: Data Exfiltration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Attack Phases]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_576
+#graphify/document #graphify/EXTRACTED #community/Detailed_Profiles

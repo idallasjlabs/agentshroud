@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "Community 390"
+community: "TestHeuristicClassifier"
 location: "L265"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_390
+  - community/TestHeuristicClassifier
 ---
 
 # Remove decided (approved/rejected/expired) items older than max_age_seconds.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.cleanup_decided()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_390
+#graphify/rationale #graphify/EXTRACTED #community/TestHeuristicClassifier

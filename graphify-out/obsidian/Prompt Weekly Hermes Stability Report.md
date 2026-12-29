@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/weekly-hermes-stability-report.txt"
 type: "document"
-community: "Community 1144"
+community: "TestSpawnAuthorization"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1144
+  - community/TestSpawnAuthorization
 ---
 
 # Prompt: Weekly Hermes Stability Report
@@ -16,4 +16,4 @@ tags:
 - [[Telegram Formatting Rule (bold only, no headers or tables)]] - `implements` [EXTRACTED]
 - [[gateway-exit-diag.log RestartExit Telemetry]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1144
+#graphify/document #graphify/EXTRACTED #community/TestSpawnAuthorization

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md"
 type: "document"
-community: "Community 130"
+community: "AgentShroud™ Brand Guidelines"
 location: "L58"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # Read-Only Compatibility Checklist
@@ -15,4 +15,4 @@ tags:
 - [[Development Workflow Read-Only Filesystem Strategy]] - `contains` [EXTRACTED]
 - [[For Each New Feature, Document]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_130
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

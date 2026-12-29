@@ -1,17 +1,18 @@
 ---
-source_file: "scripts/launch-instance.sh"
+source_file: "gateway/security/audit_archive.py"
 type: "code"
-community: "Community 1774"
-location: "L14"
+community: "TestConfigValidation"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1774
+  - community/TestConfigValidation
 ---
 
-# PATH
+# Path
 
 ## Connections
-- [[launch-instance.sh]] - `defines` [EXTRACTED]
+- [[archive_old_events()]] - `references` [EXTRACTED]
+- [[purge_low_value_events()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1774
+#graphify/code #graphify/EXTRACTED #community/TestConfigValidation

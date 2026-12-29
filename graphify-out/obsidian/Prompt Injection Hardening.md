@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/RELEASE-PLAN.md"
 type: "document"
-community: "Community 1346"
+community: "Blue Team Security Auditor (SEC-DEFENSE)"
 location: "L58"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1346
+  - community/Blue_Team_Security_Auditor_SEC-DEFENSE
 ---
 
 # Prompt Injection Hardening
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[🔴 P0 — Security Fixes (17 items)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1346
+#graphify/document #graphify/EXTRACTED #community/Blue_Team_Security_Auditor_SEC-DEFENSE

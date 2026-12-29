@@ -1,23 +1,17 @@
 ---
-source_file: ".agents/agents/oracle.md"
-type: "document"
-community: "Community 1175"
-location: "L8"
+source_file: "docs/architecture/agentic-os.md"
+type: "concept"
+community: "CI test job (matrix ubuntu/macos x py3.11/3.13)"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1175
+  - community/CI_test_job_matrix_ubuntu/macos_x_py311/313
 ---
 
 # Oracle — Feedback Analyst
 
 ## Connections
-- [[Input Requirements_7]] - `contains` [EXTRACTED]
-- [[Output Format_9]] - `contains` [EXTRACTED]
-- [[Persona_5]] - `contains` [EXTRACTED]
-- [[Quality Checklist_6]] - `contains` [EXTRACTED]
-- [[Role_36]] - `contains` [EXTRACTED]
-- [[System Prompt_5]] - `contains` [EXTRACTED]
-- [[oracle]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller]] - `shares_data_with` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer]] - `shares_data_with` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1175
+#graphify/concept #graphify/EXTRACTED #community/CI_test_job_matrix_ubuntu/macos_x_py311/313

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/daily-component-health-digest.txt"
 type: "document"
-community: "Community 185"
+community: "Skill: UI Expert (UI)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Skill_UI_Expert_UI
 ---
 
 # Prompt: Daily Component Health Digest
@@ -19,4 +19,4 @@ tags:
 - [[Stale Trivy Scan Disclosure Requirement]] - `rationale_for` [EXTRACTED]
 - [[Telegram Formatting Rule (bold only, no headers or tables)]] - `implements` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_185
+#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI

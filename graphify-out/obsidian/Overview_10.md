@@ -1,18 +1,17 @@
 ---
-source_file: "docs/api/integration-guide.md"
+source_file: "docs/security/security-supply-chain.md"
 type: "document"
-community: "Community 417"
-location: "L4"
+community: "Core Components"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_417
+  - community/Core_Components
 ---
 
 # Overview
 
 ## Connections
-- [[AgentShroud v0.9.0]] - `contains` [EXTRACTED]
-- [[AgentShroud v1.3.0]] - `contains` [EXTRACTED]
+- [[Security Supply Chain Analysis]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_417
+#graphify/document #graphify/EXTRACTED #community/Core_Components

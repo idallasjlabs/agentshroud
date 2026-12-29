@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/config_integrity.py"
 type: "rationale"
-community: "Community 187"
+community: "AgentShroud Access Control Matrix"
 location: "L74"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/AgentShroud_Access_Control_Matrix
 ---
 
 # Persist the current hashes as the new baseline.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._save_baseline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_187
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Access_Control_Matrix

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "rationale"
-community: "Community 41"
+community: "Crash Recovery"
 location: "L59"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Crash_Recovery
 ---
 
 # Replace http.client.HTTPConnection so the in-function _UnixHTTP subclass     exe
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_patch_http_connection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_41
+#graphify/rationale #graphify/EXTRACTED #community/Crash_Recovery

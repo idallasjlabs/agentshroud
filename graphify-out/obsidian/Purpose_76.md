@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-atlas/README.md"
+source_file: "docs/vault/05 - Dependencies/httpx.md"
 type: "document"
-community: "Community 1450"
-location: "L6"
+community: "IV. System Architecture"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1450
+  - community/IV_System_Architecture
 ---
 
 # Purpose
 
 ## Connections
-- [[Atlas — Curriculum Architect_9]] - `contains` [EXTRACTED]
+- [[httpx_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1450
+#graphify/document #graphify/EXTRACTED #community/IV_System_Architecture

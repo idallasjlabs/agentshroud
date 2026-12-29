@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "rationale"
-community: "Community 34"
+community: "TestCollaboratorPromptClassifiers"
 location: "L485"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/TestCollaboratorPromptClassifiers
 ---
 
 # Regex-based PII detection (Presidio fallback).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._detect_regex()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md"
 type: "document"
-community: "Community 634"
+community: ".validate_docker_compose_config()"
 location: "L160"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_634
+  - community/validate_docker_compose_config
 ---
 
 # R2-L1: No Global Security Headers Middleware for API Responses
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LOW Findings]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_634
+#graphify/document #graphify/EXTRACTED #community/validate_docker_compose_config

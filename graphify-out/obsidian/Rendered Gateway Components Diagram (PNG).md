@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-03-gateway-components.png"
 type: "image"
-community: "Community 1205"
+community: "AgentShroud Data Assets (root)"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_1205
+  - community/AgentShroud_Data_Assets_root
 ---
 
 # Rendered Gateway Components Diagram (PNG)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gateway Internals Component Diagram]] - `implements` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_1205
+#graphify/image #graphify/EXTRACTED #community/AgentShroud_Data_Assets_root

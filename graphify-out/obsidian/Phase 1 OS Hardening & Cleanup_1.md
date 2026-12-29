@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Community 1703"
+community: "MCP Server: xmind"
 location: "L495"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1703
+  - community/MCP_Server_xmind
 ---
 
 # Phase 1: OS Hardening & Cleanup
@@ -17,4 +17,4 @@ tags:
 - [[Snap Cleanup (Free Resources)_1]] - `contains` [EXTRACTED]
 - [[System Updates_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1703
+#graphify/document #graphify/EXTRACTED #community/MCP_Server_xmind

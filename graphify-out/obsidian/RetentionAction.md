@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "Community 308"
+community: "hermes/workspace/jira_dev_ticket.py"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_308
+  - community/hermes/workspace/jira_dev_ticketpy
 ---
 
 # RetentionAction
@@ -20,4 +20,4 @@ tags:
 - [[MemoryLifecycleConfig]] - `uses` [INFERRED]
 - [[memory_lifecycle.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_308
+#graphify/code #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy

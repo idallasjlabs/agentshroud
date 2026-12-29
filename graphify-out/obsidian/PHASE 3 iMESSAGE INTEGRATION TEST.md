@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/recovery/RECOVERY_PLAN.md"
 type: "document"
-community: "Community 1768"
+community: "1. GitHub MCP Authentication Reset"
 location: "L272"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1768
+  - community/1_GitHub_MCP_Authentication_Reset
 ---
 
 # PHASE 3: iMESSAGE INTEGRATION TEST
@@ -18,4 +18,4 @@ tags:
 - [[3.4 Verify End-to-End Message Flow]] - `contains` [EXTRACTED]
 - [[AgentShroud Recovery Plan v0.4.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1768
+#graphify/document #graphify/EXTRACTED #community/1_GitHub_MCP_Authentication_Reset

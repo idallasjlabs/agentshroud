@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/module_stats.py"
 type: "rationale"
-community: "Community 252"
+community: "forward.py"
 location: "L60"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/forwardpy
 ---
 
 # Return a per-module stats snapshot with totals and block rate.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.snapshot()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_252
+#graphify/rationale #graphify/EXTRACTED #community/forwardpy

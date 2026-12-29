@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "rationale"
-community: "Community 662"
+community: "setup-https-proxy.js"
 location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/setup-https-proxyjs
 ---
 
 # Return True if the tool is classified as high-risk.          High-risk tools req
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.is_high_risk_tool()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_662
+#graphify/rationale #graphify/EXTRACTED #community/setup-https-proxyjs

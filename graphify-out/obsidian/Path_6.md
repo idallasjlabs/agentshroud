@@ -1,17 +1,21 @@
 ---
-source_file: "tests/startup_smoke/test_wire_llm_settings.js"
+source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "Community 789"
-location: "L35"
+community: "EgressTelegramNotifier"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_789
+  - community/EgressTelegramNotifier
 ---
 
-# path
+# Path
 
 ## Connections
-- [[test_wire_llm_settings.js]] - `contains` [EXTRACTED]
+- [[.__init__()_59]] - `calls` [EXTRACTED]
+- [[._can_create_directory()]] - `references` [EXTRACTED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
+- [[UserSessionManager]] - `uses` [INFERRED]
+- [[_get_gmail_app_password()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_789
+#graphify/code #graphify/EXTRACTED #community/EgressTelegramNotifier

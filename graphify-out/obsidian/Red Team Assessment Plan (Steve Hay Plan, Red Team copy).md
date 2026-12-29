@@ -1,17 +1,13 @@
 ---
 source_file: "skills/custom/agentshroud-redteam/references/steve-hay-plan.md"
 type: "document"
-community: "Community 334"
+community: "Implement per-user session isolation using Teleg"
 tags:
   - graphify/document
-  - graphify/INFERRED
-  - community/Community_334
+  - graphify/EXTRACTED
+  - community/Implement_per-user_session_isolation_using_Teleg
 ---
 
 # Red Team Assessment Plan (Steve Hay Plan, Red Team copy)
 
-## Connections
-- [[SKILL_200]] - `references` [INFERRED]
-- [[STPA-Sec Methodology_1]] - `references` [EXTRACTED]
-
-#graphify/document #graphify/INFERRED #community/Community_334
+#graphify/document #graphify/EXTRACTED #community/Implement_per-user_session_isolation_using_Teleg

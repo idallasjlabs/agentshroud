@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "Community 1"
+community: "lifespan.py"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1
+  - community/lifespanpy
 ---
 
 # RBACConfig
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_45]] - `calls` [EXTRACTED]
-- [[.__init__()_51]] - `calls` [EXTRACTED]
-- [[.__init__()_56]] - `calls` [EXTRACTED]
-- [[.__init__()_62]] - `calls` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_42]] - `calls` [EXTRACTED]
+- [[.__init__()_48]] - `calls` [EXTRACTED]
+- [[.__init__()_53]] - `calls` [EXTRACTED]
+- [[.__init__()_59]] - `calls` [EXTRACTED]
 - [[.__post_init__()_5]] - `calls` [EXTRACTED]
 - [[.__post_init__()_8]] - `method` [EXTRACTED]
 - [[._ensure_rbac()]] - `calls` [EXTRACTED]
@@ -191,47 +191,19 @@ tags:
 - [[_make_rbac()_1]] - `calls` [EXTRACTED]
 - [[_process_inbound()]] - `calls` [EXTRACTED]
 - [[_resolve_effective_agent_id()]] - `calls` [EXTRACTED]
-- [[auth.py_1]] - `imports` [EXTRACTED]
 - [[auth_login()]] - `calls` [EXTRACTED]
-- [[contributors.py]] - `imports` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
-- [[forward.py]] - `imports` [EXTRACTED]
-- [[group_workspace.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
-- [[mcp_permissions.py]] - `imports` [EXTRACTED]
-- [[mcp_policy.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[pipeline.py]] - `imports` [EXTRACTED]
-- [[privacy_policy.py]] - `imports` [EXTRACTED]
 - [[rbac()]] - `calls` [EXTRACTED]
 - [[rbac()_1]] - `calls` [EXTRACTED]
 - [[rbac()_2]] - `calls` [EXTRACTED]
 - [[rbac()_4]] - `calls` [EXTRACTED]
 - [[rbac()_5]] - `calls` [EXTRACTED]
-- [[rbac.py]] - `imports` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[set_user_role()_1]] - `calls` [EXTRACTED]
-- [[shared_memory.py]] - `imports` [EXTRACTED]
-- [[telegram_proxy.py]] - `imports` [EXTRACTED]
-- [[test_group_isolation.py]] - `imports` [EXTRACTED]
-- [[test_group_rbac.py]] - `imports` [EXTRACTED]
-- [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
-- [[test_mcp_policy.py]] - `imports` [EXTRACTED]
 - [[test_owner_bypass_defaults_to_rbac_owner_identity()]] - `calls` [EXTRACTED]
-- [[test_privacy_policy.py]] - `imports` [EXTRACTED]
-- [[test_rbac.py]] - `imports` [EXTRACTED]
-- [[test_shared_memory.py]] - `imports` [EXTRACTED]
-- [[test_shared_memory_write_acl.py]] - `imports` [EXTRACTED]
-- [[test_soc_bots.py]] - `imports` [EXTRACTED]
-- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
-- [[test_tool_acl.py]] - `imports` [EXTRACTED]
-- [[tool_acl.py]] - `imports` [EXTRACTED]
-- [[webhook_receiver.py]] - `imports` [EXTRACTED]
-- [[websocket.py]] - `imports` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1
+#graphify/code #graphify/INFERRED #community/lifespanpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "Community 484"
+community: "TestPerAgentUpstreamChecks"
 location: "L224"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_484
+  - community/TestPerAgentUpstreamChecks
 ---
 
 # PII in email body IS redacted before queuing for unknown recipients.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_pii_redacted_for_unknown_recipient()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_484
+#graphify/rationale #graphify/EXTRACTED #community/TestPerAgentUpstreamChecks

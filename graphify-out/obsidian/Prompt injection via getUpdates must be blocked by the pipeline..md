@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 61"
+community: "Browser — Secure Browser Automation"
 location: "L174"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Prompt injection via getUpdates must be blocked by the pipeline.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_prompt_injection_blocked_on_getUpdates()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_61
+#graphify/rationale #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

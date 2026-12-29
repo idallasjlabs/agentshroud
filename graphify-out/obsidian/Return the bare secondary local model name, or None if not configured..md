@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 20"
+community: "OutboundInfoFilter"
 location: "L373"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/OutboundInfoFilter
 ---
 
 # Return the bare secondary local model name, or None if not configured.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._get_local_secondary_model()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_20
+#graphify/rationale #graphify/EXTRACTED #community/OutboundInfoFilter

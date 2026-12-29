@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/event_bus.py.md"
+source_file: "docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md"
 type: "document"
-community: "Community 808"
-location: "L85"
+community: "1Password op-proxy (POST /credentials/op-proxy; "
+location: "L312"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_808
+  - community/1Password_op-proxy_POST_/credentials/op-proxy_
 ---
 
 # Related
 
 ## Connections
-- [[event_bus.py_2]] - `contains` [EXTRACTED]
+- [[Security Implementation Verification]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_808
+#graphify/document #graphify/EXTRACTED #community/1Password_op-proxy_POST_/credentials/op-proxy_

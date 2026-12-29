@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "Community 40"
+community: "api.py"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/apipy
 ---
 
 # PIIScanner
 
 ## Connections
-- [[.__init__()_97]] - `calls` [EXTRACTED]
+- [[.__init__()_94]] - `calls` [EXTRACTED]
 - [[.scan()_3]] - `method` [EXTRACTED]
 - [[.test_api_key_pattern_detected()]] - `calls` [EXTRACTED]
 - [[.test_credit_card_detected()]] - `calls` [EXTRACTED]
@@ -26,6 +26,5 @@ tags:
 - [[TestSensitivePathBlocking]] - `uses` [INFERRED]
 - [[TestStagingPatternDetection]] - `uses` [INFERRED]
 - [[file_sandbox.py]] - `contains` [EXTRACTED]
-- [[test_file_sandbox.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/apipy

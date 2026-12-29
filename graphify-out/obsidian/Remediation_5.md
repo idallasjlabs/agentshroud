@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/04-separation-of-privilege.md"
 type: "document"
-community: "Community 899"
+community: "Collaborator Setup Checklist"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_899
+  - community/Collaborator_Setup_Checklist
 ---
 
 # Remediation
@@ -20,4 +20,4 @@ tags:
 - [[Step 5 Add integrity checking for security-critical files]] - `contains` [EXTRACTED]
 - [[Step 6 Enforce read-only at the Docker layer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_899
+#graphify/document #graphify/EXTRACTED #community/Collaborator_Setup_Checklist

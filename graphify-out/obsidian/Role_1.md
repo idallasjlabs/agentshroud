@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "Community 1"
+community: "lifespan.py"
 location: "L25"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1
+  - community/lifespanpy
 ---
 
 # Role
@@ -119,25 +119,10 @@ tags:
 - [[_FakeRBAC_1]] - `uses` [INFERRED]
 - [[_FakeRBAC_2]] - `uses` [INFERRED]
 - [[_Svc]] - `uses` [INFERRED]
-- [[auth.py_1]] - `imports` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
-- [[rbac.py]] - `imports` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
 - [[set_user_role()]] - `calls` [EXTRACTED]
 - [[set_user_role()_1]] - `calls` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_e2e.py]] - `imports` [EXTRACTED]
-- [[test_privacy_policy.py]] - `imports` [EXTRACTED]
-- [[test_rbac.py]] - `imports` [EXTRACTED]
-- [[test_session_isolation.py]] - `imports` [EXTRACTED]
-- [[test_soc_bots.py]] - `imports` [EXTRACTED]
-- [[test_soc_contributors.py]] - `imports` [EXTRACTED]
-- [[test_soc_edge.py]] - `imports` [EXTRACTED]
-- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
-- [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
-- [[test_tool_acl.py]] - `imports` [EXTRACTED]
-- [[tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1
+#graphify/code #graphify/INFERRED #community/lifespanpy

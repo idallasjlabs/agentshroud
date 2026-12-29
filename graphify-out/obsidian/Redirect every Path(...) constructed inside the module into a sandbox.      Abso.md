@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "rationale"
-community: "Community 310"
+community: "is_overloaded()"
 location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/is_overloaded
 ---
 
 # Redirect every Path(...) constructed inside the module into a sandbox.      Abso
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fs()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_310
+#graphify/rationale #graphify/EXTRACTED #community/is_overloaded

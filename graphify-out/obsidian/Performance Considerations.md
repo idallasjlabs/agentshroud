@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Community 1389"
+community: ".record_denied_request()"
 location: "L1587"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1389
+  - community/record_denied_request
 ---
 
 # Performance Considerations
@@ -19,4 +19,4 @@ tags:
 - [[Network]] - `contains` [EXTRACTED]
 - [[Temperature Management]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1389
+#graphify/document #graphify/EXTRACTED #community/record_denied_request

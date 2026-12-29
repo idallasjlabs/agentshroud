@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/ledger.py.md"
+source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "Community 703"
-location: "L107"
+community: "1Password op-proxy (POST /credentials/op-proxy; "
+location: "L120"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_703
+  - community/1Password_op-proxy_POST_/credentials/op-proxy_
 ---
 
 # Related
 
 ## Connections
-- [[ledger.py_2]] - `contains` [EXTRACTED]
+- [[Security Verification Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_703
+#graphify/document #graphify/EXTRACTED #community/1Password_op-proxy_POST_/credentials/op-proxy_
