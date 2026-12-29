@@ -17,6 +17,14 @@ set -euo pipefail
 CONTAINER="${MEMORY_BACKUP_CONTAINER:-agentshroud-openclaw}"
 BACKUP_DIR="${MEMORY_BACKUP_DIR:-/Users/ijefferson.admin/Development/agentshroud/memory-backups}"
 OFFSITE_DIR="${MEMORY_BACKUP_OFFSITE:-/Volumes/Backups/container-backups/agentshroud-memory}"
+# How the daily leaves the disk (SCRUM-862). ssh (default): to the NAS over
+# ssh, as obsidian-vault-upload does - macOS refuses a launchd job access to
+# the mounted share ("OFFSITE FAILED at mkdir: ... Operation not permitted",
+# 2026-12-29 10:43) while a terminal may write it. path: copy to OFFSITE_DIR,
+# a mounted folder (tests, and hosts without that restriction).
+OFFSITE_METHOD="${MEMORY_BACKUP_OFFSITE_METHOD:-ssh}"
+NAS_HOST="${MEMORY_BACKUP_NAS_HOST:-ds418play}"
+NAS_DIR="${MEMORY_BACKUP_NAS_DIR:-/volume1/Backups/container-backups/agentshroud-memory}"
 MAX_BACKUPS="${MEMORY_BACKUP_KEEP:-6}"
 DAILY_KEEP="${MEMORY_BACKUP_DAILY_KEEP:-14}"
 TODAY="${MEMORY_BACKUP_TODAY:-$(date +%Y%m%d)}"
@@ -60,25 +68,75 @@ ls -1 "$DAILY_DIR"/memory-*.tar.gz 2>/dev/null | sort -r | tail -n +$((DAILY_KEE
 echo "[$(date)] Backup OK: $BACKUP_FILE ($(du -h "$BACKUP_FILE" | cut -f1)) entries=$ENTRIES bytes=$BYTES top=$TOP"
 
 # Off the working disk: copy the daily to the NAS and keep DAILY_KEEP there.
-# Only the parent must already exist (a mounted share), so an unmounted NAS
-# fails loudly instead of filling a stray local folder under /Volumes.
 # Each step logs its own name and error text (SCRUM-862): "folder missing",
 # "permission denied" and a macOS privacy refusal ("Operation not permitted")
 # must not read the same in the log.
 OFFSITE_NAME="$(basename "$DAILY_FILE")"
 offsite_failed() {
-  echo "[$(date)] OFFSITE FAILED at $1: $DAILY_FILE did not reach $OFFSITE_DIR: ${2:-no error text}; the only copies are on the working disk" >&2
+  echo "[$(date)] OFFSITE FAILED at $1: $DAILY_FILE did not reach ${OFFSITE_TARGET:-$OFFSITE_DIR}: ${2:-no error text}; the only copies are on the working disk" >&2
   exit 3
 }
-OFFSITE_PARENT="$(dirname "$OFFSITE_DIR")"
-if [ ! -d "$OFFSITE_PARENT" ]; then
-  offsite_failed "parent check" "$OFFSITE_PARENT is not a reachable directory (is the NAS share mounted?): $(ls -ld "$OFFSITE_PARENT" 2>&1 | tr '\n' ' ')"
+
+if [ "$OFFSITE_METHOD" = path ]; then
+  OFFSITE_TARGET="$OFFSITE_DIR"
+  # Only the parent must already exist (a mounted share), so an unmounted NAS
+  # fails loudly instead of filling a stray local folder under /Volumes.
+  OFFSITE_PARENT="$(dirname "$OFFSITE_DIR")"
+  if [ ! -d "$OFFSITE_PARENT" ]; then
+    offsite_failed "parent check" "$OFFSITE_PARENT is not a reachable directory (is the NAS share mounted?): $(ls -ld "$OFFSITE_PARENT" 2>&1 | tr '\n' ' ')"
+  fi
+  err="$(mkdir -p "$OFFSITE_DIR" 2>&1)" || offsite_failed "mkdir" "$err"
+  if [ ! -f "$OFFSITE_DIR/$OFFSITE_NAME" ]; then
+    err="$(cp "$DAILY_FILE" "$OFFSITE_DIR/" 2>&1)" || offsite_failed "cp" "$err"
+  fi
+  cmp -s "$DAILY_FILE" "$OFFSITE_DIR/$OFFSITE_NAME" \
+    || offsite_failed "verify" "$OFFSITE_DIR/$OFFSITE_NAME differs from $DAILY_FILE or cannot be read"
+  ls -1 "$OFFSITE_DIR"/memory-*.tar.gz 2>/dev/null | sort -r | tail -n +$((DAILY_KEEP + 1)) | while IFS= read -r f; do rm -f -- "$f"; done
+  echo "[$(date)] Offsite OK: $OFFSITE_DIR/$OFFSITE_NAME ($(ls -1 "$OFFSITE_DIR"/memory-*.tar.gz | wc -l | tr -d ' ') dailies)"
+  exit 0
 fi
-err="$(mkdir -p "$OFFSITE_DIR" 2>&1)" || offsite_failed "mkdir" "$err"
-if [ ! -f "$OFFSITE_DIR/$OFFSITE_NAME" ]; then
-  err="$(cp "$DAILY_FILE" "$OFFSITE_DIR/" 2>&1)" || offsite_failed "cp" "$err"
+
+[ "$OFFSITE_METHOD" = ssh ] || offsite_failed "config" "MEMORY_BACKUP_OFFSITE_METHOD must be ssh or path, got '$OFFSITE_METHOD'"
+OFFSITE_TARGET="$NAS_HOST:$NAS_DIR"
+# Same connection as obsidian-vault-upload: Tailscale address with the host
+# key stored under the alias when the CLI resolves the NAS, else the ssh
+# alias. Key-based and non-interactive (BatchMode); no password is ever sent.
+# The NAS runs an older OpenSSH; WarnWeakCrypto=no silences only the
+# post-quantum warning, not real errors.
+SSH_OPTS=(-o WarnWeakCrypto=no -o BatchMode=yes -o ConnectTimeout=30)
+NAS_IP=""
+for TS in ${MEMORY_BACKUP_TAILSCALE:-/opt/homebrew/bin/tailscale /usr/local/bin/tailscale /Applications/Tailscale.app/Contents/MacOS/Tailscale}; do
+  [ -x "$TS" ] || continue
+  NAS_IP="$("$TS" ip --4 "$NAS_HOST" 2>/dev/null | head -n 1 || true)"
+  [ -n "$NAS_IP" ] && break
+done
+if [ -n "$NAS_IP" ]; then
+  SSH=(ssh "${SSH_OPTS[@]}" -o ProxyCommand=none -o HostKeyAlias="$NAS_HOST" -p 522 -l "$(id -un)" "$NAS_IP")
+else
+  SSH=(ssh "${SSH_OPTS[@]}" "$NAS_HOST")
 fi
-cmp -s "$DAILY_FILE" "$OFFSITE_DIR/$OFFSITE_NAME" \
-  || offsite_failed "verify" "$OFFSITE_DIR/$OFFSITE_NAME differs from $DAILY_FILE or cannot be read"
-ls -1 "$OFFSITE_DIR"/memory-*.tar.gz 2>/dev/null | sort -r | tail -n +$((DAILY_KEEP + 1)) | while IFS= read -r f; do rm -f -- "$f"; done
-echo "[$(date)] Offsite OK: $OFFSITE_DIR/$OFFSITE_NAME ($(ls -1 "$OFFSITE_DIR"/memory-*.tar.gz | wc -l | tr -d ' ') dailies)"
+# The remote paths are fixed strings from this script's config, single-quoted.
+q() { printf "'%s'" "$(printf '%s' "$1" | sed "s/'/'\\\\''/g")"; }
+RD="$(q "$NAS_DIR")"; RF="$(q "$NAS_DIR/$OFFSITE_NAME")"
+
+# The first connection after an idle spell can take longer than one timeout
+# (Tailscale path set-up under launchd): try up to 4 times.
+err=""
+for attempt in 1 2 3 4; do
+  if err="$("${SSH[@]}" true 2>&1)"; then err=""; break; fi
+  [ "$attempt" -lt 4 ] && sleep "${MEMORY_BACKUP_SSH_RETRY_SLEEP:-10}"
+done
+[ -z "$err" ] || offsite_failed "connect" "$(printf '%s' "$err" | tr '\n' ' ')"
+
+err="$("${SSH[@]}" "mkdir -p $RD" 2>&1)" || offsite_failed "mkdir" "$err"
+if ! "${SSH[@]}" "test -f $RF" 2>/dev/null; then
+  # .partial first, so a failed upload never leaves a half archive under the real name.
+  err="$("${SSH[@]}" "cat > $RF.partial" < "$DAILY_FILE" 2>&1)" || offsite_failed "upload" "$err"
+  err="$("${SSH[@]}" "gzip -t $RF.partial && mv -f $RF.partial $RF" 2>&1)" || offsite_failed "verify" "gzip test or rename failed: $err"
+fi
+local_size="$(wc -c < "$DAILY_FILE" | tr -d ' ')"
+remote_size="$("${SSH[@]}" "wc -c < $RF" 2>/dev/null | tr -d ' ' || true)"
+[ "$remote_size" = "$local_size" ] || offsite_failed "verify" "size mismatch: local $local_size bytes, NAS ${remote_size:-unreadable}"
+"${SSH[@]}" "cd $RD && ls -1 memory-*.tar.gz 2>/dev/null | sort -r | tail -n +$((DAILY_KEEP + 1)) | while read -r f; do rm -f -- \"\$f\"; done" 2>/dev/null || true
+count="$("${SSH[@]}" "ls -1 $RD/memory-*.tar.gz 2>/dev/null | wc -l" 2>/dev/null | tr -d ' ' || true)"
+echo "[$(date)] Offsite OK: $NAS_HOST:$NAS_DIR/$OFFSITE_NAME (${remote_size} bytes, verified, ${count:-?} dailies)"
