@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 28
 ---
 
 # Community 109
 
-**Members:** 31 nodes
+**Members:** 28 nodes
 
 ## Members
 - [[._run_sync()]] - code - gateway/tests/test_skill_guard.py
@@ -27,9 +27,7 @@ members: 31
 - [[.test_sync_allows_clean_tree()]] - code - gateway/tests/test_skill_guard.py
 - [[.test_sync_dry_run_does_not_write_but_still_scans()]] - code - gateway/tests/test_skill_guard.py
 - [[Exercise ``gateway.skills.scan.main`` directly for exit-code coverage.]] - rationale - gateway/tests/test_skill_guard.py
-- [[Path_46]] - code - gateway/tests/test_skill_guard.py
-- [[Raised when SkillGuard is handed content it cannot scan.]] - rationale - gateway/security/skill_guard.py
-- [[SkillScanError]] - code - gateway/security/skill_guard.py
+- [[Path_47]] - code - gateway/tests/test_skill_guard.py
 - [[TestClient]] - code - gateway/tests/test_skill_guard.py
 - [[TestReloadIntegration]] - code - gateway/tests/test_skill_guard.py
 - [[TestScanEntrypoint]] - code - gateway/tests/test_skill_guard.py
@@ -38,7 +36,6 @@ members: 31
 - [[The parallel bash sync path must invoke SkillGuard before copying.]] - rationale - gateway/tests/test_skill_guard.py
 - [[_run_scan_cli()]] - code - gateway/tests/test_skill_guard.py
 - [[_write_tree()]] - code - gateway/tests/test_skill_guard.py
-- [[test_skill_guard.py]] - code - gateway/tests/test_skill_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,14 +45,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 221]]
-- 27 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
+- 19 edges to [[_COMMUNITY_Community 87]]
+- 18 edges to [[_COMMUNITY_Community 221]]
 
 ## Top bridge nodes
-- [[test_skill_guard.py]] - degree 25, connects to 3 communities
-- [[SkillScanError]] - degree 24, connects to 3 communities
-- [[Path_46]] - degree 24, connects to 2 communities
+- [[Path_47]] - degree 24, connects to 2 communities
 - [[TestScanEntrypointInProcess]] - degree 13, connects to 2 communities
 - [[TestSyncScriptPreflight]] - degree 11, connects to 2 communities
+- [[TestReloadIntegration]] - degree 10, connects to 2 communities
+- [[TestScanEntrypoint]] - degree 10, connects to 2 communities

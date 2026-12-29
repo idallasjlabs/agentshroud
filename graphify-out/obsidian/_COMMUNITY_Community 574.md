@@ -1,32 +1,27 @@
 ---
 type: community
-members: 19
+members: 14
 ---
 
 # Community 574
 
-**Members:** 19 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.test_is_valid_domain_name_accepts_hyphenated_inner_label()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_accepts_mixed_case_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_accepts_numeric_inner_labels()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_accepts_standard_host()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_accepts_uppercase_input_via_normalization()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_enforces_tld_rules()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_handles_none_input()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_rejects_empty_or_whitespace()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_rejects_leading_or_trailing_dot()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_rejects_malformed_hosts()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_rejects_overlong_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_rejects_overlong_label()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_rejects_punycode_and_non_ascii_labels()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_rejects_single_label_host()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_rejects_underscore_label()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_rejects_whitespace_inside_label()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_valid_domain_name_strips_surrounding_whitespace()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestDomainValidationHelper]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Unit tests for domain validator used by egress approval flow.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_status_response_model()]] - code - gateway/tests/test_enhanced_status.py
+- [[.test_status_response_monitor_mode()]] - code - gateway/tests/test_enhanced_status.py
+- [[.test_status_response_optional_fields()]] - code - gateway/tests/test_enhanced_status.py
+- [[AuthRequired_4]] - code - gateway/ingest_api/routes/health.py
+- [[Detailed health check endpoint — authentication required.      Returns full syst]] - rationale - gateway/ingest_api/routes/health.py
+- [[Health check response with v0.8.0 security dashboard data]] - rationale - gateway/ingest_api/models.py
+- [[StatusResponse]] - code - gateway/ingest_api/models.py
+- [[Test enhanced status endpoint with observatory mode and egress info.]] - rationale - gateway/tests/test_enhanced_status.py
+- [[Test status response in monitor mode.]] - rationale - gateway/tests/test_enhanced_status.py
+- [[Test that StatusResponse model accepts new fields.]] - rationale - gateway/tests/test_enhanced_status.py
+- [[Test that new fields are optional (backward compat).]] - rationale - gateway/tests/test_enhanced_status.py
+- [[TestEnhancedStatus]] - code - gateway/tests/test_enhanced_status.py
+- [[health_check_detail()]] - code - gateway/ingest_api/routes/health.py
+- [[test_enhanced_status.py]] - code - gateway/tests/test_enhanced_status.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,9 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[TestDomainValidationHelper]] - degree 23, connects to 3 communities
+- [[StatusResponse]] - degree 10, connects to 3 communities
+- [[health_check_detail()]] - degree 4, connects to 1 community

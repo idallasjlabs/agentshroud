@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_network_validator.py"
 type: "rationale"
-community: "Community 57"
+community: "Community 192"
 location: "L23"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_192
 ---
 
 # Test that a valid docker-compose configuration passes.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_validate_docker_compose_config_valid_config_passes()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_57
+#graphify/rationale #graphify/EXTRACTED #community/Community_192

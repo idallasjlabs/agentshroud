@@ -17,7 +17,7 @@ tags:
 - [[.test_cli_fails_closed_on_unreadable_file()]] - `calls` [EXTRACTED]
 - [[.test_cli_missing_source_nonzero()]] - `calls` [EXTRACTED]
 - [[CompletedProcess_8]] - `references` [EXTRACTED]
-- [[Path_46]] - `references` [EXTRACTED]
+- [[Path_47]] - `references` [EXTRACTED]
 - [[test_skill_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_109

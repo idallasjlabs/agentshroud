@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1121"
+community: "Community 2059"
 location: "L98"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1121
+  - community/Community_2059
 ---
 
 # Typography in Practice
@@ -16,4 +16,4 @@ tags:
 - [[Hierarchy]] - `contains` [EXTRACTED]
 - [[Readability]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1121
+#graphify/document #graphify/EXTRACTED #community/Community_2059

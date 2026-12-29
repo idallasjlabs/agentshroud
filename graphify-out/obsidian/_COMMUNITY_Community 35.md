@@ -1,15 +1,14 @@
 ---
 type: community
-members: 64
+members: 61
 ---
 
 # Community 35
 
-**Members:** 64 nodes
+**Members:** 61 nodes
 
 ## Members
 - [[.__init__()_58]] - code - gateway/proxy/url_analyzer.py
-- [[.__init__()_61]] - code - gateway/proxy/web_proxy.py
 - [[._check_base64()]] - code - gateway/proxy/url_analyzer.py
 - [[._is_private_ip()]] - code - gateway/proxy/url_analyzer.py
 - [[._is_ssrf()]] - code - gateway/proxy/url_analyzer.py
@@ -65,13 +64,11 @@ members: 64
 - [[URLAnalyzer]] - code - gateway/proxy/url_analyzer.py
 - [[URLAnalyzer_1]] - code - gateway/proxy/web_proxy.py
 - [[URLFinding]] - code - gateway/proxy/url_analyzer.py
-- [[URLVerdict]] - code - gateway/proxy/url_analyzer.py
 - [[WebContentScanner_1]] - code - gateway/proxy/web_proxy.py
 - [[WebProxyConfig_1]] - code - gateway/proxy/web_proxy.py
 - [[_looks_like_base64()]] - code - gateway/proxy/url_analyzer.py
 - [[analyzer()]] - code - gateway/tests/test_url_analyzer.py
 - [[test_url_analyzer.py]] - code - gateway/tests/test_url_analyzer.py
-- [[url_analyzer.py]] - code - gateway/proxy/url_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,20 +78,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 714]]
 - 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 278]]
-- 3 edges to [[_COMMUNITY_Community 683]]
-- 3 edges to [[_COMMUNITY_Community 714]]
+- 4 edges to [[_COMMUNITY_Community 24]]
 - 3 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 683]]
 
 ## Top bridge nodes
-- [[.__init__()_61]] - degree 12, connects to 6 communities
 - [[URLAnalyzer]] - degree 25, connects to 5 communities
-- [[URLVerdict]] - degree 10, connects to 2 communities
-- [[url_analyzer.py]] - degree 7, connects to 2 communities
-- [[WebProxyConfig_1]] - degree 4, connects to 2 communities
+- [[WebProxyConfig_1]] - degree 4, connects to 3 communities
+- [[URLAnalyzer_1]] - degree 4, connects to 3 communities
+- [[WebContentScanner_1]] - degree 4, connects to 3 communities
+- [[test_url_analyzer.py]] - degree 10, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "Community 585"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/Community_38
 ---
 
 # router.py
@@ -25,4 +25,4 @@ tags:
 - [[state.py]] - `imports_from` [EXTRACTED]
 - [[test_openclaw_chat_api.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/EXTRACTED #community/Community_38

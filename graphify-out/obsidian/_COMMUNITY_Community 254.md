@@ -30,15 +30,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 233]]
-- 2 edges to [[_COMMUNITY_Community 1097]]
-- 2 edges to [[_COMMUNITY_Community 684]]
+- 3 edges to [[_COMMUNITY_Community 1097]]
+- 1 edge to [[_COMMUNITY_Community 996]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 2069]]
 - 1 edge to [[_COMMUNITY_Community 490]]
 
 ## Top bridge nodes
-- [[get_sbom()]] - degree 9, connects to 4 communities
 - [[_score_supply_chain()]] - degree 9, connects to 4 communities
+- [[get_sbom()]] - degree 9, connects to 3 communities
 - [[TestGetSbom]] - degree 4, connects to 1 community
 - [[TestScoreSupplyChain]] - degree 4, connects to 1 community
 - [[.test_returns_none_when_no_dir()]] - degree 3, connects to 1 community

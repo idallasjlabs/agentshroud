@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION.md"
 type: "rationale"
-community: "Community 480"
+community: "Community 518"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_480
+  - community/Community_518
 ---
 
 # MVP Recommendation (Option A)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SECURITY_VALUE_PROPOSITION]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_480
+#graphify/rationale #graphify/EXTRACTED #community/Community_518

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "Community 300"
+community: "Community 45"
 location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/Community_45
 ---
 
 # IPv4Address
@@ -15,4 +15,4 @@ tags:
 - [[_canonicalize_ip_literal()]] - `calls` [EXTRACTED]
 - [[_int_to_ipv4()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/EXTRACTED #community/Community_45

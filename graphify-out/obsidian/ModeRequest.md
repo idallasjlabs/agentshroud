@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 1996"
+community: "Community 1406"
 location: "L218"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1996
+  - community/Community_1406
 ---
 
 # ModeRequest
@@ -27,7 +27,7 @@ tags:
 - [[DraftEntry]] - `uses` [INFERRED]
 - [[FastAPI_2]] - `uses` [INFERRED]
 - [[IntelReportStore]] - `uses` [INFERRED]
-- [[Path_41]] - `uses` [INFERRED]
+- [[Path_42]] - `uses` [INFERRED]
 - [[SimpleNamespace_1]] - `uses` [INFERRED]
 - [[TestAgentshroudUpdates]] - `uses` [INFERRED]
 - [[TestAutoRevert]] - `uses` [INFERRED]
@@ -60,4 +60,4 @@ tags:
 - [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 - [[test_web_api_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1996
+#graphify/code #graphify/INFERRED #community/Community_1406

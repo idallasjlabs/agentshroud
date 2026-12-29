@@ -140,22 +140,25 @@ SORT file.name ASC
 - 16 edges to [[_COMMUNITY_Community 28]]
 - 15 edges to [[_COMMUNITY_Community 21]]
 - 14 edges to [[_COMMUNITY_Community 1256]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 585]]
 - 6 edges to [[_COMMUNITY_Community 1407]]
 - 6 edges to [[_COMMUNITY_Community 989]]
 - 6 edges to [[_COMMUNITY_Community 1010]]
 - 6 edges to [[_COMMUNITY_Community 1356]]
 - 6 edges to [[_COMMUNITY_Community 1386]]
+- 5 edges to [[_COMMUNITY_Community 585]]
 - 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 1]]
 - 2 edges to [[_COMMUNITY_Community 453]]
+- 1 edge to [[_COMMUNITY_Community 198]]
+- 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 1030]]
 - 1 edge to [[_COMMUNITY_Community 2011]]
 
 ## Top bridge nodes
-- [[MCPProxy]] - degree 88, connects to 15 communities
-- [[MCPToolCall]] - degree 102, connects to 14 communities
+- [[MCPProxy]] - degree 88, connects to 16 communities
+- [[MCPToolCall]] - degree 102, connects to 15 communities
 - [[MCPInspector]] - degree 74, connects to 10 communities
 - [[test_mcp_proxy.py]] - degree 41, connects to 9 communities
-- [[ThreatLevel]] - degree 28, connects to 8 communities
+- [[mcp_proxy.py]] - degree 25, connects to 9 communities

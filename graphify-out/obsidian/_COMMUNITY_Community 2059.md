@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2059
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_non_owner_cannot_view_other_sessions()]] - code - gateway/tests/test_session_manager.py
-- [[.test_non_owner_empty_when_no_session()]] - code - gateway/tests/test_session_manager.py
-- [[.test_owner_can_access_any_session()]] - code - gateway/tests/test_session_manager.py
-- [[.test_owner_can_view_all_sessions()]] - code - gateway/tests/test_session_manager.py
-- [[.test_user_can_access_own_session()]] - code - gateway/tests/test_session_manager.py
-- [[.test_user_cannot_access_other_session()]] - code - gateway/tests/test_session_manager.py
-- [[TestAccessControl_2]] - code - gateway/tests/test_session_manager.py
+- [[Hierarchy]] - document - branding/guidelines/brand-guidelines.md
+- [[Readability]] - document - branding/guidelines/brand-guidelines.md
+- [[Typography in Practice]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 541]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 1121]]
 
 ## Top bridge nodes
-- [[TestAccessControl_2]] - degree 9, connects to 2 communities
+- [[Typography in Practice]] - degree 3, connects to 1 community

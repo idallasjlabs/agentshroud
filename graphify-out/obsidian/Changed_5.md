@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 532"
-location: "L710"
+community: "Community 487"
+location: "L733"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_532
+  - community/Community_487
 ---
 
 # Changed
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_532
+#graphify/document #graphify/EXTRACTED #community/Community_487

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "Community 110"
+community: "Community 96"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_96
 ---
 
 # test_forward_routing.py
@@ -26,4 +26,4 @@ tags:
 - [[forward.py]] - `imports_from` [EXTRACTED]
 - [[test_example_openclaw_hostname_matches_compose_container_hostname()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_96

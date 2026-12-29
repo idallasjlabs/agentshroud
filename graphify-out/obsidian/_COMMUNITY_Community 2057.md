@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 2057
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_format_hardened_message_basic()]] - code - gateway/tests/test_approval_hardening.py
-- [[Test basic hardened message formatting.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Development Resources]] - document - README.md
+- [[Documentation_1]] - document - README.md
+- [[Quick Start]] - document - README.md
+- [[Technical Documentation]] - document - README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 1283]]
 
 ## Top bridge nodes
-- [[.test_format_hardened_message_basic()]] - degree 3, connects to 2 communities
+- [[Documentation_1]] - degree 4, connects to 1 community

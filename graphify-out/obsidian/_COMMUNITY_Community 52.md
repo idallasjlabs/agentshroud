@@ -1,65 +1,54 @@
 ---
 type: community
-members: 52
+members: 41
 ---
 
 # Community 52
 
-**Members:** 52 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[.__init__()_105]] - code - gateway/security/key_vault.py
-- [[.__init__()_106]] - code - gateway/security/key_vault.py
-- [[._agent_in_scope()]] - code - gateway/security/key_vault.py
-- [[._log_audit()]] - code - gateway/security/key_vault.py
-- [[.check_value_match()]] - code - gateway/security/key_vault.py
-- [[.delete_key()]] - code - gateway/security/key_vault.py
-- [[.get_audit_log()_5]] - code - gateway/security/key_vault.py
-- [[.get_key()]] - code - gateway/security/key_vault.py
-- [[.inject_for_request()]] - code - gateway/security/key_vault.py
-- [[.list_keys()]] - code - gateway/security/key_vault.py
-- [[.redact()]] - code - gateway/security/key_vault.py
-- [[.rotate_key()]] - code - gateway/security/key_vault.py
-- [[.scan_outbound()]] - code - gateway/security/key_vault.py
-- [[.store_key()]] - code - gateway/security/key_vault.py
-- [[.test_default_config()_2]] - code - gateway/tests/test_key_vault.py
-- [[.test_delete_key()]] - code - gateway/tests/test_key_vault.py
-- [[.test_inject_auth_header()]] - code - gateway/tests/test_key_vault.py
-- [[.test_inject_fails_for_unscoped()]] - code - gateway/tests/test_key_vault.py
-- [[.test_inject_preserves_existing_headers()]] - code - gateway/tests/test_key_vault.py
-- [[.test_key_not_found()]] - code - gateway/tests/test_key_vault.py
-- [[.test_key_redacted_from_string()]] - code - gateway/tests/test_key_vault.py
-- [[.test_key_vault_init()]] - code - gateway/tests/test_security_audit.py
-- [[.test_list_keys_no_values()]] - code - gateway/tests/test_key_vault.py
-- [[.test_multiple_keys_redacted()]] - code - gateway/tests/test_key_vault.py
-- [[.test_no_keys_unchanged()]] - code - gateway/tests/test_key_vault.py
-- [[.test_old_key_in_redaction_after_rotation()]] - code - gateway/tests/test_key_vault.py
-- [[.test_partial_key_redacted()]] - code - gateway/tests/test_key_vault.py
-- [[.test_rotate_key()]] - code - gateway/tests/test_key_vault.py
-- [[.test_rotate_nonexistent_raises()]] - code - gateway/tests/test_key_vault.py
-- [[.test_rotation_logged()]] - code - gateway/tests/test_key_vault.py
-- [[.test_scope_enforcement_logged()]] - code - gateway/tests/test_key_vault.py
-- [[.test_scoped_agent_can_access()]] - code - gateway/tests/test_key_vault.py
-- [[.test_store_and_retrieve()]] - code - gateway/tests/test_key_vault.py
-- [[.test_unscoped_agent_denied()]] - code - gateway/tests/test_key_vault.py
-- [[.test_wildcard_scope_allows_all()]] - code - gateway/tests/test_key_vault.py
-- [[Check if any stored key values appear in text. Returns matching key names.]] - rationale - gateway/security/key_vault.py
-- [[KeyAuditEvent]] - code - gateway/security/key_vault.py
-- [[KeyEntry]] - code - gateway/security/key_vault.py
-- [[KeyInjector]] - code - gateway/security/key_vault.py
-- [[KeyVault]] - code - gateway/security/key_vault.py
-- [[KeyVaultConfig]] - code - gateway/security/key_vault.py
-- [[LeakScanResult]] - code - gateway/security/key_vault.py
-- [[TestKeyInjection]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyRedaction]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyRotation]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyScoping]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyStorage]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyVaultConfig]] - code - gateway/tests/test_key_vault.py
-- [[config()]] - code - gateway/tests/test_key_vault.py
-- [[key_vault.py]] - code - gateway/security/key_vault.py
-- [[test_key_vault.py]] - code - gateway/tests/test_key_vault.py
-- [[vault()]] - code - gateway/tests/test_key_vault.py
+- [[Add security headers to all responses (defense-in-depth).      Also catches Pyth]] - rationale - gateway/ingest_api/main.py
+- [[ApprovalDecision]] - code - gateway/ingest_api/models.py
+- [[Catch-all error handler      Never leaks stack traces or internal details to cli]] - rationale - gateway/ingest_api/main.py
+- [[Log all incoming requests      Never logs request bodies (may contain PII).]] - rationale - gateway/ingest_api/main.py
+- [[Reject request bodies larger than 1MB before parsing.      Checks Content-Length]] - rationale - gateway/ingest_api/main.py
+- [[Test ApprovalDecision with valid data]] - rationale - gateway/tests/test_main_simple.py
+- [[Test ApprovalRequest with valid data]] - rationale - gateway/tests/test_main_simple.py
+- [[Test FastAPI lifespan initialization]] - rationale - gateway/tests/test_main_simple.py
+- [[Test ForwardRequest rejects empty content]] - rationale - gateway/tests/test_main_simple.py
+- [[Test ForwardRequest rejects invalid source]] - rationale - gateway/tests/test_main_simple.py
+- [[Test ForwardRequest with valid data]] - rationale - gateway/tests/test_main_simple.py
+- [[Test global exception handler]] - rationale - gateway/tests/test_main_simple.py
+- [[Test global exception handler with HTTPException]] - rationale - gateway/tests/test_main_simple.py
+- [[Test request logging middleware]] - rationale - gateway/tests/test_main_simple.py
+- [[User's decision on a pending approval request]] - rationale - gateway/ingest_api/models.py
+- [[global_exception_handler()]] - code - gateway/ingest_api/main.py
+- [[limit_request_body re-injects a fully-read chunked body and calls downstream.]] - rationale - gateway/tests/test_main_simple.py
+- [[limit_request_body rejects chunked bodies over 1MB with 413.]] - rationale - gateway/tests/test_main_simple.py
+- [[limit_request_body returns a clean 400 when the client drops mid-upload.      Wi]] - rationale - gateway/tests/test_main_simple.py
+- [[limit_request_body()]] - code - gateway/ingest_api/main.py
+- [[log_requests()]] - code - gateway/ingest_api/main.py
+- [[security_headers_middleware adds expected security headers.]] - rationale - gateway/tests/test_main_simple.py
+- [[security_headers_middleware re-raises BaseExceptions that are not groups.]] - rationale - gateway/tests/test_main_simple.py
+- [[security_headers_middleware returns 500 when anyio BaseExceptionGroup is raised.]] - rationale - gateway/tests/test_main_simple.py
+- [[security_headers_middleware()]] - code - gateway/ingest_api/main.py
+- [[test_approval_decision_valid()]] - code - gateway/tests/test_main_simple.py
+- [[test_approval_request_valid()]] - code - gateway/tests/test_main_simple.py
+- [[test_forward_request_valid()]] - code - gateway/tests/test_main_simple.py
+- [[test_forward_request_validation_empty_content()]] - code - gateway/tests/test_main_simple.py
+- [[test_forward_request_validation_invalid_source()]] - code - gateway/tests/test_main_simple.py
+- [[test_global_exception_handler()]] - code - gateway/tests/test_main_simple.py
+- [[test_global_exception_handler_http_exception()]] - code - gateway/tests/test_main_simple.py
+- [[test_lifespan_initialization()]] - code - gateway/tests/test_main_simple.py
+- [[test_limit_request_body_chunked_body_over_limit_rejected()]] - code - gateway/tests/test_main_simple.py
+- [[test_limit_request_body_chunked_body_within_limit_passes_through()]] - code - gateway/tests/test_main_simple.py
+- [[test_limit_request_body_client_disconnect_returns_clean_response()]] - code - gateway/tests/test_main_simple.py
+- [[test_log_requests_middleware()]] - code - gateway/tests/test_main_simple.py
+- [[test_main_simple.py]] - code - gateway/tests/test_main_simple.py
+- [[test_security_headers_middleware_catches_exception_group()]] - code - gateway/tests/test_main_simple.py
+- [[test_security_headers_middleware_normal_response()]] - code - gateway/tests/test_main_simple.py
+- [[test_security_headers_middleware_reraises_non_group()]] - code - gateway/tests/test_main_simple.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,15 +58,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 42 edges to [[_COMMUNITY_Community 149]]
-- 19 edges to [[_COMMUNITY_Community 278]]
-- 8 edges to [[_COMMUNITY_Community 147]]
-- 4 edges to [[_COMMUNITY_Community 585]]
-- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 100]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 1239]]
+- 1 edge to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 585]]
 
 ## Top bridge nodes
-- [[KeyVault]] - degree 55, connects to 5 communities
-- [[KeyVaultConfig]] - degree 43, connects to 5 communities
-- [[KeyInjector]] - degree 14, connects to 1 community
-- [[test_key_vault.py]] - degree 13, connects to 1 community
-- [[TestKeyStorage]] - degree 9, connects to 1 community
+- [[global_exception_handler()]] - degree 8, connects to 4 communities
+- [[limit_request_body()]] - degree 8, connects to 3 communities
+- [[security_headers_middleware()]] - degree 8, connects to 3 communities
+- [[ApprovalDecision]] - degree 6, connects to 3 communities
+- [[test_main_simple.py]] - degree 22, connects to 2 communities

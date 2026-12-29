@@ -61,7 +61,7 @@ members: 100
 - [[Normalize a servertool reference for robust, evasion-resistant matching.      A]] - rationale - gateway/security/mcp_policy.py
 - [[Owner skips the approval gate for high-risk tools, but a denylisted     tool is]] - rationale - gateway/tests/test_mcp_policy.py
 - [[Parse a policy config from a plain dict (e.g. loaded from YAML)._1]] - rationale - gateway/security/mcp_policy.py
-- [[Path_38]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
+- [[Path_39]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
 - [[Resolve the risk tier for a tool.          Explicit classification (qualified be]] - rationale - gateway/security/mcp_policy.py
 - [[TestDefaultMcpPolicyIsFailClosed]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
 - [[TestDefaultPolicyNoMcpServers]] - code - gateway/tests/test_mcp_policy_default_failclosed.py
@@ -120,10 +120,10 @@ SORT file.name ASC
 - 21 edges to [[_COMMUNITY_Community 1239]]
 - 16 edges to [[_COMMUNITY_Community 33]]
 - 13 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 38]]
+- 8 edges to [[_COMMUNITY_Community 585]]
 - 6 edges to [[_COMMUNITY_Community 305]]
 - 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 585]]
+- 3 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 252]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
 

@@ -46,7 +46,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 198]]
 
 ## Top bridge nodes
 - [[test_soc_egress_endpoints.py]] - degree 25, connects to 1 community

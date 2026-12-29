@@ -42,14 +42,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 1242]]
-- 5 edges to [[_COMMUNITY_Community 585]]
 - 4 edges to [[_COMMUNITY_Community 444]]
-- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 198]]
+- 2 edges to [[_COMMUNITY_Community 372]]
 - 1 edge to [[_COMMUNITY_Community 2052]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[AlertTelegramRelay]] - degree 33, connects to 3 communities
-- [[test_alert_telegram_relay.py]] - degree 23, connects to 2 communities
+- [[AlertTelegramRelay]] - degree 33, connects to 4 communities
+- [[test_alert_telegram_relay.py]] - degree 23, connects to 3 communities
 - [[_SendSpy]] - degree 21, connects to 1 community
 - [[_alert_event()]] - degree 16, connects to 1 community
 - [[test_subscribed_relay_receives_bus_emissions()]] - degree 5, connects to 1 community

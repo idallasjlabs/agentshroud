@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "rationale"
-community: "Community 12"
+community: "Community 95"
 location: "L151"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_95
 ---
 
 # Return the safe_response_prefix for the first group that the user belongs to
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_group_safe_response_prefix()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_12
+#graphify/rationale #graphify/EXTRACTED #community/Community_95

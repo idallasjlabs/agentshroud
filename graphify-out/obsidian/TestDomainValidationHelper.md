@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 574"
+community: "Community 97"
 location: "L3943"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_574
+  - community/Community_97
 ---
 
 # TestDomainValidationHelper
@@ -36,4 +36,4 @@ tags:
 - [[Unit tests for domain validator used by egress approval flow.]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_574
+#graphify/code #graphify/EXTRACTED #community/Community_97

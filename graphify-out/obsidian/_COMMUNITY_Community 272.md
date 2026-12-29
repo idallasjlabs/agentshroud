@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 34
 ---
 
 # Community 272
 
-**Members:** 35 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[.test_clean_when_installed_not_running()]] - code - gateway/tests/test_scanner_integration.py
@@ -26,7 +26,7 @@ members: 35
 - [[Generate a summary dict suitable for the health report.      Args         alert_1]] - rationale - gateway/security/wazuh_client.py
 - [[Map Wazuh alert level to severity string.      Args         level Wazuh alert]] - rationale - gateway/security/wazuh_client.py
 - [[Parse a single Wazuh alert.      Args         raw Raw Wazuh alert JSON.      R]] - rationale - gateway/security/wazuh_client.py
-- [[Path_22]] - code - gateway/security/wazuh_client.py
+- [[Path_23]] - code - gateway/security/wazuh_client.py
 - [[Read Wazuh alerts from the alert directory.      Args         alert_dir Direct]] - rationale - gateway/security/wazuh_client.py
 - [[Return latest Falco alert summary from the local alert directory.      CC-20 If]] - rationale - gateway/security/scanner_integration.py
 - [[Return latest Wazuh alert summary from the shared alert volume.      wazuh-agent]] - rationale - gateway/security/scanner_integration.py
@@ -42,7 +42,6 @@ members: 35
 - [[level_to_severity()]] - code - gateway/security/wazuh_client.py
 - [[parse_alert()_1]] - code - gateway/security/wazuh_client.py
 - [[read_alerts()_1]] - code - gateway/security/wazuh_client.py
-- [[wazuh_client.py]] - code - gateway/security/wazuh_client.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,20 +51,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 1097]]
+- 10 edges to [[_COMMUNITY_Community 1097]]
+- 8 edges to [[_COMMUNITY_Community 57]]
 - 6 edges to [[_COMMUNITY_Community 233]]
-- 6 edges to [[_COMMUNITY_Community 580]]
-- 4 edges to [[_COMMUNITY_Community 490]]
-- 3 edges to [[_COMMUNITY_Community 684]]
-- 2 edges to [[_COMMUNITY_Community 585]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 490]]
 - 2 edges to [[_COMMUNITY_Community 2069]]
-- 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 996]]
+- 1 edge to [[_COMMUNITY_Community 1524]]
 
 ## Top bridge nodes
-- [[get_wazuh_summary()]] - degree 14, connects to 5 communities
-- [[get_falco_summary()]] - degree 13, connects to 4 communities
-- [[generate_summary()_3]] - degree 12, connects to 4 communities
-- [[wazuh_client.py]] - degree 10, connects to 3 communities
+- [[generate_summary()_3]] - degree 12, connects to 6 communities
+- [[get_wazuh_summary()]] - degree 14, connects to 4 communities
+- [[get_falco_summary()]] - degree 13, connects to 3 communities
+- [[read_alerts()_1]] - degree 9, connects to 2 communities
 - [[TestWazuhParser]] - degree 8, connects to 2 communities

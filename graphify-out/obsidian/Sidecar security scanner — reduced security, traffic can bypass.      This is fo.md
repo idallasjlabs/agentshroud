@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/sidecar.py"
 type: "rationale"
-community: "Community 17"
+community: "Community 149"
 location: "L54"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_149
 ---
 
 # Sidecar security scanner — reduced security, traffic can bypass.      This is fo
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SidecarScanner]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_17
+#graphify/rationale #graphify/EXTRACTED #community/Community_149

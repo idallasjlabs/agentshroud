@@ -21,7 +21,7 @@ tags:
 - [[.test_skips_empty_files_returns_next_valid()]] - `calls` [EXTRACTED]
 - [[Any_64]] - `references` [EXTRACTED]
 - [[Load the most recent JSON report file from a directory.      Args         direc]] - `rationale_for` [EXTRACTED]
-- [[Path_19]] - `references` [EXTRACTED]
+- [[Path_20]] - `references` [EXTRACTED]
 - [[get_clamav_summary()]] - `calls` [EXTRACTED]
 - [[get_openscap_summary()]] - `calls` [EXTRACTED]
 - [[get_trivy_summary()]] - `calls` [EXTRACTED]

@@ -76,7 +76,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 0]]
 - 3 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 1239]]
+- 1 edge to [[_COMMUNITY_Community 198]]
 
 ## Top bridge nodes
 - [[SessionManager]] - degree 37, connects to 1 community

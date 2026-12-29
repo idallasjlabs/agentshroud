@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 38"
+community: "Community 585"
 location: "L296"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_38
+  - community/Community_585
 ---
 
 # GatewayConfig
@@ -27,7 +27,7 @@ tags:
 - [[GatewayConfig_3]] - `uses` [INFERRED]
 - [[GatewayConfig_4]] - `uses` [INFERRED]
 - [[PIISanitizer_2]] - `uses` [INFERRED]
-- [[Path_28]] - `uses` [INFERRED]
+- [[Path_29]] - `uses` [INFERRED]
 - [[RateLimiter]] - `uses` [INFERRED]
 - [[SSHConfig]] - `uses` [INFERRED]
 - [[TestConfidenceFloor]] - `uses` [INFERRED]
@@ -76,4 +76,4 @@ tags:
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/INFERRED #community/Community_585

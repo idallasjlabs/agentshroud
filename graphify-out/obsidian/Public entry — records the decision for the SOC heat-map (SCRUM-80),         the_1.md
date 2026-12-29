@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "Community 9"
+community: "Community 252"
 location: "L234"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_252
 ---
 
 # Public entry — records the decision for the SOC heat-map (SCRUM-80),         the
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.can_use_tool()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/Community_252

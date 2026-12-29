@@ -39,7 +39,7 @@ tags:
 - [[MFAGuard]] - `uses` [INFERRED]
 - [[MemoryTokenStorage]] - `uses` [INFERRED]
 - [[MonkeyPatch]] - `uses` [INFERRED]
-- [[Path_26]] - `uses` [INFERRED]
+- [[Path_27]] - `uses` [INFERRED]
 - [[SQLite-backed persistence for approval queue items.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalCard]] - `uses` [INFERRED]
 - [[TestApprovalStorePersistence]] - `uses` [INFERRED]

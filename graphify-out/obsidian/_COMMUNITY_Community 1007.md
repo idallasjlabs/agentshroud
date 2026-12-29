@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[.pg()_1]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_benign_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_direct_injection_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_empty_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_lower_threshold_than_direct_scan()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_role_override_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
-- [[Explicit ignore-instructions payload embedded in a tool result.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[TestToolResultScan]] - code - gateway/tests/test_prompt_guard.py
-- [[Tests for indirect prompt injection detection in tool results.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Tool result scan blocks at score ≥ 0.6 vs direct scan threshold of 0.8.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[.store()]] - code - gateway/tests/test_audit_export.py
+- [[.test_event_to_dict_includes_bot_id()]] - code - gateway/tests/test_audit_export.py
+- [[.test_log_event_default_bot_id_is_openclaw()]] - code - gateway/tests/test_audit_export.py
+- [[.test_log_event_stores_bot_id()]] - code - gateway/tests/test_audit_export.py
+- [[.test_migration_adds_bot_id_column()]] - code - gateway/tests/test_audit_export.py
+- [[.test_query_events_bot_filter()]] - code - gateway/tests/test_audit_export.py
+- [[.test_query_events_bot_filter_combined_with_severity()]] - code - gateway/tests/test_audit_export.py
+- [[Opening a pre-migration DB (no bot_id column) should auto-migrate.]] - rationale - gateway/tests/test_audit_export.py
+- [[TestAuditStoreBotId]] - code - gateway/tests/test_audit_export.py
+- [[Verify per-bot filtering in AuditStore (v1.1.0 multi-bot support).]] - rationale - gateway/tests/test_audit_export.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 367]]
-- 1 edge to [[_COMMUNITY_Community 802]]
-- 1 edge to [[_COMMUNITY_Community 390]]
+- 7 edges to [[_COMMUNITY_Community 436]]
 
 ## Top bridge nodes
-- [[TestToolResultScan]] - degree 11, connects to 4 communities
-- [[.pg()_1]] - degree 2, connects to 1 community
+- [[TestAuditStoreBotId]] - degree 13, connects to 1 community
+- [[.test_migration_adds_bot_id_column()]] - degree 3, connects to 1 community
+- [[.store()]] - degree 2, connects to 1 community

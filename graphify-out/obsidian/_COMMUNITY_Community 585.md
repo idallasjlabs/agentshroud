@@ -1,182 +1,163 @@
 ---
 type: community
-members: 172
+members: 153
 ---
 
 # Community 585
 
-**Members:** 172 nodes
+**Members:** 153 nodes
 
 ## Members
-- [[NOTE Gateway-side Slack Socket Mode listener removed.]] - rationale - gateway/ingest_api/lifespan.py
 - [[NOTE This branch ships hot-reload of the config FILE only. The web config]] - rationale - gateway/ingest_api/config.py
 - [[._secret_name_only()]] - code - gateway/ingest_api/bot_config.py
 - [[.base_url()]] - code - gateway/ingest_api/bot_config.py
-- [[.filter()_1]] - code - gateway/ingest_api/lifespan.py
 - [[.model_post_init()]] - code - gateway/ingest_api/config.py
 - [[.resolved_container_name()]] - code - gateway/ingest_api/bot_config.py
+- [[.test_all_production_tool_overrides_meet_floor()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_bot_config_has_telegram_token_secret_field()]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[.test_bot_config_image_field_present()]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[.test_bot_config_telegram_token_secret_set()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_get_module_mode_enforce_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_get_module_mode_no_env_override()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_get_module_mode_no_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_get_module_mode_with_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_global_monitor_override_downgrades_all()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_monitor_mode_warning_message_format()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_monitor_mode_warnings_all_modules()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_monitor_mode_warnings_no_warnings_in_enforce()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_config_with_tool_result_pii()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_mcp_proxy_data_defaults_to_empty_when_absent()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_mcp_proxy_data_parsed_from_yaml()]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[.test_openclaw_bot_config_backward_compat()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_pii_sanitizer_default_action()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_security_config_all_defaults_enforce()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_security_config_dns_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_egress_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_egress_monitor_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_killswitch_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_mcp_proxy_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_pii_sanitizer_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_prompt_guard_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_subagent_monitor_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_status_response_model()]] - code - gateway/tests/test_enhanced_status.py
-- [[.test_status_response_monitor_mode()]] - code - gateway/tests/test_enhanced_status.py
-- [[.test_status_response_optional_fields()]] - code - gateway/tests/test_enhanced_status.py
+- [[.test_proxy_allowed_domains_defaults_to_empty_when_absent()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_proxy_allowed_domains_parsed_from_yaml()]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[A missing file (mtime -1.0) must not trigger a reload (no reject storm).]] - rationale - gateway/tests/test_config_hot_reload.py
+- [[A single gateway event]] - rationale - gateway/ingest_api/event_bus.py
 - [[A structurally-valid YAML that violates the pydantic schema is rejected.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[AGENTSHROUD_MODE=monitor must downgrade ALL modules to monitor.]] - rationale - gateway/tests/test_all_modules_enforce.py
-- [[ApprovalDecision]] - code - gateway/ingest_api/models.py
+- [[AppState]] - code - gateway/ingest_api/state.py
 - [[ApprovalDecision_1]] - code - gateway/ingest_api/routes/approval.py
 - [[ApprovalRequest_4]] - code - gateway/ingest_api/routes/approval.py
 - [[Approve or reject a pending action      Authentication required.]] - rationale - gateway/ingest_api/routes/approval.py
-- [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
 - [[AuditExportConfig]] - code - gateway/ingest_api/config.py
 - [[Auth dependency that uses the app state config.]] - rationale - gateway/ingest_api/routes/approval.py
 - [[AuthRequired_1]] - code - gateway/ingest_api/routes/approval.py
-- [[AuthRequired_4]] - code - gateway/ingest_api/routes/health.py
 - [[Background mtime-poll watcher reload the config when the file changes.      Pol]] - rationale - gateway/ingest_api/config.py
 - [[BotConfig]] - code - gateway/ingest_api/bot_config.py
 - [[BotConfig.base_url computes http{hostname}{port}.]] - rationale - gateway/tests/test_config.py
-- [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
-- [[Complete security configuration]] - rationale - gateway/ingest_api/config.py
+- [[CI has no real agentshroud.yaml (gitignored, per-deployment secret     config) —]] - rationale - gateway/tests/conftest.py
+- [[Channel ownership configuration (P3 Telegram + email oversight, P5 iMessage)]] - rationale - gateway/ingest_api/config.py
+- [[ChannelsConfig]] - code - gateway/ingest_api/config.py
+- [[Complete gateway configuration]] - rationale - gateway/ingest_api/config.py
 - [[Compute the bot's internal base URL from hostname and port.]] - rationale - gateway/ingest_api/bot_config.py
+- [[Config with all security modules enabled.]] - rationale - gateway/tests/test_security_integration.py
 - [[Configuration for compliance audit export functionality.]] - rationale - gateway/ingest_api/config.py
+- [[Container for application-wide state]] - rationale - gateway/ingest_api/state.py
 - [[Copy only the reloadable-field subset from ``new`` onto ``current`` in place.]] - rationale - gateway/ingest_api/config.py
 - [[Declaration for a single bot encapsulated by AgentShroud.      Required bot HTTP]] - rationale - gateway/ingest_api/bot_config.py
-- [[Detailed health check endpoint — authentication required.      Returns full syst]] - rationale - gateway/ingest_api/routes/health.py
 - [[Every GatewayConfig field is classified exactly once, disjointly.]] - rationale - gateway/tests/test_config_hot_reload.py
 - [[Explicit container_name wins over the 'agentshroud-{id}' convention —     regres]] - rationale - gateway/tests/test_config.py
 - [[Factory that returns authentication dependency for FastAPI      This allows us t]] - rationale - gateway/ingest_api/auth.py
-- [[FastAPI_1]] - code - gateway/ingest_api/lifespan.py
-- [[FastAPI lifespan - startup and shutdown]] - rationale - gateway/ingest_api/lifespan.py
 - [[File mtime changes but no reloadable field differs — reload still succeeds.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[ForwardResponse]] - code - gateway/ingest_api/models.py
 - [[GatewayConfig]] - code - gateway/ingest_api/auth.py
+- [[GatewayConfig_1]] - code - gateway/ingest_api/config.py
 - [[GatewayConfig_3]] - code - gateway/tests/test_config_hot_reload.py
-- [[Health check response with v0.8.0 security dashboard data]] - rationale - gateway/ingest_api/models.py
-- [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
+- [[GatewayConfig_4]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[GatewayEvent]] - code - gateway/ingest_api/event_bus.py
 - [[List all pending approval requests      Authentication required.]] - rationale - gateway/ingest_api/routes/approval.py
-- [[Log warnings for any core modules running in monitor mode.]] - rationale - gateway/ingest_api/config.py
-- [[LogRecord_1]] - code - gateway/ingest_api/lifespan.py
-- [[Logging handler that pushes records into the LogBuffer.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Load and validate configuration from agentshroud.yaml      Search order     1.]] - rationale - gateway/ingest_api/config.py
+- [[Load the real agentshroud.yaml when present (deployment host), else the     comm]] - rationale - gateway/tests/test_config.py
+- [[Map agentshroud.yaml entity names to Presidiointernal entity names]] - rationale - gateway/ingest_api/config.py
 - [[Minimal health check endpoint — no authentication required.      Returns only ba]] - rationale - gateway/ingest_api/routes/health.py
 - [[No explicit container_name — derives 'agentshroud-{id}' (openclaw's case).]] - rationale - gateway/tests/test_config.py
 - [[OpenClaw BotConfig must still work without the new fields.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
 - [[Path_3]] - code - gateway/ingest_api/config.py
-- [[Path_28]] - code - gateway/tests/test_config_hot_reload.py
-- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Path_29]] - code - gateway/tests/test_config_hot_reload.py
+- [[Path_43]] - code - gateway/tests/test_openclaw_chat_api.py
 - [[Re-parse and validate ``config_path``; atomically swap in reloadable fields.]] - rationale - gateway/ingest_api/config.py
 - [[Request_3]] - code - gateway/ingest_api/routes/approval.py
-- [[Resolve each configured bot's OWN Telegram token, distinct from the default.]] - rationale - gateway/ingest_api/lifespan.py
 - [[Resolve the config file path using the same search order as load_config().]] - rationale - gateway/ingest_api/config.py
-- [[Response after content is ingested, sanitized, and logged]] - rationale - gateway/ingest_api/models.py
-- [[Return module mode, respecting the global permissive override.]] - rationale - gateway/ingest_api/config.py
 - [[Return the file mtime, or -1.0 if the file is missing (treated as no-op).]] - rationale - gateway/ingest_api/config.py
-- [[SecurityConfig_3]] - code - gateway/ingest_api/config.py
-- [[StatusResponse]] - code - gateway/ingest_api/models.py
+- [[RouterConfig must accept the Hermes Docker service hostname.]] - rationale - gateway/tests/test_config.py
+- [[RouterConfig should accept single-label Docker service hostnames.]] - rationale - gateway/tests/test_config.py
 - [[Submit an action for human approval      Called by agents when attempting sensit]] - rationale - gateway/ingest_api/routes/approval.py
-- [[Suppress noisy uvicorn warning spam for malformed probe traffic.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Test ApprovalDecision with valid data]] - rationale - gateway/tests/test_main_simple.py
-- [[Test enhanced status endpoint with observatory mode and egress info.]] - rationale - gateway/tests/test_enhanced_status.py
-- [[Test get_module_mode returns enforce when explicitly set.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test get_module_mode returns enforce when no override set.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test get_module_mode returns monitor when AGENTSHROUD_MODE=monitor.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test status response in monitor mode.]] - rationale - gateway/tests/test_enhanced_status.py
-- [[Test that PII sanitizer defaults to redact action.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that StatusResponse model accepts new fields.]] - rationale - gateway/tests/test_enhanced_status.py
-- [[Test that all core modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that monitor mode warnings contain required information.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that new fields are optional (backward compat).]] - rationale - gateway/tests/test_enhanced_status.py
-- [[Test that no warnings are logged when all modules are in enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that warnings are logged for all core modules in monitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[TestEnhancedStatus]] - code - gateway/tests/test_enhanced_status.py
+- [[Test PII entity type mapping]] - rationale - gateway/tests/test_config.py
+- [[Test loading configuration from agentshroud.yaml (or the committed example).]] - rationale - gateway/tests/test_config.py
+- [[Test that configuration has sensible defaults]] - rationale - gateway/tests/test_config.py
+- [[Test that configuration includes tool result PII settings]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test that load_config() populates bots — from YAML or backward-compat default.]] - rationale - gateway/tests/test_config.py
+- [[TestMCPProxyConfigLoading]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[TestTelegramBotConfigTokenSecretField]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[The real docker container name for this bot — see container_name field.]] - rationale - gateway/ingest_api/bot_config.py
-- [[User's decision on a pending approval request]] - rationale - gateway/ingest_api/models.py
-- [[Validate a WebSocket token (single-use, time-limited).]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[Verify BotConfig.telegram_token_secret field is present and defaults correctly.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
 - [[WebSocket_3]] - code - gateway/ingest_api/routes/approval.py
-- [[WebSocket_4]] - code - gateway/ingest_api/routes/dashboard.py
 - [[WebSocket endpoint for real-time approval notifications      Protocol     1. Cl]] - rationale - gateway/ingest_api/routes/approval.py
-- [[WebSocket for real-time activity feed]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[WebSocket stream specialized for egresssecurity dashboard updates.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[_DropInvalidHTTPRequestFilter]] - code - gateway/ingest_api/lifespan.py
-- [[_build_per_bot_telegram_tokens()]] - code - gateway/ingest_api/lifespan.py
+- [[When agentshroud.yaml declares hermes, load_config() populates it in bots.]] - rationale - gateway/tests/test_config.py
+- [[_bot()_1]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[_bot_service_names() must use each bot's real container name, not a     hardcode]] - rationale - gateway/tests/test_config.py
 - [[_default_mtime returns the file mtime, and -1.0 when the file is absent.]] - rationale - gateway/tests/test_config_hot_reload.py
 - [[_default_mtime()]] - code - gateway/ingest_api/config.py
-- [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
+- [[_ensure_agentshroud_config_resolvable()]] - code - gateway/tests/conftest.py
+- [[_entity_type_mapping()]] - code - gateway/ingest_api/config.py
 - [[_load()]] - code - gateway/tests/test_config_hot_reload.py
-- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
-- [[_validate_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[_load_config()]] - code - gateway/tests/test_config.py
+- [[_run_patch()]] - code - gateway/tests/test_openclaw_chat_api.py
 - [[_write()]] - code - gateway/tests/test_config_hot_reload.py
-- [[activity_websocket()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[apply_reloadable_config()]] - code - gateway/ingest_api/config.py
 - [[approval.py]] - code - gateway/ingest_api/routes/approval.py
 - [[approval_websocket()]] - code - gateway/ingest_api/routes/approval.py
 - [[auth.py]] - code - gateway/ingest_api/auth.py
 - [[auth_dep()_1]] - code - gateway/ingest_api/routes/approval.py
+- [[auth_headers()_2]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[bot_config.py]] - code - gateway/ingest_api/bot_config.py
-- [[check_monitor_mode_warnings()]] - code - gateway/ingest_api/config.py
+- [[client()_10]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[config.py]] - code - gateway/ingest_api/config.py
 - [[config_watcher()]] - code - gateway/ingest_api/config.py
-- [[dashboard.py]] - code - gateway/ingest_api/routes/dashboard.py
-- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
 - [[decide_approval()]] - code - gateway/ingest_api/routes/approval.py
-- [[egress_websocket()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[event_bus.py]] - code - gateway/ingest_api/event_bus.py
+- [[full_pipeline_config()]] - code - gateway/tests/test_security_integration.py
 - [[get_auth_dependency()]] - code - gateway/ingest_api/auth.py
-- [[get_module_mode()]] - code - gateway/ingest_api/config.py
 - [[health.py]] - code - gateway/ingest_api/routes/health.py
 - [[health_check()_1]] - code - gateway/ingest_api/routes/health.py
-- [[health_check_detail()]] - code - gateway/ingest_api/routes/health.py
-- [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
-- [[ledger.py]] - code - gateway/ingest_api/ledger.py
-- [[lifespan()_1]] - code - gateway/ingest_api/lifespan.py
-- [[lifespan.py]] - code - gateway/ingest_api/lifespan.py
 - [[list_pending_approvals()]] - code - gateway/ingest_api/routes/approval.py
-- [[models.py]] - code - gateway/ingest_api/models.py
-- [[prompt_guard.py]] - code - gateway/security/prompt_guard.py
-- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[load_config computes CORS origins from the configured port.]] - rationale - gateway/tests/test_router.py
+- [[load_config()]] - code - gateway/ingest_api/config.py
+- [[mcp_proxy_data is an empty dict when section is absent from YAML.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[mcp_proxy_data is populated from the mcp_proxy YAML section.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[proxy_allowed_domains is empty list when proxy section is absent from YAML.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[proxy_allowed_domains is populated from the proxy.allowed_domains YAML section.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
 - [[reload_config()]] - code - gateway/ingest_api/config.py
 - [[resolve_config_path honors the explicit arg and AGENTSHROUD_CONFIG env.]] - rationale - gateway/tests/test_config_hot_reload.py
 - [[resolve_config_path()]] - code - gateway/ingest_api/config.py
-- [[router.py]] - code - gateway/ingest_api/router.py
-- [[sanitizer.py]] - code - gateway/ingest_api/sanitizer.py
 - [[state.py]] - code - gateway/ingest_api/state.py
 - [[submit_approval_request()]] - code - gateway/ingest_api/routes/approval.py
+- [[test_api_key_secret_rejects_non_secret_names()]] - code - gateway/tests/test_openclaw_chat_api.py
 - [[test_apply_swaps_only_reloadable_fields()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_approval_decision_valid()]] - code - gateway/tests/test_main_simple.py
 - [[test_bot_config_base_url()]] - code - gateway/tests/test_config.py
 - [[test_bot_config_resolved_container_name_defaults_to_agentshroud_id()]] - code - gateway/tests/test_config.py
 - [[test_bot_config_resolved_container_name_uses_explicit_override()]] - code - gateway/tests/test_config.py
+- [[test_bot_service_names_uses_resolved_container_name()]] - code - gateway/tests/test_config.py
+- [[test_canvas_proxy_refuses_openai_surface()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_chat_model_names_the_owner_agent_the_patch_seeds()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_config()_1]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[test_config.py]] - code - gateway/tests/test_config.py
+- [[test_config_defaults()]] - code - gateway/tests/test_config.py
 - [[test_config_hot_reload.py]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_cors_origins_include_configured_port()]] - code - gateway/tests/test_router.py
 - [[test_default_mtime_reads_real_file_and_handles_missing()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_enhanced_status.py]] - code - gateway/tests/test_enhanced_status.py
+- [[test_entity_type_mapping()]] - code - gateway/tests/test_config.py
+- [[test_example_config_routes_openclaw_to_chat_completions()]] - code - gateway/tests/test_openclaw_chat_api.py
 - [[test_field_partition_is_disjoint_and_covers_model()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_load_config()]] - code - gateway/tests/test_config.py
+- [[test_load_config_has_bots()]] - code - gateway/tests/test_config.py
+- [[test_load_config_registers_hermes()]] - code - gateway/tests/test_config.py
+- [[test_mcp_result_endpoint.py]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[test_openclaw_chat_api.py]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_patch_enables_chat_completions_only()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_patch_is_idempotent()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_patch_kill_switch_disables_endpoint()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_payload_uses_target_chat_model()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_register_bots_default_secret_name_unchanged()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_register_bots_reads_named_secret()]] - code - gateway/tests/test_openclaw_chat_api.py
 - [[test_reload_applies_valid_change()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_reload_missing_file_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_reload_no_reloadable_field_changed()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_reload_rejects_invalid_and_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_reload_rejects_schema_violation_and_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_resolve_config_path_explicit_and_env()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_router_config_accepts_docker_service_hostname()]] - code - gateway/tests/test_config.py
+- [[test_router_config_accepts_hermes_hostname()]] - code - gateway/tests/test_config.py
 - [[test_watcher_ignores_missing_file()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_watcher_reloads_on_mtime_change()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_watcher_stops_on_event()]] - code - gateway/tests/test_config_hot_reload.py
@@ -189,100 +170,51 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 55 edges to [[_COMMUNITY_Community 38]]
-- 37 edges to [[_COMMUNITY_Community 1]]
-- 37 edges to [[_COMMUNITY_Community 19]]
-- 30 edges to [[_COMMUNITY_Community 0]]
-- 20 edges to [[_COMMUNITY_Community 1239]]
-- 12 edges to [[_COMMUNITY_Community 26]]
-- 9 edges to [[_COMMUNITY_Community 367]]
-- 8 edges to [[_COMMUNITY_Community 61]]
-- 8 edges to [[_COMMUNITY_Community 373]]
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 8 edges to [[_COMMUNITY_Community 149]]
-- 8 edges to [[_COMMUNITY_Community 344]]
-- 8 edges to [[_COMMUNITY_Community 452]]
-- 7 edges to [[_COMMUNITY_Community 444]]
-- 7 edges to [[_COMMUNITY_Community 278]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 489]]
-- 6 edges to [[_COMMUNITY_Community 987]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 5 edges to [[_COMMUNITY_Community 374]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 1557]]
-- 4 edges to [[_COMMUNITY_Community 1012]]
-- 4 edges to [[_COMMUNITY_Community 153]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 154]]
+- 47 edges to [[_COMMUNITY_Community 38]]
+- 22 edges to [[_COMMUNITY_Community 19]]
+- 19 edges to [[_COMMUNITY_Community 0]]
+- 19 edges to [[_COMMUNITY_Community 26]]
+- 18 edges to [[_COMMUNITY_Community 1239]]
+- 11 edges to [[_COMMUNITY_Community 22]]
+- 9 edges to [[_COMMUNITY_Community 57]]
+- 8 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 1310]]
+- 6 edges to [[_COMMUNITY_Community 198]]
+- 5 edges to [[_COMMUNITY_Community 848]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 444]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 489]]
 - 4 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 848]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 580]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 802]]
-- 3 edges to [[_COMMUNITY_Community 103]]
-- 3 edges to [[_COMMUNITY_Community 199]]
-- 3 edges to [[_COMMUNITY_Community 423]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 969]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 1310]]
-- 2 edges to [[_COMMUNITY_Community 544]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 1236]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 425]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 187]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 255]]
-- 2 edges to [[_COMMUNITY_Community 451]]
-- 2 edges to [[_COMMUNITY_Community 1234]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 272]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 1406]]
-- 1 edge to [[_COMMUNITY_Community 220]]
-- 1 edge to [[_COMMUNITY_Community 540]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 336]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 301]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 596]]
-- 1 edge to [[_COMMUNITY_Community 226]]
-- 1 edge to [[_COMMUNITY_Community 684]]
-- 1 edge to [[_COMMUNITY_Community 277]]
-- 1 edge to [[_COMMUNITY_Community 1339]]
-- 1 edge to [[_COMMUNITY_Community 208]]
-- 1 edge to [[_COMMUNITY_Community 2012]]
-- 1 edge to [[_COMMUNITY_Community 298]]
-- 1 edge to [[_COMMUNITY_Community 191]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 373]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 1680]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 1030]]
+- 2 edges to [[_COMMUNITY_Community 574]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 987]]
+- 1 edge to [[_COMMUNITY_Community 914]]
+- 1 edge to [[_COMMUNITY_Community 711]]
+- 1 edge to [[_COMMUNITY_Community 1096]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 1158]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 367]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 16]]
 - 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[lifespan.py]] - degree 133, connects to 66 communities
-- [[lifespan()_1]] - degree 83, connects to 50 communities
-- [[state.py]] - degree 36, connects to 15 communities
-- [[_DropInvalidHTTPRequestFilter]] - degree 15, connects to 10 communities
-- [[FastAPI_1]] - degree 11, connects to 9 communities
+- [[state.py]] - degree 36, connects to 17 communities
+- [[load_config()]] - degree 51, connects to 14 communities
+- [[BotConfig]] - degree 37, connects to 11 communities
+- [[config.py]] - degree 35, connects to 9 communities
+- [[GatewayConfig_1]] - degree 63, connects to 8 communities

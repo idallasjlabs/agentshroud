@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "Community 9"
+community: "Community 6"
 location: "L589"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_6
 ---
 
 # Return per-user tool denial counts since last restart (V9-2: SOC correlation).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_denial_counts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

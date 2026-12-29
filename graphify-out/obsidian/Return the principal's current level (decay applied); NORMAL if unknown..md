@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "rationale"
-community: "Community 2018"
+community: "Community 427"
 location: "L324"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2018
+  - community/Community_427
 ---
 
 # Return the principal's current level (decay applied); NORMAL if unknown.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.level_of()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2018
+#graphify/rationale #graphify/EXTRACTED #community/Community_427

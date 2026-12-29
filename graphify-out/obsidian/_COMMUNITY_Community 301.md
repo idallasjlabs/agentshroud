@@ -1,22 +1,27 @@
 ---
 type: community
-members: 19
+members: 24
 ---
 
 # Community 301
 
-**Members:** 19 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.__init__()_96]] - code - gateway/security/falco_monitor.py
-- [[._handle_critical()]] - code - gateway/security/falco_monitor.py
-- [[._process_new_alerts()]] - code - gateway/security/falco_monitor.py
-- [[.run()_9]] - code - gateway/security/falco_monitor.py
+- [[.process_inbound()_6]] - code - gateway/tests/test_progressive_lockdown.py
 - [[.stop()_10]] - code - gateway/security/falco_monitor.py
+- [[.test_attach_lockdown_replaces_instance()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_falco_critical_escalates_instance_shared_with_telegram()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_proxy_falls_back_to_private_instance_when_standalone()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_proxy_uses_injected_instance()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[FakePipelineResult]] - code - gateway/tests/test_progressive_lockdown.py
 - [[FalcoAlertWatcher]] - code - gateway/security/falco_monitor.py
-- [[Path_13]] - code - gateway/security/falco_monitor.py
-- [[Poll Falco alert files until stopped.]] - rationale - gateway/security/falco_monitor.py
+- [[PassthroughPipeline]] - code - gateway/tests/test_progressive_lockdown.py
 - [[Tail Falco alert files and trigger progressive lockdown on CRITICAL alerts.]] - rationale - gateway/security/falco_monitor.py
+- [[TelegramAPIProxy_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestLifespanWiring]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestTelegramProxyInjection]] - code - gateway/tests/test_progressive_lockdown.py
 - [[Watcher works without a lockdown module — only logs.]] - rationale - gateway/tests/test_falco_watcher.py
 - [[_make_alert()]] - code - gateway/tests/test_falco_watcher.py
 - [[test_critical_alert_triggers_lockdown()]] - code - gateway/tests/test_falco_watcher.py
@@ -36,18 +41,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 886]]
-- 5 edges to [[_COMMUNITY_Community 122]]
-- 4 edges to [[_COMMUNITY_Community 580]]
-- 4 edges to [[_COMMUNITY_Community 226]]
+- 13 edges to [[_COMMUNITY_Community 122]]
+- 12 edges to [[_COMMUNITY_Community 226]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 198]]
+- 4 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 784]]
-- 1 edge to [[_COMMUNITY_Community 585]]
 - 1 edge to [[_COMMUNITY_Community 924]]
 - 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[FalcoAlertWatcher]] - degree 34, connects to 7 communities
-- [[._process_new_alerts()]] - degree 4, connects to 1 community
-- [[test_critical_alert_triggers_lockdown()]] - degree 4, connects to 1 community
-- [[._handle_critical()]] - degree 3, connects to 1 community
-- [[Path_13]] - degree 2, connects to 1 community
+- [[FalcoAlertWatcher]] - degree 34, connects to 6 communities
+- [[PassthroughPipeline]] - degree 11, connects to 4 communities
+- [[TelegramAPIProxy_1]] - degree 11, connects to 4 communities
+- [[TestTelegramProxyInjection]] - degree 8, connects to 4 communities
+- [[TestLifespanWiring]] - degree 7, connects to 4 communities

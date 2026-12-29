@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Any_71]] - `references` [EXTRACTED]
-- [[Path_22]] - `references` [EXTRACTED]
+- [[Path_23]] - `references` [EXTRACTED]
 - [[Read Wazuh alerts from the alert directory.      Args         alert_dir Direct]] - `rationale_for` [EXTRACTED]
 - [[datetime_6]] - `references` [EXTRACTED]
 - [[get_falco_summary()]] - `calls` [EXTRACTED]

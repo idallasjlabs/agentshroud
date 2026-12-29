@@ -1,65 +1,53 @@
 ---
 type: community
-members: 52
+members: 40
 ---
 
 # Community 60
 
-**Members:** 52 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[.send_json()]] - code - gateway/tests/test_approval_queue.py
-- [[A WebSocket stand-in whose send_json never returns — models a dead     client (c]] - rationale - gateway/tests/test_approval_queue.py
-- [[Create approval queue configuration for testing]] - rationale - gateway/tests/test_approval_queue.py
-- [[Create approval queue instance for testing]] - rationale - gateway/tests/test_approval_queue.py
-- [[Queue should restore persisted items from store file on startup.]] - rationale - gateway/tests/test_approval_queue.py
-- [[Queue store file should persist items and status transitions.]] - rationale - gateway/tests/test_approval_queue.py
-- [[SCRUM-110 cleanup_decided() must persist the removal, not just mutate     the i]] - rationale - gateway/tests/test_approval_queue.py
-- [[SCRUM-110 writes go through a temp file + os.replace so a crash     mid-write c]] - rationale - gateway/tests/test_approval_queue.py
-- [[SCRUM-154 a dead WebSocket client must never wedge the approval lock.      subm]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test WebSocket client disconnection]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test approving a pending request]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test deciding on already-decided request raises ValueError]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test deciding on an expired request raises ValueError]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test deciding on nonexistent request raises KeyError]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test getting a specific item by ID]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test getting all pending requests]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test getting nonexistent item returns None]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test rejecting a pending request]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test submitting an approval request]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test that concurrent decision attempts are handled correctly]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test that get_pending excludes decided requests]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test that requests expire after timeout]] - rationale - gateway/tests/test_approval_queue.py
-- [[_HangingWebSocket]] - code - gateway/tests/test_approval_queue.py
-- [[approval_queue()]] - code - gateway/tests/test_approval_queue.py
-- [[broadcast() bounds each client's send with a timeout — defense in     depth so a]] - rationale - gateway/tests/test_approval_queue.py
-- [[cleanup_decided() must not remove pending items regardless of age.]] - rationale - gateway/tests/test_approval_queue.py
-- [[cleanup_decided() should not remove decided items newer than threshold.]] - rationale - gateway/tests/test_approval_queue.py
-- [[cleanup_decided() should remove approvedrejected items older than threshold.]] - rationale - gateway/tests/test_approval_queue.py
-- [[queue_config()]] - code - gateway/tests/test_approval_queue.py
-- [[test_approval_queue.py]] - code - gateway/tests/test_approval_queue.py
-- [[test_broadcast_does_not_hang_forever_on_dead_client()]] - code - gateway/tests/test_approval_queue.py
-- [[test_cleanup_decided_keeps_pending_items()]] - code - gateway/tests/test_approval_queue.py
-- [[test_cleanup_decided_keeps_recent_decided_items()]] - code - gateway/tests/test_approval_queue.py
-- [[test_cleanup_decided_persists_removal_to_disk()]] - code - gateway/tests/test_approval_queue.py
-- [[test_cleanup_decided_removes_old_decided_items()]] - code - gateway/tests/test_approval_queue.py
-- [[test_concurrent_decisions()]] - code - gateway/tests/test_approval_queue.py
-- [[test_decide_already_decided()]] - code - gateway/tests/test_approval_queue.py
-- [[test_decide_approval_approve()]] - code - gateway/tests/test_approval_queue.py
-- [[test_decide_approval_reject()]] - code - gateway/tests/test_approval_queue.py
-- [[test_decide_expired_request()]] - code - gateway/tests/test_approval_queue.py
-- [[test_decide_nonexistent_request()]] - code - gateway/tests/test_approval_queue.py
-- [[test_get_item()]] - code - gateway/tests/test_approval_queue.py
-- [[test_get_item_nonexistent()]] - code - gateway/tests/test_approval_queue.py
-- [[test_get_pending()]] - code - gateway/tests/test_approval_queue.py
-- [[test_get_pending_excludes_decided()]] - code - gateway/tests/test_approval_queue.py
-- [[test_persist_pending_store_writes_atomically()]] - code - gateway/tests/test_approval_queue.py
-- [[test_request_expiration()]] - code - gateway/tests/test_approval_queue.py
-- [[test_store_persists_submit_and_decision()]] - code - gateway/tests/test_approval_queue.py
-- [[test_store_restores_items_on_init()]] - code - gateway/tests/test_approval_queue.py
-- [[test_submit_approval_request()]] - code - gateway/tests/test_approval_queue.py
-- [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - code - gateway/tests/test_approval_queue.py
-- [[test_websocket_disconnect()]] - code - gateway/tests/test_approval_queue.py
+- [[._event_fan_out()]] - code - gateway/soc/websocket.py
+- [[._keepalive_loop()]] - code - gateway/soc/websocket.py
+- [[._make_handler()]] - code - gateway/tests/test_soc_websocket.py
+- [[._matches()]] - code - gateway/tests/test_soc_websocket.py
+- [[._send_event()]] - code - gateway/soc/websocket.py
+- [[.run()_10]] - code - gateway/soc/websocket.py
+- [[.test_details_excludes_reserved_keys()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_edge_gateway_event_is_forwarded()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_egress_denied()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_event_type_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_fan_out_honours_edge_subscription()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_import()_1]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_instantiate()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_invalid_dict_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_legacy_inbound_blocked()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_message_fallback_for_summary()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_multi_subscription()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_no_subscription_accepts_log_event()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_no_subscription_accepts_security_event()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_preserves_severity()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_returns_none_on_bad_input()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_security_event()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_source_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_subscription_filters_correctly()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_type_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_unknown_severity_defaults_to_info()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_unmapped_gateway_event_still_dropped()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_wsevent_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[Convert an EventBus item to WSEvent, return None if conversion fails.]] - rationale - gateway/soc/websocket.py
+- [[Main connection loop.]] - rationale - gateway/soc/websocket.py
+- [[Replicate the filter logic from _event_fan_out.]] - rationale - gateway/tests/test_soc_websocket.py
+- [[SOCWebSocketHandler_2]] - code - gateway/tests/test_soc_websocket.py
+- [[Subscribe to EventBus and forward matching events to the client.]] - rationale - gateway/soc/websocket.py
+- [[Test event filtering via the subscriptions set (mirrors _event_fan_out logic).]] - rationale - gateway/tests/test_soc_websocket.py
+- [[TestCoerceToWSEvent]] - code - gateway/tests/test_soc_websocket.py
+- [[TestCoerceToWSEventExtra]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestEdgeEventOverWebSocket]] - code - gateway/tests/test_soc_edge.py
+- [[TestSOCWebSocketHandlerImport]] - code - gateway/tests/test_soc_websocket.py
+- [[TestSubscriptionFilter]] - code - gateway/tests/test_soc_websocket.py
+- [[_coerce_to_ws_event()]] - code - gateway/soc/websocket.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,13 +57,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 1239]]
-- 7 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 15]]
+- 21 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 198]]
+- 2 edges to [[_COMMUNITY_Community 444]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 226]]
+- 1 edge to [[_COMMUNITY_Community 392]]
 
 ## Top bridge nodes
-- [[test_approval_queue.py]] - degree 30, connects to 3 communities
-- [[_HangingWebSocket]] - degree 8, connects to 2 communities
-- [[test_store_persists_submit_and_decision()]] - degree 4, connects to 2 communities
-- [[test_cleanup_decided_persists_removal_to_disk()]] - degree 4, connects to 2 communities
-- [[test_persist_pending_store_writes_atomically()]] - degree 4, connects to 2 communities
+- [[TestEdgeEventOverWebSocket]] - degree 13, connects to 5 communities
+- [[_coerce_to_ws_event()]] - degree 24, connects to 3 communities
+- [[.test_fan_out_honours_edge_subscription()]] - degree 4, connects to 3 communities
+- [[TestSubscriptionFilter]] - degree 9, connects to 2 communities
+- [[TestCoerceToWSEvent]] - degree 7, connects to 2 communities

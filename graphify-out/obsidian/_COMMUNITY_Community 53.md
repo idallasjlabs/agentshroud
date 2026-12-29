@@ -82,17 +82,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 81]]
 - 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 585]]
-- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 752]]
 - 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[DelegationPrivilege]] - degree 25, connects to 6 communities
+- [[DelegationPrivilege]] - degree 25, connects to 5 communities
 - [[DelegationManager]] - degree 25, connects to 1 community
 - [[DelegationError]] - degree 14, connects to 1 community
 - [[delegation.py]] - degree 5, connects to 1 community

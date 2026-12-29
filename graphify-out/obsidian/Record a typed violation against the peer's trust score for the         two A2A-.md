@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/a2a_proxy.py"
 type: "rationale"
-community: "Community 227"
+community: "Community 1608"
 location: "L370"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_227
+  - community/Community_1608
 ---
 
 # Record a typed violation against the peer's trust score for the         two A2A-
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._record_trust_violation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_227
+#graphify/rationale #graphify/EXTRACTED #community/Community_1608

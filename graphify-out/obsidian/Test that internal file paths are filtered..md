@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 2157"
+community: "Community 104"
 location: "L195"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2157
+  - community/Community_104
 ---
 
 # Test that internal file paths are filtered.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_operational_path_filtering()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2157
+#graphify/rationale #graphify/EXTRACTED #community/Community_104

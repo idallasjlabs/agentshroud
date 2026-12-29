@@ -1,16 +1,18 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 926
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[Dev on 2026-12-10 a metric-less route on a dead col0 was beating eth0.]] - rationale - gateway/tests/test_colima_firewall_route.py
 - [[Interface of the default route the kernel would use.]] - rationale - gateway/tests/test_colima_firewall_route.py
+- [[SOC 2 Trust Service Criteria compliance coverage report.      Maps active AgentS]] - rationale - gateway/ingest_api/main.py
 - [[_active()]] - code - gateway/tests/test_colima_firewall_route.py
+- [[get_soc2_compliance_report()]] - code - gateway/ingest_api/main.py
 - [[run()_3]] - code - gateway/tests/test_colima_firewall_route.py
 - [[test_colima_firewall_route.py]] - code - gateway/tests/test_colima_firewall_route.py
 - [[test_healthy_vm_is_left_alone()]] - code - gateway/tests/test_colima_firewall_route.py
@@ -30,7 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[_active()]] - degree 6, connects to 1 community
+- [[get_soc2_compliance_report()]] - degree 4, connects to 2 communities

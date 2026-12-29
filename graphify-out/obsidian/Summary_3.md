@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 839"
-location: "L175"
+community: "Community 250"
+location: "L198"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_839
+  - community/Community_250
 ---
 
 # Summary
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1.5.2 (2026-08-23)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_839
+#graphify/document #graphify/EXTRACTED #community/Community_250

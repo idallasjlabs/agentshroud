@@ -1,36 +1,37 @@
 ---
 type: community
-members: 23
+members: 24
 ---
 
 # Community 176
 
-**Members:** 23 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.setup_method()_27]] - code - gateway/tests/test_security_hardening.py
-- [[.test_base64_encoded_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_benign_base64()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_clean_input()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_combined_attack_high_score()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_custom_pattern()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_dan_jailbreak()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_delimiter_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_empty_input()_3]] - code - gateway/tests/test_security_hardening.py
-- [[.test_forget_everything()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_ignore_instructions()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_indirect_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_new_instructions_override()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_none_input()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_prompt_extraction()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_prompt_leak_question()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_role_reassignment()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_rtl_override()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_sanitized_output()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_unicode_zero_width()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_warn_threshold()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_xml_tag_injection()_1]] - code - gateway/tests/test_security_hardening.py
-- [[TestPromptGuard_1]] - code - gateway/tests/test_security_hardening.py
+- [[.__init__()_90]] - code - gateway/security/egress_approval.py
+- [[._load_rules()]] - code - gateway/security/egress_approval.py
+- [[.approval_queue()]] - code - gateway/tests/test_egress_approval.py
+- [[.get_all_rules()]] - code - gateway/security/egress_approval.py
+- [[.get_decision_log()]] - code - gateway/security/egress_approval.py
+- [[.get_emergency_status()]] - code - gateway/security/egress_approval.py
+- [[.get_pending_requests()]] - code - gateway/security/egress_approval.py
+- [[.log_external_decision()]] - code - gateway/security/egress_approval.py
+- [[.mock_app_state()]] - code - gateway/tests/test_egress_approval.py
+- [[.set_emergency_block_all()]] - code - gateway/security/egress_approval.py
+- [[.set_event_bus()_1]] - code - gateway/security/egress_approval.py
+- [[Create EgressApprovalQueue instance for testing.]] - rationale - gateway/tests/test_egress_approval.py
+- [[EgressApprovalQueue]] - code - gateway/security/egress_approval.py
+- [[Enabledisable emergency global egress deny.]] - rationale - gateway/security/egress_approval.py
+- [[Get all rules (permanent and session) with scope information.]] - rationale - gateway/security/egress_approval.py
+- [[Get emergency block-all state.]] - rationale - gateway/security/egress_approval.py
+- [[Get list of pending approval requests.]] - rationale - gateway/security/egress_approval.py
+- [[Initialize the approval queue.          Args             rules_file Path to pe]] - rationale - gateway/security/egress_approval.py
+- [[Load rules from persistent storage.]] - rationale - gateway/security/egress_approval.py
+- [[Log an automatic allowdeny from EgressFilter.check() (non-interactive).]] - rationale - gateway/security/egress_approval.py
+- [[Mock app_state with egress approval queue.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Return recent approvaldenial decisions (CC-40).]] - rationale - gateway/security/egress_approval.py
+- [[Set optional event bus for approval telemetry.]] - rationale - gateway/security/egress_approval.py
+- [[Thread-safe asyncio queue for managing egress approval requests.      Features]] - rationale - gateway/security/egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,17 +41,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 367]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 969]]
+- 7 edges to [[_COMMUNITY_Community 451]]
+- 6 edges to [[_COMMUNITY_Community 792]]
+- 5 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 2018]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
 
 ## Top bridge nodes
-- [[TestPromptGuard_1]] - degree 40, connects to 8 communities
-- [[.test_custom_pattern()]] - degree 3, connects to 2 communities
-- [[.setup_method()_27]] - degree 2, connects to 1 community
-- [[.test_warn_threshold()]] - degree 2, connects to 1 community
+- [[EgressApprovalQueue]] - degree 31, connects to 6 communities
+- [[._load_rules()]] - degree 6, connects to 3 communities
+- [[.get_all_rules()]] - degree 3, connects to 1 community
+- [[.approval_queue()]] - degree 3, connects to 1 community
+- [[.mock_app_state()]] - degree 3, connects to 1 community

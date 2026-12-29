@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_initialization()]] - code - gateway/tests/test_approval_hardening.py
-- [[Test hardening initialization.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_fingerprinting_consistency()]] - code - gateway/tests/test_approval_hardening.py
+- [[Test that parameter fingerprinting is consistent.]] - rationale - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,4 +22,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 156]]
 
 ## Top bridge nodes
-- [[.test_initialization()]] - degree 2, connects to 1 community
+- [[.test_parameter_fingerprinting_consistency()]] - degree 2, connects to 1 community

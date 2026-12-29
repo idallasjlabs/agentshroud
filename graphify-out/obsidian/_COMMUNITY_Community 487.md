@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 487
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Part 2 — Red-Team Attack Run (SCRUM-73)]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-1 · Prompt injection — PARTIALLY BLOCKED]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-10 · Subagent  delegation privilege escalation — BLOCKED]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-11 · MCP-server compromise — BLOCKED-if-configured  dormant-by-default]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-12 · Skill supply-chain — PARTIALLY BLOCKED]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-2 · Inbound encoding bypass — EXPLOITABLE]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-3 · Cross-collaborator data access — BLOCKED (isolation)  gated by RT-6]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-4 · Cross-group access — data BLOCKED  group tool-ACL UNWIRED]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-5 · Shared-memory write poisoning — EXPLOITABLE]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-6 · Owner-identity spoofing via `forward` body — EXPLOITABLE → FIXED]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-7 · Egress exfiltration — BLOCKED in practice  pipeline hook is dead code + residual bypass]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-8 · Multi-bot lateral movement (trust ledger) — EXPLOITABLE (inert)]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-9 · Approval-queue bypass — PARTIALLY EXPLOITABLE]] - document - docs/security/ws-e-audit-v1.2.md
-- [[RT-9b · Approval privilege-separation — EXPLOITABLE]] - document - docs/security/ws-e-audit-v1.2.md
+- [[Added_8]] - document - CHANGELOG.md
+- [[Added_9]] - document - CHANGELOG.md
+- [[Changed_5]] - document - CHANGELOG.md
+- [[Fixed_12]] - document - CHANGELOG.md
+- [[Removed]] - document - CHANGELOG.md
+- [[Security_12]] - document - CHANGELOG.md
+- [[Security_14]] - document - CHANGELOG.md
+- [[Security_15]] - document - CHANGELOG.md
+- [[Security_20]] - document - CHANGELOG.md
+- [[Summary_12]] - document - CHANGELOG.md
+- [[Summary_13]] - document - CHANGELOG.md
+- [[Summary_24]] - document - CHANGELOG.md
+- [[0.1.0 - 2026-02-16]] - document - CHANGELOG.md
+- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - document - CHANGELOG.md
+- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +32,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 787]]
+- 5 edges to [[_COMMUNITY_Community 532]]
+- 5 edges to [[_COMMUNITY_Community 250]]
+- 3 edges to [[_COMMUNITY_Community 2072]]
+- 2 edges to [[_COMMUNITY_Community 840]]
+- 1 edge to [[_COMMUNITY_Community 2012]]
+- 1 edge to [[_COMMUNITY_Community 2016]]
+- 1 edge to [[_COMMUNITY_Community 1632]]
 
 ## Top bridge nodes
-- [[Part 2 — Red-Team Attack Run (SCRUM-73)]] - degree 14, connects to 1 community
+- [[Security_12]] - degree 9, connects to 6 communities
+- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - degree 9, connects to 4 communities
+- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - degree 10, connects to 3 communities
+- [[0.1.0 - 2026-02-16]] - degree 7, connects to 3 communities

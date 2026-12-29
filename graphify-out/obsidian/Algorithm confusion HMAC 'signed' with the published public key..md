@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "rationale"
-community: "Community 544"
+community: "Community 198"
 location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/Community_198
 ---
 
 # Algorithm confusion: HMAC 'signed' with the published public key.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_hs256_signed_with_public_key()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_544
+#graphify/rationale #graphify/EXTRACTED #community/Community_198

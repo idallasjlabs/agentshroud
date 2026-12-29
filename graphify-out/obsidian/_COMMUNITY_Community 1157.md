@@ -36,7 +36,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 444]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 969]]
 
 ## Top bridge nodes
 - [[test_e2e.py]] - degree 11, connects to 3 communities

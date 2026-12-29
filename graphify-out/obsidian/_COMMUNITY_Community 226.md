@@ -49,28 +49,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 1239]]
+- 12 edges to [[_COMMUNITY_Community 301]]
+- 10 edges to [[_COMMUNITY_Community 427]]
+- 9 edges to [[_COMMUNITY_Community 1239]]
 - 9 edges to [[_COMMUNITY_Community 122]]
 - 9 edges to [[_COMMUNITY_Community 784]]
-- 9 edges to [[_COMMUNITY_Community 489]]
-- 8 edges to [[_COMMUNITY_Community 427]]
-- 8 edges to [[_COMMUNITY_Community 886]]
-- 7 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 431]]
+- 7 edges to [[_COMMUNITY_Community 544]]
 - 6 edges to [[_COMMUNITY_Community 81]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 301]]
-- 4 edges to [[_COMMUNITY_Community 544]]
-- 3 edges to [[_COMMUNITY_Community 71]]
+- 6 edges to [[_COMMUNITY_Community 67]]
+- 6 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 198]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 61]]
 - 2 edges to [[_COMMUNITY_Community 2017]]
-- 2 edges to [[_COMMUNITY_Community 2018]]
-- 1 edge to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 924]]
-- 1 edge to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[ProgressiveLockdown]] - degree 110, connects to 18 communities
+- [[ProgressiveLockdown]] - degree 110, connects to 17 communities
 - [[TestProgressiveLockdownUnit]] - degree 16, connects to 4 communities
 - [[TestEscalateTo]] - degree 12, connects to 4 communities
 - [[TestConcurrency]] - degree 7, connects to 4 communities

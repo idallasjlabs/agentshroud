@@ -44,17 +44,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 13 edges to [[_COMMUNITY_Community 301]]
 - 9 edges to [[_COMMUNITY_Community 226]]
-- 8 edges to [[_COMMUNITY_Community 886]]
 - 6 edges to [[_COMMUNITY_Community 81]]
-- 5 edges to [[_COMMUNITY_Community 301]]
-- 5 edges to [[_COMMUNITY_Community 1239]]
+- 5 edges to [[_COMMUNITY_Community 198]]
 - 2 edges to [[_COMMUNITY_Community 784]]
 - 2 edges to [[_COMMUNITY_Community 924]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[test_progressive_lockdown.py]] - degree 23, connects to 8 communities
+- [[test_progressive_lockdown.py]] - degree 23, connects to 7 communities
 - [[TestLockedCommand]] - degree 10, connects to 4 communities
 - [[TestUnlockCommand]] - degree 10, connects to 4 communities
 - [[TestSuspendedDropNotice]] - degree 9, connects to 4 communities

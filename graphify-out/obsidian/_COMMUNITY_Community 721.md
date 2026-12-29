@@ -34,7 +34,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 580]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
 - [[TestStartupScannerKeying]] - degree 11, connects to 2 communities

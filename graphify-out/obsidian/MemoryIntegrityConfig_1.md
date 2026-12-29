@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "Community 344"
+community: "Community 450"
 location: "L65"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_344
+  - community/Community_450
 ---
 
 # MemoryIntegrityConfig
@@ -15,4 +15,4 @@ tags:
 - [[.__init__()_111]] - `references` [EXTRACTED]
 - [[MemoryIntegrityConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_344
+#graphify/code #graphify/INFERRED #community/Community_450

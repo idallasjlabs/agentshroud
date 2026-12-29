@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 1632
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[._get_hmac_key()]] - code - gateway/security/prompt_guard.py
-- [[.register_system_prompt()]] - code - gateway/security/prompt_guard.py
-- [[.verify_system_prompt()]] - code - gateway/security/prompt_guard.py
-- [[Compute and return an HMAC-SHA256 fingerprint for the system prompt.]] - rationale - gateway/security/prompt_guard.py
-- [[Return HMAC key env var preferred, session-scoped random fallback.]] - rationale - gateway/security/prompt_guard.py
-- [[Return True if prompt_text matches the stored HMAC fingerprint.]] - rationale - gateway/security/prompt_guard.py
+- [[Added_12]] - document - CHANGELOG.md
+- [[Changed_7]] - document - CHANGELOG.md
+- [[Fixed_15]] - document - CHANGELOG.md
+- [[Security_16]] - document - CHANGELOG.md
+- [[Summary_18]] - document - CHANGELOG.md
+- [[Tests_4]] - document - CHANGELOG.md
+- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 802]]
+- 2 edges to [[_COMMUNITY_Community 532]]
+- 2 edges to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 2072]]
+- 1 edge to [[_COMMUNITY_Community 840]]
+- 1 edge to [[_COMMUNITY_Community 487]]
+- 1 edge to [[_COMMUNITY_Community 839]]
 
 ## Top bridge nodes
-- [[.register_system_prompt()]] - degree 4, connects to 2 communities
-- [[.verify_system_prompt()]] - degree 4, connects to 2 communities
-- [[._get_hmac_key()]] - degree 4, connects to 1 community
+- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - degree 14, connects to 6 communities

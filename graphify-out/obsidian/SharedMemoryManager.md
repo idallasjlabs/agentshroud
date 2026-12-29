@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/shared_memory.py"
 type: "code"
-community: "Community 95"
+community: "Community 11"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_95
+  - community/Community_11
 ---
 
 # SharedMemoryManager
@@ -69,4 +69,4 @@ tags:
 - [[test_shared_memory.py]] - `imports` [EXTRACTED]
 - [[test_shared_memory_write_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_95
+#graphify/code #graphify/INFERRED #community/Community_11

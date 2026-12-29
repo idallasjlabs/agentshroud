@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "rationale"
-community: "Community 298"
+community: "Community 2116"
 location: "L159"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/Community_2116
 ---
 
 # WebSocket /ws/activity receives emitted events
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_activity_receives_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_298
+#graphify/rationale #graphify/EXTRACTED #community/Community_2116

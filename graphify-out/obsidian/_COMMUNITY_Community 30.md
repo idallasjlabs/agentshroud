@@ -1,19 +1,22 @@
 ---
 type: community
-members: 100
+members: 107
 ---
 
 # Community 30
 
-**Members:** 100 nodes
+**Members:** 107 nodes
 
 ## Members
 - [[.__aenter__()_3]] - code - gateway/tests/test_llm_proxy.py
+- [[.__aenter__()_4]] - code - gateway/tests/test_llm_proxy.py
 - [[.__aexit__()_3]] - code - gateway/tests/test_llm_proxy.py
+- [[.__aexit__()_4]] - code - gateway/tests/test_llm_proxy.py
 - [[.__init__()_42]] - code - gateway/proxy/llm_proxy.py
 - [[.__init__()_194]] - code - gateway/tests/test_llm_proxy.py
 - [[.__init__()_195]] - code - gateway/tests/test_llm_proxy.py
 - [[.__init__()_196]] - code - gateway/tests/test_llm_proxy.py
+- [[.__init__()_197]] - code - gateway/tests/test_llm_proxy.py
 - [[.aiter_bytes()]] - code - gateway/tests/test_llm_proxy.py
 - [[.aread()]] - code - gateway/tests/test_llm_proxy.py
 - [[.block_credentials()_1]] - code - gateway/tests/test_llm_proxy.py
@@ -22,6 +25,7 @@ members: 100
 - [[.get_stats()_4]] - code - gateway/proxy/llm_proxy.py
 - [[.inject_headers()]] - code - gateway/tests/test_llm_proxy.py
 - [[.sanitize()_3]] - code - gateway/tests/test_llm_proxy.py
+- [[.stream()]] - code - gateway/tests/test_llm_proxy.py
 - [[A cloud 400 that is NOT a quota wall must surface as a 400, not a 200.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[A known secret value echoed in a streaming delta must be scrubbed.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Allowed tool blocks must pass through unchanged.]] - rationale - gateway/tests/test_llm_proxy.py
@@ -32,6 +36,7 @@ members: 100
 - [[Events from 'unknown' user_id must not be blocked (not authenticated).]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Existing callers (with_head=False) keep getting bytes only — no StreamHead.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Fake CredentialInjector that records inject_headers calls and applies Anthropic]] - rationale - gateway/tests/test_llm_proxy.py
+- [[First item yielded by proxy_messages_streaming(with_head=True).      Carries the]] - rationale - gateway/proxy/llm_proxy.py
 - [[If openai_to_gemini_request raises, the request must still be     forwarded (unm]] - rationale - gateway/tests/test_gemini_via_openai_path.py
 - [[LLMProxy]] - code - gateway/proxy/llm_proxy.py
 - [[LM Studio down → 503 backend_unavailable with LM Studio hint.]] - rationale - gateway/tests/test_llm_proxy.py
@@ -47,10 +52,12 @@ members: 100
 - [[Repeated connect failures log one WARNING per window, not per request.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Return a monkeypatched urlopen that captures the Request headers.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Same regression as test_proxy_messages_strips_openai_local_prefix_and_routes_to_]] - rationale - gateway/tests/test_llm_proxy.py
+- [[StreamHead]] - code - gateway/proxy/llm_proxy.py
 - [[Streaming Anthropic request triggers inject_headers before httpx connects.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[The combined path v1chatcompletions with model=gemini- must end     up POST]] - rationale - gateway/tests/test_gemini_via_openai_path.py
 - [[_FakeSanitizer]] - code - gateway/tests/test_llm_proxy.py
 - [[_FakeToolACL]] - code - gateway/tests/test_llm_proxy.py
+- [[_HeadFakeClient]] - code - gateway/tests/test_llm_proxy.py
 - [[_HeadFakeResponse]] - code - gateway/tests/test_llm_proxy.py
 - [[_TrackingInjector]] - code - gateway/tests/test_llm_proxy.py
 - [[_flux_transport()]] - code - gateway/tests/test_llm_proxy.py
@@ -118,23 +125,24 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 28 edges to [[_COMMUNITY_Community 20]]
+- 14 edges to [[_COMMUNITY_Community 44]]
 - 8 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 105]]
+- 4 edges to [[_COMMUNITY_Community 105]]
 - 3 edges to [[_COMMUNITY_Community 188]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 585]]
+- 3 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 1558]]
+- 2 edges to [[_COMMUNITY_Community 18]]
 - 2 edges to [[_COMMUNITY_Community 1226]]
-- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 1732]]
+- 1 edge to [[_COMMUNITY_Community 1557]]
+- 1 edge to [[_COMMUNITY_Community 1336]]
 - 1 edge to [[_COMMUNITY_Community 2065]]
-- 1 edge to [[_COMMUNITY_Community 192]]
 - 1 edge to [[_COMMUNITY_Community 1088]]
 
 ## Top bridge nodes
-- [[LLMProxy]] - degree 82, connects to 12 communities
-- [[test_llm_proxy.py]] - degree 55, connects to 3 communities
-- [[_FakeSanitizer]] - degree 25, connects to 1 community
-- [[_TrackingInjector]] - degree 10, connects to 1 community
-- [[_FakeToolACL]] - degree 9, connects to 1 community
+- [[LLMProxy]] - degree 82, connects to 10 communities
+- [[StreamHead]] - degree 25, connects to 5 communities
+- [[test_llm_proxy.py]] - degree 55, connects to 1 community
+- [[test_scan_request_data_scans_messages_without_name_error()]] - degree 4, connects to 1 community
+- [[test_proxy_image_generation_forwards_with_local_key_and_clamped_size()]] - degree 3, connects to 1 community

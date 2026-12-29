@@ -1,31 +1,23 @@
 ---
 type: community
-members: 18
+members: 10
 ---
 
 # Community 915
 
-**Members:** 18 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.test_conversation_histories_are_bot_scoped()]] - code - gateway/tests/test_session_manager.py
-- [[.test_default_bot_id_is_openclaw()]] - code - gateway/tests/test_session_manager.py
-- [[.test_different_bots_get_different_memory_files()]] - code - gateway/tests/test_session_manager.py
-- [[.test_different_bots_get_different_workspace_dirs()]] - code - gateway/tests/test_session_manager.py
-- [[.test_invalid_bot_id_rejected()]] - code - gateway/tests/test_session_manager.py
-- [[.test_lazy_migration_copies_legacy_memory()]] - code - gateway/tests/test_session_manager.py
-- [[.test_legacy_session_promoted_on_load()]] - code - gateway/tests/test_session_manager.py
-- [[.test_long_bot_id_rejected()]] - code - gateway/tests/test_session_manager.py
-- [[.test_same_bot_same_user_returns_same_session()]] - code - gateway/tests/test_session_manager.py
-- [[.test_session_bot_id_stored_correctly()]] - code - gateway/tests/test_session_manager.py
-- [[.test_session_context_includes_bot_id()]] - code - gateway/tests/test_session_manager.py
-- [[.test_session_registry_uses_compound_key()]] - code - gateway/tests/test_session_manager.py
-- [[.test_workspace_paths_under_bot_namespace()]] - code - gateway/tests/test_session_manager.py
-- [[Existing plain user_id keys (no separator) are promoted to useropenclaw.]] - rationale - gateway/tests/test_session_manager.py
-- [[If legacy users{uid}MEMORY.md exists, first openclaw session copies it.]] - rationale - gateway/tests/test_session_manager.py
-- [[TestMultiBotIsolation]] - code - gateway/tests/test_session_manager.py
-- [[Verify that different bots get independent workspaces per user.]] - rationale - gateway/tests/test_session_manager.py
-- [[openclaw and hermes sessions for the same user must not share a directory.]] - rationale - gateway/tests/test_session_manager.py
+- [[.test_default_format_for_pipe()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_is_tty_and_default_format_for_tty()]] - code - gateway/tests/test_cli_coverage.py
+- [[AgentShroud SOC CLI — Shared Command Layer.]] - rationale - gateway/cli/main.py
+- [[CIS Docker Benchmark checks for this container.]] - rationale - gateway/ingest_api/main.py
+- [[_default_format()]] - code - gateway/cli/main.py
+- [[_is_tty()]] - code - gateway/cli/main.py
+- [[add()]] - code - gateway/cli/main.py
+- [[cli()]] - code - gateway/cli/main.py
+- [[main()_11]] - code - gateway/cli/main.py
+- [[run_cis_benchmark()]] - code - gateway/ingest_api/main.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +27,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 541]]
+- 8 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 273]]
+- 1 edge to [[_COMMUNITY_Community 270]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[TestMultiBotIsolation]] - degree 17, connects to 2 communities
-- [[.test_legacy_session_promoted_on_load()]] - degree 3, connects to 1 community
-- [[.test_lazy_migration_copies_legacy_memory()]] - degree 3, connects to 1 community
+- [[cli()]] - degree 7, connects to 3 communities
+- [[_default_format()]] - degree 6, connects to 2 communities
+- [[_is_tty()]] - degree 5, connects to 2 communities
+- [[run_cis_benchmark()]] - degree 4, connects to 2 communities
+- [[.test_is_tty_and_default_format_for_tty()]] - degree 3, connects to 1 community

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_stats()_1]] - code - gateway/tests/test_outbound_filter.py
-- [[Test filter statistics.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[.test_patch_slack_sdk_pong_patch_is_idempotent()]] - code - gateway/tests/test_config_validation.py
+- [[patch-slack-sdk.sh must stay quiet when the pong patch is already applied.]] - rationale - gateway/tests/test_config_validation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 208]]
 
 ## Top bridge nodes
-- [[.test_stats()_1]] - degree 2, connects to 1 community
+- [[.test_patch_slack_sdk_pong_patch_is_idempotent()]] - degree 2, connects to 1 community

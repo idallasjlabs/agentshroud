@@ -50,8 +50,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 925]]
-- 1 edge to [[_COMMUNITY_Community 658]]
+- 2 edges to [[_COMMUNITY_Community 925]]
 
 ## Top bridge nodes
 - [[troubleshooting]] - degree 5, connects to 1 community

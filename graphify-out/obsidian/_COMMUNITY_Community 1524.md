@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 1524
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[VII-A. Enforce-by-Default (R-02, R-03)]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[VII-B. Outbound Information Filter (R-01)]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[VII-C. Per-User Session Isolation (R-04, R-05)]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[VII-D. Separation of Privilege (R-06, R-07)]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[VII-E. Human-in-the-Loop (R-08, R-09)]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[VII-F. Credential Isolation (R-10, R-11, R-12)]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[VII. v0.8.0 Remediation]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[.test_clean_when_installed_but_no_report()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_infected_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_not_run_when_no_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[Return True if clamd Unix socket tmpclamd.ctl is connectable.]] - rationale - gateway/security/scanner_integration.py
+- [[Return latest ClamAV scan summary from saved reports.      When ClamAV is instal]] - rationale - gateway/security/scanner_integration.py
+- [[TestGetClamavSummary]] - code - gateway/tests/test_scanner_integration.py
+- [[_is_clamd_running()]] - code - gateway/security/scanner_integration.py
+- [[get_clamav_summary()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 222]]
+- 4 edges to [[_COMMUNITY_Community 1097]]
+- 3 edges to [[_COMMUNITY_Community 233]]
+- 2 edges to [[_COMMUNITY_Community 490]]
+- 1 edge to [[_COMMUNITY_Community 684]]
+- 1 edge to [[_COMMUNITY_Community 2069]]
+- 1 edge to [[_COMMUNITY_Community 272]]
 
 ## Top bridge nodes
-- [[VII. v0.8.0 Remediation]] - degree 7, connects to 1 community
+- [[get_clamav_summary()]] - degree 13, connects to 5 communities
+- [[TestGetClamavSummary]] - degree 4, connects to 1 community
+- [[_is_clamd_running()]] - degree 3, connects to 1 community
+- [[.test_not_run_when_no_report()]] - degree 3, connects to 1 community
+- [[.test_clean_when_installed_but_no_report()_1]] - degree 3, connects to 1 community

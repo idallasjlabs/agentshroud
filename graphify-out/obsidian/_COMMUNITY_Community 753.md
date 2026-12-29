@@ -95,7 +95,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 8]]
 - 2 edges to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
 - [[version_routes.py]] - degree 19, connects to 1 community

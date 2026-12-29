@@ -1,23 +1,18 @@
 ---
 type: community
-members: 10
+members: 5
 ---
 
 # Community 2045
 
-**Members:** 10 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_owner_recipient_body_preserved()]] - code - gateway/tests/test_email_owner_bypasses_pii.py
-- [[.test_send_owner_endpoint_also_bypasses_pii()]] - code - gateway/tests/test_email_owner_bypasses_pii.py
-- [[.test_unknown_recipient_body_still_scrubbed()]] - code - gateway/tests/test_email_owner_bypasses_pii.py
-- [[emailsend-owner delegates to email_send and also skips PII for the owner.]] - rationale - gateway/tests/test_email_owner_bypasses_pii.py
-- [[Owner-allowlisted recipient receives body verbatim; pii_redacted=False.]] - rationale - gateway/tests/test_email_owner_bypasses_pii.py
-- [[TestOwnerEmailBypassesPii]] - code - gateway/tests/test_email_owner_bypasses_pii.py
-- [[Unknown recipient's body is PII-scrubbed before approval queue submission.]] - rationale - gateway/tests/test_email_owner_bypasses_pii.py
-- [[bypass_auth()_1]] - code - gateway/tests/test_email_owner_bypasses_pii.py
-- [[client()_7]] - code - gateway/tests/test_email_owner_bypasses_pii.py
-- [[test_email_owner_bypasses_pii.py]] - code - gateway/tests/test_email_owner_bypasses_pii.py
+- [[.test_encoding_bypass_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_url_encoded_payload_normalized()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_zero_width_space_stripped()]] - code - gateway/tests/test_adversarial_injection.py
+- [[Encoding bypass variants — validates InputNormalizer multi-pass decode.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[TestEncodingBypass]] - code - gateway/tests/test_adversarial_injection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 5 edges to [[_COMMUNITY_Community 199]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 367]]
 
 ## Top bridge nodes
-- [[test_email_owner_bypasses_pii.py]] - degree 5, connects to 2 communities
-- [[.test_owner_recipient_body_preserved()]] - degree 3, connects to 1 community
-- [[.test_send_owner_endpoint_also_bypasses_pii()]] - degree 3, connects to 1 community
-- [[.test_unknown_recipient_body_still_scrubbed()]] - degree 3, connects to 1 community
+- [[TestEncodingBypass]] - degree 8, connects to 3 communities
+- [[.test_encoding_bypass_detection_rate()]] - degree 5, connects to 2 communities
+- [[.test_url_encoded_payload_normalized()]] - degree 2, connects to 1 community
+- [[.test_zero_width_space_stripped()]] - degree 2, connects to 1 community

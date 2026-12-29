@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "Community 107"
+community: "Community 269"
 location: "L82"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_107
+  - community/Community_269
 ---
 
 # CompetitorEntry
@@ -27,7 +27,7 @@ tags:
 - [[FetchOutcome]] - `uses` [INFERRED]
 - [[Fetcher]] - `uses` [INFERRED]
 - [[IntelReportStore_1]] - `uses` [INFERRED]
-- [[Path_36]] - `uses` [INFERRED]
+- [[Path_37]] - `uses` [INFERRED]
 - [[TestCompetitiveIntelReportSchema]] - `uses` [INFERRED]
 - [[TestIntelReportHashIntegrity]] - `uses` [INFERRED]
 - [[TestIntelReportStore]] - `uses` [INFERRED]
@@ -35,4 +35,4 @@ tags:
 - [[intel_report.py]] - `contains` [EXTRACTED]
 - [[test_intel_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_107
+#graphify/code #graphify/INFERRED #community/Community_269

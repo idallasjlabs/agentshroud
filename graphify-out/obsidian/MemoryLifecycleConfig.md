@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_config.py"
 type: "code"
-community: "Community 344"
+community: "Community 308"
 location: "L48"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_344
+  - community/Community_308
 ---
 
 # MemoryLifecycleConfig
@@ -19,7 +19,7 @@ tags:
 - [[ContentThreatType]] - `uses` [INFERRED]
 - [[MemoryLifecycleConfig_1]] - `uses` [INFERRED]
 - [[MemoryLifecycleManager]] - `uses` [INFERRED]
-- [[Path_18]] - `uses` [INFERRED]
+- [[Path_19]] - `uses` [INFERRED]
 - [[RetentionAction]] - `uses` [INFERRED]
 - [[TestMemoryIntegrityConfig]] - `uses` [INFERRED]
 - [[TestMemoryIntegrityMonitor]] - `uses` [INFERRED]
@@ -31,4 +31,4 @@ tags:
 - [[memory_lifecycle.py]] - `imports` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_344
+#graphify/code #graphify/INFERRED #community/Community_308

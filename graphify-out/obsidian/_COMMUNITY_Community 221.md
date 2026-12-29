@@ -1,11 +1,11 @@
 ---
 type: community
-members: 48
+members: 50
 ---
 
 # Community 221
 
-**Members:** 48 nodes
+**Members:** 50 nodes
 
 ## Members
 - [[.test_1password_env_dump_flags()]] - code - gateway/tests/test_skill_guard.py
@@ -40,10 +40,11 @@ members: 48
 - [[.test_tree_flags_on_medium()]] - code - gateway/tests/test_skill_guard.py
 - [[.test_urllib_urlopen_flags()]] - code - gateway/tests/test_skill_guard.py
 - [[.test_wget_pipe_sh_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[IntEnum]] - code
 - [[Ordered severity ladder (``IntEnum`` so comparisons work).]] - rationale - gateway/security/skill_guard.py
+- [[Raised when SkillGuard is handed content it cannot scan.]] - rationale - gateway/security/skill_guard.py
 - [[Severity]] - code - gateway/security/skill_guard.py
 - [[SkillGuard_1]] - code - gateway/tests/test_skill_guard.py
+- [[SkillScanError]] - code - gateway/security/skill_guard.py
 - [[TestAggregation]] - code - gateway/tests/test_skill_guard.py
 - [[TestCleanSkill]] - code - gateway/tests/test_skill_guard.py
 - [[TestExecOfDownload]] - code - gateway/tests/test_skill_guard.py
@@ -56,6 +57,7 @@ members: 48
 - [[TestSecretAccess]] - code - gateway/tests/test_skill_guard.py
 - [[_finding_categories()]] - code - gateway/tests/test_skill_guard.py
 - [[guard()_4]] - code - gateway/tests/test_skill_guard.py
+- [[test_skill_guard.py]] - code - gateway/tests/test_skill_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,17 +67,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 87]]
-- 30 edges to [[_COMMUNITY_Community 109]]
+- 46 edges to [[_COMMUNITY_Community 87]]
+- 18 edges to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 752]]
 - 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[IntEnum]] - degree 7, connects to 6 communities
-- [[SkillGuard_1]] - degree 36, connects to 2 communities
-- [[_finding_categories()]] - degree 25, connects to 2 communities
-- [[Severity]] - degree 24, connects to 2 communities
-- [[TestAggregation]] - degree 12, connects to 2 communities
+- [[test_skill_guard.py]] - degree 25, connects to 3 communities
+- [[SkillScanError]] - degree 24, connects to 3 communities
+- [[Severity]] - degree 24, connects to 3 communities
+- [[SkillGuard_1]] - degree 36, connects to 1 community
+- [[_finding_categories()]] - degree 25, connects to 1 community

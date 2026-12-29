@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 2012
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Fallback activity entries when tracker data is unavailableempty.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[_build_activity_entries_from_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[test_build_activity_entries_from_contributor_logs()]] - code - gateway/tests/test_dashboard.py
-- [[test_build_activity_entries_from_contributor_logs_accepts_non_bullet_and_zulu_time()]] - code - gateway/tests/test_dashboard.py
+- [[Added_13]] - document - CHANGELOG.md
+- [[Fixed_16]] - document - CHANGELOG.md
+- [[Security_17]] - document - CHANGELOG.md
+- [[Summary_19]] - document - CHANGELOG.md
+- [[0.7.0 - 2026-02-25]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 298]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 585]]
-- 1 edge to [[_COMMUNITY_Community 848]]
+- 2 edges to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 2072]]
+- 1 edge to [[_COMMUNITY_Community 532]]
+- 1 edge to [[_COMMUNITY_Community 487]]
 
 ## Top bridge nodes
-- [[_build_activity_entries_from_contributor_logs()]] - degree 8, connects to 4 communities
-- [[test_build_activity_entries_from_contributor_logs()]] - degree 2, connects to 1 community
-- [[test_build_activity_entries_from_contributor_logs_accepts_non_bullet_and_zulu_time()]] - degree 2, connects to 1 community
+- [[0.7.0 - 2026-02-25]] - degree 9, connects to 4 communities

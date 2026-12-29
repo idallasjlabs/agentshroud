@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 1239"
+community: "Community 198"
 location: "L578"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1239
+  - community/Community_198
 ---
 
 # LockdownLevel
@@ -23,4 +23,4 @@ tags:
 - [[VendorProfile_2]] - `uses` [INFERRED]
 - [[_rank()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/Community_198

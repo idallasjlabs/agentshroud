@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Any_84]] - `references` [EXTRACTED]
 - [[Apply each BEHIND row and commit it on its own (pathspec-scoped), so a     bump]] - `rationale_for` [EXTRACTED]
-- [[Path_54]] - `references` [EXTRACTED]
+- [[Path_55]] - `references` [EXTRACTED]
 - [[_apply_row()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[run_inventory()]] - `calls` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 39
+members: 38
 ---
 
 # Community 515
 
-**Members:** 39 nodes
+**Members:** 38 nodes
 
 ## Members
 - [[.config()_1]] - code - gateway/tests/test_config_validation.py
@@ -39,7 +39,6 @@ members: 39
 - [[.test_telemetry_disabled()]] - code - gateway/tests/test_config_validation.py
 - [[.test_trust_manager_enabled()]] - code - gateway/tests/test_config_validation.py
 - [[Parse a .env file into a dict (ignoring comments and blanks).]] - rationale - gateway/tests/test_config_validation.py
-- [[Path_29]] - code - gateway/tests/test_config_validation.py
 - [[TestMinimalConfig]] - code - gateway/tests/test_config_validation.py
 - [[TestParanoidConfig]] - code - gateway/tests/test_config_validation.py
 - [[TestRecommendedConfig]] - code - gateway/tests/test_config_validation.py
@@ -56,12 +55,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 123]]
+- 11 edges to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[TestParanoidConfig]] - degree 23, connects to 2 communities
-- [[TestRecommendedConfig]] - degree 10, connects to 2 communities
-- [[TestMinimalConfig]] - degree 9, connects to 2 communities
-- [[Path_29]] - degree 3, connects to 2 communities
+- [[TestParanoidConfig]] - degree 23, connects to 1 community
+- [[TestRecommendedConfig]] - degree 10, connects to 1 community
+- [[TestMinimalConfig]] - degree 9, connects to 1 community
 - [[_parse_env_file()]] - degree 6, connects to 1 community

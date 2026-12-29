@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 604"
+community: "Community 2053"
 location: "L608"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_604
+  - community/Community_2053
 ---
 
 # Next Steps
@@ -17,4 +17,4 @@ tags:
 - [[Implementation Timeline]] - `contains` [EXTRACTED]
 - [[Prerequisites (Before Implementation)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_604
+#graphify/document #graphify/EXTRACTED #community/Community_2053

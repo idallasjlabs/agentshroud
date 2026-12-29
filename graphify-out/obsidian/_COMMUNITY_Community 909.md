@@ -1,20 +1,17 @@
 ---
 type: community
-members: 14
+members: 11
 ---
 
 # Community 909
 
-**Members:** 14 nodes
+**Members:** 11 nodes
 
 ## Members
 - [[AgentShroud System Architecture Document (SAD)]] - document - docs/architecture/system-architecture.md
 - [[Component Architecture]] - document - docs/architecture/system-architecture.md
 - [[Core Technologies]] - document - docs/architecture/system-architecture.md
 - [[Executive Overview]] - document - docs/architecture/system-architecture.md
-- [[Metrics to Track]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Monitoring & Observability]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Monitoring and Observability]] - document - docs/architecture/system-architecture.md
 - [[Network Isolation Benefits]] - document - docs/architecture/system-architecture.md
 - [[Security Technologies]] - document - docs/architecture/system-architecture.md
 - [[System Context]] - document - docs/architecture/system-architecture.md
@@ -31,10 +28,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 604]]
 - 1 edge to [[_COMMUNITY_Community 984]]
+- 1 edge to [[_COMMUNITY_Community 604]]
 
 ## Top bridge nodes
-- [[Monitoring and Observability]] - degree 3, connects to 1 community
-- [[Monitoring & Observability]] - degree 2, connects to 1 community
+- [[Technology Stack_1]] - degree 4, connects to 1 community
 - [[Component Architecture]] - degree 2, connects to 1 community

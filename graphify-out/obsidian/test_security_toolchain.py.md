@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "Community 580"
+community: "Community 65"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_580
+  - community/Community_65
 ---
 
 # test_security_toolchain.py
@@ -55,4 +55,4 @@ tags:
 - [[score_to_grade()]] - `imports` [EXTRACTED]
 - [[update_virus_db()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_580
+#graphify/code #graphify/EXTRACTED #community/Community_65

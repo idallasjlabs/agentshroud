@@ -1,30 +1,26 @@
 ---
 type: community
-members: 17
+members: 13
 ---
 
 # Community 711
 
-**Members:** 17 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Build the H2 heading block for one agent's CVE section.]] - rationale - scripts/generate-cve-page.py
-- [[Build the full paginated CVE table block for one agent's section.      Args]] - rationale - scripts/generate-cve-page.py
-- [[Regenerate all CVE sections in docsindex.html.  Returns True if changed.]] - rationale - scripts/generate-cve-page.py
-- [[Return a mapping of bot_id → CVE list, using the new API when available.      Fa]] - rationale - scripts/generate-cve-page.py
-- [[Return the human-readable display name for a bot_id.]] - rationale - scripts/generate-cve-page.py
-- [[Return the list of registered agent bot IDs with CVE coverage.      Returns]] - rationale - gateway/security/agent_cve_registry.py
-- [[_agent_display_name()]] - code - scripts/generate-cve-page.py
-- [[_build_heading()]] - code - scripts/generate-cve-page.py
-- [[_build_table()]] - code - scripts/generate-cve-page.py
-- [[_replace_between()]] - code - scripts/generate-cve-page.py
-- [[_resolve_registries()]] - code - scripts/generate-cve-page.py
-- [[generate()]] - code - scripts/generate-cve-page.py
-- [[generate-cve-page.py]] - code - scripts/generate-cve-page.py
-- [[list_cve_agents()]] - code - gateway/security/agent_cve_registry.py
-- [[test_all_registered_sources_are_wrapped_agents_plus_security_tools()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_list_cve_agents_is_list_of_str()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_list_cve_agents_returns_wrapped_agents_and_security_tools()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[.test_both_bots_registered_distinct_ids()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_hermes_token_resolves_to_hermes()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_no_token_collision()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_openclaw_token_resolves_to_openclaw()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_registry_rejects_case_variant()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_registry_rejects_empty_string()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_registry_rejects_partial_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_unknown_token_resolves_to_none()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[Registry maps two distinct tokens to two distinct bot_ids.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[TestTelegramTokenRegistry]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[Token matching must be exact — case-sensitive.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Tokens are the registry keys — no two bots share a token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Validate the token → bot_id registry logic extracted from the route handler.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,15 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 513]]
-- 1 edge to [[_COMMUNITY_Community 342]]
+- 1 edge to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 1680]]
 
 ## Top bridge nodes
-- [[list_cve_agents()]] - degree 14, connects to 5 communities
-- [[generate-cve-page.py]] - degree 8, connects to 1 community
-- [[_resolve_registries()]] - degree 5, connects to 1 community
-- [[test_list_cve_agents_returns_wrapped_agents_and_security_tools()]] - degree 2, connects to 1 community
-- [[test_list_cve_agents_is_list_of_str()]] - degree 2, connects to 1 community
+- [[TestTelegramTokenRegistry]] - degree 12, connects to 3 communities

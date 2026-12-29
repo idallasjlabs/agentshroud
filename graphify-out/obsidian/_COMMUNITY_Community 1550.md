@@ -9,7 +9,7 @@ members: 14
 
 ## Members
 - [[CompletedProcess_2]] - code - gateway/tests/test_asb_ephemeral_perms.py
-- [[Path_27]] - code - gateway/tests/test_asb_ephemeral_perms.py
+- [[Path_28]] - code - gateway/tests/test_asb_ephemeral_perms.py
 - [[_assert_reader_granted()]] - code - gateway/tests/test_asb_ephemeral_perms.py
 - [[_function()]] - code - gateway/tests/test_asb_ephemeral_perms.py
 - [[_me()]] - code - gateway/tests/test_asb_ephemeral_perms.py

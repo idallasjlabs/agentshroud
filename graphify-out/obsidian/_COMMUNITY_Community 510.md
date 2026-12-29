@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 510
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.generate_compose()]] - code - gateway/security/agent_isolation.py
-- [[.get()_3]] - code - gateway/security/agent_isolation.py
-- [[.list_agents()]] - code - gateway/security/agent_isolation.py
-- [[.verify_network_isolation()]] - code - gateway/security/agent_isolation.py
-- [[.verify_shared_nothing()]] - code - gateway/security/agent_isolation.py
-- [[.verify_volume_isolation()]] - code - gateway/security/agent_isolation.py
-- [[Full shared-nothing verification network + volume + security settings.]] - rationale - gateway/security/agent_isolation.py
-- [[Generate Docker Compose config for all registered agents.]] - rationale - gateway/security/agent_isolation.py
-- [[Get container config for an agent.]] - rationale - gateway/security/agent_isolation.py
-- [[IsolationCheck]] - code - gateway/security/agent_isolation.py
-- [[List all registered agent IDs.]] - rationale - gateway/security/agent_isolation.py
-- [[Verify that each agent has its own network namespace.]] - rationale - gateway/security/agent_isolation.py
-- [[Verify that each agent has its own volume (no shared filesystems).]] - rationale - gateway/security/agent_isolation.py
+- [[._export_cef()]] - code - gateway/security/audit_export.py
+- [[._export_json()]] - code - gateway/security/audit_export.py
+- [[._export_jsonld()]] - code - gateway/security/audit_export.py
+- [[._parse_cef_for_verification()]] - code - gateway/security/audit_export.py
+- [[.export_events()]] - code - gateway/security/audit_export.py
+- [[.verify_export_integrity()]] - code - gateway/security/audit_export.py
+- [[AuditEvent]] - code - gateway/security/audit_export.py
+- [[Export audit events in the specified format.          Args             start_ti]] - rationale - gateway/security/audit_export.py
+- [[Export events in Common Event Format (CEF).          CEF Format CEFVersionDev]] - rationale - gateway/security/audit_export.py
+- [[Export events in JSON-LD format with security ontology.]] - rationale - gateway/security/audit_export.py
+- [[Export events in standard JSON format.]] - rationale - gateway/security/audit_export.py
+- [[Parse CEF lines and extract entryHashpreviousHash for chain verification.]] - rationale - gateway/security/audit_export.py
+- [[TextIO]] - code - gateway/security/audit_export.py
+- [[Verify the integrity of an exported audit log.          Args             export]] - rationale - gateway/security/audit_export.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 367]]
+- 10 edges to [[_COMMUNITY_Community 436]]
 
 ## Top bridge nodes
-- [[.get()_3]] - degree 7, connects to 1 community
-- [[.verify_shared_nothing()]] - degree 7, connects to 1 community
-- [[.list_agents()]] - degree 6, connects to 1 community
-- [[.verify_network_isolation()]] - degree 6, connects to 1 community
-- [[.verify_volume_isolation()]] - degree 6, connects to 1 community
+- [[.export_events()]] - degree 6, connects to 1 community
+- [[AuditEvent]] - degree 6, connects to 1 community
+- [[._export_cef()]] - degree 4, connects to 1 community
+- [[._export_jsonld()]] - degree 4, connects to 1 community
+- [[._export_json()]] - degree 4, connects to 1 community

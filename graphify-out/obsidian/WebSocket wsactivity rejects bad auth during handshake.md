@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "rationale"
-community: "Community 2124"
+community: "Community 298"
 location: "L257"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2124
+  - community/Community_298
 ---
 
 # WebSocket /ws/activity rejects bad auth during handshake
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_activity_requires_auth()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2124
+#graphify/rationale #graphify/EXTRACTED #community/Community_298

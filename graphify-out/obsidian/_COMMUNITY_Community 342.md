@@ -43,12 +43,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 103]]
-- 4 edges to [[_COMMUNITY_Community 513]]
-- 1 edge to [[_COMMUNITY_Community 711]]
+- 5 edges to [[_COMMUNITY_Community 513]]
+- 3 edges to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 
 ## Top bridge nodes
-- [[datetime_3]] - degree 14, connects to 1 community
+- [[datetime_3]] - degree 14, connects to 2 communities
 - [[TestGhsaIngestScheduler]] - degree 7, connects to 1 community
 - [[.test_runs_ingest_records_then_skips_next_iteration()]] - degree 4, connects to 1 community
 - [[TestCveReportSchedulerRetry]] - degree 4, connects to 1 community

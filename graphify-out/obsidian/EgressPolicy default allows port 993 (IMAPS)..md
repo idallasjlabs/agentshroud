@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "Community 42"
+community: "Community 5"
 location: "L598"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_5
 ---
 
 # EgressPolicy default allows port 993 (IMAPS).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_default_policy_allows_imaps()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_42
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Community 459
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
 - [[.test_forward_file_download_aborts_at_size_limit()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_forward_file_download_returns_raw_body_sentinel()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_oversized_document_update_is_dropped()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_proxy_request_api_path_still_json_parsed()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_proxy_request_file_download_error_returns_502()]] - code - gateway/tests/test_telegram_proxy_inbound.py
@@ -19,6 +20,7 @@ members: 14
 - [[TestFileDownload]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[Tests for _forward_file_download() and proxy_request() binary path.      Regress]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[_forward_file_download must raise when streamed bytes exceed limit (CVE-2026-320]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[_forward_file_download returns dict with _raw_body, _content_type, _status_code.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[proxy_request returns 502 sentinel when file download raises.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[proxy_request with path_prefix='file' returns _raw_body sentinel (no JSON parse]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[proxy_request without file prefix still JSON-parses the response.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
@@ -39,8 +41,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[TestFileDownload]] - degree 12, connects to 5 communities
+- [[TestFileDownload]] - degree 12, connects to 4 communities
 - [[.test_oversized_document_update_is_dropped()]] - degree 6, connects to 2 communities
 - [[.test_within_limit_document_update_passes()]] - degree 6, connects to 2 communities
 - [[.test_forward_file_download_aborts_at_size_limit()]] - degree 4, connects to 2 communities
-- [[.test_proxy_request_file_prefix_returns_binary_sentinel()]] - degree 3, connects to 1 community
+- [[.test_forward_file_download_returns_raw_body_sentinel()]] - degree 3, connects to 1 community

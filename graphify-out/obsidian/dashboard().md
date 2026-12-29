@@ -12,7 +12,7 @@ tags:
 # dashboard()
 
 ## Connections
-- [[Path_51]] - `calls` [EXTRACTED]
+- [[Path_52]] - `calls` [EXTRACTED]
 - [[Serve the main management dashboard.]] - `rationale_for` [EXTRACTED]
 - [[management.py]] - `contains` [EXTRACTED]
 

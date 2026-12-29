@@ -1,23 +1,23 @@
 ---
 type: community
-members: 74
+members: 71
 ---
 
 # Community 1097
 
-**Members:** 74 nodes
+**Members:** 71 nodes
 
 ## Members
-- [[.test_baseline_at_least_two()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_baseline_three_without_daemon_config()]] - code - gateway/tests/test_scanner_integration.py
+- [[Any_64]] - code - gateway/security/scanner_integration.py
 - [[Apply mandatory gate overrides to domain scores.      Returns updated scores dic]] - rationale - gateway/security/scanner_integration.py
-- [[Path_19]] - code - gateway/security/scanner_integration.py
+- [[Path_20]] - code - gateway/security/scanner_integration.py
+- [[Read and return the Docker daemon config from daemon.json, or {} if unavailable.]] - rationale - gateway/security/scanner_integration.py
 - [[Return Fluent Bit log collector status.      Fluent Bit is a log shipper, not a]] - rationale - gateway/security/scanner_integration.py
 - [[Return True if a non-zombie falco process is running inside this container.]] - rationale - gateway/security/scanner_integration.py
 - [[Return True if app_state has a non-None attribute with the given name.]] - rationale - gateway/security/scanner_integration.py
 - [[Return True if fluent-bit pidfile tmpfluent-bit.pid exists with a live PID.]] - rationale - gateway/security/scanner_integration.py
 - [[Return True if running inside a Docker container (.dockerenv present).]] - rationale - gateway/security/scanner_integration.py
-- [[Return True if the most recent report file was written within max_age_hours.]] - rationale - gateway/security/scanner_integration.py
 - [[Return True if the named Docker container is currently in 'running' state.]] - rationale - gateway/security/scanner_integration.py
 - [[Return True if wazuh-agentd is running as a local process inside this container.]] - rationale - gateway/security/scanner_integration.py
 - [[Return docker-compose.yml text for containerized-deployment evidence checks.]] - rationale - gateway/security/scanner_integration.py
@@ -38,7 +38,6 @@ members: 74
 - [[Score domain 26 Agent Identity & NHI (0-5). OWASP ASI-09, NIST AI Agent Standar]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 27 Memory Integrity (0-5). OWASP ASI-08, MITRE ATLAS.      1=memor]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 28 Inter-Agent Trust & Orchestration Security (0-5). OWASP ASI-03]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 29 AI Model & Supply Chain Integrity (0-5). MITRE ATLAS, OWASP LLM]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 30 AI Observability & Audit Trail (0-5). NIST AI RMF MEASURE, IEC]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 31 Human-in-the-Loop Controls (0-5). NIST AI RMF MANAGE, ISO 42001]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 32 Rogue Agent Containment & Killswitch (0-5). OWASP ASI-03, CSA M]] - rationale - gateway/security/scanner_integration.py
@@ -46,20 +45,18 @@ members: 74
 - [[Score domain 7 Network Segmentation (0-5).      3=Docker network architecture b]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 8 Secrets Management (0-5).      2=Docker secrets + key_vault base]] - rationale - gateway/security/scanner_integration.py
 - [[TestScoreNetworkSegmentation]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreSecretsManagement]] - code - gateway/tests/test_scanner_integration.py
 - [[_app_state_has()]] - code - gateway/security/scanner_integration.py
 - [[_evaluate_mandatory_gates()]] - code - gateway/security/scanner_integration.py
 - [[_is_container_running()]] - code - gateway/security/scanner_integration.py
 - [[_is_containerized()]] - code - gateway/security/scanner_integration.py
 - [[_is_falco_running()]] - code - gateway/security/scanner_integration.py
 - [[_is_fluent_bit_running()]] - code - gateway/security/scanner_integration.py
-- [[_is_fresh()]] - code - gateway/security/scanner_integration.py
 - [[_is_wazuh_agent_running()]] - code - gateway/security/scanner_integration.py
 - [[_read_compose_text()]] - code - gateway/security/scanner_integration.py
+- [[_read_docker_daemon_config()]] - code - gateway/security/scanner_integration.py
 - [[_score_access_control_authorization()]] - code - gateway/security/scanner_integration.py
 - [[_score_agent_behavior_integrity()]] - code - gateway/security/scanner_integration.py
 - [[_score_agent_identity_nhi()]] - code - gateway/security/scanner_integration.py
-- [[_score_ai_model_supply_chain()]] - code - gateway/security/scanner_integration.py
 - [[_score_ai_observability()]] - code - gateway/security/scanner_integration.py
 - [[_score_container_runtime_isolation()]] - code - gateway/security/scanner_integration.py
 - [[_score_data_confidentiality_encryption()]] - code - gateway/security/scanner_integration.py
@@ -91,21 +88,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 2069]]
-- 18 edges to [[_COMMUNITY_Community 233]]
-- 11 edges to [[_COMMUNITY_Community 684]]
-- 8 edges to [[_COMMUNITY_Community 272]]
-- 4 edges to [[_COMMUNITY_Community 490]]
+- 28 edges to [[_COMMUNITY_Community 2069]]
+- 23 edges to [[_COMMUNITY_Community 233]]
+- 10 edges to [[_COMMUNITY_Community 272]]
+- 6 edges to [[_COMMUNITY_Community 996]]
+- 5 edges to [[_COMMUNITY_Community 684]]
+- 4 edges to [[_COMMUNITY_Community 1524]]
 - 4 edges to [[_COMMUNITY_Community 155]]
-- 3 edges to [[_COMMUNITY_Community 580]]
-- 2 edges to [[_COMMUNITY_Community 254]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 277]]
+- 3 edges to [[_COMMUNITY_Community 254]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 490]]
+- 2 edges to [[_COMMUNITY_Community 2019]]
+- 1 edge to [[_COMMUNITY_Community 580]]
+- 1 edge to [[_COMMUNITY_Community 513]]
 - 1 edge to [[_COMMUNITY_Community 794]]
 
 ## Top bridge nodes
-- [[scanner_integration.py]] - degree 67, connects to 11 communities
-- [[Path_19]] - degree 34, connects to 5 communities
-- [[_score_network_segmentation()]] - degree 9, connects to 3 communities
-- [[_is_fresh()]] - degree 8, connects to 2 communities
+- [[scanner_integration.py]] - degree 67, connects to 15 communities
+- [[Any_64]] - degree 22, connects to 10 communities
+- [[Path_20]] - degree 34, connects to 6 communities
+- [[_score_network_segmentation()]] - degree 9, connects to 2 communities
 - [[_score_secrets_management()]] - degree 7, connects to 2 communities

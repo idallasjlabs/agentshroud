@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "rationale"
-community: "Community 1310"
+community: "Community 848"
 location: "L515"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1310
+  - community/Community_848
 ---
 
 # JSON stats for dashboard
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dashboard_stats()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1310
+#graphify/rationale #graphify/EXTRACTED #community/Community_848

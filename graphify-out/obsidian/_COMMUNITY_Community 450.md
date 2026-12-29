@@ -1,27 +1,33 @@
 ---
 type: community
-members: 14
+members: 20
 ---
 
 # Community 450
 
-**Members:** 14 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[.test_allowed_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_allowed_ip()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_allowed_specific_ip()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_denied_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_denied_ip()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_denied_port()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_empty_ports_allows_all()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_log()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_stats()_2]] - code - gateway/tests/test_security_hardening.py
-- [[.test_url_parsing()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_url_port_extraction()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_wildcard_base_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_wildcard_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[TestEgressFilter]] - code - gateway/tests/test_security_hardening.py
+- [[.from_dict()_8]] - code - gateway/security/memory_integrity.py
+- [[.get_integrity_status()]] - code - gateway/security/memory_integrity.py
+- [[.get_recent_alerts()]] - code - gateway/security/memory_integrity.py
+- [[.setup_method()_9]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_default_config()_4]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.to_dict()_10]] - code - gateway/security/memory_integrity.py
+- [[Any_54]] - code - gateway/security/memory_integrity.py
+- [[Configuration for memory file integrity monitoring.]] - rationale - gateway/security/memory_config.py
+- [[Convert to dictionary for JSON serialization.]] - rationale - gateway/security/memory_integrity.py
+- [[Create from dictionary for JSON deserialization.]] - rationale - gateway/security/memory_integrity.py
+- [[FileIntegrityRecord]] - code - gateway/security/memory_integrity.py
+- [[Get alerts from the last N hours.]] - rationale - gateway/security/memory_integrity.py
+- [[Get current integrity monitoring status.]] - rationale - gateway/security/memory_integrity.py
+- [[MemoryIntegrityConfig]] - code - gateway/security/memory_config.py
+- [[MemoryIntegrityConfig_1]] - code - gateway/security/memory_integrity.py
+- [[Record of a file's integrity state.]] - rationale - gateway/security/memory_integrity.py
+- [[Set up test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test default configuration values._3]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[memory_config.py]] - code - gateway/security/memory_config.py
+- [[memory_integrity.py]] - code - gateway/security/memory_integrity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,15 +37,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 367]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 969]]
+- 10 edges to [[_COMMUNITY_Community 110]]
+- 8 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 626]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 308]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[TestEgressFilter]] - degree 34, connects to 8 communities
-- [[.test_empty_ports_allows_all()]] - degree 3, connects to 2 communities
+- [[MemoryIntegrityConfig]] - degree 18, connects to 4 communities
+- [[.from_dict()_8]] - degree 6, connects to 3 communities
+- [[memory_integrity.py]] - degree 5, connects to 3 communities
+- [[.setup_method()_9]] - degree 4, connects to 2 communities
+- [[memory_config.py]] - degree 3, connects to 2 communities

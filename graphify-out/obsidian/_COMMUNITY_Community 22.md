@@ -1,16 +1,19 @@
 ---
 type: community
-members: 88
+members: 94
 ---
 
 # Community 22
 
-**Members:** 88 nodes
+**Members:** 94 nodes
 
 ## Members
+- [[.__init__()_229]] - code - gateway/web/api.py
+- [[.__init__()_230]] - code - gateway/web/api.py
 - [[.test_resolves_hermes_to_the_real_renamed_container()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_resolves_openclaw_to_the_convention_default()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_unknown_bot_id_falls_back_to_the_naive_guess()]] - code - gateway/tests/test_web_api_coverage.py
+- [[A kill switch action did not fully take effect.      ``status_code`` is 503 when]] - rationale - gateway/web/api.py
 - [[Aggregate security report.]] - rationale - gateway/web/api.py
 - [[Check for AgentShroud updates from GitHub.]] - rationale - gateway/web/api.py
 - [[Check for OpenClaw updates (backward-compat alias for updatesbotopenclaw).]] - rationale - gateway/web/api.py
@@ -23,8 +26,11 @@ members: 88
 - [[Get current configuration.]] - rationale - gateway/web/api.py
 - [[Get the active container engine.]] - rationale - gateway/web/api.py
 - [[Import configuration from uploaded data.]] - rationale - gateway/web/api.py
+- [[KillSwitchError]] - code - gateway/web/api.py
+- [[Path_52]] - code - gateway/web/api.py
 - [[Perform a kill switch action against the container engine.      Shared by ``POST]] - rationale - gateway/web/api.py
 - [[Pull latest AgentShroud, test, rebuild, restart. Auto-rollback on failure.]] - rationale - gateway/web/api.py
+- [[Raised when SkillGuard blocks a dangerous skill tree before deploy.]] - rationale - gateway/web/api.py
 - [[Re-read ``~.llm_settings`` and sync skillsagentsMCP into both bot configs.]] - rationale - gateway/web/api.py
 - [[Re-read ``~.llm_settings``, scan for supply-chain risk, deploy to both bots.]] - rationale - gateway/web/api.py
 - [[Rebuild containers with latest images.]] - rationale - gateway/web/api.py
@@ -33,6 +39,7 @@ members: 88
 - [[Resolve the source (``~.llm_settings``) and bot-config destinations.      Extr]] - rationale - gateway/web/api.py
 - [[Restart a specific service container.]] - rationale - gateway/web/api.py
 - [[Retrieve container logs with optional filtering.]] - rationale - gateway/web/api.py
+- [[Return an IntelReportStore pointed at the configured data directory.]] - rationale - gateway/web/api.py
 - [[Return real container names for all configured bots (e.g.     'agentshroud-open]] - rationale - gateway/web/api.py
 - [[Return recent competitive-intelligence reports in reverse-chronological order.]] - rationale - gateway/web/api.py
 - [[Return the current AGENTSHROUD_MODE.]] - rationale - gateway/web/api.py
@@ -42,6 +49,7 @@ members: 88
 - [[Rollback OpenClaw (backward-compat alias for updatesbotopenclawrollback).]] - rationale - gateway/web/api.py
 - [[Rollback a named bot container to the previous image tag.]] - rationale - gateway/web/api.py
 - [[RuntimeError]] - code
+- [[SkillGuardBlocked]] - code - gateway/web/api.py
 - [[Start a specific service container.]] - rationale - gateway/web/api.py
 - [[Stop a specific service container.]] - rationale - gateway/web/api.py
 - [[TestResolveBotContainer]] - code - gateway/tests/test_web_api_coverage.py
@@ -50,14 +58,14 @@ members: 88
 - [[Upgrade a named bot container.]] - rationale - gateway/web/api.py
 - [[Validate a management WebSocket token (single-use, time-limited).]] - rationale - gateway/web/api.py
 - [[Validate service name against allowlist to prevent injection.]] - rationale - gateway/web/api.py
-- [[Verify token using constant-time comparison      Uses hmac.compare_digest to pre]] - rationale - gateway/ingest_api/auth.py
+- [[WebSocket_7]] - code - gateway/web/api.py
 - [[WebSocket endpoint for real-time log streaming. Requires scoped WS token.]] - rationale - gateway/web/api.py
 - [[WebSocket for real-time update progress. Requires scoped WS token.]] - rationale - gateway/web/api.py
 - [[_bot_service_names()]] - code - gateway/web/api.py
-- [[_bot_service_names() must use each bot's real container name, not a     hardcode]] - rationale - gateway/tests/test_config.py
 - [[_create_mgmt_ws_token()]] - code - gateway/web/api.py
 - [[_get_default_bot_dockerfile()]] - code - gateway/web/api.py
 - [[_get_engine()]] - code - gateway/web/api.py
+- [[_intel_store()]] - code - gateway/web/api.py
 - [[_resolve_bot_container must use BotConfig.resolved_container_name, not     a har]] - rationale - gateway/tests/test_web_api_coverage.py
 - [[_resolve_bot_container()]] - code - gateway/web/api.py
 - [[_skills_reload_impl()]] - code - gateway/web/api.py
@@ -87,13 +95,11 @@ members: 88
 - [[skills_reload()]] - code - gateway/web/api.py
 - [[start_service()_1]] - code - gateway/web/api.py
 - [[stop_service()_2]] - code - gateway/web/api.py
-- [[test_bot_service_names_uses_resolved_container_name()]] - code - gateway/tests/test_config.py
 - [[update_config()]] - code - gateway/web/api.py
 - [[update_history()]] - code - gateway/web/api.py
 - [[upgrade_agentshroud()]] - code - gateway/web/api.py
 - [[upgrade_bot()_1]] - code - gateway/web/api.py
 - [[upgrade_openclaw()]] - code - gateway/web/api.py
-- [[verify_token()]] - code - gateway/ingest_api/auth.py
 - [[ws_logs()]] - code - gateway/web/api.py
 - [[ws_updates()]] - code - gateway/web/api.py
 
@@ -105,29 +111,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 107]]
-- 14 edges to [[_COMMUNITY_Community 1996]]
-- 12 edges to [[_COMMUNITY_Community 8]]
-- 9 edges to [[_COMMUNITY_Community 38]]
+- 18 edges to [[_COMMUNITY_Community 107]]
+- 13 edges to [[_COMMUNITY_Community 8]]
+- 11 edges to [[_COMMUNITY_Community 585]]
+- 11 edges to [[_COMMUNITY_Community 1996]]
 - 8 edges to [[_COMMUNITY_Community 279]]
-- 4 edges to [[_COMMUNITY_Community 585]]
-- 4 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 123]]
+- 7 edges to [[_COMMUNITY_Community 269]]
 - 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 1406]]
+- 3 edges to [[_COMMUNITY_Community 248]]
+- 2 edges to [[_COMMUNITY_Community 106]]
 - 2 edges to [[_COMMUNITY_Community 191]]
-- 2 edges to [[_COMMUNITY_Community 431]]
 - 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 198]]
 - 1 edge to [[_COMMUNITY_Community 489]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 1406]]
-- 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 1310]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[api.py]] - degree 73, connects to 12 communities
-- [[verify_token()]] - degree 11, connects to 4 communities
-- [[RuntimeError]] - degree 6, connects to 4 communities
-- [[_skills_reload_impl()]] - degree 7, connects to 3 communities
-- [[_resolve_bot_container()]] - degree 9, connects to 2 communities
+- [[api.py]] - degree 73, connects to 14 communities
+- [[KillSwitchError]] - degree 9, connects to 3 communities
+- [[SkillGuardBlocked]] - degree 8, connects to 3 communities
+- [[Path_52]] - degree 8, connects to 3 communities
+- [[ConfigUpdate]] - degree 7, connects to 3 communities

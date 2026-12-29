@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[.test_clean_text_not_flagged()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_collaborator_gets_filtered_group_memory()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_detects_api_key_pattern()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_detects_bearer_token()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_detects_private_section_header()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_owner_gets_unfiltered_group_memory()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_strip_private_content_redacts_api_key()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_strip_private_section()]] - code - gateway/tests/test_shared_memory.py
-- [[TestPrivateContentDetection]] - code - gateway/tests/test_shared_memory.py
+- [[._can_use_tool_impl()]] - code - gateway/security/tool_acl.py
+- [[._get_group_tool_allowlist()]] - code - gateway/security/tool_acl.py
+- [[._get_role()]] - code - gateway/security/tool_acl.py
+- [[.get_allowed_tools()]] - code - gateway/security/tool_acl.py
+- [[.get_denied_tools()]] - code - gateway/security/tool_acl.py
+- [[Check whether user_id may invoke the named tool.          Returns             (]] - rationale - gateway/security/tool_acl.py
+- [[Collect additional tools granted to the user via their group memberships.]] - rationale - gateway/security/tool_acl.py
+- [[Return the list of tools the user is allowed to use (union of all sets).]] - rationale - gateway/security/tool_acl.py
+- [[Return tools explicitly denied for this user.]] - rationale - gateway/security/tool_acl.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
-- [[TestPrivateContentDetection]] - degree 13, connects to 4 communities
+- [[._can_use_tool_impl()]] - degree 5, connects to 2 communities
+- [[.get_allowed_tools()]] - degree 4, connects to 1 community
+- [[._get_role()]] - degree 4, connects to 1 community
+- [[._get_group_tool_allowlist()]] - degree 4, connects to 1 community
+- [[.get_denied_tools()]] - degree 3, connects to 1 community

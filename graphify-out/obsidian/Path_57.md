@@ -1,18 +1,19 @@
 ---
-source_file: "scripts/export-telegram-history.py"
+source_file: "scripts/export-email-reports.py"
 type: "code"
-community: "Community 2050"
-location: "L101"
+community: "Community 973"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2050
+  - community/Community_973
 ---
 
 # Path
 
 ## Connections
-- [[export()]] - `references` [EXTRACTED]
-- [[main()_22]] - `calls` [EXTRACTED]
+- [[_report_date()]] - `calls` [EXTRACTED]
+- [[export_bot()]] - `references` [EXTRACTED]
+- [[main()_21]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2050
+#graphify/code #graphify/EXTRACTED #community/Community_973

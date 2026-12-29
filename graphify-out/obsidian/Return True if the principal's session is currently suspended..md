@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "rationale"
-community: "Community 2018"
+community: "Community 427"
 location: "L333"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2018
+  - community/Community_427
 ---
 
 # Return True if the principal's session is currently suspended.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.is_suspended()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2018
+#graphify/rationale #graphify/EXTRACTED #community/Community_427

@@ -1,25 +1,15 @@
 ---
 type: community
-members: 56
+members: 39
 ---
 
 # Community 123
 
-**Members:** 56 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[.content_not_empty()]] - code - gateway/ingest_api/models.py
-- [[.test_empty_content_rejected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_invalid_source_rejected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_valid_forward_request()]] - code - gateway/tests/test_config_validation.py
-- [[.validate_source()]] - code - gateway/ingest_api/models.py
 - [[An empty share-sheet payload is rejected before it reaches the pipeline.]] - rationale - gateway/tests/test_security.py
 - [[Every content_type an iOS Shortcut can emit is accepted with source=shortcut.]] - rationale - gateway/tests/test_security.py
-- [[ForwardRequest]] - code - gateway/ingest_api/models.py
-- [[Request to forward content through the gateway      Received from iOS Shortcuts,]] - rationale - gateway/ingest_api/models.py
-- [[Test ForwardRequest rejects empty content]] - rationale - gateway/tests/test_main_simple.py
-- [[Test ForwardRequest rejects invalid source]] - rationale - gateway/tests/test_main_simple.py
-- [[Test ForwardRequest with valid data]] - rationale - gateway/tests/test_main_simple.py
 - [[Test PII detection with special characters nearby]] - rationale - gateway/tests/test_security.py
 - [[Test all valid sources are accepted]] - rationale - gateway/tests/test_security.py
 - [[Test content with Unicode characters]] - rationale - gateway/tests/test_security.py
@@ -36,16 +26,10 @@ members: 56
 - [[Test that empty content is rejected]] - rationale - gateway/tests/test_security.py
 - [[Test that invalid source is rejected]] - rationale - gateway/tests/test_security.py
 - [[The iOSmacOS Shortcuts source value ('shortcut') is on the allowlist.]] - rationale - gateway/tests/test_security.py
-- [[Verify authentication doesn't leak timing information]] - rationale - gateway/tests/test_security.py
-- [[Verify token comparison is constant-time]] - rationale - gateway/tests/test_security.py
 - [[content_type is a closed Literal set; a shortcut cannot invent new types.]] - rationale - gateway/tests/test_security.py
-- [[test_constant_time_comparison()]] - code - gateway/tests/test_security.py
 - [[test_empty_content_rejection()]] - code - gateway/tests/test_security.py
 - [[test_extremely_long_content()]] - code - gateway/tests/test_security.py
 - [[test_false_positive_patterns()]] - code - gateway/tests/test_security.py
-- [[test_forward_request_valid()]] - code - gateway/tests/test_main_simple.py
-- [[test_forward_request_validation_empty_content()]] - code - gateway/tests/test_main_simple.py
-- [[test_forward_request_validation_invalid_source()]] - code - gateway/tests/test_main_simple.py
 - [[test_invalid_source_rejection()]] - code - gateway/tests/test_security.py
 - [[test_malformed_json_metadata()]] - code - gateway/tests/test_security.py
 - [[test_multiple_same_type_pii()]] - code - gateway/tests/test_security.py
@@ -59,7 +43,6 @@ members: 56
 - [[test_shortcut_source_accepted()]] - code - gateway/tests/test_security.py
 - [[test_special_characters_in_pii()]] - code - gateway/tests/test_security.py
 - [[test_sql_injection_attempt()]] - code - gateway/tests/test_security.py
-- [[test_timing_attack_resistance()]] - code - gateway/tests/test_security.py
 - [[test_unicode_content()]] - code - gateway/tests/test_security.py
 - [[test_valid_sources()]] - code - gateway/tests/test_security.py
 - [[test_very_large_content()]] - code - gateway/tests/test_security.py
@@ -73,23 +56,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 110]]
-- 4 edges to [[_COMMUNITY_Community 515]]
-- 4 edges to [[_COMMUNITY_Community 208]]
-- 4 edges to [[_COMMUNITY_Community 96]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 93]]
+- 9 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 1310]]
 - 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 585]]
-- 2 edges to [[_COMMUNITY_Community 373]]
-- 1 edge to [[_COMMUNITY_Community 489]]
 
 ## Top bridge nodes
-- [[ForwardRequest]] - degree 56, connects to 11 communities
-- [[test_security.py]] - degree 24, connects to 2 communities
-- [[test_forward_request_validation_empty_content()]] - degree 3, connects to 1 community
-- [[test_forward_request_validation_invalid_source()]] - degree 3, connects to 1 community
-- [[test_forward_request_valid()]] - degree 3, connects to 1 community
+- [[test_security.py]] - degree 24, connects to 3 communities
+- [[test_rate_limiter()]] - degree 3, connects to 1 community
+- [[test_empty_content_rejection()]] - degree 3, connects to 1 community
+- [[test_invalid_source_rejection()]] - degree 3, connects to 1 community
+- [[test_valid_sources()]] - degree 3, connects to 1 community

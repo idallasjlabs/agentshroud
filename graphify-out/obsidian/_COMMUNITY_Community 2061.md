@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Community 2061
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_healthcheck_skill_error_is_rewritten_for_json_caption_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Healthcheck SKILL.md sandbox errors should rewrite when payload uses caption fie]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_high_confidence_payloads()]] - code - gateway/tests/test_adversarial_injection.py
+- [[PromptGuard scans high-confidence classic payloads with non-zero score.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[TestPromptGuardDirectly]] - code - gateway/tests/test_adversarial_injection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +20,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 367]]
 
 ## Top bridge nodes
-- [[.test_healthcheck_skill_error_is_rewritten_for_json_caption_field()]] - degree 4, connects to 3 communities
+- [[TestPromptGuardDirectly]] - degree 5, connects to 3 communities
+- [[.test_high_confidence_payloads()]] - degree 2, connects to 1 community

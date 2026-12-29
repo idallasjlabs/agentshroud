@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 2016
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.record_segment()]] - code - gateway/security/context_guard.py
-- [[.tag_segment()]] - code - gateway/security/context_guard.py
-- [[Create a provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
-- [[Tag a segment and append it to the session's provenance log.]] - rationale - gateway/security/context_guard.py
+- [[Changed_3]] - document - CHANGELOG.md
+- [[Fixed_8]] - document - CHANGELOG.md
+- [[Security_13]] - document - CHANGELOG.md
+- [[Summary_8]] - document - CHANGELOG.md
+- [[1.2.3 — releasev1.2.3 (2026-06-29)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 802]]
-- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 2072]]
+- 1 edge to [[_COMMUNITY_Community 840]]
+- 1 edge to [[_COMMUNITY_Community 487]]
 
 ## Top bridge nodes
-- [[.tag_segment()]] - degree 4, connects to 2 communities
-- [[.record_segment()]] - degree 4, connects to 2 communities
+- [[1.2.3 — releasev1.2.3 (2026-06-29)]] - degree 9, connects to 4 communities

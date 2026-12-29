@@ -65,15 +65,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 191]]
+- 12 edges to [[_COMMUNITY_Community 191]]
+- 9 edges to [[_COMMUNITY_Community 106]]
 - 8 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 106]]
 - 2 edges to [[_COMMUNITY_Community 489]]
-- 2 edges to [[_COMMUNITY_Community 101]]
 
 ## Top bridge nodes
-- [[TestSecurityFeatures]] - degree 16, connects to 3 communities
 - [[detect_runtime()]] - degree 14, connects to 3 communities
-- [[TestDetectRuntime]] - degree 11, connects to 3 communities
+- [[TestSecurityFeatures]] - degree 16, connects to 2 communities
+- [[TestDetectRuntime]] - degree 11, connects to 2 communities
 - [[get_security_comparison()]] - degree 9, connects to 2 communities
 - [[warn_missing_features()]] - degree 9, connects to 2 communities

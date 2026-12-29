@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 909"
+community: "Community 604"
 location: "L567"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_909
+  - community/Community_604
 ---
 
 # Metrics to Track
@@ -15,4 +15,4 @@ tags:
 - [[Monitoring & Observability]] - `contains` [EXTRACTED]
 - [[Monitoring and Observability]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_909
+#graphify/document #graphify/EXTRACTED #community/Community_604

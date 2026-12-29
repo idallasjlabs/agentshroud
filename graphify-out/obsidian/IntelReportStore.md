@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "Community 107"
+community: "Community 269"
 location: "L194"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_107
+  - community/Community_269
 ---
 
 # IntelReportStore
@@ -29,8 +29,8 @@ tags:
 - [[KillSwitchAction]] - `uses` [INFERRED]
 - [[KillSwitchError]] - `uses` [INFERRED]
 - [[ModeRequest]] - `uses` [INFERRED]
-- [[Path_36]] - `uses` [INFERRED]
-- [[Path_51]] - `uses` [INFERRED]
+- [[Path_37]] - `uses` [INFERRED]
+- [[Path_52]] - `uses` [INFERRED]
 - [[Persistent store for competitive intelligence reports.      Each report is saved]] - `rationale_for` [EXTRACTED]
 - [[SkillGuardBlocked]] - `uses` [INFERRED]
 - [[TestCompetitiveIntelReportSchema]] - `uses` [INFERRED]
@@ -50,4 +50,4 @@ tags:
 - [[test_citation_verifier.py]] - `imports` [EXTRACTED]
 - [[test_intel_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_107
+#graphify/code #graphify/INFERRED #community/Community_269

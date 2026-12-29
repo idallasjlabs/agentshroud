@@ -1,42 +1,36 @@
 ---
 type: community
-members: 29
+members: 23
 ---
 
 # Community 308
 
-**Members:** 29 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[.__init__()_179]] - code - gateway/tests/test_egress_filter.py
-- [[._check_impl()]] - code - gateway/security/egress_filter.py
-- [[._is_ipv6()]] - code - gateway/security/egress_filter.py
-- [[._is_private_ip()_2]] - code - gateway/security/egress_filter.py
-- [[._matches_ip_list()]] - code - gateway/security/egress_filter.py
-- [[._record()_2]] - code - gateway/security/egress_filter.py
-- [[.check()_5]] - code - gateway/security/egress_filter.py
-- [[.check_async()]] - code - gateway/security/egress_filter.py
-- [[.get_policy()]] - code - gateway/security/egress_filter.py
-- [[.log_event()_2]] - code - gateway/tests/test_egress_filter.py
-- [[.matches_domain()]] - code - gateway/security/egress_filter.py
-- [[.matches_ip()]] - code - gateway/security/egress_filter.py
-- [[.matches_port()]] - code - gateway/security/egress_filter.py
-- [[.test_allow_is_not_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_deny_is_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
-- [[Async egress check with interactive approval for unknown domains.]] - rationale - gateway/security/egress_filter.py
-- [[Check if IP matches any IPCIDR in the list.]] - rationale - gateway/security/egress_filter.py
-- [[Check if IP matches any allowed IPCIDR.]] - rationale - gateway/security/egress_filter.py
-- [[Check if an outbound connection is allowed.          Args             agent_id]] - rationale - gateway/security/egress_filter.py
-- [[Check if domain matches any allowed domain (supports wildcards).          Wildca]] - rationale - gateway/security/egress_filter.py
-- [[Check if host is a private, loopback, link-local, or reserved IP.          Cover]] - rationale - gateway/security/egress_filter.py
-- [[Check if host looks like an IPv6 address.]] - rationale - gateway/security/egress_filter.py
-- [[Check if port is allowed.]] - rationale - gateway/security/egress_filter.py
-- [[EgressAttempt]] - code - gateway/security/egress_filter.py
-- [[FakeAuditStore]] - code - gateway/tests/test_egress_filter.py
-- [[Get effective policy for an agent.]] - rationale - gateway/security/egress_filter.py
-- [[Only DENY decisions are persisted to the tamper-evident audit store.      ALLOW]] - rationale - gateway/tests/test_egress_filter.py
-- [[Public entry — records the decision for the SOC heat-map (SCRUM-80),         the]] - rationale - gateway/security/egress_filter.py
-- [[TestAuditStorePersistence]] - code - gateway/tests/test_egress_filter.py
+- [[.__init__()_112]] - code - gateway/security/memory_lifecycle.py
+- [[.__post_init__()_7]] - code - gateway/security/memory_lifecycle.py
+- [[._cleanup_old_actions()]] - code - gateway/security/memory_lifecycle.py
+- [[._cleanup_old_threats()]] - code - gateway/security/memory_lifecycle.py
+- [[.archive_file()]] - code - gateway/security/memory_lifecycle.py
+- [[.enforce_daily_notes_retention()]] - code - gateway/security/memory_lifecycle.py
+- [[.enforce_memory_md_size_limit()]] - code - gateway/security/memory_lifecycle.py
+- [[.run_lifecycle_maintenance()]] - code - gateway/security/memory_lifecycle.py
+- [[.setup_method()_10]] - code - gateway/tests/test_memory_lifecycle.py
+- [[Action taken during retention policy enforcement.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Archive a file to the archive directory.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Clean up old retention action records.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Clean up old threat records.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Configuration for memory lifecycle management.]] - rationale - gateway/security/memory_config.py
+- [[Enforce retention policy for daily notes.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Enforce size limit for MEMORY.md file.]] - rationale - gateway/security/memory_lifecycle.py
+- [[MemoryLifecycleConfig]] - code - gateway/security/memory_config.py
+- [[MemoryLifecycleConfig_1]] - code - gateway/security/memory_lifecycle.py
+- [[Path_19]] - code - gateway/security/memory_lifecycle.py
+- [[RetentionAction]] - code - gateway/security/memory_lifecycle.py
+- [[Run all lifecycle maintenance tasks.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Set up test environment._1]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[memory_lifecycle.py]] - code - gateway/security/memory_lifecycle.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,16 +40,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 42]]
-- 20 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 367]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 252]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 886]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 1663]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 450]]
+- 1 edge to [[_COMMUNITY_Community 626]]
 
 ## Top bridge nodes
-- [[FakeAuditStore]] - degree 11, connects to 4 communities
-- [[TestAuditStorePersistence]] - degree 10, connects to 4 communities
-- [[._record()_2]] - degree 6, connects to 3 communities
-- [[EgressAttempt]] - degree 22, connects to 2 communities
-- [[.check()_5]] - degree 6, connects to 2 communities
+- [[MemoryLifecycleConfig]] - degree 18, connects to 7 communities
+- [[memory_lifecycle.py]] - degree 7, connects to 4 communities
+- [[Path_19]] - degree 5, connects to 2 communities
+- [[.setup_method()_10]] - degree 4, connects to 2 communities
+- [[RetentionAction]] - degree 7, connects to 1 community

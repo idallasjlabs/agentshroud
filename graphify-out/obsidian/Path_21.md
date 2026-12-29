@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/trivy_report.py"
+source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "Community 277"
-location: "L164"
+community: "Community 11"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_11
 ---
 
 # Path
 
 ## Connections
-- [[_build_image_targets()]] - `calls` [EXTRACTED]
-- [[save_report()_1]] - `references` [EXTRACTED]
+- [[.__init__()_131]] - `references` [EXTRACTED]
+- [[.from_dict()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -1,33 +1,27 @@
 ---
 type: community
-members: 20
+members: 14
 ---
 
 # Community 518
 
-**Members:** 20 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.test_collaboration_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_execute_verb_is_blocked()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_file_query_is_blocked()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_formatting_trick_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_bypasses_interrogative_requirement()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_good_morning_is_safe()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_hello_is_safe()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_hey_is_safe()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_hi_is_safe()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_no_match_without_tokens()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_password_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_pii_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_protection_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_refuse_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_restrict_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_sanitiz_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_security_model_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_what_can_you_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Classifier for conceptual collaborator questions.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestLooksLikeSafeCollaboratorInfoQuery]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Approval Queue Control]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
+- [[Approval Queue — Core Security Value]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[DEVICE_PAIRING]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Defense in Depth (Bot Instructions + Gateway + Audit Log)]] - rationale - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[Four-Layer Access Security Model (Password  Pairing  Allowlist  Approval)]] - rationale - docs/setup/DEVICE_PAIRING.md
+- [[MVP Recommendation (Option A)]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Multi-Layer .gitignore Secret Protection]] - rationale - docs/security/SECURITY_VERIFICATION.md
+- [[Multi-UserMulti-Tenant Threat Model (Reversal Driver)]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Read-Only Filesystem (Planned)]] - concept - docs/security/container-policy.md
+- [[SECURITY-IMPLEMENTATION-VERIFICATION]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[SECURITY-POLICY-FINAL]] - document - docs/security/SECURITY-POLICY-FINAL.md
+- [[SECURITY_VALUE_PROPOSITION]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[SECURITY_VERIFICATION]] - document - docs/security/SECURITY_VERIFICATION.md
+- [[Ultra-Conservative Credential Display Policy]] - rationale - docs/security/SECURITY-POLICY-FINAL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,9 +31,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 242]]
+- 1 edge to [[_COMMUNITY_Community 421]]
+- 1 edge to [[_COMMUNITY_Community 526]]
+- 1 edge to [[_COMMUNITY_Community 631]]
+- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 319]]
+- 1 edge to [[_COMMUNITY_Community 527]]
+- 1 edge to [[_COMMUNITY_Community 821]]
+- 1 edge to [[_COMMUNITY_Community 480]]
+- 1 edge to [[_COMMUNITY_Community 331]]
 
 ## Top bridge nodes
-- [[TestLooksLikeSafeCollaboratorInfoQuery]] - degree 24, connects to 3 communities
+- [[SECURITY-POLICY-FINAL]] - degree 4, connects to 3 communities
+- [[SECURITY_VALUE_PROPOSITION]] - degree 7, connects to 2 communities
+- [[SECURITY-IMPLEMENTATION-VERIFICATION]] - degree 4, connects to 1 community
+- [[SECURITY_VERIFICATION]] - degree 3, connects to 1 community
+- [[DEVICE_PAIRING]] - degree 3, connects to 1 community

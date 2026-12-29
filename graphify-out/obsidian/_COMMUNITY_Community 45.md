@@ -1,15 +1,18 @@
 ---
 type: community
-members: 63
+members: 81
 ---
 
 # Community 45
 
-**Members:** 63 nodes
+**Members:** 81 nodes
 
 ## Members
+- [[NOTE gatewaysecurityegress_filter.py_is_private_ip has the same class]] - rationale - gateway/security/a2a_policy.py
 - [[.__init__()_150]] - code - gateway/tests/test_a2a_policy.py
 - [[.__init__()_151]] - code - gateway/tests/test_a2a_policy.py
+- [[.allowed()]] - code - gateway/security/a2a_policy.py
+- [[.from_dict()_2]] - code - gateway/security/a2a_policy.py
 - [[.submit_tool_request()_1]] - code - gateway/tests/test_a2a_policy.py
 - [[.submit_tool_request()_2]] - code - gateway/tests/test_a2a_policy.py
 - [[.wait_for_decision()_1]] - code - gateway/tests/test_a2a_policy.py
@@ -20,19 +23,33 @@ members: 63
 - [[A task_id AgentShroud never saw created (e.g. the very first GetTask     against]] - rationale - gateway/tests/test_a2a_policy.py
 - [[A2A peers are never equivalent to the human operator — unlike MCP,     owner_byp]] - rationale - gateway/tests/test_a2a_policy.py
 - [[A2AMethod_1]] - code - gateway/tests/test_a2a_policy.py
+- [[A2APolicyAction]] - code - gateway/security/a2a_policy.py
 - [[A2APolicyConfig_1]] - code - gateway/tests/test_a2a_policy.py
+- [[A2APolicyDecision]] - code - gateway/security/a2a_policy.py
 - [[A2APolicyEngine_2]] - code - gateway/tests/test_a2a_policy.py
 - [[An operator who explicitly opts into default_action=allow gets normal     risk-t]] - rationale - gateway/tests/test_a2a_policy.py
+- [[Any_39]] - code - gateway/security/a2a_policy.py
+- [[Best-effort canonicalization of alternate IPv4 encodings that     ``ipaddress.ip]] - rationale - gateway/security/a2a_policy.py
 - [[DNS rebinding a public-looking hostname that currently resolves to a     privat]] - rationale - gateway/tests/test_a2a_policy.py
 - [[Hardened SSRF guard for A2A push-notification callback URLs.      Independent mi]] - rationale - gateway/security/a2a_policy.py
 - [[Hostname resolution is mocked — this test asserts the validator's own     logic,]] - rationale - gateway/tests/test_a2a_policy.py
+- [[IPv4Address]] - code - gateway/security/a2a_policy.py
 - [[Ownership is checked before the risk-tier gate — a mismatched peer must     be d]] - rationale - gateway/tests/test_a2a_policy.py
+- [[Parse a policy config from a plain dict (e.g. loaded from YAML).]] - rationale - gateway/security/a2a_policy.py
 - [[Real JSON-RPC payloads deliver the method as a plain string — evaluate()     mus]] - rationale - gateway/tests/test_a2a_policy.py
 - [[The `engine` fixture has no approval_queue configured at all — a     high-risk m]] - rationale - gateway/tests/test_a2a_policy.py
+- [[The result of evaluating a single A2A request against the policy.]] - rationale - gateway/security/a2a_policy.py
+- [[The three terminal policy outcomes for an A2A request.]] - rationale - gateway/security/a2a_policy.py
+- [[True only for a terminal ALLOW. REQUIRE_APPROVAL is not allowed on         its o]] - rationale - gateway/security/a2a_policy.py
 - [[Two allowlisted peers, one denylisted peer, default-deny for everyone else.]] - rationale - gateway/tests/test_a2a_policy.py
+- [[_BaseAddress]] - code - gateway/security/a2a_policy.py
 - [[_LegacyStubApprovalQueue]] - code - gateway/tests/test_a2a_policy.py
 - [[_StubApprovalQueue]] - code - gateway/tests/test_a2a_policy.py
+- [[_address_is_public()]] - code - gateway/security/a2a_policy.py
 - [[_base_config()]] - code - gateway/tests/test_a2a_policy.py
+- [[_canonicalize_ip_literal()]] - code - gateway/security/a2a_policy.py
+- [[_int_to_ipv4()]] - code - gateway/security/a2a_policy.py
+- [[a2a_policy.py]] - code - gateway/security/a2a_policy.py
 - [[engine()]] - code - gateway/tests/test_a2a_policy.py
 - [[is_safe_a2a_callback_url()]] - code - gateway/security/a2a_policy.py
 - [[test_a2a_policy.py]] - code - gateway/tests/test_a2a_policy.py
@@ -47,6 +64,7 @@ members: 63
 - [[test_callback_url_scheme_only_no_host_is_rejected()]] - code - gateway/tests/test_a2a_policy.py
 - [[test_callback_url_ssrf_bypass_encodings_are_rejected()]] - code - gateway/tests/test_a2a_policy.py
 - [[test_callback_url_unresolvable_hostname_fails_closed()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_decision_allowed_property_only_true_for_terminal_allow()]] - code - gateway/tests/test_a2a_policy.py
 - [[test_default_action_allow_lets_unlisted_peers_through_to_risk_tier_check()]] - code - gateway/tests/test_a2a_policy.py
 - [[test_deny_wins_over_allow_for_a_peer_on_both_lists()]] - code - gateway/tests/test_a2a_policy.py
 - [[test_denylisted_peer_is_denied_even_if_method_safe()]] - code - gateway/tests/test_a2a_policy.py
@@ -80,14 +98,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 1608]]
-- 11 edges to [[_COMMUNITY_Community 300]]
-- 6 edges to [[_COMMUNITY_Community 227]]
-- 6 edges to [[_COMMUNITY_Community 65]]
+- 30 edges to [[_COMMUNITY_Community 1608]]
+- 4 edges to [[_COMMUNITY_Community 300]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
-- [[test_a2a_policy.py]] - degree 46, connects to 4 communities
-- [[A2APolicyEngine_2]] - degree 31, connects to 4 communities
-- [[_StubApprovalQueue]] - degree 13, connects to 4 communities
-- [[_LegacyStubApprovalQueue]] - degree 11, connects to 4 communities
-- [[A2AMethod_1]] - degree 8, connects to 4 communities
+- [[a2a_policy.py]] - degree 14, connects to 4 communities
+- [[A2APolicyAction]] - degree 13, connects to 2 communities
+- [[A2APolicyDecision]] - degree 13, connects to 2 communities
+- [[.from_dict()_2]] - degree 5, connects to 2 communities
+- [[test_a2a_policy.py]] - degree 46, connects to 1 community

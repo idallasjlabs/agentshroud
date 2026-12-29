@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "rationale"
-community: "Community 544"
+community: "Community 198"
 location: "L120"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/Community_198
 ---
 
 # Edge-side pre-screen: signature, alg, iss, aud, exp. No revocation check.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[verify_signature_only()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_544
+#graphify/rationale #graphify/EXTRACTED #community/Community_198

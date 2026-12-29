@@ -35,13 +35,13 @@ members: 36
 - [[.test_tech_support_scam()]] - code - gateway/tests/test_browser_security.py
 - [[.test_urgent_action_required()]] - code - gateway/tests/test_browser_security.py
 - [[CredentialEntryBlocked]] - code - gateway/security/browser_security.py
+- [[IntEnum]] - code
 - [[TestCredentialProtection]] - code - gateway/tests/test_browser_security.py
 - [[TestScreenshotAnalysis]] - code - gateway/tests/test_browser_security.py
 - [[TestSocialEngineeringDetection]] - code - gateway/tests/test_browser_security.py
 - [[TestURLReputation]] - code - gateway/tests/test_browser_security.py
 - [[ThreatAssessment]] - code - gateway/security/browser_security.py
 - [[ThreatLevel_1]] - code - gateway/security/browser_security.py
-- [[browser_security.py]] - code - gateway/security/browser_security.py
 - [[guard()]] - code - gateway/tests/test_browser_security.py
 - [[test_browser_security.py]] - code - gateway/tests/test_browser_security.py
 
@@ -53,16 +53,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 278]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 1239]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 13 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 198]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 969]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
-- [[browser_security.py]] - degree 7, connects to 3 communities
-- [[ThreatAssessment]] - degree 22, connects to 2 communities
+- [[IntEnum]] - degree 7, connects to 6 communities
+- [[ThreatAssessment]] - degree 22, connects to 3 communities
+- [[CredentialEntryBlocked]] - degree 7, connects to 2 communities
 - [[TestSocialEngineeringDetection]] - degree 12, connects to 1 community
 - [[TestURLReputation]] - degree 12, connects to 1 community
-- [[TestCredentialProtection]] - degree 10, connects to 1 community

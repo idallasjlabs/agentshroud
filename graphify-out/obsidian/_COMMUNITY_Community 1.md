@@ -1,46 +1,27 @@
 ---
 type: community
-members: 536
+members: 159
 ---
 
 # Community 1
 
-**Members:** 536 nodes
+**Members:** 159 nodes
 
 ## Members
-- [[.__init__()_71]] - code - gateway/security/audit_export.py
-- [[.__init__()_72]] - code - gateway/security/audit_export.py
-- [[.__init__()_128]] - code - gateway/security/rbac.py
 - [[.__init__()_214]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.__init__()_215]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[._build_permission_matrix()]] - code - gateway/security/rbac.py
-- [[._build_tool_permissions()]] - code - gateway/security/rbac.py
-- [[._default_jsonld_context()]] - code - gateway/security/audit_export.py
 - [[._handler()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.audit_privilege_change()]] - code - gateway/security/rbac.py
-- [[.can_user_manage_user()]] - code - gateway/security/rbac.py
 - [[.check_permission()]] - code - gateway/security/rbac.py
 - [[.check_permission()_2]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.check_tool_permission()_1]] - code - gateway/security/rbac.py
-- [[.export_config()]] - code - gateway/tests/test_audit_export.py
-- [[.get_role_hierarchy()]] - code - gateway/security/rbac.py
 - [[.get_user_groups_by_id()]] - code - gateway/security/rbac_config.py
-- [[.get_user_permissions_summary()]] - code - gateway/security/rbac.py
-- [[.get_user_role()]] - code - gateway/security/rbac.py
 - [[.get_user_role()_1]] - code - gateway/security/rbac_config.py
 - [[.get_users_by_role()]] - code - gateway/security/rbac_config.py
 - [[.is_admin_or_higher()]] - code - gateway/security/rbac_config.py
 - [[.is_collaborator_or_higher()]] - code - gateway/security/rbac_config.py
 - [[.is_owner()_1]] - code - gateway/security/rbac_config.py
-- [[.is_privilege_escalation()]] - code - gateway/security/rbac.py
 - [[.list_users_and_roles()]] - code - gateway/security/rbac.py
-- [[.path_not_empty()]] - code - gateway/ingest_api/models.py
-- [[.query()]] - code - gateway/ingest_api/ledger.py
-- [[.set_user_role()]] - code - gateway/security/rbac.py
 - [[.set_user_role()_1]] - code - gateway/security/rbac_config.py
-- [[.setup_method()_20]] - code - gateway/tests/test_rbac.py
 - [[.subscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.teardown_method()_4]] - code - gateway/tests/test_rbac.py
 - [[.test_allowed()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_bearer_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_blocked()]] - code - gateway/tests/test_soc_realtime_coverage.py
@@ -54,35 +35,25 @@ members: 536
 - [[.test_conversion_error_path()_4]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_cookie_raw_bearer_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_declared_mode_and_drift()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_default_config_initialization()]] - code - gateway/tests/test_rbac.py
 - [[.test_dict_allowed_without_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_dict_blocked_with_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_dict_form()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_disabled_state()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_edge_gateway_event_is_forwarded()]] - code - gateway/tests/test_soc_edge.py
 - [[.test_empty_first_file_falls_to_second()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_empty_token_or_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_enabled_state()]] - code - gateway/tests/test_soc_edge.py
 - [[.test_engine_failure_is_empty_not_raise()]] - code - gateway/tests/test_soc_edge.py
 - [[.test_explicit_env_wins()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_export_cef()]] - code - gateway/tests/test_audit_export.py
-- [[.test_export_filtering()]] - code - gateway/tests/test_audit_export.py
-- [[.test_export_json()]] - code - gateway/tests/test_audit_export.py
-- [[.test_export_json_ld()]] - code - gateway/tests/test_audit_export.py
 - [[.test_fan_out_filters_and_forwards()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_fan_out_honours_edge_subscription()]] - code - gateway/tests/test_soc_edge.py
 - [[.test_fan_out_survives_coerce_exception()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_full_context_summary_from_details()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_full_dict()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_get_caller_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_get_rbac_manager_builds_real_manager()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_get_users_by_role()]] - code - gateway/tests/test_rbac.py
 - [[.test_initial_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_initial_subscribe_message_sets_filter()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_initial_timeout_subscribes_to_all()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_inner_timeout_continues_loop()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_invalid_action_resource_combinations()]] - code - gateway/tests/test_rbac.py
-- [[.test_invalid_user_id()]] - code - gateway/tests/test_rbac.py
 - [[.test_invalid_value_is_reported_not_guessed()]] - code - gateway/tests/test_soc_edge.py
 - [[.test_is_group_admin_with_teams_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_is_group_admin_without_teams_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
@@ -90,7 +61,6 @@ members: 536
 - [[.test_keepalive_breaks_on_construction_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_keepalive_sends_pings()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_legacy_env_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_list_users_and_roles()]] - code - gateway/tests/test_rbac.py
 - [[.test_maps_container_status_and_health()]] - code - gateway/tests/test_soc_edge.py
 - [[.test_match()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_minimal_dict_uses_fallbacks()]] - code - gateway/tests/test_soc_realtime_coverage.py
@@ -103,28 +73,12 @@ members: 536
 - [[.test_none_store_returns_empty()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_object_form()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_object_form_with_defaults()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_owner_and_collaborators_can_be_overridden_from_env()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_check_with_context()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_matrix_admin()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_matrix_collaborator()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_matrix_owner()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_matrix_viewer()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_allows_authorized_access()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_blocks_unauthorized_access()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_handles_missing_user_id()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_initialization_in_middleware()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_manager_without_config()]] - code - gateway/tests/test_rbac.py
 - [[.test_require_allowed_does_not_raise()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_require_denied_raises_403_with_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_require_denied_without_reason_uses_forbidden()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_role_assignment()]] - code - gateway/tests/test_rbac.py
-- [[.test_role_hierarchy_checks()]] - code - gateway/tests/test_rbac.py
-- [[.test_role_hierarchy_levels()]] - code - gateway/tests/test_rbac.py
 - [[.test_sanitized()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_send_event_serializes()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_send_event_swallows_transport_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_session_cookie_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_set_user_role()]] - code - gateway/tests/test_rbac.py
 - [[.test_severity_enum_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_severity_filter_drops_lower()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_string_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
@@ -133,244 +87,51 @@ members: 536
 - [[.test_summary_falls_back_to_message()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_summary_from_agent_id()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_summary_from_non_allowed_action()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_tamper_detection()]] - code - gateway/tests/test_audit_export.py
 - [[.test_token_file_env()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_tool_tier_permissions()]] - code - gateway/tests/test_rbac.py
-- [[.test_unmapped_gateway_event_still_dropped()]] - code - gateway/tests/test_soc_edge.py
 - [[.test_unset_reads_as_local()]] - code - gateway/tests/test_soc_edge.py
 - [[.test_user_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_user_management_hierarchy()]] - code - gateway/tests/test_rbac.py
-- [[.test_user_permissions_summary()]] - code - gateway/tests/test_rbac.py
-- [[.test_verify_export_integrity()]] - code - gateway/tests/test_audit_export.py
 - [[.test_wrong_bearer_raises_401()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_x_soc_token_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.unsubscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.validate_base64()]] - code - gateway/ingest_api/models.py
 - [[.wire_teams_config()]] - code - gateway/security/rbac_config.py
-- [[1Password credential proxy (P2 credential isolation).      Reads a secret from]] - rationale - gateway/ingest_api/main.py
-- [[3+ auth failures in 5 min escalates to critical]] - rationale - gateway/tests/test_event_bus.py
 - [[AGENTSHROUD_DEPLOYMENT (scriptslibdeployment-mode.sh) shown next to what runs.]] - rationale - gateway/tests/test_soc_edge.py
 - [[Action_1]] - code - gateway/security/rbac.py
 - [[Actions that can be performed in the system.]] - rationale - gateway/security/rbac.py
-- [[Add a domain to the local denylist.      Authentication required.]] - rationale - gateway/ingest_api/main.py
-- [[Add an egress allowdeny rule.]] - rationale - gateway/ingest_api/main.py
-- [[Add security headers to all responses (defense-in-depth).      Also catches Pyth]] - rationale - gateway/ingest_api/main.py
-- [[Alias for Hermes Anthropic SDK's apiv1 preflight path.      Some Anthropic S]] - rationale - gateway/ingest_api/main.py
-- [[Alias for hermes v0.16.0+'s OpenAI client.      Hermes upgraded to v0.16.0 on 20]] - rationale - gateway/ingest_api/main.py
-- [[Any_17]] - code - gateway/ingest_api/ledger.py
 - [[Any_61]] - code - gateway/security/rbac.py
 - [[Any_80]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[Approval modes for rules.]] - rationale - gateway/security/egress_approval.py
-- [[ApprovalMode]] - code - gateway/security/egress_approval.py
-- [[Approve an egress request (oncesessionpermanent).]] - rationale - gateway/ingest_api/main.py
-- [[Audit feed for private-data access policy violations.]] - rationale - gateway/ingest_api/main.py
-- [[AuditExportConfig_1]] - code - gateway/security/audit_export.py
-- [[AuditExporter]] - code - gateway/security/audit_export.py
-- [[AuthRequired]] - code - gateway/ingest_api/main.py
-- [[Authentication dependency for protected endpoints]] - rationale - gateway/ingest_api/main.py
-- [[Build compact egress dashboard snapshot for websocketAPI clients.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Build normalized scanner summary for SOCdashboard telemetry.]] - rationale - gateway/ingest_api/main.py
-- [[Build the Telegram bot-token → bot_id registry from configured secrets.]] - rationale - gateway/ingest_api/main.py
-- [[Build the permission matrix for all roles.]] - rationale - gateway/security/rbac.py
-- [[Build tool tier permissions for each role.]] - rationale - gateway/security/rbac.py
-- [[CIS Docker Benchmark checks for this container.]] - rationale - gateway/ingest_api/main.py
-- [[CORS middleware that uses config from app_state]] - rationale - gateway/ingest_api/main.py
-- [[Catch-all error handler      Never leaks stack traces or internal details to cli]] - rationale - gateway/ingest_api/main.py
-- [[Check if a user can use tools of a specific tier.]] - rationale - gateway/security/rbac.py
 - [[Check if a user has permission to perform an action on a resource.]] - rationale - gateway/security/rbac.py
-- [[Check if one user can manage another user.]] - rationale - gateway/security/rbac.py
 - [[Check if user has admin privileges or higher.]] - rationale - gateway/security/rbac_config.py
 - [[Check if user has collaborator privileges or higher.]] - rationale - gateway/security/rbac_config.py
 - [[Check if user is the owner (any platform).]] - rationale - gateway/security/rbac_config.py
-- [[Close sqlite-holding sub-modules so Python 3.13's GC does not         finalize t]] - rationale - gateway/tests/test_rbac.py
-- [[Comprehensive container security profile — runs all applicable checks.]] - rationale - gateway/ingest_api/main.py
-- [[Comprehensive security integration test — tests every module with real payloads.]] - rationale - gateway/ingest_api/main.py
 - [[Configuration for Role-Based Access Control.]] - rationale - gateway/security/rbac_config.py
-- [[Configuration for audit export functionality.]] - rationale - gateway/security/audit_export.py
-- [[Consolidated SOC report for dashboardSIEM pull workflows.]] - rationale - gateway/ingest_api/main.py
 - [[Constant-time comparison against the gateway shared secret.]] - rationale - gateway/soc/auth.py
-- [[Create test export configuration.]] - rationale - gateway/tests/test_audit_export.py
-- [[Cross-signal SOC correlation summary.]] - rationale - gateway/ingest_api/main.py
-- [[Default JSON-LD context for security ontology.]] - rationale - gateway/security/audit_export.py
-- [[Deny an egress request (oncesessionpermanent).]] - rationale - gateway/ingest_api/main.py
-- [[Discard (keep quarantined) a blocked message after admin review.]] - rationale - gateway/ingest_api/main.py
-- [[Discard a blocked outbound message after admin review.]] - rationale - gateway/ingest_api/main.py
-- [[Emitting with no subscribers doesn't raise]] - rationale - gateway/tests/test_event_bus.py
-- [[Enabledisable emergency block-all for outbound egress.]] - rationale - gateway/ingest_api/main.py
-- [[Env overrides should drive runtime ownercollaborator identity.]] - rationale - gateway/tests/test_rbac.py
-- [[Events have type, timestamp, summary, details, severity]] - rationale - gateway/tests/test_event_bus.py
-- [[Exception_1]] - code - gateway/ingest_api/main.py
-- [[Execute SSH command with validation and approval]] - rationale - gateway/ingest_api/main.py
-- [[Export tamper-evident audit events in SOCSIEM formats.]] - rationale - gateway/ingest_api/main.py
-- [[Exports audit events in various compliance formats.]] - rationale - gateway/security/audit_export.py
 - [[FastAPI dependency resolve Bearercookie token → user_id → role.]] - rationale - gateway/soc/auth.py
-- [[Fetch one report (metadata + content). Authentication required.]] - rationale - gateway/ingest_api/main.py
-- [[Forget this' - permanently delete a ledger entry      Implements right to erasur]] - rationale - gateway/ingest_api/main.py
-- [[Generate comprehensive security health report.]] - rationale - gateway/ingest_api/main.py
-- [[Get DNS blocklist statistics.      Returns current DNS filtering statistics from]] - rationale - gateway/ingest_api/main.py
-- [[Get a single ledger entry by ID      Authentication required.]] - rationale - gateway/ingest_api/main.py
-- [[Get a summary of permissions for a user.]] - rationale - gateway/security/rbac.py
 - [[Get all users with a specific role.]] - rationale - gateway/security/rbac_config.py
-- [[Get kill switch monitor status and recent results.      Returns         Current]] - rationale - gateway/ingest_api/main.py
-- [[Get permissions summary for a user (admin+ only).]] - rationale - gateway/ingest_api/main.py
-- [[Get permissions summary for the current user.]] - rationale - gateway/ingest_api/main.py
 - [[Get role for a user ID.]] - rationale - gateway/security/rbac_config.py
-- [[Get role hierarchy levels (higher number = more privileges).]] - rationale - gateway/security/rbac.py
-- [[Get the role for a user.]] - rationale - gateway/security/rbac.py
-- [[HTTP CONNECT proxy traffic statistics.      Shows allowedblocked counts and rec]] - rationale - gateway/ingest_api/main.py
-- [[Helper to create a GatewayEvent with current timestamp]] - rationale - gateway/ingest_api/event_bus.py
-- [[Initialize RBAC manager with configuration.]] - rationale - gateway/security/rbac.py
-- [[LedgerConfig_1]] - code - gateway/ingest_api/ledger.py
-- [[LedgerEntry]] - code - gateway/ingest_api/ledger.py
-- [[LedgerEntry_1]] - code - gateway/ingest_api/models.py
-- [[LedgerQueryResponse]] - code - gateway/ingest_api/ledger.py
-- [[LedgerQueryResponse_1]] - code - gateway/ingest_api/models.py
-- [[List all configured agent targets with health status      Authentication require]] - rationale - gateway/ingest_api/main.py
-- [[List all security modules and their status.]] - rationale - gateway/ingest_api/main.py
-- [[List all users and their roles (admin+ only).]] - rationale - gateway/ingest_api/main.py
 - [[List all users and their roles (admin+ only)._1]] - rationale - gateway/security/rbac.py
-- [[List configured SSH hosts (names only)]] - rationale - gateway/ingest_api/main.py
-- [[List pending interactive egress approval requests.]] - rationale - gateway/ingest_api/main.py
-- [[List quarantined blocked inbound messages for admin review.]] - rationale - gateway/ingest_api/main.py
-- [[List quarantined blocked outbound messages for admin review.]] - rationale - gateway/ingest_api/main.py
-- [[List recent egress attempts for dashboardSOC triage.]] - rationale - gateway/ingest_api/main.py
-- [[List report metadata (no content), newest first, optionally by bot.      Cross-b]] - rationale - gateway/ingest_api/main.py
-- [[Log all incoming requests      Never logs request bodies (may contain PII).]] - rationale - gateway/ingest_api/main.py
-- [[Log privilege changes; emit WARNING for escalations (unusual patterns).]] - rationale - gateway/security/rbac.py
-- [[MCP tool call interception endpoint.      Receives an MCP tool call, runs it thr]] - rationale - gateway/ingest_api/main.py
-- [[MCP tool result outbound audit endpoint.      Receives a tool result from the bo]] - rationale - gateway/ingest_api/main.py
-- [[MCPProxyRequest]] - code - gateway/ingest_api/main.py
-- [[MCPResultRequest]] - code - gateway/ingest_api/main.py
 - [[Make runsecrets reads deterministic (raise OSError) on any host.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
+- [[Manages a single wssoc client connection.]] - rationale - gateway/soc/websocket.py
 - [[Merge group membership and admin IDs from TeamsConfig into RBAC.          Called]] - rationale - gateway/security/rbac_config.py
 - [[Minimal RBAC stand-in with controllable check_permission results.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[Multiple subscribers all receive the same event]] - rationale - gateway/tests/test_event_bus.py
-- [[OpProxyRequest]] - code - gateway/ingest_api/main.py
-- [[Paginated ledger query results]] - rationale - gateway/ingest_api/models.py
+- [[Per-tool call rate limit configuration.]] - rationale - gateway/security/tool_acl.py
 - [[PermissionResult]] - code - gateway/security/rbac.py
-- [[Persist last scanner result and emit live event-bus telemetry.]] - rationale - gateway/ingest_api/main.py
-- [[Preview egress risk heuristic for domainport combos.]] - rationale - gateway/ingest_api/main.py
-- [[Proxy Anthropic API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
-- [[Proxy Google Gemini API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
-- [[Proxy Telegram Bot API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
-- [[Proxy bot Slack Web API calls through SecurityPipeline.      Restricted to the i]] - rationale - gateway/ingest_api/main.py
-- [[Proxy native Ollama API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
 - [[Public FastAPI dependency injected by SCL route handlers.]] - rationale - gateway/soc/auth.py
-- [[Query SSH audit entries from ledger]] - rationale - gateway/ingest_api/main.py
-- [[Query ledger entries with pagination and filters          Args             page]] - rationale - gateway/ingest_api/ledger.py
-- [[Query the data ledger      Returns paginated results with optional filters.]] - rationale - gateway/ingest_api/main.py
 - [[RBACConfig]] - code - gateway/security/rbac.py
 - [[RBACConfig_1]] - code - gateway/security/rbac_config.py
-- [[RBACConfig_3]] - code - gateway/tests/test_rbac.py
 - [[RBACConfig_4]] - code - gateway/tests/test_tool_acl.py
-- [[RBACManager_1]] - code - gateway/security/rbac.py
 - [[Read the gateway auth token from envsecret.      Resolution order (matches inge]] - rationale - gateway/soc/auth.py
-- [[Receive structured security alerts from gateway-internal scripts.      Called by]] - rationale - gateway/ingest_api/main.py
-- [[Recent events are returned in order]] - rationale - gateway/tests/test_event_bus.py
-- [[Redirect bare hermes-dashboard to hermes-dashboard so assets resolve.]] - rationale - gateway/ingest_api/main.py
-- [[Reject request bodies larger than 1MB before parsing.      Checks Content-Length]] - rationale - gateway/ingest_api/main.py
-- [[Release a blocked outbound message for adminmanual resend flow.]] - rationale - gateway/ingest_api/main.py
-- [[Release a quarantined message for admin workflow follow-up.]] - rationale - gateway/ingest_api/main.py
-- [[Remove a domain from the local denylist.      Authentication required.]] - rationale - gateway/ingest_api/main.py
 - [[Remove all gateway-password env vars and clear token stores.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[Remove an egress rule by domain.]] - rationale - gateway/ingest_api/main.py
-- [[Request_2]] - code - gateway/ingest_api/main.py
-- [[Request body for POST credentialsop-proxy.]] - rationale - gateway/ingest_api/main.py
-- [[Request body for POST mcpproxy — intercept a single MCP tool call.]] - rationale - gateway/ingest_api/main.py
-- [[Request body for POST mcpresult — submit a tool result for outbound audit.]] - rationale - gateway/ingest_api/main.py
-- [[Request to execute an SSH command]] - rationale - gateway/ingest_api/models.py
-- [[Request to write file content to an allowlisted SSH host.      Unlike SSHExecReq]] - rationale - gateway/ingest_api/models.py
-- [[Resolve trusted effective identity and prevent owner spoofing via body.]] - rationale - gateway/ingest_api/main.py
 - [[Resource_1]] - code - gateway/security/rbac.py
 - [[Resources that can be accessed in the system.]] - rationale - gateway/security/rbac.py
-- [[Response from POST sshwrite_file.      success reflects whether the remote wri]] - rationale - gateway/ingest_api/models.py
-- [[Response from SSH command execution]] - rationale - gateway/ingest_api/models.py
 - [[Result of permission check.]] - rationale - gateway/security/rbac.py
-- [[Result of the shared outbound text security scan.      processed a scan path (c]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Return LLM proxy statistics.]] - rationale - gateway/ingest_api/main.py
-- [[Return True if changing from_role → to_role represents an escalation.]] - rationale - gateway/security/rbac.py
-- [[Return True if the recipient is in the allowlist.]] - rationale - gateway/ingest_api/main.py
-- [[Return a paginated list of blocked domains.      Authentication required.]] - rationale - gateway/ingest_api/main.py
-- [[Return current private-data policy configuration and enforcement state.]] - rationale - gateway/ingest_api/main.py
-- [[Return egress rules and emergency-block status.]] - rationale - gateway/ingest_api/main.py
 - [[Return member IDs of a group, or empty list if no teams config.]] - rationale - gateway/security/rbac_config.py
-- [[Return normalized scanner state + latest results for SOCdashboard views.]] - rationale - gateway/ingest_api/main.py
-- [[Return recent Falco runtime security alerts with summary.]] - rationale - gateway/ingest_api/main.py
-- [[Return recent Wazuh HIDS alerts with FIM and rootkit summary.]] - rationale - gateway/ingest_api/main.py
-- [[Return recent security telemetry events with optional filters.]] - rationale - gateway/ingest_api/main.py
-- [[Return scanner result history for SOC timeline views.]] - rationale - gateway/ingest_api/main.py
-- [[Reverse-proxy the Hermes Agent dashboard through the gateway.]] - rationale - gateway/ingest_api/main.py
-- [[Role]] - code - gateway/security/rbac.py
 - [[Role_1]] - code - gateway/security/rbac_config.py
-- [[Role-Based Access Control Manager.]] - rationale - gateway/security/rbac.py
-- [[Run ClamAV antivirus scan. Tries clamdscan (daemon) first, falls back to clamsca]] - rationale - gateway/ingest_api/main.py
-- [[Run OpenSCAP XCCDF evaluation against the running container.]] - rationale - gateway/ingest_api/main.py
-- [[Run Trivy vulnerability scan.]] - rationale - gateway/ingest_api/main.py
-- [[Run all locally available security scanners and return consolidated results.]] - rationale - gateway/ingest_api/main.py
-- [[Run canary integrity checks.]] - rationale - gateway/ingest_api/main.py
-- [[Run kill switch verification test.      Args         dry_run If True (default)]] - rationale - gateway/ingest_api/main.py
-- [[SCLCaller_2]] - code - gateway/tests/test_soc_bots.py
-- [[SOC 2 Trust Service Criteria compliance coverage report.      Maps active AgentS]] - rationale - gateway/ingest_api/main.py
+- [[SOCWebSocketHandler]] - code - gateway/soc/websocket.py
 - [[SOCWebSocketHandler_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[SSHExecRequest]] - code - gateway/ingest_api/main.py
-- [[SSHExecRequest_1]] - code - gateway/ingest_api/models.py
-- [[SSHExecResponse]] - code - gateway/ingest_api/models.py
-- [[SSHWriteFileRequest]] - code - gateway/ingest_api/main.py
-- [[SSHWriteFileRequest_1]] - code - gateway/ingest_api/models.py
-- [[SSHWriteFileResponse]] - code - gateway/ingest_api/models.py
-- [[Scored security health report — grade, per-tool scores, recommendations.      Co]] - rationale - gateway/ingest_api/main.py
-- [[Set a user's role (owner only).]] - rationale - gateway/ingest_api/main.py
-- [[Set a user's role (owner-only operation).]] - rationale - gateway/security/rbac.py
 - [[Set role for a user ID (owner-only operation).]] - rationale - gateway/security/rbac_config.py
-- [[Set up test environment._2]] - rationale - gateway/tests/test_rbac.py
 - [[SimpleNamespace]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[Single entry from the data ledger]] - rationale - gateway/ingest_api/models.py
-- [[Stats track event counts]] - rationale - gateway/tests/test_event_bus.py
-- [[Store a report in the gateway-managed multi-bot report store.      Body {bot]] - rationale - gateway/ingest_api/main.py
-- [[Subscriber receives emitted events]] - rationale - gateway/tests/test_event_bus.py
-- [[Summarize inboundoutbound quarantine state for SOCdashboard use.]] - rationale - gateway/ingest_api/main.py
-- [[System Control - Live Dashboard      Shows real-time system status with links to]] - rationale - gateway/ingest_api/main.py
-- [[Test AuditExporter functionality.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test CEF export format.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test FastAPI lifespan initialization]] - rationale - gateway/tests/test_main_simple.py
-- [[Test JSON export format.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test JSON-LD export format.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test RBAC configuration.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC error handling and edge cases.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC handling when user ID is missing.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC integration with middleware.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC manager functionality.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC manager initialization without explicit config.]] - rationale - gateway/tests/test_rbac.py
-- [[Test admin role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test collaborator role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test default RBAC configuration initialization.]] - rationale - gateway/tests/test_rbac.py
-- [[Test dynamic role assignment.]] - rationale - gateway/tests/test_rbac.py
-- [[Test export integrity verification.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test export with filters.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test getting user permissions summary.]] - rationale - gateway/tests/test_rbac.py
-- [[Test getting users by role.]] - rationale - gateway/tests/test_rbac.py
-- [[Test global exception handler]] - rationale - gateway/tests/test_main_simple.py
-- [[Test global exception handler with HTTPException]] - rationale - gateway/tests/test_main_simple.py
-- [[Test handling of invalid actionresource combinations.]] - rationale - gateway/tests/test_rbac.py
-- [[Test handling of invalid user IDs.]] - rationale - gateway/tests/test_rbac.py
-- [[Test listing users and roles.]] - rationale - gateway/tests/test_rbac.py
-- [[Test owner role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test permission checks with additional context.]] - rationale - gateway/tests/test_rbac.py
-- [[Test request logging middleware]] - rationale - gateway/tests/test_main_simple.py
-- [[Test role hierarchy helper methods.]] - rationale - gateway/tests/test_rbac.py
-- [[Test role hierarchy levels.]] - rationale - gateway/tests/test_rbac.py
-- [[Test setting user roles.]] - rationale - gateway/tests/test_rbac.py
-- [[Test tamper detection in exports.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test that RBAC allows authorized access.]] - rationale - gateway/tests/test_rbac.py
-- [[Test that RBAC blocks unauthorized access attempts.]] - rationale - gateway/tests/test_rbac.py
-- [[Test that RBAC is properly initialized in middleware.]] - rationale - gateway/tests/test_rbac.py
-- [[Test tool tier access permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test user management hierarchy.]] - rationale - gateway/tests/test_rbac.py
-- [[Test viewer role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[TestAuditExporter]] - code - gateway/tests/test_audit_export.py
 - [[TestCollectRecentEvents]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestDeploymentMode]] - code - gateway/tests/test_soc_edge.py
-- [[TestEdgeEventOverWebSocket]] - code - gateway/tests/test_soc_edge.py
 - [[TestEdgeStatus]] - code - gateway/tests/test_soc_edge.py
 - [[TestEventFanOut]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestFromAnomalyAlert]] - code - gateway/tests/test_soc_realtime_coverage.py
@@ -382,168 +143,30 @@ members: 536
 - [[TestHandlerRun]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestLocalAgentHealthHelper]] - code - gateway/tests/test_soc_edge.py
 - [[TestMapSeverity]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestRBACConfig]] - code - gateway/tests/test_rbac.py
-- [[TestRBACErrorHandling]] - code - gateway/tests/test_rbac.py
-- [[TestRBACIntegration]] - code - gateway/tests/test_rbac.py
-- [[TestRBACManager]] - code - gateway/tests/test_rbac.py
 - [[TestResolveCaller]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestSCLCaller]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestSendEventAndKeepalive]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestTokenStorePruning]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestVerifyBearer]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[Tool security tiers for RBAC permissions.]] - rationale - gateway/security/rbac_config.py
-- [[ToolTier_1]] - code - gateway/security/rbac.py
+- [[ToolRateLimit]] - code - gateway/security/tool_acl.py
 - [[ToolTier_2]] - code - gateway/security/rbac_config.py
-- [[Trigger an immediate blocklist refresh from upstream adlists.      Authenticatio]] - rationale - gateway/ingest_api/main.py
-- [[Unsubscribed callback stops receiving events]] - rationale - gateway/tests/test_event_bus.py
 - [[User roles in AgentShroud RBAC system.      Hierarchy (highest to lowest)]] - rationale - gateway/security/rbac_config.py
-- [[Validate and normalize agentuser identity used for policy checks.]] - rationale - gateway/ingest_api/main.py
-- [[WebSocket_2]] - code - gateway/ingest_api/main.py
-- [[WebSocket relay for Slack Socket Mode inbound traffic.      Bot connects here (w]] - rationale - gateway/ingest_api/main.py
-- [[Write file content to an allowlisted SSH host via structured transport.      Unl]] - rationale - gateway/ingest_api/main.py
 - [[_FakeBus]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[_FakeRBAC_2]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_OutboundScan]] - code - gateway/proxy/telegram_proxy.py
 - [[_audit_entry()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[_block_run_secrets()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_build_egress_live_snapshot()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_build_telegram_token_registry()]] - code - gateway/ingest_api/main.py
 - [[_get_config_token()]] - code - gateway/soc/auth.py
 - [[_get_rbac_manager()]] - code - gateway/soc/auth.py
-- [[_is_imessage_recipient_allowed()]] - code - gateway/ingest_api/main.py
-- [[_no_rows()]] - code - gateway/tests/test_soc_edge.py
-- [[_normalize_agent_identity()]] - code - gateway/ingest_api/main.py
-- [[_profile()_2]] - code - gateway/tests/test_soc_edge.py
-- [[_record_scanner_result()]] - code - gateway/ingest_api/main.py
 - [[_resolve_caller()]] - code - gateway/soc/auth.py
-- [[_resolve_effective_agent_id()]] - code - gateway/ingest_api/main.py
-- [[_scanner_summary()]] - code - gateway/ingest_api/main.py
 - [[_spin()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[_verify_bearer()]] - code - gateway/soc/auth.py
-- [[add()]] - code - gateway/cli/main.py
-- [[add_blocked_domain()]] - code - gateway/ingest_api/main.py
 - [[auth.py_1]] - code - gateway/soc/auth.py
-- [[auth_dep()]] - code - gateway/ingest_api/main.py
-- [[bus()]] - code - gateway/tests/test_event_bus.py
 - [[clean_auth_env()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[client()_14]] - code - gateway/tests/test_soc_edge.py
-- [[container_security_profile()]] - code - gateway/ingest_api/main.py
-- [[cors_middleware()]] - code - gateway/ingest_api/main.py
-- [[create_report()]] - code - gateway/ingest_api/main.py
-- [[deep_security_test()]] - code - gateway/ingest_api/main.py
-- [[delete_ledger_entry()]] - code - gateway/ingest_api/main.py
-- [[discard_blocked_message()]] - code - gateway/ingest_api/main.py
-- [[discard_blocked_outbound()]] - code - gateway/ingest_api/main.py
-- [[edge()_2]] - code - gateway/tests/test_soc_edge.py
-- [[egress_add_rule()]] - code - gateway/ingest_api/main.py
-- [[egress_approve()]] - code - gateway/ingest_api/main.py
-- [[egress_deny()]] - code - gateway/ingest_api/main.py
-- [[egress_emergency_block()]] - code - gateway/ingest_api/main.py
-- [[egress_log()]] - code - gateway/ingest_api/main.py
-- [[egress_pending()]] - code - gateway/ingest_api/main.py
-- [[egress_remove_rule()]] - code - gateway/ingest_api/main.py
-- [[egress_risk_preview()]] - code - gateway/ingest_api/main.py
-- [[egress_rules()]] - code - gateway/ingest_api/main.py
-- [[falco_alerts()]] - code - gateway/ingest_api/main.py
-- [[full_security_report()]] - code - gateway/ingest_api/main.py
 - [[get_caller()]] - code - gateway/soc/auth.py
-- [[get_dns_stats()]] - code - gateway/ingest_api/main.py
-- [[get_ledger_entry()]] - code - gateway/ingest_api/main.py
-- [[get_my_permissions()]] - code - gateway/ingest_api/main.py
-- [[get_report()]] - code - gateway/ingest_api/main.py
-- [[get_soc2_compliance_report()]] - code - gateway/ingest_api/main.py
-- [[get_user_permissions()]] - code - gateway/ingest_api/main.py
-- [[global_exception_handler()]] - code - gateway/ingest_api/main.py
-- [[google_api_proxy()]] - code - gateway/ingest_api/main.py
-- [[hermes_dashboard_proxy()]] - code - gateway/ingest_api/main.py
-- [[hermes_dashboard_root()]] - code - gateway/ingest_api/main.py
-- [[killswitch_status()]] - code - gateway/ingest_api/main.py
-- [[limit_request_body re-injects a fully-read chunked body and calls downstream.]] - rationale - gateway/tests/test_main_simple.py
-- [[limit_request_body rejects chunked bodies over 1MB with 413.]] - rationale - gateway/tests/test_main_simple.py
-- [[limit_request_body returns a clean 400 when the client drops mid-upload.      Wi]] - rationale - gateway/tests/test_main_simple.py
-- [[limit_request_body()]] - code - gateway/ingest_api/main.py
-- [[list_agents()]] - code - gateway/ingest_api/main.py
-- [[list_blocked_domains()]] - code - gateway/ingest_api/main.py
-- [[list_blocked_message_quarantine()]] - code - gateway/ingest_api/main.py
-- [[list_blocked_outbound_quarantine()]] - code - gateway/ingest_api/main.py
-- [[list_reports()]] - code - gateway/ingest_api/main.py
-- [[list_security_modules()]] - code - gateway/ingest_api/main.py
-- [[list_users_and_roles()]] - code - gateway/ingest_api/main.py
-- [[llm_api_proxy()]] - code - gateway/ingest_api/main.py
-- [[llm_api_v1_prefix_alias()]] - code - gateway/ingest_api/main.py
-- [[llm_openai_chat_alias()]] - code - gateway/ingest_api/main.py
-- [[llm_proxy_stats()]] - code - gateway/ingest_api/main.py
-- [[log_requests()]] - code - gateway/ingest_api/main.py
-- [[main.py_2]] - code - gateway/ingest_api/main.py
-- [[make_event()]] - code - gateway/ingest_api/event_bus.py
-- [[mcp_proxy_endpoint()]] - code - gateway/ingest_api/main.py
-- [[mcp_result_endpoint()]] - code - gateway/ingest_api/main.py
-- [[ollama_api_proxy()]] - code - gateway/ingest_api/main.py
-- [[op_proxy()]] - code - gateway/ingest_api/main.py
-- [[privacy_audit()]] - code - gateway/ingest_api/main.py
-- [[privacy_policy_status()]] - code - gateway/ingest_api/main.py
-- [[proxy_status()]] - code - gateway/ingest_api/main.py
-- [[quarantine_summary()]] - code - gateway/ingest_api/main.py
-- [[query_ledger()]] - code - gateway/ingest_api/main.py
 - [[rbac.py]] - code - gateway/security/rbac.py
-- [[receive_security_alert()]] - code - gateway/ingest_api/main.py
-- [[refresh_dns_blocklist()]] - code - gateway/ingest_api/main.py
-- [[release_blocked_message()]] - code - gateway/ingest_api/main.py
-- [[release_blocked_outbound()]] - code - gateway/ingest_api/main.py
-- [[remove_blocked_domain()]] - code - gateway/ingest_api/main.py
-- [[run_all_scanners()]] - code - gateway/ingest_api/main.py
-- [[run_canary_checks()]] - code - gateway/ingest_api/main.py
-- [[run_cis_benchmark()]] - code - gateway/ingest_api/main.py
-- [[run_clamav_scan()]] - code - gateway/ingest_api/main.py
-- [[run_openscap_scan()]] - code - gateway/ingest_api/main.py
-- [[run_trivy_scan()]] - code - gateway/ingest_api/main.py
-- [[scanner_history()]] - code - gateway/ingest_api/main.py
-- [[security_headers_middleware adds expected security headers.]] - rationale - gateway/tests/test_main_simple.py
-- [[security_headers_middleware re-raises BaseExceptions that are not groups.]] - rationale - gateway/tests/test_main_simple.py
-- [[security_headers_middleware returns 500 when anyio BaseExceptionGroup is raised.]] - rationale - gateway/tests/test_main_simple.py
-- [[security_headers_middleware()]] - code - gateway/ingest_api/main.py
-- [[security_health_report()]] - code - gateway/ingest_api/main.py
-- [[set_user_role()]] - code - gateway/ingest_api/main.py
-- [[slack_api_proxy()]] - code - gateway/ingest_api/main.py
-- [[slack_ws_relay()]] - code - gateway/ingest_api/main.py
-- [[soc_correlation()]] - code - gateway/ingest_api/main.py
-- [[soc_events()]] - code - gateway/ingest_api/main.py
-- [[soc_export()]] - code - gateway/ingest_api/main.py
-- [[soc_redirect()]] - code - gateway/ingest_api/main.py
-- [[soc_report()]] - code - gateway/ingest_api/main.py
-- [[ssh_exec()]] - code - gateway/ingest_api/main.py
-- [[ssh_history()]] - code - gateway/ingest_api/main.py
-- [[ssh_hosts()]] - code - gateway/ingest_api/main.py
-- [[ssh_write_file()]] - code - gateway/ingest_api/main.py
-- [[system_control()]] - code - gateway/ingest_api/main.py
-- [[telegram_api_proxy()]] - code - gateway/ingest_api/main.py
-- [[test_async_subscriber()]] - code - gateway/tests/test_event_bus.py
-- [[test_auth_failure_escalation()]] - code - gateway/tests/test_event_bus.py
-- [[test_edge_service_exposes_enforced_profiles()]] - code - gateway/tests/test_soc_edge.py
-- [[test_emit_no_subscribers_no_error()]] - code - gateway/tests/test_event_bus.py
-- [[test_emit_to_multiple_subscribers()]] - code - gateway/tests/test_event_bus.py
-- [[test_event_bus.py]] - code - gateway/tests/test_event_bus.py
-- [[test_event_has_required_fields()]] - code - gateway/tests/test_event_bus.py
-- [[test_get_recent()]] - code - gateway/tests/test_event_bus.py
-- [[test_get_stats()_1]] - code - gateway/tests/test_event_bus.py
-- [[test_global_exception_handler()]] - code - gateway/tests/test_main_simple.py
-- [[test_global_exception_handler_http_exception()]] - code - gateway/tests/test_main_simple.py
-- [[test_lifespan_initialization()]] - code - gateway/tests/test_main_simple.py
-- [[test_limit_request_body_chunked_body_over_limit_rejected()]] - code - gateway/tests/test_main_simple.py
-- [[test_limit_request_body_chunked_body_within_limit_passes_through()]] - code - gateway/tests/test_main_simple.py
-- [[test_limit_request_body_client_disconnect_returns_clean_response()]] - code - gateway/tests/test_main_simple.py
-- [[test_log_requests_middleware()]] - code - gateway/tests/test_main_simple.py
-- [[test_main_simple.py]] - code - gateway/tests/test_main_simple.py
-- [[test_rbac.py]] - code - gateway/tests/test_rbac.py
-- [[test_security_headers_middleware_catches_exception_group()]] - code - gateway/tests/test_main_simple.py
-- [[test_security_headers_middleware_normal_response()]] - code - gateway/tests/test_main_simple.py
-- [[test_security_headers_middleware_reraises_non_group()]] - code - gateway/tests/test_main_simple.py
-- [[test_soc_edge.py]] - code - gateway/tests/test_soc_edge.py
 - [[test_soc_realtime_coverage.py]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[test_subscribe_receive_events()]] - code - gateway/tests/test_event_bus.py
-- [[test_unsubscribe_stops_events()]] - code - gateway/tests/test_event_bus.py
-- [[verify_killswitch()]] - code - gateway/ingest_api/main.py
-- [[wazuh_alerts()]] - code - gateway/ingest_api/main.py
+- [[tool_acl.py]] - code - gateway/security/tool_acl.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -553,97 +176,53 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 81 edges to [[_COMMUNITY_Community 0]]
-- 62 edges to [[_COMMUNITY_Community 8]]
-- 58 edges to [[_COMMUNITY_Community 7]]
-- 46 edges to [[_COMMUNITY_Community 9]]
-- 37 edges to [[_COMMUNITY_Community 585]]
+- 47 edges to [[_COMMUNITY_Community 374]]
+- 45 edges to [[_COMMUNITY_Community 0]]
+- 32 edges to [[_COMMUNITY_Community 9]]
 - 30 edges to [[_COMMUNITY_Community 29]]
-- 27 edges to [[_COMMUNITY_Community 489]]
-- 27 edges to [[_COMMUNITY_Community 1239]]
-- 25 edges to [[_COMMUNITY_Community 436]]
-- 25 edges to [[_COMMUNITY_Community 392]]
-- 24 edges to [[_COMMUNITY_Community 374]]
-- 23 edges to [[_COMMUNITY_Community 13]]
+- 28 edges to [[_COMMUNITY_Community 392]]
+- 24 edges to [[_COMMUNITY_Community 7]]
+- 24 edges to [[_COMMUNITY_Community 71]]
+- 21 edges to [[_COMMUNITY_Community 26]]
+- 21 edges to [[_COMMUNITY_Community 60]]
+- 18 edges to [[_COMMUNITY_Community 95]]
 - 18 edges to [[_COMMUNITY_Community 55]]
-- 15 edges to [[_COMMUNITY_Community 95]]
-- 14 edges to [[_COMMUNITY_Community 81]]
-- 13 edges to [[_COMMUNITY_Community 10]]
+- 14 edges to [[_COMMUNITY_Community 11]]
 - 13 edges to [[_COMMUNITY_Community 28]]
-- 13 edges to [[_COMMUNITY_Community 71]]
-- 12 edges to [[_COMMUNITY_Community 373]]
-- 12 edges to [[_COMMUNITY_Community 14]]
-- 12 edges to [[_COMMUNITY_Community 15]]
-- 11 edges to [[_COMMUNITY_Community 88]]
-- 11 edges to [[_COMMUNITY_Community 26]]
-- 9 edges to [[_COMMUNITY_Community 444]]
-- 8 edges to [[_COMMUNITY_Community 44]]
+- 13 edges to [[_COMMUNITY_Community 489]]
+- 11 edges to [[_COMMUNITY_Community 662]]
+- 11 edges to [[_COMMUNITY_Community 8]]
+- 10 edges to [[_COMMUNITY_Community 15]]
+- 9 edges to [[_COMMUNITY_Community 198]]
+- 9 edges to [[_COMMUNITY_Community 36]]
+- 8 edges to [[_COMMUNITY_Community 373]]
 - 8 edges to [[_COMMUNITY_Community 79]]
-- 7 edges to [[_COMMUNITY_Community 298]]
-- 7 edges to [[_COMMUNITY_Community 226]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 250]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 278]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 100]]
-- 4 edges to [[_COMMUNITY_Community 848]]
-- 4 edges to [[_COMMUNITY_Community 987]]
-- 4 edges to [[_COMMUNITY_Community 123]]
-- 4 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 434]]
-- 3 edges to [[_COMMUNITY_Community 303]]
-- 3 edges to [[_COMMUNITY_Community 540]]
-- 3 edges to [[_COMMUNITY_Community 580]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 367]]
-- 2 edges to [[_COMMUNITY_Community 2909]]
-- 2 edges to [[_COMMUNITY_Community 308]]
-- 2 edges to [[_COMMUNITY_Community 161]]
-- 2 edges to [[_COMMUNITY_Community 305]]
-- 2 edges to [[_COMMUNITY_Community 745]]
-- 2 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 2012]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 675]]
-- 2 edges to [[_COMMUNITY_Community 1254]]
+- 7 edges to [[_COMMUNITY_Community 149]]
+- 7 edges to [[_COMMUNITY_Community 54]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 372]]
+- 5 edges to [[_COMMUNITY_Community 100]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 431]]
+- 4 edges to [[_COMMUNITY_Community 856]]
+- 3 edges to [[_COMMUNITY_Community 444]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 226]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 61]]
 - 2 edges to [[_COMMUNITY_Community 855]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 1256]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 2122]]
-- 1 edge to [[_COMMUNITY_Community 2118]]
-- 1 edge to [[_COMMUNITY_Community 753]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 403]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 969]]
-- 1 edge to [[_COMMUNITY_Community 272]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 830]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 1234]]
-- 1 edge to [[_COMMUNITY_Community 432]]
-- 1 edge to [[_COMMUNITY_Community 2045]]
 - 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 926]]
-- 1 edge to [[_COMMUNITY_Community 519]]
-- 1 edge to [[_COMMUNITY_Community 1310]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 252]]
 - 1 edge to [[_COMMUNITY_Community 1157]]
-- 1 edge to [[_COMMUNITY_Community 1096]]
-- 1 edge to [[_COMMUNITY_Community 856]]
-- 1 edge to [[_COMMUNITY_Community 662]]
-- 1 edge to [[_COMMUNITY_Community 1252]]
+- 1 edge to [[_COMMUNITY_Community 227]]
+- 1 edge to [[_COMMUNITY_Community 367]]
 
 ## Top bridge nodes
-- [[main.py_2]] - degree 178, connects to 38 communities
-- [[RBACConfig_1]] - degree 221, connects to 27 communities
-- [[make_event()]] - degree 65, connects to 18 communities
-- [[Role_1]] - degree 127, connects to 16 communities
-- [[test_soc_edge.py]] - degree 34, connects to 8 communities
+- [[RBACConfig_1]] - degree 221, connects to 30 communities
+- [[Role_1]] - degree 127, connects to 22 communities
+- [[Action_1]] - degree 72, connects to 11 communities
+- [[Resource_1]] - degree 72, connects to 11 communities
+- [[auth.py_1]] - degree 19, connects to 6 communities

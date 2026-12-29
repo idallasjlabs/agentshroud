@@ -1,11 +1,11 @@
 ---
 type: community
-members: 60
+members: 58
 ---
 
 # Community 68
 
-**Members:** 60 nodes
+**Members:** 58 nodes
 
 ## Members
 - [[.__init__()_184]] - code - gateway/tests/test_http_proxy.py
@@ -19,7 +19,6 @@ members: 60
 - [[CONNECT to a private IP is blocked by SSRF protection.]] - rationale - gateway/tests/test_http_proxy.py
 - [[CONNECT tunnel must NOT allow api.telegram.org — forces traffic through reverse]] - rationale - gateway/tests/test_http_proxy.py
 - [[Create a StreamReader loaded with data and a mock StreamWriter.]] - rationale - gateway/tests/test_http_proxy.py
-- [[HTTP web traffic proxy for OpenClaw.      Intercepts all outbound web requests,]] - rationale - gateway/proxy/web_proxy.py
 - [[HTTPConnectProxy ships with a populated default allowlist.]] - rationale - gateway/tests/test_http_proxy.py
 - [[Minimal asyncio.StreamWriter mock that captures written bytes.]] - rationale - gateway/tests/test_http_proxy.py
 - [[None peer falls back to generic label without error.]] - rationale - gateway/tests/test_http_proxy.py
@@ -30,7 +29,6 @@ members: 60
 - [[Unknown IP resolved via reverse-DNS to a known bot hostname → correct bot_id cac]] - rationale - gateway/tests/test_http_proxy.py
 - [[Unknown IP whose rDNS doesn't match any bot, and fDNS fails → generic label, cac]] - rationale - gateway/tests/test_http_proxy.py
 - [[Unknown IP with no bot_hostnames registered → generic label, cached.]] - rationale - gateway/tests/test_http_proxy.py
-- [[WebProxy_1]] - code - gateway/proxy/web_proxy.py
 - [[_DummyTargetWriter]] - code - gateway/tests/test_http_proxy.py
 - [[_MockWriter]] - code - gateway/tests/test_http_proxy.py
 - [[_make_stream()]] - code - gateway/tests/test_http_proxy.py
@@ -77,24 +75,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 37 edges to [[_COMMUNITY_Community 32]]
-- 34 edges to [[_COMMUNITY_Community 24]]
-- 12 edges to [[_COMMUNITY_Community 714]]
-- 3 edges to [[_COMMUNITY_Community 930]]
-- 3 edges to [[_COMMUNITY_Community 367]]
-- 2 edges to [[_COMMUNITY_Community 585]]
-- 2 edges to [[_COMMUNITY_Community 1323]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 792]]
-- 2 edges to [[_COMMUNITY_Community 1511]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 857]]
+- 28 edges to [[_COMMUNITY_Community 32]]
+- 10 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 714]]
+- 3 edges to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[WebProxy_1]] - degree 73, connects to 13 communities
-- [[test_http_proxy.py]] - degree 35, connects to 3 communities
-- [[_MockWriter]] - degree 21, connects to 3 communities
-- [[_DummyTargetWriter]] - degree 8, connects to 3 communities
-- [[test_connect_blocked_domain_returns_403()]] - degree 6, connects to 2 communities
+- [[test_http_proxy.py]] - degree 35, connects to 4 communities
+- [[_MockWriter]] - degree 21, connects to 4 communities
+- [[_DummyTargetWriter]] - degree 8, connects to 4 communities
+- [[test_connect_blocked_domain_returns_403()]] - degree 6, connects to 3 communities
+- [[test_blocked_domain_is_tracked_in_recent()]] - degree 6, connects to 3 communities

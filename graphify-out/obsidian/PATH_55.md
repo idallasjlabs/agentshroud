@@ -1,20 +1,31 @@
 ---
-source_file: "scripts/export-bot-conversations.py"
+source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 502"
-location: "L60"
+community: "Community 39"
+location: "L566"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/Community_39
 ---
 
 # Path
 
 ## Connections
-- [[_docker_read_file()]] - `references` [EXTRACTED]
-- [[export_hermes()]] - `references` [EXTRACTED]
-- [[export_openclaw()]] - `references` [EXTRACTED]
-- [[main()_20]] - `calls` [EXTRACTED]
+- [[_agent_rows()]] - `calls` [EXTRACTED]
+- [[_apply_row()]] - `references` [EXTRACTED]
+- [[_arg_rows()]] - `references` [EXTRACTED]
+- [[_conduit_row()]] - `calls` [EXTRACTED]
+- [[_edit()]] - `references` [EXTRACTED]
+- [[_image_rows()]] - `references` [EXTRACTED]
+- [[_pin_files()]] - `references` [EXTRACTED]
+- [[_read_env()_1]] - `references` [EXTRACTED]
+- [[_wazuh_row()]] - `references` [EXTRACTED]
+- [[apply_and_commit()]] - `references` [EXTRACTED]
+- [[apply_inventory()]] - `references` [EXTRACTED]
+- [[build_inventory()]] - `references` [EXTRACTED]
+- [[main()_19]] - `calls` [EXTRACTED]
+- [[merge_green_dependabot()]] - `references` [EXTRACTED]
+- [[run_inventory()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/Community_39

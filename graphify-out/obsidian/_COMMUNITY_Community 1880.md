@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Added_10]] - document - CHANGELOG.md
-- [[Changed_6]] - document - CHANGELOG.md
-- [[Fixed_14]] - document - CHANGELOG.md
-- [[Summary_17]] - document - CHANGELOG.md
-- [[Tests_3]] - document - CHANGELOG.md
-- [[Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]] - document - CHANGELOG.md
+- [[6. Firmware]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[6.1 Toolchain + board support]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[6.2 Roaming WiFi (join first reachable, skip captive portals)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[6.3 Join the tailnet (MicroLink)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[6.4 Connect to the Voice Gateway]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[6.5 Audio + display state machine]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 839]]
+- 1 edge to [[_COMMUNITY_Community 471]]
 
 ## Top bridge nodes
-- [[Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]] - degree 6, connects to 1 community
+- [[6. Firmware]] - degree 6, connects to 1 community

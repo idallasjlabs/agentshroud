@@ -32,14 +32,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 277]]
-- 2 edges to [[_COMMUNITY_Community 278]]
-- 2 edges to [[_COMMUNITY_Community 580]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 513]]
+- 2 edges to [[_COMMUNITY_Community 65]]
 - 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 513]]
-- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 277]]
 
 ## Top bridge nodes
-- [[run_trivy_scan()_1]] - degree 17, connects to 5 communities
+- [[run_trivy_scan()_1]] - degree 17, connects to 6 communities
 - [[TestTrivyRun]] - degree 10, connects to 2 communities
 - [[.test_trivy_binary_not_found()]] - degree 2, connects to 1 community

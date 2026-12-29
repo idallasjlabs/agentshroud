@@ -25,6 +25,7 @@ members: 41
 - [[.test_multiple_tokens_independent()]] - code - gateway/tests/test_soc_auth.py
 - [[.test_raw_gateway_password_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_redeem_expired_ws_token_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_session_cookie_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_single_use()]] - code - gateway/tests/test_soc_auth.py
 - [[.test_unauthorized_closes_4003()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_valid_ws_token_accepts()]] - code - gateway/tests/test_soc_realtime_coverage.py
@@ -46,7 +47,6 @@ members: 41
 - [[issue_session_token()]] - code - gateway/soc/auth.py
 - [[issue_ws_token()]] - code - gateway/soc/auth.py
 - [[redeem_ws_token()]] - code - gateway/soc/auth.py
-- [[soc_websocket()]] - code - gateway/soc/router.py
 - [[test_soc_auth.py]] - code - gateway/tests/test_soc_auth.py
 - [[ws_soc_endpoint()]] - code - gateway/soc/websocket.py
 
@@ -58,15 +58,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 489]]
+- 28 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 7]]
 - 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[ws_soc_endpoint()]] - degree 17, connects to 3 communities
-- [[issue_ws_token()]] - degree 15, connects to 3 communities
-- [[issue_session_token()]] - degree 14, connects to 3 communities
+- [[ws_soc_endpoint()]] - degree 17, connects to 5 communities
+- [[issue_ws_token()]] - degree 15, connects to 2 communities
+- [[issue_session_token()]] - degree 14, connects to 2 communities
 - [[redeem_ws_token()]] - degree 14, connects to 2 communities
-- [[TestWSSOCEndpoint]] - degree 13, connects to 2 communities
+- [[_make_ws()]] - degree 8, connects to 2 communities

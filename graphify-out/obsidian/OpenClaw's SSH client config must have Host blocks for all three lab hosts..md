@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "Community 208"
+community: "Community 2191"
 location: "L764"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_208
+  - community/Community_2191
 ---
 
 # OpenClaw's SSH client config must have Host blocks for all three lab hosts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_openclaw_ssh_config_allows_all_lab_hosts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_208
+#graphify/rationale #graphify/EXTRACTED #community/Community_2191

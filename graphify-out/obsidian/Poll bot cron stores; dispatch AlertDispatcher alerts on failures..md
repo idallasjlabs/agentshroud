@@ -2,7 +2,7 @@
 source_file: "gateway/security/cron_state_monitor.py"
 type: "rationale"
 community: "Community 84"
-location: "L67"
+location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

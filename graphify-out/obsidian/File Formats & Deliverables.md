@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1732"
+community: "Community 1121"
 location: "L145"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1732
+  - community/Community_1121
 ---
 
 # File Formats & Deliverables
@@ -16,4 +16,4 @@ tags:
 - [[Color Profiles]] - `contains` [EXTRACTED]
 - [[Logo Files_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1732
+#graphify/document #graphify/EXTRACTED #community/Community_1121

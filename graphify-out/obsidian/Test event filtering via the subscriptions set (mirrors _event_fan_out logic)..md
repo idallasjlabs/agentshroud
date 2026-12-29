@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_websocket.py"
 type: "rationale"
-community: "Community 7"
+community: "Community 60"
 location: "L24"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_60
 ---
 
 # Test event filtering via the subscriptions set (mirrors _event_fan_out logic).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSubscriptionFilter]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/Community_60

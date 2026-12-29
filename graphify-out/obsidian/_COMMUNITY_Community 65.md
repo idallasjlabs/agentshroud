@@ -1,31 +1,50 @@
 ---
 type: community
-members: 18
+members: 37
 ---
 
 # Community 65
 
-**Members:** 18 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[.from_dict()_2]] - code - gateway/security/a2a_policy.py
-- [[.test_configured_allowlist_still_works_alongside_fail_closed_default()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[.test_engine_constructed_with_no_config_at_all_is_fail_closed()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[.test_from_dict_empty_dict_is_fail_closed()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[.test_from_dict_none_is_fail_closed()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[.test_invalid_default_action_string_falls_back_to_deny()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[.test_owner_bypass_is_always_false_regardless_of_input()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[A typo'd default_action (e.g. 'allow-all') must not silently open         the ga]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[A2APolicyAction]] - code - gateway/security/a2a_policy.py
-- [[Any_39]] - code - gateway/security/a2a_policy.py
-- [[Fail-closed-by-default must not mean impossible to allow anything         — an]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[Parse a policy config from a plain dict (e.g. loaded from YAML).]] - rationale - gateway/security/a2a_policy.py
-- [[TestDefaultA2APolicyIsFailClosed]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[The three terminal policy outcomes for an A2A request.]] - rationale - gateway/security/a2a_policy.py
-- [[Unlike MCP, owner_bypass is not operator-configurable for A2A at         all — a]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[`A2APolicyEngine()` with no config argument — the laziest possible         call]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[load_config-style callers pass whatever the YAML section resolved         to, wh]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
-- [[test_a2a_policy_default_failclosed.py]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[.__init__()_96]] - code - gateway/security/falco_monitor.py
+- [[._handle_critical()]] - code - gateway/security/falco_monitor.py
+- [[._process_new_alerts()]] - code - gateway/security/falco_monitor.py
+- [[.run()_9]] - code - gateway/security/falco_monitor.py
+- [[.test_categorize_empty()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_categorize_mixed()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_is_agentshroud_rule_false()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_is_agentshroud_rule_true()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_container_info()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_critical_alert()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_empty_alert()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_valid_alert()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_read_alerts_missing_dir()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_clean()_2]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_clean()_3]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_top_rules()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_with_alerts()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_with_rootkit()]] - code - gateway/tests/test_security_toolchain.py
+- [[Any_48]] - code - gateway/security/falco_monitor.py
+- [[Categorize alerts by severity.      Args         alerts List of parsed alerts.]] - rationale - gateway/security/falco_monitor.py
+- [[Check if a rule is AgentShroud-specific.      Args         rule_name Falco rul]] - rationale - gateway/security/falco_monitor.py
+- [[Generate a summary dict suitable for the health report.      Args         alert]] - rationale - gateway/security/falco_monitor.py
+- [[Parse a single Falco alert.      Args         raw Raw Falco alert JSON.      R]] - rationale - gateway/security/falco_monitor.py
+- [[Path_14]] - code - gateway/security/falco_monitor.py
+- [[Poll Falco alert files until stopped.]] - rationale - gateway/security/falco_monitor.py
+- [[Read Falco alerts from the alert directory.      Args         alert_dir Direct]] - rationale - gateway/security/falco_monitor.py
+- [[TestFalcoCategorize]] - code - gateway/tests/test_security_toolchain.py
+- [[TestFalcoParser]] - code - gateway/tests/test_security_toolchain.py
+- [[TestFalcoSummary_1]] - code - gateway/tests/test_security_toolchain.py
+- [[TestWazuhSummary_1]] - code - gateway/tests/test_security_toolchain.py
+- [[categorize_alerts()]] - code - gateway/security/falco_monitor.py
+- [[datetime_4]] - code - gateway/security/falco_monitor.py
+- [[generate_summary()_1]] - code - gateway/security/falco_monitor.py
+- [[is_agentshroud_rule()]] - code - gateway/security/falco_monitor.py
+- [[parse_alert()]] - code - gateway/security/falco_monitor.py
+- [[read_alerts()]] - code - gateway/security/falco_monitor.py
+- [[test_security_toolchain.py]] - code - gateway/tests/test_security_toolchain.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +54,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 1608]]
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 227]]
-- 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 300]]
+- 9 edges to [[_COMMUNITY_Community 178]]
+- 7 edges to [[_COMMUNITY_Community 580]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 6 edges to [[_COMMUNITY_Community 272]]
+- 5 edges to [[_COMMUNITY_Community 278]]
+- 5 edges to [[_COMMUNITY_Community 277]]
+- 4 edges to [[_COMMUNITY_Community 301]]
+- 2 edges to [[_COMMUNITY_Community 1097]]
+- 2 edges to [[_COMMUNITY_Community 1395]]
+- 1 edge to [[_COMMUNITY_Community 513]]
+- 1 edge to [[_COMMUNITY_Community 931]]
+- 1 edge to [[_COMMUNITY_Community 721]]
 
 ## Top bridge nodes
-- [[A2APolicyAction]] - degree 13, connects to 3 communities
-- [[TestDefaultA2APolicyIsFailClosed]] - degree 12, connects to 2 communities
-- [[.from_dict()_2]] - degree 5, connects to 2 communities
-- [[test_a2a_policy_default_failclosed.py]] - degree 5, connects to 2 communities
-- [[.test_from_dict_none_is_fail_closed()]] - degree 3, connects to 1 community
+- [[test_security_toolchain.py]] - degree 42, connects to 9 communities
+- [[read_alerts()]] - degree 10, connects to 2 communities
+- [[generate_summary()_1]] - degree 7, connects to 2 communities
+- [[TestFalcoParser]] - degree 8, connects to 1 community
+- [[is_agentshroud_rule()]] - degree 7, connects to 1 community

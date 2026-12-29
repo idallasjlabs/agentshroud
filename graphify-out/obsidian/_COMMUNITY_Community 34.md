@@ -1,16 +1,15 @@
 ---
 type: community
-members: 76
+members: 83
 ---
 
 # Community 34
 
-**Members:** 76 nodes
+**Members:** 83 nodes
 
 ## Members
 - [[.__init__()_87]] - code - gateway/security/differential_pii_detector.py
 - [[.__init__()_163]] - code - gateway/tests/test_differential_pii_detector.py
-- [[.__post_init__()_4]] - code - gateway/security/differential_pii_detector.py
 - [[._deduplicate()]] - code - gateway/security/differential_pii_detector.py
 - [[._detect_pii()]] - code - gateway/security/differential_pii_detector.py
 - [[._detect_presidio()]] - code - gateway/security/differential_pii_detector.py
@@ -18,7 +17,10 @@ members: 76
 - [[._detector_with_fake()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[._init_presidio()_1]] - code - gateway/security/differential_pii_detector.py
 - [[._redact()]] - code - gateway/security/differential_pii_detector.py
+- [[._scan()]] - code - gateway/security/differential_pii_detector.py
 - [[.from_confidence()]] - code - gateway/security/differential_pii_detector.py
+- [[.scan_prompt()]] - code - gateway/security/differential_pii_detector.py
+- [[.scan_tool_result()_1]] - code - gateway/security/differential_pii_detector.py
 - [[.test_bare_city_name_not_flagged_but_street_address_is()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[.test_cannot_set_tool_floor_above_prompt_floor()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[.test_cannot_set_tool_floor_below_minimum()]] - code - gateway/tests/test_differential_pii_detector.py
@@ -50,14 +52,14 @@ members: 76
 - [[A weak-confidence hit (0.75) must appear in tool results but not prompts.]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[Asymmetric PII detector lower floor for tool results, 0.9 for prompts.      Thi]] - rationale - gateway/security/differential_pii_detector.py
 - [[Attempt to initialise Presidio deterministically; else regex.          SECURITY]] - rationale - gateway/security/differential_pii_detector.py
-- [[Configuration for DifferentialPIIDetector.      Attributes         tool_result_]] - rationale - gateway/security/differential_pii_detector.py
-- [[DifferentialPIIConfig]] - code - gateway/security/differential_pii_detector.py
+- [[Core scan normalize adversarial patterns, then run PII recognition.]] - rationale - gateway/security/differential_pii_detector.py
 - [[DifferentialPIIConfig_1]] - code - gateway/tests/test_differential_pii_detector.py
 - [[DifferentialPIIDetector]] - code - gateway/security/differential_pii_detector.py
 - [[DifferentialPIIDetector_1]] - code - gateway/tests/test_differential_pii_detector.py
 - [[Email with Unicode dot separators.]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[Email with spaces added to defeat naive regex a l i c e @ e x a m p l e . c o m]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[Exercise the Presidio detection path with an injected fake analyzer.      The re]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[Full scan result for a tool result or prompt.]] - rationale - gateway/security/differential_pii_detector.py
 - [[PII split with zero-width space.]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[PIIHit]] - code - gateway/security/differential_pii_detector.py
 - [[PIIHitSeverity]] - code - gateway/security/differential_pii_detector.py
@@ -67,6 +69,9 @@ members: 76
 - [[Remove overlapping hits, preferring higher confidence.]] - rationale - gateway/security/differential_pii_detector.py
 - [[Replace detected PII tokens with ENTITY_TYPE placeholders.]] - rationale - gateway/security/differential_pii_detector.py
 - [[Run PII detection, returning hits at or above floor.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Scan a prompt with the standard (higher) confidence floor.          Args]] - rationale - gateway/security/differential_pii_detector.py
+- [[Scan a tool result with the lower confidence floor.          Args             t]] - rationale - gateway/security/differential_pii_detector.py
+- [[Strip common adversarial encoding tricks, return (normalized, count_removed).]] - rationale - gateway/security/differential_pii_detector.py
 - [[TestAdversarialFormattingCaught]] - code - gateway/tests/test_differential_pii_detector.py
 - [[TestAsymmetricFloor]] - code - gateway/tests/test_differential_pii_detector.py
 - [[TestDeterministicPresidioInit]] - code - gateway/tests/test_differential_pii_detector.py
@@ -77,9 +82,11 @@ members: 76
 - [[TestStandardPIIAlwaysCaught]] - code - gateway/tests/test_differential_pii_detector.py
 - [[TestToolResultPIIReport]] - code - gateway/tests/test_differential_pii_detector.py
 - [[The default-model auto-download path must never be taken.          If Presidio i]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[ToolResultPIIReport]] - code - gateway/security/differential_pii_detector.py
 - [[Use Presidio (entity-restricted) unioned with the core regex.          Two guara]] - rationale - gateway/security/differential_pii_detector.py
 - [[When the pinned model loads, Presidio is built with an explicit         ``nlp_en]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[_FakeRecognizerResult]] - code - gateway/tests/test_differential_pii_detector.py
+- [[_normalize_adversarial()]] - code - gateway/security/differential_pii_detector.py
 - [[default_config()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[detector()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[differential_pii_detector.py]] - code - gateway/security/differential_pii_detector.py
@@ -93,16 +100,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 58]]
-- 7 edges to [[_COMMUNITY_Community 1687]]
-- 2 edges to [[_COMMUNITY_Community 585]]
-- 2 edges to [[_COMMUNITY_Community 227]]
+- 23 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[DifferentialPIIDetector]] - degree 35, connects to 4 communities
-- [[DifferentialPIIConfig]] - degree 25, connects to 2 communities
+- [[DifferentialPIIDetector]] - degree 35, connects to 2 communities
 - [[differential_pii_detector.py]] - degree 7, connects to 2 communities
+- [[DifferentialPIIDetector_1]] - degree 31, connects to 1 community
 - [[PIIHitSeverity]] - degree 17, connects to 1 community
-- [[._detect_pii()]] - degree 6, connects to 1 community
+- [[test_differential_pii_detector.py]] - degree 16, connects to 1 community

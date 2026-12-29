@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 1394
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[75 Security Modules]] - document - README.md
-- [[Agent Containment]] - document - README.md
-- [[Content & Context Guards]] - document - README.md
-- [[Core Security Pipeline]] - document - README.md
-- [[Infrastructure & Monitoring]] - document - README.md
-- [[Proxy & Network Layer]] - document - README.md
-- [[Supporting Infrastructure]] - document - README.md
+- [[7. Build Troubleshooting]] - document - docs/runbooks/colima-docker-guide.md
+- [[Clean rebuild (safe — preserves workspace, config, SSH)]] - document - docs/runbooks/colima-docker-guide.md
+- [[Diagnose first real disk full vs. phantom no space]] - document - docs/runbooks/colima-docker-guide.md
+- [[Full wipe (destructive — removes all state)]] - document - docs/runbooks/colima-docker-guide.md
+- [[Symptom `E You don't have enough free space in apt-dl` — Docker data partition has plenty of free space]] - document - docs/runbooks/colima-docker-guide.md
+- [[Symptom `E You don't have enough free space in apt-dl` — Docker data partition is 80% full]] - document - docs/runbooks/colima-docker-guide.md
+- [[Symptom `W GPG error ... At least one invalid signature was encountered`]] - document - docs/runbooks/colima-docker-guide.md
+- [[Symptom `exit code 100` on apt-get install]] - document - docs/runbooks/colima-docker-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1283]]
+- 1 edge to [[_COMMUNITY_Community 194]]
 
 ## Top bridge nodes
-- [[75 Security Modules]] - degree 7, connects to 1 community
+- [[7. Build Troubleshooting]] - degree 8, connects to 1 community

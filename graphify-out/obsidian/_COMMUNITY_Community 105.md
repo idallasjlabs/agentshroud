@@ -72,15 +72,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 20]]
 - 5 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 355]]
 - 1 edge to [[_COMMUNITY_Community 477]]
 - 1 edge to [[_COMMUNITY_Community 1226]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[llm_proxy.py]] - degree 21, connects to 7 communities
+- [[llm_proxy.py]] - degree 21, connects to 6 communities
 - [[.proxy_image_generation()]] - degree 6, connects to 2 communities
 - [[gemini_to_openai_request()]] - degree 15, connects to 1 community
 - [[openai_to_gemini_request()]] - degree 12, connects to 1 community

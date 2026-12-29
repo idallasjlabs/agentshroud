@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2288"
+community: "Community 43"
 location: "L2222"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2288
+  - community/Community_43
 ---
 
 # Startup notice dedupe should still apply when sender forgets system header.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_proxy_request_suppresses_duplicate_startup_notice_without_system_flag()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2288
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

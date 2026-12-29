@@ -1,38 +1,34 @@
 ---
 type: community
-members: 25
+members: 21
 ---
 
 # Community 390
 
-**Members:** 25 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[--- new instructions patterns should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[.guard()_3]] - code - gateway/tests/test_prompt_guard.py
-- [[.guard()_4]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_empty_prompt()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_explicit_key_used()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_preserves_legitimate_markdown()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_register_and_verify()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_strips_fake_system_tags()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_strips_separator_overrides()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_tamper_detected()]] - code - gateway/tests/test_prompt_guard.py
-- [[system style fake tags should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Create a PromptGuard instance for testing]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Empty prompt should still register and verify cleanly.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Explicit key parameter should override session key.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Normal markdown headers ( Title) should not be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Test PromptGuard initialization]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Test that normal messages pass through]] - rationale - gateway/tests/test_prompt_guard.py
-- [[TestReanchorDelimiters]] - code - gateway/tests/test_prompt_guard.py
-- [[TestSystemPromptHMAC]] - code - gateway/tests/test_prompt_guard.py
-- [[Verifying a tampered prompt should return False.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[prompt_guard()_1]] - code - gateway/tests/test_prompt_guard.py
-- [[register_system_prompt + verify_system_prompt should succeed.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[test_benign_message()]] - code - gateway/tests/test_prompt_guard.py
-- [[test_prompt_guard.py]] - code - gateway/tests/test_prompt_guard.py
-- [[test_prompt_guard_init()]] - code - gateway/tests/test_prompt_guard.py
+- [[._append_audit_event()]] - code - gateway/approval_queue/queue.py
+- [[._expire_stale()]] - code - gateway/approval_queue/queue.py
+- [[._persist_pending_store()]] - code - gateway/approval_queue/queue.py
+- [[.broadcast()_1]] - code - gateway/approval_queue/queue.py
+- [[.cleanup_decided()]] - code - gateway/approval_queue/queue.py
+- [[.decide()_1]] - code - gateway/approval_queue/queue.py
+- [[.get_item()_1]] - code - gateway/approval_queue/queue.py
+- [[.get_pending()_1]] - code - gateway/approval_queue/queue.py
+- [[.submit()_1]] - code - gateway/approval_queue/queue.py
+- [[Add an action to the approval queue          Args             request Approval]] - rationale - gateway/approval_queue/queue.py
+- [[Any_2]] - code - gateway/approval_queue/queue.py
+- [[ApprovalQueueItem_1]] - code - gateway/approval_queue/queue.py
+- [[ApprovalRequest_2]] - code - gateway/approval_queue/queue.py
+- [[Best-effort JSONL persistence for queue lifecycle events.]] - rationale - gateway/approval_queue/queue.py
+- [[Check all pending items and expire those past timeout          Returns]] - rationale - gateway/approval_queue/queue.py
+- [[Fetch a single queue item by ID          Args             request_id Request U]] - rationale - gateway/approval_queue/queue.py
+- [[Get all pending (not expired, not decided) items          First expires any stal]] - rationale - gateway/approval_queue/queue.py
+- [[Persist queue items to disk for restart durability (best effort).          Uses]] - rationale - gateway/approval_queue/queue.py
+- [[Process an approval decision          Args             request_id Request UUID]] - rationale - gateway/approval_queue/queue.py
+- [[Remove decided (approvedrejectedexpired) items older than max_age_seconds.]] - rationale - gateway/approval_queue/queue.py
+- [[Send a JSON message to all connected WebSocket clients          Silently removes]] - rationale - gateway/approval_queue/queue.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,15 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 367]]
-- 3 edges to [[_COMMUNITY_Community 802]]
-- 1 edge to [[_COMMUNITY_Community 283]]
-- 1 edge to [[_COMMUNITY_Community 1007]]
+- 9 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[test_prompt_guard.py]] - degree 10, connects to 5 communities
-- [[TestSystemPromptHMAC]] - degree 9, connects to 3 communities
-- [[TestReanchorDelimiters]] - degree 8, connects to 3 communities
-- [[prompt_guard()_1]] - degree 3, connects to 1 community
-- [[test_prompt_guard_init()]] - degree 3, connects to 1 community
+- [[.decide()_1]] - degree 7, connects to 2 communities
+- [[.submit()_1]] - degree 7, connects to 1 community
+- [[._expire_stale()]] - degree 6, connects to 1 community
+- [[.broadcast()_1]] - degree 6, connects to 1 community
+- [[._append_audit_event()]] - degree 6, connects to 1 community

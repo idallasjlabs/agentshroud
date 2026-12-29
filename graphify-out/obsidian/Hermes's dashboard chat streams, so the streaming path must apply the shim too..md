@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "rationale"
-community: "Community 192"
+community: "Community 18"
 location: "L1462"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_192
+  - community/Community_18
 ---
 
 # Hermes's dashboard chat streams, so the streaming path must apply the shim too.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_192
+#graphify/rationale #graphify/EXTRACTED #community/Community_18
