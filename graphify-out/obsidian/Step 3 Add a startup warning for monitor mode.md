@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/01-enforce-by-default.md"
 type: "document"
-community: "Community 961"
+community: "TestBotIdIsolationInSharedMemory"
 location: "L84"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_961
+  - community/TestBotIdIsolationInSharedMemory
 ---
 
 # Step 3: Add a startup warning for monitor mode
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Remediation_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_961
+#graphify/document #graphify/EXTRACTED #community/TestBotIdIsolationInSharedMemory

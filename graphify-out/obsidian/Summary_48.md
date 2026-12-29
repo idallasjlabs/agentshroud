@@ -1,17 +1,17 @@
 ---
-source_file: "reports/upgrade-2026-09-06-20260906-0808.md"
+source_file: "scripts/cve-registry-manual-review.md"
 type: "document"
-community: "Community 506"
-location: "L3"
+community: "--watch debounce avoids per-file rebuild storms"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_506
+  - community/--watch_debounce_avoids_per-file_rebuild_storms
 ---
 
 # Summary
 
 ## Connections
-- [[AgentShroud Weekly Upgrade — 2026-09-06]] - `contains` [EXTRACTED]
+- [[CVE Registry — Manual Review List]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_506
+#graphify/document #graphify/EXTRACTED #community/--watch_debounce_avoids_per-file_rebuild_storms

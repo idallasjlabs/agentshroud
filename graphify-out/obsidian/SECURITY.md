@@ -1,19 +1,17 @@
 ---
 source_file: "SECURITY.md"
 type: "document"
-community: "Community 1283"
+community: "CREDENTIAL-PROTECTION-IMPLEMENTED.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1283
+  - community/CREDENTIAL-PROTECTION-IMPLEMENTEDmd
 ---
 
 # SECURITY.md
 
 ## Connections
 - [[AgentShroud™ Security Policy]] - `contains` [EXTRACTED]
-- [[CONTRIBUTING]] - `references` [EXTRACTED]
-- [[README_37]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1283
+#graphify/document #graphify/EXTRACTED #community/CREDENTIAL-PROTECTION-IMPLEMENTEDmd

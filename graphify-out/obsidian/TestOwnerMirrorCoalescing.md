@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 19"
+community: "GroupRoleResolver"
 location: "L4868"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/GroupRoleResolver
 ---
 
 # TestOwnerMirrorCoalescing
@@ -21,4 +21,4 @@ tags:
 - [[_mirror_to_owner_if_collaborator must coalesce within the window.]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/GroupRoleResolver

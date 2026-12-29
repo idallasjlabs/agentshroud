@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "code"
-community: "Community 84"
+community: "GroupApprovalRouter"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/GroupApprovalRouter
 ---
 
 # TestParsing
@@ -21,4 +21,4 @@ tags:
 - [[CronStateMonitor]] - `uses` [INFERRED]
 - [[test_cron_state_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 26"
+community: "TrustManager"
 location: "L1125"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/TrustManager
 ---
 
 # SSHWriteFileRequest
@@ -28,4 +28,4 @@ tags:
 - [[SSHWriteFileResponse]] - `uses` [INFERRED]
 - [[ssh_write_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/TrustManager

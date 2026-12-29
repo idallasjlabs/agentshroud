@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/DEVICE_PAIRING.md"
 type: "document"
-community: "Community 331"
+community: "AgentShroud Project Terminology"
 location: "L443"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_331
+  - community/AgentShroud_Project_Terminology
 ---
 
 # Security Notes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Device Pairing Management]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_331
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Project_Terminology

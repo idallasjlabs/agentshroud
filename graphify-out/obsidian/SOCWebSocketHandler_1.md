@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "Community 1"
+community: "lifespan.py"
 location: "L726"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/lifespanpy
 ---
 
 # SOCWebSocketHandler
@@ -27,4 +27,4 @@ tags:
 - [[Role_1]] - `uses` [INFERRED]
 - [[SOCWebSocketHandler]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

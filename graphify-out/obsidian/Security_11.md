@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: "skills/custom/browser-fetch/SKILL.md"
 type: "document"
-community: "Community 353"
-location: "L136"
+community: "TestAlreadyIngestedGhsaToday"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/TestAlreadyIngestedGhsaToday
 ---
 
 # Security
 
 ## Connections
-- [[iCloud Services_5]] - `contains` [EXTRACTED]
+- [[Browser Fetch Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_353
+#graphify/document #graphify/EXTRACTED #community/TestAlreadyIngestedGhsaToday

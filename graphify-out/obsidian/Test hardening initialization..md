@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "Community 156"
+community: "test_voice_stt_model_ab.py"
 location: "L61"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/test_voice_stt_model_abpy
 ---
 
 # Test hardening initialization.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_initialization()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_156
+#graphify/rationale #graphify/EXTRACTED #community/test_voice_stt_model_abpy

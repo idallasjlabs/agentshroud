@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md"
 type: "document"
-community: "Community 526"
+community: "1Password op-proxy (POST /credentials/op-proxy; "
 location: "L183"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_526
+  - community/1Password_op-proxy_POST_/credentials/op-proxy_
 ---
 
 # Test 4: Internal Use (Should Work)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[✅ Verification Tests]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_526
+#graphify/document #graphify/EXTRACTED #community/1Password_op-proxy_POST_/credentials/op-proxy_

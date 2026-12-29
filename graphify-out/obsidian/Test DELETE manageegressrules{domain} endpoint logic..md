@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "Community 140"
+community: "test_security_audit.py"
 location: "L472"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/test_security_auditpy
 ---
 
 # Test DELETE /manage/egress/rules/{domain} endpoint logic.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_remove_egress_rule_endpoint()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_140
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

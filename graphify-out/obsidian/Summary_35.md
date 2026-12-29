@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md"
+source_file: "docs/planning/reviews/session-issue-register-2026-03-14.md"
 type: "document"
-community: "Community 359"
-location: "L141"
+community: "2. Security Value Audit — Genuine Protection vs."
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_359
+  - community/2_Security_Value_Audit__Genuine_Protection_vs
 ---
 
 # Summary
 
 ## Connections
-- [[AgentShroud v0.8.0 — Blue Team Security Assessment (Final)]] - `contains` [EXTRACTED]
+- [[AgentShroud Session Issue Register — 2026-03-14]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_359
+#graphify/document #graphify/EXTRACTED #community/2_Security_Value_Audit__Genuine_Protection_vs

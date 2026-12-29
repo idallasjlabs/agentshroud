@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_credential_isolation.py"
 type: "code"
-community: "Community 1087"
+community: ".get_or_create_group_session()"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1087
+  - community/get_or_create_group_session
 ---
 
 # TestCredentialLeakDetection
@@ -25,4 +25,4 @@ tags:
 - [[Test that credential patterns are detected in outbound content.]] - `rationale_for` [EXTRACTED]
 - [[test_credential_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1087
+#graphify/code #graphify/EXTRACTED #community/get_or_create_group_session

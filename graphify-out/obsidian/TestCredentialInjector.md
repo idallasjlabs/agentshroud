@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_credential_isolation.py"
 type: "code"
-community: "Community 733"
+community: "mcp-proxy-wrapper.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_733
+  - community/mcp-proxy-wrapperjs
 ---
 
 # TestCredentialInjector
@@ -24,4 +24,4 @@ tags:
 - [[Test the CredentialInjector module.]] - `rationale_for` [EXTRACTED]
 - [[test_credential_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_733
+#graphify/code #graphify/EXTRACTED #community/mcp-proxy-wrapperjs

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "code"
-community: "Community 6"
+community: "test_soc_router_coverage.py"
 location: "L417"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_6
+  - community/test_soc_router_coveragepy
 ---
 
 # TestEnforcementModeResolver
@@ -25,4 +25,4 @@ tags:
 - [[ViolationType]] - `uses` [INFERRED]
 - [[test_progressive_trust_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_6
+#graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

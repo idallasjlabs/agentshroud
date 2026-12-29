@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 463"
+community: "_stub_client()"
 location: "L583"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_463
+  - community/_stub_client
 ---
 
 # Scan tool parameters for injection payloads and return sanitized copy.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.sanitize_tool_params()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_463
+#graphify/rationale #graphify/EXTRACTED #community/_stub_client

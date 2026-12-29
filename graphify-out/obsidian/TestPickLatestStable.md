@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "Community 435"
+community: "Pre-Purge Secret Rotation Checklist"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_435
+  - community/Pre-Purge_Secret_Rotation_Checklist
 ---
 
 # TestPickLatestStable
@@ -23,4 +23,4 @@ tags:
 - [[Selecting the newest shippable npm release.]] - `rationale_for` [EXTRACTED]
 - [[test_discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_435
+#graphify/code #graphify/EXTRACTED #community/Pre-Purge_Secret_Rotation_Checklist

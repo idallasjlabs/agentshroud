@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "Community 1"
+community: "lifespan.py"
 location: "L162"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/lifespanpy
 ---
 
 # Set role for a user ID (owner-only operation).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.set_user_role()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "rationale"
-community: "Community 198"
+community: "._run_and_read()"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/_run_and_read
 ---
 
 # Stable per-install canary values, created once and kept in the edge store.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[store_canaries()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_198
+#graphify/rationale #graphify/EXTRACTED #community/_run_and_read

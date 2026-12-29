@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-21-team-structure.png"
 type: "image"
-community: "Community 1303"
+community: "TestQuarantineEndpoints"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_1303
+  - community/TestQuarantineEndpoints
 ---
 
 # Team/Agent Role Structure Diagram
@@ -17,4 +17,4 @@ tags:
 - [[Gemini CLI — SecondaryTest Engineer (cannot direct Claude)]] - `conceptually_related_to` [EXTRACTED]
 - [[Isaiah Jefferson — Product OwnerArchitectPMOperator]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_1303
+#graphify/image #graphify/EXTRACTED #community/TestQuarantineEndpoints

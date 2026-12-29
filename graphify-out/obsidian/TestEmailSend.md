@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "code"
-community: "Community 484"
+community: "TestPerAgentUpstreamChecks"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_484
+  - community/TestPerAgentUpstreamChecks
 ---
 
 # TestEmailSend
@@ -24,4 +24,4 @@ tags:
 - [[.test_unknown_recipient_queued_for_approval()]] - `method` [EXTRACTED]
 - [[test_channel_ownership.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_484
+#graphify/code #graphify/EXTRACTED #community/TestPerAgentUpstreamChecks

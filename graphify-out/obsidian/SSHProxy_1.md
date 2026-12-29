@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_proxy.py"
 type: "code"
-community: "Community 38"
+community: "DelegationManager"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/DelegationManager
 ---
 
 # SSHProxy
@@ -43,4 +43,4 @@ tags:
 - [[SSHResult]] - `uses` [INFERRED]
 - [[proxy()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/DelegationManager

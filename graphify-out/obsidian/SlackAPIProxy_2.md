@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_proxy_coverage.py"
 type: "code"
-community: "Community 15"
+community: "EncryptedStore"
 location: "L22"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_15
+  - community/EncryptedStore
 ---
 
 # SlackAPIProxy
@@ -15,4 +15,4 @@ tags:
 - [[SlackAPIProxy]] - `uses` [INFERRED]
 - [[_make_proxy()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_15
+#graphify/code #graphify/INFERRED #community/EncryptedStore

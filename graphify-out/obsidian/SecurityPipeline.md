@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "Community 149"
+community: "AgentShroud Security Architecture"
 location: "L317"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_149
+  - graphify/INFERRED
+  - community/AgentShroud_Security_Architecture
 ---
 
 # SecurityPipeline
 
 ## Connections
-- [[.__init__()_51]] - `method` [EXTRACTED]
+- [[.__init__()_48]] - `method` [EXTRACTED]
 - [[._make_vault_pipeline()]] - `calls` [EXTRACTED]
 - [[._maybe_record_trust_violation()]] - `method` [EXTRACTED]
 - [[._pipeline()]] - `calls` [EXTRACTED]
@@ -108,7 +108,6 @@ tags:
 - [[_make_pipeline()_4]] - `calls` [EXTRACTED]
 - [[_make_signer_pipeline()]] - `calls` [EXTRACTED]
 - [[canary_pipeline()]] - `calls` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
@@ -116,24 +115,11 @@ tags:
 - [[pipeline()_1]] - `calls` [EXTRACTED]
 - [[pipeline.py]] - `contains` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
-- [[test_canary.py]] - `imports` [EXTRACTED]
-- [[test_clamav_pipeline.py]] - `imports` [EXTRACTED]
-- [[test_data_exfil_volume_guard.py]] - `imports` [EXTRACTED]
-- [[test_docs_accuracy.py]] - `imports` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
-- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
-- [[test_performance.py]] - `imports` [EXTRACTED]
 - [[test_pipeline_fails_closed_on_enhanced_sanitizer_error()]] - `calls` [EXTRACTED]
 - [[test_pipeline_fails_closed_on_output_canary_error()]] - `calls` [EXTRACTED]
 - [[test_pipeline_fails_closed_without_pii()]] - `calls` [EXTRACTED]
 - [[test_pipeline_no_guard_is_unchanged()]] - `calls` [EXTRACTED]
 - [[test_pipeline_no_guard_is_unchanged()_1]] - `calls` [EXTRACTED]
 - [[test_pipeline_owner_exempt_from_fail_closed()]] - `calls` [EXTRACTED]
-- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
-- [[test_rate_limit_guard.py]] - `imports` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
-- [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture

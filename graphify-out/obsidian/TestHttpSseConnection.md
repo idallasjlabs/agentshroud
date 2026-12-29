@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "Community 1236"
+community: "TestRunningImageResolution"
 location: "L248"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1236
+  - community/TestRunningImageResolution
 ---
 
 # TestHttpSseConnection
@@ -31,4 +31,4 @@ tags:
 - [[StdioConnection]] - `uses` [INFERRED]
 - [[test_mcp_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1236
+#graphify/code #graphify/INFERRED #community/TestRunningImageResolution

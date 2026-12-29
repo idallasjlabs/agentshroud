@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/icloud.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 316"
-location: "L137"
+community: "Plan: AgentShroud Security Hardening — Real Agen"
+location: "L479"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_316
+  - community/Plan_AgentShroud_Security_Hardening__Real_Agen
 ---
 
 # Security
 
 ## Connections
-- [[iCloud Services]] - `contains` [EXTRACTED]
+- [[1.2.3 — releasev1.2.3 (2026-06-29)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_316
+#graphify/document #graphify/EXTRACTED #community/Plan_AgentShroud_Security_Hardening__Real_Agen

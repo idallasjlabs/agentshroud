@@ -1,17 +1,17 @@
 ---
-source_file: "docs/security/SECURITY_VERIFICATION.md"
+source_file: "docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md"
 type: "document"
-community: "Community 821"
-location: "L5"
+community: "AgentShroud™ Brand Guidelines"
+location: "L604"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_821
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # Summary
 
 ## Connections
-- [[Security Verification Report]] - `contains` [EXTRACTED]
+- [[Development Workflow Read-Only Filesystem Strategy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_821
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

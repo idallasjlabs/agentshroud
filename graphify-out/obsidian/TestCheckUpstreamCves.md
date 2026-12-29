@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 103"
+community: "iCloud Services"
 location: "L276"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/iCloud_Services
 ---
 
 # TestCheckUpstreamCves
@@ -22,4 +22,4 @@ tags:
 - [[.test_uses_github_token_in_header()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/iCloud_Services

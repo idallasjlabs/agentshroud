@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_killswitch_modes.py"
 type: "code"
-community: "Community 488"
+community: "Quick Reference — AgentShroud"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_488
+  - community/Quick_Reference__AgentShroud
 ---
 
 # TestKillSwitchConfig
@@ -18,4 +18,4 @@ tags:
 - [[Kill switch configuration in example configs.]] - `rationale_for` [EXTRACTED]
 - [[test_killswitch_modes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_488
+#graphify/code #graphify/EXTRACTED #community/Quick_Reference__AgentShroud

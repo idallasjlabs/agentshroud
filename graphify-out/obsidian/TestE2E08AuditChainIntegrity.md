@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "Community 19"
+community: "Quick Reference Commands"
 location: "L280"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/Quick_Reference_Commands
 ---
 
 # TestE2E08AuditChainIntegrity
@@ -29,4 +29,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands

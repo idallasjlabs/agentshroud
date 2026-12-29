@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/IMESSAGE_PERMISSION_FIX.md"
 type: "document"
-community: "Community 1078"
+community: "Attack Teardowns: How AgentShroud Stops RovoBlas"
 location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1078
+  - community/Attack_Teardowns_How_AgentShroud_Stops_RovoBlas
 ---
 
 # Step 4: Verify from Docker
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[How to Fix (5 Minutes)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1078
+#graphify/document #graphify/EXTRACTED #community/Attack_Teardowns_How_AgentShroud_Stops_RovoBlas

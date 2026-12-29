@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/consent_framework.py"
 type: "code"
-community: "Community 370"
+community: "archive_old_events()"
 location: "L27"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_370
+  - community/archive_old_events
 ---
 
 # ShellInjectionDetected
@@ -20,4 +20,4 @@ tags:
 - [[TestWhitelistBlacklist]] - `uses` [INFERRED]
 - [[consent_framework.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_370
+#graphify/code #graphify/INFERRED #community/archive_old_events

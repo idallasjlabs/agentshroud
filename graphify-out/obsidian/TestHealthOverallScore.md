@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "Community 178"
+community: "test_config_hot_reload.py"
 location: "L770"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/test_config_hot_reloadpy
 ---
 
 # TestHealthOverallScore
@@ -18,4 +18,4 @@ tags:
 - [[AlertDispatcher]] - `uses` [INFERRED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy

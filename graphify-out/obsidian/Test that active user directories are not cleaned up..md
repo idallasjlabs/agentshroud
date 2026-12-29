@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: "Community 0"
+community: "soc.js"
 location: "L246"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/socjs
 ---
 
 # Test that active user directories are not cleaned up.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_dont_cleanup_active_user_directories()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/socjs

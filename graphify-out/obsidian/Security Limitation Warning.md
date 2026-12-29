@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/sidecar.py.md"
 type: "document"
-community: "Community 1021"
+community: "AgentShroud v1.2.0 — Blue Team Security Assessme"
 location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1021
+  - community/AgentShroud_v120__Blue_Team_Security_Assessme
 ---
 
 # Security Limitation Warning
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sidecar.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1021
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v120__Blue_Team_Security_Assessme

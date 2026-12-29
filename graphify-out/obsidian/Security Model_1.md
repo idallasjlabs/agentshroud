@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 118"
+community: "test_hermes_model_resolver.py"
 location: "L125"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/test_hermes_model_resolverpy
 ---
 
 # Security Model
@@ -16,6 +16,6 @@ tags:
 - [[Audit Trail]] - `contains` [EXTRACTED]
 - [[Risk Classification]] - `contains` [EXTRACTED]
 - [[SecureBrowser Skill]] - `contains` [EXTRACTED]
-- [[URL Access Control_1]] - `contains` [EXTRACTED]
+- [[URL Access Control]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_118
+#graphify/document #graphify/EXTRACTED #community/test_hermes_model_resolverpy

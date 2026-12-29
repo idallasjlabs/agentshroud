@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "code"
-community: "Community 309"
+community: "TestOriginAwareAuthorization"
 location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/TestOriginAwareAuthorization
 ---
 
 # TestFabricatedSecurityNotice
@@ -32,4 +32,4 @@ tags:
 - [[Test cases for the widened fabricated_security_notice pattern.]] - `rationale_for` [EXTRACTED]
 - [[test_outbound_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/TestOriginAwareAuthorization

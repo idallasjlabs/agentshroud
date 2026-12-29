@@ -1,17 +1,19 @@
 ---
-source_file: "docs/planning/reviews/session-issue-register-2026-03-14.md"
+source_file: "docs/planning/reviews/phase-review-2026-03-05-r3.md"
 type: "document"
-community: "Community 1381"
-location: "L8"
+community: "TestScanParameterAllowlists"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1381
+  - community/TestScanParameterAllowlists
 ---
 
 # Summary
 
 ## Connections
-- [[AgentShroud Session Issue Register — 2026-03-14]] - `contains` [EXTRACTED]
+- [[AgentShroud v0.8.0 Peer Review Round 3 (FINAL)]] - `contains` [EXTRACTED]
+- [[AgentShroud v0.8.0 — Peer Review Round 3 (FINAL)]] - `contains` [EXTRACTED]
+- [[Test Results]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1381
+#graphify/document #graphify/EXTRACTED #community/TestScanParameterAllowlists

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/icloud.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 325"
-location: "L137"
+community: "Community 2012"
+location: "L1077"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_325
+  - community/Community_2012
 ---
 
 # Security
 
 ## Connections
-- [[iCloud Services_2]] - `contains` [EXTRACTED]
+- [[0.7.0 - 2026-02-25]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_325
+#graphify/document #graphify/EXTRACTED #community/Community_2012

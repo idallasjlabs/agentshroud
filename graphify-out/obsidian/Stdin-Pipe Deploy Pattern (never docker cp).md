@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/cron/JOBS-REFERENCE.md"
 type: "rationale"
-community: "Community 916"
+community: ".agents/skills/i-browser/package.json"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_916
+  - community/agents/skills/i-browser/packagejson
 ---
 
 # Stdin-Pipe Deploy Pattern (never docker cp)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OpenClaw Cron Jobs Reference & Recreation Guide]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_916
+#graphify/rationale #graphify/EXTRACTED #community/agents/skills/i-browser/packagejson

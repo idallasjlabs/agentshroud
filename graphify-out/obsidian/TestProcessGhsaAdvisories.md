@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "Community 455"
+community: "Seccomp Profiles"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_455
+  - community/Seccomp_Profiles
 ---
 
 # TestProcessGhsaAdvisories
@@ -23,4 +23,4 @@ tags:
 - [[.test_per_agent_prefix_applied()]] - `method` [EXTRACTED]
 - [[test_sync_cve_registry_ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_455
+#graphify/code #graphify/EXTRACTED #community/Seccomp_Profiles

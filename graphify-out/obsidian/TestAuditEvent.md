@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "Community 436"
+community: "test_ptt_state.c"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_436
+  - community/test_ptt_statec
 ---
 
 # TestAuditEvent
@@ -22,4 +22,4 @@ tags:
 - [[Test AuditEvent functionality.]] - `rationale_for` [EXTRACTED]
 - [[test_audit_export.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_436
+#graphify/code #graphify/EXTRACTED #community/test_ptt_statec

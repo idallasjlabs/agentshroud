@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "Community 30"
+community: "Skill: Technical Illustrator (TI)"
 location: "L272"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_30
+  - community/Skill_Technical_Illustrator_TI
 ---
 
 # StreamHead
@@ -38,4 +38,4 @@ tags:
 - [[test_llm_proxy.py]] - `imports` [EXTRACTED]
 - [[test_main_endpoints.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_30
+#graphify/code #graphify/INFERRED #community/Skill_Technical_Illustrator_TI

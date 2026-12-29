@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "Community 374"
+community: "lifespan.py"
 location: "L414"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_374
+  - community/lifespanpy
 ---
 
 # TestRBACErrorHandling
@@ -27,4 +27,4 @@ tags:
 - [[ToolTier_1]] - `uses` [INFERRED]
 - [[test_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_374
+#graphify/code #graphify/INFERRED #community/lifespanpy

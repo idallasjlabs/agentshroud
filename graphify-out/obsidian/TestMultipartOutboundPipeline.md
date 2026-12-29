@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 19"
+community: "graphify Skill"
 location: "L5019"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/graphify_Skill
 ---
 
 # TestMultipartOutboundPipeline
@@ -28,4 +28,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/graphify_Skill

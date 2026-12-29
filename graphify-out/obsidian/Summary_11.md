@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 2054"
-location: "L605"
+community: "ContainerInfo"
+location: "L547"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2054
+  - community/ContainerInfo
 ---
 
 # Summary
 
 ## Connections
-- [[1.2.0 — featesp32-s3-hermes-voice (2026-06-24)]] - `contains` [EXTRACTED]
+- [[1.2.1 — releasev1.2.1-quality-sweep (2026-06-27)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2054
+#graphify/document #graphify/EXTRACTED #community/ContainerInfo

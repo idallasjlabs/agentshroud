@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 81"
+community: "DNSBlocklist"
 location: "L7374"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/DNSBlocklist
 ---
 
 # Send local command response with deterministic fallback text.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._send_local_notice_with_fallback()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_81
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

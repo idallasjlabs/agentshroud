@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_limits.py"
 type: "code"
-community: "Community 147"
+community: "ProxyDashboard"
 location: "L190"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_147
+  - community/ProxyDashboard
 ---
 
 # TestExpiredUsageCleanup
@@ -19,4 +19,4 @@ tags:
 - [[VRAMHeadroomError]] - `uses` [INFERRED]
 - [[test_resource_guard_limits.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_147
+#graphify/code #graphify/INFERRED #community/ProxyDashboard

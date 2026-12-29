@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_content_scanner.py"
 type: "rationale"
-community: "Community 70"
+community: "EgressAction"
 location: "L264"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/EgressAction
 ---
 
 # Scan for prompt injection patterns.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._scan_prompt_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_70
+#graphify/rationale #graphify/EXTRACTED #community/EgressAction

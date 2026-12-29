@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "Community 278"
+community: "Quick Reference Commands"
 location: "L295"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/Quick_Reference_Commands
 ---
 
 # TestDoSPrevention
@@ -45,4 +45,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands

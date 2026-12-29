@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "rationale"
-community: "Community 367"
+community: "Quick Reference Commands"
 location: "L787"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/Quick_Reference_Commands
 ---
 
 # Scan tool result content for indirect prompt injection.          Tool results (w
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.scan_tool_result()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_367
+#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands

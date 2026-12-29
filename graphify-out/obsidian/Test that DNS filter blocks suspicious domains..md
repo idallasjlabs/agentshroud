@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "rationale"
-community: "Community 714"
+community: "EgressPolicy"
 location: "L110"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_714
+  - community/EgressPolicy
 ---
 
 # Test that DNS filter blocks suspicious domains.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_dns_filter_blocks_suspicious_domains()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_714
+#graphify/rationale #graphify/EXTRACTED #community/EgressPolicy

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "Community 87"
+community: "IEC 62443 Compliance Matrix — AgentShroud"
 location: "L296"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_87
+  - community/IEC_62443_Compliance_Matrix__AgentShroud
 ---
 
 # SkillGuard
 
 ## Connections
-- [[.__init__()_134]] - `method` [EXTRACTED]
+- [[.__init__()_131]] - `method` [EXTRACTED]
 - [[._line_at()]] - `method` [EXTRACTED]
 - [[._scan_opaque_blobs()]] - `method` [EXTRACTED]
 - [[.scan_file()_1]] - `method` [EXTRACTED]
@@ -40,10 +40,7 @@ tags:
 - [[TestSecretAccess]] - `uses` [INFERRED]
 - [[TestSyncScriptPreflight]] - `uses` [INFERRED]
 - [[_skills_reload_impl()]] - `calls` [EXTRACTED]
-- [[api.py]] - `imports` [EXTRACTED]
-- [[main()_15]] - `calls` [EXTRACTED]
-- [[scan.py]] - `imports` [EXTRACTED]
+- [[main()_12]] - `calls` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
-- [[test_skill_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_87
+#graphify/code #graphify/INFERRED #community/IEC_62443_Compliance_Matrix__AgentShroud

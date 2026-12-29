@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md"
 type: "document"
-community: "Community 433"
+community: "Phase 3: MITIGATE (Rollback First!)"
 location: "L125"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_433
+  - community/Phase_3_MITIGATE_Rollback_First
 ---
 
 # Streaming
@@ -17,4 +17,4 @@ tags:
 - [[`think` tag stripping]] - `contains` [EXTRACTED]
 - [[llm_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_433
+#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

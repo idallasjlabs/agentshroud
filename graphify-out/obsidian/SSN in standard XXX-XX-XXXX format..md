@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 278"
+community: "MCPServerConfig"
 location: "L50"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/MCPServerConfig
 ---
 
 # SSN in standard XXX-XX-XXXX format.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_ssn_standard_format()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig

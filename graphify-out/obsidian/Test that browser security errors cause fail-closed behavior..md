@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "rationale"
-community: "Community 714"
+community: "EgressPolicy"
 location: "L249"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_714
+  - community/EgressPolicy
 ---
 
 # Test that browser security errors cause fail-closed behavior.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_graceful_degradation_browser_security_error()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_714
+#graphify/rationale #graphify/EXTRACTED #community/EgressPolicy

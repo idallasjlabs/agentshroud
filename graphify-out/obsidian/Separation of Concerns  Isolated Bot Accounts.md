@@ -1,17 +1,16 @@
 ---
 source_file: "docs/reference/PREREQUISITES.md"
 type: "rationale"
-community: "Community 657"
+community: "AgentShroud Changelog"
 tags:
   - graphify/rationale
-  - graphify/EXTRACTED
-  - community/Community_657
+  - graphify/INFERRED
+  - community/AgentShroud_Changelog
 ---
 
 # Separation of Concerns / Isolated Bot Accounts
 
 ## Connections
 - [[Credential Isolation Architecture]] - `semantically_similar_to` [INFERRED]
-- [[PREREQUISITES]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_657
+#graphify/rationale #graphify/INFERRED #community/AgentShroud_Changelog

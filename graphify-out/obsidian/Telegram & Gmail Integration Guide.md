@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/TELEGRAM_GMAIL_SETUP.md"
 type: "document"
-community: "Community 177"
+community: "openclaw/workspace/jira_dev_ticket.py"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/openclaw/workspace/jira_dev_ticketpy
 ---
 
 # Telegram & Gmail Integration Guide
@@ -23,4 +23,4 @@ tags:
 - [[Summary_43]] - `contains` [EXTRACTED]
 - [[TELEGRAM_GMAIL_SETUP]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_177
+#graphify/document #graphify/EXTRACTED #community/openclaw/workspace/jira_dev_ticketpy

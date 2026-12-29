@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/skills/browser/SKILL.md"
+source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 267"
-location: "L23"
+community: "DNSForwarderProtocol"
+location: "L404"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_267
+  - community/DNSForwarderProtocol
 ---
 
 # Security Architecture
 
 ## Connections
-- [[Browser — Secure Browser Automation_2]] - `contains` [EXTRACTED]
+- [[Defense in Depth]] - `contains` [EXTRACTED]
+- [[Distributed OpenClaw Node Architecture — Raspberry Pi 4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_267
+#graphify/document #graphify/EXTRACTED #community/DNSForwarderProtocol

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 36"
+community: "migrate-cve-registry-ghsa.py"
 location: "L561"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # Test that owner/admin can access all user sessions.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_owner_admin_access()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_36
+#graphify/rationale #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

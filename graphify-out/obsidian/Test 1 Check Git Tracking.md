@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "Community 821"
+community: "1Password op-proxy (POST /credentials/op-proxy; "
 location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_821
+  - community/1Password_op-proxy_POST_/credentials/op-proxy_
 ---
 
 # Test 1: Check Git Tracking
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Verification Tests]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_821
+#graphify/document #graphify/EXTRACTED #community/1Password_op-proxy_POST_/credentials/op-proxy_

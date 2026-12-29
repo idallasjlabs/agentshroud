@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 278"
+community: "Quick Reference Commands"
 location: "L296"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Quick_Reference_Commands
 ---
 
 # Test resilience against denial of service patterns.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDoSPrevention]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands

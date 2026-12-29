@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "Community 124"
+community: "_make_token()"
 location: "L66"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_124
+  - community/_make_token
 ---
 
 # SubagentMonitor
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_135]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_132]] - `method` [EXTRACTED]
 - [[._log_event()]] - `method` [EXTRACTED]
 - [[.check_tool_usage()]] - `method` [EXTRACTED]
 - [[.deregister()]] - `method` [EXTRACTED]
 - [[.get_active()]] - `method` [EXTRACTED]
-- [[.get_audit_log()_6]] - `method` [EXTRACTED]
+- [[.get_audit_log()_3]] - `method` [EXTRACTED]
 - [[.get_flagged_events()]] - `method` [EXTRACTED]
 - [[.kill_agent()]] - `method` [EXTRACTED]
 - [[.kill_all()]] - `method` [EXTRACTED]
@@ -51,11 +51,8 @@ tags:
 - [[TestSupplyChain_1]] - `uses` [INFERRED]
 - [[TestTrustInheritance]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor()_1]] - `calls` [EXTRACTED]
 - [[strict_monitor()]] - `calls` [EXTRACTED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[test_subagent_monitor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_124
+#graphify/code #graphify/INFERRED #community/_make_token

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/shared_memory.py"
 type: "code"
-community: "Community 11"
+community: "CronStateMonitor"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_11
+  - community/CronStateMonitor
 ---
 
 # SharedMemoryManager
 
 ## Connections
-- [[.__init__()_133]] - `method` [EXTRACTED]
+- [[.__init__()_130]] - `method` [EXTRACTED]
 - [[._is_authorized_group_writer()]] - `method` [EXTRACTED]
 - [[._strip_private_content()]] - `method` [EXTRACTED]
 - [[.append_to_group_memory()]] - `method` [EXTRACTED]
@@ -55,18 +55,11 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[WorkspaceContext]] - `uses` [INFERRED]
 - [[get_group_memory()]] - `calls` [EXTRACTED]
-- [[group_workspace.py]] - `imports` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
 - [[shared_memory()]] - `calls` [EXTRACTED]
 - [[shared_memory()_1]] - `calls` [EXTRACTED]
 - [[shared_memory()_2]] - `calls` [EXTRACTED]
 - [[shared_memory.py]] - `contains` [EXTRACTED]
 - [[smm()]] - `calls` [EXTRACTED]
 - [[smm()_1]] - `calls` [EXTRACTED]
-- [[test_group_isolation.py]] - `imports` [EXTRACTED]
-- [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
-- [[test_security_regressions_v1_2.py]] - `imports` [EXTRACTED]
-- [[test_shared_memory.py]] - `imports` [EXTRACTED]
-- [[test_shared_memory_write_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_11
+#graphify/code #graphify/INFERRED #community/CronStateMonitor

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "Community 149"
+community: "AgentShroud Security Architecture"
 location: "L36"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/AgentShroud_Security_Architecture
 ---
 
 # ScanResult
@@ -29,6 +29,5 @@ tags:
 - [[_FakeAttack]] - `uses` [INFERRED]
 - [[_FakeIntegrityScore]] - `uses` [INFERRED]
 - [[prompt_guard.py]] - `contains` [EXTRACTED]
-- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture

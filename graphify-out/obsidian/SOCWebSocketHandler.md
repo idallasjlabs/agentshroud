@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "Community 1"
+community: "lifespan.py"
 location: "L35"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1
+  - community/lifespanpy
 ---
 
 # SOCWebSocketHandler
 
 ## Connections
-- [[.__init__()_147]] - `method` [EXTRACTED]
+- [[.__init__()_144]] - `method` [EXTRACTED]
 - [[._event_fan_out()]] - `method` [EXTRACTED]
 - [[._keepalive_loop()]] - `method` [EXTRACTED]
 - [[._send_event()]] - `method` [EXTRACTED]
@@ -56,10 +56,7 @@ tags:
 - [[WSEventType]] - `uses` [INFERRED]
 - [[_FakeBus]] - `uses` [INFERRED]
 - [[_FakeRBAC_2]] - `uses` [INFERRED]
-- [[test_soc_edge.py]] - `imports` [EXTRACTED]
-- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
-- [[test_soc_websocket.py]] - `imports` [EXTRACTED]
 - [[websocket.py]] - `contains` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1
+#graphify/code #graphify/INFERRED #community/lifespanpy

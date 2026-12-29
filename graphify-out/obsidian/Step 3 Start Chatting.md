@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/TELEGRAM_SETUP.md"
 type: "document"
-community: "Community 720"
+community: "System Audit & Documentation"
 location: "L39"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_720
+  - community/System_Audit__Documentation
 ---
 
 # Step 3: Start Chatting
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Telegram Bot Setup for OpenClaw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_720
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

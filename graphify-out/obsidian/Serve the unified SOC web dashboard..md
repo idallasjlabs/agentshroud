@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "rationale"
-community: "Community 2058"
+community: "GSDE&G Skills Reference Guide"
 location: "L3249"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2058
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # Serve the unified SOC web dashboard.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[soc_dashboard()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2058
+#graphify/rationale #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

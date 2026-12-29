@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "Community 124"
+community: "TestNewPatternsV080"
 location: "L34"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_124
+  - community/TestNewPatternsV080
 ---
 
 # SubagentEvent
 
 ## Connections
 - [[._log_event()]] - `calls` [EXTRACTED]
-- [[.get_audit_log()_6]] - `references` [EXTRACTED]
+- [[.get_audit_log()_3]] - `references` [EXTRACTED]
 - [[.get_flagged_events()]] - `references` [EXTRACTED]
 - [[TestAuditTrail_1]] - `uses` [INFERRED]
 - [[TestAuth_1]] - `uses` [INFERRED]
@@ -28,6 +28,5 @@ tags:
 - [[TestResourceProtection]] - `uses` [INFERRED]
 - [[TestSupplyChain_1]] - `uses` [INFERRED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_124
+#graphify/code #graphify/INFERRED #community/TestNewPatternsV080

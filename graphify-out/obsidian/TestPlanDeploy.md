@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "code"
-community: "Community 91"
+community: "test_llm_proxy.py"
 location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/test_llm_proxypy
 ---
 
 # TestPlanDeploy
@@ -24,4 +24,4 @@ tags:
 - [[The plan is a pure function it maps canonical source entries to each     per-bo]] - `rationale_for` [EXTRACTED]
 - [[test_skills_manifest_sync.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

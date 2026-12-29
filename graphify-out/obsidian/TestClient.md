@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "Community 109"
+community: "IEC 62443 Compliance Matrix — AgentShroud"
 location: "L360"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_109
+  - community/IEC_62443_Compliance_Matrix__AgentShroud
 ---
 
 # TestClient
@@ -22,4 +22,4 @@ tags:
 - [[SkillGuard]] - `uses` [INFERRED]
 - [[SkillScanError]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_109
+#graphify/code #graphify/INFERRED #community/IEC_62443_Compliance_Matrix__AgentShroud

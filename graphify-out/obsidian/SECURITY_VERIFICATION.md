@@ -1,19 +1,18 @@
 ---
 source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "Community 518"
+community: "1Password op-proxy (POST /credentials/op-proxy; "
 location: "L1"
 tags:
   - graphify/document
-  - graphify/EXTRACTED
-  - community/Community_518
+  - graphify/AMBIGUOUS
+  - community/1Password_op-proxy_POST_/credentials/op-proxy_
 ---
 
 # SECURITY_VERIFICATION.md
 
 ## Connections
-- [[Multi-Layer .gitignore Secret Protection]] - `references` [EXTRACTED]
 - [[SECURITY-IMPLEMENTATION-VERIFICATION]] - `conceptually_related_to` [AMBIGUOUS]
 - [[Security Verification Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_518
+#graphify/document #graphify/AMBIGUOUS #community/1Password_op-proxy_POST_/credentials/op-proxy_

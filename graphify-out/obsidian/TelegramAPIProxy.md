@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "Community 81"
+community: "scanner_integration.py"
 location: "L416"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/scanner_integrationpy
 ---
 
 # TelegramAPIProxy
 
 ## Connections
-- [[.__init__()_56]] - `method` [EXTRACTED]
+- [[.__init__()_53]] - `method` [EXTRACTED]
 - [[._active_bot_id()]] - `method` [EXTRACTED]
 - [[._active_send_token()]] - `method` [EXTRACTED]
 - [[._answer_callback_query()]] - `method` [EXTRACTED]
@@ -265,15 +265,6 @@ tags:
 - [[_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[_make_proxy()_4]] - `calls` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
-- [[slack_proxy.py]] - `imports` [EXTRACTED]
 - [[telegram_proxy.py]] - `contains` [EXTRACTED]
-- [[test_edge_approvals.py]] - `imports` [EXTRACTED]
-- [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
-- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
-- [[test_round2_hardening.py]] - `imports` [EXTRACTED]
-- [[test_telegram_pipeline.py]] - `imports` [EXTRACTED]
-- [[test_telegram_proxy_inbound.py]] - `imports` [EXTRACTED]
-- [[test_telegram_proxy_multibot.py]] - `imports` [EXTRACTED]
-- [[test_telegram_proxy_outbound.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/scanner_integrationpy

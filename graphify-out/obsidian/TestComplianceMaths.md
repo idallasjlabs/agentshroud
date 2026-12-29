@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 1560"
+community: "hermes/skills/i-observability/SKILL.md"
 location: "L1071"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1560
+  - community/hermes/skills/i-observability/SKILLmd
 ---
 
 # TestComplianceMaths
@@ -18,4 +18,4 @@ tags:
 - [[.test_weighted_subscore_partial()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1560
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-observability/SKILLmd

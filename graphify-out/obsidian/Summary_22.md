@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 532"
-location: "L1139"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L1109"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_532
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Summary
 
 ## Connections
-- [[0.4.0 - 2026-02-19]] - `contains` [EXTRACTED]
+- [[0.5.0 - 2026-02-21]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_532
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "Community 489"
+community: "GSDE&G Skills Reference Guide"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_489
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # ServiceManager
 
 ## Connections
-- [[.__init__()_146]] - `method` [EXTRACTED]
+- [[.__init__()_143]] - `method` [EXTRACTED]
 - [[._describe_service()]] - `method` [EXTRACTED]
 - [[._get_engine()]] - `method` [EXTRACTED]
 - [[._logs_via_socket()]] - `method` [EXTRACTED]
@@ -113,13 +113,10 @@ tags:
 - [[get_service_logs()]] - `calls` [EXTRACTED]
 - [[list_services()]] - `calls` [EXTRACTED]
 - [[restart_service()_1]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
 - [[services.py]] - `contains` [EXTRACTED]
 - [[start_service()]] - `calls` [EXTRACTED]
 - [[stop_service()_1]] - `calls` [EXTRACTED]
-- [[test_soc_services.py]] - `imports` [EXTRACTED]
-- [[test_soc_services_coverage.py]] - `imports` [EXTRACTED]
 - [[update_service()]] - `calls` [EXTRACTED]
 - [[upgrade_hermes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_489
+#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

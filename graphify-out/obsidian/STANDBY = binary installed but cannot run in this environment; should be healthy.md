@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services.py"
 type: "rationale"
-community: "Community 7"
+community: "The 8D Investigation Process"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/The_8D_Investigation_Process
 ---
 
 # STANDBY = binary installed but cannot run in this environment; should be healthy
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_standby_service()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/The_8D_Investigation_Process

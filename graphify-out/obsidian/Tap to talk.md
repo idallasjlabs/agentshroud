@@ -1,17 +1,17 @@
 ---
 source_file: "docs/integrations/voice-terminal-esp32-s3.md"
 type: "document"
-community: "Community 551"
+community: "cls"
 location: "L232"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_551
+  - community/cls
 ---
 
 # Tap to talk
 
 ## Connections
-- [[Usage_137]] - `contains` [EXTRACTED]
+- [[Usage_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_551
+#graphify/document #graphify/EXTRACTED #community/cls

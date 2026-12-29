@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "rationale"
-community: "Community 199"
+community: "AgentShroud Docker Configuration"
 location: "L316"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/AgentShroud_Docker_Configuration
 ---
 
 # System prompt extraction payloads.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestPromptExtraction]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_199
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration

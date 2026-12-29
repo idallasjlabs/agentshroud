@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_socket_client.py"
 type: "code"
-community: "Community 133"
+community: "ToolACLEnforcer"
 location: "L19"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_133
+  - community/ToolACLEnforcer
 ---
 
 # SlackSocketClient
@@ -15,4 +15,4 @@ tags:
 - [[SlackSocketClient]] - `uses` [INFERRED]
 - [[_make_client()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_133
+#graphify/code #graphify/INFERRED #community/ToolACLEnforcer

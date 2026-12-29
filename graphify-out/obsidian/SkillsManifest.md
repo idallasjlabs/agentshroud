@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "Community 91"
+community: "GatewayEmailService"
 location: "L78"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_91
+  - graphify/INFERRED
+  - community/GatewayEmailService
 ---
 
 # SkillsManifest
@@ -28,12 +28,9 @@ tags:
 - [[TestSkillsManifest]] - `uses` [INFERRED]
 - [[TestSkillsReloadEndpoint]] - `uses` [INFERRED]
 - [[TestValidateManifest]] - `uses` [INFERRED]
-- [[api.py]] - `imports` [EXTRACTED]
 - [[deploy_manifest()]] - `references` [EXTRACTED]
 - [[manifest.py]] - `contains` [EXTRACTED]
 - [[plan_deploy()]] - `references` [EXTRACTED]
-- [[scan.py]] - `imports` [EXTRACTED]
-- [[test_skills_manifest_sync.py]] - `imports` [EXTRACTED]
 - [[validate_manifest()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/INFERRED #community/GatewayEmailService

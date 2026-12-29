@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "Community 791"
+community: "oracle — best use"
 location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_791
+  - community/oracle__best_use
 ---
 
 # TestDNSForwarderProtocol
@@ -26,4 +26,4 @@ tags:
 - [[DNSForwarderProtocol]] - `uses` [INFERRED]
 - [[test_dns_canvas_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_791
+#graphify/code #graphify/EXTRACTED #community/oracle__best_use

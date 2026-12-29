@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "code"
-community: "Community 38"
+community: "DelegationManager"
 location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_38
+  - community/DelegationManager
 ---
 
 # SSHResult
@@ -33,9 +33,6 @@ tags:
 - [[TestSSHRequireApprovalFalse]] - `uses` [INFERRED]
 - [[TestSSHValidateCwd]] - `uses` [INFERRED]
 - [[TestValidateCommand]] - `uses` [INFERRED]
-- [[__init__.py_13]] - `imports` [EXTRACTED]
 - [[proxy.py]] - `contains` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
-- [[test_ssh_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/INFERRED #community/DelegationManager

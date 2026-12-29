@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 487"
-location: "L654"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L605"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_487
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Summary
 
 ## Connections
-- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - `contains` [EXTRACTED]
+- [[1.2.0 — featesp32-s3-hermes-voice (2026-06-24)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_487
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

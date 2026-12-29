@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "code"
-community: "Community 19"
+community: "wakeword.c"
 location: "L121"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/wakewordc
 ---
 
 # TestModuleEnforcement
@@ -16,9 +16,9 @@ tags:
 - [[.test_pii_sanitizer_mode_param()]] - `method` [EXTRACTED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[SecurityConfig_3]] - `uses` [INFERRED]
+- [[SecurityConfig]] - `uses` [INFERRED]
 - [[SecurityModuleConfig]] - `uses` [INFERRED]
 - [[Test that individual modules respect the enforcemonitor mode.]] - `rationale_for` [EXTRACTED]
 - [[test_enforce_defaults.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/wakewordc

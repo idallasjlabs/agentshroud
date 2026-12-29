@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 111"
+community: "test_approval_queue.py"
 location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/test_approval_queuepy
 ---
 
 # TestNormalizeForSpeech
@@ -52,4 +52,4 @@ tags:
 - [[Unit tests for voice_gateway.tts.normalize_for_speech.]] - `rationale_for` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/test_approval_queuepy

@@ -1,17 +1,17 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Community 2057"
+community: "Press Kit"
 location: "L440"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2057
+  - community/Press_Kit
 ---
 
 # Technical Documentation
 
 ## Connections
-- [[Documentation_1]] - `contains` [EXTRACTED]
+- [[Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2057
+#graphify/document #graphify/EXTRACTED #community/Press_Kit

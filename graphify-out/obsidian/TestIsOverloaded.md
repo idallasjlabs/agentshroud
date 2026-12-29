@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_quota_detector.py"
 type: "code"
-community: "Community 355"
+community: "AgentShroud v0.8.0 \"Watchtower\" — Execution Summ"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_355
+  - community/AgentShroud_v080_Watchtower__Execution_Summ
 ---
 
 # TestIsOverloaded
@@ -22,4 +22,4 @@ tags:
 - [[.test_quota_statuses_not_claimed()]] - `method` [EXTRACTED]
 - [[test_llm_quota_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_355
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_v080_Watchtower__Execution_Summ

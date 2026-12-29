@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 881"
+community: "AgentShroud Security Architecture"
 location: "L620"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_881
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Test with realistic agent response patterns.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_real_world_agent_responses()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_881
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

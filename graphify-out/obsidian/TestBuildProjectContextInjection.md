@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "Community 54"
+community: "HTTPConnectProxy"
 location: "L145"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_54
+  - community/HTTPConnectProxy
 ---
 
 # TestBuildProjectContextInjection
@@ -19,4 +19,4 @@ tags:
 - [[TeamsConfig]] - `uses` [INFERRED]
 - [[test_collaborator_responses.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_54
+#graphify/code #graphify/INFERRED #community/HTTPConnectProxy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "Community 278"
+community: "TestNewPatternsV080"
 location: "L189"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/TestNewPatternsV080
 ---
 
 # TestConcurrency
@@ -42,4 +42,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/TestNewPatternsV080

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "Community 7"
+community: "The 8D Investigation Process"
 location: "L232"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_7
+  - community/The_8D_Investigation_Process
 ---
 
 # ServiceDescriptor
@@ -19,4 +19,4 @@ tags:
 - [[ServiceDescriptor]] - `uses` [INFERRED]
 - [[ServiceStatus]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_7
+#graphify/code #graphify/INFERRED #community/The_8D_Investigation_Process

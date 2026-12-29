@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "Community 1557"
+community: "voice_task"
 location: "L73"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1557
+  - community/voice_task
 ---
 
 # Test that middleware errors cause requests to be blocked.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_forward_middleware_error_handling()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1557
+#graphify/rationale #graphify/EXTRACTED #community/voice_task

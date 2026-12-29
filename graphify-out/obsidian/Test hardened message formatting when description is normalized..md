@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "Community 1686"
+community: "test_voice_stt_model_ab.py"
 location: "L291"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1686
+  - community/test_voice_stt_model_abpy
 ---
 
 # Test hardened message formatting when description is normalized.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_format_hardened_message_with_normalization()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1686
+#graphify/rationale #graphify/EXTRACTED #community/test_voice_stt_model_abpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "Community 44"
+community: ".agents/skills/i-cr/SKILL.md"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/agents/skills/i-cr/SKILLmd
 ---
 
 # TestMCPProxyEndpoint
@@ -18,4 +18,4 @@ tags:
 - [[Test mcpproxy endpoint.]] - `rationale_for` [EXTRACTED]
 - [[test_main_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_list_registry_ghsa_ids.py"
 type: "code"
-community: "Community 1247"
+community: "MEDIUM — Fix Soon"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1247
+  - community/MEDIUM__Fix_Soon
 ---
 
 # TestListRegistryGhsaIds
@@ -18,4 +18,4 @@ tags:
 - [[.test_skips_none_ghsa_id_entries()]] - `method` [EXTRACTED]
 - [[test_list_registry_ghsa_ids.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1247
+#graphify/code #graphify/EXTRACTED #community/MEDIUM__Fix_Soon

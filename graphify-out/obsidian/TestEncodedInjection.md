@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_injection.py"
 type: "code"
-community: "Community 31"
+community: "GitGuard"
 location: "L100"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_31
+  - community/GitGuard
 ---
 
 # TestEncodedInjection
@@ -19,4 +19,4 @@ tags:
 - [[ToolResultInjectionScanner]] - `uses` [INFERRED]
 - [[test_tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_31
+#graphify/code #graphify/INFERRED #community/GitGuard

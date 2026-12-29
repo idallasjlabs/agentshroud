@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_telegram_notify.py"
 type: "rationale"
-community: "Community 189"
+community: "RateLimitGuard"
 location: "L129"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_189
+  - community/RateLimitGuard
 ---
 
 # Test handling invalid callback data.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_handle_callback_invalid_format()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_189
+#graphify/rationale #graphify/EXTRACTED #community/RateLimitGuard

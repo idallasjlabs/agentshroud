@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "Community 11"
+community: "IntelReportStore"
 location: "L467"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/IntelReportStore
 ---
 
 # TestHermesEgressAllowlist
@@ -24,4 +24,4 @@ tags:
 - [[Verify that Hermes-specific egress destinations are in the canonical allowlist.]] - `rationale_for` [EXTRACTED]
 - [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

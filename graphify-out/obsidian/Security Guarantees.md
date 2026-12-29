@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "Community 260"
-location: "L300"
+community: "1Password op-proxy (POST /credentials/op-proxy; "
+location: "L83"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/1Password_op-proxy_POST_/credentials/op-proxy_
 ---
 
 # Security Guarantees
 
 ## Connections
-- [[Browser — Secure Browser Automation]] - `contains` [EXTRACTED]
+- [[Security Verification Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_260
+#graphify/document #graphify/EXTRACTED #community/1Password_op-proxy_POST_/credentials/op-proxy_

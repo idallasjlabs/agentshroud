@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/slack_socket_client.py"
 type: "code"
-community: "Community 133"
+community: "ToolACLEnforcer"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/ToolACLEnforcer
 ---
 
 # SlackSocketClient
 
 ## Connections
-- [[.__init__()_54]] - `method` [EXTRACTED]
+- [[.__init__()_51]] - `method` [EXTRACTED]
 - [[._connect_and_handle()]] - `method` [EXTRACTED]
 - [[._get_wss_url()]] - `method` [EXTRACTED]
 - [[.run()_5]] - `method` [EXTRACTED]
@@ -24,6 +24,5 @@ tags:
 - [[TestSlackSocketClient]] - `uses` [INFERRED]
 - [[_make_client()]] - `calls` [EXTRACTED]
 - [[slack_socket_client.py]] - `contains` [EXTRACTED]
-- [[test_slack_socket_client.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

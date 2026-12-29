@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 1562"
+community: "hermes/skills/i-value-stream-mapping/SKILL.md"
 location: "L494"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1562
+  - community/hermes/skills/i-value-stream-mapping/SKILLmd
 ---
 
 # TestGetSbom
@@ -18,4 +18,4 @@ tags:
 - [[.test_valid()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1562
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-value-stream-mapping/SKILLmd

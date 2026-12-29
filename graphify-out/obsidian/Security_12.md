@@ -1,25 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "skills/custom/icloud/SKILL.md"
 type: "document"
-community: "Community 487"
-location: "L413"
+community: "What Does OpenClaw Actually Need to Write?"
+location: "L135"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_487
+  - community/What_Does_OpenClaw_Actually_Need_to_Write
 ---
 
 # Security
 
 ## Connections
-- [[Fixed]] - `contains` [EXTRACTED]
-- [[0.1.0 - 2026-02-16]] - `contains` [EXTRACTED]
-- [[0.4.0 - 2026-02-19]] - `contains` [EXTRACTED]
-- [[0.7.0 - 2026-02-25]] - `contains` [EXTRACTED]
-- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - `contains` [EXTRACTED]
-- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - `contains` [EXTRACTED]
-- [[1.2.3 — releasev1.2.3 (2026-06-29)]] - `contains` [EXTRACTED]
-- [[1.3.0 Reliability (2026-07-21)]] - `contains` [EXTRACTED]
-- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
+- [[iCloud Services_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_487
+#graphify/document #graphify/EXTRACTED #community/What_Does_OpenClaw_Actually_Need_to_Write

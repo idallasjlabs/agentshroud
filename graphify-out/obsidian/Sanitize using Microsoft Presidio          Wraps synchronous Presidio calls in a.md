@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "Community 19"
+community: "Quick Reference Commands"
 location: "L290"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Quick_Reference_Commands
 ---
 
 # Sanitize using Microsoft Presidio          Wraps synchronous Presidio calls in a
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._sanitize_presidio()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands

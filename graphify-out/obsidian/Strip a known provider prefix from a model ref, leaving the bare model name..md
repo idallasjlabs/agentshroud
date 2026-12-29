@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/resolve_model.py"
 type: "rationale"
-community: "Community 94"
+community: "test_http_proxy.py"
 location: "L92"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/test_http_proxypy
 ---
 
 # Strip a known provider prefix from a model ref, leaving the bare model name.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[strip_provider_prefix()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_94
+#graphify/rationale #graphify/EXTRACTED #community/test_http_proxypy

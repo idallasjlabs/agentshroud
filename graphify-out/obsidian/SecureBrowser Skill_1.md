@@ -1,17 +1,13 @@
 ---
 source_file: "docs/reference/PUBLISH-TO-CLAWHUB.md"
 type: "concept"
-community: "Community 1473"
+community: "test_api_contract_fuzz.py"
 tags:
   - graphify/concept
-  - graphify/INFERRED
-  - community/Community_1473
+  - graphify/EXTRACTED
+  - community/test_api_contract_fuzzpy
 ---
 
 # SecureBrowser Skill
 
-## Connections
-- [[BROWSER_FETCH_SKILL]] - `semantically_similar_to` [INFERRED]
-- [[PUBLISH-TO-CLAWHUB]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/INFERRED #community/Community_1473
+#graphify/concept #graphify/EXTRACTED #community/test_api_contract_fuzzpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 1255"
+community: "Socrates — Dialogue Architect"
 location: "L41"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1255
+  - community/Socrates__Dialogue_Architect
 ---
 
 # Stand-in for kokoro.KPipeline: a callable yielding (graphemes, phonemes,     aud
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_fake_kokoro_pipeline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1255
+#graphify/rationale #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

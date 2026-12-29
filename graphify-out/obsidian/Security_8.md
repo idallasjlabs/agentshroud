@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm-aws-profile.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 174"
-location: "L300"
+community: "Plan: AgentShroud Security Hardening — Real Agen"
+location: "L1240"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/Plan_AgentShroud_Security_Hardening__Real_Agen
 ---
 
 # Security
 
 ## Connections
-- [[Best Practices_9]] - `contains` [EXTRACTED]
+- [[0.1.0 - 2026-02-16]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_174
+#graphify/document #graphify/EXTRACTED #community/Plan_AgentShroud_Security_Hardening__Real_Agen

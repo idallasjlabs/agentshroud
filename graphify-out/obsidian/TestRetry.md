@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "Community 1233"
+community: "Phase 2: Development Tools"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1233
+  - community/Phase_2_Development_Tools
 ---
 
 # TestRetry
@@ -19,4 +19,4 @@ tags:
 - [[Upstream fetches must survive a transient blip.      2026-10-16, dev host marvin]] - `rationale_for` [EXTRACTED]
 - [[test_discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1233
+#graphify/code #graphify/EXTRACTED #community/Phase_2_Development_Tools

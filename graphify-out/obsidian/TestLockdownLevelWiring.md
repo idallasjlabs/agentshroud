@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_contributors.py"
 type: "code"
-community: "Community 431"
+community: "GSDE&G Skills Reference Guide"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_431
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # TestLockdownLevelWiring
@@ -23,4 +23,4 @@ tags:
 - [[Role_1]] - `uses` [INFERRED]
 - [[test_soc_contributors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_431
+#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

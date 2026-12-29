@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "Community 403"
+community: "xurl — Agent Skill Reference"
 location: "L61"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_403
+  - community/xurl__Agent_Skill_Reference
 ---
 
 # TestGitGuardDefaultEnforce
@@ -22,4 +22,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_403
+#graphify/code #graphify/INFERRED #community/xurl__Agent_Skill_Reference

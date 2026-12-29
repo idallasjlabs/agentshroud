@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "rationale"
-community: "Community 198"
+community: "TestProcScans"
 location: "L241"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/TestProcScans
 ---
 
 # Telegram inline-button handler. Returns the toast text to show.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.handle_callback()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_198
+#graphify/rationale #graphify/EXTRACTED #community/TestProcScans

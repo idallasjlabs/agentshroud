@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_injection.py"
 type: "code"
-community: "Community 31"
+community: "GitGuard"
 location: "L79"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_31
+  - community/GitGuard
 ---
 
 # TestMediumSeverity
@@ -19,4 +19,4 @@ tags:
 - [[ToolResultInjectionScanner]] - `uses` [INFERRED]
 - [[test_tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_31
+#graphify/code #graphify/INFERRED #community/GitGuard

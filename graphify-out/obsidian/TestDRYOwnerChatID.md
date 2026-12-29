@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "Community 147"
+community: "xurl — Agent Skill Reference"
 location: "L125"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_147
+  - community/xurl__Agent_Skill_Reference
 ---
 
 # TestDRYOwnerChatID
@@ -21,4 +21,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_147
+#graphify/code #graphify/INFERRED #community/xurl__Agent_Skill_Reference

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/daily-component-health-digest.txt"
 type: "rationale"
-community: "Community 185"
+community: "Skill: UI Expert (UI)"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Skill_UI_Expert_UI
 ---
 
 # Script-Output-Only Constraint (no tools, no recomputation)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Prompt Daily Component Health Digest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_185
+#graphify/rationale #graphify/EXTRACTED #community/Skill_UI_Expert_UI

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy_default_failclosed.py"
 type: "code"
-community: "Community 28"
+community: "_wrap_response()"
 location: "L121"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_28
+  - community/_wrap_response
 ---
 
 # TestDefaultPolicyNoMcpServers
@@ -18,4 +18,4 @@ tags:
 - [[MCPPolicyEngine]] - `uses` [INFERRED]
 - [[test_mcp_policy_default_failclosed.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_28
+#graphify/code #graphify/INFERRED #community/_wrap_response

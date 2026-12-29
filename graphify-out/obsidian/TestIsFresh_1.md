@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scorecard_scoring.py"
 type: "code"
-community: "Community 1337"
+community: "Hermes — Podcast Production Orchestrator"
 location: "L562"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1337
+  - community/Hermes__Podcast_Production_Orchestrator
 ---
 
 # TestIsFresh
@@ -18,4 +18,4 @@ tags:
 - [[.test_returns_true_for_fresh_file()]] - `method` [EXTRACTED]
 - [[test_scorecard_scoring.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1337
+#graphify/code #graphify/EXTRACTED #community/Hermes__Podcast_Production_Orchestrator

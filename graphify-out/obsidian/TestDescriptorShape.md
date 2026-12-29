@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "Community 80"
+community: "make_event()"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/make_event
 ---
 
 # TestDescriptorShape
@@ -22,4 +22,4 @@ tags:
 - [[.test_write_tools_accept_an_approval_ticket()]] - `method` [EXTRACTED]
 - [[test_edge_descriptors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/make_event

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "Community 60"
+community: "AgentRegistry"
 location: "L677"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_60
+  - community/AgentRegistry
 ---
 
 # TestEdgeEventOverWebSocket
@@ -26,4 +26,4 @@ tags:
 - [[VendorStats]] - `uses` [INFERRED]
 - [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_60
+#graphify/code #graphify/INFERRED #community/AgentRegistry

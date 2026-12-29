@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-15-sequence-telegram.png"
 type: "image"
-community: "Community 224"
+community: "apply-patches.js (OpenClaw)"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/apply-patchesjs_OpenClaw
 ---
 
 # Telegram Message Sequence Diagram
@@ -18,4 +18,4 @@ tags:
 - [[Peer binding Telegram 8096968754 → agentmain]] - `conceptually_related_to` [EXTRACTED]
 - [[ledger.db — audit ledger (Layer 3 persistence; hash-only, 90-day retention, auto-purge at expires_at)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_224
+#graphify/image #graphify/EXTRACTED #community/apply-patchesjs_OpenClaw

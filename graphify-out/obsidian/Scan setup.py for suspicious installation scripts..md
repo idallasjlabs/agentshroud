@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "rationale"
-community: "Community 403"
+community: "xurl — Agent Skill Reference"
 location: "L298"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_403
+  - community/xurl__Agent_Skill_Reference
 ---
 
 # Scan setup.py for suspicious installation scripts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._scan_setup_py()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_403
+#graphify/rationale #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference

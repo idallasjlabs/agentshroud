@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "Community 13"
+community: "migrate-cve-registry-ghsa.py"
 location: "L770"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # TestIsPathAllowedForUser
@@ -25,4 +25,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

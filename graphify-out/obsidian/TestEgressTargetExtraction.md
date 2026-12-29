@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 492"
+community: "ContainerEngine"
 location: "L3845"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_492
+  - community/ContainerEngine
 ---
 
 # TestEgressTargetExtraction
@@ -38,4 +38,4 @@ tags:
 - [[Unit tests for outbound target extraction helper used by egress preflight.]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_492
+#graphify/code #graphify/EXTRACTED #community/ContainerEngine

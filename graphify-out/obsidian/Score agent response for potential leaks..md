@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "Community 141"
+community: "SecureBrowser"
 location: "L281"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/SecureBrowser
 ---
 
 # Score agent response for potential leaks.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._score_response_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_141
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_env_guard_class.py"
 type: "code"
-community: "Community 181"
+community: "SkillGuard"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_181
+  - community/SkillGuard
 ---
 
 # TestCheckCommandExecution
@@ -22,4 +22,4 @@ tags:
 - [[EnvironmentGuard]] - `uses` [INFERRED]
 - [[test_env_guard_class.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_181
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

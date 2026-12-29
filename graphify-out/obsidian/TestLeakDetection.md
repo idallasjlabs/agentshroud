@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_credential_injector.py"
 type: "code"
-community: "Community 1243"
+community: "TestSessionIsolation"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1243
+  - community/TestSessionIsolation
 ---
 
 # TestLeakDetection
@@ -21,4 +21,4 @@ tags:
 - [[.test_slack_token_detected()]] - `method` [EXTRACTED]
 - [[test_credential_injector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1243
+#graphify/code #graphify/EXTRACTED #community/TestSessionIsolation

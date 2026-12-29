@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/system-architecture.md"
 type: "document"
-community: "Community 909"
+community: "AgentShroud v1.0.0 Fortress Release Announcement"
 location: "L212"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_909
+  - community/AgentShroud_v100_Fortress_Release_Announcement
 ---
 
 # Security Technologies
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Technology Stack_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_909
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v100_Fortress_Release_Announcement

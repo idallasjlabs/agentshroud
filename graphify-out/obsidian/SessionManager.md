@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "Community 485"
+community: "TestObservatoryMode"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_485
+  - community/TestObservatoryMode
 ---
 
 # SessionManager
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_132]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_129]] - `method` [EXTRACTED]
 - [[._fingerprint()]] - `method` [EXTRACTED]
 - [[.cleanup_expired()_3]] - `method` [EXTRACTED]
 - [[.create_session()]] - `method` [EXTRACTED]
@@ -47,7 +47,6 @@ tags:
 - [[TestSessionValidation]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
 - [[manager()_3]] - `calls` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[session_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_485
+#graphify/code #graphify/EXTRACTED #community/TestObservatoryMode

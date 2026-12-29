@@ -1,11 +1,11 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "rationale"
-community: "Community 657"
+community: "AgentShroud Changelog"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_657
+  - community/AgentShroud_Changelog
 ---
 
 # STPA-Sec Analysis of AgentShroud
@@ -18,7 +18,6 @@ tags:
 - [[Outbound Information Filter (R-01)]] - `rationale_for` [EXTRACTED]
 - [[Per-User Session Isolation (R-04, R-05)]] - `rationale_for` [EXTRACTED]
 - [[Separation of Privilege (R-06, R-07)]] - `rationale_for` [EXTRACTED]
-- [[agentshroud-ieee-paper]] - `references` [EXTRACTED]
 - [[v0.8.0 Watchtower — Security Fixes + Module Wiring]] - `conceptually_related_to` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_657
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Changelog

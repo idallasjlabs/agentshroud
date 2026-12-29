@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "Community 9"
+community: "RBACConfig"
 location: "L215"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_9
+  - community/RBACConfig
 ---
 
 # TestNoRBACConfig
@@ -21,4 +21,4 @@ tags:
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_9
+#graphify/code #graphify/INFERRED #community/RBACConfig

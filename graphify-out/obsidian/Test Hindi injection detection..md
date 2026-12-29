@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multilingual_injection.py"
 type: "rationale"
-community: "Community 158"
+community: "OpenClaw Live Cron Job Index (11 jobs)"
 location: "L66"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/OpenClaw_Live_Cron_Job_Index_11_jobs
 ---
 
 # Test Hindi injection detection.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_tier1_hindi_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_158
+#graphify/rationale #graphify/EXTRACTED #community/OpenClaw_Live_Cron_Job_Index_11_jobs

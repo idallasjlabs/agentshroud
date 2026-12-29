@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/RELEASE-PLAN.md"
 type: "concept"
-community: "Community 657"
+community: "AgentShroud Changelog"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_657
+  - community/AgentShroud_Changelog
 ---
 
 # Steve Hay Blue Team Assessment
@@ -14,4 +14,4 @@ tags:
 - [[Hay, Enterprise Security Feature Priorities Assessment (2026)]] - `conceptually_related_to` [INFERRED]
 - [[v0.8.0 Watchtower — Security Fixes + Module Wiring]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_657
+#graphify/concept #graphify/INFERRED #community/AgentShroud_Changelog

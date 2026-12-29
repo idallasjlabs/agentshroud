@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "Community 57"
+community: "MiddlewareManager"
 location: "L176"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/MiddlewareManager
 ---
 
 # Scan text for protected content and return redacted version.          Args:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.scan_response()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_57
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

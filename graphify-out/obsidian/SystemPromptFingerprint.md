@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "Community 802"
+community: "jira_weekly_review.py"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_802
+  - community/jira_weekly_reviewpy
 ---
 
 # SystemPromptFingerprint
@@ -22,8 +22,6 @@ tags:
 - [[TestReanchorDelimiters]] - `uses` [INFERRED]
 - [[TestSystemPromptHMAC]] - `uses` [INFERRED]
 - [[TestToolResultScan]] - `uses` [INFERRED]
-- [[context_integrity.py]] - `imports` [EXTRACTED]
 - [[prompt_guard.py]] - `contains` [EXTRACTED]
-- [[test_prompt_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_802
+#graphify/code #graphify/INFERRED #community/jira_weekly_reviewpy

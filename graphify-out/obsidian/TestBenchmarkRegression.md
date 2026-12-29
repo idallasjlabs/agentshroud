@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_benchmark_regression.py"
 type: "code"
-community: "Community 259"
+community: "Skill: UX Expert (UX)"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Skill_UX_Expert_UX
 ---
 
 # TestBenchmarkRegression
@@ -22,4 +22,4 @@ tags:
 - [[Benchmark regression tests — ensure latency stays within 20% of baseline.]] - `rationale_for` [EXTRACTED]
 - [[test_benchmark_regression.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_259
+#graphify/code #graphify/EXTRACTED #community/Skill_UX_Expert_UX

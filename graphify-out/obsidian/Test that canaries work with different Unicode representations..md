@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "Community 943"
+community: "9. Deep Security Hardening (v0.9.0)"
 location: "L247"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_943
+  - community/9_Deep_Security_Hardening_v090
 ---
 
 # Test that canaries work with different Unicode representations.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_unicode_normalization_resistance()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_943
+#graphify/rationale #graphify/EXTRACTED #community/9_Deep_Security_Hardening_v090

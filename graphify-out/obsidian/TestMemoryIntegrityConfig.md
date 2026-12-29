@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "code"
-community: "Community 344"
+community: "Canvas Skill"
 location: "L32"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_344
+  - community/Canvas_Skill
 ---
 
 # TestMemoryIntegrityConfig
@@ -25,4 +25,4 @@ tags:
 - [[Test memory integrity configuration.]] - `rationale_for` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_344
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

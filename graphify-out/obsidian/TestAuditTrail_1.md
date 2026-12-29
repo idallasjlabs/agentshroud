@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "Community 278"
+community: "AgentShroud Phase 3 - Quick Start Guide"
 location: "L759"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
 ---
 
 # TestAuditTrail
@@ -56,4 +56,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_audit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/AgentShroud_Phase_3_-_Quick_Start_Guide

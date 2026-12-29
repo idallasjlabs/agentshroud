@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 917"
+community: "Daedalus — Concept Illustrator"
 location: "L82"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_917
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Step 1: Clone the Repository
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Step-by-Step Installation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_917
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
