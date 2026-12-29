@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "Community 188"
+community: "DataExfilVolumeGuard"
 location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/DataExfilVolumeGuard
 ---
 
 # test_already_local_request_does_not_failover()
@@ -16,4 +16,4 @@ tags:
 - [[make_proxy()]] - `calls` [EXTRACTED]
 - [[test_llm_proxy_failover.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard

@@ -1,33 +1,17 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "Community 149"
+community: "CollaboratorActivityTracker"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/CollaboratorActivityTracker
 ---
 
 # test_e2e_proxy.py
 
 ## Connections
-- [[AuditChain]] - `imports` [EXTRACTED]
-- [[EgressFilter_1]] - `imports` [EXTRACTED]
-- [[EgressFilterConfig]] - `imports` [EXTRACTED]
-- [[EgressPolicy]] - `imports` [EXTRACTED]
-- [[ForwarderConfig]] - `imports` [EXTRACTED]
-- [[HTTPForwarder]] - `imports` [EXTRACTED]
-- [[PIIConfig]] - `imports` [EXTRACTED]
-- [[PIISanitizer]] - `imports` [EXTRACTED]
-- [[PipelineAction]] - `imports` [EXTRACTED]
-- [[PromptGuard]] - `imports` [EXTRACTED]
-- [[ScanRequest]] - `imports` [EXTRACTED]
-- [[SecurityPipeline]] - `imports` [EXTRACTED]
-- [[SidecarScanner]] - `imports` [EXTRACTED]
-- [[TrustConfig]] - `imports` [EXTRACTED]
-- [[TrustManager_1]] - `imports` [EXTRACTED]
-- [[WebhookReceiver]] - `imports` [EXTRACTED]
 - [[_PassInboundPipeline]] - `contains` [EXTRACTED]
 - [[_StubForwarder_2]] - `contains` [EXTRACTED]
 - [[egress_filter()]] - `contains` [EXTRACTED]
@@ -65,4 +49,4 @@ tags:
 - [[test_webhook_strips_pii()]] - `contains` [EXTRACTED]
 - [[trust_manager()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

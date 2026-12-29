@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "Community 1239"
+community: "PipelineAction"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/PipelineAction
 ---
 
 # test_get_item_nonexistent()
@@ -15,4 +15,4 @@ tags:
 - [[Test getting nonexistent item returns None]] - `rationale_for` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1239
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

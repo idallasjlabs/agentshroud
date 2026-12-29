@@ -1,25 +1,18 @@
 ---
-source_file: "docker/config/openclaw/skills/i-browser/scripts/browse.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 128"
-location: "L409"
+community: "Test-Driven Development README"
+location: "L519"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Test-Driven_Development_README
 ---
 
 # main()
 
 ## Connections
-- [[._take_screenshot()_2]] - `calls` [EXTRACTED]
-- [[.click()_2]] - `calls` [EXTRACTED]
-- [[.close()_2]] - `calls` [EXTRACTED]
-- [[.extract()_2]] - `calls` [EXTRACTED]
-- [[.fill_field()_2]] - `calls` [EXTRACTED]
-- [[.navigate()_2]] - `calls` [EXTRACTED]
-- [[CLI interface for SecureBrowser_2]] - `rationale_for` [EXTRACTED]
-- [[SecureBrowser_2]] - `calls` [EXTRACTED]
-- [[browse.py_2]] - `contains` [EXTRACTED]
+- [[cli()]] - `calls` [EXTRACTED]
+- [[main.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Test-Driven_Development_README

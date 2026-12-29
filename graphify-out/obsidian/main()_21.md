@@ -1,20 +1,20 @@
 ---
-source_file: "scripts/export-email-reports.py"
+source_file: "scripts/generate-job-schedule.py"
 type: "code"
-community: "Community 973"
-location: "L136"
+community: "Browser — Secure Browser Automation"
+location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_973
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # main()
 
 ## Connections
-- [[Path_57]] - `calls` [EXTRACTED]
-- [[_parse_since()_1]] - `calls` [EXTRACTED]
-- [[export-email-reports.py]] - `contains` [EXTRACTED]
-- [[export_bot()]] - `calls` [EXTRACTED]
+- [[generate-job-schedule.py]] - `contains` [EXTRACTED]
+- [[load_hermes_jobs()]] - `calls` [EXTRACTED]
+- [[load_openclaw_jobs()]] - `calls` [EXTRACTED]
+- [[render_html()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_973
+#graphify/code #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

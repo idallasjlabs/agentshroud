@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/tests/test_ledger.py"
 type: "code"
-community: "Community 26"
+community: "hermes/skills/i-cr/SKILL.md"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/hermes/skills/i-cr/SKILLmd
 ---
 
 # test_ledger.py
 
 ## Connections
-- [[DataLedger]] - `imports` [EXTRACTED]
-- [[LedgerConfig]] - `imports` [EXTRACTED]
 - [[test_delete_entry()]] - `contains` [EXTRACTED]
 - [[test_delete_nonexistent()]] - `contains` [EXTRACTED]
 - [[test_get_entry()]] - `contains` [EXTRACTED]
@@ -25,4 +23,4 @@ tags:
 - [[test_query_with_time_filters()]] - `contains` [EXTRACTED]
 - [[test_record_entry()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "Community 58"
+community: "MCPToolCall"
 location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/MCPToolCall
 ---
 
 # test_process_inbound_request_allowed_peer_low_risk_forwards()
@@ -17,4 +17,4 @@ tags:
 - [[_jsonrpc()_1]] - `calls` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

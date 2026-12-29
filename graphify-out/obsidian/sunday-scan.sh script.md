@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 129"
+community: "TestMultiTurnTracker"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/TestMultiTurnTracker
 ---
 
 # sunday-scan.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sunday-scan.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/TestMultiTurnTracker

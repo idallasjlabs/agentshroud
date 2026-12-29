@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_archive.py"
 type: "rationale"
-community: "Community 146"
+community: "TestConfigValidation"
 location: "L285"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/TestConfigValidation
 ---
 
 # n_noisy events of (egress_filter, INFO); n_denies of (egress_filter, HIGH);
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_make_mixed_live_db()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_146
+#graphify/rationale #graphify/EXTRACTED #community/TestConfigValidation

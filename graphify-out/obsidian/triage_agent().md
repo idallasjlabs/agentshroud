@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "Community 7"
+community: "MCPServerConfig"
 location: "L1083"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/MCPServerConfig
 ---
 
 # triage_agent()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[Triage every ``under_review`` entry for agent_id (per-agent isolated).      Re]] - `rationale_for` [EXTRACTED]
 - [[TriageResult]] - `references` [EXTRACTED]
-- [[main()_30]] - `calls` [EXTRACTED]
+- [[main()_27]] - `calls` [EXTRACTED]
 - [[process_ghsa_advisories()]] - `references` [EXTRACTED]
 - [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
 - [[triage_entry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/MCPServerConfig

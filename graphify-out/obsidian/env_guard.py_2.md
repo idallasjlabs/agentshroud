@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/env_guard.py.md"
 type: "document"
-community: "Community 479"
+community: "TestMultiBotContextvarRouting"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_479
+  - community/TestMultiBotContextvarRouting
 ---
 
 # env_guard.py
@@ -20,11 +20,11 @@ tags:
 - [[Global Singleton]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_41]] - `contains` [EXTRACTED]
 - [[Mode Enforce vs Monitor_8]] - `contains` [EXTRACTED]
-- [[Purpose_159]] - `contains` [EXTRACTED]
-- [[Related_45]] - `contains` [EXTRACTED]
+- [[Purpose_48]] - `contains` [EXTRACTED]
+- [[Related_50]] - `contains` [EXTRACTED]
 - [[Responsibilities_43]] - `contains` [EXTRACTED]
 - [[Threat Model_14]] - `contains` [EXTRACTED]
 - [[Tracked Credential Variable Names (subset)]] - `contains` [EXTRACTED]
 - [[env_guard.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_479
+#graphify/document #graphify/EXTRACTED #community/TestMultiBotContextvarRouting

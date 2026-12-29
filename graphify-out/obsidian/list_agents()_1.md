@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 8"
+community: "Credential Management - 1Password Integration"
 location: "L2211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Credential_Management_-_1Password_Integration
 ---
 
 # list_agents()
@@ -21,4 +21,4 @@ tags:
 - [[_unhooked_hosted_rows()]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Credential_Management_-_1Password_Integration

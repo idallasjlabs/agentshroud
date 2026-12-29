@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 56"
+community: "LLMProxy"
 location: "L2548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/LLMProxy
 ---
 
 # test_ws_volume_command_intercepted()
@@ -17,4 +17,4 @@ tags:
 - [[set volume X%' must NOT reach the agent the server sends a     {cmdset_volu]] - `rationale_for` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

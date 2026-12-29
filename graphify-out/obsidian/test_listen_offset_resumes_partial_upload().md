@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 56"
+community: "LLMProxy"
 location: "L3342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/LLMProxy
 ---
 
 # test_listen_offset_resumes_partial_upload()
@@ -16,4 +16,4 @@ tags:
 - [[_mock_ws()]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

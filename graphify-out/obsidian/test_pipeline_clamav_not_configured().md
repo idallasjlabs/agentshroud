@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "Community 336"
+community: "iCloud Services Setup - Complete Guide"
 location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_336
+  - community/iCloud_Services_Setup_-_Complete_Guide
 ---
 
 # test_pipeline_clamav_not_configured()
@@ -16,4 +16,4 @@ tags:
 - [[_make_pipeline()]] - `calls` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_336
+#graphify/code #graphify/EXTRACTED #community/iCloud_Services_Setup_-_Complete_Guide

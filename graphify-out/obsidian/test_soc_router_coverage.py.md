@@ -1,31 +1,26 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 10"
+community: "ApprovalRequest"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/ApprovalRequest
 ---
 
 # test_soc_router_coverage.py
 
 ## Connections
-- [[ApprovalMode]] - `imports` [EXTRACTED]
-- [[ApprovalQueueItem_3]] - `imports` [EXTRACTED]
-- [[AuditResult]] - `imports` [EXTRACTED]
 - [[FakeAuditStore_1]] - `contains` [EXTRACTED]
 - [[FakeCaller_1]] - `contains` [EXTRACTED]
 - [[FakeGroup]] - `contains` [EXTRACTED]
-- [[Role_1]] - `imports` [EXTRACTED]
 - [[_FakeDecideQueue]] - `contains` [EXTRACTED]
 - [[_Svc]] - `contains` [EXTRACTED]
 - [[_fake_contributor_manager()]] - `contains` [EXTRACTED]
 - [[_make_service_manager()]] - `contains` [EXTRACTED]
 - [[_pending_item()]] - `contains` [EXTRACTED]
 - [[client()_16]] - `contains` [EXTRACTED]
-- [[get_caller()]] - `imports` [EXTRACTED]
 - [[holder()_1]] - `contains` [EXTRACTED]
 - [[ks_engine()]] - `contains` [EXTRACTED]
 - [[state()_1]] - `contains` [EXTRACTED]
@@ -182,4 +177,4 @@ tags:
 - [[test_upgrade_hermes_restarts_the_real_container_name()]] - `contains` [EXTRACTED]
 - [[test_websocket_route_dispatch()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

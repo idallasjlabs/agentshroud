@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/tests/test_dashboard_endpoints.py"
 type: "code"
-community: "Community 452"
+community: "TestKillSwitchScript"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_452
+  - community/TestKillSwitchScript
 ---
 
 # test_dashboard_endpoints.py
 
 ## Connections
-- [[AlertStore]] - `imports` [EXTRACTED]
-- [[LogBuffer]] - `imports` [EXTRACTED]
 - [[auth_headers()_1]] - `contains` [EXTRACTED]
 - [[client()_5]] - `contains` [EXTRACTED]
 - [[test_alert_store_push_and_summary()]] - `contains` [EXTRACTED]
@@ -33,4 +31,4 @@ tags:
 - [[test_ssh_hosts_requires_auth()]] - `contains` [EXTRACTED]
 - [[test_ssh_hosts_returns_hosts()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_452
+#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "code"
-community: "Community 753"
+community: "Skill: UI Expert (UI)"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/Skill_UI_Expert_UI
 ---
 
 # list_versions()
@@ -20,7 +20,5 @@ tags:
 - [[_get_db()]] - `calls` [EXTRACTED]
 - [[agentshroud_manager.py]] - `contains` [EXTRACTED]
 - [[get_version_history()]] - `calls` [EXTRACTED]
-- [[test_agentshroud_manager.py]] - `imports` [EXTRACTED]
-- [[version_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_753
+#graphify/code #graphify/EXTRACTED #community/Skill_UI_Expert_UI

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "Community 80"
+community: "make_event()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/make_event
 ---
 
 # test_edge_descriptors.py
@@ -21,6 +21,5 @@ tags:
 - [[TestSigningCli]] - `contains` [EXTRACTED]
 - [[_keypair()]] - `contains` [EXTRACTED]
 - [[_sign()]] - `contains` [EXTRACTED]
-- [[descriptors.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/make_event

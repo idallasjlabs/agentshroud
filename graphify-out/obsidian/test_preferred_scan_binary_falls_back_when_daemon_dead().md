@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "Community 336"
+community: "iCloud Services Setup - Complete Guide"
 location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_336
+  - community/iCloud_Services_Setup_-_Complete_Guide
 ---
 
 # test_preferred_scan_binary_falls_back_when_daemon_dead()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_336
+#graphify/code #graphify/EXTRACTED #community/iCloud_Services_Setup_-_Complete_Guide

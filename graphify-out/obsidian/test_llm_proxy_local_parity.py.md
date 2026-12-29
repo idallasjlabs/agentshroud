@@ -1,21 +1,17 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "Community 18"
+community: "test_voice_gateway.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/test_voice_gatewaypy
 ---
 
 # test_llm_proxy_local_parity.py
 
 ## Connections
-- [[LLMProxy]] - `imports` [EXTRACTED]
-- [[ResourceGuard]] - `imports` [EXTRACTED]
-- [[ResourceLimits]] - `imports` [EXTRACTED]
-- [[VRAMHeadroomError]] - `imports` [EXTRACTED]
 - [[_FakeSanitizer_1]] - `contains` [EXTRACTED]
 - [[_FakeStreamClient]] - `contains` [EXTRACTED]
 - [[_FakeStreamResponse_1]] - `contains` [EXTRACTED]
@@ -26,7 +22,6 @@ tags:
 - [[_openai_ok()]] - `contains` [EXTRACTED]
 - [[_openai_tool_use_ok()]] - `contains` [EXTRACTED]
 - [[_skill_manage_like_request()]] - `contains` [EXTRACTED]
-- [[llm_proxy.py]] - `imports_from` [EXTRACTED]
 - [[test_cloud_mode_anthropic_tool_use_shape_passes_through()]] - `contains` [EXTRACTED]
 - [[test_deepseek_r1_routes_to_mlxlm()]] - `contains` [EXTRACTED]
 - [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - `contains` [EXTRACTED]
@@ -95,4 +90,4 @@ tags:
 - [[test_stats_local_secondary_failover_succeeded_incremented()]] - `contains` [EXTRACTED]
 - [[test_vram_headroom_error_is_not_resource_warning()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

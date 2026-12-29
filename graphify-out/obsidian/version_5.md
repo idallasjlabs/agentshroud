@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/manifest.json"
+source_file: "skills/custom/browser-fetch/skill.json"
 type: "code"
-community: "Community 1648"
-location: "L2"
+community: "config.py"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1648
+  - community/configpy
 ---
 
 # version
 
 ## Connections
-- [[manifest.json_2]] - `contains` [EXTRACTED]
+- [[skill.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1648
+#graphify/code #graphify/EXTRACTED #community/configpy

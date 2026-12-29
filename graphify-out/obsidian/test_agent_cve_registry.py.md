@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "code"
-community: "Community 37"
+community: "ToolResultSanitizer"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/ToolResultSanitizer
 ---
 
 # test_agent_cve_registry.py
@@ -18,8 +18,6 @@ tags:
 - [[_load_sync_script()]] - `contains` [EXTRACTED]
 - [[_load_triage_module()]] - `contains` [EXTRACTED]
 - [[_run_triage()]] - `contains` [EXTRACTED]
-- [[get_agent_cve_summary()]] - `imports` [EXTRACTED]
-- [[list_cve_agents()]] - `imports` [EXTRACTED]
 - [[test_agent_cve_registries_contains_both()]] - `contains` [EXTRACTED]
 - [[test_agent_cve_registries_objects_match_lists()]] - `contains` [EXTRACTED]
 - [[test_agent_cve_registry_alias_is_openclaw_list()]] - `contains` [EXTRACTED]
@@ -84,4 +82,4 @@ tags:
 - [[test_untriageable_agents_are_refused_not_guessed()]] - `contains` [EXTRACTED]
 - [[test_wrapped_agent_constant_unchanged()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

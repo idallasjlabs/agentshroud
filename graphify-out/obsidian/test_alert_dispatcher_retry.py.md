@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_alert_dispatcher_retry.py"
 type: "code"
-community: "Community 1240"
+community: "TestScoreMalwareDefense"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1240
+  - community/TestScoreMalwareDefense
 ---
 
 # test_alert_dispatcher_retry.py
 
 ## Connections
-- [[AlertDispatcher]] - `imports` [EXTRACTED]
 - [[_alert()]] - `contains` [EXTRACTED]
 - [[dispatcher()]] - `contains` [EXTRACTED]
 - [[test_all_attempts_fail_logs_warning_not_error()]] - `contains` [EXTRACTED]
@@ -21,4 +20,4 @@ tags:
 - [[test_succeeds_after_one_transient_failure()]] - `contains` [EXTRACTED]
 - [[test_succeeds_on_first_attempt()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1240
+#graphify/code #graphify/EXTRACTED #community/TestScoreMalwareDefense

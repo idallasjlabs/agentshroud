@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_schema.py"
 type: "code"
-community: "Community 255"
+community: "ModuleStatsCollector"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/ModuleStatsCollector
 ---
 
 # output_schema.py
@@ -16,4 +16,4 @@ tags:
 - [[SchemaRule]] - `contains` [EXTRACTED]
 - [[SchemaValidationResult]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/ModuleStatsCollector

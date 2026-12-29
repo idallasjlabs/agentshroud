@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/dns_forwarder.py"
 type: "code"
-community: "Community 897"
+community: "AgentShroud Recovery Plan v0.4.0"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_897
+  - community/AgentShroud_Recovery_Plan_v040
 ---
 
 # parse_query()
@@ -22,6 +22,5 @@ tags:
 - [[Extract domain name and query type from a DNS query packet.      Returns (domai]] - `rationale_for` [EXTRACTED]
 - [[dns_forwarder.py]] - `contains` [EXTRACTED]
 - [[parse_domain_name()]] - `calls` [EXTRACTED]
-- [[test_dns_canvas_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_897
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Recovery_Plan_v040

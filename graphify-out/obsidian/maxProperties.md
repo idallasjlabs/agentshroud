@@ -1,12 +1,12 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 1495"
+community: "Contact Information"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1495
+  - community/Contact_Information
 ---
 
 # maxProperties
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[tools]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1495
+#graphify/code #graphify/EXTRACTED #community/Contact_Information

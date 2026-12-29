@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/email_helper.sh"
 type: "code"
-community: "Community 1868"
+community: "Skill: Test-Driven Development (TDD)"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1868
+  - community/Skill_Test-Driven_Development_TDD
 ---
 
 # email_helper.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[email_helper.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1868
+#graphify/code #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

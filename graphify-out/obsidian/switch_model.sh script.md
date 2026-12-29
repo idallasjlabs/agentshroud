@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/switch_model.sh"
 type: "code"
-community: "Community 1350"
+community: "Vulcan — Subject Matter Auditor"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1350
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # switch_model.sh script
@@ -19,4 +19,4 @@ tags:
 - [[usage()_4]] - `calls` [EXTRACTED]
 - [[verify_both_bots_healthy()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1350
+#graphify/code #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

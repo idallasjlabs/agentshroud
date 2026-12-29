@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "Community 54"
+community: "_make_cve()"
 location: "L423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/_make_cve
 ---
 
 # persist_approved_collaborator()
@@ -19,7 +19,5 @@ tags:
 - [[_write_collab_store()]] - `calls` [EXTRACTED]
 - [[add_collaborator()_1]] - `calls` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
-- [[telegram_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/_make_cve

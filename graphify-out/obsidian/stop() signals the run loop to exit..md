@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_socket_client.py"
 type: "rationale"
-community: "Community 133"
+community: "ToolACLEnforcer"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/ToolACLEnforcer
 ---
 
 # stop() signals the run loop to exit.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_stop_sets_running_false()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_133
+#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer

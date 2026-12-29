@@ -1,17 +1,17 @@
 ---
 source_file: "browser-extension/package.json"
 type: "code"
-community: "Community 837"
+community: "Docker Commands Reference"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_837
+  - community/Docker_Commands_Reference
 ---
 
 # private
 
 ## Connections
-- [[package.json_1]] - `contains` [EXTRACTED]
+- [[package.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_837
+#graphify/code #graphify/EXTRACTED #community/Docker_Commands_Reference

@@ -1,17 +1,16 @@
 ---
 source_file: "docker/config/hermes/SOUL.md"
 type: "concept"
-community: "Community 647"
+community: "ADR-005: SHA-256 Hash Chain Audit Integrity"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_647
+  - community/ADR-005_SHA-256_Hash_Chain_Audit_Integrity
 ---
 
 # tirith command-safety scanner
 
 ## Connections
-- [[SOUL_2]] - `references` [EXTRACTED]
 - [[agentshroud-ssh-exec.sh helper]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_647
+#graphify/concept #graphify/EXTRACTED #community/ADR-005_SHA-256_Hash_Chain_Audit_Integrity

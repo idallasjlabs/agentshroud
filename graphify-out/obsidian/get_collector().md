@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/module_stats.py"
 type: "code"
-community: "Community 252"
+community: "forward.py"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/forwardpy
 ---
 
 # get_collector()
@@ -21,7 +21,5 @@ tags:
 - [[ModuleStatsCollector]] - `references` [EXTRACTED]
 - [[_module_stats_snapshot()]] - `calls` [EXTRACTED]
 - [[module_stats.py]] - `contains` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
-- [[test_module_stats.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/code #graphify/EXTRACTED #community/forwardpy

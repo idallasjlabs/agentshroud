@@ -1,12 +1,12 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 1058"
+community: "Skill: Git Workflow Guardian (GIT-GUARD)"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1058
+  - community/Skill_Git_Workflow_Guardian_GIT-GUARD
 ---
 
 # mode
@@ -16,4 +16,4 @@ tags:
 - [[properties]] - `contains` [EXTRACTED]
 - [[properties_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1058
+#graphify/code #graphify/EXTRACTED #community/Skill_Git_Workflow_Guardian_GIT-GUARD

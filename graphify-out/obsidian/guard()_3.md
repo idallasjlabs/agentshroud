@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_limits.py"
 type: "code"
-community: "Community 147"
+community: "ProxyDashboard"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/ProxyDashboard
 ---
 
 # guard()
@@ -16,4 +16,4 @@ tags:
 - [[ResourceLimits]] - `calls` [EXTRACTED]
 - [[test_resource_guard_limits.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/ProxyDashboard

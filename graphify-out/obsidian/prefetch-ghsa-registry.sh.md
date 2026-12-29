@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/cron/scripts/prefetch-ghsa-registry.sh"
 type: "code"
-community: "Community 1976"
+community: "Output Sections (ALL required)"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1976
+  - community/Output_Sections_ALL_required
 ---
 
 # prefetch-ghsa-registry.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[prefetch-ghsa-registry.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1976
+#graphify/code #graphify/EXTRACTED #community/Output_Sections_ALL_required

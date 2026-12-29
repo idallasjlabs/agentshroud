@@ -1,22 +1,17 @@
 ---
 source_file: "gateway/tests/test_edge_fuzz.py"
 type: "code"
-community: "Community 544"
+community: "AgentShroud™ CVE Mitigation Matrix"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/AgentShroud_CVE_Mitigation_Matrix
 ---
 
 # test_edge_fuzz.py
 
 ## Connections
-- [[EdgeGuard]] - `imports` [EXTRACTED]
-- [[EnvelopeSigner_1]] - `imports` [EXTRACTED]
-- [[HermesDelegate]] - `imports` [EXTRACTED]
-- [[LabSearch]] - `imports` [EXTRACTED]
-- [[ObsidianVault]] - `imports` [EXTRACTED]
 - [[_keys()]] - `contains` [EXTRACTED]
 - [[no_exec()]] - `contains` [EXTRACTED]
 - [[test_control_characters_rejected_in_single_line_fields()]] - `contains` [EXTRACTED]
@@ -38,4 +33,4 @@ tags:
 - [[test_vault_title_never_carries_shell_or_paths()]] - `contains` [EXTRACTED]
 - [[test_vault_title_schema_and_facade_agree()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_544
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_CVE_Mitigation_Matrix

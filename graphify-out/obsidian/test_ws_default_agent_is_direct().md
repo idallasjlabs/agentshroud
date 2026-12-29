@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 27"
+community: "ModeRequest"
 location: "L1623"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/ModeRequest
 ---
 
 # test_ws_default_agent_is_direct()
@@ -15,4 +15,4 @@ tags:
 - [[When agent= is absent the default agent must be 'direct' (fast local     model)]] - `rationale_for` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/ModeRequest

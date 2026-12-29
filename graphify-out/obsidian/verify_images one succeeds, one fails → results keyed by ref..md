@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_image_verifier.py"
 type: "rationale"
-community: "Community 596"
+community: "AgentShroud Falco Detection Rules"
 location: "L90"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_596
+  - community/AgentShroud_Falco_Detection_Rules
 ---
 
 # verify_images: one succeeds, one fails → results keyed by ref.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_verify_images_mixed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_596
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Falco_Detection_Rules

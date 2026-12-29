@@ -1,21 +1,20 @@
 ---
 source_file: "scripts/tailscale-check.sh"
 type: "code"
-community: "Community 630"
+community: "Pre-Deployment Checklist"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_630
+  - community/Pre-Deployment_Checklist
 ---
 
 # tailscale-check.sh
 
 ## Connections
 - [[fail()_5]] - `defines` [EXTRACTED]
-- [[infra-check.sh]] - `semantically_similar_to` [INFERRED]
 - [[ok()_1]] - `defines` [EXTRACTED]
 - [[tailscale-check.sh script]] - `contains` [EXTRACTED]
 - [[warn()_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_630
+#graphify/code #graphify/EXTRACTED #community/Pre-Deployment_Checklist

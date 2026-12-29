@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "rationale"
-community: "Community 32"
+community: "TrustConfig"
 location: "L258"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/TrustConfig
 ---
 
 # log_external_decision raising must not break the CONNECT.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_bypass_logging_failure_does_not_block_tunnel()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_32
+#graphify/rationale #graphify/EXTRACTED #community/TrustConfig

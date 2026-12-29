@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-16-state-approval-queue.svg"
 type: "concept"
-community: "Community 1850"
+community: "OTA API Header"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1850
+  - community/OTA_API_Header
 ---
 
 # rejected (action blocked, bot notified)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[pending (bot submits action requiring approval)]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1850
+#graphify/concept #graphify/EXTRACTED #community/OTA_API_Header

@@ -1,25 +1,25 @@
 ---
-source_file: ".agents/skills/icloud/SKILL.md"
+source_file: "skills/custom/icloud/SKILL.md"
 type: "document"
-community: "Community 322"
+community: "What Does OpenClaw Actually Need to Write?"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/What_Does_OpenClaw_Actually_Need_to_Write
 ---
 
 # iCloud Services
 
 ## Connections
-- [[Calendar Operations_1]] - `contains` [EXTRACTED]
-- [[Configuration_1]] - `contains` [EXTRACTED]
-- [[Contact Operations_1]] - `contains` [EXTRACTED]
-- [[Mail Operations_1]] - `contains` [EXTRACTED]
-- [[Notes Operations_1]] - `contains` [EXTRACTED]
-- [[SKILL_63]] - `contains` [EXTRACTED]
+- [[Calendar Operations]] - `contains` [EXTRACTED]
+- [[Configuration_16]] - `contains` [EXTRACTED]
+- [[Contact Operations]] - `contains` [EXTRACTED]
+- [[Mail Operations]] - `contains` [EXTRACTED]
+- [[Notes Operations]] - `contains` [EXTRACTED]
+- [[SKILL_3]] - `contains` [EXTRACTED]
 - [[Security_3]] - `contains` [EXTRACTED]
 - [[Setup_1]] - `contains` [EXTRACTED]
-- [[Troubleshooting_7]] - `contains` [EXTRACTED]
+- [[Troubleshooting_23]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_322
+#graphify/document #graphify/EXTRACTED #community/What_Does_OpenClaw_Actually_Need_to_Write

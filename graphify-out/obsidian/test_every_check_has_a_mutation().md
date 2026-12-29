@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "code"
-community: "Community 76"
+community: "patch"
 location: "L601"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/patch
 ---
 
 # test_every_check_has_a_mutation()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/patch

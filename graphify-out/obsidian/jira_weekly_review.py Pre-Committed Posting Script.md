@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/jira-weekly-review.txt"
 type: "concept"
-community: "Community 739"
+community: "sunday-upgrade.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_739
+  - community/sunday-upgrademd
 ---
 
 # jira_weekly_review.py Pre-Committed Posting Script
@@ -16,4 +16,4 @@ tags:
 - [[SCRUM-81 Weekly Review Ticket]] - `references` [EXTRACTED]
 - [[render_md_email.py Markdown-to-Inline-CSS Email Renderer]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_739
+#graphify/concept #graphify/EXTRACTED #community/sunday-upgrademd

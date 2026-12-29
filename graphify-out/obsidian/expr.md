@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "Community 64"
+community: "TestScoreIncidentResponse"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/TestScoreIncidentResponse
 ---
 
 # expr
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_list_literals()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/TestScoreIncidentResponse

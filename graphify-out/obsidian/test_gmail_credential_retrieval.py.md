@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_gmail_credential_retrieval.py"
 type: "code"
-community: "Community 429"
+community: "browser-extension/manifest.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_429
+  - community/browser-extension/manifestjson
 ---
 
 # test_gmail_credential_retrieval.py
@@ -15,6 +15,5 @@ tags:
 - [[TestGetGmailAppPasswordNoSession]] - `contains` [EXTRACTED]
 - [[TestGetGmailAppPasswordWithSession]] - `contains` [EXTRACTED]
 - [[_completed()]] - `contains` [EXTRACTED]
-- [[_get_gmail_app_password()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_429
+#graphify/code #graphify/EXTRACTED #community/browser-extension/manifestjson

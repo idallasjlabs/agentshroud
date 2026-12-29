@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "Community 544"
+community: "main.rs"
 location: "L550"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/mainrs
 ---
 
 # test_vault_public_url_refused()
@@ -15,4 +15,4 @@ tags:
 - [[_edge_facades()]] - `calls` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_544
+#graphify/code #graphify/EXTRACTED #community/mainrs

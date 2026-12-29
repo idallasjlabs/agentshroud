@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "code"
-community: "Community 367"
+community: "SecureBrowser - Enterprise Secure Browser Automa"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/SecureBrowser_-_Enterprise_Secure_Browser_Automa
 ---
 
 # encrypted_store.py
@@ -15,4 +15,4 @@ tags:
 - [[EncryptedStore]] - `contains` [EXTRACTED]
 - [[_secure_zero()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_367
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automa

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "Community 65"
+community: "DNSFilterConfig"
 location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/DNSFilterConfig
 ---
 
 # generate_summary()
@@ -17,7 +17,5 @@ tags:
 - [[categorize_alerts()]] - `calls` [EXTRACTED]
 - [[falco_monitor.py]] - `contains` [EXTRACTED]
 - [[is_agentshroud_rule()]] - `calls` [EXTRACTED]
-- [[scanner_integration.py]] - `imports` [EXTRACTED]
-- [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

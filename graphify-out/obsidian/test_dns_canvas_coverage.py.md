@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "Community 671"
+community: "v1.3.0 — Platform Expansion (53 items)"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_671
+  - community/v130__Platform_Expansion_53_items
 ---
 
 # test_dns_canvas_coverage.py
 
 ## Connections
-- [[DNSBlocklist]] - `imports` [EXTRACTED]
-- [[DNSForwarderProtocol]] - `imports` [EXTRACTED]
 - [[TestBlocklistDownload]] - `contains` [EXTRACTED]
 - [[TestBlocklistUpdate]] - `contains` [EXTRACTED]
 - [[TestBlocklistWildcardsAndAllowlist]] - `contains` [EXTRACTED]
@@ -39,11 +37,7 @@ tags:
 - [[_ws_scope()]] - `contains` [EXTRACTED]
 - [[build_dns_query()]] - `contains` [EXTRACTED]
 - [[fake_httpx_client()]] - `contains` [EXTRACTED]
-- [[forward_query()]] - `imports` [EXTRACTED]
 - [[gateway_password()]] - `contains` [EXTRACTED]
 - [[make_fake_socket_module()]] - `contains` [EXTRACTED]
-- [[parse_domain_name()]] - `imports` [EXTRACTED]
-- [[parse_query()]] - `imports` [EXTRACTED]
-- [[start_dns_forwarder()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_671
+#graphify/code #graphify/EXTRACTED #community/v130__Platform_Expansion_53_items

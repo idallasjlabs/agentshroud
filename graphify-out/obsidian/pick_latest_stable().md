@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 435"
+community: "Pre-Purge Secret Rotation Checklist"
 location: "L127"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_435
+  - community/Pre-Purge_Secret_Rotation_Checklist
 ---
 
 # pick_latest_stable()
@@ -29,4 +29,4 @@ tags:
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[is_stable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_435
+#graphify/code #graphify/INFERRED #community/Pre-Purge_Secret_Rotation_Checklist

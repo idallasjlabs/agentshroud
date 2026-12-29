@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_bot_boot_static.sh"
 type: "code"
-community: "Community 1749"
+community: "v1.0.0 \"Fortress\""
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1749
+  - community/v100_Fortress
 ---
 
 # test_bot_boot_static.sh script
@@ -16,4 +16,4 @@ tags:
 - [[check()_10]] - `calls` [EXTRACTED]
 - [[test_bot_boot_static.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1749
+#graphify/code #graphify/EXTRACTED #community/v100_Fortress

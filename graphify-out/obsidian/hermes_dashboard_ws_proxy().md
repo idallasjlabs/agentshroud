@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 44"
+community: "TestNetworkValidator"
 location: "L4965"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/TestNetworkValidator
 ---
 
 # hermes_dashboard_ws_proxy()
@@ -21,6 +21,5 @@ tags:
 - [[Relay the Hermes dashboard's WebSocket channels (apiws, apipub)     through]] - `rationale_for` [EXTRACTED]
 - [[WebSocket_2]] - `references` [EXTRACTED]
 - [[main.py_2]] - `contains` [EXTRACTED]
-- [[test_main_endpoints.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/TestNetworkValidator

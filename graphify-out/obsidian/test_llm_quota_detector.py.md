@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_quota_detector.py"
 type: "code"
-community: "Community 477"
+community: "detect_runtime()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_477
+  - community/detect_runtime
 ---
 
 # test_llm_quota_detector.py
@@ -14,8 +14,6 @@ tags:
 ## Connections
 - [[TestIsOverloaded]] - `contains` [EXTRACTED]
 - [[TestOverloadedMultiProvider]] - `contains` [EXTRACTED]
-- [[is_overloaded()]] - `imports` [EXTRACTED]
-- [[is_quota_exhausted()]] - `imports` [EXTRACTED]
 - [[test_200_never_triggers()]] - `contains` [EXTRACTED]
 - [[test_400_without_quota_substring_not_flagged()]] - `contains` [EXTRACTED]
 - [[test_500_never_triggers()]] - `contains` [EXTRACTED]
@@ -29,4 +27,4 @@ tags:
 - [[test_no_false_positive_on_anthropic_request_rate_limit()]] - `contains` [EXTRACTED]
 - [[test_non_json_body_anthropic_429_no_substring_match()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_477
+#graphify/code #graphify/EXTRACTED #community/detect_runtime

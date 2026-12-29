@@ -1,18 +1,23 @@
 ---
-source_file: "gateway/proxy/dns_forwarder.py"
+source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 1012"
-location: "L309"
+community: "export-bot-conversations.py"
+location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1012
+  - community/export-bot-conversationspy
 ---
 
 # main()
 
 ## Connections
-- [[dns_forwarder.py]] - `contains` [EXTRACTED]
-- [[start_dns_forwarder()]] - `calls` [EXTRACTED]
+- [[.to_dict()_15]] - `calls` [EXTRACTED]
+- [[_print_plan()]] - `calls` [EXTRACTED]
+- [[apply_remediation()]] - `calls` [EXTRACTED]
+- [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
+- [[load_registry()]] - `calls` [EXTRACTED]
+- [[plan_remediation()]] - `calls` [EXTRACTED]
+- [[read_pin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1012
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

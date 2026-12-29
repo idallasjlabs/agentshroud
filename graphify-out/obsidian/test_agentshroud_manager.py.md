@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "Community 753"
+community: "_process_inbound()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/_process_inbound
 ---
 
 # test_agentshroud_manager.py
@@ -20,14 +20,6 @@ tags:
 - [[TestRollback]] - `contains` [EXTRACTED]
 - [[TestSecurityReview]] - `contains` [EXTRACTED]
 - [[TestUpgrade]] - `contains` [EXTRACTED]
-- [[check_current_version()]] - `imports` [EXTRACTED]
-- [[downgrade()]] - `imports` [EXTRACTED]
-- [[list_available_versions()]] - `imports` [EXTRACTED]
-- [[list_versions()]] - `imports` [EXTRACTED]
-- [[mask_credentials()]] - `imports` [EXTRACTED]
-- [[rollback()]] - `imports` [EXTRACTED]
-- [[security_review()]] - `imports` [EXTRACTED]
 - [[tmp_db()]] - `contains` [EXTRACTED]
-- [[upgrade()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_753
+#graphify/code #graphify/EXTRACTED #community/_process_inbound

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/post-deploy-check.sh"
 type: "code"
-community: "Community 902"
+community: "run_multi_host()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_902
+  - community/run_multi_host
 ---
 
 # post-deploy-check.sh script
@@ -15,4 +15,4 @@ tags:
 - [[check()_1]] - `calls` [EXTRACTED]
 - [[post-deploy-check.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_902
+#graphify/code #graphify/EXTRACTED #community/run_multi_host

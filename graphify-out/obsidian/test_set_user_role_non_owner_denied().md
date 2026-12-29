@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 10"
+community: "ApprovalRequest"
 location: "L1130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/ApprovalRequest
 ---
 
 # test_set_user_role_non_owner_denied()
@@ -15,4 +15,4 @@ tags:
 - [[FakeCaller_1]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -1,20 +1,21 @@
 ---
-source_file: "scripts/sync-cve-registry.py"
+source_file: "src/interfaces/chat_console.py"
 type: "code"
-community: "Community 64"
-location: "L692"
+community: "_mock_dir_with_fresh_files()"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/_mock_dir_with_fresh_files
 ---
 
 # main()
 
 ## Connections
-- [[Path_61]] - `calls` [EXTRACTED]
-- [[_run_nvd_sync()]] - `calls` [EXTRACTED]
-- [[run_ghsa_sync()]] - `calls` [EXTRACTED]
-- [[sync-cve-registry.py]] - `contains` [EXTRACTED]
+- [[chat_console.py]] - `contains` [EXTRACTED]
+- [[check_status()]] - `calls` [EXTRACTED]
+- [[print_banner()]] - `calls` [EXTRACTED]
+- [[print_help()]] - `calls` [EXTRACTED]
+- [[send_message()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/_mock_dir_with_fresh_files

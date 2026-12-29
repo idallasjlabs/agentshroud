@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md"
 type: "document"
-community: "Community 759"
+community: "TestNoResponseGuarantee"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_759
+  - community/TestNoResponseGuarantee
 ---
 
 # mcp_proxy.py
@@ -15,9 +15,9 @@ tags:
 - [[Configuration  Environment Variables_6]] - `contains` [EXTRACTED]
 - [[Function Details_12]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_15]] - `contains` [EXTRACTED]
-- [[Purpose_133]] - `contains` [EXTRACTED]
-- [[Related_18]] - `contains` [EXTRACTED]
+- [[Purpose_22]] - `contains` [EXTRACTED]
+- [[Related_23]] - `contains` [EXTRACTED]
 - [[Responsibilities_17]] - `contains` [EXTRACTED]
 - [[mcp_proxy.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_759
+#graphify/document #graphify/EXTRACTED #community/TestNoResponseGuarantee

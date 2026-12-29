@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 22"
+community: "ServiceManager"
 location: "L939"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/ServiceManager
 ---
 
 # ws_updates()
@@ -17,4 +17,4 @@ tags:
 - [[_validate_mgmt_ws_token()]] - `calls` [EXTRACTED]
 - [[api.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

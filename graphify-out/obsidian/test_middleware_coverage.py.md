@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "Community 13"
+community: "FileSandbox"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/FileSandbox
 ---
 
 # test_middleware_coverage.py
 
 ## Connections
-- [[MiddlewareManager]] - `imports` [EXTRACTED]
-- [[MiddlewareResult]] - `imports` [EXTRACTED]
-- [[PIIConfig]] - `imports` [EXTRACTED]
 - [[TestAnalyzeRequestForRBAC]] - `contains` [EXTRACTED]
 - [[TestBrowserSecurity]] - `contains` [EXTRACTED]
 - [[TestClose]] - `contains` [EXTRACTED]
@@ -41,7 +38,6 @@ tags:
 - [[TestScanToolResult]] - `contains` [EXTRACTED]
 - [[TestSetConfig]] - `contains` [EXTRACTED]
 - [[TestToolChainAnalyzer]] - `contains` [EXTRACTED]
-- [[UserSessionManager]] - `imports` [EXTRACTED]
 - [[_FakeRBAC]] - `contains` [EXTRACTED]
 - [[_bot()]] - `contains` [EXTRACTED]
 - [[_req()_1]] - `contains` [EXTRACTED]
@@ -51,4 +47,4 @@ tags:
 - [[temp_workspace()_1]] - `contains` [EXTRACTED]
 - [[usm()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

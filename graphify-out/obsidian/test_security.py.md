@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "code"
-community: "Community 123"
+community: "test_scorecard_integrity.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/test_scorecard_integritypy
 ---
 
 # test_security.py
 
 ## Connections
-- [[ForwardRequest]] - `imports` [EXTRACTED]
-- [[RateLimiter]] - `imports` [EXTRACTED]
 - [[test_constant_time_comparison()]] - `contains` [EXTRACTED]
 - [[test_empty_content_rejection()]] - `contains` [EXTRACTED]
 - [[test_extremely_long_content()]] - `contains` [EXTRACTED]
@@ -35,6 +33,5 @@ tags:
 - [[test_valid_sources()]] - `contains` [EXTRACTED]
 - [[test_very_large_content()]] - `contains` [EXTRACTED]
 - [[test_xss_attempt()]] - `contains` [EXTRACTED]
-- [[verify_token()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/test_scorecard_integritypy

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 1499"
+community: "6. System Updates"
 location: "L142"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1499
+  - community/6_System_Updates
 ---
 
 # pick_latest_hermes_tag()
@@ -21,4 +21,4 @@ tags:
 - [[discover()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1499
+#graphify/code #graphify/INFERRED #community/6_System_Updates

@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-security-reviewer.md"
+source_file: "docker/config/openclaw/agents/i-security-reviewer.md"
 type: "document"
-community: "Community 1848"
+community: "TestCVE2026_9367TerminalToolDenied"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1848
+  - community/TestCVE2026_9367TerminalToolDenied
 ---
 
 # i-security-reviewer.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[security-reviewer_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1848
+#graphify/document #graphify/EXTRACTED #community/TestCVE2026_9367TerminalToolDenied

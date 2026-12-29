@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_git_guard.py"
 type: "code"
-community: "Community 403"
+community: "api.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_403
+  - community/apipy
 ---
 
 # test_git_guard.py
 
 ## Connections
-- [[GitGuard]] - `imports` [EXTRACTED]
 - [[TestGitGuard]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_403
+#graphify/code #graphify/EXTRACTED #community/apipy

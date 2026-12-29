@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 76"
+community: "patch"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/patch
 ---
 
 # list
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_Override]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/patch

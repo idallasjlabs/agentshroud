@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 1497"
-location: "L1410"
+community: "Incident Classification System"
+location: "L1428"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1497
+  - community/Incident_Classification_System
 ---
 
 # sunday_timeout()
@@ -20,4 +20,4 @@ tags:
 - [[sunday_vm_http_code()]] - `calls` [EXTRACTED]
 - [[sunday_wait_docker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1497
+#graphify/code #graphify/EXTRACTED #community/Incident_Classification_System

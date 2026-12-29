@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_credential_injector.py"
 type: "code"
-community: "Community 1149"
+community: "Sprint Cadence Decision"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1149
+  - community/Sprint_Cadence_Decision
 ---
 
 # test_credential_injector.py
@@ -20,4 +20,4 @@ tags:
 - [[injector()]] - `contains` [EXTRACTED]
 - [[secrets_dir()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1149
+#graphify/code #graphify/EXTRACTED #community/Sprint_Cadence_Decision

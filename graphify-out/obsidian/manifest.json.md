@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/manifest.json"
 type: "code"
-community: "Community 562"
+community: "check_upstream_cves"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_562
+  - community/check_upstream_cves
 ---
 
 # manifest.json
@@ -14,15 +14,14 @@ tags:
 ## Connections
 - [[action]] - `contains` [EXTRACTED]
 - [[background]] - `contains` [EXTRACTED]
-- [[background.js]] - `references` [EXTRACTED]
 - [[browser_specific_settings]] - `contains` [EXTRACTED]
-- [[description_1]] - `contains` [EXTRACTED]
+- [[description]] - `contains` [EXTRACTED]
 - [[host_permissions]] - `contains` [EXTRACTED]
 - [[icons]] - `contains` [EXTRACTED]
 - [[manifest_version]] - `contains` [EXTRACTED]
-- [[name_1]] - `contains` [EXTRACTED]
+- [[name]] - `contains` [EXTRACTED]
 - [[options_ui]] - `contains` [EXTRACTED]
 - [[permissions]] - `contains` [EXTRACTED]
-- [[version_1]] - `contains` [EXTRACTED]
+- [[version]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_562
+#graphify/code #graphify/EXTRACTED #community/check_upstream_cves

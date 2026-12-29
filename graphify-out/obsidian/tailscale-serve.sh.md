@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/tailscale-serve.sh"
 type: "code"
-community: "Community 889"
+community: "ENTERPRISE GOVERNANCE PROXY SYSTEM AND METHOD FO"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_889
+  - community/ENTERPRISE_GOVERNANCE_PROXY_SYSTEM_AND_METHOD_FO
 ---
 
 # tailscale-serve.sh
@@ -23,7 +23,6 @@ tags:
 - [[edge_port_handlers()]] - `defines` [EXTRACTED]
 - [[edge_require_root()]] - `defines` [EXTRACTED]
 - [[edge_validate_ports()]] - `defines` [EXTRACTED]
-- [[hermes-dashboard-relay container (9119 Tailscale bypass of gateway)]] - `references` [EXTRACTED]
 - [[tailscale-serve.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_889
+#graphify/code #graphify/EXTRACTED #community/ENTERPRISE_GOVERNANCE_PROXY_SYSTEM_AND_METHOD_FO

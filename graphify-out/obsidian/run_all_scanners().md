@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 675"
+community: "TrustManager"
 location: "L2714"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_675
+  - community/TrustManager
 ---
 
 # run_all_scanners()
@@ -19,4 +19,4 @@ tags:
 - [[main.py_2]] - `contains` [EXTRACTED]
 - [[run_trivy_scan()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_675
+#graphify/code #graphify/EXTRACTED #community/TrustManager

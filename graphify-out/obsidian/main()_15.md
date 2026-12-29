@@ -1,21 +1,18 @@
 ---
-source_file: "gateway/skills/scan.py"
+source_file: "scripts/check_benchmark_regression.py"
 type: "code"
-community: "Community 87"
-location: "L68"
+community: "Socrates — Dialogue Architect"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Socrates__Dialogue_Architect
 ---
 
 # main()
 
 ## Connections
-- [[Path_25]] - `calls` [EXTRACTED]
-- [[SkillGuard]] - `calls` [EXTRACTED]
-- [[_build_tree()]] - `calls` [EXTRACTED]
-- [[_print_findings()]] - `calls` [EXTRACTED]
-- [[scan.py]] - `contains` [EXTRACTED]
+- [[check()]] - `calls` [EXTRACTED]
+- [[check_benchmark_regression.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

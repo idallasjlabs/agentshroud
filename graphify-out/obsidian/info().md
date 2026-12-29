@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/container-net-diag.sh"
 type: "code"
-community: "Community 1075"
+community: "P2 High Priority Incidents"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1075
+  - community/P2_High_Priority_Incidents
 ---
 
 # info()
@@ -15,4 +15,4 @@ tags:
 - [[container-net-diag.sh]] - `defines` [EXTRACTED]
 - [[container-net-diag.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1075
+#graphify/code #graphify/EXTRACTED #community/P2_High_Priority_Incidents

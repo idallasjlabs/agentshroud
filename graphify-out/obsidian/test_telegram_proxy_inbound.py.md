@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 16"
+community: "MemoryIntegrityMonitor"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/MemoryIntegrityMonitor
 ---
 
 # test_telegram_proxy_inbound.py
@@ -17,10 +17,7 @@ tags:
 - [[EncodingDetectingPipeline]] - `contains` [EXTRACTED]
 - [[FakePipelineResult_1]] - `contains` [EXTRACTED]
 - [[FakeRBAC_1]] - `contains` [EXTRACTED]
-- [[MiddlewareResult]] - `imports` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `contains` [EXTRACTED]
-- [[RateLimiter]] - `imports` [EXTRACTED]
-- [[TelegramAPIProxy]] - `imports` [EXTRACTED]
 - [[TestBotIsMentioned]] - `contains` [EXTRACTED]
 - [[TestCollaboratorPromptClassifiers]] - `contains` [EXTRACTED]
 - [[TestCollaboratorRateLimitRecovery]] - `contains` [EXTRACTED]
@@ -41,6 +38,5 @@ tags:
 - [[_no_owner_mirror()]] - `contains` [EXTRACTED]
 - [[_no_real_telegram_network()]] - `contains` [EXTRACTED]
 - [[_wrap_response()]] - `contains` [EXTRACTED]
-- [[state.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/MemoryIntegrityMonitor

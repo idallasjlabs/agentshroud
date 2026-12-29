@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soak_status.py"
 type: "code"
-community: "Community 517"
+community: "TestGroupRoleResolver"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_517
+  - community/TestGroupRoleResolver
 ---
 
 # test_soak_status.py
@@ -15,4 +15,4 @@ tags:
 - [[TestClassify_1]] - `contains` [EXTRACTED]
 - [[_job()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_517
+#graphify/code #graphify/EXTRACTED #community/TestGroupRoleResolver

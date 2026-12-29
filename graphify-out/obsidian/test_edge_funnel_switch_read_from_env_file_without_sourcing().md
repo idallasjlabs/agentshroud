@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_deployment_mode.py"
 type: "code"
-community: "Community 491"
+community: "Skill: MCP Doctor (MCPM-DOCTOR)"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_491
+  - community/Skill_MCP_Doctor_MCPM-DOCTOR
 ---
 
 # test_edge_funnel_switch_read_from_env_file_without_sourcing()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_deployment_mode.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_491
+#graphify/code #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

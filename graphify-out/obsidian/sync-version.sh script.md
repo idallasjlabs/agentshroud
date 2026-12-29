@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-version.sh"
 type: "code"
-community: "Community 1614"
+community: "AgentShroud Red Team Adversarial Tester"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1614
+  - community/AgentShroud_Red_Team_Adversarial_Tester
 ---
 
 # sync-version.sh script
@@ -15,4 +15,4 @@ tags:
 - [[check_or_fix()]] - `calls` [EXTRACTED]
 - [[sync-version.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1614
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester

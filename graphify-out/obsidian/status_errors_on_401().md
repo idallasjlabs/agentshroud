@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "Community 454"
+community: "TestEgressTargetExtraction"
 location: "L1037"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_454
+  - community/TestEgressTargetExtraction
 ---
 
 # status_errors_on_401()
@@ -17,4 +17,4 @@ tags:
 - [[main.rs]] - `contains` [EXTRACTED]
 - [[run_status()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_454
+#graphify/code #graphify/EXTRACTED #community/TestEgressTargetExtraction

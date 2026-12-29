@@ -1,18 +1,17 @@
 ---
 source_file: "docs/user-guide.md"
 type: "document"
-community: "Community 388"
+community: "main.py"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_388
+  - community/mainpy
 ---
 
 # user-guide.md
 
 ## Connections
 - [[AgentShroud User Guide]] - `contains` [EXTRACTED]
-- [[README_37]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_388
+#graphify/document #graphify/EXTRACTED #community/mainpy

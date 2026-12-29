@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "Community 182"
+community: "AgentShroud™ Security Policy"
 location: "L505"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_182
+  - community/AgentShroud_Security_Policy
 ---
 
 # test_rotate_credential_endpoint()
@@ -15,4 +15,4 @@ tags:
 - [[Test the POST managecredentialsrotate{credential_id} endpoint.]] - `rationale_for` [EXTRACTED]
 - [[test_key_rotation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_182
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Security_Policy

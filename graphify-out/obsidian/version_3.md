@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/manifest.json"
+source_file: "docker/config/openclaw/manifest.json"
 type: "code"
-community: "Community 1619"
+community: ".test_healthcheck_skill_sandbox_error_is_rewritt"
 location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1619
+  - community/test_healthcheck_skill_sandbox_error_is_rewritt
 ---
 
 # version
 
 ## Connections
-- [[manifest.json_1]] - `contains` [EXTRACTED]
+- [[manifest.json_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1619
+#graphify/code #graphify/EXTRACTED #community/test_healthcheck_skill_sandbox_error_is_rewritt

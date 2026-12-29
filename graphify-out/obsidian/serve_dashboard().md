@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "Community 848"
+community: "Skill: Project Management (PM)"
 location: "L453"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_848
+  - community/Skill_Project_Management_PM
 ---
 
 # serve_dashboard()
@@ -17,4 +17,4 @@ tags:
 - [[Serve the dashboard HTML (requires auth via query param or cookie)      On first]] - `rationale_for` [EXTRACTED]
 - [[dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_848
+#graphify/code #graphify/EXTRACTED #community/Skill_Project_Management_PM

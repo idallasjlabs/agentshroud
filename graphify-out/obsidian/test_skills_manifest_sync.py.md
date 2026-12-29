@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "code"
-community: "Community 91"
+community: "test_llm_proxy.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/test_llm_proxypy
 ---
 
 # test_skills_manifest_sync.py
 
 ## Connections
-- [[ManifestEntry]] - `imports` [EXTRACTED]
-- [[PlannedAction]] - `imports` [EXTRACTED]
-- [[SkillsManifest]] - `imports` [EXTRACTED]
 - [[TestDeployDryRun]] - `contains` [EXTRACTED]
 - [[TestDeployManifest]] - `contains` [EXTRACTED]
 - [[TestManifestEntry]] - `contains` [EXTRACTED]
@@ -24,9 +21,5 @@ tags:
 - [[TestValidateManifest]] - `contains` [EXTRACTED]
 - [[_sha256()_1]] - `contains` [EXTRACTED]
 - [[_write_tree()_1]] - `contains` [EXTRACTED]
-- [[deploy_manifest()]] - `imports` [EXTRACTED]
-- [[plan_deploy()]] - `imports` [EXTRACTED]
-- [[require_auth()_1]] - `imports` [EXTRACTED]
-- [[validate_manifest()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

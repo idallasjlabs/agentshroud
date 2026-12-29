@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_version_routes.py"
 type: "code"
-community: "Community 520"
+community: "Playwright"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_520
+  - community/Playwright
 ---
 
 # test_version_routes.py
@@ -17,4 +17,4 @@ tags:
 - [[client()_20]] - `contains` [EXTRACTED]
 - [[tmp_version_db()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_520
+#graphify/code #graphify/EXTRACTED #community/Playwright

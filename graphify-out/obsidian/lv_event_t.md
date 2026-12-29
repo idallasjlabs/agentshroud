@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/ui_face.c"
 type: "code"
-community: "Community 173"
+community: "test_jira_dev_ticket.py"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/test_jira_dev_ticketpy
 ---
 
 # lv_event_t
@@ -15,4 +15,4 @@ tags:
 - [[_touch_pressed()]] - `references` [EXTRACTED]
 - [[_touch_start_only()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/test_jira_dev_ticketpy

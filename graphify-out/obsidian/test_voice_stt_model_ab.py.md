@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_voice_stt_model_ab.py"
 type: "code"
-community: "Community 302"
+community: "Mode A — Single task"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_302
+  - community/Mode_A__Single_task
 ---
 
 # test_voice_stt_model_ab.py
 
 ## Connections
-- [[stt.py]] - `imports` [EXTRACTED]
 - [[test_module_model_size_defaults_to_small_en()]] - `contains` [EXTRACTED]
 - [[test_module_model_size_env_override()]] - `contains` [EXTRACTED]
 - [[test_module_model_size_invalid_env_falls_back()]] - `contains` [EXTRACTED]
@@ -28,4 +27,4 @@ tags:
 - [[test_transcribe_emits_latency_record()]] - `contains` [EXTRACTED]
 - [[test_valid_model_sizes_contains_documented_ab_set()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_302
+#graphify/code #graphify/EXTRACTED #community/Mode_A__Single_task

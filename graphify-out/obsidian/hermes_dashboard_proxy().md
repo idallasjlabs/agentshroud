@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 44"
+community: "TrustManager"
 location: "L4900"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/TrustManager
 ---
 
 # hermes_dashboard_proxy()
@@ -20,6 +20,5 @@ tags:
 - [[Reverse-proxy the Hermes Agent dashboard through the gateway.]] - `rationale_for` [EXTRACTED]
 - [[body_was_decoded()]] - `calls` [EXTRACTED]
 - [[main.py_2]] - `contains` [EXTRACTED]
-- [[test_main_endpoints.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/TrustManager

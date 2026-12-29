@@ -1,19 +1,17 @@
 ---
 source_file: "docs/ssh-configuration.md"
 type: "document"
-community: "Community 786"
+community: "v0.8.0 \"Watchtower\" — Security Fixes + Module Wi"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_786
+  - community/v080_Watchtower__Security_Fixes__Module_Wi
 ---
 
 # ssh-configuration.md
 
 ## Connections
-- [[SKILL_223]] - `references` [EXTRACTED]
 - [[SSH Configuration Guide]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_786
+#graphify/document #graphify/EXTRACTED #community/v080_Watchtower__Security_Fixes__Module_Wi

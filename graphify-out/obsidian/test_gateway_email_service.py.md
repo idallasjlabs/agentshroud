@@ -1,24 +1,22 @@
 ---
 source_file: "gateway/tests/test_gateway_email_service.py"
 type: "code"
-community: "Community 207"
+community: "test_skill_guard.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/test_skill_guardpy
 ---
 
 # test_gateway_email_service.py
 
 ## Connections
-- [[GatewayEmailService]] - `imports` [EXTRACTED]
 - [[TestBuildMessage]] - `contains` [EXTRACTED]
 - [[TestEndpointUsesService]] - `contains` [EXTRACTED]
 - [[TestSend]] - `contains` [EXTRACTED]
 - [[_FakeSmtp]] - `contains` [EXTRACTED]
 - [[_service()]] - `contains` [EXTRACTED]
-- [[auth_dep()]] - `imports` [EXTRACTED]
 - [[test_sender_property()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy

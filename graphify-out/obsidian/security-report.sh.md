@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/security-report.sh"
 type: "code"
-community: "Community 1744"
+community: "AgentShroud Telegram Avatar"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1744
+  - community/AgentShroud_Telegram_Avatar
 ---
 
 # security-report.sh
@@ -15,4 +15,4 @@ tags:
 - [[log()_3]] - `defines` [EXTRACTED]
 - [[security-report.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1744
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Telegram_Avatar

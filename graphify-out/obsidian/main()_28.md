@@ -1,19 +1,25 @@
 ---
-source_file: "scripts/soak_status.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "code"
-community: "Community 1288"
-location: "L76"
+community: "SlackSocketClient"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1288
+  - community/SlackSocketClient
 ---
 
 # main()
 
 ## Connections
-- [[check-soak-status.sh]] - `references` [EXTRACTED]
-- [[classify()_1]] - `calls` [EXTRACTED]
-- [[soak_status.py]] - `contains` [EXTRACTED]
+- [[._take_screenshot()]] - `calls` [EXTRACTED]
+- [[.click()]] - `calls` [EXTRACTED]
+- [[.close()_19]] - `calls` [EXTRACTED]
+- [[.extract()]] - `calls` [EXTRACTED]
+- [[.fill_field()]] - `calls` [EXTRACTED]
+- [[.navigate()]] - `calls` [EXTRACTED]
+- [[CLI interface for SecureBrowser]] - `rationale_for` [EXTRACTED]
+- [[SecureBrowser]] - `calls` [EXTRACTED]
+- [[browse.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1288
+#graphify/code #graphify/EXTRACTED #community/SlackSocketClient

@@ -1,12 +1,12 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 707"
+community: "Socrates — Dialogue Architect"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_707
+  - community/Socrates__Dialogue_Architect
 ---
 
 # enabled
@@ -15,4 +15,4 @@ tags:
 - [[properties]] - `contains` [EXTRACTED]
 - [[type_5]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_707
+#graphify/code #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

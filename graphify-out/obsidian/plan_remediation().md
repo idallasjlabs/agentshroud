@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 183"
+community: "export-bot-conversations.py"
 location: "L169"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_183
+  - community/export-bot-conversationspy
 ---
 
 # plan_remediation()
@@ -27,9 +27,9 @@ tags:
 - [[RemediationPlan]] - `references` [EXTRACTED]
 - [[Work out the minimum version bump that remediates the most advisories.      Only]] - `rationale_for` [EXTRACTED]
 - [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
-- [[main()_17]] - `calls` [EXTRACTED]
+- [[main()_14]] - `calls` [EXTRACTED]
 - [[parse_version()]] - `calls` [EXTRACTED]
 - [[test_auto_remediate_cves.py (CVE remediation planner tests)]] - `calls` [EXTRACTED]
 - [[test_real_registry_plan_is_internally_consistent]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_183
+#graphify/code #graphify/INFERRED #community/export-bot-conversationspy

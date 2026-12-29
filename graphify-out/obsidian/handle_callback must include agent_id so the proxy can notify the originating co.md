@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_telegram_notify.py"
 type: "rationale"
-community: "Community 189"
+community: "RateLimitGuard"
 location: "L209"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_189
+  - community/RateLimitGuard
 ---
 
 # handle_callback must include agent_id so the proxy can notify the originating co
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_handle_callback_returns_agent_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_189
+#graphify/rationale #graphify/EXTRACTED #community/RateLimitGuard

@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/test/test_playback_state/stubs/iot_button.h"
 type: "code"
-community: "Community 1231"
+community: "sunday-upgrade.sh"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1231
+  - community/sunday-upgradesh
 ---
 
 # iot_button_delete()
@@ -15,4 +15,4 @@ tags:
 - [[button_handle_t_1]] - `references` [EXTRACTED]
 - [[iot_button.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1231
+#graphify/code #graphify/EXTRACTED #community/sunday-upgradesh

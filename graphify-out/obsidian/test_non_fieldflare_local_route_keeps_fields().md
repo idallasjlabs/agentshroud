@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "Community 18"
+community: "openai-whisper-api/SKILL.md"
 location: "L1391"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/openai-whisper-api/SKILLmd
 ---
 
 # test_non_fieldflare_local_route_keeps_fields()
@@ -16,4 +16,4 @@ tags:
 - [[_make_proxy()]] - `calls` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/openai-whisper-api/SKILLmd

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 436"
+community: "SessionManager"
 location: "L2517"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_436
+  - community/SessionManager
 ---
 
 # soc_export()
@@ -18,4 +18,4 @@ tags:
 - [[Export tamper-evident audit events in SOCSIEM formats.]] - `rationale_for` [EXTRACTED]
 - [[main.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_436
+#graphify/code #graphify/EXTRACTED #community/SessionManager

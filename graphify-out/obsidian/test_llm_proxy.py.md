@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 30"
+community: "WebProxyConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/WebProxyConfig
 ---
 
 # test_llm_proxy.py
 
 ## Connections
-- [[LLMProxy]] - `imports` [EXTRACTED]
-- [[StreamHead]] - `imports` [EXTRACTED]
 - [[_FakeSanitizer]] - `contains` [EXTRACTED]
 - [[_FakeToolACL]] - `contains` [EXTRACTED]
 - [[_HeadFakeClient]] - `contains` [EXTRACTED]
@@ -23,7 +21,6 @@ tags:
 - [[_make_fake_urlopen()]] - `contains` [EXTRACTED]
 - [[_proxy_with_connect_refused()]] - `contains` [EXTRACTED]
 - [[_run_stream()]] - `contains` [EXTRACTED]
-- [[llm_proxy.py]] - `imports_from` [EXTRACTED]
 - [[test_all_streaming_clients_use_the_shared_connect_timeout_constant()]] - `contains` [EXTRACTED]
 - [[test_backend_unavailable_warning_rate_limited()]] - `contains` [EXTRACTED]
 - [[test_build_flux_request_forces_model_n_and_drops_unknown_fields()]] - `contains` [EXTRACTED]
@@ -68,4 +65,4 @@ tags:
 - [[test_streaming_with_head_reports_200_then_chunks()]] - `contains` [EXTRACTED]
 - [[test_streaming_with_head_reports_upstream_400_and_body()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/WebProxyConfig

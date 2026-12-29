@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/compose_generator.py"
 type: "code"
-community: "Community 191"
+community: "Skill: UX Expert (UX)"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_191
+  - community/Skill_UX_Expert_UX
 ---
 
 # generate_compose()
@@ -21,6 +21,5 @@ tags:
 - [[Generate a compose YAML file for Docker or Podman.      Args         services]] - `rationale_for` [EXTRACTED]
 - [[ServiceDef]] - `references` [EXTRACTED]
 - [[compose_generator.py]] - `contains` [EXTRACTED]
-- [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_191
+#graphify/code #graphify/EXTRACTED #community/Skill_UX_Expert_UX

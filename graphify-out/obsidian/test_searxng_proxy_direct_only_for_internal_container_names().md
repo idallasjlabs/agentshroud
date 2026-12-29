@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "Community 102"
+community: "Quick Reference Commands"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Quick_Reference_Commands
 ---
 
 # test_searxng_proxy_direct_only_for_internal_container_names()
@@ -15,4 +15,4 @@ tags:
 - [[_searxng_proxy()]] - `calls` [EXTRACTED]
 - [[test_edge_facades.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Quick_Reference_Commands

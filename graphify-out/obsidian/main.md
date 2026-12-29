@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/package.json"
+source_file: "skills/custom/browser-fetch/package.json"
 type: "code"
-community: "Community 1046"
+community: "EU AI Act & NIST Alignment Matrix — AgentShroud™"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1046
+  - community/EU_AI_Act__NIST_Alignment_Matrix__AgentShroud
 ---
 
 # main
 
 ## Connections
-- [[package.json]] - `contains` [EXTRACTED]
+- [[package.json_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1046
+#graphify/code #graphify/EXTRACTED #community/EU_AI_Act__NIST_Alignment_Matrix__AgentShroud

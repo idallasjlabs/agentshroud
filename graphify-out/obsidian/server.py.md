@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "code"
-community: "Community 1159"
+community: "3. Brutally Honest Self-Assessment"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1159
+  - community/3_Brutally_Honest_Self-Assessment
 ---
 
 # server.py
@@ -36,10 +36,6 @@ tags:
 - [[_warm()]] - `contains` [EXTRACTED]
 - [[firmware_bin()]] - `contains` [EXTRACTED]
 - [[health()]] - `contains` [EXTRACTED]
-- [[stt.py]] - `imports_from` [EXTRACTED]
-- [[test_voice_gateway.py]] - `imports_from` [EXTRACTED]
-- [[test_voice_latency_guard.py]] - `imports_from` [EXTRACTED]
-- [[tts.py]] - `imports_from` [EXTRACTED]
 - [[voice_endpoint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1159
+#graphify/code #graphify/EXTRACTED #community/3_Brutally_Honest_Self-Assessment

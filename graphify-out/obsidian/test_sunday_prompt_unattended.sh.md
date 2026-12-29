@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_sunday_prompt_unattended.sh"
 type: "code"
-community: "Community 1542"
+community: "Control-Plane / Data-Plane Separation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1542
+  - community/Control-Plane_/_Data-Plane_Separation
 ---
 
 # test_sunday_prompt_unattended.sh
@@ -17,4 +17,4 @@ tags:
 - [[rc_ctx()]] - `defines` [EXTRACTED]
 - [[test_sunday_prompt_unattended.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1542
+#graphify/code #graphify/EXTRACTED #community/Control-Plane_/_Data-Plane_Separation

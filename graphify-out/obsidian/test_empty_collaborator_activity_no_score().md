@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scorecard_integrity.py"
 type: "code"
-community: "Community 155"
+community: "TestPromptProtection"
 location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/TestPromptProtection
 ---
 
 # test_empty_collaborator_activity_no_score()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_scorecard_integrity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/TestPromptProtection

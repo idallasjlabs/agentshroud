@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "Community 140"
+community: "AgentShroud Security Policy - Final Decision"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/AgentShroud_Security_Policy_-_Final_Decision
 ---
 
 # egress_approval.py
@@ -19,8 +19,7 @@ tags:
 - [[EgressRule]] - `contains` [EXTRACTED]
 - [[EgressScope]] - `contains` [EXTRACTED]
 - [[Enum]] - `imports_from` [EXTRACTED]
-- [[RiskLevel_3]] - `contains` [EXTRACTED]
+- [[RiskLevel]] - `contains` [EXTRACTED]
 - [[egress_config.py]] - `imports_from` [EXTRACTED]
-- [[make_event()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Security_Policy_-_Final_Decision

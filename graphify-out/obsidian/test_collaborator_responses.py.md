@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "Community 54"
+community: "ResourceGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/ResourceGuard
 ---
 
 # test_collaborator_responses.py
 
 ## Connections
-- [[GroupConfig]] - `imports` [EXTRACTED]
-- [[ProjectConfig]] - `imports` [EXTRACTED]
-- [[TeamsConfig]] - `imports` [EXTRACTED]
 - [[TestBuildProjectContextInjection]] - `contains` [EXTRACTED]
 - [[TestConstantMessages]] - `contains` [EXTRACTED]
 - [[TestErrorFormatters]] - `contains` [EXTRACTED]
@@ -22,18 +19,7 @@ tags:
 - [[TestFormatGroupsList]] - `contains` [EXTRACTED]
 - [[TestFormatProjectsList]] - `contains` [EXTRACTED]
 - [[TestMutationFormatters]] - `contains` [EXTRACTED]
-- [[build_project_context_injection()]] - `imports` [EXTRACTED]
-- [[format_addtogroup_success()]] - `imports` [EXTRACTED]
-- [[format_already_member()]] - `imports` [EXTRACTED]
-- [[format_group_info()]] - `imports` [EXTRACTED]
-- [[format_groups_list()]] - `imports` [EXTRACTED]
-- [[format_no_permission()]] - `imports` [EXTRACTED]
-- [[format_not_member()]] - `imports` [EXTRACTED]
-- [[format_projects_list()]] - `imports` [EXTRACTED]
-- [[format_rmfromgroup_success()]] - `imports` [EXTRACTED]
-- [[format_setmode_success()]] - `imports` [EXTRACTED]
-- [[format_unknown_group()]] - `imports` [EXTRACTED]
 - [[project()]] - `contains` [EXTRACTED]
 - [[teams()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard
