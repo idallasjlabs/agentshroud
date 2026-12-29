@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/agentic-os.md"
 type: "concept"
-community: "Community 1453"
+community: "eightctl/SKILL.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1453
+  - community/eightctl/SKILLmd
 ---
 
 # Pre/Post Tool Hook Enforcement Layer
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CICD Quality Gates (14 jobs, 6 workflows)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1453
+#graphify/concept #graphify/EXTRACTED #community/eightctl/SKILLmd

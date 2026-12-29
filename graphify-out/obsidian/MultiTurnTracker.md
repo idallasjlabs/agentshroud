@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # MultiTurnTracker
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_116]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_113]] - `method` [EXTRACTED]
 - [[._add_disclosure_event()]] - `method` [EXTRACTED]
 - [[._analyze_agent_response()]] - `method` [EXTRACTED]
 - [[._analyze_user_message()]] - `method` [EXTRACTED]
@@ -49,10 +49,7 @@ tags:
 - [[TestResponseConsistency]] - `uses` [INFERRED]
 - [[TestSecurityConfigDefaults]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[multi_turn_tracker()]] - `calls` [EXTRACTED]
 - [[multi_turn_tracker.py]] - `contains` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_multi_turn_tracker.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

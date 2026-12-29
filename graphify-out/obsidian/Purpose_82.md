@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-daedalus/README.md"
+source_file: "docs/vault/05 - Dependencies/python-jose.md"
 type: "document"
-community: "Community 1692"
-location: "L6"
+community: "TestLoadAllSecretFileValues"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1692
+  - community/TestLoadAllSecretFileValues
 ---
 
 # Purpose
 
 ## Connections
-- [[Daedalus — Concept Illustrator_9]] - `contains` [EXTRACTED]
+- [[python-jose_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1692
+#graphify/document #graphify/EXTRACTED #community/TestLoadAllSecretFileValues

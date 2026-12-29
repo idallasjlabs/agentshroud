@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_benchmark_regression.py"
 type: "rationale"
-community: "Community 259"
+community: "Skill: UX Expert (UX)"
 location: "L44"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Skill_UX_Expert_UX
 ---
 
 # Nearest-rank percentile (pct in 0..100) of a non-empty sample list.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[percentile()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_259
+#graphify/rationale #graphify/EXTRACTED #community/Skill_UX_Expert_UX

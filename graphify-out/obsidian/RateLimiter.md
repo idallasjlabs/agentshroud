@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/auth.py"
 type: "code"
-community: "Community 61"
+community: "test_dashboard.py"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_61
+  - community/test_dashboardpy
 ---
 
 # RateLimiter
 
 ## Connections
-- [[.__init__()_28]] - `method` [EXTRACTED]
-- [[.__init__()_56]] - `calls` [EXTRACTED]
+- [[.__init__()_25]] - `method` [EXTRACTED]
+- [[.__init__()_53]] - `calls` [EXTRACTED]
 - [[.check()]] - `method` [EXTRACTED]
 - [[.test_collaborator_rate_limit_notice_falls_back_without_markdown()]] - `calls` [EXTRACTED]
 - [[.test_collaborator_rate_limit_notice_includes_retry_window()]] - `calls` [EXTRACTED]
@@ -50,14 +50,10 @@ tags:
 - [[TestStrangerRateLimit]] - `uses` [INFERRED]
 - [[_OutboundScan]] - `uses` [INFERRED]
 - [[auth.py]] - `contains` [EXTRACTED]
-- [[telegram_proxy.py]] - `imports` [EXTRACTED]
-- [[test_auth.py]] - `imports` [EXTRACTED]
 - [[test_rate_limiter()]] - `calls` [EXTRACTED]
 - [[test_rate_limiter_allows_requests()]] - `calls` [EXTRACTED]
 - [[test_rate_limiter_blocks_excess_requests()]] - `calls` [EXTRACTED]
 - [[test_rate_limiter_separate_clients()]] - `calls` [EXTRACTED]
 - [[test_rate_limiter_window_cleanup()]] - `calls` [EXTRACTED]
-- [[test_security.py]] - `imports` [EXTRACTED]
-- [[test_telegram_proxy_inbound.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_61
+#graphify/code #graphify/INFERRED #community/test_dashboardpy

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/vendors.md"
 type: "document"
-community: "Community 1015"
+community: "TestIsContainerRunning"
 location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1015
+  - community/TestIsContainerRunning
 ---
 
 # Obsidian vault "Tasks and Projects" (`vault_*` tools)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Claude Duet]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1015
+#graphify/document #graphify/EXTRACTED #community/TestIsContainerRunning

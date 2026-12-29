@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/ssh_config.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/main.py.md"
 type: "document"
-community: "Community 945"
-location: "L73"
+community: "AgentShroud Deployment Architecture"
+location: "L464"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_945
+  - community/AgentShroud_Deployment_Architecture
 ---
 
 # Related
 
 ## Connections
-- [[ssh_config.py_2]] - `contains` [EXTRACTED]
+- [[main.py_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_945
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Deployment_Architecture

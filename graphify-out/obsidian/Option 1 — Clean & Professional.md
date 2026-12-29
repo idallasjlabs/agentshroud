@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/legal/COMMUNICATION-TEMPLATES.md"
 type: "document"
-community: "Community 1253"
+community: "block_main_commits.sh"
 location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1253
+  - community/block_main_commitssh
 ---
 
 # Option 1 — Clean & Professional
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud™ Communication Templates]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1253
+#graphify/document #graphify/EXTRACTED #community/block_main_commitssh

@@ -1,19 +1,17 @@
 ---
 source_file: "docs/reference/PUBLISH-TO-CLAWHUB.md"
 type: "document"
-community: "Community 1473"
+community: "TestStrangerRateLimit"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1473
+  - community/TestStrangerRateLimit
 ---
 
 # PUBLISH-TO-CLAWHUB.md
 
 ## Connections
-- [[Browser-Fetch ClawHub Auto-Discovery Plan]] - `conceptually_related_to` [INFERRED]
 - [[Publish SecureBrowser to ClawHub - Step-by-Step Guide]] - `contains` [EXTRACTED]
-- [[SecureBrowser Skill_1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1473
+#graphify/document #graphify/EXTRACTED #community/TestStrangerRateLimit

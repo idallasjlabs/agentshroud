@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "code"
-community: "Community 6"
+community: "test_soc_router_coverage.py"
 location: "L76"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_6
+  - community/test_soc_router_coveragepy
 ---
 
 # PromotionThreshold
@@ -27,6 +27,5 @@ tags:
 - [[TrustManager_4]] - `uses` [INFERRED]
 - [[_fast_ladder()]] - `calls` [EXTRACTED]
 - [[progressive_trust_config.py]] - `contains` [EXTRACTED]
-- [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_6
+#graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

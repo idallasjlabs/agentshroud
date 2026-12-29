@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ssh-security-review.md"
 type: "document"
-community: "Community 1150"
+community: "i-ti SKILL.md (Technical Illustrator, Mermaid di"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1150
+  - community/i-ti_SKILLmd_Technical_Illustrator_Mermaid_di
 ---
 
 # SSH Security Review
@@ -18,4 +18,4 @@ tags:
 - [[Threat Model_1]] - `contains` [EXTRACTED]
 - [[ssh-security-review]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1150
+#graphify/document #graphify/EXTRACTED #community/i-ti_SKILLmd_Technical_Illustrator_Mermaid_di

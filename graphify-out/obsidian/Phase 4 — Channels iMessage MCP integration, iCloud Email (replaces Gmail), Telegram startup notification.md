@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-23-roadmap-gantt.png"
 type: "image"
-community: "Community 440"
+community: "iCloud Services"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_440
+  - community/iCloud_Services
 ---
 
 # Phase 4 — Channels: iMessage MCP integration, iCloud Email (replaces Gmail), Telegram startup notification
@@ -15,4 +15,4 @@ tags:
 - [[Phase 3 — Credential Isolation Op-Proxy, 1Password service account, cascading retry+startup]] - `conceptually_related_to` [EXTRACTED]
 - [[Phase 5 — Stability Context limit fix (Patch 4), MCP key crash fix (Patch 3), Documentation & Diagrams]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_440
+#graphify/image #graphify/EXTRACTED #community/iCloud_Services

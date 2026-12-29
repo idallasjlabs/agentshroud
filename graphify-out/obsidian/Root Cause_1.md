@@ -1,12 +1,12 @@
 ---
 source_file: "docker/DOCKER-VPN-NETWORKING.md"
 type: "document"
-community: "Community 1235"
+community: "TestRecommendedConfig"
 location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1235
+  - community/TestRecommendedConfig
 ---
 
 # Root Cause
@@ -17,4 +17,4 @@ tags:
 - [[Secondary Python IPv6 fallback (misleading error)]] - `contains` [EXTRACTED]
 - [[Secondary transparent HTTPS proxy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1235
+#graphify/document #graphify/EXTRACTED #community/TestRecommendedConfig

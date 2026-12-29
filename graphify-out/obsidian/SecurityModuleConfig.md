@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 0"
+community: "MiddlewareManager"
 location: "L128"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/MiddlewareManager
 ---
 
 # SecurityModuleConfig
@@ -25,7 +25,5 @@ tags:
 - [[TestModuleInstantiationInEnforceMode]] - `uses` [INFERRED]
 - [[TestSecurityConfigDefaults]] - `uses` [INFERRED]
 - [[config.py]] - `contains` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_enforce_defaults.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/MiddlewareManager

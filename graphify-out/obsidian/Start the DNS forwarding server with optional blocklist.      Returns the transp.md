@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/dns_forwarder.py"
 type: "rationale"
-community: "Community 1012"
+community: "test_egress_callback_stale.py"
 location: "L284"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1012
+  - community/test_egress_callback_stalepy
 ---
 
 # Start the DNS forwarding server with optional blocklist.      Returns the transp
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[start_dns_forwarder()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1012
+#graphify/rationale #graphify/EXTRACTED #community/test_egress_callback_stalepy

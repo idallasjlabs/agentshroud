@@ -1,11 +1,11 @@
 ---
 source_file: "docs/TEAM.md"
 type: "concept"
-community: "Community 1537"
+community: "block_main_commits.sh"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1537
+  - community/block_main_commitssh
 ---
 
 # Product Owner — Isaiah Jefferson
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Scrum Master  Agile Coach — AgentShroud Bot (OpenClaw)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1537
+#graphify/concept #graphify/EXTRACTED #community/block_main_commitssh

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md"
 type: "document"
-community: "Community 1151"
+community: "render_md_email.py"
 location: "L847"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1151
+  - community/render_md_emailpy
 ---
 
 # SECTION 6: ESTIMATED COSTS
@@ -15,4 +15,4 @@ tags:
 - [[AgentShroud -- USPTO Provisional Patent Application]] - `contains` [EXTRACTED]
 - [[Combined Filing Costs (Patent + Trademark)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1151
+#graphify/document #graphify/EXTRACTED #community/render_md_emailpy

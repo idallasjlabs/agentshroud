@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md"
 type: "document"
-community: "Community 2072"
-location: "L958"
+community: "AgentShroud™ Brand Guidelines"
+location: "L604"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2072
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # Summary
 
 ## Connections
-- [[Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]] - `contains` [EXTRACTED]
+- [[Development Workflow Read-Only Filesystem Strategy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2072
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "Community 367"
+community: "Quick Reference Commands"
 location: "L581"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_367
+  - community/Quick_Reference_Commands
 ---
 
 # PromptGuard
 
 ## Connections
-- [[.__init__()_125]] - `method` [EXTRACTED]
+- [[.__init__()_122]] - `method` [EXTRACTED]
 - [[._check_encoded_content()]] - `method` [EXTRACTED]
 - [[._check_unicode_tricks()]] - `method` [EXTRACTED]
 - [[._get_hmac_key()]] - `method` [EXTRACTED]
@@ -144,41 +144,19 @@ tags:
 - [[_make_pipeline()_4]] - `calls` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[canary_pipeline()]] - `calls` [EXTRACTED]
-- [[context_integrity.py]] - `imports` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[guard()_1]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[main.py_2]] - `imports` [EXTRACTED]
 - [[pipeline()_1]] - `calls` [EXTRACTED]
 - [[prompt_guard()]] - `calls` [EXTRACTED]
 - [[prompt_guard()_1]] - `calls` [EXTRACTED]
 - [[prompt_guard()_2]] - `calls` [EXTRACTED]
 - [[prompt_guard.py]] - `contains` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
-- [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
-- [[test_adversarial_injection.py]] - `imports` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_canary.py]] - `imports` [EXTRACTED]
-- [[test_context_integrity.py]] - `imports` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
-- [[test_multilingual_injection.py]] - `imports` [EXTRACTED]
-- [[test_performance.py]] - `imports` [EXTRACTED]
 - [[test_pipeline_all_modules_disabled()]] - `calls` [EXTRACTED]
-- [[test_prompt_guard.py]] - `imports` [EXTRACTED]
 - [[test_prompt_guard_double_encoded_uses_full_ruleset()]] - `calls` [EXTRACTED]
 - [[test_prompt_guard_encoded_check_uses_full_ruleset()]] - `calls` [EXTRACTED]
 - [[test_prompt_guard_init()]] - `calls` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
-- [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_367
+#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands

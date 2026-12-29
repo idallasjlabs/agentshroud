@@ -1,18 +1,13 @@
 ---
 source_file: "docker/bots/openclaw/config/cron/jobs.json"
 type: "code"
-community: "Community 1061"
+community: "forwarder.test.js test suite"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1061
+  - community/forwardertestjs_test_suite
 ---
 
 # OpenClaw cron: AgentShroud Daily Check-in (disabled, calls agentshroud-ssh-exec.sh)
 
-## Connections
-- [[Daily Check-in dumped raw ssh-exec JSON verbatim — rewritten to parse stdoutstderr]] - `references` [EXTRACTED]
-- [[dash echo XSI backslash-escape bug — fixed with printf '%sn']] - `references` [EXTRACTED]
-- [[ssh-exec.sh  ssh-write-file.sh fixed-filename race — moved to PID-suffixed files]] - `references` [INFERRED]
-
-#graphify/code #graphify/EXTRACTED #community/Community_1061
+#graphify/code #graphify/EXTRACTED #community/forwardertestjs_test_suite

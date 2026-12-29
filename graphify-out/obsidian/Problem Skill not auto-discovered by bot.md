@@ -1,17 +1,17 @@
 ---
 source_file: "docs/reference/BROWSER_FETCH_SKILL.md"
 type: "document"
-community: "Community 1769"
+community: "i-icloud SKILL — iCloud Services"
 location: "L281"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1769
+  - community/i-icloud_SKILL__iCloud_Services
 ---
 
 # Problem: Skill not auto-discovered by bot
 
 ## Connections
-- [[Troubleshooting_40]] - `contains` [EXTRACTED]
+- [[Troubleshooting_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1769
+#graphify/document #graphify/EXTRACTED #community/i-icloud_SKILL__iCloud_Services

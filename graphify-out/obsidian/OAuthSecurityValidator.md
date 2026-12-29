@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/oauth_security.py"
 type: "code"
-community: "Community 42"
+community: "TestNewPatternsV080"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/TestNewPatternsV080
 ---
 
 # OAuthSecurityValidator
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_61]] - `calls` [EXTRACTED]
-- [[.__init__()_118]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_58]] - `calls` [EXTRACTED]
+- [[.__init__()_115]] - `method` [EXTRACTED]
 - [[.check_state_reuse()]] - `method` [EXTRACTED]
 - [[.create_consent_cookie()]] - `method` [EXTRACTED]
 - [[.record_state_used()]] - `method` [EXTRACTED]
@@ -39,9 +39,7 @@ tags:
 - [[TestRedirectURI]] - `uses` [INFERRED]
 - [[TestStateValidation]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[oauth_security.py]] - `contains` [EXTRACTED]
 - [[validator()]] - `calls` [EXTRACTED]
-- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/TestNewPatternsV080

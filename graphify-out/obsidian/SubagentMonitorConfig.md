@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L60"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # SubagentMonitorConfig
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_135]] - `references` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_132]] - `references` [EXTRACTED]
 - [[.test_subagent_monitor_default_enforce()]] - `calls` [EXTRACTED]
 - [[Action]] - `uses` [INFERRED]
 - [[Any_18]] - `uses` [INFERRED]
@@ -36,11 +36,8 @@ tags:
 - [[TestTrustInheritance]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
 - [[default_config()_4]] - `calls` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor_config()_2]] - `calls` [EXTRACTED]
 - [[strict_config()_2]] - `calls` [EXTRACTED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_subagent_monitor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

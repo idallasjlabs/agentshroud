@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/deployment-diagram.md"
 type: "concept"
-community: "Community 253"
+community: "Common Queries"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Common_Queries
 ---
 
 # Multi-Runtime Support (Docker/Podman/Apple Containers)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ADR-006 Multi-Runtime Container Support]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_253
+#graphify/concept #graphify/EXTRACTED #community/Common_Queries

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/01 - Architecture/Startup Sequence.md"
 type: "document"
-community: "Community 860"
+community: "TestGroupMemoryNamespaceIsolation"
 location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_860
+  - community/TestGroupMemoryNamespaceIsolation
 ---
 
 # Stage 2: Gateway Application Initialization (main.py lifespan)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Boot Sequence (Numbered)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_860
+#graphify/document #graphify/EXTRACTED #community/TestGroupMemoryNamespaceIsolation

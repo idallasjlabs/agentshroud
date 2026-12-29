@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "code"
-community: "Community 6"
+community: "test_soc_router_coverage.py"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/test_soc_router_coveragepy
 ---
 
 # ProgressiveTrustConfig
@@ -38,4 +38,4 @@ tags:
 - [[ViolationType]] - `uses` [INFERRED]
 - [[_fast_ladder()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

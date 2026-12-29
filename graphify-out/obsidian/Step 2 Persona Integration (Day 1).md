@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/PHASE3_REQUIREMENTS.md"
 type: "document"
-community: "Community 476"
+community: "TestParanoidConfig"
 location: "L252"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_476
+  - community/TestParanoidConfig
 ---
 
 # Step 2: Persona Integration (Day 1)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Part 4 Implementation Checklist]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_476
+#graphify/document #graphify/EXTRACTED #community/TestParanoidConfig

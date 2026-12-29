@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 19"
+community: "Production Safety Checklist (SKILL)"
 location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # PIIConfig
@@ -204,45 +204,19 @@ tags:
 - [[_regex_sanitizer()]] - `calls` [EXTRACTED]
 - [[canary_pipeline()]] - `calls` [EXTRACTED]
 - [[config.py]] - `contains` [EXTRACTED]
-- [[conftest.py]] - `imports` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
 - [[full_pipeline_config()]] - `calls` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[pii_config()]] - `calls` [EXTRACTED]
 - [[pii_config()_1]] - `calls` [EXTRACTED]
-- [[profiles.py]] - `imports` [EXTRACTED]
 - [[sanitizer()_3]] - `calls` [EXTRACTED]
-- [[sanitizer.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
-- [[test_canary.py]] - `imports` [EXTRACTED]
 - [[test_config()]] - `calls` [EXTRACTED]
 - [[test_config()_1]] - `calls` [EXTRACTED]
 - [[test_config_with_ssh()]] - `calls` [EXTRACTED]
 - [[test_config_with_ssh()_1]] - `calls` [EXTRACTED]
 - [[test_disabled_config_not_blocked()]] - `calls` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
-- [[test_edge_profiles.py]] - `imports` [EXTRACTED]
-- [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
-- [[test_enforce_defaults.py]] - `imports` [EXTRACTED]
-- [[test_filter_xml_blocks.py]] - `imports` [EXTRACTED]
-- [[test_mcp_result_endpoint.py]] - `imports` [EXTRACTED]
-- [[test_middleware_coverage.py]] - `imports` [EXTRACTED]
-- [[test_performance.py]] - `imports` [EXTRACTED]
 - [[test_pipeline_all_modules_disabled()]] - `calls` [EXTRACTED]
 - [[test_pipeline_selective_modules()]] - `calls` [EXTRACTED]
-- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
-- [[test_sanitizer.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
-- [[test_telegram_proxy_outbound.py]] - `imports` [EXTRACTED]
-- [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
-- [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
-- [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/Production_Safety_Checklist_SKILL

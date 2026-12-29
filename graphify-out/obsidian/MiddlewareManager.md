@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L86"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # MiddlewareManager
 
 ## Connections
-- [[.__init__()_32]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `method` [EXTRACTED]
 - [[._analyze_request_for_rbac()]] - `method` [EXTRACTED]
 - [[._check_cross_session_access()]] - `method` [EXTRACTED]
 - [[._check_rbac_permissions()]] - `method` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[._is_path_allowed_for_user()]] - `method` [EXTRACTED]
 - [[._is_tool_call_request()]] - `method` [EXTRACTED]
 - [[._record_guard_init_failure()]] - `method` [EXTRACTED]
-- [[.close()_8]] - `method` [EXTRACTED]
+- [[.close()_5]] - `method` [EXTRACTED]
 - [[.filter_outbound_response()]] - `method` [EXTRACTED]
 - [[.get_alert_dispatcher()]] - `method` [EXTRACTED]
 - [[.get_dns_filter()]] - `method` [EXTRACTED]
@@ -178,19 +178,9 @@ tags:
 - [[XMLLeakFilter]] - `uses` [INFERRED]
 - [[_DropInvalidHTTPRequestFilter]] - `uses` [INFERRED]
 - [[_FakeRBAC]] - `uses` [INFERRED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[main.py_2]] - `imports` [EXTRACTED]
 - [[middleware.py]] - `contains` [EXTRACTED]
 - [[middleware_manager()]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
-- [[test_docs_accuracy.py]] - `imports` [EXTRACTED]
-- [[test_file_sandbox_message_gate.py]] - `imports` [EXTRACTED]
-- [[test_middleware_coverage.py]] - `imports` [EXTRACTED]
-- [[test_privilege_separation.py]] - `imports` [EXTRACTED]
-- [[test_rbac.py]] - `imports` [EXTRACTED]
-- [[test_session_isolation.py]] - `imports` [EXTRACTED]
-- [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/QUICKSTART.md"
 type: "document"
-community: "Community 923"
+community: "05-behavior.md"
 location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_923
+  - community/05-behaviormd
 ---
 
 # Server-side setup
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Voice Terminal (optional — ESP32-S3-BOX-3 + Hermes)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_923
+#graphify/document #graphify/EXTRACTED #community/05-behaviormd

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/audit-specification.md"
 type: "document"
-community: "Community 134"
+community: "MCPPermissionManager"
 location: "L403"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/MCPPermissionManager
 ---
 
 # Security Levels Mapping
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[IEC 62443 Industrial Security Framework]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_134
+#graphify/document #graphify/EXTRACTED #community/MCPPermissionManager

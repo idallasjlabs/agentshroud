@@ -1,22 +1,25 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
+source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Community 126"
-location: "L34"
+community: "Telegram Formatting Rule (bold only, no headers "
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Telegram_Formatting_Rule_bold_only_no_headers_
 ---
 
 # RiskLevel
 
 ## Connections
-- [[._classify_risk()_1]] - `references` [EXTRACTED]
-- [[._log_action()_1]] - `references` [EXTRACTED]
-- [[._requires_approval()_1]] - `references` [EXTRACTED]
+- [[._load_custom_patterns()]] - `calls` [EXTRACTED]
 - [[Enum]] - `inherits` [EXTRACTED]
-- [[Risk classification for browser actions_1]] - `rationale_for` [EXTRACTED]
-- [[browse.py_1]] - `contains` [EXTRACTED]
+- [[Risk levels for tool call chains.]] - `rationale_for` [EXTRACTED]
+- [[TestParamSanitization]] - `uses` [INFERRED]
+- [[TestReversibilityScoring]] - `uses` [INFERRED]
+- [[TestShellBleedPatterns]] - `uses` [INFERRED]
+- [[TestToolChainAnalyzer_1]] - `uses` [INFERRED]
+- [[str]] - `inherits` [EXTRACTED]
+- [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_

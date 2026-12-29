@@ -1,17 +1,17 @@
 ---
-source_file: "tests/startup_smoke/test_apply_patches.js"
+source_file: "scripts/sunday-upgrade.sh"
 type: "code"
-community: "Community 1082"
-location: "L23"
+community: "curriculum.md (input requirement)"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1082
+  - community/curriculummd_input_requirement
 ---
 
-# path
+# PATH
 
 ## Connections
-- [[test_apply_patches.js]] - `contains` [EXTRACTED]
+- [[sunday-upgrade.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1082
+#graphify/code #graphify/EXTRACTED #community/curriculummd_input_requirement

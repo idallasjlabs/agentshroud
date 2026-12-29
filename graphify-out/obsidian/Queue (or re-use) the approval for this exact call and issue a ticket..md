@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "rationale"
-community: "Community 198"
+community: "_t()"
 location: "L153"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/_t
 ---
 
 # Queue (or re-use) the approval for this exact call and issue a ticket.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.request()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_198
+#graphify/rationale #graphify/EXTRACTED #community/_t

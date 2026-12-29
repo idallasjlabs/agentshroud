@@ -1,17 +1,19 @@
 ---
-source_file: "skills/openclaw/openai-whisper-api/SKILL.md"
+source_file: "docs/setup/OPENCLAW_SETUP.md"
 type: "document"
-community: "Community 1502"
-location: "L20"
+community: "A2AGovernanceProxy"
+location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1502
+  - community/A2AGovernanceProxy
 ---
 
-# Quick start
+# Quick Start
 
 ## Connections
-- [[OpenAI Whisper API (curl)]] - `contains` [EXTRACTED]
+- [[1. Build and Start OpenClaw]] - `contains` [EXTRACTED]
+- [[2. Access OpenClaw Control UI]] - `contains` [EXTRACTED]
+- [[OpenClaw Setup Guide - agentshroud.ai Bot]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1502
+#graphify/document #graphify/EXTRACTED #community/A2AGovernanceProxy

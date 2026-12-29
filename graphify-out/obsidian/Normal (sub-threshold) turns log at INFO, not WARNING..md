@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_latency_guard.py"
 type: "rationale"
-community: "Community 167"
+community: "SecureBrowser Skill"
 location: "L85"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/SecureBrowser_Skill
 ---
 
 # Normal (sub-threshold) turns log at INFO, not WARNING.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_record_turn_latency_normal_logs_info()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_167
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser_Skill

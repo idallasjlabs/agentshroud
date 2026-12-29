@@ -1,18 +1,17 @@
 ---
 source_file: "docker/bots/hermes/patch_telegram_send_base_url.py"
 type: "code"
-community: "Community 1061"
+community: "Skill: Technical Writer (TW)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1061
+  - community/Skill_Technical_Writer_TW
 ---
 
 # Patch 1b — _send_to_platform Telegram call site (fixes cron Deliver:telegram bypass)
 
 ## Connections
-- [[Cron Telegram delivery bypassed v1.5.2 base_url patch — fixed via third patch anchor on _send_to_platform]] - `references` [EXTRACTED]
 - [[Vendor target _send_telegram (toolssend_message_tool.py or send_message_senders.py)]] - `references` [EXTRACTED]
 - [[Vendor target _send_to_platform (toolssend_message_tool.py, cron delivery call site)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1061
+#graphify/code #graphify/EXTRACTED #community/Skill_Technical_Writer_TW

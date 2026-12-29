@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 7"
+community: "Telegram Formatting Rule (bold only, no headers "
 location: "L39"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_7
+  - graphify/INFERRED
+  - community/Telegram_Formatting_Rule_bold_only_no_headers_
 ---
 
 # ServiceStatus
@@ -19,11 +19,6 @@ tags:
 - [[ServiceManager]] - `uses` [INFERRED]
 - [[ServiceStatus_1]] - `uses` [INFERRED]
 - [[models.py_1]] - `contains` [EXTRACTED]
-- [[services.py]] - `imports` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_soc_bots.py]] - `imports` [EXTRACTED]
-- [[test_soc_models.py]] - `imports` [EXTRACTED]
-- [[test_soc_services.py]] - `imports` [EXTRACTED]
-- [[test_soc_services_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/INFERRED #community/Telegram_Formatting_Rule_bold_only_no_headers_

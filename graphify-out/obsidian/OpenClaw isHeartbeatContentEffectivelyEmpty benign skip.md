@@ -1,11 +1,11 @@
 ---
 source_file: "scripts/soak_status.py"
 type: "concept"
-community: "Community 1288"
+community: "translate_openai_sse_to_anthropic()"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1288
+  - community/translate_openai_sse_to_anthropic
 ---
 
 # OpenClaw isHeartbeatContentEffectivelyEmpty benign skip
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_is_benign_skip]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1288
+#graphify/concept #graphify/EXTRACTED #community/translate_openai_sse_to_anthropic

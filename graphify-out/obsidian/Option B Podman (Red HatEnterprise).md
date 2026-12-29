@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1705"
+community: "EnhancedApprovalQueue.broadcast (SCRUM-154 bound"
 location: "L118"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1705
+  - community/EnhancedApprovalQueuebroadcast_SCRUM-154_bound
 ---
 
 # Option B: Podman (Red Hat/Enterprise)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Step 2 Choose Your Container Runtime]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1705
+#graphify/document #graphify/EXTRACTED #community/EnhancedApprovalQueuebroadcast_SCRUM-154_bound

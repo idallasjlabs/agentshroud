@@ -1,12 +1,12 @@
 ---
 source_file: "prompts/sunday-upgrade.md"
 type: "document"
-community: "Community 1134"
+community: "Bot Container (agent decides: reply + tool call)"
 location: "L147"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1134
+  - community/Bot_Container_agent_decides_reply__tool_call
 ---
 
 # Procedure
@@ -25,4 +25,4 @@ tags:
 - [[9. Close the session — the very last action, on every path]] - `contains` [EXTRACTED]
 - [[AgentShroud Weekly Upgrade — Sunday Maintenance Run]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1134
+#graphify/document #graphify/EXTRACTED #community/Bot_Container_agent_decides_reply__tool_call

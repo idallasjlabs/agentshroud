@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "Community 662"
+community: "GatewayEmailService"
 location: "L204"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/GatewayEmailService
 ---
 
 # Read-only member IS allowed web_search (low-risk) in group context.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_readonly_allowed_web_search_in_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_662
+#graphify/rationale #graphify/EXTRACTED #community/GatewayEmailService

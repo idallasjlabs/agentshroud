@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION.md"
 type: "document"
-community: "Community 527"
+community: "AgentShroud Schema Documentation"
 location: "L353"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_527
+  - community/AgentShroud_Schema_Documentation
 ---
 
 # My Recommendation
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Security Value Proposition]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_527
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Schema_Documentation

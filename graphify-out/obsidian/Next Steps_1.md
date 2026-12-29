@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 2053"
+community: "DNSForwarderProtocol"
 location: "L608"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2053
+  - community/DNSForwarderProtocol
 ---
 
 # Next Steps
@@ -17,4 +17,4 @@ tags:
 - [[Implementation Timeline]] - `contains` [EXTRACTED]
 - [[Prerequisites (Before Implementation)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2053
+#graphify/document #graphify/EXTRACTED #community/DNSForwarderProtocol

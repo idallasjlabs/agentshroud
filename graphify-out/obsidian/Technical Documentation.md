@@ -1,17 +1,17 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Community 2057"
+community: "system-requirements.md"
 location: "L440"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2057
+  - community/system-requirementsmd
 ---
 
 # Technical Documentation
 
 ## Connections
-- [[Documentation_1]] - `contains` [EXTRACTED]
+- [[Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2057
+#graphify/document #graphify/EXTRACTED #community/system-requirementsmd

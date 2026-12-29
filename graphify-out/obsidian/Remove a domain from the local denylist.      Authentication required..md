@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 2"
+community: "TrustManager"
 location: "L4109"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/TrustManager
 ---
 
 # Remove a domain from the local denylist.      Authentication required.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[remove_blocked_domain()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

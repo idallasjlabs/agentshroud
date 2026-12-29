@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 26"
+community: "TrustManager"
 location: "L165"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/TrustManager
 ---
 
 # OpProxyRequest
@@ -31,4 +31,4 @@ tags:
 - [[main.py_2]] - `contains` [EXTRACTED]
 - [[op_proxy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/TrustManager

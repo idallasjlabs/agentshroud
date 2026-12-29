@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ssh-configuration.md"
 type: "concept"
-community: "Community 1217"
+community: "SubagentMonitor._log_event"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1217
+  - community/SubagentMonitor_log_event
 ---
 
 # SSH Proxy Config Schema (agentshroud.yaml ssh: section)
@@ -16,4 +16,4 @@ tags:
 - [[SSH Auto-Approve Commands]] - `conceptually_related_to` [EXTRACTED]
 - [[SSH Proxy Threat Model (6 threats)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1217
+#graphify/concept #graphify/EXTRACTED #community/SubagentMonitor_log_event

@@ -1,16 +1,13 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "concept"
-community: "Community 507"
+community: "Skill: OpenClaw Dev Workflow (ODEV)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_507
+  - community/Skill_OpenClaw_Dev_Workflow_ODEV
 ---
 
 # SecurityPipeline (8-Guard Ordered Sequence)
 
-## Connections
-- [[agentshroud-ieee-paper]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_507
+#graphify/concept #graphify/EXTRACTED #community/Skill_OpenClaw_Dev_Workflow_ODEV

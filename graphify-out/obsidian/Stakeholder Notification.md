@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/incident-response.md"
 type: "document"
-community: "Community 511"
+community: "RuntimeConfig"
 location: "L229"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_511
+  - community/RuntimeConfig
 ---
 
 # Stakeholder Notification
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[7. Communication Templates]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_511
+#graphify/document #graphify/EXTRACTED #community/RuntimeConfig

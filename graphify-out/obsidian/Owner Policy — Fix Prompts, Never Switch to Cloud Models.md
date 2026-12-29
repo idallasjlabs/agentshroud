@@ -1,11 +1,11 @@
 ---
 source_file: "docs/dev-notes/job-quality-matrix.md"
 type: "rationale"
-community: "Community 237"
+community: "Telegram & Gmail Integration Guide"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_237
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # Owner Policy — Fix Prompts, Never Switch to Cloud Models
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Local-Model Job Quality Matrix]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_237
+#graphify/rationale #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

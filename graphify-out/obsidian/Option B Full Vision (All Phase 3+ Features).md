@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION.md"
 type: "document"
-community: "Community 527"
+community: "AgentShroud Schema Documentation"
 location: "L323"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_527
+  - community/AgentShroud_Schema_Documentation
 ---
 
 # Option B: Full Vision (All Phase 3+ Features)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What Should You Do Next]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_527
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Schema_Documentation

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "Community 969"
+community: "test_soc_router_coverage.py"
 location: "L227"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_969
+  - community/test_soc_router_coveragepy
 ---
 
 # Record a security violation, significantly decreasing trust.          With a pro
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.record_violation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_969
+#graphify/rationale #graphify/EXTRACTED #community/test_soc_router_coveragepy

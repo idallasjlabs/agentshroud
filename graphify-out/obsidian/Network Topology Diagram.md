@@ -1,18 +1,17 @@
 ---
 source_file: "docs/diagrams/02-infrastructure.md"
 type: "concept"
-community: "Community 646"
+community: "Production Testing Procedures  ⚠️  NO SEPARATE D"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/Community_646
+  - graphify/INFERRED
+  - community/Production_Testing_Procedures____NO_SEPARATE_D
 ---
 
 # Network Topology Diagram
 
 ## Connections
-- [[02-infrastructure]] - `conceptually_related_to` [EXTRACTED]
 - [[Infrastructure Diagram — Hosting & Servers]] - `references` [INFERRED]
 - [[Rendered Network Topology Diagram (PNG)]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_646
+#graphify/concept #graphify/INFERRED #community/Production_Testing_Procedures____NO_SEPARATE_D

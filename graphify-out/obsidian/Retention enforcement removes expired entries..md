@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_chain.py"
 type: "rationale"
-community: "Community 26"
+community: "KillSwitchMonitor"
 location: "L278"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/KillSwitchMonitor
 ---
 
 # Retention enforcement removes expired entries.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_enforce_retention_deletes_expired()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_26
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

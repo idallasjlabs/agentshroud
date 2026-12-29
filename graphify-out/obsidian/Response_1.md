@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_integration.py"
 type: "code"
-community: "Community 1608"
+community: "AgentShroud™ README"
 location: "L61"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1608
+  - community/AgentShroud_README
 ---
 
 # Response
@@ -20,4 +20,4 @@ tags:
 - [[ProgressiveTrustConfig]] - `uses` [INFERRED]
 - [[TrustManager_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1608
+#graphify/code #graphify/INFERRED #community/AgentShroud_README

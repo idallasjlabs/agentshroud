@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/email_service.py"
 type: "rationale"
-community: "Community 207"
+community: "test_skill_guard.py"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/test_skill_guardpy
 ---
 
 # Sends owner-comms email over an injectable SMTP transport.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GatewayEmailService]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_207
+#graphify/rationale #graphify/EXTRACTED #community/test_skill_guardpy

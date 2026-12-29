@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/newsletter-moe-streaming-ssd-offload.txt"
 type: "document"
-community: "Community 185"
+community: "TestSpawnAuthorization"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/TestSpawnAuthorization
 ---
 
 # Prompt: Newsletter — MoE Streaming & SSD Offload
@@ -16,4 +16,4 @@ tags:
 - [[Strict Sequential 4-Query Search Protocol]] - `implements` [EXTRACTED]
 - [[Turbo Fieldfare Issue 84 (decoder_consume malformed tool-call bug)]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_185
+#graphify/document #graphify/EXTRACTED #community/TestSpawnAuthorization

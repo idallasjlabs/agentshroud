@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 22"
+community: "ServiceManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/ServiceManager
 ---
 
 # RuntimeError
@@ -18,4 +18,4 @@ tags:
 - [[rollback_agentshroud()]] - `calls` [EXTRACTED]
 - [[upgrade_agentshroud()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

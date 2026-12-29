@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "Community 226"
+community: ".mcp.json"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_226
+  - community/mcpjson
 ---
 
 # ProgressiveLockdown
 
 ## Connections
-- [[.__init__()_56]] - `calls` [EXTRACTED]
-- [[.__init__()_124]] - `method` [EXTRACTED]
+- [[.__init__()_53]] - `calls` [EXTRACTED]
+- [[.__init__()_121]] - `method` [EXTRACTED]
 - [[._action()]] - `method` [EXTRACTED]
 - [[._claim_notify()]] - `method` [EXTRACTED]
 - [[._effective_level()]] - `method` [EXTRACTED]
@@ -111,16 +111,8 @@ tags:
 - [[_OutboundScan]] - `uses` [INFERRED]
 - [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[progressive_lockdown.py]] - `contains` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
 - [[state()]] - `calls` [EXTRACTED]
-- [[telegram_proxy.py]] - `imports` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
-- [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
-- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
-- [[test_soc_contributors.py]] - `imports` [EXTRACTED]
-- [[test_soc_edge.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_226
+#graphify/code #graphify/EXTRACTED #community/mcpjson

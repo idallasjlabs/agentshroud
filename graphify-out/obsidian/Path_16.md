@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/health_report.py"
 type: "code"
-community: "Community 178"
+community: "test_config_hot_reload.py"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/test_config_hot_reloadpy
 ---
 
 # Path
@@ -17,4 +17,4 @@ tags:
 - [[init_db()]] - `references` [EXTRACTED]
 - [[save_to_history()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy

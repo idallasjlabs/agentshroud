@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt"
 type: "document"
-community: "Community 739"
+community: "Skill: UI Expert (UI)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_739
+  - community/Skill_UI_Expert_UI
 ---
 
 # Prompt: Hermes Competitive Landscape Update (AM/PM)
@@ -16,4 +16,4 @@ tags:
 - [[competitive-analysis.md 4-Section Research Spec]] - `references` [EXTRACTED]
 - [[trend-log.md Rolling One-Line Summary Log]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_739
+#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI

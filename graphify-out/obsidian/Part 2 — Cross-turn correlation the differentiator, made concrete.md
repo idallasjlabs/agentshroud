@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/attack-teardowns-rovoblast-cross-turn.md"
 type: "document"
-community: "Community 1436"
+community: "run-as-root.sh"
 location: "L39"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1436
+  - community/run-as-rootsh
 ---
 
 # Part 2 — Cross-turn correlation: the differentiator, made concrete
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Attack Teardowns How AgentShroud Stops RovoBlast and Cross-Turn Coordination Attacks]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1436
+#graphify/document #graphify/EXTRACTED #community/run-as-rootsh

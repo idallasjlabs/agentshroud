@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Community 490"
+community: "Mac App Discovery Skill"
 location: "L1037"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_490
+  - community/Mac_App_Discovery_Skill
 ---
 
 # Path
@@ -31,4 +31,4 @@ tags:
 - [[.test_returns_one_entry_per_report_file()]] - `calls` [EXTRACTED]
 - [[_write_image_report()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_490
+#graphify/code #graphify/EXTRACTED #community/Mac_App_Discovery_Skill

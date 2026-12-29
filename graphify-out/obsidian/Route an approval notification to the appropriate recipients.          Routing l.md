@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/group_router.py"
 type: "rationale"
-community: "Community 348"
+community: "auth.py"
 location: "L68"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_348
+  - community/authpy
 ---
 
 # Route an approval notification to the appropriate recipients.          Routing l
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.route_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_348
+#graphify/rationale #graphify/EXTRACTED #community/authpy

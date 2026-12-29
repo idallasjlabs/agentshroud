@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/agentshroud-security-overview-v0.8.0.md"
 type: "document"
-community: "Community 470"
+community: "Multi-Agent Role Matrix"
 location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_470
+  - community/Multi-Agent_Role_Matrix
 ---
 
 # Memory Refresh Context
@@ -15,4 +15,4 @@ tags:
 - [[AgentShroud Security Overview v0.8.0]] - `contains` [EXTRACTED]
 - [[AgentShroud Security Overview — v0.8.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_470
+#graphify/document #graphify/EXTRACTED #community/Multi-Agent_Role_Matrix

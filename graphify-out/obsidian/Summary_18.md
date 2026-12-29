@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/security/security-inventory.md"
 type: "document"
-community: "Community 1632"
-location: "L989"
+community: "What You Must Do When Invoked"
+location: "L215"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1632
+  - community/What_You_Must_Do_When_Invoked
 ---
 
 # Summary
 
 ## Connections
-- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
+- [[🛡️ AgentShroud Security Inventory (v0.8.0)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1632
+#graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

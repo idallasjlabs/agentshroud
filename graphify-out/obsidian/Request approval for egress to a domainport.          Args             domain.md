@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 2018"
+community: "AgentShroud Security Policy - Final Decision"
 location: "L359"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2018
+  - community/AgentShroud_Security_Policy_-_Final_Decision
 ---
 
 # Request approval for egress to a domain/port.          Args:             domain:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.request_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2018
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Policy_-_Final_Decision

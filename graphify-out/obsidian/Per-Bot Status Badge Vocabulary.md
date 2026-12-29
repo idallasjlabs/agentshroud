@@ -1,11 +1,11 @@
 ---
 source_file: "docs/job-schedule.html"
 type: "concept"
-community: "Community 237"
+community: "Telegram & Gmail Integration Guide"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_237
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # Per-Bot Status Badge Vocabulary
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud Job Schedule Dashboard]] - `implements` [EXTRACTED]
 - [[Local-Model Job Quality Matrix]] - `shares_data_with` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_237
+#graphify/concept #graphify/INFERRED #community/Telegram__Gmail_Integration_Guide

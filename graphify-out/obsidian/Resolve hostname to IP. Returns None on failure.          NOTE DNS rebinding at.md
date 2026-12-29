@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "rationale"
-community: "Community 35"
+community: "Skill: UX Expert (UX)"
 location: "L277"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Skill_UX_Expert_UX
 ---
 
 # Resolve hostname to IP. Returns None on failure.          NOTE: DNS rebinding at
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._resolve_host()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_35
+#graphify/rationale #graphify/EXTRACTED #community/Skill_UX_Expert_UX

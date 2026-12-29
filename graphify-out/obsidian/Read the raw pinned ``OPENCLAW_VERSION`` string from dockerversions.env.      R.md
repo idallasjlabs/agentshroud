@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "Community 7"
+community: "MCPServerConfig"
 location: "L188"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/MCPServerConfig
 ---
 
 # Read the raw pinned ``OPENCLAW_VERSION`` string from docker/versions.env.      R
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_read_running_version_str()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig

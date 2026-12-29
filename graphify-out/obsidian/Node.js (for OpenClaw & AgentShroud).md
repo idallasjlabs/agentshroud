@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Community 1387"
+community: "health-check.sh"
 location: "L108"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1387
+  - community/health-checksh
 ---
 
 # Node.js (for OpenClaw & AgentShroud)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 2 Development Tools]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1387
+#graphify/document #graphify/EXTRACTED #community/health-checksh

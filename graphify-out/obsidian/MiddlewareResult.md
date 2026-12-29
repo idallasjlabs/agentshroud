@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L73"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # MiddlewareResult
@@ -134,9 +134,5 @@ tags:
 - [[XMLLeakFilter]] - `uses` [INFERRED]
 - [[_FakeRBAC]] - `uses` [INFERRED]
 - [[middleware.py]] - `contains` [EXTRACTED]
-- [[test_file_sandbox_message_gate.py]] - `imports` [EXTRACTED]
-- [[test_main_endpoints.py]] - `imports` [EXTRACTED]
-- [[test_middleware_coverage.py]] - `imports` [EXTRACTED]
-- [[test_telegram_proxy_inbound.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

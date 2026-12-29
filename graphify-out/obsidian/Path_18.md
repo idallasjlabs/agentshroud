@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "Community 110"
+community: "A2AMethod"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/A2AMethod
 ---
 
 # Path
 
 ## Connections
-- [[.__init__()_111]] - `references` [EXTRACTED]
+- [[.__init__()_108]] - `references` [EXTRACTED]
 - [[._compute_file_hash()]] - `references` [EXTRACTED]
 - [[._detect_modification_source()]] - `references` [EXTRACTED]
 - [[.scan_file()]] - `references` [EXTRACTED]
 - [[MemoryIntegrityConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/A2AMethod

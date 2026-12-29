@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/browser.md"
+source_file: "skills/custom/securebrowser/SKILL.md"
 type: "document"
-community: "Community 274"
-location: "L25"
+community: "_FakeUpstreamWS"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_274
+  - community/_FakeUpstreamWS
 ---
 
 # Security Architecture
 
 ## Connections
-- [[Browser — Secure Browser Automation_3]] - `contains` [EXTRACTED]
+- [[SecureBrowser - Enterprise Secure Browser Automation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_274
+#graphify/document #graphify/EXTRACTED #community/_FakeUpstreamWS

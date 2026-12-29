@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/output_schema.py"
 type: "code"
-community: "Community 255"
+community: "ModuleStatsCollector"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/ModuleStatsCollector
 ---
 
 # OutputSchemaEnforcer
 
 ## Connections
-- [[.__init__()_121]] - `method` [EXTRACTED]
+- [[.__init__()_118]] - `method` [EXTRACTED]
 - [[._register_default_schema()]] - `method` [EXTRACTED]
 - [[.register_schema()]] - `method` [EXTRACTED]
 - [[.validate()_1]] - `method` [EXTRACTED]
@@ -20,8 +20,6 @@ tags:
 - [[Validates outbound responses against structural schemas.      Usage          e]] - `rationale_for` [EXTRACTED]
 - [[enforcer()_1]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[output_schema.py]] - `contains` [EXTRACTED]
-- [[test_output_schema.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/ModuleStatsCollector

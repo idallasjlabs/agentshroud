@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "document"
-community: "Community 1791"
+community: "pending (bot submits action requiring approval)"
 location: "L124"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1791
+  - community/pending_bot_submits_action_requiring_approval
 ---
 
 # Surface to extend
@@ -16,4 +16,4 @@ tags:
 - [[Workstream C Full Local-Model Parity (Both Bots)]] - `contains` [EXTRACTED]
 - [[Workstream D — Sync agentsskillsMCP from `~.llm_settings` into both bots]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1791
+#graphify/document #graphify/EXTRACTED #community/pending_bot_submits_action_requiring_approval

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "rationale"
-community: "Community 33"
+community: "TestProductionCompose"
 location: "L375"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/TestProductionCompose
 ---
 
 # Recursively redact HIGH-severity PII from a value.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._redact_pii()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/TestProductionCompose

@@ -1,16 +1,13 @@
 ---
 source_file: "docs/project/legal/COMMUNICATION-TEMPLATES.md"
 type: "concept"
-community: "Community 1253"
+community: "Skill: Git Workflow Guardian (GIT-GUARD)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1253
+  - community/Skill_Git_Workflow_Guardian_GIT-GUARD
 ---
 
 # Option 4 — Documentation Footer Trademark Notice
 
-## Connections
-- [[COMMUNICATION-TEMPLATES]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_1253
+#graphify/concept #graphify/EXTRACTED #community/Skill_Git_Workflow_Guardian_GIT-GUARD

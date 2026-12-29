@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 7"
+community: "AWS Cloud Management & FinOps Agent"
 location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # ResourceUsage
@@ -15,6 +15,5 @@ tags:
 - [[.test_with_resource_usage()]] - `calls` [EXTRACTED]
 - [[BaseModel]] - `inherits` [EXTRACTED]
 - [[models.py_1]] - `contains` [EXTRACTED]
-- [[test_soc_models.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

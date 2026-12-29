@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt"
 type: "document"
-community: "Community 739"
+community: "sunday-upgrade.md"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_739
+  - community/sunday-upgrademd
 ---
 
 # Prompt: Hermes Competitive Intelligence Email (AM/PM)
@@ -16,4 +16,4 @@ tags:
 - [[agentshroud-email-send.sh Gateway Email Sender]] - `references` [EXTRACTED]
 - [[render_md_email.py Markdown-to-Inline-CSS Email Renderer]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_739
+#graphify/document #graphify/EXTRACTED #community/sunday-upgrademd

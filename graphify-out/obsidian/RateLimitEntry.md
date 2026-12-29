@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "Community 79"
+community: "WebhookReceiver"
 location: "L144"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_79
+  - community/WebhookReceiver
 ---
 
 # RateLimitEntry
@@ -20,4 +20,4 @@ tags:
 - [[Track rate limit state for a tool+agent combo.]] - `rationale_for` [EXTRACTED]
 - [[mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_79
+#graphify/code #graphify/INFERRED #community/WebhookReceiver

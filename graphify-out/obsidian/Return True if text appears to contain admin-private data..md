@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/privacy_policy.py"
 type: "rationale"
-community: "Community 55"
+community: "EgressFilterConfig"
 location: "L302"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/EgressFilterConfig
 ---
 
 # Return True if text appears to contain admin-private data.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.contains_private_data()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_55
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilterConfig

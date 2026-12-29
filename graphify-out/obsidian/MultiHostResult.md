@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "Community 572"
+community: "Implement gateway-level outbound information fil"
 location: "L125"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_572
+  - graphify/INFERRED
+  - community/Implement_gateway-level_outbound_information_fil
 ---
 
 # MultiHostResult
@@ -36,6 +36,5 @@ tags:
 - [[TestWrapperSubprocess]] - `uses` [INFERRED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
 - [[run_multi_host()]] - `references` [EXTRACTED]
-- [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_572
+#graphify/code #graphify/INFERRED #community/Implement_gateway-level_outbound_information_fil

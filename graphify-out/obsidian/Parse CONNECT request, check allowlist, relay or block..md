@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "rationale"
-community: "Community 1323"
+community: "Resources"
 location: "L250"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1323
+  - community/Resources
 ---
 
 # Parse CONNECT request, check allowlist, relay or block.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._process_connect()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1323
+#graphify/rationale #graphify/EXTRACTED #community/Resources

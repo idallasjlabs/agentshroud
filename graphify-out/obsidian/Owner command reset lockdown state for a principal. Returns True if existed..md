@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "rationale"
-community: "Community 226"
+community: ".mcp.json"
 location: "L353"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_226
+  - community/mcpjson
 ---
 
 # Owner command: reset lockdown state for a principal. Returns True if existed.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.reset()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_226
+#graphify/rationale #graphify/EXTRACTED #community/mcpjson

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 81"
+community: "scanner_integration.py"
 location: "L7851"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/scanner_integrationpy
 ---
 
 # Return TeamsConfig from app_state if available.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._teams_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_81
+#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy

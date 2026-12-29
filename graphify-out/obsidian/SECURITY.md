@@ -1,19 +1,17 @@
 ---
-source_file: "SECURITY.md"
+source_file: "docs/vault/02 - Modules/Web & Dashboard/api.py.md"
 type: "document"
-community: "Community 1283"
-location: "L1"
+community: "frame.sh"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1283
+  - community/framesh
 ---
 
-# SECURITY.md
+# Security
 
 ## Connections
-- [[AgentShroud™ Security Policy]] - `contains` [EXTRACTED]
-- [[CONTRIBUTING]] - `references` [EXTRACTED]
-- [[README_37]] - `references` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1283
+#graphify/document #graphify/EXTRACTED #community/framesh

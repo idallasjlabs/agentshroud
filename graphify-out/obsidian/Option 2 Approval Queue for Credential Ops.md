@@ -1,18 +1,17 @@
 ---
 source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
 type: "rationale"
-community: "Community 421"
+community: "Skill: Mindmap Architect (MM)"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_421
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # Option 2: Approval Queue for Credential Ops
 
 ## Connections
-- [[CREDENTIAL-SECURITY-POLICY]] - `references` [EXTRACTED]
-- [[Implementation Status]] - `contains` [EXTRACTED]
+- [[Implementation Status_1]] - `contains` [EXTRACTED]
 - [[Implementation Strategy_1]] - `contains` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_421
+#graphify/rationale #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

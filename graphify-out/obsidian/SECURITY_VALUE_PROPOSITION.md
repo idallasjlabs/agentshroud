@@ -1,23 +1,17 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION.md"
 type: "document"
-community: "Community 518"
+community: "AgentShroud Schema Documentation"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_518
+  - community/AgentShroud_Schema_Documentation
 ---
 
 # SECURITY_VALUE_PROPOSITION.md
 
 ## Connections
 - [[AgentShroud Security Value Proposition]] - `contains` [EXTRACTED]
-- [[AgentShroud Security Value Proposition - Revised]] - `contains` [EXTRACTED]
-- [[Approval Queue — Core Security Value]] - `references` [EXTRACTED]
-- [[MVP Recommendation (Option A)]] - `references` [EXTRACTED]
-- [[Multi-UserMulti-Tenant Threat Model (Reversal Driver)]] - `references` [EXTRACTED]
-- [[Read-Only Filesystem (Planned)]] - `references` [EXTRACTED]
-- [[Ultra-Conservative Credential Display Policy]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_518
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Schema_Documentation

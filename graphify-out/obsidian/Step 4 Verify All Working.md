@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/ICLOUD-SERVICES-SETUP.md"
 type: "document"
-community: "Community 256"
+community: "TestFileSandbox"
 location: "L415"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/TestFileSandbox
 ---
 
 # Step 4: Verify All Working
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[✅ Setup Checklist_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_256
+#graphify/document #graphify/EXTRACTED #community/TestFileSandbox

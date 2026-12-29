@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "Community 1201"
+community: "Skill: CI/CD Pipeline Advisor (CICD)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1201
+  - community/Skill_CI/CD_Pipeline_Advisor_CICD
 ---
 
 # Master Feature List (historical index)
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud Blue 1583f0]] - `references` [EXTRACTED]
 - [[Planning Docs Index (redteam, reviews, recovery, version buckets)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1201
+#graphify/document #graphify/EXTRACTED #community/Skill_CI/CD_Pipeline_Advisor_CICD

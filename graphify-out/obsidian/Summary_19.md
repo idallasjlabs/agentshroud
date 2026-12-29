@@ -1,17 +1,19 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/setup/TELEGRAM_GMAIL_SETUP.md"
 type: "document"
-community: "Community 2012"
-location: "L1053"
+community: "openclaw/workspace/jira_dev_ticket.py"
+location: "L339"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2012
+  - community/openclaw/workspace/jira_dev_ticketpy
 ---
 
 # Summary
 
 ## Connections
-- [[0.7.0 - 2026-02-25]] - `contains` [EXTRACTED]
+- [[Current Status_10]] - `contains` [EXTRACTED]
+- [[Quick Start Commands]] - `contains` [EXTRACTED]
+- [[Telegram & Gmail Integration Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2012
+#graphify/document #graphify/EXTRACTED #community/openclaw/workspace/jira_dev_ticketpy

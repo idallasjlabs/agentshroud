@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "Community 198"
+community: "A2APolicyEngine"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/A2APolicyEngine
 ---
 
 # OAuthFailure
 
 ## Connections
-- [[.__init__()_24]] - `method` [EXTRACTED]
+- [[.__init__()_21]] - `method` [EXTRACTED]
 - [[._profile()]] - `calls` [EXTRACTED]
 - [[._refuse_if_killed()]] - `calls` [EXTRACTED]
 - [[._vendor_of()]] - `calls` [EXTRACTED]
@@ -35,8 +35,5 @@ tags:
 - [[TokenService]] - `uses` [INFERRED]
 - [[VendorProfile_2]] - `uses` [INFERRED]
 - [[oauth_service.py]] - `contains` [EXTRACTED]
-- [[routes.py]] - `imports` [EXTRACTED]
-- [[test_edge_oauth.py]] - `imports` [EXTRACTED]
-- [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

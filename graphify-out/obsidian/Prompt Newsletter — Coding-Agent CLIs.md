@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt"
 type: "document"
-community: "Community 185"
+community: "Skill: UI Expert (UI)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Skill_UI_Expert_UI
 ---
 
 # Prompt: Newsletter — Coding-Agent CLIs
@@ -16,4 +16,4 @@ tags:
 - [[append_finding.py Finding-Append Script]] - `references` [EXTRACTED]
 - [[append_trend_log.py Trend-Log Append Script]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_185
+#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI

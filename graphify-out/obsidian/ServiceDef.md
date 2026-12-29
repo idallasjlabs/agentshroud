@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/compose_generator.py"
 type: "code"
-community: "Community 191"
+community: "Skill: UX Expert (UX)"
 location: "L24"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_191
+  - community/Skill_UX_Expert_UX
 ---
 
 # ServiceDef
@@ -31,6 +31,5 @@ tags:
 - [[compose_generator.py]] - `contains` [EXTRACTED]
 - [[generate_apple_script()]] - `references` [EXTRACTED]
 - [[generate_compose()]] - `references` [EXTRACTED]
-- [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_191
+#graphify/code #graphify/INFERRED #community/Skill_UX_Expert_UX

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "rationale"
-community: "Community 452"
+community: "background.js"
 location: "L276"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_452
+  - community/backgroundjs
 ---
 
 # Recent security/audit log entries.      Optional ``?bot=`` query parameter restr
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[logs_recent()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_452
+#graphify/rationale #graphify/EXTRACTED #community/backgroundjs

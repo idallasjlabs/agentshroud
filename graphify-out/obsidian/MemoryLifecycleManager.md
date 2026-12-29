@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # MemoryLifecycleManager
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_112]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_109]] - `method` [EXTRACTED]
 - [[._cleanup_old_actions()]] - `method` [EXTRACTED]
 - [[._cleanup_old_threats()]] - `method` [EXTRACTED]
 - [[.archive_file()]] - `method` [EXTRACTED]
@@ -44,9 +44,6 @@ tags:
 - [[TestMemorySecurityIntegration]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[memory_lifecycle.py]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

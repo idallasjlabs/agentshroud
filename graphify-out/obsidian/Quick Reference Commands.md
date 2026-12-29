@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/DEVICE_PAIRING.md"
 type: "document"
-community: "Community 426"
+community: "GSDE&G Development Master Checklist Skill"
 location: "L405"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_426
+  - community/GSDEG_Development_Master_Checklist_Skill
 ---
 
 # Quick Reference Commands
@@ -15,4 +15,4 @@ tags:
 - [[AgentShroud Device Pairing Management]] - `contains` [EXTRACTED]
 - [[System Instructions Credential Security (Ultra-Conservative)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_426
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist_Skill

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup-slack.md"
 type: "document"
-community: "Community 927"
+community: "openclaw/skills/i-browser/package.json"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_927
+  - community/openclaw/skills/i-browser/packagejson
 ---
 
 # Step 2: Enable Socket Mode
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Slack Channel Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_927
+#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-browser/packagejson

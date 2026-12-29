@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: "tests/startup_smoke/test_apply_patches.js"
 type: "code"
-community: "Community 2909"
-location: "L115"
+community: "is_rate_limited_post_retry()"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2909
+  - community/is_rate_limited_post_retry
 ---
 
-# Path
+# path
 
 ## Connections
-- [[.__init__()_26]] - `references` [EXTRACTED]
+- [[test_apply_patches.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2909
+#graphify/code #graphify/EXTRACTED #community/is_rate_limited_post_retry

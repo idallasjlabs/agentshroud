@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 456"
+community: "graphify Skill"
 location: "L5054"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_456
+  - community/graphify_Skill
 ---
 
 # Redacted caption replaces the original; binary part stays byte-identical.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_multipart_sanitized_caption_applied_binary_intact()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_456
+#graphify/rationale #graphify/EXTRACTED #community/graphify_Skill

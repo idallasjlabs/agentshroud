@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 309"
+community: "EgressApprovalQueue"
 location: "L593"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/EgressApprovalQueue
 ---
 
 # Pattern is in the OPERATIONAL category.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_category_is_operational()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_309
+#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue

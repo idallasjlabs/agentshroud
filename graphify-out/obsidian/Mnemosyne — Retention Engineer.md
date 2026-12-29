@@ -1,23 +1,17 @@
 ---
-source_file: ".agents/agents/mnemosyne.md"
-type: "document"
-community: "Community 1174"
-location: "L8"
+source_file: "docs/architecture/agentic-os.md"
+type: "concept"
+community: "CI test job (matrix ubuntu/macos x py3.11/3.13)"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1174
+  - community/CI_test_job_matrix_ubuntu/macos_x_py311/313
 ---
 
 # Mnemosyne — Retention Engineer
 
 ## Connections
-- [[Input Requirements_6]] - `contains` [EXTRACTED]
-- [[Output Format_8]] - `contains` [EXTRACTED]
-- [[Persona_4]] - `contains` [EXTRACTED]
-- [[Quality Checklist_5]] - `contains` [EXTRACTED]
-- [[Role_35]] - `contains` [EXTRACTED]
-- [[System Prompt_4]] - `contains` [EXTRACTED]
-- [[mnemosyne]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer]] - `shares_data_with` [EXTRACTED]
+- [[Oracle — Feedback Analyst]] - `shares_data_with` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1174
+#graphify/concept #graphify/EXTRACTED #community/CI_test_job_matrix_ubuntu/macos_x_py311/313

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "Community 26"
+community: "KillSwitchMonitor"
 location: "L173"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/KillSwitchMonitor
 ---
 
 # PIISanitizer
@@ -21,4 +21,4 @@ tags:
 - [[RouterConfig]] - `uses` [INFERRED]
 - [[sanitizer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

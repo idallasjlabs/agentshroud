@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-bs/README.md"
+source_file: "docs/api/README.md"
 type: "document"
-community: "Community 1412"
+community: "Obsidian Vault Export (opt-in --obsidian)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1412
+  - community/Obsidian_Vault_Export_opt-in_--obsidian
 ---
 
 # README.md
 
 ## Connections
-- [[Branding Specialist (BS)]] - `contains` [EXTRACTED]
+- [[API Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1412
+#graphify/document #graphify/EXTRACTED #community/Obsidian_Vault_Export_opt-in_--obsidian

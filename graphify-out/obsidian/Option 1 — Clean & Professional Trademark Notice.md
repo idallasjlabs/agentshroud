@@ -1,16 +1,13 @@
 ---
 source_file: "docs/project/legal/COMMUNICATION-TEMPLATES.md"
 type: "concept"
-community: "Community 1253"
+community: "Hermes — Podcast Production Orchestrator"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1253
+  - community/Hermes__Podcast_Production_Orchestrator
 ---
 
 # Option 1 — Clean & Professional Trademark Notice
 
-## Connections
-- [[COMMUNICATION-TEMPLATES]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_1253
+#graphify/concept #graphify/EXTRACTED #community/Hermes__Podcast_Production_Orchestrator

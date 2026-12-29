@@ -1,16 +1,13 @@
 ---
 source_file: "dashboard/README.md"
 type: "concept"
-community: "Community 480"
+community: "TestAuditStoreBotId"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_480
+  - community/TestAuditStoreBotId
 ---
 
 # MemoryViewer Component (MEMORY.md Browser)
 
-## Connections
-- [[README_40]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_480
+#graphify/concept #graphify/EXTRACTED #community/TestAuditStoreBotId

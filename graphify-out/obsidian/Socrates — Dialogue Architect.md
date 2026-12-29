@@ -1,28 +1,19 @@
 ---
-source_file: ".agents/agents/socrates.md"
-type: "document"
-community: "Community 577"
-location: "L8"
+source_file: "docs/architecture/agentic-os.md"
+type: "concept"
+community: "CI test job (matrix ubuntu/macos x py3.11/3.13)"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_577
+  - community/CI_test_job_matrix_ubuntu/macos_x_py311/313
 ---
 
 # Socrates — Dialogue Architect
 
 ## Connections
-- [[Dialogue Techniques]] - `contains` [EXTRACTED]
-- [[ElevenLabs v3 Audio Tags]] - `contains` [EXTRACTED]
-- [[Input Requirements_8]] - `contains` [EXTRACTED]
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines]] - `contains` [EXTRACTED]
-- [[Output Format_12]] - `contains` [EXTRACTED]
-- [[Persona_6]] - `contains` [EXTRACTED]
-- [[Quality Checklist_7]] - `contains` [EXTRACTED]
-- [[Role_37]] - `contains` [EXTRACTED]
-- [[Speaker Definitions]] - `contains` [EXTRACTED]
-- [[System Prompt_6]] - `contains` [EXTRACTED]
-- [[User Prompt Template_2]] - `contains` [EXTRACTED]
-- [[socrates]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect]] - `shares_data_with` [EXTRACTED]
+- [[Daedalus — Concept Illustrator]] - `shares_data_with` [EXTRACTED]
+- [[Hermes — Reference Verifier (podcast agent)]] - `shares_data_with` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor]] - `shares_data_with` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_577
+#graphify/concept #graphify/EXTRACTED #community/CI_test_job_matrix_ubuntu/macos_x_py311/313

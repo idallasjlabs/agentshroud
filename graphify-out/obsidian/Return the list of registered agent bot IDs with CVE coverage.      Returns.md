@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "rationale"
-community: "Community 37"
-location: "L19324"
+community: "Skill: Mindmap Architect (MM)"
+location: "L19339"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # Return the list of registered agent bot IDs with CVE coverage.      Returns:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[list_cve_agents()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_37
+#graphify/rationale #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "code"
-community: "Community 34"
+community: "TestCollaboratorPromptClassifiers"
 location: "L69"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_34
+  - community/TestCollaboratorPromptClassifiers
 ---
 
 # PIIHitSeverity
@@ -28,6 +28,5 @@ tags:
 - [[TestToolResultPIIReport]] - `uses` [INFERRED]
 - [[_FakeRecognizerResult]] - `uses` [INFERRED]
 - [[differential_pii_detector.py]] - `contains` [EXTRACTED]
-- [[test_differential_pii_detector.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_34
+#graphify/code #graphify/INFERRED #community/TestCollaboratorPromptClassifiers

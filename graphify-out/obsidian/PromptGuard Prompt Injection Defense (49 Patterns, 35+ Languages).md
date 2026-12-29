@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-inventory.md"
 type: "concept"
-community: "Community 1084"
+community: "docker-cleanup.sh"
 location: "Module 1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1084
+  - community/docker-cleanupsh
 ---
 
 # PromptGuard: Prompt Injection Defense (49 Patterns, 35+ Languages)
@@ -18,4 +18,4 @@ tags:
 - [[Red Team Assessment v1.2.0]] - `references` [EXTRACTED]
 - [[SecurityPipeline Central InboundOutbound Module Orchestrator]] - `calls` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1084
+#graphify/concept #graphify/EXTRACTED #community/docker-cleanupsh

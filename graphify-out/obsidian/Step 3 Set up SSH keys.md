@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ssh-configuration.md"
 type: "document"
-community: "Community 1001"
+community: "v0.8.0 \"Watchtower\" — Security Fixes + Module Wi"
 location: "L109"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1001
+  - community/v080_Watchtower__Security_Fixes__Module_Wi
 ---
 
 # Step 3: Set up SSH keys
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[How to Add a New Trusted Host]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1001
+#graphify/document #graphify/EXTRACTED #community/v080_Watchtower__Security_Fixes__Module_Wi

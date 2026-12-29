@@ -1,16 +1,13 @@
 ---
 source_file: "docs/project/legal/USPTO-APPLICATION.md"
 type: "concept"
-community: "Community 428"
+community: "→ {\"site\": \"site1\", \"test_mode\": True, \"output_p"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_428
+  - community/_site_site1_test_mode_True_output_p
 ---
 
 # TEAS Plus Filing Process
 
-## Connections
-- [[USPTO-APPLICATION]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_428
+#graphify/concept #graphify/EXTRACTED #community/_site_site1_test_mode_True_output_p

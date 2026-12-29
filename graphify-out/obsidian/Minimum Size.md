@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1491"
+community: "i-hermes README (Podcast Production Orchestrator"
 location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1491
+  - community/i-hermes_README_Podcast_Production_Orchestrator
 ---
 
 # Minimum Size
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Logo Usage_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1491
+#graphify/document #graphify/EXTRACTED #community/i-hermes_README_Podcast_Production_Orchestrator

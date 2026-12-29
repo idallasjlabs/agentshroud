@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "document"
-community: "Community 441"
+community: "TestAlertDispatcher"
 location: "L151"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_441
+  - community/TestAlertDispatcher
 ---
 
 # Technical Abbreviations
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Glossary]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_441
+#graphify/document #graphify/EXTRACTED #community/TestAlertDispatcher

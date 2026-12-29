@@ -1,12 +1,12 @@
 ---
 source_file: "branding/typography/typography.md"
 type: "document"
-community: "Community 1944"
+community: "Required: ≥ 4.5 for text, ≥ 3.0 for UI elements"
 location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1944
+  - community/Required__45_for_text__30_for_UI_elements
 ---
 
 # Print
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Platform-Specific]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1944
+#graphify/document #graphify/EXTRACTED #community/Required__45_for_text__30_for_UI_elements

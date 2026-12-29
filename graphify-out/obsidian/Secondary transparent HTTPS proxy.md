@@ -1,12 +1,12 @@
 ---
 source_file: "docker/DOCKER-VPN-NETWORKING.md"
 type: "document"
-community: "Community 1235"
+community: "TestRecommendedConfig"
 location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1235
+  - community/TestRecommendedConfig
 ---
 
 # Secondary: transparent HTTPS proxy
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Root Cause_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1235
+#graphify/document #graphify/EXTRACTED #community/TestRecommendedConfig

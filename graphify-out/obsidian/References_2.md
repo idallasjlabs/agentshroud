@@ -1,17 +1,17 @@
 ---
-source_file: "docs/governance/AGENT_ROLES.md"
+source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "Community 612"
-location: "L81"
+community: "AgentShroud v0.7.0 Enforcement Audit Results"
+location: "L329"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_612
+  - community/AgentShroud_v070_Enforcement_Audit_Results
 ---
 
 # References
 
 ## Connections
-- [[Multi-Agent Role Matrix]] - `contains` [EXTRACTED]
+- [[AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_612
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v070_Enforcement_Audit_Results

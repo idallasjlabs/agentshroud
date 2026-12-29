@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 917"
+community: "Daedalus — Concept Illustrator"
 location: "L352"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_917
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Step 6: Deploy AgentShroud
@@ -17,4 +17,4 @@ tags:
 - [[Production with Restart Policy]] - `contains` [EXTRACTED]
 - [[Step-by-Step Installation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_917
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

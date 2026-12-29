@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "Community 485"
+community: "TestObservatoryMode"
 location: "L28"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_485
+  - community/TestObservatoryMode
 ---
 
 # SessionExpired
@@ -23,4 +23,4 @@ tags:
 - [[TestSessionValidation]] - `uses` [INFERRED]
 - [[session_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_485
+#graphify/code #graphify/INFERRED #community/TestObservatoryMode

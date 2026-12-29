@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/IMESSAGE_STATUS.md"
 type: "document"
-community: "Community 1064"
+community: "docker/scripts/security-scan.sh"
 location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1064
+  - community/docker/scripts/security-scansh
 ---
 
 # Option 1: Grant Permissions (NOT RECOMMENDED - Won't Work from Container)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Solutions]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1064
+#graphify/document #graphify/EXTRACTED #community/docker/scripts/security-scansh

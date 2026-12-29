@@ -1,16 +1,13 @@
 ---
 source_file: "docker/config/hermes/SOUL.md"
 type: "concept"
-community: "Community 647"
+community: "Skill: Data Validation (DATA-VAL)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_647
+  - community/Skill_Data_Validation_DATA-VAL
 ---
 
 # PII Sanitizer
 
-## Connections
-- [[SOUL_2]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_647
+#graphify/concept #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL

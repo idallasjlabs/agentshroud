@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/sunday-upgrade.sh"
+source_file: "gateway/security/collaborator_tracker.py"
 type: "code"
-community: "Community 1569"
-location: "L48"
+community: "KeyVault"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1569
+  - community/KeyVault
 ---
 
-# PATH
+# Path
 
 ## Connections
-- [[sunday-upgrade.sh]] - `defines` [EXTRACTED]
+- [[.__init__()_75]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1569
+#graphify/code #graphify/EXTRACTED #community/KeyVault

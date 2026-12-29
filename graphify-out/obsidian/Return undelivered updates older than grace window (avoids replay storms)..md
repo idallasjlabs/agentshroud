@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_replay.py"
 type: "rationale"
-community: "Community 121"
+community: "test_scanner_integration.py"
 location: "L119"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/test_scanner_integrationpy
 ---
 
 # Return undelivered updates older than grace window (avoids replay storms).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.pull_undelivered()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_121
+#graphify/rationale #graphify/EXTRACTED #community/test_scanner_integrationpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_asb_ephemeral_perms.py"
 type: "code"
-community: "Community 1550"
+community: "hermes/skills/i-architecture-review/SKILL.md"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1550
+  - community/hermes/skills/i-architecture-review/SKILLmd
 ---
 
 # Path
@@ -17,4 +17,4 @@ tags:
 - [[_run_lock()]] - `references` [EXTRACTED]
 - [[_seed()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1550
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-architecture-review/SKILLmd

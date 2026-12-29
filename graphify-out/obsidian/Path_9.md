@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/peer-review.sh"
+source_file: "gateway/security/audit_store.py"
 type: "code"
-community: "Community 1437"
-location: "L21"
+community: "SessionManager"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1437
+  - community/SessionManager
 ---
 
-# PATH
+# Path
 
 ## Connections
-- [[peer-review.sh]] - `defines` [EXTRACTED]
+- [[.__init__()_71]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1437
+#graphify/code #graphify/EXTRACTED #community/SessionManager

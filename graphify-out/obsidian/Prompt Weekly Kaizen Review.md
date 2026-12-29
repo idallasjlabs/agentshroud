@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/weekly-kaizen-review.txt"
 type: "document"
-community: "Community 1144"
+community: "TestSpawnAuthorization"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1144
+  - community/TestSpawnAuthorization
 ---
 
 # Prompt: Weekly Kaizen Review
@@ -14,4 +14,4 @@ tags:
 - [[SHIPPED  FRICTION  IMPROVE Retrospective Format]] - `implements` [EXTRACTED]
 - [[Telegram Formatting Rule (bold only, no headers or tables)]] - `implements` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1144
+#graphify/document #graphify/EXTRACTED #community/TestSpawnAuthorization

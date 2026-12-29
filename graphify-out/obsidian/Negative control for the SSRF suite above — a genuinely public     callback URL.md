@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_integration.py"
 type: "rationale"
-community: "Community 1608"
+community: "AgentShroud™ README"
 location: "L257"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1608
+  - community/AgentShroud_README
 ---
 
 # Negative control for the SSRF suite above — a genuinely public     callback URL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_legitimate_callback_url_is_forwarded_over_real_http()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1608
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_README

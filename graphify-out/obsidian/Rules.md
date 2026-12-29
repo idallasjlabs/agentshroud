@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-bs.md"
+source_file: "docker/bot-capabilities.md"
 type: "document"
-community: "Community 530"
-location: "L26"
+community: "SECTION 3: DRAWINGS"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_530
+  - community/SECTION_3_DRAWINGS
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Branding Specialist (BS)]] - `contains` [EXTRACTED]
+- [[Trademark Statements]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_530
+#graphify/document #graphify/EXTRACTED #community/SECTION_3_DRAWINGS

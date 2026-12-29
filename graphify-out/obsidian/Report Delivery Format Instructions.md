@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/cron/templates/html-report-instructions.md"
 type: "document"
-community: "Community 536"
+community: ".process_tool_call()"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_536
+  - community/process_tool_call
 ---
 
 # Report Delivery Format Instructions
@@ -27,4 +27,4 @@ tags:
 - [[Source Verification Policy (MANDATORY)]] - `contains` [EXTRACTED]
 - [[html-report-instructions]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_536
+#graphify/document #graphify/EXTRACTED #community/process_tool_call

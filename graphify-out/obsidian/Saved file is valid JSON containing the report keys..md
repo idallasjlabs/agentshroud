@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "rationale"
-community: "Community 277"
+community: "Step-by-Step Installation"
 location: "L279"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Step-by-Step_Installation
 ---
 
 # Saved file is valid JSON containing the report keys.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_report_content_persisted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_277
+#graphify/rationale #graphify/EXTRACTED #community/Step-by-Step_Installation

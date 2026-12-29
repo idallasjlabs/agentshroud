@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/config.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/web_config.py.md"
 type: "document"
-community: "Community 912"
-location: "L66"
+community: "Required: ≥ 4.5 for text, ≥ 3.0 for UI elements"
+location: "L69"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_912
+  - community/Required__45_for_text__30_for_UI_elements
 ---
 
 # Related
 
 ## Connections
-- [[config.py_3]] - `contains` [EXTRACTED]
+- [[web_config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_912
+#graphify/document #graphify/EXTRACTED #community/Required__45_for_text__30_for_UI_elements

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 38"
+community: "Production Safety Checklist (SKILL)"
 location: "L51"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_38
+  - graphify/INFERRED
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # RouterConfig
@@ -54,29 +54,18 @@ tags:
 - [[TestSSHWriteFileLedgerAudit]] - `uses` [INFERRED]
 - [[TestSSHWriteFileShellMetacharacterContentRoundTrip]] - `uses` [INFERRED]
 - [[config.py]] - `contains` [EXTRACTED]
-- [[conftest.py]] - `imports` [EXTRACTED]
 - [[full_pipeline_config()]] - `calls` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[router()_2]] - `calls` [EXTRACTED]
 - [[router()_3]] - `calls` [EXTRACTED]
-- [[router.py]] - `imports` [EXTRACTED]
 - [[router_config()]] - `calls` [EXTRACTED]
 - [[test_config()]] - `calls` [EXTRACTED]
 - [[test_config()_1]] - `calls` [EXTRACTED]
-- [[test_config.py]] - `imports` [EXTRACTED]
-- [[test_config_validation.py]] - `imports` [EXTRACTED]
 - [[test_config_with_ssh()]] - `calls` [EXTRACTED]
 - [[test_config_with_ssh()_1]] - `calls` [EXTRACTED]
 - [[test_hermes_and_openclaw_coexist()]] - `calls` [EXTRACTED]
-- [[test_mcp_result_endpoint.py]] - `imports` [EXTRACTED]
 - [[test_resolves_hermes_target()]] - `calls` [EXTRACTED]
-- [[test_router.py]] - `imports` [EXTRACTED]
 - [[test_router_config_accepts_docker_service_hostname()]] - `calls` [EXTRACTED]
 - [[test_router_config_accepts_hermes_hostname()]] - `calls` [EXTRACTED]
-- [[test_router_openai_translation.py]] - `imports` [EXTRACTED]
-- [[test_router_streaming.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/INFERRED #community/Production_Safety_Checklist_SKILL

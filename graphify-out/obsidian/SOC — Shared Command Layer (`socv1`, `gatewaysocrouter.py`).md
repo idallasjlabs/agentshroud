@@ -1,12 +1,12 @@
 ---
 source_file: "docs/api/api-reference.md"
 type: "document"
-community: "Community 1135"
+community: "What is the symptom?"
 location: "L91"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1135
+  - community/What_is_the_symptom
 ---
 
 # SOC — Shared Command Layer (`/soc/v1/*`, `gateway/soc/router.py`)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Route map (by router)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1135
+#graphify/document #graphify/EXTRACTED #community/What_is_the_symptom

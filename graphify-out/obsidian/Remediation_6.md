@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/05-credential-isolation.md"
 type: "document"
-community: "Community 818"
+community: "Mnemosyne — Retention Engineer"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_818
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Remediation
@@ -22,4 +22,4 @@ tags:
 - [[Step 7 Add credential leak detection to egress filtering]] - `contains` [EXTRACTED]
 - [[Step 8 Verify no credentials remain in agent container]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_818
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

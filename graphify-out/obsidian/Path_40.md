@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "Community 877"
+community: "Implement gateway-level outbound information fil"
 location: "L324"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_877
+  - community/Implement_gateway-level_outbound_information_fil
 ---
 
 # Path
@@ -18,4 +18,4 @@ tags:
 - [[_run_wrapper()]] - `references` [EXTRACTED]
 - [[_write_exec()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_877
+#graphify/code #graphify/INFERRED #community/Implement_gateway-level_outbound_information_fil

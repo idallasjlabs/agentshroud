@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/SETUP_API_KEYS.md"
 type: "document"
-community: "Community 288"
+community: "test_jira_weekly_review.py"
 location: "L94"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/test_jira_weekly_reviewpy
 ---
 
 # Option B: Via Command Line
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Step 3 Configure API Keys in OpenClaw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_288
+#graphify/document #graphify/EXTRACTED #community/test_jira_weekly_reviewpy

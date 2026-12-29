@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md"
 type: "document"
-community: "Community 1720"
+community: "Performance Baseline v1.0.0"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1720
+  - community/Performance_Baseline_v100
 ---
 
 # POST_FABLE5_TASK_DELEGATION.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Post-fable-5 Task Delegation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1720
+#graphify/document #graphify/EXTRACTED #community/Performance_Baseline_v100

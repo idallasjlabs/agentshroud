@@ -1,18 +1,18 @@
 ---
 source_file: "scripts/export-telegram-history.py"
 type: "code"
-community: "Community 2050"
+community: "check_upstream_cves()"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2050
+  - community/check_upstream_cves
 ---
 
 # Path
 
 ## Connections
 - [[export()]] - `references` [EXTRACTED]
-- [[main()_22]] - `calls` [EXTRACTED]
+- [[main()_19]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2050
+#graphify/code #graphify/EXTRACTED #community/check_upstream_cves

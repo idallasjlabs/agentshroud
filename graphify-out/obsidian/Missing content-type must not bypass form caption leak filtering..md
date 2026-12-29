@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2283"
+community: "GroupRoleResolver"
 location: "L1917"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2283
+  - community/GroupRoleResolver
 ---
 
 # Missing content-type must not bypass form caption leak filtering.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_urlencoded_without_content_type_caption_is_still_filtered()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2283
+#graphify/rationale #graphify/EXTRACTED #community/GroupRoleResolver

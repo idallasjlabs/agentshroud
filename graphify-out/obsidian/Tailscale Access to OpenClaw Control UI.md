@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/TAILSCALE_SETUP.md"
 type: "document"
-community: "Community 1228"
+community: "1. Accomplishments This Phase"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1228
+  - community/1_Accomplishments_This_Phase
 ---
 
 # Tailscale Access to OpenClaw Control UI
@@ -20,4 +20,4 @@ tags:
 - [[Tailscale ACLs (Recommended)]] - `contains` [EXTRACTED]
 - [[Verification_19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1228
+#graphify/document #graphify/EXTRACTED #community/1_Accomplishments_This_Phase

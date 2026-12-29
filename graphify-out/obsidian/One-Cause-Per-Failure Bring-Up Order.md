@@ -1,11 +1,11 @@
 ---
 source_file: "firmware/voice-terminal/SETUP.md"
 type: "rationale"
-community: "Community 616"
+community: "_get_gmail_app_password()"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_616
+  - community/_get_gmail_app_password
 ---
 
 # One-Cause-Per-Failure Bring-Up Order
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Governed Voice Path (device to gateway to Hermes)]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_616
+#graphify/rationale #graphify/EXTRACTED #community/_get_gmail_app_password

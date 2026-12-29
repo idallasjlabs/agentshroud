@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "Community 442"
+community: "TestSplitForSpeech"
 location: "L626"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_442
+  - community/TestSplitForSpeech
 ---
 
 # Quarterly
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[🔄 Maintenance Requirements]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_442
+#graphify/document #graphify/EXTRACTED #community/TestSplitForSpeech

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/01 - Architecture/Startup Sequence.md"
 type: "document"
-community: "Community 860"
+community: "TestGroupMemoryNamespaceIsolation"
 location: "L137"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_860
+  - community/TestGroupMemoryNamespaceIsolation
 ---
 
 # Startup Indicators
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Startup Sequence_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_860
+#graphify/document #graphify/EXTRACTED #community/TestGroupMemoryNamespaceIsolation

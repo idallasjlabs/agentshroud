@@ -1,12 +1,12 @@
 ---
 source_file: "INCIDENT-2026-10-16-conduit-and-stability.md"
 type: "document"
-community: "Community 888"
+community: "Error Index.md"
 location: "L151"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_888
+  - community/Error_Indexmd
 ---
 
 # Second half (06:00–07:35 EDT): the real cause of "no replies in Telegram"
@@ -20,4 +20,4 @@ tags:
 - [[Still open (unchanged)]] - `contains` [EXTRACTED]
 - [[Telegram token findings (corrections included)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_888
+#graphify/document #graphify/EXTRACTED #community/Error_Indexmd

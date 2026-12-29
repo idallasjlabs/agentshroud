@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "Community 19"
+community: "The 8D Investigation Process"
 location: "L62"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/The_8D_Investigation_Process
 ---
 
 # PIISanitizer
@@ -17,4 +17,4 @@ tags:
 - [[PIISanitizer]] - `uses` [INFERRED]
 - [[RedactionResult]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/The_8D_Investigation_Process

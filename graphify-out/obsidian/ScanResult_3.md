@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/scan.py"
 type: "code"
-community: "Community 87"
+community: "IEC 62443 Compliance Matrix — AgentShroud"
 location: "L59"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_87
+  - community/IEC_62443_Compliance_Matrix__AgentShroud
 ---
 
 # ScanResult
@@ -18,4 +18,4 @@ tags:
 - [[SkillsManifest]] - `uses` [INFERRED]
 - [[_print_findings()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_87
+#graphify/code #graphify/INFERRED #community/IEC_62443_Compliance_Matrix__AgentShroud

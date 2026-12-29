@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "Community 272"
+community: "ControlCenter"
 location: "L696"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/ControlCenter
 ---
 
 # Return latest Falco alert summary from the local alert directory.      CC-20: If
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_falco_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_272
+#graphify/rationale #graphify/EXTRACTED #community/ControlCenter

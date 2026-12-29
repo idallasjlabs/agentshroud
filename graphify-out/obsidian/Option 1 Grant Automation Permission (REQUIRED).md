@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/IMESSAGE_FIX.md"
 type: "document"
-community: "Community 1077"
+community: "8. Performance & Testing"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1077
+  - community/8_Performance__Testing
 ---
 
 # Option 1: Grant Automation Permission (REQUIRED)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[The Fix]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1077
+#graphify/document #graphify/EXTRACTED #community/8_Performance__Testing

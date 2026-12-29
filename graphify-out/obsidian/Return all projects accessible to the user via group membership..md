@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "rationale"
-community: "Community 95"
+community: "TestPathIsolationManager"
 location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/TestPathIsolationManager
 ---
 
 # Return all projects accessible to the user via group membership.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_user_projects()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_95
+#graphify/rationale #graphify/EXTRACTED #community/TestPathIsolationManager

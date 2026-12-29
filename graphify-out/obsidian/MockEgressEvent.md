@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "code"
-community: "Community 714"
+community: "RBACConfig"
 location: "L46"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_714
+  - community/RBACConfig
 ---
 
 # MockEgressEvent
 
 ## Connections
-- [[.__init__()_228]] - `method` [EXTRACTED]
+- [[.__init__()_225]] - `method` [EXTRACTED]
 - [[ProxyAction]] - `uses` [INFERRED]
 - [[WebProxy_1]] - `uses` [INFERRED]
 - [[WebProxyResult]] - `uses` [INFERRED]
 - [[test_web_proxy_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_714
+#graphify/code #graphify/INFERRED #community/RBACConfig

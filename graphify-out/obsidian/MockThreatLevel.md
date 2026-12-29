@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "code"
-community: "Community 714"
+community: "RBACConfig"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_714
+  - community/RBACConfig
 ---
 
 # MockThreatLevel
@@ -18,4 +18,4 @@ tags:
 - [[WebProxyResult]] - `uses` [INFERRED]
 - [[test_web_proxy_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_714
+#graphify/code #graphify/INFERRED #community/RBACConfig

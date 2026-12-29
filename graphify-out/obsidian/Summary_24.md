@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "scripts/cve-registry-manual-review.md"
 type: "document"
-community: "Community 487"
-location: "L1213"
+community: "--watch debounce avoids per-file rebuild storms"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_487
+  - community/--watch_debounce_avoids_per-file_rebuild_storms
 ---
 
 # Summary
 
 ## Connections
-- [[0.1.0 - 2026-02-16]] - `contains` [EXTRACTED]
+- [[CVE Registry — Manual Review List]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_487
+#graphify/document #graphify/EXTRACTED #community/--watch_debounce_avoids_per-file_rebuild_storms

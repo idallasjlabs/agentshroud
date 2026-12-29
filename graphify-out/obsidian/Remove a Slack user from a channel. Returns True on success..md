@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/slack_proxy.py"
 type: "rationale"
-community: "Community 15"
+community: "10. Troubleshooting"
 location: "L485"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/10_Troubleshooting
 ---
 
 # Remove a Slack user from a channel. Returns True on success.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.kick_channel_member()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_15
+#graphify/rationale #graphify/EXTRACTED #community/10_Troubleshooting

@@ -1,19 +1,17 @@
 ---
 source_file: "docs/project/SYSTEM_STATUS.md"
 type: "document"
-community: "Community 925"
+community: "Docker Volumes"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_925
+  - community/Docker_Volumes
 ---
 
 # SYSTEM_STATUS.md
 
 ## Connections
 - [[AgentShroud System Status Report]] - `contains` [EXTRACTED]
-- [[Anthropic API Credits Exhausted Blocker]] - `references` [EXTRACTED]
-- [[iMessage Automation Permission Blocker]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_925
+#graphify/document #graphify/EXTRACTED #community/Docker_Volumes

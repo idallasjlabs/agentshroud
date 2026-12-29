@@ -1,17 +1,16 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "concept"
-community: "Community 507"
+community: "Skill Creation Process"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/Community_507
+  - graphify/INFERRED
+  - community/Skill_Creation_Process
 ---
 
 # Prompt Injection Defense (Ensemble of 20+ Patterns)
 
 ## Connections
 - [[ToolHijacker Attack]] - `conceptually_related_to` [INFERRED]
-- [[agentshroud-ieee-paper]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_507
+#graphify/concept #graphify/INFERRED #community/Skill_Creation_Process

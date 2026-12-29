@@ -1,12 +1,12 @@
 ---
 source_file: "docs/compliance/soc2-attestation-path.md"
 type: "document"
-community: "Community 642"
+community: "AgentShroud Security Assessment — v0.8.0"
 location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_642
+  - community/AgentShroud_Security_Assessment__v080
 ---
 
 # Recommendation
@@ -19,4 +19,4 @@ tags:
 - [[Phase Review P0 — Core Pipeline Wiring]] - `contains` [EXTRACTED]
 - [[SOC 2 Type II — Attestation Path & GoNo-Go Scoping]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_642
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Assessment__v080

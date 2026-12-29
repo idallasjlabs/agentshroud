@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 100"
+community: "TrustManager"
 location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/TrustManager
 ---
 
 # Request
@@ -49,4 +49,4 @@ tags:
 - [[slack_api_proxy()]] - `references` [EXTRACTED]
 - [[telegram_api_proxy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/TrustManager

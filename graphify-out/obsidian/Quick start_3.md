@@ -1,17 +1,20 @@
 ---
-source_file: "skills/openclaw/summarize/SKILL.md"
+source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 1238"
+community: "test_hermes_model_resolver.py"
 location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1238
+  - community/test_hermes_model_resolverpy
 ---
 
-# Quick start
+# Quick Start
 
 ## Connections
-- [[Summarize]] - `contains` [EXTRACTED]
+- [[1. Verify Installation]] - `contains` [EXTRACTED]
+- [[2. Configure Allowlist]] - `contains` [EXTRACTED]
+- [[3. Test Navigation]] - `contains` [EXTRACTED]
+- [[SecureBrowser Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1238
+#graphify/document #graphify/EXTRACTED #community/test_hermes_model_resolverpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "Community 1252"
+community: "test_soc_router_coverage.py"
 location: "L577"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1252
+  - community/test_soc_router_coveragepy
 ---
 
 # Return tools explicitly denied for this user.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_denied_tools()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1252
+#graphify/rationale #graphify/EXTRACTED #community/test_soc_router_coveragepy

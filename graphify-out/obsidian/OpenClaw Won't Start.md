@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/OPENCLAW_SETUP.md"
 type: "document"
-community: "Community 179"
+community: "A2AGovernanceProxy"
 location: "L358"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/A2AGovernanceProxy
 ---
 
 # OpenClaw Won't Start
 
 ## Connections
-- [[Troubleshooting_49]] - `contains` [EXTRACTED]
+- [[Troubleshooting_16]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_179
+#graphify/document #graphify/EXTRACTED #community/A2AGovernanceProxy

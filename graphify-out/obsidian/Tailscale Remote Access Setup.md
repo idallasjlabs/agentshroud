@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/TAILSCALE_COMMANDS.md"
 type: "document"
-community: "Community 1022"
+community: "AgentShroud v1.2.0 — Red Team Assessment"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1022
+  - community/AgentShroud_v120__Red_Team_Assessment
 ---
 
 # Tailscale Remote Access Setup
@@ -20,4 +20,4 @@ tags:
 - [[TAILSCALE_COMMANDS]] - `contains` [EXTRACTED]
 - [[Verify Tailscale Serve Status]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1022
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v120__Red_Team_Assessment

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md"
 type: "document"
-community: "Community 1275"
+community: "Owner vs Bot Telegram Identity Separation"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1275
+  - community/Owner_vs_Bot_Telegram_Identity_Separation
 ---
 
 # OPENCLAW_DISABLE_HOST_FILESYSTEM
@@ -19,4 +19,4 @@ tags:
 - [[Set In_3]] - `contains` [EXTRACTED]
 - [[Value_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1275
+#graphify/document #graphify/EXTRACTED #community/Owner_vs_Bot_Telegram_Identity_Separation

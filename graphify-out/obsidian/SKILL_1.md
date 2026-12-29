@@ -1,18 +1,17 @@
 ---
-source_file: ".agents/skills/athena/SKILL.md"
+source_file: "skills/custom/agentshroud-redteam/SKILL.md"
 type: "document"
-community: "Community 940"
+community: "Detailed Profiles"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_940
+  - community/Detailed_Profiles
 ---
 
 # SKILL.md
 
 ## Connections
-- [[description of what this does_1]] - `contains` [EXTRACTED]
-- [[Athena — Knowledge Distiller_2]] - `contains` [EXTRACTED]
+- [[AgentShroud Red Team Adversarial Tester]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_940
+#graphify/document #graphify/EXTRACTED #community/Detailed_Profiles

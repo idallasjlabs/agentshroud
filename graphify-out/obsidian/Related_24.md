@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/pipeline.py.md"
 type: "document"
-community: "Community 761"
-location: "L72"
+community: "test_sanitizer.py"
+location: "L345"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_761
+  - community/test_sanitizerpy
 ---
 
 # Related
 
 ## Connections
-- [[web_content_scanner.py_2]] - `contains` [EXTRACTED]
+- [[pipeline.py — Security Pipeline]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_761
+#graphify/document #graphify/EXTRACTED #community/test_sanitizerpy

@@ -1,17 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Community 482"
+community: "TestLoadLatestJson"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_482
+  - community/TestLoadLatestJson
 ---
 
 # PII (Personally Identifiable Information)
 
-## Connections
-- [[AgentShroud Security Architecture]] - `references` [EXTRACTED]
-- [[HERMES_SETUP]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_482
+#graphify/concept #graphify/EXTRACTED #community/TestLoadLatestJson

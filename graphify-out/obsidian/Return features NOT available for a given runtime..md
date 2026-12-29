@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/security.py"
 type: "rationale"
-community: "Community 279"
+community: "AgentShroud v0.9.0 — Human Interface Testing Gui"
 location: "L135"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/AgentShroud_v090__Human_Interface_Testing_Gui
 ---
 
 # Return features NOT available for a given runtime.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_missing_features()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_279
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_v090__Human_Interface_Testing_Gui

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "rationale"
-community: "Community 1323"
+community: "Resources"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1323
+  - community/Resources
 ---
 
 # Resolve source IP to a bot_id; lazily extends registry via DNS.          The sta
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._agent_id_for_peer()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1323
+#graphify/rationale #graphify/EXTRACTED #community/Resources

@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/browser-fetch/browser-fetch.js"
+source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 1359"
-location: "L8"
+community: "BaseModel"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1359
+  - community/BaseModel
 ---
 
-# path
+# PATH
 
 ## Connections
-- [[browser-fetch.js]] - `contains` [EXTRACTED]
+- [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1359
+#graphify/code #graphify/EXTRACTED #community/BaseModel
