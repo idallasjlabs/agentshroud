@@ -1,22 +1,17 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: "docs/security/SECURITY_SCRIPTS_REFERENCE.md"
 type: "document"
-community: "Community 260"
-location: "L229"
+community: "Container Security Policy — AgentShroud"
+location: "L304"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/Container_Security_Policy__AgentShroud
 ---
 
 # Best Practices
 
 ## Connections
-- [[1. Always Specify Risk Level]] - `contains` [EXTRACTED]
-- [[2. Use Allowlisting Liberally]] - `contains` [EXTRACTED]
-- [[3. Take Screenshots for Audit Trail]] - `contains` [EXTRACTED]
-- [[4. Handle CAPTCHAs Gracefully]] - `contains` [EXTRACTED]
-- [[5. Never Extract Credentials]] - `contains` [EXTRACTED]
-- [[Browser — Secure Browser Automation]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Scripts Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_260
+#graphify/document #graphify/EXTRACTED #community/Container_Security_Policy__AgentShroud

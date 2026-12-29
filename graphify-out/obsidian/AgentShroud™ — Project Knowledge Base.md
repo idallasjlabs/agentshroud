@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md"
 type: "document"
-community: "Community 284"
+community: ".analyze_tool_call()"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/analyze_tool_call
 ---
 
 # AgentShroud™ — Project Knowledge Base
@@ -22,4 +22,4 @@ tags:
 - [[What Is AgentShroud]] - `contains` [EXTRACTED]
 - [[Why AgentShroud Exists]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_284
+#graphify/document #graphify/EXTRACTED #community/analyze_tool_call

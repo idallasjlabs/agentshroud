@@ -1,18 +1,18 @@
 ---
 source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "Community 442"
+community: "TestSplitForSpeech"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_442
+  - community/TestSplitForSpeech
 ---
 
 # AgentShroud Prerequisites
 
 ## Connections
-- [[Overview_15]] - `contains` [EXTRACTED]
+- [[Overview_6]] - `contains` [EXTRACTED]
 - [[PREREQUISITES]] - `contains` [EXTRACTED]
 - [[✅ Setup Checklist]] - `contains` [EXTRACTED]
 - [[✅ Your Current Setup Status]] - `contains` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[🗂️ File Structure]] - `contains` [EXTRACTED]
 - [[🚀 Quick Start Command]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_442
+#graphify/document #graphify/EXTRACTED #community/TestSplitForSpeech

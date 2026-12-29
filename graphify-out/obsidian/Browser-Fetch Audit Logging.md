@@ -1,16 +1,13 @@
 ---
 source_file: "docs/reference/BROWSER_FETCH_SKILL.md"
 type: "concept"
-community: "Community 1473"
+community: "quick-setup.sh script"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1473
+  - community/quick-setupsh_script
 ---
 
 # Browser-Fetch Audit Logging
 
-## Connections
-- [[BROWSER_FETCH_SKILL]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_1473
+#graphify/concept #graphify/EXTRACTED #community/quick-setupsh_script

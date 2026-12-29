@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/killswitch_config.py"
 type: "code"
-community: "Community 423"
+community: "URLAnalyzer"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/URLAnalyzer
 ---
 
 # Any
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.to_dict()_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_423
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

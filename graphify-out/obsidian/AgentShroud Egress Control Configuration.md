@@ -1,11 +1,11 @@
 ---
 source_file: "examples/egress-config.yml"
 type: "document"
-community: "Community 1736"
+community: "AgentShroud Logo on Dark Background"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1736
+  - community/AgentShroud_Logo_on_Dark_Background
 ---
 
 # AgentShroud Egress Control Configuration
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Default Monitor-Mode Egress Rationale]] - `rationale_for` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1736
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Logo_on_Dark_Background

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/user-guide.md"
 type: "concept"
-community: "Community 1217"
+community: "SubagentMonitor._log_event"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_1217
+  - community/SubagentMonitor_log_event
 ---
 
 # Approval Request Workflow (user-facing)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SSH Auto-Approve Commands]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_1217
+#graphify/concept #graphify/INFERRED #community/SubagentMonitor_log_event

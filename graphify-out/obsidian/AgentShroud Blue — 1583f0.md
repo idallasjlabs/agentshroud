@@ -1,19 +1,16 @@
 ---
 source_file: "branding/QUICK-REFERENCE.md"
 type: "concept"
-community: "Community 1364"
+community: "ADR-001: Transparent Proxy vs Agent Modification"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1364
+  - community/ADR-001_Transparent_Proxy_vs_Agent_Modification
 ---
 
 # AgentShroud Blue — #1583f0
 
 ## Connections
 - [[AgentShroud Primary Logo]] - `references` [EXTRACTED]
-- [[INDEX]] - `references` [EXTRACTED]
-- [[QUICK-REFERENCE]] - `references` [EXTRACTED]
-- [[README_38]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1364
+#graphify/concept #graphify/EXTRACTED #community/ADR-001_Transparent_Proxy_vs_Agent_Modification

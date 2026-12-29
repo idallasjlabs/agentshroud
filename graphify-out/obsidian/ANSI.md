@@ -1,12 +1,12 @@
 ---
 source_file: "src/interfaces/text_control_center.py"
 type: "code"
-community: "Community 337"
+community: "AgentShroud Setup Guide"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_337
+  - community/AgentShroud_Setup_Guide
 ---
 
 # ANSI
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[text_control_center.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_337
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Setup_Guide

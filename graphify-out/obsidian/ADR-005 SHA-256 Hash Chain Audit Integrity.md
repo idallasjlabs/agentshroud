@@ -1,17 +1,16 @@
 ---
 source_file: "docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md"
 type: "concept"
-community: "Community 778"
+community: "Workflow: Survey → Draft → Inject → Confirm"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_778
+  - community/Workflow_Survey__Draft__Inject__Confirm
 ---
 
 # ADR-005: SHA-256 Hash Chain Audit Integrity
 
 ## Connections
-- [[ADR-005-sha256-hash-chain-audit-integrity]] - `contains` [EXTRACTED]
 - [[Audit Ledger (SHA-256 hash only)]] - `conceptually_related_to` [EXTRACTED]
 - [[AuditEntry (data entity)]] - `conceptually_related_to` [EXTRACTED]
 - [[Consequences_4]] - `contains` [EXTRACTED]
@@ -22,4 +21,4 @@ tags:
 - [[audit_entries SQLite table]] - `implements` [EXTRACTED]
 - [[ledger.py (audit trail, SHA-256 hashing)]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_778
+#graphify/concept #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm

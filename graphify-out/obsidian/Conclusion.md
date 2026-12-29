@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
+source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "Community 604"
-location: "L652"
+community: "Browser — Secure Browser Automation"
+location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_604
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Conclusion
 
 ## Connections
-- [[Distributed OpenClaw Node Architecture — Raspberry Pi 4]] - `contains` [EXTRACTED]
+- [[Security Verification Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_604
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

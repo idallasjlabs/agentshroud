@@ -1,11 +1,11 @@
 ---
 source_file: "skills/custom/agentshroud-redteam/references/module-inventory.md"
 type: "document"
-community: "Community 334"
+community: "TestStartupScannerKeying"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_334
+  - community/TestStartupScannerKeying
 ---
 
 # AgentShroud Module Inventory (Red Team)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Module Inventory (Blue Team)]] - `shares_data_with` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_334
+#graphify/document #graphify/EXTRACTED #community/TestStartupScannerKeying

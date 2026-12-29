@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/backup-restore.md"
 type: "document"
-community: "Community 568"
+community: "Update AgentShroud"
 location: "L18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_568
+  - community/Update_AgentShroud
 ---
 
 # Daily Automated Backup
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Backup Procedure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_568
+#graphify/document #graphify/EXTRACTED #community/Update_AgentShroud

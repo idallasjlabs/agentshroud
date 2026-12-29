@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "rationale"
-community: "Community 6"
+community: "test_soc_router_coverage.py"
 location: "L230"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/test_soc_router_coveragepy
 ---
 
 # Check if a tool is allowed for the given trust level.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.is_tool_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/test_soc_router_coveragepy

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "Community 278"
+community: "api.py"
 location: "L35"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/apipy
 ---
 
 # AlertDispatcher
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_69]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_66]] - `method` [EXTRACTED]
 - [[._format_alert_message()]] - `method` [EXTRACTED]
 - [[._is_duplicate()]] - `method` [EXTRACTED]
 - [[._is_rate_limited()]] - `method` [EXTRACTED]
@@ -81,10 +81,5 @@ tags:
 - [[alert_dispatcher.py]] - `contains` [EXTRACTED]
 - [[dispatcher()]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[test_alert_dispatcher_retry.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/apipy

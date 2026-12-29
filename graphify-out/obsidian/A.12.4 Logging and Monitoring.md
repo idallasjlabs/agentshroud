@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/audit-specification.md"
 type: "document"
-community: "Community 134"
+community: "MCPPermissionManager"
 location: "L512"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/MCPPermissionManager
 ---
 
 # A.12.4 Logging and Monitoring
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ISO 27001 Control Objectives]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_134
+#graphify/document #graphify/EXTRACTED #community/MCPPermissionManager

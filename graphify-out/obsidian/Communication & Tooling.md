@@ -1,12 +1,12 @@
 ---
 source_file: "docs/TEAM.md"
 type: "document"
-community: "Community 659"
+community: "Starting a Development Task via Hermes / OpenCla"
 location: "L138"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_659
+  - community/Starting_a_Development_Task_via_Hermes_/_OpenCla
 ---
 
 # Communication & Tooling
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Development Environment]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_659
+#graphify/document #graphify/EXTRACTED #community/Starting_a_Development_Task_via_Hermes_/_OpenCla

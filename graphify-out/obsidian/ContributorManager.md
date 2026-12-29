@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/contributors.py"
 type: "code"
-community: "Community 489"
+community: "ingest_api/main.py"
 location: "L24"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_489
+  - community/ingest_api/mainpy
 ---
 
 # ContributorManager
 
 ## Connections
-- [[.__init__()_145]] - `method` [EXTRACTED]
+- [[.__init__()_142]] - `method` [EXTRACTED]
 - [[._build_record()]] - `method` [EXTRACTED]
 - [[._ensure_rbac()]] - `method` [EXTRACTED]
 - [[._ensure_teams()]] - `method` [EXTRACTED]
@@ -69,7 +69,5 @@ tags:
 - [[contributors.py]] - `contains` [EXTRACTED]
 - [[get_user()]] - `calls` [EXTRACTED]
 - [[list_users()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
-- [[test_soc_contributors.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_489
+#graphify/code #graphify/INFERRED #community/ingest_api/mainpy

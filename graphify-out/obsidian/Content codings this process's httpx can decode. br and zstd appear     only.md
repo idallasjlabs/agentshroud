@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/canvas_proxy.py"
 type: "rationale"
-community: "Community 540"
+community: "encrypted_store.py"
 location: "L73"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_540
+  - community/encrypted_storepy
 ---
 
 # Content codings this process's httpx can decode. "br" and "zstd" appear     only
@@ -15,4 +15,4 @@ tags:
 - [[_httpx_decodable_encodings()]] - `rationale_for` [EXTRACTED]
 - [[_read_gateway_password()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_540
+#graphify/rationale #graphify/EXTRACTED #community/encrypted_storepy

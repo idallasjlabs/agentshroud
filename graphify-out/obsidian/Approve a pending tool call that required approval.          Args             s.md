@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L515"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # Approve a pending tool call that required approval.          Args:             s
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.approve_pending_call()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "Community 367"
+community: "chatbot/main.py"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/chatbot/mainpy
 ---
 
 # AgentRegistry
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_67]] - `method` [EXTRACTED]
-- [[.__init__()_68]] - `references` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_64]] - `method` [EXTRACTED]
+- [[.__init__()_65]] - `references` [EXTRACTED]
 - [[.from_dict()_3]] - `method` [EXTRACTED]
 - [[.get()_3]] - `method` [EXTRACTED]
 - [[.list_agents()]] - `method` [EXTRACTED]
@@ -78,10 +78,5 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[agent_isolation.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[test_agent_isolation.py]] - `imports` [EXTRACTED]
-- [[test_group_isolation.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_367
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

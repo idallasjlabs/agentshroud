@@ -1,17 +1,17 @@
 ---
-source_file: ".github/copilot-instructions.md"
+source_file: "CLAUDE.md"
 type: "document"
-community: "Community 1908"
-location: "L226"
+community: "Google Services Setup - Calendar, Contacts, Keep"
+location: "L524"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1908
+  - community/Google_Services_Setup_-_Calendar_Contacts_Keep
 ---
 
 # Avoid
 
 ## Connections
-- [[6. Working Style Contract]] - `contains` [EXTRACTED]
+- [[8) OUTPUT FORMATTING CONTRACT]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1908
+#graphify/document #graphify/EXTRACTED #community/Google_Services_Setup_-_Calendar_Contacts_Keep

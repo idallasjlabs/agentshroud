@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1121"
+community: "AgentShroud Typography Guidelines"
 location: "L153"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1121
+  - community/AgentShroud_Typography_Guidelines
 ---
 
 # Color Profiles
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[File Formats & Deliverables]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1121
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Typography_Guidelines

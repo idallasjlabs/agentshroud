@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "Community 484"
+community: "TestPerAgentUpstreamChecks"
 location: "L307"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_484
+  - community/TestPerAgentUpstreamChecks
 ---
 
 # All responses include an ISO 8601 timestamp.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_response_has_timestamp()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_484
+#graphify/rationale #graphify/EXTRACTED #community/TestPerAgentUpstreamChecks

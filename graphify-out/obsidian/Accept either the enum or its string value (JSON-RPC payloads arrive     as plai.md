@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "rationale"
-community: "Community 300"
+community: "wakeword.c"
 location: "L122"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/wakewordc
 ---
 
 # Accept either the enum or its string value (JSON-RPC payloads arrive     as plai
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_method_of()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_300
+#graphify/rationale #graphify/EXTRACTED #community/wakewordc

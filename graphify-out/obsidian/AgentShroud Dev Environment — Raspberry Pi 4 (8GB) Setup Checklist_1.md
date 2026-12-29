@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Community 514"
+community: "TestBenchmarkRegression"
 location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_514
+  - community/TestBenchmarkRegression
 ---
 
 # AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist
@@ -41,6 +41,6 @@ tags:
 - [[Phase 8 Monitoring & Observability_1]] - `contains` [EXTRACTED]
 - [[Phase 9 OpenClaw Agent Configuration]] - `contains` [EXTRACTED]
 - [[Phase 9 OpenClaw Agent Configuration_1]] - `contains` [EXTRACTED]
-- [[Troubleshooting_46]] - `contains` [EXTRACTED]
+- [[Troubleshooting_13]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_514
+#graphify/document #graphify/EXTRACTED #community/TestBenchmarkRegression

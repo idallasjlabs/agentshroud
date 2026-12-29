@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/browser_security.py.md"
 type: "document"
-community: "Community 903"
+community: "TestParseHosts"
 location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_903
+  - community/TestParseHosts
 ---
 
 # BrowserSecurityGuard.check_url_reputation(url)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_28]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_903
+#graphify/document #graphify/EXTRACTED #community/TestParseHosts

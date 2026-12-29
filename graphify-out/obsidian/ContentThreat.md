@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "Community 886"
+community: "A2AMethod"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_886
+  - community/A2AMethod
 ---
 
 # ContentThreat
@@ -25,6 +25,5 @@ tags:
 - [[TestMemoryLifecycleManager]] - `uses` [INFERRED]
 - [[TestMemorySecurityIntegration]] - `uses` [INFERRED]
 - [[memory_lifecycle.py]] - `contains` [EXTRACTED]
-- [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_886
+#graphify/code #graphify/EXTRACTED #community/A2AMethod

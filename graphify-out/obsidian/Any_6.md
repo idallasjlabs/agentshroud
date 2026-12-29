@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 198"
+community: "_t()"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/_t
 ---
 
 # Any
@@ -32,4 +32,4 @@ tags:
 - [[_result()]] - `references` [EXTRACTED]
 - [[_string_leaves()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/_t

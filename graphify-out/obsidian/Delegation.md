@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "Community 53"
+community: "RateLimiter"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/RateLimiter
 ---
 
 # Delegation
@@ -28,6 +28,5 @@ tags:
 - [[TestRevoke]] - `uses` [INFERRED]
 - [[TestSerialization]] - `uses` [INFERRED]
 - [[delegation.py]] - `contains` [EXTRACTED]
-- [[test_delegation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/RateLimiter

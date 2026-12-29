@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "Community 79"
+community: "WebhookReceiver"
 location: "L568"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/WebhookReceiver
 ---
 
 # Check and update rate limits for a tool call.          Returns allowed=True and
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.check_rate_limit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_79
+#graphify/rationale #graphify/EXTRACTED #community/WebhookReceiver

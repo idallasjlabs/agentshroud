@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "rationale"
-community: "Community 147"
+community: "ProxyDashboard"
 location: "L126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/ProxyDashboard
 ---
 
 # Best-effort cleanup for test contexts that don't call stop().
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__del__()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_147
+#graphify/rationale #graphify/EXTRACTED #community/ProxyDashboard

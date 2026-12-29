@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/adr/ADR-002-default-allow-security-philosophy.md"
 type: "document"
-community: "Community 1130"
+community: "init-openclaw-config.sh"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1130
+  - community/init-openclaw-configsh
 ---
 
 # ADR-002-default-allow-security-philosophy.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ADR-002 Default-Allow Security Philosophy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1130
+#graphify/document #graphify/EXTRACTED #community/init-openclaw-configsh

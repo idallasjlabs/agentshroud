@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "rationale"
-community: "Community 53"
+community: "RateLimiter"
 location: "L122"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/RateLimiter
 ---
 
 # Create a time-bounded delegation.          Args:             owner_id: Must matc
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.delegate()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_53
+#graphify/rationale #graphify/EXTRACTED #community/RateLimiter

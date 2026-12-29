@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/clamav_scanner.py"
 type: "code"
-community: "Community 580"
+community: "Function Details"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_580
+  - community/Function_Details
 ---
 
 # Any
@@ -19,4 +19,4 @@ tags:
 - [[scan_bytes()]] - `references` [EXTRACTED]
 - [[update_virus_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_580
+#graphify/code #graphify/EXTRACTED #community/Function_Details

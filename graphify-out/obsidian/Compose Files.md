@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/colima-docker-guide.md"
 type: "document"
-community: "Community 194"
+community: "AgentShroud Audit Specification"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/AgentShroud_Audit_Specification
 ---
 
 # Compose Files
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1. Environment Overview]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_194
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Audit_Specification

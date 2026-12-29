@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # ApprovalHardening
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_70]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_67]] - `method` [EXTRACTED]
 - [[._check_description_parameter_mismatch()]] - `method` [EXTRACTED]
 - [[._check_misleading_language()]] - `method` [EXTRACTED]
 - [[._check_parameter_obfuscation()]] - `method` [EXTRACTED]
@@ -45,9 +45,6 @@ tags:
 - [[TestDeniedRequest]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
 - [[approval_hardening.py]] - `contains` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
-- [[test_approval_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/PUBLISH-TO-CLAWHUB.md"
 type: "document"
-community: "Community 1935"
+community: "TestStrangerRateLimit"
 location: "L219"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1935
+  - community/TestStrangerRateLimit
 ---
 
 # Add Long Description
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[🎨 Customize Skill Page (Optional)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1935
+#graphify/document #graphify/EXTRACTED #community/TestStrangerRateLimit

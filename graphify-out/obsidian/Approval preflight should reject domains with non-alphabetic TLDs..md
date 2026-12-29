@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 4"
+community: "TelegramAPIProxy"
 location: "L6350"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/TelegramAPIProxy
 ---
 
 # Approval preflight should reject domains with non-alphabetic TLDs.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_non_owner_numeric_tld_does_not_queue_egress_preflight()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_4
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

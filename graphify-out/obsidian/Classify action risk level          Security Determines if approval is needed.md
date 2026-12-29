@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "rationale"
-community: "Community 125"
-location: "L153"
+community: "SlackSocketClient"
+location: "L145"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/SlackSocketClient
 ---
 
 # Classify action risk level          Security: Determines if approval is needed
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._classify_risk()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_125
+#graphify/rationale #graphify/EXTRACTED #community/SlackSocketClient

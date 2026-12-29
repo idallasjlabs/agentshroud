@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "rationale"
-community: "Community 35"
+community: "Skill: UX Expert (UX)"
 location: "L217"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Skill_UX_Expert_UX
 ---
 
 # Check if hostname is a private/reserved address (SSRF attempt).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._is_ssrf()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_35
+#graphify/rationale #graphify/EXTRACTED #community/Skill_UX_Expert_UX

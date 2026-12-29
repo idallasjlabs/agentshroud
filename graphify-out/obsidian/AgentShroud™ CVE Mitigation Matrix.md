@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/cve-mitigation-matrix.md"
 type: "document"
-community: "Community 217"
+community: "Telegram & Gmail Integration Guide"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # AgentShroud™ CVE Mitigation Matrix
@@ -21,7 +21,6 @@ tags:
 - [[Executive Summary_11]] - `contains` [EXTRACTED]
 - [[OWASP Agentic AI (ASI) Coverage]] - `contains` [EXTRACTED]
 - [[OWASP Agentic AI (ASI) Coverage Map]] - `references` [EXTRACTED]
-- [[Post-Rebuild CVE Rescan Delta (40 to 22 CRITICAL)]] - `cites` [EXTRACTED]
 - [[Previously Partial — Now Fully Mitigated]] - `contains` [EXTRACTED]
 - [[Tier 1 Hand-Curated OpenClaw CVEs]] - `references` [EXTRACTED]
 - [[Tier 1 — Hand-Curated CVEs (AgentShroud-Specific Mitigations)]] - `contains` [EXTRACTED]
@@ -29,4 +28,4 @@ tags:
 - [[Verification_17]] - `contains` [EXTRACTED]
 - [[cve-mitigation-matrix]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_217
+#graphify/document #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

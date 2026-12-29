@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "Community 484"
+community: "TestPerAgentUpstreamChecks"
 location: "L185"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_484
+  - community/TestPerAgentUpstreamChecks
 ---
 
 # Allowed (owner) recipient receives the body verbatim — PII scan is skipped.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_owner_body_not_redacted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_484
+#graphify/rationale #graphify/EXTRACTED #community/TestPerAgentUpstreamChecks

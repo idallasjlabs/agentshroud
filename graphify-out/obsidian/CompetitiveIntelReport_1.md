@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "Community 269"
+community: "test_playback_state.c"
 location: "L95"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_269
+  - community/test_playback_statec
 ---
 
 # CompetitiveIntelReport
@@ -42,9 +42,6 @@ tags:
 - [[_FakeFetcher]] - `uses` [INFERRED]
 - [[_FakeStreamResponse]] - `uses` [INFERRED]
 - [[_compute_hash()]] - `references` [EXTRACTED]
-- [[citation_verifier.py]] - `imports` [EXTRACTED]
 - [[intel_report.py]] - `contains` [EXTRACTED]
-- [[test_citation_verifier.py]] - `imports` [EXTRACTED]
-- [[test_intel_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_269
+#graphify/code #graphify/INFERRED #community/test_playback_statec

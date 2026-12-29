@@ -1,17 +1,16 @@
 ---
 source_file: "docs/operations/raspberry-pi.md"
 type: "rationale"
-community: "Community 925"
+community: "hermes/skills/i-icloud/scripts/calendar.js"
 tags:
   - graphify/rationale
-  - graphify/EXTRACTED
-  - community/Community_925
+  - graphify/INFERRED
+  - community/hermes/skills/i-icloud/scripts/calendarjs
 ---
 
 # ARM64 Seccomp Profile Requirement
 
 ## Connections
 - [[Seccomp Profile Conflict (x86_64)]] - `conceptually_related_to` [INFERRED]
-- [[raspberry-pi]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_925
+#graphify/rationale #graphify/INFERRED #community/hermes/skills/i-icloud/scripts/calendarjs

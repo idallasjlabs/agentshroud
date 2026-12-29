@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "rationale"
-community: "Community 125"
-location: "L460"
+community: "SlackSocketClient"
+location: "L410"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/SlackSocketClient
 ---
 
 # CLI interface for SecureBrowser
 
 ## Connections
-- [[main()]] - `rationale_for` [EXTRACTED]
+- [[main()_28]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_125
+#graphify/rationale #graphify/EXTRACTED #community/SlackSocketClient

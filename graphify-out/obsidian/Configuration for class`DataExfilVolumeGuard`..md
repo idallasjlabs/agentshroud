@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/data_exfil_volume_guard.py"
 type: "rationale"
-community: "Community 153"
+community: "_sleep()"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/_sleep
 ---
 
 # Configuration for :class:`DataExfilVolumeGuard`.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DataExfilVolumeConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_153
+#graphify/rationale #graphify/EXTRACTED #community/_sleep

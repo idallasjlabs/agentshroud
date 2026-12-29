@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "Community 57"
+community: "migrate-cve-registry-ghsa.py"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # Compile regex patterns for detecting disclosure attempts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._compile_detection_patterns()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_57
+#graphify/rationale #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

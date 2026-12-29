@@ -1,19 +1,17 @@
 ---
-source_file: "docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md"
+source_file: "docs/adr/ADR-001-proxy-layer-inversion.md"
 type: "document"
-community: "Community 779"
-location: "L43"
+community: ".test_collaborator_incremental_exfil_request_is_"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_779
+  - community/test_collaborator_incremental_exfil_request_is_
 ---
 
 # Decision
 
 ## Connections
-- [[ADR-001 Transparent Proxy vs Agent Modification]] - `contains` [EXTRACTED]
-- [[Implementation Status]] - `contains` [EXTRACTED]
-- [[Implementation Strategy]] - `contains` [EXTRACTED]
+- [[ADR-001 Proxy-layer inversion model]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_779
+#graphify/document #graphify/EXTRACTED #community/test_collaborator_incremental_exfil_request_is_

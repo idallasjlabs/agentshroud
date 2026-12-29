@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "code"
-community: "Community 436"
+community: "SessionManager"
 location: "L25"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_436
+  - community/SessionManager
 ---
 
 # AuditExportConfig
 
 ## Connections
-- [[.__init__()_71]] - `method` [EXTRACTED]
-- [[.__init__()_72]] - `references` [EXTRACTED]
+- [[.__init__()_68]] - `method` [EXTRACTED]
+- [[.__init__()_69]] - `references` [EXTRACTED]
 - [[._default_jsonld_context()]] - `method` [EXTRACTED]
 - [[.export_config()]] - `calls` [EXTRACTED]
 - [[AuditEvent_1]] - `uses` [INFERRED]
@@ -35,8 +35,6 @@ tags:
 - [[TestAuditStoreConcurrentAppend]] - `uses` [INFERRED]
 - [[WebSocket_2]] - `uses` [INFERRED]
 - [[audit_export.py]] - `contains` [EXTRACTED]
-- [[main.py_2]] - `imports` [EXTRACTED]
 - [[soc_export()]] - `calls` [EXTRACTED]
-- [[test_audit_export.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_436
+#graphify/code #graphify/INFERRED #community/SessionManager

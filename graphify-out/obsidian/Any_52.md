@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "code"
-community: "Community 423"
+community: "test_security_integration.py"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/test_security_integrationpy
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_108]] - `references` [EXTRACTED]
+- [[.__init__()_105]] - `references` [EXTRACTED]
 - [[._check_request_rate()]] - `references` [EXTRACTED]
 - [[._check_system_resources()]] - `references` [EXTRACTED]
 - [[._check_token_usage()]] - `references` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[.verify_killswitch()]] - `references` [EXTRACTED]
 - [[KillSwitchConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_423
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

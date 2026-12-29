@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 15"
+community: "EncryptedStore"
 location: "L8630"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_15
+  - community/EncryptedStore
 ---
 
 # AsyncMock
 
 ## Connections
 - [[.__call__()_16]] - `method` [EXTRACTED]
-- [[.__init__()_201]] - `calls` [INFERRED]
-- [[.__init__()_220]] - `calls` [INFERRED]
-- [[.__init__()_224]] - `method` [EXTRACTED]
+- [[.__init__()_198]] - `calls` [INFERRED]
+- [[.__init__()_217]] - `calls` [INFERRED]
+- [[.__init__()_221]] - `method` [EXTRACTED]
 - [[._handler()]] - `calls` [INFERRED]
 - [[._mock_request()]] - `calls` [INFERRED]
 - [[._mock_websocket()]] - `calls` [INFERRED]
@@ -262,4 +262,4 @@ tags:
 - [[test_ws_pipeline_error_logs_and_recovers_to_idle()]] - `calls` [INFERRED]
 - [[test_ws_stop_during_speaking_aborts_tts()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_15
+#graphify/code #graphify/INFERRED #community/EncryptedStore

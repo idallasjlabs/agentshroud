@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_proxy_dashboard.py"
 type: "rationale"
-community: "Community 112"
+community: "sync-cve-registry.py"
 location: "L87"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/sync-cve-registrypy
 ---
 
 # Dashboard should track canary results.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_dashboard_canary_status()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_112
+#graphify/rationale #graphify/EXTRACTED #community/sync-cve-registrypy

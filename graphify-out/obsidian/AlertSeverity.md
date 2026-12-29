@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "Community 278"
+community: "ReportStore"
 location: "L32"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/ReportStore
 ---
 
 # AlertSeverity
@@ -20,6 +20,5 @@ tags:
 - [[TestEventRecording]] - `uses` [INFERRED]
 - [[TestSlowDripDetection]] - `uses` [INFERRED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
-- [[test_egress_monitor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/ReportStore

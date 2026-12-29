@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "Community 767"
+community: "MCP AWS Profile Configuration README"
 location: "L240"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_767
+  - community/MCP_AWS_Profile_Configuration_README
 ---
 
 # A. One-Click Install & Updates
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[v1.0.0 — Fortress (Polish + Public Release)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_767
+#graphify/document #graphify/EXTRACTED #community/MCP_AWS_Profile_Configuration_README

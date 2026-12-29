@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/generate-cve-page.py"
 type: "rationale"
-community: "Community 37"
+community: "Skill: Mindmap Architect (MM)"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # Build the full paginated CVE table block for one agent's section.      Args:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_build_table()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_37
+#graphify/rationale #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

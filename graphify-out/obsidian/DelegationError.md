@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "Community 53"
+community: "RateLimiter"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_53
+  - community/RateLimiter
 ---
 
 # DelegationError
@@ -25,6 +25,5 @@ tags:
 - [[TestSerialization]] - `uses` [INFERRED]
 - [[ValueError]] - `inherits` [EXTRACTED]
 - [[delegation.py]] - `contains` [EXTRACTED]
-- [[test_delegation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_53
+#graphify/code #graphify/INFERRED #community/RateLimiter

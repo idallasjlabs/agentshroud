@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md"
 type: "document"
-community: "Community 1102"
+community: "AgentShroud v0.8.0 — Blue Team Security Assessme"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1102
+  - community/AgentShroud_v080__Blue_Team_Security_Assessme
 ---
 
 # AGENTSHROUD_MODE
@@ -18,7 +18,7 @@ tags:
 - [[Description_1]] - `contains` [EXTRACTED]
 - [[Related Notes_29]] - `contains` [EXTRACTED]
 - [[Startup Warnings]] - `contains` [EXTRACTED]
-- [[Usage_142]] - `contains` [EXTRACTED]
+- [[Usage_6]] - `contains` [EXTRACTED]
 - [[Values_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1102
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v080__Blue_Team_Security_Assessme

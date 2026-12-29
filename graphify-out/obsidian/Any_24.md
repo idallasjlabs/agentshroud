@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "Community 20"
+community: "PHASE 4: CLEANUP & v0.4.0 RELEASE"
 location: "L1047"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/PHASE_4_CLEANUP__v040_RELEASE
 ---
 
 # Any
@@ -16,4 +16,4 @@ tags:
 - [[.proxy_image_generation()]] - `references` [EXTRACTED]
 - [[.proxy_messages_streaming()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/PHASE_4_CLEANUP__v040_RELEASE

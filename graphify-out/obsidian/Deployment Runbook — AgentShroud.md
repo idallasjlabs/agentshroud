@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/deployment.md"
 type: "document"
-community: "Community 762"
+community: "4. Environment Variables"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_762
+  - community/4_Environment_Variables
 ---
 
 # Deployment Runbook — AgentShroud
@@ -20,4 +20,4 @@ tags:
 - [[Version Tagging]] - `contains` [EXTRACTED]
 - [[deployment]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_762
+#graphify/document #graphify/EXTRACTED #community/4_Environment_Variables

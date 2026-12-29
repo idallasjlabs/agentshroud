@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 604"
+community: "DNSForwarderProtocol"
 location: "L529"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_604
+  - community/DNSForwarderProtocol
 ---
 
 # Best Use Cases for Distributed Node Approach
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Use Cases]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_604
+#graphify/document #graphify/EXTRACTED #community/DNSForwarderProtocol

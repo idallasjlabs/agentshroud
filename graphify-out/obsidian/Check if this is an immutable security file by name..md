@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "rationale"
-community: "Community 40"
+community: "IntelReportStore"
 location: "L335"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/IntelReportStore
 ---
 
 # Check if this is an immutable security file by name.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._is_immutable_file()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_40
+#graphify/rationale #graphify/EXTRACTED #community/IntelReportStore

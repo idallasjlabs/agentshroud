@@ -1,12 +1,12 @@
 ---
 source_file: "src/interfaces/text_control_center.py"
 type: "code"
-community: "Community 337"
+community: "AgentShroud Setup Guide"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_337
+  - community/AgentShroud_Setup_Guide
 ---
 
 # ControlCenter
@@ -24,7 +24,7 @@ tags:
 - [[.get_key()_1]] - `method` [EXTRACTED]
 - [[.make_api_request()]] - `method` [EXTRACTED]
 - [[.run()_13]] - `method` [EXTRACTED]
-- [[main()_38]] - `calls` [EXTRACTED]
+- [[main()_30]] - `calls` [EXTRACTED]
 - [[text_control_center.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_337
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Setup_Guide

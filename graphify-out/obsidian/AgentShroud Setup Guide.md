@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1147"
+community: "test_listen_offset_resumes_partial_upload()"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1147
+  - community/test_listen_offset_resumes_partial_upload
 ---
 
 # AgentShroud Setup Guide
@@ -19,10 +19,10 @@ tags:
 - [[Quick Start (5 minutes)]] - `contains` [EXTRACTED]
 - [[Security Verification_1]] - `contains` [EXTRACTED]
 - [[Step-by-Step Installation]] - `contains` [EXTRACTED]
-- [[Troubleshooting_54]] - `contains` [EXTRACTED]
+- [[Troubleshooting_21]] - `contains` [EXTRACTED]
 - [[Updating]] - `contains` [EXTRACTED]
 - [[What is AgentShroud_2]] - `contains` [EXTRACTED]
 - [[What's Next]] - `contains` [EXTRACTED]
 - [[setup-guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1147
+#graphify/document #graphify/EXTRACTED #community/test_listen_offset_resumes_partial_upload

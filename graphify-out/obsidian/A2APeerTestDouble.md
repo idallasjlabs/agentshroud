@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_a2a_integration.py"
 type: "code"
-community: "Community 1608"
+community: "AgentShroud™ README"
 location: "L46"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1608
+  - community/AgentShroud_README
 ---
 
 # A2APeerTestDouble
 
 ## Connections
-- [[.__init__()_149]] - `method` [EXTRACTED]
+- [[.__init__()_146]] - `method` [EXTRACTED]
 - [[._handle()_1]] - `method` [EXTRACTED]
 - [[A2APolicyConfig]] - `uses` [INFERRED]
 - [[A2APolicyEngine_1]] - `uses` [INFERRED]
@@ -24,4 +24,4 @@ tags:
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 - [[test_double_peer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1608
+#graphify/code #graphify/INFERRED #community/AgentShroud_README

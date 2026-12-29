@@ -1,12 +1,12 @@
 ---
 source_file: "docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md"
 type: "document"
-community: "Community 1151"
+community: "render_md_email.py"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1151
+  - community/render_md_emailpy
 ---
 
 # AgentShroud -- USPTO Provisional Patent Application
@@ -22,4 +22,4 @@ tags:
 - [[SECTION 7 FILING CHECKLIST]] - `contains` [EXTRACTED]
 - [[USPTO_PROVISIONAL_PATENT_APPLICATION]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1151
+#graphify/document #graphify/EXTRACTED #community/render_md_emailpy

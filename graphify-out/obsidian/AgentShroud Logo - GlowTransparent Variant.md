@@ -1,11 +1,11 @@
 ---
 source_file: "branding/logos/png/logo-transparent.png"
 type: "image"
-community: "Community 561"
+community: "models.py"
 tags:
   - graphify/image
   - graphify/INFERRED
-  - community/Community_561
+  - community/modelspy
 ---
 
 # AgentShroud Logo - Glow/Transparent Variant
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Primary Logo Lockup]] - `semantically_similar_to` [INFERRED]
 
-#graphify/image #graphify/INFERRED #community/Community_561
+#graphify/image #graphify/INFERRED #community/modelspy

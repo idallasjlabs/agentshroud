@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md"
 type: "document"
-community: "Community 1352"
+community: "Deploying AgentShroud on Raspberry Pi (aarch64)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1352
+  - community/Deploying_AgentShroud_on_Raspberry_Pi_aarch64
 ---
 
 # AgentShroud v0.8.0 — 25-Domain Prompt Injection Defense Assessment & Roadmap
@@ -24,4 +24,4 @@ tags:
 - [[Verification Plan]] - `contains` [EXTRACTED]
 - [[security-assessment-v0.8.0-25-domain]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1352
+#graphify/document #graphify/EXTRACTED #community/Deploying_AgentShroud_on_Raspberry_Pi_aarch64

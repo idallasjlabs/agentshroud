@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-inventory.md"
 type: "document"
-community: "Community 421"
+community: "Hermes Agent — Connection Setup"
 location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_421
+  - community/Hermes_Agent__Connection_Setup
 ---
 
 # Access Control (7)
@@ -15,4 +15,4 @@ tags:
 - [[Credential Security Policy]] - `contains` [EXTRACTED]
 - [[Security Modules (58)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_421
+#graphify/document #graphify/EXTRACTED #community/Hermes_Agent__Connection_Setup

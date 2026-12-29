@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "Community 198"
+community: "A2APolicyEngine"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/A2APolicyEngine
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_25]] - `references` [EXTRACTED]
+- [[.__init__()_22]] - `references` [EXTRACTED]
 - [[._issue()]] - `references` [EXTRACTED]
 - [[.authorize()_1]] - `references` [EXTRACTED]
 - [[.consent_view()]] - `references` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[TokenService]] - `uses` [INFERRED]
 - [[VendorProfile_2]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

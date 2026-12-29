@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_credential_injector.py"
 type: "code"
-community: "Community 733"
+community: "mcp-proxy-wrapper.js"
 location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_733
+  - community/mcp-proxy-wrapperjs
 ---
 
 # CredentialInjector
 
 ## Connections
-- [[.__init__()_32]] - `calls` [INFERRED]
+- [[.__init__()_29]] - `calls` [INFERRED]
 - [[._make_anthropic_injector()]] - `references` [EXTRACTED]
 - [[.injector()]] - `calls` [INFERRED]
 - [[.injector()_1]] - `calls` [INFERRED]
@@ -26,4 +26,4 @@ tags:
 - [[.test_strip_headers_removes_conflicting_header()]] - `calls` [EXTRACTED]
 - [[injector()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_733
+#graphify/code #graphify/EXTRACTED #community/mcp-proxy-wrapperjs

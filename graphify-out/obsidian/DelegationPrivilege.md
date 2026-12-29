@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "Community 53"
+community: "RateLimiter"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/RateLimiter
 ---
 
 # DelegationPrivilege
@@ -33,9 +33,6 @@ tags:
 - [[create_delegation()]] - `calls` [EXTRACTED]
 - [[delegation.py]] - `contains` [EXTRACTED]
 - [[revoke_delegation()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[telegram_proxy.py]] - `imports` [EXTRACTED]
-- [[test_delegation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/RateLimiter

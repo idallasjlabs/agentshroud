@@ -1,18 +1,17 @@
 ---
-source_file: "docs/planning/reviews/phase-review-p0-2026-02-23.md"
+source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 469"
-location: "L192"
+community: "DNSForwarderProtocol"
+location: "L652"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_469
+  - community/DNSForwarderProtocol
 ---
 
 # Conclusion
 
 ## Connections
-- [[Phase Review P0 - Core Pipeline Wiring]] - `contains` [EXTRACTED]
-- [[Phase Review P0 — Core Pipeline Wiring]] - `contains` [EXTRACTED]
+- [[Distributed OpenClaw Node Architecture — Raspberry Pi 4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_469
+#graphify/document #graphify/EXTRACTED #community/DNSForwarderProtocol

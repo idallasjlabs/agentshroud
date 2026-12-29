@@ -1,20 +1,17 @@
 ---
-source_file: ".agents/agents/aws.md"
+source_file: "docs/planning/v0.8/v0.8.0-release-plan.md"
 type: "document"
-community: "Community 202"
-location: "L193"
+community: "Host Application Firewall Layer (Little Snitch /"
+location: "L300"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Host_Application_Firewall_Layer_Little_Snitch_/
 ---
 
 # Deliverables
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent]] - `contains` [EXTRACTED]
-- [[Reports (`.reports`)]] - `contains` [EXTRACTED]
-- [[Script Templates]] - `contains` [EXTRACTED]
-- [[Scripts (`.scripts`)]] - `contains` [EXTRACTED]
+- [[7. Pi-hole DNS Security Layer (Built-In)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_202
+#graphify/document #graphify/EXTRACTED #community/Host_Application_Firewall_Layer_Little_Snitch_/

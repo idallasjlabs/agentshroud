@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_api_contract.py"
 type: "rationale"
-community: "Community 689"
+community: "falco_monitor.py"
 location: "L53"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_689
+  - community/falco_monitorpy
 ---
 
 # API version in OpenAPI schema matches gateway package version.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_version_consistency()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_689
+#graphify/rationale #graphify/EXTRACTED #community/falco_monitorpy

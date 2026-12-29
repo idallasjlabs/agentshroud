@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "code"
-community: "Community 1242"
+community: "hermes/skills/i-bs/README.md"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1242
+  - community/hermes/skills/i-bs/READMEmd
 ---
 
 # Any
 
 ## Connections
 - [[.__call__()_1]] - `references` [EXTRACTED]
-- [[.__init__()_27]] - `references` [EXTRACTED]
+- [[.__init__()_24]] - `references` [EXTRACTED]
 - [[._clean_tool()]] - `references` [EXTRACTED]
 - [[._coerce()]] - `references` [EXTRACTED]
 - [[._handle()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1242
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-bs/READMEmd

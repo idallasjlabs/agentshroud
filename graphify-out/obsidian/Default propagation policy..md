@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "rationale"
-community: "Community 149"
+community: "test_agent_cve_registry.py"
 location: "L42"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/test_agent_cve_registrypy
 ---
 
 # Default propagation policy.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[policy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_149
+#graphify/rationale #graphify/EXTRACTED #community/test_agent_cve_registrypy

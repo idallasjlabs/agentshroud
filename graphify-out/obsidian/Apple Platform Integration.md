@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.0/ROADMAP-POST-v1.0.md"
 type: "document"
-community: "Community 1341"
+community: "MCP Tools Usage (MCPM)"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1341
+  - community/MCP_Tools_Usage_MCPM
 ---
 
 # Apple Platform Integration
@@ -18,4 +18,4 @@ tags:
 - [[Implementation Notes_1]] - `contains` [EXTRACTED]
 - [[Push Notifications (iPhone + Mac + Apple Watch)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1341
+#graphify/document #graphify/EXTRACTED #community/MCP_Tools_Usage_MCPM

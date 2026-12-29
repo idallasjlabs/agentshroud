@@ -1,12 +1,12 @@
 ---
 source_file: "docs/testing/README.md"
 type: "document"
-community: "Community 1708"
+community: "EnhancedApprovalQueue.submit"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1708
+  - community/EnhancedApprovalQueuesubmit
 ---
 
 # Current Status
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Testing Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1708
+#graphify/document #graphify/EXTRACTED #community/EnhancedApprovalQueuesubmit

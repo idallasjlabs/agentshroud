@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/SOUL.md"
 type: "document"
-community: "Community 1518"
+community: "TestScoreSecretsManagement"
 location: "L2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1518
+  - community/TestScoreSecretsManagement
 ---
 
 # AgentShroud Hermes — System Identity
@@ -20,4 +20,4 @@ tags:
 - [[Trademark Notice]] - `contains` [EXTRACTED]
 - [[Your Role]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1518
+#graphify/document #graphify/EXTRACTED #community/TestScoreSecretsManagement

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "Community 107"
+community: "Release Notes - AgentShroud v0.9.0"
 location: "L60"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_107
+  - community/Release_Notes_-_AgentShroud_v090
 ---
 
 # Citation
@@ -21,7 +21,6 @@ tags:
 - [[DraftEntry]] - `uses` [INFERRED]
 - [[FetchOutcome]] - `uses` [INFERRED]
 - [[Fetcher]] - `uses` [INFERRED]
-- [[citation_verifier.py]] - `imports` [EXTRACTED]
 - [[intel_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_107
+#graphify/code #graphify/INFERRED #community/Release_Notes_-_AgentShroud_v090

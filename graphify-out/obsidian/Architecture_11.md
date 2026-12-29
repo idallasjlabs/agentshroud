@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ssh-capability.md"
 type: "document"
-community: "Community 858"
+community: "Core Principles"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_858
+  - community/Core_Principles
 ---
 
 # Architecture
@@ -15,4 +15,4 @@ tags:
 - [[SSH Capability Architecture Document]] - `contains` [EXTRACTED]
 - [[SSH Capability — Architecture Document]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_858
+#graphify/document #graphify/EXTRACTED #community/Core_Principles

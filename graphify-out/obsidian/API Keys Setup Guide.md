@@ -1,19 +1,19 @@
 ---
 source_file: "docs/setup/SETUP_API_KEYS.md"
 type: "document"
-community: "Community 288"
+community: "test_jira_weekly_review.py"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/test_jira_weekly_reviewpy
 ---
 
 # API Keys Setup Guide
 
 ## Connections
-- [[Overview_22]] - `contains` [EXTRACTED]
-- [[Quick Reference_13]] - `contains` [EXTRACTED]
+- [[Overview_13]] - `contains` [EXTRACTED]
+- [[Quick Reference_5]] - `contains` [EXTRACTED]
 - [[SETUP_API_KEYS]] - `contains` [EXTRACTED]
 - [[Security Notes_3]] - `contains` [EXTRACTED]
 - [[Step 1 Save API Keys to Secret Files]] - `contains` [EXTRACTED]
@@ -24,6 +24,6 @@ tags:
 - [[Step 6 Add Telegram Bot]] - `contains` [EXTRACTED]
 - [[Step 7 Test the Bot]] - `contains` [EXTRACTED]
 - [[Summary Checklist]] - `contains` [EXTRACTED]
-- [[Troubleshooting_52]] - `contains` [EXTRACTED]
+- [[Troubleshooting_19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_288
+#graphify/document #graphify/EXTRACTED #community/test_jira_weekly_reviewpy

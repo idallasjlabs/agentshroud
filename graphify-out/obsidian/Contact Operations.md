@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/icloud.md"
+source_file: "skills/custom/icloud/SKILL.md"
 type: "document"
-community: "Community 316"
-location: "L51"
+community: "What Does OpenClaw Actually Need to Write?"
+location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_316
+  - community/What_Does_OpenClaw_Actually_Need_to_Write
 ---
 
 # Contact Operations
@@ -16,6 +16,6 @@ tags:
 - [[List Contacts]] - `contains` [EXTRACTED]
 - [[Search Contacts]] - `contains` [EXTRACTED]
 - [[Update Contact]] - `contains` [EXTRACTED]
-- [[iCloud Services]] - `contains` [EXTRACTED]
+- [[iCloud Services_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_316
+#graphify/document #graphify/EXTRACTED #community/What_Does_OpenClaw_Actually_Need_to_Write

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "rationale"
-community: "Community 88"
+community: "PrivacyPolicyEnforcer"
 location: "L300"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/PrivacyPolicyEnforcer
 ---
 
 # Canonical JSON: sorted keys, no insignificant whitespace, UTF-8.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[canonical_bytes()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_88
+#graphify/rationale #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

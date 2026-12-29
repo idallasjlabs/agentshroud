@@ -1,17 +1,14 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Community 171"
+community: ".test_chat_console_script_uses_repo_relative_exe"
 location: "L66"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/test_chat_console_script_uses_repo_relative_exe
 ---
 
 # Architecture Diagram
 
-## Connections
-- [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
-
-#graphify/document #graphify/EXTRACTED #community/Community_171
+#graphify/document #graphify/EXTRACTED #community/test_chat_console_script_uses_repo_relative_exe

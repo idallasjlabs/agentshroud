@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "Community 353"
-location: "L126"
+community: "TestSplitForSpeech"
+location: "L552"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/TestSplitForSpeech
 ---
 
 # Configuration
 
 ## Connections
-- [[iCloud Services_5]] - `contains` [EXTRACTED]
+- [[✅ Setup Checklist]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_353
+#graphify/document #graphify/EXTRACTED #community/TestSplitForSpeech

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/icloud.md"
+source_file: "docs/planning/v0.8/v0.8.0-release-plan.md"
 type: "document"
-community: "Community 345"
-location: "L126"
+community: "Host Application Firewall Layer (Little Snitch /"
+location: "L267"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_345
+  - community/Host_Application_Firewall_Layer_Little_Snitch_/
 ---
 
 # Configuration
 
 ## Connections
-- [[iCloud Services_4]] - `contains` [EXTRACTED]
+- [[7. Pi-hole DNS Security Layer (Built-In)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_345
+#graphify/document #graphify/EXTRACTED #community/Host_Application_Firewall_Layer_Little_Snitch_/

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/cve-mitigation-matrix.md"
 type: "rationale"
-community: "Community 616"
+community: "_get_gmail_app_password()"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_616
+  - community/_get_gmail_app_password
 ---
 
 # Currently Unmitigable Residual Class
@@ -13,8 +13,7 @@ tags:
 ## Connections
 - [[Base-Image Change Flagged For Decision, Not Attempted]] - `rationale_for` [EXTRACTED]
 - [[Hermes Vendored-Base Residual (upstream-owned)]] - `references` [EXTRACTED]
-- [[Post-Rebuild CVE Rescan Delta (40 to 22 CRITICAL)]] - `references` [EXTRACTED]
 - [[Reachability Context (cap_drop ALL, isolated network)]] - `references` [EXTRACTED]
 - [[Two-Terminal-State Finding Taxonomy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_616
+#graphify/rationale #graphify/EXTRACTED #community/_get_gmail_app_password

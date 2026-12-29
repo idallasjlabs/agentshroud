@@ -1,16 +1,13 @@
 ---
 source_file: "docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md"
 type: "rationale"
-community: "Community 242"
+community: "Operating Rules (Non-Negotiable)"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/Operating_Rules_Non-Negotiable
 ---
 
 # Console Access Only (Layer 2)
 
-## Connections
-- [[CREDENTIAL-PROTECTION-IMPLEMENTED]] - `references` [EXTRACTED]
-
-#graphify/rationale #graphify/EXTRACTED #community/Community_242
+#graphify/rationale #graphify/EXTRACTED #community/Operating_Rules_Non-Negotiable

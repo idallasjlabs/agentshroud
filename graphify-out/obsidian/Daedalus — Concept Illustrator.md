@@ -1,23 +1,16 @@
 ---
-source_file: ".agents/agents/daedalus.md"
-type: "document"
-community: "Community 1004"
-location: "L8"
+source_file: "docs/architecture/agentic-os.md"
+type: "concept"
+community: "CI test job (matrix ubuntu/macos x py3.11/3.13)"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1004
+  - community/CI_test_job_matrix_ubuntu/macos_x_py311/313
 ---
 
 # Daedalus — Concept Illustrator
 
 ## Connections
-- [[Input Requirements_3]] - `contains` [EXTRACTED]
-- [[Output Format_2]] - `contains` [EXTRACTED]
-- [[Persona_2]] - `contains` [EXTRACTED]
-- [[Quality Checklist_3]] - `contains` [EXTRACTED]
-- [[Role_6]] - `contains` [EXTRACTED]
-- [[System Prompt_2]] - `contains` [EXTRACTED]
-- [[daedalus]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect]] - `shares_data_with` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1004
+#graphify/concept #graphify/EXTRACTED #community/CI_test_job_matrix_ubuntu/macos_x_py311/313

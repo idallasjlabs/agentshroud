@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/enforcement-audit-v0.7.0.md"
 type: "document"
-community: "Community 225"
+community: "AgentShroud Documentation"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/AgentShroud_Documentation
 ---
 
 # AgentShroud v0.7.0 — Enforcement Audit Results
@@ -17,8 +17,8 @@ tags:
 - [[P0 — Critical Path (1616 ✅)]] - `contains` [EXTRACTED]
 - [[P1 — Active Defense (1414 ✅)]] - `contains` [EXTRACTED]
 - [[P2 — Infrastructure (1010 ✅)]] - `contains` [EXTRACTED]
-- [[Summary_29]] - `contains` [EXTRACTED]
+- [[Summary_6]] - `contains` [EXTRACTED]
 - [[Verdict ✅ CONDITIONAL GO]] - `contains` [EXTRACTED]
 - [[enforcement-audit-v0.7.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_225
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Documentation

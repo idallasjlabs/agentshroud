@@ -1,18 +1,17 @@
 ---
 source_file: "docs/diagrams/01-architecture.md"
 type: "concept"
-community: "Community 1205"
+community: "AgentShroud Data Assets (root)"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/Community_1205
+  - graphify/INFERRED
+  - community/AgentShroud_Data_Assets_root
 ---
 
 # C4 Level 0 — System Context Diagram
 
 ## Connections
-- [[01-architecture]] - `conceptually_related_to` [EXTRACTED]
 - [[C4 Level 1 — Container Diagram]] - `references` [INFERRED]
 - [[Rendered C4 Context Diagram (PNG)]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1205
+#graphify/concept #graphify/INFERRED #community/AgentShroud_Data_Assets_root

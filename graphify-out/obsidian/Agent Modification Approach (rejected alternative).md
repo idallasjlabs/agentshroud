@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md"
 type: "concept"
-community: "Community 1271"
+community: "Athena — Knowledge Distiller"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1271
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Agent Modification Approach (rejected alternative)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ADR-001 Transparent Proxy Decision]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1271
+#graphify/concept #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

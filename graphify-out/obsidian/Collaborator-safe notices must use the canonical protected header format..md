@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 25"
+community: "SOCWebSocketHandler"
 location: "L7705"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/SOCWebSocketHandler
 ---
 
 # Collaborator-safe notices must use the canonical protected header format.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_safe_notice_uses_canonical_header_with_blank_line()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_25
+#graphify/rationale #graphify/EXTRACTED #community/SOCWebSocketHandler

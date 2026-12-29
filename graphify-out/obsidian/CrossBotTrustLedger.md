@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "Community 149"
+community: "test_agent_cve_registry.py"
 location: "L125"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/test_agent_cve_registrypy
 ---
 
 # CrossBotTrustLedger
 
 ## Connections
-- [[.__init__()_84]] - `method` [EXTRACTED]
+- [[.__init__()_81]] - `method` [EXTRACTED]
 - [[._propagate()]] - `method` [EXTRACTED]
 - [[.build_full_mesh()]] - `method` [EXTRACTED]
 - [[.get_incidents()]] - `method` [EXTRACTED]
@@ -47,8 +47,5 @@ tags:
 - [[_FakeAttack]] - `uses` [INFERRED]
 - [[_FakeIntegrityScore]] - `uses` [INFERRED]
 - [[cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_cross_bot_trust_ledger.py]] - `imports` [EXTRACTED]
-- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/test_agent_cve_registrypy

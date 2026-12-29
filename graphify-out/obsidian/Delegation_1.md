@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.9/v0.9.0-testing-guide.md"
 type: "document"
-community: "Community 332"
+community: "AgentShroud Prerequisites"
 location: "L218"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_332
+  - community/AgentShroud_Prerequisites
 ---
 
 # Delegation
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[2. Telegram Command Testing]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_332
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Prerequisites

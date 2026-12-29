@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/data_exfil_volume_guard.py"
 type: "rationale"
-community: "Community 153"
+community: "_sleep()"
 location: "L216"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/_sleep
 ---
 
 # Clear cumulative + baseline state for a session (e.g. on new session).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.reset_session()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_153
+#graphify/rationale #graphify/EXTRACTED #community/_sleep

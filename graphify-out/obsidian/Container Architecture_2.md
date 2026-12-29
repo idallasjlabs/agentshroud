@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
 type: "document"
-community: "Community 1033"
+community: "LLM Operating Context — Isaiah Jefferson"
 location: "L101"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1033
+  - community/LLM_Operating_Context__Isaiah_Jefferson
 ---
 
 # Container Architecture
@@ -16,4 +16,4 @@ tags:
 - [[Bot Container (`agentshroud-bot`)]] - `contains` [EXTRACTED]
 - [[Gateway Container (`agentshroud-gateway`)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1033
+#graphify/document #graphify/EXTRACTED #community/LLM_Operating_Context__Isaiah_Jefferson

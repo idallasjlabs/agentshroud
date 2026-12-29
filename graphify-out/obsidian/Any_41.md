@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "Community 278"
+community: "TestOutboundClassifierHelpers"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/TestOutboundClassifierHelpers
 ---
 
 # Any
@@ -19,4 +19,4 @@ tags:
 - [[.get_digest()]] - `references` [EXTRACTED]
 - [[.get_stats()_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/TestOutboundClassifierHelpers

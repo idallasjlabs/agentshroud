@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_replay.py"
 type: "code"
-community: "Community 121"
+community: "test_scanner_integration.py"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/test_scanner_integrationpy
 ---
 
 # Any
@@ -15,4 +15,4 @@ tags:
 - [[.pull_undelivered()]] - `references` [EXTRACTED]
 - [[.record_inbound()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integrationpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "Community 107"
+community: "Release Notes - AgentShroud v0.9.0"
 location: "L142"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_107
+  - community/Release_Notes_-_AgentShroud_v090
 ---
 
 # Citation
@@ -17,4 +17,4 @@ tags:
 - [[CompetitiveIntelReport_1]] - `uses` [INFERRED]
 - [[CompetitorEntry_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_107
+#graphify/code #graphify/INFERRED #community/Release_Notes_-_AgentShroud_v090

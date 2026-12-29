@@ -1,12 +1,12 @@
 ---
 source_file: "docs/data/schema-documentation.md"
 type: "document"
-community: "Community 692"
+community: "test_wire_llm_settings.js"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_692
+  - community/test_wire_llm_settingsjs
 ---
 
 # AgentShroud Schema Documentation
@@ -18,4 +18,4 @@ tags:
 - [[SQLite Database Schema]] - `contains` [EXTRACTED]
 - [[schema-documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_692
+#graphify/document #graphify/EXTRACTED #community/test_wire_llm_settingsjs

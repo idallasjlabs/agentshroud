@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L95"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # BrowserSecurityGuard
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_61]] - `calls` [EXTRACTED]
-- [[.__init__()_75]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_58]] - `calls` [EXTRACTED]
+- [[.__init__()_72]] - `method` [EXTRACTED]
 - [[.analyze_content()]] - `method` [EXTRACTED]
 - [[.analyze_screenshot()]] - `method` [EXTRACTED]
 - [[.can_enter_credentials()]] - `method` [EXTRACTED]
@@ -40,8 +40,5 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[browser_security.py]] - `contains` [EXTRACTED]
 - [[guard()]] - `calls` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

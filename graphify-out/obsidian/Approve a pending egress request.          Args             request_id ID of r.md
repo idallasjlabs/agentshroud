@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 792"
+community: "Skill: Technical Illustrator (TI)"
 location: "L476"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_792
+  - community/Skill_Technical_Illustrator_TI
 ---
 
 # Approve a pending egress request.          Args:             request_id: ID of r
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.approve()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_792
+#graphify/rationale #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI

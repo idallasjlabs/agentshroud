@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Community 243"
+community: "Canvas Skill"
 location: "L126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Canvas_Skill
 ---
 
 # Analyze an approval request for potential deception or social engineering.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.analyze_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_243
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

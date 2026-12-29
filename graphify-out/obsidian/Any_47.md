@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "code"
-community: "Community 278"
+community: "Mode A — Single task"
 location: "L289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Mode_A__Single_task
 ---
 
 # Any
@@ -15,4 +15,4 @@ tags:
 - [[.get_leakage_summary()]] - `references` [EXTRACTED]
 - [[.monitor_environment_access()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/Mode_A__Single_task

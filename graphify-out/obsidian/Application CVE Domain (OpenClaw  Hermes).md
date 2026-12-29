@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/cve-mitigation-matrix.md"
 type: "concept"
-community: "Community 217"
+community: "Telegram & Gmail Integration Guide"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # Application CVE Domain (OpenClaw / Hermes)
@@ -15,4 +15,4 @@ tags:
 - [[AgentShroud™ CVE Mitigation Matrix]] - `references` [EXTRACTED]
 - [[Under Review Is Honest, Not Mitigated]] - `rationale_for` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_217
+#graphify/concept #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

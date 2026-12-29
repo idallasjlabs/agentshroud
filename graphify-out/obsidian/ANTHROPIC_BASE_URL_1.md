@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md"
 type: "document"
-community: "Community 1103"
+community: "v0.9.0 — Apple Messages Integration"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1103
+  - community/v090__Apple_Messages_Integration
 ---
 
 # ANTHROPIC_BASE_URL
@@ -21,4 +21,4 @@ tags:
 - [[Value_1]] - `contains` [EXTRACTED]
 - [[Why It's Critical]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1103
+#graphify/document #graphify/EXTRACTED #community/v090__Apple_Messages_Integration

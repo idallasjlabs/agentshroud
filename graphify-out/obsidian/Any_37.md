@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/engine.py"
 type: "code"
-community: "Community 106"
+community: "PermissionLevel"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/PermissionLevel
 ---
 
 # Any
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.inspect()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel

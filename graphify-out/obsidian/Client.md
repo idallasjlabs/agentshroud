@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "Community 59"
+community: "TestEgressTargetExtraction"
 location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/TestEgressTargetExtraction
 ---
 
 # Client
@@ -15,4 +15,4 @@ tags:
 - [[ReqwestTransport]] - `references` [EXTRACTED]
 - [[SclClient]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/TestEgressTargetExtraction

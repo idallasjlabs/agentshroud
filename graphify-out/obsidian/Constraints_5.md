@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-pr.md"
+source_file: "docs/planning/redteam/05-credential-isolation.md"
 type: "document"
-community: "Community 1133"
-location: "L50"
+community: "Mnemosyne — Retention Engineer"
+location: "L301"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1133
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Constraints
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_5]] - `contains` [EXTRACTED]
+- [[Remove secret mounts from agent container and implement transparent credential injection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1133
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

@@ -1,21 +1,17 @@
 ---
-source_file: ".agents/agents/athena.md"
-type: "document"
-community: "Community 935"
-location: "L8"
+source_file: "docs/architecture/agentic-os.md"
+type: "concept"
+community: "CI test job (matrix ubuntu/macos x py3.11/3.13)"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_935
+  - community/CI_test_job_matrix_ubuntu/macos_x_py311/313
 ---
 
 # Athena — Knowledge Distiller
 
 ## Connections
-- [[Input Requirements_1]] - `contains` [EXTRACTED]
-- [[Output Format]] - `contains` [EXTRACTED]
-- [[Persona]] - `contains` [EXTRACTED]
-- [[Role_4]] - `contains` [EXTRACTED]
-- [[athena]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer]] - `shares_data_with` [EXTRACTED]
+- [[Oracle — Feedback Analyst]] - `shares_data_with` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_935
+#graphify/concept #graphify/EXTRACTED #community/CI_test_job_matrix_ubuntu/macos_x_py311/313

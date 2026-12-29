@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/state.py"
 type: "code"
-community: "Community 585"
+community: "Production Safety Checklist (SKILL)"
 location: "L23"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_585
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # AppState
@@ -21,4 +21,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[state.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_585
+#graphify/code #graphify/INFERRED #community/Production_Safety_Checklist_SKILL

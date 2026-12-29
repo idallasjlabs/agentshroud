@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/icloud/SKILL.md"
+source_file: "docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md"
 type: "document"
-community: "Community 322"
-location: "L125"
+community: "AgentShroud Incident Response Plan"
+location: "L495"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/AgentShroud_Incident_Response_Plan
 ---
 
-# Configuration
+# Configuration:
 
 ## Connections
-- [[iCloud Services_1]] - `contains` [EXTRACTED]
+- [[Recommended Configuration for Your Use Case]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_322
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Incident_Response_Plan

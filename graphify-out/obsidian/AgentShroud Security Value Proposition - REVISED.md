@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md"
 type: "document"
-community: "Community 319"
+community: "test_cli_coverage.py"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_319
+  - community/test_cli_coveragepy
 ---
 
 # AgentShroud Security Value Proposition - Revised
@@ -15,10 +15,8 @@ tags:
 - [[Critical Context (What I Missed)]] - `contains` [EXTRACTED]
 - [[Immediate Action Plan (Phase 3A - Completion)]] - `contains` [EXTRACTED]
 - [[Immediate Next Steps (This Session)]] - `contains` [EXTRACTED]
-- [[README_117]] - `references` [EXTRACTED]
 - [[Revised Assessment Nothing is Over-Engineered]] - `contains` [EXTRACTED]
 - [[Revised Threat Model]] - `contains` [EXTRACTED]
-- [[SECURITY_VALUE_PROPOSITION]] - `contains` [EXTRACTED]
 - [[What's Actually Over-Engineered (Revised Answer)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_319
+#graphify/document #graphify/EXTRACTED #community/test_cli_coveragepy

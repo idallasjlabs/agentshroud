@@ -1,17 +1,16 @@
 ---
 source_file: "docs/runbooks/daily-operations.md"
 type: "concept"
-community: "Community 568"
+community: "TestFileDownload"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/Community_568
+  - graphify/INFERRED
+  - community/TestFileDownload
 ---
 
 # Daily Audit Ledger Review
 
 ## Connections
 - [[Tamper-Evident Audit (SHA-256 Hash Chain)]] - `conceptually_related_to` [INFERRED]
-- [[daily-operations]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_568
+#graphify/concept #graphify/INFERRED #community/TestFileDownload

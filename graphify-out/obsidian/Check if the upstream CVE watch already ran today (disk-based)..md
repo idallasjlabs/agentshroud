@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "rationale"
-community: "Community 103"
+community: "triage-cve-mitigations.py"
 location: "L503"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/triage-cve-mitigationspy
 ---
 
 # Check if the upstream CVE watch already ran today (disk-based).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_already_checked_upstream_today()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_103
+#graphify/rationale #graphify/EXTRACTED #community/triage-cve-mitigationspy
