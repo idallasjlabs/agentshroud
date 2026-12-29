@@ -16995,6 +16995,21 @@ _HERMES_CVE_REGISTRY: list[dict[str, Any]] = [
         "mitigation": "Fixed upstream in Hermes 0.23.4; AgentShroud runs 0.23.5 or later, and the fix was confirmed in the running 0.23.6 code on 2026-12-10. Network isolation and the EgressFilter limit what plugin code could reach. Independent gateway coverage for this attack class is incomplete and tracked as follow-up work.",
         "defense_layers": ["source_fix", "network_isolation", "egress_filter"],
     },
+    # ── GHSA sync 2026-12-29: 1 new hermes advisory(ies) auto-registered as under_review ──
+    {
+        "id": "ASH-HERMES-018",
+        "ghsa_id": "GHSA-jhq9-2fj9-wjvq",
+        "cve_id": "CVE-2026-153026",
+        "title": "Dashboard git review routes pass the `base`/`ref` query value to git as an option, allowin",
+        "cvss": 7.1,
+        "severity": "HIGH",
+        "disclosed": "2026-12-16",
+        "fixed_in": "1.0.1",
+        "description": "### Summary  Unvalidated `base`/`ref` in `/api/git/review/*` is parsed by git as an option; `--output=` overwrites, truncates, or creates arbitrary host files, cross-site in gated dashboard mode.  ### Details  `GET /api/git/review/list` and `GET /api/git/review/diff` forwarded the `base` query parameter, unvalidated, as a revision argument to `git diff`. `GET /api/git/review/rev-parse` did the sam",
+        "status": "under_review",
+        "mitigation": "",
+        "defense_layers": [],
+    },
 ]
 
 # ── Security-tool advisory registries ────────────────────────────────────────
