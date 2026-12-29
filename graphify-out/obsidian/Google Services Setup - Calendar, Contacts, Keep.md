@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/GOOGLE-SERVICES-SETUP.md"
 type: "document"
-community: "Community 197"
+community: "TestMultilingualInjection"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/TestMultilingualInjection
 ---
 
 # Google Services Setup - Calendar, Contacts, Keep
@@ -24,4 +24,4 @@ tags:
 - [[🚀 Recommended Approach]] - `contains` [EXTRACTED]
 - [[🛠️ OAuth2 Setup (If Needed)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_197
+#graphify/document #graphify/EXTRACTED #community/TestMultilingualInjection

@@ -1,18 +1,17 @@
 ---
-source_file: "BRAND.md"
+source_file: "branding/README.md"
 type: "document"
-community: "Community 910"
-location: "L30"
+community: "Dockerfile — Gateway"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_910
+  - community/Dockerfile__Gateway
 ---
 
 # Logo Usage
 
 ## Connections
-- [[AgentShroud Transparent Logo (SVG)]] - `references` [EXTRACTED]
-- [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
+- [[Logos]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_910
+#graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway

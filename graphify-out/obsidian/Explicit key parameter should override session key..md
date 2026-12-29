@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "rationale"
-community: "Community 367"
+community: "TestMultiBotIsolation"
 location: "L201"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/TestMultiBotIsolation
 ---
 
 # Explicit key parameter should override session key.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_explicit_key_used()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_367
+#graphify/rationale #graphify/EXTRACTED #community/TestMultiBotIsolation

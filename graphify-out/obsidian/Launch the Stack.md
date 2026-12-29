@@ -1,12 +1,12 @@
 ---
 source_file: "docker/QUICKSTART.md"
 type: "document"
-community: "Community 923"
+community: "05-behavior.md"
 location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_923
+  - community/05-behaviormd
 ---
 
 # Launch the Stack
@@ -17,4 +17,4 @@ tags:
 - [[Hermes Setup (full profile only)]] - `contains` [EXTRACTED]
 - [[Start Everything]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_923
+#graphify/document #graphify/EXTRACTED #community/05-behaviormd

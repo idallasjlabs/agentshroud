@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 1657"
+community: ".test_form_outbound_owner_exempt_from_fail_close"
 location: "L83"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1657
+  - community/test_form_outbound_owner_exempt_from_fail_close
 ---
 
 # Key Benefits
@@ -18,4 +18,4 @@ tags:
 - [[4. Better Development Workflow]] - `contains` [EXTRACTED]
 - [[Distributed OpenClaw Node Architecture — Raspberry Pi 4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1657
+#graphify/document #graphify/EXTRACTED #community/test_form_outbound_owner_exempt_from_fail_close

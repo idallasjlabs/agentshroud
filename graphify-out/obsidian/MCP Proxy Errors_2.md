@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md"
 type: "document"
-community: "Community 1170"
+community: "TestInstallerAPI"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1170
+  - community/TestInstallerAPI
 ---
 
 # MCP Proxy Errors
@@ -20,4 +20,4 @@ tags:
 - [[MCP Proxy Wrapper Issues (Bot Side)]] - `contains` [EXTRACTED]
 - [[Related Notes_59]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1170
+#graphify/document #graphify/EXTRACTED #community/TestInstallerAPI

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "_wrap_response()"
 location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/_wrap_response
 ---
 
 # MCPPolicyEngine
 
 ## Connections
-- [[.__init__()_110]] - `method` [EXTRACTED]
+- [[.__init__()_107]] - `method` [EXTRACTED]
 - [[._decide()_1]] - `method` [EXTRACTED]
 - [[._tier_for()_1]] - `method` [EXTRACTED]
 - [[.enforce()_1]] - `method` [EXTRACTED]
@@ -31,7 +31,6 @@ tags:
 - [[TestDefaultPolicyNoMcpServers]] - `uses` [INFERRED]
 - [[_FakeApprovalQueue]] - `uses` [INFERRED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[mcp_policy.py]] - `contains` [EXTRACTED]
 - [[test_bare_tool_name_risk_tier_applies_across_servers()]] - `calls` [EXTRACTED]
 - [[test_decision_records_soc_heatmap()]] - `calls` [EXTRACTED]
@@ -49,12 +48,10 @@ tags:
 - [[test_enforce_unicode_evasion_still_denied()]] - `calls` [EXTRACTED]
 - [[test_invalid_default_action_falls_back_to_deny()]] - `calls` [EXTRACTED]
 - [[test_keyword_heuristic_auto_classifies_unlisted_destructive_tool()]] - `calls` [EXTRACTED]
-- [[test_mcp_policy.py]] - `imports` [EXTRACTED]
-- [[test_mcp_policy_default_failclosed.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_allows_policy_permitted_call()]] - `calls` [EXTRACTED]
 - [[test_mcp_proxy_blocks_policy_denied_call()]] - `calls` [EXTRACTED]
 - [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - `calls` [EXTRACTED]
 - [[test_owner_bypass_defaults_to_rbac_owner_identity()]] - `calls` [EXTRACTED]
 - [[test_owner_bypasses_approval_but_not_hard_deny()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

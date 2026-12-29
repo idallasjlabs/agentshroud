@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/deployment-procedure.md"
 type: "document"
-community: "Community 115"
+community: "_t()"
 location: "L403"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/_t
 ---
 
 # Functional Testing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Post-Deployment Validation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_115
+#graphify/document #graphify/EXTRACTED #community/_t

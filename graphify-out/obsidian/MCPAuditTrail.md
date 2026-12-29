@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/mcp_audit.py"
 type: "code"
-community: "Community 228"
+community: "CredentialValidator"
 location: "L55"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_228
+  - community/CredentialValidator
 ---
 
 # MCPAuditTrail
 
 ## Connections
-- [[.__init__()_43]] - `method` [EXTRACTED]
+- [[.__init__()_40]] - `method` [EXTRACTED]
 - [[.__len__()]] - `method` [EXTRACTED]
 - [[._compute_chain_hash()]] - `method` [EXTRACTED]
 - [[.entries()]] - `method` [EXTRACTED]
@@ -91,13 +91,9 @@ tags:
 - [[TestStdioConnection]] - `uses` [INFERRED]
 - [[TestSuspiciousEncoding]] - `uses` [INFERRED]
 - [[TestThreatLevelCalc]] - `uses` [INFERRED]
-- [[__init__.py_8]] - `imports` [EXTRACTED]
 - [[audit()]] - `calls` [EXTRACTED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
 - [[mcp_audit.py]] - `contains` [EXTRACTED]
-- [[mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[proxy()_1]] - `calls` [EXTRACTED]
-- [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
-- [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_228
+#graphify/code #graphify/INFERRED #community/CredentialValidator

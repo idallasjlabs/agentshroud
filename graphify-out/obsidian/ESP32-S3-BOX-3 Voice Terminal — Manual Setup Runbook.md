@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/SETUP.md"
 type: "document"
-community: "Community 633"
+community: "wazuh_client.py"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_633
+  - community/wazuh_clientpy
 ---
 
 # ESP32-S3-BOX-3 Voice Terminal — Manual Setup Runbook
@@ -29,4 +29,4 @@ tags:
 - [[SETUP]] - `contains` [EXTRACTED]
 - [[What you're building]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_633
+#graphify/document #graphify/EXTRACTED #community/wazuh_clientpy

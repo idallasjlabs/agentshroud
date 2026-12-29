@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2202"
+community: "asyncio"
 location: "L1206"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2202
+  - community/asyncio
 ---
 
 # Form payload empty text should not shadow draft filtering.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_form_empty_text_with_draft_payload_is_normalized()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2202
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

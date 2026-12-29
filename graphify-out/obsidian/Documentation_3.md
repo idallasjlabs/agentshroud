@@ -1,17 +1,17 @@
 ---
-source_file: "branding/guidelines/brand-guidelines.md"
+source_file: "docker/README.md"
 type: "document"
-community: "Community 1368"
-location: "L121"
+community: "Mode A — Single task"
+location: "L102"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1368
+  - community/Mode_A__Single_task
 ---
 
 # Documentation
 
 ## Connections
-- [[Brand Applications]] - `contains` [EXTRACTED]
+- [[Files]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1368
+#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

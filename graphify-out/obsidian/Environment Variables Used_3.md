@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/main.py.md"
 type: "document"
-community: "Community 405"
+community: "AgentShroud Deployment Architecture"
 location: "L433"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_405
+  - community/AgentShroud_Deployment_Architecture
 ---
 
 # Environment Variables Used
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[main.py_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_405
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Deployment_Architecture

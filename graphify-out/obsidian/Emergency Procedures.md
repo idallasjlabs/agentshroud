@@ -1,19 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md"
+source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "Community 338"
-location: "L252"
+community: "Browser — Secure Browser Automation"
+location: "L92"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_338
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Emergency Procedures
 
 ## Connections
-- [[Emergency Contacts]] - `contains` [EXTRACTED]
-- [[GSDE&G Skills Reference]] - `contains` [EXTRACTED]
-- [[P1 Incident Response]] - `contains` [EXTRACTED]
+- [[Security Verification Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_338
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

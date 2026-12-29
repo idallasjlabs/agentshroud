@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "Community 188"
+community: "DataExfilVolumeGuard"
 location: "L44"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_188
+  - community/DataExfilVolumeGuard
 ---
 
 # LLMProxy
@@ -15,4 +15,4 @@ tags:
 - [[LLMProxy]] - `uses` [INFERRED]
 - [[make_proxy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_188
+#graphify/code #graphify/INFERRED #community/DataExfilVolumeGuard

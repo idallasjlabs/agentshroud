@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_integrity.py"
 type: "code"
-community: "Community 802"
+community: "session-prompt-setup.sh"
 location: "L40"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_802
+  - community/session-prompt-setupsh
 ---
 
 # IntegrityScore
@@ -19,6 +19,5 @@ tags:
 - [[SystemPromptFingerprint]] - `uses` [INFERRED]
 - [[TestContextIntegrityScorer]] - `uses` [INFERRED]
 - [[context_integrity.py]] - `contains` [EXTRACTED]
-- [[test_context_integrity.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_802
+#graphify/code #graphify/INFERRED #community/session-prompt-setupsh

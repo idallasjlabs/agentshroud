@@ -1,16 +1,13 @@
 ---
 source_file: "docs/runbooks/troubleshooting.md"
 type: "concept"
-community: "Community 241"
+community: "OPENCLAW_SANDBOX_MODE"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/OPENCLAW_SANDBOX_MODE
 ---
 
 # Kill Switch Won't Deactivate Troubleshooting
 
-## Connections
-- [[troubleshooting]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_241
+#graphify/concept #graphify/EXTRACTED #community/OPENCLAW_SANDBOX_MODE

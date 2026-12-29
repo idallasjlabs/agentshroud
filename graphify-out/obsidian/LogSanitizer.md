@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L1353"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # LogSanitizer
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
 - [[.get_log_sanitizer()]] - `references` [EXTRACTED]
 - [[Action_1]] - `uses` [INFERRED]
 - [[AgentRegistry]] - `uses` [INFERRED]
@@ -62,4 +62,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[XMLLeakFilter]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

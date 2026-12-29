@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "Community 484"
+community: "TestPerAgentUpstreamChecks"
 location: "L122"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_484
+  - community/TestPerAgentUpstreamChecks
 ---
 
 # Endpoint returns 401 without auth override.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_requires_auth()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_484
+#graphify/rationale #graphify/EXTRACTED #community/TestPerAgentUpstreamChecks

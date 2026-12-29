@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_config.py"
 type: "rationale"
-community: "Community 5"
+community: "SSHProxy"
 location: "L329"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/SSHProxy
 ---
 
 # Get the effective allowlist for a specific agent.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_effective_allowlist()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/SSHProxy

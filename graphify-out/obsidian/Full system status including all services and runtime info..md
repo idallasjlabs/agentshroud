@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "Community 279"
+community: "ServiceManager"
 location: "L296"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/ServiceManager
 ---
 
 # Full system status including all services and runtime info.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_status()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_279
+#graphify/rationale #graphify/EXTRACTED #community/ServiceManager

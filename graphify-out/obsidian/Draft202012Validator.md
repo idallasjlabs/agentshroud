@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "code"
-community: "Community 752"
+community: "ToolResultSanitizer"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_752
+  - community/ToolResultSanitizer
 ---
 
 # Draft202012Validator
@@ -16,4 +16,4 @@ tags:
 - [[_parse()]] - `references` [EXTRACTED]
 - [[_schema_validator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_752
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

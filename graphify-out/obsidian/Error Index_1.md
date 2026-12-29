@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Error Index.md"
 type: "document"
-community: "Community 1002"
+community: "🟠 HIGH: Security & Logic Issues"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1002
+  - community/_HIGH_Security__Logic_Issues
 ---
 
 # Error Index
@@ -23,4 +23,4 @@ tags:
 - [[Related Notes_58]] - `contains` [EXTRACTED]
 - [[Startup Errors]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1002
+#graphify/document #graphify/EXTRACTED #community/_HIGH_Security__Logic_Issues

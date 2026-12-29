@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 10"
+community: "ApprovalRequest"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/ApprovalRequest
 ---
 
 # FakeCaller
 
 ## Connections
-- [[.__init__()_216]] - `method` [EXTRACTED]
+- [[.__init__()_213]] - `method` [EXTRACTED]
 - [[.is_group_admin()_2]] - `method` [EXTRACTED]
 - [[.is_owner()_5]] - `method` [EXTRACTED]
 - [[.require()_2]] - `method` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[test_set_user_role_owner_success()]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

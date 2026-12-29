@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/cve-triage-gaps.md"
 type: "document"
-community: "Community 1781"
+community: ".github/workflows/merge-regression-audit.yml"
 location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1781
+  - community/github/workflows/merge-regression-audityml
 ---
 
 # Gap detail (development plan)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CVE Triage — Gaps & Development Plan (OpenClaw)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1781
+#graphify/document #graphify/EXTRACTED #community/github/workflows/merge-regression-audityml

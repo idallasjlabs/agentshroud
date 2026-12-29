@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "Community 792"
+community: "Skill: Technical Illustrator (TI)"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_792
+  - community/Skill_Technical_Illustrator_TI
 ---
 
 # EgressRule
@@ -21,4 +21,4 @@ tags:
 - [[Represents an egress allowdeny rule.]] - `rationale_for` [EXTRACTED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_792
+#graphify/code #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI

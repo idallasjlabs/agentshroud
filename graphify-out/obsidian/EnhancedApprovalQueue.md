@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "Community 1239"
+community: "TestProcScans"
 location: "L35"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1239
+  - community/TestProcScans
 ---
 
 # EnhancedApprovalQueue
 
 ## Connections
-- [[.__init__()_3]] - `method` [EXTRACTED]
+- [[.__init__()]] - `method` [EXTRACTED]
 - [[._notify_telegram()]] - `method` [EXTRACTED]
 - [[._schedule_timeout()]] - `method` [EXTRACTED]
 - [[._timeout_request()]] - `method` [EXTRACTED]
 - [[.broadcast()]] - `method` [EXTRACTED]
-- [[.close()_3]] - `method` [EXTRACTED]
+- [[.close()]] - `method` [EXTRACTED]
 - [[.connect()]] - `method` [EXTRACTED]
 - [[.decide()]] - `method` [EXTRACTED]
 - [[.disconnect()]] - `method` [EXTRACTED]
@@ -83,24 +83,14 @@ tags:
 - [[_FakeApprovalQueue]] - `uses` [INFERRED]
 - [[_HangingWebSocket_1]] - `uses` [INFERRED]
 - [[_real_queue()]] - `calls` [EXTRACTED]
-- [[approvals.py]] - `imports` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
 - [[enhanced_queue()]] - `calls` [EXTRACTED]
 - [[enhanced_queue.py]] - `contains` [EXTRACTED]
 - [[env()]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
 - [[test_broadcast_does_not_hang_forever_on_dead_client()_1]] - `calls` [EXTRACTED]
-- [[test_edge_approvals.py]] - `imports` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
-- [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
-- [[test_mcp_policy.py]] - `imports` [EXTRACTED]
-- [[test_mfa_guard.py]] - `imports` [EXTRACTED]
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - `calls` [EXTRACTED]
 - [[test_websocket_notifications()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/TestProcScans

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md"
 type: "document"
-community: "Community 1285"
+community: "Troubleshooting Common Issues"
 location: "L80"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1285
+  - community/Troubleshooting_Common_Issues
 ---
 
 # Long-Term Goals
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SOUL_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1285
+#graphify/document #graphify/EXTRACTED #community/Troubleshooting_Common_Issues

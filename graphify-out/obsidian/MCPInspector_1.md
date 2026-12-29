@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "Community 1236"
+community: "TestRunningImageResolution"
 location: "L230"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1236
+  - community/TestRunningImageResolution
 ---
 
 # MCPInspector
 
 ## Connections
-- [[.__init__()_49]] - `references` [EXTRACTED]
+- [[.__init__()_46]] - `references` [EXTRACTED]
 - [[InspectionResult]] - `uses` [INFERRED]
 - [[MCPAuditTrail]] - `uses` [INFERRED]
 - [[MCPInspector]] - `uses` [INFERRED]
@@ -21,4 +21,4 @@ tags:
 - [[MCPServerConfig]] - `uses` [INFERRED]
 - [[MCPTransport]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1236
+#graphify/code #graphify/INFERRED #community/TestRunningImageResolution

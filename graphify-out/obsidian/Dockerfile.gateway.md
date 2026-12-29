@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/03 - Configuration/Dockerfile.gateway.md"
 type: "document"
-community: "Community 1055"
+community: "Vulcan — Subject Matter Auditor"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1055
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Dockerfile.gateway.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Dockerfile — Gateway]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1055
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

@@ -1,16 +1,13 @@
 ---
 source_file: "docs/vault/09 - Diagrams/Dependency Graph.md"
 type: "concept"
-community: "Community 504"
+community: "Mnemosyne — Retention Engineer"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_504
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Gateway Startup Initialization Order
 
-## Connections
-- [[Dependency Graph]] - `conceptually_related_to` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_504
+#graphify/concept #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

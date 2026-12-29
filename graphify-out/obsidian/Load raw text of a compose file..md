@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_compose.py"
 type: "rationale"
-community: "Community 150"
+community: "test_telegram_replay.py"
 location: "L27"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/test_telegram_replaypy
 ---
 
 # Load raw text of a compose file.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_load_compose_raw()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_150
+#graphify/rationale #graphify/EXTRACTED #community/test_telegram_replaypy

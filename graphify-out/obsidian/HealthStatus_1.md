@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "Community 7"
+community: "Telegram Formatting Rule (bold only, no headers "
 location: "L204"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_7
+  - community/Telegram_Formatting_Rule_bold_only_no_headers_
 ---
 
 # HealthStatus
@@ -17,4 +17,4 @@ tags:
 - [[ServiceStatus]] - `uses` [INFERRED]
 - [[_engine_health_to_health()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_7
+#graphify/code #graphify/INFERRED #community/Telegram_Formatting_Rule_bold_only_no_headers_

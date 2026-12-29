@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Runtime/docker_engine.py.md"
 type: "document"
-community: "Community 763"
+community: "Gateway Container Startup Failures"
 location: "L39"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_763
+  - community/Gateway_Container_Startup_Failures
 ---
 
 # DockerEngine.inspect(name)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_22]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_763
+#graphify/document #graphify/EXTRACTED #community/Gateway_Container_Startup_Failures

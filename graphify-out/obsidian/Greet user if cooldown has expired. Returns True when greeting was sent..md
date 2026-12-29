@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/collaborator_greeter.py"
 type: "rationale"
-community: "Community 161"
+community: "AuditChain"
 location: "L71"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/AuditChain
 ---
 
 # Greet user if cooldown has expired. Returns True when greeting was sent.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.maybe_greet()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_161
+#graphify/rationale #graphify/EXTRACTED #community/AuditChain

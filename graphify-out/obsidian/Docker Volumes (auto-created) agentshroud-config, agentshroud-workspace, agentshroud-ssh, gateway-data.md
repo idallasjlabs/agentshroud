@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-22-dependency-graph.png"
 type: "image"
-community: "Community 335"
+community: "Apple Services Setup Guide"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_335
+  - community/Apple_Services_Setup_Guide
 ---
 
 # Docker Volumes (auto-created): agentshroud-config, agentshroud-workspace, agentshroud-ssh, gateway-data
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Docker Deployment Dependency Graph]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_335
+#graphify/image #graphify/EXTRACTED #community/Apple_Services_Setup_Guide

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md"
 type: "document"
-community: "Community 223"
+community: "AgentShroud Incident Response Plan"
 location: "L538"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_223
+  - community/AgentShroud_Incident_Response_Plan
 ---
 
 # How to Access Workspace Files
@@ -16,4 +16,4 @@ tags:
 - [[Option B Bind Mount (Easier for You)]] - `contains` [EXTRACTED]
 - [[What Does OpenClaw Actually Need to Write]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_223
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Incident_Response_Plan

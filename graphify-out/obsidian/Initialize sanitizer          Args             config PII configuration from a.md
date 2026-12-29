@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "Community 278"
+community: "The 8D Investigation Process"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/The_8D_Investigation_Process
 ---
 
 # Initialize sanitizer          Args:             config: PII configuration from a
 
 ## Connections
-- [[.__init__()_34]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_31]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/The_8D_Investigation_Process

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md"
 type: "document"
-community: "Community 758"
+community: "TestAtomicRegistryWrites"
 location: "L51"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_758
+  - community/TestAtomicRegistryWrites
 ---
 
 # MCPInspector._redact_pii(value)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_758
+#graphify/document #graphify/EXTRACTED #community/TestAtomicRegistryWrites

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "Community 468"
+community: "AgentShroud v0.8.0 — Full Security & Functionali"
 location: "L120"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_468
+  - community/AgentShroud_v080__Full_Security__Functionali
 ---
 
 # G. Encrypted Container-to-Container Communication
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[v0.8.0 — Watchtower (Complete Security + Everything We Know Today)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_468
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v080__Full_Security__Functionali

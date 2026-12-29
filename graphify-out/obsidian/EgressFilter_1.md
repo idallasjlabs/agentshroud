@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "Community 5"
+community: "SSHProxy"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/SSHProxy
 ---
 
 # EgressFilter
 
 ## Connections
-- [[.__init__()_91]] - `method` [EXTRACTED]
+- [[.__init__()_88]] - `method` [EXTRACTED]
 - [[._check_impl()]] - `method` [EXTRACTED]
 - [[._is_ipv6()]] - `method` [EXTRACTED]
 - [[._is_private_ip()_2]] - `method` [EXTRACTED]
@@ -94,19 +94,7 @@ tags:
 - [[egress_filter()]] - `calls` [EXTRACTED]
 - [[egress_filter()_1]] - `calls` [EXTRACTED]
 - [[egress_filter.py]] - `contains` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
-- [[http_proxy.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
-- [[test_egress_enforce.py]] - `imports` [EXTRACTED]
-- [[test_egress_filter.py]] - `imports` [EXTRACTED]
-- [[test_module_stats.py]] - `imports` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

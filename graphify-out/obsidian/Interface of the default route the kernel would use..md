@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_colima_firewall_route.py"
 type: "rationale"
-community: "Community 926"
+community: "REPORT STRUCTURE"
 location: "L112"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_926
+  - community/REPORT_STRUCTURE
 ---
 
 # Interface of the default route the kernel would use.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_active()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_926
+#graphify/rationale #graphify/EXTRACTED #community/REPORT_STRUCTURE

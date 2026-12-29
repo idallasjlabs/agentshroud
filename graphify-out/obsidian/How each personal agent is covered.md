@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/vendors.md"
 type: "document"
-community: "Community 1015"
+community: "TestIsContainerRunning"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1015
+  - community/TestIsContainerRunning
 ---
 
 # How each personal agent is covered
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Inbound MCP Edge — Agent Coverage and Vendor Onboarding]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1015
+#graphify/document #graphify/EXTRACTED #community/TestIsContainerRunning

@@ -1,17 +1,17 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 276"
+community: "Google Services Setup - Calendar, Contacts, Keep"
 location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Google_Services_Setup_-_Calendar_Contacts_Keep
 ---
 
 # GRAPHIFY — QUERY IT FIRST, THEN KEEP IT CURRENT
 
 ## Connections
-- [[KNOWLEDGE MAP — READ THIS FIRST_1]] - `contains` [EXTRACTED]
+- [[KNOWLEDGE MAP — READ THIS FIRST]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/Google_Services_Setup_-_Calendar_Contacts_Keep

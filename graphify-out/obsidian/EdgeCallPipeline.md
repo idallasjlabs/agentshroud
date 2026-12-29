@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 198"
+community: "_t()"
 location: "L170"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_198
+  - community/_t
 ---
 
 # EdgeCallPipeline
 
 ## Connections
-- [[.__init__()_12]] - `method` [EXTRACTED]
+- [[.__init__()_9]] - `method` [EXTRACTED]
 - [[._alert()]] - `method` [EXTRACTED]
 - [[._authenticate()]] - `method` [EXTRACTED]
 - [[._check_limits()]] - `method` [EXTRACTED]
@@ -56,9 +56,6 @@ tags:
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
-- [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_198
+#graphify/code #graphify/INFERRED #community/_t

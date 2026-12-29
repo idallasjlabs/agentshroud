@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_bots.py"
 type: "rationale"
-community: "Community 29"
+community: "load_config()"
 location: "L783"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/load_config
 ---
 
 # If egress_filter.get_stats raises, denials defaults to 0 (no crash).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_egress_filter_exception_defaults_denials_zero()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_29
+#graphify/rationale #graphify/EXTRACTED #community/load_config

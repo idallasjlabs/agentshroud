@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/agents/openclaw-identity.md"
 type: "document"
-community: "Community 1069"
+community: "ADR-005: SHA-256 Hash Chain Audit Integrity"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1069
+  - community/ADR-005_SHA-256_Hash_Chain_Audit_Integrity
 ---
 
 # IDENTITY.md - Who I Am
@@ -19,4 +19,4 @@ tags:
 - [[My Role]] - `contains` [EXTRACTED]
 - [[openclaw-identity]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1069
+#graphify/document #graphify/EXTRACTED #community/ADR-005_SHA-256_Hash_Chain_Audit_Integrity

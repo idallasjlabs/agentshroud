@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "Community 79"
+community: "TestRunningImageResolution"
 location: "L378"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_79
+  - community/TestRunningImageResolution
 ---
 
 # MCPServerConfig
@@ -18,4 +18,4 @@ tags:
 - [[PermissionLevel]] - `uses` [INFERRED]
 - [[RBACConfig_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_79
+#graphify/code #graphify/INFERRED #community/TestRunningImageResolution

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "code"
-community: "Community 662"
+community: "setup-https-proxy.js"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/setup-https-proxyjs
 ---
 
 # GroupRoleResolver
 
 ## Connections
-- [[.__init__()_99]] - `method` [EXTRACTED]
+- [[.__init__()_96]] - `method` [EXTRACTED]
 - [[.get_all_roles()]] - `method` [EXTRACTED]
 - [[.get_role()]] - `method` [EXTRACTED]
 - [[.is_high_risk_tool()]] - `method` [EXTRACTED]
@@ -44,7 +44,5 @@ tags:
 - [[ToolRateLimit]] - `uses` [INFERRED]
 - [[group_rbac.py]] - `contains` [EXTRACTED]
 - [[group_role_resolver()]] - `calls` [EXTRACTED]
-- [[test_group_rbac.py]] - `imports` [EXTRACTED]
-- [[tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_662
+#graphify/code #graphify/EXTRACTED #community/setup-https-proxyjs

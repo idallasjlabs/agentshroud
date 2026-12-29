@@ -1,12 +1,12 @@
 ---
 source_file: "docs/user-guide.md"
 type: "document"
-community: "Community 388"
+community: "main.py"
 location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_388
+  - community/mainpy
 ---
 
 # Getting Started
@@ -17,4 +17,4 @@ tags:
 - [[3. Start Chatting]] - `contains` [EXTRACTED]
 - [[AgentShroud User Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_388
+#graphify/document #graphify/EXTRACTED #community/mainpy

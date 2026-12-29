@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-06-cicd-deployment.svg"
 type: "image"
-community: "Community 1453"
+community: "eightctl/SKILL.md"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_1453
+  - community/eightctl/SKILLmd
 ---
 
 # GitHub Actions CI (test + lint + security-scan)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CICD Quality Gates (14 jobs, 6 workflows)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_1453
+#graphify/image #graphify/EXTRACTED #community/eightctl/SKILLmd

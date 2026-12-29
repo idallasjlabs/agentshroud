@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/canary.py.md"
 type: "document"
-community: "Community 841"
+community: "TestKillSwitchVerification"
 location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_841
+  - community/TestKillSwitchVerification
 ---
 
 # Function Details
@@ -16,4 +16,4 @@ tags:
 - [[canary.py_2]] - `contains` [EXTRACTED]
 - [[run_canary(pipeline, forwarder)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_841
+#graphify/document #graphify/EXTRACTED #community/TestKillSwitchVerification

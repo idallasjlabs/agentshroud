@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Community 352"
+community: "mcp_inspector.py"
 location: "L159"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_352
+  - community/mcp_inspectorpy
 ---
 
 # Layer 5: Identity & Access Management (4 Modules)
@@ -18,4 +18,4 @@ tags:
 - [[20. Role-Based Access Control (RBAC)]] - `contains` [EXTRACTED]
 - [[Security Module Inventory]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_352
+#graphify/document #graphify/EXTRACTED #community/mcp_inspectorpy

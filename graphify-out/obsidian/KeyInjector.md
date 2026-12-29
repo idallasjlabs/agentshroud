@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "Community 149"
+community: "lifespan.py"
 location: "L147"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_149
+  - graphify/INFERRED
+  - community/lifespanpy
 ---
 
 # KeyInjector
 
 ## Connections
-- [[.__init__()_106]] - `method` [EXTRACTED]
+- [[.__init__()_103]] - `method` [EXTRACTED]
 - [[.inject_for_request()]] - `method` [EXTRACTED]
 - [[.test_inject_auth_header()]] - `calls` [EXTRACTED]
 - [[.test_inject_fails_for_unscoped()]] - `calls` [EXTRACTED]
@@ -25,6 +25,5 @@ tags:
 - [[TestKeyStorage]] - `uses` [INFERRED]
 - [[TestKeyVaultConfig]] - `uses` [INFERRED]
 - [[key_vault.py]] - `contains` [EXTRACTED]
-- [[test_key_vault.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/INFERRED #community/lifespanpy

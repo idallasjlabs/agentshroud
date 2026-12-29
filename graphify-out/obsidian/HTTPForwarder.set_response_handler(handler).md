@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/forwarder.py.md"
 type: "document"
-community: "Community 957"
+community: "TestGroupMemoryInvisibleFromDM"
 location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_957
+  - community/TestGroupMemoryInvisibleFromDM
 ---
 
 # HTTPForwarder.set_response_handler(handler)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_957
+#graphify/document #graphify/EXTRACTED #community/TestGroupMemoryInvisibleFromDM

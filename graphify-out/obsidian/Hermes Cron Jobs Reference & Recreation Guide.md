@@ -1,21 +1,19 @@
 ---
 source_file: "docker/config/hermes/cron/JOBS-REFERENCE.md"
 type: "document"
-community: "Community 185"
+community: "TestSpawnAuthorization"
 location: "L1-L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/TestSpawnAuthorization
 ---
 
 # Hermes Cron Jobs Reference & Recreation Guide
 
 ## Connections
 - [[Cron Daily Competitive Landscape Update]] - `references` [EXTRACTED]
-- [[Hermes Bot]] - `references` [EXTRACTED]
 - [[How to recreate a job]] - `contains` [EXTRACTED]
-- [[JOBS-REFERENCE]] - `contains` [EXTRACTED]
 - [[Job details]] - `contains` [EXTRACTED]
 - [[Job index]] - `contains` [EXTRACTED]
 - [[OpenClaw cron AgentShroud Weekly Summary]] - `references` [EXTRACTED]
@@ -34,4 +32,4 @@ tags:
 - [[Prompt jira-weekly-review]] - `references` [EXTRACTED]
 - [[Provider-Must-Be-Custom Rule]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_185
+#graphify/document #graphify/EXTRACTED #community/TestSpawnAuthorization

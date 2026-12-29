@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/WORKSPACE_USAGE.md"
 type: "document"
-community: "Community 169"
+community: "AgentShroud Agentic OS"
 location: "L314"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/AgentShroud_Agentic_OS
 ---
 
 # Integration with Bot
@@ -16,4 +16,4 @@ tags:
 - [[Via Skills]] - `contains` [EXTRACTED]
 - [[Via Telegram_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_169
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Agentic_OS

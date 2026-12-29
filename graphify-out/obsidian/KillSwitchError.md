@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 22"
+community: "ServiceManager"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/ServiceManager
 ---
 
 # KillSwitchError
 
 ## Connections
-- [[.__init__()_229]] - `method` [EXTRACTED]
+- [[.__init__()_228]] - `method` [EXTRACTED]
 - [[A kill switch action did not fully take effect.      ``status_code`` is 503 when]] - `rationale_for` [EXTRACTED]
 - [[CitationVerifier]] - `uses` [INFERRED]
 - [[DraftEntry]] - `uses` [INFERRED]
@@ -20,6 +20,5 @@ tags:
 - [[RuntimeError]] - `inherits` [EXTRACTED]
 - [[api.py]] - `contains` [EXTRACTED]
 - [[execute_killswitch()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

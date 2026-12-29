@@ -1,17 +1,16 @@
 ---
 source_file: "docs/runbooks/RUNBOOK.md"
 type: "rationale"
-community: "Community 925"
+community: "Gateway Python Dependencies (`gateway/requiremen"
 tags:
   - graphify/rationale
-  - graphify/EXTRACTED
-  - community/Community_925
+  - graphify/INFERRED
+  - community/Gateway_Python_Dependencies_gateway/requiremen
 ---
 
 # Glibc TLS Block Allocation Fix (Container Rebuild)
 
 ## Connections
 - [[Glibc TLS Incompatibility (Trillian)]] - `conceptually_related_to` [INFERRED]
-- [[RUNBOOK]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_925
+#graphify/rationale #graphify/INFERRED #community/Gateway_Python_Dependencies_gateway/requiremen

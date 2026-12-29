@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "Community 80"
+community: "make_event()"
 location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/make_event
 ---
 
 # FakeKeychain
 
 ## Connections
 - [[.__call__()_7]] - `method` [EXTRACTED]
-- [[.__init__()_171]] - `method` [EXTRACTED]
+- [[.__init__()_168]] - `method` [EXTRACTED]
 - [[.test_keygen_fails_when_the_item_is_not_there_afterwards()]] - `calls` [EXTRACTED]
 - [[.test_keygen_refuses_to_replace_an_existing_key()]] - `calls` [EXTRACTED]
 - [[.test_keygen_stores_key_in_keychain_and_prints_nothing()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[Stands in for macOS ``security`` records every argv and stdin it receives.]] - `rationale_for` [EXTRACTED]
 - [[test_edge_descriptors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/make_event

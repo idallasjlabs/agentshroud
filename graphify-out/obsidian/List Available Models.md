@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/SETUP_API_KEYS.md"
 type: "document"
-community: "Community 288"
+community: "test_jira_weekly_review.py"
 location: "L277"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/test_jira_weekly_reviewpy
 ---
 
 # List Available Models
 
 ## Connections
-- [[Quick Reference_13]] - `contains` [EXTRACTED]
+- [[Quick Reference_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_288
+#graphify/document #graphify/EXTRACTED #community/test_jira_weekly_reviewpy

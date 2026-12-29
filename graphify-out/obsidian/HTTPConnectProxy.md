@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "code"
-community: "Community 32"
+community: "EgressFilter"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/EgressFilter
 ---
 
 # HTTPConnectProxy
 
 ## Connections
-- [[.__init__()_41]] - `method` [EXTRACTED]
+- [[.__init__()_38]] - `method` [EXTRACTED]
 - [[._agent_id_for_peer()]] - `method` [EXTRACTED]
 - [[._clamav_scan_bytes()]] - `method` [EXTRACTED]
 - [[._handle_client()]] - `method` [EXTRACTED]
@@ -39,8 +39,6 @@ tags:
 - [[_allowlist_proxy()]] - `calls` [EXTRACTED]
 - [[http_proxy.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
 - [[test_agent_id_for_peer_cached_after_first_lookup()]] - `calls` [EXTRACTED]
 - [[test_agent_id_for_peer_forward_dns_hit()]] - `calls` [EXTRACTED]
 - [[test_agent_id_for_peer_forward_dns_no_ip_match()]] - `calls` [EXTRACTED]
@@ -68,8 +66,6 @@ tags:
 - [[test_handle_client_swallows_timeout_and_closes_writer()]] - `calls` [EXTRACTED]
 - [[test_handle_client_tolerates_writer_close_failure()]] - `calls` [EXTRACTED]
 - [[test_header_read_timeout_returns_408()]] - `calls` [EXTRACTED]
-- [[test_http_proxy.py]] - `imports` [EXTRACTED]
-- [[test_http_proxy_coverage.py]] - `imports` [EXTRACTED]
 - [[test_initial_stats_are_zero()]] - `calls` [EXTRACTED]
 - [[test_keepalive_set_on_both_tunnel_ends()]] - `calls` [EXTRACTED]
 - [[test_keepalive_skipped_when_socket_is_none()]] - `calls` [EXTRACTED]
@@ -100,4 +96,4 @@ tags:
 - [[test_tunnel_retries_then_succeeds()]] - `calls` [EXTRACTED]
 - [[test_tunnel_target_writer_close_failure_swallowed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

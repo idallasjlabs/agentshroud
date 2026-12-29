@@ -1,17 +1,13 @@
 ---
 source_file: "CHEATSHEET.md"
 type: "concept"
-community: "Community 913"
+community: "awslabs.aws-api-mcp-server configuration (--read"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_913
+  - community/awslabsaws-api-mcp-server_configuration_--read
 ---
 
 # Kill Switch Operations
 
-## Connections
-- [[AgentShroud Operations Cheat Sheet]] - `references` [EXTRACTED]
-- [[AgentShroud™ Security Policy]] - `conceptually_related_to` [INFERRED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_913
+#graphify/concept #graphify/EXTRACTED #community/awslabsaws-api-mcp-server_configuration_--read

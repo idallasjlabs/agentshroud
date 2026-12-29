@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Community 352"
+community: "Apple Reminders CLI (remindctl)"
 location: "L107"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_352
+  - community/Apple_Reminders_CLI_remindctl
 ---
 
 # Layer 3: Operating System Security (4 Modules)
@@ -18,4 +18,4 @@ tags:
 - [[9. seccomp Profiles]] - `contains` [EXTRACTED]
 - [[Security Module Inventory]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_352
+#graphify/document #graphify/EXTRACTED #community/Apple_Reminders_CLI_remindctl

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md"
 type: "document"
-community: "Community 319"
+community: "test_cli_coverage.py"
 location: "L634"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_319
+  - community/test_cli_coveragepy
 ---
 
 # Immediate Next Steps (This Session)
@@ -15,4 +15,4 @@ tags:
 - [[AgentShroud Security Value Proposition - REVISED]] - `contains` [EXTRACTED]
 - [[AgentShroud Security Value Proposition - Revised]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_319
+#graphify/document #graphify/EXTRACTED #community/test_cli_coveragepy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_intel_endpoint.py"
 type: "rationale"
-community: "Community 107"
+community: "GitHub Copilot CLI Setup Guide"
 location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/GitHub_Copilot_CLI_Setup_Guide
 ---
 
 # Fake httpx.stream context manager yielding a body in chunks.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_StreamResp]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_107
+#graphify/rationale #graphify/EXTRACTED #community/GitHub_Copilot_CLI_Setup_Guide

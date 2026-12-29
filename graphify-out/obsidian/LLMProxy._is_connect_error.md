@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "Community 271"
+community: "PromptProtection"
 location: "L799-L813"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/PromptProtection
 ---
 
 # LLMProxy._is_connect_error
@@ -15,4 +15,4 @@ tags:
 - [[LLMProxy.proxy_messages (non-streaming)]] - `calls` [EXTRACTED]
 - [[LLMProxy.proxy_messages_streaming]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_271
+#graphify/code #graphify/EXTRACTED #community/PromptProtection

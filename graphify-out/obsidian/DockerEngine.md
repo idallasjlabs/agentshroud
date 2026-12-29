@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/runtime/docker_engine.py"
 type: "code"
-community: "Community 106"
+community: "MCPAuditTrail"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/MCPAuditTrail
 ---
 
 # DockerEngine
 
 ## Connections
-- [[.__init__()_64]] - `method` [EXTRACTED]
+- [[.__init__()_61]] - `method` [EXTRACTED]
 - [[._cmd()_1]] - `method` [EXTRACTED]
 - [[.build()_1]] - `method` [EXTRACTED]
 - [[.compose_down()_1]] - `method` [EXTRACTED]
@@ -52,8 +52,6 @@ tags:
 - [[TestRuntimeConfig]] - `uses` [INFERRED]
 - [[TestSecurityFeatures]] - `uses` [INFERRED]
 - [[TestWebAPI]] - `uses` [INFERRED]
-- [[__init__.py_9]] - `imports` [EXTRACTED]
 - [[docker_engine.py]] - `contains` [EXTRACTED]
-- [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail

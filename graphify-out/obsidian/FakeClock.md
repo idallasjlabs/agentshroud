@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "Community 784"
+community: ".mcp.json"
 location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_784
+  - community/mcpjson
 ---
 
 # FakeClock
 
 ## Connections
 - [[.__call__()_14]] - `method` [EXTRACTED]
-- [[.__init__()_206]] - `method` [EXTRACTED]
+- [[.__init__()_203]] - `method` [EXTRACTED]
 - [[.advance()]] - `method` [EXTRACTED]
 - [[.test_blocks_inside_window_still_escalate()]] - `calls` [EXTRACTED]
 - [[.test_decay_off_by_default_blocks_never_age_out()]] - `calls` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_784
+#graphify/code #graphify/EXTRACTED #community/mcpjson

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_subagent_monitor.py"
 type: "rationale"
-community: "Community 124"
+community: "_make_token()"
 location: "L101"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/_make_token
 ---
 
 # If sub-agent tries tool above its trust, flag it.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_trust_violation_flagged()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_124
+#graphify/rationale #graphify/EXTRACTED #community/_make_token

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/All Dependencies.md"
 type: "document"
-community: "Community 636"
+community: "Security Implementation Verification"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_636
+  - community/Security_Implementation_Verification
 ---
 
 # Gateway Python Dependencies (`gateway/requirements.txt`)
@@ -14,12 +14,12 @@ tags:
 ## Connections
 - [[All Dependencies_1]] - `contains` [EXTRACTED]
 - [[Authentication_2]] - `contains` [EXTRACTED]
-- [[Configuration_23]] - `contains` [EXTRACTED]
+- [[Configuration_15]] - `contains` [EXTRACTED]
 - [[Core Framework]] - `contains` [EXTRACTED]
 - [[Data Storage]] - `contains` [EXTRACTED]
 - [[Networking]] - `contains` [EXTRACTED]
 - [[PII Detection_1]] - `contains` [EXTRACTED]
-- [[Testing_1]] - `contains` [EXTRACTED]
+- [[Testing]] - `contains` [EXTRACTED]
 - [[Utilities]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_636
+#graphify/document #graphify/EXTRACTED #community/Security_Implementation_Verification

@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "Community 59"
+community: "TestAuth"
 location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/TestAuth
 ---
 
 # GatewayClient<T>
@@ -16,4 +16,4 @@ tags:
 - [[.new()_1]] - `method` [EXTRACTED]
 - [[.post()]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/TestAuth

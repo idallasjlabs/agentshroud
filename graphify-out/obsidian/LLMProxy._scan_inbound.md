@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "Community 271"
+community: "PromptProtection"
 location: "L1623-L1663"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/PromptProtection
 ---
 
 # LLMProxy._scan_inbound
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LLMProxy._scan_request_data]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_271
+#graphify/code #graphify/EXTRACTED #community/PromptProtection

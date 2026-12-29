@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/security-assessment-v0.8.0.md"
 type: "document"
-community: "Community 824"
+community: "TestRewriteRequestHeaders"
 location: "L66"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_824
+  - community/TestRewriteRequestHeaders
 ---
 
 # HIGH-2: Approval queue Telegram notifications unimplemented
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[High-Priority Gaps]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_824
+#graphify/document #graphify/EXTRACTED #community/TestRewriteRequestHeaders

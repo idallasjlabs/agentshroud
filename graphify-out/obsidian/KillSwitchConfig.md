@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/killswitch_config.py"
 type: "code"
-community: "Community 423"
+community: "URLAnalyzer"
 location: "L21"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_423
+  - community/URLAnalyzer
 ---
 
 # KillSwitchConfig
@@ -50,10 +50,5 @@ tags:
 - [[config()_1]] - `calls` [EXTRACTED]
 - [[deque]] - `uses` [INFERRED]
 - [[killswitch_config.py]] - `contains` [EXTRACTED]
-- [[killswitch_monitor.py]] - `imports` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_killswitch_monitor.py]] - `imports` [EXTRACTED]
-- [[test_killswitch_monitor_behavior.py]] - `imports` [EXTRACTED]
-- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_423
+#graphify/code #graphify/INFERRED #community/URLAnalyzer

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/README.md"
 type: "document"
-community: "Community 654"
+community: "Mode A — Single task"
 location: "L90"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_654
+  - community/Mode_A__Single_task
 ---
 
 # Files
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AgentShroud Docker Configuration]] - `contains` [EXTRACTED]
 - [[Core Configuration]] - `contains` [EXTRACTED]
-- [[Documentation_4]] - `contains` [EXTRACTED]
+- [[Documentation_3]] - `contains` [EXTRACTED]
 - [[Secrets_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_654
+#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

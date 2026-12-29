@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "Community 373"
+community: "ingest_api/main.py"
 location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_373
+  - community/ingest_api/mainpy
 ---
 
 # EmailSendRequest
@@ -16,7 +16,6 @@ tags:
 - [[.subject_not_empty()]] - `method` [EXTRACTED]
 - [[BaseModel]] - `inherits` [EXTRACTED]
 - [[Request to send an email through the gateway (P3 channel ownership).      The b]] - `rationale_for` [EXTRACTED]
-- [[forward.py]] - `imports` [EXTRACTED]
 - [[models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_373
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

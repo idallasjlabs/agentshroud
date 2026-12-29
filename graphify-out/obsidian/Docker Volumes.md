@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/06 - Containers & Services/volumes.md"
 type: "document"
-community: "Community 862"
+community: "TestWebSocketHandshakeAuth"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_862
+  - community/TestWebSocketHandshakeAuth
 ---
 
 # Docker Volumes
@@ -20,4 +20,4 @@ tags:
 - [[Volume Inventory]] - `contains` [EXTRACTED]
 - [[volumes]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_862
+#graphify/document #graphify/EXTRACTED #community/TestWebSocketHandshakeAuth

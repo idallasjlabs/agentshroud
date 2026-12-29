@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Community 352"
+community: "Pre-Deployment Checklist"
 location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_352
+  - community/Pre-Deployment_Checklist
 ---
 
 # Layer 1: Perimeter Security (4 Modules)
@@ -18,4 +18,4 @@ tags:
 - [[4. Geo-Blocking]] - `contains` [EXTRACTED]
 - [[Security Module Inventory]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_352
+#graphify/document #graphify/EXTRACTED #community/Pre-Deployment_Checklist

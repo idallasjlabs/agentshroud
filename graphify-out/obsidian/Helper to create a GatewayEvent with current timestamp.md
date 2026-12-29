@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "rationale"
-community: "Community 198"
+community: "TrustManager"
 location: "L116"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/TrustManager
 ---
 
 # Helper to create a GatewayEvent with current timestamp
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[make_event()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_198
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

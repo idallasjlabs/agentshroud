@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "Community 541"
+community: "DNSBlocklist"
 location: "L135"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_541
+  - community/DNSBlocklist
 ---
 
 # History should be capped at 1000 messages.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_conversation_history_limit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_541
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

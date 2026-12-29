@@ -1,17 +1,17 @@
 ---
-source_file: "branding/README.md"
+source_file: "BRAND.md"
 type: "document"
-community: "Community 911"
-location: "L31"
+community: "TrustLevel"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_911
+  - community/TrustLevel
 ---
 
 # Logo Usage
 
 ## Connections
-- [[Logos]] - `contains` [EXTRACTED]
+- [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_911
+#graphify/document #graphify/EXTRACTED #community/TrustLevel
