@@ -127,16 +127,42 @@ jobs:
           # RepoDigests also lists the local build tag's digest, in no fixed
           # order, so pick the entry for the repository we just pushed to.
           REPO="${REF%:*}"
-          DIGEST_REF="$(docker inspect --format '{{range .RepoDigests}}{{println .}}{{end}}' "$REF" | grep -m1 "^${REPO}@sha256:" || true)"
-          case "$DIGEST_REF" in
-            "${REPO}"@sha256:*) ;;
-            *) echo "could not resolve pushed digest (got '$DIGEST_REF')" >&2; exit 1 ;;
+          LOCAL_REF="$(docker inspect --format '{{range .RepoDigests}}{{println .}}{{end}}' "$REF" | grep -m1 "^${REPO}@sha256:" || true)"
+          # Sign what the REGISTRY holds for the tag just pushed. 2026-12-29
+          # 00:51Z (run 52420330207) cosign got 404 on a digest taken from local
+          # RepoDigests one second after the push (SCRUM-217). Ask the registry,
+          # waiting briefly for it to serve the tag; log both digests so a
+          # mismatch is visible rather than guessed.
+          REMOTE=""
+          for i in 1 2 3 4 5 6; do
+            REMOTE="$(docker buildx imagetools inspect "$REF" --format '{{json .Manifest}}' 2>/dev/null | jq -r '.digest // empty' || true)"
+            case "$REMOTE" in sha256:*) break ;; esac
+            echo "registry does not serve $REF yet (attempt $i/6); waiting $((i * 5))s"
+            sleep $((i * 5))
+          done
+          case "$REMOTE" in
+            sha256:*) ;;
+            *) echo "could not read the pushed digest from the registry (local: '$LOCAL_REF')" >&2; exit 1 ;;
           esac
+          DIGEST_REF="${REPO}@${REMOTE}"
+          echo "registry digest: $DIGEST_REF"
+          echo "local RepoDigests: ${LOCAL_REF:-none}"
+          [ "$LOCAL_REF" = "$DIGEST_REF" ] || echo "::warning title=edge digest::local RepoDigests ($LOCAL_REF) differs from the registry digest; signing the registry digest"
           echo "digest_ref=$DIGEST_REF" >> "$GITHUB_OUTPUT"
 
       - name: Sign edge image digest with cosign (keyless OIDC)
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        run: cosign sign --yes "${{ steps.push.outputs.digest_ref }}"
+        # The digest is confirmed served by the push step; still retry a
+        # transient registry or Rekor error a few times before failing.
+        run: |
+          D="${{ steps.push.outputs.digest_ref }}"
+          for i in 1 2 3 4; do
+            cosign sign --yes "$D" && exit 0
+            echo "cosign sign attempt $i/4 failed; retrying in $((i * 10))s" >&2
+            sleep $((i * 10))
+          done
+          echo "cosign sign failed 4 times for $D" >&2
+          exit 1
 
       - name: Verify edge image signature (identity = this workflow on main)
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
