@@ -23,7 +23,7 @@ branding/
 **PNG Format** (`logos/png/`)
 - `logo.png` - Primary logo with background (303 KB)
 - `logo-transparent.png` - Logo with transparent background (1.4 MB)
-- `logo-mockup.png` - Logo mockup/presentation (419 KB)
+- `agentshroud-mockup.png` - Merchandise/stationery mockup (419 KB)
 
 **SVG Format** (`logos/svg/`)
 - *To be added* - Vector versions for scalability
@@ -32,7 +32,7 @@ branding/
 
 - **Primary Logo**: Use `logo-transparent.png` for most applications
 - **With Background**: Use `logo.png` when background is needed
-- **Mockup**: Use `logo-mockup.png` for presentations and showcases
+- **Mockup**: Use `agentshroud-mockup.png` for presentations and showcases
 
 ## Brand Colors
 

@@ -63,6 +63,22 @@ of the full vault overflows the `git-secrets` pre-commit hook's argv (ARG_MAX).
 Commit the refreshed graph in its own commit, separate from code changes, so
 code diffs stay reviewable.
 
+**5. Impact before change (owner directive 2026-12-29, SCRUM-865).** Before
+changing a shared function, script, scheduled job or config, run
+`graphify affected "<thing>"` and quote its output in the pull request under
+a heading **Impact**. Use `graphify explain` / `graphify path` to confirm the
+callers it lists before you edit.
+
+**6. Let it learn.** After answering a question from the graph, keep the
+answer: `graphify save-result --question "<q>" --answer "<a>"` (stored in
+`graphify-out/memory/`, which the next update folds back into the graph).
+At every ticket closeout, save the result of any graph question the ticket
+needed. graphify 0.8.40 has no separate lessons step; `save-result` is it.
+
+**7. What the graph leaves out.** `.graphifyignore` lists it. graphify reads
+that file *instead of* `.gitignore`, so its first section is a copy of
+`.gitignore`: when you change `.gitignore`, update that copy in the same PR.
+
 ──────────────────────────────────────────────────────────────────────────────
 ## 0.0) PROVE THE OUTCOME, NEVER THE STEPS (NON-NEGOTIABLE)
 ──────────────────────────────────────────────────────────────────────────────
@@ -570,3 +586,13 @@ the network, and do NOT alert the owner or the other environment about DNS. Tria
 | Atlassian | Jira/Confluence on **agentshroudai.atlassian.net** via the `twg` CLI; the Atlassian MCP only reaches another site |
 
 MCP skills: `/mcpm-doctor`, `/mcpm-auth-reset`
+
+## graphify
+
+This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
+
+Rules:
+- For codebase questions, first run `graphify query "<question>"` when graphify-out/graph.json exists. Use `graphify path "<A>" "<B>"` for relationships and `graphify explain "<concept>"` for focused concepts. These return a scoped subgraph, usually much smaller than GRAPH_REPORT.md or raw grep output.
+- If graphify-out/wiki/index.md exists, use it for broad navigation instead of raw source browsing.
+- Read graphify-out/GRAPH_REPORT.md only for broad architecture review or when query/path/explain do not surface enough context.
+- After modifying code, run `graphify update .` to keep the graph current (AST-only, no API cost).

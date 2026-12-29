@@ -308,3 +308,7 @@ The bot correctly identified the problem with context-aware approach:
 **Verification Date**: 2026-02-16
 **Verified By**: Claude Code
 **Result**: ✅ PASS - All security controls active and working
+
+## Related
+
+- [SECURITY_VERIFICATION.md](SECURITY_VERIFICATION.md): the separate 2026-02-14 report that checked the repository for committed secrets. This file verifies the security controls themselves; both are listed in [security-inventory.md](security-inventory.md).

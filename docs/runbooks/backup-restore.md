@@ -104,7 +104,7 @@ curl -s http://localhost:8080/health
 
 If the Pi is completely lost:
 
-1. **New Pi setup:** Follow [Raspberry Pi Setup Guide](../deploy/raspberry-pi.md)
+1. **New Pi setup:** Follow [Raspberry Pi Setup Guide](../operations/raspberry-pi.md)
 
 2. **Restore code:**
    ```bash

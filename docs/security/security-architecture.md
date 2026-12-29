@@ -295,7 +295,7 @@ INJECTION_PATTERNS = [
 ```
 
 #### Layer 2: Unicode Normalization
-- **Normalization**: Convert all text to NFC (Canonical Decomposition + Canonical Composition)
+- **Normalization**: Convert all text to NFKC (compatibility decomposition + canonical composition), which also collapses homoglyphs and full-width forms (`gateway/security/input_normalizer.py`); see NFKC Normalization in [the glossary](../project/glossary.md)
 - **Homograph Detection**: Identify visually similar characters (e.g., Cyrillic 'а' vs Latin 'a')
 - **Zero-Width Characters**: Remove invisible characters used to bypass filters
 

@@ -684,3 +684,7 @@ services:
 ```
 
 This integration guide provides comprehensive instructions for deploying AgentShroud across various environments and systems while maintaining security best practices and operational efficiency.
+
+## Related
+
+- [API reference](api-reference.md): the gateway management and control-plane endpoints this guide's integrations call. This guide was written for v0.9.0; where the two disagree, the API reference is current.

@@ -38,7 +38,7 @@ flowchart TD
     B4["🔒 Security Alert\n(Blocked domain · HIGH threat\nor canary token triggered)"]
     B4A["Review Logs for\nblocked_domain &\nThreatLevel.HIGH"]
     B4B{"Legitimate\nBot Action?"}
-    B4C["Add to Allowlist\n→ Restart"]
+    B4C["Add domain to egress\nallowlist → Restart"]
     B4D["Activate Kill Switch\nFreeze / Disconnect"]
 
     B5["Bot Not Responding\non Telegram"]
