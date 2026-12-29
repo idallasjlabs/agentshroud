@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/mfa_guard.py"
 type: "code"
-community: "cli/main.py"
+community: "TestProcScans"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cli/mainpy
+  - community/TestProcScans
 ---
 
 # MFAResult
@@ -18,4 +18,4 @@ tags:
 - [[Outcome of an MFA verification.      Attributes         allowed True if the ac]] - `rationale_for` [EXTRACTED]
 - [[mfa_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cli/mainpy
+#graphify/code #graphify/EXTRACTED #community/TestProcScans

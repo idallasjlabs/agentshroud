@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_integration.py"
 type: "code"
-community: "AgentShroud™ README"
+community: "test_soc_router_coverage.py"
 location: "L61"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentShroud_README
+  - community/test_soc_router_coveragepy
 ---
 
 # Response
@@ -20,4 +20,4 @@ tags:
 - [[ProgressiveTrustConfig]] - `uses` [INFERRED]
 - [[TrustManager_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_README
+#graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

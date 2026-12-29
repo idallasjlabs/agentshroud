@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "EgressTelegramNotifier"
+community: "CollaboratorActivityTracker"
 location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressTelegramNotifier
+  - community/CollaboratorActivityTracker
 ---
 
 # test_webhook_blocks_injection()
@@ -16,4 +16,4 @@ tags:
 - [[WebhookReceiver]] - `calls` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressTelegramNotifier
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

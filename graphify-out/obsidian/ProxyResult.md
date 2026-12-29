@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "TestRunningImageResolution"
+community: "DraftEntry"
 location: "L72"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestRunningImageResolution
+  - community/DraftEntry
 ---
 
 # ProxyResult
@@ -28,4 +28,4 @@ tags:
 - [[TestMCPResultEndpoint]] - `uses` [INFERRED]
 - [[mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestRunningImageResolution
+#graphify/code #graphify/INFERRED #community/DraftEntry

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 40
+members: 45
 ---
 
 # FetchOutcome
 
-**Members:** 40 nodes
+**Members:** 45 nodes
 
 ## Members
 - [[NOTE Called within _lock context]] - rationale - gateway/approval_queue/queue.py
@@ -15,6 +15,8 @@ members: 40
 - [[A structurally-valid YAML that violates the pydantic schema is rejected.]] - rationale - gateway/tests/test_config_hot_reload.py
 - [[AuditExportConfig]] - code - gateway/ingest_api/config.py
 - [[Background mtime-poll watcher reload the config when the file changes.      Pol]] - rationale - gateway/ingest_api/config.py
+- [[Channel ownership configuration (P3 Telegram + email oversight, P5 iMessage)]] - rationale - gateway/ingest_api/config.py
+- [[ChannelsConfig]] - code - gateway/ingest_api/config.py
 - [[Configuration for compliance audit export functionality.]] - rationale - gateway/ingest_api/config.py
 - [[Copy only the reloadable-field subset from ``new`` onto ``current`` in place.]] - rationale - gateway/ingest_api/config.py
 - [[Every GatewayConfig field is classified exactly once, disjointly.]] - rationale - gateway/tests/test_config_hot_reload.py
@@ -31,10 +33,13 @@ members: 40
 - [[apply_reloadable_config()]] - code - gateway/ingest_api/config.py
 - [[config.py]] - code - gateway/ingest_api/config.py
 - [[config_watcher()]] - code - gateway/ingest_api/config.py
+- [[enhanced_queue.py]] - code - gateway/approval_queue/enhanced_queue.py
 - [[ledger.py]] - code - gateway/ingest_api/ledger.py
 - [[queue.py]] - code - gateway/approval_queue/queue.py
 - [[reload_config()]] - code - gateway/ingest_api/config.py
 - [[resolve_config_path honors the explicit arg and AGENTSHROUD_CONFIG env.]] - rationale - gateway/tests/test_config_hot_reload.py
+- [[sanitizer.py]] - code - gateway/ingest_api/sanitizer.py
+- [[state.py]] - code - gateway/ingest_api/state.py
 - [[test_apply_swaps_only_reloadable_fields()]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_config_hot_reload.py]] - code - gateway/tests/test_config_hot_reload.py
 - [[test_default_mtime_reads_real_file_and_handles_missing()]] - code - gateway/tests/test_config_hot_reload.py
@@ -57,22 +62,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_KillSwitchMonitor]]
-- 7 edges to [[_COMMUNITY_MiddlewareManager]]
+- 15 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 9 edges to [[_COMMUNITY_MiddlewareManager]]
+- 6 edges to [[_COMMUNITY__wrap_response()]]
+- 5 edges to [[_COMMUNITY_TestProcScans]]
 - 3 edges to [[_COMMUNITY_TestOpenAPIContract]]
-- 3 edges to [[_COMMUNITY_TestProcScans]]
-- 3 edges to [[_COMMUNITY_test_agent_cve_registry.py]]
-- 2 edges to [[_COMMUNITY_Browser — Secure Browser Automation (SKILL)]]
-- 1 edge to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
-- 1 edge to [[_COMMUNITY_climain.py]]
-- 1 edge to [[_COMMUNITY_Any]]
-- 1 edge to [[_COMMUNITY_DelegationManager]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_WebhookReceiver]]
+- 2 edges to [[_COMMUNITY_Canvas Skill]]
+- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 1 edge to [[_COMMUNITY_test_dashboard.py]]
+- 1 edge to [[_COMMUNITY_AgentShroud Device Pairing Management]]
 - 1 edge to [[_COMMUNITY_Security Module Inventory]]
 - 1 edge to [[_COMMUNITY_ServiceManager]]
+- 1 edge to [[_COMMUNITY_.agentsskillsi-twSKILL]]
+- 1 edge to [[_COMMUNITY_EgressFilterConfig]]
+- 1 edge to [[_COMMUNITY__make_proxy()]]
+- 1 edge to [[_COMMUNITY_group_config.py]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
+- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 1 edge to [[_COMMUNITY_test_redteam_probes.py]]
 
 ## Top bridge nodes
-- [[config.py]] - degree 29, connects to 10 communities
-- [[Path_3]] - degree 8, connects to 3 communities
-- [[AuditExportConfig]] - degree 7, connects to 3 communities
-- [[config_watcher()]] - degree 10, connects to 2 communities
-- [[queue.py]] - degree 4, connects to 2 communities
+- [[state.py]] - degree 17, connects to 13 communities
+- [[config.py]] - degree 29, connects to 9 communities
+- [[Path_3]] - degree 8, connects to 4 communities
+- [[AuditExportConfig]] - degree 7, connects to 4 communities
+- [[ChannelsConfig]] - degree 6, connects to 4 communities

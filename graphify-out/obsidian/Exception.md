@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "TestProcScans"
+community: "_t()"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # Exception
@@ -31,4 +31,4 @@ tags:
 - [[VRAMHeadroomError]] - `inherits` [EXTRACTED]
 - [[_Denied]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestProcScans
+#graphify/code #graphify/EXTRACTED #community/_t

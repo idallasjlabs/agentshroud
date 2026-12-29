@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "KillSwitchMonitor"
+community: "test_redteam_probes.py"
 location: "L119"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/KillSwitchMonitor
+  - community/test_redteam_probespy
 ---
 
 # TestSSHWriteFileEndpoint
@@ -39,4 +39,4 @@ tags:
 - [[SSHWriteResult]] - `uses` [INFERRED]
 - [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/KillSwitchMonitor
+#graphify/code #graphify/INFERRED #community/test_redteam_probespy

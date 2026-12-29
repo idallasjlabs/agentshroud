@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "DelegationManager"
+community: "KillSwitchMonitor"
 location: "L103"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/DelegationManager
+  - community/KillSwitchMonitor
 ---
 
 # TestSSHExec
@@ -38,4 +38,4 @@ tags:
 - [[SSHResult]] - `uses` [INFERRED]
 - [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/DelegationManager
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

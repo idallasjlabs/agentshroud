@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "TrustManager"
+community: "ingest_api/main.py"
 location: "L4530"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/ingest_api/mainpy
 ---
 
 # ollama_api_proxy()
@@ -18,4 +18,4 @@ tags:
 - [[Request_2]] - `references` [EXTRACTED]
 - [[main.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

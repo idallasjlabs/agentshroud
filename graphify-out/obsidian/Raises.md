@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "main.rs"
+community: "agentshroud-ieee-paper.md"
 location: "L193"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/mainrs
+  - community/agentshroud-ieee-papermd
 ---
 
 # Raises
@@ -25,4 +25,4 @@ tags:
 - [[test_edge_service_routes.py]] - `contains` [EXTRACTED]
 - [[test_rpc_error_mapping()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/mainrs
+#graphify/code #graphify/INFERRED #community/agentshroud-ieee-papermd

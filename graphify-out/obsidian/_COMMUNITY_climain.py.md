@@ -1,39 +1,19 @@
 ---
 type: community
-members: 69
+members: 49
 ---
 
 # cli/main.py
 
-**Members:** 69 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[.__init__()_111]] - code - gateway/security/mfa_guard.py
-- [[._decode_secret()]] - code - gateway/security/mfa_guard.py
-- [[._prune_used()]] - code - gateway/security/mfa_guard.py
-- [[._totp_for_counter()]] - code - gateway/security/mfa_guard.py
-- [[.from_env()_3]] - code - gateway/security/mfa_guard.py
-- [[.is_required()]] - code - gateway/security/mfa_guard.py
-- [[.verify()_1]] - code - gateway/security/mfa_guard.py
-- [[ApprovalQueue_1]] - code - gateway/tests/test_mfa_guard.py
-- [[Build an MFAGuard from environment variables  Docker secret file.          Reco]] - rationale - gateway/security/mfa_guard.py
-- [[Compute the RFC 6238 TOTP value for a specific time-step counter.]] - rationale - gateway/security/mfa_guard.py
-- [[Decode a base32 secret; return b on emptyinvalid input.]] - rationale - gateway/security/mfa_guard.py
-- [[Drop replay records older than the accepted window (bounded memory).]] - rationale - gateway/security/mfa_guard.py
-- [[MFAGuard_2]] - code - gateway/security/mfa_guard.py
-- [[MFAResult]] - code - gateway/security/mfa_guard.py
-- [[Outcome of an MFA verification.      Attributes         allowed True if the ac]] - rationale - gateway/security/mfa_guard.py
-- [[Return True if ``action_type`` requires a second factor right now.          Two]] - rationale - gateway/security/mfa_guard.py
 - [[Submit via the real tool-call path - action_type == f'tool_call_{tier}'.]] - rationale - gateway/tests/test_mfa_guard.py
-- [[Verify a TOTP second factor for high-risk operations (fail-closed).      Args]] - rationale - gateway/security/mfa_guard.py
-- [[Verify the second factor for a high-risk action.          Args             acti]] - rationale - gateway/security/mfa_guard.py
 - [[_queue()]] - code - gateway/tests/test_mfa_guard.py
 - [[_ref_totp()]] - code - gateway/tests/test_mfa_guard.py
 - [[_submit_enhanced_high_risk()]] - code - gateway/tests/test_mfa_guard.py
 - [[_submit_high_risk()]] - code - gateway/tests/test_mfa_guard.py
 - [[_submit_tool_call()]] - code - gateway/tests/test_mfa_guard.py
-- [[_truthy()]] - code - gateway/security/mfa_guard.py
-- [[mfa_guard.py]] - code - gateway/security/mfa_guard.py
 - [[now()_1]] - code - gateway/tests/test_mfa_guard.py
 - [[test_counter_below_zero_skipped()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_custom_high_risk_action_types()]] - code - gateway/tests/test_mfa_guard.py
@@ -86,17 +66,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_TestProcScans]]
-- 14 edges to [[_COMMUNITY_SessionManager]]
-- 2 edges to [[_COMMUNITY_KillSwitchMonitor]]
-- 2 edges to [[_COMMUNITY__make_tm()]]
-- 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_FetchOutcome]]
-- 1 edge to [[_COMMUNITY_main.rs]]
+- 30 edges to [[_COMMUNITY_TestProcScans]]
+- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
 
 ## Top bridge nodes
-- [[MFAGuard_2]] - degree 67, connects to 4 communities
 - [[_queue()]] - degree 11, connects to 2 communities
-- [[ApprovalQueue_1]] - degree 10, connects to 2 communities
 - [[test_mfa_guard.py]] - degree 48, connects to 1 community
 - [[_submit_high_risk()]] - degree 9, connects to 1 community
+- [[_submit_tool_call()]] - degree 8, connects to 1 community
+- [[_submit_enhanced_high_risk()]] - degree 6, connects to 1 community

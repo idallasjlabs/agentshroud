@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "test_e2e.py"
+community: "Community 710"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2epy
+  - community/Community_710
 ---
 
 # _build_activity_summary_from_contributor_logs()
@@ -20,4 +20,4 @@ tags:
 - [[test_build_activity_summary_from_contributor_logs()]] - `calls` [EXTRACTED]
 - [[test_build_activity_summary_from_contributor_logs_accepts_non_bullet_lines()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2epy
+#graphify/code #graphify/EXTRACTED #community/Community_710

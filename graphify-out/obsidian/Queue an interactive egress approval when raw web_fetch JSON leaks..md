@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "scanner_integration.py"
+community: "system-requirements.md"
 location: "L4073"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/system-requirementsmd
 ---
 
 # Queue an interactive egress approval when raw web_fetch JSON leaks.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._trigger_web_fetch_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/system-requirementsmd

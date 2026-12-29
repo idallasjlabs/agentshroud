@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "test_agent_cve_registry.py"
+community: "test_soc_router_coverage.py"
 location: "L94"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_agent_cve_registrypy
+  - community/test_soc_router_coveragepy
 ---
 
 # TrustManager
@@ -180,4 +180,4 @@ tags:
 - [[trust_manager()_5]] - `calls` [EXTRACTED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_agent_cve_registrypy
+#graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

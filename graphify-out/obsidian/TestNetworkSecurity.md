@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestNewPatternsV080"
+community: "PWA Icon 192x192 (AgentShroud logo mark)"
 location: "L603"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestNewPatternsV080
+  - community/PWA_Icon_192x192_AgentShroud_logo_mark
 ---
 
 # TestNetworkSecurity
@@ -59,4 +59,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_audit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestNewPatternsV080
+#graphify/code #graphify/INFERRED #community/PWA_Icon_192x192_AgentShroud_logo_mark

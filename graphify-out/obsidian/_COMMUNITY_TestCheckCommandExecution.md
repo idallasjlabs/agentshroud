@@ -38,9 +38,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_KeyVault]]
-- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
 - 1 edge to [[_COMMUNITY_Quick Reference Commands]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_DNSBlocklist]]
 
 ## Top bridge nodes
 - [[TestLooksLikeSafeCollaboratorInfoQuery]] - degree 24, connects to 4 communities

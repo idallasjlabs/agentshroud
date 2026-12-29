@@ -64,15 +64,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_SessionManager]]
-- 10 edges to [[_COMMUNITY_main.rs]]
-- 1 edge to [[_COMMUNITY__make_tm()]]
+- 19 edges to [[_COMMUNITY__t()]]
+- 1 edge to [[_COMMUNITY_MCPInspector]]
 - 1 edge to [[_COMMUNITY_A2APolicyEngine]]
+- 1 edge to [[_COMMUNITY_TestProcScans]]
 - 1 edge to [[_COMMUNITY_Community 2909]]
+- 1 edge to [[_COMMUNITY_main.rs]]
 
 ## Top bridge nodes
 - [[generate_signing_key_pem()]] - degree 8, connects to 4 communities
-- [[TestRejected]] - degree 16, connects to 2 communities
-- [[TestRevocationAndKill]] - degree 9, connects to 2 communities
-- [[TestSingleUseGrants]] - degree 7, connects to 2 communities
-- [[TestValidToken]] - degree 6, connects to 2 communities
+- [[TestRejected]] - degree 16, connects to 1 community
+- [[TestRevocationAndKill]] - degree 9, connects to 1 community
+- [[TestSingleUseGrants]] - degree 7, connects to 1 community
+- [[TestValidToken]] - degree 6, connects to 1 community

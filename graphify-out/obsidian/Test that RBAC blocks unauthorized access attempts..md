@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "lifespan.py"
+community: "Canvas Skill"
 location: "L376"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/Canvas_Skill
 ---
 
 # Test that RBAC blocks unauthorized access attempts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_rbac_blocks_unauthorized_access()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

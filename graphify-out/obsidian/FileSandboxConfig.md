@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "api.py"
+community: "Canvas Skill"
 location: "L93"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/apipy
+  - community/Canvas_Skill
 ---
 
 # FileSandboxConfig
@@ -87,4 +87,4 @@ tags:
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[strict_config()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/apipy
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

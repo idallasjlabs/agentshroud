@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Test Augmentation Specialist
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[._flatten_fieldflare_schema()]] - code - gateway/proxy/llm_proxy.py
-- [[._merge_object_schemas()]] - code - gateway/proxy/llm_proxy.py
-- [[Rewrite a tool-parameter JSON schema into the subset Fieldflare's         Gemma]] - rationale - gateway/proxy/llm_proxy.py
-- [[Union several object schemas into one (see _flatten_fieldflare_schema).]] - rationale - gateway/proxy/llm_proxy.py
+- [[._validate_user_id()]] - code - gateway/security/session_manager.py
+- [[.get_or_create_group_session()]] - code - gateway/security/session_manager.py
+- [[A single message in a conversation.]] - rationale - gateway/security/session_manager.py
+- [[ConversationMessage]] - code - gateway/security/session_manager.py
+- [[Get or create a shared workspace + MEMORY.md for a group.]] - rationale - gateway/security/session_manager.py
+- [[GroupSession]] - code - gateway/security/session_manager.py
+- [[Represents a shared workspace + memory for a group.]] - rationale - gateway/security/session_manager.py
+- [[Validate and sanitize user_id to prevent path traversal.          Only allows al]] - rationale - gateway/security/session_manager.py
+- [[session_manager.py]] - code - gateway/security/session_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +26,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_WebProxyConfig]]
-- 1 edge to [[_COMMUNITY_OutboundInfoFilter]]
+- 3 edges to [[_COMMUNITY_Canvas Skill]]
+- 2 edges to [[_COMMUNITY_Any]]
+- 1 edge to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 1 edge to [[_COMMUNITY_TestSSRFDetection]]
 
 ## Top bridge nodes
-- [[._flatten_fieldflare_schema()]] - degree 4, connects to 2 communities
-- [[._merge_object_schemas()]] - degree 3, connects to 1 community
+- [[session_manager.py]] - degree 4, connects to 2 communities
+- [[ConversationMessage]] - degree 4, connects to 2 communities
+- [[._validate_user_id()]] - degree 4, connects to 2 communities
+- [[.get_or_create_group_session()]] - degree 4, connects to 1 community

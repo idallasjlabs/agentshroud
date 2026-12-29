@@ -48,7 +48,7 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_chatbotmain.py]]
 - 3 edges to [[_COMMUNITY_ResourceGuard]]
 - 3 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 3 edges to [[_COMMUNITY_Canvas Skill]]
 - 3 edges to [[_COMMUNITY_CronStateMonitor]]
 
 ## Top bridge nodes

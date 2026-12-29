@@ -1,26 +1,17 @@
 ---
 type: community
-members: 13
+members: 4
 ---
 
 # skill.json
 
-**Members:** 13 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_both_bots_registered_distinct_ids()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_hermes_token_resolves_to_hermes()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_no_token_collision()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_openclaw_token_resolves_to_openclaw()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_registry_rejects_case_variant()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_registry_rejects_empty_string()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_registry_rejects_partial_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_unknown_token_resolves_to_none()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[Registry maps two distinct tokens to two distinct bot_ids.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[TestTelegramTokenRegistry]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[Token matching must be exact — case-sensitive.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Tokens are the registry keys — no two bots share a token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Validate the token → bot_id registry logic extracted from the route handler.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[.check_for_exif()]] - code - gateway/security/metadata_guard.py
+- [[.sanitize_image_metadata()]] - code - gateway/security/metadata_guard.py
+- [[Check if binary data contains EXIF metadata.]] - rationale - gateway/security/metadata_guard.py
+- [[Remove EXIF metadata from image data if present.]] - rationale - gateway/security/metadata_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_TestOpenAPIContract]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_10. Troubleshooting]]
+- 2 edges to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
-- [[TestTelegramTokenRegistry]] - degree 12, connects to 3 communities
+- [[.check_for_exif()]] - degree 3, connects to 1 community
+- [[.sanitize_image_metadata()]] - degree 3, connects to 1 community

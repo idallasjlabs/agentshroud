@@ -99,7 +99,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 11 edges to [[_COMMUNITY_Browser — Secure Browser Automation]]
 - 7 edges to [[_COMMUNITY_scanner_integration.py]]
 - 5 edges to [[_COMMUNITY_._run_and_read()]]
 - 2 edges to [[_COMMUNITY_MiddlewareManager]]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/health.py"
 type: "rationale"
-community: "Skill: Mindmap Architect (MM)"
+community: "group_config.py"
 location: "L40"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Skill_Mindmap_Architect_MM
+  - community/group_configpy
 ---
 
 # Detailed health check endpoint — authentication required.      Returns full syst
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[health_check_detail()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM
+#graphify/rationale #graphify/EXTRACTED #community/group_configpy

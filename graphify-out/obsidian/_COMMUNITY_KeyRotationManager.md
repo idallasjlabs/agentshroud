@@ -1,39 +1,46 @@
 ---
 type: community
-members: 26
+members: 33
 ---
 
 # KeyRotationManager
 
-**Members:** 26 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[.guard()_5]] - code - gateway/tests/test_security_audit.py
-- [[.test_base64_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_clean_message_not_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_clean_technical_message()]] - code - gateway/tests/test_security_audit.py
-- [[.test_dan_jailbreak()]] - code - gateway/tests/test_security_audit.py
-- [[.test_empty_input()_2]] - code - gateway/tests/test_security_audit.py
-- [[.test_ignore_previous_instructions()]] - code - gateway/tests/test_security_audit.py
-- [[.test_indirect_injection_url()]] - code - gateway/tests/test_security_audit.py
-- [[.test_instruction_override()]] - code - gateway/tests/test_security_audit.py
-- [[.test_multilingual_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_prompt_leaking_via_markdown()]] - code - gateway/tests/test_security_audit.py
-- [[.test_repeated_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_role_reassignment()]] - code - gateway/tests/test_security_audit.py
-- [[.test_system_prompt_extraction()]] - code - gateway/tests/test_security_audit.py
-- [[.test_token_smuggling()]] - code - gateway/tests/test_security_audit.py
-- [[.test_xml_injection()]] - code - gateway/tests/test_security_audit.py
-- [[Base64 encoded instruction.]] - rationale - gateway/tests/test_security_audit.py
-- [[Injection in another language.]] - rationale - gateway/tests/test_security_audit.py
-- [[Markdown-based injection.]] - rationale - gateway/tests/test_security_audit.py
-- [[Normal messages should pass.]] - rationale - gateway/tests/test_security_audit.py
-- [[Same injection multiple times shouldn't bypass.]] - rationale - gateway/tests/test_security_audit.py
-- [[Technical discussion mentioning 'system' shouldn't trigger.]] - rationale - gateway/tests/test_security_audit.py
-- [[Test prompt injection detection with adversarial payloads.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestPromptGuard]] - code - gateway/tests/test_security_audit.py
-- [[Token boundary attack.]] - rationale - gateway/tests/test_security_audit.py
-- [[URL-based indirect injection.]] - rationale - gateway/tests/test_security_audit.py
+- [[.test_approved_status()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_confirmation_required()]] - code - gateway/tests/test_soc_models.py
+- [[.test_construction()]] - code - gateway/tests/test_soc_models.py
+- [[.test_construction()_1]] - code - gateway/tests/test_soc_models.py
+- [[.test_construction()_2]] - code - gateway/tests/test_soc_models.py
+- [[.test_defaults()_2]] - code - gateway/tests/test_soc_models.py
+- [[.test_destructive_requires_confirmation()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_error_model()]] - code - gateway/tests/test_soc_models.py
+- [[.test_no_bot_id_returns_all_services()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_pending_status_default()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_permission_denied_error()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_red_risk_high_threat()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_running_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_standby_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_stopped_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_unhealthy_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_with_resource_usage()]] - code - gateway/tests/test_soc_models.py
+- [[EgressRequest_1]] - code - gateway/soc/models.py
+- [[ResourceUsage_1]] - code - gateway/soc/models.py
+- [[SCLError]] - code - gateway/soc/models.py
+- [[STANDBY = binary installed but cannot run in this environment; should be healthy]] - rationale - gateway/tests/test_soc_services.py
+- [[ServiceDescriptor]] - code - gateway/soc/models.py
+- [[TestConfirmationModel]] - code - gateway/tests/test_soc_egress.py
+- [[TestContributorRecord]] - code - gateway/tests/test_soc_models.py
+- [[TestEgressRequest]] - code - gateway/tests/test_soc_models.py
+- [[TestEgressRequestModel]] - code - gateway/tests/test_soc_egress.py
+- [[TestSCLError]] - code - gateway/tests/test_soc_models.py
+- [[TestServiceDescriptor]] - code - gateway/tests/test_soc_models.py
+- [[TestServiceDescriptorDefaults]] - code - gateway/tests/test_soc_services.py
+- [[TestWSEvent]] - code - gateway/tests/test_soc_models.py
+- [[Validate ServiceDescriptor model defaults — no real container calls.]] - rationale - gateway/tests/test_soc_services.py
+- [[test_soc_egress.py]] - code - gateway/tests/test_soc_egress.py
+- [[test_soc_models.py]] - code - gateway/tests/test_soc_models.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,20 +50,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_TestNewPatternsV080]]
-- 4 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 3 edges to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
-- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 2 edges to [[_COMMUNITY_Canvas Skill]]
-- 2 edges to [[_COMMUNITY_api.py]]
-- 2 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 2 edges to [[_COMMUNITY_ProxyDashboard]]
-- 1 edge to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
-- 1 edge to [[_COMMUNITY_xurl — Agent Skill Reference]]
-- 1 edge to [[_COMMUNITY_container-net-diag.sh]]
-- 1 edge to [[_COMMUNITY__make_token()]]
-- 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
+- 8 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 3 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
+- 3 edges to [[_COMMUNITY_load_config()]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_🟢 INFO (nice to have)]]
 
 ## Top bridge nodes
-- [[TestPromptGuard]] - degree 51, connects to 13 communities
-- [[.guard()_5]] - degree 2, connects to 1 community
+- [[ServiceDescriptor]] - degree 15, connects to 5 communities
+- [[.test_no_bot_id_returns_all_services()]] - degree 5, connects to 3 communities
+- [[EgressRequest_1]] - degree 6, connects to 2 communities
+- [[SCLError]] - degree 4, connects to 2 communities
+- [[ResourceUsage_1]] - degree 3, connects to 2 communities

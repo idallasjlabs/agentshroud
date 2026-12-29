@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "rationale"
-community: "EgressPolicy"
+community: "RBACConfig"
 location: "L629"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressPolicy
+  - community/RBACConfig
 ---
 
 # Get proxy statistics.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_stats()_10]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressPolicy
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

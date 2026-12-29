@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_fuzz.py"
 type: "rationale"
-community: "AgentShroud™ CVE Mitigation Matrix"
+community: "agentshroud-ieee-paper.md"
 location: "L241"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_CVE_Mitigation_Matrix
+  - community/agentshroud-ieee-papermd
 ---
 
 # The route allowlist is enforced by EdgeGuard itself, not inherited from the SDK
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_edge_guard_allowlist_holds_even_if_inner_app_serves_everything()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_CVE_Mitigation_Matrix
+#graphify/rationale #graphify/EXTRACTED #community/agentshroud-ieee-papermd

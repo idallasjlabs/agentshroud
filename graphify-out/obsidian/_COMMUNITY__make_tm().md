@@ -1,28 +1,48 @@
 ---
 type: community
-members: 15
+members: 35
 ---
 
 # _make_tm()
 
-**Members:** 15 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[.__init__()_170]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.get_client_info()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.get_tokens()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.set_client_info()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.set_tokens()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[AES-256 key for sealing client secrets, derived from the gateway-only signing ke]] - rationale - gateway/inbound_edge/oauth_service.py
-- [[MemoryTokenStorage]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[_client()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[derive_seal_key()]] - code - gateway/inbound_edge/oauth_service.py
-- [[stack()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_edge_e2e_sdk.py]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_edge_guard()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_full_oauth_and_tool_calls_with_sdk_client()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_gateway_rpc_requires_service_token()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_registration_refused_without_enrollment_window()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.test_basic_can_read()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_demotion_on_violations()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_failure_decreases_score()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_get_trust_registered()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_get_trust_unregistered()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_history_empty_for_new_agent()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_history_recorded()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_promotion_on_threshold()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_register_idempotent()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_register_new_agent()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_score_floor_at_zero()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_success_increases_score()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_unregistered_denied()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_untrusted_limited()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_violation_severe_penalty()]] - code - gateway/tests/test_trust_manager.py
+- [[Agent should be demoted on violations.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Agent should be promoted when score crosses threshold.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Config with strict thresholds.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Create a temporary trust database.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Create a trust manager with temp DB.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Score should not go below 0.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test agent registration and initial trust.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test earning and losing trust.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test that actions are gated by trust level.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test trust history tracking.]] - rationale - gateway/tests/test_trust_manager.py
+- [[TestActionGating]] - code - gateway/tests/test_trust_manager.py
+- [[TestAgentRegistration]] - code - gateway/tests/test_trust_manager.py
+- [[TestHistory]] - code - gateway/tests/test_trust_manager.py
+- [[TestTrustProgression]] - code - gateway/tests/test_trust_manager.py
+- [[Trust manager starting at untrusted.]] - rationale - gateway/tests/test_trust_manager.py
+- [[manager()_4]] - code - gateway/tests/test_trust_manager.py
+- [[strict_config()_3]] - code - gateway/tests/test_trust_manager.py
+- [[strict_manager()]] - code - gateway/tests/test_trust_manager.py
+- [[test_trust_manager.py]] - code - gateway/tests/test_trust_manager.py
+- [[trust_db()]] - code - gateway/tests/test_trust_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,21 +52,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_SessionManager]]
-- 10 edges to [[_COMMUNITY_TestProcScans]]
-- 5 edges to [[_COMMUNITY_main.rs]]
-- 4 edges to [[_COMMUNITY_A2APolicyEngine]]
-- 4 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 3 edges to [[_COMMUNITY_._run_and_read()]]
-- 2 edges to [[_COMMUNITY__t()]]
-- 2 edges to [[_COMMUNITY_KillSwitchMonitor]]
-- 2 edges to [[_COMMUNITY_climain.py]]
-- 2 edges to [[_COMMUNITY_.mcp.json]]
-- 1 edge to [[_COMMUNITY__w()]]
-- 1 edge to [[_COMMUNITY_Community 2909]]
+- 18 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
 
 ## Top bridge nodes
-- [[stack()]] - degree 29, connects to 12 communities
-- [[MemoryTokenStorage]] - degree 27, connects to 10 communities
-- [[test_edge_e2e_sdk.py]] - degree 9, connects to 2 communities
-- [[derive_seal_key()]] - degree 5, connects to 2 communities
+- [[test_trust_manager.py]] - degree 11, connects to 1 community
+- [[TestTrustProgression]] - degree 11, connects to 1 community
+- [[TestAgentRegistration]] - degree 9, connects to 1 community
+- [[TestActionGating]] - degree 8, connects to 1 community
+- [[TestHistory]] - degree 7, connects to 1 community

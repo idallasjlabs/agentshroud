@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "_make_proxy()"
 location: "L367"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/_make_proxy
 ---
 
 # EmailSendResponse
@@ -17,4 +17,4 @@ tags:
 - [[email_send()]] - `calls` [EXTRACTED]
 - [[models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

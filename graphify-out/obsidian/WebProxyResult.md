@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "EgressPolicy"
+community: "RBACConfig"
 location: "L45"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EgressPolicy
+  - community/RBACConfig
 ---
 
 # WebProxyResult
@@ -28,4 +28,4 @@ tags:
 - [[WebProxyConfig]] - `uses` [INFERRED]
 - [[web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EgressPolicy
+#graphify/code #graphify/INFERRED #community/RBACConfig

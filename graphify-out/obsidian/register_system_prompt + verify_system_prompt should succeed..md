@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "rationale"
-community: "wazuh_client.py"
+community: "Browser — Secure Browser Automation"
 location: "L180"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/wazuh_clientpy
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # register_system_prompt + verify_system_prompt should succeed.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_register_and_verify()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/wazuh_clientpy
+#graphify/rationale #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_chain.py"
 type: "rationale"
-community: "EgressFilterConfig"
+community: "KillSwitchMonitor"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressFilterConfig
+  - community/KillSwitchMonitor
 ---
 
 # Chain with many entries — verify integrity.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAuditChainIntegrity]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressFilterConfig
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

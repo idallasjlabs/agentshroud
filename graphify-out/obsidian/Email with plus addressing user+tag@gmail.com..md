@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "MCPServerConfig"
+community: "TestNewPatternsV080"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPServerConfig
+  - community/TestNewPatternsV080
 ---
 
 # Email with plus addressing: user+tag@gmail.com.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_email_with_plus()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig
+#graphify/rationale #graphify/EXTRACTED #community/TestNewPatternsV080

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "rationale"
-community: "TestNewPatternsV080"
+community: "skill.json"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestNewPatternsV080
+  - community/skilljson
 ---
 
 # Check if binary data contains EXIF metadata.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.check_for_exif()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestNewPatternsV080
+#graphify/rationale #graphify/EXTRACTED #community/skilljson

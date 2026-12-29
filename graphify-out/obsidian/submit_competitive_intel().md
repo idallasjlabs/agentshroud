@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "ServiceManager"
+community: "Release Notes - AgentShroud v0.9.0"
 location: "L1164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/Release_Notes_-_AgentShroud_v090
 ---
 
 # submit_competitive_intel()
@@ -19,4 +19,4 @@ tags:
 - [[_intel_verifier()]] - `calls` [EXTRACTED]
 - [[api.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/Release_Notes_-_AgentShroud_v090

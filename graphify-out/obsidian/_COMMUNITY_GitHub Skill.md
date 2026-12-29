@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # GitHub Skill
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[gemma-4-12b-it-4bit is NOT renamed — oMLX accepts it case-insensitively     (con]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_omlx_gemma_passes_through_unchanged()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[Answer_1]] - document - graphify-out/memory/query_20261229_162145_what_is_the_exact_relationship_between_gen_code_gr.md
+- [[Q What is the exact relationship between gen-code-graph.sh and the Obsidian code-architecture vault]] - document - graphify-out/memory/query_20261229_162145_what_is_the_exact_relationship_between_gen_code_gr.md
+- [[query_20261229_162145_what_is_the_exact_relationship_between_gen_code_gr]] - document - graphify-out/memory/query_20261229_162145_what_is_the_exact_relationship_between_gen_code_gr.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,9 +18,3 @@ members: 2
 TABLE source_file, type FROM #community/GitHub_Skill
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
-
-## Top bridge nodes
-- [[test_normalize_local_model_omlx_gemma_passes_through_unchanged()]] - degree 2, connects to 1 community

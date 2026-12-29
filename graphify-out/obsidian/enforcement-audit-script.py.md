@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/enforcement-audit-script.py"
 type: "code"
-community: "soc.js"
+community: "Canvas Skill"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/socjs
+  - community/Canvas_Skill
 ---
 
 # enforcement-audit-script.py
@@ -17,4 +17,4 @@ tags:
 - [[run()_2]] - `contains` [EXTRACTED]
 - [[warn()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/socjs
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

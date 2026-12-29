@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "Skill: Technical Illustrator (TI)"
+community: "Community 645"
 location: "L221"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Skill_Technical_Illustrator_TI
+  - community/Community_645
 ---
 
 # Test 404 handling for non-existent endpoints.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_404_error()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI
+#graphify/rationale #graphify/EXTRACTED #community/Community_645

@@ -1,26 +1,37 @@
 ---
 type: community
-members: 13
+members: 24
 ---
 
 # _stub_client()
 
-**Members:** 13 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.__init__()_134]] - code - gateway/security/tool_chain_analyzer.py
-- [[._load_default_patterns()]] - code - gateway/security/tool_chain_analyzer.py
-- [[.get_global_stats()_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[.get_session_stats()_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[.sanitize_tool_params()]] - code - gateway/security/tool_chain_analyzer.py
-- [[.score_reversibility()]] - code - gateway/security/tool_chain_analyzer.py
-- [[Any_68]] - code - gateway/security/tool_chain_analyzer.py
-- [[Get global analyzer statistics.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Get statistics for a session._1]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Initialize the tool chain analyzer.          Args             config Configura]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Load default suspicious chain patterns.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Return a reversibility score for the given tool call (1.0 = safe, 0.1 = irrevers]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Scan tool parameters for injection payloads and return sanitized copy.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[.__init__()_53]] - code - gateway/proxy/telegram_proxy.py
+- [[.__post_init__()_8]] - code - gateway/security/rbac_config.py
+- [[Append a collaborator UID to the persistent store (idempotent, file-locked).]] - rationale - gateway/security/rbac_config.py
+- [[Ensure the persistence store's parent directory exists. Returns False on failure]] - rationale - gateway/security/rbac_config.py
+- [[Initialize user roles based on configuration.]] - rationale - gateway/security/rbac_config.py
+- [[Pause a collaborator's bot access without removing their record (file-locked).]] - rationale - gateway/security/rbac_config.py
+- [[Read dynamically approved collaborator IDs from disk.]] - rationale - gateway/security/rbac_config.py
+- [[Read persisted collaborator-removal exclusions from disk (Bug 1 fix).      Appli]] - rationale - gateway/security/rbac_config.py
+- [[Read persisted paused-collaborator IDs from disk.      Owner-initiated manual pa]] - rationale - gateway/security/rbac_config.py
+- [[Read the full collaborator persistence store (all keys) from disk.]] - rationale - gateway/security/rbac_config.py
+- [[Remove a collaborator from effective access (file-locked).      Strips the UID f]] - rationale - gateway/security/rbac_config.py
+- [[Resume a paused collaborator's bot access (file-locked).      Removes the UID fr]] - rationale - gateway/security/rbac_config.py
+- [[Write the full collaborator persistence store (all keys) to disk.]] - rationale - gateway/security/rbac_config.py
+- [[_ensure_collab_dir()]] - code - gateway/security/rbac_config.py
+- [[_load_collab_store()]] - code - gateway/security/rbac_config.py
+- [[_write_collab_store()]] - code - gateway/security/rbac_config.py
+- [[load_paused_collaborator_ids()]] - code - gateway/security/rbac_config.py
+- [[load_persisted_collaborators()]] - code - gateway/security/rbac_config.py
+- [[load_removed_collaborator_ids()]] - code - gateway/security/rbac_config.py
+- [[pause_collaborator()]] - code - gateway/security/rbac_config.py
+- [[persist_approved_collaborator()]] - code - gateway/security/rbac_config.py
+- [[rbac_config.py]] - code - gateway/security/rbac_config.py
+- [[revoke_approved_collaborator()]] - code - gateway/security/rbac_config.py
+- [[unpause_collaborator()]] - code - gateway/security/rbac_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +41,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Canvas Skill]]
-- 3 edges to [[_COMMUNITY_Hermes Cron Jobs Reference & Recreation Guide]]
-- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 6 edges to [[_COMMUNITY_lifespan.py]]
+- 4 edges to [[_COMMUNITY_gen.py]]
+- 4 edges to [[_COMMUNITY_AgentTarget]]
+- 3 edges to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_test_dashboard.py]]
+- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_DNSBlocklist]]
+- 1 edge to [[_COMMUNITY_.mcp.json]]
+- 1 edge to [[_COMMUNITY_Security Module Inventory]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_Function Details]]
 
 ## Top bridge nodes
-- [[.__init__()_134]] - degree 5, connects to 2 communities
-- [[._load_default_patterns()]] - degree 4, connects to 2 communities
-- [[.sanitize_tool_params()]] - degree 4, connects to 2 communities
-- [[.score_reversibility()]] - degree 4, connects to 2 communities
-- [[Any_68]] - degree 6, connects to 1 community
+- [[rbac_config.py]] - degree 21, connects to 5 communities
+- [[.__init__()_53]] - degree 5, connects to 4 communities
+- [[persist_approved_collaborator()]] - degree 7, connects to 2 communities
+- [[pause_collaborator()]] - degree 7, connects to 2 communities
+- [[unpause_collaborator()]] - degree 7, connects to 2 communities

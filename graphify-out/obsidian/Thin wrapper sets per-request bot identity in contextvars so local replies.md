@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "AgentShroud Device Pairing Management"
+community: "DNSBlocklist"
 location: "L2965"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Device_Pairing_Management
+  - community/DNSBlocklist
 ---
 
 # Thin wrapper: sets per-request bot identity in contextvars so local replies
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.proxy_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

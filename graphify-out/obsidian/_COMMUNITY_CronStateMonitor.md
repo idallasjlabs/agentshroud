@@ -1,11 +1,11 @@
 ---
 type: community
-members: 55
+members: 56
 ---
 
 # CronStateMonitor
 
-**Members:** 55 nodes
+**Members:** 56 nodes
 
 ## Members
 - [[.__init__()_130]] - code - gateway/security/shared_memory.py
@@ -60,6 +60,7 @@ members: 55
 - [[rbac()_4]] - code - gateway/tests/test_shared_memory.py
 - [[session_mgr()]] - code - gateway/tests/test_shared_memory.py
 - [[shared_memory.py]] - code - gateway/security/shared_memory.py
+- [[smm()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[smm()_1]] - code - gateway/tests/test_shared_memory.py
 - [[test_shared_memory.py]] - code - gateway/tests/test_shared_memory.py
 - [[tmp_workspace()_2]] - code - gateway/tests/test_shared_memory.py
@@ -75,7 +76,7 @@ SORT file.name ASC
 - 10 edges to [[_COMMUNITY_Enum]]
 - 8 edges to [[_COMMUNITY_IntelReportStore]]
 - 7 edges to [[_COMMUNITY_lifespan.py]]
-- 7 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 7 edges to [[_COMMUNITY_Canvas Skill]]
 - 6 edges to [[_COMMUNITY_ResourceGuard]]
 - 5 edges to [[_COMMUNITY_DifferentialPIIDetector]]
 - 3 edges to [[_COMMUNITY_PipelineAction]]

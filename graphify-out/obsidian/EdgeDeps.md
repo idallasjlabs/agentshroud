@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "SessionManager"
+community: "_t()"
 location: "L95"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SessionManager
+  - community/_t
 ---
 
 # EdgeDeps
@@ -46,4 +46,4 @@ tags:
 - [[edge()_1]] - `calls` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SessionManager
+#graphify/code #graphify/INFERRED #community/_t

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 41
+members: 40
 ---
 
 # URLAnalyzer
 
-**Members:** 41 nodes
+**Members:** 40 nodes
 
 ## Members
 - [[._make_monitor()]] - code - gateway/tests/test_observatory_mode.py
@@ -43,7 +43,6 @@ members: 41
 - [[TestKillSwitchConfig_1]] - code - gateway/tests/test_killswitch_monitor.py
 - [[TestKillSwitchMonitor]] - code - gateway/tests/test_killswitch_monitor.py
 - [[TestKillSwitchVerification]] - code - gateway/tests/test_observatory_mode.py
-- [[config()_1]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[dry_run=True must never trigger actual kill switch execution.]] - rationale - gateway/tests/test_observatory_mode.py
 - [[killswitch_config.py]] - code - gateway/security/killswitch_config.py
 - [[killswitch_monitor.py]] - code - gateway/security/killswitch_monitor.py
@@ -59,18 +58,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 21 edges to [[_COMMUNITY_test_security_integration.py]]
-- 7 edges to [[_COMMUNITY_Community 1406]]
-- 4 edges to [[_COMMUNITY_Canvas Skill]]
-- 2 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 2 edges to [[_COMMUNITY_Community 1996]]
+- 10 edges to [[_COMMUNITY_Community 1406]]
+- 5 edges to [[_COMMUNITY_Canvas Skill]]
+- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation (SKILL)]]
 - 1 edge to [[_COMMUNITY_brand-guidelines]]
-- 1 edge to [[_COMMUNITY_One Shroud Over Every Wire (founding mantra)]]
 
 ## Top bridge nodes
-- [[KillSwitchConfig]] - degree 38, connects to 7 communities
-- [[TestKillSwitchVerification]] - degree 13, connects to 4 communities
+- [[KillSwitchConfig]] - degree 38, connects to 5 communities
+- [[TestKillSwitchVerification]] - degree 13, connects to 3 communities
 - [[Path_42]] - degree 5, connects to 3 communities
 - [[TestKillSwitchMonitor]] - degree 10, connects to 1 community
 - [[._make_monitor()]] - degree 10, connects to 1 community

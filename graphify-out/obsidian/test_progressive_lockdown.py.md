@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: ".mcp.json"
+community: "test_scorecard_integrity.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcpjson
+  - community/test_scorecard_integritypy
 ---
 
 # test_progressive_lockdown.py
@@ -31,4 +31,4 @@ tags:
 - [[_make_update()]] - `contains` [EXTRACTED]
 - [[_wrap()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcpjson
+#graphify/code #graphify/EXTRACTED #community/test_scorecard_integritypy

@@ -65,13 +65,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_TestProcScans]]
 - 1 edge to [[_COMMUNITY_._run_and_read()]]
-- 1 edge to [[_COMMUNITY_TestProcScans]]
-- 1 edge to [[_COMMUNITY__make_tm()]]
+- 1 edge to [[_COMMUNITY_MCPInspector]]
 - 1 edge to [[_COMMUNITY__w()]]
 - 1 edge to [[_COMMUNITY_A2APolicyEngine]]
-- 1 edge to [[_COMMUNITY_SessionManager]]
 - 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
 
 ## Top bridge nodes
-- [[EdgeStore_4]] - degree 41, connects to 7 communities
+- [[EdgeStore_4]] - degree 41, connects to 6 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "devices.sh"
+community: "AgentShroud Gateway (holds 1Password service acc"
 location: "L183"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/devicessh
+  - community/AgentShroud_Gateway_holds_1Password_service_acc
 ---
 
 # TestPIIDetection
@@ -34,4 +34,4 @@ tags:
 - [[ThreatLevel]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/devicessh
+#graphify/code #graphify/INFERRED #community/AgentShroud_Gateway_holds_1Password_service_acc

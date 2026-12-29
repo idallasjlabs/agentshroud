@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "api.py"
+community: "Canvas Skill"
 location: "L580"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Canvas_Skill
 ---
 
 # Detect data staging patterns (collect → compress → exfil).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_file_sandbox_staging_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

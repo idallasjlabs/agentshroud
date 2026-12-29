@@ -55,7 +55,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_ResourceGuard]]
 - 5 edges to [[_COMMUNITY_lifespan.py]]
-- 5 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 5 edges to [[_COMMUNITY_Canvas Skill]]
 - 5 edges to [[_COMMUNITY_CronStateMonitor]]
 
 ## Top bridge nodes

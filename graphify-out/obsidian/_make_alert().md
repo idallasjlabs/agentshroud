@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_falco_watcher.py"
 type: "code"
-community: "DNSFilterConfig"
+community: "test_scorecard_integrity.py"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSFilterConfig
+  - community/test_scorecard_integritypy
 ---
 
 # _make_alert()
@@ -19,4 +19,4 @@ tags:
 - [[test_no_progressive_lockdown_configured()]] - `calls` [EXTRACTED]
 - [[test_warning_alert_not_blocked()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig
+#graphify/code #graphify/EXTRACTED #community/test_scorecard_integritypy

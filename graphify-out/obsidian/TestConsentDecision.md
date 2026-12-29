@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_consent_framework.py"
 type: "code"
-community: "TestNewPatternsV080"
+community: "archive_old_events()"
 location: "L116"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestNewPatternsV080
+  - community/archive_old_events
 ---
 
 # TestConsentDecision
@@ -21,4 +21,4 @@ tags:
 - [[ShellInjectionDetected]] - `uses` [INFERRED]
 - [[test_consent_framework.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestNewPatternsV080
+#graphify/code #graphify/INFERRED #community/archive_old_events

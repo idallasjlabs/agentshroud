@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "rationale"
-community: "Quick Reference Commands"
+community: "KillSwitchMonitor"
 location: "L112"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/KillSwitchMonitor
 ---
 
 # Injection attempts should be detected even under load.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_detection_accuracy_at_scale()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

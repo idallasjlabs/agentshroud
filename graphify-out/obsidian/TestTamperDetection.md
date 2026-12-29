@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_chain.py"
 type: "code"
-community: ".claude/settings.json (hook + permission wiring)"
+community: "KillSwitchMonitor"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/claude/settingsjson_hook__permission_wiring
+  - community/KillSwitchMonitor
 ---
 
 # TestTamperDetection
@@ -21,4 +21,4 @@ tags:
 - [[Tamper detection at various chain positions.]] - `rationale_for` [EXTRACTED]
 - [[test_audit_chain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/claude/settingsjson_hook__permission_wiring
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

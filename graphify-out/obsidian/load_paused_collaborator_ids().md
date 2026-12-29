@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "_stub_client()"
 location: "L414"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/_stub_client
 ---
 
 # load_paused_collaborator_ids()
@@ -18,4 +18,4 @@ tags:
 - [[_load_collab_store()]] - `calls` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/EXTRACTED #community/_stub_client

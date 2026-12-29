@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "gen.py"
+community: "_stub_client()"
 location: "L447"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/genpy
+  - community/_stub_client
 ---
 
 # Remove a collaborator from effective access (file-locked).      Strips the UID f
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[revoke_approved_collaborator()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/genpy
+#graphify/rationale #graphify/EXTRACTED #community/_stub_client

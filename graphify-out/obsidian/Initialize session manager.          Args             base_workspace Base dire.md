@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "migrate-cve-registry-ghsa.py"
+community: "TestSSRFDetection"
 location: "L139"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/TestSSRFDetection
 ---
 
 # Initialize session manager.          Args:             base_workspace: Base dire
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_128]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/rationale #graphify/EXTRACTED #community/TestSSRFDetection

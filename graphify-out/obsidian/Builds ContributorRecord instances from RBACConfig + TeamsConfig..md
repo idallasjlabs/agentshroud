@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/contributors.py"
 type: "rationale"
-community: "GSDE&G Skills Reference Guide"
+community: "ingest_api/main.py"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/ingest_api/mainpy
 ---
 
 # Builds ContributorRecord instances from RBACConfig + TeamsConfig.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ContributorManager]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy

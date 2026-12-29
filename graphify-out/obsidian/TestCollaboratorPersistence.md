@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "Core Security Principles"
+community: "gen.py"
 location: "L572"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Security_Principles
+  - community/genpy
 ---
 
 # TestCollaboratorPersistence
@@ -43,4 +43,4 @@ tags:
 - [[removed_collaborator_ids  paused_collaborator_ids share approved_collaborators.]] - `rationale_for` [EXTRACTED]
 - [[test_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Core_Security_Principles
+#graphify/code #graphify/EXTRACTED #community/genpy

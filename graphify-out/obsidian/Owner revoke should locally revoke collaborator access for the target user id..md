@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "TestParserAndCommandResolution"
+community: "TelegramAPIProxy"
 location: "L666"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestParserAndCommandResolution
+  - community/TelegramAPIProxy
 ---
 
 # Owner /revoke should locally revoke collaborator access for the target user id.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_owner_revoke_command_revokes_target_user()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestParserAndCommandResolution
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

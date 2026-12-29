@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "main.rs"
+community: "agentshroud-ieee-paper.md"
 location: "L420"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/agentshroud-ieee-papermd
 ---
 
 # EdgeGuard
@@ -23,4 +23,4 @@ tags:
 - [[test_edge_guard_allowlist_holds_even_if_inner_app_serves_everything()]] - `calls` [EXTRACTED]
 - [[test_edge_guard_never_500s_or_passes_batches()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/agentshroud-ieee-papermd

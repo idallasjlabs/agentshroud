@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "TelegramAPIProxy"
+community: "GitGuard"
 location: "L24"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TelegramAPIProxy
+  - community/GitGuard
 ---
 
 # InjectionSeverity
@@ -25,4 +25,4 @@ tags:
 - [[str]] - `inherits` [EXTRACTED]
 - [[tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TelegramAPIProxy
+#graphify/code #graphify/INFERRED #community/GitGuard

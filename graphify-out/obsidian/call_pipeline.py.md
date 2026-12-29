@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "TestProcScans"
+community: "_t()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # call_pipeline.py
@@ -24,4 +24,4 @@ tags:
 - [[_string_leaves()]] - `contains` [EXTRACTED]
 - [[_write_budget()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestProcScans
+#graphify/code #graphify/EXTRACTED #community/_t

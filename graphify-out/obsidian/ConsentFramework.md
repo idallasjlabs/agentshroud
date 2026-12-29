@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/consent_framework.py"
 type: "code"
-community: "archive_old_events()"
+community: "Canvas Skill"
 location: "L70"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/archive_old_events
+  - community/Canvas_Skill
 ---
 
 # ConsentFramework
@@ -38,4 +38,4 @@ tags:
 - [[consent_framework.py]] - `contains` [EXTRACTED]
 - [[framework()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/archive_old_events
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

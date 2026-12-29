@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "lifespan.py"
+community: "AgentTarget"
 location: "L1105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/AgentTarget
 ---
 
 # set_user_role()
@@ -21,4 +21,4 @@ tags:
 - [[_log_audit()]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

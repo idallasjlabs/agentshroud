@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "test_e2e.py"
+community: "EgressFilterConfig"
 location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2epy
+  - community/EgressFilterConfig
 ---
 
 # get_collaborators()
@@ -22,4 +22,4 @@ tags:
 - [[_parse_collaborator_log_dirs()]] - `calls` [EXTRACTED]
 - [[dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2epy
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

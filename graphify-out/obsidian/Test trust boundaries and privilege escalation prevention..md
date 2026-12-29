@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TestNewPatternsV080"
+community: "Canvas Skill"
 location: "L512"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestNewPatternsV080
+  - community/Canvas_Skill
 ---
 
 # Test trust boundaries and privilege escalation prevention.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestPrivilegeEscalation]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestNewPatternsV080
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

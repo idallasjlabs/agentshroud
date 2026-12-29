@@ -1,28 +1,37 @@
 ---
 type: community
-members: 15
+members: 24
 ---
 
 # SecurityConfig
 
-**Members:** 15 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[--- new instructions patterns should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[.guard()_4]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_preserves_legitimate_markdown()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_strips_fake_system_tags()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_strips_separator_overrides()]] - code - gateway/tests/test_prompt_guard.py
-- [[system style fake tags should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Create a PromptGuard instance for testing]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Normal markdown headers ( Title) should not be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Test PromptGuard initialization]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Test that normal messages pass through]] - rationale - gateway/tests/test_prompt_guard.py
-- [[TestReanchorDelimiters]] - code - gateway/tests/test_prompt_guard.py
-- [[prompt_guard()_1]] - code - gateway/tests/test_prompt_guard.py
-- [[test_benign_message()]] - code - gateway/tests/test_prompt_guard.py
-- [[test_prompt_guard.py]] - code - gateway/tests/test_prompt_guard.py
-- [[test_prompt_guard_init()]] - code - gateway/tests/test_prompt_guard.py
+- [[._oauth_code()]] - code - gateway/inbound_edge/edge_app.py
+- [[._token()]] - code - gateway/inbound_edge/edge_app.py
+- [[.authorize()]] - code - gateway/inbound_edge/edge_app.py
+- [[.call()]] - code - gateway/inbound_edge/edge_app.py
+- [[.ensure_keys()]] - code - gateway/inbound_edge/edge_app.py
+- [[.exchange_authorization_code()]] - code - gateway/inbound_edge/edge_app.py
+- [[.exchange_identity_assertion()]] - code - gateway/inbound_edge/edge_app.py
+- [[.exchange_refresh_token()]] - code - gateway/inbound_edge/edge_app.py
+- [[.get_client()]] - code - gateway/inbound_edge/edge_app.py
+- [[.load_access_token()]] - code - gateway/inbound_edge/edge_app.py
+- [[.load_authorization_code()]] - code - gateway/inbound_edge/edge_app.py
+- [[.load_refresh_token()]] - code - gateway/inbound_edge/edge_app.py
+- [[.register_client()]] - code - gateway/inbound_edge/edge_app.py
+- [[.revoke_token()]] - code - gateway/inbound_edge/edge_app.py
+- [[Any_8]] - code - gateway/inbound_edge/edge_app.py
+- [[AuthorizationCode]] - code - gateway/inbound_edge/edge_app.py
+- [[AuthorizationParams]] - code - gateway/inbound_edge/edge_app.py
+- [[Cheap local pre-screen; the gateway re-verifies on every tools call.]] - rationale - gateway/inbound_edge/edge_app.py
+- [[GatewayBackedProvider]] - code - gateway/inbound_edge/edge_app.py
+- [[OAuthClientInformationFull]] - code - gateway/inbound_edge/edge_app.py
+- [[OAuthToken]] - code - gateway/inbound_edge/edge_app.py
+- [[RefreshToken]] - code - gateway/inbound_edge/edge_app.py
+- [[``OAuthAuthorizationServerProvider`` whose every decision is made by the gateway]] - rationale - gateway/inbound_edge/edge_app.py
+- [[test_token_errors_and_foreign_resource()]] - code - gateway/tests/test_edge_service_routes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,16 +41,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 1 edge to [[_COMMUNITY_jira_weekly_review.py]]
-- 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation]]
-- 1 edge to [[_COMMUNITY_wazuh_client.py]]
-- 1 edge to [[_COMMUNITY_AuditExporter]]
+- 10 edges to [[_COMMUNITY__t()]]
+- 6 edges to [[_COMMUNITY_main.rs]]
+- 5 edges to [[_COMMUNITY_Skill UX Expert (UX)]]
+- 2 edges to [[_COMMUNITY_agentshroud-ieee-paper]]
+- 1 edge to [[_COMMUNITY_A2AMessage]]
 
 ## Top bridge nodes
-- [[TestReanchorDelimiters]] - degree 8, connects to 3 communities
-- [[test_prompt_guard.py]] - degree 7, connects to 3 communities
-- [[prompt_guard()_1]] - degree 3, connects to 1 community
-- [[test_prompt_guard_init()]] - degree 3, connects to 1 community
-- [[.guard()_4]] - degree 2, connects to 1 community
+- [[GatewayBackedProvider]] - degree 20, connects to 4 communities
+- [[.call()]] - degree 12, connects to 3 communities
+- [[OAuthClientInformationFull]] - degree 11, connects to 2 communities
+- [[Any_8]] - degree 6, connects to 2 communities
+- [[.load_access_token()]] - degree 5, connects to 2 communities

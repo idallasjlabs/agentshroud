@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "Canvas Skill"
+community: "AWS Cloud Management & FinOps Agent"
 location: "L163"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Restore code blocks after sanitization.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._restore_code_blocks()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/rationale #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

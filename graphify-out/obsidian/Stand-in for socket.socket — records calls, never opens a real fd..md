@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "rationale"
-community: "Crash Recovery"
+community: "GSDE&G Skills Reference Guide"
 location: "L43"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Crash_Recovery
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # Stand-in for socket.socket — records calls, never opens a real fd.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_FakeUnixSocket]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Crash_Recovery
+#graphify/rationale #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

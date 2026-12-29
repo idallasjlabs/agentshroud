@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "rationale"
-community: "test_e2e.py"
+community: "Community 710"
 location: "L112"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_e2epy
+  - community/Community_710
 ---
 
 # Fallback activity summary when tracker data is unavailable/empty.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_build_activity_summary_from_contributor_logs()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_e2epy
+#graphify/rationale #graphify/EXTRACTED #community/Community_710

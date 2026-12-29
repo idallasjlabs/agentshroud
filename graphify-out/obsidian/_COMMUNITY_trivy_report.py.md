@@ -42,8 +42,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Skill UI Expert (UI)]]
 - 3 edges to [[_COMMUNITY_graphify reference extra exports and benchmark]]
-- 3 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
+- 3 edges to [[_COMMUNITY_AgentTarget]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 2 edges to [[_COMMUNITY_Restart Procedure]]
 - 2 edges to [[_COMMUNITY_TestSecurityFeatures]]
 - 2 edges to [[_COMMUNITY_A2AGovernanceProxy]]

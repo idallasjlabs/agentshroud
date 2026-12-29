@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # TestMultiBotIsolation
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.test_owner_whoami_with_bot_mention_uses_local_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner whoami@bot should be normalized and handled locally.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.export_leakage_report()]] - code - gateway/security/env_guard.py
+- [[.get_leakage_summary()]] - code - gateway/security/env_guard.py
+- [[.monitor_environment_access()]] - code - gateway/security/env_guard.py
+- [[Any_47]] - code - gateway/security/env_guard.py
+- [[Export leakage findings to a report file.]] - rationale - gateway/security/env_guard.py
+- [[Get summary of all detected leakages.]] - rationale - gateway/security/env_guard.py
+- [[Monitor an agent's environment access attempts.          Args             agent]] - rationale - gateway/security/env_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 3 edges to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
-- [[.test_owner_whoami_with_bot_mention_uses_local_notice()]] - degree 7, connects to 2 communities
+- [[.get_leakage_summary()]] - degree 4, connects to 1 community
+- [[.monitor_environment_access()]] - degree 3, connects to 1 community
+- [[.export_leakage_report()]] - degree 3, connects to 1 community

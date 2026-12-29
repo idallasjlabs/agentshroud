@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
-community: "AgentShroud™ README"
+community: "10. Troubleshooting"
 location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentShroud_README
+  - community/10_Troubleshooting
 ---
 
 # _StubForwarder
@@ -25,4 +25,4 @@ tags:
 - [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - `calls` [EXTRACTED]
 - [[test_task_ownership_violation_records_a2a_violation_type()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_README
+#graphify/code #graphify/INFERRED #community/10_Troubleshooting

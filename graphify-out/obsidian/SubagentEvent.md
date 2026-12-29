@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "TestNewPatternsV080"
+community: "_make_token()"
 location: "L34"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestNewPatternsV080
+  - community/_make_token
 ---
 
 # SubagentEvent
@@ -29,4 +29,4 @@ tags:
 - [[TestSupplyChain_1]] - `uses` [INFERRED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestNewPatternsV080
+#graphify/code #graphify/INFERRED #community/_make_token

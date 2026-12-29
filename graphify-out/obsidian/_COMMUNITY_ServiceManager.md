@@ -1,19 +1,20 @@
 ---
 type: community
-members: 95
+members: 96
 ---
 
 # ServiceManager
 
-**Members:** 95 nodes
+**Members:** 96 nodes
 
 ## Members
 - [[.__init__()_228]] - code - gateway/web/api.py
 - [[.__init__()_229]] - code - gateway/web/api.py
-- [[A draft competitive-intel report submitted for citation verification.]] - rationale - gateway/web/api.py
+- [[.test_resolves_hermes_to_the_real_renamed_container()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_resolves_openclaw_to_the_convention_default()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_unknown_bot_id_falls_back_to_the_naive_guess()]] - code - gateway/tests/test_web_api_coverage.py
 - [[A kill switch action did not fully take effect.      ``status_code`` is 503 when]] - rationale - gateway/web/api.py
 - [[Aggregate security report.]] - rationale - gateway/web/api.py
-- [[Build a CitationVerifier wired to the production (httpx) fetcher.      Isolated]] - rationale - gateway/web/api.py
 - [[Check for AgentShroud updates from GitHub.]] - rationale - gateway/web/api.py
 - [[Check for OpenClaw updates (backward-compat alias for updatesbotopenclaw).]] - rationale - gateway/web/api.py
 - [[Check for updates for the named bot container.]] - rationale - gateway/web/api.py
@@ -26,7 +27,6 @@ members: 95
 - [[Get current configuration.]] - rationale - gateway/web/api.py
 - [[Get the active container engine.]] - rationale - gateway/web/api.py
 - [[Import configuration from uploaded data.]] - rationale - gateway/web/api.py
-- [[IntelDraftRequest]] - code - gateway/web/api.py
 - [[KillSwitchError]] - code - gateway/web/api.py
 - [[Path_52]] - code - gateway/web/api.py
 - [[Perform a kill switch action against the container engine.      Shared by ``POST]] - rationale - gateway/web/api.py
@@ -36,6 +36,7 @@ members: 95
 - [[Re-read ``~.llm_settings``, scan for supply-chain risk, deploy to both bots.]] - rationale - gateway/web/api.py
 - [[Rebuild containers with latest images.]] - rationale - gateway/web/api.py
 - [[Resolve the Dockerfile for the default bot from gateway config.]] - rationale - gateway/web/api.py
+- [[Resolve the real Docker container name for a given bot_id — from     BotConfig.r]] - rationale - gateway/web/api.py
 - [[Resolve the source (``~.llm_settings``) and bot-config destinations.      Extr]] - rationale - gateway/web/api.py
 - [[Restart a specific service container.]] - rationale - gateway/web/api.py
 - [[Retrieve container logs with optional filtering.]] - rationale - gateway/web/api.py
@@ -52,12 +53,12 @@ members: 95
 - [[SkillGuardBlocked]] - code - gateway/web/api.py
 - [[Start a specific service container.]] - rationale - gateway/web/api.py
 - [[Stop a specific service container.]] - rationale - gateway/web/api.py
+- [[TestResolveBotContainer]] - code - gateway/tests/test_web_api_coverage.py
 - [[Update configuration (writes YAML and optionally restarts).]] - rationale - gateway/web/api.py
 - [[Upgrade OpenClaw (backward-compat alias for updatesbotopenclawupgrade).]] - rationale - gateway/web/api.py
 - [[Upgrade a named bot container.]] - rationale - gateway/web/api.py
 - [[Validate a management WebSocket token (single-use, time-limited).]] - rationale - gateway/web/api.py
 - [[Validate service name against allowlist to prevent injection.]] - rationale - gateway/web/api.py
-- [[Verify and persist a draft competitive-intel report (SCRUM-75).      Each draft]] - rationale - gateway/web/api.py
 - [[WebSocket_7]] - code - gateway/web/api.py
 - [[WebSocket endpoint for real-time log streaming. Requires scoped WS token.]] - rationale - gateway/web/api.py
 - [[WebSocket for real-time update progress. Requires scoped WS token.]] - rationale - gateway/web/api.py
@@ -66,7 +67,8 @@ members: 95
 - [[_get_default_bot_dockerfile()]] - code - gateway/web/api.py
 - [[_get_engine()]] - code - gateway/web/api.py
 - [[_intel_store()]] - code - gateway/web/api.py
-- [[_intel_verifier()]] - code - gateway/web/api.py
+- [[_resolve_bot_container must use BotConfig.resolved_container_name, not     a har]] - rationale - gateway/tests/test_web_api_coverage.py
+- [[_resolve_bot_container()]] - code - gateway/web/api.py
 - [[_skills_reload_impl()]] - code - gateway/web/api.py
 - [[_skills_reload_paths()]] - code - gateway/web/api.py
 - [[_valid_services()]] - code - gateway/web/api.py
@@ -95,7 +97,6 @@ members: 95
 - [[skills_reload()]] - code - gateway/web/api.py
 - [[start_service()_1]] - code - gateway/web/api.py
 - [[stop_service()_2]] - code - gateway/web/api.py
-- [[submit_competitive_intel()]] - code - gateway/web/api.py
 - [[update_config()]] - code - gateway/web/api.py
 - [[update_history()]] - code - gateway/web/api.py
 - [[upgrade_agentshroud()]] - code - gateway/web/api.py
@@ -112,33 +113,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
-- 11 edges to [[_COMMUNITY_TrustManager]]
-- 7 edges to [[_COMMUNITY_Community 1996]]
-- 5 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 16 edges to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
+- 11 edges to [[_COMMUNITY_AgentTarget]]
+- 9 edges to [[_COMMUNITY_Community 1996]]
+- 6 edges to [[_COMMUNITY__wrap_response()]]
+- 6 edges to [[_COMMUNITY_test_playback_state.c]]
 - 5 edges to [[_COMMUNITY_AgentShroud v0.9.0 — Human Interface Testing Gui]]
-- 3 edges to [[_COMMUNITY_WebProxy]]
+- 3 edges to [[_COMMUNITY_Community 1406]]
 - 3 edges to [[_COMMUNITY_discover_upstream_versions.py]]
-- 2 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
 - 2 edges to [[_COMMUNITY_Blue Team Security Assessment — AgentShroud v0.8]]
-- 1 edge to [[_COMMUNITY_TestProcScans]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY__t()]]
 - 1 edge to [[_COMMUNITY_PrivacyPolicyEnforcer]]
 - 1 edge to [[_COMMUNITY_test_a2a_policy.py]]
 - 1 edge to [[_COMMUNITY_StdioConnection]]
-- 1 edge to [[_COMMUNITY_Any]]
+- 1 edge to [[_COMMUNITY_test_dashboard.py]]
 - 1 edge to [[_COMMUNITY_FetchOutcome]]
 - 1 edge to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
 - 1 edge to [[_COMMUNITY__sync()]]
-- 1 edge to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
 - 1 edge to [[_COMMUNITY_IEC 62443 Compliance Matrix — AgentShroud]]
 - 1 edge to [[_COMMUNITY_GatewayEmailService]]
-- 1 edge to [[_COMMUNITY_TestOpenAPIContract]]
-- 1 edge to [[_COMMUNITY_Community 1406]]
+- 1 edge to [[_COMMUNITY_AgentShroud Device Pairing Management]]
 - 1 edge to [[_COMMUNITY_hermesSOUL]]
 
 ## Top bridge nodes
-- [[api.py]] - degree 58, connects to 10 communities
+- [[api.py]] - degree 58, connects to 9 communities
+- [[SkillGuardBlocked]] - degree 8, connects to 3 communities
+- [[Path_52]] - degree 8, connects to 3 communities
+- [[ConfigUpdate]] - degree 7, connects to 3 communities
 - [[get_status()]] - degree 7, connects to 3 communities
-- [[RuntimeError]] - degree 6, connects to 3 communities
-- [[SkillGuardBlocked]] - degree 8, connects to 2 communities
-- [[Path_52]] - degree 8, connects to 2 communities

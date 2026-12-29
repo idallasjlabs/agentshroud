@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "rationale"
-community: "TestProcScans"
+community: "_t()"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # The owner has not decided yet. Not an error for the caller — try again later.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ApprovalPending]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestProcScans
+#graphify/rationale #graphify/EXTRACTED #community/_t

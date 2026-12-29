@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mfa_guard.py"
 type: "code"
-community: "cli/main.py"
+community: "TestProcScans"
 location: "L304"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/cli/mainpy
+  - community/TestProcScans
 ---
 
 # ApprovalQueue
@@ -23,4 +23,4 @@ tags:
 - [[_queue()]] - `references` [EXTRACTED]
 - [[_submit_high_risk()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/cli/mainpy
+#graphify/code #graphify/INFERRED #community/TestProcScans

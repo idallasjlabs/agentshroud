@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "TelegramAPIProxy"
+community: "MCPServerConfig"
 location: "L120"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/MCPServerConfig
 ---
 
 # Why *agent_id* cannot be triaged, or None if it can.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[untriageable_reason()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig

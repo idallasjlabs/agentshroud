@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "Core Security Principles"
+community: "gen.py"
 location: "L647"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Core_Security_Principles
+  - community/genpy
 ---
 
 # Pausing is access-gating only, not a role/removal change (constraint check).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_pause_does_not_remove_from_collaborator_role()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Core_Security_Principles
+#graphify/rationale #graphify/EXTRACTED #community/genpy

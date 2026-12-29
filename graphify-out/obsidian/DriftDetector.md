@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "AgentShroud Phase 3 - Quick Start Guide"
+community: "Canvas Skill"
 location: "L59"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
+  - community/Canvas_Skill
 ---
 
 # DriftDetector
@@ -75,4 +75,4 @@ tags:
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[test_drift_detection_in_pipeline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

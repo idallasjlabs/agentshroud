@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_all_modules_enforce.py"
 type: "rationale"
-community: "Browser — Secure Browser Automation (SKILL)"
+community: "Canvas Skill"
 location: "L38"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation_SKILL
+  - community/Canvas_Skill
 ---
 
 # Verify SecurityConfig and SecurityModuleConfig default to enforce.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSecurityConfigDefaults]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation_SKILL
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

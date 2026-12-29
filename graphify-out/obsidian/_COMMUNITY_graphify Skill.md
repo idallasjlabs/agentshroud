@@ -41,9 +41,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 18 edges to [[_COMMUNITY_GroupRoleResolver]]
 - 3 edges to [[_COMMUNITY_KeyVault]]
-- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
 - 1 edge to [[_COMMUNITY_Quick Reference Commands]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_DNSBlocklist]]
 - 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation]]
 - 1 edge to [[_COMMUNITY_asyncio]]
 

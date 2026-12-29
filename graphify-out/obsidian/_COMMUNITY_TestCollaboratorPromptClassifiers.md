@@ -1,15 +1,16 @@
 ---
 type: community
-members: 83
+members: 86
 ---
 
 # TestCollaboratorPromptClassifiers
 
-**Members:** 83 nodes
+**Members:** 86 nodes
 
 ## Members
 - [[.__init__()_84]] - code - gateway/security/differential_pii_detector.py
 - [[.__init__()_160]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.__post_init__()_4]] - code - gateway/security/differential_pii_detector.py
 - [[._deduplicate()]] - code - gateway/security/differential_pii_detector.py
 - [[._detect_pii()]] - code - gateway/security/differential_pii_detector.py
 - [[._detect_presidio()]] - code - gateway/security/differential_pii_detector.py
@@ -52,7 +53,9 @@ members: 83
 - [[A weak-confidence hit (0.75) must appear in tool results but not prompts.]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[Asymmetric PII detector lower floor for tool results, 0.9 for prompts.      Thi]] - rationale - gateway/security/differential_pii_detector.py
 - [[Attempt to initialise Presidio deterministically; else regex.          SECURITY]] - rationale - gateway/security/differential_pii_detector.py
+- [[Configuration for DifferentialPIIDetector.      Attributes         tool_result_]] - rationale - gateway/security/differential_pii_detector.py
 - [[Core scan normalize adversarial patterns, then run PII recognition.]] - rationale - gateway/security/differential_pii_detector.py
+- [[DifferentialPIIConfig]] - code - gateway/security/differential_pii_detector.py
 - [[DifferentialPIIConfig_1]] - code - gateway/tests/test_differential_pii_detector.py
 - [[DifferentialPIIDetector]] - code - gateway/security/differential_pii_detector.py
 - [[DifferentialPIIDetector_1]] - code - gateway/tests/test_differential_pii_detector.py
@@ -100,14 +103,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_MCPToolCall]]
+- 12 edges to [[_COMMUNITY_MCPToolCall]]
 - 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_AgentShroud™ README]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY_IEC 62443 Compliance Matrix — AgentShroud]]
 
 ## Top bridge nodes
-- [[DifferentialPIIDetector]] - degree 33, connects to 2 communities
-- [[differential_pii_detector.py]] - degree 7, connects to 2 communities
-- [[DifferentialPIIDetector_1]] - degree 31, connects to 1 community
+- [[DifferentialPIIDetector]] - degree 33, connects to 3 communities
+- [[DifferentialPIIConfig]] - degree 23, connects to 2 communities
 - [[PIIHitSeverity]] - degree 16, connects to 1 community
-- [[TestPresidioPathContract]] - degree 12, connects to 1 community
+- [[differential_pii_detector.py]] - degree 7, connects to 1 community

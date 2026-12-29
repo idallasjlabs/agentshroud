@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/log_sanitizer.py"
 type: "rationale"
-community: "container-net-diag.sh"
+community: "Community 685"
 location: "L92"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/container-net-diagsh
+  - community/Community_685
 ---
 
 # Sanitize sensitive data in text.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._sanitize_text()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/container-net-diagsh
+#graphify/rationale #graphify/EXTRACTED #community/Community_685

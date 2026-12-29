@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "test_agent_cve_registry.py"
+community: "test_soc_router_coverage.py"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_agent_cve_registrypy
+  - community/test_soc_router_coveragepy
 ---
 
 # Manage progressive trust for agents.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TrustManager_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_agent_cve_registrypy
+#graphify/rationale #graphify/EXTRACTED #community/test_soc_router_coveragepy

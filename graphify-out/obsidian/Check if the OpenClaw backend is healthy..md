@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/forwarder.py"
 type: "rationale"
-community: "auto_remediate_cves.py"
+community: "CollaboratorActivityTracker"
 location: "L146"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/auto_remediate_cvespy
+  - community/CollaboratorActivityTracker
 ---
 
 # Check if the OpenClaw backend is healthy.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.health_check()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/auto_remediate_cvespy
+#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker

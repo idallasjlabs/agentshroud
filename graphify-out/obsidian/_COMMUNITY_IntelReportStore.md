@@ -1,11 +1,11 @@
 ---
 type: community
-members: 57
+members: 56
 ---
 
 # IntelReportStore
 
-**Members:** 57 nodes
+**Members:** 56 nodes
 
 ## Members
 - [[.test_ai_security_research_domains_in_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
@@ -61,7 +61,6 @@ members: 57
 - [[Verify that Hermes-specific egress destinations are in the canonical allowlist.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[run-standalone.sh is the actual deploy path for Hermes (docker run, not]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[session_manager()_3]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[smm()]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[test_security_regressions_v1_2.py]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[tmp_workspace()_1]] - code - gateway/tests/test_security_regressions_v1_2.py
 - [[trust_manager()_5]] - code - gateway/tests/test_security_regressions_v1_2.py
@@ -74,14 +73,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 15 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 8 edges to [[_COMMUNITY_Canvas Skill]]
 - 8 edges to [[_COMMUNITY_CronStateMonitor]]
-- 8 edges to [[_COMMUNITY_test_agent_cve_registry.py]]
-- 7 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
 
 ## Top bridge nodes
-- [[TestHermesEgressAllowlist]] - degree 11, connects to 4 communities
-- [[TestBotIdIsolationInSharedMemory]] - degree 10, connects to 4 communities
-- [[TestCrossBotTrustPivot]] - degree 9, connects to 4 communities
-- [[TestSessionPathSeparation]] - degree 9, connects to 4 communities
-- [[TestHermesDashboardBridgeReachability]] - degree 8, connects to 4 communities
+- [[TestHermesEgressAllowlist]] - degree 11, connects to 3 communities
+- [[TestBotIdIsolationInSharedMemory]] - degree 10, connects to 3 communities
+- [[TestCrossBotTrustPivot]] - degree 9, connects to 3 communities
+- [[TestSessionPathSeparation]] - degree 9, connects to 3 communities
+- [[TestHermesDashboardBridgeReachability]] - degree 8, connects to 3 communities

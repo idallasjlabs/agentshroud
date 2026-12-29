@@ -60,7 +60,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_TestProcScans]]
+- 1 edge to [[_COMMUNITY__t()]]
 
 ## Top bridge nodes
 - [[SecurityError]] - degree 7, connects to 1 community

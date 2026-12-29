@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "jira_weekly_review.py"
+community: "Browser — Secure Browser Automation"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/jira_weekly_reviewpy
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # SystemPromptFingerprint
@@ -24,4 +24,4 @@ tags:
 - [[TestToolResultScan]] - `uses` [INFERRED]
 - [[prompt_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/jira_weekly_reviewpy
+#graphify/code #graphify/INFERRED #community/Browser__Secure_Browser_Automation

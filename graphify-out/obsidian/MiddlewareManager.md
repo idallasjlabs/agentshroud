@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "AsyncMock"
+community: "Canvas Skill"
 location: "L86"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AsyncMock
+  - community/Canvas_Skill
 ---
 
 # MiddlewareManager
@@ -185,4 +185,4 @@ tags:
 - [[middleware_manager()]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AsyncMock
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

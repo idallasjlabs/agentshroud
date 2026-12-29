@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "lifespan.py"
+community: "Canvas Skill"
 location: "L173"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/lifespanpy
+  - community/Canvas_Skill
 ---
 
 # ToolTier
@@ -34,4 +34,4 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[ToolTier_2]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

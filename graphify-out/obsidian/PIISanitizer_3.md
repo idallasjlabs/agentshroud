@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "test_soc_router_coverage.py"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ToolACLEnforcer
+  - community/test_soc_router_coveragepy
 ---
 
 # PIISanitizer
@@ -26,4 +26,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[_make_pii_sanitizer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ToolACLEnforcer
+#graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

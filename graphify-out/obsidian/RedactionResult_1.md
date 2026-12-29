@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "TestEmailSend"
 location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/TestEmailSend
 ---
 
 # RedactionResult
@@ -20,4 +20,4 @@ tags:
 - [[RedactionDetail]] - `uses` [INFERRED]
 - [[RedactionResult]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/code #graphify/EXTRACTED #community/TestEmailSend

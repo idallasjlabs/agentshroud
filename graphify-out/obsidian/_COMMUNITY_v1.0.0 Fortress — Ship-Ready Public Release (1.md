@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # v1.0.0 "Fortress" — Ship-Ready Public Release (1
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[OpenAI-format tool_calls response returns the same shape in local mode.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_mode_openai_tool_call_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[Answer_3]] - document - graphify-out/memory/query_20261229_162145_what_is_the_exact_relationship_between_raspberry_p.md
+- [[Q What is the exact relationship between raspberry-pi.md and the Disaster Recovery Full Rebuild Procedure]] - document - graphify-out/memory/query_20261229_162145_what_is_the_exact_relationship_between_raspberry_p.md
+- [[query_20261229_162145_what_is_the_exact_relationship_between_raspberry_p]] - document - graphify-out/memory/query_20261229_162145_what_is_the_exact_relationship_between_raspberry_p.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +18,3 @@ members: 2
 TABLE source_file, type FROM #community/v100_Fortress__Ship-Ready_Public_Release_1
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
-- 1 edge to [[_COMMUNITY_.proxy_messages()]]
-
-## Top bridge nodes
-- [[test_local_mode_openai_tool_call_shape_passes_through()]] - degree 3, connects to 2 communities

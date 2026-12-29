@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_chain.py"
 type: "code"
-community: "EgressFilterConfig"
+community: "KillSwitchMonitor"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilterConfig
+  - community/KillSwitchMonitor
 ---
 
 # TestAuditChainIntegrity
@@ -21,4 +21,4 @@ tags:
 - [[LedgerConfig]] - `uses` [INFERRED]
 - [[test_audit_chain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "code"
-community: "test_ptt_state.c"
+community: "SessionManager"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ptt_statec
+  - community/SessionManager
 ---
 
 # AuditEvent
@@ -37,4 +37,4 @@ tags:
 - [[TextIO]] - `uses` [INFERRED]
 - [[audit_store.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ptt_statec
+#graphify/code #graphify/EXTRACTED #community/SessionManager

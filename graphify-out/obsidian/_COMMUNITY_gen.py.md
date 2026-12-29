@@ -1,15 +1,15 @@
 ---
 type: community
-members: 57
+members: 62
 ---
 
 # gen.py
 
-**Members:** 57 nodes
+**Members:** 62 nodes
 
 ## Members
-- [[.__post_init__()_8]] - code - gateway/security/rbac_config.py
 - [[._make_rbac()]] - code - gateway/tests/test_rbac.py
+- [[._store_path()]] - code - gateway/tests/test_rbac.py
 - [[.add_member()]] - code - gateway/security/rbac_config.py
 - [[.create_group()]] - code - gateway/security/rbac_config.py
 - [[.delete_group()]] - code - gateway/security/rbac_config.py
@@ -26,45 +26,50 @@ members: 57
 - [[.test_delete_custom_group()]] - code - gateway/tests/test_rbac.py
 - [[.test_everyone_group_contains_all_users()]] - code - gateway/tests/test_rbac.py
 - [[.test_is_member_unknown_group_returns_false()]] - code - gateway/tests/test_rbac.py
+- [[.test_load_collab_store_returns_empty_on_corrupt_json()]] - code - gateway/tests/test_rbac.py
+- [[.test_load_removed_and_paused_ids_empty_when_no_file()]] - code - gateway/tests/test_rbac.py
+- [[.test_pause_and_unpause_collaborator()]] - code - gateway/tests/test_rbac.py
+- [[.test_pause_does_not_remove_from_collaborator_role()]] - code - gateway/tests/test_rbac.py
+- [[.test_pause_returns_false_on_inner_write_error()]] - code - gateway/tests/test_rbac.py
+- [[.test_pause_returns_false_on_io_error()]] - code - gateway/tests/test_rbac.py
+- [[.test_persist_and_load_collaborator()]] - code - gateway/tests/test_rbac.py
+- [[.test_persist_is_idempotent()]] - code - gateway/tests/test_rbac.py
+- [[.test_persist_returns_none_on_inner_write_error()]] - code - gateway/tests/test_rbac.py
+- [[.test_persist_returns_none_on_mkdir_error()]] - code - gateway/tests/test_rbac.py
+- [[.test_removed_and_paused_ids_coexist_independently()]] - code - gateway/tests/test_rbac.py
+- [[.test_removed_dynamic_collaborator_excluded_from_effective_set()]] - code - gateway/tests/test_rbac.py
+- [[.test_removed_hardcoded_collaborator_excluded_from_effective_set()]] - code - gateway/tests/test_rbac.py
+- [[.test_revoke_hardcoded_collaborator_records_removal_even_though_never_persisted()]] - code - gateway/tests/test_rbac.py
+- [[.test_revoke_removes_dynamic_collaborator_and_records_removal()]] - code - gateway/tests/test_rbac.py
+- [[.test_revoke_returns_false_on_inner_write_error()]] - code - gateway/tests/test_rbac.py
+- [[.test_revoke_returns_false_on_io_error()]] - code - gateway/tests/test_rbac.py
 - [[.test_slack_group_contains_slack_ids()]] - code - gateway/tests/test_rbac.py
 - [[.test_telegram_group_contains_numeric_ids()]] - code - gateway/tests/test_rbac.py
+- [[.test_unpause_returns_false_on_inner_write_error()]] - code - gateway/tests/test_rbac.py
+- [[.test_unpause_returns_false_on_io_error()]] - code - gateway/tests/test_rbac.py
 - [[A named group of users.]] - rationale - gateway/security/rbac_config.py
 - [[Add a user to a group (auto-groups are updated in-memory only).]] - rationale - gateway/security/rbac_config.py
-- [[Append a collaborator UID to the persistent store (idempotent, file-locked).]] - rationale - gateway/security/rbac_config.py
+- [[Bug 1 RBACConfig.__post_init__ must exclude persisted-removed IDs from the]] - rationale - gateway/tests/test_rbac.py
+- [[Bug 1 revoking a hardcoded default (never in approved_collaborators.json)]] - rationale - gateway/tests/test_rbac.py
 - [[Create or replace a custom group and persist it.]] - rationale - gateway/security/rbac_config.py
 - [[Delete a custom group. Returns True if deleted, False if not found.]] - rationale - gateway/security/rbac_config.py
 - [[Derive and reset auto-groups from current RBAC user list, then load custom group]] - rationale - gateway/security/rbac_config.py
-- [[Ensure the persistence store's parent directory exists. Returns False on failure]] - rationale - gateway/security/rbac_config.py
 - [[Group]] - code - gateway/security/rbac_config.py
 - [[GroupRegistry]] - code - gateway/security/rbac_config.py
-- [[Initialize user roles based on configuration.]] - rationale - gateway/security/rbac_config.py
 - [[Manages user groups including auto-groups and custom groups.]] - rationale - gateway/security/rbac_config.py
-- [[Pause a collaborator's bot access without removing their record (file-locked).]] - rationale - gateway/security/rbac_config.py
+- [[Pausing is access-gating only, not a roleremoval change (constraint check).]] - rationale - gateway/tests/test_rbac.py
 - [[Read custom groups from disk.]] - rationale - gateway/security/rbac_config.py
-- [[Read dynamically approved collaborator IDs from disk.]] - rationale - gateway/security/rbac_config.py
-- [[Read persisted collaborator-removal exclusions from disk (Bug 1 fix).      Appli]] - rationale - gateway/security/rbac_config.py
-- [[Read the full collaborator persistence store (all keys) from disk.]] - rationale - gateway/security/rbac_config.py
-- [[Remove a collaborator from effective access (file-locked).      Strips the UID f]] - rationale - gateway/security/rbac_config.py
 - [[Remove a user from a group (auto-groups are updated in-memory only).]] - rationale - gateway/security/rbac_config.py
-- [[Resume a paused collaborator's bot access (file-locked).      Removes the UID fr]] - rationale - gateway/security/rbac_config.py
 - [[Return True if user_id is in the group.]] - rationale - gateway/security/rbac_config.py
 - [[Return group by ID, or None.]] - rationale - gateway/security/rbac_config.py
+- [[TestCollaboratorPersistence]] - code - gateway/tests/test_rbac.py
 - [[TestGroupRegistry]] - code - gateway/tests/test_rbac.py
 - [[Tests for GroupRegistry auto-groups and custom group management.]] - rationale - gateway/tests/test_rbac.py
 - [[Write only custom groups to disk (auto-groups are derived at runtime).]] - rationale - gateway/security/rbac_config.py
-- [[Write the full collaborator persistence store (all keys) to disk.]] - rationale - gateway/security/rbac_config.py
-- [[_ensure_collab_dir()]] - code - gateway/security/rbac_config.py
-- [[_load_collab_store()]] - code - gateway/security/rbac_config.py
+- [[Writes to one exclusion set must not clobber the other persisted keys.]] - rationale - gateway/tests/test_rbac.py
 - [[_load_persisted_groups()]] - code - gateway/security/rbac_config.py
 - [[_persist_groups()]] - code - gateway/security/rbac_config.py
-- [[_write_collab_store()]] - code - gateway/security/rbac_config.py
-- [[load_persisted_collaborators()]] - code - gateway/security/rbac_config.py
-- [[load_removed_collaborator_ids()]] - code - gateway/security/rbac_config.py
-- [[pause_collaborator()]] - code - gateway/security/rbac_config.py
-- [[persist_approved_collaborator()]] - code - gateway/security/rbac_config.py
-- [[rbac_config.py]] - code - gateway/security/rbac_config.py
-- [[revoke_approved_collaborator()]] - code - gateway/security/rbac_config.py
-- [[unpause_collaborator()]] - code - gateway/security/rbac_config.py
+- [[removed_collaborator_ids  paused_collaborator_ids share approved_collaborators.]] - rationale - gateway/tests/test_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,20 +79,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_lifespan.py]]
+- 16 edges to [[_COMMUNITY_Canvas Skill]]
 - 5 edges to [[_COMMUNITY_MiddlewareManager]]
-- 4 edges to [[_COMMUNITY_AgentTarget]]
-- 3 edges to [[_COMMUNITY_scanner_integration.py]]
+- 5 edges to [[_COMMUNITY_lifespan.py]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
+- 4 edges to [[_COMMUNITY__stub_client()]]
 - 2 edges to [[_COMMUNITY_ResourceGuard]]
-- 2 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
-- 1 edge to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_Security Module Inventory]]
-- 1 edge to [[_COMMUNITY_Core Security Principles]]
 
 ## Top bridge nodes
-- [[GroupRegistry]] - degree 33, connects to 4 communities
-- [[rbac_config.py]] - degree 21, connects to 4 communities
-- [[TestGroupRegistry]] - degree 21, connects to 2 communities
-- [[persist_approved_collaborator()]] - degree 7, connects to 2 communities
-- [[pause_collaborator()]] - degree 7, connects to 2 communities
+- [[GroupRegistry]] - degree 33, connects to 5 communities
+- [[TestCollaboratorPersistence]] - degree 30, connects to 3 communities
+- [[TestGroupRegistry]] - degree 21, connects to 3 communities
+- [[Group]] - degree 9, connects to 2 communities
+- [[._make_rbac()]] - degree 12, connects to 1 community

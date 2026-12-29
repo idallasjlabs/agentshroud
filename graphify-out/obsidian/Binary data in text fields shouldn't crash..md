@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Quick Reference Commands"
+community: "Canvas Skill"
 location: "L349"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/Canvas_Skill
 ---
 
 # Binary data in text fields shouldn't crash.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_binary_data_in_text_fields()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

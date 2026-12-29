@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
-community: "StdioConnection"
+community: "Skill: Mindmap Architect (MM)"
 location: "L19293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StdioConnection
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # get_agent_cve_source()
@@ -18,4 +18,4 @@ tags:
 - [[sync-cve-registry.py]] - `imports` [EXTRACTED]
 - [[sync_agent_ghsa()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StdioConnection
+#graphify/code #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

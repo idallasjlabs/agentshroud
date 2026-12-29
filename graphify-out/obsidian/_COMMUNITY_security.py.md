@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # security.py
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[In cloud mode, Hermes Claude model routes to Anthropic endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_hermes_cloud_mode_uses_anthropic_endpoint()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[._time_one_filter()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_performance()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that filtering performance is acceptable.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +20,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
-- 1 edge to [[_COMMUNITY_.proxy_messages()]]
+- 2 edges to [[_COMMUNITY_EgressApprovalQueue]]
 
 ## Top bridge nodes
-- [[test_hermes_cloud_mode_uses_anthropic_endpoint()]] - degree 3, connects to 2 communities
+- [[.test_performance()]] - degree 3, connects to 1 community
+- [[._time_one_filter()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "BotConfig"
+community: "TrustManager"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BotConfig
+  - community/TrustManager
 ---
 
 # ApprovalDecision
@@ -17,4 +17,4 @@ tags:
 - [[models.py]] - `contains` [EXTRACTED]
 - [[test_approval_decision_valid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BotConfig
+#graphify/code #graphify/EXTRACTED #community/TrustManager

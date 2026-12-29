@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/ingest_api/mainpy
 ---
 
 # BaseModel
@@ -99,4 +99,4 @@ tags:
 - [[VersionRequest]] - `inherits` [EXTRACTED]
 - [[WSEvent]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

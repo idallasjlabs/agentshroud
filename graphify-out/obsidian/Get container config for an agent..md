@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "rationale"
-community: "test_forward_stream.py"
+community: "chatbot/main.py"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/chatbot/mainpy
 ---
 
 # Get container config for an agent.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/rationale #graphify/EXTRACTED #community/chatbot/mainpy

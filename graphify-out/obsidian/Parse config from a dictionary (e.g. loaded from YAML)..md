@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "rationale"
-community: "TestRunningImageResolution"
+community: "DraftEntry"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestRunningImageResolution
+  - community/DraftEntry
 ---
 
 # Parse config from a dictionary (e.g. loaded from YAML).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.from_dict()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestRunningImageResolution
+#graphify/rationale #graphify/EXTRACTED #community/DraftEntry

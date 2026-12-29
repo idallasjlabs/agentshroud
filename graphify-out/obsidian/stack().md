@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "_make_tm()"
+community: "MCPInspector"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_tm
+  - community/MCPInspector
 ---
 
 # stack()
@@ -42,4 +42,4 @@ tags:
 - [[test_gateway_rpc_requires_service_token()]] - `calls` [EXTRACTED]
 - [[test_registration_refused_without_enrollment_window()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_tm
+#graphify/code #graphify/EXTRACTED #community/MCPInspector

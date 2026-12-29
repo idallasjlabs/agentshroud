@@ -76,15 +76,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 22 edges to [[_COMMUNITY_._run_and_read()]]
-- 13 edges to [[_COMMUNITY_SessionManager]]
+- 8 edges to [[_COMMUNITY_SessionManager]]
+- 3 edges to [[_COMMUNITY__t()]]
+- 2 edges to [[_COMMUNITY_TestProcScans]]
 - 1 edge to [[_COMMUNITY_ServiceManager]]
-- 1 edge to [[_COMMUNITY_A2APolicyEngine]]
+- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
 - 1 edge to [[_COMMUNITY_AgentShroud™ CVE Mitigation Matrix]]
 - 1 edge to [[_COMMUNITY_WebhookReceiver]]
-- 1 edge to [[_COMMUNITY_Community 1256]]
+- 1 edge to [[_COMMUNITY_DraftEntry]]
 
 ## Top bridge nodes
-- [[ObsidianVault]] - degree 50, connects to 3 communities
+- [[ObsidianVault]] - degree 50, connects to 5 communities
 - [[VaultPathError]] - degree 14, connects to 2 communities
 - [[VaultError]] - degree 8, connects to 2 communities
 - [[._walk()]] - degree 7, connects to 2 communities

@@ -102,15 +102,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 30 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
-- 5 edges to [[_COMMUNITY_test_llm_proxy_local_parity.py]]
+- 6 edges to [[_COMMUNITY_test_llm_proxy_local_parity.py]]
 - 2 edges to [[_COMMUNITY_Morning Checklist (5 minutes)]]
 - 1 edge to [[_COMMUNITY_TrustManager]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_DNSBlocklist]]
 - 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
-- 1 edge to [[_COMMUNITY_EgressTelegramNotifier]]
 
 ## Top bridge nodes
-- [[SlackAPIProxy]] - degree 34, connects to 6 communities
+- [[SlackAPIProxy]] - degree 34, connects to 5 communities
 - [[.test_redaction_count_access_error_is_non_fatal()]] - degree 5, connects to 1 community
 - [[.test_malformed_json_body_forwards_with_empty_payload()]] - degree 4, connects to 1 community
 - [[.test_unknown_content_type_ignored()]] - degree 4, connects to 1 community

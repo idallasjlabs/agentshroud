@@ -40,14 +40,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY__t()]]
-- 1 edge to [[_COMMUNITY_TestProcScans]]
+- 3 edges to [[_COMMUNITY__t()]]
 - 1 edge to [[_COMMUNITY_ServiceManager]]
-- 1 edge to [[_COMMUNITY_main.rs]]
+- 1 edge to [[_COMMUNITY_Skill UX Expert (UX)]]
 - 1 edge to [[_COMMUNITY_._run_and_read()]]
 
 ## Top bridge nodes
-- [[canonical_bytes()]] - degree 8, connects to 2 communities
 - [[verify_shipped_descriptors()]] - degree 6, connects to 2 communities
+- [[canonical_bytes()]] - degree 8, connects to 1 community
 - [[DescriptorIntegrityError]] - degree 6, connects to 1 community
 - [[mcp_tool()]] - degree 3, connects to 1 community

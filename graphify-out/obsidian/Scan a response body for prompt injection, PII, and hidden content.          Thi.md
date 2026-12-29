@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "rationale"
-community: "EgressPolicy"
+community: "RBACConfig"
 location: "L442"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressPolicy
+  - community/RBACConfig
 ---
 
 # Scan a response body for prompt injection, PII, and hidden content.          Thi
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.scan_response()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressPolicy
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

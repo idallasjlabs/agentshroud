@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ws_e_rt2_inbound_encoding.py"
 type: "code"
-community: "AgentShroud Security Architecture"
+community: "test_trust_manager.py"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentShroud_Security_Architecture
+  - community/test_trust_managerpy
 ---
 
 # SecurityPipeline
@@ -23,4 +23,4 @@ tags:
 - [[ToolResultInjectionScanner]] - `uses` [INFERRED]
 - [[_make_pipeline()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture
+#graphify/code #graphify/INFERRED #community/test_trust_managerpy

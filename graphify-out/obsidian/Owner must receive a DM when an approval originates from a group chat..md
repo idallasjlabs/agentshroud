@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "rationale"
-community: "auth.py"
+community: "TestProcScans"
 location: "L80"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/authpy
+  - community/TestProcScans
 ---
 
 # Owner must receive a DM when an approval originates from a group chat.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestGroupApprovalOwnerDM]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/authpy
+#graphify/rationale #graphify/EXTRACTED #community/TestProcScans

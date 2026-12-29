@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "test_telegram_proxy_outbound.py"
 location: "L406"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ToolACLEnforcer
+  - community/test_telegram_proxy_outboundpy
 ---
 
 # TestEgressFilter
@@ -47,4 +47,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ToolACLEnforcer
+#graphify/code #graphify/INFERRED #community/test_telegram_proxy_outboundpy

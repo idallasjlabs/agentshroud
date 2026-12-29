@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # AgentShroud -- USPTO Trademark Application
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[ollamaqwen314b → qwen3-14b for LM Studio backend.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_lmstudio_replaces_colon_with_dash()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__init__()_141]] - code - gateway/soc/auth.py
+- [[RBACManager_2]] - code - gateway/soc/auth.py
+- [[Role_2]] - code - gateway/soc/auth.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +20,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[test_normalize_local_model_lmstudio_replaces_colon_with_dash()]] - degree 2, connects to 1 community
+- [[.__init__()_141]] - degree 3, connects to 1 community
+- [[RBACManager_2]] - degree 2, connects to 1 community

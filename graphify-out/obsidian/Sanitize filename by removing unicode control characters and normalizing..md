@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "rationale"
-community: "TestNewPatternsV080"
+community: "Canvas Skill"
 location: "L102"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestNewPatternsV080
+  - community/Canvas_Skill
 ---
 
 # Sanitize filename by removing unicode control characters and normalizing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.sanitize_filename()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestNewPatternsV080
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

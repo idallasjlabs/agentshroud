@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "iCloud Services"
+community: "triage-cve-mitigations.py"
 location: "L997"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/triage-cve-mitigationspy
 ---
 
 # _already_ingested_ghsa_today()
@@ -17,4 +17,4 @@ tags:
 - [[datetime_3]] - `references` [EXTRACTED]
 - [[ghsa_ingest_scheduler()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iCloud_Services
+#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

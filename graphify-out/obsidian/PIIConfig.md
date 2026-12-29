@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "KillSwitchMonitor"
+community: "Canvas Skill"
 location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/KillSwitchMonitor
+  - community/Canvas_Skill
 ---
 
 # PIIConfig
@@ -220,4 +220,4 @@ tags:
 - [[test_pipeline_all_modules_disabled()]] - `calls` [EXTRACTED]
 - [[test_pipeline_selective_modules()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/KillSwitchMonitor
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

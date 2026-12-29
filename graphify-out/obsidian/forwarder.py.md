@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/forwarder.py"
 type: "code"
-community: "auto_remediate_cves.py"
+community: "CollaboratorActivityTracker"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/auto_remediate_cvespy
+  - community/CollaboratorActivityTracker
 ---
 
 # forwarder.py
@@ -16,4 +16,4 @@ tags:
 - [[ForwarderConfig]] - `contains` [EXTRACTED]
 - [[HTTPForwarder]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/auto_remediate_cvespy
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

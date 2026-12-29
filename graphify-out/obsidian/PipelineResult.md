@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "AgentShroud Security Architecture"
+community: "Quick Reference Commands"
 location: "L51"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentShroud_Security_Architecture
+  - community/Quick_Reference_Commands
 ---
 
 # PipelineResult
@@ -36,4 +36,4 @@ tags:
 - [[_make_pipeline_result()]] - `calls` [EXTRACTED]
 - [[pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture
+#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands

@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Kill Switch
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[._allowed_networks()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[._mock_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_client_disconnect_returns_499()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_miss_debounced_within_rebuild_interval()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_miss_rebuilds_and_recovers_when_secret_becomes_available()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_miss_still_rejected_after_rebuild_if_truly_unknown()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[A genuinely-unregistered token must not be falsely accepted by the         rebui]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[A token missing from a stale cached registry is picked up on retry         once]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Build the Telegram bot-token → bot_id registry from configured secrets.]] - rationale - gateway/ingest_api/main.py
-- [[Proxy Telegram Bot API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
-- [[Repeated misses within the debounce window must not re-read secrets         on e]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[TestTelegramTokenRegistryRebuildOnMiss]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[The token registry is built lazily on the first telegram-api{path} request]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[When body() raises ClientDisconnect the handler returns 499 without crashing.]] - rationale - gateway/tests/test_security_fixes.py
-- [[_build_telegram_token_registry()]] - code - gateway/ingest_api/main.py
-- [[telegram_api_proxy()]] - code - gateway/ingest_api/main.py
+- [[.test_run_binary_not_found()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_run_empty_stdout_is_error_not_clean()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_run_image_scan_type()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_run_nonzero_exit_code_is_error()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_run_parse_error()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_run_success()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_run_timeout()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_run_whitespace_only_stdout_is_error()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_trivy_binary_not_found()]] - code - gateway/tests/test_security_audit.py
+- [[A 0-byteempty stdout means the scan failed to produce output --         it must]] - rationale - gateway/tests/test_security_toolchain.py
+- [[Run a Trivy scan and return parsed results.      Args         target Scan targ]] - rationale - gateway/security/trivy_report.py
+- [[TestTrivyRun]] - code - gateway/tests/test_security_toolchain.py
+- [[returncode 0 = clean, 1 = vulns found (both expected); anything         else mea]] - rationale - gateway/tests/test_security_toolchain.py
+- [[run_trivy_scan()_1]] - code - gateway/security/trivy_report.py
+- [[scan_type='image' is passed correctly to the trivy binary.]] - rationale - gateway/tests/test_security_toolchain.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +32,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
-- 1 edge to [[_COMMUNITY_TestOpenAPIContract]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_mcp_oauth_preflight.py]]
-- 1 edge to [[_COMMUNITY_10. Troubleshooting]]
+- 4 edges to [[_COMMUNITY_Step-by-Step Installation]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_TestLogSanitizer]]
+- 1 edge to [[_COMMUNITY_TestNewPatternsV080]]
 
 ## Top bridge nodes
-- [[TestTelegramTokenRegistryRebuildOnMiss]] - degree 9, connects to 3 communities
-- [[telegram_api_proxy()]] - degree 10, connects to 2 communities
-- [[.test_client_disconnect_returns_499()]] - degree 4, connects to 2 communities
-- [[._mock_request()]] - degree 5, connects to 1 community
-- [[_build_telegram_token_registry()]] - degree 3, connects to 1 community
+- [[run_trivy_scan()_1]] - degree 14, connects to 2 communities
+- [[TestTrivyRun]] - degree 10, connects to 2 communities
+- [[.test_trivy_binary_not_found()]] - degree 2, connects to 1 community

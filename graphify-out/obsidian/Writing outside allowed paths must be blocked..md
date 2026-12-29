@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "test_telegram_proxy_outbound.py"
+community: "_make_token()"
 location: "L563"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_outboundpy
+  - community/_make_token
 ---
 
 # Writing outside allowed paths must be blocked.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_write_outside_allowed_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy
+#graphify/rationale #graphify/EXTRACTED #community/_make_token

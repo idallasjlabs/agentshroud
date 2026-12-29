@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "TestRunningImageResolution"
+community: "Path"
 location: "L68"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestRunningImageResolution
+  - community/Path
 ---
 
 # MCPProxy
@@ -30,4 +30,4 @@ tags:
 - [[StdioConnection]] - `uses` [INFERRED]
 - [[make_proxy()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestRunningImageResolution
+#graphify/code #graphify/INFERRED #community/Path

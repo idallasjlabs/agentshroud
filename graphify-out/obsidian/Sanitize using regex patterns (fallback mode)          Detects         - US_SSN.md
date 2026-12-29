@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "Quick Reference Commands"
+community: "TestEmailSend"
 location: "L353"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/TestEmailSend
 ---
 
 # Sanitize using regex patterns (fallback mode)          Detects:         - US_SSN
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._sanitize_regex()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/rationale #graphify/EXTRACTED #community/TestEmailSend

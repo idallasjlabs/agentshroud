@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "test_ptt_state.c"
+community: "TrustManager"
 location: "L84"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_ptt_statec
+  - community/TrustManager
 ---
 
 # Test logging audit events.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_log_event()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_ptt_statec
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

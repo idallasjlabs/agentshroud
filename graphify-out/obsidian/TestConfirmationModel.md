@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_egress.py"
 type: "code"
-community: "🟢 INFO (nice to have)"
+community: "KeyRotationManager"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_INFO_nice_to_have
+  - community/KeyRotationManager
 ---
 
 # TestConfirmationModel
@@ -16,4 +16,4 @@ tags:
 - [[.test_permission_denied_error()]] - `method` [EXTRACTED]
 - [[test_soc_egress.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_INFO_nice_to_have
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

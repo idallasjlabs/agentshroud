@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "rationale"
-community: "SecurityConfig"
+community: "Browser — Secure Browser Automation"
 location: "L23"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecurityConfig
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Test PromptGuard initialization
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_prompt_guard_init()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecurityConfig
+#graphify/rationale #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

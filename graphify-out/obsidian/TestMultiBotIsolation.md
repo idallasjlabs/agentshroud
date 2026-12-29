@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "migrate-cve-registry-ghsa.py"
+community: "iCloud Services"
 location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/iCloud_Services
 ---
 
 # TestMultiBotIsolation
@@ -30,4 +30,4 @@ tags:
 - [[Verify that different bots get independent workspaces per user.]] - `rationale_for` [EXTRACTED]
 - [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/code #graphify/EXTRACTED #community/iCloud_Services

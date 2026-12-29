@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "ToolResultSanitizer"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/ToolResultSanitizer
 ---
 
 # _parse()
@@ -19,4 +19,4 @@ tags:
 - [[load_profiles()]] - `calls` [EXTRACTED]
 - [[profiles.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

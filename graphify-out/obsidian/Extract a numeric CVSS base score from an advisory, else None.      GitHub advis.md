@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "StdioConnection"
+community: "Skill: Technical Illustrator (TI)"
 location: "L475"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/StdioConnection
+  - community/Skill_Technical_Illustrator_TI
 ---
 
 # Extract a numeric CVSS base score from an advisory, else None.      GitHub advis
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_ghsa_cvss_score()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/StdioConnection
+#graphify/rationale #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI

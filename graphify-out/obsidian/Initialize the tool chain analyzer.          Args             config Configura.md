@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "_stub_client()"
+community: "TelegramAPIProxy"
 location: "L184"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_stub_client
+  - community/TelegramAPIProxy
 ---
 
 # Initialize the tool chain analyzer.          Args:             config: Configura
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_134]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_stub_client
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

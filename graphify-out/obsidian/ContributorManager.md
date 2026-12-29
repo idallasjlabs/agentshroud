@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/contributors.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "ingest_api/main.py"
 location: "L24"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/ingest_api/mainpy
 ---
 
 # ContributorManager
@@ -70,4 +70,4 @@ tags:
 - [[get_user()]] - `calls` [EXTRACTED]
 - [[list_users()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/INFERRED #community/ingest_api/mainpy

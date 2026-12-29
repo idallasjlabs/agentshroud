@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "iCloud Services"
+community: "triage-cve-mitigations.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/triage-cve-mitigationspy
 ---
 
 # daily_cve_report.py
@@ -32,4 +32,4 @@ tags:
 - [[trivy_report.py]] - `imports_from` [EXTRACTED]
 - [[upstream_cve_check_scheduler()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iCloud_Services
+#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

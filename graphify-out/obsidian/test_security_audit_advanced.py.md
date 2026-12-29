@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestNewPatternsV080"
+community: "Canvas Skill"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestNewPatternsV080
+  - community/Canvas_Skill
 ---
 
 # test_security_audit_advanced.py
@@ -23,4 +23,4 @@ tags:
 - [[TestTimingAttacks]] - `contains` [EXTRACTED]
 - [[TestWebSecurity]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestNewPatternsV080
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

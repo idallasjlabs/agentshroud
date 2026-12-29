@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "🟢 INFO (nice to have)"
+community: "KeyRotationManager"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_INFO_nice_to_have
+  - community/KeyRotationManager
 ---
 
 # SCLError
@@ -17,4 +17,4 @@ tags:
 - [[BaseModel]] - `inherits` [EXTRACTED]
 - [[models.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_INFO_nice_to_have
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

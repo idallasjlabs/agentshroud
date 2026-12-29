@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "_make_token()"
+community: "Canvas Skill"
 location: "L24"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/_make_token
+  - community/Canvas_Skill
 ---
 
 # SubagentEventType
@@ -34,4 +34,4 @@ tags:
 - [[str]] - `inherits` [EXTRACTED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/_make_token
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

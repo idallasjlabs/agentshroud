@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "code"
-community: "TestRunningImageResolution"
+community: "DraftEntry"
 location: "L97"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestRunningImageResolution
+  - community/DraftEntry
 ---
 
 # InspectionResult
@@ -33,4 +33,4 @@ tags:
 - [[StdioConnection]] - `uses` [INFERRED]
 - [[mcp_inspector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestRunningImageResolution
+#graphify/code #graphify/INFERRED #community/DraftEntry

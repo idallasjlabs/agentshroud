@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "Canvas Skill"
 location: "L295"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Quick_Reference_Commands
+  - community/Canvas_Skill
 ---
 
 # TestDoSPrevention
@@ -45,4 +45,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

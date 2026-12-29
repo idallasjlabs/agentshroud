@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "setup-https-proxy.js"
+community: "EgressTelegramNotifier"
 location: "L160"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/setup-https-proxyjs
+  - community/EgressTelegramNotifier
 ---
 
 # Read-only members must be denied high-risk tools in any group context.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestReadOnlyMemberGroupContext]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/setup-https-proxyjs
+#graphify/rationale #graphify/EXTRACTED #community/EgressTelegramNotifier

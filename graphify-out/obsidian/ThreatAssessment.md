@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "TestNewPatternsV080"
+community: "TestEgressApprovalQueue"
 location: "L36"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestNewPatternsV080
+  - community/TestEgressApprovalQueue
 ---
 
 # ThreatAssessment
@@ -34,4 +34,4 @@ tags:
 - [[TestURLReputation]] - `uses` [INFERRED]
 - [[browser_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestNewPatternsV080
+#graphify/code #graphify/INFERRED #community/TestEgressApprovalQueue

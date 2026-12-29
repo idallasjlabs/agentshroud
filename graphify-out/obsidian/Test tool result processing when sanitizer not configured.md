@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "AsyncMock"
+community: "Canvas Skill"
 location: "L386"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/Canvas_Skill
 ---
 
 # Test tool result processing when sanitizer not configured
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_process_tool_result_no_sanitizer()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AsyncMock
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

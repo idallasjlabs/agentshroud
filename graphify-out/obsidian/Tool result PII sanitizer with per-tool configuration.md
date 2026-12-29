@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "rationale"
-community: "The 8D Investigation Process"
+community: "Canvas Skill"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/Canvas_Skill
 ---
 
 # Tool result PII sanitizer with per-tool configuration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ToolResultSanitizer]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

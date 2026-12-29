@@ -25,12 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_TestRunningImageResolution]]
 - 5 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 2 edges to [[_COMMUNITY_DraftEntry]]
+- 2 edges to [[_COMMUNITY_Path]]
 - 1 edge to [[_COMMUNITY_CredentialValidator]]
-- 1 edge to [[_COMMUNITY_Path]]
+- 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
 - 1 edge to [[_COMMUNITY_TestProductionCompose]]
+- 1 edge to [[_COMMUNITY_WebhookReceiver]]
 - 1 edge to [[_COMMUNITY_Community 1256]]
 
 ## Top bridge nodes
-- [[TestInspectorEdgeCases]] - degree 21, connects to 6 communities
+- [[TestInspectorEdgeCases]] - degree 21, connects to 8 communities

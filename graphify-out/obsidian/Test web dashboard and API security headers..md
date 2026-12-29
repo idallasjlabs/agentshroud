@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TestNewPatternsV080"
+community: "Canvas Skill"
 location: "L707"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestNewPatternsV080
+  - community/Canvas_Skill
 ---
 
 # Test web dashboard and API security headers.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestWebSecurity]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestNewPatternsV080
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

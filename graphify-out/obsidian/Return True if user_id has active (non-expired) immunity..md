@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "system-requirements.md"
+community: "DNSBlocklist"
 location: "L642"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/system-requirementsmd
+  - community/DNSBlocklist
 ---
 
 # Return True if user_id has active (non-expired) immunity.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._is_immune()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/system-requirementsmd
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

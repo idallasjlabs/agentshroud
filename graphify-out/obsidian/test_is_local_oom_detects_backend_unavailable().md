@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "Security Verification Report"
+community: "Community 781"
 location: "L792"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Security_Verification_Report
+  - community/Community_781
 ---
 
 # test_is_local_oom_detects_backend_unavailable()
@@ -15,4 +15,4 @@ tags:
 - [[_is_local_oom returns True for backend_unavailable 503 bodies.]] - `rationale_for` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Security_Verification_Report
+#graphify/code #graphify/EXTRACTED #community/Community_781

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "The 8D Investigation Process"
+community: "Canvas Skill"
 location: "L30"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/Canvas_Skill
 ---
 
 # Test default configuration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_default_config()_6]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

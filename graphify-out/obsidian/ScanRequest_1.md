@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "ingest_api/main.py"
 location: "L2571"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/ingest_api/mainpy
 ---
 
 # ScanRequest
@@ -23,4 +23,4 @@ tags:
 - [[router.py_1]] - `contains` [EXTRACTED]
 - [[run_scanner()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/INFERRED #community/ingest_api/mainpy

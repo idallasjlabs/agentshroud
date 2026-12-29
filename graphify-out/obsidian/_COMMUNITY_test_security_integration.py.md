@@ -1,16 +1,17 @@
 ---
 type: community
-members: 75
+members: 77
 ---
 
 # test_security_integration.py
 
-**Members:** 75 nodes
+**Members:** 77 nodes
 
 ## Members
 - [[.__init__()_40]] - code - gateway/proxy/mcp_audit.py
 - [[.__init__()_47]] - code - gateway/proxy/pipeline.py
 - [[.__init__()_66]] - code - gateway/security/alert_dispatcher.py
+- [[.__init__()_81]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[.__init__()_105]] - code - gateway/security/killswitch_monitor.py
 - [[._check_request_rate()]] - code - gateway/security/killswitch_monitor.py
 - [[._check_system_resources()]] - code - gateway/security/killswitch_monitor.py
@@ -80,6 +81,7 @@ members: 75
 - [[TestVerifyKillswitch]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[Verify that the kill switch mechanism works without actually killing.          A]] - rationale - gateway/security/killswitch_monitor.py
 - [[_fake_stats()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[config()_1]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[deque]] - code - gateway/security/killswitch_monitor.py
 - [[dispatcher()_1]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[test_killswitch_monitor_behavior.py]] - code - gateway/tests/test_killswitch_monitor_behavior.py
@@ -93,21 +95,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 21 edges to [[_COMMUNITY_URLAnalyzer]]
-- 9 edges to [[_COMMUNITY_Canvas Skill]]
-- 6 edges to [[_COMMUNITY_Community 1406]]
+- 11 edges to [[_COMMUNITY_Canvas Skill]]
+- 7 edges to [[_COMMUNITY_Community 1406]]
 - 2 edges to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_AsyncMock]]
+- 2 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
 - 1 edge to [[_COMMUNITY_CredentialValidator]]
-- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 1 edge to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
 - 1 edge to [[_COMMUNITY_main()]]
 - 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
 - 1 edge to [[_COMMUNITY_brand-guidelines]]
-- 1 edge to [[_COMMUNITY_One Shroud Over Every Wire (founding mantra)]]
 
 ## Top bridge nodes
-- [[KillSwitchMonitor]] - degree 76, connects to 7 communities
-- [[deque]] - degree 8, connects to 3 communities
+- [[KillSwitchMonitor]] - degree 76, connects to 5 communities
+- [[deque]] - degree 8, connects to 2 communities
+- [[.__init__()_81]] - degree 3, connects to 2 communities
 - [[Any_52]] - degree 21, connects to 1 community
 - [[TestAnomalyDetection_1]] - degree 9, connects to 1 community
-- [[test_killswitch_monitor_behavior.py]] - degree 7, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "lifespan.py"
+community: "ToolResultSanitizer"
 location: "L328"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/lifespanpy
+  - community/ToolResultSanitizer
 ---
 
 # TestLocalAgentHealthHelper
@@ -25,4 +25,4 @@ tags:
 - [[VendorStats]] - `uses` [INFERRED]
 - [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/INFERRED #community/ToolResultSanitizer

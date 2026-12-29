@@ -4383,6 +4383,13 @@
       }
     },
     {
+      "query": "tag:#community/Community_626",
+      "color": {
+        "a": 1,
+        "rgb": 11565729
+      }
+    },
+    {
       "query": "tag:#community/Himalaya_Configuration_Reference",
       "color": {
         "a": 1,
@@ -4394,6 +4401,13 @@
       "color": {
         "a": 1,
         "rgb": 10253663
+      }
+    },
+    {
+      "query": "tag:#community/Community_629",
+      "color": {
+        "a": 1,
+        "rgb": 12234924
       }
     },
     {
@@ -4446,10 +4460,31 @@
       }
     },
     {
+      "query": "tag:#community/Community_637",
+      "color": {
+        "a": 1,
+        "rgb": 16752039
+      }
+    },
+    {
       "query": "tag:#community/Security_Verification_Report",
       "color": {
         "a": 1,
         "rgb": 10253663
+      }
+    },
+    {
+      "query": "tag:#community/Community_639",
+      "color": {
+        "a": 1,
+        "rgb": 12234924
+      }
+    },
+    {
+      "query": "tag:#community/Community_640",
+      "color": {
+        "a": 1,
+        "rgb": 5142951
       }
     },
     {
@@ -4474,6 +4509,20 @@
       }
     },
     {
+      "query": "tag:#community/Community_644",
+      "color": {
+        "a": 1,
+        "rgb": 5873999
+      }
+    },
+    {
+      "query": "tag:#community/Community_645",
+      "color": {
+        "a": 1,
+        "rgb": 15583560
+      }
+    },
+    {
       "query": "tag:#community/Network_Topology",
       "color": {
         "a": 1,
@@ -4488,10 +4537,24 @@
       }
     },
     {
+      "query": "tag:#community/Community_648",
+      "color": {
+        "a": 1,
+        "rgb": 10253663
+      }
+    },
+    {
       "query": "tag:#community/AgentShroud\u2122_Communication_Templates",
       "color": {
         "a": 1,
         "rgb": 12234924
+      }
+    },
+    {
+      "query": "tag:#community/Community_650",
+      "color": {
+        "a": 1,
+        "rgb": 5142951
       }
     },
     {
@@ -4733,6 +4796,20 @@
       }
     },
     {
+      "query": "tag:#community/Community_685",
+      "color": {
+        "a": 1,
+        "rgb": 15583560
+      }
+    },
+    {
+      "query": "tag:#community/Community_686",
+      "color": {
+        "a": 1,
+        "rgb": 11565729
+      }
+    },
+    {
       "query": "tag:#community/egress_config.py",
       "color": {
         "a": 1,
@@ -4775,10 +4852,31 @@
       }
     },
     {
+      "query": "tag:#community/Community_693",
+      "color": {
+        "a": 1,
+        "rgb": 7780274
+      }
+    },
+    {
+      "query": "tag:#community/Community_694",
+      "color": {
+        "a": 1,
+        "rgb": 5873999
+      }
+    },
+    {
       "query": "tag:#community/TestWebAPI",
       "color": {
         "a": 1,
         "rgb": 15583560
+      }
+    },
+    {
+      "query": "tag:#community/Community_696",
+      "color": {
+        "a": 1,
+        "rgb": 11565729
       }
     },
     {
@@ -4793,6 +4891,27 @@
       "color": {
         "a": 1,
         "rgb": 10253663
+      }
+    },
+    {
+      "query": "tag:#community/Community_699",
+      "color": {
+        "a": 1,
+        "rgb": 12234924
+      }
+    },
+    {
+      "query": "tag:#community/Community_700",
+      "color": {
+        "a": 1,
+        "rgb": 5142951
+      }
+    },
+    {
+      "query": "tag:#community/Community_701",
+      "color": {
+        "a": 1,
+        "rgb": 15896107
       }
     },
     {
@@ -4852,6 +4971,13 @@
       }
     },
     {
+      "query": "tag:#community/Community_710",
+      "color": {
+        "a": 1,
+        "rgb": 5142951
+      }
+    },
+    {
       "query": "tag:#community/skill.json",
       "color": {
         "a": 1,
@@ -4870,6 +4996,13 @@
       "color": {
         "a": 1,
         "rgb": 7780274
+      }
+    },
+    {
+      "query": "tag:#community/Community_714",
+      "color": {
+        "a": 1,
+        "rgb": 5873999
       }
     },
     {
@@ -4898,6 +5031,13 @@
       "color": {
         "a": 1,
         "rgb": 10253663
+      }
+    },
+    {
+      "query": "tag:#community/Community_719",
+      "color": {
+        "a": 1,
+        "rgb": 12234924
       }
     },
     {
@@ -5139,6 +5279,20 @@
       }
     },
     {
+      "query": "tag:#community/Community_754",
+      "color": {
+        "a": 1,
+        "rgb": 5873999
+      }
+    },
+    {
+      "query": "tag:#community/Community_755",
+      "color": {
+        "a": 1,
+        "rgb": 15583560
+      }
+    },
+    {
       "query": "tag:#community/TestParseHostsLine",
       "color": {
         "a": 1,
@@ -5192,6 +5346,20 @@
       "color": {
         "a": 1,
         "rgb": 7780274
+      }
+    },
+    {
+      "query": "tag:#community/Community_764",
+      "color": {
+        "a": 1,
+        "rgb": 5873999
+      }
+    },
+    {
+      "query": "tag:#community/Community_765",
+      "color": {
+        "a": 1,
+        "rgb": 15583560
       }
     },
     {
@@ -5300,6 +5468,13 @@
       }
     },
     {
+      "query": "tag:#community/Community_781",
+      "color": {
+        "a": 1,
+        "rgb": 15896107
+      }
+    },
+    {
       "query": "tag:#community/Docker_Desktop_Network_Settings_\u2014_Cisco_AnyConne",
       "color": {
         "a": 1,
@@ -5314,10 +5489,31 @@
       }
     },
     {
+      "query": "tag:#community/Community_784",
+      "color": {
+        "a": 1,
+        "rgb": 5873999
+      }
+    },
+    {
       "query": "tag:#community/event_bus.py",
       "color": {
         "a": 1,
         "rgb": 15583560
+      }
+    },
+    {
+      "query": "tag:#community/Community_786",
+      "color": {
+        "a": 1,
+        "rgb": 11565729
+      }
+    },
+    {
+      "query": "tag:#community/Community_787",
+      "color": {
+        "a": 1,
+        "rgb": 16752039
       }
     },
     {
@@ -5346,6 +5542,13 @@
       "color": {
         "a": 1,
         "rgb": 15896107
+      }
+    },
+    {
+      "query": "tag:#community/Community_792",
+      "color": {
+        "a": 1,
+        "rgb": 14767961
       }
     },
     {
@@ -5384,6 +5587,27 @@
       }
     },
     {
+      "query": "tag:#community/Community_798",
+      "color": {
+        "a": 1,
+        "rgb": 10253663
+      }
+    },
+    {
+      "query": "tag:#community/Community_799",
+      "color": {
+        "a": 1,
+        "rgb": 12234924
+      }
+    },
+    {
+      "query": "tag:#community/Community_800",
+      "color": {
+        "a": 1,
+        "rgb": 5142951
+      }
+    },
+    {
       "query": "tag:#community/config.py",
       "color": {
         "a": 1,
@@ -5398,6 +5622,13 @@
       }
     },
     {
+      "query": "tag:#community/Community_803",
+      "color": {
+        "a": 1,
+        "rgb": 7780274
+      }
+    },
+    {
       "query": "tag:#community/\ud83c\udfaf_High-Value_Features_(Justify_the_Effort)",
       "color": {
         "a": 1,
@@ -5409,6 +5640,20 @@
       "color": {
         "a": 1,
         "rgb": 15583560
+      }
+    },
+    {
+      "query": "tag:#community/Community_806",
+      "color": {
+        "a": 1,
+        "rgb": 11565729
+      }
+    },
+    {
+      "query": "tag:#community/Community_807",
+      "color": {
+        "a": 1,
+        "rgb": 16752039
       }
     },
     {
@@ -5486,6 +5731,13 @@
       "color": {
         "a": 1,
         "rgb": 10253663
+      }
+    },
+    {
+      "query": "tag:#community/Community_819",
+      "color": {
+        "a": 1,
+        "rgb": 12234924
       }
     },
     {
@@ -5601,6 +5853,13 @@
       }
     },
     {
+      "query": "tag:#community/Community_836",
+      "color": {
+        "a": 1,
+        "rgb": 11565729
+      }
+    },
+    {
       "query": "tag:#community/Docker_Commands_Reference",
       "color": {
         "a": 1,
@@ -5664,10 +5923,24 @@
       }
     },
     {
+      "query": "tag:#community/Community_846",
+      "color": {
+        "a": 1,
+        "rgb": 11565729
+      }
+    },
+    {
       "query": "tag:#community/notion",
       "color": {
         "a": 1,
         "rgb": 16752039
+      }
+    },
+    {
+      "query": "tag:#community/Community_848",
+      "color": {
+        "a": 1,
+        "rgb": 10253663
       }
     },
     {
@@ -6084,6 +6357,13 @@
       }
     },
     {
+      "query": "tag:#community/Community_908",
+      "color": {
+        "a": 1,
+        "rgb": 10253663
+      }
+    },
+    {
       "query": "tag:#community/AgentShroud_v1.0.0_Fortress_Release_Announcement",
       "color": {
         "a": 1,
@@ -6462,6 +6742,13 @@
       }
     },
     {
+      "query": "tag:#community/Community_963",
+      "color": {
+        "a": 1,
+        "rgb": 7780274
+      }
+    },
+    {
       "query": "tag:#community/Architecture_Overview",
       "color": {
         "a": 1,
@@ -6536,6 +6823,27 @@
       "color": {
         "a": 1,
         "rgb": 5873999
+      }
+    },
+    {
+      "query": "tag:#community/Community_975",
+      "color": {
+        "a": 1,
+        "rgb": 15583560
+      }
+    },
+    {
+      "query": "tag:#community/Community_976",
+      "color": {
+        "a": 1,
+        "rgb": 11565729
+      }
+    },
+    {
+      "query": "tag:#community/Community_977",
+      "color": {
+        "a": 1,
+        "rgb": 16752039
       }
     },
     {
@@ -8457,13 +8765,6 @@
       }
     },
     {
-      "query": "tag:#community/TestParserAndCommandResolution",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
-      }
-    },
-    {
       "query": "tag:#community/CI_test_job_(matrix_ubuntu/macos_x_py3.11/3.13)",
       "color": {
         "a": 1,
@@ -8951,13 +9252,6 @@
       "color": {
         "a": 1,
         "rgb": 15583560
-      }
-    },
-    {
-      "query": "tag:#community/devices.sh",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
       }
     },
     {
@@ -10603,13 +10897,6 @@
       "color": {
         "a": 1,
         "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/Community_2011",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
       }
     },
     {

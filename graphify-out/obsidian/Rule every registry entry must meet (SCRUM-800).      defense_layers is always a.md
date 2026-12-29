@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "rationale"
-community: "ToolResultSanitizer"
+community: "Skill: Project Management (PM)"
 location: "L355"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/Skill_Project_Management_PM
 ---
 
 # Rule every registry entry must meet (SCRUM-800).      defense_layers is always a
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_defense_layer_violations()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/rationale #graphify/EXTRACTED #community/Skill_Project_Management_PM

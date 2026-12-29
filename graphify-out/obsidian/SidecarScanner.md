@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/sidecar.py"
 type: "code"
-community: "triage-cve-mitigations.py"
+community: "CollaboratorActivityTracker"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/CollaboratorActivityTracker
 ---
 
 # SidecarScanner
@@ -21,4 +21,4 @@ tags:
 - [[sidecar.py]] - `contains` [EXTRACTED]
 - [[test_sidecar_scanner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

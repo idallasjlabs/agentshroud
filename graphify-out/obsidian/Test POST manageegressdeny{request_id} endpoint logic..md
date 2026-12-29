@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "test_security_audit.py"
+community: "wazuh_client.py"
 location: "L537"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/wazuh_clientpy
 ---
 
 # Test POST /manage/egress/deny/{request_id} endpoint logic.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_deny_endpoint_logic()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/rationale #graphify/EXTRACTED #community/wazuh_clientpy

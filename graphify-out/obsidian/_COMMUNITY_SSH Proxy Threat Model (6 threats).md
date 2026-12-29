@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 2 edges to [[_COMMUNITY_Canvas Skill]]
 - 1 edge to [[_COMMUNITY_Step-by-Step Installation]]
 
 ## Top bridge nodes

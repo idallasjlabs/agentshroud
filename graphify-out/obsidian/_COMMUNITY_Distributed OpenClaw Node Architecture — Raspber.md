@@ -35,7 +35,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
 - 1 edge to [[_COMMUNITY_test_dashboard.py]]
 - 1 edge to [[_COMMUNITY_Canvas Skill]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_DNSBlocklist]]
 
 ## Top bridge nodes
 - [[TestFileDownload]] - degree 12, connects to 5 communities

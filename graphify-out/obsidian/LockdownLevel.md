@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "TestProcScans"
+community: "_t()"
 location: "L578"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # LockdownLevel
@@ -23,4 +23,4 @@ tags:
 - [[VendorProfile_2]] - `uses` [INFERRED]
 - [[_rank()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestProcScans
+#graphify/code #graphify/INFERRED #community/_t

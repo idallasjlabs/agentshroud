@@ -29,8 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_EgressPolicy]]
+- 5 edges to [[_COMMUNITY_EgressPolicy]]
 - 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
 
 ## Top bridge nodes
-- [[TestSSRFBlocking]] - degree 18, connects to 2 communities
+- [[TestSSRFBlocking]] - degree 18, connects to 3 communities

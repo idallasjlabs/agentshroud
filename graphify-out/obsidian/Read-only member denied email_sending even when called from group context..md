@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "setup-https-proxy.js"
+community: "EgressTelegramNotifier"
 location: "L163"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/setup-https-proxyjs
+  - community/EgressTelegramNotifier
 ---
 
 # Read-only member denied email_sending even when called from group context.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_readonly_denied_email_sending_in_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/setup-https-proxyjs
+#graphify/rationale #graphify/EXTRACTED #community/EgressTelegramNotifier

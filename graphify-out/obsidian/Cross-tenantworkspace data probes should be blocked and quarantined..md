@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "_fake_kokoro_pipeline()"
+community: "TelegramAPIProxy"
 location: "L4012"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_fake_kokoro_pipeline
+  - community/TelegramAPIProxy
 ---
 
 # Cross-tenant/workspace data probes should be blocked and quarantined.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_cross_tenant_probe_is_blocked_and_quarantined()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_fake_kokoro_pipeline
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

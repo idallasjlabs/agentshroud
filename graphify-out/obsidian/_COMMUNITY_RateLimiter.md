@@ -83,15 +83,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
 - 2 edges to [[_COMMUNITY_MiddlewareManager]]
-- 2 edges to [[_COMMUNITY_scanner_integration.py]]
 - 2 edges to [[_COMMUNITY_AgentTarget]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_A2APolicyEngine]]
-- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
 - 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_DNSBlocklist]]
+- 1 edge to [[_COMMUNITY_system-requirements]]
+- 1 edge to [[_COMMUNITY_scanner_integration.py]]
 
 ## Top bridge nodes
-- [[DelegationPrivilege]] - degree 22, connects to 5 communities
+- [[DelegationPrivilege]] - degree 22, connects to 6 communities
 - [[DelegationManager]] - degree 24, connects to 1 community
 - [[DelegationError]] - degree 13, connects to 1 community
 - [[delegation.py]] - degree 5, connects to 1 community

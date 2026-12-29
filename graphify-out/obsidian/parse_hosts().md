@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "Implement gateway-level outbound information fil"
+community: "test_dns_canvas_coverage.py"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Implement_gateway-level_outbound_information_fil
+  - community/test_dns_canvas_coveragepy
 ---
 
 # parse_hosts()
@@ -24,4 +24,4 @@ tags:
 - [[main()_13]] - `calls` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

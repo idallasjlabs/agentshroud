@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "MCPServerConfig"
+community: "TestNewPatternsV080"
 location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPServerConfig
+  - community/TestNewPatternsV080
 ---
 
 # PII embedded in JSON.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_pii_in_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig
+#graphify/rationale #graphify/EXTRACTED #community/TestNewPatternsV080

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "rationale"
-community: "Quick Reference Commands"
+community: "Browser — Secure Browser Automation"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # 100 messages through process_inbound in under 5 seconds.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_100_inbound_messages_under_5s()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/rationale #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

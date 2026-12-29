@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "rationale"
-community: "GSDE&G Skills Reference Guide"
+community: "Community 719"
 location: "L3267"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/Community_719
 ---
 
 # Fallback minimal dashboard when template file is missing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_minimal_dashboard_html()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/rationale #graphify/EXTRACTED #community/Community_719

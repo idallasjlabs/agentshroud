@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "migrate-cve-registry-ghsa.py"
+community: "Canvas Skill"
 location: "L121"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/migrate-cve-registry-ghsapy
+  - community/Canvas_Skill
 ---
 
 # UserSessionManager
@@ -141,4 +141,4 @@ tags:
 - [[session_mgr()]] - `calls` [EXTRACTED]
 - [[usm()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/migrate-cve-registry-ghsapy
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

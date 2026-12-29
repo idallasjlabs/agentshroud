@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "rationale"
-community: "test_ptt_state.c"
+community: "SessionManager"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_ptt_statec
+  - community/SessionManager
 ---
 
 # Export audit events in the specified format.          Args:             start_ti
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.export_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_ptt_statec
+#graphify/rationale #graphify/EXTRACTED #community/SessionManager

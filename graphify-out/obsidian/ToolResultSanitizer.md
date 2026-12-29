@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "The 8D Investigation Process"
+community: "Canvas Skill"
 location: "L55"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/The_8D_Investigation_Process
+  - community/Canvas_Skill
 ---
 
 # ToolResultSanitizer
@@ -45,4 +45,4 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[tool_result_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/The_8D_Investigation_Process
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

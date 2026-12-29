@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "Crash Recovery"
+community: "GSDE&G Skills Reference Guide"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Crash_Recovery
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # _patch_exists()
@@ -23,4 +23,4 @@ tags:
 - [[os.path.exists override for specific paths only.]] - `rationale_for` [EXTRACTED]
 - [[test_soc_services_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Crash_Recovery
+#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

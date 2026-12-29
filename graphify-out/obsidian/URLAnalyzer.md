@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "test_e2e_proxy.py"
+community: "The 8D Investigation Process"
 location: "L99"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_e2e_proxypy
+  - community/The_8D_Investigation_Process
 ---
 
 # URLAnalyzer
@@ -36,4 +36,4 @@ tags:
 - [[analyzer()]] - `calls` [EXTRACTED]
 - [[url_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_e2e_proxypy
+#graphify/code #graphify/INFERRED #community/The_8D_Investigation_Process

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "rationale"
-community: "GSDE&G Skills Reference Guide"
+community: "Community 701"
 location: "L335"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/Community_701
 ---
 
 # Request to send an email through the gateway (P3: channel ownership).      The b
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[EmailSendRequest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/rationale #graphify/EXTRACTED #community/Community_701

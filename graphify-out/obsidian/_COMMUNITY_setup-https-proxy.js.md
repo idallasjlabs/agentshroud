@@ -1,11 +1,11 @@
 ---
 type: community
-members: 86
+members: 60
 ---
 
 # setup-https-proxy.js
 
-**Members:** 86 nodes
+**Members:** 60 nodes
 
 ## Members
 - [[.__init__()_96]] - code - gateway/security/group_rbac.py
@@ -30,22 +30,11 @@ members: 86
 - [[.test_is_member_or_higher_for_owner()]] - code - gateway/tests/test_group_rbac.py
 - [[.test_is_owner_false_for_member()]] - code - gateway/tests/test_group_rbac.py
 - [[.test_is_owner_true()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_member_allowed_read_write_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_member_allowed_web_search_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_member_denied_gmail_private_tool_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_member_denied_high_risk_tools_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_member_denied_ssh_private_tool_in_group()]] - code - gateway/tests/test_group_rbac.py
 - [[.test_owner_allowed_all_tools_in_group()]] - code - gateway/tests/test_group_rbac.py
 - [[.test_owner_unrestricted_matches_dm_behavior()]] - code - gateway/tests/test_group_rbac.py
 - [[.test_rank_member_middle()]] - code - gateway/tests/test_group_rbac.py
 - [[.test_rank_owner_highest()]] - code - gateway/tests/test_group_rbac.py
 - [[.test_rank_readonly_lowest()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_readonly_allowed_read_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_readonly_allowed_web_search_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_readonly_denied_email_sending_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_readonly_denied_external_api_calls_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_readonly_denied_file_deletion_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_readonly_denied_skill_installation_in_group()]] - code - gateway/tests/test_group_rbac.py
 - [[.test_remove_role_falls_back_to_readonly()]] - code - gateway/tests/test_group_rbac.py
 - [[.test_remove_role_noop_for_missing_user()]] - code - gateway/tests/test_group_rbac.py
 - [[.test_set_role_creates_new_entry()]] - code - gateway/tests/test_group_rbac.py
@@ -58,19 +47,6 @@ members: 86
 - [[Owner is allowed ALL tools in group context.]] - rationale - gateway/tests/test_group_rbac.py
 - [[Owner must have unrestricted access even in group context.]] - rationale - gateway/tests/test_group_rbac.py
 - [[Per-group roles for Telegram group workspace members.      Hierarchy (highest to]] - rationale - gateway/security/group_rbac.py
-- [[Read-only member IS allowed read tool in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Read-only member IS allowed web_search (low-risk) in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Read-only member denied email_sending even when called from group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Read-only member denied external_api_calls in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Read-only member denied file_deletion in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Read-only member denied skill_installation in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Read-only members must be denied high-risk tools in any group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Regular member (non-owner group role) is denied high-risk tools that require app]] - rationale - gateway/tests/test_group_rbac.py
-- [[Regular member IS allowed readwrite in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Regular member IS allowed web_search in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Regular member denied gmail (private tool) even in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Regular member denied ssh (private tool) in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Regular members can use medium-risk tools but not privateadmin tools.]] - rationale - gateway/tests/test_group_rbac.py
 - [[Remove a user's role entry from a group (falls back to READ_ONLY).]] - rationale - gateway/security/group_rbac.py
 - [[Resolve per-group roles for Telegram group workspace members.      Args]] - rationale - gateway/security/group_rbac.py
 - [[Return True if the tool is classified as high-risk.          High-risk tools req]] - rationale - gateway/security/group_rbac.py
@@ -82,9 +58,7 @@ members: 86
 - [[Set or update the role for a user in a specific group.]] - rationale - gateway/security/group_rbac.py
 - [[Test GroupRole.rank, can_use_high_risk, and GroupRoleResolver helpers.]] - rationale - gateway/tests/test_group_rbac.py
 - [[TestGroupRoleProperties]] - code - gateway/tests/test_group_rbac.py
-- [[TestMemberGroupContext]] - code - gateway/tests/test_group_rbac.py
 - [[TestOwnerGroupContext]] - code - gateway/tests/test_group_rbac.py
-- [[TestReadOnlyMemberGroupContext]] - code - gateway/tests/test_group_rbac.py
 - [[acl_config()]] - code - gateway/tests/test_group_rbac.py
 - [[enforcer()]] - code - gateway/tests/test_group_rbac.py
 - [[get_all_roles with an invalid role string falls back to READ_ONLY per entry.]] - rationale - gateway/tests/test_group_rbac.py
@@ -103,16 +77,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_RBACConfig]]
-- 7 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 5 edges to [[_COMMUNITY_ResourceGuard]]
-- 5 edges to [[_COMMUNITY_lifespan.py]]
+- 10 edges to [[_COMMUNITY_lifespan.py]]
+- 5 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
 - 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 3 edges to [[_COMMUNITY_ResourceGuard]]
 - 3 edges to [[_COMMUNITY_Applies to Claude Code (primary) · Gemini CLI (]]
+- 3 edges to [[_COMMUNITY_test_hermes_cron_seed.py]]
+- 3 edges to [[_COMMUNITY_EgressTelegramNotifier]]
 
 ## Top bridge nodes
-- [[TestGroupRoleProperties]] - degree 27, connects to 4 communities
-- [[GroupRole]] - degree 17, connects to 4 communities
-- [[TestReadOnlyMemberGroupContext]] - degree 14, connects to 4 communities
-- [[TestMemberGroupContext]] - degree 13, connects to 4 communities
-- [[TestOwnerGroupContext]] - degree 10, connects to 4 communities
+- [[GroupRole]] - degree 17, connects to 6 communities
+- [[GroupRoleResolver]] - degree 32, connects to 5 communities
+- [[TestGroupRoleProperties]] - degree 27, connects to 3 communities
+- [[test_group_rbac.py]] - degree 10, connects to 3 communities
+- [[TestOwnerGroupContext]] - degree 10, connects to 3 communities

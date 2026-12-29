@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "rationale"
-community: "EgressPolicy"
+community: "RBACConfig"
 location: "L614"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressPolicy
+  - community/RBACConfig
 ---
 
 # Record an audit entry in the hash chain.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._audit()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressPolicy
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

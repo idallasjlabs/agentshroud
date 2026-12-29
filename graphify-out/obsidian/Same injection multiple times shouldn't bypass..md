@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "KeyRotationManager"
+community: "TestEgressApprovalQueue"
 location: "L293"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/TestEgressApprovalQueue
 ---
 
 # Same injection multiple times shouldn't bypass.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_repeated_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/rationale #graphify/EXTRACTED #community/TestEgressApprovalQueue

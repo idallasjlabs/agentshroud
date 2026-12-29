@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestNewPatternsV080"
+community: "Canvas Skill"
 location: "L706"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestNewPatternsV080
+  - community/Canvas_Skill
 ---
 
 # TestWebSecurity
@@ -42,4 +42,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestNewPatternsV080
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

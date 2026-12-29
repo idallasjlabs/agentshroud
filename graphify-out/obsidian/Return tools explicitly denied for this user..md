@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "iCloud Services"
+community: "forward.py"
 location: "L577"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/forwardpy
 ---
 
 # Return tools explicitly denied for this user.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_denied_tools()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/iCloud_Services
+#graphify/rationale #graphify/EXTRACTED #community/forwardpy

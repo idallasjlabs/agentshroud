@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "TestProcScans"
+community: "_t()"
 location: "L64"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # EdgePrincipal
@@ -43,4 +43,4 @@ tags:
 - [[_principal()]] - `calls` [EXTRACTED]
 - [[edge_jwt.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestProcScans
+#graphify/code #graphify/INFERRED #community/_t

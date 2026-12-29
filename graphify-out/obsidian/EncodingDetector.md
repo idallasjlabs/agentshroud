@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encoding_detector.py"
 type: "code"
-community: "SessionManager"
+community: "test_trust_manager.py"
 location: "L68"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SessionManager
+  - community/test_trust_managerpy
 ---
 
 # EncodingDetector
@@ -73,4 +73,4 @@ tags:
 - [[test_encoding_detector_rot13_ignores_benign_prose()]] - `calls` [EXTRACTED]
 - [[test_encoding_detector_rot13_skips_already_visible_injection()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SessionManager
+#graphify/code #graphify/INFERRED #community/test_trust_managerpy

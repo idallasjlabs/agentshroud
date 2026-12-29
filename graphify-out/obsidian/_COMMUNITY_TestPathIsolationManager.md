@@ -45,12 +45,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
-- 3 edges to [[_COMMUNITY_Canvas Skill]]
-- 3 edges to [[_COMMUNITY_AsyncMock]]
+- 10 edges to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
-- [[TestIsToolCallRequest]] - degree 12, connects to 3 communities
-- [[TestFileSandboxSkippedForPlainMessages]] - degree 9, connects to 3 communities
-- [[TestOwnerBypassContentPatternChecks]] - degree 8, connects to 3 communities
+- [[TestIsToolCallRequest]] - degree 12, connects to 1 community
+- [[TestFileSandboxSkippedForPlainMessages]] - degree 9, connects to 1 community
+- [[TestOwnerBypassContentPatternChecks]] - degree 8, connects to 1 community
 - [[session_manager()]] - degree 2, connects to 1 community

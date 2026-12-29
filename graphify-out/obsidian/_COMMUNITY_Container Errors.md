@@ -38,10 +38,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 5 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
 - 1 edge to [[_COMMUNITY_TestProcScans]]
-- 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
+- 1 edge to [[_COMMUNITY_DraftEntry]]
 
 ## Top bridge nodes
-- [[TestMCPResultEndpoint]] - degree 17, connects to 3 communities
+- [[TestMCPResultEndpoint]] - degree 17, connects to 4 communities
 - [[test_mcp_result_endpoint.py]] - degree 5, connects to 1 community

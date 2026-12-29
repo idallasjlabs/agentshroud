@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "TestRunningImageResolution"
+community: "test_soc_bots.py"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestRunningImageResolution
+  - community/test_soc_botspy
 ---
 
 # config()
@@ -17,4 +17,4 @@ tags:
 - [[MCPToolConfig]] - `calls` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestRunningImageResolution
+#graphify/code #graphify/EXTRACTED #community/test_soc_botspy

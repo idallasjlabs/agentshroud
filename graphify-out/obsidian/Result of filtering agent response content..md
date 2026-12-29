@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "rationale"
-community: "AgentShroud Security Architecture"
+community: "Quick Reference Commands"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Architecture
+  - community/Quick_Reference_Commands
 ---
 
 # Result of filtering agent response content.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FilterResult]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Architecture
+#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands

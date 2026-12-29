@@ -39,8 +39,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 1 edge to [[_COMMUNITY_test_e2e_proxy.py]]
 
 ## Top bridge nodes
-- [[TestSSRFDetection]] - degree 22, connects to 2 communities
+- [[TestSSRFDetection]] - degree 22, connects to 3 communities

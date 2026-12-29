@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "migrate-cve-registry-ghsa.py"
+community: "iCloud Services"
 location: "L296"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/iCloud_Services
 ---
 
 # If legacy users/{uid}/MEMORY.md exists, first openclaw session copies it.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_lazy_migration_copies_legacy_memory()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/rationale #graphify/EXTRACTED #community/iCloud_Services

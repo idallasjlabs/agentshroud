@@ -56,8 +56,8 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_CollaboratorGreeter]]
 - 4 edges to [[_COMMUNITY_ToolACLEnforcer]]
 - 3 edges to [[_COMMUNITY_ServiceManager]]
-- 2 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
-- 1 edge to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
 - [[EgressAllowlistUpdate]] - degree 6, connects to 4 communities

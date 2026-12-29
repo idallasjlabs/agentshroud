@@ -131,10 +131,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_GatewayEmailService]]
-- 1 edge to [[_COMMUNITY_A2APolicyEngine]]
+- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
-- 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
+- 1 edge to [[_COMMUNITY_Quick Reference Commands]]
 - 1 edge to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
 - 1 edge to [[_COMMUNITY_ReportStore]]
 - 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]

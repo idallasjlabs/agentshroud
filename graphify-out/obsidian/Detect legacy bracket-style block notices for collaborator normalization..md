@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "scanner_integration.py"
+community: "system-requirements.md"
 location: "L2728"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/system-requirementsmd
 ---
 
 # Detect legacy bracket-style block notices for collaborator normalization.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._contains_legacy_block_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/system-requirementsmd

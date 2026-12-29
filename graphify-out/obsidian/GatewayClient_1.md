@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "main.rs"
+community: "Skill: UX Expert (UX)"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Skill_UX_Expert_UX
 ---
 
 # GatewayClient
@@ -25,4 +25,4 @@ tags:
 - [[create_app()]] - `calls` [EXTRACTED]
 - [[edge_app.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/Skill_UX_Expert_UX

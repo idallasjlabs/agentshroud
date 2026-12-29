@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "rationale"
-community: "Skill: UX Expert (UX)"
+community: "CollaboratorActivityTracker"
 location: "L278"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/CollaboratorActivityTracker
 ---
 
 # Configure egress filter to block a domain — verify denied.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_egress_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker

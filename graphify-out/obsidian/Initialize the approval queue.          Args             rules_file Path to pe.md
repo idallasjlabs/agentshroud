@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "test_security_audit.py"
+community: "Community 693"
 location: "L160"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/Community_693
 ---
 
 # Initialize the approval queue.          Args:             rules_file: Path to pe
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_87]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_693

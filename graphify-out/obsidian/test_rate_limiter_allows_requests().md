@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auth.py"
 type: "code"
-community: "The 8D Investigation Process"
+community: "test_dashboard.py"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/test_dashboardpy
 ---
 
 # test_rate_limiter_allows_requests()
@@ -16,4 +16,4 @@ tags:
 - [[Test rate limiter allows requests under limit]] - `rationale_for` [EXTRACTED]
 - [[test_auth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

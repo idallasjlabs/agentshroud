@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "migrate-cve-registry-ghsa.py"
+community: "TestSSRFDetection"
 location: "L170"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/TestSSRFDetection
 ---
 
 # Load existing sessions from metadata file.          Handles both the new ``"{use
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._load_sessions()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/rationale #graphify/EXTRACTED #community/TestSSRFDetection

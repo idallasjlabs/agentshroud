@@ -1,26 +1,33 @@
 ---
 type: community
-members: 13
+members: 20
 ---
 
 # The 8D Investigation Process
 
-**Members:** 13 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Test auth dependency with invalid auth scheme]] - rationale - gateway/tests/test_auth.py
-- [[Test auth dependency with missing Authorization header]] - rationale - gateway/tests/test_auth.py
-- [[Test rate limiter allows requests under limit]] - rationale - gateway/tests/test_auth.py
-- [[Test rate limiter blocks requests over limit]] - rationale - gateway/tests/test_auth.py
-- [[Test rate limiter cleans up old requests]] - rationale - gateway/tests/test_auth.py
-- [[Test rate limiter tracks clients separately]] - rationale - gateway/tests/test_auth.py
-- [[test_auth.py]] - code - gateway/tests/test_auth.py
-- [[test_auth_dependency_invalid_scheme()]] - code - gateway/tests/test_auth.py
-- [[test_auth_dependency_missing_header()]] - code - gateway/tests/test_auth.py
-- [[test_rate_limiter_allows_requests()]] - code - gateway/tests/test_auth.py
-- [[test_rate_limiter_blocks_excess_requests()]] - code - gateway/tests/test_auth.py
-- [[test_rate_limiter_separate_clients()]] - code - gateway/tests/test_auth.py
-- [[test_rate_limiter_window_cleanup()]] - code - gateway/tests/test_auth.py
+- [[._describe_service()]] - code - gateway/soc/services.py
+- [[.get_service()]] - code - gateway/soc/services.py
+- [[.list_services()]] - code - gateway/soc/services.py
+- [[Query Docker daemon directly via Unix socket — no CLI needed.]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for clamd (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for fluent-bit (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for openscap (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for wazuh-agentd (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return ServiceDescriptor for each known container plus internal gateway services]] - rationale - gateway/soc/services.py
+- [[Return the gateway's own container plus each configured bot's real     container]] - rationale - gateway/soc/services.py
+- [[ServiceDescriptor_1]] - code - gateway/soc/services.py
+- [[_check_clamd()]] - code - gateway/soc/services.py
+- [[_check_fluent_bit()]] - code - gateway/soc/services.py
+- [[_check_openscap()]] - code - gateway/soc/services.py
+- [[_check_wazuh_agent()]] - code - gateway/soc/services.py
+- [[_engine_health_to_health()]] - code - gateway/soc/services.py
+- [[_engine_status_to_service_status()]] - code - gateway/soc/services.py
+- [[_inspect_via_socket()]] - code - gateway/soc/services.py
+- [[_known_services()]] - code - gateway/soc/services.py
+- [[services.py]] - code - gateway/soc/services.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +37,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_test_dashboard.py]]
-- 4 edges to [[_COMMUNITY_Any]]
-- 3 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
+- 7 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 6 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
+- 1 edge to [[_COMMUNITY__wrap_response()]]
+- 1 edge to [[_COMMUNITY_KeyRotationManager]]
 
 ## Top bridge nodes
-- [[test_auth.py]] - degree 11, connects to 2 communities
-- [[test_rate_limiter_allows_requests()]] - degree 3, connects to 1 community
-- [[test_rate_limiter_blocks_excess_requests()]] - degree 3, connects to 1 community
-- [[test_rate_limiter_separate_clients()]] - degree 3, connects to 1 community
-- [[test_rate_limiter_window_cleanup()]] - degree 3, connects to 1 community
+- [[services.py]] - degree 10, connects to 2 communities
+- [[._describe_service()]] - degree 8, connects to 2 communities
+- [[ServiceDescriptor_1]] - degree 6, connects to 2 communities
+- [[.list_services()]] - degree 6, connects to 1 community
+- [[_inspect_via_socket()]] - degree 4, connects to 1 community

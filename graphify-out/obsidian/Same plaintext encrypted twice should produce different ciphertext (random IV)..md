@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestNewPatternsV080"
+community: "SecureBrowser - Enterprise Secure Browser Automa"
 location: "L710"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestNewPatternsV080
+  - community/SecureBrowser_-_Enterprise_Secure_Browser_Automa
 ---
 
 # Same plaintext encrypted twice should produce different ciphertext (random IV).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_different_plaintexts_different_ciphertexts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestNewPatternsV080
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automa

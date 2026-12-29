@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "test_ptt_state.c"
+community: "SessionManager"
 location: "L386"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ptt_statec
+  - community/SessionManager
 ---
 
 # _chain_rows()
@@ -16,4 +16,4 @@ tags:
 - [[.test_concurrent_log_event_two_connections_keeps_linear_chain()]] - `calls` [EXTRACTED]
 - [[test_audit_export.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ptt_statec
+#graphify/code #graphify/EXTRACTED #community/SessionManager

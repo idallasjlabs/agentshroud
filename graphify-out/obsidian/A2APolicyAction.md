@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "AgentShroud™ README"
+community: "test_voice_gateway.py"
 location: "L134"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentShroud_README
+  - community/test_voice_gatewaypy
 ---
 
 # A2APolicyAction
@@ -24,4 +24,4 @@ tags:
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_README
+#graphify/code #graphify/INFERRED #community/test_voice_gatewaypy

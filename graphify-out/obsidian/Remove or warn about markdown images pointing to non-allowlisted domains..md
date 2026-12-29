@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "Canvas Skill"
+community: "AWS Cloud Management & FinOps Agent"
 location: "L169"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Remove or warn about markdown images pointing to non-allowlisted domains.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.sanitize_images()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/rationale #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

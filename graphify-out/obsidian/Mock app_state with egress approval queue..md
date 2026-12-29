@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "test_security_audit.py"
+community: "wazuh_client.py"
 location: "L400"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/wazuh_clientpy
 ---
 
 # Mock app_state with egress approval queue.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.mock_app_state()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/rationale #graphify/EXTRACTED #community/wazuh_clientpy

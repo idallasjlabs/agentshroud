@@ -45,7 +45,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_TestProcScans]]
+- 2 edges to [[_COMMUNITY__t()]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
 
 ## Top bridge nodes

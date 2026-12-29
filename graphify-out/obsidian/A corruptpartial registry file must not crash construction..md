@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "migrate-cve-registry-ghsa.py"
+community: "Core Security Principles"
 location: "L351"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/Core_Security_Principles
 ---
 
 # A corrupt/partial registry file must not crash construction.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_load_tolerates_corrupt_registry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/rationale #graphify/EXTRACTED #community/Core_Security_Principles

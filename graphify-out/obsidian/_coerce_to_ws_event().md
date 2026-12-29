@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "AgentRegistry"
+community: "lifespan.py"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/lifespanpy
 ---
 
 # _coerce_to_ws_event()
@@ -34,4 +34,4 @@ tags:
 - [[WSEvent_1]] - `references` [EXTRACTED]
 - [[websocket.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

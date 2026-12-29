@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "code"
-community: "RBACConfig"
+community: "lifespan.py"
 location: "L170"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/RBACConfig
+  - community/lifespanpy
 ---
 
 # ToolACLConfig
@@ -48,4 +48,4 @@ tags:
 - [[enforcer()_3]] - `calls` [EXTRACTED]
 - [[tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/RBACConfig
+#graphify/code #graphify/INFERRED #community/lifespanpy

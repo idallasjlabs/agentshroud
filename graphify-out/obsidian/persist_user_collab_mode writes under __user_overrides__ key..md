@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_config.py"
 type: "rationale"
-community: "Security Module Inventory"
+community: "ResourceGuard"
 location: "L232"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Security_Module_Inventory
+  - community/ResourceGuard
 ---
 
 # persist_user_collab_mode writes under __user_overrides__ key.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_persist_user_collab_mode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Security_Module_Inventory
+#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard

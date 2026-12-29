@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "The 8D Investigation Process"
+community: "Canvas Skill"
 location: "L583"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/Canvas_Skill
 ---
 
 # CLAUDE.md §7.8 mandates a 0.9 minimum PII confidence — guard the floor.      The
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestConfidenceFloor]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

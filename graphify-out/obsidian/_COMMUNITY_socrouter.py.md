@@ -61,7 +61,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 6 edges to [[_COMMUNITY_Canvas Skill]]
 - 6 edges to [[_COMMUNITY_Quick Reference Commands]]
 
 ## Top bridge nodes

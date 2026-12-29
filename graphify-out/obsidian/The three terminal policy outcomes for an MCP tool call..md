@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "rationale"
-community: "_wrap_response()"
+community: "TelegramAPIProxy"
 location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_wrap_response
+  - community/TelegramAPIProxy
 ---
 
 # The three terminal policy outcomes for an MCP tool call.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MCPPolicyAction]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_wrap_response
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

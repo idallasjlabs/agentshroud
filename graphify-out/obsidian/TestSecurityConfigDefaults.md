@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_all_modules_enforce.py"
 type: "code"
-community: "Browser — Secure Browser Automation (SKILL)"
+community: "Canvas Skill"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Browser__Secure_Browser_Automation_SKILL
+  - community/Canvas_Skill
 ---
 
 # TestSecurityConfigDefaults
@@ -43,4 +43,4 @@ tags:
 - [[Verify SecurityConfig and SecurityModuleConfig default to enforce.]] - `rationale_for` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Browser__Secure_Browser_Automation_SKILL
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "StdioConnection"
+community: "Skill: Technical Illustrator (TI)"
 location: "L498"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StdioConnection
+  - community/Skill_Technical_Illustrator_TI
 ---
 
 # _next_ash_number()
@@ -17,4 +17,4 @@ tags:
 - [[process_ghsa_advisories()]] - `calls` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StdioConnection
+#graphify/code #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI

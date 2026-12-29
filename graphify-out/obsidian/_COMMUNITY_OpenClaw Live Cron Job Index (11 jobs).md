@@ -54,7 +54,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 2 edges to [[_COMMUNITY_Browser — Secure Browser Automation]]
 
 ## Top bridge nodes
 - [[TestMultilingualInjection]] - degree 20, connects to 1 community

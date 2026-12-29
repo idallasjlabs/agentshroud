@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # OpenClaw cron: AgentShroud Daily Check-in (disab
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_collaborator_unsafe_scheme_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unsafe URL scheme fetch requests should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Backward compatibility the default openclaw run must still exit 0.]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[CompletedProcess_1]] - code - gateway/tests/test_agent_cve_registry.py
+- [[Coverage gaps must be loud and must fail an automated caller.]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[Every registry must be reachable, not just openclaw.]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[_run_triage()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_all_agents_flag_exists()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_all_agents_run_reports_untriaged_and_exits_nonzero()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_default_single_agent_run_still_succeeds()]] - code - gateway/tests/test_agent_cve_registry.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 4 edges to [[_COMMUNITY_ToolResultSanitizer]]
 
 ## Top bridge nodes
-- [[.test_collaborator_unsafe_scheme_request_is_blocked_and_quarantined()]] - degree 7, connects to 2 communities
+- [[_run_triage()]] - degree 5, connects to 1 community
+- [[test_all_agents_flag_exists()]] - degree 3, connects to 1 community
+- [[test_all_agents_run_reports_untriaged_and_exits_nonzero()]] - degree 3, connects to 1 community
+- [[test_default_single_agent_run_still_succeeds()]] - degree 3, connects to 1 community

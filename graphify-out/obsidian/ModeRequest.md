@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 1996"
+community: "Community 1406"
 location: "L218"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1996
+  - community/Community_1406
 ---
 
 # ModeRequest
@@ -58,4 +58,4 @@ tags:
 - [[api.py]] - `contains` [EXTRACTED]
 - [[set_mode()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1996
+#graphify/code #graphify/INFERRED #community/Community_1406

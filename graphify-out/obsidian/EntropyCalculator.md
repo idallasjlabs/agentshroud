@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "TestNewPatternsV080"
+community: "PWA Icon 192x192 (AgentShroud logo mark)"
 location: "L27"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestNewPatternsV080
+  - community/PWA_Icon_192x192_AgentShroud_logo_mark
 ---
 
 # EntropyCalculator
@@ -45,4 +45,4 @@ tags:
 - [[TestWebSecurity]] - `uses` [INFERRED]
 - [[dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestNewPatternsV080
+#graphify/code #graphify/INFERRED #community/PWA_Icon_192x192_AgentShroud_logo_mark

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "code"
-community: "ToolResultSanitizer"
+community: "Community 640"
 location: "L659"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/Community_640
 ---
 
 # _load_triage_module()
@@ -17,4 +17,4 @@ tags:
 - [[test_gap_reports_are_per_agent()]] - `calls` [EXTRACTED]
 - [[test_untriageable_agents_are_refused_not_guessed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/code #graphify/EXTRACTED #community/Community_640

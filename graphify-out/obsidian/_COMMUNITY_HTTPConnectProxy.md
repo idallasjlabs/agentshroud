@@ -75,13 +75,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 17 edges to [[_COMMUNITY_ResourceGuard]]
-- 12 edges to [[_COMMUNITY_scanner_integration.py]]
+- 9 edges to [[_COMMUNITY_DNSBlocklist]]
 - 4 edges to [[_COMMUNITY_Security Module Inventory]]
-- 1 edge to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
+- 3 edges to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
 - [[ProjectConfig]] - degree 15, connects to 3 communities
-- [[._handle_addtogroup_command()]] - degree 7, connects to 2 communities
-- [[._handle_rmfromgroup_command()]] - degree 7, connects to 2 communities
+- [[._handle_addtogroup_command()]] - degree 7, connects to 3 communities
+- [[._handle_rmfromgroup_command()]] - degree 7, connects to 3 communities
+- [[._handle_groupinfo_command()]] - degree 7, connects to 2 communities
 - [[collaborator_responses.py]] - degree 12, connects to 1 community
-- [[TestConstantMessages]] - degree 8, connects to 1 community

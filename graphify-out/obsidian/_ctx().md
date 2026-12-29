@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_approvals.py"
 type: "code"
-community: "TestProcScans"
+community: "_t()"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # _ctx()
@@ -33,4 +33,4 @@ tags:
 - [[_principal()]] - `calls` [EXTRACTED]
 - [[test_edge_approvals.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestProcScans
+#graphify/code #graphify/EXTRACTED #community/_t

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_pipeline.py"
 type: "code"
-community: "DraftEntry"
+community: "Quick Reference Commands"
 location: "L107"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/DraftEntry
+  - community/Quick_Reference_Commands
 ---
 
 # TestInboundPipelineBlockedNonOwner
@@ -18,4 +18,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_telegram_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/DraftEntry
+#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands

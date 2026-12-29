@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "main.rs"
+community: "MCPInspector"
 location: "L333"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/mainrs
+  - community/MCPInspector
 ---
 
 # TestExpectedDenialLogging
@@ -39,4 +39,4 @@ tags:
 - [[ToolRiskConfig_1]] - `uses` [INFERRED]
 - [[test_edge_e2e_sdk.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/mainrs
+#graphify/code #graphify/INFERRED #community/MCPInspector

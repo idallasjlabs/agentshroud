@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: ".agents/skills/i-cr/SKILL.md"
+community: "wazuh_client.py"
 location: "L422"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/agents/skills/i-cr/SKILLmd
+  - community/wazuh_clientpy
 ---
 
 # Mock authentication dependency.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.mock_auth()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd
+#graphify/rationale #graphify/EXTRACTED #community/wazuh_clientpy

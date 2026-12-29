@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_multibot.py"
 type: "rationale"
-community: "10. Troubleshooting"
+community: "TestOpenAPIContract"
 location: "L75"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/10_Troubleshooting
+  - community/TestOpenAPIContract
 ---
 
 # Integration tests for the /telegram-api/{path} route with multi-bot registry.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestTelegramProxyRouteMultiBot]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/10_Troubleshooting
+#graphify/rationale #graphify/EXTRACTED #community/TestOpenAPIContract

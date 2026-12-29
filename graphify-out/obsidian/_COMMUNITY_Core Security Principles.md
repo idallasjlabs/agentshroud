@@ -1,39 +1,27 @@
 ---
 type: community
-members: 26
+members: 14
 ---
 
 # Core Security Principles
 
-**Members:** 26 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[._store_path()]] - code - gateway/tests/test_rbac.py
-- [[.test_load_collab_store_returns_empty_on_corrupt_json()]] - code - gateway/tests/test_rbac.py
-- [[.test_load_removed_and_paused_ids_empty_when_no_file()]] - code - gateway/tests/test_rbac.py
-- [[.test_pause_and_unpause_collaborator()]] - code - gateway/tests/test_rbac.py
-- [[.test_pause_does_not_remove_from_collaborator_role()]] - code - gateway/tests/test_rbac.py
-- [[.test_pause_returns_false_on_inner_write_error()]] - code - gateway/tests/test_rbac.py
-- [[.test_pause_returns_false_on_io_error()]] - code - gateway/tests/test_rbac.py
-- [[.test_persist_and_load_collaborator()]] - code - gateway/tests/test_rbac.py
-- [[.test_persist_is_idempotent()]] - code - gateway/tests/test_rbac.py
-- [[.test_persist_returns_none_on_inner_write_error()]] - code - gateway/tests/test_rbac.py
-- [[.test_persist_returns_none_on_mkdir_error()]] - code - gateway/tests/test_rbac.py
-- [[.test_removed_and_paused_ids_coexist_independently()]] - code - gateway/tests/test_rbac.py
-- [[.test_removed_dynamic_collaborator_excluded_from_effective_set()]] - code - gateway/tests/test_rbac.py
-- [[.test_removed_hardcoded_collaborator_excluded_from_effective_set()]] - code - gateway/tests/test_rbac.py
-- [[.test_revoke_hardcoded_collaborator_records_removal_even_though_never_persisted()]] - code - gateway/tests/test_rbac.py
-- [[.test_revoke_removes_dynamic_collaborator_and_records_removal()]] - code - gateway/tests/test_rbac.py
-- [[.test_revoke_returns_false_on_inner_write_error()]] - code - gateway/tests/test_rbac.py
-- [[.test_revoke_returns_false_on_io_error()]] - code - gateway/tests/test_rbac.py
-- [[.test_unpause_returns_false_on_inner_write_error()]] - code - gateway/tests/test_rbac.py
-- [[.test_unpause_returns_false_on_io_error()]] - code - gateway/tests/test_rbac.py
-- [[Bug 1 RBACConfig.__post_init__ must exclude persisted-removed IDs from the]] - rationale - gateway/tests/test_rbac.py
-- [[Bug 1 revoking a hardcoded default (never in approved_collaborators.json)]] - rationale - gateway/tests/test_rbac.py
-- [[Pausing is access-gating only, not a roleremoval change (constraint check).]] - rationale - gateway/tests/test_rbac.py
-- [[TestCollaboratorPersistence]] - code - gateway/tests/test_rbac.py
-- [[Writes to one exclusion set must not clobber the other persisted keys.]] - rationale - gateway/tests/test_rbac.py
-- [[removed_collaborator_ids  paused_collaborator_ids share approved_collaborators.]] - rationale - gateway/tests/test_rbac.py
+- [[.test_atomic_save_never_leaves_partial_registry_on_crash()]] - code - gateway/tests/test_session_manager.py
+- [[.test_concurrent_saves_do_not_lose_entries()]] - code - gateway/tests/test_session_manager.py
+- [[.test_load_tolerates_corrupt_registry()]] - code - gateway/tests/test_session_manager.py
+- [[.test_load_tolerates_empty_registry()]] - code - gateway/tests/test_session_manager.py
+- [[.test_no_temp_files_left_behind()]] - code - gateway/tests/test_session_manager.py
+- [[.test_save_uses_atomic_replace()]] - code - gateway/tests/test_session_manager.py
+- [[A corruptpartial registry file must not crash construction.]] - rationale - gateway/tests/test_session_manager.py
+- [[A successful save leaves only the final registry file, no .tmp.]] - rationale - gateway/tests/test_session_manager.py
+- [[An empty registry file must not crash construction.]] - rationale - gateway/tests/test_session_manager.py
+- [[Concurrent add_conversation_message calls (each of which saves) must         not]] - rationale - gateway/tests/test_session_manager.py
+- [[If the write to the temp file fails mid-flight, the existing         registry on]] - rationale - gateway/tests/test_session_manager.py
+- [[Registry writes must be atomic (os.replace) and serialized (lock).      The sess]] - rationale - gateway/tests/test_session_manager.py
+- [[TestAtomicRegistryWrites]] - code - gateway/tests/test_session_manager.py
+- [[_save_sessions must go through os.replace(tmp, final), never a         partial i]] - rationale - gateway/tests/test_session_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,12 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_gen.py]]
+- 3 edges to [[_COMMUNITY_Canvas Skill]]
+- 2 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
 
 ## Top bridge nodes
-- [[TestCollaboratorPersistence]] - degree 30, connects to 3 communities
-- [[.test_removed_hardcoded_collaborator_excluded_from_effective_set()]] - degree 4, connects to 1 community
-- [[.test_pause_does_not_remove_from_collaborator_role()]] - degree 4, connects to 1 community
-- [[.test_removed_dynamic_collaborator_excluded_from_effective_set()]] - degree 3, connects to 1 community
+- [[TestAtomicRegistryWrites]] - degree 10, connects to 2 communities
+- [[.test_load_tolerates_corrupt_registry()]] - degree 3, connects to 1 community
+- [[.test_load_tolerates_empty_registry()]] - degree 3, connects to 1 community

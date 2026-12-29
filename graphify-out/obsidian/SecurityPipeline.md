@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "AgentShroud Security Architecture"
+community: "Quick Reference Commands"
 location: "L317"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentShroud_Security_Architecture
+  - community/Quick_Reference_Commands
 ---
 
 # SecurityPipeline
@@ -122,4 +122,4 @@ tags:
 - [[test_pipeline_no_guard_is_unchanged()_1]] - `calls` [EXTRACTED]
 - [[test_pipeline_owner_exempt_from_fail_closed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture
+#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands

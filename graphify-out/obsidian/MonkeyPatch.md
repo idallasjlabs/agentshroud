@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "_wrap_response()"
+community: "TestProcScans"
 location: "L252"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/_wrap_response
+  - community/TestProcScans
 ---
 
 # MonkeyPatch
@@ -26,4 +26,4 @@ tags:
 - [[ToolRiskConfig_1]] - `uses` [INFERRED]
 - [[test_decision_records_soc_heatmap()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/_wrap_response
+#graphify/code #graphify/INFERRED #community/TestProcScans

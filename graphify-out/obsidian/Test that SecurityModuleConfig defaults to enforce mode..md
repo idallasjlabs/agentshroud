@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "rationale"
-community: "Browser — Secure Browser Automation (SKILL)"
+community: "MiddlewareManager"
 location: "L22"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation_SKILL
+  - community/MiddlewareManager
 ---
 
 # Test that SecurityModuleConfig defaults to enforce mode.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_security_module_config_defaults()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation_SKILL
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

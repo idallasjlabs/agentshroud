@@ -1,15 +1,24 @@
 ---
 type: community
-members: 2
+members: 11
 ---
 
 # is_quota_exhausted()
 
-**Members:** 2 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.test_unapproved_collaborator_slash_command_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unknown collaborator slash commands should be blocked by default.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_consistent_response_scores_high()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_language_mismatch_or_anomalies()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_off_topic_response_scores_low()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_unsolicited_tool_call_flagged()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[Create a MultiTurnTracker instance for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Create a mock alert callback for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[TestResponseConsistency]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[mock_alert_callback()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[multi_turn_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[test_multi_turn_tracker.py]] - code - gateway/tests/test_multi_turn_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 3 edges to [[_COMMUNITY_Canvas Skill]]
+- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_ConsentFramework]]
 
 ## Top bridge nodes
-- [[.test_unapproved_collaborator_slash_command_is_quarantined()]] - degree 7, connects to 2 communities
+- [[TestResponseConsistency]] - degree 9, connects to 2 communities
+- [[test_multi_turn_tracker.py]] - degree 4, connects to 1 community
+- [[multi_turn_tracker()]] - degree 3, connects to 1 community
+- [[.tracker()]] - degree 2, connects to 1 community

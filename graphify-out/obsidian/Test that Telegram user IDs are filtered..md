@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "EgressApprovalQueue"
+community: "Community 787"
 location: "L135"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressApprovalQueue
+  - community/Community_787
 ---
 
 # Test that Telegram user IDs are filtered.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_telegram_user_id_filtering()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/Community_787

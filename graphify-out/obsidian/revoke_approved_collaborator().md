@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "gen.py"
+community: "_stub_client()"
 location: "L446"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/genpy
+  - community/_stub_client
 ---
 
 # revoke_approved_collaborator()
@@ -19,4 +19,4 @@ tags:
 - [[rbac_config.py]] - `contains` [EXTRACTED]
 - [[revoke_collaborator()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/genpy
+#graphify/code #graphify/EXTRACTED #community/_stub_client

@@ -1,14 +1,13 @@
 ---
 type: community
-members: 41
+members: 46
 ---
 
 # TeamsConfig
 
-**Members:** 41 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[.__init__()_199]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.__init__()_200]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.get_item()_2]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.submit_tool_request()_4]] - code - gateway/tests/test_mcp_proxy_coverage.py
@@ -27,6 +26,7 @@ members: 41
 - [[.test_no_patterns_returns_unchanged()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_no_queue_allows_by_default()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_owner_bypasses_redaction()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_passthrough_with_execute()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_process_tool_call_blocks_on_denial()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_process_tool_result_handles_none_content()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[.test_process_tool_result_redacts_private_data()]] - code - gateway/tests/test_mcp_proxy_coverage.py
@@ -45,10 +45,15 @@ members: 41
 - [[FakeConn]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[Stand-in connection injected into the proxy's pool.]] - rationale - gateway/tests/test_mcp_proxy_coverage.py
 - [[TestApprovalQueue]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestEgressFilterPaths]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestEmitPrivacyEvent]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[TestExecuteToolCall]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[TestResultProcessingAndLifecycle]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestSanitizeAdminPrivateData]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[make_call()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[make_config()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[make_proxy()_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[test_mcp_proxy_coverage.py]] - code - gateway/tests/test_mcp_proxy_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,18 +63,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 65 edges to [[_COMMUNITY_TestRunningImageResolution]]
-- 12 edges to [[_COMMUNITY_test_soc_bots.py]]
-- 7 edges to [[_COMMUNITY_Community 1256]]
-- 6 edges to [[_COMMUNITY_CredentialValidator]]
-- 6 edges to [[_COMMUNITY_TestProductionCompose]]
-- 5 edges to [[_COMMUNITY_Path]]
+- 45 edges to [[_COMMUNITY_TestRunningImageResolution]]
+- 22 edges to [[_COMMUNITY_Path]]
+- 18 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 17 edges to [[_COMMUNITY_DraftEntry]]
+- 10 edges to [[_COMMUNITY_Community 1256]]
+- 9 edges to [[_COMMUNITY_CredentialValidator]]
+- 9 edges to [[_COMMUNITY_TestProductionCompose]]
+- 9 edges to [[_COMMUNITY_WebhookReceiver]]
 - 3 edges to [[_COMMUNITY_ToolACLEnforcer]]
 - 3 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 
 ## Top bridge nodes
-- [[FakeApprovalQueue]] - degree 27, connects to 7 communities
-- [[FakeConn]] - degree 30, connects to 6 communities
-- [[TestExecuteToolCall]] - degree 24, connects to 6 communities
-- [[TestApprovalQueue]] - degree 21, connects to 6 communities
-- [[TestResultProcessingAndLifecycle]] - degree 20, connects to 6 communities
+- [[FakeApprovalQueue]] - degree 27, connects to 9 communities
+- [[FakeConn]] - degree 30, connects to 8 communities
+- [[TestExecuteToolCall]] - degree 24, connects to 8 communities
+- [[TestApprovalQueue]] - degree 21, connects to 8 communities
+- [[TestResultProcessingAndLifecycle]] - degree 20, connects to 8 communities

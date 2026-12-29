@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "iCloud Services"
+community: "graphify reference: extra exports and benchmark"
 location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/graphify_reference_extra_exports_and_benchmark
 ---
 
 # check_upstream_cves()
@@ -25,4 +25,4 @@ tags:
 - [[get_agent_ghsa_repo()]] - `calls` [EXTRACTED]
 - [[run_upstream_cve_check()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iCloud_Services
+#graphify/code #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

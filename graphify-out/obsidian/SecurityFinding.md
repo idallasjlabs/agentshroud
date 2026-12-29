@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "xurl — Agent Skill Reference"
+community: "hermes/workspace/jira_dev_ticket.py"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/xurl__Agent_Skill_Reference
+  - community/hermes/workspace/jira_dev_ticketpy
 ---
 
 # SecurityFinding
@@ -25,4 +25,4 @@ tags:
 - [[A security finding in git hooks or install scripts.]] - `rationale_for` [EXTRACTED]
 - [[git_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference
+#graphify/code #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy

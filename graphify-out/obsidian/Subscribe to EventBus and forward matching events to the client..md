@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "rationale"
-community: "AgentRegistry"
+community: "lifespan.py"
 location: "L58"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/lifespanpy
 ---
 
 # Subscribe to EventBus and forward matching events to the client.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._event_fan_out()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentRegistry
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

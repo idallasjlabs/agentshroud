@@ -64,7 +64,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_KeyVault]]
-- 1 edge to [[_COMMUNITY_EgressTelegramNotifier]]
+- 1 edge to [[_COMMUNITY_CollaboratorActivityTracker]]
 
 ## Top bridge nodes
 - [[test_collaborator_tracker.py]] - degree 38, connects to 1 community

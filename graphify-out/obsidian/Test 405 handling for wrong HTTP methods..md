@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "Skill: Technical Illustrator (TI)"
+community: "Community 645"
 location: "L230"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Skill_Technical_Illustrator_TI
+  - community/Community_645
 ---
 
 # Test 405 handling for wrong HTTP methods.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_method_not_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI
+#graphify/rationale #graphify/EXTRACTED #community/Community_645

@@ -1,13 +1,14 @@
 ---
 type: community
-members: 67
+members: 70
 ---
 
 # AlertTelegramRelay
 
-**Members:** 67 nodes
+**Members:** 70 nodes
 
 ## Members
+- [[.__init__()_114]] - code - gateway/security/network_validator.py
 - [[._parse_service_network_config()]] - code - gateway/security/network_validator.py
 - [[._validate_container_runtime_config()]] - code - gateway/security/network_validator.py
 - [[._validate_dns_configuration()]] - code - gateway/security/network_validator.py
@@ -43,6 +44,7 @@ members: 67
 - [[Get comprehensive network security report.]] - rationale - gateway/security/network_validator.py
 - [[NetworkConfiguration]] - code - gateway/security/network_validator.py
 - [[NetworkSecurityFinding]] - code - gateway/security/network_validator.py
+- [[NetworkValidator]] - code - gateway/security/network_validator.py
 - [[Parse network configuration for a service.]] - rationale - gateway/security/network_validator.py
 - [[Path_41]] - code - gateway/tests/test_network_validator_gate.py
 - [[Test NetworkSecurityFinding dataclass structure.]] - rationale - gateway/tests/test_network_validator.py
@@ -62,6 +64,7 @@ members: 67
 - [[TestValidatorAPI]] - code - gateway/tests/test_network_validator_gate.py
 - [[Validate DNS configuration for security.]] - rationale - gateway/security/network_validator.py
 - [[Validate a single container's runtime network configuration.]] - rationale - gateway/security/network_validator.py
+- [[Validate container network isolation and security.]] - rationale - gateway/security/network_validator.py
 - [[Validate docker-compose network configuration.          Args             compos]] - rationale - gateway/security/network_validator.py
 - [[Validate network definitions in compose file.]] - rationale - gateway/security/network_validator.py
 - [[Validate network mode configurations.]] - rationale - gateway/security/network_validator.py
@@ -84,12 +87,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Canvas Skill]]
-- 1 edge to [[_COMMUNITY_EgressPolicy]]
+- 10 edges to [[_COMMUNITY_Canvas Skill]]
+- 6 edges to [[_COMMUNITY_TestNewPatternsV080]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_PWA Icon 192x192 (AgentShroud logo mark)]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 1 edge to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 1 edge to [[_COMMUNITY__make_token()]]
+- 1 edge to [[_COMMUNITY_xurl — Agent Skill Reference]]
+- 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
+- 1 edge to [[_COMMUNITY_ProxyDashboard]]
 
 ## Top bridge nodes
-- [[network_validator.py]] - degree 5, connects to 2 communities
-- [[TestNetworkValidator]] - degree 15, connects to 1 community
-- [[.validate_docker_compose_config()]] - degree 11, connects to 1 community
-- [[validate_network_security()]] - degree 8, connects to 1 community
-- [[._parse_service_network_config()]] - degree 5, connects to 1 community
+- [[NetworkValidator]] - degree 48, connects to 10 communities
+- [[network_validator.py]] - degree 5, connects to 1 community

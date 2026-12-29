@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "rationale"
-community: "AgentShroud Security Architecture"
+community: "Quick Reference Commands"
 location: "L1057"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Architecture
+  - community/Quick_Reference_Commands
 ---
 
 # Process an outbound response through the security pipeline.          Thin wrappe
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.process_outbound()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Architecture
+#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands

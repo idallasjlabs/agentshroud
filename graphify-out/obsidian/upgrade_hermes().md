@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "AgentTarget"
+community: "ingest_api/main.py"
 location: "L3133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/ingest_api/mainpy
 ---
 
 # upgrade_hermes()
@@ -24,4 +24,4 @@ tags:
 - [[router.py_1]] - `contains` [EXTRACTED]
 - [[update_service()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

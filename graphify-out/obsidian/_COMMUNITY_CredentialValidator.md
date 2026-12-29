@@ -50,20 +50,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_TestRunningImageResolution]]
-- 26 edges to [[_COMMUNITY_test_soc_bots.py]]
-- 6 edges to [[_COMMUNITY_TeamsConfig]]
+- 25 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 14 edges to [[_COMMUNITY_TestRunningImageResolution]]
+- 9 edges to [[_COMMUNITY_DraftEntry]]
+- 9 edges to [[_COMMUNITY_TeamsConfig]]
+- 4 edges to [[_COMMUNITY_Path]]
+- 3 edges to [[_COMMUNITY_WebhookReceiver]]
 - 3 edges to [[_COMMUNITY_Community 1256]]
-- 2 edges to [[_COMMUNITY_WebhookReceiver]]
+- 2 edges to [[_COMMUNITY_AgentShroud Gateway (holds 1Password service acc]]
 - 2 edges to [[_COMMUNITY_TestProductionCompose]]
 - 1 edge to [[_COMMUNITY_test_security_integration.py]]
-- 1 edge to [[_COMMUNITY_AgentShroud Gateway (holds 1Password service acc]]
+- 1 edge to [[_COMMUNITY_Community 626]]
 - 1 edge to [[_COMMUNITY_test_runtime_engines.py]]
 - 1 edge to [[_COMMUNITY_SECTION 7 FILING CHECKLIST]]
-- 1 edge to [[_COMMUNITY_devices.sh]]
-- 1 edge to [[_COMMUNITY_Path]]
 
 ## Top bridge nodes
-- [[MCPAuditTrail]] - degree 83, connects to 11 communities
-- [[TestAuditTrailBounded]] - degree 20, connects to 5 communities
+- [[MCPAuditTrail]] - degree 83, connects to 13 communities
+- [[TestAuditTrailBounded]] - degree 20, connects to 7 communities
 - [[MCPAuditEntry]] - degree 10, connects to 1 community

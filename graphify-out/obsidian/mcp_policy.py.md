@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "_wrap_response()"
+community: "TelegramAPIProxy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_wrap_response
+  - community/TelegramAPIProxy
 ---
 
 # mcp_policy.py
@@ -19,4 +19,4 @@ tags:
 - [[MCPPolicyEngine]] - `contains` [EXTRACTED]
 - [[_norm()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_wrap_response
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

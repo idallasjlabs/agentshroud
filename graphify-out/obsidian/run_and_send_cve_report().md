@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "iCloud Services"
+community: "TestLogSanitizer"
 location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/TestLogSanitizer
 ---
 
 # run_and_send_cve_report()
@@ -27,4 +27,4 @@ tags:
 - [[run_trivy_scan()_1]] - `calls` [EXTRACTED]
 - [[save_report()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iCloud_Services
+#graphify/code #graphify/EXTRACTED #community/TestLogSanitizer

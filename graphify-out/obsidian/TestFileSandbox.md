@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
+community: "_make_token()"
 location: "L482"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_telegram_proxy_outboundpy
+  - community/_make_token
 ---
 
 # TestFileSandbox
@@ -68,4 +68,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_audit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/INFERRED #community/_make_token

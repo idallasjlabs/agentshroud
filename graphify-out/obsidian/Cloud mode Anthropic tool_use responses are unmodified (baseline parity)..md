@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "rationale"
-community: ".proxy_messages()"
+community: "Community 754"
 location: "L303"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/proxy_messages
+  - community/Community_754
 ---
 
 # Cloud mode Anthropic tool_use responses are unmodified (baseline parity).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_cloud_mode_anthropic_tool_use_shape_passes_through()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/proxy_messages
+#graphify/rationale #graphify/EXTRACTED #community/Community_754

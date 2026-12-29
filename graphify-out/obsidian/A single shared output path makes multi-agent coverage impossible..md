@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "rationale"
-community: "ToolResultSanitizer"
+community: "Community 640"
 location: "L686"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/Community_640
 ---
 
 # A single shared output path makes multi-agent coverage impossible.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_gap_reports_are_per_agent()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/rationale #graphify/EXTRACTED #community/Community_640

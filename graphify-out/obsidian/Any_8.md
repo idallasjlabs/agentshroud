@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "main.rs"
+community: "SecurityConfig"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/SecurityConfig
 ---
 
 # Any
@@ -19,4 +19,4 @@ tags:
 - [[.revoke_token()]] - `references` [EXTRACTED]
 - [[TokenRejected]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/SecurityConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "test_soc_bots.py"
+community: "Community 626"
 location: "L398"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_soc_botspy
+  - community/Community_626
 ---
 
 # TestAuditQueries
@@ -33,4 +33,4 @@ tags:
 - [[ThreatLevel]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_soc_botspy
+#graphify/code #graphify/INFERRED #community/Community_626

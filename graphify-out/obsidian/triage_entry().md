@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "TelegramAPIProxy"
+community: "MCPServerConfig"
 location: "L835"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/MCPServerConfig
 ---
 
 # triage_entry()
@@ -22,4 +22,4 @@ tags:
 - [[triage_agent()]] - `calls` [EXTRACTED]
 - [[triage_agent_full()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/code #graphify/EXTRACTED #community/MCPServerConfig

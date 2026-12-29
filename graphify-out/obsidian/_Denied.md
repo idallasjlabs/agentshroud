@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "TestProcScans"
+community: "_t()"
 location: "L114"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # _Denied
@@ -29,4 +29,4 @@ tags:
 - [[_write_budget()]] - `calls` [EXTRACTED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestProcScans
+#graphify/code #graphify/INFERRED #community/_t

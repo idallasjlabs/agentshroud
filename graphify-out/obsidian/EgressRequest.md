@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "test_security_audit.py"
+community: "TestNetworkValidator"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/TestNetworkValidator
 ---
 
 # EgressRequest
@@ -19,4 +19,4 @@ tags:
 - [[TestEgressApprovalQueue]] - `uses` [INFERRED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/TestNetworkValidator

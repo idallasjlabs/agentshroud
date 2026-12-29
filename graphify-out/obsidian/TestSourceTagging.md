@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_context_guard.py"
 type: "code"
-community: "test_llm_proxy_failover.py"
+community: "AgentShroud Red Team Adversarial Tester"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxy_failoverpy
+  - community/AgentShroud_Red_Team_Adversarial_Tester
 ---
 
 # TestSourceTagging
@@ -22,4 +22,4 @@ tags:
 - [[ContextSegment]] - `uses` [INFERRED]
 - [[test_context_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester

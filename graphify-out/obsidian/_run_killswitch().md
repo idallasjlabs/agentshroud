@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "AgentTarget"
+community: "ingest_api/main.py"
 location: "L735"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/ingest_api/mainpy
 ---
 
 # _run_killswitch()
@@ -22,4 +22,4 @@ tags:
 - [[killswitch_shutdown()]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

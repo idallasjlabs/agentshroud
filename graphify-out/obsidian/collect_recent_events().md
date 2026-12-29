@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/event_adapter.py"
 type: "code"
-community: "AgentTarget"
+community: "🟢 INFO (nice to have)"
 location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/_INFO_nice_to_have
 ---
 
 # collect_recent_events()
@@ -21,4 +21,4 @@ tags:
 - [[get_egress_log()]] - `calls` [EXTRACTED]
 - [[get_security_events()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/_INFO_nice_to_have

@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Seccomp Profiles]]
+- 3 edges to [[_COMMUNITY_check-vendor-compat.sh]]
 - 1 edge to [[_COMMUNITY_Available MCP Servers]]
 
 ## Top bridge nodes

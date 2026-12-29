@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "TestProcScans"
+community: "_t()"
 location: "L136"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # _Window
@@ -27,4 +27,4 @@ tags:
 - [[VendorProfile_2]] - `uses` [INFERRED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestProcScans
+#graphify/code #graphify/INFERRED #community/_t

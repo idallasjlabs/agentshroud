@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "AgentShroud Phase 3 - Quick Start Guide"
+community: "Canvas Skill"
 location: "L35"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
+  - community/Canvas_Skill
 ---
 
 # AlertDispatcher
@@ -83,4 +83,4 @@ tags:
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

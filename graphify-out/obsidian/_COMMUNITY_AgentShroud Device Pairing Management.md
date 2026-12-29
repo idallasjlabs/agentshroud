@@ -1,29 +1,40 @@
 ---
 type: community
-members: 16
+members: 27
 ---
 
 # AgentShroud Device Pairing Management
 
-**Members:** 16 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[._build_ack_only_updates()]] - code - gateway/proxy/telegram_proxy.py
-- [[._forward_file_download()]] - code - gateway/proxy/telegram_proxy.py
-- [[._is_suppressed_outbound_payload()]] - code - gateway/proxy/telegram_proxy.py
-- [[._proxy_request_impl()]] - code - gateway/proxy/telegram_proxy.py
-- [[._resolve_text_field()]] - code - gateway/proxy/telegram_proxy.py
-- [[._suppress_duplicate_system_notice()]] - code - gateway/proxy/telegram_proxy.py
-- [[._username_for_bot()]] - code - gateway/proxy/telegram_proxy.py
-- [[.proxy_request()]] - code - gateway/proxy/telegram_proxy.py
-- [[Forward a Telegram file download and return a raw-binary sentinel dict.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Proxy a single Telegram API request.          For getUpdates responses scan eac]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Return (field_name, text_value) for Telegram-style outbound payloads.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Return minimal getUpdates payload entries containing only update_id.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Return the @username (without @) for the given bot_id.          Looks up ``_bot_]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Suppress repeated startupshutdown system notices in short windows.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Thin wrapper sets per-request bot identity in contextvars so local replies]] - rationale - gateway/proxy/telegram_proxy.py
-- [[True when filtered payload should be dropped instead of forwarded.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[BotConfig.base_url computes http{hostname}{port}.]] - rationale - gateway/tests/test_config.py
+- [[Explicit container_name wins over the 'agentshroud-{id}' convention —     regres]] - rationale - gateway/tests/test_config.py
+- [[Load the real agentshroud.yaml when present (deployment host), else the     comm]] - rationale - gateway/tests/test_config.py
+- [[Map agentshroud.yaml entity names to Presidiointernal entity names]] - rationale - gateway/ingest_api/config.py
+- [[No explicit container_name — derives 'agentshroud-{id}' (openclaw's case).]] - rationale - gateway/tests/test_config.py
+- [[RouterConfig must accept the Hermes Docker service hostname.]] - rationale - gateway/tests/test_config.py
+- [[RouterConfig should accept single-label Docker service hostnames.]] - rationale - gateway/tests/test_config.py
+- [[Test PII entity type mapping]] - rationale - gateway/tests/test_config.py
+- [[Test loading configuration from agentshroud.yaml (or the committed example).]] - rationale - gateway/tests/test_config.py
+- [[Test that configuration has sensible defaults]] - rationale - gateway/tests/test_config.py
+- [[Test that load_config() populates bots — from YAML or backward-compat default.]] - rationale - gateway/tests/test_config.py
+- [[When agentshroud.yaml declares hermes, load_config() populates it in bots.]] - rationale - gateway/tests/test_config.py
+- [[_bot_service_names() must use each bot's real container name, not a     hardcode]] - rationale - gateway/tests/test_config.py
+- [[_entity_type_mapping()]] - code - gateway/ingest_api/config.py
+- [[_load_config()]] - code - gateway/tests/test_config.py
+- [[test_bot_config_base_url()]] - code - gateway/tests/test_config.py
+- [[test_bot_config_resolved_container_name_defaults_to_agentshroud_id()]] - code - gateway/tests/test_config.py
+- [[test_bot_config_resolved_container_name_uses_explicit_override()]] - code - gateway/tests/test_config.py
+- [[test_bot_service_names_uses_resolved_container_name()]] - code - gateway/tests/test_config.py
+- [[test_config.py]] - code - gateway/tests/test_config.py
+- [[test_config_defaults()]] - code - gateway/tests/test_config.py
+- [[test_entity_type_mapping()]] - code - gateway/tests/test_config.py
+- [[test_load_config()]] - code - gateway/tests/test_config.py
+- [[test_load_config_has_bots()]] - code - gateway/tests/test_config.py
+- [[test_load_config_registers_hermes()]] - code - gateway/tests/test_config.py
+- [[test_router_config_accepts_docker_service_hostname()]] - code - gateway/tests/test_config.py
+- [[test_router_config_accepts_hermes_hostname()]] - code - gateway/tests/test_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +44,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_scanner_integration.py]]
-- 2 edges to [[_COMMUNITY_DNSBlocklist]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_system-requirements]]
+- 3 edges to [[_COMMUNITY_TestOpenAPIContract]]
+- 3 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 2 edges to [[_COMMUNITY__wrap_response()]]
+- 1 edge to [[_COMMUNITY_FetchOutcome]]
+- 1 edge to [[_COMMUNITY_ServiceManager]]
 
 ## Top bridge nodes
-- [[._proxy_request_impl()]] - degree 15, connects to 3 communities
-- [[._resolve_text_field()]] - degree 7, connects to 3 communities
-- [[._build_ack_only_updates()]] - degree 4, connects to 2 communities
-- [[._username_for_bot()]] - degree 4, connects to 1 community
-- [[._suppress_duplicate_system_notice()]] - degree 4, connects to 1 community
+- [[_entity_type_mapping()]] - degree 4, connects to 2 communities
+- [[_load_config()]] - degree 6, connects to 1 community
+- [[test_config_defaults()]] - degree 3, connects to 1 community
+- [[test_bot_config_base_url()]] - degree 3, connects to 1 community
+- [[test_bot_config_resolved_container_name_defaults_to_agentshroud_id()]] - degree 3, connects to 1 community

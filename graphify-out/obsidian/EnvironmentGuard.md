@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "code"
-community: "TestNewPatternsV080"
+community: "Canvas Skill"
 location: "L33"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestNewPatternsV080
+  - community/Canvas_Skill
 ---
 
 # EnvironmentGuard
@@ -83,4 +83,4 @@ tags:
 - [[guard()_2]] - `calls` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestNewPatternsV080
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

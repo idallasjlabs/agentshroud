@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "KeyRotationManager"
+community: "TestEgressApprovalQueue"
 location: "L279"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/TestEgressApprovalQueue
 ---
 
 # Markdown-based injection.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_prompt_leaking_via_markdown()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/rationale #graphify/EXTRACTED #community/TestEgressApprovalQueue

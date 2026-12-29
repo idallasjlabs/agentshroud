@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encoding_detector.py"
 type: "code"
-community: "SessionManager"
+community: "test_trust_manager.py"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/test_trust_managerpy
 ---
 
 # EncodingConfig
@@ -19,4 +19,4 @@ tags:
 - [[encoding_detector.py]] - `contains` [EXTRACTED]
 - [[test_encoding_detector_rot13_can_be_disabled()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/test_trust_managerpy

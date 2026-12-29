@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "rationale"
-community: "test_agent_cve_registry.py"
+community: "test_soc_router_coverage.py"
 location: "L891"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_agent_cve_registrypy
+  - community/test_soc_router_coveragepy
 ---
 
 # Rapid successes should be capped by rate limiting.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_rate_limiting_prevents_rapid_escalation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_agent_cve_registrypy
+#graphify/rationale #graphify/EXTRACTED #community/test_soc_router_coveragepy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "SessionManager"
+community: "MCPInspector"
 location: "L44"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SessionManager
+  - community/MCPInspector
 ---
 
 # CanaryTripwire
@@ -66,4 +66,4 @@ tags:
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SessionManager
+#graphify/code #graphify/INFERRED #community/MCPInspector

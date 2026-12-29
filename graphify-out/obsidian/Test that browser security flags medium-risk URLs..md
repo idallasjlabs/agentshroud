@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "rationale"
-community: "EgressPolicy"
+community: "RBACConfig"
 location: "L166"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressPolicy
+  - community/RBACConfig
 ---
 
 # Test that browser security flags medium-risk URLs.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_browser_security_flags_medium_risk_urls()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressPolicy
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

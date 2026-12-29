@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "soc.js"
+community: "WebProxy"
 location: "L94"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/socjs
+  - community/WebProxy
 ---
 
 # End a user session and optionally clean up their isolated directory.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.end_user_session()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/socjs
+#graphify/rationale #graphify/EXTRACTED #community/WebProxy

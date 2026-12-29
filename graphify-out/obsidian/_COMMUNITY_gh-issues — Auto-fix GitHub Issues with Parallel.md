@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # gh-issues — Auto-fix GitHub Issues with Parallel
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_healthcheck_local_notice_dedupe_with_missing_update_id_same_message()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[When update_id is missing, identical message_id should still dedupe repeated del]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.__aenter__()_5]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__aexit__()_5]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__init__()_195]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.aiter_bytes()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.aread()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[Hermes's dashboard chat streams, so the streaming path must apply the shim too.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[_FakeStreamResponse_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 3 edges to [[_COMMUNITY_ProxyDashboard]]
+- 2 edges to [[_COMMUNITY_test_voice_gateway.py]]
+- 1 edge to [[_COMMUNITY_WebProxyConfig]]
+- 1 edge to [[_COMMUNITY_.proxy_messages()]]
 
 ## Top bridge nodes
-- [[.test_healthcheck_local_notice_dedupe_with_missing_update_id_same_message()]] - degree 7, connects to 2 communities
+- [[_FakeStreamResponse_1]] - degree 11, connects to 3 communities
+- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - degree 4, connects to 2 communities

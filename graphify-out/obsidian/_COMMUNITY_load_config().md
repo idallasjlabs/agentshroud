@@ -1,11 +1,11 @@
 ---
 type: community
-members: 79
+members: 86
 ---
 
 # load_config()
 
-**Members:** 79 nodes
+**Members:** 86 nodes
 
 ## Members
 - [[._make_state_with_bot()]] - code - gateway/tests/test_soc_bots.py
@@ -38,7 +38,6 @@ members: 79
 - [[.test_no_bot_id_omits_bot_keys()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_no_bot_id_returns_all_events()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_no_bot_id_returns_all_pending()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_returns_all_services()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_no_bot_id_returns_full_history()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_no_bot_id_returns_global_config()]] - code - gateway/tests/test_soc_bots.py
 - [[.test_no_scan_data_defaults_zeros()]] - code - gateway/tests/test_soc_bots.py
@@ -60,8 +59,10 @@ members: 79
 - [[Bot not in config → image='', scan skipped, score based on egress only.]] - rationale - gateway/tests/test_soc_bots.py
 - [[Bot with no image scan data should default criticalhighmedium to 0.]] - rationale - gateway/tests/test_soc_bots.py
 - [[Build an SCLCaller with OWNER role — no FastAPI dependency resolution.]] - rationale - gateway/tests/test_soc_bots.py
+- [[Container Security Scorecard — 12-domain maturity assessment.      Standards bas]] - rationale - gateway/soc/router.py
 - [[If egress_filter.get_stats raises, denials defaults to 0 (no crash).]] - rationale - gateway/tests/test_soc_bots.py
 - [[Per-bot scorecard scoped to a single bot's image scan and egress stats.      Sco]] - rationale - gateway/security/scanner_integration.py
+- [[Return full collaborator activity log. limit=0 returns all entries.      Returns]] - rationale - gateway/soc/router.py
 - [[Return the list of registered bots. Falls back to backward-compat OpenClaw defau]] - rationale - gateway/soc/router.py
 - [[Return the tracked advisory registry for the wrapped AI agent.      When bot_id]] - rationale - gateway/soc/router.py
 - [[TestAgentCvesBotId]] - code - gateway/tests/test_soc_bots.py
@@ -73,6 +74,7 @@ members: 79
 - [[TestListBots]] - code - gateway/tests/test_soc_bots.py
 - [[TestScorecardBotId]] - code - gateway/tests/test_soc_bots.py
 - [[TestSecurityEventsBotFilter]] - code - gateway/tests/test_soc_bots.py
+- [[Unified scanner aggregation Trivy, Falco, ClamAV, Wazuh, OpenSCAP.      Returns]] - rationale - gateway/soc/router.py
 - [[Unit tests for the M6 bot selector backend — socv1bots + bot_id filtering.]] - rationale - gateway/tests/test_soc_bots.py
 - [[When app_state.config is None, return empty dict (backward-compat).]] - rationale - gateway/tests/test_soc_bots.py
 - [[When bot_id is given, services whose image matches the bot's image are returned.]] - rationale - gateway/tests/test_soc_bots.py
@@ -84,7 +86,12 @@ members: 79
 - [[_make_owner_caller()]] - code - gateway/tests/test_soc_bots.py
 - [[compute_bot_scorecard()]] - code - gateway/security/scanner_integration.py
 - [[get_agent_cves()]] - code - gateway/soc/router.py
+- [[get_collaborator_activity()]] - code - gateway/soc/router.py
 - [[get_config()]] - code - gateway/soc/router.py
+- [[get_egress_pending()_1]] - code - gateway/soc/router.py
+- [[get_scanner_results()]] - code - gateway/soc/router.py
+- [[get_security_events()]] - code - gateway/soc/router.py
+- [[get_security_scorecard()]] - code - gateway/soc/router.py
 - [[list_bots()]] - code - gateway/soc/router.py
 - [[test_soc_bots.py]] - code - gateway/tests/test_soc_bots.py
 
@@ -96,19 +103,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_lifespan.py]]
-- 24 edges to [[_COMMUNITY_AgentTarget]]
+- 28 edges to [[_COMMUNITY_lifespan.py]]
+- 26 edges to [[_COMMUNITY_AgentTarget]]
 - 8 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
-- 4 edges to [[_COMMUNITY_🟢 INFO (nice to have)]]
-- 2 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 5 edges to [[_COMMUNITY_🟢 INFO (nice to have)]]
+- 3 edges to [[_COMMUNITY_KeyRotationManager]]
+- 2 edges to [[_COMMUNITY_app_main.c]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
 - 1 edge to [[_COMMUNITY_TestOpProxyEndpoint]]
-- 1 edge to [[_COMMUNITY_app_main.c]]
-- 1 edge to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
+- 1 edge to [[_COMMUNITY_Community 2069]]
 
 ## Top bridge nodes
-- [[_make_owner_caller()]] - degree 29, connects to 3 communities
-- [[compute_bot_scorecard()]] - degree 19, connects to 3 communities
+- [[_make_owner_caller()]] - degree 29, connects to 4 communities
 - [[.test_filters_services_by_bot_image()]] - degree 7, connects to 3 communities
-- [[.test_filters_events_by_exact_bot_id()]] - degree 6, connects to 3 communities
-- [[.test_no_bot_id_returns_all_events()]] - degree 6, connects to 3 communities
+- [[_make_app_state()]] - degree 25, connects to 2 communities
+- [[compute_bot_scorecard()]] - degree 19, connects to 2 communities
+- [[get_security_events()]] - degree 8, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "Validation Runner Specialist"
+community: "WebhookReceiver"
 location: "L295"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Validation_Runner_Specialist
+  - community/WebhookReceiver
 ---
 
 # Aggregate recent private-tool violations for SOC reporting.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_private_access_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Validation_Runner_Specialist
+#graphify/rationale #graphify/EXTRACTED #community/WebhookReceiver

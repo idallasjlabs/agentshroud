@@ -1,11 +1,11 @@
 ---
 type: community
-members: 77
+members: 79
 ---
 
 # _make_proxy()
 
-**Members:** 77 nodes
+**Members:** 79 nodes
 
 ## Members
 - [[.__init__()_179]] - code - gateway/tests/test_forward_stream.py
@@ -20,6 +20,7 @@ members: 77
 - [[Build a mock app_state whose router streams `sentences_out` as raw     text delt]] - rationale - gateway/tests/test_forward_stream.py
 - [[Email send gateway (P3 channel ownership).      The bot submits email send requ]] - rationale - gateway/ingest_api/routes/forward.py
 - [[EmailSendRequest_1]] - code - gateway/ingest_api/routes/forward.py
+- [[EmailSendResponse]] - code - gateway/ingest_api/models.py
 - [[Everything the post-routing forwarding steps (blocking or streaming)     need, o]] - rationale - gateway/ingest_api/routes/forward.py
 - [[ForwardError]] - code - gateway/ingest_api/router.py
 - [[ForwardRequest_2]] - code - gateway/ingest_api/routes/forward.py
@@ -30,6 +31,7 @@ members: 77
 - [[Raised when forwarding to agent fails]] - rationale - gateway/ingest_api/router.py
 - [[Request_5]] - code - gateway/ingest_api/routes/forward.py
 - [[Resolve the outbound trust level for `request`, shared by the blocking     and s]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Response from POST emailsend.]] - rationale - gateway/ingest_api/models.py
 - [[Return True if the email address is on the pre-approved recipient list.]] - rationale - gateway/ingest_api/routes/forward.py
 - [[Send an email to the owner without exposing the recipient address in the request]] - rationale - gateway/ingest_api/routes/forward.py
 - [[Streaming variant of forward for OpenAI-compat agents (Hermes).      Same inbou]] - rationale - gateway/ingest_api/routes/forward.py
@@ -97,22 +99,24 @@ SORT file.name ASC
 - 8 edges to [[_COMMUNITY_lifespan.py]]
 - 7 edges to [[_COMMUNITY_TestNormalizeForSpeech]]
 - 6 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
-- 5 edges to [[_COMMUNITY_TrustManager]]
 - 4 edges to [[_COMMUNITY_TestEgressTelegramNotify]]
-- 2 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
-- 2 edges to [[_COMMUNITY_TestProcScans]]
-- 2 edges to [[_COMMUNITY_Any]]
+- 4 edges to [[_COMMUNITY_AgentTarget]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_test_dashboard.py]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
 - 2 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 2 edges to [[_COMMUNITY_EgressTelegramNotifier]]
+- 2 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
+- 1 edge to [[_COMMUNITY__t()]]
 - 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
 - 1 edge to [[_COMMUNITY_test_skill_guard.py]]
-- 1 edge to [[_COMMUNITY_.agentsskillsi-twSKILL]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_TestProcScans]]
 - 1 edge to [[_COMMUNITY_browser-extensionmanifest.json]]
-- 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
+- 1 edge to [[_COMMUNITY_FetchOutcome]]
 
 ## Top bridge nodes
 - [[forward.py]] - degree 19, connects to 6 communities
 - [[ForwardError]] - degree 12, connects to 5 communities
-- [[email_send()]] - degree 10, connects to 3 communities
 - [[_make_stream_app_state()]] - degree 16, connects to 2 communities
 - [[_PassthroughPipeline]] - degree 12, connects to 2 communities
+- [[email_send()]] - degree 10, connects to 2 communities

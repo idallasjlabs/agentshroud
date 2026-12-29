@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_multibot.py"
 type: "code"
-community: "3. AWS API MCP Authentication Reset"
+community: "TestOpenAPIContract"
 location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/3_AWS_API_MCP_Authentication_Reset
+  - community/TestOpenAPIContract
 ---
 
 # TestMultiBotContextvarRouting
@@ -26,4 +26,4 @@ tags:
 - [[Tests for per-request bot token routing via contextvars.      Regression suite f]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_multibot.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/3_AWS_API_MCP_Authentication_Reset
+#graphify/code #graphify/EXTRACTED #community/TestOpenAPIContract

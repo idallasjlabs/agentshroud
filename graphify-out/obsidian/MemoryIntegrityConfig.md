@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_config.py"
 type: "code"
-community: "Canvas Skill"
+community: "A2AMethod"
 location: "L21"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Canvas_Skill
+  - community/A2AMethod
 ---
 
 # MemoryIntegrityConfig
@@ -29,4 +29,4 @@ tags:
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[memory_config.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/INFERRED #community/A2AMethod

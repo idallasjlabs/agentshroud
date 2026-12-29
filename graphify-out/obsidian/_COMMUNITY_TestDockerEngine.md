@@ -1,19 +1,26 @@
 ---
 type: community
-members: 6
+members: 13
 ---
 
 # TestDockerEngine
 
-**Members:** 6 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.__init__()_42]] - code - gateway/proxy/mcp_permissions.py
-- [[._load_privacy_policy()]] - code - gateway/proxy/mcp_permissions.py
-- [[._recompile_private_data_patterns()]] - code - gateway/proxy/mcp_permissions.py
-- [[Compile private data patterns once for efficient repeated use.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Load optional admin-private tool patterns from policy file.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[MCPProxyConfig_1]] - code - gateway/proxy/mcp_permissions.py
+- [[Build compact egress dashboard snapshot for websocketAPI clients.]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[Validate a WebSocket token (single-use, time-limited).]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[WebSocket_3]] - code - gateway/ingest_api/routes/approval.py
+- [[WebSocket_4]] - code - gateway/ingest_api/routes/dashboard.py
+- [[WebSocket endpoint for real-time approval notifications      Protocol     1. Cl]] - rationale - gateway/ingest_api/routes/approval.py
+- [[WebSocket for real-time activity feed]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[WebSocket stream specialized for egresssecurity dashboard updates.]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[_build_egress_live_snapshot()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[_validate_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[activity_websocket()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[approval_websocket()]] - code - gateway/ingest_api/routes/approval.py
+- [[egress_websocket()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[test_build_egress_live_snapshot_enriches_pending_metrics()]] - code - gateway/tests/test_dashboard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,12 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_TestRunningImageResolution]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_Path]]
+- 5 edges to [[_COMMUNITY_TrustManager]]
+- 5 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 1 edge to [[_COMMUNITY_.agentsskillsi-twSKILL]]
+- 1 edge to [[_COMMUNITY_Community 686]]
+- 1 edge to [[_COMMUNITY_test_e2e.py]]
 
 ## Top bridge nodes
-- [[MCPProxyConfig_1]] - degree 5, connects to 3 communities
-- [[.__init__()_42]] - degree 5, connects to 2 communities
-- [[._recompile_private_data_patterns()]] - degree 4, connects to 1 community
-- [[._load_privacy_policy()]] - degree 4, connects to 1 community
+- [[_build_egress_live_snapshot()]] - degree 9, connects to 3 communities
+- [[activity_websocket()]] - degree 6, connects to 2 communities
+- [[egress_websocket()]] - degree 6, connects to 2 communities
+- [[approval_websocket()]] - degree 5, connects to 2 communities
+- [[_validate_ws_token()]] - degree 5, connects to 1 community

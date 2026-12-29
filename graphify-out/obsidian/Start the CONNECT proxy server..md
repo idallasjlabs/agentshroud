@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "rationale"
-community: "TrustConfig"
+community: "EgressFilter"
 location: "L154"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustConfig
+  - community/EgressFilter
 ---
 
 # Start the CONNECT proxy server.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.start()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustConfig
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilter

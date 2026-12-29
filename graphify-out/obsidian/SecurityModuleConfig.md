@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Browser — Secure Browser Automation (SKILL)"
+community: "Canvas Skill"
 location: "L128"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Browser__Secure_Browser_Automation_SKILL
+  - community/Canvas_Skill
 ---
 
 # SecurityModuleConfig
@@ -26,4 +26,4 @@ tags:
 - [[TestSecurityConfigDefaults]] - `uses` [INFERRED]
 - [[config.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Browser__Secure_Browser_Automation_SKILL
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

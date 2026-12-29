@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "StdioConnection"
+community: "BlockingPipeline"
 location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StdioConnection
+  - community/BlockingPipeline
 ---
 
 # _rate_limit_wait()
@@ -17,4 +17,4 @@ tags:
 - [[fetch_ghsa_advisories()]] - `calls` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StdioConnection
+#graphify/code #graphify/EXTRACTED #community/BlockingPipeline

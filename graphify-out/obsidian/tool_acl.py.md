@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "code"
-community: "RBACConfig"
+community: "lifespan.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/lifespanpy
 ---
 
 # tool_acl.py
@@ -16,4 +16,4 @@ tags:
 - [[ToolACLEnforcer]] - `contains` [EXTRACTED]
 - [[ToolRateLimit]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

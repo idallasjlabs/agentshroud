@@ -1,20 +1,17 @@
 ---
 type: community
-members: 87
+members: 79
 ---
 
 # test_soc_bots.py
 
-**Members:** 87 nodes
+**Members:** 79 nodes
 
 ## Members
 - [[.__post_init__()]] - code - gateway/proxy/mcp_proxy.py
-- [[.get_stats()_5]] - code - gateway/proxy/mcp_proxy.py
-- [[.highest_threat()]] - code - gateway/proxy/mcp_inspector.py
 - [[.mcp_proxy_with_approval()]] - code - gateway/tests/test_enhanced_approval.py
 - [[.set_event_bus()]] - code - gateway/proxy/mcp_proxy.py
 - [[.test_audit_entry_created()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_blocked_entries()]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_chain_includes_blocked()]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_chain_valid_after_calls()]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_clean_call_allowed()]] - code - gateway/tests/test_mcp_proxy.py
@@ -24,15 +21,10 @@ members: 87
 - [[.test_elevated_agent_can_execute()]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_execute_none_content_result_does_not_unbind()]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_execute_with_content_still_inspects()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_failed_entries()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_filter_by_agent()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_filter_by_server()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_filter_by_tool()]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_from_dict_basic()]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_from_dict_defaults()]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_from_dict_http_transport()]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_gateway_data_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_generate_report()]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_heavy_url_encoding_flagged()]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_highest_threat_high()]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_highest_threat_none()]] - code - gateway/tests/test_mcp_proxy.py
@@ -59,19 +51,17 @@ members: 87
 - [[.test_unknown_server_default_allow()_1]] - code - gateway/tests/test_mcp_proxy.py
 - [[.test_workspace_contributor_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
 - [[Create an MCP proxy with approval queue.]] - rationale - gateway/tests/test_enhanced_approval.py
+- [[End-to-end the engine wired into MCPProxy with a REAL approval queue     must n]] - rationale - gateway/tests/test_mcp_policy.py
 - [[FindingType]] - code - gateway/proxy/mcp_inspector.py
-- [[Get proxy statistics.]] - rationale - gateway/proxy/mcp_proxy.py
 - [[MCPProxy]] - code - gateway/proxy/mcp_proxy.py
 - [[MCPToolCall]] - code - gateway/proxy/mcp_proxy.py
 - [[Main MCP proxy that intercepts tool calls and routes through security.      Tran]] - rationale - gateway/proxy/mcp_proxy.py
 - [[Mix of allowed, blocked, and result entries all in one chain.]] - rationale - gateway/tests/test_mcp_proxy.py
 - [[Regression result_inspection was possibly-unbound when the executed tool     re]] - rationale - gateway/tests/test_mcp_proxy.py
 - [[Represents an MCP tool_use request.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Return the highest threat level from all findings.]] - rationale - gateway/proxy/mcp_inspector.py
 - [[Test owner bypass for high-tier tools.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Test that low-risk tools are allowed without approval.]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[TestAllowDenyList]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestAuditQueries]] - code - gateway/tests/test_mcp_proxy.py
 - [[TestChainIntegrityMultiple]] - code - gateway/tests/test_mcp_proxy.py
 - [[TestConfigParsing]] - code - gateway/tests/test_mcp_proxy.py
 - [[TestExecuteResultInspectionBinding]] - code - gateway/tests/test_mcp_proxy.py
@@ -90,11 +80,13 @@ members: 87
 - [[Type of security finding.]] - rationale - gateway/proxy/mcp_inspector.py
 - [[Wire optional event bus for privacysecurity telemetry.]] - rationale - gateway/proxy/mcp_proxy.py
 - [[audit()]] - code - gateway/tests/test_mcp_proxy.py
+- [[config()_3]] - code - gateway/tests/test_mcp_proxy.py
 - [[inspector()]] - code - gateway/tests/test_mcp_proxy.py
 - [[passthrough_proxy()]] - code - gateway/tests/test_mcp_proxy.py
 - [[proxy()_1]] - code - gateway/tests/test_mcp_proxy.py
 - [[strict_inspector()]] - code - gateway/tests/test_mcp_proxy.py
 - [[test_mcp_proxy.py]] - code - gateway/tests/test_mcp_proxy.py
+- [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - code - gateway/tests/test_mcp_policy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -104,27 +96,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 122 edges to [[_COMMUNITY_TestRunningImageResolution]]
-- 31 edges to [[_COMMUNITY_Community 1256]]
-- 27 edges to [[_COMMUNITY_TestProductionCompose]]
-- 26 edges to [[_COMMUNITY_CredentialValidator]]
-- 15 edges to [[_COMMUNITY_Path]]
-- 14 edges to [[_COMMUNITY__wrap_response()]]
-- 13 edges to [[_COMMUNITY_TestProcScans]]
-- 12 edges to [[_COMMUNITY_TeamsConfig]]
-- 5 edges to [[_COMMUNITY_AgentShroud Gateway (holds 1Password service acc]]
+- 46 edges to [[_COMMUNITY_DraftEntry]]
+- 37 edges to [[_COMMUNITY_TestRunningImageResolution]]
+- 33 edges to [[_COMMUNITY_Path]]
+- 26 edges to [[_COMMUNITY_TestProductionCompose]]
+- 25 edges to [[_COMMUNITY_CredentialValidator]]
+- 23 edges to [[_COMMUNITY_WebhookReceiver]]
+- 23 edges to [[_COMMUNITY_Community 1256]]
+- 18 edges to [[_COMMUNITY_TeamsConfig]]
+- 17 edges to [[_COMMUNITY_TestProcScans]]
+- 10 edges to [[_COMMUNITY_AgentShroud Gateway (holds 1Password service acc]]
+- 10 edges to [[_COMMUNITY__wrap_response()]]
+- 5 edges to [[_COMMUNITY_Community 626]]
 - 5 edges to [[_COMMUNITY_test_runtime_engines.py]]
 - 5 edges to [[_COMMUNITY_SECTION 7 FILING CHECKLIST]]
-- 5 edges to [[_COMMUNITY_devices.sh]]
-- 4 edges to [[_COMMUNITY_WebhookReceiver]]
 - 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_TrustManager]]
 - 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_Community 2011]]
 
 ## Top bridge nodes
-- [[MCPProxy]] - degree 82, connects to 14 communities
-- [[MCPToolCall]] - degree 97, connects to 13 communities
-- [[ThreatLevel]] - degree 26, connects to 9 communities
+- [[MCPToolCall]] - degree 97, connects to 15 communities
+- [[MCPProxy]] - degree 82, connects to 15 communities
+- [[ThreatLevel]] - degree 26, connects to 10 communities
 - [[FindingType]] - degree 25, connects to 9 communities
-- [[test_mcp_proxy.py]] - degree 28, connects to 8 communities
+- [[test_mcp_proxy.py]] - degree 28, connects to 7 communities

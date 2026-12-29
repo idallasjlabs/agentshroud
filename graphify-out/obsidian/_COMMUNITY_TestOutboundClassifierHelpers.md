@@ -1,21 +1,30 @@
 ---
 type: community
-members: 8
+members: 17
 ---
 
 # TestOutboundClassifierHelpers
 
-**Members:** 8 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Test that token verification uses constant-time comparison]] - rationale - gateway/tests/test_auth.py
-- [[Test token verification with invalid token]] - rationale - gateway/tests/test_auth.py
-- [[Test token verification with valid token]] - rationale - gateway/tests/test_auth.py
-- [[Verify token using constant-time comparison      Uses hmac.compare_digest to pre]] - rationale - gateway/ingest_api/auth.py
-- [[test_verify_token_constant_time()]] - code - gateway/tests/test_auth.py
-- [[test_verify_token_invalid()]] - code - gateway/tests/test_auth.py
-- [[test_verify_token_valid()]] - code - gateway/tests/test_auth.py
-- [[verify_token()]] - code - gateway/ingest_api/auth.py
+- [[._format_alert_message()]] - code - gateway/security/alert_dispatcher.py
+- [[._is_duplicate()]] - code - gateway/security/alert_dispatcher.py
+- [[._is_rate_limited()]] - code - gateway/security/alert_dispatcher.py
+- [[._log_alert()]] - code - gateway/security/alert_dispatcher.py
+- [[._send_notification()]] - code - gateway/security/alert_dispatcher.py
+- [[.dispatch()]] - code - gateway/security/alert_dispatcher.py
+- [[.get_digest()]] - code - gateway/security/alert_dispatcher.py
+- [[.get_stats()_12]] - code - gateway/security/alert_dispatcher.py
+- [[Any_41]] - code - gateway/security/alert_dispatcher.py
+- [[Append alert to JSONL log file.]] - rationale - gateway/security/alert_dispatcher.py
+- [[Check if alert was already seen within dedup window.]] - rationale - gateway/security/alert_dispatcher.py
+- [[Check if we've exceeded the rate limit.]] - rationale - gateway/security/alert_dispatcher.py
+- [[Dispatch an alert based on severity.          Args             alert Alert dic]] - rationale - gateway/security/alert_dispatcher.py
+- [[Format alert as human-readable message.]] - rationale - gateway/security/alert_dispatcher.py
+- [[Get buffered alerts for daily digest.          Args             clear Clear bu]] - rationale - gateway/security/alert_dispatcher.py
+- [[Get dispatcher statistics.]] - rationale - gateway/security/alert_dispatcher.py
+- [[POST alert to apialerts with bounded retry + backoff.          Returns True on]] - rationale - gateway/security/alert_dispatcher.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_The 8D Investigation Process]]
-- 2 edges to [[_COMMUNITY_TestEgressTelegramNotify]]
-- 1 edge to [[_COMMUNITY_Any]]
-- 1 edge to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
+- 8 edges to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
-- [[verify_token()]] - degree 8, connects to 3 communities
-- [[test_verify_token_valid()]] - degree 3, connects to 1 community
-- [[test_verify_token_invalid()]] - degree 3, connects to 1 community
-- [[test_verify_token_constant_time()]] - degree 3, connects to 1 community
+- [[.dispatch()]] - degree 7, connects to 1 community
+- [[._send_notification()]] - degree 5, connects to 1 community
+- [[._log_alert()]] - degree 4, connects to 1 community
+- [[._format_alert_message()]] - degree 4, connects to 1 community
+- [[._is_duplicate()]] - degree 3, connects to 1 community

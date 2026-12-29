@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "rationale"
-community: "4. Compliance & Standards Alignment"
+community: ".proxy_messages()"
 location: "L240"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/4_Compliance__Standards_Alignment
+  - community/proxy_messages
 ---
 
 # Anthropic-format tool_use response returns the same shape in local mode.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_local_mode_anthropic_tool_use_shape_passes_through()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/4_Compliance__Standards_Alignment
+#graphify/rationale #graphify/EXTRACTED #community/proxy_messages

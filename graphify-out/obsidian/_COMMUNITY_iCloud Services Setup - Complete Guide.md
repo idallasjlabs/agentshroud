@@ -60,7 +60,7 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 - 4 edges to [[_COMMUNITY_Function Details]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_Quick Reference Commands]]
 
 ## Top bridge nodes
 - [[scan_bytes()]] - degree 10, connects to 2 communities

@@ -1,33 +1,40 @@
 ---
 type: community
-members: 20
+members: 27
 ---
 
 # hermes/workspace/jira_dev_ticket.py
 
-**Members:** 20 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.__post_init__()_7]] - code - gateway/security/memory_lifecycle.py
-- [[._cleanup_old_actions()]] - code - gateway/security/memory_lifecycle.py
-- [[._cleanup_old_threats()]] - code - gateway/security/memory_lifecycle.py
-- [[.archive_file()]] - code - gateway/security/memory_lifecycle.py
-- [[.enforce_daily_notes_retention()]] - code - gateway/security/memory_lifecycle.py
-- [[.enforce_memory_md_size_limit()]] - code - gateway/security/memory_lifecycle.py
-- [[.get_lifecycle_status()]] - code - gateway/security/memory_lifecycle.py
-- [[.get_recent_actions()]] - code - gateway/security/memory_lifecycle.py
-- [[.run_lifecycle_maintenance()]] - code - gateway/security/memory_lifecycle.py
-- [[Action taken during retention policy enforcement.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Any_55]] - code - gateway/security/memory_lifecycle.py
-- [[Archive a file to the archive directory.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Clean up old retention action records.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Clean up old threat records.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Enforce retention policy for daily notes.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Enforce size limit for MEMORY.md file.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Get current lifecycle management status.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Get retention actions taken in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
-- [[RetentionAction]] - code - gateway/security/memory_lifecycle.py
-- [[Run all lifecycle maintenance tasks.]] - rationale - gateway/security/memory_lifecycle.py
+- [[.__init__()_95]] - code - gateway/security/git_guard.py
+- [[._analyze_file_content()]] - code - gateway/security/git_guard.py
+- [[._analyze_script_content()]] - code - gateway/security/git_guard.py
+- [[._analyze_script_file()]] - code - gateway/security/git_guard.py
+- [[._quarantine_suspicious_files()]] - code - gateway/security/git_guard.py
+- [[._scan_git_hooks()]] - code - gateway/security/git_guard.py
+- [[._scan_package_json()]] - code - gateway/security/git_guard.py
+- [[._scan_pyproject_toml()]] - code - gateway/security/git_guard.py
+- [[._scan_setup_py()]] - code - gateway/security/git_guard.py
+- [[.scan_content()]] - code - gateway/security/git_guard.py
+- [[.scan_git_repository()]] - code - gateway/security/git_guard.py
+- [[A security finding in git hooks or install scripts.]] - rationale - gateway/security/git_guard.py
+- [[Analyze a script file for malicious patterns.]] - rationale - gateway/security/git_guard.py
+- [[Analyze file content for malicious patterns.]] - rationale - gateway/security/git_guard.py
+- [[Analyze script content string for malicious patterns.]] - rationale - gateway/security/git_guard.py
+- [[Args             mode 'monitor' (log findings) or 'enforce' (quarantine suspic]] - rationale - gateway/security/git_guard.py
+- [[Convenience function to scan a repository.]] - rationale - gateway/security/git_guard.py
+- [[Move suspicious files to quarantine directory.]] - rationale - gateway/security/git_guard.py
+- [[Path_15]] - code - gateway/security/git_guard.py
+- [[Scan a git repository for malicious hooks and scripts.          Args]] - rationale - gateway/security/git_guard.py
+- [[Scan arbitrary text content for malicious gitsupply-chain patterns.          Th]] - rationale - gateway/security/git_guard.py
+- [[Scan git hooks directory for malicious content.]] - rationale - gateway/security/git_guard.py
+- [[Scan package.json for suspicious install scripts.]] - rationale - gateway/security/git_guard.py
+- [[Scan pyproject.toml for suspicious build scripts.]] - rationale - gateway/security/git_guard.py
+- [[Scan setup.py for suspicious installation scripts.]] - rationale - gateway/security/git_guard.py
+- [[SecurityFinding]] - code - gateway/security/git_guard.py
+- [[scan_repository()]] - code - gateway/security/git_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,11 +44,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Canvas Skill]]
+- 12 edges to [[_COMMUNITY_xurl — Agent Skill Reference]]
+- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
 
 ## Top bridge nodes
-- [[RetentionAction]] - degree 7, connects to 1 community
-- [[.archive_file()]] - degree 6, connects to 1 community
-- [[.run_lifecycle_maintenance()]] - degree 6, connects to 1 community
-- [[.enforce_memory_md_size_limit()]] - degree 5, connects to 1 community
-- [[.get_lifecycle_status()]] - degree 5, connects to 1 community
+- [[scan_repository()]] - degree 4, connects to 2 communities
+- [[SecurityFinding]] - degree 12, connects to 1 community
+- [[.scan_git_repository()]] - degree 10, connects to 1 community
+- [[._scan_package_json()]] - degree 7, connects to 1 community
+- [[._analyze_script_file()]] - degree 7, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "gen.py"
+community: "_stub_client()"
 location: "L423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/genpy
+  - community/_stub_client
 ---
 
 # persist_approved_collaborator()
@@ -20,4 +20,4 @@ tags:
 - [[add_collaborator()_1]] - `calls` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/genpy
+#graphify/code #graphify/EXTRACTED #community/_stub_client

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # test_a2a_proxy.py
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[.to_dict()_5]] - code - gateway/security/canary.py
@@ -24,6 +24,7 @@ members: 26
 - [[Run the canary verification system.      Args         pipeline SecurityPipelin]] - rationale - gateway/security/canary.py
 - [[Verify canary message contains the expected fake PII.]] - rationale - gateway/tests/test_canary.py
 - [[canary.py]] - code - gateway/security/canary.py
+- [[healthy_forwarder()]] - code - gateway/tests/test_canary.py
 - [[run_canary()]] - code - gateway/security/canary.py
 - [[test_canary.py]] - code - gateway/tests/test_canary.py
 - [[test_canary_fails_without_pipeline()]] - code - gateway/tests/test_canary.py
@@ -43,10 +44,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_auto_remediate_cves.py]]
+- 3 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_Quick Reference Commands]]
 
 ## Top bridge nodes
 - [[test_canary.py]] - degree 11, connects to 2 communities
 - [[run_canary()]] - degree 12, connects to 1 community
+- [[healthy_forwarder()]] - degree 3, connects to 1 community

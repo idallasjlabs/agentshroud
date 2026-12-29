@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "Step-by-Step Installation"
+community: "Kill Switch"
 location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Step-by-Step_Installation
+  - community/Kill_Switch
 ---
 
 # TestTrivyRun
@@ -23,4 +23,4 @@ tags:
 - [[AlertDispatcher]] - `uses` [INFERRED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Step-by-Step_Installation
+#graphify/code #graphify/EXTRACTED #community/Kill_Switch

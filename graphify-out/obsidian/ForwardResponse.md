@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "ingest_api/main.py"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/ingest_api/mainpy
 ---
 
 # ForwardResponse
@@ -16,4 +16,4 @@ tags:
 - [[Response after content is ingested, sanitized, and logged]] - `rationale_for` [EXTRACTED]
 - [[models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

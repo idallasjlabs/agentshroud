@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/log_sanitizer.py"
 type: "code"
-community: "container-net-diag.sh"
+community: "Canvas Skill"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/container-net-diagsh
+  - community/Canvas_Skill
 ---
 
 # log_sanitizer.py
@@ -15,4 +15,4 @@ tags:
 - [[LogSanitizer_1]] - `contains` [EXTRACTED]
 - [[install_log_sanitizer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/container-net-diagsh
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

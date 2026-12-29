@@ -57,7 +57,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_MiddlewareManager]]
 - 3 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
-- 2 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
 
 ## Top bridge nodes
 - [[_make_pipeline()_1]] - degree 6, connects to 2 communities

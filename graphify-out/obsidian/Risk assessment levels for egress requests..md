@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "test_security_audit.py"
+community: "TestNetworkValidator"
 location: "L30"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/TestNetworkValidator
 ---
 
 # Risk assessment levels for egress requests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[RiskLevel]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/rationale #graphify/EXTRACTED #community/TestNetworkValidator

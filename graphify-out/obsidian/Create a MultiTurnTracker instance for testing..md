@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "rationale"
-community: "ConsentFramework"
+community: "is_quota_exhausted()"
 location: "L23"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ConsentFramework
+  - community/is_quota_exhausted
 ---
 
 # Create a MultiTurnTracker instance for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[multi_turn_tracker()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ConsentFramework
+#graphify/rationale #graphify/EXTRACTED #community/is_quota_exhausted

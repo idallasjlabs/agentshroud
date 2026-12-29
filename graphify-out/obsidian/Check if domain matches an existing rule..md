@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "test_security_audit.py"
+community: "llm_proxy.py"
 location: "L338"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/llm_proxypy
 ---
 
 # Check if domain matches an existing rule.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._check_existing_rule()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/rationale #graphify/EXTRACTED #community/llm_proxypy

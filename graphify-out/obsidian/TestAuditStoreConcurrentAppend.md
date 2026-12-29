@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "test_ptt_state.c"
+community: "SessionManager"
 location: "L407"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_ptt_statec
+  - community/SessionManager
 ---
 
 # TestAuditStoreConcurrentAppend
@@ -21,4 +21,4 @@ tags:
 - [[Concurrent log_event calls must not fork the SHA-256 chain (SCRUM-204).]] - `rationale_for` [EXTRACTED]
 - [[test_audit_export.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_ptt_statec
+#graphify/code #graphify/INFERRED #community/SessionManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "lifespan.py"
+community: "Canvas Skill"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/Canvas_Skill
 ---
 
 # RBACManager
@@ -55,4 +55,4 @@ tags:
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[set_user_role()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

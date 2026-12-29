@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/mfa_guard.py"
 type: "rationale"
-community: "cli/main.py"
+community: "TestProcScans"
 location: "L187"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/cli/mainpy
+  - community/TestProcScans
 ---
 
 # Return True if ``action_type`` requires a second factor right now.          Two
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.is_required()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/cli/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/TestProcScans

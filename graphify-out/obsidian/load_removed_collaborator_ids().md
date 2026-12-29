@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "gen.py"
+community: "_stub_client()"
 location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/genpy
+  - community/_stub_client
 ---
 
 # load_removed_collaborator_ids()
@@ -17,4 +17,4 @@ tags:
 - [[_load_collab_store()]] - `calls` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/genpy
+#graphify/code #graphify/EXTRACTED #community/_stub_client

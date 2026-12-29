@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "rationale"
-community: "AgentShroud™ README"
+community: "test_voice_gateway.py"
 location: "L135"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_README
+  - community/test_voice_gatewaypy
 ---
 
 # The three terminal policy outcomes for an A2A request.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[A2APolicyAction]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_README
+#graphify/rationale #graphify/EXTRACTED #community/test_voice_gatewaypy

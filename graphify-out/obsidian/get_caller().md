@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "lifespan.py"
+community: "wakeword.c"
 location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/wakewordc
 ---
 
 # get_caller()
@@ -17,4 +17,4 @@ tags:
 - [[SCLCaller]] - `references` [EXTRACTED]
 - [[auth.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/wakewordc

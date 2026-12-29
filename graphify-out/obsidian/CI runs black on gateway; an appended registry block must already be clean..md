@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "rationale"
-community: "Seccomp Profiles"
+community: "Community 648"
 location: "L184"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Seccomp_Profiles
+  - community/Community_648
 ---
 
 # CI runs black on gateway/; an appended registry block must already be clean.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_string_literals_match_black_quote_preference()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Seccomp_Profiles
+#graphify/rationale #graphify/EXTRACTED #community/Community_648

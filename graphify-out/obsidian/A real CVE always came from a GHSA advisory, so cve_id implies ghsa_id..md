@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "rationale"
-community: "ToolResultSanitizer"
+community: "test_ptt_state.c"
 location: "L136"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/test_ptt_statec
 ---
 
 # A real CVE always came from a GHSA advisory, so cve_id implies ghsa_id.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_entry_with_cve_id_also_has_ghsa_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/rationale #graphify/EXTRACTED #community/test_ptt_statec

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "code"
-community: "Canvas Skill"
+community: "AlertTelegramRelay"
 location: "L49"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Canvas_Skill
+  - community/AlertTelegramRelay
 ---
 
 # NetworkValidator
@@ -61,4 +61,4 @@ tags:
 - [[network_validator.py]] - `contains` [EXTRACTED]
 - [[validate_network_security()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/INFERRED #community/AlertTelegramRelay

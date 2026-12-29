@@ -106,9 +106,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 20 edges to [[_COMMUNITY_GroupRoleResolver]]
-- 10 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 10 edges to [[_COMMUNITY_Canvas Skill]]
 - 10 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 10 edges to [[_COMMUNITY_scanner_integration.py]]
+- 10 edges to [[_COMMUNITY_DNSBlocklist]]
 - 6 edges to [[_COMMUNITY__make_cve()]]
 - 6 edges to [[_COMMUNITY_TestOutputCanary]]
 - 3 edges to [[_COMMUNITY_graphify Skill]]

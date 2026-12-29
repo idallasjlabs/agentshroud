@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "The 8D Investigation Process"
+community: "Canvas Skill"
 location: "L207"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/The_8D_Investigation_Process
+  - community/Canvas_Skill
 ---
 
 # RedactionResult
@@ -37,4 +37,4 @@ tags:
 - [[ToolResultSanitizer]] - `uses` [INFERRED]
 - [[models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/The_8D_Investigation_Process
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

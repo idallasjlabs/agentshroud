@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "Quick Reference Commands"
+community: "TestEmailSend"
 location: "L202"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/TestEmailSend
 ---
 
 # Detect PII in content and apply the enforcement action          Args:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.sanitize()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/rationale #graphify/EXTRACTED #community/TestEmailSend

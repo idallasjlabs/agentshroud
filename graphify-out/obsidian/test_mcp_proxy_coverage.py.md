@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "TestRunningImageResolution"
+community: "TeamsConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestRunningImageResolution
+  - community/TeamsConfig
 ---
 
 # test_mcp_proxy_coverage.py
@@ -31,4 +31,4 @@ tags:
 - [[make_config()]] - `contains` [EXTRACTED]
 - [[make_proxy()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestRunningImageResolution
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

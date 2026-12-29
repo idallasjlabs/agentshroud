@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "rationale"
-community: ".agents/skills/i-tw/SKILL.md"
+community: "MiddlewareManager"
 location: "L27"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/agents/skills/i-tw/SKILLmd
+  - community/MiddlewareManager
 ---
 
 # A single gateway event
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GatewayEvent]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/agents/skills/i-tw/SKILLmd
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

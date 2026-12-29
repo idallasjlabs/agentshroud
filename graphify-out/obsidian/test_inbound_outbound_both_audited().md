@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "Skill: UX Expert (UX)"
+community: "CollaboratorActivityTracker"
 location: "L588"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/CollaboratorActivityTracker
 ---
 
 # test_inbound_outbound_both_audited()
@@ -18,4 +18,4 @@ tags:
 - [[Verify both inbound and outbound are in audit chain.]] - `rationale_for` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

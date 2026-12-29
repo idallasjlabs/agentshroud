@@ -1,11 +1,11 @@
 ---
 type: community
-members: 55
+members: 54
 ---
 
 # EgressAction
 
-**Members:** 55 nodes
+**Members:** 54 nodes
 
 ## Members
 - [[.__init__()_56]] - code - gateway/proxy/web_content_scanner.py
@@ -61,7 +61,6 @@ members: 55
 - [[The durable statement is at the CLASS level, not per-CVE.      A register entry]] - rationale - gateway/tests/test_xml_dtd_control.py
 - [[The new rule runs first, so prove it does not swallow neighbours.]] - rationale - gateway/tests/test_xml_dtd_control.py
 - [[WebContentScanner]] - code - gateway/proxy/web_content_scanner.py
-- [[WebContentScanner_1]] - code - gateway/proxy/web_proxy.py
 - [[test_xml_dtd_control.py]] - code - gateway/tests/test_xml_dtd_control.py
 
 ## Live Query (requires Dataview plugin)
@@ -73,14 +72,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_openclawskillsi-crSKILL]]
-- 6 edges to [[_COMMUNITY_EgressPolicy]]
 - 6 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 3 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 1 edge to [[_COMMUNITY_Canvas Skill]]
+- 3 edges to [[_COMMUNITY_RBACConfig]]
+- 3 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 2 edges to [[_COMMUNITY_EgressPolicy]]
 
 ## Top bridge nodes
-- [[WebContentScanner]] - degree 31, connects to 4 communities
-- [[WebContentScanner_1]] - degree 4, connects to 3 communities
+- [[WebContentScanner]] - degree 31, connects to 5 communities
 - [[TestDangerousXMLDetection]] - degree 14, connects to 1 community
 - [[ScanResult]] - degree 10, connects to 1 community
 - [[ContentFinding]] - degree 8, connects to 1 community
+- [[TestTriageClassLevelCoverage]] - degree 8, connects to 1 community

@@ -39,7 +39,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
 - 1 edge to [[_COMMUNITY_test_dashboard.py]]
 - 1 edge to [[_COMMUNITY_Canvas Skill]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_DNSBlocklist]]
 
 ## Top bridge nodes
 - [[TestFullAccessMiddlewareBypass]] - degree 13, connects to 4 communities

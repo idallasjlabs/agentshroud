@@ -66,7 +66,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_.scan()]]
 - 1 edge to [[_COMMUNITY_.agentsskillsi-incident-responseSKILL]]
 - 1 edge to [[_COMMUNITY_AgentShroud Enterprise Governance for Autonomou]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_load_config()]]
 
 ## Top bridge nodes
 - [[compute_scorecard()]] - degree 59, connects to 10 communities

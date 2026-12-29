@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "api.py"
+community: "SSHProxy"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/SSHProxy
 ---
 
 # FileOperation
@@ -17,4 +17,4 @@ tags:
 - [[.get_security_violations()]] - `references` [EXTRACTED]
 - [[file_sandbox.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

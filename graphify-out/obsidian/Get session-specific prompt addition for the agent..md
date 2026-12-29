@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "migrate-cve-registry-ghsa.py"
+community: "Any"
 location: "L406"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/Any
 ---
 
 # Get session-specific prompt addition for the agent.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_session_prompt_addition()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/rationale #graphify/EXTRACTED #community/Any

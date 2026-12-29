@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "Canvas Skill"
+community: "A2AMethod"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Canvas_Skill
+  - community/A2AMethod
 ---
 
 # ContentThreatType
@@ -21,4 +21,4 @@ tags:
 - [[Types of content threats detected in memory files.]] - `rationale_for` [EXTRACTED]
 - [[memory_lifecycle.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/INFERRED #community/A2AMethod

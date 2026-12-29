@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_contributors.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: ".claude/settings.json (hook + permission wiring)"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/claude/settingsjson_hook__permission_wiring
 ---
 
 # test_soc_contributors.py
@@ -16,4 +16,4 @@ tags:
 - [[TestPausedFieldWiring]] - `contains` [EXTRACTED]
 - [[_FakeRBAC_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/EXTRACTED #community/claude/settingsjson_hook__permission_wiring

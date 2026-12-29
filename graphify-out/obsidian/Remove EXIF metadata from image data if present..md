@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "rationale"
-community: "TestNewPatternsV080"
+community: "skill.json"
 location: "L141"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestNewPatternsV080
+  - community/skilljson
 ---
 
 # Remove EXIF metadata from image data if present.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.sanitize_image_metadata()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestNewPatternsV080
+#graphify/rationale #graphify/EXTRACTED #community/skilljson

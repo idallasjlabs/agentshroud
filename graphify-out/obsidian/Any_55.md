@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "hermes/workspace/jira_dev_ticket.py"
+community: "A2AMethod"
 location: "L379"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/hermes/workspace/jira_dev_ticketpy
+  - community/A2AMethod
 ---
 
 # Any
@@ -15,4 +15,4 @@ tags:
 - [[.get_lifecycle_status()]] - `references` [EXTRACTED]
 - [[MemoryLifecycleConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/hermes/workspace/jira_dev_ticketpy
+#graphify/code #graphify/INFERRED #community/A2AMethod

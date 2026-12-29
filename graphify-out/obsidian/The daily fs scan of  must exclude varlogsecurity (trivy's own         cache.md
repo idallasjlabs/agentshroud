@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "TestLogSanitizer"
+community: "Community 694"
 location: "L1273"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestLogSanitizer
+  - community/Community_694
 ---
 
 # The daily fs scan of / must exclude /var/log/security (trivy's own         cache
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_daily_fs_scan_skips_security_log_tree()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestLogSanitizer
+#graphify/rationale #graphify/EXTRACTED #community/Community_694

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "rationale"
-community: "RBACConfig"
+community: "lifespan.py"
 location: "L364"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/lifespanpy
 ---
 
 # The core of the CVE class: a side channel claiming to be the owner.          ter
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_owner_claim_over_unverified_origin_is_refused_elevation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RBACConfig
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

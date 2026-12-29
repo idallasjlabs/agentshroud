@@ -71,16 +71,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 5 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
 - 3 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 2 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 2 edges to [[_COMMUNITY_test_agent_cve_registry.py]]
-- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
-- 1 edge to [[_COMMUNITY_SessionManager]]
+- 3 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 2 edges to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_test_trust_manager.py]]
+- 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation]]
 - 1 edge to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 
 ## Top bridge nodes
-- [[_make_full_pipeline()]] - degree 20, connects to 5 communities
+- [[_make_full_pipeline()]] - degree 20, connects to 6 communities
 - [[_make_pii_sanitizer()]] - degree 6, connects to 3 communities
 - [[test_pipeline_fails_closed_without_pii()]] - degree 4, connects to 2 communities
 - [[_make_approval_queue()]] - degree 4, connects to 1 community

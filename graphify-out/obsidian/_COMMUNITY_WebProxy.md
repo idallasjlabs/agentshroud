@@ -1,20 +1,52 @@
 ---
 type: community
-members: 7
+members: 39
 ---
 
 # WebProxy
 
-**Members:** 7 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[.test_resolves_hermes_to_the_real_renamed_container()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_resolves_openclaw_to_the_convention_default()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_unknown_bot_id_falls_back_to_the_naive_guess()]] - code - gateway/tests/test_web_api_coverage.py
-- [[Resolve the real Docker container name for a given bot_id — from     BotConfig.r]] - rationale - gateway/web/api.py
-- [[TestResolveBotContainer]] - code - gateway/tests/test_web_api_coverage.py
-- [[_resolve_bot_container must use BotConfig.resolved_container_name, not     a har]] - rationale - gateway/tests/test_web_api_coverage.py
-- [[_resolve_bot_container()]] - code - gateway/web/api.py
+- [[._apply_path_rewriting()]] - code - gateway/security/path_isolation.py
+- [[._check_cross_user_access()]] - code - gateway/security/path_isolation.py
+- [[._cleanup_user_directory()]] - code - gateway/security/path_isolation.py
+- [[._ensure_user_directory()]] - code - gateway/security/path_isolation.py
+- [[._get_user_temp_dir()]] - code - gateway/security/path_isolation.py
+- [[._is_base_directory_access()]] - code - gateway/security/path_isolation.py
+- [[._sanitize_user_id()]] - code - gateway/security/path_isolation.py
+- [[.cleanup_abandoned_directories()]] - code - gateway/security/path_isolation.py
+- [[.end_user_session()]] - code - gateway/security/path_isolation.py
+- [[.get_user_temp_path()]] - code - gateway/security/path_isolation.py
+- [[.register_user_session()]] - code - gateway/security/path_isolation.py
+- [[.rewrite_path()]] - code - gateway/security/path_isolation.py
+- [[.test_basic_result()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_blocked_result()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_custom_config()_2]] - code - gateway/tests/test_path_isolation.py
+- [[.test_default_config()_5]] - code - gateway/tests/test_path_isolation.py
+- [[Apply path rewriting rules to isolate paths per user.]] - rationale - gateway/security/path_isolation.py
+- [[Check if path is trying to access another user's isolated namespace.          Re]] - rationale - gateway/security/path_isolation.py
+- [[Check if path is trying to access the base AgentShroud directory.]] - rationale - gateway/security/path_isolation.py
+- [[Clean up a user's isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[Clean up abandoned user directories based on max age.]] - rationale - gateway/security/path_isolation.py
+- [[End a user session and optionally clean up their isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[Ensure user's isolated directory exists.]] - rationale - gateway/security/path_isolation.py
+- [[Get a path within the user's isolated temp directory.]] - rationale - gateway/security/path_isolation.py
+- [[Get the isolated temp directory path for a user.]] - rationale - gateway/security/path_isolation.py
+- [[PathRewriteResult]] - code - gateway/security/path_isolation.py
+- [[Register a new user session and create their isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[Result of path rewriting operation.]] - rationale - gateway/security/path_isolation.py
+- [[Rewrite a path to isolate it to the user's namespace.          Args]] - rationale - gateway/security/path_isolation.py
+- [[Sanitize user ID to prevent path traversal attacks.]] - rationale - gateway/security/path_isolation.py
+- [[Test PathRewriteResult dataclass.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test basic result creation.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocked result creation.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test custom configuration values._1]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test default configuration values._4]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path isolation configuration.]] - rationale - gateway/tests/test_path_isolation.py
+- [[TestPathIsolationConfig]] - code - gateway/tests/test_path_isolation.py
+- [[TestPathRewriteResult]] - code - gateway/tests/test_path_isolation.py
+- [[test_path_isolation.py]] - code - gateway/tests/test_path_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +56,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 1996]]
-- 3 edges to [[_COMMUNITY_ServiceManager]]
-- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 19 edges to [[_COMMUNITY_Canvas Skill]]
+- 2 edges to [[_COMMUNITY_soc.js]]
 
 ## Top bridge nodes
-- [[_resolve_bot_container()]] - degree 8, connects to 2 communities
-- [[TestResolveBotContainer]] - degree 8, connects to 1 community
+- [[PathRewriteResult]] - degree 8, connects to 2 communities
+- [[._get_user_temp_dir()]] - degree 8, connects to 1 community
+- [[.rewrite_path()]] - degree 7, connects to 1 community
+- [[TestPathIsolationConfig]] - degree 7, connects to 1 community
+- [[TestPathRewriteResult]] - degree 7, connects to 1 community

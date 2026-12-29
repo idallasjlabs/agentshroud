@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "KillSwitchMonitor"
 location: "L118"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Quick_Reference_Commands
+  - community/KillSwitchMonitor
 ---
 
 # TestAuditChainPerformance
@@ -25,4 +25,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_performance.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

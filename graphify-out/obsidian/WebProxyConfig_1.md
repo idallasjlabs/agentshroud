@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "test_e2e_proxy.py"
+community: "The 8D Investigation Process"
 location: "L155"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_e2e_proxypy
+  - community/The_8D_Investigation_Process
 ---
 
 # WebProxyConfig
@@ -17,4 +17,4 @@ tags:
 - [[WebContentScanner]] - `uses` [INFERRED]
 - [[WebProxyConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_e2e_proxypy
+#graphify/code #graphify/INFERRED #community/The_8D_Investigation_Process

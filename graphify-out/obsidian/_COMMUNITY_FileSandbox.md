@@ -1,11 +1,11 @@
 ---
 type: community
-members: 116
+members: 136
 ---
 
 # FileSandbox
 
-**Members:** 116 nodes
+**Members:** 136 nodes
 
 ## Members
 - [[.__init__()_201]] - code - gateway/tests/test_middleware_coverage.py
@@ -23,20 +23,25 @@ members: 116
 - [[.test_bots_resolution_error_swallowed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_browser_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_clean_message_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_close_with_no_resource_guard()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_command_indicator_allowed_when_check_passes()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_command_indicator_blocked()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_context_guard_init_raise_recorded_and_logged()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_critical_attack_blocked()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_critical_finding_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_critical_tool_tier()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_cross_user_path_blocked()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_default_bot_and_sanitizer_configured()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_default_deny()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_delete_action()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_dict_message_handled()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_direct_field()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_direct_no_session_manager_blocked()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_editor_command_and_quotes()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_env_guard_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_exception_fails_open()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_exception_fails_open()_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_exception_fails_secure()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_execute_action_medium_tier()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_existing_session_context_not_reinjected()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_expected_write_registered()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_fallback_without_rbac_manager()]] - code - gateway/tests/test_middleware_coverage.py
@@ -46,6 +51,7 @@ members: 116
 - [[.test_guard_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_headers_sanitized()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_high_threat_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_high_tool_tier()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_invisible_chars_normalized()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_isolation_error_denied()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_isolation_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
@@ -57,55 +63,69 @@ members: 116
 - [[.test_low_threat_allowed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_message_dict_is_stringified_and_normalized()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_metadata_exception_non_blocking()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_metadata_fallback()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_missing_returns_none()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_mm_fixture_without_failed_guards_attr_is_safe()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_no_bots_keeps_fallback_workspace()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_no_filter_passthrough()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_no_path_match_no_registration()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_no_paths()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_no_scanner_passthrough()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_no_session_manager_denied()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_no_user_id_denied()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_non_critical_guard_failure_not_recorded()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_non_default_bot_fallback()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_non_owner_blocked()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_non_owner_blocked_when_critical_guard_failed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_not_configured_guard_does_not_fail_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_other_user_under_users_base_denied()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_outer_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_own_workspace_allowed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_own_workspace_path_allowed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_owner_allowed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_owner_bypass()_1]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_owner_bypass()_2]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_owner_bypass()_3]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_owner_bypasses_sandbox()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_owner_exempt_when_critical_guard_failed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_plain_message_skips_check()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_question_defaults_to_read_system()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_rbac_denied()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_rbac_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_rbac_pass_logs_role_and_allows()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_rbac_requires_approval()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_read_action_low_tier()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_repetition_attack_not_blocking()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_sandbox_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_sanitizer_construction_error_sets_none()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_session_context_injected()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_session_context_priority()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_strip_action_returns_sanitized()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_tool_permission_denied()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_tool_permission_requires_approval()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_tracker_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_unblocked_rewrite_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_unknown_defaults_to_tool_use()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_users_heuristic_denied()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_warn_action_returns_sanitized()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_with_rbac_manager()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_write_action_no_tier()]] - code - gateway/tests/test_middleware_coverage.py
 - [[A security-critical guard whose constructor RAISES during __init__ must     NOT]] - rationale - gateway/tests/test_middleware_coverage.py
 - [[Deterministic stand-in for RBACManager.]] - rationale - gateway/tests/test_middleware_coverage.py
 - [[MiddlewareManager built via __new__ — every module attr explicitly None     so e]] - rationale - gateway/tests/test_middleware_coverage.py
+- [[TestAnalyzeRequestForRBAC]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestBrowserSecurity]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestClose]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestContextGuard]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestCriticalGuardInitFailClosed]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestCrossSessionAccess]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestEnvGuard]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestExtractFilePaths]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestExtractUserId]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestFileSandboxStep]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestFilterOutboundResponse]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestGitGuard_1]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestIsOwner]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestIsPathAllowedForUser]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestMemoryIntegrityRegistration]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestMetadataGuard_1]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestMultiTurnTracker]] - code - gateway/tests/test_middleware_coverage.py
@@ -133,15 +153,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
-- 24 edges to [[_COMMUNITY_AsyncMock]]
-- 22 edges to [[_COMMUNITY_KillSwitchMonitor]]
-- 22 edges to [[_COMMUNITY_Canvas Skill]]
-- 3 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
+- 99 edges to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 
 ## Top bridge nodes
-- [[TestClose]] - degree 8, connects to 5 communities
-- [[test_middleware_coverage.py]] - degree 34, connects to 4 communities
-- [[_FakeRBAC]] - degree 21, connects to 4 communities
-- [[TestProcessRequestIdentity]] - degree 13, connects to 4 communities
-- [[TestCriticalGuardInitFailClosed]] - degree 12, connects to 4 communities
+- [[test_middleware_coverage.py]] - degree 34, connects to 2 communities
+- [[_FakeRBAC]] - degree 21, connects to 1 community
+- [[TestProcessRequestIdentity]] - degree 13, connects to 1 community
+- [[TestAnalyzeRequestForRBAC]] - degree 13, connects to 1 community
+- [[TestIsPathAllowedForUser]] - degree 12, connects to 1 community

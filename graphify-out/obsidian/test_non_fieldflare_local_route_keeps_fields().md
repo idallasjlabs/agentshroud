@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "SSH Capability Architecture Document"
+community: ".proxy_messages()"
 location: "L1391"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSH_Capability_Architecture_Document
+  - community/proxy_messages
 ---
 
 # test_non_fieldflare_local_route_keeps_fields()
@@ -16,4 +16,4 @@ tags:
 - [[_make_proxy()]] - `calls` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSH_Capability_Architecture_Document
+#graphify/code #graphify/EXTRACTED #community/proxy_messages

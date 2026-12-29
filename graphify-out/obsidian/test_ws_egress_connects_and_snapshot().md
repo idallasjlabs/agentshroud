@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "code"
-community: "test_e2e.py"
+community: "One Shroud Over Every Wire (founding mantra)"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2epy
+  - community/One_Shroud_Over_Every_Wire_founding_mantra
 ---
 
 # test_ws_egress_connects_and_snapshot()
@@ -16,4 +16,4 @@ tags:
 - [[_create_ws_token()]] - `calls` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2epy
+#graphify/code #graphify/EXTRACTED #community/One_Shroud_Over_Every_Wire_founding_mantra

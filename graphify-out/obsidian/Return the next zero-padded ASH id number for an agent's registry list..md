@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "StdioConnection"
+community: "Skill: Technical Illustrator (TI)"
 location: "L499"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/StdioConnection
+  - community/Skill_Technical_Illustrator_TI
 ---
 
 # Return the next zero-padded ASH id number for an agent's registry list.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_next_ash_number()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/StdioConnection
+#graphify/rationale #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI

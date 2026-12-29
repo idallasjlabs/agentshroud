@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "main.rs"
+community: "SecurityConfig"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/SecurityConfig
 ---
 
 # AuthorizationParams
@@ -15,4 +15,4 @@ tags:
 - [[.authorize()]] - `references` [EXTRACTED]
 - [[TokenRejected]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/SecurityConfig

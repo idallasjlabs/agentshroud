@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "TestProcScans"
+community: "_t()"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # render_card()
@@ -19,4 +19,4 @@ tags:
 - [[Plain-text card (no parse mode, so nothing in the args can format it).]] - `rationale_for` [EXTRACTED]
 - [[approvals.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestProcScans
+#graphify/code #graphify/EXTRACTED #community/_t

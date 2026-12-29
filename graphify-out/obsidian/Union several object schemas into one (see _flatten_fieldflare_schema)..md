@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Test Augmentation Specialist"
+community: "OutboundInfoFilter"
 location: "L751"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Test_Augmentation_Specialist
+  - community/OutboundInfoFilter
 ---
 
 # Union several object schemas into one (see _flatten_fieldflare_schema).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._merge_object_schemas()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Test_Augmentation_Specialist
+#graphify/rationale #graphify/EXTRACTED #community/OutboundInfoFilter

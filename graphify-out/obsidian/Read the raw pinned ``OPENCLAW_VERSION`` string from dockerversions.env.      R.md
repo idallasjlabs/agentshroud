@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "TelegramAPIProxy"
+community: "MCPServerConfig"
 location: "L188"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/MCPServerConfig
 ---
 
 # Read the raw pinned ``OPENCLAW_VERSION`` string from docker/versions.env.      R
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_read_running_version_str()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "AsyncMock"
+community: "Canvas Skill"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/Canvas_Skill
 ---
 
 # middleware.py
@@ -15,4 +15,4 @@ tags:
 - [[MiddlewareManager]] - `contains` [EXTRACTED]
 - [[MiddlewareResult]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AsyncMock
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

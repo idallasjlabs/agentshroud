@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "EgressTelegramNotifier"
+community: "lifespan.py"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressTelegramNotifier
+  - community/lifespanpy
 ---
 
 # Path
@@ -18,4 +18,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[_get_gmail_app_password()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressTelegramNotifier
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

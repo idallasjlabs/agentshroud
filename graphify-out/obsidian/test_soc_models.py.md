@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "🟢 INFO (nice to have)"
+community: "KeyRotationManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_INFO_nice_to_have
+  - community/KeyRotationManager
 ---
 
 # test_soc_models.py
@@ -19,4 +19,4 @@ tags:
 - [[TestServiceDescriptor]] - `contains` [EXTRACTED]
 - [[TestWSEvent]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_INFO_nice_to_have
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

@@ -1,100 +1,26 @@
 ---
 type: community
-members: 112
+members: 36
 ---
 
 # main.rs
 
-**Members:** 112 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[.__call__()]] - code - gateway/inbound_edge/edge_app.py
-- [[.__getattr__()]] - code - gateway/tests/test_edge_service_routes.py
-- [[.__init__()_10]] - code - gateway/inbound_edge/edge_app.py
-- [[.__init__()_11]] - code - gateway/inbound_edge/edge_app.py
-- [[.__init__()_12]] - code - gateway/inbound_edge/edge_app.py
-- [[.__init__()_13]] - code - gateway/inbound_edge/edge_app.py
-- [[.__init__()_14]] - code - gateway/inbound_edge/edge_jwt.py
-- [[.__init__()_15]] - code - gateway/inbound_edge/edge_jwt.py
-- [[.__init__()_175]] - code - gateway/tests/test_edge_service_routes.py
-- [[._oauth_code()]] - code - gateway/inbound_edge/edge_app.py
-- [[._record()_3]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[._send_plain()]] - code - gateway/inbound_edge/edge_app.py
-- [[._token()]] - code - gateway/inbound_edge/edge_app.py
-- [[.aclose()]] - code - gateway/inbound_edge/edge_app.py
-- [[.authorize()]] - code - gateway/inbound_edge/edge_app.py
-- [[.call()]] - code - gateway/inbound_edge/edge_app.py
-- [[.ensure_keys()]] - code - gateway/inbound_edge/edge_app.py
-- [[.exchange_authorization_code()]] - code - gateway/inbound_edge/edge_app.py
-- [[.exchange_identity_assertion()]] - code - gateway/inbound_edge/edge_app.py
-- [[.exchange_refresh_token()]] - code - gateway/inbound_edge/edge_app.py
-- [[.filter()]] - code - gateway/inbound_edge/edge_app.py
-- [[.get_client()]] - code - gateway/inbound_edge/edge_app.py
-- [[.load_access_token()]] - code - gateway/inbound_edge/edge_app.py
-- [[.load_authorization_code()]] - code - gateway/inbound_edge/edge_app.py
-- [[.load_refresh_token()]] - code - gateway/inbound_edge/edge_app.py
-- [[.register_client()]] - code - gateway/inbound_edge/edge_app.py
-- [[.resource()]] - code - gateway/inbound_edge/edge_app.py
-- [[.revoke_token()]] - code - gateway/inbound_edge/edge_app.py
-- [[.test_create_app_installs_the_filter()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.test_mcp_error_denial_becomes_one_info_line()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.test_unexpected_errors_keep_their_traceback()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.verify_access()]] - code - gateway/inbound_edge/edge_jwt.py
 - [[A correctly signed manifest in a temp dir, wired in place of the committed one.]] - rationale - gateway/tests/test_edge_service_routes.py
-- [[ASGI guard in front of the SDK route allowlist, size cap, no JSON-RPC batches.]] - rationale - gateway/inbound_edge/edge_app.py
-- [[AccessToken]] - code - gateway/inbound_edge/edge_app.py
-- [[Any_8]] - code - gateway/inbound_edge/edge_app.py
-- [[Any_9]] - code - gateway/inbound_edge/edge_jwt.py
-- [[AsyncBaseTransport]] - code - gateway/inbound_edge/edge_app.py
-- [[AuthorizationCode]] - code - gateway/inbound_edge/edge_app.py
-- [[AuthorizationParams]] - code - gateway/inbound_edge/edge_app.py
-- [[Cheap local pre-screen; the gateway re-verifies on every tools call.]] - rationale - gateway/inbound_edge/edge_app.py
-- [[Edge-side pre-screen signature, alg, iss, aud, exp. No revocation check.]] - rationale - gateway/inbound_edge/edge_jwt.py
-- [[EdgeGuard]] - code - gateway/inbound_edge/edge_app.py
-- [[EdgeSettings]] - code - gateway/inbound_edge/edge_app.py
-- [[EdgeStore_1]] - code - gateway/inbound_edge/edge_jwt.py
-- [[ExpectedDenialFilter]] - code - gateway/inbound_edge/edge_app.py
-- [[GatewayBackedProvider]] - code - gateway/inbound_edge/edge_app.py
-- [[GatewayClient_1]] - code - gateway/inbound_edge/edge_app.py
-- [[GatewayError]] - code - gateway/inbound_edge/edge_app.py
-- [[K1 final on prod the SDK's Mcp-Param check lists tools internally and logs the]] - rationale - gateway/tests/test_edge_e2e_sdk.py
-- [[LogRecord]] - code - gateway/inbound_edge/edge_app.py
-- [[OAuthClientInformationFull]] - code - gateway/inbound_edge/edge_app.py
-- [[OAuthToken]] - code - gateway/inbound_edge/edge_app.py
-- [[Raises]] - code - gateway/tests/test_edge_service_routes.py
 - [[Raw TCP forwarder host 127.0.0.1port (published by compose) → edge container]] - rationale - gateway/inbound_edge/routes.py
-- [[RefreshToken]] - code - gateway/inbound_edge/edge_app.py
-- [[Route]] - code - gateway/inbound_edge/edge_app.py
-- [[Server]] - code - gateway/inbound_edge/edge_app.py
-- [[TestExpectedDenialLogging]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[The SDK's Mcp-Param check lists tools internally and logs a refused listing]] - rationale - gateway/inbound_edge/edge_app.py
-- [[The bearer token the SDK's auth middleware accepted for this request.      State]] - rationale - gateway/inbound_edge/edge_app.py
-- [[The edge's only client the gateway's edgev1rpc door.]] - rationale - gateway/inbound_edge/edge_app.py
-- [[The presented token must not be honoured. ``str(exc)`` is safe to audit.      ``]] - rationale - gateway/inbound_edge/edge_jwt.py
-- [[TokenRejected]] - code - gateway/inbound_edge/edge_jwt.py
 - [[_app_state()_1]] - code - gateway/tests/test_edge_service_routes.py
-- [[_build_server()]] - code - gateway/inbound_edge/edge_app.py
-- [[_consent_routes()]] - code - gateway/inbound_edge/edge_app.py
-- [[_decode()]] - code - gateway/inbound_edge/edge_jwt.py
 - [[_edge_facades()]] - code - gateway/tests/test_edge_service_routes.py
 - [[_err()]] - code - gateway/tests/test_edge_service_routes.py
 - [[_post()_1]] - code - gateway/tests/test_edge_service_routes.py
 - [[_provider()]] - code - gateway/tests/test_edge_service_routes.py
-- [[_request_token()]] - code - gateway/inbound_edge/edge_app.py
 - [[_rpc_app()]] - code - gateway/tests/test_edge_service_routes.py
-- [[``OAuthAuthorizationServerProvider`` whose every decision is made by the gateway]] - rationale - gateway/inbound_edge/edge_app.py
-- [[create_app()]] - code - gateway/inbound_edge/edge_app.py
-- [[edge_app.py]] - code - gateway/inbound_edge/edge_app.py
-- [[edge_jwt.py]] - code - gateway/inbound_edge/edge_jwt.py
-- [[main()_10]] - code - gateway/inbound_edge/edge_app.py
-- [[settings_from_env()]] - code - gateway/inbound_edge/edge_app.py
 - [[signed_descriptors()]] - code - gateway/tests/test_edge_service_routes.py
 - [[start_edge_forwarder()]] - code - gateway/inbound_edge/routes.py
 - [[test_builds_with_everything_enabled()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_cli_verify_ok_and_bad_stdin()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_consent_route_error_paths()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_disabled_by_default()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_edge_guard_never_500s_or_passes_batches()]] - code - gateway/tests/test_edge_fuzz.py
 - [[test_edge_service_routes.py]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_enabled_without_secrets_refuses()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_forwarder_answers_502_when_edge_down()]] - code - gateway/tests/test_edge_service_routes.py
@@ -112,14 +38,12 @@ members: 112
 - [[test_rpc_too_large_and_disabled()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_settings_from_env()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_telegram_send_posts_card()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_token_errors_and_foreign_resource()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_unreadable_public_key_refuses()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_unsigned_descriptors_refuse()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_vault_key_from_env_is_ignored()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_vault_public_url_refused()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_vault_tools_hidden_unless_url_and_key()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_vault_tools_offered_with_secret_key()]] - code - gateway/tests/test_edge_service_routes.py
-- [[verify_signature_only()]] - code - gateway/inbound_edge/edge_jwt.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -129,25 +53,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_TestProcScans]]
-- 11 edges to [[_COMMUNITY_SessionManager]]
-- 10 edges to [[_COMMUNITY__w()]]
-- 10 edges to [[_COMMUNITY_A2APolicyEngine]]
-- 5 edges to [[_COMMUNITY__make_tm()]]
-- 4 edges to [[_COMMUNITY__t()]]
-- 3 edges to [[_COMMUNITY_KillSwitchMonitor]]
-- 3 edges to [[_COMMUNITY_.mcp.json]]
-- 2 edges to [[_COMMUNITY_AgentShroud™ CVE Mitigation Matrix]]
+- 6 edges to [[_COMMUNITY_SecurityConfig]]
+- 4 edges to [[_COMMUNITY_Skill UX Expert (UX)]]
 - 2 edges to [[_COMMUNITY_MiddlewareManager]]
-- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 1 edge to [[_COMMUNITY_PrivacyPolicyEnforcer]]
-- 1 edge to [[_COMMUNITY_A2AMessage]]
-- 1 edge to [[_COMMUNITY_._run_and_read()]]
-- 1 edge to [[_COMMUNITY_climain.py]]
+- 2 edges to [[_COMMUNITY_agentshroud-ieee-paper]]
+- 1 edge to [[_COMMUNITY_A2APolicyEngine]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_.mcp.json]]
+- 1 edge to [[_COMMUNITY__w()]]
 
 ## Top bridge nodes
-- [[TestExpectedDenialLogging]] - degree 26, connects to 10 communities
-- [[TokenRejected]] - degree 47, connects to 5 communities
-- [[Raises]] - degree 12, connects to 3 communities
-- [[edge_jwt.py]] - degree 6, connects to 3 communities
-- [[EdgeSettings]] - degree 15, connects to 2 communities
+- [[test_edge_service_routes.py]] - degree 36, connects to 4 communities
+- [[_app_state()_1]] - degree 10, connects to 2 communities
+- [[_provider()]] - degree 9, connects to 2 communities
+- [[start_edge_forwarder()]] - degree 6, connects to 2 communities
+- [[test_rpc_error_mapping()]] - degree 4, connects to 1 community

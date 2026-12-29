@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "chatbot/main.py"
 location: "L20"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ToolACLEnforcer
+  - community/chatbot/mainpy
 ---
 
 # IsolationStatus
@@ -45,4 +45,4 @@ tags:
 - [[agent_isolation.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ToolACLEnforcer
+#graphify/code #graphify/INFERRED #community/chatbot/mainpy

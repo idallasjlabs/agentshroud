@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "AgentShroud Phase 3 - Quick Start Guide"
+community: "TestOutboundClassifierHelpers"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
+  - community/TestOutboundClassifierHelpers
 ---
 
 # Any
@@ -19,4 +19,4 @@ tags:
 - [[.get_digest()]] - `references` [EXTRACTED]
 - [[.get_stats()_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
+#graphify/code #graphify/EXTRACTED #community/TestOutboundClassifierHelpers

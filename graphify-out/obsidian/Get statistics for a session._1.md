@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "_stub_client()"
+community: "Hermes Cron Jobs Reference & Recreation Guide"
 location: "L531"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_stub_client
+  - community/Hermes_Cron_Jobs_Reference__Recreation_Guide
 ---
 
 # Get statistics for a session.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_session_stats()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_stub_client
+#graphify/rationale #graphify/EXTRACTED #community/Hermes_Cron_Jobs_Reference__Recreation_Guide

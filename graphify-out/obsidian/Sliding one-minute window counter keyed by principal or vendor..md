@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "rationale"
-community: "TestProcScans"
+community: "_t()"
 location: "L137"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # Sliding one-minute window counter keyed by principal or vendor.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_Window]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestProcScans
+#graphify/rationale #graphify/EXTRACTED #community/_t

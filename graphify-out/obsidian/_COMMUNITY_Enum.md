@@ -86,10 +86,10 @@ SORT file.name ASC
 - 11 edges to [[_COMMUNITY_lifespan.py]]
 - 11 edges to [[_COMMUNITY_ResourceGuard]]
 - 10 edges to [[_COMMUNITY_CronStateMonitor]]
-- 8 edges to [[_COMMUNITY_scanner_integration.py]]
-- 7 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 8 edges to [[_COMMUNITY_DNSBlocklist]]
+- 7 edges to [[_COMMUNITY_Canvas Skill]]
 - 3 edges to [[_COMMUNITY_REQUIRED NOTES — PRODUCE EVERY ONE OF THESE]]
-- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_system-requirements]]
 - 1 edge to [[_COMMUNITY_Crash Recovery]]
 
 ## Top bridge nodes

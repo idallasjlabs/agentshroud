@@ -74,13 +74,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Canvas Skill]]
-- 3 edges to [[_COMMUNITY_TestNewPatternsV080]]
-- 1 edge to [[_COMMUNITY_TestProcScans]]
-- 1 edge to [[_COMMUNITY_AsyncMock]]
+- 13 edges to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY__t()]]
 
 ## Top bridge nodes
-- [[SessionManager]] - degree 36, connects to 2 communities
+- [[SessionManager]] - degree 36, connects to 1 community
 - [[SessionError]] - degree 16, connects to 1 community
 - [[session_security.py]] - degree 7, connects to 1 community
 - [[.create_session()]] - degree 5, connects to 1 community

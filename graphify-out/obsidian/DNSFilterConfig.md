@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "Canvas Skill"
+community: "PWA Icon 192x192 (AgentShroud logo mark)"
 location: "L40"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Canvas_Skill
+  - community/PWA_Icon_192x192_AgentShroud_logo_mark
 ---
 
 # DNSFilterConfig
@@ -57,4 +57,4 @@ tags:
 - [[monitor_config()]] - `calls` [EXTRACTED]
 - [[strict_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/INFERRED #community/PWA_Icon_192x192_AgentShroud_logo_mark

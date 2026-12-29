@@ -106,21 +106,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_OutboundInfoFilter]]
+- 24 edges to [[_COMMUNITY_OutboundInfoFilter]]
 - 9 edges to [[_COMMUNITY_Skill Technical Illustrator (TI)]]
 - 8 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 - 7 edges to [[_COMMUNITY_PHASE 4 CLEANUP & v0.4.0 RELEASE]]
-- 4 edges to [[_COMMUNITY_ProxyDashboard]]
 - 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_DataExfilVolumeGuard]]
-- 2 edges to [[_COMMUNITY_Test Augmentation Specialist]]
 - 2 edges to [[_COMMUNITY_health_report.py]]
+- 1 edge to [[_COMMUNITY_ProxyDashboard]]
 - 1 edge to [[_COMMUNITY_ProgressiveLockdown]]
+- 1 edge to [[_COMMUNITY_Slack Channel Setup]]
+- 1 edge to [[_COMMUNITY_Community 644]]
+- 1 edge to [[_COMMUNITY_gh-issues — Auto-fix GitHub Issues with Parallel]]
 - 1 edge to [[_COMMUNITY_.proxy_messages()]]
 - 1 edge to [[_COMMUNITY_DELIVERABLE 1 — Domain-by-Domain Assessment]]
 
 ## Top bridge nodes
-- [[LLMProxy]] - degree 76, connects to 11 communities
+- [[LLMProxy]] - degree 76, connects to 13 communities
 - [[test_llm_proxy.py]] - degree 55, connects to 2 communities
 - [[_FakeSanitizer]] - degree 25, connects to 1 community
 - [[_TrackingInjector]] - degree 10, connects to 1 community

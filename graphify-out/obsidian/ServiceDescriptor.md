@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "The 8D Investigation Process"
+community: "KeyRotationManager"
 location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/KeyRotationManager
 ---
 
 # ServiceDescriptor
@@ -28,4 +28,4 @@ tags:
 - [[ServiceStatus_1]] - `uses` [INFERRED]
 - [[models.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

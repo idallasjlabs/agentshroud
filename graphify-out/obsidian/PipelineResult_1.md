@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_pipeline.py"
 type: "code"
-community: "DraftEntry"
+community: "Quick Reference Commands"
 location: "L22"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/DraftEntry
+  - community/Quick_Reference_Commands
 ---
 
 # PipelineResult
@@ -17,4 +17,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[_make_pipeline_result()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/DraftEntry
+#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands

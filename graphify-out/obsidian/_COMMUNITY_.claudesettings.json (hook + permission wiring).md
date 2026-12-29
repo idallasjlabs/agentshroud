@@ -1,23 +1,34 @@
 ---
 type: community
-members: 10
+members: 21
 ---
 
 # .claude/settings.json (hook + permission wiring)
 
-**Members:** 10 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.test_delete_entry_removes_it()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_delete_nonexistent_returns_false()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_entry_retrieval_by_id()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_nonexistent_entry_returns_none()]] - code - gateway/tests/test_audit_chain.py
-- [[Can retrieve specific entry by ID for verification.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Deleted entry is gone (right to erasure).]] - rationale - gateway/tests/test_audit_chain.py
-- [[Deleting nonexistent entry returns False.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Looking up nonexistent entry returns None.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Tamper detection at various chain positions.]] - rationale - gateway/tests/test_audit_chain.py
-- [[TestTamperDetection]] - code - gateway/tests/test_audit_chain.py
+- [[.__init__()_209]] - code - gateway/tests/test_soc_contributors.py
+- [[.get_user_role()_3]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_defaults_to_normal_when_no_lockdown_state()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_does_not_crash_if_lockdown_missing()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_prefers_app_wide_progressive_lockdown()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_reports_real_lockdown_level()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_reports_suspended_level()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_list_contributors_populates_paused_per_user()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_load_paused_ids_defaults_to_empty_set_on_error()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_non_paused_user_reports_paused_false()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_paused_is_independent_of_lockdown_level()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_paused_user_reports_paused_true()]] - code - gateway/tests/test_soc_contributors.py
+- [[Bug 2 contributors.py must call get_status(), not the nonexistent get_level().]] - rationale - gateway/tests/test_soc_contributors.py
+- [[Constraint check paused (owner-initiated) and lockdown_level         (auto-esca]] - rationale - gateway/tests/test_soc_contributors.py
+- [[SCRUM-203 the app-wide instance on app_state.progressive_lockdown wins.]] - rationale - gateway/tests/test_soc_contributors.py
+- [[TestLockdownLevelWiring]] - code - gateway/tests/test_soc_contributors.py
+- [[TestPausedFieldWiring]] - code - gateway/tests/test_soc_contributors.py
+- [[_FakeRBAC_1]] - code - gateway/tests/test_soc_contributors.py
+- [[_load_paused_ids must never crash record-building if the persisted         store]] - rationale - gateway/tests/test_soc_contributors.py
+- [[paused feature ContributorRecord.paused reflects the persisted paused set.]] - rationale - gateway/tests/test_soc_contributors.py
+- [[test_soc_contributors.py]] - code - gateway/tests/test_soc_contributors.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 12 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 8 edges to [[_COMMUNITY_.mcp.json]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[TestTamperDetection]] - degree 8, connects to 1 community
+- [[_FakeRBAC_1]] - degree 15, connects to 3 communities
+- [[TestLockdownLevelWiring]] - degree 10, connects to 3 communities
+- [[TestPausedFieldWiring]] - degree 10, connects to 3 communities
+- [[.test_build_record_prefers_app_wide_progressive_lockdown()]] - degree 5, connects to 2 communities
+- [[.test_paused_is_independent_of_lockdown_level()]] - degree 5, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "Crash Recovery"
+community: "GSDE&G Skills Reference Guide"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Crash_Recovery
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # test_soc_services_coverage.py
@@ -33,4 +33,4 @@ tags:
 - [[_patch_http_connection()]] - `contains` [EXTRACTED]
 - [[_patch_open()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Crash_Recovery
+#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

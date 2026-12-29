@@ -1,27 +1,19 @@
 ---
 type: community
-members: 80
+members: 60
 ---
 
 # Release Notes - AgentShroud v0.9.0
 
-**Members:** 80 nodes
+**Members:** 60 nodes
 
 ## Members
 - [[.__call__()_3]] - code - gateway/tests/test_citation_verifier.py
 - [[.__init__()_74]] - code - gateway/security/citation_verifier.py
-- [[.__init__()_100]] - code - gateway/security/intel_report.py
 - [[.__init__()_153]] - code - gateway/tests/test_citation_verifier.py
-- [[._compute_content_hash()]] - code - gateway/security/intel_report.py
-- [[._load_latest_file()]] - code - gateway/security/intel_report.py
 - [[._verifier()]] - code - gateway/tests/test_citation_verifier.py
 - [[._verifier()_1]] - code - gateway/tests/test_citation_verifier.py
 - [[._verify_url()]] - code - gateway/security/citation_verifier.py
-- [[.load_all()_1]] - code - gateway/security/intel_report.py
-- [[.load_latest()]] - code - gateway/security/intel_report.py
-- [[.report_id_not_empty()]] - code - gateway/security/intel_report.py
-- [[.save()_1]] - code - gateway/security/intel_report.py
-- [[.source_not_empty()]] - code - gateway/security/intel_report.py
 - [[.test_allowlisted_live_source_kept()]] - code - gateway/tests/test_citation_verifier.py
 - [[.test_dropped_count_is_tamper_evident()]] - code - gateway/tests/test_citation_verifier.py
 - [[.test_generated_at_is_preserved()]] - code - gateway/tests/test_citation_verifier.py
@@ -42,50 +34,38 @@ members: 80
 - [[.test_unreachable_source_dropped()]] - code - gateway/tests/test_citation_verifier.py
 - [[.test_verified_report_persists_with_intact_hashchain()]] - code - gateway/tests/test_citation_verifier.py
 - [[.test_wildcard_allowlist_match_kept()]] - code - gateway/tests/test_citation_verifier.py
-- [[.verify_chain()_2]] - code - gateway/security/intel_report.py
 - [[.verify_entry()]] - code - gateway/security/citation_verifier.py
-- [[.verify_integrity()]] - code - gateway/security/intel_report.py
 - [[.verify_report()]] - code - gateway/security/citation_verifier.py
+- [[A draft competitive-intel report submitted for citation verification.]] - rationale - gateway/web/api.py
 - [[A verified source backing a competitor claim.      A Citation is only created by]] - rationale - gateway/security/intel_report.py
 - [[An unverified competitor claim submitted for citation checking.]] - rationale - gateway/security/citation_verifier.py
+- [[Build a CitationVerifier wired to the production (httpx) fetcher.      Isolated]] - rationale - gateway/web/api.py
 - [[Citation]] - code - gateway/security/citation_verifier.py
 - [[Citation_1]] - code - gateway/security/intel_report.py
 - [[CitationVerifier]] - code - gateway/security/citation_verifier.py
 - [[CompetitiveIntelReport]] - code - gateway/security/citation_verifier.py
-- [[CompetitiveIntelReport_1]] - code - gateway/security/intel_report.py
 - [[CompetitorEntry]] - code - gateway/security/citation_verifier.py
-- [[Compute SHA-256 over the canonical content fields of a report.      Fields inclu]] - rationale - gateway/security/intel_report.py
-- [[Derive content_hash from the canonical content fields.          Only computed wh]] - rationale - gateway/security/intel_report.py
 - [[Deterministic fetcher maps url - (status, sha_or_None). Records calls.]] - rationale - gateway/tests/test_citation_verifier.py
 - [[DraftEntry]] - code - gateway/security/citation_verifier.py
 - [[FetchOutcome_1]] - code - gateway/tests/test_citation_verifier.py
 - [[Fetcher]] - code - gateway/security/citation_verifier.py
 - [[HTTPAuthorizationCredentials_1]] - code - gateway/web/api.py
 - [[IntelDraftEntry]] - code - gateway/web/api.py
-- [[IntelReportStore]] - code - gateway/security/intel_report.py
-- [[Load all reports in chronological order (oldest first).]] - rationale - gateway/security/intel_report.py
-- [[Load the most recently saved report.          Args             verify If True,]] - rationale - gateway/security/intel_report.py
+- [[IntelDraftRequest]] - code - gateway/web/api.py
 - [[One unverified competitor claim + its candidate source URLs.]] - rationale - gateway/web/api.py
-- [[Path_17]] - code - gateway/security/intel_report.py
-- [[Persist report to the store, linking it to the previous report.          Sets]] - rationale - gateway/security/intel_report.py
-- [[Persistent store for competitive intelligence reports.      Each report is saved]] - rationale - gateway/security/intel_report.py
 - [[Re-fetch url and return a Citation iff it is allowlisted + live.          SSRF]] - rationale - gateway/security/citation_verifier.py
 - [[Require valid Bearer token for all management endpoints.]] - rationale - gateway/web/api.py
-- [[Return True iff the stored content_hash matches recomputation.]] - rationale - gateway/security/intel_report.py
 - [[Return a CompetitorEntry with only its valid citations, or None.          None m]] - rationale - gateway/security/citation_verifier.py
-- [[Return the most recent JSON file in the store, or None.]] - rationale - gateway/security/intel_report.py
-- [[Schema for a Hermes-generated competitive intelligence report.      The ``conten]] - rationale - gateway/security/intel_report.py
 - [[TestFetchOutcome]] - code - gateway/tests/test_citation_verifier.py
 - [[TestVerifyEntry]] - code - gateway/tests/test_citation_verifier.py
 - [[TestVerifyReport]] - code - gateway/tests/test_citation_verifier.py
 - [[Verifies competitor claims against re-fetched, allowlisted sources.]] - rationale - gateway/security/citation_verifier.py
+- [[Verify and persist a draft competitive-intel report (SCRUM-75).      Each draft]] - rationale - gateway/web/api.py
 - [[Verify every draft claim; return a report of only verified claims.          Clai]] - rationale - gateway/security/citation_verifier.py
-- [[Walk the entire report chain and verify hash linkage.          Returns]] - rationale - gateway/security/intel_report.py
 - [[_FakeFetcher]] - code - gateway/tests/test_citation_verifier.py
-- [[_compute_hash()]] - code - gateway/security/intel_report.py
-- [[citation_verifier.py]] - code - gateway/security/citation_verifier.py
-- [[intel_report.py]] - code - gateway/security/intel_report.py
+- [[_intel_verifier()]] - code - gateway/web/api.py
 - [[require_auth()_1]] - code - gateway/web/api.py
+- [[submit_competitive_intel()]] - code - gateway/web/api.py
 - [[test_citation_verifier.py]] - code - gateway/tests/test_citation_verifier.py
 - [[test_default_allowlist_uses_permanent_egress_domains()]] - code - gateway/tests/test_citation_verifier.py
 
@@ -97,19 +77,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
-- 23 edges to [[_COMMUNITY_ServiceManager]]
-- 21 edges to [[_COMMUNITY_test_playback_state.c]]
-- 11 edges to [[_COMMUNITY_Community 1996]]
-- 3 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
-- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 1 edge to [[_COMMUNITY_TestOutboundClassifierHelpers]]
-- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
-- 1 edge to [[_COMMUNITY_TrustManager]]
+- 29 edges to [[_COMMUNITY_test_playback_state.c]]
+- 20 edges to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
+- 16 edges to [[_COMMUNITY_ServiceManager]]
+- 6 edges to [[_COMMUNITY_Community 1996]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_Community 1406]]
+- 1 edge to [[_COMMUNITY_test_dashboard.py]]
+- 1 edge to [[_COMMUNITY__wrap_response()]]
+- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
+- [[DraftEntry]] - degree 43, connects to 5 communities
+- [[CitationVerifier]] - degree 39, connects to 5 communities
 - [[require_auth()_1]] - degree 8, connects to 5 communities
-- [[DraftEntry]] - degree 43, connects to 4 communities
-- [[CitationVerifier]] - degree 39, connects to 4 communities
-- [[IntelReportStore]] - degree 34, connects to 4 communities
-- [[CompetitiveIntelReport_1]] - degree 31, connects to 3 communities
+- [[Citation_1]] - degree 10, connects to 3 communities
+- [[IntelDraftRequest]] - degree 7, connects to 3 communities

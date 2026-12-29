@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "main.rs"
+community: "SecurityConfig"
 location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/SecurityConfig
 ---
 
 # OAuthClientInformationFull
@@ -24,4 +24,4 @@ tags:
 - [[test_register_and_authorize_errors_map_to_oauth_codes()]] - `calls` [INFERRED]
 - [[test_token_errors_and_foreign_resource()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/SecurityConfig

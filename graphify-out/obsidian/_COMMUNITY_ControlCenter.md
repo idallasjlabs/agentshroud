@@ -58,7 +58,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 2069]]
 - 2 edges to [[_COMMUNITY_ADR-006 Multi-Runtime Container Support]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
 - 1 edge to [[_COMMUNITY_.scan()]]
 - 1 edge to [[_COMMUNITY_.agentsskillsi-incident-responseSKILL]]
 - 1 edge to [[_COMMUNITY_Step-by-Step Installation]]

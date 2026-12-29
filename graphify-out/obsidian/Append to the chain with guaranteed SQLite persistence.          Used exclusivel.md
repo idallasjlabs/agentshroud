@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "rationale"
-community: "AgentShroud Security Architecture"
+community: "Quick Reference Commands"
 location: "L202"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Architecture
+  - community/Quick_Reference_Commands
 ---
 
 # Append to the chain with guaranteed SQLite persistence.          Used exclusivel
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.append_block()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Architecture
+#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands

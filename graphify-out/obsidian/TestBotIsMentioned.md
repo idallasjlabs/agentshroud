@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "test_dashboard.py"
+community: "AgentShroud Security Policy - Final Decision"
 location: "L8855"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboardpy
+  - community/AgentShroud_Security_Policy_-_Final_Decision
 ---
 
 # TestBotIsMentioned
@@ -26,4 +26,4 @@ tags:
 - [[Unit tests for TelegramAPIProxy._bot_is_mentioned().]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboardpy
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Security_Policy_-_Final_Decision

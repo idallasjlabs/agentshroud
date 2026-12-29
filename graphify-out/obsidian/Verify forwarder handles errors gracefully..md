@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "rationale"
-community: "auto_remediate_cves.py"
+community: "CollaboratorActivityTracker"
 location: "L524"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/auto_remediate_cvespy
+  - community/CollaboratorActivityTracker
 ---
 
 # Verify forwarder handles errors gracefully.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_forwarder_error_handling()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/auto_remediate_cvespy
+#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "rationale"
-community: "graphify reference: extra exports and benchmark"
+community: "TestProcScans"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/graphify_reference_extra_exports_and_benchmark
+  - community/TestProcScans
 ---
 
 # Load all pending (non-expired, non-decided) items.          Items whose expires_
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.load_pending()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark
+#graphify/rationale #graphify/EXTRACTED #community/TestProcScans

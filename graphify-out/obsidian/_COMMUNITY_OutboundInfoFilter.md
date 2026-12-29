@@ -1,17 +1,18 @@
 ---
 type: community
-members: 43
+members: 47
 ---
 
 # OutboundInfoFilter
 
-**Members:** 43 nodes
+**Members:** 47 nodes
 
 ## Members
 - [[._build_timeout_fallback_response()]] - code - gateway/proxy/llm_proxy.py
 - [[._emit_failover_notice()]] - code - gateway/proxy/llm_proxy.py
 - [[._enforce_tool_acl()]] - code - gateway/proxy/llm_proxy.py
 - [[._failover_request()]] - code - gateway/proxy/llm_proxy.py
+- [[._flatten_fieldflare_schema()]] - code - gateway/proxy/llm_proxy.py
 - [[._forward_request()]] - code - gateway/proxy/llm_proxy.py
 - [[._get_local_model()]] - code - gateway/proxy/llm_proxy.py
 - [[._get_local_secondary_model()]] - code - gateway/proxy/llm_proxy.py
@@ -21,6 +22,7 @@ members: 43
 - [[._local_backend_unavailable_response()]] - code - gateway/proxy/llm_proxy.py
 - [[._local_failover_base()]] - code - gateway/proxy/llm_proxy.py
 - [[._local_secondary_failover_request()]] - code - gateway/proxy/llm_proxy.py
+- [[._merge_object_schemas()]] - code - gateway/proxy/llm_proxy.py
 - [[._normalize_local_model()]] - code - gateway/proxy/llm_proxy.py
 - [[._record_failover_event()]] - code - gateway/proxy/llm_proxy.py
 - [[._scan_inbound()]] - code - gateway/proxy/llm_proxy.py
@@ -46,11 +48,13 @@ members: 43
 - [[Resolve the local backend for failover dispatch via LOCAL_MODEL_ROUTES.]] - rationale - gateway/proxy/llm_proxy.py
 - [[Return True if the response indicates a local-model OOM or backend_unavailable.]] - rationale - gateway/proxy/llm_proxy.py
 - [[Return the bare secondary local model name, or None if not configured.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Rewrite a tool-parameter JSON schema into the subset Fieldflare's         Gemma]] - rationale - gateway/proxy/llm_proxy.py
 - [[Scan Anthropic tool_use blocks; replace denied tools with a text error block.]] - rationale - gateway/proxy/llm_proxy.py
 - [[Scan inbound user message text for PII and injection.]] - rationale - gateway/proxy/llm_proxy.py
 - [[Scan request data for PII and injection across different provider formats.]] - rationale - gateway/proxy/llm_proxy.py
 - [[Send a single Telegram notice per cooldown window when failover activates.]] - rationale - gateway/proxy/llm_proxy.py
 - [[True for connection-level failures (refused  unreachable  reset).          Unw]] - rationale - gateway/proxy/llm_proxy.py
+- [[Union several object schemas into one (see _flatten_fieldflare_schema).]] - rationale - gateway/proxy/llm_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,11 +64,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_WebProxyConfig]]
+- 24 edges to [[_COMMUNITY_WebProxyConfig]]
 - 6 edges to [[_COMMUNITY__call_agent_stream()]]
 - 5 edges to [[_COMMUNITY_ProgressiveLockdown]]
 - 3 edges to [[_COMMUNITY_PHASE 4 CLEANUP & v0.4.0 RELEASE]]
-- 1 edge to [[_COMMUNITY_Test Augmentation Specialist]]
 - 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower — Execution Summ]]
 - 1 edge to [[_COMMUNITY_detect_runtime()]]
 - 1 edge to [[_COMMUNITY_DELIVERABLE 1 — Domain-by-Domain Assessment]]
@@ -74,4 +77,4 @@ SORT file.name ASC
 - [[._failover_request()]] - degree 13, connects to 3 communities
 - [[._local_secondary_failover_request()]] - degree 9, connects to 2 communities
 - [[.proxy_messages_streaming()]] - degree 9, connects to 2 communities
-- [[._strip_fieldflare_unsupported_fields()]] - degree 5, connects to 2 communities
+- [[._local_backend_headers()]] - degree 6, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "TestNewPatternsV080"
+community: "Canvas Skill"
 location: "L25"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestNewPatternsV080
+  - community/Canvas_Skill
 ---
 
 # EgressChannel
@@ -33,4 +33,4 @@ tags:
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestNewPatternsV080
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

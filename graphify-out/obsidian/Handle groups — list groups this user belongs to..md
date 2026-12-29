@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "scanner_integration.py"
+community: "DNSBlocklist"
 location: "L7957"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/DNSBlocklist
 ---
 
 # Handle /groups — list groups this user belongs to.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._handle_groups_command()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

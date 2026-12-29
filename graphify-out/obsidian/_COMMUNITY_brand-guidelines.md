@@ -37,15 +37,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 3 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 2 edges to [[_COMMUNITY_Community 1406]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_URLAnalyzer]]
 - 1 edge to [[_COMMUNITY_test_security_integration.py]]
-- 1 edge to [[_COMMUNITY_Community 1406]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[TestObservatoryMode]] - degree 15, connects to 5 communities
+- [[TestObservatoryMode]] - degree 15, connects to 4 communities
 - [[.test_get_module_mode_respect_global_override()]] - degree 3, connects to 1 community
 - [[.test_security_pipeline_set_global_mode()]] - degree 3, connects to 1 community
 - [[.test_security_pipeline_set_global_mode_missing_components()]] - degree 3, connects to 1 community

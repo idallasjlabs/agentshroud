@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "RBACConfig"
+community: "lifespan.py"
 location: "L28"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/RBACConfig
+  - community/lifespanpy
 ---
 
 # TeamsConfig
@@ -21,4 +21,4 @@ tags:
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[_make_rbac()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/RBACConfig
+#graphify/code #graphify/INFERRED #community/lifespanpy

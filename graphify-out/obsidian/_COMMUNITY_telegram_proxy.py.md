@@ -34,7 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_iCloud Services]]
+- 3 edges to [[_COMMUNITY_triage-cve-mitigations.py]]
 - 1 edge to [[_COMMUNITY_TestLogSanitizer]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "StdioConnection"
+community: "Skill: Mindmap Architect (MM)"
 location: "L637"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StdioConnection
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # sync_agent_ghsa()
@@ -24,4 +24,4 @@ tags:
 - [[run_ghsa_sync()]] - `calls` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StdioConnection
+#graphify/code #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

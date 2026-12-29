@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_killswitch_monitor_behavior.py"
 type: "code"
-community: "URLAnalyzer"
+community: "test_security_integration.py"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/test_security_integrationpy
 ---
 
 # config()
@@ -15,4 +15,4 @@ tags:
 - [[KillSwitchConfig]] - `calls` [EXTRACTED]
 - [[test_killswitch_monitor_behavior.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

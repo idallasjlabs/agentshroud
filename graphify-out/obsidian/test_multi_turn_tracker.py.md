@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "code"
-community: "ConsentFramework"
+community: "is_quota_exhausted()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ConsentFramework
+  - community/is_quota_exhausted
 ---
 
 # test_multi_turn_tracker.py
@@ -17,4 +17,4 @@ tags:
 - [[mock_alert_callback()]] - `contains` [EXTRACTED]
 - [[multi_turn_tracker()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ConsentFramework
+#graphify/code #graphify/EXTRACTED #community/is_quota_exhausted

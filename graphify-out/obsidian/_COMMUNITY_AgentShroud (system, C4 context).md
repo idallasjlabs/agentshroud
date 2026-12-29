@@ -60,7 +60,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_RateLimitGuard]]
 - 2 edges to [[_COMMUNITY_A2AMessage]]
-- 1 edge to [[_COMMUNITY_StdioConnection]]
+- 1 edge to [[_COMMUNITY_BlockingPipeline]]
 
 ## Top bridge nodes
 - [[EgressTelegramNotifier]] - degree 22, connects to 2 communities

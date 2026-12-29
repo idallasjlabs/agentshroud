@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "ingest_api/main.py"
 location: "L138"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/ingest_api/mainpy
 ---
 
 # SCLCaller
@@ -60,4 +60,4 @@ tags:
 - [[auth.py_1]] - `contains` [EXTRACTED]
 - [[get_caller()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/INFERRED #community/ingest_api/mainpy

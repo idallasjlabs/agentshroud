@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "rationale"
-community: "hermes/workspace/jira_dev_ticket.py"
+community: "A2AMethod"
 location: "L244"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/hermes/workspace/jira_dev_ticketpy
+  - community/A2AMethod
 ---
 
 # Enforce retention policy for daily notes.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.enforce_daily_notes_retention()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy
+#graphify/rationale #graphify/EXTRACTED #community/A2AMethod

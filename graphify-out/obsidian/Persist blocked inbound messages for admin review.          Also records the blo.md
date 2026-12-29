@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "system-requirements.md"
+community: "DNSBlocklist"
 location: "L6930"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/system-requirementsmd
+  - community/DNSBlocklist
 ---
 
 # Persist blocked inbound messages for admin review.          Also records the blo
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._quarantine_blocked_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/system-requirementsmd
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

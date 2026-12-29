@@ -1,25 +1,30 @@
 ---
 type: community
-members: 12
+members: 17
 ---
 
 # 10. Troubleshooting
 
-**Members:** 12 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[._mock_app_state_with_registry()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_empty_registry_fails_closed()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_unknown_token_rejected()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_valid_hermes_token_accepted()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_valid_openclaw_token_accepted()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[A request bearing the Hermes token resolves to 'hermes' bot_id.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[A request bearing the OpenClaw token resolves to 'openclaw' bot_id.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[An unregistered token must not be matched — fail-closed.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[If no tokens are registered, any token must be rejected.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Integration tests for the telegram-api{path} route with multi-bot registry.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[TestTelegramProxyRouteMultiBot]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[test_telegram_proxy_multibot.py]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.forward()_3]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[A plain default-deny (unknownunlisted peer) is a routing decision, not     evid]] - rationale - gateway/tests/test_a2a_trust_scoring.py
+- [[TrustManager_2]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[Unambiguous malicious intent — immediate demotion, not a slow decay.]] - rationale - gateway/tests/test_a2a_trust_scoring.py
+- [[_StubForwarder_1]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[_jsonrpc()_2]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[test_a2a_ssrf_callback_is_a_severe_violation_by_default()]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[test_a2a_ssrf_callback_penalty_matches_malicious_intent_tier()]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[test_a2a_task_ownership_violation_has_a_configured_penalty_heavier_than_generic_policy()]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[test_a2a_trust_scoring.py]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[test_a2a_violation_types_exist()]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[test_generic_denial_does_not_record_a2a_specific_violation_types()]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[test_proxy_without_trust_manager_does_not_raise()]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[test_task_ownership_violation_records_a2a_violation_type()]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[trust_manager is an optional dependency — a proxy built without one     (e.g. be]] - rationale - gateway/tests/test_a2a_trust_scoring.py
+- [[trust_manager()_1]] - code - gateway/tests/test_a2a_trust_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_TestOpenAPIContract]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_3. AWS API MCP Authentication Reset]]
-- 1 edge to [[_COMMUNITY_skill.json]]
-- 1 edge to [[_COMMUNITY_Kill Switch]]
+- 10 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 8 edges to [[_COMMUNITY_AgentShroud™ README]]
+- 6 edges to [[_COMMUNITY_Community 1608]]
 
 ## Top bridge nodes
-- [[test_telegram_proxy_multibot.py]] - degree 5, connects to 4 communities
-- [[TestTelegramProxyRouteMultiBot]] - degree 9, connects to 2 communities
+- [[_StubForwarder_1]] - degree 12, connects to 3 communities
+- [[TrustManager_2]] - degree 10, connects to 3 communities
+- [[test_generic_denial_does_not_record_a2a_specific_violation_types()]] - degree 7, connects to 2 communities
+- [[test_task_ownership_violation_records_a2a_violation_type()]] - degree 6, connects to 2 communities
+- [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - degree 6, connects to 2 communities

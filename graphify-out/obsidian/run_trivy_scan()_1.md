@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trivy_report.py"
 type: "code"
-community: "Step-by-Step Installation"
+community: "Kill Switch"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Step-by-Step_Installation
+  - community/Kill_Switch
 ---
 
 # run_trivy_scan()
@@ -27,4 +27,4 @@ tags:
 - [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
 - [[trivy_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Step-by-Step_Installation
+#graphify/code #graphify/EXTRACTED #community/Kill_Switch

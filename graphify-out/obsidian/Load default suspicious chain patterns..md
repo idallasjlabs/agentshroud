@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "_stub_client()"
+community: "TelegramAPIProxy"
 location: "L206"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_stub_client
+  - community/TelegramAPIProxy
 ---
 
 # Load default suspicious chain patterns.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._load_default_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_stub_client
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

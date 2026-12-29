@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "Seccomp Profiles"
+community: "Community 648"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Seccomp_Profiles
+  - community/Community_648
 ---
 
 # TestSerialization
@@ -19,4 +19,4 @@ tags:
 - [[.test_string_literals_match_black_quote_preference()]] - `method` [EXTRACTED]
 - [[test_sync_cve_registry_ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Seccomp_Profiles
+#graphify/code #graphify/EXTRACTED #community/Community_648

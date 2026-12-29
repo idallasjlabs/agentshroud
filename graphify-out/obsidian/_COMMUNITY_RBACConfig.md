@@ -1,83 +1,70 @@
 ---
 type: community
-members: 70
+members: 57
 ---
 
 # RBACConfig
 
-**Members:** 70 nodes
+**Members:** 57 nodes
 
 ## Members
-- [[.__init__()_133]] - code - gateway/security/tool_acl.py
-- [[.effective_admin()]] - code - gateway/security/tool_acl.py
-- [[.effective_collaborator_allowed()]] - code - gateway/security/tool_acl.py
-- [[.effective_private()]] - code - gateway/security/tool_acl.py
-- [[.test_admin_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_admin_can_use_admin_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_admin_can_use_collaborator_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_admin_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_admin_denied_tools_contains_private()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_applies_to_any_agent_not_just_openclaw()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_collaborator_allowed_tools_does_not_include_private()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_collaborator_blocked_from_admin_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_collaborator_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_collaborator_can_use_allowed_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_collaborator_can_use_unknown_tool_when_not_denied()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_collaborator_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_collaborator_denied_tools_includes_admin_and_private()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_collaborator_denied_unknown_by_default()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_denial_is_counted_for_soc_correlation()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_group_allowlist_grants_extra_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_no_rbac_allows_read()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_no_rbac_defaults_to_viewer()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_non_owner_over_unverified_origin_is_unchanged()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_allowed_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_can_use_admin_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_can_use_any_unknown_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_can_use_private_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_claim_over_unverified_origin_is_refused_elevation()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_denied_tools_is_empty()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_owner_over_verified_origin_keeps_full_authority()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_private_and_admin_do_not_overlap()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_private_and_admin_do_not_overlap_with_collab_allowed()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_private_tool_still_blocked_even_when_deny_unknown_false()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_project_allowed_tools_grant_access()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_terminal_in_private_tools()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_terminal_tool_in_private_tools()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_terminal_tool_not_in_collab_allowed()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_unknown_origin_defaults_to_unverified()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_unverified_origin_still_allows_public_tools()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_viewer_blocked_from_admin_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_viewer_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[.test_viewer_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[A non-owner gains nothing and loses nothing from origin checking.]] - rationale - gateway/tests/test_tool_acl.py
-- [[AgentShroud-side mitigation for the 'channel skips the check' CVE class.      Up]] - rationale - gateway/tests/test_tool_acl.py
-- [[Fail closed an origin nobody vouched for is not trusted.          A caller that]] - rationale - gateway/tests/test_tool_acl.py
-- [[Per-tool call rate limit configuration.]] - rationale - gateway/security/tool_acl.py
-- [[Policy configuration for tool ACL enforcement.      Loaded from agentshroud.yaml]] - rationale - gateway/security/tool_acl.py
-- [[Refusing ELEVATION is not the same as blanket denial — an unverified         ori]] - rationale - gateway/tests/test_tool_acl.py
-- [[TeamsConfig_2]] - code - gateway/tests/test_tool_acl.py
-- [[TestAdminAccess]] - code - gateway/tests/test_tool_acl.py
-- [[TestCVE2026_9367TerminalToolDenied]] - code - gateway/tests/test_tool_acl.py
-- [[TestClassificationSets]] - code - gateway/tests/test_tool_acl.py
-- [[TestCollaboratorAccess]] - code - gateway/tests/test_tool_acl.py
-- [[TestDenyUnknownFalse]] - code - gateway/tests/test_tool_acl.py
-- [[TestGroupToolAllowlist]] - code - gateway/tests/test_tool_acl.py
-- [[TestNoRBACConfig]] - code - gateway/tests/test_tool_acl.py
-- [[TestOriginAwareAuthorization]] - code - gateway/tests/test_tool_acl.py
-- [[TestOwnerAccess]] - code - gateway/tests/test_tool_acl.py
-- [[TestViewerAccess]] - code - gateway/tests/test_tool_acl.py
-- [[The control is agent-agnostic by construction it takes an origin and         an]] - rationale - gateway/tests/test_tool_acl.py
-- [[The core of the CVE class a side channel claiming to be the owner.          ter]] - rationale - gateway/tests/test_tool_acl.py
-- [[The legitimate path must not regress.]] - rationale - gateway/tests/test_tool_acl.py
-- [[ToolACLConfig]] - code - gateway/security/tool_acl.py
-- [[ToolRateLimit]] - code - gateway/security/tool_acl.py
-- [[_make_rbac()_1]] - code - gateway/tests/test_tool_acl.py
-- [[enforcer()_3]] - code - gateway/tests/test_tool_acl.py
-- [[rbac()_6]] - code - gateway/tests/test_tool_acl.py
-- [[terminal_tool must be in PRIVATE_TOOLS and blocked for non-owner principals.]] - rationale - gateway/tests/test_tool_acl.py
-- [[test_tool_acl.py]] - code - gateway/tests/test_tool_acl.py
-- [[tool_acl.py]] - code - gateway/security/tool_acl.py
+- [[NOTE api.telegram.org is intentionally NOT listed here.  The bot is]] - rationale - gateway/proxy/http_proxy.py
+- [[.__init__()_223]] - code - gateway/tests/test_web_proxy_security.py
+- [[.__init__()_224]] - code - gateway/tests/test_web_proxy_security.py
+- [[.__init__()_225]] - code - gateway/tests/test_web_proxy_security.py
+- [[._audit()_1]] - code - gateway/proxy/web_proxy.py
+- [[.check()_1]] - code - gateway/proxy/web_proxy.py
+- [[.check_request()]] - code - gateway/proxy/web_proxy.py
+- [[.flagged()_2]] - code - gateway/proxy/web_proxy.py
+- [[.get_stats()_10]] - code - gateway/proxy/web_proxy.py
+- [[.scan_response()]] - code - gateway/proxy/web_proxy.py
+- [[.setUp()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_browser_security_blocks_high_risk_urls()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_browser_security_flags_medium_risk_urls()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_browser_security_skips_non_browser_user_agents()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_dns_filter_blocks_suspicious_domains()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_dns_filter_flags_but_allows_questionable_domains()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_egress_monitor_logs_responses()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_graceful_degradation_browser_security_error()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_graceful_degradation_dns_error()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_graceful_degradation_egress_error()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_multiple_security_modules_integration()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_oauth_security_error_handling()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_oauth_security_flags_auth_headers()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.to_dict()_2]] - code - gateway/proxy/web_proxy.py
+- [[Any_33]] - code - gateway/proxy/web_proxy.py
+- [[Check an outbound HTTP request before it's sent.          This is the pre-flight]] - rationale - gateway/proxy/web_proxy.py
+- [[Check if request is within rate limit. Returns True if allowed.]] - rationale - gateway/proxy/web_proxy.py
+- [[Get proxy statistics._1]] - rationale - gateway/proxy/web_proxy.py
+- [[MockDNSVerdict]] - code - gateway/tests/test_web_proxy_security.py
+- [[MockEgressChannel]] - code - gateway/tests/test_web_proxy_security.py
+- [[MockEgressEvent]] - code - gateway/tests/test_web_proxy_security.py
+- [[MockThreatLevel]] - code - gateway/tests/test_web_proxy_security.py
+- [[MockURLResult]] - code - gateway/tests/test_web_proxy_security.py
+- [[ProxyAction]] - code - gateway/proxy/web_proxy.py
+- [[Record an audit entry in the hash chain.]] - rationale - gateway/proxy/web_proxy.py
+- [[Result of proxying a web request.]] - rationale - gateway/proxy/web_proxy.py
+- [[Scan a response body for prompt injection, PII, and hidden content.          Thi]] - rationale - gateway/proxy/web_proxy.py
+- [[Set up test fixtures._4]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that DNS filter blocks suspicious domains.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that DNS filter errors cause fail-closed behavior.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that DNS filter flags questionable domains but allows them through.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that OAuth security errors don't block requests.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that OAuth security flags requests with authorization headers.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that browser security blocks high-risk URLs for browser user agents.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that browser security checks are skipped for non-browser user agents.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that browser security errors cause fail-closed behavior.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that browser security flags medium-risk URLs.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that egress monitor logs all outbound connections.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that egress monitoring errors don't break response processing.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that multiple security modules work together correctly.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[Test that security modules are properly integrated into web proxy.]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[TestWebProxySecurityIntegration]] - code - gateway/tests/test_web_proxy_security.py
+- [[WebProxyResult]] - code - gateway/proxy/web_proxy.py
+- [[http_proxy.py]] - code - gateway/proxy/http_proxy.py
+- [[test_web_proxy_security.py]] - code - gateway/tests/test_web_proxy_security.py
+- [[web_config.py]] - code - gateway/proxy/web_config.py
+- [[web_proxy.py]] - code - gateway/proxy/web_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,16 +74,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_lifespan.py]]
-- 20 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 11 edges to [[_COMMUNITY_ResourceGuard]]
-- 9 edges to [[_COMMUNITY_setup-https-proxy.js]]
-- 2 edges to [[_COMMUNITY_SOCWebSocketHandler]]
-- 1 edge to [[_COMMUNITY_Applies to Claude Code (primary) · Gemini CLI (]]
+- 35 edges to [[_COMMUNITY_EgressPolicy]]
+- 8 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 3 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 3 edges to [[_COMMUNITY_EgressAction]]
+- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 1 edge to [[_COMMUNITY_FetchOutcome]]
+- 1 edge to [[_COMMUNITY_EgressFilter]]
+- 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
+- 1 edge to [[_COMMUNITY_PWA Icon 192x192 (AgentShroud logo mark)]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_AlertTelegramRelay]]
+- 1 edge to [[_COMMUNITY_TestNewPatternsV080]]
+- 1 edge to [[_COMMUNITY_sunday-upgrade-apply.sh]]
+- 1 edge to [[_COMMUNITY_ReportStore]]
 
 ## Top bridge nodes
-- [[ToolACLConfig]] - degree 35, connects to 4 communities
-- [[TestCVE2026_9367TerminalToolDenied]] - degree 14, connects to 3 communities
-- [[TestOriginAwareAuthorization]] - degree 14, connects to 3 communities
-- [[TestCollaboratorAccess]] - degree 12, connects to 3 communities
-- [[TestOwnerAccess]] - degree 10, connects to 3 communities
+- [[web_proxy.py]] - degree 14, connects to 7 communities
+- [[ProxyAction]] - degree 29, connects to 5 communities
+- [[WebProxyResult]] - degree 15, connects to 3 communities
+- [[http_proxy.py]] - degree 7, connects to 3 communities
+- [[Any_33]] - degree 6, connects to 3 communities

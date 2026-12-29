@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "Crash Recovery"
+community: "GSDE&G Skills Reference Guide"
 location: "L500"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Crash_Recovery
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # TestKnownServices
@@ -18,4 +18,4 @@ tags:
 - [[_known_services() must resolve each bot's real container name — not a     hardco]] - `rationale_for` [EXTRACTED]
 - [[test_soc_services_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Crash_Recovery
+#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

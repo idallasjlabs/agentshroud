@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "migrate-cve-registry-ghsa.py"
+community: "Community 629"
 location: "L442"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/Community_629
 ---
 
 # Preamble contains a security notice keyword.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_reanchor_contains_security_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/rationale #graphify/EXTRACTED #community/Community_629

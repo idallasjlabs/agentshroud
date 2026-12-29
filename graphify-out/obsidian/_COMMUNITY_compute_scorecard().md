@@ -36,7 +36,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
 - 2 edges to [[_COMMUNITY_MiddlewareManager]]
-- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 2 edges to [[_COMMUNITY_Browser — Secure Browser Automation]]
 - 1 edge to [[_COMMUNITY_jira_weekly_review.py]]
 
 ## Top bridge nodes

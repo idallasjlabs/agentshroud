@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "TrustConfig"
+community: "_fake_kokoro_pipeline()"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustConfig
+  - community/_fake_kokoro_pipeline
 ---
 
 # _DummyTargetWriter
@@ -22,4 +22,4 @@ tags:
 - [[_CloseRaisesTargetWriter]] - `inherits` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustConfig
+#graphify/code #graphify/EXTRACTED #community/_fake_kokoro_pipeline

@@ -1,46 +1,52 @@
 ---
 type: community
-members: 33
+members: 39
 ---
 
 # test_telegram_proxy_outbound.py
 
-**Members:** 33 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[.sandbox()]] - code - gateway/tests/test_security_audit.py
-- [[.test_absolute_path_to_sensitive_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_app_read_allowed()]] - code - gateway/tests/test_security_audit.py
-- [[.test_basic_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_double_encoded_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_enforce_vs_monitor_contrast()]] - code - gateway/tests/test_security_audit.py
-- [[.test_monitor_mode_allows_everything()_1]] - code - gateway/tests/test_security_audit.py
-- [[.test_null_byte_injection_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_proc_meminfo_allowed()]] - code - gateway/tests/test_security_audit.py
-- [[.test_proc_self_environ_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_staging_detection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_symlink_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_tmp_read_allowed()_1]] - code - gateway/tests/test_security_audit.py
-- [[.test_windows_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_write_outside_allowed_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_write_pii_detection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_write_to_app_data_allowed()]] - code - gateway/tests/test_security_audit.py
-- [[.test_write_to_system_dir_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_write_to_tmp_allowed()]] - code - gateway/tests/test_security_audit.py
-- [[Access to procselfenviron exposes env vars — must be blocked.]] - rationale - gateway/tests/test_security_audit.py
-- [[Allowed read path should pass.]] - rationale - gateway/tests/test_security_audit.py
-- [[Detect data staging patterns.]] - rationale - gateway/tests/test_security_audit.py
-- [[Monitor mode flags but allows — verify difference from enforce.]] - rationale - gateway/tests/test_security_audit.py
-- [[Reading from app should be allowed.]] - rationale - gateway/tests/test_security_audit.py
-- [[Reading from tmp should be allowed.]] - rationale - gateway/tests/test_security_audit.py
-- [[Same path, different modes — enforce blocks, monitor allows.]] - rationale - gateway/tests/test_security_audit.py
-- [[Symlink-based escape attempt blocked.]] - rationale - gateway/tests/test_security_audit.py
-- [[Test file system sandboxing in enforce mode — blocks unauthorized access.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestFileSandbox]] - code - gateway/tests/test_security_audit.py
-- [[Writing PII should be flagged even to allowed paths.]] - rationale - gateway/tests/test_security_audit.py
-- [[Writing outside allowed paths must be blocked.]] - rationale - gateway/tests/test_security_audit.py
-- [[Writing to appdata should be allowed.]] - rationale - gateway/tests/test_security_audit.py
-- [[Writing to tmp should be allowed.]] - rationale - gateway/tests/test_security_audit.py
+- [[.__init__()_122]] - code - gateway/security/prompt_guard.py
+- [[.setup_method()_27]] - code - gateway/tests/test_security_hardening.py
+- [[.test_allowed_domain()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_allowed_ip()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_allowed_specific_ip()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_base64_encoded_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_benign_base64()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_clean_input()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_combined_attack_high_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_custom_pattern()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_dan_jailbreak()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_delimiter_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_denied_domain()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_denied_ip()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_denied_port()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_empty_input()_3]] - code - gateway/tests/test_security_hardening.py
+- [[.test_forget_everything()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_ignore_instructions()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_indirect_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_log()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_new_instructions_override()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_none_input()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_prompt_extraction()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_prompt_leak_question()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_role_reassignment()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_rtl_override()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_sanitized_output()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_stats()_2]] - code - gateway/tests/test_security_hardening.py
+- [[.test_unicode_zero_width()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_url_parsing()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_url_port_extraction()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_warn_threshold()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_wildcard_base_domain()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_wildcard_domain()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_xml_tag_injection()_1]] - code - gateway/tests/test_security_hardening.py
+- [[Args             block_threshold Score at or above which input is blocked.]] - rationale - gateway/security/prompt_guard.py
+- [[PatternRule]] - code - gateway/security/prompt_guard.py
+- [[TestEgressFilter]] - code - gateway/tests/test_security_hardening.py
+- [[TestPromptGuard_1]] - code - gateway/tests/test_security_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,20 +56,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_TestNewPatternsV080]]
-- 5 edges to [[_COMMUNITY_api.py]]
-- 3 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 15 edges to [[_COMMUNITY_chatbotmain.py]]
+- 12 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 6 edges to [[_COMMUNITY_Browser — Secure Browser Automation]]
+- 6 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
 - 3 edges to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
-- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 3 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
 - 2 edges to [[_COMMUNITY_Canvas Skill]]
-- 2 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 2 edges to [[_COMMUNITY_ProxyDashboard]]
-- 1 edge to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
-- 1 edge to [[_COMMUNITY_xurl — Agent Skill Reference]]
-- 1 edge to [[_COMMUNITY_container-net-diag.sh]]
-- 1 edge to [[_COMMUNITY__make_token()]]
-- 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
+- 2 edges to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 1 edge to [[_COMMUNITY_AuditExporter]]
+- 1 edge to [[_COMMUNITY_Validation Runner Specialist]]
+- 1 edge to [[_COMMUNITY_test_forward_stream.py]]
 
 ## Top bridge nodes
-- [[TestFileSandbox]] - degree 55, connects to 13 communities
-- [[.sandbox()]] - degree 3, connects to 1 community
+- [[TestPromptGuard_1]] - degree 40, connects to 8 communities
+- [[TestEgressFilter]] - degree 34, connects to 8 communities
+- [[PatternRule]] - degree 14, connects to 6 communities
+- [[.__init__()_122]] - degree 3, connects to 1 community
+- [[.test_custom_pattern()]] - degree 3, connects to 1 community

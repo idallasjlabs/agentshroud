@@ -75,7 +75,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_AgentShroud v0.7.0 Blue Team Security Audit Repo]]
 - 2 edges to [[_COMMUNITY_AgentShroud (system, C4 context)]]
 - 1 edge to [[_COMMUNITY_check_command()]]
-- 1 edge to [[_COMMUNITY_main.rs]]
+- 1 edge to [[_COMMUNITY_SecurityConfig]]
 
 ## Top bridge nodes
 - [[SCLClient]] - degree 57, connects to 4 communities

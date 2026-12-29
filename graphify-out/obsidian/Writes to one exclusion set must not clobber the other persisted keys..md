@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "Core Security Principles"
+community: "gen.py"
 location: "L733"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Core_Security_Principles
+  - community/genpy
 ---
 
 # Writes to one exclusion set must not clobber the other persisted keys.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_removed_and_paused_ids_coexist_independently()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Core_Security_Principles
+#graphify/rationale #graphify/EXTRACTED #community/genpy

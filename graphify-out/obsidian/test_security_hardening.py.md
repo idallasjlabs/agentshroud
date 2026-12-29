@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "chatbot/main.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/chatbot/mainpy
 ---
 
 # test_security_hardening.py
@@ -24,4 +24,4 @@ tags:
 - [[TestTrustManager]] - `contains` [EXTRACTED]
 - [[TestTrustManagerHardened]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

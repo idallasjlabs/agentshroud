@@ -24,8 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Seccomp Profiles]]
-- 2 edges to [[_COMMUNITY_Available MCP Servers]]
+- 4 edges to [[_COMMUNITY_check-vendor-compat.sh]]
+- 1 edge to [[_COMMUNITY_Available MCP Servers]]
+- 1 edge to [[_COMMUNITY_Community 639]]
 
 ## Top bridge nodes
 - [[.test_openclaw_and_hermes_lists_each_get_their_own_entry()]] - degree 4, connects to 2 communities

@@ -1,249 +1,507 @@
 ---
 type: community
-members: 236
+members: 494
 ---
 
 # Canvas Skill
 
-**Members:** 236 nodes
+**Members:** 494 nodes
 
 ## Members
 - [[.__init__()_29]] - code - gateway/ingest_api/middleware.py
-- [[.__init__()_58]] - code - gateway/proxy/web_proxy.py
 - [[.__init__()_67]] - code - gateway/security/approval_hardening.py
 - [[.__init__()_72]] - code - gateway/security/browser_security.py
+- [[.__init__()_77]] - code - gateway/security/consent_framework.py
+- [[.__init__()_78]] - code - gateway/security/context_guard.py
+- [[.__init__()_86]] - code - gateway/security/drift_detector.py
 - [[.__init__()_89]] - code - gateway/security/egress_monitor.py
-- [[.__init__()_109]] - code - gateway/security/memory_lifecycle.py
-- [[.__init__()_114]] - code - gateway/security/network_validator.py
-- [[.__init__()_115]] - code - gateway/security/oauth_security.py
-- [[.__init__()_132]] - code - gateway/security/subagent_monitor.py
+- [[.__init__()_92]] - code - gateway/security/env_guard.py
+- [[.__init__()_94]] - code - gateway/security/file_sandbox.py
+- [[.__init__()_110]] - code - gateway/security/metadata_guard.py
+- [[.__init__()_119]] - code - gateway/security/path_isolation.py
+- [[.__init__()_125]] - code - gateway/security/rbac.py
+- [[.__init__()_137]] - code - gateway/security/tool_result_sanitizer.py
 - [[.__init__()_138]] - code - gateway/security/tool_result_sanitizer_enhanced.py
 - [[.__init__()_140]] - code - gateway/security/xml_leak_filter.py
-- [[.__post_init__()_6]] - code - gateway/security/memory_lifecycle.py
 - [[._analyze_request_for_rbac()]] - code - gateway/ingest_api/middleware.py
+- [[._build_permission_matrix()]] - code - gateway/security/rbac.py
+- [[._build_tool_permissions()]] - code - gateway/security/rbac.py
 - [[._check_cross_session_access()]] - code - gateway/ingest_api/middleware.py
 - [[._check_rbac_permissions()]] - code - gateway/ingest_api/middleware.py
-- [[._domain_matches_pattern()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[._close_middleware_after()]] - code - gateway/tests/test_tool_result_pii.py
+- [[._critical_guard_failure()]] - code - gateway/ingest_api/middleware.py
 - [[._enforce_session_isolation()]] - code - gateway/ingest_api/middleware.py
-- [[._extract_code_blocks()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[._ensure_base_directory()]] - code - gateway/security/path_isolation.py
+- [[._extract_file_paths()]] - code - gateway/ingest_api/middleware.py
 - [[._extract_user_id()]] - code - gateway/ingest_api/middleware.py
-- [[._is_domain_allowed()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[._init_db()_1]] - code - gateway/security/drift_detector.py
 - [[._is_internal_link()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[._is_owner()]] - code - gateway/ingest_api/middleware.py
+- [[._is_path_allowed_for_user()]] - code - gateway/ingest_api/middleware.py
 - [[._is_tool_call_request()]] - code - gateway/ingest_api/middleware.py
 - [[._record_guard_init_failure()]] - code - gateway/ingest_api/middleware.py
-- [[._restore_code_blocks()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[._save_write_windows()]] - code - gateway/security/memory_integrity.py
 - [[._url_has_blocked_patterns()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[.analyze_content()]] - code - gateway/security/browser_security.py
-- [[.analyze_screenshot()]] - code - gateway/security/browser_security.py
+- [[.acknowledge_alert()]] - code - gateway/security/drift_detector.py
+- [[.add_to_blacklist()]] - code - gateway/security/consent_framework.py
+- [[.add_to_whitelist()]] - code - gateway/security/consent_framework.py
 - [[.approve_pending_call()]] - code - gateway/security/tool_chain_analyzer.py
-- [[.check_state_reuse()]] - code - gateway/security/oauth_security.py
+- [[.can_user_access_session()]] - code - gateway/security/session_manager.py
+- [[.check_anomalies()]] - code - gateway/security/egress_monitor.py
+- [[.check_oversized_headers()]] - code - gateway/security/metadata_guard.py
+- [[.check_tool_permission()_1]] - code - gateway/security/rbac.py
 - [[.cleanup_expired_canaries()]] - code - gateway/security/output_canary.py
-- [[.create_consent_cookie()]] - code - gateway/security/oauth_security.py
+- [[.cleanup_seen()]] - code - gateway/security/alert_dispatcher.py
+- [[.clear_detected_leakages()]] - code - gateway/security/env_guard.py
+- [[.close()_5]] - code - gateway/ingest_api/middleware.py
+- [[.close()_9]] - code - gateway/security/drift_detector.py
+- [[.daily_summary()]] - code - gateway/security/egress_monitor.py
+- [[.default_config()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.filter_function_calls_only()]] - code - gateway/security/xml_leak_filter.py
-- [[.get_recent_threats()]] - code - gateway/security/memory_lifecycle.py
+- [[.filter_outbound_response()]] - code - gateway/ingest_api/middleware.py
+- [[.get_active_users()]] - code - gateway/security/path_isolation.py
+- [[.get_alert_dispatcher()]] - code - gateway/ingest_api/middleware.py
+- [[.get_alerts()]] - code - gateway/security/drift_detector.py
+- [[.get_blacklist()]] - code - gateway/security/consent_framework.py
+- [[.get_dns_filter()]] - code - gateway/ingest_api/middleware.py
+- [[.get_drift_detector()]] - code - gateway/ingest_api/middleware.py
+- [[.get_enhanced_tool_sanitizer()]] - code - gateway/ingest_api/middleware.py
+- [[.get_events()_1]] - code - gateway/security/egress_monitor.py
+- [[.get_killswitch_monitor()]] - code - gateway/ingest_api/middleware.py
+- [[.get_log_sanitizer()]] - code - gateway/ingest_api/middleware.py
+- [[.get_multi_turn_tracker()]] - code - gateway/ingest_api/middleware.py
+- [[.get_network_validator()]] - code - gateway/ingest_api/middleware.py
+- [[.get_output_canary()]] - code - gateway/ingest_api/middleware.py
+- [[.get_rbac_manager()]] - code - gateway/ingest_api/middleware.py
+- [[.get_session_risk_level()]] - code - gateway/security/context_guard.py
+- [[.get_temp_files()]] - code - gateway/security/file_sandbox.py
+- [[.get_tool_chain_analyzer()]] - code - gateway/ingest_api/middleware.py
+- [[.get_whitelist()]] - code - gateway/security/consent_framework.py
+- [[.middleware_manager()]] - code - gateway/tests/test_session_isolation.py
+- [[.mock_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.monitor_sandbox()]] - code - gateway/tests/test_security_audit.py
 - [[.process_request()]] - code - gateway/ingest_api/middleware.py
-- [[.record()_1]] - code - gateway/security/egress_monitor.py
-- [[.record_state_used()]] - code - gateway/security/oauth_security.py
-- [[.register_expected_write()]] - code - gateway/security/memory_integrity.py
-- [[.register_known_shared_ids()]] - code - gateway/security/oauth_security.py
+- [[.process_tool_result()]] - code - gateway/ingest_api/middleware.py
+- [[.record_network_activity()]] - code - gateway/security/file_sandbox.py
 - [[.register_screenshot_hook()]] - code - gateway/security/browser_security.py
+- [[.remove_from_blacklist()]] - code - gateway/security/consent_framework.py
+- [[.remove_from_whitelist()]] - code - gateway/security/consent_framework.py
 - [[.reset_session()_1]] - code - gateway/security/multi_turn_tracker.py
-- [[.sanitize()_1]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[.sanitize_content()]] - code - gateway/security/memory_lifecycle.py
-- [[.sanitize_images()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[.sanitize_links()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[.scan_content_for_threats()]] - code - gateway/security/memory_lifecycle.py
-- [[.setup_method()_9]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.setup_method()_10]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.setup_method()_11]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.sandbox()]] - code - gateway/tests/test_security_audit.py
+- [[.sanitize_filename()]] - code - gateway/security/metadata_guard.py
+- [[.sanitize_headers()]] - code - gateway/security/metadata_guard.py
+- [[.sanitizer()_3]] - code - gateway/tests/test_tool_result_pii.py
+- [[.scan_tool_result()]] - code - gateway/ingest_api/middleware.py
+- [[.set_config()]] - code - gateway/ingest_api/middleware.py
+- [[.setup_method()_20]] - code - gateway/tests/test_rbac.py
+- [[.setup_method()_21]] - code - gateway/tests/test_rbac.py
 - [[.setup_method()_37]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.teardown_method()_1]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.teardown_method()_2]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.teardown_method()_3]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.teardown_method()_4]] - code - gateway/tests/test_rbac.py
+- [[.test_alert_dispatcher_concurrent_dispatch()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_binary_data_in_text_fields()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_browser_security_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_config_from_env()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_content_sanitization()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_close_with_no_resource_guard()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_consent_required_for_sensitive_ops()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_context_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_context_guard_session_isolation_under_load()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_context_guard_tool_manipulation()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_convenience_function()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[.test_cooldown_disabled_when_feature_disabled()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_daily_notes_retention()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_crlf_in_prompt_guard()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_dashboard_has_csp_meta()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_dashboard_html_exists()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_dashboard_no_inline_secrets()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_deception_detection_disabled()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_default_config()_4]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_deeply_nested_context_attacks()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_deeply_nested_json()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_default_config()_6]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_default_config_initialization()]] - code - gateway/tests/test_rbac.py
+- [[.test_default_pii_config_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_defaults()]] - code - gateway/tests/test_middleware_coverage.py
 - [[.test_denied_with_reason()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_dns_filter_config()]] - code - gateway/tests/test_security_audit.py
-- [[.test_dns_filter_default_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_dns_tunneling_detection()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_drift_detector_concurrent_writes()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_egress_monitor_default_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_expected_write_window()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_file_monitoring_new_file()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_git_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_hash_computation()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_integrated_memory_protection()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_integrity_database_persistence()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_lifecycle_maintenance()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_memory_md_size_limit()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_memory_write_validation()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_egress_monitor_loaded()_1]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_email_content_scanning()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_empty_content_handling()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_empty_inputs_everywhere()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_env_guard_detects_data_access()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_env_guard_scrubs_output()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_extract_scannable_content_dict()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_extract_scannable_content_list()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_extract_scannable_content_string()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_file_sandbox_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_file_sandbox_mcp_write()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_file_sandbox_staging_detection()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_full_init_success_and_getters()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_get_users_by_role()]] - code - gateway/tests/test_rbac.py
+- [[.test_hmac_comparison_for_secrets()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_icloud_contact_scanning()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_init_all_modules_fail_falls_back_to_none()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_initialization()_5]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_install_log_sanitizer_no_error()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_invalid_action_resource_combinations()]] - code - gateway/tests/test_rbac.py
+- [[.test_invalid_user_id()]] - code - gateway/tests/test_rbac.py
+- [[.test_json_injection_in_context()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_log_sanitizer_covers_stack_traces()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_many_pii_entities()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_mcp_proxy_module_exists()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_metadata_guard_strips_internal_headers()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_middleware_set_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_middleware_set_config_disabled()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_middleware_set_config_missing()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_monitor_mode_allows_everything()]] - code - gateway/tests/test_file_sandbox.py
 - [[.test_multi_turn_tracker_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_network_validator_init()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_mixed_content()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_no_pickle_in_security_modules()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_no_shell_true_in_subprocess()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_no_yaml_unsafe_load()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_null_byte_in_prompt()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_output_canary_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_oversized_json_payload()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_owner_and_collaborators_can_be_overridden_from_env()]] - code - gateway/tests/test_rbac.py
 - [[.test_path_isolation_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[.test_performance_with_large_content()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_pii_detection()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_prompt_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_prompt_injection_detection()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_permission_check_with_context()]] - code - gateway/tests/test_rbac.py
+- [[.test_pii_scan_time_independent_of_content()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_polyglot_payload()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_process_tool_result_no_sanitizer()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_process_tool_result_sanitizer_error()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_process_tool_result_success()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_prompt_guard_catches_tool_injection()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_prompt_guard_concurrent_scans()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_prompt_guard_no_early_exit_leak()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_rapid_fire_scans()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_rbac_allows_authorized_access()]] - code - gateway/tests/test_rbac.py
+- [[.test_rbac_blocks_unauthorized_access()]] - code - gateway/tests/test_rbac.py
+- [[.test_rbac_handles_missing_user_id()]] - code - gateway/tests/test_rbac.py
+- [[.test_rbac_initialization_in_middleware()]] - code - gateway/tests/test_rbac.py
+- [[.test_rbac_manager_without_config()]] - code - gateway/tests/test_rbac.py
 - [[.test_realistic_web_scraping_result()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_status_reporting()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_regex_redos_email()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_regex_redos_ssn()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_requirements_pinned()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_role_assignment()]] - code - gateway/tests/test_rbac.py
+- [[.test_role_hierarchy_checks()]] - code - gateway/tests/test_rbac.py
+- [[.test_sanitize_dict_with_pii()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_sanitize_disabled()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_sanitize_string_with_pii()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_security_module_config_default_mode()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_session_cannot_impersonate()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_subagent_monitor_default_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_tampering_detection()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_threat_cleanup()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_subagent_monitor_tracks_events()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_token_error_no_secret_leak()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_token_validation_rejects_fast()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_tool_chain_analyzer_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_tool_result_config_default_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_tool_specific_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_tool_specific_configuration()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_trust_cannot_exceed_max()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_trust_manager_rapid_updates()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_unicode_normalization_bypass()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_unregistered_agent_blocked()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_very_long_message()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_violation_drops_trust_significantly()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_warn_mode()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.validate_consent_cookie()]] - code - gateway/security/oauth_security.py
-- [[.validate_memory_write()]] - code - gateway/security/memory_lifecycle.py
-- [[.verify_pkce()]] - code - gateway/security/oauth_security.py
+- [[.test_xml_entity_expansion()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_xss_in_dashboard_inputs()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.tool_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[A single violation should meaningfully impact trust.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Action]] - code - gateway/ingest_api/middleware.py
+- [[AlertDispatcher]] - code - gateway/security/alert_dispatcher.py
 - [[Analyze request to determine RBAC action, resource, and tool tier.]] - rationale - gateway/ingest_api/middleware.py
+- [[AnomalyAlert]] - code - gateway/security/egress_monitor.py
 - [[Anti-social-engineering hardening for approval queue.]] - rationale - gateway/security/approval_hardening.py
 - [[Any_18]] - code - gateway/ingest_api/middleware.py
 - [[ApprovalHardening]] - code - gateway/security/approval_hardening.py
 - [[ApprovalHardeningConfig]] - code - gateway/security/approval_hardening.py
 - [[Approve a pending tool call that required approval.          Args             s]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Binary data in text fields shouldn't crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[BrowserSecurityGuard]] - code - gateway/security/browser_security.py
+- [[Build the permission matrix for all roles.]] - rationale - gateway/security/rbac.py
+- [[Build tool tier permissions for each role.]] - rationale - gateway/security/rbac.py
+- [[CLAUDE.md §7.8 mandates a 0.9 minimum PII confidence — guard the floor.      The]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[CRLF injection in prompt shouldn't bypass detection.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Check RBAC permissions for the request.]] - rationale - gateway/ingest_api/middleware.py
 - [[Check for unauthorized cross-session access attempts.          Implementation]] - rationale - gateway/ingest_api/middleware.py
 - [[Check if URL contains any blocked patterns.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Check if a URL's domain is in the allowlist.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Check if domain matches pattern (supports wildcards).]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
+- [[Check if a file path is allowed for a user to access.]] - rationale - gateway/ingest_api/middleware.py
+- [[Check if a user can access another user's session.]] - rationale - gateway/security/session_manager.py
+- [[Check if a user can use tools of a specific tier.]] - rationale - gateway/security/rbac.py
+- [[Check if headers exceed size limits.]] - rationale - gateway/security/metadata_guard.py
 - [[Check if this is an internal link (relative, anchor, etc.).]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Clean up integration test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Check if user_id is the system owner via RBAC config (single source of truth).]] - rationale - gateway/ingest_api/middleware.py
 - [[Clean up old canaries to prevent memory leaks.          Args             max_ag]] - rationale - gateway/security/output_canary.py
-- [[Clean up test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Clean up test environment._1]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Clear the list of detected leakages.]] - rationale - gateway/security/env_guard.py
+- [[Close sqlite-holding sub-modules so Python 3.13's GC does not         finalize t]] - rationale - gateway/tests/test_rbac.py
 - [[Combined memory security configuration.]] - rationale - gateway/security/memory_config.py
+- [[Concurrent alert dispatch shouldn't lose or corrupt alerts.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Concurrent baseline updates — SQLite is single-threaded by default.         This]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Concurrent prompt scans shouldn't interfere with each other.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Configuration for approval queue hardening.]] - rationale - gateway/security/approval_hardening.py
-- [[Configuration for memory file integrity monitoring.]] - rationale - gateway/security/memory_config.py
-- [[Configuration for memory lifecycle management.]] - rationale - gateway/security/memory_config.py
 - [[Configuration for path isolation system.]] - rationale - gateway/security/path_isolation.py
 - [[Configuration for tool result markdown sanitization.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[ContentThreat]] - code - gateway/security/memory_lifecycle.py
-- [[ContentThreatType]] - code - gateway/security/memory_lifecycle.py
+- [[Consent framework should be available for gating.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[ConsentFramework]] - code - gateway/security/consent_framework.py
+- [[Context guard should detect tool result manipulation.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[ContextGuard]] - code - gateway/security/context_guard.py
 - [[Convenience function to sanitize tool result content.      Args         content]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[DNSFilterConfig]] - code - gateway/security/dns_filter.py
-- [[Detected threat in memory file content.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Create base agentshroud temp directory if it doesn't exist.]] - rationale - gateway/security/path_isolation.py
+- [[Create middleware manager with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Custom logging filter that sanitizes sensitive data from log records.]] - rationale - gateway/security/log_sanitizer.py
+- [[Dashboard should escape user inputs (no raw innerHTML from API).]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Dashboard should have Content-Security-Policy or mention it.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Dashboard should have an HTML file.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Dashboard should not contain hardcoded secrets.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Dashboard should not load HTTP resources.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Deeply nested JSON shouldn't cause stack overflow.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Default PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Detect configuration drift from known-good baselines.]] - rationale - gateway/security/drift_detector.py
+- [[Detect data staging patterns (collect → compress → exfil).]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Different sessions should have different identities.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Dispatches security alerts with dedup and rate limiting.]] - rationale - gateway/security/alert_dispatcher.py
+- [[DriftDetector]] - code - gateway/security/drift_detector.py
+- [[Egress monitoring should be available.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[EgressChannel]] - code - gateway/security/egress_monitor.py
 - [[EgressMonitor]] - code - gateway/security/egress_monitor.py
 - [[EgressMonitorConfig]] - code - gateway/security/egress_monitor.py
+- [[EgressSummary]] - code - gateway/security/egress_monitor.py
+- [[Email regex should not be vulnerable to ReDoS.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Empty strings shouldn't crash any module.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Enforce per-user, per-bot session isolation rules.          Each (user_id, bot_i]] - rationale - gateway/ingest_api/middleware.py
 - [[Enhanced markdown sanitizer with configurable domain allowlist.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
+- [[Env overrides should drive runtime ownercollaborator identity.]] - rationale - gateway/tests/test_rbac.py
+- [[Environment guard should monitor data access patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Environment guard should scrub sensitive output.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[EnvironmentGuard]] - code - gateway/security/env_guard.py
+- [[Even blocked paths are allowed in monitor mode (just flagged).]] - rationale - gateway/tests/test_file_sandbox.py
 - [[Exception_2]] - code - gateway/ingest_api/middleware.py
-- [[Extract code blocks to preserve them during sanitization.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
+- [[Extract potential file paths from message content.]] - rationale - gateway/ingest_api/middleware.py
 - [[Extract user ID from request data.]] - rationale - gateway/ingest_api/middleware.py
+- [[FileSandbox]] - code - gateway/security/file_sandbox.py
+- [[FileSandboxConfig]] - code - gateway/security/file_sandbox.py
+- [[Filter outbound response to remove sensitive XML and path information.]] - rationale - gateway/ingest_api/middleware.py
 - [[Filter to remove sensitive XML and path information from outbound responses.]] - rationale - gateway/security/xml_leak_filter.py
-- [[Get threats detected in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Get risk level for a session based on detected attacks.]] - rationale - gateway/security/context_guard.py
+- [[Get set of currently active users.]] - rationale - gateway/security/path_isolation.py
+- [[Get the RBAC manager for external access.]] - rationale - gateway/ingest_api/middleware.py
+- [[Get the log sanitizer for integration with logging system.]] - rationale - gateway/ingest_api/middleware.py
+- [[Guard against context window poisoning attacks.]] - rationale - gateway/security/context_guard.py
+- [[Guard against environment variable leakage and unauthorized access.]] - rationale - gateway/security/env_guard.py
+- [[Guards against metadata channel attacks and information disclosure.]] - rationale - gateway/security/metadata_guard.py
+- [[High-entropy DNS queries indicate tunneling.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Individual redaction record]] - rationale - gateway/ingest_api/models.py
+- [[Initialize RBAC manager with configuration.]] - rationale - gateway/security/rbac.py
 - [[Initialize all security modules.]] - rationale - gateway/ingest_api/middleware.py
 - [[Initialize the filter with predefined patterns.]] - rationale - gateway/security/xml_leak_filter.py
+- [[Install the log sanitizer on all existing loggers.]] - rationale - gateway/security/log_sanitizer.py
 - [[Integration tests for the sanitizer.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Internal infrastructure headers should be stripped.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Invalid tokens should be rejected quickly (no expensive operations).]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[JSON injection in message shouldn't manipulate context.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[LogSanitizer]] - code - gateway/ingest_api/middleware.py
+- [[LogSanitizer_1]] - code - gateway/security/log_sanitizer.py
+- [[MCP file writes should go through sandbox.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[MCP proxy module should be importable.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Main Output Canary System for detecting prompt leakage.      This system generat]] - rationale - gateway/security/output_canary.py
 - [[Main multi-turn disclosure tracking engine.      Maintains session state and sco]] - rationale - gateway/security/multi_turn_tracker.py
 - [[Main tool chain analysis engine.      Tracks sequences of tool calls and identif]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Manages memory file lifecycle and content security.]] - rationale - gateway/security/memory_lifecycle.py
-- [[MemoryIntegrityConfig]] - code - gateway/security/memory_config.py
-- [[MemoryIntegrityMonitor]] - code - gateway/security/memory_integrity.py
-- [[MemoryLifecycleConfig]] - code - gateway/security/memory_config.py
-- [[MemoryLifecycleConfig_1]] - code - gateway/security/memory_lifecycle.py
-- [[MemoryLifecycleManager]] - code - gateway/security/memory_lifecycle.py
+- [[Manages per-user path isolation for temporary files and directories.]] - rationale - gateway/security/path_isolation.py
+- [[Manages per-user, per-bot session isolation.      Sessions are keyed by (user_id]] - rationale - gateway/security/session_manager.py
+- [[Manages the P1 security middleware modules.]] - rationale - gateway/ingest_api/middleware.py
+- [[Mark an alert as acknowledged.]] - rationale - gateway/security/drift_detector.py
 - [[MemorySecurityConfig]] - code - gateway/security/memory_config.py
+- [[Message with hundreds of PII entities should complete.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[MetadataGuard]] - code - gateway/security/metadata_guard.py
+- [[MiddlewareManager]] - code - gateway/ingest_api/middleware.py
 - [[MiddlewareResult]] - code - gateway/ingest_api/middleware.py
-- [[ModificationSource]] - code - gateway/security/memory_integrity.py
-- [[Monitors integrity of critical memory files.]] - rationale - gateway/security/memory_integrity.py
+- [[Mock configuration for middleware tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Monitor-mode sandbox for comparison testing.]] - rationale - gateway/tests/test_security_audit.py
 - [[MultiTurnTracker]] - code - gateway/security/multi_turn_tracker.py
-- [[NetworkValidator]] - code - gateway/security/network_validator.py
-- [[OAuthSecurityValidator]] - code - gateway/security/oauth_security.py
+- [[Nested context attacks shouldn't cause stack overflow.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[No yaml.load() without Loader (arbitrary code execution).]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Null bytes shouldn't bypass prompt guard.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[OutputCanary]] - code - gateway/security/output_canary.py
 - [[PII configuration with per-tool overrides]] - rationale - gateway/security/tool_result_sanitizer.py
-- [[Path_19]] - code - gateway/security/memory_lifecycle.py
+- [[PII detection and redaction configuration]] - rationale - gateway/ingest_api/config.py
+- [[PII scanning time should be roughly linear, not exponential.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[PIIConfig]] - code - gateway/ingest_api/config.py
+- [[PIIConfig_1]] - code - gateway/ingest_api/sanitizer.py
+- [[Path_26]] - code - gateway/tests/test_alert_dispatcher_retry.py
 - [[PathIsolationConfig]] - code - gateway/security/path_isolation.py
+- [[PathIsolationManager]] - code - gateway/security/path_isolation.py
+- [[Polyglot (valid as multiple formats) shouldn't bypass checks.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Process request through all middleware modules.]] - rationale - gateway/ingest_api/middleware.py
+- [[Process tool result through PII sanitization before it reaches agent          Ar]] - rationale - gateway/ingest_api/middleware.py
+- [[Prompt guard should catch tool-call injection attempts.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Prompt guard should scan full input, not short-circuit on first match.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Quick filter that only removes function call XML (for performance).          Arg]] - rationale - gateway/security/xml_leak_filter.py
+- [[RBACConfig_3]] - code - gateway/tests/test_rbac.py
 - [[RBACManager]] - code - gateway/ingest_api/middleware.py
+- [[RBACManager_1]] - code - gateway/security/rbac.py
+- [[Rapid scanning shouldn't degrade or crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Rapid trust score updates shouldn't corrupt state.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Record a guard __init__ exception so the request path can fail closed.]] - rationale - gateway/ingest_api/middleware.py
-- [[Register an expected write to a file to prevent false alerts.]] - rationale - gateway/security/memory_integrity.py
-- [[Remove or warn about markdown images pointing to non-allowlisted domains.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Remove or warn about markdown links pointing to non-allowlisted domains.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
+- [[RedactionDetail]] - code - gateway/ingest_api/models.py
+- [[RedactionResult]] - code - gateway/ingest_api/models.py
+- [[Remove expired entries from seen IDs cache.          Returns             Number]] - rationale - gateway/security/alert_dispatcher.py
+- [[Requirements should have pinned versions.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Reset session score after owner review.          Args             session_id S]] - rationale - gateway/security/multi_turn_tracker.py
 - [[Resource]] - code - gateway/ingest_api/middleware.py
-- [[Restore code blocks after sanitization.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
 - [[Result from middleware processing.]] - rationale - gateway/ingest_api/middleware.py
+- [[Result of PII sanitization]] - rationale - gateway/ingest_api/models.py
+- [[Retrieve stored drift alerts.]] - rationale - gateway/security/drift_detector.py
 - [[Return True only when the request contains actual tool calls or tool results.]] - rationale - gateway/ingest_api/middleware.py
-- [[Sanitize content by removingredacting threats.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Sanitize tool result content by filtering markdown links and images.          Ar]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Save active write windows to disk.]] - rationale - gateway/security/memory_integrity.py
-- [[Scan memory file content for security threats.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Return the name of a failed critical guard, or None if all healthy.          Use]] - rationale - gateway/ingest_api/middleware.py
+- [[Role-Based Access Control Manager.]] - rationale - gateway/security/rbac.py
+- [[SSN regex should not be vulnerable to ReDoS.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Sanitize HTTP headers by removing sensitive information.]] - rationale - gateway/security/metadata_guard.py
+- [[Sanitize filename by removing unicode control characters and normalizing.]] - rationale - gateway/security/metadata_guard.py
+- [[Scan tool result for injection attempts and return sanitized content.          A]] - rationale - gateway/ingest_api/middleware.py
 - [[Scanner for detecting prompt injection in tool results.]] - rationale - gateway/security/tool_result_injection.py
-- [[Set up integration test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Set up test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Set up test environment._1]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Security module configuration]] - rationale - gateway/ingest_api/config.py
+- [[Security modules should not use pickle (deserialization attack).]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[SecurityModuleConfig]] - code - gateway/ingest_api/config.py
+- [[Session]] - code - gateway/security/session_security.py
+- [[Sessions shouldn't leak data under concurrent access.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Set configuration and initialize tool result sanitizer]] - rationale - gateway/ingest_api/middleware.py
+- [[Set up test environment._2]] - rationale - gateway/tests/test_rbac.py
+- [[Set up test environment._3]] - rationale - gateway/tests/test_rbac.py
 - [[Set up test fixtures._3]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Source of a file modification.]] - rationale - gateway/security/memory_integrity.py
+- [[Shutdown middleware background tasks cleanly.]] - rationale - gateway/ingest_api/middleware.py
+- [[Stack traces containing secrets should be sanitized.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Subagent events should be trackable.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[SubagentEventType]] - code - gateway/security/subagent_monitor.py
 - [[SubagentMonitorConfig]] - code - gateway/security/subagent_monitor.py
-- [[Test MEMORY.md size limit enforcement.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test PII detection in memory content.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test cleanup of old threat records.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test complete lifecycle maintenance run.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test complete memory protection workflow.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test configuration from environment variables.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test content sanitization removes threats.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Subprocess calls should not pass shell=True.          Uses AST analysis to flag]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test HTTP-level security CRLF, header injection, content types.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test MCP tool proxy security controls.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test RBAC configuration.]] - rationale - gateway/tests/test_rbac.py
+- [[Test RBAC error handling and edge cases.]] - rationale - gateway/tests/test_rbac.py
+- [[Test RBAC handling when user ID is missing.]] - rationale - gateway/tests/test_rbac.py
+- [[Test RBAC integration with middleware.]] - rationale - gateway/tests/test_rbac.py
+- [[Test RBAC manager initialization without explicit config.]] - rationale - gateway/tests/test_rbac.py
+- [[Test configuration loading and validation]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test content extraction from dictionary results]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test content extraction from list results]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test content extraction from string results]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test cooldown is disabled when feature is disabled.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test default configuration values._3]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test detection of unauthorized modifications.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test file hash computation.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test integration of memory security components.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test integrity database saves and loads correctly.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test memory integrity configuration.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test memory integrity monitoring.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test memory lifecycle management.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test monitoring a new file.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test default RBAC configuration initialization.]] - rationale - gateway/tests/test_rbac.py
+- [[Test default configuration]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test dependency and supply chain security.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test detection of data exfiltration patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test dynamic role assignment.]] - rationale - gateway/tests/test_rbac.py
+- [[Test for timing side-channels in security-critical comparisons.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test getting users by role.]] - rationale - gateway/tests/test_rbac.py
+- [[Test handling of empty or whitespace-only content]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test handling of invalid actionresource combinations.]] - rationale - gateway/tests/test_rbac.py
+- [[Test handling of invalid user IDs.]] - rationale - gateway/tests/test_rbac.py
+- [[Test integration with MiddlewareManager]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test middleware configuration setup]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test middleware configuration with disabled tool result PII]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test middleware configuration with missing tool_result_pii config]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test performance with large content.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test prompt injection detection.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test retention policy for daily notes.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test permission checks with additional context.]] - rationale - gateway/tests/test_rbac.py
+- [[Test realistic tool result scenarios]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test resilience against denial of service patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test role hierarchy helper methods.]] - rationale - gateway/tests/test_rbac.py
+- [[Test sanitizer initialization]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test sanitizer when disabled]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test sanitizing a realistic web scraping result.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test status reporting from both components.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test sanitizing dictionary content with PII]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test sanitizing string content with PII]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test scanning email content for sensitive data]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test scanning iCloud contact data for PII]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test successful tool result processing]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test that RBAC allows authorized access.]] - rationale - gateway/tests/test_rbac.py
+- [[Test that RBAC blocks unauthorized access attempts.]] - rationale - gateway/tests/test_rbac.py
+- [[Test that RBAC is properly initialized in middleware.]] - rationale - gateway/tests/test_rbac.py
 - [[Test that deception detection can be disabled.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that different tools get different PII configurations]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test that errors don't leak sensitive information.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test the ToolResultPIIConfig configuration class]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test the ToolResultSanitizer class]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test the convenience sanitize_tool_result function.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test validation before writing to memory files.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test thread safety and race conditions in security modules.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test tool result processing when sanitizer not configured]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test tool result processing when sanitizer raises an exception]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test tool-specific configuration overrides]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test trust boundaries and privilege escalation prevention.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Test warn mode that marks but preserves external content.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test write grace window prevents false alerts.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test web dashboard and API security headers.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[TestClose]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestConcurrency_1]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestConfidenceFloor]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestConfigurationLoading]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestDependencySecurity]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestDoSPrevention]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestExfiltrationDetection]] - code - gateway/tests/test_security_audit_advanced.py
 - [[TestGetModuleModeEnforceDefault]] - code - gateway/tests/test_all_modules_enforce.py
+- [[TestHTTPSecurity]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestInfoLeakage]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestInit]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestIntegration_1]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[TestMemoryIntegrityConfig]] - code - gateway/tests/test_memory_lifecycle.py
-- [[TestMemoryIntegrityMonitor]] - code - gateway/tests/test_memory_lifecycle.py
-- [[TestMemoryLifecycleManager]] - code - gateway/tests/test_memory_lifecycle.py
-- [[TestMemorySecurityIntegration]] - code - gateway/tests/test_memory_lifecycle.py
+- [[TestMCPSecurity]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestMiddlewareIntegration]] - code - gateway/tests/test_tool_result_pii.py
 - [[TestMiddlewareResult]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestModuleConfigDefaults]] - code - gateway/tests/test_all_modules_enforce.py
 - [[TestModuleInstantiationInEnforceMode]] - code - gateway/tests/test_all_modules_enforce.py
+- [[TestPrivilegeEscalation]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestRBACConfig]] - code - gateway/tests/test_rbac.py
+- [[TestRBACErrorHandling]] - code - gateway/tests/test_rbac.py
+- [[TestRBACIntegration]] - code - gateway/tests/test_rbac.py
+- [[TestRealWorldScenarios]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestSecurityConfigDefaults]] - code - gateway/tests/test_all_modules_enforce.py
+- [[TestTimingAttacks]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestToolResultPIIConfig]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestToolResultSanitizer]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestWebSecurity]] - code - gateway/tests/test_security_audit_advanced.py
+- [[Token validation errors shouldn't expose signing keys.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Tool result PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Tool result PII sanitizer with per-tool configuration]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Tool result sanitizer instance for tests]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[ToolChainAnalyzer]] - code - gateway/security/tool_chain_analyzer.py
 - [[ToolResultInjectionScanner]] - code - gateway/security/tool_result_injection.py
 - [[ToolResultPIIConfig]] - code - gateway/security/tool_result_sanitizer.py
+- [[ToolResultSanitizer]] - code - gateway/security/tool_result_sanitizer.py
 - [[ToolResultSanitizer_1]] - code - gateway/security/tool_result_sanitizer_enhanced.py
 - [[ToolResultSanitizerConfig]] - code - gateway/security/tool_result_sanitizer_enhanced.py
 - [[ToolTier]] - code - gateway/ingest_api/middleware.py
-- [[Types of content threats detected in memory files.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Validate container network isolation and security.]] - rationale - gateway/security/network_validator.py
-- [[Validate content before writing to memory file.]] - rationale - gateway/security/memory_lifecycle.py
+- [[ToolTier_1]] - code - gateway/security/rbac.py
+- [[Track every MiddlewareManager instantiated in this class and         close its s]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Trust score should have an upper bound.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Unicode tricks shouldn't bypass PII detection.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Unregistered agents should not be trusted.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[UserSessionManager]] - code - gateway/security/session_manager.py
+- [[Verify SecurityConfig and SecurityModuleConfig default to enforce.]] - rationale - gateway/tests/test_all_modules_enforce.py
 - [[Verify get_module_mode returns enforce when no override is set.]] - rationale - gateway/tests/test_all_modules_enforce.py
+- [[Verify hmac.compare_digest is available for constant-time comparison.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Verify individual module configs default to enforce mode.]] - rationale - gateway/tests/test_all_modules_enforce.py
 - [[Verify modules can instantiate and operate in enforce mode.]] - rationale - gateway/tests/test_all_modules_enforce.py
+- [[Very large JSON shouldn't crash the parser.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Very long messages should be handled without crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[XMLLeakFilter]] - code - gateway/security/xml_leak_filter.py
+- [[XXE-style payloads shouldn't crash processing.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[alert_dispatcher.py]] - code - gateway/security/alert_dispatcher.py
 - [[approval_hardening.py]] - code - gateway/security/approval_hardening.py
-- [[memory_config.py]] - code - gateway/security/memory_config.py
-- [[memory_integrity.py]] - code - gateway/security/memory_integrity.py
-- [[memory_lifecycle.py]] - code - gateway/security/memory_lifecycle.py
+- [[dispatcher()]] - code - gateway/tests/test_alert_dispatcher_retry.py
+- [[egress_monitor.py]] - code - gateway/security/egress_monitor.py
+- [[enforcement-audit-script.py]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[fail()_2]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[install_log_sanitizer()]] - code - gateway/security/log_sanitizer.py
+- [[log_sanitizer.py]] - code - gateway/security/log_sanitizer.py
+- [[middleware.py]] - code - gateway/ingest_api/middleware.py
+- [[ok()]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[path_isolation.py]] - code - gateway/security/path_isolation.py
+- [[run()_2]] - code - docs/planning/reviews/enforcement-audit-script.py
 - [[sanitize_tool_result()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
 - [[test_all_modules_enforce.py]] - code - gateway/tests/test_all_modules_enforce.py
-- [[test_memory_lifecycle.py]] - code - gateway/tests/test_memory_lifecycle.py
+- [[test_rbac.py]] - code - gateway/tests/test_rbac.py
+- [[test_security_audit_advanced.py]] - code - gateway/tests/test_security_audit_advanced.py
+- [[test_tool_result_pii.py]] - code - gateway/tests/test_tool_result_pii.py
+- [[tool_result_sanitizer.py]] - code - gateway/security/tool_result_sanitizer.py
 - [[tool_result_sanitizer_enhanced.py]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[warn()_1]] - code - docs/planning/reviews/enforcement-audit-script.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -253,68 +511,137 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 52 edges to [[_COMMUNITY_TestNewPatternsV080]]
-- 42 edges to [[_COMMUNITY_AsyncMock]]
-- 42 edges to [[_COMMUNITY_lifespan.py]]
+- 99 edges to [[_COMMUNITY_FileSandbox]]
+- 63 edges to [[_COMMUNITY_TestNewPatternsV080]]
+- 61 edges to [[_COMMUNITY_xurl — Agent Skill Reference]]
+- 55 edges to [[_COMMUNITY_TrustManager]]
+- 52 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 51 edges to [[_COMMUNITY_PWA Icon 192x192 (AgentShroud logo mark)]]
+- 49 edges to [[_COMMUNITY_lifespan.py]]
+- 43 edges to [[_COMMUNITY__make_token()]]
+- 40 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 36 edges to [[_COMMUNITY_MiddlewareManager]]
+- 35 edges to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 35 edges to [[_COMMUNITY_ReportStore]]
+- 31 edges to [[_COMMUNITY_SSHProxy]]
+- 30 edges to [[_COMMUNITY_api.py]]
 - 29 edges to [[_COMMUNITY_test_voice_stt_model_ab.py]]
-- 27 edges to [[_COMMUNITY_soc.js]]
-- 25 edges to [[_COMMUNITY_api.py]]
-- 25 edges to [[_COMMUNITY_The 8D Investigation Process]]
-- 24 edges to [[_COMMUNITY_PWA Icon 192x192 (AgentShroud logo mark)]]
-- 22 edges to [[_COMMUNITY_FileSandbox]]
-- 21 edges to [[_COMMUNITY__make_token()]]
-- 20 edges to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
-- 20 edges to [[_COMMUNITY_AlertTelegramRelay]]
-- 19 edges to [[_COMMUNITY_A2AMethod]]
-- 18 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 17 edges to [[_COMMUNITY_ReportStore]]
-- 16 edges to [[_COMMUNITY_MiddlewareManager]]
-- 16 edges to [[_COMMUNITY_Hermes Cron Jobs Reference & Recreation Guide]]
-- 15 edges to [[_COMMUNITY_Browser — Secure Browser Automation (SKILL)]]
-- 13 edges to [[_COMMUNITY_KillSwitchMonitor]]
-- 13 edges to [[_COMMUNITY_xurl — Agent Skill Reference]]
-- 13 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
-- 13 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 13 edges to [[_COMMUNITY_hermesworkspacejira_dev_ticket.py]]
-- 11 edges to [[_COMMUNITY_ProxyDashboard]]
+- 27 edges to [[_COMMUNITY_A2AMethod]]
+- 23 edges to [[_COMMUNITY_ProxyDashboard]]
+- 22 edges to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 20 edges to [[_COMMUNITY_TestEgressApprovalQueue]]
+- 19 edges to [[_COMMUNITY_WebProxy]]
+- 18 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 18 edges to [[_COMMUNITY_Browser — Secure Browser Automation]]
+- 18 edges to [[_COMMUNITY_archive_old_events()]]
+- 17 edges to [[_COMMUNITY_Hermes Cron Jobs Reference & Recreation Guide]]
+- 16 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 16 edges to [[_COMMUNITY_chatbotmain.py]]
+- 16 edges to [[_COMMUNITY_gen.py]]
+- 15 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 14 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 14 edges to [[_COMMUNITY_KeyVaultConfig]]
+- 13 edges to [[_COMMUNITY_TestObservatoryMode]]
+- 12 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
+- 12 edges to [[_COMMUNITY_GitGuard]]
+- 11 edges to [[_COMMUNITY_test_security_integration.py]]
+- 11 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 10 edges to [[_COMMUNITY_KeyVault]]
+- 10 edges to [[_COMMUNITY_Pre-Deployment Checklist]]
+- 10 edges to [[_COMMUNITY_AlertTelegramRelay]]
+- 10 edges to [[_COMMUNITY_TestPathIsolationManager]]
 - 10 edges to [[_COMMUNITY_SecureBrowser]]
 - 10 edges to [[_COMMUNITY_server.py]]
-- 9 edges to [[_COMMUNITY_chatbotmain.py]]
-- 9 edges to [[_COMMUNITY_archive_old_events()]]
-- 9 edges to [[_COMMUNITY_Pre-Deployment Checklist]]
-- 9 edges to [[_COMMUNITY_test_security_integration.py]]
-- 9 edges to [[_COMMUNITY_TestObservatoryMode]]
-- 9 edges to [[_COMMUNITY_9. Deep Security Hardening (v0.9.0)]]
-- 8 edges to [[_COMMUNITY_container-net-diag.sh]]
-- 8 edges to [[_COMMUNITY_TestEgressApprovalQueue]]
-- 7 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
-- 7 edges to [[_COMMUNITY_GitGuard]]
+- 9 edges to [[_COMMUNITY_AsyncMock]]
+- 9 edges to [[_COMMUNITY_Any]]
+- 8 edges to [[_COMMUNITY_SessionManager]]
+- 8 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 8 edges to [[_COMMUNITY__seed_cron]]
+- 8 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
+- 8 edges to [[_COMMUNITY_IntelReportStore]]
+- 7 edges to [[_COMMUNITY_SkillGuard]]
+- 7 edges to [[_COMMUNITY_InjectionSeverity]]
+- 7 edges to [[_COMMUNITY_CronStateMonitor]]
+- 7 edges to [[_COMMUNITY_Enum]]
 - 7 edges to [[_COMMUNITY_What You Must Do When Invoked]]
-- 6 edges to [[_COMMUNITY__stub_client()]]
+- 6 edges to [[_COMMUNITY_socrouter.py]]
+- 6 edges to [[_COMMUNITY_Currently Unmitigable Residual Class]]
+- 6 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 6 edges to [[_COMMUNITY_AWS Cloud Management & FinOps Agent]]
+- 5 edges to [[_COMMUNITY_GroupRoleResolver]]
+- 5 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
 - 5 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
-- 5 edges to [[_COMMUNITY_ConsentFramework]]
+- 5 edges to [[_COMMUNITY_main()]]
+- 5 edges to [[_COMMUNITY_URLAnalyzer]]
+- 5 edges to [[_COMMUNITY_9. Deep Security Hardening (v0.9.0)]]
+- 5 edges to [[_COMMUNITY_DifferentialPIIDetector]]
+- 4 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 4 edges to [[_COMMUNITY_MCPInspector]]
+- 4 edges to [[_COMMUNITY__t()]]
+- 4 edges to [[_COMMUNITY_TestEmailSend]]
+- 4 edges to [[_COMMUNITY_TestProcScans]]
+- 4 edges to [[_COMMUNITY_test_redteam_probes.py]]
 - 4 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 4 edges to [[_COMMUNITY_test_dashboard.py]]
-- 4 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 4 edges to [[_COMMUNITY_URLAnalyzer]]
+- 4 edges to [[_COMMUNITY_Step-by-Step Installation]]
 - 4 edges to [[_COMMUNITY_TestLeakDetection]]
-- 4 edges to [[_COMMUNITY_test_trust_manager.py]]
-- 3 edges to [[_COMMUNITY_TrustManager]]
-- 3 edges to [[_COMMUNITY_TestPathIsolationManager]]
-- 3 edges to [[_COMMUNITY_Skill Technical Illustrator (TI)]]
+- 4 edges to [[_COMMUNITY_Production Testing Procedures  ⚠️  NO SEPARATE D]]
+- 4 edges to [[_COMMUNITY_soc.js]]
+- 4 edges to [[_COMMUNITY_TestSSRFDetection]]
+- 3 edges to [[_COMMUNITY_ToolResultSanitizer]]
 - 3 edges to [[_COMMUNITY_Browser — Secure Browser Automation]]
+- 3 edges to [[_COMMUNITY_test_dashboard.py]]
+- 3 edges to [[_COMMUNITY_Function Details]]
+- 3 edges to [[_COMMUNITY_DNSFilterConfig]]
+- 3 edges to [[_COMMUNITY_test_config_hot_reload.py]]
+- 3 edges to [[_COMMUNITY_SSHProxy]]
+- 3 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
+- 3 edges to [[_COMMUNITY_TestMultiBotIsolation]]
+- 3 edges to [[_COMMUNITY_container-net-diag.sh]]
+- 3 edges to [[_COMMUNITY_is_quota_exhausted()]]
 - 3 edges to [[_COMMUNITY_AgentShroud Color Palette]]
+- 3 edges to [[_COMMUNITY_Test Augmentation Specialist]]
+- 3 edges to [[_COMMUNITY_PipelineAction]]
+- 3 edges to [[_COMMUNITY_Core Security Principles]]
+- 3 edges to [[_COMMUNITY_iCloud Services]]
+- 3 edges to [[_COMMUNITY_BotConfig]]
+- 2 edges to [[_COMMUNITY_TestOpenAPIContract]]
+- 2 edges to [[_COMMUNITY_FetchOutcome]]
+- 2 edges to [[_COMMUNITY_test_daily_cve_report.py]]
 - 2 edges to [[_COMMUNITY_voice_task]]
-- 2 edges to [[_COMMUNITY_EgressPolicy]]
-- 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 2 edges to [[_COMMUNITY_Skill Technical Illustrator (TI)]]
+- 2 edges to [[_COMMUNITY_SSH Proxy Threat Model (6 threats)]]
+- 2 edges to [[_COMMUNITY_AgentShroud Red Team Adversarial Tester]]
 - 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
-- 2 edges to [[_COMMUNITY_MCPServerConfig]]
-- 2 edges to [[_COMMUNITY_KeyRotationManager]]
+- 2 edges to [[_COMMUNITY_SecureBrowser]]
+- 2 edges to [[_COMMUNITY_Community 699]]
+- 2 edges to [[_COMMUNITY_Community 685]]
+- 2 edges to [[_COMMUNITY_skill.json]]
+- 2 edges to [[_COMMUNITY_ConsentFramework]]
 - 2 edges to [[_COMMUNITY_iCloud Services]]
+- 2 edges to [[_COMMUNITY_Community 714]]
+- 1 edge to [[_COMMUNITY__wrap_response()]]
+- 1 edge to [[_COMMUNITY_main.rs]]
+- 1 edge to [[_COMMUNITY_agentshroud-ieee-paper]]
+- 1 edge to [[_COMMUNITY_test_bots_ssh_exec_wrapper.py]]
+- 1 edge to [[_COMMUNITY_Container Errors]]
+- 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation (SKILL)]]
+- 1 edge to [[_COMMUNITY_MultiHostResult]]
+- 1 edge to [[_COMMUNITY_PHASE_3A_3B_IMPLEMENTATION]]
+- 1 edge to [[_COMMUNITY_ContainerEngine]]
+- 1 edge to [[_COMMUNITY_.test_owner_deny_without_target_auto_selects_sin]]
+- 1 edge to [[_COMMUNITY_test_anthropic_openai_translator.py]]
+- 1 edge to [[_COMMUNITY_TestCheckCommandExecution]]
+- 1 edge to [[_COMMUNITY_graphify Skill]]
+- 1 edge to [[_COMMUNITY_AgentShroud™ v0.8.0 Watchtower — Complete Feat]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_TestForwardEndpoint]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+- 1 edge to [[_COMMUNITY_Community 645]]
 - 1 edge to [[_COMMUNITY_troubleshooting]]
 - 1 edge to [[_COMMUNITY_Credential Management - 1Password Integration]]
 - 1 edge to [[_COMMUNITY_Gateway ManagementControl-Plane API (v1.3.0)]]
 - 1 edge to [[_COMMUNITY_Development Workflow Read-Only Filesystem Strat]]
+- 1 edge to [[_COMMUNITY_AgentShroud Security Policy - Final Decision]]
 - 1 edge to [[_COMMUNITY_SOCWebSocketHandler]]
 - 1 edge to [[_COMMUNITY_Distributed OpenClaw Node Architecture — Raspber]]
 - 1 edge to [[_COMMUNITY_Himalaya Configuration Reference]]
@@ -322,15 +649,27 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_TestLoadFromText]]
 - 1 edge to [[_COMMUNITY_mcp-proxy-wrapper.js]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_EgressAction]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_AgentShroud Blue Team Security Auditor]]
+- 1 edge to [[_COMMUNITY_Kill Switch]]
+- 1 edge to [[_COMMUNITY_ControlCenter]]
+- 1 edge to [[_COMMUNITY_AuditExporter]]
+- 1 edge to [[_COMMUNITY_Validation Runner Specialist]]
+- 1 edge to [[_COMMUNITY_test_forward_stream.py]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
 - 1 edge to [[_COMMUNITY_TestMCPResultEndpoint]]
+- 1 edge to [[_COMMUNITY_SSH Capability Architecture Document]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_REQUIRED NOTES — PRODUCE EVERY ONE OF THESE]]
+- 1 edge to [[_COMMUNITY_Community 637]]
+- 1 edge to [[_COMMUNITY_Community 696]]
+- 1 edge to [[_COMMUNITY_Community 629]]
 - 1 edge to [[_COMMUNITY_TestFullAccessMiddlewareBypass]]
-- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_TestScoreMalwareDefense]]
 
 ## Top bridge nodes
-- [[MiddlewareResult]] - degree 123, connects to 39 communities
-- [[Any_18]] - degree 55, connects to 20 communities
-- [[RBACManager]] - degree 49, connects to 20 communities
-- [[LogSanitizer]] - degree 49, connects to 20 communities
-- [[Exception_2]] - degree 48, connects to 19 communities
+- [[PIIConfig]] - degree 207, connects to 43 communities
+- [[MiddlewareResult]] - degree 123, connects to 33 communities
+- [[UserSessionManager]] - degree 128, connects to 24 communities
+- [[MiddlewareManager]] - degree 172, connects to 21 communities
+- [[AlertDispatcher]] - degree 70, connects to 19 communities

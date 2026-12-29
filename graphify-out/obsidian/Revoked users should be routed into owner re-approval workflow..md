@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Skill: Technical Illustrator (TI)"
+community: "TelegramAPIProxy"
 location: "L1386"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Skill_Technical_Illustrator_TI
+  - community/TelegramAPIProxy
 ---
 
 # Revoked users should be routed into owner re-approval workflow.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_revoked_user_messages_require_owner_reapproval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "TestRunningImageResolution"
+community: "WebhookReceiver"
 location: "L175"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestRunningImageResolution
+  - community/WebhookReceiver
 ---
 
 # MCPPermissionManager
@@ -108,4 +108,4 @@ tags:
 - [[mgr()_1]] - `calls` [EXTRACTED]
 - [[proxy()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestRunningImageResolution
+#graphify/code #graphify/INFERRED #community/WebhookReceiver

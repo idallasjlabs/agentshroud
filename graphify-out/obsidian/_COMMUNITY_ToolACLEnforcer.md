@@ -1,54 +1,243 @@
 ---
 type: community
-members: 41
+members: 230
 ---
 
 # ToolACLEnforcer
 
-**Members:** 41 nodes
+**Members:** 230 nodes
 
 ## Members
-- [[.__init__()_51]] - code - gateway/proxy/slack_socket_client.py
-- [[._connect_and_handle()]] - code - gateway/proxy/slack_socket_client.py
-- [[._get_wss_url()]] - code - gateway/proxy/slack_socket_client.py
-- [[.run()_5]] - code - gateway/proxy/slack_socket_client.py
-- [[.stop()_4]] - code - gateway/proxy/slack_socket_client.py
-- [[.test_capped_at_cap_for_large_attempts()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_events_api_envelope_dispatches_handle_event()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_first_attempt_uses_base()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_get_wss_url_raises_on_api_error()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_get_wss_url_returns_url_on_success()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_grows_exponentially_with_attempt()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_hello_message_not_dispatched()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_jitter_stays_within_half_to_full_ceiling()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_run_resets_backoff_after_successful_connect()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_stop_sets_running_false()]] - code - gateway/tests/test_slack_socket_client.py
-- [[A successful WSS connection resets the attempt counter to 0.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Attempt 0 waits at most the base interval (1s default).]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Backoff never exceeds the cap, even for huge attempt counts.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Call apps.connections.open to get a fresh WSS URL.]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Capped exponential backoff with jitter for reconnect attempts.      Returns a wa]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Jitter scales the wait between 50% and 100% of the ceiling.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Main reconnect loop. Runs until stop() is called.]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Maintains a persistent Socket Mode WebSocket connection to Slack.      Call run(]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Open the WebSocket and process events until Slack requests disconnect.]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Signal the run loop to exit.]] - rationale - gateway/proxy/slack_socket_client.py
-- [[SlackSocketClient]] - code - gateway/proxy/slack_socket_client.py
-- [[SlackSocketClient_1]] - code - gateway/tests/test_slack_socket_client.py
-- [[TestComputeBackoff]] - code - gateway/tests/test_slack_socket_client.py
-- [[TestSlackSocketClient]] - code - gateway/tests/test_slack_socket_client.py
-- [[Unit tests for SlackSocketClient.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Unit tests for the reconnect backoff calculation.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[With jitter pinned to max, backoff doubles per attempt until the cap.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[_get_wss_url raises RuntimeError when apps.connections.open fails.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[_get_wss_url returns the WSS URL from apps.connections.open.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[_make_client()]] - code - gateway/tests/test_slack_socket_client.py
-- [[compute_backoff()]] - code - gateway/proxy/slack_socket_client.py
-- [[events_api envelopes call proxy.handle_event with the payload.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[hello messages are silently consumed without calling handle_event.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[slack_socket_client.py]] - code - gateway/proxy/slack_socket_client.py
-- [[stop() signals the run loop to exit.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[test_slack_socket_client.py]] - code - gateway/tests/test_slack_socket_client.py
+- [[.__init__()_88]] - code - gateway/security/egress_filter.py
+- [[.__init__()_176]] - code - gateway/tests/test_egress_filter.py
+- [[._check_impl()]] - code - gateway/security/egress_filter.py
+- [[._is_ipv6()]] - code - gateway/security/egress_filter.py
+- [[._is_private_ip()_2]] - code - gateway/security/egress_filter.py
+- [[._matches_allowlist_domain()]] - code - gateway/security/egress_filter.py
+- [[._matches_any_pattern()]] - code - gateway/security/egress_config.py
+- [[._matches_ip_list()]] - code - gateway/security/egress_filter.py
+- [[._record()_2]] - code - gateway/security/egress_filter.py
+- [[.check()_5]] - code - gateway/security/egress_filter.py
+- [[.check_async()]] - code - gateway/security/egress_filter.py
+- [[.flush_notifications()]] - code - gateway/security/egress_filter.py
+- [[.get_effective_allowlist()]] - code - gateway/security/egress_config.py
+- [[.get_log()]] - code - gateway/security/egress_filter.py
+- [[.get_policy()]] - code - gateway/security/egress_filter.py
+- [[.get_stats()_16]] - code - gateway/security/egress_filter.py
+- [[.get_top_destinations()]] - code - gateway/security/egress_filter.py
+- [[.grant_timed_approval()]] - code - gateway/security/egress_filter.py
+- [[.is_denylisted()]] - code - gateway/security/egress_config.py
+- [[.log_event()_2]] - code - gateway/tests/test_egress_filter.py
+- [[.matches_domain()]] - code - gateway/security/egress_filter.py
+- [[.matches_ip()]] - code - gateway/security/egress_filter.py
+- [[.matches_port()]] - code - gateway/security/egress_filter.py
+- [[.set_agent_policy()]] - code - gateway/security/egress_filter.py
+- [[.set_approval_queue()]] - code - gateway/security/egress_filter.py
+- [[.set_event_bus()_2]] - code - gateway/security/egress_filter.py
+- [[.set_notifier()]] - code - gateway/security/egress_filter.py
+- [[.setup_method()_29]] - code - gateway/tests/test_security_hardening.py
+- [[.setup_method()_33]] - code - gateway/tests/test_security_hardening.py
+- [[.test_agent_specific_policy()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allow_is_not_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_cidr()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_domain_passes()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_domain_still_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_ip()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_attempt_fields()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_bare_hostname()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_config_roundtrip()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_connect_proxy_policy_allows_smtp_gmail_465()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_connect_proxy_policy_allows_smtp_mail_me_587()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_default_config()_1]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_default_policy_allows_imaps()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_default_policy_allows_smtp_submission()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_default_policy_allows_smtps()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_denied_domain_overrides_allow()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_deny_all_false()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_deny_has_details()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_deny_is_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_denylist_monitor_mode()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_denylist_overrides_allowlist()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_denylist_wildcards()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_domains_in_default_allowlist()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_domains_not_denylisted()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_effective_allowlist_basic()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_effective_allowlist_with_denylist()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_egress_filter_allows_in_enforce_mode()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_egress_filter_blocks_mcp_exfil()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_egress_filter_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_egress_filter_loaded()]] - code - gateway/tests/test_security_audit.py
+- [[.test_egress_mode_override()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_emits_egress_event_to_event_bus()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_empty_ports_allows_all()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_enforce_mode_blocks_unknown_domains()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_from_environment_enforce()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_from_environment_monitor()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_full_url()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_host_port_format()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_invalid_mode_handling()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_ipv4_mapped_ipv6_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_localhost_hostname_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_filters_by_agent()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_records_attempts()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_size_limit()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_logging_differences_by_mode()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_matches_domain_exact()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_domain_wildcard()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_ip_cidr()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_ip_invalid()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_ip_single()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_port()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_matches_port_empty_allows_all()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_monitor_mode_allows_unknown_domains()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_non_email_port_still_denied_for_unlisted_domain()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_per_agent_policy()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_port_filtering()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_port_not_allowed()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_private_ip_allowed_if_in_policy_allowlist()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_private_ip_blocked_ssrf()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_private_ip_blocking()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_stats_counts()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unknown_domain_allowed_when_approved()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unknown_domain_denied_when_denied()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unlisted_domain_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unlisted_domain_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_url_parsing()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_wildcard_allowlist_matching()]] - code - gateway/tests/test_egress_enforce.py
+- [[.test_wildcard_does_not_match_deep_subdomain()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_matches_base_domain()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_one_level()]] - code - gateway/tests/test_egress_filter.py
+- [[A domain with an active timed approval should be allowed.]] - rationale - gateway/tests/test_egress_filter.py
+- [[All four domains must be in EgressFilterConfig's default allowlist.]] - rationale - gateway/tests/test_egress_filter.py
+- [[An expired timed approval should be evicted and the domain denied.]] - rationale - gateway/tests/test_egress_filter.py
+- [[ApprovalResult]] - code - gateway/security/egress_approval.py
+- [[Async egress check with interactive approval for unknown domains.]] - rationale - gateway/security/egress_filter.py
+- [[CIDR in policy allowlist should match.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Check if IP matches any IPCIDR in the list.]] - rationale - gateway/security/egress_filter.py
+- [[Check if IP matches any allowed IPCIDR.]] - rationale - gateway/security/egress_filter.py
+- [[Check if a domain matches the denylist.]] - rationale - gateway/security/egress_config.py
+- [[Check if an outbound connection is allowed.          Args             agent_id]] - rationale - gateway/security/egress_filter.py
+- [[Check if domain matches any allowed domain (supports wildcards).          Wildca]] - rationale - gateway/security/egress_filter.py
+- [[Check if domain matches any domain in the allowlist (supports wildcards).]] - rationale - gateway/security/egress_filter.py
+- [[Check if domain matches any pattern in the list (supports wildcards).]] - rationale - gateway/security/egress_config.py
+- [[Check if host is a private, loopback, link-local, or reserved IP.          Cover]] - rationale - gateway/security/egress_filter.py
+- [[Check if host looks like an IPv6 address.]] - rationale - gateway/security/egress_filter.py
+- [[Check if port is allowed.]] - rationale - gateway/security/egress_filter.py
+- [[Configuration for egress filtering enforcement.]] - rationale - gateway/security/egress_config.py
+- [[Create an EgressFilter with a simple config.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Egress filter should be available for MCP network calls.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Egress policy for an agent or global default.]] - rationale - gateway/security/egress_filter.py
+- [[EgressAction]] - code - gateway/security/egress_filter.py
+- [[EgressAttempt]] - code - gateway/security/egress_filter.py
+- [[EgressAttempt stores the right fields.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter_1]] - code - gateway/security/egress_filter.py
+- [[EgressFilter_2]] - code - gateway/tests/test_egress_filter.py
+- [[EgressFilter correctly parses URLs, hostport, and bare hostnames.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in enforce mode allows all four domains for openclaw.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in enforce mode should block unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in monitor mode should allow but log unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter must NOT notify when domain is allowed.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter must call notifier when blocking an unknown domain.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter records attempts and provides stats.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilterConfig]] - code - gateway/security/egress_config.py
+- [[EgressFilterConfig_1]] - code - gateway/security/egress_filter.py
+- [[EgressPolicy]] - code - gateway/security/egress_filter.py
+- [[EgressPolicy default allows port 465 (SMTPS).]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressPolicy default allows port 587 (SMTP submissionSTARTTLS).]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressPolicy default allows port 993 (IMAPS).]] - rationale - gateway/tests/test_egress_filter.py
+- [[FakeAuditStore]] - code - gateway/tests/test_egress_filter.py
+- [[Filter outbound connections based on allowlists with enforcemonitor modes.]] - rationale - gateway/security/egress_filter.py
+- [[Get effective policy for an agent.]] - rationale - gateway/security/egress_filter.py
+- [[Get egress attempt log, optionally filtered by agent.]] - rationale - gateway/security/egress_filter.py
+- [[Get summary statistics of egress attempts.]] - rationale - gateway/security/egress_filter.py
+- [[Get the effective allowlist for a specific agent.]] - rationale - gateway/security/egress_config.py
+- [[Get the global egress filter configuration.]] - rationale - gateway/security/egress_config.py
+- [[IP allowlist and private-IP SSRF protection.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Interactive egress approval flow (allow once  deny).]] - rationale - gateway/tests/test_egress_filter.py
+- [[None of the four domains should match the default denylist.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Only DENY decisions are persisted to the tamper-evident audit store.      ALLOW]] - rationale - gateway/tests/test_egress_filter.py
+- [[Per-agent policies override the default.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Port 465 on an un-allowlisted domain is still denied in enforce mode.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Ports 465 (SMTPS), 587 (SMTP submission), 993 (IMAPS) must be allowed     by the]] - rationale - gateway/tests/test_egress_filter.py
+- [[Private IPs are blocked by default to prevent SSRF.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Private IPs pass if explicitly in the EgressPolicy allowlist (SSRF check).]] - rationale - gateway/tests/test_egress_filter.py
+- [[Public entry — records the decision for the SOC heat-map (SCRUM-80),         the]] - rationale - gateway/security/egress_filter.py
+- [[Record a time-limited interactive approval for a domain.          Called by the]] - rationale - gateway/security/egress_filter.py
+- [[Result of an approval request.]] - rationale - gateway/security/egress_approval.py
+- [[Return True if domain matches any pattern (exact or ``.`` wildcard).      Sin]] - rationale - gateway/security/egress_config.py
+- [[Return top destination domains by volume.]] - rationale - gateway/security/egress_filter.py
+- [[Send pending egress notifications via Telegram. Called from request handler.]] - rationale - gateway/security/egress_filter.py
+- [[Set a per-agent egress policy.]] - rationale - gateway/security/egress_filter.py
+- [[Set interactive egress approval queue.]] - rationale - gateway/security/egress_filter.py
+- [[Set optional event bus for real-time egress telemetry.]] - rationale - gateway/security/egress_filter.py
+- [[Set the Telegram notifier for egress approval requests.]] - rationale - gateway/security/egress_filter.py
+- [[Set the global egress filter configuration.]] - rationale - gateway/security/egress_config.py
+- [[Test EgressFilter with enforcemonitor modes.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test EgressFilterConfig functionality.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test URL parsing for domains and ports.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test allowlist with denylist in strict mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test basic allowlist functionality.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test config creation from environment in enforce mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test config creation from environment in monitor mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test default configuration values._1]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test denylist behavior in monitor mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test denylist wildcard matching.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test handling of invalid modes.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test port-based filtering.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test specific egress mode environment variable.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test that config can be saved and retrieved.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test that denylist overrides allowlist in strict mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test that enforce mode blocks domains not in allowlist.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test that logging differs between enforce and monitor modes.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test that monitor mode allows unknown domains but logs them.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test that private IPs are blocked regardless of mode.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test the management API endpoints (would need FastAPI test client).]] - rationale - gateway/tests/test_egress_enforce.py
+- [[Test wildcard matching in allowlist.]] - rationale - gateway/tests/test_egress_enforce.py
+- [[TestAuditStorePersistence]] - code - gateway/tests/test_egress_filter.py
+- [[TestEgressAttempt]] - code - gateway/tests/test_egress_filter.py
+- [[TestEgressFilterConfig]] - code - gateway/tests/test_egress_enforce.py
+- [[TestEgressFilterEnforcement]] - code - gateway/tests/test_egress_enforce.py
+- [[TestEgressManagementAPI]] - code - gateway/tests/test_egress_enforce.py
+- [[TestEgressPolicy]] - code - gateway/tests/test_egress_filter.py
+- [[TestEnforceMode]] - code - gateway/tests/test_egress_filter.py
+- [[TestIPRules]] - code - gateway/tests/test_egress_filter.py
+- [[TestInteractiveApproval]] - code - gateway/tests/test_egress_filter.py
+- [[TestLogging]] - code - gateway/tests/test_egress_filter.py
+- [[TestMonitorMode_2]] - code - gateway/tests/test_egress_filter.py
+- [[TestOpenClawResearchDomainsAllowlisted]] - code - gateway/tests/test_egress_filter.py
+- [[TestPerAgentPolicy]] - code - gateway/tests/test_egress_filter.py
+- [[TestSMTPIMAPPorts]] - code - gateway/tests/test_egress_filter.py
+- [[TestURLParsing]] - code - gateway/tests/test_egress_filter.py
+- [[Timed approval for one domain must not allow other domains.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Unit tests for EgressPolicy matching methods.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Update egress allowlist configuration (owner only).]] - rationale - gateway/web/management.py
+- [[Verify that OpenClaw's web_searchresearch destinations are pre-approved.      T]] - rationale - gateway/tests/test_egress_filter.py
+- [[_make_deny_all_filter()]] - code - gateway/tests/test_egress_filter.py
+- [[_make_filter()]] - code - gateway/tests/test_egress_filter.py
+- [[domain_matches()]] - code - gateway/security/egress_config.py
+- [[egress_config.py]] - code - gateway/security/egress_config.py
+- [[egress_filter()]] - code - gateway/tests/test_e2e_proxy.py
+- [[egress_filter()_1]] - code - gateway/tests/test_security_integration.py
+- [[egress_filter.py]] - code - gateway/security/egress_filter.py
+- [[flush_notifications with no notifier set should not crash.]] - rationale - gateway/tests/test_egress_filter.py
+- [[get_egress_config()]] - code - gateway/security/egress_config.py
+- [[grant_timed_approval should purge expired entries on each call.]] - rationale - gateway/tests/test_egress_filter.py
+- [[grant_timed_approval with a malformed date should not raise or store anything.]] - rationale - gateway/tests/test_egress_filter.py
+- [[http_connect_proxy policy allows CONNECT smtp.gmail.com465.]] - rationale - gateway/tests/test_egress_filter.py
+- [[http_connect_proxy policy allows CONNECT smtp.mail.me.com587.]] - rationale - gateway/tests/test_egress_filter.py
+- [[set_egress_config()]] - code - gateway/security/egress_config.py
+- [[test_egress_enforce.py]] - code - gateway/tests/test_egress_enforce.py
+- [[test_egress_filter.py]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_flush_without_notifier()]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_no_notification_on_allow()]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_notifies_on_deny()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_allows_domain()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_cleans_stale_entries()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_does_not_affect_other_domains()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_expired_falls_back_to_deny()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_invalid_iso_is_ignored()]] - code - gateway/tests/test_egress_filter.py
+- [[update_egress_allowlist()]] - code - gateway/web/management.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,11 +247,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
-- 1 edge to [[_COMMUNITY_EncryptedStore]]
+- 21 edges to [[_COMMUNITY_chatbotmain.py]]
+- 18 edges to [[_COMMUNITY_Canvas Skill]]
+- 12 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 9 edges to [[_COMMUNITY_xurl — Agent Skill Reference]]
+- 7 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
+- 7 edges to [[_COMMUNITY_forward.py]]
+- 6 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 5 edges to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 5 edges to [[_COMMUNITY_TestNewPatternsV080]]
+- 4 edges to [[_COMMUNITY_MiddlewareManager]]
+- 4 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 4 edges to [[_COMMUNITY_discover_upstream_versions.py]]
+- 4 edges to [[_COMMUNITY_AuditExporter]]
+- 4 edges to [[_COMMUNITY_Validation Runner Specialist]]
+- 4 edges to [[_COMMUNITY_test_forward_stream.py]]
+- 3 edges to [[_COMMUNITY_TrustManager]]
+- 3 edges to [[_COMMUNITY_TestNetworkValidator]]
+- 3 edges to [[_COMMUNITY_test_daily_cve_report.py]]
+- 3 edges to [[_COMMUNITY_TeamsConfig]]
+- 2 edges to [[_COMMUNITY_RBACConfig]]
+- 2 edges to [[_COMMUNITY_ProxyDashboard]]
+- 2 edges to [[_COMMUNITY_EgressFilter]]
+- 2 edges to [[_COMMUNITY_PWA Icon 192x192 (AgentShroud logo mark)]]
+- 1 edge to [[_COMMUNITY_FetchOutcome]]
+- 1 edge to [[_COMMUNITY_test_playback_state.c]]
+- 1 edge to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
+- 1 edge to [[_COMMUNITY_wazuh_client.py]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 1 edge to [[_COMMUNITY__make_token()]]
+- 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
+- 1 edge to [[_COMMUNITY_KeyRotationConfig]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation (SKILL)]]
 
 ## Top bridge nodes
-- [[SlackSocketClient]] - degree 12, connects to 1 community
-- [[_make_client()]] - degree 10, connects to 1 community
-- [[.test_events_api_envelope_dispatches_handle_event()]] - degree 4, connects to 1 community
-- [[.test_hello_message_not_dispatched()]] - degree 4, connects to 1 community
+- [[EgressPolicy]] - degree 93, connects to 19 communities
+- [[EgressFilterConfig]] - degree 90, connects to 12 communities
+- [[EgressFilter_1]] - degree 85, connects to 12 communities
+- [[EgressAction]] - degree 37, connects to 9 communities
+- [[ApprovalResult]] - degree 20, connects to 4 communities

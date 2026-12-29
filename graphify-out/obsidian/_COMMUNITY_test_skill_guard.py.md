@@ -55,7 +55,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_TestProcScans]]
+- 1 edge to [[_COMMUNITY__t()]]
 - 1 edge to [[_COMMUNITY__make_proxy()]]
 
 ## Top bridge nodes

@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 5 edges to [[_COMMUNITY_Canvas Skill]]
 - 3 edges to [[_COMMUNITY_SSHProxy]]
 - 1 edge to [[_COMMUNITY_test_security_integration.py]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]

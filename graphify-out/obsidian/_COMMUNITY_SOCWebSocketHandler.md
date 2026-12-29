@@ -27,11 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_RBACConfig]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
 - 1 edge to [[_COMMUNITY_ResourceGuard]]
 
 ## Top bridge nodes
-- [[TestToolRateLimiting]] - degree 11, connects to 4 communities
+- [[TestToolRateLimiting]] - degree 11, connects to 3 communities
 - [[.enforcer()]] - degree 2, connects to 1 community

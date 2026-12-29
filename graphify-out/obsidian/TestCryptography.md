@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestNewPatternsV080"
+community: "SecureBrowser - Enterprise Secure Browser Automa"
 location: "L689"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestNewPatternsV080
+  - community/SecureBrowser_-_Enterprise_Secure_Browser_Automa
 ---
 
 # TestCryptography
@@ -57,4 +57,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_audit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestNewPatternsV080
+#graphify/code #graphify/INFERRED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automa

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "_make_tm()"
+community: "._run_and_read()"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_tm
+  - community/_run_and_read
 ---
 
 # derive_seal_key()
@@ -18,4 +18,4 @@ tags:
 - [[stack()]] - `calls` [EXTRACTED]
 - [[svc()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_tm
+#graphify/code #graphify/EXTRACTED #community/_run_and_read

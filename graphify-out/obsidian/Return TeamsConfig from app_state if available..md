@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "scanner_integration.py"
+community: "DNSBlocklist"
 location: "L7851"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/DNSBlocklist
 ---
 
 # Return TeamsConfig from app_state if available.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._teams_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

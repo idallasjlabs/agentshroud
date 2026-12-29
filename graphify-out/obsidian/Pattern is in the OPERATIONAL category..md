@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "test_hermes_cron_seed.py"
+community: "TestOriginAwareAuthorization"
 location: "L593"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_hermes_cron_seedpy
+  - community/TestOriginAwareAuthorization
 ---
 
 # Pattern is in the OPERATIONAL category.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_category_is_operational()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_hermes_cron_seedpy
+#graphify/rationale #graphify/EXTRACTED #community/TestOriginAwareAuthorization

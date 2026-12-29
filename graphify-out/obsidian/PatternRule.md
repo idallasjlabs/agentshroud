@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "test_telegram_proxy_outbound.py"
 location: "L45"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ToolACLEnforcer
+  - community/test_telegram_proxy_outboundpy
 ---
 
 # PatternRule
@@ -27,4 +27,4 @@ tags:
 - [[TestTrustManagerHardened]] - `uses` [INFERRED]
 - [[prompt_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ToolACLEnforcer
+#graphify/code #graphify/INFERRED #community/test_telegram_proxy_outboundpy

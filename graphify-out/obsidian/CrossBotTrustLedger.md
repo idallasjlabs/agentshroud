@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "test_agent_cve_registry.py"
+community: "AgentShroud Security Architecture"
 location: "L125"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_agent_cve_registrypy
+  - community/AgentShroud_Security_Architecture
 ---
 
 # CrossBotTrustLedger
@@ -49,4 +49,4 @@ tags:
 - [[cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_agent_cve_registrypy
+#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture

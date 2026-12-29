@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config.py"
 type: "rationale"
-community: "TestOpenAPIContract"
+community: "AgentShroud Device Pairing Management"
 location: "L64"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOpenAPIContract
+  - community/AgentShroud_Device_Pairing_Management
 ---
 
 # BotConfig.base_url computes http://{hostname}:{port}.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_bot_config_base_url()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOpenAPIContract
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management

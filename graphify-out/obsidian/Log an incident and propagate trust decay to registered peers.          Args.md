@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "rationale"
-community: "test_agent_cve_registry.py"
+community: "AgentShroud Security Architecture"
 location: "L229"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_agent_cve_registrypy
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Log an incident and propagate trust decay to registered peers.          Args:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.record_incident()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_agent_cve_registrypy
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

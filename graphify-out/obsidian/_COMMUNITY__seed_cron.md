@@ -55,7 +55,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 8 edges to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
 - [[test_edge_profiles.py]] - degree 10, connects to 1 community

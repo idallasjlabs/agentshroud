@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/log_sanitizer.py"
 type: "code"
-community: "container-net-diag.sh"
+community: "Canvas Skill"
 location: "L17"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/container-net-diagsh
+  - community/Canvas_Skill
 ---
 
 # LogSanitizer
@@ -55,4 +55,4 @@ tags:
 - [[log_sanitizer.py]] - `contains` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/container-net-diagsh
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/forwarder.py"
 type: "code"
-community: "auto_remediate_cves.py"
+community: "CollaboratorActivityTracker"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/auto_remediate_cvespy
+  - community/CollaboratorActivityTracker
 ---
 
 # HTTPForwarder
@@ -26,4 +26,4 @@ tags:
 - [[test_forwarder_error_handling()]] - `calls` [EXTRACTED]
 - [[unhealthy_forwarder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/auto_remediate_cvespy
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

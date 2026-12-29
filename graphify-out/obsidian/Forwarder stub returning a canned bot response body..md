@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "rationale"
-community: "triage-cve-mitigations.py"
+community: "CollaboratorActivityTracker"
 location: "L410"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/CollaboratorActivityTracker
 ---
 
 # Forwarder stub returning a canned bot response body.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_StubForwarder_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker

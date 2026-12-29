@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "code"
-community: ".agents/skills/i-tw/SKILL.md"
+community: "MiddlewareManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/agents/skills/i-tw/SKILLmd
+  - community/MiddlewareManager
 ---
 
 # websocket.py
@@ -19,4 +19,4 @@ tags:
 - [[models.py_1]] - `imports_from` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/agents/skills/i-tw/SKILLmd
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

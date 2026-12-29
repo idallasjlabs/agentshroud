@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "rationale"
-community: "EgressPolicy"
+community: "RBACConfig"
 location: "L104"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressPolicy
+  - community/RBACConfig
 ---
 
 # Check if request is within rate limit. Returns True if allowed.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.check()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressPolicy
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

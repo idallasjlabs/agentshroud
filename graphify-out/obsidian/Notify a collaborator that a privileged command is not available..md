@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "system-requirements.md"
+community: "DNSBlocklist"
 location: "L8191"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/system-requirementsmd
+  - community/DNSBlocklist
 ---
 
 # Notify a collaborator that a privileged command is not available.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._notify_collaborator_command_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/system-requirementsmd
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

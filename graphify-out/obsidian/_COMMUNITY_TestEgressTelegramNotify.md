@@ -1,11 +1,11 @@
 ---
 type: community
-members: 165
+members: 161
 ---
 
 # TestEgressTelegramNotify
 
-**Members:** 165 nodes
+**Members:** 161 nodes
 
 ## Members
 - [[.config()_1]] - code - gateway/tests/test_config_validation.py
@@ -135,8 +135,6 @@ members: 165
 - [[The 1Password prewarm thread must never spawn real op subprocesses under pytest.]] - rationale - gateway/tests/test_config_validation.py
 - [[The iOSmacOS Shortcuts source value ('shortcut') is on the allowlist.]] - rationale - gateway/tests/test_security.py
 - [[Verify all referenced example configs exist.]] - rationale - gateway/tests/test_config_validation.py
-- [[Verify authentication doesn't leak timing information]] - rationale - gateway/tests/test_security.py
-- [[Verify token comparison is constant-time]] - rationale - gateway/tests/test_security.py
 - [[_parse_env_file()]] - code - gateway/tests/test_config_validation.py
 - [[agentshroud.yaml must define all three lab hosts in ssh.hosts as agentshroud-bot]] - rationale - gateway/tests/test_config_validation.py
 - [[apply-patches.js must create per-chat group-{chatId} agents for the approval rou]] - rationale - gateway/tests/test_config_validation.py
@@ -151,7 +149,6 @@ members: 165
 - [[patch-slack-sdk.sh must stay quiet when the pong patch is already applied.]] - rationale - gateway/tests/test_config_validation.py
 - [[recommended.env should balance security and usability.]] - rationale - gateway/tests/test_config_validation.py
 - [[test_config_validation.py]] - code - gateway/tests/test_config_validation.py
-- [[test_constant_time_comparison()]] - code - gateway/tests/test_security.py
 - [[test_empty_content_rejection()]] - code - gateway/tests/test_security.py
 - [[test_extremely_long_content()]] - code - gateway/tests/test_security.py
 - [[test_false_positive_patterns()]] - code - gateway/tests/test_security.py
@@ -168,7 +165,6 @@ members: 165
 - [[test_shortcut_source_accepted()]] - code - gateway/tests/test_security.py
 - [[test_special_characters_in_pii()]] - code - gateway/tests/test_security.py
 - [[test_sql_injection_attempt()]] - code - gateway/tests/test_security.py
-- [[test_timing_attack_resistance()]] - code - gateway/tests/test_security.py
 - [[test_unicode_content()]] - code - gateway/tests/test_security.py
 - [[test_valid_sources()]] - code - gateway/tests/test_security.py
 - [[test_very_large_content()]] - code - gateway/tests/test_security.py
@@ -184,18 +180,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_TestNormalizeForSpeech]]
 - 13 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
 - 4 edges to [[_COMMUNITY__make_proxy()]]
+- 3 edges to [[_COMMUNITY_test_dashboard.py]]
 - 3 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 3 edges to [[_COMMUNITY_BotConfig]]
-- 2 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
-- 1 edge to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
-- 1 edge to [[_COMMUNITY_test_dashboard.py]]
-- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
-- [[ForwardRequest]] - degree 49, connects to 7 communities
+- [[ForwardRequest]] - degree 49, connects to 6 communities
 - [[TestConfigValidation]] - degree 45, connects to 2 communities
 - [[TestParanoidConfig]] - degree 23, connects to 1 community
+- [[test_security.py]] - degree 21, connects to 1 community
 - [[TestRecommendedConfig]] - degree 10, connects to 1 community
-- [[TestMinimalConfig]] - degree 9, connects to 1 community

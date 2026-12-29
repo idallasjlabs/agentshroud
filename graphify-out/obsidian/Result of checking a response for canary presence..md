@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "rationale"
-community: "9. Deep Security Hardening (v0.9.0)"
+community: "Production Testing Procedures  ⚠️  NO SEPARATE D"
 location: "L33"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/9_Deep_Security_Hardening_v090
+  - community/Production_Testing_Procedures____NO_SEPARATE_D
 ---
 
 # Result of checking a response for canary presence.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CanaryResult_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/9_Deep_Security_Hardening_v090
+#graphify/rationale #graphify/EXTRACTED #community/Production_Testing_Procedures____NO_SEPARATE_D

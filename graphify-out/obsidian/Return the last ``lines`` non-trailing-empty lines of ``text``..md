@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "rationale"
-community: "Implement gateway-level outbound information fil"
+community: "session-prompt-setup.sh"
 location: "L108"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Implement_gateway-level_outbound_information_fil
+  - community/session-prompt-setupsh
 ---
 
 # Return the last ``lines`` non-trailing-empty lines of ``text``.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[tail()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil
+#graphify/rationale #graphify/EXTRACTED #community/session-prompt-setupsh

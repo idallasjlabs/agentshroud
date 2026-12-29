@@ -82,7 +82,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_BaseModel]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_MCPServerConfig]]
 
 ## Top bridge nodes
 - [[apply_remediation()]] - degree 8, connects to 1 community

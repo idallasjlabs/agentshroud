@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/sidecar.py"
 type: "rationale"
-community: "triage-cve-mitigations.py"
+community: "CollaboratorActivityTracker"
 location: "L54"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/CollaboratorActivityTracker
 ---
 
 # Sidecar security scanner — reduced security, traffic can bypass.      This is fo
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SidecarScanner]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker

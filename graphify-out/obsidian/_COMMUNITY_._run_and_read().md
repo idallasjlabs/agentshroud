@@ -1,11 +1,11 @@
 ---
 type: community
-members: 90
+members: 92
 ---
 
 # ._run_and_read()
 
-**Members:** 90 nodes
+**Members:** 92 nodes
 
 ## Members
 - [[.__init__()_16]] - code - gateway/inbound_edge/facades.py
@@ -33,6 +33,7 @@ members: 90
 - [[.verify()]] - code - gateway/security/instruction_envelope.py
 - [[.wrap_system_prompt()]] - code - gateway/security/instruction_envelope.py
 - [[.wrap_tool_result()]] - code - gateway/security/instruction_envelope.py
+- [[AES-256 key for sealing client secrets, derived from the gateway-only signing ke]] - rationale - gateway/inbound_edge/oauth_service.py
 - [[Any_13]] - code - gateway/inbound_edge/service.py
 - [[AsyncClient]] - code - gateway/inbound_edge/facades.py
 - [[Convenience sign a system prompt as issuer='system'.]] - rationale - gateway/security/instruction_envelope.py
@@ -73,6 +74,7 @@ members: 90
 - [[build_edge_service()]] - code - gateway/inbound_edge/service.py
 - [[date]] - code - gateway/inbound_edge/facades.py
 - [[datetime_1]] - code - gateway/inbound_edge/facades.py
+- [[derive_seal_key()]] - code - gateway/inbound_edge/oauth_service.py
 - [[instruction_envelope.py]] - code - gateway/security/instruction_envelope.py
 - [[service.py]] - code - gateway/inbound_edge/service.py
 - [[sign() + verify() should return True for unmodified content.]] - rationale - gateway/tests/test_instruction_envelope.py
@@ -107,29 +109,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_SessionManager]]
+- 27 edges to [[_COMMUNITY__t()]]
 - 22 edges to [[_COMMUNITY_test_a2a_policy.py]]
 - 21 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 10 edges to [[_COMMUNITY_A2APolicyEngine]]
-- 10 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 5 edges to [[_COMMUNITY_TestProcScans]]
-- 5 edges to [[_COMMUNITY__t()]]
+- 9 edges to [[_COMMUNITY_MCPInspector]]
+- 9 edges to [[_COMMUNITY_ToolResultSanitizer]]
+- 8 edges to [[_COMMUNITY_SessionManager]]
+- 7 edges to [[_COMMUNITY_A2APolicyEngine]]
+- 5 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 5 edges to [[_COMMUNITY_test_trust_manager.py]]
 - 5 edges to [[_COMMUNITY_AgentShroud Docker Configuration]]
-- 5 edges to [[_COMMUNITY_ToolResultSanitizer]]
+- 5 edges to [[_COMMUNITY_Browser — Secure Browser Automation]]
 - 4 edges to [[_COMMUNITY_MiddlewareManager]]
-- 3 edges to [[_COMMUNITY__make_tm()]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_TestProcScans]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
 - 2 edges to [[_COMMUNITY_AgentShroud™ CVE Mitigation Matrix]]
 - 2 edges to [[_COMMUNITY_test_mfa_guard.py]]
 - 1 edge to [[_COMMUNITY_PrivacyPolicyEnforcer]]
-- 1 edge to [[_COMMUNITY_main.rs]]
-- 1 edge to [[_COMMUNITY_AgentRegistry]]
 - 1 edge to [[_COMMUNITY_Community 2909]]
-- 1 edge to [[_COMMUNITY_TrustManager]]
 
 ## Top bridge nodes
-- [[EdgeService]] - degree 34, connects to 12 communities
-- [[build_edge_service()]] - degree 32, connects to 12 communities
-- [[EdgeStore_3]] - degree 18, connects to 7 communities
-- [[VendorProfile_3]] - degree 17, connects to 7 communities
-- [[Any_13]] - degree 17, connects to 7 communities
+- [[build_edge_service()]] - degree 32, connects to 13 communities
+- [[EdgeService]] - degree 34, connects to 11 communities
+- [[EnvelopeSigner_1]] - degree 69, connects to 8 communities
+- [[EdgeStore_3]] - degree 18, connects to 8 communities
+- [[VendorProfile_3]] - degree 17, connects to 8 communities

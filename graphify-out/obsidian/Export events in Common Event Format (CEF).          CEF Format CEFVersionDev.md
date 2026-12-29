@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "rationale"
-community: "test_ptt_state.c"
+community: "SessionManager"
 location: "L143"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_ptt_statec
+  - community/SessionManager
 ---
 
 # Export events in Common Event Format (CEF).          CEF Format: CEF:Version|Dev
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._export_cef()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_ptt_statec
+#graphify/rationale #graphify/EXTRACTED #community/SessionManager

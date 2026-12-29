@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "AgentShroud Phase 3 - Quick Start Guide"
+community: "TestOutboundClassifierHelpers"
 location: "L104"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
+  - community/TestOutboundClassifierHelpers
 ---
 
 # Check if alert was already seen within dedup window.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._is_duplicate()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundClassifierHelpers

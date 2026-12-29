@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "main.rs"
+community: "Skill: UX Expert (UX)"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Skill_UX_Expert_UX
 ---
 
 # AsyncBaseTransport
@@ -16,4 +16,4 @@ tags:
 - [[TokenRejected]] - `uses` [INFERRED]
 - [[create_app()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/Skill_UX_Expert_UX

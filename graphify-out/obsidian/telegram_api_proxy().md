@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Kill Switch"
+community: "TestOpenAPIContract"
 location: "L4626"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Kill_Switch
+  - community/TestOpenAPIContract
 ---
 
 # telegram_api_proxy()
@@ -23,4 +23,4 @@ tags:
 - [[_build_telegram_token_registry()]] - `calls` [EXTRACTED]
 - [[main.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Kill_Switch
+#graphify/code #graphify/EXTRACTED #community/TestOpenAPIContract

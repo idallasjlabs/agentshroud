@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "rationale"
-community: "test_e2e_proxy.py"
+community: "The 8D Investigation Process"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/The_8D_Investigation_Process
 ---
 
 # Analyze URLs for SSRF, data exfiltration, and suspicious patterns.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[URLAnalyzer]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/The_8D_Investigation_Process

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "rationale"
-community: "ProxyDashboard"
+community: "Community 644"
 location: "L1441"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProxyDashboard
+  - community/Community_644
 ---
 
 # Stands in for httpx.AsyncClient inside LLMProxy._stream().
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_FakeStreamClient]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProxyDashboard
+#graphify/rationale #graphify/EXTRACTED #community/Community_644

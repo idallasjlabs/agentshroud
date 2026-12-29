@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "SessionManager"
+community: "TestProcScans"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SessionManager
+  - community/TestProcScans
 ---
 
 # Clock
@@ -36,4 +36,4 @@ tags:
 - [[edge()_1]] - `calls` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SessionManager
+#graphify/code #graphify/INFERRED #community/TestProcScans

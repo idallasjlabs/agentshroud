@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "main.rs"
+community: "MCPInspector"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/MCPInspector
 ---
 
 # ExpectedDenialFilter
@@ -23,4 +23,4 @@ tags:
 - [[create_app()]] - `calls` [EXTRACTED]
 - [[edge_app.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/MCPInspector

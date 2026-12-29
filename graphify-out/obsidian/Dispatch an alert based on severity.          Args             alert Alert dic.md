@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "AgentShroud Phase 3 - Quick Start Guide"
+community: "TestOutboundClassifierHelpers"
 location: "L59"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
+  - community/TestOutboundClassifierHelpers
 ---
 
 # Dispatch an alert based on severity.          Args:             alert: Alert dic
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.dispatch()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundClassifierHelpers

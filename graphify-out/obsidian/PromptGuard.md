@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "Browser — Secure Browser Automation"
 location: "L581"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Quick_Reference_Commands
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # PromptGuard
@@ -161,4 +161,4 @@ tags:
 - [[test_prompt_guard_encoded_check_uses_full_ruleset()]] - `calls` [EXTRACTED]
 - [[test_prompt_guard_init()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands
+#graphify/code #graphify/INFERRED #community/Browser__Secure_Browser_Automation

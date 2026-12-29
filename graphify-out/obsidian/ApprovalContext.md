@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "TestProcScans"
+community: "_t()"
 location: "L63"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # ApprovalContext
@@ -41,4 +41,4 @@ tags:
 - [[approvals.py]] - `contains` [EXTRACTED]
 - [[render_card()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestProcScans
+#graphify/code #graphify/INFERRED #community/_t

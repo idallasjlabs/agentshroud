@@ -57,7 +57,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_TestNewPatternsV080]]
+- 7 edges to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
 - [[TestMetadataGuard]] - degree 16, connects to 1 community

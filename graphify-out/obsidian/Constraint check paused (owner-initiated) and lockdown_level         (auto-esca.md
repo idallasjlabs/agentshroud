@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_contributors.py"
 type: "rationale"
-community: "GSDE&G Skills Reference Guide"
+community: ".claude/settings.json (hook + permission wiring)"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/claude/settingsjson_hook__permission_wiring
 ---
 
 # Constraint check: paused (owner-initiated) and lockdown_level         (auto-esca
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_paused_is_independent_of_lockdown_level()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/rationale #graphify/EXTRACTED #community/claude/settingsjson_hook__permission_wiring

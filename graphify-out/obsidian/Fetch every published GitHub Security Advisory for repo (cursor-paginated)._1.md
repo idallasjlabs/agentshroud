@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "StdioConnection"
+community: "BlockingPipeline"
 location: "L411"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/StdioConnection
+  - community/BlockingPipeline
 ---
 
 # Fetch every published GitHub Security Advisory for *repo* (cursor-paginated).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fetch_ghsa_advisories()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/StdioConnection
+#graphify/rationale #graphify/EXTRACTED #community/BlockingPipeline

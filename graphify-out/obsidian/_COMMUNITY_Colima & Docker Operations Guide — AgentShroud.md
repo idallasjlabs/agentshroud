@@ -56,7 +56,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_MiddlewareManager]]
-- 3 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 3 edges to [[_COMMUNITY_Quick Reference Commands]]
 - 2 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "TestSSRFDetection"
+community: "TelegramAPIProxy"
 location: "L1251"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestSSRFDetection
+  - community/TelegramAPIProxy
 ---
 
 # Owner /deny should fail closed when target has no pending request.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_owner_deny_command_requires_pending_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestSSRFDetection
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

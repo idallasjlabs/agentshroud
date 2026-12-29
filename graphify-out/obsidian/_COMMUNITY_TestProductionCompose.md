@@ -42,21 +42,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_TestRunningImageResolution]]
-- 27 edges to [[_COMMUNITY_test_soc_bots.py]]
-- 6 edges to [[_COMMUNITY_TeamsConfig]]
+- 26 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 14 edges to [[_COMMUNITY_TestRunningImageResolution]]
+- 11 edges to [[_COMMUNITY_DraftEntry]]
+- 9 edges to [[_COMMUNITY_TeamsConfig]]
+- 4 edges to [[_COMMUNITY_Path]]
+- 3 edges to [[_COMMUNITY_WebhookReceiver]]
 - 3 edges to [[_COMMUNITY_Community 1256]]
 - 2 edges to [[_COMMUNITY_CredentialValidator]]
-- 2 edges to [[_COMMUNITY_WebhookReceiver]]
-- 1 edge to [[_COMMUNITY_Path]]
-- 1 edge to [[_COMMUNITY_AgentShroud Gateway (holds 1Password service acc]]
+- 2 edges to [[_COMMUNITY_AgentShroud Gateway (holds 1Password service acc]]
+- 1 edge to [[_COMMUNITY_Community 626]]
 - 1 edge to [[_COMMUNITY_test_runtime_engines.py]]
 - 1 edge to [[_COMMUNITY_SECTION 7 FILING CHECKLIST]]
-- 1 edge to [[_COMMUNITY_devices.sh]]
 
 ## Top bridge nodes
-- [[MCPInspector]] - degree 70, connects to 10 communities
-- [[TestSensitiveOps]] - degree 18, connects to 5 communities
+- [[MCPInspector]] - degree 70, connects to 12 communities
+- [[TestSensitiveOps]] - degree 18, connects to 7 communities
 - [[.inspect_tool_call()]] - degree 7, connects to 1 community
 - [[.inspect_tool_result()]] - degree 6, connects to 1 community
 - [[InspectionFinding]] - degree 5, connects to 1 community

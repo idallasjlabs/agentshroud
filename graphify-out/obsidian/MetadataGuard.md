@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "code"
-community: "TestNewPatternsV080"
+community: "Canvas Skill"
 location: "L36"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestNewPatternsV080
+  - community/Canvas_Skill
 ---
 
 # MetadataGuard
@@ -64,4 +64,4 @@ tags:
 - [[main.py_2]] - `imports` [EXTRACTED]
 - [[metadata_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestNewPatternsV080
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

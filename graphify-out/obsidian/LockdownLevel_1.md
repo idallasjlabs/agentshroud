@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "SessionManager"
+community: "_t()"
 location: "L44"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SessionManager
+  - community/_t
 ---
 
 # LockdownLevel
@@ -70,4 +70,4 @@ tags:
 - [[progressive_lockdown.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SessionManager
+#graphify/code #graphify/INFERRED #community/_t

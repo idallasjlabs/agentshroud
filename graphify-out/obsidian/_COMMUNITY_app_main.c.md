@@ -42,13 +42,12 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_.scan()]]
 - 4 edges to [[_COMMUNITY_ControlCenter]]
 - 3 edges to [[_COMMUNITY_AgentShroud User Guide]]
+- 2 edges to [[_COMMUNITY_load_config()]]
 - 2 edges to [[_COMMUNITY_Community 2069]]
 - 2 edges to [[_COMMUNITY_.agentsskillsi-incident-responseSKILL]]
 - 2 edges to [[_COMMUNITY_Mac App Discovery Skill]]
 - 2 edges to [[_COMMUNITY_TestPromptProtection]]
-- 1 edge to [[_COMMUNITY_load_config()]]
 - 1 edge to [[_COMMUNITY_AgentShroud Enterprise Governance for Autonomou]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
 - [[Any_64]] - degree 22, connects to 11 communities

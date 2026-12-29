@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "AgentShroud -- USPTO Trademark Application"
 location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/AgentShroud_--_USPTO_Trademark_Application
 ---
 
 # Role
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_141]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_--_USPTO_Trademark_Application

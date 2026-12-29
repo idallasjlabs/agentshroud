@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_chain.py"
 type: "rationale"
-community: "EgressFilterConfig"
+community: "KillSwitchMonitor"
 location: "L76"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressFilterConfig
+  - community/KillSwitchMonitor
 ---
 
 # Content hash should be a valid SHA-256 hex digest.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_hash_is_sha256()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressFilterConfig
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

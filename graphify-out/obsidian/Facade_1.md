@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "SessionManager"
+community: "TestProcScans"
 location: "L56"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SessionManager
+  - community/TestProcScans
 ---
 
 # Facade
@@ -37,4 +37,4 @@ tags:
 - [[stack()]] - `calls` [EXTRACTED]
 - [[test_edge_e2e_sdk.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SessionManager
+#graphify/code #graphify/INFERRED #community/TestProcScans

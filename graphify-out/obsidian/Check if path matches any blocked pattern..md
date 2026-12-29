@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "rationale"
-community: "api.py"
+community: "SSHProxy"
 location: "L328"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/SSHProxy
 ---
 
 # Check if path matches any blocked pattern.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._matches_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/SSHProxy

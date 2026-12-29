@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[_is_local_oom detects 'out of memory' in error message string.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_is_local_oom_detects_oom_in_error_message()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[Single-branch unions unwrap, null-only unions are left alone, and a     union ne]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_fieldflare_shim_degenerate_unions()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,4 +22,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
 
 ## Top bridge nodes
-- [[test_is_local_oom_detects_oom_in_error_message()]] - degree 2, connects to 1 community
+- [[test_fieldflare_shim_degenerate_unions()]] - degree 2, connects to 1 community

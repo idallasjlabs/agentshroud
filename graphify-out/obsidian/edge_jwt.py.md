@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "main.rs"
+community: "_t()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/_t
 ---
 
 # edge_jwt.py
@@ -19,4 +19,4 @@ tags:
 - [[generate_signing_key_pem()]] - `contains` [EXTRACTED]
 - [[verify_signature_only()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/_t

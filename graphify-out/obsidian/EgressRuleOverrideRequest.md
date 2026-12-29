@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "ingest_api/main.py"
 location: "L440"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/ingest_api/mainpy
 ---
 
 # EgressRuleOverrideRequest
@@ -23,4 +23,4 @@ tags:
 - [[override_egress_rule()]] - `references` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/INFERRED #community/ingest_api/mainpy

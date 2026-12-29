@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 37
 ---
 
 # hermes/skills/i-bs/README.md
 
-**Members:** 35 nodes
+**Members:** 37 nodes
 
 ## Members
 - [[.__call__()_1]] - code - gateway/ingest_api/alert_telegram_relay.py
@@ -22,11 +22,13 @@ members: 35
 - [[AlertTelegramRelay]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[Any_15]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[Await in-flight sends (testshutdown helper).]] - rationale - gateway/ingest_api/alert_telegram_relay.py
+- [[Regression (SCRUM-61) apialerts used to call event_bus.publish(),     a metho]] - rationale - gateway/tests/test_alert_telegram_relay.py
 - [[Subscribe to the gateway EventBus; relay security alerts to Telegram.]] - rationale - gateway/ingest_api/alert_telegram_relay.py
 - [[_SendSpy]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[_alert_event()]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[alert_telegram_relay.py]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[test_alert_telegram_relay.py]] - code - gateway/tests/test_alert_telegram_relay.py
+- [[test_api_alerts_endpoint_emits_bus_event()]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[test_async_sanitizer_supported()]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[test_critical_alert_relayed_to_owner()]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[test_dedup_key_includes_source()]] - code - gateway/tests/test_alert_telegram_relay.py
@@ -58,6 +60,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[AlertTelegramRelay]] - degree 32, connects to 1 community
 - [[_SendSpy]] - degree 21, connects to 1 community
-- [[test_alert_telegram_relay.py]] - degree 19, connects to 1 community
 - [[_alert_event()]] - degree 16, connects to 1 community
 - [[test_subscribed_relay_receives_bus_emissions()]] - degree 5, connects to 1 community
+- [[test_non_alert_events_ignored()]] - degree 4, connects to 1 community

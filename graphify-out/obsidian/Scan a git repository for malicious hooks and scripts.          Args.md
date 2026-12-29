@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "rationale"
-community: "xurl — Agent Skill Reference"
+community: "hermes/workspace/jira_dev_ticket.py"
 location: "L182"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/xurl__Agent_Skill_Reference
+  - community/hermes/workspace/jira_dev_ticketpy
 ---
 
 # Scan a git repository for malicious hooks and scripts.          Args:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.scan_git_repository()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference
+#graphify/rationale #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy

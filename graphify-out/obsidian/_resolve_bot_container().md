@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "WebProxy"
+community: "ServiceManager"
 location: "L532"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/ServiceManager
 ---
 
 # _resolve_bot_container()
@@ -21,4 +21,4 @@ tags:
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[upgrade_bot()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

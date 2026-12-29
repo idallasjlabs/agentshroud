@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "AsyncMock"
+community: "Canvas Skill"
 location: "L175"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AsyncMock
+  - community/Canvas_Skill
 ---
 
 # TestInit
@@ -20,4 +20,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AsyncMock
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

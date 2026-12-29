@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "code"
-community: "soc.js"
+community: "WebProxy"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/socjs
+  - community/WebProxy
 ---
 
 # TestPathIsolationConfig
@@ -20,4 +20,4 @@ tags:
 - [[Test path isolation configuration.]] - `rationale_for` [EXTRACTED]
 - [[test_path_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/socjs
+#graphify/code #graphify/EXTRACTED #community/WebProxy

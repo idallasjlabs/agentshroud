@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "api.py"
+community: "SSHProxy"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/SSHProxy
 ---
 
 # TestSensitivePathBlocking
@@ -24,4 +24,4 @@ tags:
 - [[PIIScanner]] - `uses` [INFERRED]
 - [[test_file_sandbox.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

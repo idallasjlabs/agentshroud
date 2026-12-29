@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyEngine"
+community: "ToolResultSanitizer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/ToolResultSanitizer
 ---
 
 # ValueError
@@ -16,4 +16,4 @@ tags:
 - [[SkillScanError]] - `inherits` [EXTRACTED]
 - [[VaultPathError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

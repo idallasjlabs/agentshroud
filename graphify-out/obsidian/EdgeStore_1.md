@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "main.rs"
+community: "_t()"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/_t
 ---
 
 # EdgeStore
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/_t

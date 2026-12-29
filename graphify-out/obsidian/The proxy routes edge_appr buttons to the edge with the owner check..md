@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_approvals.py"
 type: "rationale"
-community: "TestProcScans"
+community: "_t()"
 location: "L277"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # The proxy routes edge_appr: buttons to the edge with the owner check.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestTelegramDispatch]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestProcScans
+#graphify/rationale #graphify/EXTRACTED #community/_t

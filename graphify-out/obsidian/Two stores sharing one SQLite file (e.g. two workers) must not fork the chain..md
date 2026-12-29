@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "test_ptt_state.c"
+community: "SessionManager"
 location: "L433"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_ptt_statec
+  - community/SessionManager
 ---
 
 # Two stores sharing one SQLite file (e.g. two workers) must not fork the chain.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_concurrent_log_event_two_connections_keeps_linear_chain()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_ptt_statec
+#graphify/rationale #graphify/EXTRACTED #community/SessionManager

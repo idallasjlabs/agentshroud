@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "rationale"
-community: "test_e2e.py"
+community: "EgressFilterConfig"
 location: "L402"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_e2epy
+  - community/EgressFilterConfig
 ---
 
 # Return collaborator data from the shared bot workspace volume.      Reads COLLAB
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_collaborators()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_e2epy
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilterConfig

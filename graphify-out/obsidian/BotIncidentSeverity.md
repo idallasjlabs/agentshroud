@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "test_agent_cve_registry.py"
+community: "Quick Reference Commands"
 location: "L51"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_agent_cve_registrypy
+  - community/Quick_Reference_Commands
 ---
 
 # BotIncidentSeverity
@@ -36,4 +36,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_agent_cve_registrypy
+#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands

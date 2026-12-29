@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "ToolResultSanitizer"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/ToolResultSanitizer
 ---
 
 # Draft202012Validator
@@ -16,4 +16,4 @@ tags:
 - [[_parse()]] - `references` [EXTRACTED]
 - [[_schema_validator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

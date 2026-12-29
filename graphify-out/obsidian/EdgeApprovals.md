@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "TestProcScans"
+community: "_t()"
 location: "L128"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # EdgeApprovals
@@ -64,4 +64,4 @@ tags:
 - [[env()]] - `calls` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestProcScans
+#graphify/code #graphify/INFERRED #community/_t

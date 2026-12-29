@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "ingest_api/main.py"
 location: "L77"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/ingest_api/mainpy
 ---
 
 # SCLInterface
@@ -47,4 +47,4 @@ tags:
 - [[models.py_1]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/INFERRED #community/ingest_api/mainpy

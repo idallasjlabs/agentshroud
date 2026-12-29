@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
-community: "AgentShroud™ README"
+community: "10. Troubleshooting"
 location: "L93"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentShroud_README
+  - community/10_Troubleshooting
 ---
 
 # TrustManager
@@ -23,4 +23,4 @@ tags:
 - [[test_task_ownership_violation_records_a2a_violation_type()]] - `references` [EXTRACTED]
 - [[trust_manager()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_README
+#graphify/code #graphify/INFERRED #community/10_Troubleshooting

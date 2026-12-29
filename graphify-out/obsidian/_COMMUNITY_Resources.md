@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_TrustConfig]]
+- 6 edges to [[_COMMUNITY_EgressFilter]]
 - 4 edges to [[_COMMUNITY_EgressPolicy]]
 - 1 edge to [[_COMMUNITY_Function Details]]
 

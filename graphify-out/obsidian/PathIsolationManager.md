@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "soc.js"
+community: "Canvas Skill"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/socjs
+  - community/Canvas_Skill
 ---
 
 # PathIsolationManager
@@ -51,4 +51,4 @@ tags:
 - [[path_isolation.py]] - `contains` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/socjs
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

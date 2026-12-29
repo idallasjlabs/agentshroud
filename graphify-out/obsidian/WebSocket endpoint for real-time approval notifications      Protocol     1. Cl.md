@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "rationale"
-community: ".agents/skills/i-tw/SKILL.md"
+community: "TestDockerEngine"
 location: "L120"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/agents/skills/i-tw/SKILLmd
+  - community/TestDockerEngine
 ---
 
 # WebSocket endpoint for real-time approval notifications      Protocol:     1. Cl
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[approval_websocket()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/agents/skills/i-tw/SKILLmd
+#graphify/rationale #graphify/EXTRACTED #community/TestDockerEngine

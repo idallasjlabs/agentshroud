@@ -1,23 +1,19 @@
 ---
 type: community
-members: 37
+members: 34
 ---
 
 # archive_old_events()
 
-**Members:** 37 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[.__init__()_77]] - code - gateway/security/consent_framework.py
-- [[.add_to_blacklist()]] - code - gateway/security/consent_framework.py
-- [[.add_to_whitelist()]] - code - gateway/security/consent_framework.py
-- [[.get_blacklist()]] - code - gateway/security/consent_framework.py
-- [[.get_whitelist()]] - code - gateway/security/consent_framework.py
-- [[.remove_from_blacklist()]] - code - gateway/security/consent_framework.py
-- [[.remove_from_whitelist()]] - code - gateway/security/consent_framework.py
 - [[.test_add_and_remove_blacklist()]] - code - gateway/tests/test_consent_framework.py
 - [[.test_add_and_remove_whitelist()]] - code - gateway/tests/test_consent_framework.py
 - [[.test_blacklisted_command_rejected()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_decision_approved()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_decision_denied()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_decision_has_timestamp()]] - code - gateway/tests/test_consent_framework.py
 - [[.test_empty_command_rejected()]] - code - gateway/tests/test_consent_framework.py
 - [[.test_env_with_path_manipulation()]] - code - gateway/tests/test_consent_framework.py
 - [[.test_env_with_secrets_in_value_warned()]] - code - gateway/tests/test_consent_framework.py
@@ -35,9 +31,10 @@ members: 37
 - [[.validate_config()]] - code - gateway/security/consent_framework.py
 - [[.validate_configs()]] - code - gateway/security/consent_framework.py
 - [[ConfigValidationError]] - code - gateway/security/consent_framework.py
-- [[ConsentFramework]] - code - gateway/security/consent_framework.py
+- [[ConsentDecision]] - code - gateway/security/consent_framework.py
 - [[ServerConfig]] - code - gateway/security/consent_framework.py
 - [[ShellInjectionDetected]] - code - gateway/security/consent_framework.py
+- [[TestConsentDecision]] - code - gateway/tests/test_consent_framework.py
 - [[TestEnvironmentValidation]] - code - gateway/tests/test_consent_framework.py
 - [[TestServerConfigValidation]] - code - gateway/tests/test_consent_framework.py
 - [[TestWhitelistBlacklist]] - code - gateway/tests/test_consent_framework.py
@@ -54,14 +51,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_TestNewPatternsV080]]
-- 9 edges to [[_COMMUNITY_Canvas Skill]]
-- 1 edge to [[_COMMUNITY_TestProcScans]]
-- 1 edge to [[_COMMUNITY_AsyncMock]]
+- 18 edges to [[_COMMUNITY_Canvas Skill]]
+- 5 edges to [[_COMMUNITY_TestNewPatternsV080]]
+- 1 edge to [[_COMMUNITY__t()]]
+- 1 edge to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 1 edge to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 1 edge to [[_COMMUNITY__make_token()]]
+- 1 edge to [[_COMMUNITY_xurl — Agent Skill Reference]]
+- 1 edge to [[_COMMUNITY_PWA Icon 192x192 (AgentShroud logo mark)]]
+- 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
+- 1 edge to [[_COMMUNITY_ProxyDashboard]]
 
 ## Top bridge nodes
-- [[ConsentFramework]] - degree 25, connects to 3 communities
-- [[ServerConfig]] - degree 22, connects to 1 community
+- [[ConsentDecision]] - degree 32, connects to 9 communities
 - [[TestServerConfigValidation]] - degree 13, connects to 1 community
 - [[TestEnvironmentValidation]] - degree 10, connects to 1 community
 - [[TestWhitelistBlacklist]] - degree 9, connects to 1 community
+- [[TestConsentDecision]] - degree 8, connects to 1 community

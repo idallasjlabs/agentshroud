@@ -1,15 +1,24 @@
 ---
 type: community
-members: 2
+members: 11
 ---
 
 # test_dns_canvas_coverage.py
 
-**Members:** 2 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.test_blocked_command_with_fullwidth_chars_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unicode fullwidth command variants should still be blocked for collaborators.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_comma_separated()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_custom_default()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_dedup_preserves_first_order()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_empty_string_returns_defaults()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_mixed_separators_and_stripping()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_none_returns_defaults()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_only_separators_falls_back_to_default()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_whitespace_separated()]] - code - gateway/tests/test_multi_host_test.py
+- [[Parse a commawhitespace-separated host list into a de-duplicated list.      Emp]] - rationale - gateway/tools/multi_host_test.py
+- [[TestParseHosts]] - code - gateway/tests/test_multi_host_test.py
+- [[parse_hosts()]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 6 edges to [[_COMMUNITY_Implement gateway-level outbound information fil]]
 
 ## Top bridge nodes
-- [[.test_blocked_command_with_fullwidth_chars_is_quarantined()]] - degree 7, connects to 2 communities
+- [[TestParseHosts]] - degree 12, connects to 1 community
+- [[parse_hosts()]] - degree 11, connects to 1 community

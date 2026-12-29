@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_contributors.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: ".claude/settings.json (hook + permission wiring)"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/claude/settingsjson_hook__permission_wiring
 ---
 
 # TestLockdownLevelWiring
@@ -23,4 +23,4 @@ tags:
 - [[Role_1]] - `uses` [INFERRED]
 - [[test_soc_contributors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/EXTRACTED #community/claude/settingsjson_hook__permission_wiring

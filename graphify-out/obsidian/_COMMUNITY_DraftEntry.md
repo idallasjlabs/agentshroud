@@ -1,38 +1,51 @@
 ---
 type: community
-members: 25
+members: 38
 ---
 
 # DraftEntry
 
-**Members:** 25 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[.test_blocked_non_owner_drops_update_and_increments_stats()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_blocked_owner_message_allowed_through_with_sanitized_text()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_no_pipeline_falls_back_to_direct_sanitizer()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_outbound_blocked_replaces_text()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_pipeline_exception_allows_owner_through()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_pipeline_exception_fails_closed_for_non_owner()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_pipeline_process_inbound_called_with_skip_context_guard()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_pipeline_process_outbound_called_for_send_message()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[.test_send_message_draft_also_runs_outbound_filtering()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[Build a TelegramAPIProxy with mocked RBAC and rate limiter.      RBACConfig and]] - rationale - gateway/tests/test_telegram_pipeline.py
-- [[PipelineResult_1]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestInboundFallbackToDirectSanitizer]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestInboundPipelineBlockedNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestInboundPipelineBlockedOwner]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestInboundPipelineExceptionNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestInboundPipelineExceptionOwner]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestInboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestOutboundPipelineBlocked]] - code - gateway/tests/test_telegram_pipeline.py
-- [[TestOutboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
-- [[_getUpdates_response()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[_make_pipeline_result()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[_make_proxy()_4]] - code - gateway/tests/test_telegram_pipeline.py
-- [[_make_update()_1]] - code - gateway/tests/test_telegram_pipeline.py
-- [[sendMessageDraft must be suppressed to prevent draft flicker leaks.]] - rationale - gateway/tests/test_telegram_pipeline.py
-- [[test_telegram_pipeline.py]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.__init__()_46]] - code - gateway/proxy/mcp_proxy.py
+- [[._emit_privacy_event()]] - code - gateway/proxy/mcp_proxy.py
+- [[._extract_egress_targets()]] - code - gateway/proxy/mcp_proxy.py
+- [[._sanitize_admin_private_data()]] - code - gateway/proxy/mcp_proxy.py
+- [[.check_approval_required()]] - code - gateway/proxy/mcp_proxy.py
+- [[.from_dict()]] - code - gateway/proxy/mcp_config.py
+- [[.get_stats()_5]] - code - gateway/proxy/mcp_proxy.py
+- [[.has_findings()]] - code - gateway/proxy/mcp_inspector.py
+- [[.highest_threat()]] - code - gateway/proxy/mcp_inspector.py
+- [[.infer_permission_level()]] - code - gateway/proxy/mcp_permissions.py
+- [[.process_tool_call()]] - code - gateway/proxy/mcp_proxy.py
+- [[.process_tool_result()_1]] - code - gateway/proxy/mcp_proxy.py
+- [[Any_26]] - code - gateway/proxy/mcp_config.py
+- [[Any_28]] - code - gateway/proxy/mcp_proxy.py
+- [[Best-effort privacy event emission.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Check if a tool call requires approval and wait for it if needed.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[EnhancedApprovalQueue_2]] - code - gateway/proxy/mcp_proxy.py
+- [[Extract outbound URL-like targets from nested MCP tool parameters.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Get proxy statistics.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Infer the permission level needed for a tool based on its name.          Checks]] - rationale - gateway/proxy/mcp_permissions.py
+- [[InspectionResult]] - code - gateway/proxy/mcp_inspector.py
+- [[MCPAuditTrail_1]] - code - gateway/proxy/mcp_proxy.py
+- [[MCPInspector_1]] - code - gateway/proxy/mcp_proxy.py
+- [[MCPPermissionManager_1]] - code - gateway/proxy/mcp_proxy.py
+- [[MCPProxyConfig]] - code - gateway/proxy/mcp_config.py
+- [[MCPProxyConfig_2]] - code - gateway/proxy/mcp_proxy.py
+- [[MCPServerConfig_1]] - code - gateway/proxy/mcp_permissions.py
+- [[MCPTransport]] - code - gateway/proxy/mcp_config.py
+- [[Parse config from a dictionary (e.g. loaded from YAML).]] - rationale - gateway/proxy/mcp_config.py
+- [[PermissionLevel_1]] - code - gateway/proxy/mcp_permissions.py
+- [[Process a tool result coming back (for cases where execution happens externally)]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Process an MCP tool call through the security pipeline.          Args]] - rationale - gateway/proxy/mcp_proxy.py
+- [[ProxyResult]] - code - gateway/proxy/mcp_proxy.py
+- [[Redact admin-private data from tool results for non-owner agents.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Result of inspecting a tool call or response.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Result of proxying an MCP tool call.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Return the highest threat level from all findings.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Top-level MCP proxy configuration.]] - rationale - gateway/proxy/mcp_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,13 +55,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 10 edges to [[_COMMUNITY_scanner_integration.py]]
-- 9 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
+- 46 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 42 edges to [[_COMMUNITY_TestRunningImageResolution]]
+- 20 edges to [[_COMMUNITY_WebhookReceiver]]
+- 17 edges to [[_COMMUNITY_TeamsConfig]]
+- 16 edges to [[_COMMUNITY_Path]]
+- 11 edges to [[_COMMUNITY_TestProductionCompose]]
+- 9 edges to [[_COMMUNITY_CredentialValidator]]
+- 9 edges to [[_COMMUNITY_Community 1256]]
+- 4 edges to [[_COMMUNITY_AgentShroud Gateway (holds 1Password service acc]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 2 edges to [[_COMMUNITY_Community 626]]
+- 2 edges to [[_COMMUNITY_test_runtime_engines.py]]
+- 2 edges to [[_COMMUNITY_SECTION 7 FILING CHECKLIST]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY__t()]]
+- 1 edge to [[_COMMUNITY_test_a2a_policy.py]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_TestMCPProxyEndpoint]]
+- 1 edge to [[_COMMUNITY_Container Errors]]
 
 ## Top bridge nodes
-- [[TestOutboundPipelineWired]] - degree 6, connects to 2 communities
-- [[TestInboundPipelineWired]] - degree 5, connects to 2 communities
-- [[TestInboundPipelineBlockedNonOwner]] - degree 5, connects to 2 communities
-- [[TestInboundPipelineBlockedOwner]] - degree 5, connects to 2 communities
-- [[TestInboundPipelineExceptionNonOwner]] - degree 5, connects to 2 communities
+- [[MCPProxyConfig]] - degree 80, connects to 13 communities
+- [[MCPTransport]] - degree 59, connects to 13 communities
+- [[ProxyResult]] - degree 15, connects to 7 communities
+- [[InspectionResult]] - degree 20, connects to 5 communities
+- [[Any_28]] - degree 13, connects to 5 communities

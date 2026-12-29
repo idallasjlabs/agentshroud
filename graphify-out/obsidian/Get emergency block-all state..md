@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "test_security_audit.py"
+community: "auto_remediate_cves.py"
 location: "L763"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/auto_remediate_cvespy
 ---
 
 # Get emergency block-all state.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_emergency_status()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/rationale #graphify/EXTRACTED #community/auto_remediate_cvespy

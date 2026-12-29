@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "api.py"
+community: "Canvas Skill"
 location: "L491"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Canvas_Skill
 ---
 
 # MCP file writes should go through sandbox.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_file_sandbox_mcp_write()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

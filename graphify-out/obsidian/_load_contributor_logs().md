@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "test_e2e.py"
+community: "EgressFilterConfig"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2epy
+  - community/EgressFilterConfig
 ---
 
 # _load_contributor_logs()
@@ -20,4 +20,4 @@ tags:
 - [[soc_report()]] - `calls` [EXTRACTED]
 - [[test_load_contributor_logs_reads_multiple_dirs_and_dedupes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2epy
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

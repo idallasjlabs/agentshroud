@@ -1,11 +1,11 @@
 ---
 type: community
-members: 247
+members: 229
 ---
 
 # AgentShroud Security Architecture
 
-**Members:** 247 nodes
+**Members:** 229 nodes
 
 ## Members
 - [[.__init__()_48]] - code - gateway/proxy/pipeline.py
@@ -21,34 +21,30 @@ members: 247
 - [[._is_allowed_for_trust()]] - code - gateway/security/outbound_filter.py
 - [[._log_audit()]] - code - gateway/security/key_vault.py
 - [[._make_vault_pipeline()]] - code - gateway/tests/test_pipeline_unit.py
-- [[._maybe_record_trust_violation()]] - code - gateway/proxy/pipeline.py
-- [[._passthrough_pii()]] - code - gateway/tests/test_pipeline_unit.py
 - [[._passthrough_pii()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[._pipeline()]] - code - gateway/tests/test_pipeline_unit.py
 - [[._pipeline_with_trust()]] - code - gateway/tests/test_pipeline_unit.py
-- [[._process_inbound_core()]] - code - gateway/proxy/pipeline.py
-- [[._process_outbound_core()]] - code - gateway/proxy/pipeline.py
+- [[._propagate()]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[._redacting_pii()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.append()]] - code - gateway/proxy/pipeline.py
-- [[.append_block()]] - code - gateway/proxy/pipeline.py
-- [[.append_owner_bypass()]] - code - gateway/proxy/pipeline.py
+- [[.build_full_mesh()]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[.check_value_match()]] - code - gateway/security/key_vault.py
 - [[.delete_key()]] - code - gateway/security/key_vault.py
 - [[.entries()_1]] - code - gateway/proxy/pipeline.py
 - [[.filter_response()]] - code - gateway/security/outbound_filter.py
 - [[.get_audit_log()_2]] - code - gateway/security/key_vault.py
 - [[.get_key()]] - code - gateway/security/key_vault.py
-- [[.get_stats()_6]] - code - gateway/proxy/pipeline.py
 - [[.get_stats()_17]] - code - gateway/security/outbound_filter.py
+- [[.incident_count()]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[.inject_for_request()]] - code - gateway/security/key_vault.py
 - [[.last_hash()_1]] - code - gateway/proxy/pipeline.py
 - [[.list_keys()]] - code - gateway/security/key_vault.py
-- [[.process_inbound()]] - code - gateway/proxy/pipeline.py
-- [[.process_outbound()]] - code - gateway/proxy/pipeline.py
+- [[.peers_of()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.record_incident()]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[.redact()]] - code - gateway/security/key_vault.py
+- [[.register_peer()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.register_trust_manager()]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[.rotate_key()]] - code - gateway/security/key_vault.py
 - [[.scan_outbound()]] - code - gateway/security/key_vault.py
-- [[.set_global_mode()]] - code - gateway/proxy/pipeline.py
 - [[.store_key()]] - code - gateway/security/key_vault.py
 - [[.test_append_chain()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_append_owner_bypass_persists_high_severity()]] - code - gateway/tests/test_pipeline_unit.py
@@ -85,6 +81,7 @@ members: 247
 - [[.test_key_leak_increments_sanitized_stat_and_audits()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_key_not_found()]] - code - gateway/tests/test_key_vault.py
 - [[.test_key_redacted_from_string()]] - code - gateway/tests/test_key_vault.py
+- [[.test_key_vault_init()]] - code - gateway/tests/test_security_audit.py
 - [[.test_leak_detection_logged()]] - code - gateway/tests/test_key_vault.py
 - [[.test_list_keys_no_values()]] - code - gateway/tests/test_key_vault.py
 - [[.test_lockdown_block_is_audited()]] - code - gateway/tests/test_pipeline_unit.py
@@ -140,20 +137,15 @@ members: 247
 - [[.test_wildcard_scope_allows_all()]] - code - gateway/tests/test_key_vault.py
 - [[.test_window_capped_at_max_entries()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_with_pii_sanitizer_compatibility()]] - code - gateway/tests/test_outbound_filter.py
-- [[.to_dict()_1]] - code - gateway/proxy/pipeline.py
 - [[.total_appended()_1]] - code - gateway/proxy/pipeline.py
-- [[.verify_audit_chain()]] - code - gateway/proxy/pipeline.py
-- [[.verify_chain()_1]] - code - gateway/proxy/pipeline.py
 - [[0.3 ≤ score  0.6 warns but never blocks.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[A self-consistent window on a forged anchor must fail when the         chain nev]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[A signed instruction or tool result.]] - rationale - gateway/security/instruction_envelope.py
 - [[A single match found by the outbound filter.]] - rationale - gateway/security/outbound_filter.py
-- [[An entry in the SHA-256 hash chain audit ledger.]] - rationale - gateway/proxy/pipeline.py
-- [[Any_29]] - code - gateway/proxy/pipeline.py
 - [[Any_58]] - code - gateway/security/outbound_filter.py
-- [[Append to the chain with guaranteed SQLite persistence.          Used exclusivel]] - rationale - gateway/proxy/pipeline.py
+- [[Attach a TrustManager instance to a bot name.]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[AuditChain]] - code - gateway/proxy/pipeline.py
-- [[AuditChainEntry]] - code - gateway/proxy/pipeline.py
+- [[Build a ledger where every bot in bot_ids is a mutual peer of         every ot]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[Categories of information that may need filtering.]] - rationale - gateway/security/outbound_filter.py
 - [[Check if a disclosure category is permitted for the user's trust level.]] - rationale - gateway/security/outbound_filter.py
 - [[Check if any stored key values appear in text. Returns matching key names.]] - rationale - gateway/security/key_vault.py
@@ -161,11 +153,11 @@ members: 247
 - [[Compile all filter patterns into regex objects.]] - rationale - gateway/security/outbound_filter.py
 - [[ContextGuard must run in SecurityPipeline.process_inbound() — A2.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[ContextIntegrityScorer must run in process_inbound() — C21 wiring.]] - rationale - gateway/tests/test_pipeline_unit.py
+- [[CrossBotTrustLedger]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[EnvelopeSigner must attest outbound responses — C46 wiring.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[FULL-trust owner response scan runs, detection audited, delivery NOT blocked.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Filter agent response for sensitive information disclosure.          Args]] - rationale - gateway/security/outbound_filter.py
 - [[FilterMatch]] - code - gateway/security/outbound_filter.py
-- [[FilterResult]] - code - gateway/security/outbound_filter.py
 - [[Get filter statistics.]] - rationale - gateway/security/outbound_filter.py
 - [[InfoCategory]] - code - gateway/security/outbound_filter.py
 - [[Initialize the outbound information filter.          Args             config C]] - rationale - gateway/security/outbound_filter.py
@@ -180,8 +172,8 @@ members: 247
 - [[KeyVault]] - code - gateway/security/key_vault.py
 - [[KeyVaultConfig]] - code - gateway/security/key_vault.py
 - [[LeakScanResult]] - code - gateway/security/key_vault.py
+- [[Log an incident and propagate trust decay to registered peers.          Args]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[Main outbound information filtering engine.      Uses compiled regex patterns to]] - rationale - gateway/security/outbound_filter.py
-- [[Main security pipeline that all messages pass through.      Wires together Prom]] - rationale - gateway/proxy/pipeline.py
 - [[Minimal SecurityPipeline with a real PII sanitizer stub.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[No trust_manager configured — the hook must no-op, not crash the         request]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Non-owner query must still be PII-scrubbed (detector + threshold unchanged).]] - rationale - gateway/tests/test_pipeline_unit.py
@@ -190,25 +182,17 @@ members: 247
 - [[Owner query must pass through PII sanitisation unchanged; sanitiser not called.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[PII sanitiser mock that simulates two entity redactions.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Pipeline with ContextGuard + ContextIntegrityScorer mocks.]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[PipelineAction]] - code - gateway/proxy/pipeline.py
-- [[PipelineResult]] - code - gateway/proxy/pipeline.py
-- [[Process an inbound message through the full security pipeline.]] - rationale - gateway/proxy/pipeline.py
-- [[Process an inbound message through the full security pipeline.          Thin wra]] - rationale - gateway/proxy/pipeline.py
-- [[Process an outbound response through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
-- [[Process an outbound response through the security pipeline.          Thin wrappe]] - rationale - gateway/proxy/pipeline.py
-- [[Record a trust-score violation and propagate cross-bot decay.          Called on]] - rationale - gateway/proxy/pipeline.py
-- [[Record an owner guard-bypass in the tamper-evident chain (SCRUM-95).          Th]] - rationale - gateway/proxy/pipeline.py
+- [[Recursive BFS propagation up to max_propagation_depth hops.]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Register bot_b as a peer of bot_a.          Args             bot_a Source bot]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[Regression filter_result was possibly-unbound in process_outbound when no     o]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[Result of filtering agent response content.]] - rationale - gateway/security/outbound_filter.py
-- [[Result of running a message through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
+- [[Return the number of incidents currently in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Return the registered peers for bot_name (empty list if none).]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[SCRUM-202 enforcement_action=block must actually block in the pipeline.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[SHA-256 hash chain for tamper-evident audit logging.]] - rationale - gateway/proxy/pipeline.py
 - [[STANDARD-trust source also blocked — only FULL bypasses the block.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[ScanResult_1]] - code - gateway/security/prompt_guard.py
-- [[SecurityPipeline]] - code - gateway/proxy/pipeline.py
-- [[SecurityPipeline_2]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[SecurityPipeline._maybe_record_trust_violation — centralized hook that     fires]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[Set global observatory mode for all security modules.          Args]] - rationale - gateway/proxy/pipeline.py
+- [[Shared trust decay channel for multi-bot deployments.      Usage          ledg]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[Step 1.76 PromptGuard tool-result scan must respect user_trust_level.      CVE-2]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Step 2 PII sanitisation must be skipped for the authenticated owner.      Non-ow]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[Test that outbound filter works alongside PII sanitizer.]] - rationale - gateway/tests/test_outbound_filter.py
@@ -236,19 +220,17 @@ members: 247
 - [[The fire-and-forget SQLite log must record the entry's actual         previous_h]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[The in-memory window must be bounded; full history lives in SQLite.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[ThreatAction]] - code - gateway/security/prompt_guard.py
+- [[TrustManager]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[UNTRUSTED source tool-result injection scan blocks as before (CVE-2026-31045).]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[Verify the integrity of the retained hash-chain window.          When the bounde]] - rationale - gateway/proxy/pipeline.py
 - [[_FakeAttack]] - code - gateway/tests/test_pipeline_unit.py
 - [[_FakeIntegrityScore]] - code - gateway/tests/test_pipeline_unit.py
 - [[_make_integrity_pipeline()]] - code - gateway/tests/test_pipeline_unit.py
 - [[_make_pipeline()_2]] - code - gateway/tests/test_pipeline_unit.py
 - [[_make_signer_pipeline()]] - code - gateway/tests/test_pipeline_unit.py
 - [[append_owner_bypass writes to the hash chain AND persists a HIGH         'owner_]] - rationale - gateway/tests/test_pipeline_unit.py
-- [[audit_chain()]] - code - gateway/tests/test_web_proxy.py
 - [[config()]] - code - gateway/tests/test_key_vault.py
 - [[key_vault.py]] - code - gateway/security/key_vault.py
 - [[outbound_filter.py]] - code - gateway/security/outbound_filter.py
-- [[pipeline.py]] - code - gateway/proxy/pipeline.py
 - [[prompt_guard.py]] - code - gateway/security/prompt_guard.py
 - [[skip_context_guard=True must prevent ContextGuard from running — used by Telegra]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[test_key_vault.py]] - code - gateway/tests/test_key_vault.py
@@ -264,63 +246,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 73 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 50 edges to [[_COMMUNITY_test_agent_cve_registry.py]]
+- 84 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 31 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
 - 21 edges to [[_COMMUNITY_._run_and_read()]]
-- 19 edges to [[_COMMUNITY_DraftEntry]]
 - 17 edges to [[_COMMUNITY_EgressPolicy]]
-- 16 edges to [[_COMMUNITY_TestNewPatternsV080]]
-- 15 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 14 edges to [[_COMMUNITY_Canvas Skill]]
+- 14 edges to [[_COMMUNITY_test_agent_cve_registry.py]]
 - 13 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
-- 11 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 10 edges to [[_COMMUNITY_MiddlewareManager]]
-- 9 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 7 edges to [[_COMMUNITY_lifespan.py]]
-- 7 edges to [[_COMMUNITY_AsyncMock]]
-- 6 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 6 edges to [[_COMMUNITY_triage-cve-mitigations.py]]
-- 6 edges to [[_COMMUNITY_Community 1406]]
-- 6 edges to [[_COMMUNITY_GitGuard]]
+- 10 edges to [[_COMMUNITY_TestNewPatternsV080]]
+- 9 edges to [[_COMMUNITY_MiddlewareManager]]
+- 8 edges to [[_COMMUNITY_Browser — Secure Browser Automation]]
+- 7 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 7 edges to [[_COMMUNITY_GitGuard]]
+- 5 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
+- 5 edges to [[_COMMUNITY_chatbotmain.py]]
 - 4 edges to [[_COMMUNITY_TestOriginAwareAuthorization]]
-- 3 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
-- 3 edges to [[_COMMUNITY_brand-guidelines]]
-- 3 edges to [[_COMMUNITY_Colima & Docker Operations Guide — AgentShroud]]
 - 3 edges to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 3 edges to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
 - 3 edges to [[_COMMUNITY_EgressApprovalQueue]]
-- 2 edges to [[_COMMUNITY_URLAnalyzer]]
-- 2 edges to [[_COMMUNITY__sleep()]]
-- 2 edges to [[_COMMUNITY_test_daily_cve_report.py]]
-- 2 edges to [[_COMMUNITY_test_trust_manager.py]]
-- 2 edges to [[_COMMUNITY_SessionManager]]
-- 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
-- 2 edges to [[_COMMUNITY_MCPServerConfig]]
-- 2 edges to [[_COMMUNITY_KeyRotationManager]]
+- 3 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 2 edges to [[_COMMUNITY_test_security_integration.py]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY__make_token()]]
+- 2 edges to [[_COMMUNITY_xurl — Agent Skill Reference]]
+- 2 edges to [[_COMMUNITY_PWA Icon 192x192 (AgentShroud logo mark)]]
+- 2 edges to [[_COMMUNITY_TestEgressApprovalQueue]]
 - 2 edges to [[_COMMUNITY_ProxyDashboard]]
-- 1 edge to [[_COMMUNITY_soc.js]]
-- 1 edge to [[_COMMUNITY_TrustManager]]
-- 1 edge to [[_COMMUNITY_test_security_integration.py]]
-- 1 edge to [[_COMMUNITY_Skill UX Expert (UX)]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_FetchOutcome]]
 - 1 edge to [[_COMMUNITY_sunday-upgrade-apply.sh]]
-- 1 edge to [[_COMMUNITY_iCloud Services Setup - Complete Guide]]
-- 1 edge to [[_COMMUNITY_One Shroud Over Every Wire (founding mantra)]]
 - 1 edge to [[_COMMUNITY_Community 2196]]
 - 1 edge to [[_COMMUNITY__build_image_targets()]]
 - 1 edge to [[_COMMUNITY_Community 2197]]
 - 1 edge to [[_COMMUNITY_Daedalus — Concept Illustrator]]
 - 1 edge to [[_COMMUNITY_Community 2047]]
-- 1 edge to [[_COMMUNITY_jira_weekly_review.py]]
-- 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation]]
-- 1 edge to [[_COMMUNITY_SecurityConfig]]
-- 1 edge to [[_COMMUNITY_wazuh_client.py]]
 - 1 edge to [[_COMMUNITY_AuditExporter]]
-- 1 edge to [[_COMMUNITY_chatbotmain.py]]
-- 1 edge to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 1 edge to [[_COMMUNITY_Validation Runner Specialist]]
+- 1 edge to [[_COMMUNITY_test_forward_stream.py]]
+- 1 edge to [[_COMMUNITY_test_trust_manager.py]]
 - 1 edge to [[_COMMUNITY_iCloud Services]]
-- 1 edge to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
-- [[SecurityPipeline]] - degree 109, connects to 20 communities
-- [[ThreatAction]] - degree 31, connects to 11 communities
-- [[AuditChain]] - degree 84, connects to 10 communities
+- [[KeyVault]] - degree 52, connects to 9 communities
+- [[KeyVaultConfig]] - degree 40, connects to 9 communities
 - [[OutboundInfoFilter]] - degree 35, connects to 8 communities
-- [[KeyVault]] - degree 52, connects to 7 communities
+- [[ThreatAction]] - degree 31, connects to 8 communities
+- [[AuditChain]] - degree 84, connects to 7 communities
