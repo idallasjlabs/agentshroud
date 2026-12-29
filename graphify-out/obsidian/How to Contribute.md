@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md"
 type: "document"
-community: "Community 284"
+community: ".analyze_tool_call()"
 location: "L183"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/analyze_tool_call
 ---
 
 # How to Contribute
@@ -17,4 +17,4 @@ tags:
 - [[Documentation & Ideas]] - `contains` [EXTRACTED]
 - [[Red Team Testing (Most Valuable!)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_284
+#graphify/document #graphify/EXTRACTED #community/analyze_tool_call

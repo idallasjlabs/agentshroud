@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md"
 type: "document"
-community: "Community 130"
+community: "AgentShroud™ Brand Guidelines"
 location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # For Each New Feature, Document:
@@ -17,4 +17,4 @@ tags:
 - [[3. What's System-Level]] - `contains` [EXTRACTED]
 - [[Read-Only Compatibility Checklist]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_130
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 1199"
+community: "Available MCP Servers"
 location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1199
+  - community/Available_MCP_Servers
 ---
 
 # Implementation Plan
@@ -19,4 +19,4 @@ tags:
 - [[Phase 4 Skill Development]] - `contains` [EXTRACTED]
 - [[Phase 5 Distributed Workflows]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1199
+#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers

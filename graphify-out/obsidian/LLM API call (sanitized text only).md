@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-09-data-lineage.svg"
 type: "concept"
-community: "Community 1080"
+community: "Project Documentation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1080
+  - community/Project_Documentation
 ---
 
 # LLM API call (sanitized text only)
@@ -15,4 +15,4 @@ tags:
 - [[Tool call (MCP-inspected)]] - `calls` [EXTRACTED]
 - [[ledger row (id, timestamp, source, hashes, sanitized flag, expires_at)]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1080
+#graphify/concept #graphify/EXTRACTED #community/Project_Documentation

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/mcp/servers.json"
 type: "document"
-community: "Community 647"
+community: "ADR-005: SHA-256 Hash Chain Audit Integrity"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_647
+  - community/ADR-005_SHA-256_Hash_Chain_Audit_Integrity
 ---
 
 # Hermes MCP Servers Config
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[agentshroud-gateway MCP proxy entry (disabled)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_647
+#graphify/document #graphify/EXTRACTED #community/ADR-005_SHA-256_Hash_Chain_Audit_Integrity

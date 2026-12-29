@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 1457"
+community: "vTaskDelay()"
 location: "L430"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1457
+  - community/vTaskDelay
 ---
 
 # LiveSources
@@ -24,4 +24,4 @@ tags:
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[run_inventory()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1457
+#graphify/code #graphify/EXTRACTED #community/vTaskDelay

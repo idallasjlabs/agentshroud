@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "Community 444"
+community: "MiddlewareManager"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_444
+  - community/MiddlewareManager
 ---
 
 # EventBus
 
 ## Connections
-- [[.__init__()_30]] - `method` [EXTRACTED]
+- [[.__init__()_27]] - `method` [EXTRACTED]
 - [[.emit()]] - `method` [EXTRACTED]
 - [[.get_recent()]] - `method` [EXTRACTED]
 - [[.get_stats()]] - `method` [EXTRACTED]
@@ -37,12 +37,7 @@ tags:
 - [[event_bus.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
-- [[test_alert_telegram_relay.py]] - `imports` [EXTRACTED]
 - [[test_api_alerts_endpoint_emits_bus_event()]] - `calls` [EXTRACTED]
-- [[test_e2e.py]] - `imports` [EXTRACTED]
-- [[test_event_bus.py]] - `imports` [EXTRACTED]
-- [[test_soc_edge.py]] - `imports` [EXTRACTED]
 - [[test_subscribed_relay_receives_bus_emissions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_444
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

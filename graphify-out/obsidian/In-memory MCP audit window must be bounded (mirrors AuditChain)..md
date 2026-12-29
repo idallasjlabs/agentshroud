@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "rationale"
-community: "Community 228"
+community: "CredentialValidator"
 location: "L352"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/CredentialValidator
 ---
 
 # In-memory MCP audit window must be bounded (mirrors AuditChain).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAuditTrailBounded]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_228
+#graphify/rationale #graphify/EXTRACTED #community/CredentialValidator

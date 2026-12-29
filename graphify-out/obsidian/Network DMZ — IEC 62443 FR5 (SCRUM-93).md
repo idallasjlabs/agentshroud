@@ -1,17 +1,14 @@
 ---
 source_file: "docker/README.md"
 type: "concept"
-community: "Community 654"
+community: "OKE Channel — CPA Exam Context"
 location: "docker/README.md:188"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_654
+  - community/OKE_Channel__CPA_Exam_Context
 ---
 
 # Network DMZ — IEC 62443 FR5 (SCRUM-93)
 
-## Connections
-- [[README_41]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_654
+#graphify/concept #graphify/EXTRACTED #community/OKE_Channel__CPA_Exam_Context

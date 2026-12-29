@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "Community 64"
+community: "StdioConnection"
 location: "L204"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/StdioConnection
 ---
 
 # Insert ``render(indent)`` just before the closing ``]`` of *var_name*'s last lis
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_insert_into_list()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_64
+#graphify/rationale #graphify/EXTRACTED #community/StdioConnection

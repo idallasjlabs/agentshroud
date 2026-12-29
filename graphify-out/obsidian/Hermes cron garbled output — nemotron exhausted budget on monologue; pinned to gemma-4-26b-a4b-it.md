@@ -1,11 +1,11 @@
 ---
 source_file: "CHANGELOG.md"
 type: "rationale"
-community: "Community 257"
+community: "All Dependencies.md"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_257
+  - community/All_Dependenciesmd
 ---
 
 # Hermes cron garbled output — nemotron exhausted budget on monologue; pinned to gemma-4-26b-a4b-it
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[v1.5.2 Release — local-model routing and cron reliability]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_257
+#graphify/rationale #graphify/EXTRACTED #community/All_Dependenciesmd

@@ -1,16 +1,13 @@
 ---
 source_file: "dashboard/README.md"
 type: "concept"
-community: "Community 480"
+community: "icloud/scripts/calendar.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_480
+  - community/icloud/scripts/calendarjs
 ---
 
 # KillSwitch Component (Emergency Halt)
 
-## Connections
-- [[README_40]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_480
+#graphify/concept #graphify/EXTRACTED #community/icloud/scripts/calendarjs

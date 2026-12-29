@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "code"
-community: "Community 457"
+community: "Pre-Deployment Checklist"
 location: "L119"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_457
+  - graphify/INFERRED
+  - community/Pre-Deployment_Checklist
 ---
 
 # KeyRotationManager
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_104]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_101]] - `method` [EXTRACTED]
 - [[._generate_new_credential()]] - `method` [EXTRACTED]
 - [[._read_credential_from_1password()]] - `method` [EXTRACTED]
 - [[._retire_old_credential_after_grace_period()]] - `method` [EXTRACTED]
@@ -61,11 +61,7 @@ tags:
 - [[credentials_health()]] - `calls` [EXTRACTED]
 - [[credentials_status()]] - `calls` [EXTRACTED]
 - [[key_rotation.py]] - `contains` [EXTRACTED]
-- [[management.py]] - `imports` [EXTRACTED]
 - [[manager()_2]] - `calls` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[rotate_credential()]] - `calls` [EXTRACTED]
-- [[test_key_rotation.py]] - `imports` [EXTRACTED]
-- [[test_key_rotation_internals.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_457
+#graphify/code #graphify/INFERRED #community/Pre-Deployment_Checklist

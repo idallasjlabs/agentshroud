@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "Community 0"
+community: "api.py"
 location: "L186"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/apipy
 ---
 
 # FileSandbox
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_97]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_94]] - `method` [EXTRACTED]
 - [[._check()_1]] - `method` [EXTRACTED]
 - [[._detect_raw_traversal()]] - `method` [EXTRACTED]
 - [[._is_immutable_file()]] - `method` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[.check_read()]] - `method` [EXTRACTED]
 - [[.check_write()]] - `method` [EXTRACTED]
 - [[.detect_staging_patterns()]] - `method` [EXTRACTED]
-- [[.get_audit_log()_4]] - `method` [EXTRACTED]
+- [[.get_audit_log()_1]] - `method` [EXTRACTED]
 - [[.get_security_violations()]] - `method` [EXTRACTED]
 - [[.get_temp_files()]] - `method` [EXTRACTED]
 - [[.monitor_sandbox()]] - `calls` [EXTRACTED]
@@ -83,17 +83,11 @@ tags:
 - [[TestWebSecurity]] - `uses` [INFERRED]
 - [[TestWorkspaceAccessPreserved]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[file_sandbox.py]] - `contains` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[sandbox()]] - `calls` [EXTRACTED]
 - [[strict_sandbox()]] - `calls` [EXTRACTED]
 - [[strict_sandbox()_1]] - `calls` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_file_sandbox.py]] - `imports` [EXTRACTED]
-- [[test_privilege_separation.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/apipy

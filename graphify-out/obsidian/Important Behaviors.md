@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/pipeline.py.md"
 type: "document"
-community: "Community 422"
+community: "test_sanitizer.py"
 location: "L278"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_422
+  - community/test_sanitizerpy
 ---
 
 # Important Behaviors
@@ -19,4 +19,4 @@ tags:
 - [[`AuditChain.append_block()` — Guaranteed Persistence Guarantee]] - `contains` [EXTRACTED]
 - [[pipeline.py — Security Pipeline]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_422
+#graphify/document #graphify/EXTRACTED #community/test_sanitizerpy

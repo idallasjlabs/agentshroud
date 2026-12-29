@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/competitive-security-matrix.md"
 type: "document"
-community: "Community 1530"
+community: "Test-Driven Development default (Red-Green-Refac"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1530
+  - community/Test-Driven_Development_default_Red-Green-Refac
 ---
 
 # Module Comparison
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Competitive Security Matrix — AgentShroud vs AI Agent Platforms]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1530
+#graphify/document #graphify/EXTRACTED #community/Test-Driven_Development_default_Red-Green-Refac

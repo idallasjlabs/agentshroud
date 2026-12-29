@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "Community 222"
+community: "AgentShroud v0.7.0 Enforcement Audit Results"
 location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/AgentShroud_v070_Enforcement_Audit_Results
 ---
 
 # III-A. Attacker Model
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[III. Threat Model]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_222
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v070_Enforcement_Audit_Results

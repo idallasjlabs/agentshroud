@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 463"
+community: "_stub_client()"
 location: "L184"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_463
+  - community/_stub_client
 ---
 
 # Initialize the tool chain analyzer.          Args:             config: Configura
 
 ## Connections
-- [[.__init__()_137]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_134]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_463
+#graphify/rationale #graphify/EXTRACTED #community/_stub_client

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "Community 19"
+community: "KillSwitchMonitor"
 location: "L299"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/KillSwitchMonitor
 ---
 
 # Mock configuration for middleware tests
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.mock_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

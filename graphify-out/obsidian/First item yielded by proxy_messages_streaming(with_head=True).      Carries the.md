@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 30"
+community: "Skill: Technical Illustrator (TI)"
 location: "L273"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Skill_Technical_Illustrator_TI
 ---
 
 # First item yielded by proxy_messages_streaming(with_head=True).      Carries the
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[StreamHead]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_30
+#graphify/rationale #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI

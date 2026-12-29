@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "rationale"
-community: "Community 198"
+community: "TestProcScans"
 location: "L124"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/TestProcScans
 ---
 
 # In-memory counters for the Command Center (reset on restart).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[VendorStats]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_198
+#graphify/rationale #graphify/EXTRACTED #community/TestProcScans

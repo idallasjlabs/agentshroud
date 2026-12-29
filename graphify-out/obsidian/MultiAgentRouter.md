@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "Community 38"
+community: "KillSwitchMonitor"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/KillSwitchMonitor
 ---
 
 # MultiAgentRouter
 
 ## Connections
-- [[.__init__()_33]] - `method` [EXTRACTED]
+- [[.__init__()_30]] - `method` [EXTRACTED]
 - [[._build_forward_payload()]] - `method` [EXTRACTED]
 - [[.disabled_client()]] - `calls` [EXTRACTED]
 - [[.forward_to_agent()]] - `method` [EXTRACTED]
@@ -49,13 +49,7 @@ tags:
 - [[router()_1]] - `calls` [EXTRACTED]
 - [[router()_3]] - `calls` [EXTRACTED]
 - [[router.py]] - `contains` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
 - [[test_hermes_and_openclaw_coexist()]] - `calls` [EXTRACTED]
 - [[test_resolves_hermes_target()]] - `calls` [EXTRACTED]
-- [[test_router.py]] - `imports` [EXTRACTED]
-- [[test_router_openai_translation.py]] - `imports` [EXTRACTED]
-- [[test_router_streaming.py]] - `imports` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/sec-defense.md"
+source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
 type: "document"
-community: "Community 725"
-location: "L22"
+community: "test_clamav_pipeline.py"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_725
+  - community/test_clamav_pipelinepy
 ---
 
 # Heat Map Legend
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Methodology]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_725
+#graphify/document #graphify/EXTRACTED #community/test_clamav_pipelinepy

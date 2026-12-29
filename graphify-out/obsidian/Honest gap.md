@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/attack-teardowns-rovoblast-cross-turn.md"
 type: "document"
-community: "Community 1436"
+community: "run-as-root.sh"
 location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1436
+  - community/run-as-rootsh
 ---
 
 # Honest gap
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Part 1 — RovoBlast how AgentShroud's pipeline would have stopped it]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1436
+#graphify/document #graphify/EXTRACTED #community/run-as-rootsh

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/cron/JOBS-REFERENCE.md"
 type: "document"
-community: "Community 185"
+community: "Local-Model Job Quality Matrix"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Local-Model_Job_Quality_Matrix
 ---
 
 # Hermes Cron Jobs — Reference & Recreation Guide
@@ -17,4 +17,4 @@ tags:
 - [[Job details]] - `contains` [EXTRACTED]
 - [[Job index]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_185
+#graphify/document #graphify/EXTRACTED #community/Local-Model_Job_Quality_Matrix

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "_wrap_response()"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/_wrap_response
 ---
 
 # MCPPolicyDecision
@@ -23,6 +23,5 @@ tags:
 - [[The result of evaluating a single MCP tool call against the policy.]] - `rationale_for` [EXTRACTED]
 - [[_FakeApprovalQueue]] - `uses` [INFERRED]
 - [[mcp_policy.py]] - `contains` [EXTRACTED]
-- [[test_mcp_policy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

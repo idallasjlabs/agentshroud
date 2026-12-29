@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/sec-offense.md"
+source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "Community 576"
-location: "L369"
+community: "MCP AWS Profile Configuration README"
+location: "L395"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_576
+  - community/MCP_AWS_Profile_Configuration_README
 ---
 
 # Infrastructure
 
 ## Connections
-- [[AgentShroud Red Team Adversarial Tester]] - `contains` [EXTRACTED]
+- [[AgentShroud — Master Feature List (Everything Ever Mentioned)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_576
+#graphify/document #graphify/EXTRACTED #community/MCP_AWS_Profile_Configuration_README

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "rationale"
-community: "Community 1239"
+community: "graphify reference: extra exports and benchmark"
 location: "L139"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/graphify_reference_extra_exports_and_benchmark
 ---
 
 # Load all items (for audit/debugging).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.load_all()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1239
+#graphify/rationale #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

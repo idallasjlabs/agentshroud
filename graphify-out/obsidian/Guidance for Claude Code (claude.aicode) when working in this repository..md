@@ -1,17 +1,17 @@
 ---
-source_file: ".github/copilot-instructions.md"
+source_file: "CLAUDE.md"
 type: "document"
-community: "Community 1514"
-location: "L23"
+community: "Google Services Setup - Calendar, Contacts, Keep"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1514
+  - community/Google_Services_Setup_-_Calendar_Contacts_Keep
 ---
 
 # Guidance for Claude Code (claude.ai/code) when working in this repository.
 
 ## Connections
-- [[copilot-instructions]] - `contains` [EXTRACTED]
+- [[CLAUDE]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1514
+#graphify/document #graphify/EXTRACTED #community/Google_Services_Setup_-_Calendar_Contacts_Keep

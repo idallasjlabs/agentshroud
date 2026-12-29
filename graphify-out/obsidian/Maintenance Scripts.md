@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/README.md"
 type: "document"
-community: "Community 1289"
+community: "Troubleshooting"
 location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1289
+  - community/Troubleshooting
 ---
 
 # Maintenance Scripts
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Scripts (to be implemented throughout development)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1289
+#graphify/document #graphify/EXTRACTED #community/Troubleshooting

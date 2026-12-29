@@ -1,12 +1,12 @@
 ---
 source_file: "docs/testing/test-coverage-report.md"
 type: "document"
-community: "Community 160"
+community: "SkillGuard"
 location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_160
+  - community/SkillGuard
 ---
 
 # How to regenerate this report accurately
@@ -15,4 +15,4 @@ tags:
 - [[AgentShroud v0.9.0_2]] - `contains` [EXTRACTED]
 - [[AgentShroud v1.3.0_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_160
+#graphify/document #graphify/EXTRACTED #community/SkillGuard

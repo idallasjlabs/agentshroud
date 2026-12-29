@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "Community 31"
+community: "TelegramAPIProxy"
 location: "L24"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_31
+  - graphify/INFERRED
+  - community/TelegramAPIProxy
 ---
 
 # InjectionSeverity
@@ -23,8 +23,6 @@ tags:
 - [[TestToolResultInjectionScanner]] - `uses` [INFERRED]
 - [[TestUnicodeObfuscation]] - `uses` [INFERRED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_tool_injection_scan.py]] - `imports` [EXTRACTED]
-- [[test_tool_result_injection.py]] - `imports` [EXTRACTED]
 - [[tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/INFERRED #community/TelegramAPIProxy

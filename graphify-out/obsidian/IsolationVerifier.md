@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "Community 367"
+community: "chatbot/main.py"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/chatbot/mainpy
 ---
 
 # IsolationVerifier
 
 ## Connections
-- [[.__init__()_68]] - `method` [EXTRACTED]
+- [[.__init__()_65]] - `method` [EXTRACTED]
 - [[.generate_compose()]] - `method` [EXTRACTED]
 - [[.test_capabilities_not_dropped_flagged()]] - `calls` [EXTRACTED]
 - [[.test_compose_contains_all_agents()]] - `calls` [EXTRACTED]
@@ -59,7 +59,5 @@ tags:
 - [[agent_isolation.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_agent_isolation.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_367
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

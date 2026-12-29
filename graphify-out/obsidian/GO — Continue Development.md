@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-03-03.md"
 type: "document"
-community: "Community 282"
+community: "Skills by Category"
 location: "L243"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Skills_by_Category
 ---
 
 # **GO — Continue Development**
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[6. Go  No-Go Recommendation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_282
+#graphify/document #graphify/EXTRACTED #community/Skills_by_Category

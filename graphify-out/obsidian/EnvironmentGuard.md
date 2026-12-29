@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "code"
-community: "Community 278"
+community: "TestNewPatternsV080"
 location: "L33"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/TestNewPatternsV080
 ---
 
 # EnvironmentGuard
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_95]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_92]] - `method` [EXTRACTED]
 - [[._contains_env_access_patterns()]] - `method` [EXTRACTED]
 - [[._looks_like_credential()]] - `method` [EXTRACTED]
 - [[._record_leakage()]] - `method` [EXTRACTED]
@@ -82,9 +82,5 @@ tags:
 - [[get_env_guard()]] - `references` [EXTRACTED]
 - [[guard()_2]] - `calls` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[test_env_guard_class.py]] - `imports` [EXTRACTED]
-- [[test_round2_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/TestNewPatternsV080

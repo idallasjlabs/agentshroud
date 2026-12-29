@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "code"
-community: "Community 33"
+community: "test_soc_bots.py"
 location: "L75"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_33
+  - community/test_soc_botspy
 ---
 
 # FindingType
@@ -36,8 +36,6 @@ tags:
 - [[TestSuspiciousEncoding]] - `uses` [INFERRED]
 - [[TestThreatLevelCalc]] - `uses` [INFERRED]
 - [[Type of security finding.]] - `rationale_for` [EXTRACTED]
-- [[__init__.py_8]] - `imports` [EXTRACTED]
 - [[mcp_inspector.py]] - `contains` [EXTRACTED]
-- [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_33
+#graphify/code #graphify/INFERRED #community/test_soc_botspy

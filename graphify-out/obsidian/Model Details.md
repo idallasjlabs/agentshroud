@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/models.py.md"
 type: "document"
-community: "Community 661"
+community: "jira_dev_ticket run()"
 location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_661
+  - community/jira_dev_ticket_run
 ---
 
 # Model Details
@@ -20,4 +20,4 @@ tags:
 - [[SSHExecRequest  SSHExecResponse]] - `contains` [EXTRACTED]
 - [[models.py_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_661
+#graphify/document #graphify/EXTRACTED #community/jira_dev_ticket_run

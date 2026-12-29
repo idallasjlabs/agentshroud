@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 61"
+community: "Browser — Secure Browser Automation"
 location: "L205"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Normal messages must pass through the pipeline unmodified.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_clean_message_passes_through()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_61
+#graphify/rationale #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

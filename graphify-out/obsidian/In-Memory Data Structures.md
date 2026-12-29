@@ -1,12 +1,12 @@
 ---
 source_file: "docs/data/schema-documentation.md"
 type: "document"
-community: "Community 692"
+community: "test_wire_llm_settings.js"
 location: "L129"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_692
+  - community/test_wire_llm_settingsjs
 ---
 
 # In-Memory Data Structures
@@ -17,4 +17,4 @@ tags:
 - [[Rate Limiter State]] - `contains` [EXTRACTED]
 - [[Trust Level Cache]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_692
+#graphify/document #graphify/EXTRACTED #community/test_wire_llm_settingsjs

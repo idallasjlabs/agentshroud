@@ -1,22 +1,22 @@
 ---
-source_file: "dashboard/README.md"
+source_file: "browser-extension/README.md"
 type: "document"
-community: "Community 480"
-location: "L20"
+community: "AgentShroud Security Hardening Plan"
+location: "L47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_480
+  - community/AgentShroud_Security_Hardening_Plan
 ---
 
 # Features
 
 ## Connections
-- [[Action Feed]] - `contains` [EXTRACTED]
-- [[AgentShroud Dashboard]] - `contains` [EXTRACTED]
-- [[Data Ledger Viewer]] - `contains` [EXTRACTED]
-- [[Kill Switch]] - `contains` [EXTRACTED]
-- [[Memory Browser]] - `contains` [EXTRACTED]
-- [[Network Inspector]] - `contains` [EXTRACTED]
+- [[1. URL Forwarder]] - `contains` [EXTRACTED]
+- [[2. Page Clipper]] - `contains` [EXTRACTED]
+- [[3. Form Fill Request (Reverse Flow)]] - `contains` [EXTRACTED]
+- [[4. Tab Session Exporter]] - `contains` [EXTRACTED]
+- [[5. Reading List Queue]] - `contains` [EXTRACTED]
+- [[Browser Extension]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_480
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Hardening_Plan

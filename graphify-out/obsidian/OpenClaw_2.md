@@ -1,16 +1,13 @@
 ---
 source_file: "docker/config/hermes/SOUL.md"
 type: "concept"
-community: "Community 647"
+community: "Egress Filter Errors"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_647
+  - community/Egress_Filter_Errors
 ---
 
 # OpenClaw
 
-## Connections
-- [[SOUL_2]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_647
+#graphify/concept #graphify/EXTRACTED #community/Egress_Filter_Errors

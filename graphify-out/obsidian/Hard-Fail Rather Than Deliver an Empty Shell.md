@@ -1,11 +1,11 @@
 ---
 source_file: "docs/dev-notes/job-quality-matrix.md"
 type: "rationale"
-community: "Community 237"
+community: "Telegram & Gmail Integration Guide"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_237
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # Hard-Fail Rather Than Deliver an Empty Shell
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Failure Class Search Backend Unreachable]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_237
+#graphify/rationale #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

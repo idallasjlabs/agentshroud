@@ -12,8 +12,8 @@ tags:
 # HermesA2AForwarder
 
 ## Connections
-- [[.__init__()_36]] - `method` [EXTRACTED]
-- [[.close()_9]] - `method` [EXTRACTED]
+- [[.__init__()_33]] - `method` [EXTRACTED]
+- [[.close()_6]] - `method` [EXTRACTED]
 - [[.forward()]] - `method` [EXTRACTED]
 - [[A2AMethod]] - `uses` [INFERRED]
 - [[A2APeerTestDouble]] - `uses` [INFERRED]
@@ -23,7 +23,6 @@ tags:
 - [[Response_1]] - `uses` [INFERRED]
 - [[ViolationType]] - `uses` [INFERRED]
 - [[a2a_proxy.py]] - `contains` [EXTRACTED]
-- [[test_a2a_integration.py]] - `imports` [EXTRACTED]
 - [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `calls` [EXTRACTED]
 - [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - `calls` [EXTRACTED]
 - [[test_full_round_trip_allowed_request_reaches_the_peer()]] - `calls` [EXTRACTED]

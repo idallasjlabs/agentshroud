@@ -1,11 +1,11 @@
 ---
 source_file: "firmware/voice-terminal/SETUP.md"
 type: "concept"
-community: "Community 616"
+community: "_get_gmail_app_password()"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_616
+  - community/_get_gmail_app_password
 ---
 
 # Governed Voice Path (device to gateway to Hermes)
@@ -16,4 +16,4 @@ tags:
 - [[Spoken High-Risk Command Approval Pause]] - `references` [EXTRACTED]
 - [[Voice Gateway Service (STTTTS on marvin)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_616
+#graphify/concept #graphify/EXTRACTED #community/_get_gmail_app_password

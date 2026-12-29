@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/audit-specification.md"
 type: "document"
-community: "Community 134"
+community: "MCPPermissionManager"
 location: "L146"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/MCPPermissionManager
 ---
 
 # Hash Chain Structure
@@ -18,4 +18,4 @@ tags:
 - [[Genesis Block Specification]] - `contains` [EXTRACTED]
 - [[Hash Calculation Algorithm]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_134
+#graphify/document #graphify/EXTRACTED #community/MCPPermissionManager

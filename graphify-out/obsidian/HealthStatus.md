@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 7"
+community: "TelegramAPIProxy"
 location: "L50"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_7
+  - graphify/INFERRED
+  - community/TelegramAPIProxy
 ---
 
 # HealthStatus
@@ -19,10 +19,6 @@ tags:
 - [[ServiceManager]] - `uses` [INFERRED]
 - [[ServiceStatus_1]] - `uses` [INFERRED]
 - [[models.py_1]] - `contains` [EXTRACTED]
-- [[services.py]] - `imports` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_soc_models.py]] - `imports` [EXTRACTED]
-- [[test_soc_services.py]] - `imports` [EXTRACTED]
-- [[test_soc_services_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/INFERRED #community/TelegramAPIProxy

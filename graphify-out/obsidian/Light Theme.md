@@ -1,12 +1,12 @@
 ---
 source_file: "branding/colors/palette.md"
 type: "document"
-community: "Community 563"
+community: ".dispatch()"
 location: "L101"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_563
+  - community/dispatch
 ---
 
 # Light Theme
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Color Combinations]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_563
+#graphify/document #graphify/EXTRACTED #community/dispatch

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "_wrap_response()"
 location: "L33"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_28
+  - community/_wrap_response
 ---
 
 # MCPPolicyConfig
@@ -27,4 +27,4 @@ tags:
 - [[_base_config()_1]] - `references` [EXTRACTED]
 - [[test_default_deny_posture_when_no_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_28
+#graphify/code #graphify/INFERRED #community/_wrap_response

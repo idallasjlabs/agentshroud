@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "rationale"
-community: "Community 91"
+community: "02-infrastructure.md"
 location: "L150"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/02-infrastructuremd
 ---
 
 # One unit of work in a deploy plan (canonical entry -> per-bot path).      ``acti
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PlannedAction]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_91
+#graphify/rationale #graphify/EXTRACTED #community/02-infrastructuremd

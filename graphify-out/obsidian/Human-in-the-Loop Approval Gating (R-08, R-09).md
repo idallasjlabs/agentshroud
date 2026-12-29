@@ -1,11 +1,11 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "concept"
-community: "Community 657"
+community: "AgentShroud Changelog"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_657
+  - community/AgentShroud_Changelog
 ---
 
 # Human-in-the-Loop Approval Gating (R-08, R-09)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[STPA-Sec Analysis of AgentShroud]] - `rationale_for` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_657
+#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Changelog

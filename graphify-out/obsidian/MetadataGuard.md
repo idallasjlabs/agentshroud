@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "code"
-community: "Community 278"
+community: "TestNewPatternsV080"
 location: "L36"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/TestNewPatternsV080
 ---
 
 # MetadataGuard
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_113]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_110]] - `method` [EXTRACTED]
 - [[.check_for_exif()]] - `method` [EXTRACTED]
 - [[.check_oversized_headers()]] - `method` [EXTRACTED]
 - [[.get_document_tag()]] - `method` [EXTRACTED]
@@ -63,8 +63,5 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[main.py_2]] - `imports` [EXTRACTED]
 - [[metadata_guard.py]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[test_metadata_guard.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/TestNewPatternsV080

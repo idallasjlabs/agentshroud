@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 585"
+community: "KillSwitchMonitor"
 location: "L296"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_585
+  - community/KillSwitchMonitor
 ---
 
 # GatewayConfig
@@ -54,26 +54,14 @@ tags:
 - [[TestToolResultPIIConfig]] - `uses` [INFERRED]
 - [[TestToolResultSanitizer]] - `uses` [INFERRED]
 - [[apply_reloadable_config()]] - `references` [EXTRACTED]
-- [[auth.py]] - `imports` [EXTRACTED]
 - [[config.py]] - `contains` [EXTRACTED]
 - [[config_watcher()]] - `references` [EXTRACTED]
-- [[conftest.py]] - `imports` [EXTRACTED]
 - [[full_pipeline_config()]] - `calls` [EXTRACTED]
 - [[load_config()]] - `references` [EXTRACTED]
 - [[reload_config()]] - `references` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_config.py]] - `imports` [EXTRACTED]
 - [[test_config_defaults()]] - `calls` [EXTRACTED]
-- [[test_config_hot_reload.py]] - `imports` [EXTRACTED]
 - [[test_config_with_ssh()]] - `calls` [EXTRACTED]
 - [[test_config_with_ssh()_1]] - `calls` [EXTRACTED]
 - [[test_cors_origins_include_configured_port()]] - `calls` [EXTRACTED]
-- [[test_mcp_result_endpoint.py]] - `imports` [EXTRACTED]
-- [[test_router.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
-- [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_585
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

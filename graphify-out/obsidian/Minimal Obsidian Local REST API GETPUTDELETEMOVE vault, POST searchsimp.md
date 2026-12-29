@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "rationale"
-community: "Community 74"
+community: "test_mfa_guard.py"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/test_mfa_guardpy
 ---
 
 # Minimal Obsidian Local REST API: GET/PUT/DELETE/MOVE /vault/*, POST /search/simp
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FakeVault]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_74
+#graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy

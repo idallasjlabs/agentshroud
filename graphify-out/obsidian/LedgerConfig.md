@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 26"
+community: "KillSwitchMonitor"
 location: "L43"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/KillSwitchMonitor
 ---
 
 # LedgerConfig
@@ -54,24 +54,15 @@ tags:
 - [[TestTamperDetection]] - `uses` [INFERRED]
 - [[TestTrustManagerPerformance]] - `uses` [INFERRED]
 - [[config.py]] - `contains` [EXTRACTED]
-- [[conftest.py]] - `imports` [EXTRACTED]
 - [[full_pipeline_config()]] - `calls` [EXTRACTED]
 - [[ledger()]] - `calls` [EXTRACTED]
 - [[ledger()_2]] - `calls` [EXTRACTED]
-- [[ledger.py]] - `imports` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
-- [[test_audit_chain.py]] - `imports` [EXTRACTED]
 - [[test_config()]] - `calls` [EXTRACTED]
 - [[test_config()_1]] - `calls` [EXTRACTED]
 - [[test_config_with_ssh()]] - `calls` [EXTRACTED]
 - [[test_config_with_ssh()_1]] - `calls` [EXTRACTED]
 - [[test_initialize_is_idempotent()_1]] - `calls` [EXTRACTED]
 - [[test_ledger()]] - `calls` [EXTRACTED]
-- [[test_ledger.py]] - `imports` [EXTRACTED]
-- [[test_mcp_result_endpoint.py]] - `imports` [EXTRACTED]
-- [[test_performance.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

@@ -1,17 +1,16 @@
 ---
 source_file: "docs/compliance/iec-62443-matrix.md"
 type: "concept"
-community: "Community 2060"
+community: "check_upstream_cves()"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2060
+  - community/check_upstream_cves
 ---
 
 # FR7: Resource Availability
 
 ## Connections
 - [[backup-bot-memory.sh]] - `references` [EXTRACTED]
-- [[iec-62443-matrix]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2060
+#graphify/concept #graphify/EXTRACTED #community/check_upstream_cves

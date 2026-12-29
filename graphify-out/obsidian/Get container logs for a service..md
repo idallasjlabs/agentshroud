@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "rationale"
-community: "Community 72"
+community: "test_soc_realtime_coverage.py"
 location: "L197"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/test_soc_realtime_coveragepy
 ---
 
 # Get container logs for a service.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_logs()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_72
+#graphify/rationale #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

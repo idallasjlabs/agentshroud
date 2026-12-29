@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Community 352"
+community: "A2AProxyResult"
 location: "L211"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_352
+  - community/A2AProxyResult
 ---
 
 # Layer 7: Application Security (2 Modules)
@@ -16,4 +16,4 @@ tags:
 - [[26. MCP Inspector]] - `contains` [EXTRACTED]
 - [[Security Module Inventory]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_352
+#graphify/document #graphify/EXTRACTED #community/A2AProxyResult

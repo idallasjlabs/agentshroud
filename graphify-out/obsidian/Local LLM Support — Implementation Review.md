@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/LOCAL_LLM_REVIEW.md"
 type: "document"
-community: "Community 970"
+community: "3. AWS API MCP Authentication Reset"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_970
+  - community/3_AWS_API_MCP_Authentication_Reset
 ---
 
 # Local LLM Support — Implementation Review
@@ -26,4 +26,4 @@ tags:
 - [[Architecture Overview]] - `contains` [EXTRACTED]
 - [[LOCAL_LLM_REVIEW]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_970
+#graphify/document #graphify/EXTRACTED #community/3_AWS_API_MCP_Authentication_Reset

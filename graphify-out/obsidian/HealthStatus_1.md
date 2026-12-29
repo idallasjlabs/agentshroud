@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "Community 7"
+community: "TelegramAPIProxy"
 location: "L204"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_7
+  - community/TelegramAPIProxy
 ---
 
 # HealthStatus
@@ -17,4 +17,4 @@ tags:
 - [[ServiceStatus]] - `uses` [INFERRED]
 - [[_engine_health_to_health()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_7
+#graphify/code #graphify/INFERRED #community/TelegramAPIProxy

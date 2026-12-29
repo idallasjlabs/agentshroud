@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "Community 12"
+community: "ResourceGuard"
 location: "L54"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_12
+  - graphify/INFERRED
+  - community/ResourceGuard
 ---
 
 # GroupConfig
@@ -37,12 +37,8 @@ tags:
 - [[TestTeamsConfigParsing]] - `uses` [INFERRED]
 - [[TestUserCollabModeOverride]] - `uses` [INFERRED]
 - [[_apply_persisted_overrides()]] - `calls` [EXTRACTED]
-- [[collaborator_responses.py]] - `imports` [EXTRACTED]
 - [[create_group()]] - `calls` [EXTRACTED]
 - [[group_config.py]] - `contains` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
 - [[teams()]] - `calls` [EXTRACTED]
-- [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
-- [[test_group_config.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/INFERRED #community/ResourceGuard

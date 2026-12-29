@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "rationale"
-community: "Community 38"
+community: "KillSwitchMonitor"
 location: "L682"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/KillSwitchMonitor
 ---
 
 # Gap coverage: confirm a real audit-ledger row is created for BOTH a     successf
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSSHWriteFileLedgerAudit]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_38
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

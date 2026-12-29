@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 456"
+community: "graphify Skill"
 location: "L5151"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_456
+  - community/graphify_Skill
 ---
 
 # Multipart bodies with no caption/text part are forwarded unchanged.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_multipart_without_text_part_passes_through()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_456
+#graphify/rationale #graphify/EXTRACTED #community/graphify_Skill

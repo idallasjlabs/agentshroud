@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "rationale"
-community: "Community 97"
+community: "KeyVault"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/KeyVault
 ---
 
 # Mirror activity into workspace contributor logs used by daily digests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._append_contributor_log()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_97
+#graphify/rationale #graphify/EXTRACTED #community/KeyVault

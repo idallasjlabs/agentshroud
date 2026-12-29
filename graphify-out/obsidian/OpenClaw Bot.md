@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "concept"
-community: "Community 1138"
+community: "_get_gmail_app_password()"
 location: "## [1.1.0]"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1138
+  - community/_get_gmail_app_password
 ---
 
 # OpenClaw Bot
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Changelog]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1138
+#graphify/concept #graphify/EXTRACTED #community/_get_gmail_app_password

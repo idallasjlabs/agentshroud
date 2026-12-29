@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "rationale"
-community: "Community 8"
+community: "AgentTarget"
 location: "L2113"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/AgentTarget
 ---
 
 # How a vendor connects and whether its custom-MCP support is documented.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_profile_catalog()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_8
+#graphify/rationale #graphify/EXTRACTED #community/AgentTarget

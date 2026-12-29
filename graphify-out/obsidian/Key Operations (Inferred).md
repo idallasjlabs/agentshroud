@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Other/text_control_center.py.md"
 type: "document"
-community: "Community 1379"
+community: "2. Security Value Audit"
 location: "L18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1379
+  - community/2_Security_Value_Audit
 ---
 
 # Key Operations (Inferred)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[text_control_center.py  agentshroud_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1379
+#graphify/document #graphify/EXTRACTED #community/2_Security_Value_Audit

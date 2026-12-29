@@ -1,17 +1,18 @@
 ---
-source_file: ".github/COPILOT_CLI_SETUP.md"
+source_file: "docs/api/integration-guide.md"
 type: "document"
-community: "Community 1427"
-location: "L369"
+community: "OpenClaw Skill Metadata Schema (frontmatter conv"
+location: "L244"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1427
+  - community/OpenClaw_Skill_Metadata_Schema_frontmatter_conv
 ---
 
 # MCP Server Integration
 
 ## Connections
-- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
+- [[Integration Guide]] - `contains` [EXTRACTED]
+- [[MCP Proxy Configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1427
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Skill_Metadata_Schema_frontmatter_conv

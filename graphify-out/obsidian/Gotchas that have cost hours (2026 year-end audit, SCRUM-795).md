@@ -1,12 +1,12 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 276"
-location: "L553"
+community: "Google Services Setup - Calendar, Contacts, Keep"
+location: "L569"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Google_Services_Setup_-_Calendar_Contacts_Keep
 ---
 
 # Gotchas that have cost hours (2026 year-end audit, SCRUM-795)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[10) CLAUDE CODE OPERATIONAL RULES]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/Google_Services_Setup_-_Calendar_Contacts_Keep

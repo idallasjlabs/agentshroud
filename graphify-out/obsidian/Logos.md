@@ -1,12 +1,12 @@
 ---
 source_file: "branding/README.md"
 type: "document"
-community: "Community 911"
+community: "Dockerfile — Gateway"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_911
+  - community/Dockerfile__Gateway
 ---
 
 # Logos
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
 - [[Available Formats]] - `contains` [EXTRACTED]
-- [[Logo Usage_1]] - `contains` [EXTRACTED]
+- [[Logo Usage]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_911
+#graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway

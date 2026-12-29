@@ -1,12 +1,12 @@
 ---
 source_file: "chatbot/main.py"
 type: "rationale"
-community: "Community 63"
+community: "version_routes.py"
 location: "L167"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/version_routespy
 ---
 
 # Health check endpoint for Docker.      Reports degraded status when the OpenAI c
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[health_check()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_63
+#graphify/rationale #graphify/EXTRACTED #community/version_routespy

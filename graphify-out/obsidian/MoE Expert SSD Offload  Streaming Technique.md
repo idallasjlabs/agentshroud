@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/newsletter-moe-streaming-ssd-offload.txt"
 type: "concept"
-community: "Community 185"
+community: "Local-Model Job Quality Matrix"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_185
+  - community/Local-Model_Job_Quality_Matrix
 ---
 
 # MoE Expert SSD Offload / Streaming Technique
@@ -14,4 +14,4 @@ tags:
 - [[Prompt Newsletter — MoE Streaming & SSD Offload]] - `references` [EXTRACTED]
 - [[Streaming Probe Metrics (time-to-first-token, stall detection, total latency)]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_185
+#graphify/concept #graphify/INFERRED #community/Local-Model_Job_Quality_Matrix

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/cve-mitigation-matrix.md"
 type: "concept"
-community: "Community 237"
+community: "Telegram & Gmail Integration Guide"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_237
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # OWASP Agentic AI (ASI) Coverage Map
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud™ CVE Mitigation Matrix]] - `references` [EXTRACTED]
 - [[ToolResultSanitizer Link Stripping (delivery defect)]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_237
+#graphify/concept #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/log_sanitizer.py"
 type: "code"
-community: "Community 278"
+community: "container-net-diag.sh"
 location: "L17"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/container-net-diagsh
 ---
 
 # LogSanitizer
 
 ## Connections
-- [[.__init__()_109]] - `method` [EXTRACTED]
+- [[.__init__()_106]] - `method` [EXTRACTED]
 - [[._compile_patterns()]] - `method` [EXTRACTED]
 - [[._sanitize_text()]] - `method` [EXTRACTED]
 - [[.filter()_2]] - `method` [EXTRACTED]
@@ -54,8 +54,5 @@ tags:
 - [[install_log_sanitizer()]] - `calls` [EXTRACTED]
 - [[log_sanitizer.py]] - `contains` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[test_log_sanitizer.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/container-net-diagsh

@@ -1,16 +1,13 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "Community 507"
+community: "HIGH — Should Fix Before Release"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_507
+  - community/HIGH__Should_Fix_Before_Release
 ---
 
 # Leveson, Engineering a Safer World (2012)
 
-## Connections
-- [[agentshroud-ieee-paper]] - `cites` [EXTRACTED]
-
-#graphify/document #graphify/EXTRACTED #community/Community_507
+#graphify/document #graphify/EXTRACTED #community/HIGH__Should_Fix_Before_Release

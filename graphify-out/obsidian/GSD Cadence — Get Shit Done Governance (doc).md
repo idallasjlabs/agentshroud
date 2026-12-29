@@ -1,11 +1,11 @@
 ---
 source_file: "docs/governance/GSD_CADENCE.md"
 type: "document"
-community: "Community 612"
+community: "version_routes.py"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_612
+  - community/version_routespy
 ---
 
 # GSD Cadence — Get Shit Done Governance (doc)
@@ -16,4 +16,4 @@ tags:
 - [[Rule 2 — Approval Tag (approvedisaiah) for High-Severity Changes]] - `references` [EXTRACTED]
 - [[Rule 3 — Weekly Kaizen + Monthly Chaos Drill]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_612
+#graphify/document #graphify/EXTRACTED #community/version_routespy

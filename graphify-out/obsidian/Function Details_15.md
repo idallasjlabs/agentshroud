@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md"
 type: "document"
-community: "Community 829"
+community: "Skill: Test-Driven Development (TDD)"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_829
+  - community/Skill_Test-Driven_Development_TDD
 ---
 
 # Function Details
@@ -19,4 +19,4 @@ tags:
 - [[URLAnalyzer.analyze_and_pin(url)]] - `contains` [EXTRACTED]
 - [[url_analyzer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_829
+#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

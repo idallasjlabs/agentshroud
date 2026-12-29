@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "rationale"
-community: "Community 1663"
+community: "Canvas Skill"
 location: "L370"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1663
+  - community/Canvas_Skill
 ---
 
 # Get threats detected in the last N hours.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_recent_threats()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1663
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

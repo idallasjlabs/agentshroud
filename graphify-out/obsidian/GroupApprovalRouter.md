@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/approval_queue/group_router.py"
 type: "code"
-community: "Community 348"
+community: "auth.py"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_348
+  - community/authpy
 ---
 
 # GroupApprovalRouter
 
 ## Connections
-- [[.__init__()_4]] - `method` [EXTRACTED]
+- [[.__init__()_1]] - `method` [EXTRACTED]
 - [[._build_group_reply_text()]] - `method` [EXTRACTED]
 - [[._build_owner_dm_text()]] - `method` [EXTRACTED]
 - [[._default_send()]] - `method` [EXTRACTED]
@@ -34,6 +34,5 @@ tags:
 - [[group_router.py]] - `contains` [EXTRACTED]
 - [[router()]] - `calls` [EXTRACTED]
 - [[router_with_sent()]] - `calls` [EXTRACTED]
-- [[test_group_approval_routing.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_348
+#graphify/code #graphify/EXTRACTED #community/authpy

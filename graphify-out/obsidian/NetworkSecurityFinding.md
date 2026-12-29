@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "code"
-community: "Community 57"
+community: "AlertTelegramRelay"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/AlertTelegramRelay
 ---
 
 # NetworkSecurityFinding
@@ -25,6 +25,5 @@ tags:
 - [[A network security finding.]] - `rationale_for` [EXTRACTED]
 - [[TestNetworkValidator]] - `uses` [INFERRED]
 - [[network_validator.py]] - `contains` [EXTRACTED]
-- [[test_network_validator.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 118"
+community: "test_hermes_model_resolver.py"
 location: "L269"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/test_hermes_model_resolverpy
 ---
 
 # Integration
@@ -16,4 +16,4 @@ tags:
 - [[With 1Password]] - `contains` [EXTRACTED]
 - [[With AgentShroud Gateway]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_118
+#graphify/document #graphify/EXTRACTED #community/test_hermes_model_resolverpy

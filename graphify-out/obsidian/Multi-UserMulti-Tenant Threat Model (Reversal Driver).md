@@ -1,16 +1,13 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md"
 type: "rationale"
-community: "Community 518"
+community: "Skill: Hermes Dev Workflow (HDEV)"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_518
+  - community/Skill_Hermes_Dev_Workflow_HDEV
 ---
 
 # Multi-User/Multi-Tenant Threat Model (Reversal Driver)
 
-## Connections
-- [[SECURITY_VALUE_PROPOSITION]] - `references` [EXTRACTED]
-
-#graphify/rationale #graphify/EXTRACTED #community/Community_518
+#graphify/rationale #graphify/EXTRACTED #community/Skill_Hermes_Dev_Workflow_HDEV

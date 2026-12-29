@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "rationale"
-community: "Community 48"
+community: "test_security_toolchain.py"
 location: "L242"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/test_security_toolchainpy
 ---
 
 # Force AF_INET for name resolution inside the block.      Every Docker Hub failur
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_ipv4_only()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_48
+#graphify/rationale #graphify/EXTRACTED #community/test_security_toolchainpy

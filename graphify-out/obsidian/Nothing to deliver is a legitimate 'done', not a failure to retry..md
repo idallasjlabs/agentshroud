@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "Community 342"
+community: "iCloud Services"
 location: "L1967"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/iCloud_Services
 ---
 
 # Nothing to deliver is a legitimate 'done', not a failure to retry.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_zero_new_cves_marks_checked_immediately()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_342
+#graphify/rationale #graphify/EXTRACTED #community/iCloud_Services

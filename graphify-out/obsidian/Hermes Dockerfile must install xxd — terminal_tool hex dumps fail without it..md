@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "Community 2162"
+community: "TestEgressTelegramNotify"
 location: "L448"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2162
+  - community/TestEgressTelegramNotify
 ---
 
 # Hermes Dockerfile must install xxd — terminal_tool hex dumps fail without it.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_hermes_dockerfile_installs_xxd()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2162
+#graphify/rationale #graphify/EXTRACTED #community/TestEgressTelegramNotify

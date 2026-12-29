@@ -11,7 +11,4 @@ tags:
 
 # OTA Promotion Gate Rationale (2026-07-27 incident)
 
-## Connections
-- [[promote-firmware.sh]] - `rationale_for` [EXTRACTED]
-
 #graphify/rationale #graphify/EXTRACTED #community/Community_2041

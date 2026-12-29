@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/newsletter-moe-streaming-ssd-offload.txt"
 type: "concept"
-community: "Community 1287"
+community: "🔵 LOW: Improvements & Formatting"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1287
+  - community/_LOW_Improvements__Formatting
 ---
 
 # MoE (Mixture-of-Experts) Streaming Inference
@@ -15,4 +15,4 @@ tags:
 - [[Today in AI (Daily Newsletter)]] - `references` [EXTRACTED]
 - [[oMLX MoE Streaming Health Check]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1287
+#graphify/concept #graphify/EXTRACTED #community/_LOW_Improvements__Formatting

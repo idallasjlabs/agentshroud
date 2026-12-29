@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/collaborator_responses.py"
 type: "rationale"
-community: "Community 54"
+community: "HTTPConnectProxy"
 location: "L45"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/HTTPConnectProxy
 ---
 
 # Format a user's group memberships for display.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[format_groups_list()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_54
+#graphify/rationale #graphify/EXTRACTED #community/HTTPConnectProxy

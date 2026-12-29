@@ -1,16 +1,13 @@
 ---
 source_file: "docs/setup/HERMES_SETUP.md"
 type: "concept"
-community: "Community 482"
+community: "Hermes — Reference Verifier"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_482
+  - community/Hermes__Reference_Verifier
 ---
 
 # Hermes Agent (OpenAI-compatible LLM endpoint)
 
-## Connections
-- [[HERMES_SETUP]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_482
+#graphify/concept #graphify/EXTRACTED #community/Hermes__Reference_Verifier

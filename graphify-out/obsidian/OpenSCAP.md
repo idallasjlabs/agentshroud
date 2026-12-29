@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/openscap.md"
 type: "document"
-community: "Community 549"
+community: "Phase 3: MITIGATE (Rollback First!)"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_549
+  - community/Phase_3_MITIGATE_Rollback_First
 ---
 
 # OpenSCAP
@@ -16,10 +16,10 @@ tags:
 - [[Integration Point]] - `contains` [EXTRACTED]
 - [[Integration Testing]] - `contains` [EXTRACTED]
 - [[Key Commands]] - `contains` [EXTRACTED]
-- [[Purpose_189]] - `contains` [EXTRACTED]
+- [[Purpose_78]] - `contains` [EXTRACTED]
 - [[Related Notes_44]] - `contains` [EXTRACTED]
 - [[Relationship to Other Security Tools]] - `contains` [EXTRACTED]
 - [[What It Checks_1]] - `contains` [EXTRACTED]
 - [[openscap]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_549
+#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

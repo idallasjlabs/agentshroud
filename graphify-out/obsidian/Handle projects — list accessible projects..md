@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 54"
+community: "scanner_integration.py"
 location: "L7998"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/scanner_integrationpy
 ---
 
 # Handle /projects — list accessible projects.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._handle_projects_command()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_54
+#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy

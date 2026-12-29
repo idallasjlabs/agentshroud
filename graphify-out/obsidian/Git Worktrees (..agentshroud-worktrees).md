@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-06-cicd-deployment.svg"
 type: "image"
-community: "Community 1453"
+community: "eightctl/SKILL.md"
 tags:
   - graphify/image
   - graphify/INFERRED
-  - community/Community_1453
+  - community/eightctl/SKILLmd
 ---
 
 # Git Worktrees (../agentshroud-worktrees/)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Get Shit Done (GSD) Governance Cadence]] - `conceptually_related_to` [INFERRED]
 
-#graphify/image #graphify/INFERRED #community/Community_1453
+#graphify/image #graphify/INFERRED #community/eightctl/SKILLmd

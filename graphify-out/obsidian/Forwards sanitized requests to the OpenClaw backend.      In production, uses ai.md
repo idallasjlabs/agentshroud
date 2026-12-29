@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/forwarder.py"
 type: "rationale"
-community: "Community 17"
+community: "auto_remediate_cves.py"
 location: "L50"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/auto_remediate_cvespy
 ---
 
 # Forwards sanitized requests to the OpenClaw backend.      In production, uses ai
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[HTTPForwarder]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_17
+#graphify/rationale #graphify/EXTRACTED #community/auto_remediate_cvespy

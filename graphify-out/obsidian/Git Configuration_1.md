@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Community 1388"
+community: "logs.sh"
 location: "L706"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1388
+  - community/logssh
 ---
 
 # Git Configuration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 2 Development Tools_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1388
+#graphify/document #graphify/EXTRACTED #community/logssh

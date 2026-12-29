@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "Community 149"
+community: "AgentShroud Security Architecture"
 location: "L25"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/AgentShroud_Security_Architecture
 ---
 
 # KeyVaultConfig
 
 ## Connections
-- [[.__init__()_105]] - `references` [EXTRACTED]
+- [[.__init__()_102]] - `references` [EXTRACTED]
 - [[._make_vault_pipeline()]] - `calls` [EXTRACTED]
 - [[.test_detect_api_key_patterns()]] - `calls` [EXTRACTED]
 - [[.test_key_vault_init()]] - `calls` [EXTRACTED]
@@ -52,8 +52,5 @@ tags:
 - [[key_vault.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_key_vault.py]] - `imports` [EXTRACTED]
-- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture

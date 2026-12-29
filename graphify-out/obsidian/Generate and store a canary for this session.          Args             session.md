@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "rationale"
-community: "Community 0"
+community: "AgentShroud Color Palette"
 location: "L93"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/AgentShroud_Color_Palette
 ---
 
 # Generate and store a canary for this session.          Args:             session
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.generate_canary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Color_Palette

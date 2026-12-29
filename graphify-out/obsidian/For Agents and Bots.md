@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/legal/COMMUNICATION-TEMPLATES.md"
 type: "document"
-community: "Community 1537"
+community: "block_main_commits.sh"
 location: "L51"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1537
+  - community/block_main_commitssh
 ---
 
 # For Agents and Bots
@@ -18,4 +18,4 @@ tags:
 - [[Gemini CLI  ChatGPT Codex (secondary agents)]] - `contains` [EXTRACTED]
 - [[OpenClaw Bot (agentshroud-bot)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1537
+#graphify/document #graphify/EXTRACTED #community/block_main_commitssh

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "rationale"
-community: "Community 36"
+community: "EgressTelegramNotifier"
 location: "L286"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/EgressTelegramNotifier
 ---
 
 # Extract display name from webhook payload.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._extract_username()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_36
+#graphify/rationale #graphify/EXTRACTED #community/EgressTelegramNotifier

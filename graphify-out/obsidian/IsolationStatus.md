@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "Community 367"
+community: "ToolACLEnforcer"
 location: "L20"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_367
+  - community/ToolACLEnforcer
 ---
 
 # IsolationStatus
@@ -44,8 +44,5 @@ tags:
 - [[TestVolumeIsolation]] - `uses` [INFERRED]
 - [[agent_isolation.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_agent_isolation.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_367
+#graphify/code #graphify/INFERRED #community/ToolACLEnforcer

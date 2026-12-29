@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 1455"
+community: "vTaskDelay()"
 location: "L461"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1455
+  - community/vTaskDelay
 ---
 
 # Migration Path (SSH → Distributed Node)
@@ -20,4 +20,4 @@ tags:
 - [[Step 5 Migrate Workflows]] - `contains` [EXTRACTED]
 - [[Step 6 Deprecate SSH (Optional)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1455
+#graphify/document #graphify/EXTRACTED #community/vTaskDelay

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "Community 484"
+community: "TestPerAgentUpstreamChecks"
 location: "L117"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_484
+  - community/TestPerAgentUpstreamChecks
 ---
 
 # Missing 'to' field returns 422.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_missing_to_returns_422()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_484
+#graphify/rationale #graphify/EXTRACTED #community/TestPerAgentUpstreamChecks

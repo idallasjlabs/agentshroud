@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "Community 44"
+community: "TrustManager"
 location: "L889"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/TrustManager
 ---
 
 # Handler returns ok=True when called from 127.0.0.1.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_alerts_accepted_from_localhost()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_44
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

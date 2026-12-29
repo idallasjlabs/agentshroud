@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 8"
+community: "TrustManager"
 location: "L2333"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/TrustManager
 ---
 
 # HTTPException
@@ -119,4 +119,4 @@ tags:
 - [[upgrade_hermes()]] - `calls` [EXTRACTED]
 - [[upgrade_version()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/TrustManager

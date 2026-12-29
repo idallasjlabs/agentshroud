@@ -1,12 +1,12 @@
 ---
 source_file: "docs/flows/data-flow-diagram.md"
 type: "document"
-community: "Community 1737"
+community: "AgentShroud Logo on White Background"
 location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1737
+  - community/AgentShroud_Logo_on_White_Background
 ---
 
 # Level 1: Security Components
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Data Flow Diagrams]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1737
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Logo_on_White_Background

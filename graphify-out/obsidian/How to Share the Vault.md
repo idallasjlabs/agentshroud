@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/VAULT-SHARING-INSTRUCTIONS.md"
 type: "document"
-community: "Community 788"
+community: "validate_network_security()"
 location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_788
+  - community/validate_network_security
 ---
 
 # How to Share the Vault
@@ -17,4 +17,4 @@ tags:
 - [[Option 2 Create and Share New Vault]] - `contains` [EXTRACTED]
 - [[Option 3 Use the Bot's Private Vault]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_788
+#graphify/document #graphify/EXTRACTED #community/validate_network_security

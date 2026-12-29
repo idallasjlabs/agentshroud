@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/sec-defense.md"
+source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
 type: "document"
-community: "Community 725"
-location: "L12"
+community: "test_clamav_pipeline.py"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_725
+  - community/test_clamav_pipelinepy
 ---
 
 # Methodology
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AgentShroud Blue Team Security Auditor]] - `contains` [EXTRACTED]
 - [[Heat Map Legend]] - `contains` [EXTRACTED]
-- [[Loss Categories]] - `contains` [EXTRACTED]
+- [[Loss Categories_1]] - `contains` [EXTRACTED]
 - [[Unsafe Control Actions (UCAs)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_725
+#graphify/document #graphify/EXTRACTED #community/test_clamav_pipelinepy

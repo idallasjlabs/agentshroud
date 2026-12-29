@@ -1,16 +1,13 @@
 ---
 source_file: "branding/typography/typography.md"
 type: "concept"
-community: "Community 985"
+community: "Workflow (follow in order)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_985
+  - community/Workflow_follow_in_order
 ---
 
 # JetBrains Mono Typeface (Monospace)
 
-## Connections
-- [[typography]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_985
+#graphify/concept #graphify/EXTRACTED #community/Workflow_follow_in_order

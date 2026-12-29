@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1513"
+community: "TestAiModelSupplyChain"
 location: "L490"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1513
+  - community/TestAiModelSupplyChain
 ---
 
 # Important Notes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1Password Integration_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1513
+#graphify/document #graphify/EXTRACTED #community/TestAiModelSupplyChain

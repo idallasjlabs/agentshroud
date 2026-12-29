@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "Community 91"
+community: "apple_engine.py"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_91
+  - community/apple_enginepy
 ---
 
 # ManifestEntry
@@ -26,6 +26,5 @@ tags:
 - [[TestSkillsReloadEndpoint]] - `uses` [INFERRED]
 - [[TestValidateManifest]] - `uses` [INFERRED]
 - [[manifest.py]] - `contains` [EXTRACTED]
-- [[test_skills_manifest_sync.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_91
+#graphify/code #graphify/INFERRED #community/apple_enginepy

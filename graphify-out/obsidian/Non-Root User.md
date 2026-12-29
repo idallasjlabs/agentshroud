@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/linux.md"
 type: "document"
-community: "Community 813"
+community: "Startup Sequence"
 location: "L73"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_813
+  - community/Startup_Sequence
 ---
 
 # Non-Root User
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[VPS Deployment Notes]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_813
+#graphify/document #graphify/EXTRACTED #community/Startup_Sequence

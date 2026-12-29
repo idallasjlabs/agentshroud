@@ -1,12 +1,12 @@
 ---
 source_file: "INCIDENT_2026-10-16_conduit-outage.md"
 type: "document"
-community: "Community 465"
+community: "OpenClaw Setup Guide - agentshroud.ai Bot"
 location: "L378"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_465
+  - community/OpenClaw_Setup_Guide_-_agentshroudai_Bot
 ---
 
 # Morning verification + Sunday-upgrade prep (dev, 09:15–10:15 EDT, 2026-10-16)
@@ -24,4 +24,4 @@ tags:
 - [[Verified working (dev side)]] - `contains` [EXTRACTED]
 - [[lazydocker leak recurred (0913–0946 EDT) — found during the first dry run]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_465
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Setup_Guide_-_agentshroudai_Bot

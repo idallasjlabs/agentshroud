@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/input_normalizer.py.md"
 type: "document"
-community: "Community 780"
+community: "Output Sections (ALL required)"
 location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_780
+  - community/Output_Sections_ALL_required
 ---
 
 # Function Details
@@ -17,4 +17,4 @@ tags:
 - [[normalize_input(text)]] - `contains` [EXTRACTED]
 - [[strip_markdown_exfil(text)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_780
+#graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required

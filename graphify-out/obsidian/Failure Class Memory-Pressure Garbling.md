@@ -1,18 +1,16 @@
 ---
 source_file: "docs/dev-notes/job-quality-matrix.md"
 type: "rationale"
-community: "Community 237"
+community: "Telegram & Gmail Integration Guide"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_237
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # Failure Class: Memory-Pressure Garbling
 
 ## Connections
-- [[Docker Storage Exhaustion (silent Hermes failure)]] - `semantically_similar_to` [INFERRED]
 - [[Local-Model Job Quality Matrix]] - `references` [EXTRACTED]
-- [[job-quality-matrix]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_237
+#graphify/rationale #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

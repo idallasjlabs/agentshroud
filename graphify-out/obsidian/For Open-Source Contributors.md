@@ -1,19 +1,18 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Community 171"
+community: "AgentShroud Red Team Adversarial Tester"
 location: "L506"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/AgentShroud_Red_Team_Adversarial_Tester
 ---
 
 # For Open-Source Contributors
 
 ## Connections
-- [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
 - [[Contributing]] - `contains` [EXTRACTED]
 - [[Project Goals_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_171
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester

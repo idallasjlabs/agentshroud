@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0.md"
 type: "document"
-community: "Community 493"
+community: "Incident Response Playbook — AgentShroud"
 location: "L45"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_493
+  - community/Incident_Response_Playbook__AgentShroud
 ---
 
 # MEDIUM — Recommended
@@ -17,4 +17,4 @@ tags:
 - [[M2 subprocess Calls Use Lists (Good) but No Resource Limits]] - `contains` [EXTRACTED]
 - [[M3 Pi-hole Web Password in Secrets File]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_493
+#graphify/document #graphify/EXTRACTED #community/Incident_Response_Playbook__AgentShroud

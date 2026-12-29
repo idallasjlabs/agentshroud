@@ -1,17 +1,16 @@
 ---
 source_file: "docs/compliance/iec-62443-matrix.md"
 type: "concept"
-community: "Community 258"
+community: "Function Details"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/Community_258
+  - graphify/INFERRED
+  - community/Function_Details
 ---
 
 # FR5: Restricted Data Flow
 
 ## Connections
 - [[Network Security Diagram — Egress Controls]] - `conceptually_related_to` [INFERRED]
-- [[iec-62443-matrix]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_258
+#graphify/concept #graphify/INFERRED #community/Function_Details

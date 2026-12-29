@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 2016"
+community: "Plan: AgentShroud Security Hardening — Real Agen"
 location: "L495"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2016
+  - community/Plan_AgentShroud_Security_Hardening__Real_Agen
 ---
 
 # Fixed
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1.2.3 — releasev1.2.3 (2026-06-29)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2016
+#graphify/document #graphify/EXTRACTED #community/Plan_AgentShroud_Security_Hardening__Real_Agen

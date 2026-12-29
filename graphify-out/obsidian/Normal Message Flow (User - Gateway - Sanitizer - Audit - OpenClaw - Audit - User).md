@@ -1,11 +1,11 @@
 ---
 source_file: "docs/flows/sequence-diagrams.md"
 type: "concept"
-community: "Community 1553"
+community: "hermes/skills/i-devsecops/SKILL.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1553
+  - community/hermes/skills/i-devsecops/SKILLmd
 ---
 
 # Normal Message Flow (User -> Gateway -> Sanitizer -> Audit -> OpenClaw -> Audit -> User)
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud Sequence Diagrams (doc)]] - `references` [EXTRACTED]
 - [[Diagram 15 Sequence — Telegram]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1553
+#graphify/concept #graphify/EXTRACTED #community/hermes/skills/i-devsecops/SKILLmd

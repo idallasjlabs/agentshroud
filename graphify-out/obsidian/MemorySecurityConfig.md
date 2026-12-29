@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_config.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L97"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # MemorySecurityConfig
@@ -29,7 +29,5 @@ tags:
 - [[TestMemorySecurityIntegration]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
 - [[memory_config.py]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

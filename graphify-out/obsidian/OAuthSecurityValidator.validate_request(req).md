@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/oauth_security.py.md"
 type: "document"
-community: "Community 771"
+community: "AgentShroud System Architecture Document (SAD)"
 location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_771
+  - community/AgentShroud_System_Architecture_Document_SAD
 ---
 
 # OAuthSecurityValidator.validate_request(req)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_44]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_771
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_System_Architecture_Document_SAD

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/02-design.md"
 type: "document"
-community: "Community 947"
+community: "tailscale-check.sh"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_947
+  - community/tailscale-checksh
 ---
 
 # Inbound MCP Edge — Design
@@ -21,4 +21,4 @@ tags:
 - [[6. Command Center (tailnet only)]] - `contains` [EXTRACTED]
 - [[7. Known limits]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_947
+#graphify/document #graphify/EXTRACTED #community/tailscale-checksh

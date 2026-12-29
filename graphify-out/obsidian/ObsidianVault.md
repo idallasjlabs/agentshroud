@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 102"
+community: "test_a2a_policy.py"
 location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/test_a2a_policypy
 ---
 
 # ObsidianVault
 
 ## Connections
-- [[.__init__()_22]] - `method` [EXTRACTED]
-- [[.__init__()_23]] - `references` [EXTRACTED]
+- [[.__init__()_19]] - `method` [EXTRACTED]
+- [[.__init__()_20]] - `references` [EXTRACTED]
 - [[._append()]] - `method` [EXTRACTED]
 - [[._check()]] - `method` [EXTRACTED]
 - [[._client()]] - `method` [EXTRACTED]
@@ -61,9 +61,6 @@ tags:
 - [[VendorProfile_3]] - `uses` [INFERRED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
-- [[service.py]] - `imports` [EXTRACTED]
-- [[test_edge_fuzz.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 - [[test_vault_shellish_text_is_stored_inert_and_never_executes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/test_a2a_policypy

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "Community 301"
+community: "DNSFilterConfig"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/DNSFilterConfig
 ---
 
 # FalcoAlertWatcher
 
 ## Connections
-- [[.__init__()_96]] - `method` [EXTRACTED]
+- [[.__init__()_93]] - `method` [EXTRACTED]
 - [[._handle_critical()]] - `method` [EXTRACTED]
 - [[._process_new_alerts()]] - `method` [EXTRACTED]
 - [[.run()_9]] - `method` [EXTRACTED]
@@ -39,12 +39,10 @@ tags:
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[test_critical_alert_triggers_lockdown()]] - `calls` [EXTRACTED]
 - [[test_deduplication_same_alert_twice()]] - `calls` [EXTRACTED]
-- [[test_falco_watcher.py]] - `imports` [EXTRACTED]
 - [[test_missing_alert_dir_noop()]] - `calls` [EXTRACTED]
 - [[test_multiple_critical_alerts()]] - `calls` [EXTRACTED]
 - [[test_no_progressive_lockdown_configured()]] - `calls` [EXTRACTED]
-- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
 - [[test_stop_halts_run_loop()]] - `calls` [EXTRACTED]
 - [[test_warning_alert_not_blocked()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

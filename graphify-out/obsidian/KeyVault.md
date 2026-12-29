@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "Community 149"
+community: "AgentShroud Security Architecture"
 location: "L65"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/AgentShroud_Security_Architecture
 ---
 
 # KeyVault
 
 ## Connections
-- [[.__init__()_106]] - `references` [EXTRACTED]
-- [[.__init__()_107]] - `references` [EXTRACTED]
-- [[.__init__()_105]] - `method` [EXTRACTED]
+- [[.__init__()_103]] - `references` [EXTRACTED]
+- [[.__init__()_104]] - `references` [EXTRACTED]
+- [[.__init__()_102]] - `method` [EXTRACTED]
 - [[._agent_in_scope()]] - `method` [EXTRACTED]
 - [[._log_audit()]] - `method` [EXTRACTED]
 - [[._make_vault_pipeline()]] - `calls` [EXTRACTED]
 - [[.check_value_match()]] - `method` [EXTRACTED]
 - [[.delete_key()]] - `method` [EXTRACTED]
-- [[.get_audit_log()_5]] - `method` [EXTRACTED]
+- [[.get_audit_log()_2]] - `method` [EXTRACTED]
 - [[.get_key()]] - `method` [EXTRACTED]
 - [[.list_keys()]] - `method` [EXTRACTED]
 - [[.redact()]] - `method` [EXTRACTED]
@@ -63,9 +63,6 @@ tags:
 - [[key_vault.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_key_vault.py]] - `imports` [EXTRACTED]
-- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[vault()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture

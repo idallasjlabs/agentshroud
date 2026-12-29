@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "Community 1239"
+community: "SessionManager"
 location: "L56"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1239
+  - community/SessionManager
 ---
 
 # Facade
 
 ## Connections
-- [[.__init__()_172]] - `method` [EXTRACTED]
+- [[.__init__()_169]] - `method` [EXTRACTED]
 - [[.run()_11]] - `method` [EXTRACTED]
 - [[ApprovalQueueConfig_2]] - `uses` [INFERRED]
 - [[ApprovalStore_1]] - `uses` [INFERRED]
@@ -37,4 +37,4 @@ tags:
 - [[stack()]] - `calls` [EXTRACTED]
 - [[test_edge_e2e_sdk.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/SessionManager

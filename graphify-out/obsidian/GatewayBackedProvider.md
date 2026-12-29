@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "Community 544"
+community: "main.rs"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/mainrs
 ---
 
 # GatewayBackedProvider
 
 ## Connections
-- [[.__init__()_15]] - `method` [EXTRACTED]
+- [[.__init__()_12]] - `method` [EXTRACTED]
 - [[._oauth_code()]] - `method` [EXTRACTED]
 - [[._token()]] - `method` [EXTRACTED]
 - [[.authorize()]] - `method` [EXTRACTED]
@@ -32,6 +32,5 @@ tags:
 - [[``OAuthAuthorizationServerProvider`` whose every decision is made by the gateway]] - `rationale_for` [EXTRACTED]
 - [[create_app()]] - `calls` [EXTRACTED]
 - [[edge_app.py]] - `contains` [EXTRACTED]
-- [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_544
+#graphify/code #graphify/EXTRACTED #community/mainrs

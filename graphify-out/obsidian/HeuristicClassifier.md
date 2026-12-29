@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/heuristic_classifier.py"
 type: "code"
-community: "Community 148"
+community: "AgentShroud Docker Configuration"
 location: "L83"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_148
+  - graphify/INFERRED
+  - community/AgentShroud_Docker_Configuration
 ---
 
 # HeuristicClassifier
 
 ## Connections
-- [[.__init__()_101]] - `method` [EXTRACTED]
+- [[.__init__()_98]] - `method` [EXTRACTED]
 - [[._classify_heuristic()]] - `method` [EXTRACTED]
 - [[._classify_ml()]] - `method` [EXTRACTED]
 - [[._compute_unicode_anomaly()]] - `method` [EXTRACTED]
@@ -41,8 +41,5 @@ tags:
 - [[heuristic_classifier.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[service.py]] - `imports` [EXTRACTED]
-- [[test_adversarial_injection.py]] - `imports` [EXTRACTED]
-- [[test_heuristic_classifier.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/INFERRED #community/AgentShroud_Docker_Configuration

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "Community 33"
+community: "test_soc_bots.py"
 location: "L224"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_33
+  - community/test_soc_botspy
 ---
 
 # MCPProxy
 
 ## Connections
-- [[.__init__()_49]] - `method` [EXTRACTED]
+- [[.__init__()_46]] - `method` [EXTRACTED]
 - [[._emit_privacy_event()]] - `method` [EXTRACTED]
 - [[._execute_tool_call()]] - `method` [EXTRACTED]
 - [[._extract_egress_targets()]] - `method` [EXTRACTED]
@@ -85,20 +85,14 @@ tags:
 - [[TestToolRiskClassification]] - `uses` [INFERRED]
 - [[_FakeApprovalQueue]] - `uses` [INFERRED]
 - [[_HangingWebSocket_1]] - `uses` [INFERRED]
-- [[__init__.py_8]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
 - [[mcp_proxy.py]] - `contains` [EXTRACTED]
 - [[passthrough_proxy()]] - `calls` [EXTRACTED]
 - [[proxy()_1]] - `calls` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
-- [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
-- [[test_mcp_policy.py]] - `imports` [EXTRACTED]
-- [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_allows_policy_permitted_call()]] - `calls` [EXTRACTED]
 - [[test_mcp_proxy_blocks_policy_denied_call()]] - `calls` [EXTRACTED]
-- [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_33
+#graphify/code #graphify/INFERRED #community/test_soc_botspy

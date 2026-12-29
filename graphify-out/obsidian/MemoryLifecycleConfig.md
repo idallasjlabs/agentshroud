@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_config.py"
 type: "code"
-community: "Community 308"
+community: "Canvas Skill"
 location: "L48"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_308
+  - community/Canvas_Skill
 ---
 
 # MemoryLifecycleConfig
@@ -28,7 +28,5 @@ tags:
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[memory_config.py]] - `contains` [EXTRACTED]
-- [[memory_lifecycle.py]] - `imports` [EXTRACTED]
-- [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_308
+#graphify/code #graphify/INFERRED #community/Canvas_Skill
