@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "Community 342"
+community: "iCloud Services"
 location: "L1573"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/iCloud_Services
 ---
 
 # A raised per-agent check error is ISOLATED — the ingest still completes.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_per_agent_check_error_is_isolated_not_fatal()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_342
+#graphify/rationale #graphify/EXTRACTED #community/iCloud_Services

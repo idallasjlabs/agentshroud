@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_hermes_model_resolver.py"
 type: "rationale"
-community: "Community 94"
+community: "test_http_proxy.py"
 location: "L102"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/test_http_proxypy
 ---
 
 # A HERMES_MAIN_MODEL naming the anchor model directly (not via the     'qwen3-14b
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_local_mode_recognizes_nemotron_as_local()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_94
+#graphify/rationale #graphify/EXTRACTED #community/test_http_proxypy

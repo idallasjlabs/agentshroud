@@ -1,12 +1,12 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 276"
-location: "L319"
+community: "Google Services Setup - Calendar, Contacts, Keep"
+location: "L356"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Google_Services_Setup_-_Calendar_Contacts_Keep
 ---
 
 # 4) TEST-DRIVEN DEVELOPMENT (DEFAULT)
@@ -16,4 +16,4 @@ tags:
 - [[Red → Green → Refactor]] - `contains` [EXTRACTED]
 - [[Test quality rules]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/Google_Services_Setup_-_Calendar_Contacts_Keep

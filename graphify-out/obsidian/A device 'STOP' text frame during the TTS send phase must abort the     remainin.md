@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 56"
+community: "LLMProxy"
 location: "L2327"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/LLMProxy
 ---
 
 # A device 'STOP' text frame during the TTS send phase must abort the     remainin
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_stop_during_speaking_aborts_tts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_56
+#graphify/rationale #graphify/EXTRACTED #community/LLMProxy

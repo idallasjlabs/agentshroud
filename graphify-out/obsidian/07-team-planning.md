@@ -1,20 +1,17 @@
 ---
 source_file: "docs/diagrams/07-team-planning.md"
 type: "document"
-community: "Community 646"
+community: "Security Modules (58)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_646
+  - community/Security_Modules_58
 ---
 
 # 07-team-planning.md
 
 ## Connections
 - [[AgentShroud — Team, Planning & Dependency Diagrams]] - `contains` [EXTRACTED]
-- [[Agile Team Diagram — Structure & Roles]] - `conceptually_related_to` [EXTRACTED]
-- [[Dependency Graph — Component Deployment Order]] - `conceptually_related_to` [EXTRACTED]
-- [[Roadmap  Timeline — Development Phases]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_646
+#graphify/document #graphify/EXTRACTED #community/Security_Modules_58

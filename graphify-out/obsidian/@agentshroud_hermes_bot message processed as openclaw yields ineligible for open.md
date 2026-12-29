@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 16"
+community: "MemoryIntegrityMonitor"
 location: "L9215"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/MemoryIntegrityMonitor
 ---
 
 # @agentshroud_hermes_bot message processed as openclaw yields ineligible for open
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_hermes_mention_ignored_when_processed_as_openclaw()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/MemoryIntegrityMonitor

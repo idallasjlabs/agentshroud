@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 27"
+community: "ModeRequest"
 location: "L75"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/ModeRequest
 ---
 
 # A model/pipeline warm-up failure at startup must NOT down the gateway.      Regr
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_lifespan_tolerates_warmup_failure()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_27
+#graphify/rationale #graphify/EXTRACTED #community/ModeRequest

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/00-discovery.md"
 type: "document"
-community: "Community 1014"
+community: "TestAppleContainerEngine"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1014
+  - community/TestAppleContainerEngine
 ---
 
 # 00-discovery.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Inbound MCP Edge — Phase 0 Discovery]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1014
+#graphify/document #graphify/EXTRACTED #community/TestAppleContainerEngine

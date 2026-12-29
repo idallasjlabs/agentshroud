@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 56"
+community: "LLMProxy"
 location: "L3262"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/LLMProxy
 ---
 
 # A 'use Claude' override must survive a reconnect: a later connection     with no
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_switch_overrides_persist_across_reconnect()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_56
+#graphify/rationale #graphify/EXTRACTED #community/LLMProxy
