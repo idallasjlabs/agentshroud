@@ -59,5 +59,20 @@ check "T4: an unreachable off-disk target is a failure, not a success (exit 3)" 
 check "T4: it says the copy did not leave the disk" "$(grep -q 'OFFSITE FAILED' "$T/out" && echo true || echo false)" "$(cat "$T/out")"
 check "T4: the local daily is still written" "$([ -f "$T/bk/daily/memory-20261228.tar.gz" ] && echo true || echo false)"
 
+# SCRUM-862: the step that failed and its own error text reach the log. The
+# 12-28/12-29 runs logged only "OFFSITE FAILED" because 2>/dev/null threw the
+# reason away, so a missing folder and a refused write looked the same.
+mkdir -p "$T/ro-parent" && chmod 500 "$T/ro-parent"
+rc="$(run "$T/ro-parent/agentshroud-memory" 20261229)"
+chmod 700 "$T/ro-parent"
+check "T5: a refused mkdir is still exit 3" "$([ "$rc" = 3 ] && echo true || echo false)" "rc=$rc"
+check "T5: the log names the mkdir step" "$(grep 'OFFSITE FAILED' "$T/out" | grep -q 'mkdir' && echo true || echo false)" "$(cat "$T/out")"
+check "T5: the log carries mkdir's own error text" "$(grep 'OFFSITE FAILED' "$T/out" | grep -qi 'permission denied' && echo true || echo false)" "$(cat "$T/out")"
+mkdir -p "$T/ro-target" && chmod 500 "$T/ro-target"
+rc="$(run "$T/ro-target" 20261230)"
+chmod 700 "$T/ro-target"
+check "T6: a refused copy is exit 3" "$([ "$rc" = 3 ] && echo true || echo false)" "rc=$rc"
+check "T6: the log names the cp step and its error" "$(grep 'OFFSITE FAILED' "$T/out" | grep 'cp' | grep -qi 'permission denied' && echo true || echo false)" "$(cat "$T/out")"
+
 echo "  Tests: $((pass+fail))  Passed: $pass  Failed: $fail"
 [ "$fail" -eq 0 ]
